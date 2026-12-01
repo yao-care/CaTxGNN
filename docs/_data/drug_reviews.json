@@ -35836,6 +35836,106 @@
    ],
    "checked": "2026-12-01",
    "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "ca-lic-20261201p-apixaban-1",
+   "drug": "apixaban",
+   "file": "apixaban.md",
+   "action": "correct",
+   "claim": "Twenty single-ingredient apixaban licences are listed in the local data (19 valid); this list may be partial.",
+   "replacement": "The apixaban DINs in the table above are single-ingredient products, and the list may be partial; the table shows the current status of each in the DPD.",
+   "summary": "„Twenty single-ingredient apixaban licences … (19 valid)“ → single-ingredient DINs in the table above, current status in the table",
+   "note": "Removed fixed licence counts and statuses (review 2026-12-01) because they change with the weekly Health Canada DPD data; the current number and status of DINs are shown in the Quick Overview and in the table under Canada Market Information.",
+   "finding": "fixed count and valid count; already false today (DPD has 44 apixaban DINs: 43 marketed, 1 dormant)",
+   "sources": [
+    {
+     "title": "Health Canada Drug Product Database (DPD)",
+     "url": "https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "ca-lic-20261201p-betamethasone-1",
+   "drug": "betamethasone",
+   "file": "betamethasone.md",
+   "action": "correct",
+   "claim": "At least 20 valid single-ingredient licences are recorded, and the list may be partial.",
+   "replacement": "The DINs in the table below are single-ingredient products, and the list may be partial; the table shows the current status of each in the DPD.",
+   "summary": "„At least 20 valid single-ingredient licences …“ → single-ingredient DINs in the table, current status in the table",
+   "note": "Removed fixed licence counts and statuses (review 2026-12-01) because they change with the weekly Health Canada DPD data; the current number and status of DINs are shown in the Quick Overview and in the table under Canada Market Information.",
+   "finding": "hedged lower bound above the real facts: DPD has 19 marketed single-ingredient betamethasone DINs (1 more cancelled); already false today",
+   "sources": [
+    {
+     "title": "Health Canada Drug Product Database (DPD)",
+     "url": "https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "ca-lic-20261201p-chlorpheniramine-1",
+   "drug": "chlorpheniramine",
+   "file": "chlorpheniramine.md",
+   "action": "correct",
+   "claim": "At least 20 valid single-ingredient licences were found, and this list may be partial.",
+   "replacement": "The table below lists each chlorpheniramine DIN with its current status in the DPD; most are combination cold, sinus and allergy products, and the list may be partial.",
+   "summary": "„At least 20 valid single-ingredient licences …“ → table lists each DIN with status; most are combination products",
+   "note": "Removed fixed licence counts and statuses (review 2026-12-01) because they change with the weekly Health Canada DPD data; the current number and status of DINs are shown in the Quick Overview and in the table under Canada Market Information.",
+   "finding": "hedged lower bound above the real facts: only 1 of the 38 matching DPD DINs is single-ingredient; already false today",
+   "sources": [
+    {
+     "title": "Health Canada Drug Product Database (DPD)",
+     "url": "https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "ca-lic-20261201p-dextromethorphan-1",
+   "drug": "dextromethorphan",
+   "file": "dextromethorphan.md",
+   "action": "correct",
+   "claim": "At least 20 valid single-ingredient licences were found, and the list may be partial.",
+   "replacement": "The table below lists each dextromethorphan DIN with its current status in the DPD; it includes single-ingredient and combination products, and the list may be partial.",
+   "summary": "„At least 20 valid single-ingredient licences …“ → table lists each DIN with status; single-ingredient and combination products",
+   "note": "Removed fixed licence counts and statuses (review 2026-12-01) because they change with the weekly Health Canada DPD data; the current number and status of DINs are shown in the Quick Overview and in the table under Canada Market Information.",
+   "finding": "hedged lower bound above the real facts: 10 single-ingredient DINs among 132 matching DPD DINs; already false today",
+   "sources": [
+    {
+     "title": "Health Canada Drug Product Database (DPD)",
+     "url": "https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "ca-lic-20261201p-docusate-1",
+   "drug": "docusate",
+   "file": "docusate.md",
+   "action": "correct",
+   "claim": "At least 20 valid single-ingredient licences are recorded, and the list may be partial.",
+   "replacement": "The DINs in the table below are single-ingredient products, and the list may be partial; the table shows the current status of each in the DPD.",
+   "summary": "„At least 20 valid single-ingredient licences …“ → single-ingredient DINs in the table, current status in the table",
+   "note": "Removed fixed licence counts and statuses (review 2026-12-01) because they change with the weekly Health Canada DPD data; the current number and status of DINs are shown in the Quick Overview and in the table under Canada Market Information.",
+   "finding": "hedged lower bound above the real facts: DPD has 17 marketed + 1 dormant single-ingredient docusate DINs (2 cancelled); already false today",
+   "sources": [
+    {
+     "title": "Health Canada Drug Product Database (DPD)",
+     "url": "https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
   }
  ]
 }
