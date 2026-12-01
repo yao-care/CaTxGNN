@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 1
 monitor_inn: "GUAIACOL"
 predicted_indications: ["nasal cavity disease"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Guaiacol: predicted new indication Nasal cavity disease (evidence level L5). Approved use: Pharyngitis, common cold, rhinitis, nasopharyngitis"
 ---
 
@@ -51,7 +51,7 @@ but at present there are **0 clinical trials** and **0 publications** supporting
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 2 of 2) |
 | Number of DINs | 2 (marketed: 2) |
-| Number of approvals | 2 DINs |
+| Number of approvals | 2 (marketed: 2) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

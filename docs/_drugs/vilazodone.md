@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 7
 monitor_inn: "Vilazodone"
 predicted_indications: ["neurotic disorder", "obsessive-compulsive disorder", "agoraphobia", "benign paroxysmal torticollis of infancy", "Keppen-Lubinsky syndrome", "Ohdo syndrome and variants", "schizotypal personality disorder"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Vilazodone: predicted new indication Neurotic disorder (evidence level L5). In Canada: 6 DINs (6 marketed)"
 ---
 
@@ -51,7 +51,7 @@ The TxGNN model predicts it may be effective for **neurotic disorder**, but ther
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 6 of 6) |
 | Number of DINs | 6 (marketed: 6) |
-| Number of approvals | 6 licences (all single-ingredient, all valid) |
+| Number of approvals | 6 (marketed: 6) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

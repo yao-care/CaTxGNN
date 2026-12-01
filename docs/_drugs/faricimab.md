@@ -7,7 +7,7 @@ parent: Model Prediction Only (L5)
 nav_order: 376
 evidence_level: L5
 indication_count: 0
-last_modified_at: 2026-11-05
+last_modified_at: 2026-12-01
 predicted_indications: []
 ---
 
@@ -52,7 +52,7 @@ Faricimab (DrugBank ID: DB15303) has **no original indication records** in this 
 | Evidence Level | N/A (No prediction data) |
 | Canada Market Status | Marketed (marketed DINs: 2 of 2) |
 | Number of DINs | 2 (marketed: 2) |
-| Number of Regulatory Approvals | 0 |
+| Number of Regulatory Approvals | 2 (marketed: 2) |
 | Recommended Decision | **Hold** |
 
 ---

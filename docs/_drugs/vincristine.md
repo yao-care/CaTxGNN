@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 2
 monitor_inn: "Vincristine"
 predicted_indications: ["vertebral anomalies and variable endocrine and T-cell dysfunction", "retroperitoneal neoplasm"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Vincristine: predicted new indication Vertebral anomalies and variable endocrine and T-cell dysfunction (evidence level L5). In Canada: 2 DINs (2 marketed)"
 ---
 
@@ -56,7 +56,7 @@ The table below covers the top-ranked prediction. The second-ranked prediction i
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 2 of 2) |
 | Number of DINs | 2 (marketed: 2) |
-| Number of approvals | 2 (both single-ingredient licences) |
+| Number of approvals | 2 (marketed: 2) |
 | Recommended Decision | Hold |
 
 For the second-ranked prediction, retroperitoneal neoplasm (score 0.9923): no clinical trials, only indirect case-level literature, and a recommendation of "Research Question". Under the evidence rules, no cited study addresses retroperitoneal neoplasm as a disease entity with a defined treatment effect for vincristine, so the evidence level is **L5**, not the L4 shown in the source scoring.

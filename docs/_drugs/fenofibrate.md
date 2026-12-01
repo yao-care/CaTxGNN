@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 1
 monitor_inn: "FENOFIBRATE"
 predicted_indications: ["cholesterol-ester transfer protein deficiency"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Fenofibrate: predicted new indication Cholesterol-ester transfer protein deficiency (evidence level L5). Approved use: Hypertriglyceridaemia and hyperlipidaemia"
 ---
 
@@ -51,7 +51,7 @@ The TxGNN model predicts it may be effective for **cholesterol-ester transfer pr
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 10 of 10) |
 | Number of DINs | 10 (marketed: 10) |
-| Number of approvals | 10 licences (all single-ingredient products) |
+| Number of approvals | 10 (marketed: 10) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

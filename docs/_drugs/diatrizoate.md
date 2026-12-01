@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 1
 monitor_inn: "Diatrizoate"
 predicted_indications: ["rheumatoid arthritis"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Diatrizoate: predicted new indication Rheumatoid arthritis (evidence level L5). Approved use: Not available"
 ---
 
@@ -51,7 +51,7 @@ The TxGNN model predicts it may be effective for **rheumatoid arthritis**, but t
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 1 of 1) |
 | Number of DINs | 1 (marketed: 1) |
-| Number of approvals | 1 licence (single-ingredient) |
+| Number of approvals | 1 (marketed: 1) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 9
 monitor_inn: "Ioversol"
 predicted_indications: ["osteoarthritis", "rheumatoid arthritis", "brachyolmia", "hemoglobinopathy", "brachyolmia-amelogenesis imperfecta syndrome", "acromesomelic dysplasia, Hunter-Thompson type", "myosclerosis", "colobomatous microphthalmia-rhizomelic dysplasia syndrome", "alopecia"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Ioversol: predicted new indication Osteoarthritis (evidence level L5). Approved use: Not available"
 ---
 
@@ -60,7 +60,7 @@ The one linked paper studies an embolization procedure with a different agent, s
 | Evidence Level | L5 |
 | Canada Market Status | Approved but not marketed (approvals on record: 2) |
 | Number of DINs | 2 (marketed: 0) |
-| Number of approvals | 2 (both single-ingredient products) |
+| Number of approvals | 2 (marketed: 0) |
 | Recommended Decision | Hold |
 
 ---

@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 1
 monitor_inn: "TEMOZOLOMIDE"
 predicted_indications: ["cauda equina neoplasm"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Temozolomide: predicted new indication Cauda equina neoplasm (evidence level L5). Approved use: Anaplastic astrocytoma, astrocytoma (excluding glioblastoma)…"
 ---
 
@@ -51,7 +51,7 @@ The TxGNN model predicts it may be effective for **cauda equina neoplasm**, but 
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs on record: at least 20) |
 | Number of DINs | at least 20 |
-| Number of approvals | At least 20 DINs (the list may be partial) |
+| Number of approvals | at least 20 |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?
