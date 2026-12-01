@@ -56,7 +56,7 @@ but **no clinical trials and no publications** support this prediction, so it re
 
 ## Why is This Prediction Reasonable?
 
-Indacaterol is a beta2-adrenergic agonist. It relaxes bronchial smooth muscle by activating beta2-receptors and raising intracellular cAMP. Detailed mechanism-of-action data were not available in the drug database records compiled for this report, so this description relies on the drug class and the published literature.
+Indacaterol is a beta2-adrenergic agonist. It relaxes bronchial smooth muscle by activating beta2-receptors and raising intracellular cAMP. This description relies on the drug class and the published literature. ChEMBL (EMBL-EBI) records the mechanism of action of indacaterol as: Beta-2 adrenergic receptor agonist ([ChEMBL CHEMBL1789842 (indacaterol maleate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1789842), CC BY-SA 3.0; accessed 2026-12-01.)
 
 NSIAD is caused by gain-of-function variants in the vasopressin V2 receptor (AVPR2), which also signals through cAMP. This shared second messenger is the only visible link the model may be picking up on. It is not a therapeutic rationale: boosting cAMP signaling would, in theory, increase rather than reduce water-retention signaling. The very high score is therefore not supported by any mechanistic or clinical evidence. It comes from the TxGNN model (deep learning) and may reflect similarities the model learned between related diseases, not biological evidence.
 
@@ -118,11 +118,12 @@ The prediction rests on a model score alone, with no trials or publications. The
 
 ## Review Log
 
-Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-01 | „All five authorisations are currently valid, and none are cancelled.“ → „The table above lists each DIN with its current status in the DPD.“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-01 | "Detailed mechanism-of-action data were not available in the drug database records compiled for this report, so this description relies on the drug class and the published literature" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1789842 (indacaterol maleate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1789842) |
 
 <!-- review:end log -->
 

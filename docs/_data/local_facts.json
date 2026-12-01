@@ -21,12 +21,12 @@
   "items_current": 3948
  },
  "reviews": {
-  "records": 1434,
-  "pages": 859,
-  "public_pages_with_records": 843,
+  "records": 1454,
+  "pages": 867,
+  "public_pages_with_records": 851,
   "by_action": {
    "correct": 670,
-   "mechanism": 764
+   "mechanism": 784
   }
  },
  "fhir": {
@@ -213,7 +213,7 @@
    "l": "L4",
    "lt": 1,
    "lv": 0,
-   "r": 0,
+   "r": 1,
    "i": "conjunctivitis"
   }
  ],

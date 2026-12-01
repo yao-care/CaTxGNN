@@ -56,7 +56,7 @@ The TxGNN model predicts it may be effective for **nasal cavity disease**, but t
 
 ## Why is This Prediction Reasonable?
 
-Detailed mechanism of action data is not available. Based on known information, diphenylpyraline belongs to the first-generation H1-antihistamine class. These drugs block histamine H1 receptors and have anticholinergic effects that can reduce nasal secretions. This class pharmacology has not been verified from the data compiled for this report.
+ChEMBL (EMBL-EBI) records the mechanism of action of diphenylpyraline as: Histamine H1 receptor antagonist ([ChEMBL CHEMBL1564 (diphenylpyraline hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1564), CC BY-SA 3.0; accessed 2026-12-01.) Based on known information, diphenylpyraline belongs to the first-generation H1-antihistamine class. These drugs block histamine H1 receptors and have anticholinergic effects that can reduce nasal secretions. This class pharmacology has not been verified from the data compiled for this report.
 
 Allergic rhinitis, vasomotor rhinitis, pharyngitis and the common cold are mostly nasal or upper airway conditions. "Nasal cavity disease" is a broad parent category. The high score comes from the TxGNN model (deep learning) and may reflect similarities the model learned between related diseases, not biological evidence. It does not point to a new indication or a distinct disease subtype.
 
@@ -114,11 +114,12 @@ The prediction is supported only by the model score. No trials or publications a
 
 ## Review Log
 
-Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-24 | Removed: "and for single-ingredient products"; revised 2026-11-24 to remove the DIN count and the reference to the earlier licence table | Corrected (revised 2026-11-24; earlier version kept in the record) | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-01 | "Detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1564 (diphenylpyraline hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1564) |
 
 <!-- review:end log -->
 

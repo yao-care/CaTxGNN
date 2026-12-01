@@ -55,7 +55,7 @@ The TxGNN model predicts it may be effective for **rheumatoid arthritis** with a
 
 ## Why is This Prediction Reasonable?
 
-Currently, detailed mechanism of action data is not available in the compiled data. Based on general pharmacology, piperacillin is a beta-lactam antibiotic that inhibits bacterial cell wall synthesis. It has no known immunomodulatory activity relevant to rheumatoid arthritis.
+ChEMBL (EMBL-EBI) records the mechanism of action of piperacillin as: Bacterial penicillin-binding protein inhibitor ([ChEMBL CHEMBL1200820 (piperacillin sodium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200820), CC BY-SA 3.0; accessed 2026-12-01.) Based on general pharmacology, piperacillin is a beta-lactam antibiotic that inhibits bacterial cell wall synthesis. It has no known immunomodulatory activity relevant to rheumatoid arthritis.
 
 The high TxGNN score (0.9994) comes from a network-based prediction only. The retrieved literature describes patients who happen to have rheumatoid arthritis, for example methotrexate toxicity, infections in immunosuppressed patients and antibiotic-associated liver injury. Any use of piperacillin in these patients was to treat infection, not the arthritis. At present, no plausible mechanistic link between the original use and the predicted indication has been established.
 
@@ -144,11 +144,12 @@ The prediction rests only on a network-based model score. There are no clinical 
 
 ## Review Log
 
-Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-24 | Removed: "single-ingredient"; revised 2026-11-24 to remove the DIN count and the reference to the earlier licence table | Corrected (revised 2026-11-24; earlier version kept in the record) | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-01 | "Currently, detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1200820 (piperacillin sodium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200820) |
 
 <!-- review:end log -->
 

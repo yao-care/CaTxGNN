@@ -59,7 +59,7 @@ but there are currently **0 clinical trials** and only **2 loosely related publi
 
 ## Why is This Prediction Reasonable?
 
-Currently, detailed mechanism of action data is not available in the data compiled for this report. Based on known pharmacology, triprolidine is a first-generation H1-receptor antagonist. Its efficacy in allergic rhinitis and related allergic conditions is established, and mechanistically it may be applicable to allergic urticaria.
+ChEMBL (EMBL-EBI) records the mechanism of action of triprolidine as: Histamine H1 receptor antagonist ([ChEMBL CHEMBL3188034 (triprolidine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3188034), CC BY-SA 3.0; accessed 2026-12-01.) Based on known pharmacology, triprolidine is a first-generation H1-receptor antagonist. Its efficacy in allergic rhinitis and related allergic conditions is established, and mechanistically it may be applicable to allergic urticaria.
 
 Histamine released from mast cells is the central mediator of urticaria, so blocking H1 receptors is a reasonable approach. The prediction is therefore mostly a restatement of an existing use rather than true repurposing.
 
@@ -125,6 +125,19 @@ The mechanism is plausible, but allergic urticaria overlaps with an existing ind
 - Triprolidine-specific controlled efficacy data in urticaria (including cold urticaria)
 - Confirmation of whether triprolidine was a studied component in the 1984 nasopharyngitis trial, and its results
 - A clearer definition of whether the goal is a new use or confirmation of the existing labeled use
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL3188034 (triprolidine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3188034) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

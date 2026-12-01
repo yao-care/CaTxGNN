@@ -56,7 +56,7 @@ with **no registered clinical trials** but **6 publications** currently supporti
 
 ## Why is This Prediction Reasonable?
 
-Currently, detailed mechanism of action data is not available in the compiled records. Based on general pharmacology, xylometazoline is an imidazoline-derivative alpha-adrenergic agonist applied to the nose. It constricts the blood vessels of the nasal lining, which reduces swelling and nasal airway resistance. Pharmacology records list activity at alpha-2A, alpha-2B and alpha-2C adrenoceptors in humans, but no affinity data were found to confirm a primary target.
+ChEMBL (EMBL-EBI) records the mechanism of action of xylometazoline as: Adrenergic receptor alpha agonist ([ChEMBL CHEMBL1256400 (xylometazoline hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1256400), CC BY-SA 3.0; accessed 2026-12-01.) Based on general pharmacology, xylometazoline is an imidazoline-derivative alpha-adrenergic agonist applied to the nose. It constricts the blood vessels of the nasal lining, which reduces swelling and nasal airway resistance. Pharmacology records list activity at alpha-2A, alpha-2B and alpha-2C adrenoceptors in humans, but no affinity data were found to confirm a primary target.
 
 The original indications (common cold and pharyngitis) involve nasal congestion and swollen mucosa. "Nasal cavity disease" is a broader category covering the same problem, so the prediction is largely an extension of existing use rather than a completely new direction. The published studies support this, showing decongestant effects in nasal preparation for endoscopy and intubation.
 
@@ -125,11 +125,12 @@ The mechanism is consistent with its marketed use, and several clinical studies,
 
 ## Review Log
 
-Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-01 | „All five licences are valid single-ingredient products. None are cancelled.“ → „The DINs in the table above are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-01 | "Currently, detailed mechanism of action data is not available in the compiled records" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1256400 (xylometazoline hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1256400) |
 
 <!-- review:end log -->
 

@@ -66,7 +66,7 @@ The primary prediction is therefore a computational signal only.
 
 ## Why is This Prediction Reasonable?
 
-Currently, detailed mechanism of action data is not available in the data compiled for this report. Based on the literature, MAL is a precursor that cells convert to protoporphyrin IX. When illuminated with red light, protoporphyrin IX generates reactive oxygen species that destroy targeted tissue. This is the basis of topical PDT.
+ChEMBL (EMBL-EBI) records the mechanism of action of methyl aminolevulinate as: DNA inhibitor ([ChEMBL CHEMBL1201093 (methyl aminolevulinate hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201093), CC BY-SA 3.0; accessed 2026-12-01.) Based on the literature, MAL is a precursor that cells convert to protoporphyrin IX. When illuminated with red light, protoporphyrin IX generates reactive oxygen species that destroy targeted tissue. This is the basis of topical PDT.
 
 **Hereditary hemochromatosis (rank 1).** MAL sits in the heme biosynthesis pathway, which may explain why the model links it to iron metabolism. However, hemochromatosis is a systemic iron overload disorder, while MAL is used topically with light activation. No evidence was found to connect the two, so this prediction should be treated as speculative. The same applies to the other metabolic predictions (Wilson disease, iron metabolism disease, drug-induced osteoporosis).
 
@@ -159,11 +159,12 @@ Please refer to the package insert for full warnings and contraindications. The 
 
 ## Review Log
 
-Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-01 | „Methyl aminolevulinate (MAL) is a topical photosensitizer precursor that is marketed in C…“ → „Methyl aminolevulinate (MAL) is a topical photosensitizer precursor that is listed in the…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-01 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1201093 (methyl aminolevulinate hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201093) |
 
 <!-- review:end log -->
 

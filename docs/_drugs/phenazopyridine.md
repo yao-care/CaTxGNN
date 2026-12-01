@@ -64,7 +64,7 @@ Phenazopyridine is a urinary tract analgesic listed in the Health Canada Drug Pr
 
 ## Why is This Prediction Reasonable?
 
-Currently, detailed mechanism of action data is not available. Phenazopyridine is generally understood to act locally on the urinary mucosa to relieve pain, burning and urgency, but its exact mechanism is not well characterized.
+ChEMBL (EMBL-EBI) records the mechanism of action of phenazopyridine as: Sodium channel alpha subunit blocker ([ChEMBL CHEMBL1201022 (phenazopyridine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201022), CC BY-SA 3.0; accessed 2026-12-01.) Phenazopyridine is generally understood to act locally on the urinary mucosa to relieve pain, burning and urgency, but its exact mechanism is not well characterized.
 
 There is no established pharmacological link between this local urinary analgesic effect and bronchial inflammation or respiratory infection. The high TxGNN score (0.9923) comes from the TxGNN model (deep learning) and may reflect similarities the model learned between related diseases, not biological evidence. The data compiled for this report contain no trials or publications on respiratory use. The prediction should therefore be treated as a hypothesis only, and its plausibility is weak.
 
@@ -143,11 +143,12 @@ Package insert warnings and contraindications were not available for this report
 
 ## Review Log
 
-Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-01 | „Phenazopyridine is a urinary tract analgesic marketed in Canada under the brand name PYRI…“ → „Phenazopyridine is a urinary tract analgesic listed in the Health Canada Drug Product Dat…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-01 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1201022 (phenazopyridine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201022) |
 
 <!-- review:end log -->
 

@@ -66,7 +66,7 @@ This is a model prediction only, and the anticholinergic action could worsen uri
 
 ## Why is This Prediction Reasonable?
 
-Detailed mechanism-of-action data is not available in the data compiled for this report. Clidinium is known as a quaternary antimuscarinic, which blocks muscarinic receptors and reduces smooth-muscle contraction and secretions.
+ChEMBL (EMBL-EBI) records the mechanism of action of clidinium as: Muscarinic acetylcholine receptor M3 antagonist; Muscarinic acetylcholine receptor M1 antagonist ([ChEMBL CHEMBL1200950 (clidinium bromide): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200950), CC BY-SA 3.0; accessed 2026-12-01.) Clidinium is known as a quaternary antimuscarinic, which blocks muscarinic receptors and reduces smooth-muscle contraction and secretions.
 
 A theoretical link to cauda equina syndrome would run through reduced detrusor overactivity in bladder dysfunction that follows nerve-root involvement. This link is speculative. The condition commonly involves urinary retention, and an anticholinergic could make that worse, so the prediction may be unsafe rather than helpful.
 
@@ -130,11 +130,12 @@ The prediction rests on a model score only. No trial or publication addresses ca
 
 ## Review Log
 
-Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-01 | „Clidinium is a quaternary antimuscarinic (anticholinergic) drug, marketed in Canada under…“ → „Clidinium is a quaternary antimuscarinic (anticholinergic) drug, listed in the Health Can…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-01 | "Detailed mechanism-of-action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1200950 (clidinium bromide): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200950) |
 
 <!-- review:end log -->
 

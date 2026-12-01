@@ -59,7 +59,7 @@ The TxGNN model predicts it may be relevant for **stroke disorder**, but the sup
 
 ## Why is This Prediction Reasonable?
 
-Currently, detailed mechanism of action data is not available in the data compiled for this report. Based on known information, vernakalant is an atrial-selective antiarrhythmic that blocks several ion channels (IKur, Ito and early-activating INa). Its efficacy in converting recent-onset atrial fibrillation to sinus rhythm is established.
+ChEMBL (EMBL-EBI) records the mechanism of action of vernakalant as: Kir3.1/Kir3.4 blocker; Voltage-gated potassium channel subunit Kv1.5 blocker; HERG blocker; Voltage-gated potassium channel subunit Kv4.3 blocker ([ChEMBL CHEMBL2107383 (vernakalant hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2107383), CC BY-SA 3.0; accessed 2026-12-01.) Based on known information, vernakalant is an atrial-selective antiarrhythmic that blocks several ion channels (IKur, Ito and early-activating INa). Its efficacy in converting recent-onset atrial fibrillation to sinus rhythm is established.
 
 The link to stroke is indirect. Atrial fibrillation is a major risk factor for cardioembolic stroke, so restoring sinus rhythm could in theory lower stroke risk. However, the retrieved literature covers AF management and cardioversion, not stroke prevention or treatment. Cardioversion itself carries a peri-procedural risk of thromboembolism, and no stroke outcome data for vernakalant were available.
 
@@ -122,6 +122,19 @@ The only support for the stroke prediction is a high model score driven by the d
 - Evidence that vernakalant-based rhythm control reduces stroke or thromboembolic events, ideally from controlled studies
 - Mapping of the obsolete "susceptibility to ischemic stroke" term to a current ontology entry
 - Approved indication text and dosage form for the Canadian licence (DIN 02462400)
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL2107383 (vernakalant hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2107383) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

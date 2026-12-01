@@ -56,7 +56,7 @@ This is a model-only prediction with no supporting studies.
 
 ## Why is This Prediction Reasonable?
 
-Currently, detailed mechanism of action data is not available. Based on known information, articaine is an amide-type local anesthetic that blocks voltage-gated sodium channels. Its efficacy as a local anesthetic is established, but this has no recognized connection to gout.
+ChEMBL (EMBL-EBI) records the mechanism of action of articaine as: Sodium channel alpha subunit blocker ([ChEMBL CHEMBL1200819 (articaine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200819), CC BY-SA 3.0; accessed 2026-12-01.) Based on known information, articaine is an amide-type local anesthetic that blocks voltage-gated sodium channels. Its efficacy as a local anesthetic is established, but this has no recognized connection to gout.
 
 Gout is driven by urate metabolism and inflammation (for example, xanthine oxidase activity and NLRP3 inflammasome signaling). Articaine has no known effect on these pathways. The high score (0.9958) comes from the TxGNN model (deep learning) and may reflect similarities the model learned between related diseases, not biological evidence. No clinical trial or publication backs it.
 
@@ -140,11 +140,12 @@ The prediction rests only on a score from the TxGNN model (deep learning), which
 
 ## Review Log
 
-Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-24 | Removed: "single-ingredient"; revised 2026-11-24 to remove the DIN count and the reference to the earlier licence table | Corrected (revised 2026-11-24; earlier version kept in the record) | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-01 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1200819 (articaine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200819) |
 
 <!-- review:end log -->
 

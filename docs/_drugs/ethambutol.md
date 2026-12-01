@@ -56,7 +56,7 @@ but there are currently **no registered clinical trials** and only **1 publicati
 
 ## Why is This Prediction Reasonable?
 
-Currently, detailed mechanism of action data is not available in the compiled data. Based on general knowledge, ethambutol is a bacteriostatic anti-mycobacterial agent that is understood to inhibit arabinosyl transferase and so block synthesis of the cell-wall arabinogalactan. It is a standard component of multi-drug tuberculosis regimens.
+ChEMBL (EMBL-EBI) records the mechanism of action of ethambutol as: Arabinosyltransferase A inhibitor ([ChEMBL CHEMBL3140361 (ethambutol hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3140361), CC BY-SA 3.0; accessed 2026-12-01.) Based on general knowledge, ethambutol is a bacteriostatic anti-mycobacterial agent that is understood to inhibit arabinosyl transferase and so block synthesis of the cell-wall arabinogalactan. It is a standard component of multi-drug tuberculosis regimens.
 
 The only linked publication describes laryngeal tuberculosis, in which the epiglottis was one of the affected sites. Ethambutol was part of the treatment there. This suggests the high prediction score reflects an anatomical association with tuberculosis, not a true epiglottitis indication.
 
@@ -116,6 +116,19 @@ The predicted indication of epiglottitis has no registered trials and only one r
 - Approved indication text and dosage form for the Canadian DINs
 - If pursuing this direction, redefine the question toward tuberculous infection of the larynx or peritoneum, where ethambutol already has a role within combination therapy
 - Attention to ocular toxicity (optic neuritis) and renal function in any further evaluation, in light of the graph-derived contraindications
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | "Currently, detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL3140361 (ethambutol hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3140361) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

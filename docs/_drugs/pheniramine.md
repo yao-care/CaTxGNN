@@ -58,7 +58,7 @@ Pheniramine is a first-generation H1-antihistamine, originally used for allergic
 
 ## Why is This Prediction Reasonable?
 
-Currently, detailed mechanism of action data is not available. Based on known information, pheniramine is a first-generation H1-receptor antagonist. Its efficacy in allergic and upper-airway conditions is established, and mechanistically it may be applicable to allergic urticaria through the same histamine H1 blockade.
+ChEMBL (EMBL-EBI) records the mechanism of action of pheniramine as: Histamine H1 receptor antagonist ([ChEMBL CHEMBL1653 (pheniramine maleate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1653), CC BY-SA 3.0; accessed 2026-12-01.) Based on known information, pheniramine is a first-generation H1-receptor antagonist. Its efficacy in allergic and upper-airway conditions is established, and mechanistically it may be applicable to allergic urticaria through the same histamine H1 blockade.
 
 Urticaria and angioedema are already among pheniramine's original indications. The retrieved literature gives no prospective efficacy evidence for pheniramine in allergic urticaria.
 
@@ -152,12 +152,13 @@ Allergic urticaria largely overlaps with pheniramine's existing indications (urt
 
 ## Review Log
 
-Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-05 | Removed: "All 9 licences below are valid single-ingredient products" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 | 2026-11-06 | Removed: "Four more licences are valid: CALMYLIN ACE (02198630), NEOCITRAN COLD & SORE THROAT NIGHT (02246602), HOT LEMON RELIEF FOR SYMPTOMS OF COLD " | Corrected (revised 2026-11-24; earlier version kept in the record) | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-01 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1653 (pheniramine maleate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1653) |
 
 <!-- review:end log -->
 

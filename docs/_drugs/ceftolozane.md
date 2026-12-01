@@ -59,7 +59,7 @@ The TxGNN model predicts it may be effective for **Ureaplasma urethritis** with 
 
 ## Why is This Prediction Reasonable?
 
-Detailed mechanism of action data is not available. Based on known information, ceftolozane is a beta-lactam cephalosporin that inhibits bacterial penicillin-binding proteins (PBPs). It is optimised for activity against *Pseudomonas aeruginosa* and Enterobacterales, which is why it is used for urinary tract infection.
+ChEMBL (EMBL-EBI) records the mechanism of action of ceftolozane as: Bacterial penicillin-binding protein inhibitor ([ChEMBL CHEMBL1213250 (ceftolozane sulfate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1213250), CC BY-SA 3.0; accessed 2026-12-01.) Based on known information, ceftolozane is a beta-lactam cephalosporin that inhibits bacterial penicillin-binding proteins (PBPs). It is optimised for activity against *Pseudomonas aeruginosa* and Enterobacterales, which is why it is used for urinary tract infection.
 
 For the top predicted indication, the mechanistic link is weak. *Ureaplasma* species have no cell wall, so beta-lactam antibiotics are expected to be intrinsically ineffective against them. The high TxGNN score most likely reflects the model grouping drugs by the shared category of urogenital infection, rather than a real biological effect.
 
@@ -127,6 +127,19 @@ The top prediction is supported only by the model score (L5), with no trials or 
 - In vitro susceptibility data for ceftolozane against the target organisms (*Ureaplasma*, *N. gonorrhoeae*, and uropathogens linked to xanthogranulomatous pyelonephritis)
 - A focused literature search on ceftolozane/tazobactam in pyelonephritis and pelvic infection
 - Approved indication text for the Canadian licence, to confirm the original indication
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | "Detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1213250 (ceftolozane sulfate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1213250) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

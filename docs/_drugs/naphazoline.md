@@ -55,7 +55,7 @@ The TxGNN model predicts it may be effective for **hypotrichosis simplex of the 
 
 ## Why is This Prediction Reasonable?
 
-Currently, detailed mechanism of action data is not available in the compiled records. From pharmacology reference data, naphazoline acts on alpha-1A, alpha-2A and alpha-2C adrenoceptors. By narrowing swollen blood vessels in the eye, it temporarily reduces redness.
+ChEMBL (EMBL-EBI) records the mechanism of action of naphazoline as: Adrenergic receptor alpha agonist ([ChEMBL CHEMBL1706 (naphazoline hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1706), CC BY-SA 3.0; accessed 2026-12-01.) From pharmacology reference data, naphazoline acts on alpha-1A, alpha-2A and alpha-2C adrenoceptors. By narrowing swollen blood vessels in the eye, it temporarily reduces redness.
 
 The link to the predicted indication is weak. Hypotrichosis simplex of the scalp is a hereditary disorder of hair follicle development, and no mechanism connects alpha-adrenergic vasoconstriction to it. The high score most likely reflects the model's network proximity to other hair-related disease nodes rather than a biological rationale. If anything, vasoconstriction would be expected to reduce scalp blood flow. By comparison, hair-loss treatments such as minoxidil are vasodilators, so the pharmacology points in the opposite direction.
 
@@ -133,12 +133,13 @@ The prediction rests on a model score alone (L5). There are no clinical trials o
 
 ## Review Log
 
-Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-05 | Removed: "All 8 authorizations are valid single-ingredient products" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 | 2026-11-24 | Removed: "Three more valid licences are held: SOOTHE ALLERGY (00750794), NAPHCON A (00481408) and CLEAR EYES ALLERGY (02248059)." | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-01 | "Currently, detailed mechanism of action data is not available in the compiled records" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1706 (naphazoline hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1706) |
 
 <!-- review:end log -->
 

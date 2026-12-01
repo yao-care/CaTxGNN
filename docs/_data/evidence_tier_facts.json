@@ -614,7 +614,7 @@
   "with_current": 96,
   "none_current": 2,
   "without_data": 14,
-  "with_reviews": 93,
+  "with_reviews": 94,
   "rows": [
    {
     "t": "Abatacept",
@@ -1008,7 +1008,7 @@
     "i": "nasal cavity disease",
     "lt": 5,
     "lv": 5,
-    "r": 1,
+    "r": 2,
     "rs": "„All five licences are valid single-ingredient products. None are cancelled.“ → „The DINs in the table above…",
     "x": 0
    },
@@ -1613,8 +1613,8 @@
     "i": "conjunctivitis",
     "lt": 1,
     "lv": 0,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
     "x": 0
    },
    {
@@ -1722,7 +1722,7 @@
   "with_current": 720,
   "none_current": 9,
   "without_data": 99,
-  "with_reviews": 697,
+  "with_reviews": 704,
   "rows": [
    {
     "t": "Acetic Acid",
@@ -1907,7 +1907,7 @@
     "i": "Ureaplasma urethritis",
     "lt": 0,
     "lv": 20,
-    "r": 1,
+    "r": 2,
     "rs": "Reworded: \"A total of 20 valid single-ingredient licences are listed in Canada.\"",
     "x": 0
    },
@@ -2644,7 +2644,7 @@
     "i": "nasal cavity disease",
     "lt": 0,
     "lv": 19,
-    "r": 1,
+    "r": 2,
     "rs": "Removed: \"under 20 valid single-ingredient licences\"",
     "x": 0
    },
@@ -3051,7 +3051,7 @@
     "i": "rheumatoid arthritis",
     "lt": 16,
     "lv": 16,
-    "r": 1,
+    "r": 2,
     "rs": "Removed: \"single-ingredient\"; revised 2026-11-24 to remove the DIN count and the reference to the earlier…",
     "x": 0
    },
@@ -3183,7 +3183,7 @@
     "i": "gout",
     "lt": 14,
     "lv": 14,
-    "r": 1,
+    "r": 2,
     "rs": "Removed: \"single-ingredient\"; revised 2026-11-24 to remove the DIN count and the reference to the earlier…",
     "x": 0
    },
@@ -4503,7 +4503,7 @@
     "i": "hypotrichosis simplex of the scalp",
     "lt": 8,
     "lv": 7,
-    "r": 2,
+    "r": 3,
     "rs": "Removed: \"Three more valid licences are held: SOOTHE ALLERGY (00750794), NAPHCON A (00481408) and CLEAR EYES…",
     "x": 0
    },
@@ -4514,7 +4514,7 @@
     "i": "nasal cavity disease",
     "lt": 9,
     "lv": 7,
-    "r": 2,
+    "r": 3,
     "rs": "Removed: \"Four more licences are valid: CALMYLIN ACE (02198630), NEOCITRAN COLD & SORE THROAT NIGHT…",
     "x": 0
    },
@@ -5152,7 +5152,7 @@
     "i": "nephrogenic syndrome of inappropriate antidiuresis",
     "lt": 5,
     "lv": 5,
-    "r": 1,
+    "r": 2,
     "rs": "„All five authorisations are currently valid, and none are cancelled.“ → „The table above lists each DIN with…",
     "x": 0
    },
@@ -5537,8 +5537,8 @@
     "i": "rosacea conjunctivitis",
     "lt": 4,
     "lv": 4,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
     "x": 0
    },
    {
@@ -6120,8 +6120,8 @@
     "i": "postinfectious vasculitis",
     "lt": 3,
     "lv": 3,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "\"Detailed mechanism-of-action data are not available in the data compiled for this report\" replaced with a…",
     "x": 0
    },
    {
@@ -7132,7 +7132,7 @@
     "i": "nasal cavity disease",
     "lt": 2,
     "lv": 2,
-    "r": 1,
+    "r": 2,
     "rs": "Removed: \"and for single-ingredient products\"; revised 2026-11-24 to remove the DIN count and the reference…",
     "x": 0
    },
@@ -7231,8 +7231,8 @@
     "i": "epiglottitis",
     "lt": 2,
     "lv": 2,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "\"Currently, detailed mechanism of action data is not available in the compiled data\" replaced with a sourced…",
     "x": 0
    },
    {
@@ -7924,8 +7924,8 @@
     "i": "nasal cavity disease",
     "lt": 2,
     "lv": 2,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
     "x": 0
    },
    {
@@ -8199,8 +8199,8 @@
     "i": "Ureaplasma urethritis",
     "lt": 1,
     "lv": 1,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "\"Detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action statement",
     "x": 0
    },
    {
@@ -8298,7 +8298,7 @@
     "i": "cauda equina syndrome",
     "lt": 1,
     "lv": 1,
-    "r": 1,
+    "r": 2,
     "rs": "„Clidinium is a quaternary antimuscarinic (anticholinergic) drug, marketed in Canada under…“ → „Clidinium is…",
     "x": 0
    },
@@ -8936,7 +8936,7 @@
     "i": "hereditary hemochromatosis",
     "lt": 1,
     "lv": 1,
-    "r": 1,
+    "r": 2,
     "rs": "„Methyl aminolevulinate (MAL) is a topical photosensitizer precursor that is marketed in C…“ → „Methyl…",
     "x": 0
    },
@@ -9134,8 +9134,8 @@
     "i": "idiopathic copper-associated cirrhosis",
     "lt": 1,
     "lv": 1,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "\"Currently, detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action…",
     "x": 0
    },
    {
@@ -9167,7 +9167,7 @@
     "i": "bronchitis",
     "lt": 1,
     "lv": 1,
-    "r": 1,
+    "r": 2,
     "rs": "„Phenazopyridine is a urinary tract analgesic marketed in Canada under the brand name PYRI…“ →…",
     "x": 0
    },
@@ -9585,8 +9585,8 @@
     "i": "stroke disorder",
     "lt": 1,
     "lv": 1,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
     "x": 0
    },
    {
