@@ -624,3 +624,11 @@ python3 scripts/check_seo_docs.py              # 必須 exit 0
   寬偵測複查：舊事實層數字句剩 0（pembrolizumab 2 句是作用機轉節錄裡的數字，誤中）；其餘命中是試驗、文獻、交互作用與節錄裡的數字。正文有變的 85 頁 last_modified_at 改 2026-11-25。
 - 驗證：checker 全量前後 0（中途 M3 12 → 0）、row-status 0；gate exit 0；apply --check、rewrite_license_counts --check、sync_license_tables --check 0；add_current_dins、exclude_mismatched_records 第二次跑 0 筆。證據包與 data/raw 經 data-overlay 推進 Release。
 - 另：repo 根目錄未追蹤的 `._data`（macOS AppleDouble 殘留檔）已刪。
+
+## 正文寫死的許可證狀態改成不寫死（2026-12-01）
+
+用戶 2026-12-01 決定（DE、ES 試點後，其餘站照同做法分批做）：每週主管機關資料一改某張許可的狀態，正文寫死狀態或張數的句子（「全部有效」「唯一一張已註銷」「N 張中 N 張有效」「沒有註銷」等）就跟新事實矛盾，checker 擋頁、排程失敗；程式張數改寫（count_prose）管不到這類全稱／唯一／在市說法。
+- 找法：母目錄 `.claude/status_claim_sim.py <站> <輸出.json>` 模擬「每頁許可證狀態變一張（一張失效，或多一張新許可）」，先套 count_prose、再跑 checker M3，留下會被擋的句子（程式區塊不算）；另寫獨立寬掃（全稱／唯一＋許可＋狀態字樣）逐句讀過。
+- 2026-12-01 處理：模擬 325 句、寬掃另 52 句；新紀錄 `ca-lic-20261201s-*` 363 筆、既有紀錄同 id 重發 14 筆（前版存 history）。只拿掉寫死的狀態與張數，其他事實保留，改成指向概覽表與程式許可證表；待辦與決策理由只拿掉前提，模型預測、證據等級、決策不動。
+- 驗證：同一支模擬重掃 0 句（另註明者除外）；checker 全量 0、row-status 0；gate 通過；本機排程 exit 0；full_check.sh 通過。
+- 之後新寫或重產的報告若又出現這類句子，重跑模擬即可找出。
