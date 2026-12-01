@@ -102,7 +102,13 @@ For reference, the most relevant publications for the other predicted indication
 
 ## Canada Market Information
 
-Olmesartan has 20 valid single-ingredient licenses in Canada. The records compiled for this report do not include dosage forms or approved indication text.
+The DINs in the table below are single-ingredient products; the table shows the current status of each in the DPD. The records compiled for this report do not include dosage forms or approved indication text.
+
+<!-- review:begin ca-lic-20261201s-olmesartan-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Olmesartan has 20 valid single-ingredient licenses in Canada." Removed fixed licence counts and statuses (review 2026-12-01) because they change with the weekly Health Canada DPD data; the current number and status of DINs are shown in the Quick Overview and in the table under Canada Market Information. Source: [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html).
+
+<!-- review:end ca-lic-20261201s-olmesartan-1 -->
 
 <!-- licenses:begin -->
 
@@ -170,6 +176,19 @@ The Prinzmetal angina prediction rests on the model score alone (L5), with no tr
 - For Prinzmetal angina: preclinical or clinical data on vasospasm, and comparison against calcium channel blockers
 - Verification of the study design of the 2006 migraine study (PMID 16618270), and consideration of a prospective trial in migraine
 - Human efficacy data for pulmonary hypertension, which currently has only animal evidence
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | „Olmesartan has 20 valid single-ingredient licenses in Canada.“ → „The DINs in the table below are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

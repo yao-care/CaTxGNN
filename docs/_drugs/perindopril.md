@@ -89,7 +89,13 @@ Currently no related clinical trials registered.
 
 ## Canada Market Information
 
-Perindopril has 20 valid single-ingredient authorisations in Canada, with no cancelled licences. Dosage form and approved indication text were not available in the data compiled for this report.
+The DINs in the table below are single-ingredient products; the table shows the current status of each in the DPD. Dosage form and approved indication text were not available in the data compiled for this report.
+
+<!-- review:begin ca-lic-20261201s-perindopril-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Perindopril has 20 valid single-ingredient authorisations in Canada, with no cancelled licences." Removed fixed licence counts and statuses (review 2026-12-01) because they change with the weekly Health Canada DPD data; the current number and status of DINs are shown in the Quick Overview and in the table under Canada Market Information. Source: [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html).
+
+<!-- review:end ca-lic-20261201s-perindopril-1 -->
 
 <!-- licenses:begin -->
 
@@ -147,6 +153,19 @@ The TxGNN score is high (0.9977), and the ACE-inhibition mechanism is plausible 
 - A targeted literature search on ACE inhibitors in malignant hypertensive nephropathy
 - Renal safety assessment, including renal artery stenosis and kidney function monitoring
 - Indication text and dosage forms for the Canadian authorisations
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | „Perindopril has 20 valid single-ingredient authorisations in Canada, with no cancelled li…“ → „The DINs in the table below are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

@@ -38,9 +38,15 @@ Evidence Level: **L5** | Predicted Indications: **10**
 
 ## One-Sentence Summary
 
-Clobetasone is a moderate-potency topical corticosteroid, marketed in Canada in a medicated cream for eczema care.
+Clobetasone is a moderate-potency topical corticosteroid, listed in the Health Canada Drug Product Database (DPD) in a medicated cream for eczema care.
 The TxGNN model predicts it may be useful for **primary cutaneous T-cell lymphoma**, with a very high score.
 However, **no clinical trials and no publications** were found in the data compiled for this report, so the prediction rests on model output and class-level reasoning only.
+
+<!-- review:begin ca-lic-20261201s-clobetasone-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Clobetasone is a moderate-potency topical corticosteroid, marketed in Canada in a medicated cream for eczema care." Removed fixed licence counts and statuses (review 2026-12-01) because they change with the weekly Health Canada DPD data; the current number and status of DINs are shown in the Quick Overview and in the table under Canada Market Information. Source: [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html).
+
+<!-- review:end ca-lic-20261201s-clobetasone-1 -->
 
 ---
 
@@ -48,13 +54,19 @@ However, **no clinical trials and no publications** were found in the data compi
 
 | Item | Content |
 |------|------|
-| Original Indication | Not stated in the Canadian license record (the single product is marketed as an eczema-care medicated cream) |
+| Original Indication | Not stated in the Canadian license record (the product is an eczema-care medicated cream) |
 | Predicted New Indication | Primary cutaneous T-cell lymphoma |
 | TxGNN Prediction Score | 0.9997 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 1 of 1) |
 | Number of DINs | 1 (marketed: 1) |
 | Recommended Decision | Hold |
+
+<!-- review:begin ca-lic-20261201s-clobetasone-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "(the single product is marketed as an eczema-care medicated cream)" Removed fixed licence counts and statuses (review 2026-12-01) because they change with the weekly Health Canada DPD data; the current number and status of DINs are shown in the Quick Overview and in the table under Canada Market Information. Source: [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html).
+
+<!-- review:end ca-lic-20261201s-clobetasone-2 -->
 
 ---
 
@@ -119,6 +131,20 @@ The TxGNN score is very high, but the evidence level is L5: there are no clinica
 - A literature and trial search focused on topical corticosteroids in early-stage mycosis fungoides and CTCL
 - Route and formulation compatibility assessment (topical use versus the disease's required route)
 - Safety assessment for extensive or long-term topical use, including HPA-axis suppression
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | „Clobetasone is a moderate-potency topical corticosteroid, marketed in Canada in a medicat…“ → „Clobetasone is a moderate-potency topical corticosteroid, listed in the Health Canada Dru…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-01 | „(the single product is marketed as an eczema-care medicated cream)“ → „(the product is an eczema-care medicated cream)“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

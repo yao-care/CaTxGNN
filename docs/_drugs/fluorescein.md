@@ -38,9 +38,15 @@ Evidence Level: **L5** | Predicted Indications: **10**
 
 ## One-Sentence Summary
 
-Fluorescein is a diagnostic fluorescent dye used for angiography and ocular surface staining, and it is marketed in Canada under 3 licences.
+Fluorescein is a diagnostic fluorescent dye used for angiography and ocular surface staining, and it is listed in the Health Canada Drug Product Database (DPD).
 The TxGNN model (deep learning) predicts it may be effective for **Prinzmetal angina** with a very high score, which may reflect similarities the model learned between related diseases, not biological evidence, and **no clinical trials and no supporting publications** currently back this prediction.
 The literature retrieved for other top predictions describes fluorescein only as a diagnostic tool, not as a treatment.
+
+<!-- review:begin ca-lic-20261201s-fluorescein-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "and it is marketed in Canada under 3 licences." Removed fixed licence counts and statuses (review 2026-12-01) because they change with the weekly Health Canada DPD data; the current number and status of DINs are shown in the Quick Overview and in the table under Canada Market Information. Source: [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html).
+
+<!-- review:end ca-lic-20261201s-fluorescein-1 -->
 
 ---
 
@@ -121,11 +127,12 @@ The Prinzmetal angina prediction rests on a model score alone (L5), with no tria
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Ak-Fluor (fluorescein) prescribing information, Long Grove Pharmaceuticals, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=73511e79-c050-4dc0-aa2f-a79ed320b5b0) |
+| 2026-12-01 | „and it is marketed in Canada under 3 licences.“ → „and it is listed in the Health Canada Drug Product Database (DPD).“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 
 <!-- review:end log -->
 

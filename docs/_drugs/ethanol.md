@@ -38,7 +38,7 @@ Evidence Level: **L4** | Predicted Indications: **2**
 
 ## One-Sentence Summary
 
-Ethanol is marketed in Canada as an ingredient of combination products (AVAGARD CHG and DALMACOL), but the data compiled for this report do not list an approved indication for either.
+Ethanol is listed in the Health Canada Drug Product Database (DPD) as an ingredient of combination products (AVAGARD CHG and DALMACOL), but the data compiled for this report do not list an approved indication for either.
 The TxGNN model predicts it may be effective for **migraine disorder**, but there are **0 clinical trials** and no publication showing that ethanol treats migraine. The available literature points the other way: alcohol is a known migraine trigger.
 
 <!-- review:begin ca-lic-20261124b-ethanol-1 -->
@@ -46,6 +46,12 @@ The TxGNN model predicts it may be effective for **migraine disorder**, but ther
 > **Review correction (2026-11-24)**: Originally stated: "in two licensed single-ingredient products (AVAGARD CHG and DALMACOL)" Corrected: in the Health Canada DPD data, the DINs for this drug on this page are combination products (or include combination products), so describing them as single-ingredient products did not match. The Quick Overview and the table under Canada Market Information show the current number and status of DINs. Source: [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html).
 
 <!-- review:end ca-lic-20261124b-ethanol-1 -->
+
+<!-- review:begin ca-lic-20261201s-ethanol-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Ethanol is marketed in Canada as an ingredient of combination products" Removed fixed licence counts and statuses (review 2026-12-01) because they change with the weekly Health Canada DPD data; the current number and status of DINs are shown in the Quick Overview and in the table under Canada Market Information. Source: [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html).
+
+<!-- review:end ca-lic-20261201s-ethanol-1 -->
 
 ---
 
@@ -144,6 +150,7 @@ Below is the review log for this page: statements checked against official Healt
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-24 | Reworded: "in two licensed single-ingredient products (AVAGARD CHG and DALMACOL)" | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-01 | „Ethanol is marketed in Canada as an ingredient of combination products“ → „Ethanol is listed in the Health Canada Drug Product Database (DPD) as an ingredient of co…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 
 <!-- review:end log -->
 

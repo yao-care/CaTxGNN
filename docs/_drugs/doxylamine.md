@@ -38,9 +38,15 @@ Evidence Level: **L5** | Predicted Indications: **1**
 
 ## One-Sentence Summary
 
-Doxylamine is a first-generation antihistamine with 20 valid licences in Canada.
+Doxylamine is a first-generation antihistamine listed in the Health Canada Drug Product Database (DPD).
 The TxGNN model predicts it may be useful for **nasal cavity disease**.
 No clinical trials or publications were found for this prediction, so it rests on model output alone.
+
+<!-- review:begin ca-lic-20261201s-doxylamine-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Doxylamine is a first-generation antihistamine with 20 valid licences in Canada." Removed fixed licence counts and statuses (review 2026-12-01) because they change with the weekly Health Canada DPD data; the current number and status of DINs are shown in the Quick Overview and in the table under Canada Market Information. Source: [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html).
+
+<!-- review:end ca-lic-20261201s-doxylamine-1 -->
 
 ## Quick Overview
 
@@ -133,6 +139,7 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Doxylamine Succinate And Pyridoxine Hydrochloride (doxylamine succinate and pyridoxine hydrochloride, delayed release tablets 10 mg/10 mg) prescribing information, Par Health USA, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=de265fd1-bc22-4da1-aab5-b5fedd649c8b) |
 | 2026-11-24 | Reworded: "Health Canada records show 20 valid single-ingredient licences, and none are cancelled." | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-01 | „Doxylamine is a first-generation antihistamine with 20 valid licences in Canada.“ → „Doxylamine is a first-generation antihistamine listed in the Health Canada Drug Product D…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 
 <!-- review:end log -->
 

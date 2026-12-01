@@ -38,7 +38,13 @@ Evidence Level: **L5** | Predicted Indications: **6**
 
 ## One-Sentence Summary
 
-Danaparoid (marketed in Canada as ORGARAN) is a heparinoid anticoagulant. The TxGNN model predicts it may be effective for **Glanzmann thrombasthenia**, a bleeding disorder, but there are **0 clinical trials** and **0 publications** supporting this. The prediction conflicts with the drug's pharmacology and is most likely a computational artifact.
+Danaparoid (listed in the Health Canada Drug Product Database as ORGARAN) is a heparinoid anticoagulant. The TxGNN model predicts it may be effective for **Glanzmann thrombasthenia**, a bleeding disorder, but there are **0 clinical trials** and **0 publications** supporting this. The prediction conflicts with the drug's pharmacology and is most likely a computational artifact.
+
+<!-- review:begin ca-lic-20261201s-danaparoid-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Danaparoid (marketed in Canada as ORGARAN) is a heparinoid anticoagulant." Removed fixed licence counts and statuses (review 2026-12-01) because they change with the weekly Health Canada DPD data; the current number and status of DINs are shown in the Quick Overview and in the table under Canada Market Information. Source: [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html).
+
+<!-- review:end ca-lic-20261201s-danaparoid-1 -->
 
 ---
 
@@ -125,6 +131,19 @@ The prediction rests only on a model score. The drug's anticoagulant action runs
 - Mechanism of action data confirmed from DrugBank
 - Original approved indication text for ORGARAN
 - Any mechanistic or preclinical rationale showing how an anticoagulant could benefit these bleeding disorders. Without it, deprioritising this candidate and reviewing other predictions is advisable.
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | „Danaparoid (marketed in Canada as ORGARAN) is a heparinoid anticoagulant.“ → „Danaparoid (listed in the Health Canada Drug Product Database as ORGARAN) is a heparinoid…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

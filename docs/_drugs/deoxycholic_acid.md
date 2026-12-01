@@ -38,8 +38,14 @@ Evidence Level: **L5** | Predicted Indications: **3**
 
 ## One-Sentence Summary
 
-Deoxycholic acid is a secondary bile acid with cell-membrane-disrupting (cytolytic) activity, marketed in Canada as a single-ingredient product (BELKYRA). The approved indication text is not available in the data compiled for this report.
+Deoxycholic acid is a secondary bile acid with cell-membrane-disrupting (cytolytic) activity, listed in the Health Canada Drug Product Database (DPD) as a single-ingredient product (BELKYRA). The approved indication text is not available in the data compiled for this report.
 The TxGNN model gives its highest-ranked predictions to two rare COL4A1-related vascular disorders, but these have no supporting studies. The most actionable lead is **diabetic nephropathy**, which has **0 clinical trials** and **4 publications**, all indirect (bile acid metabolism studies, none testing deoxycholic acid as a treatment).
+
+<!-- review:begin ca-lic-20261201s-deoxycholic_acid-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Deoxycholic acid is a secondary bile acid with cell-membrane-disrupting (cytolytic) activity, marketed in Canada as a single-ingredient product (BELKYRA)." Removed fixed licence counts and statuses (review 2026-12-01) because they change with the weekly Health Canada DPD data; the current number and status of DINs are shown in the Quick Overview and in the table under Canada Market Information. Source: [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html).
+
+<!-- review:end ca-lic-20261201s-deoxycholic_acid-1 -->
 
 ## Quick Overview
 
@@ -116,11 +122,12 @@ The top two predictions have no supporting studies and no plausible mechanism. T
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Kybella (deoxycholic acid) prescribing information, Kythera Biopharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=fe431ed4-ea6f-4e99-b4bc-ec25ae7b8553) |
+| 2026-12-01 | „Deoxycholic acid is a secondary bile acid with cell-membrane-disrupting (cytolytic) activ…“ → „Deoxycholic acid is a secondary bile acid with cell-membrane-disrupting (cytolytic) activ…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 
 <!-- review:end log -->
 

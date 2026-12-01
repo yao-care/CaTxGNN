@@ -38,8 +38,14 @@ Evidence Level: **L5** | Predicted Indications: **2**
 
 ## One-Sentence Summary
 
-Esketamine was originally associated with anxiety disorder, neurotic disorder and dysthymic disorder, and it is marketed in Canada as SPRAVATO.
+Esketamine was originally associated with anxiety disorder, neurotic disorder and dysthymic disorder, and it is listed in the Health Canada Drug Product Database (DPD) as SPRAVATO.
 The TxGNN model predicts it may be effective for **agoraphobia**, but there are currently **0 clinical trials** and **0 publications** supporting this direction, so the prediction rests on the model alone.
+
+<!-- review:begin ca-lic-20261201s-esketamine-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Esketamine was originally associated with anxiety disorder, neurotic disorder and dysthymic disorder, and it is marketed in Canada as SPRAVATO." Removed fixed licence counts and statuses (review 2026-12-01) because they change with the weekly Health Canada DPD data; the current number and status of DINs are shown in the Quick Overview and in the table under Canada Market Information. Source: [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html).
+
+<!-- review:end ca-lic-20261201s-esketamine-1 -->
 
 ---
 
@@ -130,11 +136,12 @@ The TxGNN score is very high, but it is a model prediction only. No clinical tri
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available from the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Spravato (esketamine hydrochloride) prescribing information, Janssen Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d81a6a79-a74a-44b7-822c-0dfa3036eaed) |
+| 2026-12-01 | „Esketamine was originally associated with anxiety disorder, neurotic disorder and dysthym…“ → „Esketamine was originally associated with anxiety disorder, neurotic disorder and dysthym…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 
 <!-- review:end log -->
 

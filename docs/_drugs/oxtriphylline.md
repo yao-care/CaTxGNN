@@ -38,8 +38,14 @@ Evidence Level: **L5** | Predicted Indications: **2**
 
 ## One-Sentence Summary
 
-Oxtriphylline is a choline salt of theophylline, a methylxanthine drug. It is marketed in Canada as an expectorant product, but the data compiled for this report do not list an approved indication.
+Oxtriphylline is a choline salt of theophylline, a methylxanthine drug. It is listed in the Health Canada Drug Product Database (DPD) as an expectorant product, but the data compiled for this report do not list an approved indication.
 The TxGNN model predicts it may be effective for **migraine disorder**, but there are currently **0 clinical trials** and **0 publications** supporting this direction, so the prediction rests on computation alone.
+
+<!-- review:begin ca-lic-20261201s-oxtriphylline-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "It is marketed in Canada as an expectorant product, but the data compiled for this report do not list an approved indication." Removed fixed licence counts and statuses (review 2026-12-01) because they change with the weekly Health Canada DPD data; the current number and status of DINs are shown in the Quick Overview and in the table under Canada Market Information. Source: [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html).
+
+<!-- review:end ca-lic-20261201s-oxtriphylline-1 -->
 
 ---
 
@@ -117,11 +123,12 @@ The prediction is based only on the TxGNN model score. No clinical trials or pub
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1200434 (oxtriphylline): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200434) |
+| 2026-12-01 | „It is marketed in Canada as an expectorant product, but the data compiled for this report…“ → „It is listed in the Health Canada Drug Product Database (DPD) as an expectorant product, …“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 
 <!-- review:end log -->
 

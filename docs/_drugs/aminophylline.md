@@ -38,7 +38,13 @@ Evidence Level: **L4** | Predicted Indications: **9**
 
 ## One-Sentence Summary
 
-Aminophylline is a methylxanthine drug (an adenosine receptor antagonist and phosphodiesterase inhibitor) that is currently marketed in Canada as an injectable. The TxGNN model predicts it may be effective for **migraine disorder**, but there are **no registered clinical trials** and only **4 publications** (one narrative review, the rest case reports or older articles), so this remains a research question rather than a validated direction.
+Aminophylline is a methylxanthine drug (an adenosine receptor antagonist and phosphodiesterase inhibitor) that is listed in the Health Canada Drug Product Database (DPD) as an injectable. The TxGNN model predicts it may be effective for **migraine disorder**, but there are **no registered clinical trials** and only **4 publications** (one narrative review, the rest case reports or older articles), so this remains a research question rather than a validated direction.
+
+<!-- review:begin ca-lic-20261201s-aminophylline-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Aminophylline is a methylxanthine drug (an adenosine receptor antagonist and phosphodiesterase inhibitor) that is currently marketed in Canada as an injectable." Removed fixed licence counts and statuses (review 2026-12-01) because they change with the weekly Health Canada DPD data; the current number and status of DINs are shown in the Quick Overview and in the table under Canada Market Information. Source: [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html).
+
+<!-- review:end ca-lic-20261201s-aminophylline-1 -->
 
 ---
 
@@ -151,11 +157,12 @@ The migraine prediction has a high model score (0.9988) and a plausible adenosin
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data was not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: aminophylline prescribing information, Medical Purchasing Solutions, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=52bbc6cd-4baf-7859-e063-6394a90ac87d) |
+| 2026-12-01 | „Aminophylline is a methylxanthine drug (an adenosine receptor antagonist and phosphodiest…“ → „Aminophylline is a methylxanthine drug (an adenosine receptor antagonist and phosphodiest…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 
 <!-- review:end log -->
 

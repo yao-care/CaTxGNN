@@ -128,7 +128,13 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
-Nine valid licenses are listed in total (ENTRESTO, PMS-SACUBITRIL-VALSARTAN, and SANDOZ SACUBITRIL-VALSARTAN products). Dosage form and indication details are not available in the compiled data.
+The table above lists each DIN (ENTRESTO, PMS-SACUBITRIL-VALSARTAN and SANDOZ SACUBITRIL-VALSARTAN products) with its current status in the DPD. Dosage form and indication details are not available in the compiled data.
+
+<!-- review:begin ca-lic-20261201s-sacubitril-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Nine valid licenses are listed in total (ENTRESTO, PMS-SACUBITRIL-VALSARTAN, and SANDOZ SACUBITRIL-VALSARTAN products)." Removed fixed licence counts and statuses (review 2026-12-01) because they change with the weekly Health Canada DPD data; the current number and status of DINs are shown in the Quick Overview and in the table under Canada Market Information. Source: [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html).
+
+<!-- review:end ca-lic-20261201s-sacubitril-1 -->
 
 ---
 
@@ -173,6 +179,7 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: sacubitril and valsartan prescribing information, Novadoz Pharmaceuticals LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=44db8114-622e-41f6-96a1-447d47b0267c) |
 | 2026-11-24 | Reworded: "marketed in Canada as a single-ingredient product (for example, ENTRESTO) and used in combination with valsartan" | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-01 | „Nine valid licenses are listed in total (ENTRESTO, PMS-SACUBITRIL-VALSARTAN, and SANDOZ S…“ → „The table above lists each DIN (ENTRESTO, PMS-SACUBITRIL-VALSARTAN and SANDOZ SACUBITRIL-…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 
 <!-- review:end log -->
 

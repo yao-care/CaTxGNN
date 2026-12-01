@@ -70,7 +70,13 @@ Currently no related literature available.
 
 ## Canada Market Information
 
-Health Canada records list 20 valid single-ingredient licences for aspirin products, and the records may be partial. The local data does not record dosage forms or approved-indication text for these licences, so the approved indication is not recorded in the local data.
+The aspirin DINs in the table below are single-ingredient products, and the records may be partial; the table shows the current status of each in the DPD. The local data does not record dosage forms or approved-indication text for these licences, so the approved indication is not recorded in the local data.
+
+<!-- review:begin ca-lic-20261201s-acetylsalicylic_acid-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Health Canada records list 20 valid single-ingredient licences for aspirin products, and the records may be partial." Removed fixed licence counts and statuses (review 2026-12-01) because they change with the weekly Health Canada DPD data; the current number and status of DINs are shown in the Quick Overview and in the table under Canada Market Information. Source: [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html).
+
+<!-- review:end ca-lic-20261201s-acetylsalicylic_acid-1 -->
 
 <!-- licenses:begin -->
 
@@ -126,11 +132,12 @@ The prediction score is high (0.9959), but there are no clinical trials or publi
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Aspirin And Extended - Release Dipyridamole Capsules, 25 Mg / 200 Mg (aspirin and extended - release dipyridamole) prescribing information, Major Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a6e652e1-b2e4-47ba-bed2-c5e902f8b8f1) |
+| 2026-12-01 | „Health Canada records list 20 valid single-ingredient licences for aspirin products, and …“ → „The aspirin DINs in the table below are single-ingredient products, and the records may b…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 
 <!-- review:end log -->
 

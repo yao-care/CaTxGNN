@@ -38,8 +38,14 @@ Evidence Level: **L5** | Predicted Indications: **7**
 
 ## One-Sentence Summary
 
-Exemestane is a steroidal aromatase inhibitor that lowers estrogen levels. It is marketed in Canada under three licences, but the data compiled for this report do not list an approved indication text.
+Exemestane is a steroidal aromatase inhibitor that lowers estrogen levels. It is listed in the Health Canada Drug Product Database (DPD), but the data compiled for this report do not list an approved indication text.
 The TxGNN model (deep learning) predicts it may be effective for **antithrombin deficiency type 2**, but **no clinical trials and no publications** currently support this prediction. It is a model prediction only.
+
+<!-- review:begin ca-lic-20261201s-exemestane-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "It is marketed in Canada under three licences, but" Removed fixed licence counts and statuses (review 2026-12-01) because they change with the weekly Health Canada DPD data; the current number and status of DINs are shown in the Quick Overview and in the table under Canada Market Information. Source: [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html).
+
+<!-- review:end ca-lic-20261201s-exemestane-1 -->
 
 ## Quick Overview
 
@@ -136,11 +142,12 @@ The prediction rests only on a TxGNN model (deep learning) score of 0.9983. Ther
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Aromasin (exemestane) prescribing information, Pharmacia & Upjohn Company LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=cf066b7a-032a-416c-8d40-15ba581423e3) |
+| 2026-12-01 | „It is marketed in Canada under three licences, but“ → „It is listed in the Health Canada Drug Product Database (DPD), but“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 
 <!-- review:end log -->
 

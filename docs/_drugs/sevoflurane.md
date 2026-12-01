@@ -38,7 +38,13 @@ Evidence Level: **L5** | Predicted Indications: **10**
 
 ## One-Sentence Summary
 
-Sevoflurane is a volatile (inhaled) anesthetic marketed in Canada under three licences. The TxGNN model predicts it may be effective for **Prinzmetal angina**, but the prediction rests on the model score alone: **no clinical trials** and **no publications** were found for this indication.
+Sevoflurane is a volatile (inhaled) anesthetic listed in the Health Canada Drug Product Database (DPD). The TxGNN model predicts it may be effective for **Prinzmetal angina**, but the prediction rests on the model score alone: **no clinical trials** and **no publications** were found for this indication.
+
+<!-- review:begin ca-lic-20261201s-sevoflurane-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "marketed in Canada under three licences." Removed fixed licence counts and statuses (review 2026-12-01) because they change with the weekly Health Canada DPD data; the current number and status of DINs are shown in the Quick Overview and in the table under Canada Market Information. Source: [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html).
+
+<!-- review:end ca-lic-20261201s-sevoflurane-1 -->
 
 ---
 
@@ -123,11 +129,12 @@ The prediction rests only on a model score, with no clinical trials or publicati
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1200694 (sevoflurane): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200694) |
+| 2026-12-01 | „marketed in Canada under three licences.“ → „listed in the Health Canada Drug Product Database (DPD).“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 
 <!-- review:end log -->
 

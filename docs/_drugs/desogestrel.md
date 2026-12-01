@@ -38,10 +38,16 @@ Evidence Level: **L5** | Predicted Indications: **10**
 
 ## One-Sentence Summary
 
-Desogestrel is a progestin used in hormonal contraceptives and is currently marketed in Canada under 12 licences.
+Desogestrel is a progestin used in hormonal contraceptives and is listed in the Health Canada Drug Product Database (DPD).
 The TxGNN model predicts it may be useful for **amenorrhea**,
 with **1 clinical trial** (indirect relevance) and **11 publications** currently supporting this direction.
 The evidence is limited and mostly indirect, because the trial does not clearly test desogestrel.
+
+<!-- review:begin ca-lic-20261201s-desogestrel-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "and is currently marketed in Canada under 12 licences." Removed fixed licence counts and statuses (review 2026-12-01) because they change with the weekly Health Canada DPD data; the current number and status of DINs are shown in the Quick Overview and in the table under Canada Market Information. Source: [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html).
+
+<!-- review:end ca-lic-20261201s-desogestrel-2 -->
 
 ---
 
@@ -123,7 +129,13 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- review:end ca-lic-20261124b-desogestrel-1 -->
 
-All 12 licences are valid.
+The table above lists each DIN with its current status in the DPD.
+
+<!-- review:begin ca-lic-20261201s-desogestrel-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "All 12 licences are valid." Removed fixed licence counts and statuses (review 2026-12-01) because they change with the weekly Health Canada DPD data; the current number and status of DINs are shown in the Quick Overview and in the table under Canada Market Information. Source: [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html).
+
+<!-- review:end ca-lic-20261201s-desogestrel-1 -->
 
 ---
 
@@ -161,6 +173,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1533 (desogestrel): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1533) |
 | 2026-11-24 | Removed: "The other seven licences are APRI 28, APRI 21, MARVELON 28, MARVELON 21, MIRVALA 21, FREYA 28 and FREYA 21." | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-01 | „All 12 licences are valid.“ → „The table above lists each DIN with its current status in the DPD.“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-01 | „and is currently marketed in Canada under 12 licences.“ → „and is listed in the Health Canada Drug Product Database (DPD).“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 
 <!-- review:end log -->
 

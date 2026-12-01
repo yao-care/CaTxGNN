@@ -38,7 +38,13 @@ Evidence Level: **L5** | Predicted Indications: **6**
 
 ## One-Sentence Summary
 
-Porcine thyroid is a natural thyroid hormone preparation (containing T3/T4) that is marketed in Canada under three licences. The TxGNN model predicts it may be effective for **migraine disorder**, but there are currently **0 clinical trials** and **0 publications** supporting this direction, so the prediction rests on model output alone.
+Porcine thyroid is a natural thyroid hormone preparation (containing T3/T4) listed in the Health Canada Drug Product Database (DPD). The TxGNN model predicts it may be effective for **migraine disorder**, but there are currently **0 clinical trials** and **0 publications** supporting this direction, so the prediction rests on model output alone.
+
+<!-- review:begin ca-lic-20261201s-thyroid_porcine-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "that is marketed in Canada under three licences." Removed fixed licence counts and statuses (review 2026-12-01) because they change with the weekly Health Canada DPD data; the current number and status of DINs are shown in the Quick Overview and in the table under Canada Market Information. Source: [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html).
+
+<!-- review:end ca-lic-20261201s-thyroid_porcine-1 -->
 
 ## Quick Overview
 
@@ -112,6 +118,19 @@ All ten predictions are supported by model output only, with no clinical trials 
 - Mechanism of action data
 - A literature and trial search on thyroid status and migraine, to test whether any benefit is limited to patients with hypothyroidism
 - A cardiovascular and drug-interaction risk assessment before any new-indication study
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | „that is marketed in Canada under three licences.“ → „listed in the Health Canada Drug Product Database (DPD).“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

@@ -87,7 +87,13 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
-Both licences are single-ingredient products and both are currently valid.
+The DINs in the table above are single-ingredient products; the table shows the current status of each in the DPD.
+
+<!-- review:begin ca-lic-20261201s-cromoglicic_acid-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Both licences are single-ingredient products and both are currently valid." Removed fixed licence counts and statuses (review 2026-12-01) because they change with the weekly Health Canada DPD data; the current number and status of DINs are shown in the Quick Overview and in the table under Canada Market Information. Source: [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html).
+
+<!-- review:end ca-lic-20261201s-cromoglicic_acid-1 -->
 
 ## Safety Considerations
 
@@ -118,6 +124,7 @@ Below is the review log for this page: statements checked against official Healt
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-24 | Reworded: "currently marketed in Canada as an eye drop and a nasal product" | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-01 | „Both licences are single-ingredient products and both are currently valid.“ → „The DINs in the table above are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 
 <!-- review:end log -->
 

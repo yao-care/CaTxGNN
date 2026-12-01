@@ -72,7 +72,13 @@ Currently no related literature available.
 
 ## Canada Market Information
 
-The data compiled for this report list 20 valid single-ingredient licences (the list may be partial). No dosage form or indication text is recorded for them.
+The DINs in the table below are single-ingredient products, and the records may be partial; the table shows the current status of each in the DPD. No dosage form or indication text is recorded for them.
+
+<!-- review:begin ca-lic-20261201s-candesartan_cilexetil-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "The data compiled for this report list 20 valid single-ingredient licences (the list may be partial)." Removed fixed licence counts and statuses (review 2026-12-01) because they change with the weekly Health Canada DPD data; the current number and status of DINs are shown in the Quick Overview and in the table under Canada Market Information. Source: [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html).
+
+<!-- review:end ca-lic-20261201s-candesartan_cilexetil-1 -->
 
 <!-- licenses:begin -->
 
@@ -126,11 +132,12 @@ The main prediction rests only on a model score and class-level reasoning. No tr
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Atacand (candesartan cilexetil) prescribing information, ANI Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=94a59260-d2b6-464a-b5b9-bbc599e57e10) |
+| 2026-12-01 | „The data compiled for this report list 20 valid single-ingredient licences (the list may …“ → „The DINs in the table below are single-ingredient products, and the records may be partia…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 
 <!-- review:end log -->
 

@@ -84,7 +84,13 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
-All five authorisations are currently valid, and none are cancelled. Dosage form, manufacturer and approved indication text were not available in the records compiled for this report.
+The table above lists each DIN with its current status in the DPD. Dosage form, manufacturer and approved indication text were not available in the records compiled for this report.
+
+<!-- review:begin ca-lic-20261201s-indacaterol-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "All five authorisations are currently valid, and none are cancelled." Removed fixed licence counts and statuses (review 2026-12-01) because they change with the weekly Health Canada DPD data; the current number and status of DINs are shown in the Quick Overview and in the table under Canada Market Information. Source: [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html).
+
+<!-- review:end ca-lic-20261201s-indacaterol-1 -->
 
 ## Safety Considerations
 
@@ -107,6 +113,19 @@ The prediction rests on a model score alone, with no trials or publications. The
 - Any clinical or case-level evidence in NSIAD.
 - The Health Canada package insert, to complete the label-based warnings and contraindications.
 - A safety assessment for the cardiovascular, metabolic and electrolyte risks noted above, especially in the population affected by NSIAD.
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | „All five authorisations are currently valid, and none are cancelled.“ → „The table above lists each DIN with its current status in the DPD.“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

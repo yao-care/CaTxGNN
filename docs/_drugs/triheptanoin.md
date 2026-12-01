@@ -38,7 +38,13 @@ Evidence Level: **L5** | Predicted Indications: **10**
 
 ## One-Sentence Summary
 
-Triheptanoin is a medium odd-chain triglyceride (C7) that supplies heptanoate as an energy substrate, and it is marketed in Canada as DOJOLVI. The TxGNN model predicts it may be effective for **craniostenosis cataract**, but **no clinical trials and no publications** currently support this prediction. It rests on a model score alone.
+Triheptanoin is a medium odd-chain triglyceride (C7) that supplies heptanoate as an energy substrate, and it is listed in the Health Canada Drug Product Database (DPD) as DOJOLVI. The TxGNN model predicts it may be effective for **craniostenosis cataract**, but **no clinical trials and no publications** currently support this prediction. It rests on a model score alone.
+
+<!-- review:begin ca-lic-20261201s-triheptanoin-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Triheptanoin is a medium odd-chain triglyceride (C7) that supplies heptanoate as an energy substrate, and it is marketed in Canada as DOJOLVI." Removed fixed licence counts and statuses (review 2026-12-01) because they change with the weekly Health Canada DPD data; the current number and status of DINs are shown in the Quick Overview and in the table under Canada Market Information. Source: [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html).
+
+<!-- review:end ca-lic-20261201s-triheptanoin-1 -->
 
 ---
 
@@ -58,7 +64,13 @@ Triheptanoin is a medium odd-chain triglyceride (C7) that supplies heptanoate as
 
 ## Why is This Prediction Reasonable?
 
-According to the Mechanism of Action section of the US FDA-approved prescribing information for triheptanoin: "Triheptanoin is a medium-chain triglyceride consisting of three odd-chain 7-carbon length fatty acids (heptanoate) that provide a source of calories and fatty acids to bypass the long-chain FAOD enzyme deficiencies for energy production and replacement." ([DailyMed: Dojolvi (triheptanoin) prescribing information, Ultragenyx Pharmaceutical Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4cfeb8bd-143e-4dd7-bc34-b0bcda02460d), label version 2025-06-10; accessed 2026-11-19.) Based on known information, triheptanoin supplies heptanoate, which is converted to propionyl-CoA and then succinyl-CoA. This replenishes intermediates of the TCA cycle (anaplerosis). It is marketed for long-chain fatty acid oxidation disorders, where cells have difficulty producing energy from long-chain fats.
+According to the Mechanism of Action section of the US FDA-approved prescribing information for triheptanoin: "Triheptanoin is a medium-chain triglyceride consisting of three odd-chain 7-carbon length fatty acids (heptanoate) that provide a source of calories and fatty acids to bypass the long-chain FAOD enzyme deficiencies for energy production and replacement." ([DailyMed: Dojolvi (triheptanoin) prescribing information, Ultragenyx Pharmaceutical Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4cfeb8bd-143e-4dd7-bc34-b0bcda02460d), label version 2025-06-10; accessed 2026-11-19.) Based on known information, triheptanoin supplies heptanoate, which is converted to propionyl-CoA and then succinyl-CoA. This replenishes intermediates of the TCA cycle (anaplerosis). It is used for long-chain fatty acid oxidation disorders, where cells have difficulty producing energy from long-chain fats.
+
+<!-- review:begin ca-lic-20261201s-triheptanoin-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "It is marketed for long-chain fatty acid oxidation disorders, where cells have difficulty producing energy from long-chain fats." Removed fixed licence counts and statuses (review 2026-12-01) because they change with the weekly Health Canada DPD data; the current number and status of DINs are shown in the Quick Overview and in the table under Canada Market Information. Source: [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html).
+
+<!-- review:end ca-lic-20261201s-triheptanoin-2 -->
 
 The link to the predicted indication is weak. No plausible pathway was identified that connects anaplerotic energy-substrate supply to cataract associated with craniosynostosis. The score of 0.9998 is a TxGNN model (deep learning) prediction. It likely reflects shared network neighbours across the cataract disease family rather than a specific mechanism.
 
@@ -133,11 +145,13 @@ The prediction rests only on a TxGNN model (deep learning) score. There are no c
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Dojolvi (triheptanoin) prescribing information, Ultragenyx Pharmaceutical Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4cfeb8bd-143e-4dd7-bc34-b0bcda02460d) |
+| 2026-12-01 | „Triheptanoin is a medium odd-chain triglyceride (C7) that supplies heptanoate as an energ…“ → „Triheptanoin is a medium odd-chain triglyceride (C7) that supplies heptanoate as an energ…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-01 | „It is marketed for long-chain fatty acid oxidation disorders, where cells have difficulty…“ → „It is used for long-chain fatty acid oxidation disorders, where cells have difficulty pro…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 
 <!-- review:end log -->
 

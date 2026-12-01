@@ -38,9 +38,15 @@ Evidence Level: **L3** | Predicted Indications: **4**
 
 ## One-Sentence Summary
 
-Ropivacaine is a long-acting amide local anaesthetic, marketed in Canada under six active licences.
+Ropivacaine is a long-acting amide local anaesthetic, listed in the Health Canada Drug Product Database (DPD).
 The TxGNN model predicts it may be effective for **migraine disorder**,
 with **2 clinical trials** and **3 publications** currently supporting this direction. The evidence is small and mostly observational.
+
+<!-- review:begin ca-lic-20261201s-ropivacaine-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "marketed in Canada under six active licences." Removed fixed licence counts and statuses (review 2026-12-01) because they change with the weekly Health Canada DPD data; the current number and status of DINs are shown in the Quick Overview and in the table under Canada Market Information. Source: [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html).
+
+<!-- review:end ca-lic-20261201s-ropivacaine-1 -->
 
 ## Quick Overview
 
@@ -143,6 +149,7 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Naropin (ropivacaine hydrochloride) prescribing information, Fresenius Kabi USA, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=cb6583ff-cde4-4280-aa5b-0bea2b844792) |
 | 2026-11-24 | Removed: "A sixth licence (DIN 02439387, ROPIVACAINE HYDROCHLORIDE INJECTION, USP) is also valid." | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-01 | „marketed in Canada under six active licences.“ → „listed in the Health Canada Drug Product Database (DPD).“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 
 <!-- review:end log -->
 

@@ -38,9 +38,15 @@ Evidence Level: **L5** | Predicted Indications: **5**
 
 ## One-Sentence Summary
 
-Cemiplimab is an anti-PD-1 (programmed cell death 1) antibody that is marketed in Canada under the brand name LIBTAYO.
+Cemiplimab is an anti-PD-1 (programmed cell death 1) antibody listed in the Health Canada Drug Product Database (DPD) under the brand name LIBTAYO.
 The TxGNN model predicts it may be effective for **gallbladder adenosquamous carcinoma**, with a score of 0.9999.
 Currently there are **0 clinical trials** and **0 publications** that directly study this disease, so the support is model prediction only.
+
+<!-- review:begin ca-lic-20261201s-cemiplimab-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Cemiplimab is an anti-PD-1 (programmed cell death 1) antibody that is marketed in Canada under the brand name LIBTAYO." Removed fixed licence counts and statuses (review 2026-12-01) because they change with the weekly Health Canada DPD data; the current number and status of DINs are shown in the Quick Overview and in the table under Canada Market Information. Source: [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html).
+
+<!-- review:end ca-lic-20261201s-cemiplimab-1 -->
 
 ## Quick Overview
 
@@ -113,11 +119,12 @@ The prediction score is very high (0.9999), but no clinical trial or publication
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action text is not available in the DrugBank data compiled for this report, but t" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Libtayo (cemiplimab-rwlc) prescribing information, Regeneron Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4347ae1f-d397-4f18-8b70-03897e1c054a) |
+| 2026-12-01 | „Cemiplimab is an anti-PD-1 (programmed cell death 1) antibody that is marketed in Canada …“ → „Cemiplimab is an anti-PD-1 (programmed cell death 1) antibody listed in the Health Canada…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 
 <!-- review:end log -->
 

@@ -38,7 +38,13 @@ Evidence Level: **L5** | Predicted Indications: **4**
 
 ## One-Sentence Summary
 
-Sacituzumab govitecan (marketed in Canada as TRODELVY) is a Trop-2-directed antibody-drug conjugate that carries the topoisomerase I inhibitor SN-38. The TxGNN model predicts it may be effective for **drug-induced osteoporosis**. **No clinical trials and no publications** currently support this prediction, so it is a computational output only.
+Sacituzumab govitecan (listed in the Health Canada Drug Product Database as TRODELVY) is a Trop-2-directed antibody-drug conjugate that carries the topoisomerase I inhibitor SN-38. The TxGNN model predicts it may be effective for **drug-induced osteoporosis**. **No clinical trials and no publications** currently support this prediction, so it is a computational output only.
+
+<!-- review:begin ca-lic-20261201s-sacituzumab_govitecan-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Sacituzumab govitecan (marketed in Canada as TRODELVY) is a Trop-2-directed antibody-drug conjugate that carries the topoisomerase I inhibitor SN-38." Removed fixed licence counts and statuses (review 2026-12-01) because they change with the weekly Health Canada DPD data; the current number and status of DINs are shown in the Quick Overview and in the table under Canada Market Information. Source: [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html).
+
+<!-- review:end ca-lic-20261201s-sacituzumab_govitecan-1 -->
 
 ---
 
@@ -134,11 +140,12 @@ The prediction rests only on a TxGNN model (deep learning) score, which may refl
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Trodelvy (sacituzumab govitecan) prescribing information, Gilead Sciences, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=57a597d2-03f0-472e-b148-016d7169169d) |
+| 2026-12-01 | „Sacituzumab govitecan (marketed in Canada as TRODELVY) is a Trop-2-directed antibody-drug…“ → „Sacituzumab govitecan (listed in the Health Canada Drug Product Database as TRODELVY) is …“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 
 <!-- review:end log -->
 

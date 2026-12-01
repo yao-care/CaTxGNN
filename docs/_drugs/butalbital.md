@@ -38,7 +38,13 @@ Evidence Level: **L5** | Predicted Indications: **8**
 
 ## One-Sentence Summary
 
-Butalbital is a barbiturate marketed in Canada only in fixed-dose combination products, which are generally used for tension headache. The TxGNN model predicts it may be effective for **visual epilepsy**, but **no clinical trials** and only **5 publications** (none evaluating efficacy) are available. Most of these publications are case reports of withdrawal seizures, which are a safety signal rather than supporting evidence.
+Butalbital is a barbiturate that appears in the Health Canada Drug Product Database (DPD) in fixed-dose combination products, which are generally used for tension headache. The TxGNN model predicts it may be effective for **visual epilepsy**, but **no clinical trials** and only **5 publications** (none evaluating efficacy) are available. Most of these publications are case reports of withdrawal seizures, which are a safety signal rather than supporting evidence.
+
+<!-- review:begin ca-lic-20261201s-butalbital-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Butalbital is a barbiturate marketed in Canada only in fixed-dose combination products, which are generally used for tension headache." Removed fixed licence counts and statuses (review 2026-12-01) because they change with the weekly Health Canada DPD data; the current number and status of DINs are shown in the Quick Overview and in the table under Canada Market Information. Source: [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html).
+
+<!-- review:end ca-lic-20261201s-butalbital-1 -->
 
 ---
 
@@ -159,6 +165,7 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-20 | "Detailed mechanism of action data for butalbital itself is not available in the data compiled for this report, so this reasoning relies on class-level knowledge" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-11-20; earlier version kept in the record) | [DailyMed: butalbital, aspirin, caffeine and codeine phosphate prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=95a33c9b-79a6-47c7-8433-fc217950b88f) |
 | 2026-11-24 | Reworded: "Six further valid products are also licensed. They include other" | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-01 | „Butalbital is a barbiturate marketed in Canada only in fixed-dose combination products, w…“ → „Butalbital is a barbiturate that appears in the Health Canada Drug Product Database (DPD)…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 
 <!-- review:end log -->
 

@@ -38,8 +38,14 @@ Evidence Level: **L5** | Predicted Indications: **10**
 
 ## One-Sentence Summary
 
-Plecanatide is a guanylate cyclase-C (GC-C) agonist, marketed in Canada as TRULANCE and used for gastrointestinal constipation disorders (chronic idiopathic constipation and IBS-C in other jurisdictions).
+Plecanatide is a guanylate cyclase-C (GC-C) agonist, listed in the Health Canada Drug Product Database (DPD) as TRULANCE and used for gastrointestinal constipation disorders (chronic idiopathic constipation and IBS-C in other jurisdictions).
 The TxGNN model predicts it may be effective for **hypertrichosis**, but there are currently **0 clinical trials** and **0 publications** supporting this direction. The prediction rests on the model score alone.
+
+<!-- review:begin ca-lic-20261201s-plecanatide-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Plecanatide is a guanylate cyclase-C (GC-C) agonist, marketed in Canada as TRULANCE and used for gastrointestinal constipation disorders (chronic idiopathic constipation and IBS-C in other jurisdictions)." Removed fixed licence counts and statuses (review 2026-12-01) because they change with the weekly Health Canada DPD data; the current number and status of DINs are shown in the Quick Overview and in the table under Canada Market Information. Source: [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html).
+
+<!-- review:end ca-lic-20261201s-plecanatide-1 -->
 
 ---
 
@@ -121,11 +127,12 @@ The prediction is supported only by a TxGNN model (deep learning) score. There a
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the compiled record" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Trulance Immediate Release (plecanatide) prescribing information, Salix Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=fe2895bf-71a6-493a-b0ca-e06b2dfefc82) |
+| 2026-12-01 | „Plecanatide is a guanylate cyclase-C (GC-C) agonist, marketed in Canada as TRULANCE and u…“ → „Plecanatide is a guanylate cyclase-C (GC-C) agonist, listed in the Health Canada Drug Pro…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 
 <!-- review:end log -->
 

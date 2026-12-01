@@ -38,8 +38,14 @@ Evidence Level: **L5** | Predicted Indications: **1**
 
 ## One-Sentence Summary
 
-Nitrous oxide is an inhaled gas used for analgesia and anxiety relief, marketed in Canada under 6 licences.
+Nitrous oxide is an inhaled gas used for analgesia and anxiety relief, listed in the Health Canada Drug Product Database (DPD).
 The TxGNN model predicts it may be effective for **benign prostatic hyperplasia (BPH)**, but the support is weak: **1 clinical trial** (indirect, procedural) and **1 publication** (a case report) are available, and neither tests BPH treatment.
+
+<!-- review:begin ca-lic-20261201s-nitrous_oxide-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "marketed in Canada under 6 licences." Removed fixed licence counts and statuses (review 2026-12-01) because they change with the weekly Health Canada DPD data; the current number and status of DINs are shown in the Quick Overview and in the table under Canada Market Information. Source: [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html).
+
+<!-- review:end ca-lic-20261201s-nitrous_oxide-1 -->
 
 ---
 
@@ -147,6 +153,7 @@ Below is the review log for this page: statements checked against official Healt
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-24 | Removed: "All 6 licences are single-ingredient products"; revised 2026-11-24 to remove the DIN count and the reference to the earlier licence table | Corrected (revised 2026-11-24; earlier version kept in the record) | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-01 | „marketed in Canada under 6 licences.“ → „listed in the Health Canada Drug Product Database (DPD).“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 
 <!-- review:end log -->
 

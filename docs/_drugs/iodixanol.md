@@ -38,7 +38,13 @@ Evidence Level: **L5** | Predicted Indications: **2**
 
 ## One-Sentence Summary
 
-Iodixanol is an iodinated, iso-osmolar radiographic contrast agent, marketed in Canada under four licences. The TxGNN model predicts it may be useful for **osteoarthritis**, but the data compiled for this report contain **0 clinical trials** and **5 publications**, and none of them tests iodixanol as a treatment. They describe it only as an imaging tool.
+Iodixanol is an iodinated, iso-osmolar radiographic contrast agent, listed in the Health Canada Drug Product Database (DPD). The TxGNN model predicts it may be useful for **osteoarthritis**, but the data compiled for this report contain **0 clinical trials** and **5 publications**, and none of them tests iodixanol as a treatment. They describe it only as an imaging tool.
+
+<!-- review:begin ca-lic-20261201s-iodixanol-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "marketed in Canada under four licences." Removed fixed licence counts and statuses (review 2026-12-01) because they change with the weekly Health Canada DPD data; the current number and status of DINs are shown in the Quick Overview and in the table under Canada Market Information. Source: [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html).
+
+<!-- review:end ca-lic-20261201s-iodixanol-1 -->
 
 ## Quick Overview
 
@@ -114,11 +120,12 @@ The prediction rests on model output alone. The available studies use iodixanol 
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Visipaque (iodixanol) prescribing information, GE Healthcare Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2d964c13-88ad-43be-88d4-a3a7ea4d5b5e) |
+| 2026-12-01 | „marketed in Canada under four licences.“ → „listed in the Health Canada Drug Product Database (DPD).“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 
 <!-- review:end log -->
 

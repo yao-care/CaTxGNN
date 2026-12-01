@@ -113,7 +113,13 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- review:end ca-lic-20261124b-cyproterone_acetate-1 -->
 
-Ten licences are valid in total.
+The table above lists each DIN with its current status in the DPD.
+
+<!-- review:begin ca-lic-20261201s-cyproterone_acetate-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Ten licences are valid in total." Removed fixed licence counts and statuses (review 2026-12-01) because they change with the weekly Health Canada DPD data; the current number and status of DINs are shown in the Quick Overview and in the table under Canada Market Information. Source: [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html).
+
+<!-- review:end ca-lic-20261201s-cyproterone_acetate-1 -->
 
 ---
 
@@ -160,6 +166,7 @@ Below is the review log for this page: statements checked against official Healt
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-24 | Removed: "The remaining four are TEVA-CYPROTERONE / ETHINYL ESTRADIOL (02309556), CYESTRA-35 (02290308), CLÉO-35 (02436736) and TARO-CYPROTERONE/ETHINYL ESTRADIOL (02425017)." | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-01 | „Ten licences are valid in total.“ → „The table above lists each DIN with its current status in the DPD.“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 
 <!-- review:end log -->
 

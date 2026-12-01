@@ -118,7 +118,13 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
-Sixteen valid single-ingredient licences are held in total (APO-WARFARIN and TARO-WARFARIN products). No cancelled licences were found.
+The DINs in the table above are single-ingredient APO-WARFARIN and TARO-WARFARIN products; the table shows the current status of each in the DPD.
+
+<!-- review:begin ca-lic-20261201s-warfarin-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Sixteen valid single-ingredient licences are held in total (APO-WARFARIN and TARO-WARFARIN products). No cancelled licences were found." Removed fixed licence counts and statuses (review 2026-12-01) because they change with the weekly Health Canada DPD data; the current number and status of DINs are shown in the Quick Overview and in the table under Canada Market Information. Source: [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html).
+
+<!-- review:end ca-lic-20261201s-warfarin-1 -->
 
 ---
 
@@ -157,11 +163,12 @@ For heparin cofactor 2 deficiency, evidence is limited to three old case reports
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Jantoven (warfarin sodium) prescribing information, Upsher-Smith Laboratories, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=19a69a72-ac5d-45d5-a94d-a5aaecbe4730) |
+| 2026-12-01 | „Sixteen valid single-ingredient licences are held in total (APO-WARFARIN and TARO-WARFARI…“ → „The DINs in the table above are single-ingredient APO-WARFARIN and TARO-WARFARIN products…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 
 <!-- review:end log -->
 

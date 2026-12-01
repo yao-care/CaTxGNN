@@ -85,11 +85,11 @@ None of the cited studies directly tests magnesium hydroxide alone for "stomach 
 
 ## Canada Market Information
 
-None of the four licence records includes approved-indication text or dosage form. All are listed as valid records.
+None of the four licence records includes approved-indication text or dosage form. The table above lists each of them with its current status in the DPD.
 
 <!-- review:begin ca-lic-20261106-magnesium_hydroxide-1 -->
 
-> **Review correction (2026-11-06)**: Originally stated: "All are listed as valid single-ingredient records." Removed: it described the products as single-ingredient or combination products in a way that did not match the Health Canada DPD data (the Health Canada Drug Product Database as of 2026-11-06). Source: [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html).
+> **Review correction (2026-12-01)**: Originally stated: "All are listed as valid single-ingredient records." Removed: it described the products as single-ingredient or combination products in a way that did not match the Health Canada DPD data (the Health Canada Drug Product Database as of 2026-11-06). Updated 2026-12-01: fixed licence counts and statuses were removed; the current state is shown in the Quick Overview and in the table under Canada Market Information. Source: [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html).
 
 <!-- review:end ca-lic-20261106-magnesium_hydroxide-1 -->
 
@@ -134,7 +134,7 @@ Below is the review log for this page: statements checked against official Healt
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
-| 2026-11-06 | Removed: "single-ingredient" | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-01 | Removed: "single-ingredient" | Corrected (revised 2026-12-01; earlier version kept in the record) | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 
 <!-- review:end log -->
 

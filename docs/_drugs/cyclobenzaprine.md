@@ -38,9 +38,15 @@ Evidence Level: **L3** | Predicted Indications: **3**
 
 ## One-Sentence Summary
 
-Cyclobenzaprine is a centrally acting skeletal muscle relaxant. It is marketed in Canada under 10 licences, and the data compiled for this report do not include approved indication text.
+Cyclobenzaprine is a centrally acting skeletal muscle relaxant. It is listed in the Health Canada Drug Product Database (DPD), and the data compiled for this report do not include approved indication text.
 The TxGNN model predicts it may be effective for **myofascial pain syndrome**, with **10 clinical trials** and **5 publications** listed for this direction.
 Most of the trials, however, test a sublingual formulation in fibromyalgia, so direct evidence for myofascial pain is limited to a few small or older randomized studies.
+
+<!-- review:begin ca-lic-20261201s-cyclobenzaprine-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "It is marketed in Canada under 10 licences, and" Removed fixed licence counts and statuses (review 2026-12-01) because they change with the weekly Health Canada DPD data; the current number and status of DINs are shown in the Quick Overview and in the table under Canada Market Information. Source: [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html).
+
+<!-- review:end ca-lic-20261201s-cyclobenzaprine-2 -->
 
 ---
 
@@ -118,7 +124,13 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
-Ten valid single-ingredient licences are held in total.
+The DINs in the table above are single-ingredient products; the table shows the current status of each in the DPD.
+
+<!-- review:begin ca-lic-20261201s-cyclobenzaprine-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Ten valid single-ingredient licences are held in total." Removed fixed licence counts and statuses (review 2026-12-01) because they change with the weekly Health Canada DPD data; the current number and status of DINs are shown in the Quick Overview and in the table under Canada Market Information. Source: [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html).
+
+<!-- review:end ca-lic-20261201s-cyclobenzaprine-1 -->
 
 ---
 
@@ -156,11 +168,13 @@ For label warnings and contraindications, please refer to the package insert.
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Tonmya (cyclobenzaprine hydrochloride) prescribing information, Tonix Medicines, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6fa59588-ce9b-48cf-8c5f-725a448f8571) |
+| 2026-12-01 | „Ten valid single-ingredient licences are held in total.“ → „The DINs in the table above are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-01 | „It is marketed in Canada under 10 licences, and“ → „It is listed in the Health Canada Drug Product Database (DPD), and“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 
 <!-- review:end log -->
 

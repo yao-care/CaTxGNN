@@ -117,7 +117,13 @@ Much of the other nicotine-related literature concerns alcohol use disorder, whi
 
 ## Canada Market Information
 
-Baclofen has 20 valid single-ingredient licenses in Canada (no cancelled licenses). The data compiled contain product names only, with no dosage form or approved indication text.
+The DINs in the table below are single-ingredient products; the table shows the current status of each in the DPD. The data compiled contain product names only, with no dosage form or approved indication text.
+
+<!-- review:begin ca-lic-20261201s-baclofen-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Baclofen has 20 valid single-ingredient licenses in Canada (no cancelled licenses)." Removed fixed licence counts and statuses (review 2026-12-01) because they change with the weekly Health Canada DPD data; the current number and status of DINs are shown in the Quick Overview and in the table under Canada Market Information. Source: [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html).
+
+<!-- review:end ca-lic-20261201s-baclofen-1 -->
 
 <!-- licenses:begin -->
 
@@ -182,6 +188,19 @@ The ADHD prediction rests on a model score alone (L5). There are no clinical tri
 - Detailed mechanism of action data
 - For ADHD: direct preclinical or clinical studies of baclofen in ADHD before further investment
 - For nicotine dependence: adequately powered randomized trials, plus review of the psychiatric and other knowledge-graph contraindication signals in target populations
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | „Baclofen has 20 valid single-ingredient licenses in Canada (no cancelled licenses).“ → „The DINs in the table below are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

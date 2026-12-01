@@ -91,7 +91,13 @@ No literature is available for retinal dystrophy. The following publications rel
 
 ## Canada Market Information
 
-Quetiapine has 20 valid single-ingredient licences in Canada. Dosage form and approved indication text were not available in the compiled records.
+The DINs in the table below are single-ingredient products; the table shows the current status of each in the DPD. Dosage form and approved indication text were not available in the compiled records.
+
+<!-- review:begin ca-lic-20261201s-quetiapine-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Quetiapine has 20 valid single-ingredient licences in Canada." Removed fixed licence counts and statuses (review 2026-12-01) because they change with the weekly Health Canada DPD data; the current number and status of DINs are shown in the Quick Overview and in the table under Canada Market Information. Source: [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html).
+
+<!-- review:end ca-lic-20261201s-quetiapine-1 -->
 
 <!-- licenses:begin -->
 
@@ -168,11 +174,12 @@ The metabolic and sedation risks are relevant for any trichotillomania use, sinc
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Quetiapine Extended Release (quetiapine) prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6953175c-78ec-442c-b91d-97dfb57db933) |
+| 2026-12-01 | „Quetiapine has 20 valid single-ingredient licences in Canada.“ → „The DINs in the table below are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 
 <!-- review:end log -->
 

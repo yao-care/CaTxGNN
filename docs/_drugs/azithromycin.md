@@ -69,7 +69,13 @@ Currently no related literature available.
 
 ## Canada Market Information
 
-Azithromycin is marketed in Canada with 20 valid single-ingredient licences, and the licence list may be partial.
+The DINs in the table below are single-ingredient products, and the records may be partial; the table shows the current status of each in the DPD.
+
+<!-- review:begin ca-lic-20261201s-azithromycin-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Azithromycin is marketed in Canada with 20 valid single-ingredient licences, and the licence list may be partial." Removed fixed licence counts and statuses (review 2026-12-01) because they change with the weekly Health Canada DPD data; the current number and status of DINs are shown in the Quick Overview and in the table under Canada Market Information. Source: [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html).
+
+<!-- review:end ca-lic-20261201s-azithromycin-1 -->
 
 <!-- licenses:begin -->
 
@@ -124,11 +130,12 @@ The prediction rests only on a model score. No clinical trial or publication stu
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Zithromax (azithromycin dihydrate) prescribing information, Pfizer Laboratories Div Pfizer Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8d24bacb-feff-4c6a-b8df-625e1435387a) |
+| 2026-12-01 | „Azithromycin is marketed in Canada with 20 valid single-ingredient licences, and the lice…“ → „The DINs in the table below are single-ingredient products, and the records may be partia…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 
 <!-- review:end log -->
 

@@ -93,13 +93,19 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
-The single-ingredient licences include EPURIS, CLARUS, ABSORICA LD and ACCUTANE. None are cancelled.
+The single-ingredient licences include EPURIS, CLARUS, ABSORICA LD and ACCUTANE.
 
 <!-- review:begin ca-lic-20261124b-isotretinoin-1 -->
 
 > **Review correction (2026-11-24)**: Originally stated: "Showing 5 of 12 valid single-ingredient licences (EPURIS, CLARUS, ABSORICA LD, ACCUTANE)." Reworded without the reference to the earlier licence table, which showed only some of the DINs (and without its counts); the products named are unchanged. The table under Canada Market Information is now generated from the Health Canada DPD data and lists every DIN in the data with its current status. Source: [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html).
 
 <!-- review:end ca-lic-20261124b-isotretinoin-1 -->
+
+<!-- review:begin ca-lic-20261201s-isotretinoin-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "The single-ingredient licences include EPURIS, CLARUS, ABSORICA LD and ACCUTANE. None are cancelled." Removed fixed licence counts and statuses (review 2026-12-01) because they change with the weekly Health Canada DPD data; the current number and status of DINs are shown in the Quick Overview and in the table under Canada Market Information. Source: [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html).
+
+<!-- review:end ca-lic-20261201s-isotretinoin-1 -->
 
 ## Safety Considerations
 
@@ -146,6 +152,7 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Zenatane (isotretinoin) prescribing information, Dr. Reddy's Laboratories Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=27b3cf26-f22e-5b70-1c24-009933b7c6ee) |
 | 2026-11-24 | Reworded: "Showing 5 of 12 valid single-ingredient licences (EPURIS, CLARUS, ABSORICA LD, ACCUTANE)." | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-01 | „The single-ingredient licences include EPURIS, CLARUS, ABSORICA LD and ACCUTANE. None are…“ → „The single-ingredient licences include EPURIS, CLARUS, ABSORICA LD and ACCUTANE.“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 
 <!-- review:end log -->
 

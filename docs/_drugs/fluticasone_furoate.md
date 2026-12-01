@@ -90,13 +90,19 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
-DINs 02474522 and 02515776 are for TRELEGY ELLIPTA. All 7 licences are currently valid.
+DINs 02474522 and 02515776 are for TRELEGY ELLIPTA. The table above lists each DIN with its current status in the DPD.
 
 <!-- review:begin ca-lic-20261124b-fluticasone_furoate-1 -->
 
 > **Review correction (2026-11-24)**: Originally stated: "Two further DINs (02474522 and 02515776) are for TRELEGY ELLIPTA." Reworded without the reference to the earlier licence table, which showed only some of the DINs (and without its counts); the products named are unchanged. The table under Canada Market Information is now generated from the Health Canada DPD data and lists every DIN in the data with its current status. Source: [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html).
 
 <!-- review:end ca-lic-20261124b-fluticasone_furoate-1 -->
+
+<!-- review:begin ca-lic-20261201s-fluticasone_furoate-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "All 7 licences are currently valid." Removed fixed licence counts and statuses (review 2026-12-01) because they change with the weekly Health Canada DPD data; the current number and status of DINs are shown in the Quick Overview and in the table under Canada Market Information. Source: [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html).
+
+<!-- review:end ca-lic-20261201s-fluticasone_furoate-1 -->
 
 ## Safety Considerations
 
@@ -132,6 +138,7 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Fluticasone Furoate Ellipta (fluticasone furoate) prescribing information, Prasco Laboratories](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d3e797fc-2636-49a0-b89e-5246b18ee440) |
 | 2026-11-24 | Reworded: "Two further DINs (02474522 and 02515776) are for TRELEGY ELLIPTA." | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-01 | „All 7 licences are currently valid.“ → „The table above lists each DIN with its current status in the DPD.“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 
 <!-- review:end log -->
 

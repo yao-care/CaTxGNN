@@ -38,8 +38,14 @@ Evidence Level: **L5** | Predicted Indications: **1**
 
 ## One-Sentence Summary
 
-Vorinostat (ZOLINZA) is a histone deacetylase (HDAC) inhibitor marketed in Canada.
+Vorinostat (ZOLINZA) is a histone deacetylase (HDAC) inhibitor listed in the Health Canada Drug Product Database (DPD).
 The TxGNN model predicts it may be effective for **primary cutaneous B-cell lymphoma**, but no study in the data compiled for this report directly examines this disease; the supporting material consists of **4 early-phase clinical trials** in broader populations and **1 preclinical publication**.
+
+<!-- review:begin ca-lic-20261201s-vorinostat-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Vorinostat (ZOLINZA) is a histone deacetylase (HDAC) inhibitor marketed in Canada." Removed fixed licence counts and statuses (review 2026-12-01) because they change with the weekly Health Canada DPD data; the current number and status of DINs are shown in the Quick Overview and in the table under Canada Market Information. Source: [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html).
+
+<!-- review:end ca-lic-20261201s-vorinostat-1 -->
 
 ## Quick Overview
 
@@ -124,11 +130,12 @@ No trial or publication in the data directly studies primary cutaneous B-cell ly
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Zolinza (vorinostat) prescribing information, Merck Sharp & Dohme LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=cd86ee78-2781-468b-930c-3c4677bcc092) |
+| 2026-12-01 | „Vorinostat (ZOLINZA) is a histone deacetylase (HDAC) inhibitor marketed in Canada.“ → „Vorinostat (ZOLINZA) is a histone deacetylase (HDAC) inhibitor listed in the Health Canad…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 
 <!-- review:end log -->
 

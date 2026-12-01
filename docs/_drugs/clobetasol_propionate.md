@@ -164,7 +164,13 @@ Please refer to the package insert for full warnings and contraindications.
 
 **Rationale:**
 - The top prediction (vulvar inverted follicular keratosis) rests on model score alone, with no trials or literature, and its mechanistic plausibility is low. Ranks 2, 5 and 6 are also prediction-only and either implausible or unsafe for topical use.
-- The exanthem prediction carries an L1 grade because of a Phase 3 trial and a Phase 2/3 trial. These study lichen sclerosus and oral lichen planus, so the evidence supports related inflammatory conditions rather than exanthem itself. Clobetasol is already marketed in Canada in 20 products.
+- The exanthem prediction carries an L1 grade because of a Phase 3 trial and a Phase 2/3 trial. These study lichen sclerosus and oral lichen planus, so the evidence supports related inflammatory conditions rather than exanthem itself. Clobetasol is already listed in the Health Canada Drug Product Database (DPD).
+
+<!-- review:begin ca-lic-20261201s-clobetasol_propionate-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Clobetasol is already marketed in Canada in 20 products." Removed fixed licence counts and statuses (review 2026-12-01) because they change with the weekly Health Canada DPD data; the current number and status of DINs are shown in the Quick Overview and in the table under Canada Market Information. Source: [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html).
+
+<!-- review:end ca-lic-20261201s-clobetasol_propionate-1 -->
 
 **To proceed, the following is needed:**
 - Clarify whether "exanthem" in the model maps to any real clinical target, or whether lichen planus and lichen sclerosus should be assessed as separate indications.
@@ -184,6 +190,7 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-05 | Removed: "Twenty valid single-ingredient licences are held; the first five are shown" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Clobetasol Propionate (Emollient) (clobetasol propionate) prescribing information, The J. Molner Company LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=26ccb1d8-c466-e238-e063-6394a90a0069) |
+| 2026-12-01 | „Clobetasol is already marketed in Canada in 20 products.“ → „Clobetasol is already listed in the Health Canada Drug Product Database (DPD).“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 
 <!-- review:end log -->
 

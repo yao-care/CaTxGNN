@@ -121,7 +121,13 @@ For warnings and contraindications, please refer to the package insert.
 **Decision: Proceed with Guardrails**
 
 **Rationale:**
-Two randomised controlled trials in panic disorder with or without agoraphobia, plus several reviews, support moclobemide in this area. The drug is already marketed in Canada under 5 DINs for related anxiety disorders. However, no registered trials target agoraphobia itself, and the available safety data are incomplete. The evidence is therefore best treated as a well-supported research question, not a ready-to-use indication.
+Two randomised controlled trials in panic disorder with or without agoraphobia, plus several reviews, support moclobemide in this area. The drug is already listed in the Health Canada Drug Product Database (DPD) for related anxiety disorders. However, no registered trials target agoraphobia itself, and the available safety data are incomplete. The evidence is therefore best treated as a well-supported research question, not a ready-to-use indication.
+
+<!-- review:begin ca-lic-20261201s-moclobemide-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "The drug is already marketed in Canada under 5 DINs for related anxiety disorders." Removed fixed licence counts and statuses (review 2026-12-01) because they change with the weekly Health Canada DPD data; the current number and status of DINs are shown in the Quick Overview and in the table under Canada Market Information. Source: [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html).
+
+<!-- review:end ca-lic-20261201s-moclobemide-1 -->
 
 **To proceed, the following is needed:**
 - Health Canada package insert warnings and contraindications, which are currently missing and block safety screening
@@ -134,11 +140,12 @@ Two randomised controlled trials in panic disorder with or without agoraphobia, 
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-20 | "Detailed mechanism data were not available in the compiled record. The mechanism described here comes from the pharmacology target data (MAO-A and MAO-B) and general pharmacology" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-11-20; earlier version kept in the record) | [ChEMBL CHEMBL86304 (moclobemide): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL86304) |
+| 2026-12-01 | „The drug is already marketed in Canada under 5 DINs for related anxiety disorders.“ → „The drug is already listed in the Health Canada Drug Product Database (DPD) for related a…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 
 <!-- review:end log -->
 

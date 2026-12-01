@@ -38,9 +38,15 @@ Evidence Level: **L5** | Predicted Indications: **10**
 
 ## One-Sentence Summary
 
-Cetuximab is an anti-EGFR monoclonal antibody that is marketed in Canada.
+Cetuximab is an anti-EGFR monoclonal antibody listed in the Health Canada Drug Product Database (DPD).
 The TxGNN model predicts it may be relevant for **bronchial adenomas/carcinoids childhood**, with a score of 0.9995.
 No clinical trials or publications were retrieved for this prediction, so it rests on the model prediction alone.
+
+<!-- review:begin ca-lic-20261201s-cetuximab-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Cetuximab is an anti-EGFR monoclonal antibody that is marketed in Canada." Removed fixed licence counts and statuses (review 2026-12-01) because they change with the weekly Health Canada DPD data; the current number and status of DINs are shown in the Quick Overview and in the table under Canada Market Information. Source: [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html).
+
+<!-- review:end ca-lic-20261201s-cetuximab-1 -->
 
 ## Quick Overview
 
@@ -113,11 +119,12 @@ The prediction has no supporting trials or publications, and EGFR blockade has n
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action text is not available in the data compiled for this report, but t" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Erbitux (cetuximab) prescribing information, ImClone LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8bc6397e-4bd8-4d37-a007-a327e4da34d9) |
+| 2026-12-01 | „Cetuximab is an anti-EGFR monoclonal antibody that is marketed in Canada.“ → „Cetuximab is an anti-EGFR monoclonal antibody listed in the Health Canada Drug Product Da…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 
 <!-- review:end log -->
 

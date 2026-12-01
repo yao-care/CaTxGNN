@@ -21,11 +21,11 @@
   "items_current": 3948
  },
  "reviews": {
-  "records": 1057,
-  "pages": 826,
-  "public_pages_with_records": 815,
+  "records": 1420,
+  "pages": 859,
+  "public_pages_with_records": 843,
   "by_action": {
-   "correct": 302,
+   "correct": 665,
    "mechanism": 755
   }
  },
@@ -67,7 +67,7 @@
    "l": "L5",
    "lt": 20,
    "lv": 20,
-   "r": 2,
+   "r": 3,
    "i": "allergic urticaria"
   },
   {
@@ -94,7 +94,7 @@
    "l": "L5",
    "lt": 20,
    "lv": 19,
-   "r": 2,
+   "r": 3,
    "i": "vulvar inverted follicular keratosis"
   },
   {
@@ -103,7 +103,7 @@
    "l": "L5",
    "lt": 19,
    "lv": 19,
-   "r": 1,
+   "r": 2,
    "i": "migraine with brainstem aura"
   }
  ],
@@ -168,7 +168,7 @@
    "l": "L5",
    "lt": 2,
    "lv": 0,
-   "r": 2,
+   "r": 3,
    "i": "osteoarthritis"
   },
   {
@@ -229,6 +229,24 @@
    "i": "primary release disorder of platelets"
   },
   {
+   "t": "Desogestrel",
+   "u": "/drugs/desogestrel/",
+   "l": "L5",
+   "lt": 12,
+   "lv": 12,
+   "r": 4,
+   "i": "amenorrhea (disease)"
+  },
+  {
+   "t": "Epinephrine",
+   "u": "/drugs/epinephrine/",
+   "l": "L5",
+   "lt": 0,
+   "lv": 18,
+   "r": 4,
+   "i": "obstructive lung disease"
+  },
+  {
    "t": "Oxcarbazepine",
    "u": "/drugs/oxcarbazepine/",
    "l": "L4",
@@ -238,40 +256,22 @@
    "i": "restless legs syndrome"
   },
   {
-   "t": "Triamcinolone",
-   "u": "/drugs/triamcinolone/",
-   "l": "L4",
-   "lt": 16,
-   "lv": 16,
+   "t": "Pantoprazole",
+   "u": "/drugs/pantoprazole/",
+   "l": "L5",
+   "lt": 0,
+   "lv": 19,
    "r": 4,
-   "i": "alopecia mucinosa"
+   "i": "duodenal obstruction"
   },
   {
-   "t": "Chlorthalidone",
-   "u": "/drugs/chlorthalidone/",
+   "t": "Pregabalin",
+   "u": "/drugs/pregabalin/",
    "l": "L5",
-   "lt": 11,
-   "lv": 11,
-   "r": 3,
-   "i": "primary hereditary glaucoma"
-  },
-  {
-   "t": "Cilazapril",
-   "u": "/drugs/cilazapril/",
-   "l": "L5",
-   "lt": 8,
-   "lv": 8,
-   "r": 3,
-   "i": "pulmonary hypertension owing to lung disease and/or hypoxia"
-  },
-  {
-   "t": "Citric Acid",
-   "u": "/drugs/citric-acid/",
-   "l": "L5",
-   "lt": 10,
-   "lv": 10,
-   "r": 3,
-   "i": "stomach disease"
+   "lt": 0,
+   "lv": 20,
+   "r": 4,
+   "i": "tendinitis"
   }
  ],
  "example": {
@@ -285,198 +285,198 @@
  },
  "recent_reviews": [
   {
-   "t": "Zolmitriptan",
-   "u": "/drugs/zolmitriptan/",
-   "s": "Corrected: \"Zolmitriptan has 16 valid single-ingredient authorizations in Canada.\"",
-   "d": "2026-11-25"
-  },
-  {
-   "t": "Varenicline",
-   "u": "/drugs/varenicline/",
-   "s": "Corrected: \"Eleven valid single-ingredient licenses are listed.\"",
-   "d": "2026-11-25"
-  },
-  {
-   "t": "Valproic Acid",
-   "u": "/drugs/valproic-acid/",
-   "s": "Corrected: \"Sixteen valid single-ingredient licences are on record.\"",
-   "d": "2026-11-25"
-  },
-  {
-   "t": "Sotalol",
-   "u": "/drugs/sotalol/",
-   "s": "Corrected: \"details for the four Canadian authorizations\"",
-   "d": "2026-11-25"
-  },
-  {
-   "t": "Ranolazine",
-   "u": "/drugs/ranolazine/",
-   "s": "Corrected: \"dosage forms for the two CORZYNA licenses\"",
-   "d": "2026-11-25"
-  },
-  {
-   "t": "Phenobarbital",
-   "u": "/drugs/phenobarbital/",
-   "s": "Corrected: \"Seven valid single-ingredient licences are listed in total.\"",
-   "d": "2026-11-25"
-  },
-  {
-   "t": "Oxymetazoline",
-   "u": "/drugs/oxymetazoline/",
-   "s": "Corrected: \"Thirteen valid single-ingredient licences are listed in total.\"",
-   "d": "2026-11-25"
-  },
-  {
-   "t": "Oxcarbazepine",
-   "u": "/drugs/oxcarbazepine/",
-   "s": "Corrected: \"All six are single-ingredient products, and none is cancelled.\"",
-   "d": "2026-11-25"
-  },
-  {
-   "t": "Mycophenolate Mofetil",
-   "u": "/drugs/mycophenolate-mofetil/",
-   "s": "Corrected: \"Health Canada lists 15 valid single-ingredient licences.\"",
-   "d": "2026-11-25"
-  },
-  {
-   "t": "Mesalazine",
-   "u": "/drugs/mesalazine/",
-   "s": "Corrected: \"Mesalazine is marketed in Canada with 18 valid single-ingredient authorizations.\"",
-   "d": "2026-11-25"
-  },
-  {
-   "t": "Maraviroc",
-   "u": "/drugs/maraviroc/",
-   "s": "Corrected: \"Both authorizations are valid single-ingredient products.\"",
-   "d": "2026-11-25"
-  },
-  {
-   "t": "Guanfacine",
-   "u": "/drugs/guanfacine/",
-   "s": "Corrected: \"Twelve valid single-ingredient licences are listed.\"",
-   "d": "2026-11-25"
-  },
-  {
-   "t": "Galantamine",
-   "u": "/drugs/galantamine/",
-   "s": "Corrected: \"Galantamine is marketed in Canada under 12 valid single-ingredient authorizations (none…",
-   "d": "2026-11-25"
-  },
-  {
-   "t": "Ezetimibe",
-   "u": "/drugs/ezetimibe/",
-   "s": "Corrected: \"Ezetimibe has 19 valid single-ingredient authorizations in Canada.\"",
-   "d": "2026-11-25"
-  },
-  {
-   "t": "Emicizumab",
-   "u": "/drugs/emicizumab/",
-   "s": "Corrected: \"the approved indication text for the four DINs\"",
-   "d": "2026-11-25"
-  },
-  {
-   "t": "Eletriptan",
-   "u": "/drugs/eletriptan/",
-   "s": "Corrected: \"Eletriptan has 14 valid single-ingredient authorisations in Canada and none are cancelled.\"",
-   "d": "2026-11-25"
-  },
-  {
-   "t": "Doxycycline",
-   "u": "/drugs/doxycycline/",
-   "s": "Corrected: \"Seventeen single-ingredient licences are currently valid in Canada.\"",
-   "d": "2026-11-25"
-  },
-  {
-   "t": "Dextroamphetamine",
-   "u": "/drugs/dextroamphetamine/",
-   "s": "Corrected: \"All six single-ingredient licences are valid.\"",
-   "d": "2026-11-25"
-  },
-  {
-   "t": "Dexrazoxane",
-   "u": "/drugs/dexrazoxane/",
-   "s": "Corrected: \"Both products are valid single-ingredient licenses.\"",
-   "d": "2026-11-25"
-  },
-  {
-   "t": "Bimatoprost",
-   "u": "/drugs/bimatoprost/",
-   "s": "Corrected: \"All four are valid single-ingredient authorizations.\"",
-   "d": "2026-11-25"
-  },
-  {
-   "t": "Aflibercept",
-   "u": "/drugs/aflibercept/",
-   "s": "Corrected: \"Ten licences are currently valid in total (also covering AFLIVU, PAVBLU, ENZEEVU and further…",
-   "d": "2026-11-25"
-  },
-  {
-   "t": "Turoctocog Alfa",
-   "u": "/drugs/turoctocog-alfa/",
-   "s": "Corrected: \"Confirmation of which Canadian licences correspond to turoctocog alfa, with dosage form and…",
-   "d": "2026-11-25"
-  },
-  {
-   "t": "Sodium Acetate",
-   "u": "/drugs/sodium-acetate/",
-   "s": "Corrected: \"A total of 20 valid licenses are on record. All are single-ingredient entries, and none is…",
-   "d": "2026-11-25"
+   "t": "Zuclopenthixol",
+   "u": "/drugs/zuclopenthixol/",
+   "s": "„All three authorizations are valid single-ingredient products.“ → „The DINs in the table above are…",
+   "d": "2026-12-01"
   },
   {
    "t": "Zolpidem",
    "u": "/drugs/zolpidem/",
-   "s": "Reworded: \"The remaining seven are other zolpidem ODT products\"",
-   "d": "2026-11-24"
+   "s": "„It is also marketed in Canada under 12 licences.“ → „It is also listed in the Health Canada Drug Product…",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Ziprasidone",
+   "u": "/drugs/ziprasidone/",
+   "s": "„Eight single-ingredient licences are currently valid, and none are cancelled.“ → „The DINs in the table…",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Zidovudine",
+   "u": "/drugs/zidovudine/",
+   "s": "„All six licences are currently valid.“ → „The table above lists each DIN with its current status in the DPD.“",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Xylometazoline",
+   "u": "/drugs/xylometazoline/",
+   "s": "„All five licences are valid single-ingredient products. None are cancelled.“ → „The DINs in the table above…",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Warfarin",
+   "u": "/drugs/warfarin/",
+   "s": "„Sixteen valid single-ingredient licences are held in total (APO-WARFARIN and TARO-WARFARI…“ → „The DINs in…",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Voxilaprevir",
+   "u": "/drugs/voxilaprevir/",
+   "s": "„It is marketed as part of the fixed-dose combination sofosbuvir/velpatasvir/voxilaprevir,…“ → „It is…",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Vortioxetine",
+   "u": "/drugs/vortioxetine/",
+   "s": "„All 6 licences are single-ingredient products and none are cancelled.“ → „The DINs in the table above are…",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Vorinostat",
+   "u": "/drugs/vorinostat/",
+   "s": "„Vorinostat (ZOLINZA) is a histone deacetylase (HDAC) inhibitor marketed in Canada.“ → „Vorinostat (ZOLINZA)…",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Vincristine",
+   "u": "/drugs/vincristine/",
+   "s": "„Both are valid single-ingredient licences.“ → „The DINs in the table above are single-ingredient products…",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Vinblastine",
+   "u": "/drugs/vinblastine/",
+   "s": "„for the two marketed vinblastine products“ → „for the vinblastine products“",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Venetoclax",
+   "u": "/drugs/venetoclax/",
+   "s": "„All four authorizations are valid single-ingredient products.“ → „The DINs in the table above are…",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Vasopressin",
+   "u": "/drugs/vasopressin/",
+   "s": "„Both licences are valid single-ingredient products.“ → „The DINs in the table above are single-ingredient…",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Vandetanib",
+   "u": "/drugs/vandetanib/",
+   "s": "„Both licences are single-ingredient products and both are currently valid.“ → „The DINs in the table above…",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Ustekinumab",
+   "u": "/drugs/ustekinumab/",
+   "s": "„Ustekinumab products have 20 valid licences in Canada, all single-ingredient.“ → „The DINs in the table…",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Tropicamide",
+   "u": "/drugs/tropicamide/",
+   "s": "„All four authorizations are valid single-ingredient products.“ → „The DINs in the table above are…",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Trolamine Salicylate",
+   "u": "/drugs/trolamine-salicylate/",
+   "s": "„No licences are cancelled.“ → removed",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Trimebutine",
+   "u": "/drugs/trimebutine/",
+   "s": "„All four licences are valid single-ingredient products.“ → „The DINs in the table above are…",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Triheptanoin",
+   "u": "/drugs/triheptanoin/",
+   "s": "„It is marketed for long-chain fatty acid oxidation disorders, where cells have difficulty…“ → „It is used…",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Triethylenetetramine",
+   "u": "/drugs/triethylenetetramine/",
+   "s": "„Both products are valid single-ingredient licences.“ → „The DINs in the table above are single-ingredient…",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Triamterene",
+   "u": "/drugs/triamterene/",
+   "s": "„Both products are listed as valid.“ → „The table above lists each DIN with its current status in the DPD.“",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Treprostinil",
+   "u": "/drugs/treprostinil/",
+   "s": "„All four authorizations are valid single-ingredient products; none are cancelled.“ → „The DINs in the table…",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Trazodone",
+   "u": "/drugs/trazodone/",
+   "s": "„Trazodone has 20 valid single-ingredient authorizations in Canada.“ → „The DINs in the table below are…",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Trastuzumab Deruxtecan",
+   "u": "/drugs/trastuzumab-deruxtecan/",
+   "s": "„Trastuzumab deruxtecan is a HER2-directed antibody-drug conjugate marketed in Canada as E…“ → „Trastuzumab…",
+   "d": "2026-12-01"
   }
  ],
  "recent_licence_reviews": [
   {
-   "t": "Zolmitriptan",
-   "u": "/drugs/zolmitriptan/",
-   "s": "Corrected: \"Zolmitriptan has 16 valid single-ingredient authorizations in Canada.\"",
-   "d": "2026-11-25"
+   "t": "Zuclopenthixol",
+   "u": "/drugs/zuclopenthixol/",
+   "s": "„All three authorizations are valid single-ingredient products.“ → „The DINs in the table above are…",
+   "d": "2026-12-01"
   },
   {
-   "t": "Varenicline",
-   "u": "/drugs/varenicline/",
-   "s": "Corrected: \"Eleven valid single-ingredient licenses are listed.\"",
-   "d": "2026-11-25"
+   "t": "Zolpidem",
+   "u": "/drugs/zolpidem/",
+   "s": "„It is also marketed in Canada under 12 licences.“ → „It is also listed in the Health Canada Drug Product…",
+   "d": "2026-12-01"
   },
   {
-   "t": "Valproic Acid",
-   "u": "/drugs/valproic-acid/",
-   "s": "Corrected: \"Sixteen valid single-ingredient licences are on record.\"",
-   "d": "2026-11-25"
+   "t": "Ziprasidone",
+   "u": "/drugs/ziprasidone/",
+   "s": "„Eight single-ingredient licences are currently valid, and none are cancelled.“ → „The DINs in the table…",
+   "d": "2026-12-01"
   },
   {
-   "t": "Sotalol",
-   "u": "/drugs/sotalol/",
-   "s": "Corrected: \"details for the four Canadian authorizations\"",
-   "d": "2026-11-25"
+   "t": "Zidovudine",
+   "u": "/drugs/zidovudine/",
+   "s": "„All six licences are currently valid.“ → „The table above lists each DIN with its current status in the DPD.“",
+   "d": "2026-12-01"
   },
   {
-   "t": "Ranolazine",
-   "u": "/drugs/ranolazine/",
-   "s": "Corrected: \"dosage forms for the two CORZYNA licenses\"",
-   "d": "2026-11-25"
+   "t": "Xylometazoline",
+   "u": "/drugs/xylometazoline/",
+   "s": "„All five licences are valid single-ingredient products. None are cancelled.“ → „The DINs in the table above…",
+   "d": "2026-12-01"
   },
   {
-   "t": "Phenobarbital",
-   "u": "/drugs/phenobarbital/",
-   "s": "Corrected: \"Seven valid single-ingredient licences are listed in total.\"",
-   "d": "2026-11-25"
+   "t": "Warfarin",
+   "u": "/drugs/warfarin/",
+   "s": "„Sixteen valid single-ingredient licences are held in total (APO-WARFARIN and TARO-WARFARI…“ → „The DINs in…",
+   "d": "2026-12-01"
   },
   {
-   "t": "Oxymetazoline",
-   "u": "/drugs/oxymetazoline/",
-   "s": "Corrected: \"Thirteen valid single-ingredient licences are listed in total.\"",
-   "d": "2026-11-25"
+   "t": "Voxilaprevir",
+   "u": "/drugs/voxilaprevir/",
+   "s": "„It is marketed as part of the fixed-dose combination sofosbuvir/velpatasvir/voxilaprevir,…“ → „It is…",
+   "d": "2026-12-01"
   },
   {
-   "t": "Oxcarbazepine",
-   "u": "/drugs/oxcarbazepine/",
-   "s": "Corrected: \"All six are single-ingredient products, and none is cancelled.\"",
-   "d": "2026-11-25"
+   "t": "Vortioxetine",
+   "u": "/drugs/vortioxetine/",
+   "s": "„All 6 licences are single-ingredient products and none are cancelled.“ → „The DINs in the table above are…",
+   "d": "2026-12-01"
   }
  ],
  "files": {

@@ -126,7 +126,13 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 **Decision: Proceed with Guardrails**
 
 **Rationale:**
-Many Phase 3 and Phase 4 trials plus randomized trials and meta-analyses support peginterferon alfa-2a in chronic hepatitis B, and the drug is marketed in Canada. Because hepatitis B is already an established indication, this is a confirmation rather than new repurposing. Many of the larger trials are Phase 4 or open-label, and the Phase 3 trials are small.
+Many Phase 3 and Phase 4 trials plus randomized trials and meta-analyses support peginterferon alfa-2a in chronic hepatitis B, and the drug is listed in the Health Canada Drug Product Database (DPD). Because hepatitis B is already an established indication, this is a confirmation rather than new repurposing. Many of the larger trials are Phase 4 or open-label, and the Phase 3 trials are small.
+
+<!-- review:begin ca-lic-20261201s-peginterferon_alfa-2a-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Many Phase 3 and Phase 4 trials plus randomized trials and meta-analyses support peginterferon alfa-2a in chronic hepatitis B, and the drug is marketed in Canada." Removed fixed licence counts and statuses (review 2026-12-01) because they change with the weekly Health Canada DPD data; the current number and status of DINs are shown in the Quick Overview and in the table under Canada Market Information. Source: [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html).
+
+<!-- review:end ca-lic-20261201s-peginterferon_alfa-2a-1 -->
 
 **To proceed, the following is needed:**
 - Canadian package insert warnings and contraindications (the safety review cannot be completed without them)
@@ -140,11 +146,12 @@ Many Phase 3 and Phase 4 trials plus randomized trials and meta-analyses support
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Pegasys (peginterferon alfa-2a) prescribing information, pharmaand GmbH](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d9290e5b-6d40-2318-e053-2995a90a9916) |
+| 2026-12-01 | „Many Phase 3 and Phase 4 trials plus randomized trials and meta-analyses support peginter…“ → „Many Phase 3 and Phase 4 trials plus randomized trials and meta-analyses support peginter…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 
 <!-- review:end log -->
 

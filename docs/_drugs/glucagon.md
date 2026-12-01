@@ -38,9 +38,15 @@ Evidence Level: **L5** | Predicted Indications: **1**
 
 ## One-Sentence Summary
 
-Glucagon is a peptide hormone that acts on the gut and is marketed in Canada as a nasal formulation (BAQSIMI).
+Glucagon is a peptide hormone that acts on the gut and is listed in the Health Canada Drug Product Database (DPD) as a nasal formulation (BAQSIMI).
 The TxGNN model predicts it may be effective for **irritable bowel syndrome**, but no study has tested glucagon itself in this condition.
 The linked **2 clinical trials** and the published literature concern GLP-1 and GLP-1 receptor agonists, which are different drugs, so the evidence level is **L5**.
+
+<!-- review:begin ca-lic-20261201s-glucagon-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Glucagon is a peptide hormone that acts on the gut and is marketed in Canada as a nasal formulation (BAQSIMI)." Removed fixed licence counts and statuses (review 2026-12-01) because they change with the weekly Health Canada DPD data; the current number and status of DINs are shown in the Quick Overview and in the table under Canada Market Information. Source: [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html).
+
+<!-- review:end ca-lic-20261201s-glucagon-1 -->
 
 ## Quick Overview
 
@@ -119,11 +125,12 @@ The prediction score is very high, but no study has tested glucagon in irritable
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data for glucagon is not currently available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: glucagon prescribing information, Fresenius Kabi USA, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e4be1c0e-0fe6-45a0-9229-5cde98434b84) |
+| 2026-12-01 | „Glucagon is a peptide hormone that acts on the gut and is marketed in Canada as a nasal f…“ → „Glucagon is a peptide hormone that acts on the gut and is listed in the Health Canada Dru…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 
 <!-- review:end log -->
 

@@ -91,7 +91,13 @@ Currently no related clinical trials registered for visual epilepsy.
 
 ## Canada Market Information
 
-Health Canada holds 12 valid single-ingredient authorizations for perampanel, with no cancelled licenses. Dosage form and approved-indication text were not available for these entries.
+The DINs in the table below are single-ingredient products; the table shows the current status of each in the DPD. Dosage form and approved-indication text were not available for these entries.
+
+<!-- review:begin ca-lic-20261201s-perampanel-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Health Canada holds 12 valid single-ingredient authorizations for perampanel, with no cancelled licenses." Removed fixed licence counts and statuses (review 2026-12-01) because they change with the weekly Health Canada DPD data; the current number and status of DINs are shown in the Quick Overview and in the table under Canada Market Information. Source: [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html).
+
+<!-- review:end ca-lic-20261201s-perampanel-1 -->
 
 <!-- licenses:begin -->
 
@@ -148,11 +154,12 @@ The prediction score is very high (0.9979), but evidence stays at L4, which is n
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data was not available in the structured drug record" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Fycompa (perampanel) prescribing information, Eisai Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=71cf3309-e182-473c-8b0b-280cabd0e122) |
+| 2026-12-01 | „Health Canada holds 12 valid single-ingredient authorizations for perampanel, with no can…“ → „The DINs in the table below are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 
 <!-- review:end log -->
 

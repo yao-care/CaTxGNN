@@ -157,7 +157,13 @@ Package insert warnings and contraindications from Health Canada were not availa
 **Decision: Proceed with Guardrails**
 
 **Rationale:**
-- Several completed Phase 3 trials of inhaled epinephrine in asthma support the obstructive lung disease direction, and the drug is already marketed in Canada with 20 valid licences. However, the prediction largely overlaps with existing indications, the Phase 3 trials are mostly small or paediatric, and the bronchiolitis evidence is inconsistent.
+- Several completed Phase 3 trials of inhaled epinephrine in asthma support the obstructive lung disease direction, and the drug is already listed in the Health Canada Drug Product Database (DPD). However, the prediction largely overlaps with existing indications, the Phase 3 trials are mostly small or paediatric, and the bronchiolitis evidence is inconsistent.
+
+<!-- review:begin ca-lic-20261201s-epinephrine-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "and the drug is already marketed in Canada with 20 valid licences." Removed fixed licence counts and statuses (review 2026-12-01) because they change with the weekly Health Canada DPD data; the current number and status of DINs are shown in the Quick Overview and in the table under Canada Market Information. Source: [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html).
+
+<!-- review:end ca-lic-20261201s-epinephrine-1 -->
 
 **To proceed, the following is needed:**
 - Health Canada package insert warnings and contraindications (a blocking gap for safety screening)
@@ -181,6 +187,7 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-11-05 | Removed: "Twenty single-ingredient licences are valid" | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 | 2026-11-20 | "Detailed mechanism-of-action data was not available in the data compiled for this report, so this description is based on the established pharmacology of the drug" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-11-20; earlier version kept in the record) | [DailyMed: Auvi-Q (epinephrine) prescribing information, Sportpharm LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5f40988b-8365-4f7b-84d1-b88e053725cf) |
 | 2026-11-24 | Reworded: "The remaining licences include other epinephrine injections," | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-01 | „and the drug is already marketed in Canada with 20 valid licences.“ → „and the drug is already listed in the Health Canada Drug Product Database (DPD).“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 
 <!-- review:end log -->
 

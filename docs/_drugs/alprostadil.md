@@ -121,21 +121,28 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 For aortic malformations that depend on ductal patency, the mechanism matches the established use in aortic coarctation, and published case reports and reviews support it. However, there are no registered trials and no controlled evidence. The package insert warnings and contraindications are also missing from the compiled data, which currently blocks safety screening. The other nine predictions have little or no supporting evidence and should remain on Hold.
 
 **To proceed, the following is needed:**
-- Health Canada package insert warnings, contraindications and approved indication text for all three DINs
+- Health Canada package insert warnings, contraindications and approved indication text for each DIN
 - Detailed mechanism of action data (MOA)
 - Review of the literature to confirm relevance of each publication, and a search for controlled studies in interrupted aortic arch and similar lesions
 - A safety monitoring plan for neonates, covering apnoea, gastric outlet obstruction and electrolyte disturbance during prolonged infusion
 - Clarification of which formulation applies: the Prostin VR product is the likely one for neonatal ductal use, while Caverject is an erectile dysfunction product
 
+<!-- review:begin ca-lic-20261201s-alprostadil-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Health Canada package insert warnings, contraindications and approved indication text for all three DINs" Removed fixed licence counts and statuses (review 2026-12-01) because they change with the weekly Health Canada DPD data; the current number and status of DINs are shown in the Quick Overview and in the table under Canada Market Information. Source: [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html).
+
+<!-- review:end ca-lic-20261201s-alprostadil-1 -->
+
 <!-- review:begin log -->
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Caverject (alprostadil) prescribing information, Pharmacia & Upjohn Company LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a295fc1e-d82c-4f44-bc2d-a552bf594c98) |
+| 2026-12-01 | „- Health Canada package insert warnings, contraindications and approved indication text f…“ → „- Health Canada package insert warnings, contraindications and approved indication text f…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 
 <!-- review:end log -->
 

@@ -84,7 +84,13 @@ Currently no related literature available.
 
 ## Canada Market Information
 
-Dalteparin is marketed in Canada as FRAGMIN under 10 valid single-ingredient licences. The records do not include dosage form or approved indication text.
+The DINs in the table below are single-ingredient FRAGMIN products; the table shows the current status of each in the DPD. The records do not include dosage form or approved indication text.
+
+<!-- review:begin ca-lic-20261201s-dalteparin-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Dalteparin is marketed in Canada as FRAGMIN under 10 valid single-ingredient licences." Removed fixed licence counts and statuses (review 2026-12-01) because they change with the weekly Health Canada DPD data; the current number and status of DINs are shown in the Quick Overview and in the table under Canada Market Information. Source: [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html).
+
+<!-- review:end ca-lic-20261201s-dalteparin-1 -->
 
 <!-- licenses:begin -->
 
@@ -145,11 +151,12 @@ The prediction has a high model score (0.9988) and a plausible mechanism, but th
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Fragmin (dalteparin sodium) prescribing information, Pfizer Laboratories Div Pfizer Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=23527b8b-9b28-4e6d-9751-33b143975ac7) |
+| 2026-12-01 | „Dalteparin is marketed in Canada as FRAGMIN under 10 valid single-ingredient licences.“ → „The DINs in the table below are single-ingredient FRAGMIN products; the table shows the c…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 
 <!-- review:end log -->
 

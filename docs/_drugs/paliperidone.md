@@ -81,7 +81,13 @@ Currently no related literature available.
 
 ## Canada Market Information
 
-Paliperidone has 11 valid single-ingredient authorizations in Canada, with no cancelled licences. The records compiled for this report contain no dosage form or approved-indication text.
+The DINs in the table below are single-ingredient products; the table shows the current status of each in the DPD. The records compiled for this report contain no dosage form or approved-indication text.
+
+<!-- review:begin ca-lic-20261201s-paliperidone-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Paliperidone has 11 valid single-ingredient authorizations in Canada, with no cancelled licences." Removed fixed licence counts and statuses (review 2026-12-01) because they change with the weekly Health Canada DPD data; the current number and status of DINs are shown in the Quick Overview and in the table under Canada Market Information. Source: [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html).
+
+<!-- review:end ca-lic-20261201s-paliperidone-1 -->
 
 <!-- licenses:begin -->
 
@@ -157,6 +163,7 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Invega (paliperidone) prescribing information, Janssen Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7b8e5b26-b9e4-4704-921b-3c3c0d159916) |
 | 2026-11-24 | Reworded: "The remaining DINs belong to the same INVEGA, INVEGA SUSTENNA and INVEGA TRINZA product families." | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-01 | „Paliperidone has 11 valid single-ingredient authorizations in Canada, with no cancelled l…“ → „The DINs in the table below are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 
 <!-- review:end log -->
 

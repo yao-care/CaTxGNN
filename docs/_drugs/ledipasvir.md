@@ -38,9 +38,15 @@ Evidence Level: **L2** | Predicted Indications: **10**
 
 ## One-Sentence Summary
 
-Ledipasvir is an HCV NS5A inhibitor, marketed in Canada as part of the Harvoni combination (with sofosbuvir) and originally used to treat chronic hepatitis C.
+Ledipasvir is an HCV NS5A inhibitor, listed in the Health Canada Drug Product Database (DPD) as part of the Harvoni combination (with sofosbuvir) and originally used to treat chronic hepatitis C.
 The TxGNN model predicts it may be effective for **hepatitis B virus infection**, but the mechanistic rationale is weak.
 Support consists of **1 directly relevant Phase 2 trial** (n=21, no control arm) and **several co-infection studies** that mainly address safety (HBV reactivation) rather than HBV efficacy.
+
+<!-- review:begin ca-lic-20261201s-ledipasvir-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Ledipasvir is an HCV NS5A inhibitor, marketed in Canada as part of the Harvoni combination (with sofosbuvir) and originally used to treat chronic hepatitis C." Removed fixed licence counts and statuses (review 2026-12-01) because they change with the weekly Health Canada DPD data; the current number and status of DINs are shown in the Quick Overview and in the table under Canada Market Information. Source: [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html).
+
+<!-- review:end ca-lic-20261201s-ledipasvir-1 -->
 
 ---
 
@@ -141,11 +147,12 @@ For other warnings and contraindications, please refer to the package insert.
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL2374220 (ledipasvir): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2374220) |
+| 2026-12-01 | „Ledipasvir is an HCV NS5A inhibitor, marketed in Canada as part of the Harvoni combinatio…“ → „Ledipasvir is an HCV NS5A inhibitor, listed in the Health Canada Drug Product Database (D…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 
 <!-- review:end log -->
 

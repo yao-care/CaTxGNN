@@ -116,19 +116,26 @@ Loxapine is already used in bipolar disorder and is mechanistically consistent w
 **To proceed, the following is needed:**
 - Health Canada package insert warnings and contraindications (a blocking gap for safety screening)
 - Mechanism of action data from DrugBank
-- Dosage form, route and approved indication details for the four Canadian DINs, and confirmation of whether an inhaled formulation is authorised in Canada
+- Dosage form, route and approved indication details for the Canadian DINs, and confirmation of whether an inhaled formulation is authorised in Canada
 - Primary RCT data for mania specifically, as distinct from agitation
 - A safety monitoring plan covering the knowledge-graph contraindications and the major drug interactions
+
+<!-- review:begin ca-lic-20261201s-loxapine-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "approved indication details for the four Canadian DINs," Removed fixed licence counts and statuses (review 2026-12-01) because they change with the weekly Health Canada DPD data; the current number and status of DINs are shown in the Quick Overview and in the table under Canada Market Information. Source: [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html).
+
+<!-- review:end ca-lic-20261201s-loxapine-1 -->
 
 <!-- review:begin log -->
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: loxapine prescribing information, Chartwell RX, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3e412c36-66b0-444b-833b-cea79976844e) |
+| 2026-12-01 | „approved indication details for the four Canadian DINs,“ → „approved indication details for the Canadian DINs,“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 
 <!-- review:end log -->
 

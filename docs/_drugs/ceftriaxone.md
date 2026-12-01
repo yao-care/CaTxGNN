@@ -94,7 +94,13 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
-Ceftriaxone is marketed in Canada as a single-ingredient injectable product. All licences on record are valid, and none are cancelled. The licence table is generated separately by the site program.
+The ceftriaxone DINs in the table above are single-ingredient injectable products; the table shows the current status of each in the DPD. The licence table is generated separately by the site program.
+
+<!-- review:begin ca-lic-20261201s-ceftriaxone-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Ceftriaxone is marketed in Canada as a single-ingredient injectable product. All licences on record are valid, and none are cancelled." Removed fixed licence counts and statuses (review 2026-12-01) because they change with the weekly Health Canada DPD data; the current number and status of DINs are shown in the Quick Overview and in the table under Canada Market Information. Source: [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html).
+
+<!-- review:end ca-lic-20261201s-ceftriaxone-1 -->
 
 ## Safety Considerations
 
@@ -121,11 +127,12 @@ The prediction rests only on a model score. There are no clinical trials or publ
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data for ceftriaxone are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Ceftriaxone And Dextrose (ceftriaxone) prescribing information, B. Braun Medical Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=67153914-16bc-490d-82d7-638061618467) |
+| 2026-12-01 | „Ceftriaxone is marketed in Canada as a single-ingredient injectable product. All licences…“ → „The ceftriaxone DINs in the table above are single-ingredient injectable products; the ta…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 
 <!-- review:end log -->
 

@@ -99,7 +99,13 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
-All three authorizations are valid single-ingredient products.
+The DINs in the table above are single-ingredient products; the table shows the current status of each in the DPD.
+
+<!-- review:begin ca-lic-20261201s-periciazine-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "All three authorizations are valid single-ingredient products." Removed fixed licence counts and statuses (review 2026-12-01) because they change with the weekly Health Canada DPD data; the current number and status of DINs are shown in the Quick Overview and in the table under Canada Market Information. Source: [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html).
+
+<!-- review:end ca-lic-20261201s-periciazine-1 -->
 
 ---
 
@@ -125,6 +131,19 @@ The prediction is supported only by a model score and a class-level mechanistic 
 - Route and formulation compatibility assessment, since migraine treatment may need different routes than the marketed products
 - A benefit-risk assessment against established migraine therapies, including sedation and extrapyramidal side-effect burden
 - Deprioritization of the dermatologic predictions (atrophoderma vermiculata, ulerythema ophryogenesis) and the genetic-susceptibility term, which have no identifiable mechanistic rationale
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | „All three authorizations are valid single-ingredient products.“ → „The DINs in the table above are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

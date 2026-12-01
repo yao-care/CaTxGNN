@@ -104,7 +104,13 @@ The evidence is still indirect. The L1 grade is provisional and should be verifi
 
 ## Canada Market Information
 
-Twenty single-ingredient licences are currently valid. Dosage form and approved-indication text are not available in the compiled data.
+The DINs in the table below are single-ingredient products; the table shows the current status of each in the DPD. Dosage form and approved-indication text are not available in the compiled data.
+
+<!-- review:begin ca-lic-20261201s-pregabalin-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Twenty single-ingredient licences are currently valid." Removed fixed licence counts and statuses (review 2026-12-01) because they change with the weekly Health Canada DPD data; the current number and status of DINs are shown in the Quick Overview and in the table under Canada Market Information. Source: [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html).
+
+<!-- review:end ca-lic-20261201s-pregabalin-1 -->
 
 <!-- licenses:begin -->
 
@@ -181,6 +187,7 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-10-31 | Removed: "Clinical data come mostly from small pediatric trials, and the only Phase 3 trial was withdrawn" | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 | 2026-10-31 | Removed: "The only Phase 3 migraine trial was withdrawn, and the supporting clinical evidence is mostly small pediatric trials, so the provisional L1 " | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 | 2026-11-19 | "Detailed mechanism-of-action data is not currently available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Lyrica Cr (pregabalin) prescribing information, Viatris Specialty LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f280bbd8-2af2-444a-bd96-e409337ca6dd) |
+| 2026-12-01 | „Twenty single-ingredient licences are currently valid.“ → „The DINs in the table below are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 
 <!-- review:end log -->
 

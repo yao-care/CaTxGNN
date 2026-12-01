@@ -95,7 +95,13 @@ None of these publications studies salmeterol in respiratory malformation.
 
 ## Canada Market Information
 
-Health Canada records show 12 valid licences, with none cancelled. Several are products that combine salmeterol with fluticasone propionate, so they do not describe the approval of salmeterol alone.
+The table below lists each DIN with its current status in the DPD. Several are products that combine salmeterol with fluticasone propionate, so they do not describe the approval of salmeterol alone.
+
+<!-- review:begin ca-lic-20261201s-salmeterol-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Health Canada records show 12 valid licences, with none cancelled." Removed fixed licence counts and statuses (review 2026-12-01) because they change with the weekly Health Canada DPD data; the current number and status of DINs are shown in the Quick Overview and in the table under Canada Market Information. Source: [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html).
+
+<!-- review:end ca-lic-20261201s-salmeterol-1 -->
 
 <!-- licenses:begin -->
 
@@ -148,11 +154,12 @@ The prediction score is high, but no trial or publication studies respiratory ma
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Serevent Diskus (salmeterol xinafoate) prescribing information, GlaxoSmithKline LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=12d9728e-6b5c-4aee-bfb0-745e542ed2e4) |
+| 2026-12-01 | „Health Canada records show 12 valid licences, with none cancelled.“ → „The table below lists each DIN with its current status in the DPD.“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 
 <!-- review:end log -->
 

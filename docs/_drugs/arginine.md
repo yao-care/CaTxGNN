@@ -87,7 +87,13 @@ All publications below are preclinical or case reports. No RCTs or human interve
 
 ## Canada Market Information
 
-Arginine is authorised in Canada under 20 single-ingredient licences, all valid. The licence data compiled for this report do not include dosage form or approved indication text.
+The table below lists each DIN with its current status in the DPD. The licence data compiled for this report do not include dosage form or approved indication text.
+
+<!-- review:begin ca-lic-20261201s-arginine-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Arginine is authorised in Canada under 20 single-ingredient licences, all valid." Removed fixed licence counts and statuses (review 2026-12-01) because they change with the weekly Health Canada DPD data; the current number and status of DINs are shown in the Quick Overview and in the table under Canada Market Information. Source: [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html).
+
+<!-- review:end ca-lic-20261201s-arginine-1 -->
 
 <!-- licenses:begin -->
 
@@ -147,6 +153,19 @@ The prediction is biologically plausible through the nitric oxide pathway, but t
 - Human evidence, such as a pilot or Phase 2 study of arginine or NO-pathway supplementation in gastroparesis, and a search of international trial registries
 - Confirmation of available routes (the current Canadian products are largely parenteral) against the route a gastroparesis therapy would require
 - A safety plan for patients with renal, cardiovascular or metabolic comorbidities, including diabetic patients, who are the main gastroparesis population
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | „Arginine is authorised in Canada under 20 single-ingredient licences, all valid.“ → „The table below lists each DIN with its current status in the DPD.“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

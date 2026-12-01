@@ -38,7 +38,13 @@ Evidence Level: **L5** | Predicted Indications: **1**
 
 ## One-Sentence Summary
 
-Gadodiamide is a gadolinium-based contrast agent used in magnetic resonance imaging (MRI), marketed in Canada as OMNISCAN. The TxGNN model predicts it may be associated with **rheumatoid arthritis**, but there are **no registered clinical trials** and only **3 publications**, all of which used gadodiamide as an imaging tool rather than as a treatment.
+Gadodiamide is a gadolinium-based contrast agent used in magnetic resonance imaging (MRI), listed in the Health Canada Drug Product Database (DPD) as OMNISCAN. The TxGNN model predicts it may be associated with **rheumatoid arthritis**, but there are **no registered clinical trials** and only **3 publications**, all of which used gadodiamide as an imaging tool rather than as a treatment.
+
+<!-- review:begin ca-lic-20261201s-gadodiamide-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Gadodiamide is a gadolinium-based contrast agent used in magnetic resonance imaging (MRI), marketed in Canada as OMNISCAN." Removed fixed licence counts and statuses (review 2026-12-01) because they change with the weekly Health Canada DPD data; the current number and status of DINs are shown in the Quick Overview and in the table under Canada Market Information. Source: [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html).
+
+<!-- review:end ca-lic-20261201s-gadodiamide-1 -->
 
 ## Quick Overview
 
@@ -107,11 +113,12 @@ The score comes from the TxGNN model (deep learning) and may reflect similaritie
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1200346 (gadodiamide): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200346) |
+| 2026-12-01 | „Gadodiamide is a gadolinium-based contrast agent used in magnetic resonance imaging (MRI)…“ → „Gadodiamide is a gadolinium-based contrast agent used in magnetic resonance imaging (MRI)…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 
 <!-- review:end log -->
 

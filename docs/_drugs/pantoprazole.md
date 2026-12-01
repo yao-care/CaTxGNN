@@ -142,7 +142,13 @@ The data contain only part of the DINs for this ingredient; the list may be inco
 
 <!-- licenses:end -->
 
-Injectable products (for example DIN 02458969 and 02306727) are also among the valid authorizations.
+Injectable products (for example DIN 02458969 and 02306727) are also among the authorizations.
+
+<!-- review:begin ca-lic-20261201s-pantoprazole-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "are also among the valid authorizations." Removed fixed licence counts and statuses (review 2026-12-01) because they change with the weekly Health Canada DPD data; the current number and status of DINs are shown in the Quick Overview and in the table under Canada Market Information. Source: [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html).
+
+<!-- review:end ca-lic-20261201s-pantoprazole-1 -->
 
 ## Safety Considerations
 
@@ -187,6 +193,7 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-11-05 | Removed: "Health Canada lists 20 valid single-ingredient pantoprazole authorizations" | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 | 2026-11-05 | Removed: "with 20 valid authorizations" | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Protonix I.V. (pantoprazole sodium) prescribing information, Cardinal Health 107, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3cde88e6-28f2-4cbe-8c3f-770b05cc0e1b) |
+| 2026-12-01 | „are also among the valid authorizations.“ → „are also among the authorizations.“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 
 <!-- review:end log -->
 

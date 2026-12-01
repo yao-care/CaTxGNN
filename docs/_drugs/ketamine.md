@@ -38,9 +38,15 @@ Evidence Level: **L1** | Predicted Indications: **1**
 
 ## One-Sentence Summary
 
-Ketamine is an injectable drug with seven valid single-ingredient licences in Canada, but the data compiled for this report do not include the approved indication text.
+Ketamine is an injectable drug listed in the Health Canada Drug Product Database (DPD) as single-ingredient products, but the data compiled for this report do not include the approved indication text.
 The TxGNN model predicts it may be effective for **headache disorder**,
 with **9 clinical trials** and **20 publications** compiled, including a completed Phase 3 trial and a Phase 3 trial still recruiting.
+
+<!-- review:begin ca-lic-20261201s-ketamine-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Ketamine is an injectable drug with seven valid single-ingredient licences in Canada, but the data compiled for this report do not include the approved indication text." Removed fixed licence counts and statuses (review 2026-12-01) because they change with the weekly Health Canada DPD data; the current number and status of DINs are shown in the Quick Overview and in the table under Canada Market Information. Source: [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html).
+
+<!-- review:end ca-lic-20261201s-ketamine-1 -->
 
 ## Quick Overview
 
@@ -113,7 +119,13 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
-Seven licences are valid in total (all single-ingredient). The dosage form is inferred from the product names, as the licence records do not list it.
+The DINs in the table above are single-ingredient products; the table shows the current status of each in the DPD. The dosage form is inferred from the product names, as the licence records do not list it.
+
+<!-- review:begin ca-lic-20261201s-ketamine-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Seven licences are valid in total (all single-ingredient)." Removed fixed licence counts and statuses (review 2026-12-01) because they change with the weekly Health Canada DPD data; the current number and status of DINs are shown in the Quick Overview and in the table under Canada Market Information. Source: [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html).
+
+<!-- review:end ca-lic-20261201s-ketamine-2 -->
 
 ## Safety Considerations
 
@@ -146,11 +158,13 @@ Several randomised trials, including a completed Phase 3 trial (THINK) and a Pha
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-20 | "Detailed mechanism-of-action data were not available in the compiled records, so this reasoning rests on ketamine's well-known pharmacology rather than on a curated mechanism entry" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-11-20; earlier version kept in the record) | [DailyMed: Ketalar (ketamine hydrochloride) prescribing information, Par Health USA, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=14e8f864-8b8a-4e7e-8439-e510d3107063) |
+| 2026-12-01 | „Ketamine is an injectable drug with seven valid single-ingredient licences in Canada, but…“ → „Ketamine is an injectable drug listed in the Health Canada Drug Product Database (DPD) as…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-01 | „Seven licences are valid in total (all single-ingredient).“ → „The DINs in the table above are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 
 <!-- review:end log -->
 

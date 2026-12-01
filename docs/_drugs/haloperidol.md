@@ -80,7 +80,13 @@ Currently no related literature available.
 
 ## Canada Market Information
 
-Nine valid single-ingredient authorizations exist in Canada. Dosage form and approved indication text were not available for any of them.
+The DINs in the table below are single-ingredient products; the table shows the current status of each in the DPD. Dosage form and approved indication text were not available for any of them.
+
+<!-- review:begin ca-lic-20261201s-haloperidol-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Nine valid single-ingredient authorizations exist in Canada." Removed fixed licence counts and statuses (review 2026-12-01) because they change with the weekly Health Canada DPD data; the current number and status of DINs are shown in the Quick Overview and in the table under Canada Market Information. Source: [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html).
+
+<!-- review:end ca-lic-20261201s-haloperidol-1 -->
 
 <!-- licenses:begin -->
 
@@ -148,6 +154,7 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-20 | "Detailed mechanism of action data was not available in the data compiled for this report, so this description rests on the drug's well-established pharmacology" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-11-20; earlier version kept in the record) | [DailyMed: haloperidol decanoate prescribing information, BluePoint Laboratories](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3d011250-a517-4c27-8ce3-d59d441ea61c) |
 | 2026-11-24 | Reworded: "The remaining four include other haloperidol injection products" | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-01 | „Nine valid single-ingredient authorizations exist in Canada.“ → „The DINs in the table below are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 
 <!-- review:end log -->
 

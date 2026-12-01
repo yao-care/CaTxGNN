@@ -118,7 +118,13 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- review:end ca-lic-20261124b-misoprostol-1 -->
 
-The data compiled for this report list 11 valid licences in total. The other products include ARTHROTEC 50, GD-DICLOFENAC/MISOPROSTOL 50 and 75, MIFEGYMISO and FEMYSO.
+The table above lists each DIN with its current status in the DPD. Besides single-ingredient misoprostol products, they include ARTHROTEC 50, GD-DICLOFENAC/MISOPROSTOL 50 and 75, MIFEGYMISO and FEMYSO.
+
+<!-- review:begin ca-lic-20261201s-misoprostol-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "The data compiled for this report list 11 valid licences in total. The other products include" Removed fixed licence counts and statuses (review 2026-12-01) because they change with the weekly Health Canada DPD data; the current number and status of DINs are shown in the Quick Overview and in the table under Canada Market Information. Source: [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html).
+
+<!-- review:end ca-lic-20261201s-misoprostol-1 -->
 
 ---
 
@@ -158,6 +164,7 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: diclofenac sodium and misoprostol prescribing information, Mylan Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a7701e8c-4e16-4165-8b83-de2c08d5ded3) |
 | 2026-11-24 | Removed: "(all single-entity records, none cancelled)" | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-01 | „The data compiled for this report list 11 valid licences in total. The other products inc…“ → „The table above lists each DIN with its current status in the DPD. Besides single-ingredi…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 
 <!-- review:end log -->
 

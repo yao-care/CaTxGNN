@@ -38,9 +38,15 @@ Evidence Level: **L5** | Predicted Indications: **9**
 
 ## One-Sentence Summary
 
-Clidinium is a quaternary antimuscarinic (anticholinergic) drug, marketed in Canada under the brand LIBRAX.
+Clidinium is a quaternary antimuscarinic (anticholinergic) drug, listed in the Health Canada Drug Product Database (DPD) under the brand LIBRAX.
 The TxGNN model predicts it may be useful for **cauda equina syndrome** (score 0.9993), but there are **0 clinical trials** and **0 publications** that study this disease directly.
 This is a model prediction only, and the anticholinergic action could worsen urinary retention, a common feature of the condition.
+
+<!-- review:begin ca-lic-20261201s-clidinium-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Clidinium is a quaternary antimuscarinic (anticholinergic) drug, marketed in Canada under the brand LIBRAX." Removed fixed licence counts and statuses (review 2026-12-01) because they change with the weekly Health Canada DPD data; the current number and status of DINs are shown in the Quick Overview and in the table under Canada Market Information. Source: [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html).
+
+<!-- review:end ca-lic-20261201s-clidinium-1 -->
 
 ---
 
@@ -119,6 +125,19 @@ The prediction rests on a model score only. No trial or publication addresses ca
 - Mechanism-of-action data
 - A safety assessment of anticholinergic effects on bladder emptying in nerve-root compression
 - Any clinical or case-level evidence in this condition before further evaluation
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | „Clidinium is a quaternary antimuscarinic (anticholinergic) drug, marketed in Canada under…“ → „Clidinium is a quaternary antimuscarinic (anticholinergic) drug, listed in the Health Can…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

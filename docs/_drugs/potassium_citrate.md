@@ -38,9 +38,15 @@ Evidence Level: **L5** | Predicted Indications: **8**
 
 ## One-Sentence Summary
 
-Potassium citrate is an alkalinizing potassium salt that is marketed in Canada as a single-ingredient product.
+Potassium citrate is an alkalinizing potassium salt listed in the Health Canada Drug Product Database (DPD) as a single-ingredient product.
 The TxGNN model predicts it may be relevant to **familial visceral myopathy**, with a score of 0.9995.
 There are currently **no clinical trials** and **no publications** supporting this prediction, so it rests on the model output alone.
+
+<!-- review:begin ca-lic-20261201s-potassium_citrate-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Potassium citrate is an alkalinizing potassium salt that is marketed in Canada as a single-ingredient product." Removed fixed licence counts and statuses (review 2026-12-01) because they change with the weekly Health Canada DPD data; the current number and status of DINs are shown in the Quick Overview and in the table under Canada Market Information. Source: [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html).
+
+<!-- review:end ca-lic-20261201s-potassium_citrate-1 -->
 
 ## Quick Overview
 
@@ -104,6 +110,18 @@ The prediction has no supporting clinical trials or publications and no plausibl
 - Mechanism of action data
 - A documented biological rationale linking potassium citrate to visceral smooth-muscle dysfunction
 - Any preclinical or clinical evidence directly addressing familial visceral myopathy
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | „Potassium citrate is an alkalinizing potassium salt that is marketed in Canada as a singl…“ → „Potassium citrate is an alkalinizing potassium salt listed in the Health Canada Drug Prod…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+
+<!-- review:end log -->
 
 ## Disclaimer
 

@@ -109,7 +109,13 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
-Eighteen DINs are valid in total. All are single-ingredient products, including SUTENT and generics from Auro, Sandoz, Taro, NAT and Teva. Dosage form and approved indication text were not available in the data compiled for this report.
+The DINs in the table above are single-ingredient products, including SUTENT and generics from Auro, Sandoz, Taro, NAT and Teva. Dosage form and approved indication text were not available in the data compiled for this report.
+
+<!-- review:begin ca-lic-20261201s-sunitinib-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Eighteen DINs are valid in total. All are single-ingredient products, including SUTENT" Removed fixed licence counts and statuses (review 2026-12-01) because they change with the weekly Health Canada DPD data; the current number and status of DINs are shown in the Quick Overview and in the table under Canada Market Information. Source: [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html).
+
+<!-- review:end ca-lic-20261201s-sunitinib-1 -->
 
 ## Cytotoxicity
 
@@ -166,11 +172,12 @@ Official package insert warnings and contraindications were not available, so pl
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-20 | "Detailed mechanism of action data is not otherwise available in the data compiled for this report, so this description comes from the repurposing analysis" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-11-20; earlier version kept in the record) | [DailyMed: Sutent (sunitinib malate) prescribing information, Pfizer Laboratories Div Pfizer Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=43a4d7f8-48ae-4a63-9108-2fa8e3ea9d9c) |
+| 2026-12-01 | „Eighteen DINs are valid in total. All are single-ingredient products, including SUTENT“ → „The DINs in the table above are single-ingredient products, including SUTENT“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 
 <!-- review:end log -->
 

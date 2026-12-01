@@ -9,7 +9,7 @@
   "with_current": 53,
   "none_current": 0,
   "without_data": 8,
-  "with_reviews": 50,
+  "with_reviews": 52,
   "rows": [
    {
     "t": "Acetylcysteine",
@@ -29,8 +29,8 @@
     "i": "mantle cell lymphoma",
     "lt": 11,
     "lv": 9,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data are not available in the compiled data\" replaced with a sourced…",
+    "r": 3,
+    "rs": "„Bendamustine has 11 valid single-ingredient licences in Canada.“ → „The DINs in the table below are…",
     "x": 0
    },
    {
@@ -51,8 +51,8 @@
     "i": "myelodysplastic syndrome",
     "lt": 3,
     "lv": 3,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the compiled data\" replaced with a sourced…",
+    "r": 3,
+    "rs": "„marketed in Canada in three products (injection, oral and generic).“ → „listed in the Health Canada Drug…",
     "x": 0
    },
    {
@@ -106,8 +106,8 @@
     "i": "headache disorder",
     "lt": 7,
     "lv": 7,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data were not available in the compiled records, so this reasoning rests on…",
+    "r": 3,
+    "rs": "„Seven licences are valid in total (all single-ingredient).“ → „The DINs in the table above are…",
     "x": 0
    },
    {
@@ -128,8 +128,8 @@
     "i": "hepatitis E virus infection",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "„Many Phase 3 and Phase 4 trials plus randomized trials and meta-analyses support peginter…“ → „Many Phase 3…",
     "x": 0
    },
    {
@@ -150,8 +150,8 @@
     "i": "HIV infectious disease",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data are not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "„Health Canada records show 20 valid licences for single-ingredient atorvastatin products,…“ → „The DINs in…",
     "x": 0
    },
    {
@@ -183,8 +183,8 @@
     "i": "urinary tract infection (disease)",
     "lt": 7,
     "lv": 7,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "„All 7 single-ingredient licences are valid.“ → „The DINs in the table above are single-ingredient products…",
     "x": 0
    },
    {
@@ -194,8 +194,8 @@
     "i": "obsessive-compulsive disorder",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data for citalopram is not available in the data compiled for this report\"…",
+    "r": 2,
+    "rs": "„Citalopram is marketed in Canada, with all 20 licences currently valid.“ → „The table below lists each DIN…",
     "x": 0
    },
    {
@@ -205,8 +205,8 @@
     "i": "manic bipolar affective disorder",
     "lt": 17,
     "lv": 17,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data are not available in the data compiled for this report\" replaced with a…",
+    "r": 3,
+    "rs": "„marketed in Canada under 17 valid licences.“ → „listed in the Health Canada Drug Product Database (DPD).“",
     "x": 0
    },
    {
@@ -216,8 +216,8 @@
     "i": "Ewing sarcoma",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "„The compiled data lists 20 valid single-ingredient licences (none cancelled).“ → „The DINs in the table…",
     "x": 0
    },
    {
@@ -238,8 +238,8 @@
     "i": "insomnia (disease)",
     "lt": 8,
     "lv": 8,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "„Eight valid single-ingredient licences are on record.“ → „The DINs in the table below are single-ingredient…",
     "x": 0
    },
    {
@@ -304,8 +304,8 @@
     "i": "hepatitis B virus infection",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "„Ledipasvir is an HCV NS5A inhibitor, marketed in Canada as part of the Harvoni combinatio…“ → „Ledipasvir is…",
     "x": 0
    },
    {
@@ -315,8 +315,8 @@
     "i": "myeloid leukemia",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data were not available in the data compiled for this report, so the above…",
+    "r": 2,
+    "rs": "„20 licences are valid, all single-ingredient products.“ → „The DINs in the table below are single-ingredient…",
     "x": 0
    },
    {
@@ -326,8 +326,8 @@
     "i": "acne (disease)",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not currently available for this drug\" replaced with a sourced…",
+    "r": 3,
+    "rs": "„Health Canada records show 20 valid single-ingredient licences.“ → „The table below lists each DIN with its…",
     "x": 0
    },
    {
@@ -348,8 +348,8 @@
     "i": "insomnia (disease)",
     "lt": 14,
     "lv": 14,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data for midazolam is not available in the data compiled for this…",
+    "r": 2,
+    "rs": "„Fourteen valid single-ingredient DINs are listed in total; no authorisations are cancelle…“ → „The DINs in…",
     "x": 0
    },
    {
@@ -359,8 +359,8 @@
     "i": "agoraphobia",
     "lt": 5,
     "lv": 4,
-    "r": 1,
-    "rs": "\"Detailed mechanism data were not available in the compiled record. The mechanism described here comes from…",
+    "r": 2,
+    "rs": "„The drug is already marketed in Canada under 5 DINs for related anxiety disorders.“ → „The drug is already…",
     "x": 0
    },
    {
@@ -425,8 +425,8 @@
     "i": "malignant pleural mesothelioma",
     "lt": 5,
     "lv": 5,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "„All five licences are valid single-ingredient products.“ → „The DINs in the table above are…",
     "x": 0
    },
    {
@@ -469,8 +469,8 @@
     "i": "migraine disorder",
     "lt": 4,
     "lv": 4,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the compiled data\" replaced with a sourced…",
+    "r": 2,
+    "rs": "„marketed in Canada under four active licences.“ → „listed in the Health Canada Drug Product Database (DPD).“",
     "x": 0
    },
    {
@@ -480,8 +480,8 @@
     "i": "liposarcoma",
     "lt": 1,
     "lv": 1,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "„Regorafenib is an oral multi-kinase inhibitor marketed in Canada as STIVARGA.“ → „Regorafenib is an oral…",
     "x": 0
    },
    {
@@ -491,8 +491,8 @@
     "i": "dermatitis",
     "lt": 5,
     "lv": 5,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data is not available in the data compiled for this report, but t\" replaced…",
+    "r": 2,
+    "rs": "„All five authorisations are valid, single-ingredient products.“ → „The DINs in the table above are…",
     "x": 0
    },
    {
@@ -546,8 +546,8 @@
     "i": "liposarcoma",
     "lt": 18,
     "lv": 18,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not otherwise available in the data compiled for this report, so this…",
+    "r": 2,
+    "rs": "„Eighteen DINs are valid in total. All are single-ingredient products, including SUTENT“ → „The DINs in the…",
     "x": 0
    },
    {
@@ -557,8 +557,8 @@
     "i": "seborrheic dermatitis",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data from DrugBank were not available in the data compiled for this report, so…",
+    "r": 2,
+    "rs": "„Tacrolimus has 20 valid single-ingredient licenses in Canada.“ → „The DINs in the table below are…",
     "x": 0
    },
    {
@@ -579,8 +579,8 @@
     "i": "dermatitis",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "„Ustekinumab products have 20 valid licences in Canada, all single-ingredient.“ → „The DINs in the table…",
     "x": 0
    },
    {
@@ -614,7 +614,7 @@
   "with_current": 96,
   "none_current": 2,
   "without_data": 14,
-  "with_reviews": 90,
+  "with_reviews": 93,
   "rows": [
    {
     "t": "Abatacept",
@@ -645,8 +645,8 @@
     "i": "insomnia (disease)",
     "lt": 13,
     "lv": 13,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "„All 13 single-ingredient licences are valid.“ → „The DINs in the table above are single-ingredient products…",
     "x": 0
    },
    {
@@ -700,8 +700,8 @@
     "i": "myofascial pain syndrome",
     "lt": 10,
     "lv": 10,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 3,
+    "rs": "„It is marketed in Canada under 10 licences, and“ → „It is listed in the Health Canada Drug Product Database…",
     "x": 0
    },
    {
@@ -755,8 +755,8 @@
     "i": "liposarcoma",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the compiled data\" replaced with a sourced…",
+    "r": 2,
+    "rs": "„Everolimus has 20 valid single-ingredient licences in Canada, with no combination or canc…“ → „The DINs in…",
     "x": 0
    },
    {
@@ -766,8 +766,8 @@
     "i": "stroke disorder",
     "lt": 10,
     "lv": 10,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "„Ten valid single-ingredient licences are listed in total.“ → „The DINs in the table above are…",
     "x": 0
    },
    {
@@ -799,8 +799,8 @@
     "i": "attention deficit-hyperactivity disorder",
     "lt": 8,
     "lv": 8,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "„Eight single-ingredient licences are currently valid in Canada.“ → „The DINs in the table above are…",
     "x": 0
    },
    {
@@ -832,8 +832,8 @@
     "i": "breast fibrocystic disease",
     "lt": 8,
     "lv": 8,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data are not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "„All 8 single-ingredient licences are valid.“ → „The DINs in the table above are single-ingredient products…",
     "x": 0
    },
    {
@@ -843,8 +843,8 @@
     "i": "myeloid leukemia",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data were not available in the compiled data\" replaced with a sourced…",
+    "r": 2,
+    "rs": "„Health Canada records show two valid single-ingredient licences for mercaptopurine.“ → „The DINs in the…",
     "x": 0
    },
    {
@@ -876,8 +876,8 @@
     "i": "insomnia (disease)",
     "lt": 9,
     "lv": 9,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the compiled data\" replaced with a sourced…",
+    "r": 2,
+    "rs": "„Nine valid single-ingredient licences are held in total (APO-, PRO- and RIVA-OXAZEPAM).“ → „The DINs in the…",
     "x": 0
    },
    {
@@ -920,8 +920,8 @@
     "i": "attention deficit-hyperactivity disorder",
     "lt": 8,
     "lv": 8,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "„Eight single-ingredient licences are currently valid, and none are cancelled.“ → „The DINs in the table…",
     "x": 0
    },
    {
@@ -931,8 +931,8 @@
     "i": "migraine disorder",
     "lt": 6,
     "lv": 6,
-    "r": 2,
-    "rs": "Removed: \"A sixth licence (DIN 02439387, ROPIVACAINE HYDROCHLORIDE INJECTION, USP) is also valid.\"",
+    "r": 3,
+    "rs": "„marketed in Canada under six active licences.“ → „listed in the Health Canada Drug Product Database (DPD).“",
     "x": 0
    },
    {
@@ -942,8 +942,8 @@
     "i": "hepatitis B virus infection",
     "lt": 4,
     "lv": 4,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "„All four authorizations are currently valid.“ → „The table above lists each DIN with its current status in…",
     "x": 0
    },
    {
@@ -953,8 +953,8 @@
     "i": "ankylosing spondylitis",
     "lt": 15,
     "lv": 15,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "„All 15 licences are valid single-ingredient products.“ → „The DINs in the table above are single-ingredient…",
     "x": 0
    },
    {
@@ -964,8 +964,8 @@
     "i": "obsessive-compulsive disorder",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "„Trazodone has 20 valid single-ingredient authorizations in Canada.“ → „The DINs in the table below are…",
     "x": 0
    },
    {
@@ -975,8 +975,8 @@
     "i": "migraine disorder",
     "lt": 4,
     "lv": 4,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "„All four licences are valid single-ingredient products.“ → „The DINs in the table above are…",
     "x": 0
    },
    {
@@ -997,8 +997,8 @@
     "i": "renal cell carcinoma (disease)",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data were not available in the data compiled for this report, so this…",
+    "r": 2,
+    "rs": "„Both licences are single-ingredient products and both are currently valid.“ → „The DINs in the table above…",
     "x": 0
    },
    {
@@ -1008,8 +1008,8 @@
     "i": "nasal cavity disease",
     "lt": 5,
     "lv": 5,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "„All five licences are valid single-ingredient products. None are cancelled.“ → „The DINs in the table above…",
     "x": 0
    },
    {
@@ -1019,8 +1019,8 @@
     "i": "migraine disorder",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data was not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "„Aminophylline is a methylxanthine drug (an adenosine receptor antagonist and phosphodiest…“ → „Aminophylline…",
     "x": 0
    },
    {
@@ -1041,8 +1041,8 @@
     "i": "gastroparesis (disease)",
     "lt": 0,
     "lv": 20,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "„Arginine is authorised in Canada under 20 single-ingredient licences, all valid.“ → „The table below lists…",
     "x": 0
    },
    {
@@ -1107,8 +1107,8 @@
     "i": "rheumatoid arthritis",
     "lt": 8,
     "lv": 6,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "„Eight valid single-ingredient authorizations are listed.“ → „The DINs in the table below are…",
     "x": 0
    },
    {
@@ -1151,8 +1151,8 @@
     "i": "migraine disorder",
     "lt": 10,
     "lv": 10,
-    "r": 1,
-    "rs": "Removed: \"The remaining four are TEVA-CYPROTERONE / ETHINYL ESTRADIOL (02309556), CYESTRA-35 (02290308)…",
+    "r": 2,
+    "rs": "„Ten licences are valid in total.“ → „The table above lists each DIN with its current status in the DPD.“",
     "x": 0
    },
    {
@@ -1184,8 +1184,8 @@
     "i": "HIV infectious disease",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "„Deferasirox has 20 valid single-ingredient authorizations in Canada.“ → „The DINs in the table below are…",
     "x": 0
    },
    {
@@ -1217,8 +1217,8 @@
     "i": "migraine disorder",
     "lt": 9,
     "lv": 9,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "„Nine single-ingredient licences are valid in total (APO, TEVA and JAMP brands).“ → „The DINs in the table…",
     "x": 0
    },
    {
@@ -1250,8 +1250,8 @@
     "i": "chronic hepatitis C virus infection",
     "lt": 10,
     "lv": 10,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "„Entecavir has 10 valid single-ingredient licenses in Canada, and no cancelled ones.“ → „The DINs in the…",
     "x": 0
    },
    {
@@ -1272,8 +1272,8 @@
     "i": "migraine disorder",
     "lt": 2,
     "lv": 1,
-    "r": 1,
-    "rs": "Reworded: \"in two licensed single-ingredient products (AVAGARD CHG and DALMACOL)\"",
+    "r": 2,
+    "rs": "„Ethanol is marketed in Canada as an ingredient of combination products“ → „Ethanol is listed in the Health…",
     "x": 0
    },
    {
@@ -1294,8 +1294,8 @@
     "i": "HIV infectious disease",
     "lt": 6,
     "lv": 6,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "„All six licences are valid single-ingredient products.“ → „The DINs in the table above are single-ingredient…",
     "x": 0
    },
    {
@@ -1338,8 +1338,8 @@
     "i": "acne (disease)",
     "lt": 4,
     "lv": 4,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "„All four are valid single-ingredient authorizations.“ → „The DINs in the table above are single-ingredient…",
     "x": 0
    },
    {
@@ -1393,8 +1393,8 @@
     "i": "痤瘡",
     "lt": 10,
     "lv": 9,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "„Nine of the ten licences are valid and one (MONICURE COMBO) is cancelled.“ → „The table above lists each DIN…",
     "x": 0
    },
    {
@@ -1404,8 +1404,8 @@
     "i": "hypotrichosis simplex of the scalp",
     "lt": 10,
     "lv": 9,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "„Ten valid single-ingredient licences are on record in total; none are cancelled.“ → „The DINs in the table…",
     "x": 0
    },
    {
@@ -1415,8 +1415,8 @@
     "i": "migraine disorder",
     "lt": 9,
     "lv": 9,
-    "r": 2,
-    "rs": "Reworded: \"The others are PMS-NABILONE and TEVA-NABILONE products.\"",
+    "r": 3,
+    "rs": "„All 9 licences are valid single-ingredient products.“ → „The DINs in the table above are single-ingredient…",
     "x": 0
    },
    {
@@ -1448,8 +1448,8 @@
     "i": "obstructive lung disease",
     "lt": 6,
     "lv": 5,
-    "r": 2,
-    "rs": "Removed: \"A sixth authorization (DIN 02540630, Norepinephrine Bitartrate Injection) is also valid.\"",
+    "r": 3,
+    "rs": "„All six are single-ingredient products with valid status.“ → „The DINs in the table above are…",
     "x": 0
    },
    {
@@ -1569,8 +1569,8 @@
     "i": "myeloid leukemia",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "„Ribociclib (Kisqali) is a CDK4/6 inhibitor marketed in Canada and, based on the literatur…“ → „Ribociclib…",
     "x": 0
    },
    {
@@ -1624,8 +1624,8 @@
     "i": "simian immunodeficiency virus infection",
     "lt": 7,
     "lv": 7,
-    "r": 2,
-    "rs": "Removed: \"Two more authorizations are valid: GENVOYA (02449498) and SYMTUZA (02473720).\"",
+    "r": 3,
+    "rs": "„All 7 are currently valid.“ → „The table above lists each DIN with its current status in the DPD.“",
     "x": 0
    },
    {
@@ -1679,8 +1679,8 @@
     "i": "rhabdomyosarcoma (disease)",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data are not available in the data compiled for this report, so this…",
+    "r": 2,
+    "rs": "„for the two marketed vinblastine products“ → „for the vinblastine products“",
     "x": 0
    },
    {
@@ -1722,7 +1722,7 @@
   "with_current": 720,
   "none_current": 9,
   "without_data": 99,
-  "with_reviews": 675,
+  "with_reviews": 697,
   "rows": [
    {
     "t": "Acetic Acid",
@@ -1742,8 +1742,8 @@
     "i": "atrophoderma vermiculata",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "„Health Canada records list 20 valid single-ingredient licences for aspirin products, and …“ → „The aspirin…",
     "x": 0
    },
    {
@@ -1775,8 +1775,8 @@
     "i": "brain stem infarction",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data is not currently available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "„Amlodipine is marketed in Canada. Health Canada records show 20 valid single-ingredient l…“ → „The DINs in…",
     "x": 0
    },
    {
@@ -1786,8 +1786,8 @@
     "i": "polyclonal hyperviscosity syndrome",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "„Amoxicillin has 20 valid single-ingredient licences in Canada and none cancelled.“ → „The DINs in the table…",
     "x": 0
    },
    {
@@ -1797,8 +1797,8 @@
     "i": "gaze palsy, familial horizontal, with progressive scoliosis",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Formal mechanism-of-action data were not available in the data compiled for this report, so this description…",
+    "r": 2,
+    "rs": "„Twenty single-ingredient licences are currently valid.“ → „The DINs in the table below are single-ingredient…",
     "x": 0
    },
    {
@@ -1808,8 +1808,8 @@
     "i": "attention deficit-hyperactivity disorder",
     "lt": 0,
     "lv": 20,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "„Baclofen has 20 valid single-ingredient licenses in Canada (no cancelled licenses).“ → „The DINs in the…",
     "x": 0
    },
    {
@@ -1819,8 +1819,8 @@
     "i": "vulvar inverted follicular keratosis",
     "lt": 0,
     "lv": 20,
-    "r": 2,
-    "rs": "Removed: \", so those fields are left blank\"",
+    "r": 3,
+    "rs": "„Twenty single-ingredient licences are currently valid, and none are cancelled.“ → „The DINs in the table…",
     "x": 0
    },
    {
@@ -1830,8 +1830,8 @@
     "i": "malignant hypertensive renal disease",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available for this report\" replaced with a sourced…",
+    "r": 2,
+    "rs": "„Bisoprolol is marketed in Canada as 20 valid single-ingredient authorizations.“ → „The DINs in the table…",
     "x": 0
    },
    {
@@ -1841,8 +1841,8 @@
     "i": "atopic eczema",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "„Budesonide has 20 valid single-ingredient licences in Canada and none cancelled.“ → „The DINs in the table…",
     "x": 0
    },
    {
@@ -1863,8 +1863,8 @@
     "i": "acromesomelic dysplasia, Hunter-Thompson type",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "„All 20 authorizations are single-ingredient products and currently valid. None are cancel…“ → „The DINs in…",
     "x": 0
    },
    {
@@ -1885,8 +1885,8 @@
     "i": "diffuse scleroderma",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "„Ciprofloxacin has 20 valid single-ingredient licences in Canada; no indication text, dosa…“ → „The DINs in…",
     "x": 0
    },
    {
@@ -1896,8 +1896,8 @@
     "i": "hyperamylasemia",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action…",
+    "r": 2,
+    "rs": "„Twenty valid single-ingredient licenses are listed.“ → „The DINs in the table below are single-ingredient…",
     "x": 0
    },
    {
@@ -1918,8 +1918,8 @@
     "i": "acne (disease)",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data for clotrimazole is not available in the data compiled for this report\"…",
+    "r": 2,
+    "rs": "„Clotrimazole is marketed in Canada, and all 20 single-ingredient licences in the local da…“ → „The DINs in…",
     "x": 0
    },
    {
@@ -1929,8 +1929,8 @@
     "i": "alopecia mucinosa",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available for this drug\" replaced with a sourced…",
+    "r": 2,
+    "rs": "„All listed licences are valid single-ingredient products.“ → „The table above lists each DIN with its…",
     "x": 0
    },
    {
@@ -1951,8 +1951,8 @@
     "i": "allergic urticaria",
     "lt": 20,
     "lv": 20,
-    "r": 2,
-    "rs": "Reworded: \"The remaining licences include injection,\"",
+    "r": 3,
+    "rs": "„None has been cancelled.“ → removed",
     "x": 0
    },
    {
@@ -1962,8 +1962,8 @@
     "i": "nasal cavity disease",
     "lt": 0,
     "lv": 20,
-    "r": 2,
-    "rs": "Reworded: \"Health Canada records show 20 valid single-ingredient licences, and none are cancelled.\"",
+    "r": 3,
+    "rs": "„Doxylamine is a first-generation antihistamine with 20 valid licences in Canada.“ → „Doxylamine is a…",
     "x": 0
    },
    {
@@ -1973,8 +1973,8 @@
     "i": "benign paroxysmal torticollis of infancy",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "„Duloxetine has 20 valid single-ingredient licences in Canada and none cancelled.“ → „The DINs in the table…",
     "x": 0
    },
    {
@@ -1984,8 +1984,8 @@
     "i": "feline acquired immunodeficiency syndrome",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "„All 20 licences are valid.“ → „The table above lists each DIN with its current status in the DPD.“",
     "x": 0
    },
    {
@@ -1995,8 +1995,8 @@
     "i": "thrombophilia due to protein C deficiency, autosomal recessive",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data are not available in the compiled record\" replaced with a sourced…",
+    "r": 2,
+    "rs": "„The local records list 20 valid single-ingredient licences (the list may be partial).“ → „The DINs in the…",
     "x": 0
    },
    {
@@ -2017,8 +2017,8 @@
     "i": "nephrogenic syndrome of inappropriate antidiuresis",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "„Fentanyl has 20 valid single-ingredient licences in Canada.“ → „The DINs in the table below are…",
     "x": 0
    },
    {
@@ -2028,8 +2028,8 @@
     "i": "nasal cavity disease",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "Reworded: \"The remaining authorizations include further\"",
+    "r": 2,
+    "rs": "„Health Canada lists 20 valid single-ingredient authorizations.“ → „The table below lists each DIN with its…",
     "x": 0
    },
    {
@@ -2039,8 +2039,8 @@
     "i": "nasal cavity disease",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data is not available for this report\" replaced with a sourced…",
+    "r": 2,
+    "rs": "„All 20 licences are valid single-ingredient products.“ → „The table below lists each DIN with its current…",
     "x": 0
    },
    {
@@ -2072,8 +2072,8 @@
     "i": "acromesomelic dysplasia, Hunter-Thompson type",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "„Ibuprofen has 20 valid single-ingredient licences in Canada and none cancelled.“ → „The DINs in the table…",
     "x": 0
    },
    {
@@ -2105,8 +2105,8 @@
     "i": "trigeminal nerve neoplasm",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the compiled data\" replaced with a sourced…",
+    "r": 2,
+    "rs": "„Lamotrigine has 20 valid single-ingredient authorisations in Canada and none are cancelle…“ → „The DINs in…",
     "x": 0
    },
    {
@@ -2138,8 +2138,8 @@
     "i": "malignant hypertensive renal disease",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "„Losartan has 20 valid single-ingredient authorisations in Canada, with no cancelled licen…“ → „The DINs in…",
     "x": 0
    },
    {
@@ -2160,8 +2160,8 @@
     "i": "faciodigitogenital syndrome",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "„Methylphenidate has 20 valid single-ingredient licences in Canada and none cancelled.“ → „The DINs in the…",
     "x": 0
    },
    {
@@ -2182,8 +2182,8 @@
     "i": "Ohdo syndrome and variants",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action…",
+    "r": 2,
+    "rs": "„Mirtazapine has 20 valid single-ingredient licences in Canada (no combination products, n…“ → „The DINs in…",
     "x": 0
    },
    {
@@ -2193,8 +2193,8 @@
     "i": "myofascial pain syndrome",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data were not available in the data compiled for this report, so t\" replaced…",
+    "r": 2,
+    "rs": "„Morphine is marketed in Canada with 20 valid single-ingredient licences and no cancelled …“ → „The DINs in…",
     "x": 0
    },
    {
@@ -2204,8 +2204,8 @@
     "i": "brachydactyly-syndactyly syndrome",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "„Naproxen is widely marketed in Canada, with 20 valid single-ingredient licences and none …“ → „The DINs in…",
     "x": 0
    },
    {
@@ -2215,8 +2215,8 @@
     "i": "benign paroxysmal torticollis of infancy",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action…",
+    "r": 2,
+    "rs": "„There are 20 valid single-ingredient licences in total, including brand, generic and oral…“ → „The DINs in…",
     "x": 0
    },
    {
@@ -2226,8 +2226,8 @@
     "i": "Prinzmetal angina",
     "lt": 0,
     "lv": 20,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "„Olmesartan has 20 valid single-ingredient licenses in Canada.“ → „The DINs in the table below are…",
     "x": 0
    },
    {
@@ -2237,8 +2237,8 @@
     "i": "Ohdo syndrome and variants",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "„Paroxetine has 20 valid single-ingredient authorizations in Canada and no cancelled ones.“ → „The DINs in…",
     "x": 0
    },
    {
@@ -2248,8 +2248,8 @@
     "i": "malignant hypertensive renal disease",
     "lt": 0,
     "lv": 20,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "„Perindopril has 20 valid single-ingredient authorisations in Canada, with no cancelled li…“ → „The DINs in…",
     "x": 0
    },
    {
@@ -2259,8 +2259,8 @@
     "i": "tendinitis",
     "lt": 0,
     "lv": 20,
-    "r": 3,
-    "rs": "Removed: \"The only Phase 3 migraine trial was withdrawn, and the supporting clinical evidence is mostly small…",
+    "r": 4,
+    "rs": "„Twenty single-ingredient licences are currently valid.“ → „The DINs in the table below are single-ingredient…",
     "x": 0
    },
    {
@@ -2270,8 +2270,8 @@
     "i": "gaze palsy, familial horizontal, with progressive scoliosis",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the compiled data\" replaced with a sourced…",
+    "r": 2,
+    "rs": "„Risperidone has 20 valid single-ingredient authorizations in Canada and no cancelled ones.“ → „The DINs in…",
     "x": 0
    },
    {
@@ -2281,8 +2281,8 @@
     "i": "rheumatoid arthritis",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "„Rivaroxaban has 20 valid single-ingredient authorizations in Canada.“ → „The DINs in the table below are…",
     "x": 0
    },
    {
@@ -2292,8 +2292,8 @@
     "i": "cholesterol-ester transfer protein deficiency",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "„Rosuvastatin has 20 valid single-ingredient licences in Canada.“ → „The DINs in the table below are…",
     "x": 0
    },
    {
@@ -2314,8 +2314,8 @@
     "i": "histrionic personality disorder (disease)",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data are not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "„Sertraline is marketed in Canada, and all 20 licences in the local records are valid sing…“ → „The DINs in…",
     "x": 0
    },
    {
@@ -2336,8 +2336,8 @@
     "i": "Ambras type hypertrichosis universalis congenita",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action…",
+    "r": 2,
+    "rs": "„There are 20 valid single-ingredient authorisations, with none cancelled.“ → „The DINs in the table below…",
     "x": 0
    },
    {
@@ -2347,8 +2347,8 @@
     "i": "Prinzmetal angina",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "„Telmisartan has 20 valid single-ingredient authorizations in Canada.“ → „The DINs in the table below are…",
     "x": 0
    },
    {
@@ -2391,8 +2391,8 @@
     "i": "acromesomelic dysplasia, Hunter-Thompson type",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action…",
+    "r": 2,
+    "rs": "„Tramadol has 20 valid single-ingredient licences in Canada.“ → „The DINs in the table below are…",
     "x": 0
    },
    {
@@ -2402,8 +2402,8 @@
     "i": "malignant hypertensive renal disease",
     "lt": 0,
     "lv": 20,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "„Twenty single-ingredient licences are valid in Canada.“ → „The DINs in the table below are single-ingredient…",
     "x": 0
    },
    {
@@ -2468,8 +2468,8 @@
     "i": "polyclonal hyperviscosity syndrome",
     "lt": 0,
     "lv": 19,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "„Azithromycin is marketed in Canada with 20 valid single-ingredient licences, and the lice…“ → „The DINs in…",
     "x": 0
    },
    {
@@ -2479,8 +2479,8 @@
     "i": "vulvar inverted follicular keratosis",
     "lt": 20,
     "lv": 19,
-    "r": 2,
-    "rs": "Removed: \"Twenty valid single-ingredient licences are held; the first five are shown\"",
+    "r": 3,
+    "rs": "„Clobetasol is already marketed in Canada in 20 products.“ → „Clobetasol is already listed in the Health…",
     "x": 0
    },
    {
@@ -2490,8 +2490,8 @@
     "i": "migraine with brainstem aura",
     "lt": 19,
     "lv": 19,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "„Clopidogrel has 19 valid single-ingredient authorisations in Canada.“ → „The DINs in the table below are…",
     "x": 0
    },
    {
@@ -2512,8 +2512,8 @@
     "i": "rosacea conjunctivitis",
     "lt": 0,
     "lv": 19,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "„Diphenhydramine has 20 valid single-ingredient authorizations in Canada and no cancelled …“ → „The DINs in…",
     "x": 0
    },
    {
@@ -2523,8 +2523,8 @@
     "i": "psychogenic movement disorders",
     "lt": 0,
     "lv": 19,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data for donepezil is not available in the data compiled for this report\"…",
+    "r": 2,
+    "rs": "„The data compiled for this report show 20 valid single-ingredient licences, with no cance…“ → „The DINs in…",
     "x": 0
    },
    {
@@ -2534,8 +2534,8 @@
     "i": "duodenal obstruction",
     "lt": 0,
     "lv": 19,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "„Esomeprazole has 20 valid single-ingredient authorizations in Canada and none are cancell…“ → „The DINs in…",
     "x": 0
    },
    {
@@ -2545,8 +2545,8 @@
     "i": "punctate epithelial keratoconjunctivitis",
     "lt": 0,
     "lv": 19,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "„Fluconazole has 20 valid single-ingredient authorizations in Canada and no cancelled ones.“ → „The DINs in…",
     "x": 0
    },
    {
@@ -2589,8 +2589,8 @@
     "i": "duodenal obstruction",
     "lt": 0,
     "lv": 19,
-    "r": 2,
-    "rs": "Reworded: \"The remaining licences cover generic lansoprazole products\"",
+    "r": 3,
+    "rs": "„Lansoprazole has 20 valid single-ingredient licences in Canada.“ → „The DINs in the table below are…",
     "x": 0
    },
    {
@@ -2633,8 +2633,8 @@
     "i": "duodenal obstruction",
     "lt": 0,
     "lv": 19,
-    "r": 3,
-    "rs": "Removed: \"with 20 valid authorizations\"",
+    "r": 4,
+    "rs": "„are also among the valid authorizations.“ → „are also among the authorizations.“",
     "x": 0
    },
    {
@@ -2666,8 +2666,8 @@
     "i": "atrophoderma vermiculata",
     "lt": 0,
     "lv": 19,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "„Rizatriptan has 20 valid single-ingredient licences in Canada.“ → „The DINs in the table below are…",
     "x": 0
    },
    {
@@ -2710,8 +2710,8 @@
     "i": "malignant hypertensive renal disease",
     "lt": 0,
     "lv": 18,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "„The data compiled for this report list 20 valid single-ingredient licences (the list may …“ → „The DINs in…",
     "x": 0
    },
    {
@@ -2721,8 +2721,8 @@
     "i": "malignant hypertensive renal disease",
     "lt": 0,
     "lv": 18,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data for carvedilol is not available in the data compiled for this report\"…",
+    "r": 2,
+    "rs": "„Health Canada records show 20 valid single-ingredient carvedilol licences, with none canc…“ → „The DINs in…",
     "x": 0
    },
    {
@@ -2776,8 +2776,8 @@
     "i": "obstructive lung disease",
     "lt": 0,
     "lv": 18,
-    "r": 3,
-    "rs": "Reworded: \"The remaining licences include other epinephrine injections,\"",
+    "r": 4,
+    "rs": "„and the drug is already marketed in Canada with 20 valid licences.“ → „and the drug is already listed in the…",
     "x": 0
    },
    {
@@ -2820,8 +2820,8 @@
     "i": "beta-ketothiolase deficiency",
     "lt": 0,
     "lv": 18,
-    "r": 2,
-    "rs": "Removed: \"There are 20 valid single-ingredient authorizations\"",
+    "r": 3,
+    "rs": "„and it is widely marketed in Canada (20 DINs).“ → „and many levetiracetam products are listed in the Health…",
     "x": 0
    },
    {
@@ -2864,8 +2864,8 @@
     "i": "laryngitis",
     "lt": 17,
     "lv": 17,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "„All 17 licences recorded for ampicillin are valid single-ingredient products.“ → „The DINs in the table…",
     "x": 0
    },
    {
@@ -2952,8 +2952,8 @@
     "i": "distal myopathy, Tateyama type",
     "lt": 17,
     "lv": 17,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action…",
+    "r": 2,
+    "rs": "„All 17 licences are valid single-ingredient products.“ → „The DINs in the table above are single-ingredient…",
     "x": 0
    },
    {
@@ -2963,8 +2963,8 @@
     "i": "retinal dystrophy with or without extraocular anomalies",
     "lt": 0,
     "lv": 17,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available for this report\" replaced with a sourced…",
+    "r": 2,
+    "rs": "„Quetiapine has 20 valid single-ingredient licences in Canada.“ → „The DINs in the table below are…",
     "x": 0
    },
    {
@@ -3018,8 +3018,8 @@
     "i": "severe nonproliferative diabetic retinopathy",
     "lt": 16,
     "lv": 16,
-    "r": 2,
-    "rs": "Reworded: \"The remaining licences cover additional\"",
+    "r": 3,
+    "rs": "„marketed in Canada under 16 valid licences.“ → „listed in the Health Canada Drug Product Database (DPD).“",
     "x": 0
    },
    {
@@ -3040,8 +3040,8 @@
     "i": "pulmonary hypertension with unclear multifactorial mechanism",
     "lt": 0,
     "lv": 16,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action…",
+    "r": 2,
+    "rs": "„Lisinopril is marketed in Canada with 20 valid single-ingredient authorizations.“ → „The table below lists…",
     "x": 0
    },
    {
@@ -3073,8 +3073,8 @@
     "i": "heparin cofactor 2 deficiency",
     "lt": 16,
     "lv": 16,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "„Sixteen valid single-ingredient licences are held in total (APO-WARFARIN and TARO-WARFARI…“ → „The DINs in…",
     "x": 0
    },
    {
@@ -3084,8 +3084,8 @@
     "i": "malignant hypertensive renal disease",
     "lt": 0,
     "lv": 15,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not currently available\" replaced with a sourced mechanism-of-action…",
+    "r": 2,
+    "rs": "„Health Canada records show atenolol single-ingredient products as valid and marketed.“ → „The atenolol DINs…",
     "x": 0
    },
    {
@@ -3172,8 +3172,8 @@
     "i": "papillary conjunctivitis",
     "lt": 15,
     "lv": 15,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available for this drug\" replaced with a sourced…",
+    "r": 2,
+    "rs": "„All 15 licences in the local records are currently valid.“ → „The table above lists each DIN with its…",
     "x": 0
    },
    {
@@ -3216,8 +3216,8 @@
     "i": "faciodigitogenital syndrome",
     "lt": 14,
     "lv": 14,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "„Health Canada lists 14 valid single-ingredient authorizations for clonidine and no cancel…“ → „The DINs in…",
     "x": 0
    },
    {
@@ -3227,8 +3227,8 @@
     "i": "granulomatous disease, chronic, autosomal recessive",
     "lt": 14,
     "lv": 14,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "„All 14 single-ingredient licences in Canada are valid.“ → „The DINs in the table above are single-ingredient…",
     "x": 0
    },
    {
@@ -3249,8 +3249,8 @@
     "i": "heart fibrosarcoma",
     "lt": 16,
     "lv": 14,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "„Sixteen valid single-ingredient licences are on record, and none is cancelled.“ → „The DINs in the table…",
     "x": 0
    },
    {
@@ -3326,8 +3326,8 @@
     "i": "epiglottis neoplasm",
     "lt": 13,
     "lv": 13,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data are not available in the data compiled for this report, so this…",
+    "r": 2,
+    "rs": "„All 13 licences in the local data are valid single-ingredient authorizations.“ → „The DINs in the table…",
     "x": 0
    },
    {
@@ -3337,8 +3337,8 @@
     "i": "polyclonal hyperviscosity syndrome",
     "lt": 13,
     "lv": 13,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data for ceftriaxone are not available in the data compiled for this report\"…",
+    "r": 2,
+    "rs": "„Ceftriaxone is marketed in Canada as a single-ingredient injectable product. All licences…“ → „The…",
     "x": 0
    },
    {
@@ -3348,8 +3348,8 @@
     "i": "hypotrichosis simplex of the scalp",
     "lt": 13,
     "lv": 13,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action text is not available\" replaced with a sourced mechanism-of-action statement",
+    "r": 2,
+    "rs": "„Dorzolamide is marketed in Canada, and every licence on record is valid.“ → „The table above lists each DIN…",
     "x": 0
    },
    {
@@ -3370,8 +3370,8 @@
     "i": "primary release disorder of platelets",
     "lt": 13,
     "lv": 13,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "„Thirteen valid single-ingredient authorizations are listed.“ → „The DINs in the table below are…",
     "x": 0
    },
    {
@@ -3392,8 +3392,8 @@
     "i": "polyclonal hyperviscosity syndrome",
     "lt": 14,
     "lv": 13,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "„Moxifloxacin is marketed in Canada under 14 valid single-ingredient DINs.“ → „The DINs in the table below…",
     "x": 0
    },
    {
@@ -3458,8 +3458,8 @@
     "i": "hepatic porphyria",
     "lt": 12,
     "lv": 12,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data for allopurinol is not available in the data compiled for this report\"…",
+    "r": 3,
+    "rs": "„All 12 licences are single-ingredient products and currently valid.“ → „The DINs in the table above are…",
     "x": 0
    },
    {
@@ -3469,8 +3469,8 @@
     "i": "catecholaminergic polymorphic ventricular tachycardia",
     "lt": 12,
     "lv": 12,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "„All 12 single-ingredient licences are valid.“ → „The DINs in the table above are single-ingredient products…",
     "x": 0
    },
    {
@@ -3480,8 +3480,8 @@
     "i": "vertebral anomalies and variable endocrine and T-cell dysfunction",
     "lt": 12,
     "lv": 12,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data are not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "„All 12 licences on record are valid single-ingredient products.“ → „The DINs in the table above are…",
     "x": 0
    },
    {
@@ -3491,8 +3491,8 @@
     "i": "amenorrhea (disease)",
     "lt": 12,
     "lv": 12,
-    "r": 2,
-    "rs": "Removed: \"The other seven licences are APRI 28, APRI 21, MARVELON 28, MARVELON 21, MIRVALA 21, FREYA 28 and…",
+    "r": 4,
+    "rs": "„and is currently marketed in Canada under 12 licences.“ → „and is listed in the Health Canada Drug Product…",
     "x": 0
    },
    {
@@ -3546,8 +3546,8 @@
     "i": "malignant hypertensive renal disease",
     "lt": 12,
     "lv": 12,
-    "r": 2,
-    "rs": "Reworded: \"Showing 5 of 12 valid single-ingredient licences (EPURIS, CLARUS, ABSORICA LD, ACCUTANE).\"",
+    "r": 3,
+    "rs": "„The single-ingredient licences include EPURIS, CLARUS, ABSORICA LD and ACCUTANE. None are…“ → „The…",
     "x": 0
    },
    {
@@ -3557,8 +3557,8 @@
     "i": "osteoarthritis",
     "lt": 12,
     "lv": 12,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action…",
+    "r": 2,
+    "rs": "„Twelve valid single-ingredient licenses are on record in total (LUPRON DEPOT, ELIGARD and…“ → „The DINs in…",
     "x": 0
    },
    {
@@ -3568,8 +3568,8 @@
     "i": "beta-ketothiolase deficiency",
     "lt": 12,
     "lv": 12,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data was not available in the structured drug record\" replaced with a sourced…",
+    "r": 2,
+    "rs": "„Health Canada holds 12 valid single-ingredient authorizations for perampanel, with no can…“ → „The DINs in…",
     "x": 0
    },
    {
@@ -3579,8 +3579,8 @@
     "i": "extracutaneous mastocytoma",
     "lt": 14,
     "lv": 12,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action…",
+    "r": 2,
+    "rs": "„None are cancelled. Other holders include Sandoz“ → „Holders include Sandoz“",
     "x": 0
    },
    {
@@ -3601,8 +3601,8 @@
     "i": "respiratory malformation",
     "lt": 12,
     "lv": 12,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data are not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "„Health Canada records show 12 valid licences, with none cancelled.“ → „The table below lists each DIN with…",
     "x": 0
    },
    {
@@ -3612,8 +3612,8 @@
     "i": "intracranial arteriosclerosis",
     "lt": 12,
     "lv": 12,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "„Twelve single-ingredient licences are currently valid.“ → „The DINs in the table below are single-ingredient…",
     "x": 0
    },
    {
@@ -3623,8 +3623,8 @@
     "i": "renal-hepatic-pancreatic dysplasia",
     "lt": 12,
     "lv": 12,
-    "r": 1,
-    "rs": "\"(The data compiled for this report does not include a formal mechanism-of-action entry; this description…",
+    "r": 2,
+    "rs": "„Twelve valid single-ingredient licences exist in total (JINARC, SAMSCA and LUPIN-TOLVAPTA…“ → „The DINs in…",
     "x": 0
    },
    {
@@ -3634,8 +3634,8 @@
     "i": "benign paroxysmal torticollis of infancy",
     "lt": 12,
     "lv": 12,
-    "r": 2,
-    "rs": "Reworded: \"The remaining seven are other zolpidem ODT products\"",
+    "r": 4,
+    "rs": "„It is also marketed in Canada under 12 licences.“ → „It is also listed in the Health Canada Drug Product…",
     "x": 0
    },
    {
@@ -3645,8 +3645,8 @@
     "i": "visual epilepsy",
     "lt": 11,
     "lv": 11,
-    "r": 2,
-    "rs": "Reworded: \"Six further valid products are also licensed. They include other\"",
+    "r": 3,
+    "rs": "„Butalbital is a barbiturate marketed in Canada only in fixed-dose combination products, w…“ → „Butalbital is…",
     "x": 8
    },
    {
@@ -3656,8 +3656,8 @@
     "i": "gastric adenocarcinoma and proximal polyposis of the stomach",
     "lt": 11,
     "lv": 11,
-    "r": 2,
-    "rs": "Removed: \"The remaining six licences are SANDOZ CAPECITABINE (02421917, 02421925), MINT-CAPECITABINE…",
+    "r": 3,
+    "rs": "„Eleven valid single-ingredient licences are listed.“ → „The DINs in the table below are single-ingredient…",
     "x": 0
    },
    {
@@ -3700,8 +3700,8 @@
     "i": "amenorrhea (disease)",
     "lt": 11,
     "lv": 11,
-    "r": 2,
-    "rs": "Removed: \"(all single-entity records, none cancelled)\"",
+    "r": 3,
+    "rs": "„The data compiled for this report list 11 valid licences in total. The other products inc…“ → „The table…",
     "x": 0
    },
    {
@@ -3722,8 +3722,8 @@
     "i": "retinal dystrophy with or without extraocular anomalies",
     "lt": 11,
     "lv": 11,
-    "r": 2,
-    "rs": "Reworded: \"The remaining DINs belong to the same INVEGA, INVEGA SUSTENNA and INVEGA TRINZA product families.\"",
+    "r": 3,
+    "rs": "„Paliperidone has 11 valid single-ingredient authorizations in Canada, with no cancelled l…“ → „The DINs in…",
     "x": 0
    },
    {
@@ -3733,8 +3733,8 @@
     "i": "pleural adenomatoid tumor",
     "lt": 14,
     "lv": 11,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the source record\" replaced with a sourced…",
+    "r": 2,
+    "rs": "„Fourteen valid single-ingredient licences are on record in total.“ → „The DINs in the table above are…",
     "x": 0
    },
    {
@@ -3766,8 +3766,8 @@
     "i": "exostosis",
     "lt": 11,
     "lv": 11,
-    "r": 2,
-    "rs": "Removed: \"The remaining six are Myoflex Maximum Strength, Pain Relief Cream Extra Strength, Flexacrème Pain…",
+    "r": 3,
+    "rs": "„No licences are cancelled.“ → removed",
     "x": 0
    },
    {
@@ -3777,8 +3777,8 @@
     "i": "zinc, elevated plasma",
     "lt": 10,
     "lv": 10,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data for adapalene are not available in the data compiled for this report\"…",
+    "r": 2,
+    "rs": "„Ten valid licences are on record.“ → „The table above lists each DIN with its current status in the DPD.“",
     "x": 0
    },
    {
@@ -3810,8 +3810,8 @@
     "i": "thrombophilia due to protein C deficiency, autosomal recessive",
     "lt": 10,
     "lv": 10,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "„Dalteparin is marketed in Canada as FRAGMIN under 10 valid single-ingredient licences.“ → „The DINs in the…",
     "x": 0
    },
    {
@@ -3821,8 +3821,8 @@
     "i": "severe nonproliferative diabetic retinopathy",
     "lt": 10,
     "lv": 10,
-    "r": 2,
-    "rs": "Removed: \"A sixth authorization, STOBOCLO (DIN 02560917), is also valid.\"",
+    "r": 3,
+    "rs": "„All 10 authorizations are single-ingredient products with valid status.“ → „The DINs in the table above are…",
     "x": 0
    },
    {
@@ -3865,8 +3865,8 @@
     "i": "acromesomelic dysplasia, Hunter-Thompson type",
     "lt": 10,
     "lv": 10,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action…",
+    "r": 2,
+    "rs": "„All 10 licences are valid single-ingredient products.“ → „The DINs in the table above are single-ingredient…",
     "x": 0
    },
    {
@@ -3876,8 +3876,8 @@
     "i": "variably protease-sensitive prionopathy",
     "lt": 10,
     "lv": 10,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "„Ten single-ingredient DINs are currently valid and none are cancelled.“ → „The DINs in the table above are…",
     "x": 0
    },
    {
@@ -3887,8 +3887,8 @@
     "i": "disease of orbital region",
     "lt": 11,
     "lv": 10,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data are not available in the compiled data\" replaced with a sourced…",
+    "r": 2,
+    "rs": "„Nystatin products are marketed in Canada. Of the 11 licences on record, 10 are valid and …“ → „The table…",
     "x": 0
    },
    {
@@ -3920,8 +3920,8 @@
     "i": "hypoalphalipoproteinemia",
     "lt": 10,
     "lv": 10,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "„All 10 are valid, and none are cancelled.“ → „The table above lists each DIN with its current status in the…",
     "x": 0
    },
    {
@@ -3964,8 +3964,8 @@
     "i": "malignant hypertensive renal disease",
     "lt": 9,
     "lv": 9,
-    "r": 2,
-    "rs": "Reworded: \"The others include NOYADA (two licences) and further TEVA-CAPTOPRIL strengths.\"",
+    "r": 3,
+    "rs": "„Nine single-ingredient licences are valid in total.“ → „The DINs in the table above are single-ingredient…",
     "x": 0
    },
    {
@@ -3975,8 +3975,8 @@
     "i": "hyperamylasemia",
     "lt": 9,
     "lv": 9,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data are not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "„Nine single-ingredient licences are currently valid.“ → „The DINs in the table above are single-ingredient…",
     "x": 0
    },
    {
@@ -3986,8 +3986,8 @@
     "i": "nephrogenic syndrome of inappropriate antidiuresis",
     "lt": 9,
     "lv": 9,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "„Nine valid single-ingredient licences are on record.“ → „The DINs in the table below are single-ingredient…",
     "x": 0
    },
    {
@@ -4008,8 +4008,8 @@
     "i": "respiratory malformation",
     "lt": 9,
     "lv": 9,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data are not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "„All 9 licences on record are valid.“ → „The table above lists each DIN with its current status in the DPD.“",
     "x": 0
    },
    {
@@ -4019,8 +4019,8 @@
     "i": "congenital disorder of glycosylation with defective fucosylation",
     "lt": 9,
     "lv": 9,
-    "r": 2,
-    "rs": "Reworded: \"The remaining four include other haloperidol injection products\"",
+    "r": 3,
+    "rs": "„Nine valid single-ingredient authorizations exist in Canada.“ → „The DINs in the table below are…",
     "x": 0
    },
    {
@@ -4052,8 +4052,8 @@
     "i": "primary hyperoxaluria",
     "lt": 9,
     "lv": 9,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "„Nine valid single-ingredient authorizations are listed in total.“ → „The DINs in the table above are…",
     "x": 0
    },
    {
@@ -4074,8 +4074,8 @@
     "i": "gastroduodenitis",
     "lt": 9,
     "lv": 9,
-    "r": 2,
-    "rs": "Removed: \"The dosage form column is inferred from product names, as the compiled data lists no dosage form.\"",
+    "r": 3,
+    "rs": "„Nine valid single-ingredient DINs are registered in total.“ → „The DINs in the table above are…",
     "x": 0
    },
    {
@@ -4085,8 +4085,8 @@
     "i": "malignant hypertensive renal disease",
     "lt": 9,
     "lv": 9,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "„There are 9 valid single-ingredient licences in total (no combination products, none canc…“ → „The DINs in…",
     "x": 0
    },
    {
@@ -4096,8 +4096,8 @@
     "i": "rheumatoid arthritis",
     "lt": 9,
     "lv": 9,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action…",
+    "r": 2,
+    "rs": "„All 9 licences are valid single-ingredient products.“ → „The DINs in the table above are single-ingredient…",
     "x": 0
    },
    {
@@ -4107,8 +4107,8 @@
     "i": "myeloid leukemia",
     "lt": 9,
     "lv": 9,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "„Nine valid single-ingredient licenses exist in total: 3 IBRANCE, 3 TARO-PALBOCICLIB and 3…“ → „The DINs in…",
     "x": 0
    },
    {
@@ -4118,8 +4118,8 @@
     "i": "opsismodysplasia",
     "lt": 13,
     "lv": 9,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "„Pioglitazone is marketed in Canada with 13 valid single-ingredient licences (no combinati…“ → „The DINs in…",
     "x": 0
    },
    {
@@ -4129,8 +4129,8 @@
     "i": "brain small vessel disease 1 with or without ocular anomalies",
     "lt": 9,
     "lv": 9,
-    "r": 2,
-    "rs": "Reworded: \"marketed in Canada as a single-ingredient product (for example, ENTRESTO) and used in combination…",
+    "r": 3,
+    "rs": "„Nine valid licenses are listed in total (ENTRESTO, PMS-SACUBITRIL-VALSARTAN, and SANDOZ S…“ → „The table…",
     "x": 0
    },
    {
@@ -4217,8 +4217,8 @@
     "i": "classic stiff person syndrome",
     "lt": 8,
     "lv": 8,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data for empagliflozin is not available in the data compiled for this report\"…",
+    "r": 2,
+    "rs": "„Eight licences are listed in the data, all currently valid.“ → „The table above lists each DIN with its…",
     "x": 0
    },
    {
@@ -4228,8 +4228,8 @@
     "i": "PLA2G6-associated neurodegeneration",
     "lt": 8,
     "lv": 8,
-    "r": 2,
-    "rs": "Removed: \"single-ingredient\"; revised 2026-11-24 to remove the DIN count and the reference to the earlier…",
+    "r": 3,
+    "rs": "„No licences have been cancelled.“ → removed",
     "x": 0
    },
    {
@@ -4239,8 +4239,8 @@
     "i": "hypermobility of coccyx",
     "lt": 8,
     "lv": 8,
-    "r": 2,
-    "rs": "Removed: \"Three more authorizations are also valid: RYMTI (02530295) and BRENZYS (02455323, 02455331).\"",
+    "r": 3,
+    "rs": "„Eight valid single-ingredient authorizations are listed.“ → „The DINs in the table below are…",
     "x": 0
    },
    {
@@ -4250,8 +4250,8 @@
     "i": "pulmonary hypertension owing to lung disease and/or hypoxia",
     "lt": 8,
     "lv": 8,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data are not available in the data compiled for this report, so this…",
+    "r": 2,
+    "rs": "„There are 8 valid single-ingredient licences in total (all currently valid, none cancelle…“ → „The DINs in…",
     "x": 0
    },
    {
@@ -4261,8 +4261,8 @@
     "i": "renal hypodysplasia/aplasia",
     "lt": 8,
     "lv": 8,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action statement",
+    "r": 2,
+    "rs": "„Eight valid single-ingredient licences are held in total.“ → „The DINs in the table above are…",
     "x": 0
    },
    {
@@ -4272,8 +4272,8 @@
     "i": "hemoglobinopathy",
     "lt": 8,
     "lv": 8,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data are not available in the compiled data\" replaced with a sourced…",
+    "r": 2,
+    "rs": "„All 8 licences are valid single-ingredient products.“ → „The DINs in the table above are single-ingredient…",
     "x": 0
    },
    {
@@ -4283,8 +4283,8 @@
     "i": "renal tubular acidosis",
     "lt": 8,
     "lv": 8,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the compiled data\" replaced with a sourced…",
+    "r": 2,
+    "rs": "„Eight single-ingredient licences are currently valid (none cancelled).“ → „The DINs in the table above are…",
     "x": 0
    },
    {
@@ -4294,8 +4294,8 @@
     "i": "severe nonproliferative diabetic retinopathy",
     "lt": 8,
     "lv": 8,
-    "r": 2,
-    "rs": "Removed: \"Three more valid single-ingredient licenses are on record: NYVEPRIA (02506238), NIOPEG (02546973)…",
+    "r": 3,
+    "rs": "„There are no cancelled licenses.“ → removed",
     "x": 0
    },
    {
@@ -4305,8 +4305,8 @@
     "i": "pneumocystosis",
     "lt": 8,
     "lv": 8,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "„Eight single-ingredient authorizations are currently valid in total.“ → „The DINs in the table above are…",
     "x": 0
    },
    {
@@ -4316,8 +4316,8 @@
     "i": "PLA2G6-associated neurodegeneration",
     "lt": 8,
     "lv": 8,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "„Eight valid single-ingredient licences are on record. None are cancelled.“ → „The DINs in the table above…",
     "x": 0
    },
    {
@@ -4327,8 +4327,8 @@
     "i": "Ambras type hypertrichosis universalis congenita",
     "lt": 8,
     "lv": 8,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "„Eight single-ingredient products are valid in Canada.“ → „The DINs in the table above are single-ingredient…",
     "x": 0
    },
    {
@@ -4349,8 +4349,8 @@
     "i": "migraine disorder",
     "lt": 8,
     "lv": 8,
-    "r": 2,
-    "rs": "Removed: \"Three other NUCYNTA EXTENDED-RELEASE licences (02415593, 02415607, 02415615) are also valid.\"",
+    "r": 3,
+    "rs": "„Eight valid single-ingredient licences are on record.“ → „The DINs in the table below are single-ingredient…",
     "x": 0
    },
    {
@@ -4360,8 +4360,8 @@
     "i": "hypotrichosis simplex of the scalp",
     "lt": 8,
     "lv": 8,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available from the compiled data\" replaced with a…",
+    "r": 2,
+    "rs": "„Eight valid single-ingredient licences are held in total (PMS-TERAZOSIN and APO-TERAZOSIN…“ → „The DINs in…",
     "x": 0
    },
    {
@@ -4382,8 +4382,8 @@
     "i": "trichotillomania",
     "lt": 8,
     "lv": 8,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "„Eight single-ingredient licences are currently valid, and none are cancelled.“ → „The DINs in the table…",
     "x": 0
    },
    {
@@ -4437,8 +4437,8 @@
     "i": "atopic eczema",
     "lt": 7,
     "lv": 7,
-    "r": 2,
-    "rs": "Reworded: \"Two further DINs (02474522 and 02515776) are for TRELEGY ELLIPTA.\"",
+    "r": 3,
+    "rs": "„All 7 licences are currently valid.“ → „The table above lists each DIN with its current status in the DPD.“",
     "x": 0
    },
    {
@@ -4448,8 +4448,8 @@
     "i": "exposure keratitis",
     "lt": 7,
     "lv": 7,
-    "r": 2,
-    "rs": "Removed: \"A sixth authorization, FUCIDIN H (DIN 02238578), is also valid.\"",
+    "r": 3,
+    "rs": "„All 7 of 7 licenses are valid.“ → „The table above lists each DIN with its current status in the DPD.“",
     "x": 0
    },
    {
@@ -4459,8 +4459,8 @@
     "i": "brachydactyly-syndactyly syndrome",
     "lt": 7,
     "lv": 7,
-    "r": 2,
-    "rs": "Removed: \"Two further authorizations (02499223 AURO-INDOMETHACIN, 02231800 ODAN-INDOMETHACIN) are also valid…",
+    "r": 3,
+    "rs": "„Seven valid single-ingredient authorizations are on the Canadian market.“ → „The DINs in the table below are…",
     "x": 0
    },
    {
@@ -4470,8 +4470,8 @@
     "i": "pseudoachondroplasia",
     "lt": 9,
     "lv": 7,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action…",
+    "r": 2,
+    "rs": "„Nine valid single-ingredient licences exist in total.“ → „The DINs in the table above are single-ingredient…",
     "x": 0
    },
    {
@@ -4492,8 +4492,8 @@
     "i": "insomnia (disease)",
     "lt": 7,
     "lv": 7,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data are not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "„All 7 single-ingredient licences are currently valid.“ → „The DINs in the table above are single-ingredient…",
     "x": 0
    },
    {
@@ -4525,8 +4525,8 @@
     "i": "trigeminal nerve neoplasm",
     "lt": 8,
     "lv": 7,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "„Eight valid single-ingredient authorizations are listed in total. No cancelled licences w…“ → „The DINs in…",
     "x": 0
    },
    {
@@ -4569,8 +4569,8 @@
     "i": "HIV infectious disease",
     "lt": 7,
     "lv": 7,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "„Seven valid authorizations in total are listed, all for tezacaftor-containing products.“ → „The DINs in the…",
     "x": 0
    },
    {
@@ -4591,8 +4591,8 @@
     "i": "malignant hypertensive renal disease",
     "lt": 6,
     "lv": 6,
-    "r": 2,
-    "rs": "Removed: \"Only the first five are listed here; the sixth is APO-ACEBUTOLOL (DIN 02147602).\"",
+    "r": 3,
+    "rs": "„Six valid single-ingredient licences are held in total. No cancelled licences.“ → „The DINs in the table…",
     "x": 0
    },
    {
@@ -4602,8 +4602,8 @@
     "i": "craniofacial conodysplasia",
     "lt": 6,
     "lv": 6,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not currently available\" replaced with a sourced mechanism-of-action…",
+    "r": 2,
+    "rs": "„All 6 authorisations are valid single-ingredient products.“ → „The DINs in the table below are…",
     "x": 0
    },
    {
@@ -4635,8 +4635,8 @@
     "i": "hyperamylasemia",
     "lt": 6,
     "lv": 6,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "„Health Canada records show ceftazidime as marketed, with all six single-ingredient licenc…“ → „The DINs in…",
     "x": 0
    },
    {
@@ -4646,8 +4646,8 @@
     "i": "migraine disorder",
     "lt": 6,
     "lv": 6,
-    "r": 2,
-    "rs": "Removed: \"At least one more licence (DUAVIVE, DIN 02432854) is also valid.\"",
+    "r": 3,
+    "rs": "„All 6 licences are currently valid.“ → „The table above lists each DIN with its current status in the DPD.“",
     "x": 0
    },
    {
@@ -4690,8 +4690,8 @@
     "i": "bacterial arthritis",
     "lt": 6,
     "lv": 6,
-    "r": 2,
-    "rs": "Removed: \"A sixth licence (DIN 02511150, ERTAPENEM FOR INJECTION) is also valid.\"",
+    "r": 3,
+    "rs": "„All 6 licences are single-ingredient products in valid status.“ → „The DINs in the table above are…",
     "x": 0
    },
    {
@@ -4712,8 +4712,8 @@
     "i": "post-infectious neuralgia",
     "lt": 6,
     "lv": 6,
-    "r": 2,
-    "rs": "Removed: \"(5 of 6 authorizations shown; the sixth is another APO-FAMCICLOVIR product, DIN 02292025.)\"",
+    "r": 3,
+    "rs": "„Six valid single-ingredient authorizations are on the Canadian market.“ → „The DINs in the table below are…",
     "x": 0
    },
    {
@@ -4723,8 +4723,8 @@
     "i": "schizoid personality disorder",
     "lt": 6,
     "lv": 6,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "„All six single-ingredient licences in the data are valid.“ → „The DINs in the table above are…",
     "x": 0
    },
    {
@@ -4734,8 +4734,8 @@
     "i": "malignant hypertensive renal disease",
     "lt": 6,
     "lv": 6,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available from the data compiled for this report\"…",
+    "r": 2,
+    "rs": "„All 6 licences are valid single-ingredient products with none cancelled.“ → „The DINs in the table above are…",
     "x": 0
    },
    {
@@ -4756,8 +4756,8 @@
     "i": "hypertrichosis (disease)",
     "lt": 6,
     "lv": 6,
-    "r": 2,
-    "rs": "Removed: \"A sixth authorization (DIN 02555875, MYTOLAC) is also valid.\"",
+    "r": 3,
+    "rs": "„All six are single-ingredient products and none is cancelled.“ → „The DINs in the table above are…",
     "x": 0
    },
    {
@@ -4767,8 +4767,8 @@
     "i": "primary release disorder of platelets",
     "lt": 6,
     "lv": 6,
-    "r": 2,
-    "rs": "Removed: \"A sixth license (DIN 02374064, XYNTHA SOLOFUSE) is also valid.\"",
+    "r": 3,
+    "rs": "„All six licenses are single-ingredient products with valid status and none are cancelled.“ → „The DINs in…",
     "x": 0
    },
    {
@@ -4778,8 +4778,8 @@
     "i": "autoimmune disease of peripheral nervous system",
     "lt": 6,
     "lv": 6,
-    "r": 2,
-    "rs": "Removed: \"The sixth is NEOSTIGMINE METHYLSULFATE INJECTION, USP (DIN 02537516).\"",
+    "r": 3,
+    "rs": "„Six valid single-ingredient licences are held in total.“ → „The DINs in the table above are…",
     "x": 0
    },
    {
@@ -4789,8 +4789,8 @@
     "i": "dermatofibrosarcoma protuberans",
     "lt": 6,
     "lv": 6,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "„Six valid single-ingredient licences are listed in total.“ → „The DINs in the table above are…",
     "x": 0
    },
    {
@@ -4811,8 +4811,8 @@
     "i": "benign prostatic hyperplasia (disease)",
     "lt": 6,
     "lv": 6,
-    "r": 1,
-    "rs": "Removed: \"All 6 licences are single-ingredient products\"; revised 2026-11-24 to remove the DIN count and the…",
+    "r": 2,
+    "rs": "„marketed in Canada under 6 licences.“ → „listed in the Health Canada Drug Product Database (DPD).“",
     "x": 0
    },
    {
@@ -4833,8 +4833,8 @@
     "i": "papillary conjunctivitis",
     "lt": 6,
     "lv": 6,
-    "r": 2,
-    "rs": "Removed: \"single-ingredient\"; revised 2026-11-24 to remove the DIN count and the reference to the earlier…",
+    "r": 3,
+    "rs": "„None has been cancelled.“ → removed",
     "x": 0
    },
    {
@@ -4866,8 +4866,8 @@
     "i": "migraine disorder",
     "lt": 6,
     "lv": 6,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the compiled data\" replaced with a sourced…",
+    "r": 2,
+    "rs": "„Six valid single-ingredient licences are registered in total.“ → „The DINs in the table above are…",
     "x": 0
    },
    {
@@ -4899,8 +4899,8 @@
     "i": "thrombotic disease",
     "lt": 6,
     "lv": 6,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "„All six licences are valid single-ingredient products.“ → „The DINs in the table above are single-ingredient…",
     "x": 0
    },
    {
@@ -4921,8 +4921,8 @@
     "i": "neurotic disorder",
     "lt": 6,
     "lv": 6,
-    "r": 2,
-    "rs": "Removed: \"One further authorization (DIN 02552752, APO-VORTIOXETINE) is also valid.\"",
+    "r": 3,
+    "rs": "„All 6 licences are single-ingredient products and none are cancelled.“ → „The DINs in the table above are…",
     "x": 0
    },
    {
@@ -4932,8 +4932,8 @@
     "i": "feline acquired immunodeficiency syndrome",
     "lt": 6,
     "lv": 6,
-    "r": 2,
-    "rs": "Removed: \"A sixth authorization, 02502801 (JAMP LAMIVUDINE / ZIDOVUDINE), is also valid.\"",
+    "r": 3,
+    "rs": "„All six licences are currently valid.“ → „The table above lists each DIN with its current status in the DPD.“",
     "x": 0
    },
    {
@@ -4965,8 +4965,8 @@
     "i": "female breast carcinoma",
     "lt": 5,
     "lv": 5,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data are not available in the compiled data\" replaced with a sourced…",
+    "r": 2,
+    "rs": "„All five licences are valid single-ingredient products.“ → „The DINs in the table above are…",
     "x": 0
    },
    {
@@ -5020,8 +5020,8 @@
     "i": "sclerosing cholangitis",
     "lt": 5,
     "lv": 5,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "„All five licences are valid single-ingredient products.“ → „The DINs in the table above are…",
     "x": 0
    },
    {
@@ -5031,8 +5031,8 @@
     "i": "attention deficit hyperactivity disorder, inattentive type",
     "lt": 5,
     "lv": 5,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data are not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "„Desipramine is currently marketed in Canada. All of its Health Canada licences in the dat…“ → „The DINs in…",
     "x": 0
    },
    {
@@ -5119,8 +5119,8 @@
     "i": "drug-induced osteoporosis",
     "lt": 5,
     "lv": 5,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "„All five authorizations are valid single-ingredient products.“ → „The DINs in the table above are…",
     "x": 0
    },
    {
@@ -5152,8 +5152,8 @@
     "i": "nephrogenic syndrome of inappropriate antidiuresis",
     "lt": 5,
     "lv": 5,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "„All five authorisations are currently valid, and none are cancelled.“ → „The table above lists each DIN with…",
     "x": 0
    },
    {
@@ -5163,8 +5163,8 @@
     "i": "acute urate nephropathy",
     "lt": 6,
     "lv": 5,
-    "r": 2,
-    "rs": "Removed: \"A sixth licence, DIN 02412268 (LACTULOSE), is also valid.\"",
+    "r": 3,
+    "rs": "„All six are valid single-ingredient products, and none are cancelled.“ → „The DINs in the table above are…",
     "x": 0
    },
    {
@@ -5207,8 +5207,8 @@
     "i": "manic bipolar affective disorder",
     "lt": 5,
     "lv": 5,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "„All five licences are single-ingredient products and currently valid.“ → „The DINs in the table above are…",
     "x": 6
    },
    {
@@ -5229,8 +5229,8 @@
     "i": "malignant hypertensive renal disease",
     "lt": 5,
     "lv": 5,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "„All 5 licences are valid single-ingredient products.“ → „The DINs in the table above are single-ingredient…",
     "x": 0
    },
    {
@@ -5240,8 +5240,8 @@
     "i": "restless legs syndrome",
     "lt": 6,
     "lv": 5,
-    "r": 2,
-    "rs": "Removed: \"One further authorisation (02230394, TEVA-OXYBUTYNIN) is also valid.\"",
+    "r": 3,
+    "rs": "„All 6 licences are single-ingredient products with valid status.“ → „The DINs in the table above are…",
     "x": 0
    },
    {
@@ -5251,8 +5251,8 @@
     "i": "parameningeal embryonal rhabdomyosarcoma",
     "lt": 5,
     "lv": 5,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "„All five authorisations are valid single-ingredient products.“ → „The DINs in the table above are…",
     "x": 0
    },
    {
@@ -5295,8 +5295,8 @@
     "i": "perioral myoclonia with absences",
     "lt": 5,
     "lv": 5,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not currently available\" replaced with a sourced mechanism-of-action…",
+    "r": 2,
+    "rs": "„All five licences are valid single-ingredient products.“ → „The DINs in the table above are…",
     "x": 0
    },
    {
@@ -5328,8 +5328,8 @@
     "i": "sick sinus syndrome 2, autosomal dominant",
     "lt": 6,
     "lv": 5,
-    "r": 2,
-    "rs": "Corrected: \"details for the four Canadian authorizations\"",
+    "r": 3,
+    "rs": "„All six authorizations are valid single-ingredient products.“ → „The DINs in the table above are…",
     "x": 0
    },
    {
@@ -5394,8 +5394,8 @@
     "i": "pulmonary arteriovenous malformation (disease)",
     "lt": 4,
     "lv": 4,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data are not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "„All four authorizations are single-ingredient products with valid status.“ → „The DINs in the table above…",
     "x": 0
    },
    {
@@ -5416,8 +5416,8 @@
     "i": "unclassified myelodysplastic syndrome",
     "lt": 4,
     "lv": 4,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data for this drug is not available in the compiled data\" replaced with a…",
+    "r": 2,
+    "rs": "„Health Canada records show the drug is marketed, with 4 valid licences. All are single-in…“ → „The DINs in…",
     "x": 0
    },
    {
@@ -5438,8 +5438,8 @@
     "i": "axial spondylometaphyseal dysplasia",
     "lt": 4,
     "lv": 4,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "„All four single-ingredient licences are currently valid.“ → „The DINs in the table above are…",
     "x": 0
    },
    {
@@ -5449,8 +5449,8 @@
     "i": "benign prostatic hyperplasia (disease)",
     "lt": 4,
     "lv": 4,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 3,
+    "rs": "„and it is currently marketed in Canada in four single-ingredient products.“ → „and it is listed in the…",
     "x": 0
    },
    {
@@ -5460,8 +5460,8 @@
     "i": "Gingival fibromatosis",
     "lt": 4,
     "lv": 4,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data are not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "„All four single-ingredient licences are valid.“ → „The DINs in the table above are single-ingredient…",
     "x": 0
    },
    {
@@ -5493,8 +5493,8 @@
     "i": "simian immunodeficiency virus infection",
     "lt": 4,
     "lv": 4,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action…",
+    "r": 2,
+    "rs": "„All four authorizations are currently valid.“ → „The table above lists each DIN with its current status in…",
     "x": 0
    },
    {
@@ -5515,8 +5515,8 @@
     "i": "gastroduodenitis",
     "lt": 4,
     "lv": 4,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not currently available\" replaced with a sourced mechanism-of-action…",
+    "r": 2,
+    "rs": "„All four single-ingredient licences are currently valid.“ → „The DINs in the table above are…",
     "x": 0
    },
    {
@@ -5570,8 +5570,8 @@
     "i": "female breast carcinoma",
     "lt": 4,
     "lv": 4,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data is not available in the drug database records\" replaced with a sourced…",
+    "r": 2,
+    "rs": "„All four are valid single-ingredient licences.“ → „The DINs in the table above are single-ingredient…",
     "x": 0
    },
    {
@@ -5581,8 +5581,8 @@
     "i": "pre-malignant neoplasm",
     "lt": 4,
     "lv": 4,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data were not otherwise available in the compiled data, so this description…",
+    "r": 2,
+    "rs": "„All four products are valid single-ingredient authorisations; none are cancelled.“ → „The DINs in the table…",
     "x": 0
    },
    {
@@ -5592,8 +5592,8 @@
     "i": "osteoarthritis",
     "lt": 4,
     "lv": 4,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action statement",
+    "r": 2,
+    "rs": "„marketed in Canada under four licences.“ → „listed in the Health Canada Drug Product Database (DPD).“",
     "x": 0
    },
    {
@@ -5603,8 +5603,8 @@
     "i": "hypertrichosis (disease)",
     "lt": 5,
     "lv": 4,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 3,
+    "rs": "„that is marketed in Canada in 4 single-ingredient products.“ → „listed in the Health Canada Drug Product…",
     "x": 0
    },
    {
@@ -5647,8 +5647,8 @@
     "i": "retinal dystrophy with or without extraocular anomalies",
     "lt": 4,
     "lv": 4,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "„approved indication details for the four Canadian DINs,“ → „approved indication details for the Canadian…",
     "x": 0
    },
    {
@@ -5735,8 +5735,8 @@
     "i": "benign prostatic hyperplasia (disease)",
     "lt": 4,
     "lv": 4,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "„All four licences are valid single-ingredient products.“ → „The DINs in the table above are…",
     "x": 0
    },
    {
@@ -5746,8 +5746,8 @@
     "i": "colobomatous microphthalmia-rhizomelic dysplasia syndrome",
     "lt": 4,
     "lv": 4,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action…",
+    "r": 2,
+    "rs": "„All four authorizations are valid single-ingredient products, and none are cancelled.“ → „The DINs in the…",
     "x": 0
    },
    {
@@ -5768,8 +5768,8 @@
     "i": "autoimmune disease of peripheral nervous system",
     "lt": 4,
     "lv": 4,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "„All four are valid single-ingredient products.“ → „The DINs in the table above are single-ingredient…",
     "x": 0
    },
    {
@@ -5779,8 +5779,8 @@
     "i": "immature cataract",
     "lt": 4,
     "lv": 4,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the compiled data\" replaced with a sourced…",
+    "r": 2,
+    "rs": "„and the drug is marketed in Canada under 4 DINs.“ → „and the drug is listed in the Health Canada Drug…",
     "x": 0
    },
    {
@@ -5834,8 +5834,8 @@
     "i": "pulmonary arteriovenous malformation (disease)",
     "lt": 4,
     "lv": 4,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action statement",
+    "r": 2,
+    "rs": "„All four authorizations are valid single-ingredient products; none are cancelled.“ → „The DINs in the table…",
     "x": 0
    },
    {
@@ -5856,8 +5856,8 @@
     "i": "cauda equina syndrome",
     "lt": 4,
     "lv": 4,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available for this drug in the data compiled for this…",
+    "r": 2,
+    "rs": "„All four authorizations are valid single-ingredient products.“ → „The DINs in the table above are…",
     "x": 0
    },
    {
@@ -5867,8 +5867,8 @@
     "i": "Hodgkins lymphoma",
     "lt": 4,
     "lv": 4,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the compiled data\" replaced with a sourced…",
+    "r": 2,
+    "rs": "„All four authorizations are valid single-ingredient products.“ → „The DINs in the table above are…",
     "x": 0
    },
    {
@@ -5922,8 +5922,8 @@
     "i": "aortic malformation",
     "lt": 3,
     "lv": 3,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the compiled data\" replaced with a sourced…",
+    "r": 2,
+    "rs": "„- Health Canada package insert warnings, contraindications and approved indication text f…“ → „- Health…",
     "x": 0
    },
    {
@@ -5977,8 +5977,8 @@
     "i": "uterine ligament adenocarcinoma",
     "lt": 3,
     "lv": 3,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "„All three are single-ingredient products with valid status.“ → „The DINs in the table above are…",
     "x": 0
    },
    {
@@ -5999,8 +5999,8 @@
     "i": "primary release disorder of platelets",
     "lt": 3,
     "lv": 3,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data was not available in the data compiled for this report, so this…",
+    "r": 2,
+    "rs": "„All three licences are valid single-ingredient products.“ → „The DINs in the table above are…",
     "x": 0
    },
    {
@@ -6032,8 +6032,8 @@
     "i": "progeria-short stature-pigmented nevi syndrome",
     "lt": 3,
     "lv": 3,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data for cabergoline is not available in the data compiled for this report\"…",
+    "r": 2,
+    "rs": "„Three single-ingredient cabergoline products hold valid licences in Canada.“ → „The cabergoline DINs in the…",
     "x": 0
    },
    {
@@ -6131,8 +6131,8 @@
     "i": "cauda equina syndrome",
     "lt": 3,
     "lv": 3,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action…",
+    "r": 2,
+    "rs": "„All three authorizations are valid single-ingredient products. None are cancelled.“ → „The DINs in the table…",
     "x": 0
    },
    {
@@ -6142,8 +6142,8 @@
     "i": "nasal cavity disease",
     "lt": 3,
     "lv": 3,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "„All three licences are for single-ingredient products and are currently valid.“ → „The DINs in the table…",
     "x": 0
    },
    {
@@ -6153,8 +6153,8 @@
     "i": "mitochondrial oxidative phosphorylation disorder due to nuclear DNA anomalies",
     "lt": 3,
     "lv": 3,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not currently available\" replaced with a sourced mechanism-of-action…",
+    "r": 2,
+    "rs": "„All three single-ingredient licences are currently valid.“ → „The DINs in the table above are…",
     "x": 0
    },
    {
@@ -6164,8 +6164,8 @@
     "i": "moderate multiminicore disease with hand involvement",
     "lt": 3,
     "lv": 3,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data for dantrolene is not available in the data compiled for this report\"…",
+    "r": 2,
+    "rs": "„Dantrolene is marketed in Canada, with 3 valid single-ingredient licences and none cancel…“ → „The DINs in…",
     "x": 0
    },
    {
@@ -6186,8 +6186,8 @@
     "i": "sclerosing cholangitis",
     "lt": 3,
     "lv": 3,
-    "r": 2,
-    "rs": "Corrected: \"Both products are valid single-ingredient licenses.\"",
+    "r": 3,
+    "rs": "„None are cancelled.“ → removed",
     "x": 0
    },
    {
@@ -6219,8 +6219,8 @@
     "i": "amenorrhea (disease)",
     "lt": 3,
     "lv": 3,
-    "r": 1,
-    "rs": "Removed: \"single-ingredient\"; revised 2026-11-24 to remove the DIN count and the reference to the earlier…",
+    "r": 2,
+    "rs": "„found in three products authorised in Canada,“ → „found in products listed in the Health Canada Drug Product…",
     "x": 0
    },
    {
@@ -6252,8 +6252,8 @@
     "i": "antithrombin deficiency type 2",
     "lt": 3,
     "lv": 3,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data are not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "„It is marketed in Canada under three licences, but“ → „It is listed in the Health Canada Drug Product…",
     "x": 0
    },
    {
@@ -6274,8 +6274,8 @@
     "i": "Prinzmetal angina",
     "lt": 3,
     "lv": 3,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action…",
+    "r": 2,
+    "rs": "„and it is marketed in Canada under 3 licences.“ → „and it is listed in the Health Canada Drug Product…",
     "x": 0
    },
    {
@@ -6285,8 +6285,8 @@
     "i": "retinal dystrophy with or without extraocular anomalies",
     "lt": 3,
     "lv": 3,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action…",
+    "r": 2,
+    "rs": "„All three are valid single-ingredient authorizations.“ → „The DINs in the table above are single-ingredient…",
     "x": 0
    },
    {
@@ -6296,8 +6296,8 @@
     "i": "uterine inflammatory disease",
     "lt": 3,
     "lv": 3,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "„All three are valid single-ingredient licences.“ → „The DINs in the table above are single-ingredient…",
     "x": 0
    },
    {
@@ -6340,8 +6340,8 @@
     "i": "manic bipolar affective disorder",
     "lt": 3,
     "lv": 3,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "„All three authorizations are valid single-ingredient products.“ → „The DINs in the table above are…",
     "x": 0
    },
    {
@@ -6406,8 +6406,8 @@
     "i": "nasal cavity disease",
     "lt": 3,
     "lv": 3,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "„All three licences are valid single-ingredient injection products.“ → „The DINs in the table above are…",
     "x": 0
    },
    {
@@ -6428,8 +6428,8 @@
     "i": "acromesomelic dysplasia, Hunter-Thompson type",
     "lt": 3,
     "lv": 3,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action…",
+    "r": 2,
+    "rs": "„All three licences are valid single-ingredient products. None are cancelled.“ → „The DINs in the table above…",
     "x": 0
    },
    {
@@ -6472,8 +6472,8 @@
     "i": "cauda equina syndrome",
     "lt": 3,
     "lv": 3,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data was not available in the data compiled for this report, so the reasoning…",
+    "r": 2,
+    "rs": "„All three authorizations are valid single-ingredient products.“ → „The DINs in the table above are…",
     "x": 0
    },
    {
@@ -6505,8 +6505,8 @@
     "i": "familial generalized lentiginosis",
     "lt": 3,
     "lv": 3,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action…",
+    "r": 2,
+    "rs": "„All three authorizations are valid single-ingredient products.“ → „The DINs in the table above are…",
     "x": 0
    },
    {
@@ -6516,8 +6516,8 @@
     "i": "autosomal ichthyosis syndrome with fatal disease course",
     "lt": 3,
     "lv": 3,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the compiled data\" replaced with a sourced…",
+    "r": 2,
+    "rs": "„All three licences are valid, and the drug is marketed in this country.“ → „The table above lists each DIN…",
     "x": 0
    },
    {
@@ -6582,8 +6582,8 @@
     "i": "multiple endocrine neoplasia",
     "lt": 3,
     "lv": 3,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report, so this description…",
+    "r": 2,
+    "rs": "„All three licenses are valid single-ingredient products.“ → „The DINs in the table above are…",
     "x": 0
    },
    {
@@ -6593,8 +6593,8 @@
     "i": "migraine disorder",
     "lt": 3,
     "lv": 3,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "„All three authorizations are valid single-ingredient products.“ → „The DINs in the table above are…",
     "x": 0
    },
    {
@@ -6648,8 +6648,8 @@
     "i": "conjunctival folliculosis",
     "lt": 3,
     "lv": 3,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action…",
+    "r": 2,
+    "rs": "„All three licences are valid single-ingredient products.“ → „The DINs in the table above are…",
     "x": 0
    },
    {
@@ -6670,8 +6670,8 @@
     "i": "duodenal ulcer (disease)",
     "lt": 3,
     "lv": 3,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action…",
+    "r": 2,
+    "rs": "„All three are valid single-ingredient authorizations.“ → „The DINs in the table above are single-ingredient…",
     "x": 0
    },
    {
@@ -6692,8 +6692,8 @@
     "i": "bilateral parasagittal parieto-occipital polymicrogyria",
     "lt": 3,
     "lv": 3,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "„All three authorizations are valid single-ingredient products.“ → „The DINs in the table above are…",
     "x": 0
    },
    {
@@ -6703,8 +6703,8 @@
     "i": "Prinzmetal angina",
     "lt": 3,
     "lv": 3,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action…",
+    "r": 2,
+    "rs": "„marketed in Canada under three licences.“ → „listed in the Health Canada Drug Product Database (DPD).“",
     "x": 0
    },
    {
@@ -6725,8 +6725,8 @@
     "i": "polycystic kidney disease 3 with or without polycystic liver disease",
     "lt": 3,
     "lv": 3,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "„All three products are valid single-ingredient authorizations; none is cancelled.“ → „The DINs in the table…",
     "x": 0
    },
    {
@@ -6736,8 +6736,8 @@
     "i": "migraine disorder",
     "lt": 3,
     "lv": 3,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "„that is marketed in Canada under three licences.“ → „listed in the Health Canada Drug Product Database…",
     "x": 6
    },
    {
@@ -6747,8 +6747,8 @@
     "i": "choroideremia",
     "lt": 3,
     "lv": 3,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "„All three licences are valid single-ingredient products.“ → „The DINs in the table above are…",
     "x": 0
    },
    {
@@ -6780,8 +6780,8 @@
     "i": "retinal dystrophy with or without extraocular anomalies",
     "lt": 3,
     "lv": 3,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "„All three authorizations are valid single-ingredient products.“ → „The DINs in the table above are…",
     "x": 0
    },
    {
@@ -6802,8 +6802,8 @@
     "i": "exercise-induced malignant hyperthermia",
     "lt": 3,
     "lv": 2,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not currently available for acetazolamide\" replaced with a sourced…",
+    "r": 2,
+    "rs": "„All three licences are currently valid single-ingredient products.“ → „The DINs in the table above are…",
     "x": 0
    },
    {
@@ -6945,8 +6945,8 @@
     "i": "congenital disorder of glycosylation with defective fucosylation",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "„Both authorisations are single-ingredient products with valid status.“ → „The DINs in the table above are…",
     "x": 0
    },
    {
@@ -6956,8 +6956,8 @@
     "i": "acute pulmonary heart disease",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data were not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "„Both licences are valid single-ingredient products.“ → „The DINs in the table above are single-ingredient…",
     "x": 0
    },
    {
@@ -6978,8 +6978,8 @@
     "i": "isotretinoin-like syndrome",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "„Both licences are currently valid.“ → „The table above lists each DIN with its current status in the DPD.“",
     "x": 0
    },
    {
@@ -6989,8 +6989,8 @@
     "i": "infectious otitis media",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "„Both authorisations are single-ingredient products and both are currently valid.“ → „The DINs in the table…",
     "x": 0
    },
    {
@@ -7000,8 +7000,8 @@
     "i": "hypermobility of coccyx",
     "lt": 2,
     "lv": 2,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "„Both licences are currently valid single-ingredient products.“ → „The DINs in the table above are…",
     "x": 0
    },
    {
@@ -7055,8 +7055,8 @@
     "i": "fibromatosis, gingival",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "„Both licences are valid single-ingredient products. None are cancelled.“ → „The DINs in the table above are…",
     "x": 0
    },
    {
@@ -7066,8 +7066,8 @@
     "i": "ulcerative proctosigmoiditis",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "Reworded: \"currently marketed in Canada as an eye drop and a nasal product\"",
+    "r": 2,
+    "rs": "„Both licences are single-ingredient products and both are currently valid.“ → „The DINs in the table above…",
     "x": 0
    },
    {
@@ -7121,8 +7121,8 @@
     "i": "anorectal stricture",
     "lt": 2,
     "lv": 2,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "„Both licences are currently valid.“ → „The table above lists each DIN with its current status in the DPD.“",
     "x": 0
    },
    {
@@ -7143,8 +7143,8 @@
     "i": "sick sinus syndrome 2, autosomal dominant",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not currently available\" replaced with a sourced mechanism-of-action…",
+    "r": 3,
+    "rs": "„Both are single-ingredient products with valid status.“ → „The DINs in the table above are single-ingredient…",
     "x": 0
    },
    {
@@ -7242,8 +7242,8 @@
     "i": "feline acquired immunodeficiency syndrome",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism-of-action data are not available in the data compiled for this report\"…",
+    "r": 2,
+    "rs": "„Both licences are valid single-ingredient products.“ → „The DINs in the table above are single-ingredient…",
     "x": 0
    },
    {
@@ -7297,8 +7297,8 @@
     "i": "acromesomelic dysplasia, Hunter-Thompson type",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "„Both authorizations are currently valid single-ingredient products.“ → „The DINs in the table above are…",
     "x": 0
    },
    {
@@ -7330,8 +7330,8 @@
     "i": "nephrogenic syndrome of inappropriate antidiuresis",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the compiled data\" replaced with a sourced…",
+    "r": 2,
+    "rs": "„Both licenses are valid single-ingredient products. No cancelled licenses are recorded.“ → „The DINs in the…",
     "x": 0
    },
    {
@@ -7396,8 +7396,8 @@
     "i": "serpinopathy with toxic serpin polymerization",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "„Both licences are single-ingredient products and both are currently valid.“ → „The DINs in the table above…",
     "x": 0
    },
    {
@@ -7429,8 +7429,8 @@
     "i": "osteoarthritis",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action…",
+    "r": 2,
+    "rs": "„Both are single-ingredient products with valid status.“ → „The DINs in the table above are single-ingredient…",
     "x": 0
    },
    {
@@ -7550,8 +7550,8 @@
     "i": "malformation syndrome with odontal and/or periodontal component",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action…",
+    "r": 2,
+    "rs": "„Both are valid single-ingredient authorisations.“ → „The DINs in the table above are single-ingredient…",
     "x": 0
    },
    {
@@ -7627,8 +7627,8 @@
     "i": "CMM7",
     "lt": 2,
     "lv": 2,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "„Both authorisations are valid single-ingredient products.“ → „The DINs in the table above are…",
     "x": 0
    },
    {
@@ -7671,8 +7671,8 @@
     "i": "autosomal recessive severe congenital neutropenia due to G6PC3 deficiency",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "„Both authorizations are valid single-ingredient products.“ → „The DINs in the table above are…",
     "x": 0
    },
    {
@@ -7726,8 +7726,8 @@
     "i": "extracutaneous mastocytoma",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "„Both are valid single-ingredient authorizations.“ → „The DINs in the table above are single-ingredient…",
     "x": 0
    },
    {
@@ -7759,8 +7759,8 @@
     "i": "liposarcoma",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "„Both authorizations are valid single-ingredient licences.“ → „The DINs in the table above are…",
     "x": 0
    },
    {
@@ -7781,8 +7781,8 @@
     "i": "acute lymphoblastic leukemia (disease)",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the compiled records\" replaced with a…",
+    "r": 2,
+    "rs": "„Both licenses are single-ingredient products with valid status.“ → „The DINs in the table above are…",
     "x": 0
    },
    {
@@ -7836,8 +7836,8 @@
     "i": "brachydactyly-syndactyly syndrome",
     "lt": 2,
     "lv": 2,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "„Both licences are valid single-ingredient products.“ → „The DINs in the table above are single-ingredient…",
     "x": 0
    },
    {
@@ -7869,8 +7869,8 @@
     "i": "benign paroxysmal torticollis of infancy",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "„Both are valid single-ingredient authorisations.“ → „The DINs in the table above are single-ingredient…",
     "x": 0
    },
    {
@@ -7891,8 +7891,8 @@
     "i": "malignant hypertensive renal disease",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available from the data compiled for this report\"…",
+    "r": 2,
+    "rs": "„Both products are listed as valid.“ → „The table above lists each DIN with its current status in the DPD.“",
     "x": 0
    },
    {
@@ -7902,8 +7902,8 @@
     "i": "thyroid gland undifferentiated (anaplastic) carcinoma",
     "lt": 2,
     "lv": 2,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "„Both products are valid single-ingredient licences.“ → „The DINs in the table above are single-ingredient…",
     "x": 0
    },
    {
@@ -7946,8 +7946,8 @@
     "i": "congenital prothrombin deficiency",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available for vasopressin in the data compiled for this…",
+    "r": 2,
+    "rs": "„Both licences are valid single-ingredient products.“ → „The DINs in the table above are single-ingredient…",
     "x": 0
    },
    {
@@ -7957,8 +7957,8 @@
     "i": "vertebral anomalies and variable endocrine and T-cell dysfunction",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "„Both are valid single-ingredient licences.“ → „The DINs in the table above are single-ingredient products…",
     "x": 0
    },
    {
@@ -7979,8 +7979,8 @@
     "i": "drug-induced osteoporosis",
     "lt": 2,
     "lv": 1,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "„Adenine is a purine nucleobase currently marketed in Canada only as a component of red bl…“ → „Adenine is a…",
     "x": 0
    },
    {
@@ -8023,8 +8023,8 @@
     "i": "extracutaneous mastocytoma",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data for anakinra are not available in the data compiled for this report\"…",
+    "r": 2,
+    "rs": "„Anakinra is a recombinant interleukin-1 (IL-1) receptor antagonist that is marketed in Ca…“ → „Anakinra is a…",
     "x": 0
    },
    {
@@ -8067,8 +8067,8 @@
     "i": "polyclonal hyperviscosity syndrome",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data are not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "„Aztreonam is a monobactam antibiotic that acts against aerobic Gram-negative bacteria and…“ → „Aztreonam is…",
     "x": 0
    },
    {
@@ -8078,8 +8078,8 @@
     "i": "hyperthyroidism",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data are not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "„Bempedoic acid is an oral lipid-lowering drug that inhibits ATP-citrate lyase (ACL) and i…“ → „Bempedoic…",
     "x": 0
    },
    {
@@ -8089,8 +8089,8 @@
     "i": "bronchitis",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "„However, besifloxacin is marketed only as an ophthalmic suspension with minimal systemic …“ → „However…",
     "x": 0
    },
    {
@@ -8111,8 +8111,8 @@
     "i": "strongyloidiasis",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the compiled data\" replaced with a sourced…",
+    "r": 2,
+    "rs": "„Brodalumab is an IL-17 receptor A antagonist marketed in Canada as SILIQ.“ → „Brodalumab is an IL-17…",
     "x": 0
    },
    {
@@ -8166,8 +8166,8 @@
     "i": "hepatic infarction",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action…",
+    "r": 2,
+    "rs": "„The licence is valid and single-ingredient.“ → „The DINs in the table above are single-ingredient products…",
     "x": 0
    },
    {
@@ -8210,8 +8210,8 @@
     "i": "gallbladder adenosquamous carcinoma",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action text is not available in the DrugBank data compiled for this report, but t\"…",
+    "r": 2,
+    "rs": "„Cemiplimab is an anti-PD-1 (programmed cell death 1) antibody that is marketed in Canada …“ → „Cemiplimab is…",
     "x": 0
    },
    {
@@ -8254,8 +8254,8 @@
     "i": "bronchial adenomas/carcinoids childhood",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action text is not available in the data compiled for this report, but t\" replaced…",
+    "r": 2,
+    "rs": "„Cetuximab is an anti-EGFR monoclonal antibody that is marketed in Canada.“ → „Cetuximab is an anti-EGFR…",
     "x": 0
    },
    {
@@ -8276,8 +8276,8 @@
     "i": "diffuse scleroderma",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available for this drug\" replaced with a sourced…",
+    "r": 2,
+    "rs": "„Chloramphenicol is an antibiotic with one valid single-ingredient licence in Canada.“ → „Chloramphenicol is…",
     "x": 0
    },
    {
@@ -8287,8 +8287,8 @@
     "i": "sclerosing cholangitis",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data for cidofovir is not available in the data compiled for this report\"…",
+    "r": 2,
+    "rs": "„and has a single marketed product in Canada.“ → „and is listed in the Health Canada Drug Product Database…",
     "x": 0
    },
    {
@@ -8298,8 +8298,8 @@
     "i": "cauda equina syndrome",
     "lt": 1,
     "lv": 1,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "„Clidinium is a quaternary antimuscarinic (anticholinergic) drug, marketed in Canada under…“ → „Clidinium is…",
     "x": 0
    },
    {
@@ -8309,8 +8309,8 @@
     "i": "primary cutaneous T-cell lymphoma",
     "lt": 1,
     "lv": 1,
-    "r": 0,
-    "rs": "",
+    "r": 2,
+    "rs": "„(the single product is marketed as an eczema-care medicated cream)“ → „(the product is an eczema-care…",
     "x": 0
    },
    {
@@ -8375,8 +8375,8 @@
     "i": "Glanzmann thrombasthenia",
     "lt": 1,
     "lv": 1,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "„Danaparoid (marketed in Canada as ORGARAN) is a heparinoid anticoagulant.“ → „Danaparoid (listed in the…",
     "x": 0
    },
    {
@@ -8386,8 +8386,8 @@
     "i": "homozygous familial hypercholesterolemia",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "„Darolutamide is a non-steroidal androgen receptor antagonist marketed in Canada as NUBEQA.“ → „Darolutamide…",
     "x": 0
    },
    {
@@ -8397,8 +8397,8 @@
     "i": "pseudo-von Willebrand disease",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "„Defibrotide is an endothelial-protective, profibrinolytic oligonucleotide mixture markete…“ → „Defibrotide…",
     "x": 0
    },
    {
@@ -8408,8 +8408,8 @@
     "i": "autosomal dominant familial hematuria-retinal arteriolar tortuosity-contractures syndrome",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action…",
+    "r": 2,
+    "rs": "„Deoxycholic acid is a secondary bile acid with cell-membrane-disrupting (cytolytic) activ…“ → „Deoxycholic…",
     "x": 0
    },
    {
@@ -8463,8 +8463,8 @@
     "i": "uterine ligament adenocarcinoma",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "„Durvalumab is marketed in Canada as IMFINZI, and transitional cell carcinoma is listed as…“ → „Durvalumab is…",
     "x": 0
    },
    {
@@ -8485,8 +8485,8 @@
     "i": "heparin cofactor 2 deficiency",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "„Edaravone is marketed in Canada under the brand RADICAVA.“ → „Edaravone is listed in the Health Canada Drug…",
     "x": 0
    },
    {
@@ -8496,8 +8496,8 @@
     "i": "esotropia",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "„Eflornithine was originally used to treat human African trypanosomiasis (sleeping sicknes…“ → „Eflornithine…",
     "x": 0
    },
    {
@@ -8507,8 +8507,8 @@
     "i": "amenorrhea (disease)",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data is not available in the compiled data\" replaced with a sourced…",
+    "r": 2,
+    "rs": "„Elafibranor (marketed in Canada as IQIRVO) is a dual PPARα/δ agonist.“ → „Elafibranor (listed in the Health…",
     "x": 0
    },
    {
@@ -8562,8 +8562,8 @@
     "i": "agoraphobia",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available from the data compiled for this report\"…",
+    "r": 2,
+    "rs": "„Esketamine was originally associated with anxiety disorder, neurotic disorder and dysthym…“ → „Esketamine…",
     "x": 0
    },
    {
@@ -8650,8 +8650,8 @@
     "i": "rheumatoid arthritis",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action…",
+    "r": 2,
+    "rs": "„Gadodiamide is a gadolinium-based contrast agent used in magnetic resonance imaging (MRI)…“ → „Gadodiamide…",
     "x": 0
    },
    {
@@ -8694,8 +8694,8 @@
     "i": "irritable bowel syndrome",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data for glucagon is not currently available\" replaced with a sourced…",
+    "r": 2,
+    "rs": "„Glucagon is a peptide hormone that acts on the gut and is marketed in Canada as a nasal f…“ → „Glucagon is a…",
     "x": 0
    },
    {
@@ -8716,8 +8716,8 @@
     "i": "bronchitis",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "„Hexaminolevulinate (HAL) is a photosensitizer precursor marketed in Canada as CYSVIEW.“ →…",
     "x": 0
    },
    {
@@ -8749,8 +8749,8 @@
     "i": "rheumatoid arthritis",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "„Ibutilide is marketed in Canada as CORVERT.“ → „Ibutilide is listed in the Health Canada Drug Product…",
     "x": 0
    },
    {
@@ -8782,8 +8782,8 @@
     "i": "potassium deficiency disease",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the compiled data\" replaced with a sourced…",
+    "r": 2,
+    "rs": "„Inclisiran is a small interfering RNA (siRNA) marketed in Canada as LEQVIO.“ → „Inclisiran is a small…",
     "x": 0
    },
    {
@@ -8892,8 +8892,8 @@
     "i": "relapsing-remitting multiple sclerosis",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data are not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "„Mechlorethamine is a cytotoxic alkylating agent that is marketed in Canada as a single-in…“ →…",
     "x": 0
    },
    {
@@ -8903,8 +8903,8 @@
     "i": "Tourette syndrome",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "„Meperidine is an opioid medicine marketed in Canada as an injectable hydrochloride produc…“ → „Meperidine is…",
     "x": 0
    },
    {
@@ -8936,8 +8936,8 @@
     "i": "hereditary hemochromatosis",
     "lt": 1,
     "lv": 1,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "„Methyl aminolevulinate (MAL) is a topical photosensitizer precursor that is marketed in C…“ → „Methyl…",
     "x": 0
    },
    {
@@ -8958,8 +8958,8 @@
     "i": "upper aerodigestive tract neoplasm",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the compiled data\" replaced with a sourced…",
+    "r": 2,
+    "rs": "„since the only Canadian product (DIN 02286300) is a standard injection“ → „since the Canadian product in the…",
     "x": 0
    },
    {
@@ -9046,8 +9046,8 @@
     "i": "amenorrhea (disease)",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action…",
+    "r": 2,
+    "rs": "„Norelgestromin is a progestin used in a transdermal contraceptive patch (marketed in Cana…“ →…",
     "x": 0
    },
    {
@@ -9123,8 +9123,8 @@
     "i": "migraine disorder",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data are not available in the data compiled for this report\"…",
+    "r": 2,
+    "rs": "„It is marketed in Canada as an expectorant product, but the data compiled for this report…“ → „It is listed…",
     "x": 2
    },
    {
@@ -9167,8 +9167,8 @@
     "i": "bronchitis",
     "lt": 1,
     "lv": 1,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "„Phenazopyridine is a urinary tract analgesic marketed in Canada under the brand name PYRI…“ →…",
     "x": 0
    },
    {
@@ -9178,8 +9178,8 @@
     "i": "hypertrichosis (disease)",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the compiled record\" replaced with a…",
+    "r": 2,
+    "rs": "„Plecanatide is a guanylate cyclase-C (GC-C) agonist, marketed in Canada as TRULANCE and u…“ → „Plecanatide…",
     "x": 0
    },
    {
@@ -9222,8 +9222,8 @@
     "i": "familial visceral myopathy",
     "lt": 1,
     "lv": 1,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "„Potassium citrate is an alkalinizing potassium salt that is marketed in Canada as a singl…“ → „Potassium…",
     "x": 0
    },
    {
@@ -9277,8 +9277,8 @@
     "i": "myiasis",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action…",
+    "r": 2,
+    "rs": "„Primaquine has one valid single-ingredient authorization in Canada.“ → „The DINs in the table above are…",
     "x": 0
    },
    {
@@ -9288,8 +9288,8 @@
     "i": "Tourette syndrome",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "„Procainamide is an injectable antiarrhythmic (a class Ia sodium channel blocker) marketed…“ → „Procainamide…",
     "x": 0
    },
    {
@@ -9343,8 +9343,8 @@
     "i": "multiple endocrine neoplasia",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "„Remdesivir is a nucleotide analog antiviral, marketed in Canada as VEKLURY.“ → „Remdesivir is a nucleotide…",
     "x": 0
    },
    {
@@ -9365,8 +9365,8 @@
     "i": "HIV infectious disease",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data are not currently available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "„One valid single-ingredient licence is on record.“ → „The DINs in the table above are single-ingredient…",
     "x": 0
    },
    {
@@ -9409,8 +9409,8 @@
     "i": "drug-induced osteoporosis",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the compiled data\" replaced with a sourced…",
+    "r": 2,
+    "rs": "„Sacituzumab govitecan (marketed in Canada as TRODELVY) is a Trop-2-directed antibody-drug…“ → „Sacituzumab…",
     "x": 0
    },
    {
@@ -9431,8 +9431,8 @@
     "i": "polymicrogyria, perisylvian, with cerebellar hypoplasia and arthrogryposis",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "„and the drug is already marketed in Canada.“ → „and the drug is already listed in the Health Canada Drug…",
     "x": 0
    },
    {
@@ -9442,8 +9442,8 @@
     "i": "drug-induced osteoporosis",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the compiled data\" replaced with a sourced…",
+    "r": 2,
+    "rs": "„Selinexor is marketed in Canada under the brand name XPOVIO, but the data compiled for th…“ → „Selinexor is…",
     "x": 0
    },
    {
@@ -9464,8 +9464,8 @@
     "i": "liposarcoma",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "„Sorafenib is an oral multikinase inhibitor (RAF/MEK/ERK, VEGFR, PDGFR, KIT) marketed in C…“ → „Sorafenib is…",
     "x": 0
    },
    {
@@ -9508,8 +9508,8 @@
     "i": "respiratory malformation",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "„Terbutaline is a β2-adrenergic agonist bronchodilator marketed in Canada.“ → „Terbutaline is a β2-adrenergic…",
     "x": 0
    },
    {
@@ -9519,8 +9519,8 @@
     "i": "trichomonal vulvovaginitis",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data are not available in the data compiled for this report\" replaced with a…",
+    "r": 3,
+    "rs": "„Terconazole has one valid single-ingredient licence in Canada, and the drug is marketed.“ → „The DINs in the…",
     "x": 0
    },
    {
@@ -9530,8 +9530,8 @@
     "i": "migraine disorder",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action…",
+    "r": 2,
+    "rs": "„Thyrotropin alfa (Thyrogen) is a recombinant thyroid-stimulating hormone (TSH) that is ma…“ → „Thyrotropin…",
     "x": 0
    },
    {
@@ -9552,8 +9552,8 @@
     "i": "drug-induced osteoporosis",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the compiled data\" replaced with a sourced…",
+    "r": 2,
+    "rs": "„Trastuzumab deruxtecan is a HER2-directed antibody-drug conjugate marketed in Canada as E…“ → „Trastuzumab…",
     "x": 0
    },
    {
@@ -9574,8 +9574,8 @@
     "i": "craniostenosis cataract",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action…",
+    "r": 3,
+    "rs": "„It is marketed for long-chain fatty acid oxidation disorders, where cells have difficulty…“ → „It is used…",
     "x": 0
    },
    {
@@ -9618,8 +9618,8 @@
     "i": "primary cutaneous B-cell lymphoma",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "„Vorinostat (ZOLINZA) is a histone deacetylase (HDAC) inhibitor marketed in Canada.“ → „Vorinostat (ZOLINZA)…",
     "x": 0
    },
    {
@@ -9629,8 +9629,8 @@
     "i": "hepatitis B virus infection",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "„It is marketed as part of the fixed-dose combination sofosbuvir/velpatasvir/voxilaprevir,…“ → „It is…",
     "x": 0
    },
    {
@@ -9695,8 +9695,8 @@
     "i": "osteoarthritis",
     "lt": 2,
     "lv": 0,
-    "r": 2,
-    "rs": "Removed: \"marketed in Canada under the brand name OPTIRAY\"",
+    "r": 3,
+    "rs": "„Both records are single-ingredient products with valid status.“ → „The DINs in the table above are…",
     "x": 0
    },
    {

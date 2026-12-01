@@ -38,8 +38,14 @@ Evidence Level: **L2** | Predicted Indications: **8**
 
 ## One-Sentence Summary
 
-Regorafenib is an oral multi-kinase inhibitor marketed in Canada as STIVARGA.
+Regorafenib is an oral multi-kinase inhibitor listed in the Health Canada Drug Product Database (DPD) as STIVARGA.
 The TxGNN model predicts it may be effective for **liposarcoma**, but the direct evidence is mixed: **1 completed phase 2 trial** and **several publications** exist, and the dedicated liposarcoma cohort did not show clear benefit. Evidence level: **L2**.
+
+<!-- review:begin ca-lic-20261201s-regorafenib-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Regorafenib is an oral multi-kinase inhibitor marketed in Canada as STIVARGA." Removed fixed licence counts and statuses (review 2026-12-01) because they change with the weekly Health Canada DPD data; the current number and status of DINs are shown in the Quick Overview and in the table under Canada Market Information. Source: [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html).
+
+<!-- review:end ca-lic-20261201s-regorafenib-1 -->
 
 ---
 
@@ -136,6 +142,18 @@ Regorafenib has a plausible mechanism and a very high model score, and it has be
 - Review of the SARC024 and REGOSARC subtype data to define whether any liposarcoma subpopulation or combination approach merits testing
 - Detailed mechanism of action data and package insert warnings and contraindications
 - A safety monitoring plan covering hepatic toxicity, bleeding risk, blood pressure and drug interactions
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | „Regorafenib is an oral multi-kinase inhibitor marketed in Canada as STIVARGA.“ → „Regorafenib is an oral multi-kinase inhibitor listed in the Health Canada Drug Product Da…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+
+<!-- review:end log -->
 
 ## Disclaimer
 

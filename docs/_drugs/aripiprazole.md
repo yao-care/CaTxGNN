@@ -98,7 +98,13 @@ One additional meta-analysis on aripiprazole or bupropion augmentation (PMID 386
 
 ## Canada Market Information
 
-Twenty single-ingredient licences are currently valid. The licence records available are partial, and no dosage form or indication text is recorded.
+The DINs in the table below are single-ingredient products; the table shows the current status of each in the DPD. The licence records available are partial, and no dosage form or indication text is recorded.
+
+<!-- review:begin ca-lic-20261201s-aripiprazole-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Twenty single-ingredient licences are currently valid." Removed fixed licence counts and statuses (review 2026-12-01) because they change with the weekly Health Canada DPD data; the current number and status of DINs are shown in the Quick Overview and in the table under Canada Market Information. Source: [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html).
+
+<!-- review:end ca-lic-20261201s-aripiprazole-1 -->
 
 <!-- licenses:begin -->
 
@@ -156,11 +162,12 @@ Several completed, large, double-blind, placebo-controlled Phase 3 trials direct
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-20 | "Formal mechanism-of-action data were not available in the data compiled for this report, so this description reflects the established pharmacology summarized in the repurposing rationale" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-11-20; earlier version kept in the record) | [DailyMed: Abilify Asimtufii (aripiprazole) prescribing information, Otsuka America Pharmaceutical, Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=da4c07fd-1130-4341-bb44-63acfa4162be) |
+| 2026-12-01 | „Twenty single-ingredient licences are currently valid.“ → „The DINs in the table below are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 
 <!-- review:end log -->
 

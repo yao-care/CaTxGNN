@@ -38,7 +38,13 @@ Evidence Level: **L1** | Predicted Indications: **10**
 
 ## One-Sentence Summary
 
-Busulfan is an alkylating chemotherapy agent marketed in Canada in three products (injection, oral and generic). The TxGNN model predicts it may be effective for **myelodysplastic syndrome (MDS)**, with **40 clinical trials** and **20 publications** compiled for this prediction. Evidence supports busulfan as a conditioning agent before allogeneic stem cell transplantation, not as a standalone MDS therapy.
+Busulfan is an alkylating chemotherapy agent listed in the Health Canada Drug Product Database (DPD) as injection and oral products. The TxGNN model predicts it may be effective for **myelodysplastic syndrome (MDS)**, with **40 clinical trials** and **20 publications** compiled for this prediction. Evidence supports busulfan as a conditioning agent before allogeneic stem cell transplantation, not as a standalone MDS therapy.
+
+<!-- review:begin ca-lic-20261201s-busulfan-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "marketed in Canada in three products (injection, oral and generic)." Removed fixed licence counts and statuses (review 2026-12-01) because they change with the weekly Health Canada DPD data; the current number and status of DINs are shown in the Quick Overview and in the table under Canada Market Information. Source: [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html).
+
+<!-- review:end ca-lic-20261201s-busulfan-2 -->
 
 ## Quick Overview
 
@@ -122,7 +128,13 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
-All three are valid single-ingredient licences. Dosage form, manufacturer and approved indication text were not available in the compiled data.
+The DINs in the table above are single-ingredient products; the table shows the current status of each in the DPD. Dosage form, manufacturer and approved indication text were not available in the compiled data.
+
+<!-- review:begin ca-lic-20261201s-busulfan-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "All three are valid single-ingredient licences." Removed fixed licence counts and statuses (review 2026-12-01) because they change with the weekly Health Canada DPD data; the current number and status of DINs are shown in the Quick Overview and in the table under Canada Market Information. Source: [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html).
+
+<!-- review:end ca-lic-20261201s-busulfan-1 -->
 
 ## Cytotoxicity
 
@@ -168,11 +180,13 @@ Predictions for HIV infection and for lower-ranked indications without evidence 
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: busulfan prescribing information, Sagent Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=086a715e-4958-4bb5-9ebd-86171e6b6203) |
+| 2026-12-01 | „All three are valid single-ingredient licences.“ → „The DINs in the table above are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-01 | „marketed in Canada in three products (injection, oral and generic).“ → „listed in the Health Canada Drug Product Database (DPD) as injection and oral products.“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 
 <!-- review:end log -->
 

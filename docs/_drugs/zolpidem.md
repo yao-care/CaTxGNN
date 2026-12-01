@@ -112,13 +112,19 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
-Twelve valid single-ingredient licences are held in total. The licences also include other zolpidem ODT products from JAMP, PRO and PMS.
+The DINs in the table above are single-ingredient products; the table shows the current status of each in the DPD. The licences also include other zolpidem ODT products from JAMP, PRO and PMS.
 
 <!-- review:begin ca-lic-20261124b-zolpidem-1 -->
 
 > **Review correction (2026-11-24)**: Originally stated: "The remaining seven are other zolpidem ODT products" Reworded without the reference to the earlier licence table, which showed only some of the DINs (and without its counts); the products named are unchanged. The table under Canada Market Information is now generated from the Health Canada DPD data and lists every DIN in the data with its current status. Source: [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html).
 
 <!-- review:end ca-lic-20261124b-zolpidem-1 -->
+
+<!-- review:begin ca-lic-20261201s-zolpidem-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Twelve valid single-ingredient licences are held in total." Removed fixed licence counts and statuses (review 2026-12-01) because they change with the weekly Health Canada DPD data; the current number and status of DINs are shown in the Quick Overview and in the table under Canada Market Information. Source: [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html).
+
+<!-- review:end ca-lic-20261201s-zolpidem-1 -->
 
 ---
 
@@ -146,7 +152,13 @@ Please refer to the package insert for the full label warnings and contraindicat
 **Decision: Proceed with Guardrails**
 
 **Rationale:**
-The predicted indication essentially matches zolpidem's established use in insomnia, and it is supported by network meta-analyses and clinical guidelines. It is also marketed in Canada under 12 licences. No clinical trials are registered for this specific predicted indication, and the safety burden is significant.
+The predicted indication essentially matches zolpidem's established use in insomnia, and it is supported by network meta-analyses and clinical guidelines. It is also listed in the Health Canada Drug Product Database (DPD). No clinical trials are registered for this specific predicted indication, and the safety burden is significant.
+
+<!-- review:begin ca-lic-20261201s-zolpidem-2 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "It is also marketed in Canada under 12 licences." Removed fixed licence counts and statuses (review 2026-12-01) because they change with the weekly Health Canada DPD data; the current number and status of DINs are shown in the Quick Overview and in the table under Canada Market Information. Source: [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html).
+
+<!-- review:end ca-lic-20261201s-zolpidem-2 -->
 
 **To proceed, the following is needed:**
 - Health Canada package insert warnings and contraindications (a blocking gap for safety screening)
@@ -165,6 +177,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data was not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Ambien (zolpidem tartrate) prescribing information, Cosette Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=747949c5-2c91-4909-8a07-71b6826f8e97) |
 | 2026-11-24 | Reworded: "The remaining seven are other zolpidem ODT products" | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-01 | „Twelve valid single-ingredient licences are held in total.“ → „The DINs in the table above are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-01 | „It is also marketed in Canada under 12 licences.“ → „It is also listed in the Health Canada Drug Product Database (DPD).“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 
 <!-- review:end log -->
 

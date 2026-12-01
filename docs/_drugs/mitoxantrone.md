@@ -158,20 +158,27 @@ Head and neck cancer, particularly nasopharyngeal carcinoma, has the strongest r
 
 **To proceed, the following is needed:**
 - Results from the liposomal mitoxantrone Phase Ib study and the Phase III nasopharyngeal carcinoma trial
-- Clarification of whether the liposomal formulation is available in Canada, since the only Canadian product (DIN 02286300) is a standard injection with no indication or dosage form recorded
+- Clarification of whether the liposomal formulation is available in Canada, since the Canadian product in the data (DIN 02286300) is a standard injection with no indication or dosage form recorded
 - Health Canada package insert warnings and contraindications (a blocking gap for safety screening)
 - Detailed mechanism of action data
 - A cardiac and haematological monitoring plan, given the knowledge graph contraindications for heart failure and cytopenias
+
+<!-- review:begin ca-lic-20261201s-mitoxantrone-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "since the only Canadian product (DIN 02286300) is a standard injection" Removed fixed licence counts and statuses (review 2026-12-01) because they change with the weekly Health Canada DPD data; the current number and status of DINs are shown in the Quick Overview and in the table under Canada Market Information. Source: [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html).
+
+<!-- review:end ca-lic-20261201s-mitoxantrone-1 -->
 
 <!-- review:begin log -->
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: mitoxantrone prescribing information, Meitheal Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1634528a-30c5-4309-acc8-4c0293ae14ae) |
+| 2026-12-01 | „since the only Canadian product (DIN 02286300) is a standard injection“ → „since the Canadian product in the data (DIN 02286300) is a standard injection“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 
 <!-- review:end log -->
 

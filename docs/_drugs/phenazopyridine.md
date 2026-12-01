@@ -38,7 +38,13 @@ Evidence Level: **L5** | Predicted Indications: **1**
 
 ## One-Sentence Summary
 
-Phenazopyridine is a urinary tract analgesic marketed in Canada under the brand name PYRIDIUM. The TxGNN model predicts it may be effective for **bronchitis**, but the prediction is supported by **0 clinical trials** and **0 publications**. It is a TxGNN model (deep learning) prediction only.
+Phenazopyridine is a urinary tract analgesic listed in the Health Canada Drug Product Database (DPD) under the brand name PYRIDIUM. The TxGNN model predicts it may be effective for **bronchitis**, but the prediction is supported by **0 clinical trials** and **0 publications**. It is a TxGNN model (deep learning) prediction only.
+
+<!-- review:begin ca-lic-20261201s-phenazopyridine-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Phenazopyridine is a urinary tract analgesic marketed in Canada under the brand name PYRIDIUM." Removed fixed licence counts and statuses (review 2026-12-01) because they change with the weekly Health Canada DPD data; the current number and status of DINs are shown in the Quick Overview and in the table under Canada Market Information. Source: [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html).
+
+<!-- review:end ca-lic-20261201s-phenazopyridine-1 -->
 
 ---
 
@@ -132,6 +138,19 @@ Package insert warnings and contraindications were not available for this report
 - Preclinical or observational evidence of any benefit in respiratory conditions
 - A review of the knowledge-graph contraindications, particularly COPD and other respiratory disorders, against the label
 - A confirmed route and formulation suitable for a respiratory indication, since none has been established
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | „Phenazopyridine is a urinary tract analgesic marketed in Canada under the brand name PYRI…“ → „Phenazopyridine is a urinary tract analgesic listed in the Health Canada Drug Product Dat…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

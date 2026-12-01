@@ -38,9 +38,15 @@ Evidence Level: **L5** | Predicted Indications: **6**
 
 ## One-Sentence Summary
 
-Sorafenib is an oral multikinase inhibitor (RAF/MEK/ERK, VEGFR, PDGFR, KIT) marketed in Canada as NEXAVAR.
+Sorafenib is an oral multikinase inhibitor (RAF/MEK/ERK, VEGFR, PDGFR, KIT) listed in the Health Canada Drug Product Database (DPD) as NEXAVAR.
 The TxGNN model predicts it may be relevant to **liposarcoma**, with a score of 0.9982.
 The evidence level is **L5**: the one registered trial and the literature address soft tissue sarcoma in general or other cell types, and none tests sorafenib in liposarcoma itself.
+
+<!-- review:begin ca-lic-20261201s-sorafenib-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Sorafenib is an oral multikinase inhibitor (RAF/MEK/ERK, VEGFR, PDGFR, KIT) marketed in Canada as NEXAVAR." Removed fixed licence counts and statuses (review 2026-12-01) because they change with the weekly Health Canada DPD data; the current number and status of DINs are shown in the Quick Overview and in the table under Canada Market Information. Source: [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html).
+
+<!-- review:end ca-lic-20261201s-sorafenib-1 -->
 
 ## Quick Overview
 
@@ -122,11 +128,12 @@ No study tests sorafenib in liposarcoma itself. The available trial and publicat
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Nexavar (sorafenib) prescribing information, Bayer HealthCare Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b50667e4-5ebc-4968-a646-d605058dbef0) |
+| 2026-12-01 | „Sorafenib is an oral multikinase inhibitor (RAF/MEK/ERK, VEGFR, PDGFR, KIT) marketed in C…“ → „Sorafenib is an oral multikinase inhibitor (RAF/MEK/ERK, VEGFR, PDGFR, KIT) listed in the…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 
 <!-- review:end log -->
 

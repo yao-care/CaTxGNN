@@ -38,9 +38,15 @@ Evidence Level: **L5** | Predicted Indications: **1**
 
 ## One-Sentence Summary
 
-Esculin is a coumarin glucoside found in three products authorised in Canada, but the data compiled for this report do not specify an original approved indication.
+Esculin is a coumarin glucoside found in products listed in the Health Canada Drug Product Database (DPD), but the data compiled for this report do not specify an original approved indication.
 The TxGNN model predicts it may be effective for **amenorrhea**, but there are currently **0 clinical trials** and **0 publications** supporting this direction.
 This is a computational prediction only.
+
+<!-- review:begin ca-lic-20261201s-esculin-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "found in three products authorised in Canada," Removed fixed licence counts and statuses (review 2026-12-01) because they change with the weekly Health Canada DPD data; the current number and status of DINs are shown in the Quick Overview and in the table under Canada Market Information. Source: [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html).
+
+<!-- review:end ca-lic-20261201s-esculin-1 -->
 
 ## Quick Overview
 
@@ -117,6 +123,7 @@ Below is the review log for this page: statements checked against official Healt
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-24 | Removed: "single-ingredient"; revised 2026-11-24 to remove the DIN count and the reference to the earlier licence table | Corrected (revised 2026-11-24; earlier version kept in the record) | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-01 | „found in three products authorised in Canada,“ → „found in products listed in the Health Canada Drug Product Database (DPD),“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 
 <!-- review:end log -->
 

@@ -108,7 +108,13 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
-The licences also include injection, liquid gel, chewable, liquid, suppository and long-acting caplet products (for example Gravol, Kids Gravol, Jamp-Dimenhydrinate and Dimenhydrinate Injection USP). None has been cancelled.
+<!-- review:begin ca-lic-20261201s-dimenhydrinate-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "None has been cancelled." Removed fixed licence counts and statuses (review 2026-12-01) because they change with the weekly Health Canada DPD data; the current number and status of DINs are shown in the Quick Overview and in the table under Canada Market Information. Source: [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html).
+
+<!-- review:end ca-lic-20261201s-dimenhydrinate-1 -->
+
+The licences also include injection, liquid gel, chewable, liquid, suppository and long-acting caplet products (for example Gravol, Kids Gravol, Jamp-Dimenhydrinate and Dimenhydrinate Injection USP).
 
 <!-- review:begin ca-lic-20261124b-dimenhydrinate-1 -->
 
@@ -155,6 +161,7 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: dimenhydrinate prescribing information, Fresenius Kabi USA, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=bc71539e-1a33-4709-8a24-c2894e8dbc1c) |
 | 2026-11-24 | Reworded: "The remaining licences include injection," | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-01 | „None has been cancelled.“ → removed | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 
 <!-- review:end log -->
 

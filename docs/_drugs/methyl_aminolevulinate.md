@@ -38,9 +38,15 @@ Evidence Level: **L5** | Predicted Indications: **10**
 
 ## One-Sentence Summary
 
-Methyl aminolevulinate (MAL) is a topical photosensitizer precursor that is marketed in Canada as Metvix, and the literature compiled for this report describes its approved dermatology use in photodynamic therapy (PDT).
+Methyl aminolevulinate (MAL) is a topical photosensitizer precursor that is listed in the Health Canada Drug Product Database (DPD) as Metvix, and the literature compiled for this report describes its approved dermatology use in photodynamic therapy (PDT).
 The TxGNN model's top-ranked prediction is **hereditary hemochromatosis**, but it has **no clinical trials and no publications** behind it. The best-supported candidate among the top 10 predictions is **acne**, with **2 completed Phase 2 trials** and **8 publications**.
 The primary prediction is therefore a computational signal only.
+
+<!-- review:begin ca-lic-20261201s-methyl_aminolevulinate-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Methyl aminolevulinate (MAL) is a topical photosensitizer precursor that is marketed in Canada as Metvix, and the literature compiled for this report describes its approved dermatology use in photodynamic therapy (PDT)." Removed fixed licence counts and statuses (review 2026-12-01) because they change with the weekly Health Canada DPD data; the current number and status of DINs are shown in the Quick Overview and in the table under Canada Market Information. Source: [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html).
+
+<!-- review:end ca-lic-20261201s-methyl_aminolevulinate-1 -->
 
 ---
 
@@ -148,6 +154,19 @@ Please refer to the package insert for full warnings and contraindications. The 
 - Mechanism of action data, such as from DrugBank
 - A route-compatibility assessment (currently pending) to confirm topical plus light delivery fits the new indication
 - For common wart, MAL-specific controlled studies, since much of the existing evidence is ALA-based or case-level
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | „Methyl aminolevulinate (MAL) is a topical photosensitizer precursor that is marketed in C…“ → „Methyl aminolevulinate (MAL) is a topical photosensitizer precursor that is listed in the…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

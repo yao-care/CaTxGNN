@@ -96,7 +96,13 @@ The remaining publications retrieved are general reviews on anti-TNF safety, bio
 
 ## Canada Market Information
 
-Eight valid single-ingredient authorizations are listed. Dosage form and approved-indication text were not available for these products.
+The DINs in the table below are single-ingredient products; the table shows the current status of each in the DPD. Dosage form and approved-indication text were not available for these products.
+
+<!-- review:begin ca-lic-20261201s-etanercept-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Eight valid single-ingredient authorizations are listed." Removed fixed licence counts and statuses (review 2026-12-01) because they change with the weekly Health Canada DPD data; the current number and status of DINs are shown in the Quick Overview and in the table under Canada Market Information. Source: [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html).
+
+<!-- review:end ca-lic-20261201s-etanercept-1 -->
 
 <!-- licenses:begin -->
 
@@ -156,6 +162,7 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Enbrel (etanercept) prescribing information, Immunex Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a002b40c-097d-47a5-957f-7a7b1807af7f) |
 | 2026-11-24 | Removed: "Three more authorizations are also valid: RYMTI (02530295) and BRENZYS (02455323, 02455331)." | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-01 | „Eight valid single-ingredient authorizations are listed.“ → „The DINs in the table below are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 
 <!-- review:end log -->
 

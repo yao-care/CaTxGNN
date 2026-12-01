@@ -38,7 +38,13 @@ Evidence Level: **L2** | Predicted Indications: **5**
 
 ## One-Sentence Summary
 
-Propofol is an intravenous anaesthetic agent marketed in Canada under four active licences. The TxGNN model predicts it may be effective for **migraine disorder**. Currently **3 clinical trials** and **20 publications** support this direction, including several randomized trials in the emergency department.
+Propofol is an intravenous anaesthetic agent listed in the Health Canada Drug Product Database (DPD). The TxGNN model predicts it may be effective for **migraine disorder**. Currently **3 clinical trials** and **20 publications** support this direction, including several randomized trials in the emergency department.
+
+<!-- review:begin ca-lic-20261201s-propofol-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "marketed in Canada under four active licences." Removed fixed licence counts and statuses (review 2026-12-01) because they change with the weekly Health Canada DPD data; the current number and status of DINs are shown in the Quick Overview and in the table under Canada Market Information. Source: [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html).
+
+<!-- review:end ca-lic-20261201s-propofol-1 -->
 
 ## Quick Overview
 
@@ -136,11 +142,12 @@ A completed Phase 2/3 trial in pediatric migraine, several randomized ED trials,
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Diprivan (propofol) prescribing information, Fresenius Kabi USA, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e3105799-a4b6-f3f4-e6e2-b2b29bbdb538) |
+| 2026-12-01 | „marketed in Canada under four active licences.“ → „listed in the Health Canada Drug Product Database (DPD).“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 
 <!-- review:end log -->
 

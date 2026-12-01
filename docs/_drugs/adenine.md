@@ -38,8 +38,14 @@ Evidence Level: **L5** | Predicted Indications: **1**
 
 ## One-Sentence Summary
 
-Adenine is a purine nucleobase currently marketed in Canada only as a component of red blood cell additive solutions (SAG-M / SAGM). The Health Canada records compiled for this report do not state an approved indication.
+Adenine is a purine nucleobase that appears in the Health Canada Drug Product Database (DPD) as a component of red blood cell additive solutions (SAG-M / SAGM). The Health Canada records compiled for this report do not state an approved indication.
 The TxGNN model predicts it may be effective for **drug-induced osteoporosis**, but there are **0 clinical trials** and only **1 publication** (a rat liver toxicity study unrelated to adenine as a treatment), so the prediction is supported by the model alone.
+
+<!-- review:begin ca-lic-20261201s-adenine-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Adenine is a purine nucleobase currently marketed in Canada only as a component of red blood cell additive solutions (SAG-M / SAGM)." Removed fixed licence counts and statuses (review 2026-12-01) because they change with the weekly Health Canada DPD data; the current number and status of DINs are shown in the Quick Overview and in the table under Canada Market Information. Source: [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html).
+
+<!-- review:end ca-lic-20261201s-adenine-1 -->
 
 ---
 
@@ -113,6 +119,19 @@ The prediction rests on a high model score alone. There are no clinical trials, 
 - Health Canada package insert warnings and contraindications, and the approved indication text for the two DINs
 - Assessment of route and formulation compatibility, since the marketed products are additive solutions rather than therapeutic dosage forms
 - Review of safety signals, since adenine is used experimentally to induce chronic kidney disease in animal models, which raises a potential renal concern
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | „Adenine is a purine nucleobase currently marketed in Canada only as a component of red bl…“ → „Adenine is a purine nucleobase that appears in the Health Canada Drug Product Database (D…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

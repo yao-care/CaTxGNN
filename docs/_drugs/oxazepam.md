@@ -100,7 +100,13 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
-Nine valid single-ingredient licences are held in total (APO-, PRO- and RIVA-OXAZEPAM).
+The DINs in the table above are single-ingredient products (APO-, PRO- and RIVA-OXAZEPAM); the table shows the current status of each in the DPD.
+
+<!-- review:begin ca-lic-20261201s-oxazepam-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Nine valid single-ingredient licences are held in total (APO-, PRO- and RIVA-OXAZEPAM)." Removed fixed licence counts and statuses (review 2026-12-01) because they change with the weekly Health Canada DPD data; the current number and status of DINs are shown in the Quick Overview and in the table under Canada Market Information. Source: [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html).
+
+<!-- review:end ca-lic-20261201s-oxazepam-1 -->
 
 ## Safety Considerations
 
@@ -128,11 +134,12 @@ The mechanism is plausible and the TxGNN score is high, but the support is limit
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL568 (oxazepam): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL568) |
+| 2026-12-01 | „Nine valid single-ingredient licences are held in total (APO-, PRO- and RIVA-OXAZEPAM).“ → „The DINs in the table above are single-ingredient products (APO-, PRO- and RIVA-OXAZEPAM)…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 
 <!-- review:end log -->
 
