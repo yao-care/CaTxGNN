@@ -5,7 +5,7 @@ parent: Moderate Evidence (L3-L4)
 nav_order: 147
 evidence_level: L3
 indication_count: 10
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-01
 description: "Calcipotriol: predicted new indication Seborrheic keratosis (evidence level L3). Approved use: Not stated in the licence data (calcipotriol products are generally u…"
 monitor_inn: "CALCIPOTRIOL"
 predicted_indications: ["seborrheic keratosis", "vulvar inverted follicular keratosis", "vulvovaginitis", "vulvitis", "vulvar neoplasm", "ulceration of vulva", "vulvar squamous neoplasm", "postmenopausal atrophic vaginitis", "bone Paget disease", "breast fibrocystic disease"]
@@ -59,7 +59,7 @@ The TxGNN model predicts it may be effective for **seborrheic keratosis**, with 
 
 ## Why is This Prediction Reasonable?
 
-Detailed mechanism-of-action data is not available in the data compiled for this report. Based on known pharmacology, calcipotriol is a vitamin D3 analog that acts through the vitamin D receptor (VDR). It inhibits keratinocyte proliferation, promotes differentiation, and induces apoptosis.
+According to the Mechanism of Action section of the US FDA-approved prescribing information for calcipotriol: "Calcipotriene is a synthetic vitamin D3 analog that has a similar receptor binding affinity as natural vitamin D3. However, the exact mechanism of action contributing to the clinical efficacy in the treatment of psoriasis is unknown." ([DailyMed: Sorilux (calcipotriene) prescribing information, Mayne Pharma](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=51f208d0-7b3f-44cc-8bed-92fa3d2e7bbe), label version 2024-05-09; accessed 2026-12-01.) Based on known pharmacology, calcipotriol is a vitamin D3 analog that acts through the vitamin D receptor (VDR). It inhibits keratinocyte proliferation, promotes differentiation, and induces apoptosis.
 
 Psoriasis and seborrheic keratosis are both skin conditions with abnormal keratinocyte growth. Seborrheic keratosis is a common benign epidermal tumour of older adults. The effects above are therefore plausibly relevant to it. Published reports suggest that apoptosis induction may be the mechanism in senile warts (an older term for seborrheic keratosis).
 
@@ -149,12 +149,13 @@ The TxGNN score is very high, and the biological rationale is plausible. The sup
 
 ## Review Log
 
-Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-24 | Removed: "e single-ingredient-typ"; revised 2026-11-24 to remove the DIN count and the reference to the earlier licence table | Corrected (revised 2026-11-24; earlier version kept in the record) | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 | 2026-11-24 | Removed: "A sixth authorization, DOVOBET OINTMENT (DIN 02244126), is also valid." | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-01 | "Detailed mechanism-of-action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Sorilux (calcipotriene) prescribing information, Mayne Pharma](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=51f208d0-7b3f-44cc-8bed-92fa3d2e7bbe) |
 
 <!-- review:end log -->
 

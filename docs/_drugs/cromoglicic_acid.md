@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 10
 monitor_inn: "Cromoglicic acid"
 predicted_indications: ["ulcerative proctosigmoiditis", "nocardiosis", "rosacea conjunctivitis", "cap polyposis", "cutaneous photosensitivity-lethal colitis syndrome", "undetermined colitis", "pneumocystosis", "osteoarthritis", "allergic urticaria", "neonatal inflammatory skin and bowel disease"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Cromoglicic Acid: predicted new indication ulcerative proctosigmoiditis (evidence level L5). In Canada: 2 DINs (2 marketed)"
 ---
 
@@ -62,7 +62,7 @@ No clinical trials or publications were found for this disease, so the predictio
 
 ## Why is This Prediction Reasonable?
 
-Detailed mechanism of action data is not available in the data compiled for this report. Cromoglicic acid is generally known as a mast cell stabilizer. Mast cell activation may contribute to mucosal inflammation in the distal colon in ulcerative colitis, which gives a plausible but unvalidated link to ulcerative proctosigmoiditis.
+According to the Clinical Pharmacology section of the US FDA-approved prescribing information for cromoglicic acid: "In vitro and in vivo animal studies have shown that cromolyn sodium inhibits the release of mediators from sensitized mast cells. Cromolyn sodium acts by inhibiting the release of histamine and leukotrienes (SRS-A) from the mast cell." ([DailyMed: Gastrocrom (cromolyn sodium) prescribing information, Viatris Specialty LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=00623958-a8fe-47d1-a0d2-0aa4e2f7966e), label version 2024-06-26; accessed 2026-12-01.) Cromoglicic acid is generally known as a mast cell stabilizer. Mast cell activation may contribute to mucosal inflammation in the distal colon in ulcerative colitis, which gives a plausible but unvalidated link to ulcerative proctosigmoiditis.
 
 Oral absorption of the drug is poor (under 1%), so it could in principle act locally in the gut. This is a hypothesis only. No trial or publication was supplied to support it, and the high TxGNN score is a computational prediction rather than evidence of benefit.
 
@@ -119,12 +119,13 @@ The prediction has a very high model score but no supporting clinical trials or 
 
 ## Review Log
 
-Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-24 | Reworded: "currently marketed in Canada as an eye drop and a nasal product" | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 | 2026-12-01 | „Both licences are single-ingredient products and both are currently valid.“ → „The DINs in the table above are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-01 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Gastrocrom (cromolyn sodium) prescribing information, Viatris Specialty LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=00623958-a8fe-47d1-a0d2-0aa4e2f7966e) |
 
 <!-- review:end log -->
 

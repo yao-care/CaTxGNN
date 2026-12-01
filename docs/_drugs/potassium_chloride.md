@@ -5,7 +5,7 @@ parent: Moderate Evidence (L3-L4)
 nav_order: 756
 evidence_level: L4
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Potassium Chloride: predicted new indication Renal tubular acidosis (evidence level L4). Approved use: Potassium deficiency disease"
 monitor_inn: "POTASSIUM CHLORIDE"
 predicted_indications: ["renal tubular acidosis"]
@@ -60,7 +60,7 @@ The benefit is most plausibly limited to correcting the low potassium that accom
 
 ## Why is This Prediction Reasonable?
 
-Currently, detailed mechanism of action data is not available. Based on known information, potassium chloride is a potassium replacement agent. Its efficacy in potassium deficiency is well established, and mechanistically it may be applicable to the low potassium seen in renal tubular acidosis.
+According to the Mechanism of Action section of the US FDA-approved prescribing information for potassium chloride: "The potassium ion (K + ) is the principal intracellular cation of most body tissues. Potassium ions participate in a number of essential physiological processes including the maintenance of intracellular tonicity; the transmission of nerve impulse; the contraction of cardiac, skeletal and smooth muscle; and the maintenance of normal renal function." ([DailyMed: Potassium Chloride Extended-Release (potassium chloride) prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8bae6f0f-58ca-490f-a725-8ec4bc6ba514), label version 2026-11-03; accessed 2026-12-01.) Based on known information, potassium chloride is a potassium replacement agent. Its efficacy in potassium deficiency is well established, and mechanistically it may be applicable to the low potassium seen in renal tubular acidosis.
 
 Distal (type 1) renal tubular acidosis commonly causes hypokalaemia through impaired distal hydrogen-ion secretion and renal potassium wasting. Potassium repletion is therefore a recognised supportive measure. Several case reports in the literature describe patients with severe hypokalaemia from this condition, often linked to Sjögren's syndrome, who were treated with potassium chloride.
 
@@ -186,12 +186,13 @@ No clinical trials support this prediction, and the literature consists mainly o
 
 ## Review Log
 
-Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-24 | Reworded: "The other 15 products are potassium chloride premixed" | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 | 2026-11-24 | Reworded: "Health Canada lists 20 valid single-ingredient authorisations, all injectable or infusion products." | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-01 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Potassium Chloride Extended-Release (potassium chloride) prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8bae6f0f-58ca-490f-a725-8ec4bc6ba514) |
 
 <!-- review:end log -->
 
