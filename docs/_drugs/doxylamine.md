@@ -62,7 +62,7 @@ No clinical trials or publications were found for this prediction, so it rests o
 
 ## Why is This Prediction Reasonable?
 
-According to the Mechanism of Action section of the US FDA-approved prescribing information for doxylamine succinate and pyridoxine hydrochloride, delayed release tablets 10 mg/10 mg (a combination product containing doxylamine): "The mechanism of action of doxylamine succinate and pyridoxine hydrochloride is unknown." ([DailyMed: Doxylamine Succinate And Pyridoxine Hydrochloride (doxylamine succinate and pyridoxine hydrochloride, delayed release tablets 10 mg/10 mg) prescribing information, Par Health USA, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=de265fd1-bc22-4da1-aab5-b5fedd649c8b), label version 2026-08-24; accessed 2026-11-19.) Doxylamine is an H1-receptor antihistamine with anticholinergic (drying) properties. Both actions could plausibly reduce nasal symptoms such as runny nose and sneezing.
+ChEMBL (EMBL-EBI) records the mechanism of action of doxylamine as: Histamine H1 receptor antagonist ([ChEMBL CHEMBL1200392 (doxylamine succinate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200392), CC BY-SA 3.0; accessed 2026-12-01.) Doxylamine is an H1-receptor antihistamine with anticholinergic (drying) properties. Both actions could plausibly reduce nasal symptoms such as runny nose and sneezing.
 
 "Nasal cavity disease" is a broad category. The prediction is probably driven by its closeness to nasal conditions already linked to this drug, not by a new mechanism. The term is too nonspecific to define a clear repurposing hypothesis, and no study in the compiled data addresses it directly.
 
@@ -137,7 +137,7 @@ Below is the review log for this page: statements checked against official Healt
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
-| 2026-11-19 | "Detailed mechanism-of-action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Doxylamine Succinate And Pyridoxine Hydrochloride (doxylamine succinate and pyridoxine hydrochloride, delayed release tablets 10 mg/10 mg) prescribing information, Par Health USA, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=de265fd1-bc22-4da1-aab5-b5fedd649c8b) |
+| 2026-12-01 | "Detailed mechanism-of-action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-12-01; earlier version kept in the record) | [ChEMBL CHEMBL1200392 (doxylamine succinate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200392) |
 | 2026-11-24 | Reworded: "Health Canada records show 20 valid single-ingredient licences, and none are cancelled." | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 | 2026-12-01 | „Doxylamine is a first-generation antihistamine with 20 valid licences in Canada.“ → „Doxylamine is a first-generation antihistamine listed in the Health Canada Drug Product D…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 

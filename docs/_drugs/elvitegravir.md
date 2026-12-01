@@ -55,7 +55,7 @@ The TxGNN model's top-ranked prediction is **feline acquired immunodeficiency sy
 
 ## Why is This Prediction Reasonable?
 
-According to the Mechanism of Action section of the US FDA-approved prescribing information for elvitegravir, cobicistat, emtricitabine, and tenofovir disoproxil fumarate (a combination product containing elvitegravir): "STRIBILD is a fixed-dose combination of antiretroviral drugs elvitegravir (boosted by the CYP3A inhibitor cobicistat), emtricitabine, and TDF." ([DailyMed: Stribild (elvitegravir, cobicistat, emtricitabine, and tenofovir disoproxil fumarate) prescribing information, Gilead Sciences, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=74ae2a93-b267-444c-8f0f-a2a6522260ee), label version 2025-02-04; accessed 2026-11-19.) Based on known information, elvitegravir is an HIV-1 integrase strand transfer inhibitor. It blocks the step in which viral DNA is inserted into the host genome, and its efficacy in HIV infection is established.
+ChEMBL (EMBL-EBI) records the mechanism of action of elvitegravir as: Human immunodeficiency virus type 1 integrase inhibitor ([ChEMBL CHEMBL204656 (elvitegravir): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL204656), CC BY-SA 3.0; accessed 2026-12-01.) Based on known information, elvitegravir is an HIV-1 integrase strand transfer inhibitor. It blocks the step in which viral DNA is inserted into the host genome, and its efficacy in HIV infection is established.
 
 **Feline AIDS (rank 1).** The feline immunodeficiency virus (FIV) is a lentivirus related to HIV-1 and also encodes an integrase enzyme, so activity is biologically plausible. However, there are no trials, no literature, and no laboratory data on FIV. The high score is a computational prediction from the TxGNN model (deep learning) and may reflect similarities the model learned between related diseases, such as the disease's similarity to HIV/AIDS, not biological evidence. Differences between the FIV and HIV-1 integrase sequences could reduce susceptibility, and this has not been tested.
 
@@ -130,7 +130,7 @@ Below is the review log for this page. A statement that mechanism-of-action data
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
-| 2026-11-19 | "Detailed mechanism of action data is not currently available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Stribild (elvitegravir, cobicistat, emtricitabine, and tenofovir disoproxil fumarate) prescribing information, Gilead Sciences, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=74ae2a93-b267-444c-8f0f-a2a6522260ee) |
+| 2026-12-01 | "Detailed mechanism of action data is not currently available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-12-01; earlier version kept in the record) | [ChEMBL CHEMBL204656 (elvitegravir): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL204656) |
 
 <!-- review:end log -->
 

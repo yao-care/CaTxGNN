@@ -60,7 +60,7 @@ with **2 clinical trials** and **9 publications** currently supporting this dire
 
 ## Why is This Prediction Reasonable?
 
-Imiquimod is a Toll-like receptor 7 (TLR7) agonist. When applied to the skin, it induces local release of type I interferon and pro-inflammatory cytokines, which in turn activates innate and adaptive anti-tumour and antiviral immunity. This description comes from the mechanistic rationale in the evidence review. According to the Mechanism of Action section of the US FDA-approved prescribing information for imiquimod: "The mechanism of action of ZYCLARA in the treatment of AK and EGW is unknown." ([DailyMed: Zyclara (imiquimod) prescribing information, Bausch Health US, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=28cd9b5b-680b-480f-b33d-9c5b52bbf03d), label version 2025-05-23; accessed 2026-11-20.)
+Imiquimod is a Toll-like receptor 7 (TLR7) agonist. When applied to the skin, it induces local release of type I interferon and pro-inflammatory cytokines, which in turn activates innate and adaptive anti-tumour and antiviral immunity. This description comes from the mechanistic rationale in the evidence review. ChEMBL (EMBL-EBI) records the mechanism of action of imiquimod as: Toll-like receptor 7 agonist ([ChEMBL CHEMBL1282 (imiquimod): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1282), CC BY-SA 3.0; accessed 2026-12-01.)
 
 Many of imiquimod's known uses are already pre-malignant or HPV-driven epithelial lesions. Actinic keratosis, for example, is a pre-malignant skin lesion and one of its original indications. The same immune mechanism plausibly applies to related intraepithelial neoplasias, namely vulval (VIN), cervical (CIN), and anal canal (AIN) intraepithelial neoplasia. Cochrane reviews of VIN and AIN, reviews of topical treatment for non-melanoma skin cancer, and case reports support this use.
 
@@ -155,7 +155,7 @@ Below is the review log for this page: statements checked against official Healt
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
-| 2026-11-20 | "Detailed mechanism-of-action data were not otherwise available in the compiled data, so this description comes from the mechanistic rationale in the evidence review" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-11-20; earlier version kept in the record) | [DailyMed: Zyclara (imiquimod) prescribing information, Bausch Health US, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=28cd9b5b-680b-480f-b33d-9c5b52bbf03d) |
+| 2026-12-01 | "Detailed mechanism-of-action data were not otherwise available in the compiled data, so this description comes from the mechanistic rationale in the evidence review" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-12-01; earlier version kept in the record) | [ChEMBL CHEMBL1282 (imiquimod): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1282) |
 | 2026-12-01 | „All four products are valid single-ingredient authorisations; none are cancelled.“ → „The DINs in the table above are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 
 <!-- review:end log -->

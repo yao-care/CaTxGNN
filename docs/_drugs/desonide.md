@@ -56,7 +56,7 @@ There are currently **0 clinical trials** and **0 publications** supporting this
 
 ## Why is This Prediction Reasonable?
 
-According to the Mechanism of Action section of the US FDA-approved prescribing information for desonide: "The mechanism of action of desonide is unknown." ([DailyMed: desonide prescribing information, Cintex Services, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a6192416-09b4-47fa-e053-2a95a90add96), label version 2020-07-31; accessed 2026-11-19.) Desonide is a low-potency topical corticosteroid with anti-inflammatory activity. Vocal cord polyps are often associated with chronic inflammation and edema, so a glucocorticoid effect is plausible in principle.
+ChEMBL (EMBL-EBI) records the mechanism of action of desonide as: Glucocorticoid receptor agonist ([ChEMBL CHEMBL1201109 (desonide): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201109), CC BY-SA 3.0; accessed 2026-12-01.) Desonide is a low-potency topical corticosteroid with anti-inflammatory activity. Vocal cord polyps are often associated with chronic inflammation and edema, so a glucocorticoid effect is plausible in principle.
 
 However, the available desonide formulations are topical dermatologic products (cream, ointment, lotion) and are not suited to delivery to the larynx. The link rests on the TxGNN prediction alone, with no clinical or literature support, and should be regarded as a hypothesis only.
 
@@ -106,7 +106,7 @@ Below is the review log for this page. A statement that mechanism-of-action data
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
-| 2026-11-19 | "Detailed mechanism of action data is not currently available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: desonide prescribing information, Cintex Services, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a6192416-09b4-47fa-e053-2a95a90add96) |
+| 2026-12-01 | "Detailed mechanism of action data is not currently available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-12-01; earlier version kept in the record) | [ChEMBL CHEMBL1201109 (desonide): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201109) |
 
 <!-- review:end log -->
 

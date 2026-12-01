@@ -60,7 +60,7 @@ with **1 clinical trial** and **18 publications** currently touching on this dir
 
 ## Why is This Prediction Reasonable?
 
-According to the Clinical Pharmacology section of the US FDA-approved prescribing information for acitretin: "The mechanism of action of acitretin is unknown." ([DailyMed: acitretin prescribing information, AvKARE](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6af396c2-af3e-436d-ba9a-583637495910), label version 2026-10-20; accessed 2026-11-19.) Based on known information, acitretin is a second-generation oral retinoid that modulates keratinocyte differentiation and proliferation and has anti-inflammatory effects. The literature describes its main success in psoriasis and other hyperkeratotic skin disorders.
+ChEMBL (EMBL-EBI) records the mechanism of action of acitretin as: Retinoid receptor agonist ([ChEMBL CHEMBL1131 (acitretin): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1131), CC BY-SA 3.0; accessed 2026-12-01.) Based on known information, acitretin is a second-generation oral retinoid that modulates keratinocyte differentiation and proliferation and has anti-inflammatory effects. The literature describes its main success in psoriasis and other hyperkeratotic skin disorders.
 
 Retinoids reduce sebaceous gland activity and follicular hyperkeratinization, which are core processes in acne and in follicular occlusion diseases such as hidradenitis suppurativa (acne inversa). This gives the prediction a plausible mechanistic basis.
 
@@ -152,7 +152,7 @@ Below is the review log for this page: statements checked against official Healt
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
-| 2026-11-19 | "Currently, detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: acitretin prescribing information, AvKARE](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6af396c2-af3e-436d-ba9a-583637495910) |
+| 2026-12-01 | "Currently, detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-12-01; earlier version kept in the record) | [ChEMBL CHEMBL1131 (acitretin): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1131) |
 | 2026-11-24 | Removed: "A sixth licence (02466074, TARO-ACITRETIN) is also valid." | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 
 <!-- review:end log -->

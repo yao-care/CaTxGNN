@@ -59,7 +59,7 @@ The TxGNN model predicts it may be relevant to **elevated plasma zinc**, but **n
 
 ## Why is This Prediction Reasonable?
 
-According to the Mechanism of Action section of the US FDA-approved prescribing information for norgestimate and ethinyl estradiol (a combination product containing norgestimate): "While the combination of ethinyl estradiol and norgestimate increases sex hormone-binding globulin (SHBG) and decreases free testosterone, the relationship between these changes and a decrease in the severity of facial acne in otherwise healthy women with this skin condition has not been established." ([DailyMed: Tri-Sprintec (norgestimate and ethinyl estradiol) prescribing information, Preferred Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1f8b9aad-f31f-4cda-861d-c08a977fc923), label version 2026-10-12; accessed 2026-11-19.) Norgestimate is generally known as a progestin (a prodrug of levonorgestrel and norelgestromin) used in combined oral contraceptives. Its listed indications are hormonal in nature.
+ChEMBL (EMBL-EBI) records the mechanism of action of norgestimate as: Progesterone receptor agonist ([ChEMBL CHEMBL1200934 (norgestimate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200934), CC BY-SA 3.0; accessed 2026-12-01.) Norgestimate is generally known as a progestin (a prodrug of levonorgestrel and norelgestromin) used in combined oral contraceptives. Its listed indications are hormonal in nature.
 
 No established mechanistic link to elevated plasma zinc could be identified from the data compiled for this report. Hormonal contraceptives have been discussed in the wider literature as altering circulating zinc and copper levels, but nothing in the compiled data supports this.
 
@@ -160,7 +160,7 @@ Below is the review log for this page: statements checked against official Healt
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-24 | Removed: "single-ingredient"; revised 2026-11-24 to remove the DIN count and the reference to the earlier licence table | Corrected (revised 2026-11-24; earlier version kept in the record) | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
-| 2026-11-19 | "Detailed mechanism of action data is not currently available for this drug" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Tri-Sprintec (norgestimate and ethinyl estradiol) prescribing information, Preferred Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1f8b9aad-f31f-4cda-861d-c08a977fc923) |
+| 2026-12-01 | "Detailed mechanism of action data is not currently available for this drug" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-12-01; earlier version kept in the record) | [ChEMBL CHEMBL1200934 (norgestimate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200934) |
 | 2026-11-24 | Removed: "The sixth is TRI-CIRA LO 28 (DIN 02401975)." | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 
 <!-- review:end log -->
