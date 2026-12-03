@@ -1,1 +1,1063 @@
-{}
+{
+  "/drugs/acarbose/": [
+    {
+      "url": "/news/acarbose/",
+      "title": "Acarbose News",
+      "count": 1
+    },
+    {
+      "url": "/news/diabetes-mellitus/",
+      "title": "diabetes (diabetes mellitus) News",
+      "count": 1
+    }
+  ],
+  "/drugs/acyclovir/": [
+    {
+      "url": "/news/acyclovir/",
+      "title": "Acyclovir News",
+      "count": 4
+    },
+    {
+      "url": "/news/common-wart/",
+      "title": "wart (common wart) News",
+      "count": 4
+    }
+  ],
+  "/drugs/adenosine/": [
+    {
+      "url": "/news/adenosine/",
+      "title": "Adenosine News",
+      "count": 1
+    }
+  ],
+  "/drugs/aflibercept/": [
+    {
+      "url": "/news/aflibercept/",
+      "title": "Aflibercept News",
+      "count": 1
+    }
+  ],
+  "/drugs/alfuzosin/": [
+    {
+      "url": "/news/alfuzosin/",
+      "title": "Alfuzosin News",
+      "count": 1
+    },
+    {
+      "url": "/news/ambras-type-hypertrichosis-universalis-congenita/",
+      "title": "werewolf syndrome (ambras type hypertrichosis universalis congenita) News",
+      "count": 1
+    }
+  ],
+  "/drugs/amlodipine/": [
+    {
+      "url": "/news/amlodipine/",
+      "title": "Amlodipine News",
+      "count": 1
+    },
+    {
+      "url": "/news/intracerebral-hemorrhage/",
+      "title": "brain bleed (intracerebral hemorrhage) News",
+      "count": 1
+    }
+  ],
+  "/drugs/aprepitant/": [
+    {
+      "url": "/news/aprepitant/",
+      "title": "Aprepitant News",
+      "count": 1
+    },
+    {
+      "url": "/news/ambras-type-hypertrichosis-universalis-congenita/",
+      "title": "werewolf syndrome (ambras type hypertrichosis universalis congenita) News",
+      "count": 1
+    }
+  ],
+  "/drugs/baclofen/": [
+    {
+      "url": "/news/baclofen/",
+      "title": "Baclofen News",
+      "count": 9
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "ADHD (attention deficit-hyperactivity disorder) News",
+      "count": 9
+    }
+  ],
+  "/drugs/benzatropine/": [
+    {
+      "url": "/news/benzatropine/",
+      "title": "Benzatropine News",
+      "count": 9
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "ADHD (attention deficit-hyperactivity disorder) News",
+      "count": 9
+    }
+  ],
+  "/drugs/bicalutamide/": [
+    {
+      "url": "/news/bicalutamide/",
+      "title": "Bicalutamide News",
+      "count": 1
+    },
+    {
+      "url": "/news/ambras-type-hypertrichosis-universalis-congenita/",
+      "title": "werewolf syndrome (ambras type hypertrichosis universalis congenita) News",
+      "count": 1
+    }
+  ],
+  "/drugs/bimatoprost/": [
+    {
+      "url": "/news/bimatoprost/",
+      "title": "Bimatoprost News",
+      "count": 1
+    },
+    {
+      "url": "/news/ambras-type-hypertrichosis-universalis-congenita/",
+      "title": "werewolf syndrome (ambras type hypertrichosis universalis congenita) News",
+      "count": 1
+    }
+  ],
+  "/drugs/brodalumab/": [
+    {
+      "url": "/news/brodalumab/",
+      "title": "Brodalumab News",
+      "count": 4
+    },
+    {
+      "url": "/news/eye-disease/",
+      "title": "eye conditions (eye disease) News",
+      "count": 3
+    },
+    {
+      "url": "/news/vitamin-deficiency-disorder/",
+      "title": "vitamin deficiency (vitamin deficiency disorder) News",
+      "count": 1
+    }
+  ],
+  "/drugs/bromfenac/": [
+    {
+      "url": "/news/bromfenac/",
+      "title": "Bromfenac News",
+      "count": 3
+    },
+    {
+      "url": "/news/eye-disease/",
+      "title": "eye conditions (eye disease) News",
+      "count": 3
+    }
+  ],
+  "/drugs/budesonide/": [
+    {
+      "url": "/news/budesonide/",
+      "title": "Budesonide News",
+      "count": 1
+    },
+    {
+      "url": "/news/fibroepithelial-polyp/",
+      "title": "skin tags (fibroepithelial polyp) News",
+      "count": 1
+    }
+  ],
+  "/drugs/bupropion/": [
+    {
+      "url": "/news/bupropion/",
+      "title": "Bupropion News",
+      "count": 9
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "ADHD (attention deficit-hyperactivity disorder) News",
+      "count": 9
+    }
+  ],
+  "/drugs/buserelin/": [
+    {
+      "url": "/news/buserelin/",
+      "title": "Buserelin News",
+      "count": 1
+    },
+    {
+      "url": "/news/ambras-type-hypertrichosis-universalis-congenita/",
+      "title": "werewolf syndrome (ambras type hypertrichosis universalis congenita) News",
+      "count": 1
+    }
+  ],
+  "/drugs/calcipotriol/": [
+    {
+      "url": "/news/calcipotriol/",
+      "title": "Calcipotriol News",
+      "count": 1
+    },
+    {
+      "url": "/news/vulvar-neoplasm/",
+      "title": "vulvar cancer (vulvar neoplasm) News",
+      "count": 1
+    }
+  ],
+  "/drugs/cetrorelix/": [
+    {
+      "url": "/news/cetrorelix/",
+      "title": "Cetrorelix News",
+      "count": 1
+    },
+    {
+      "url": "/news/ambras-type-hypertrichosis-universalis-congenita/",
+      "title": "werewolf syndrome (ambras type hypertrichosis universalis congenita) News",
+      "count": 1
+    }
+  ],
+  "/drugs/chlorpromazine/": [
+    {
+      "url": "/news/chlorpromazine/",
+      "title": "Chlorpromazine News",
+      "count": 1
+    },
+    {
+      "url": "/news/bipolar-disorder/",
+      "title": "bipolar disorder News",
+      "count": 1
+    }
+  ],
+  "/drugs/chlorthalidone/": [
+    {
+      "url": "/news/chlorthalidone/",
+      "title": "Chlorthalidone News",
+      "count": 1
+    },
+    {
+      "url": "/news/heart-failure/",
+      "title": "heart failure News",
+      "count": 1
+    }
+  ],
+  "/drugs/cladribine/": [
+    {
+      "url": "/news/cladribine/",
+      "title": "Cladribine News",
+      "count": 1
+    },
+    {
+      "url": "/news/leukemia/",
+      "title": "leukemia News",
+      "count": 1
+    }
+  ],
+  "/drugs/clomipramine/": [
+    {
+      "url": "/news/clomipramine/",
+      "title": "Clomipramine News",
+      "count": 9
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "ADHD (attention deficit-hyperactivity disorder) News",
+      "count": 9
+    }
+  ],
+  "/drugs/clonidine/": [
+    {
+      "url": "/news/clonidine/",
+      "title": "Clonidine News",
+      "count": 9
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "ADHD (attention deficit-hyperactivity disorder) News",
+      "count": 9
+    }
+  ],
+  "/drugs/clozapine/": [
+    {
+      "url": "/news/clozapine/",
+      "title": "Clozapine News",
+      "count": 10
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "ADHD (attention deficit-hyperactivity disorder) News",
+      "count": 9
+    },
+    {
+      "url": "/news/bipolar-disorder/",
+      "title": "bipolar disorder News",
+      "count": 1
+    }
+  ],
+  "/drugs/cytarabine/": [
+    {
+      "url": "/news/cytarabine/",
+      "title": "Cytarabine News",
+      "count": 1
+    },
+    {
+      "url": "/news/leukemia/",
+      "title": "leukemia News",
+      "count": 1
+    }
+  ],
+  "/drugs/dalteparin/": [
+    {
+      "url": "/news/dalteparin/",
+      "title": "Dalteparin News",
+      "count": 1
+    },
+    {
+      "url": "/news/venous-thromboembolism/",
+      "title": "pulmonary embolism (venous thromboembolism) News",
+      "count": 1
+    }
+  ],
+  "/drugs/dasatinib/": [
+    {
+      "url": "/news/dasatinib/",
+      "title": "Dasatinib News",
+      "count": 1
+    },
+    {
+      "url": "/news/leukemia/",
+      "title": "leukemia News",
+      "count": 1
+    }
+  ],
+  "/drugs/degarelix/": [
+    {
+      "url": "/news/degarelix/",
+      "title": "Degarelix News",
+      "count": 1
+    },
+    {
+      "url": "/news/ambras-type-hypertrichosis-universalis-congenita/",
+      "title": "werewolf syndrome (ambras type hypertrichosis universalis congenita) News",
+      "count": 1
+    }
+  ],
+  "/drugs/desipramine/": [
+    {
+      "url": "/news/desipramine/",
+      "title": "Desipramine News",
+      "count": 9
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "ADHD (attention deficit-hyperactivity disorder) News",
+      "count": 9
+    }
+  ],
+  "/drugs/desonide/": [
+    {
+      "url": "/news/desonide/",
+      "title": "Desonide News",
+      "count": 1
+    },
+    {
+      "url": "/news/fibroepithelial-polyp/",
+      "title": "skin tags (fibroepithelial polyp) News",
+      "count": 1
+    }
+  ],
+  "/drugs/diazepam/": [
+    {
+      "url": "/news/diazepam/",
+      "title": "Diazepam News",
+      "count": 9
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "ADHD (attention deficit-hyperactivity disorder) News",
+      "count": 9
+    }
+  ],
+  "/drugs/diazoxide/": [
+    {
+      "url": "/news/diazoxide/",
+      "title": "Diazoxide News",
+      "count": 1
+    },
+    {
+      "url": "/news/ambras-type-hypertrichosis-universalis-congenita/",
+      "title": "werewolf syndrome (ambras type hypertrichosis universalis congenita) News",
+      "count": 1
+    }
+  ],
+  "/drugs/disopyramide/": [
+    {
+      "url": "/news/disopyramide/",
+      "title": "Disopyramide News",
+      "count": 9
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "ADHD (attention deficit-hyperactivity disorder) News",
+      "count": 9
+    }
+  ],
+  "/drugs/dutasteride/": [
+    {
+      "url": "/news/dutasteride/",
+      "title": "Dutasteride News",
+      "count": 1
+    },
+    {
+      "url": "/news/ambras-type-hypertrichosis-universalis-congenita/",
+      "title": "werewolf syndrome (ambras type hypertrichosis universalis congenita) News",
+      "count": 1
+    }
+  ],
+  "/drugs/epinephrine/": [
+    {
+      "url": "/news/epinephrine/",
+      "title": "Epinephrine News",
+      "count": 1
+    },
+    {
+      "url": "/news/anaphylaxis/",
+      "title": "anaphylaxis News",
+      "count": 1
+    }
+  ],
+  "/drugs/ergometrine/": [
+    {
+      "url": "/news/ergometrine/",
+      "title": "Ergometrine News",
+      "count": 1
+    },
+    {
+      "url": "/news/ambras-type-hypertrichosis-universalis-congenita/",
+      "title": "werewolf syndrome (ambras type hypertrichosis universalis congenita) News",
+      "count": 1
+    }
+  ],
+  "/drugs/finasteride/": [
+    {
+      "url": "/news/finasteride/",
+      "title": "Finasteride News",
+      "count": 1
+    },
+    {
+      "url": "/news/ambras-type-hypertrichosis-universalis-congenita/",
+      "title": "werewolf syndrome (ambras type hypertrichosis universalis congenita) News",
+      "count": 1
+    }
+  ],
+  "/drugs/fludrocortisone/": [
+    {
+      "url": "/news/fludrocortisone/",
+      "title": "Fludrocortisone News",
+      "count": 3
+    },
+    {
+      "url": "/news/eye-disease/",
+      "title": "eye conditions (eye disease) News",
+      "count": 3
+    }
+  ],
+  "/drugs/galantamine/": [
+    {
+      "url": "/news/galantamine/",
+      "title": "Galantamine News",
+      "count": 1
+    },
+    {
+      "url": "/news/alzheimer-disease/",
+      "title": "Alzheimer's (Alzheimer disease) News",
+      "count": 1
+    }
+  ],
+  "/drugs/ganirelix/": [
+    {
+      "url": "/news/ganirelix/",
+      "title": "Ganirelix News",
+      "count": 1
+    },
+    {
+      "url": "/news/ambras-type-hypertrichosis-universalis-congenita/",
+      "title": "werewolf syndrome (ambras type hypertrichosis universalis congenita) News",
+      "count": 1
+    }
+  ],
+  "/drugs/gilteritinib/": [
+    {
+      "url": "/news/gilteritinib/",
+      "title": "Gilteritinib News",
+      "count": 1
+    },
+    {
+      "url": "/news/leukemia/",
+      "title": "leukemia News",
+      "count": 1
+    }
+  ],
+  "/drugs/heparin/": [
+    {
+      "url": "/news/heparin/",
+      "title": "Heparin News",
+      "count": 1
+    },
+    {
+      "url": "/news/venous-thromboembolism/",
+      "title": "pulmonary embolism (venous thromboembolism) News",
+      "count": 1
+    }
+  ],
+  "/drugs/imipramine/": [
+    {
+      "url": "/news/imipramine/",
+      "title": "Imipramine News",
+      "count": 9
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "ADHD (attention deficit-hyperactivity disorder) News",
+      "count": 9
+    }
+  ],
+  "/drugs/indacaterol/": [
+    {
+      "url": "/news/indacaterol/",
+      "title": "Indacaterol News",
+      "count": 2
+    },
+    {
+      "url": "/news/ambras-type-hypertrichosis-universalis-congenita/",
+      "title": "werewolf syndrome (ambras type hypertrichosis universalis congenita) News",
+      "count": 1
+    },
+    {
+      "url": "/news/anaphylaxis/",
+      "title": "anaphylaxis News",
+      "count": 1
+    }
+  ],
+  "/drugs/ipratropium/": [
+    {
+      "url": "/news/ipratropium/",
+      "title": "Ipratropium News",
+      "count": 1
+    },
+    {
+      "url": "/news/anaphylaxis/",
+      "title": "anaphylaxis News",
+      "count": 1
+    }
+  ],
+  "/drugs/iron/": [
+    {
+      "url": "/news/iron/",
+      "title": "Iron News",
+      "count": 2
+    },
+    {
+      "url": "/news/vitamin-deficiency-disorder/",
+      "title": "vitamin deficiency (vitamin deficiency disorder) News",
+      "count": 1
+    }
+  ],
+  "/drugs/ivabradine/": [
+    {
+      "url": "/news/ivabradine/",
+      "title": "Ivabradine News",
+      "count": 1
+    },
+    {
+      "url": "/news/ambras-type-hypertrichosis-universalis-congenita/",
+      "title": "werewolf syndrome (ambras type hypertrichosis universalis congenita) News",
+      "count": 1
+    }
+  ],
+  "/drugs/ivosidenib/": [
+    {
+      "url": "/news/ivosidenib/",
+      "title": "Ivosidenib News",
+      "count": 1
+    },
+    {
+      "url": "/news/leukemia/",
+      "title": "leukemia News",
+      "count": 1
+    }
+  ],
+  "/drugs/lanreotide/": [
+    {
+      "url": "/news/lanreotide/",
+      "title": "Lanreotide News",
+      "count": 1
+    },
+    {
+      "url": "/news/ambras-type-hypertrichosis-universalis-congenita/",
+      "title": "werewolf syndrome (ambras type hypertrichosis universalis congenita) News",
+      "count": 1
+    }
+  ],
+  "/drugs/methocarbamol/": [
+    {
+      "url": "/news/methocarbamol/",
+      "title": "Methocarbamol News",
+      "count": 1
+    },
+    {
+      "url": "/news/anaphylaxis/",
+      "title": "anaphylaxis News",
+      "count": 1
+    }
+  ],
+  "/drugs/methotrexate/": [
+    {
+      "url": "/news/methotrexate/",
+      "title": "Methotrexate News",
+      "count": 1
+    },
+    {
+      "url": "/news/leukemia/",
+      "title": "leukemia News",
+      "count": 1
+    }
+  ],
+  "/drugs/methotrimeprazine/": [
+    {
+      "url": "/news/methotrimeprazine/",
+      "title": "Methotrimeprazine News",
+      "count": 1
+    },
+    {
+      "url": "/news/anaphylaxis/",
+      "title": "anaphylaxis News",
+      "count": 1
+    }
+  ],
+  "/drugs/methylphenidate/": [
+    {
+      "url": "/news/methylphenidate/",
+      "title": "Methylphenidate News",
+      "count": 9
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "ADHD (attention deficit-hyperactivity disorder) News",
+      "count": 9
+    }
+  ],
+  "/drugs/mexiletine/": [
+    {
+      "url": "/news/mexiletine/",
+      "title": "Mexiletine News",
+      "count": 1
+    },
+    {
+      "url": "/news/ambras-type-hypertrichosis-universalis-congenita/",
+      "title": "werewolf syndrome (ambras type hypertrichosis universalis congenita) News",
+      "count": 1
+    }
+  ],
+  "/drugs/midodrine/": [
+    {
+      "url": "/news/midodrine/",
+      "title": "Midodrine News",
+      "count": 9
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "ADHD (attention deficit-hyperactivity disorder) News",
+      "count": 9
+    }
+  ],
+  "/drugs/nafarelin/": [
+    {
+      "url": "/news/nafarelin/",
+      "title": "Nafarelin News",
+      "count": 1
+    },
+    {
+      "url": "/news/ambras-type-hypertrichosis-universalis-congenita/",
+      "title": "werewolf syndrome (ambras type hypertrichosis universalis congenita) News",
+      "count": 1
+    }
+  ],
+  "/drugs/naphazoline/": [
+    {
+      "url": "/news/naphazoline/",
+      "title": "Naphazoline News",
+      "count": 1
+    },
+    {
+      "url": "/news/ambras-type-hypertrichosis-universalis-congenita/",
+      "title": "werewolf syndrome (ambras type hypertrichosis universalis congenita) News",
+      "count": 1
+    }
+  ],
+  "/drugs/nepafenac/": [
+    {
+      "url": "/news/nepafenac/",
+      "title": "Nepafenac News",
+      "count": 3
+    },
+    {
+      "url": "/news/eye-disease/",
+      "title": "eye conditions (eye disease) News",
+      "count": 3
+    }
+  ],
+  "/drugs/nilotinib/": [
+    {
+      "url": "/news/nilotinib/",
+      "title": "Nilotinib News",
+      "count": 1
+    },
+    {
+      "url": "/news/leukemia/",
+      "title": "leukemia News",
+      "count": 1
+    }
+  ],
+  "/drugs/nortriptyline/": [
+    {
+      "url": "/news/nortriptyline/",
+      "title": "Nortriptyline News",
+      "count": 9
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "ADHD (attention deficit-hyperactivity disorder) News",
+      "count": 9
+    }
+  ],
+  "/drugs/olanzapine/": [
+    {
+      "url": "/news/olanzapine/",
+      "title": "Olanzapine News",
+      "count": 1
+    },
+    {
+      "url": "/news/bipolar-disorder/",
+      "title": "bipolar disorder News",
+      "count": 1
+    }
+  ],
+  "/drugs/orlistat/": [
+    {
+      "url": "/news/orlistat/",
+      "title": "Orlistat News",
+      "count": 1
+    },
+    {
+      "url": "/news/obesity/",
+      "title": "obesity News",
+      "count": 1
+    }
+  ],
+  "/drugs/papaverine/": [
+    {
+      "url": "/news/papaverine/",
+      "title": "Papaverine News",
+      "count": 1
+    },
+    {
+      "url": "/news/venous-thromboembolism/",
+      "title": "pulmonary embolism (venous thromboembolism) News",
+      "count": 1
+    }
+  ],
+  "/drugs/pimozide/": [
+    {
+      "url": "/news/pimozide/",
+      "title": "Pimozide News",
+      "count": 9
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "ADHD (attention deficit-hyperactivity disorder) News",
+      "count": 9
+    }
+  ],
+  "/drugs/pioglitazone/": [
+    {
+      "url": "/news/pioglitazone/",
+      "title": "Pioglitazone News",
+      "count": 1
+    },
+    {
+      "url": "/news/diabetes-mellitus/",
+      "title": "diabetes (diabetes mellitus) News",
+      "count": 1
+    }
+  ],
+  "/drugs/pitolisant/": [
+    {
+      "url": "/news/pitolisant/",
+      "title": "Pitolisant News",
+      "count": 9
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "ADHD (attention deficit-hyperactivity disorder) News",
+      "count": 9
+    }
+  ],
+  "/drugs/plecanatide/": [
+    {
+      "url": "/news/plecanatide/",
+      "title": "Plecanatide News",
+      "count": 1
+    },
+    {
+      "url": "/news/ambras-type-hypertrichosis-universalis-congenita/",
+      "title": "werewolf syndrome (ambras type hypertrichosis universalis congenita) News",
+      "count": 1
+    }
+  ],
+  "/drugs/ponatinib/": [
+    {
+      "url": "/news/ponatinib/",
+      "title": "Ponatinib News",
+      "count": 1
+    },
+    {
+      "url": "/news/leukemia/",
+      "title": "leukemia News",
+      "count": 1
+    }
+  ],
+  "/drugs/ramipril/": [
+    {
+      "url": "/news/ramipril/",
+      "title": "Ramipril News",
+      "count": 1
+    },
+    {
+      "url": "/news/intracerebral-hemorrhage/",
+      "title": "brain bleed (intracerebral hemorrhage) News",
+      "count": 1
+    }
+  ],
+  "/drugs/rivastigmine/": [
+    {
+      "url": "/news/rivastigmine/",
+      "title": "Rivastigmine News",
+      "count": 1
+    },
+    {
+      "url": "/news/alzheimer-disease/",
+      "title": "Alzheimer's (Alzheimer disease) News",
+      "count": 1
+    }
+  ],
+  "/drugs/ropinirole/": [
+    {
+      "url": "/news/ropinirole/",
+      "title": "Ropinirole News",
+      "count": 9
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "ADHD (attention deficit-hyperactivity disorder) News",
+      "count": 9
+    }
+  ],
+  "/drugs/rotigotine/": [
+    {
+      "url": "/news/rotigotine/",
+      "title": "Rotigotine News",
+      "count": 9
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "ADHD (attention deficit-hyperactivity disorder) News",
+      "count": 9
+    }
+  ],
+  "/drugs/salbutamol/": [
+    {
+      "url": "/news/salbutamol/",
+      "title": "Salbutamol News",
+      "count": 1
+    },
+    {
+      "url": "/news/anaphylaxis/",
+      "title": "anaphylaxis News",
+      "count": 1
+    }
+  ],
+  "/drugs/silodosin/": [
+    {
+      "url": "/news/silodosin/",
+      "title": "Silodosin News",
+      "count": 1
+    },
+    {
+      "url": "/news/ambras-type-hypertrichosis-universalis-congenita/",
+      "title": "werewolf syndrome (ambras type hypertrichosis universalis congenita) News",
+      "count": 1
+    }
+  ],
+  "/drugs/solriamfetol/": [
+    {
+      "url": "/news/solriamfetol/",
+      "title": "Solriamfetol News",
+      "count": 9
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "ADHD (attention deficit-hyperactivity disorder) News",
+      "count": 9
+    }
+  ],
+  "/drugs/tadalafil/": [
+    {
+      "url": "/news/tadalafil/",
+      "title": "Tadalafil News",
+      "count": 1
+    },
+    {
+      "url": "/news/ambras-type-hypertrichosis-universalis-congenita/",
+      "title": "werewolf syndrome (ambras type hypertrichosis universalis congenita) News",
+      "count": 1
+    }
+  ],
+  "/drugs/tamsulosin/": [
+    {
+      "url": "/news/tamsulosin/",
+      "title": "Tamsulosin News",
+      "count": 1
+    },
+    {
+      "url": "/news/ambras-type-hypertrichosis-universalis-congenita/",
+      "title": "werewolf syndrome (ambras type hypertrichosis universalis congenita) News",
+      "count": 1
+    }
+  ],
+  "/drugs/telmisartan/": [
+    {
+      "url": "/news/telmisartan/",
+      "title": "Telmisartan News",
+      "count": 1
+    },
+    {
+      "url": "/news/intracerebral-hemorrhage/",
+      "title": "brain bleed (intracerebral hemorrhage) News",
+      "count": 1
+    }
+  ],
+  "/drugs/teprotumumab/": [
+    {
+      "url": "/news/teprotumumab/",
+      "title": "Teprotumumab News",
+      "count": 3
+    },
+    {
+      "url": "/news/eye-disease/",
+      "title": "eye conditions (eye disease) News",
+      "count": 3
+    }
+  ],
+  "/drugs/terazosin/": [
+    {
+      "url": "/news/terazosin/",
+      "title": "Terazosin News",
+      "count": 1
+    },
+    {
+      "url": "/news/ambras-type-hypertrichosis-universalis-congenita/",
+      "title": "werewolf syndrome (ambras type hypertrichosis universalis congenita) News",
+      "count": 1
+    }
+  ],
+  "/drugs/terconazole/": [
+    {
+      "url": "/news/terconazole/",
+      "title": "Terconazole News",
+      "count": 1
+    },
+    {
+      "url": "/news/vulvar-neoplasm/",
+      "title": "vulvar cancer (vulvar neoplasm) News",
+      "count": 1
+    }
+  ],
+  "/drugs/tolvaptan/": [
+    {
+      "url": "/news/tolvaptan/",
+      "title": "Tolvaptan News",
+      "count": 1
+    },
+    {
+      "url": "/news/ambras-type-hypertrichosis-universalis-congenita/",
+      "title": "werewolf syndrome (ambras type hypertrichosis universalis congenita) News",
+      "count": 1
+    }
+  ],
+  "/drugs/treprostinil/": [
+    {
+      "url": "/news/treprostinil/",
+      "title": "Treprostinil News",
+      "count": 1
+    },
+    {
+      "url": "/news/ambras-type-hypertrichosis-universalis-congenita/",
+      "title": "werewolf syndrome (ambras type hypertrichosis universalis congenita) News",
+      "count": 1
+    }
+  ],
+  "/drugs/tretinoin/": [
+    {
+      "url": "/news/tretinoin/",
+      "title": "Tretinoin News",
+      "count": 1
+    },
+    {
+      "url": "/news/leukemia/",
+      "title": "leukemia News",
+      "count": 1
+    }
+  ],
+  "/drugs/trihexyphenidyl/": [
+    {
+      "url": "/news/trihexyphenidyl/",
+      "title": "Trihexyphenidyl News",
+      "count": 9
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "ADHD (attention deficit-hyperactivity disorder) News",
+      "count": 9
+    }
+  ],
+  "/drugs/triptorelin/": [
+    {
+      "url": "/news/triptorelin/",
+      "title": "Triptorelin News",
+      "count": 1
+    },
+    {
+      "url": "/news/ambras-type-hypertrichosis-universalis-congenita/",
+      "title": "werewolf syndrome (ambras type hypertrichosis universalis congenita) News",
+      "count": 1
+    }
+  ],
+  "/drugs/venetoclax/": [
+    {
+      "url": "/news/venetoclax/",
+      "title": "Venetoclax News",
+      "count": 1
+    },
+    {
+      "url": "/news/leukemia/",
+      "title": "leukemia News",
+      "count": 1
+    }
+  ],
+  "/drugs/warfarin/": [
+    {
+      "url": "/news/warfarin/",
+      "title": "Warfarin News",
+      "count": 1
+    },
+    {
+      "url": "/news/venous-thromboembolism/",
+      "title": "pulmonary embolism (venous thromboembolism) News",
+      "count": 1
+    }
+  ]
+}
