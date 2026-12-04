@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Budesonide. 10 predicted indications."
 permalink: /news/budesonide/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # Budesonide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about Budesonide?">
-<strong>Budesonide</strong> currently has <strong>1 news articles</strong>, with 10 predicted indications.
+<strong>Budesonide</strong> currently has <strong>3 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Budesonide with the latest h
 <p><a href="{{ '/drugs/budesonide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (3)
+
+### [What should inflammatory bowel disease (IBD) research focus on next? Have your say - Crohn's & Colitis UK](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOSzNJaHdlWXBmdWpiZm1BbmtkT0FPZ3FheDlUWTgxcUdSWG0ybzdBelhPRlNCalBzUWFvNnRvS19jSVVHeGk1VnVWRlJyTGdkZWtreEZ4RkV0ZUpBUmpET18yMXVpVDlUdXktSE1VQlROR3V0dkhUZElaeWlTZVhveW1OOU55b3FkN29hRDlmdEhWMWhONjg4dmZDUEtHNEZ6dGpDQ2VsV3RCQlZBd0N4UHBlY1NsYVlCX3RrVi1lUVZ5Szh3cC1nTnpzenV5aTZG?oc=5)
+
+2026-12-04 <span class="news-indication-tag">inflammatory bowel disease</span>
+
+<span class="news-basis">Link: “inflammatory bowel disease” → original (approved) indication</span>
+
+Source: [Crohn's & Colitis UK](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOSzNJaHdlWXBmdWpiZm1BbmtkT0FPZ3FheDlUWTgxcUdSWG0ybzdBelhPRlNCalBzUWFvNnRvS19jSVVHeGk1VnVWRlJyTGdkZWtreEZ4RkV0ZUpBUmpET18yMXVpVDlUdXktSE1VQlROR3V0dkhUZElaeWlTZVhveW1OOU55b3FkN29hRDlmdEhWMWhONjg4dmZDUEtHNEZ6dGpDQ2VsV3RCQlZBd0N4UHBlY1NsYVlCX3RrVi1lUVZ5Szh3cC1nTnpzenV5aTZG?oc=5)
+
+---
 
 ### [People’s Pharmacy: Reader says coconut oil helped deal with wart, skin tags - The Spokesman](https://news.google.com/rss/articles/CBMingFBVV95cUxQckNSZkVudG1VcUVOWFFwN1JBQnJOc0RMSmFTWEdSa05ya2pBazNsTEtkS2pYOG54WC14Tkc5cktkZ2N5VkxxOHc4cGRZNHlndHZxbmgzbVF3dlFFR0l6N1JGYWRxb2s3bFJzR2hSajA3c3NXOWlwSDJQTWM1d1JzR18wZlJUNWJpSy1IV2ptQ1hOUFRiUjdMOUZJLUw1Zw?oc=5)
 
@@ -51,6 +61,16 @@ This page combines the AI-predicted indications for Budesonide with the latest h
 <span class="news-basis">Link: “skin tags” → predicted indication “fibroepithelial polyp” (L5)</span>
 
 Source: [The Spokesman-Review](https://news.google.com/rss/articles/CBMingFBVV95cUxQckNSZkVudG1VcUVOWFFwN1JBQnJOc0RMSmFTWEdSa05ya2pBazNsTEtkS2pYOG54WC14Tkc5cktkZ2N5VkxxOHc4cGRZNHlndHZxbmgzbVF3dlFFR0l6N1JGYWRxb2s3bFJzR2hSajA3c3NXOWlwSDJQTWM1d1JzR18wZlJUNWJpSy1IV2ptQ1hOUFRiUjdMOUZJLUw1Zw?oc=5)
+
+---
+
+### [The Crohn's Disease Treatment Market is projected to grow at a compound annual growth rate of 7.8% by 2030. - EIN Presswire](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQcUM4LXdJSGxkVDhJRkVjRmhBaFVtRGY0MTFzaTdnaEZwcE9UMVFaQmNqRjdlazFrQjRaaW1tZlZuOFJtNzRsTWhkWVZ3dHFncF9GamVudGFfazJKVUNLd0ltU3pDRU9VeWFfQ256dXAtamVneS14cHNEYU5BTzBialBpb1p2QTlldWplT2o3UkUyWGotNTVQVHZWZ2Z4NFRnNldkSFdLOGdkaFlyS1ZTbkdzRTZiOGNhQUNnZzNvNWRFb0dValUtVVFjSDdTekZBOGFWOTFsMERETUZLeEI5RlFUbXNydlU?oc=5)
+
+2026-12-02 <span class="news-indication-tag">Crohn's</span>
+
+<span class="news-basis">Link: “Crohn's” → original (approved) indication</span>
+
+Source: [EIN Presswire](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQcUM4LXdJSGxkVDhJRkVjRmhBaFVtRGY0MTFzaTdnaEZwcE9UMVFaQmNqRjdlazFrQjRaaW1tZlZuOFJtNzRsTWhkWVZ3dHFncF9GamVudGFfazJKVUNLd0ltU3pDRU9VeWFfQ256dXAtamVneS14cHNEYU5BTzBialBpb1p2QTlldWplT2o3UkUyWGotNTVQVHZWZ2Z4NFRnNldkSFdLOGdkaFlyS1ZTbkdzRTZiOGNhQUNnZzNvNWRFb0dValUtVVFjSDdTekZBOGFWOTFsMERETUZLeEI5RlFUbXNydlU?oc=5)
 
 ---
 

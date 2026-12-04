@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ramipril. 9 predicted indications."
 permalink: /news/ramipril/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # Ramipril News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about Ramipril?">
-<strong>Ramipril</strong> currently has <strong>1 news articles</strong>, with 9 predicted indications.
+<strong>Ramipril</strong> currently has <strong>2 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -28,7 +28,7 @@ This page combines the AI-predicted indications for Ramipril with the latest hea
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (9)</strong>:<ul>
 <li>pulmonary hypertension with unclear multifactorial mechanism</li>
-<li>pulmonary hypertension owing to lung disease and/or hypoxia</li>
+<li class="indication-matched">pulmonary hypertension owing to lung disease and/or hypoxia<span class="indication-tag">📰 PH-ILD</span></li>
 <li>malignant hypertensive renal disease</li>
 <li>Braddock syndrome</li>
 <li>brain stem infarction</li>
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Ramipril with the latest hea
 <p><a href="{{ '/drugs/ramipril/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [IRLA: Q1 2027 BOS data will guide pivotal planning, while PH-ILD development advances on PVR results](https://news.google.com/rss/articles/CBMikwJBVV95cUxPb1Z0dWxuY1EzcHF0dllFU3FnWmhzWm5fWTl5YXZVcmdSNTNVYi02TWRodXFqenN6eTNEVF9tSWM0NjVVNUk2MC1HTFFTVkYzN2pnYlVJN1V4bEpLM1hTQXhhRnVVM2pOb1ZhVzFkUTZnLXdtaWRZcTFudmZFNFdkUHNfaWY3ZmdLdEhWRW40ZVVXektvWVNzOHF5VktJcXlnQWxCX1I4LWU0NkNBSkRjYjB6U01uUVctUDlCYmdaYllxckNtSXpxZ1RFWExobU4tQWNmSkJ5bzlYSzVOeUttSmo2R3FySDhWaXhFTW1oVUREVDNKejBRM1Y3Zy1Id2VjdUFEQVcwSVBjelAyM1dydko3OA?oc=5)
+
+2026-11-30 <span class="news-indication-tag">PH-ILD</span>
+
+<span class="news-basis">Link: “PH-ILD” → predicted indication “pulmonary hypertension owing to lung disease and/or hypoxia” (L5)</span>
+
+Source: [TradingView](https://news.google.com/rss/articles/CBMikwJBVV95cUxPb1Z0dWxuY1EzcHF0dllFU3FnWmhzWm5fWTl5YXZVcmdSNTNVYi02TWRodXFqenN6eTNEVF9tSWM0NjVVNUk2MC1HTFFTVkYzN2pnYlVJN1V4bEpLM1hTQXhhRnVVM2pOb1ZhVzFkUTZnLXdtaWRZcTFudmZFNFdkUHNfaWY3ZmdLdEhWRW40ZVVXektvWVNzOHF5VktJcXlnQWxCX1I4LWU0NkNBSkRjYjB6U01uUVctUDlCYmdaYllxckNtSXpxZ1RFWExobU4tQWNmSkJ5bzlYSzVOeUttSmo2R3FySDhWaXhFTW1oVUREVDNKejBRM1Y3Zy1Id2VjdUFEQVcwSVBjelAyM1dydko3OA?oc=5)
+
+---
 
 ### [Daily Compression Stocking Duration Linked to Reduced Clot Risk After Brain Bleed](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNGNfRzZQQ0ZfR0JzdEdKa1BYV0N5RUVwUFMxRkxTWk5lVXhIcEFtdTM1VlRLUFdqVURsS0E1QzduWWlCaHRCb0h6dW9iTGUtSlY3OE1MTDQ3a1ZKc1ZpcVlsSmxIbmRYOXNvRERLdy1YTld5b1k4NlkxeGtMa2RxX0pCT0RyUjN0ZjBZRVBRdGpkVFlLR3lHRVA2cE5hbXZvMEtYY3JzLWtoZw?oc=5)
 

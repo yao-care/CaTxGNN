@@ -1,0 +1,129 @@
+---
+layout: default
+title: "lymphoma News"
+parent: Health News
+nav_exclude: true
+description: "Health news about lymphoma. 11 articles, 5 related drugs."
+permalink: /news/lymphoma/
+last_modified_at: 2026-12-04
+---
+
+# lymphoma News
+
+[← Back to News Overview]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="What news is there about lymphoma?">
+<strong>lymphoma</strong> currently has <strong>11 news articles</strong> and 5 related drugs.
+</p>
+
+<div class="key-takeaway">
+This page brings together the latest health news about “lymphoma” and lists the drugs in the CaTxGNN database whose predicted indications include this disease.
+</div>
+
+<div class="related-drugs-card">
+<strong>Drugs whose approved use mentions this disease</strong>
+<p>The approved-use text of the following drugs mentions this disease. This is an existing use, not a prediction:</p>
+<ul>
+<li><a href="{{ '/drugs/dacarbazine/' | relative_url }}">Dacarbazine</a></li>
+<li><a href="{{ '/drugs/procarbazine/' | relative_url }}">Procarbazine</a></li>
+<li><a href="{{ '/drugs/temsirolimus/' | relative_url }}">Temsirolimus</a></li>
+<li><a href="{{ '/drugs/zanubrutinib/' | relative_url }}">Zanubrutinib</a></li>
+</ul>
+</div>
+
+## Related News (11)
+
+### [OncLive Weekly News Quiz (12/4/2026): Did You Miss Crucial CNS Lymphoma, Endometrial, Uveal Melanoma, and Lung Cancer Updates?](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOZGdfbE1yZmJhaF9fY1ZlemlCV1BPbC1OTmlsWEU2eUZkNWZZNEd2eENsQXJ0dkNVREtsNWd6bHJKNjkxU0FTLV9GdkQwWnZMNXlYWmxDUVFGR1A5R3JBOTBtb1FCXzM1aXlGemtzelNDWUt3TXN3N3VKNTJtT0twNDZEMHZyQVRTWFFnNjlnQWh5VHROV3dOWnBMbzVvV0lfaTRxNVdqRjdzTXQ4eVAxNGR0WXNjVllPeXBhTzVBT3RCMjlyR3U2ZDc2eElJamVkS0ljeXlPZkxuQmVaNFppNUp3?oc=5)
+
+2026-12-04
+
+Source: [OncLive](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOZGdfbE1yZmJhaF9fY1ZlemlCV1BPbC1OTmlsWEU2eUZkNWZZNEd2eENsQXJ0dkNVREtsNWd6bHJKNjkxU0FTLV9GdkQwWnZMNXlYWmxDUVFGR1A5R3JBOTBtb1FCXzM1aXlGemtzelNDWUt3TXN3N3VKNTJtT0twNDZEMHZyQVRTWFFnNjlnQWh5VHROV3dOWnBMbzVvV0lfaTRxNVdqRjdzTXQ4eVAxNGR0WXNjVllPeXBhTzVBT3RCMjlyR3U2ZDc2eElJamVkS0ljeXlPZkxuQmVaNFppNUp3?oc=5)
+
+---
+
+### [Two-Hour Total-Body PET Scans Improve Lymphoma Lesion Visibility in Prospective Study](https://news.google.com/rss/articles/CBMirwFBVV95cUxPUEJtVmVJT3JxNi1FZlAxSmFuczl4bE9MYkJMenBUNnN3NEJuUXNtcW1ORGo2bC1YakVsbUZra1k0OHpXblFvTTc0TmNzVWRrZF96clJrdjBuNXdrWndjZFdWMTVmX2JtVVJLMVNGYm5JblNvUWluQVlMLXFBcXQwNUNzWklueE96UkdxNFNEY1dUSkVJQkoxaTMydy1RWFVSYXk4NXBmWks4T2dxZVFN?oc=5)
+
+2026-12-04
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirwFBVV95cUxPUEJtVmVJT3JxNi1FZlAxSmFuczl4bE9MYkJMenBUNnN3NEJuUXNtcW1ORGo2bC1YakVsbUZra1k0OHpXblFvTTc0TmNzVWRrZF96clJrdjBuNXdrWndjZFdWMTVmX2JtVVJLMVNGYm5JblNvUWluQVlMLXFBcXQwNUNzWklueE96UkdxNFNEY1dUSkVJQkoxaTMydy1RWFVSYXk4NXBmWks4T2dxZVFN?oc=5)
+
+---
+
+### [FDA hands Ono first US approval of lymphoma drug - FirstWord Pharma](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1sN2RrMVh5Q3oxb2w0b2hzeTZjQ1BnYjE2SHZTcm5Oak1RdnFwMUJ2Y1lGTHJvbk1fUVhQUlktRnBPcUo2cW5NZFJDWFhoSnhlclhz?oc=5)
+
+2026-12-03
+
+Source: [FirstWord Pharma](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1sN2RrMVh5Q3oxb2w0b2hzeTZjQ1BnYjE2SHZTcm5Oak1RdnFwMUJ2Y1lGTHJvbk1fUVhQUlktRnBPcUo2cW5NZFJDWFhoSnhlclhz?oc=5)
+
+---
+
+### [Off-the-Shelf CAR T-Cell Therapy Advances in Early Lymphoma Testing](https://news.google.com/rss/articles/CBMimAFBVV95cUxQbFFrS1NZRTJ3MEZVRnliU0o1cG92dEtRbjBSMV96T2s4TllVQVFYMzludjdVd1MyQXM2Nk1INTdDaGpzQjlSU2JhT3BCMlVfbHc1SUpGN3dHbmE2ZXFKeXNqTC1LMzJYYTJLVWVOd2ZmVVg0YzV2YzlVZzZ5dVk3OHpaZ0JKUjBDRkdkWEI5Qm5FSFBOei04Zg?oc=5)
+
+2026-12-03
+
+Source: [AJMC](https://news.google.com/rss/articles/CBMimAFBVV95cUxQbFFrS1NZRTJ3MEZVRnliU0o1cG92dEtRbjBSMV96T2s4TllVQVFYMzludjdVd1MyQXM2Nk1INTdDaGpzQjlSU2JhT3BCMlVfbHc1SUpGN3dHbmE2ZXFKeXNqTC1LMzJYYTJLVWVOd2ZmVVg0YzV2YzlVZzZ5dVk3OHpaZ0JKUjBDRkdkWEI5Qm5FSFBOei04Zg?oc=5)
+
+---
+
+### [Dana-Farber Research Supports FDA Approval of Tirabrutinib for CNS Lymphoma - Mirage News](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOc1JOOEt0VVpJeVBrYzBFWDhxbkRGbU9nQjQtSUt6S3d0ajFCNGQ0RG5JVHh3c3ZtUGEzczRiTXhpcko4UGFVTktKV3hHQ0RsNjVibDMyMlk3NzVSSWJ0ZUNUYlRzUzZmY05ucjZnc01nX0pkNlVZYTBRTDlFU25sQ2dOdG1yWW9a?oc=5)
+
+2026-12-03
+
+Source: [Mirage News](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOc1JOOEt0VVpJeVBrYzBFWDhxbkRGbU9nQjQtSUt6S3d0ajFCNGQ0RG5JVHh3c3ZtUGEzczRiTXhpcko4UGFVTktKV3hHQ0RsNjVibDMyMlk3NzVSSWJ0ZUNUYlRzUzZmY05ucjZnc01nX0pkNlVZYTBRTDlFU25sQ2dOdG1yWW9a?oc=5)
+
+---
+
+### [FDA approves Velexbru, first drug for relapsed primary CNS lymphoma](https://news.google.com/rss/articles/CBMikAFBVV95cUxNNW1RWjJwOHhyeGwwR0ZoN3ZkdzdMN0ZOSUhaVmFIZEVJNGNyZVhJVFpHd0UwajVIX3NhMV96MlNiZTNJSmdLMjdxMjRvNkpyY1p1WWNwa2JrU2szdWNTNE9tcUJqc0RVM2tJdFNnb3llRWozWlk2dWxQOGZvTUhhdjQ5ZzZVQzN4OXpnUWFENnA?oc=5)
+
+2026-12-03
+
+Source: [MLQ.ai](https://news.google.com/rss/articles/CBMikAFBVV95cUxNNW1RWjJwOHhyeGwwR0ZoN3ZkdzdMN0ZOSUhaVmFIZEVJNGNyZVhJVFpHd0UwajVIX3NhMV96MlNiZTNJSmdLMjdxMjRvNkpyY1p1WWNwa2JrU2szdWNTNE9tcUJqc0RVM2tJdFNnb3llRWozWlk2dWxQOGZvTUhhdjQ5ZzZVQzN4OXpnUWFENnA?oc=5)
+
+---
+
+### [FDA Approves First Therapy for Primary CNS Lymphoma - Oncology News Central](https://news.google.com/rss/articles/CBMinwFBVV95cUxQRVlkSHhOaHRQMWFkMnJ4MUFUeUJqRUhzR2tJNGdDT05aNlk3aE1CY0VLUXh6VEpPWEhGTVFLN0tISUlCR0xCVktVd3k2Mlg0Y1FBVmFkeTRraFJiSmZfTEZUYmV0Snp2R0xna1NLeEhHSmxINHF5R1lrR2luTUVfLUFlck5PYm5CNjJwUDUya1J5MHBFaEFhLVNJS3drNU0?oc=5)
+
+2026-12-03
+
+Source: [Oncology News Central](https://news.google.com/rss/articles/CBMinwFBVV95cUxQRVlkSHhOaHRQMWFkMnJ4MUFUeUJqRUhzR2tJNGdDT05aNlk3aE1CY0VLUXh6VEpPWEhGTVFLN0tISUlCR0xCVktVd3k2Mlg0Y1FBVmFkeTRraFJiSmZfTEZUYmV0Snp2R0xna1NLeEhHSmxINHF5R1lrR2luTUVfLUFlck5PYm5CNjJwUDUya1J5MHBFaEFhLVNJS3drNU0?oc=5)
+
+---
+
+### [US regulators clear Velexbru (tirabrutinib) for rare CNS lymphoma](https://news.google.com/rss/articles/CBMijAFBVV95cUxOb3lfb0V1REwyTFZlbzFUWW0zQmtCWXJOSDdUOHRqVUlYV1pMblJ5Rjl6RVhaVnNvOE9RZDlvVGl5SWd5Y19NZFZYRXVLUk1pcjU5V2RiTHNYZnZVQ3JEQW5rVTdfTW1nRTZoQW1WTmNPOFZXOEdLbnZfRlRVbHp5Ql9JOWphcy1aLWhYeA?oc=5)
+
+2026-12-03
+
+Source: [MLQ.ai](https://news.google.com/rss/articles/CBMijAFBVV95cUxOb3lfb0V1REwyTFZlbzFUWW0zQmtCWXJOSDdUOHRqVUlYV1pMblJ5Rjl6RVhaVnNvOE9RZDlvVGl5SWd5Y19NZFZYRXVLUk1pcjU5V2RiTHNYZnZVQ3JEQW5rVTdfTW1nRTZoQW1WTmNPOFZXOEdLbnZfRlRVbHp5Ql9JOWphcy1aLWhYeA?oc=5)
+
+---
+
+### [Deciphera takeover delivers lymphoma approval for Ono](https://news.google.com/rss/articles/CBMihgFBVV95cUxQTHVBbGpVeFNFbDhNVTMzaklWNHJIUEJheVgxODJhZzl2ek9xLTdxcEZxTHAzLURTaU9aWFRCd3dwX3ZLNC1nVjI2RUtvaERhR3JBamdDT0E5MERhVDhVaERTNmVMS0c4a3M2VUJ2MFlZcUNRckh3aEF4Z2JEdDR3c0tQLUw5UQ?oc=5)
+
+2026-12-03
+
+Source: [pharmaphorum](https://news.google.com/rss/articles/CBMihgFBVV95cUxQTHVBbGpVeFNFbDhNVTMzaklWNHJIUEJheVgxODJhZzl2ek9xLTdxcEZxTHAzLURTaU9aWFRCd3dwX3ZLNC1nVjI2RUtvaERhR3JBamdDT0E5MERhVDhVaERTNmVMS0c4a3M2VUJ2MFlZcUNRckh3aEF4Z2JEdDR3c0tQLUw5UQ?oc=5)
+
+---
+
+### [Growth of the Burkitt Lymphoma Therapeutics Market Fueled by Increasing Industry Demand Through 2030](https://news.google.com/rss/articles/CBMimAFBVV95cUxNOVR6dEpidnZ5aWVHQUxnTmx2cy1rc0t3MVJ4YnMzTXNvdTdnY1JJUGJjU003V2ZRdXd3eGRHTlZtLXRabUxGQTlSU3NaeHdnQW9VMmpJTHVPNEtxbXU0SUdYeDBpSTdnTG9kTmN5bUxMSFlNcy05ZVYxd1V5NUY3VWh6bm1nT3FMUW9sMldzZ2ZUV00wbFJFYw?oc=5)
+
+2026-12-02
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxNOVR6dEpidnZ5aWVHQUxnTmx2cy1rc0t3MVJ4YnMzTXNvdTdnY1JJUGJjU003V2ZRdXd3eGRHTlZtLXRabUxGQTlSU3NaeHdnQW9VMmpJTHVPNEtxbXU0SUdYeDBpSTdnTG9kTmN5bUxMSFlNcy05ZVYxd1V5NUY3VWh6bm1nT3FMUW9sMldzZ2ZUV00wbFJFYw?oc=5)
+
+---
+
+### [‘It feels like a second chance’: Delta Goodrem on surviving Hodgkin's lymphoma – and the 7 symptoms to know - Yahoo Life UK](https://news.google.com/rss/articles/CBMigAFBVV95cUxOekZTZDc1RllrY1NHQjZmVWV3Nk54WkJhOFV3ZkEtTXB3Vk5nVUdpQ3puTTF0bFhYSTFmQ1Y2bmFYVEJLOWNrekRYOFRMdC1oV29xeGx0X3lGVHRuR3phQU5CZ0VuS2QyMnZNYkdYVllFRzJFVEJWd0VVNTR1Rm04Vg?oc=5)
+
+2026-11-30
+
+Source: [Yahoo Life UK](https://news.google.com/rss/articles/CBMigAFBVV95cUxOekZTZDc1RllrY1NHQjZmVWV3Nk54WkJhOFV3ZkEtTXB3Vk5nVUdpQ3puTTF0bFhYSTFmQ1Y2bmFYVEJLOWNrekRYOFRMdC1oV29xeGx0X3lGVHRuR3phQU5CZ0VuS2QyMnZNYkdYVllFRzJFVEJWd0VVNTR1Rm04Vg?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Disclaimer</strong>: The news on this page is collected automatically and is for research reference only; it does not constitute medical advice.
+</div>

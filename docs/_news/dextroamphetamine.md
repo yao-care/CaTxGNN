@@ -1,16 +1,178 @@
 ---
-layout: id_redirect
-permalink: /news/dextroamphetamine/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Dextroamphetamine News"
+parent: Health News
 nav_exclude: true
+description: "Health news related to Dextroamphetamine. 7 predicted indications."
+permalink: /news/dextroamphetamine/
+last_modified_at: 2026-12-04
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/dextroamphetamine/">
-<meta http-equiv="refresh" content="0; url=/drugs/dextroamphetamine/">
-<script>location="/drugs/dextroamphetamine/"</script>
-<a href="/drugs/dextroamphetamine/">/drugs/dextroamphetamine/</a>
-</html>
+
+# Dextroamphetamine News
+
+[← Back to News Overview]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="What news is there about Dextroamphetamine?">
+<strong>Dextroamphetamine</strong> currently has <strong>9 news articles</strong>, with 7 predicted indications.
+</p>
+
+<div class="key-takeaway">
+This page combines the AI-predicted indications for Dextroamphetamine with the latest health news. Indications highlighted in orange have recent news coverage.
+</div>
+
+<div class="drug-info-card">
+<strong>Drug Information</strong>
+<ul>
+<li><strong>Evidence level</strong>: L5</li>
+<li><strong>Predicted indications (7)</strong>:<ul>
+<li>faciodigitogenital syndrome</li>
+<li>specific developmental disorder</li>
+<li>chondromyxoid fibroma</li>
+<li>multiple system atrophy</li>
+<li>variably protease-sensitive prionopathy</li>
+<li class="indication-matched">postural orthostatic tachycardia syndrome<span class="indication-tag">📰 POTS</span></li>
+<li>trichotillomania</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/dextroamphetamine/' | relative_url }}">View full drug report →</a></p>
+</div>
+
+## Related News (9)
+
+### [EURO 2028 qualifying — Group stage draw pots announced; Spain, France in Pot 1](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQZ1FXM0s3ZmVhNU5Tc1JFcldLTnJNRlhIWmdScXlUZnF3dmdIekZxTWxlY3FnWmtXSjRCakdhUXJVWTlaVFdtc19sUVFrRHBibFJ4NDRVdTBLdU8tNm1mZS04QmVzdS1kZURSWXNkdGI0TnBrMHJqODhNWEZVSTl5SXRFS1VRUWliMjZqUklnTXU0SDliUkwxWExQNlRETjhXN3RmZS1uM3hWNDZaRUEwOHR3cDRSNWZpNWtsbEkzX3JQanFZU19WeXRyWGRxbFlpa05PUTlGdTM1YTJhQVBmNw?oc=5)
+
+2026-12-04 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
+
+Source: [Sportstar](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQZ1FXM0s3ZmVhNU5Tc1JFcldLTnJNRlhIWmdScXlUZnF3dmdIekZxTWxlY3FnWmtXSjRCakdhUXJVWTlaVFdtc19sUVFrRHBibFJ4NDRVdTBLdU8tNm1mZS04QmVzdS1kZURSWXNkdGI0TnBrMHJqODhNWEZVSTl5SXRFS1VRUWliMjZqUklnTXU0SDliUkwxWExQNlRETjhXN3RmZS1uM3hWNDZaRUEwOHR3cDRSNWZpNWtsbEkzX3JQanFZU19WeXRyWGRxbFlpa05PUTlGdTM1YTJhQVBmNw?oc=5)
+
+---
+
+### [North Omaha Pottery Tour brings patrons to pots for over two decades - Omaha Reader](https://news.google.com/rss/articles/CBMipAFBVV95cUxQakZudnY0ZHNuallmcEFzV2hFOURKRHZqSEh5OWt4YksyM0xOWVhUS2I2UHRfeElPMFNULXlOMzRMU3VHMWloVm5ZRlh2ZE5MaTdReEFZZXEzVW0tanQ5NGlIdWsxUWM1UFBpMkhSbk4wMk5KS21wT2hIdEVNUm5JRnhXYU0xUUxQWXhaZUZaS1ZNeWFMaHpOajJiZ3hYbXJqbUxpbg?oc=5)
+
+2026-12-04 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
+
+Source: [Omaha Reader](https://news.google.com/rss/articles/CBMipAFBVV95cUxQakZudnY0ZHNuallmcEFzV2hFOURKRHZqSEh5OWt4YksyM0xOWVhUS2I2UHRfeElPMFNULXlOMzRMU3VHMWloVm5ZRlh2ZE5MaTdReEFZZXEzVW0tanQ5NGlIdWsxUWM1UFBpMkhSbk4wMk5KS21wT2hIdEVNUm5JRnhXYU0xUUxQWXhaZUZaS1ZNeWFMaHpOajJiZ3hYbXJqbUxpbg?oc=5)
+
+---
+
+### [When is Euro 2028 qualifying draw and how does it work? Pots, permutations and how to watch - London Evening Standard](https://news.google.com/rss/articles/CBMivAFBVV95cUxONWw2TGFza3FMNmZsMTlQcC12REl2UkZ3UGNSbnUxZ0xXR01BZUczeUZMajVacTlPTWtMOG43alVaUVhJWTJTNUFDc0dPUVd1aTM5amk0NnRTVUZBTEhyd3BsT1Q1OVctX2VBZXQ3bHdoekhfQ29XVndtZWVUSWpSdG9SbU52Yi1jQWg1QUwxeVM0Z2dSSzV4SUxGWjdBLTJlcXZzTTdvM1d5eWh6Sy1UdWZ3RXFsYURZM3RyMw?oc=5)
+
+2026-12-04 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
+
+Source: [London Evening Standard](https://news.google.com/rss/articles/CBMivAFBVV95cUxONWw2TGFza3FMNmZsMTlQcC12REl2UkZ3UGNSbnUxZ0xXR01BZUczeUZMajVacTlPTWtMOG43alVaUVhJWTJTNUFDc0dPUVd1aTM5amk0NnRTVUZBTEhyd3BsT1Q1OVctX2VBZXQ3bHdoekhfQ29XVndtZWVUSWpSdG9SbU52Yi1jQWg1QUwxeVM0Z2dSSzV4SUxGWjdBLTJlcXZzTTdvM1d5eWh6Sy1UdWZ3RXFsYURZM3RyMw?oc=5)
+
+---
+
+### [Pensions industry urged to rethink how savers turn pension pots into retirement income - IFA Magazine](https://news.google.com/rss/articles/CBMia0FVX3lxTE1MdjFoNHFxS2lwQnlJcFRZc3dnTkEyTGl3NDd5UTZ2UlNUUVpjRVhrUE51WlRnUVl0dzJJbFdBYXh1Xzg3dmh5NEhBUmZYNXZFa0tUdXA4U0RRMzYxTVRlZHlUN3NQVnVUVlQ0?oc=5)
+
+2026-12-04 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
+
+Source: [IFA Magazine](https://news.google.com/rss/articles/CBMia0FVX3lxTE1MdjFoNHFxS2lwQnlJcFRZc3dnTkEyTGl3NDd5UTZ2UlNUUVpjRVhrUE51WlRnUVl0dzJJbFdBYXh1Xzg3dmh5NEhBUmZYNXZFa0tUdXA4U0RRMzYxTVRlZHlUN3NQVnVUVlQ0?oc=5)
+
+---
+
+### [Bondi Beach glows with 5,000 handmade clay pots one year after terror attack](https://news.google.com/rss/articles/CBMijAFBVV95cUxQb2pmRE8zU09BNUFQTzJsWXpwdGNuQ0Z1ZGdVdHlnQ1RfWEhFQkRNbWY3STMwVUV4WUsyX0tYbkY2NGZQMzlnQU1xNlZBcTNQT2VJTkQyUll3a0FPd1pXODRzRVVCVlBrckJUQ2lIXzNmcEE1U3pTS3ktM05sQ3piZm91RlFLTy0yUkdCbA?oc=5)
+
+2026-12-04 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
+
+Source: [9Now](https://news.google.com/rss/articles/CBMijAFBVV95cUxQb2pmRE8zU09BNUFQTzJsWXpwdGNuQ0Z1ZGdVdHlnQ1RfWEhFQkRNbWY3STMwVUV4WUsyX0tYbkY2NGZQMzlnQU1xNlZBcTNQT2VJTkQyUll3a0FPd1pXODRzRVVCVlBrckJUQ2lIXzNmcEE1U3pTS3ktM05sQ3piZm91RlFLTy0yUkdCbA?oc=5)
+
+---
+
+### [When is the Euro 2028 qualifying draw? Date, start time, pots and how to watch - Paddy Power News](https://news.google.com/rss/articles/CBMitAFBVV95cUxNbnducGZyOEVZVmtSTTg1YW1ER09SdUE4bXdxaFJpMTNWQXBTNlllQTJlc0lhNW50bUcyZ2d6d1I2MmVZeHpGS3pMLWZCY2xyV1ZPN3F3c3hZUWc4QjRyREhSSWpTQjVhV0NqalpBUFh6UHkxM21XOXdoRDRMX05BWHlMUEg1TFcxMTljTnBsQkVIOE5XOW9DVmdjTnZXRk4yMVE0Z1puRkFyQ0dKNHBWTDIyTG0?oc=5)
+
+2026-12-04 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
+
+Source: [Paddy Power News](https://news.google.com/rss/articles/CBMitAFBVV95cUxNbnducGZyOEVZVmtSTTg1YW1ER09SdUE4bXdxaFJpMTNWQXBTNlllQTJlc0lhNW50bUcyZ2d6d1I2MmVZeHpGS3pMLWZCY2xyV1ZPN3F3c3hZUWc4QjRyREhSSWpTQjVhV0NqalpBUFh6UHkxM21XOXdoRDRMX05BWHlMUEg1TFcxMTljTnBsQkVIOE5XOW9DVmdjTnZXRk4yMVE0Z1puRkFyQ0dKNHBWTDIyTG0?oc=5)
+
+---
+
+### [Stars' Mikko Rantanen: Pots goal in loss - CBS Sports](https://news.google.com/rss/articles/CBMijgFBVV95cUxPV040eUV2aWh2NWU0WllPMDdFZlhveE8tak50Q3pyWjJoZHVrZGcxOGQ1eWFCYUQ1eHExYjZnSVBNbFhEbHJrQWZOVkpENmd3OVdqdklKSUFOVFFqT3I1M0tQRXBBRTRab21LQTJCUDZLcnA0ZnlFbXZMU0ltNXBNYXJ4NFdrYnh5WUFzYmxR?oc=5)
+
+2026-12-04 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
+
+Source: [CBS Sports](https://news.google.com/rss/articles/CBMijgFBVV95cUxPV040eUV2aWh2NWU0WllPMDdFZlhveE8tak50Q3pyWjJoZHVrZGcxOGQ1eWFCYUQ1eHExYjZnSVBNbFhEbHJrQWZOVkpENmd3OVdqdklKSUFOVFFqT3I1M0tQRXBBRTRab21LQTJCUDZLcnA0ZnlFbXZMU0ltNXBNYXJ4NFdrYnh5WUFzYmxR?oc=5)
+
+---
+
+### [Mikko Rantanen News: Pots goal in loss](https://news.google.com/rss/articles/CBMijwFBVV95cUxOaUExS2NmcFVRbml0SjgxTEVxRzFKXzQzZ0wwXzFuQy0xTEUzendjU2w4ck5KaW95S1c2UjZVbllnTjdwdXpPY0JmQmxobGhsT2dISHM4N1dHWUV6QTJKOXA2T29VcFpiM3Y0aFNvSi1HbG5yaTNpaDZaN2lLTE5QR044NU96RDNDRkxzVU04WQ?oc=5)
+
+2026-12-04 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
+
+Source: [RotoWire](https://news.google.com/rss/articles/CBMijwFBVV95cUxOaUExS2NmcFVRbml0SjgxTEVxRzFKXzQzZ0wwXzFuQy0xTEUzendjU2w4ck5KaW95S1c2UjZVbllnTjdwdXpPY0JmQmxobGhsT2dISHM4N1dHWUV6QTJKOXA2T29VcFpiM3Y0aFNvSi1HbG5yaTNpaDZaN2lLTE5QR044NU96RDNDRkxzVU04WQ?oc=5)
+
+---
+
+### [UEFA Euro 2028 qualifying draw: When is it, how to watch, full pots and new format explained](https://news.google.com/rss/articles/CBMijgFBVV95cUxNQ1lWeGttc2I2M0xjWVpOSlFCT2xWVzAwWUNLaDhCejR5WUFYb3J0THJXMWNxZnlrR1NhRFQwZ0JCRUxHLXJjalBTRHhyNFB2ZjhmcG01TGxfemtiaWlPOVk5MzlYWHNsdnBuMVBzdTZKdU9KT29sbF9GeHlUZkNBb0NISkNfbnBReDZ6T3lR?oc=5)
+
+2026-12-04 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
+
+Source: [football360.com.au](https://news.google.com/rss/articles/CBMijgFBVV95cUxNQ1lWeGttc2I2M0xjWVpOSlFCT2xWVzAwWUNLaDhCejR5WUFYb3J0THJXMWNxZnlrR1NhRFQwZ0JCRUxHLXJjalBTRHhyNFB2ZjhmcG01TGxfemtiaWlPOVk5MzlYWHNsdnBuMVBzdTZKdU9KT29sbF9GeHlUZkNBb0NISkNfbnBReDZ6T3lR?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Disclaimer</strong>: The news on this page is collected automatically and is for research reference only; it does not constitute medical advice.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

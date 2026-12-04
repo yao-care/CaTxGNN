@@ -1,4 +1,16 @@
 {
+  "/drugs/abacavir/": [
+    {
+      "url": "/news/abacavir/",
+      "title": "Abacavir News",
+      "count": 7
+    },
+    {
+      "url": "/news/hiv-infection/",
+      "title": "AIDS (HIV infection) News",
+      "count": 7
+    }
+  ],
   "/drugs/acarbose/": [
     {
       "url": "/news/acarbose/",
@@ -9,6 +21,18 @@
       "url": "/news/diabetes-mellitus/",
       "title": "diabetes (diabetes mellitus) News",
       "count": 1
+    }
+  ],
+  "/drugs/acetazolamide/": [
+    {
+      "url": "/news/acetazolamide/",
+      "title": "Acetazolamide News",
+      "count": 2
+    },
+    {
+      "url": "/news/glycogen-storage-disease-due-to-acid-maltase-deficiency-late-onset/",
+      "title": "Pompe disease (glycogen storage disease due to acid maltase deficiency, late-onset) News",
+      "count": 2
     }
   ],
   "/drugs/acyclovir/": [
@@ -37,6 +61,18 @@
       "count": 1
     }
   ],
+  "/drugs/alectinib/": [
+    {
+      "url": "/news/alectinib/",
+      "title": "Alectinib News",
+      "count": 1
+    },
+    {
+      "url": "/news/lung-cancer/",
+      "title": "lung cancer News",
+      "count": 1
+    }
+  ],
   "/drugs/alfuzosin/": [
     {
       "url": "/news/alfuzosin/",
@@ -49,10 +85,51 @@
       "count": 1
     }
   ],
+  "/drugs/allopurinol/": [
+    {
+      "url": "/news/allopurinol/",
+      "title": "Allopurinol News",
+      "count": 6
+    },
+    {
+      "url": "/news/immune-mediated-necrotizing-myopathy/",
+      "title": "IMNM (immune-mediated necrotizing myopathy) News",
+      "count": 6
+    }
+  ],
+  "/drugs/amiloride/": [
+    {
+      "url": "/news/amiloride/",
+      "title": "Amiloride News",
+      "count": 1
+    },
+    {
+      "url": "/news/pulmonary-hypertension-owing-to-lung-disease-andor-hypoxia/",
+      "title": "PH-ILD (pulmonary hypertension owing to lung disease and/or hypoxia) News",
+      "count": 1
+    }
+  ],
+  "/drugs/amiodarone/": [
+    {
+      "url": "/news/amiodarone/",
+      "title": "Amiodarone News",
+      "count": 1
+    },
+    {
+      "url": "/news/gout/",
+      "title": "gout News",
+      "count": 1
+    }
+  ],
   "/drugs/amlodipine/": [
     {
       "url": "/news/amlodipine/",
       "title": "Amlodipine News",
+      "count": 2
+    },
+    {
+      "url": "/news/pulmonary-hypertension-owing-to-lung-disease-andor-hypoxia/",
+      "title": "PH-ILD (pulmonary hypertension owing to lung disease and/or hypoxia) News",
       "count": 1
     },
     {
@@ -61,15 +138,104 @@
       "count": 1
     }
   ],
+  "/drugs/amoxicillin/": [
+    {
+      "url": "/news/amoxicillin/",
+      "title": "Amoxicillin News",
+      "count": 1
+    },
+    {
+      "url": "/news/monoclonal-gammopathy/",
+      "title": "monoclonal gammopathy News",
+      "count": 1
+    }
+  ],
   "/drugs/aprepitant/": [
     {
       "url": "/news/aprepitant/",
       "title": "Aprepitant News",
-      "count": 1
+      "count": 3
+    },
+    {
+      "url": "/news/leprosy/",
+      "title": "leprosy News",
+      "count": 2
     },
     {
       "url": "/news/ambras-type-hypertrichosis-universalis-congenita/",
       "title": "werewolf syndrome (ambras type hypertrichosis universalis congenita) News",
+      "count": 1
+    }
+  ],
+  "/drugs/articaine/": [
+    {
+      "url": "/news/articaine/",
+      "title": "Articaine News",
+      "count": 1
+    },
+    {
+      "url": "/news/gout/",
+      "title": "gout News",
+      "count": 1
+    }
+  ],
+  "/drugs/atazanavir/": [
+    {
+      "url": "/news/atazanavir/",
+      "title": "Atazanavir News",
+      "count": 7
+    },
+    {
+      "url": "/news/hiv-infection/",
+      "title": "AIDS (HIV infection) News",
+      "count": 7
+    }
+  ],
+  "/drugs/atenolol/": [
+    {
+      "url": "/news/atenolol/",
+      "title": "Atenolol News",
+      "count": 1
+    },
+    {
+      "url": "/news/pulmonary-hypertension-owing-to-lung-disease-andor-hypoxia/",
+      "title": "PH-ILD (pulmonary hypertension owing to lung disease and/or hypoxia) News",
+      "count": 1
+    }
+  ],
+  "/drugs/avelumab/": [
+    {
+      "url": "/news/avelumab/",
+      "title": "Avelumab News",
+      "count": 1
+    },
+    {
+      "url": "/news/human-herpesvirus-8-related-tumor/",
+      "title": "Kaposi sarcoma (human herpesvirus 8-related tumor) News",
+      "count": 1
+    }
+  ],
+  "/drugs/azithromycin/": [
+    {
+      "url": "/news/azithromycin/",
+      "title": "Azithromycin News",
+      "count": 1
+    },
+    {
+      "url": "/news/monoclonal-gammopathy/",
+      "title": "monoclonal gammopathy News",
+      "count": 1
+    }
+  ],
+  "/drugs/aztreonam/": [
+    {
+      "url": "/news/aztreonam/",
+      "title": "Aztreonam News",
+      "count": 1
+    },
+    {
+      "url": "/news/monoclonal-gammopathy/",
+      "title": "monoclonal gammopathy News",
       "count": 1
     }
   ],
@@ -83,6 +249,30 @@
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "ADHD (attention deficit-hyperactivity disorder) News",
       "count": 9
+    }
+  ],
+  "/drugs/benazepril/": [
+    {
+      "url": "/news/benazepril/",
+      "title": "Benazepril News",
+      "count": 1
+    },
+    {
+      "url": "/news/pulmonary-hypertension-owing-to-lung-disease-andor-hypoxia/",
+      "title": "PH-ILD (pulmonary hypertension owing to lung disease and/or hypoxia) News",
+      "count": 1
+    }
+  ],
+  "/drugs/bendamustine/": [
+    {
+      "url": "/news/bendamustine/",
+      "title": "Bendamustine News",
+      "count": 1
+    },
+    {
+      "url": "/news/hodgkins-lymphoma/",
+      "title": "Hodgkin's lymphoma (hodgkins lymphoma) News",
+      "count": 1
     }
   ],
   "/drugs/benzatropine/": [
@@ -101,12 +291,29 @@
     {
       "url": "/news/bicalutamide/",
       "title": "Bicalutamide News",
-      "count": 1
+      "count": 3
+    },
+    {
+      "url": "/news/leprosy/",
+      "title": "leprosy News",
+      "count": 2
     },
     {
       "url": "/news/ambras-type-hypertrichosis-universalis-congenita/",
       "title": "werewolf syndrome (ambras type hypertrichosis universalis congenita) News",
       "count": 1
+    }
+  ],
+  "/drugs/bictegravir/": [
+    {
+      "url": "/news/bictegravir/",
+      "title": "Bictegravir News",
+      "count": 7
+    },
+    {
+      "url": "/news/hiv-infection/",
+      "title": "AIDS (HIV infection) News",
+      "count": 7
     }
   ],
   "/drugs/bimatoprost/": [
@@ -118,6 +325,30 @@
     {
       "url": "/news/ambras-type-hypertrichosis-universalis-congenita/",
       "title": "werewolf syndrome (ambras type hypertrichosis universalis congenita) News",
+      "count": 1
+    }
+  ],
+  "/drugs/bisoprolol/": [
+    {
+      "url": "/news/bisoprolol/",
+      "title": "Bisoprolol News",
+      "count": 1
+    },
+    {
+      "url": "/news/pulmonary-hypertension-owing-to-lung-disease-andor-hypoxia/",
+      "title": "PH-ILD (pulmonary hypertension owing to lung disease and/or hypoxia) News",
+      "count": 1
+    }
+  ],
+  "/drugs/bosentan/": [
+    {
+      "url": "/news/bosentan/",
+      "title": "Bosentan News",
+      "count": 1
+    },
+    {
+      "url": "/news/gout/",
+      "title": "gout News",
       "count": 1
     }
   ],
@@ -154,7 +385,12 @@
     {
       "url": "/news/budesonide/",
       "title": "Budesonide News",
-      "count": 1
+      "count": 3
+    },
+    {
+      "url": "/news/inflammatory-bowel-disease/",
+      "title": "Crohn's (inflammatory bowel disease) News",
+      "count": 2
     },
     {
       "url": "/news/fibroepithelial-polyp/",
@@ -198,6 +434,90 @@
       "count": 1
     }
   ],
+  "/drugs/canakinumab/": [
+    {
+      "url": "/news/canakinumab/",
+      "title": "Canakinumab News",
+      "count": 1
+    },
+    {
+      "url": "/news/gout/",
+      "title": "gout News",
+      "count": 1
+    }
+  ],
+  "/drugs/capecitabine/": [
+    {
+      "url": "/news/capecitabine/",
+      "title": "Capecitabine News",
+      "count": 1
+    },
+    {
+      "url": "/news/gastric-adenocarcinoma-and-proximal-polyposis-of-the-stomach/",
+      "title": "GAPPS (gastric adenocarcinoma and proximal polyposis of the stomach) News",
+      "count": 1
+    }
+  ],
+  "/drugs/captopril/": [
+    {
+      "url": "/news/captopril/",
+      "title": "Captopril News",
+      "count": 1
+    },
+    {
+      "url": "/news/pulmonary-hypertension-owing-to-lung-disease-andor-hypoxia/",
+      "title": "PH-ILD (pulmonary hypertension owing to lung disease and/or hypoxia) News",
+      "count": 1
+    }
+  ],
+  "/drugs/carfilzomib/": [
+    {
+      "url": "/news/carfilzomib/",
+      "title": "Carfilzomib News",
+      "count": 1
+    },
+    {
+      "url": "/news/melanoma/",
+      "title": "melanoma News",
+      "count": 1
+    }
+  ],
+  "/drugs/carvedilol/": [
+    {
+      "url": "/news/carvedilol/",
+      "title": "Carvedilol News",
+      "count": 1
+    },
+    {
+      "url": "/news/pulmonary-hypertension-owing-to-lung-disease-andor-hypoxia/",
+      "title": "PH-ILD (pulmonary hypertension owing to lung disease and/or hypoxia) News",
+      "count": 1
+    }
+  ],
+  "/drugs/cefuroxime/": [
+    {
+      "url": "/news/cefuroxime/",
+      "title": "Cefuroxime News",
+      "count": 1
+    },
+    {
+      "url": "/news/monoclonal-gammopathy/",
+      "title": "monoclonal gammopathy News",
+      "count": 1
+    }
+  ],
+  "/drugs/ceritinib/": [
+    {
+      "url": "/news/ceritinib/",
+      "title": "Ceritinib News",
+      "count": 1
+    },
+    {
+      "url": "/news/lung-cancer/",
+      "title": "lung cancer News",
+      "count": 1
+    }
+  ],
   "/drugs/cetrorelix/": [
     {
       "url": "/news/cetrorelix/",
@@ -226,11 +546,52 @@
     {
       "url": "/news/chlorthalidone/",
       "title": "Chlorthalidone News",
+      "count": 2
+    },
+    {
+      "url": "/news/pulmonary-hypertension-owing-to-lung-disease-andor-hypoxia/",
+      "title": "PH-ILD (pulmonary hypertension owing to lung disease and/or hypoxia) News",
       "count": 1
     },
     {
       "url": "/news/heart-failure/",
       "title": "heart failure News",
+      "count": 1
+    }
+  ],
+  "/drugs/cilastatin/": [
+    {
+      "url": "/news/cilastatin/",
+      "title": "Cilastatin News",
+      "count": 4
+    },
+    {
+      "url": "/news/staphylococcus-aureus-infection/",
+      "title": "MRSA (staphylococcus aureus infection) News",
+      "count": 3
+    }
+  ],
+  "/drugs/cilazapril/": [
+    {
+      "url": "/news/cilazapril/",
+      "title": "Cilazapril News",
+      "count": 1
+    },
+    {
+      "url": "/news/pulmonary-hypertension-owing-to-lung-disease-andor-hypoxia/",
+      "title": "PH-ILD (pulmonary hypertension owing to lung disease and/or hypoxia) News",
+      "count": 1
+    }
+  ],
+  "/drugs/ciprofloxacin/": [
+    {
+      "url": "/news/ciprofloxacin/",
+      "title": "Ciprofloxacin News",
+      "count": 1
+    },
+    {
+      "url": "/news/monoclonal-gammopathy/",
+      "title": "monoclonal gammopathy News",
       "count": 1
     }
   ],
@@ -287,6 +648,66 @@
       "count": 1
     }
   ],
+  "/drugs/cobicistat/": [
+    {
+      "url": "/news/cobicistat/",
+      "title": "Cobicistat News",
+      "count": 7
+    },
+    {
+      "url": "/news/hiv-infection/",
+      "title": "AIDS (HIV infection) News",
+      "count": 7
+    }
+  ],
+  "/drugs/cobimetinib/": [
+    {
+      "url": "/news/cobimetinib/",
+      "title": "Cobimetinib News",
+      "count": 1
+    },
+    {
+      "url": "/news/melanoma/",
+      "title": "melanoma News",
+      "count": 1
+    }
+  ],
+  "/drugs/colchicine/": [
+    {
+      "url": "/news/colchicine/",
+      "title": "Colchicine News",
+      "count": 1
+    },
+    {
+      "url": "/news/gout/",
+      "title": "gout News",
+      "count": 1
+    }
+  ],
+  "/drugs/crizotinib/": [
+    {
+      "url": "/news/crizotinib/",
+      "title": "Crizotinib News",
+      "count": 1
+    },
+    {
+      "url": "/news/lung-cancer/",
+      "title": "lung cancer News",
+      "count": 1
+    }
+  ],
+  "/drugs/cysteamine/": [
+    {
+      "url": "/news/cysteamine/",
+      "title": "Cysteamine News",
+      "count": 1
+    },
+    {
+      "url": "/news/gaucher-disease/",
+      "title": "Gaucher's disease (gaucher disease) News",
+      "count": 1
+    }
+  ],
   "/drugs/cytarabine/": [
     {
       "url": "/news/cytarabine/",
@@ -296,6 +717,40 @@
     {
       "url": "/news/leukemia/",
       "title": "leukemia News",
+      "count": 1
+    }
+  ],
+  "/drugs/dacarbazine/": [
+    {
+      "url": "/news/dacarbazine/",
+      "title": "Dacarbazine News",
+      "count": 11
+    },
+    {
+      "url": "/news/lymphoma/",
+      "title": "lymphoma News",
+      "count": 11
+    },
+    {
+      "url": "/news/melanoma/",
+      "title": "melanoma News",
+      "count": 1
+    },
+    {
+      "url": "/news/hodgkins-lymphoma/",
+      "title": "Hodgkin's lymphoma (hodgkins lymphoma) News",
+      "count": 1
+    }
+  ],
+  "/drugs/dalbavancin/": [
+    {
+      "url": "/news/dalbavancin/",
+      "title": "Dalbavancin News",
+      "count": 1
+    },
+    {
+      "url": "/news/infectious-mononucleosis/",
+      "title": "kissing disease (infectious mononucleosis) News",
       "count": 1
     }
   ],
@@ -311,6 +766,18 @@
       "count": 1
     }
   ],
+  "/drugs/daptomycin/": [
+    {
+      "url": "/news/daptomycin/",
+      "title": "Daptomycin News",
+      "count": 1
+    },
+    {
+      "url": "/news/gout/",
+      "title": "gout News",
+      "count": 1
+    }
+  ],
   "/drugs/dasatinib/": [
     {
       "url": "/news/dasatinib/",
@@ -320,6 +787,18 @@
     {
       "url": "/news/leukemia/",
       "title": "leukemia News",
+      "count": 1
+    }
+  ],
+  "/drugs/daunorubicin/": [
+    {
+      "url": "/news/daunorubicin/",
+      "title": "Daunorubicin News",
+      "count": 1
+    },
+    {
+      "url": "/news/hodgkins-lymphoma/",
+      "title": "Hodgkin's lymphoma (hodgkins lymphoma) News",
       "count": 1
     }
   ],
@@ -359,6 +838,30 @@
       "count": 1
     }
   ],
+  "/drugs/desvenlafaxine/": [
+    {
+      "url": "/news/desvenlafaxine/",
+      "title": "Desvenlafaxine News",
+      "count": 1
+    },
+    {
+      "url": "/news/depression/",
+      "title": "depression News",
+      "count": 1
+    }
+  ],
+  "/drugs/dextroamphetamine/": [
+    {
+      "url": "/news/dextroamphetamine/",
+      "title": "Dextroamphetamine News",
+      "count": 9
+    },
+    {
+      "url": "/news/postural-orthostatic-tachycardia-syndrome/",
+      "title": "POTS (postural orthostatic tachycardia syndrome) News",
+      "count": 9
+    }
+  ],
   "/drugs/diazepam/": [
     {
       "url": "/news/diazepam/",
@@ -383,6 +886,18 @@
       "count": 1
     }
   ],
+  "/drugs/dienogest/": [
+    {
+      "url": "/news/dienogest/",
+      "title": "Dienogest News",
+      "count": 1
+    },
+    {
+      "url": "/news/hypogonadotropic-hypogonadism-with-or-without-anosmia/",
+      "title": "Kallmann syndrome (hypogonadotropic hypogonadism with or without anosmia) News",
+      "count": 1
+    }
+  ],
   "/drugs/disopyramide/": [
     {
       "url": "/news/disopyramide/",
@@ -393,6 +908,30 @@
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "ADHD (attention deficit-hyperactivity disorder) News",
       "count": 9
+    }
+  ],
+  "/drugs/dolutegravir/": [
+    {
+      "url": "/news/dolutegravir/",
+      "title": "Dolutegravir News",
+      "count": 7
+    },
+    {
+      "url": "/news/hiv-infection/",
+      "title": "AIDS (HIV infection) News",
+      "count": 7
+    }
+  ],
+  "/drugs/doravirine/": [
+    {
+      "url": "/news/doravirine/",
+      "title": "Doravirine News",
+      "count": 7
+    },
+    {
+      "url": "/news/hiv-infection/",
+      "title": "AIDS (HIV infection) News",
+      "count": 7
     }
   ],
   "/drugs/dutasteride/": [
@@ -407,6 +946,42 @@
       "count": 1
     }
   ],
+  "/drugs/efavirenz/": [
+    {
+      "url": "/news/efavirenz/",
+      "title": "Efavirenz News",
+      "count": 7
+    },
+    {
+      "url": "/news/hiv-infection/",
+      "title": "AIDS (HIV infection) News",
+      "count": 7
+    }
+  ],
+  "/drugs/elvitegravir/": [
+    {
+      "url": "/news/elvitegravir/",
+      "title": "Elvitegravir News",
+      "count": 7
+    },
+    {
+      "url": "/news/hiv-infection/",
+      "title": "AIDS (HIV infection) News",
+      "count": 7
+    }
+  ],
+  "/drugs/emtricitabine/": [
+    {
+      "url": "/news/emtricitabine/",
+      "title": "Emtricitabine News",
+      "count": 7
+    },
+    {
+      "url": "/news/hiv-infection/",
+      "title": "AIDS (HIV infection) News",
+      "count": 7
+    }
+  ],
   "/drugs/epinephrine/": [
     {
       "url": "/news/epinephrine/",
@@ -419,15 +994,56 @@
       "count": 1
     }
   ],
+  "/drugs/eplerenone/": [
+    {
+      "url": "/news/eplerenone/",
+      "title": "Eplerenone News",
+      "count": 1
+    },
+    {
+      "url": "/news/pulmonary-hypertension-owing-to-lung-disease-andor-hypoxia/",
+      "title": "PH-ILD (pulmonary hypertension owing to lung disease and/or hypoxia) News",
+      "count": 1
+    }
+  ],
   "/drugs/ergometrine/": [
     {
       "url": "/news/ergometrine/",
       "title": "Ergometrine News",
-      "count": 1
+      "count": 3
+    },
+    {
+      "url": "/news/leprosy/",
+      "title": "leprosy News",
+      "count": 2
     },
     {
       "url": "/news/ambras-type-hypertrichosis-universalis-congenita/",
       "title": "werewolf syndrome (ambras type hypertrichosis universalis congenita) News",
+      "count": 1
+    }
+  ],
+  "/drugs/etravirine/": [
+    {
+      "url": "/news/etravirine/",
+      "title": "Etravirine News",
+      "count": 7
+    },
+    {
+      "url": "/news/hiv-infection/",
+      "title": "AIDS (HIV infection) News",
+      "count": 7
+    }
+  ],
+  "/drugs/felodipine/": [
+    {
+      "url": "/news/felodipine/",
+      "title": "Felodipine News",
+      "count": 1
+    },
+    {
+      "url": "/news/pulmonary-hypertension-owing-to-lung-disease-andor-hypoxia/",
+      "title": "PH-ILD (pulmonary hypertension owing to lung disease and/or hypoxia) News",
       "count": 1
     }
   ],
@@ -455,16 +1071,47 @@
       "count": 3
     }
   ],
+  "/drugs/fosaprepitant/": [
+    {
+      "url": "/news/fosaprepitant/",
+      "title": "Fosaprepitant News",
+      "count": 2
+    },
+    {
+      "url": "/news/leprosy/",
+      "title": "leprosy News",
+      "count": 2
+    }
+  ],
+  "/drugs/fosinopril/": [
+    {
+      "url": "/news/fosinopril/",
+      "title": "Fosinopril News",
+      "count": 1
+    },
+    {
+      "url": "/news/pulmonary-hypertension-owing-to-lung-disease-andor-hypoxia/",
+      "title": "PH-ILD (pulmonary hypertension owing to lung disease and/or hypoxia) News",
+      "count": 1
+    }
+  ],
+  "/drugs/fulvestrant/": [
+    {
+      "url": "/news/fulvestrant/",
+      "title": "Fulvestrant News",
+      "count": 1
+    }
+  ],
   "/drugs/galantamine/": [
     {
       "url": "/news/galantamine/",
       "title": "Galantamine News",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/alzheimer-disease/",
-      "title": "Alzheimer's (Alzheimer disease) News",
-      "count": 1
+      "title": "dementia (Alzheimer disease) News",
+      "count": 2
     }
   ],
   "/drugs/ganirelix/": [
@@ -491,6 +1138,18 @@
       "count": 1
     }
   ],
+  "/drugs/glecaprevir/": [
+    {
+      "url": "/news/glecaprevir/",
+      "title": "Glecaprevir News",
+      "count": 1
+    },
+    {
+      "url": "/news/hepatitis/",
+      "title": "hepatitis News",
+      "count": 1
+    }
+  ],
   "/drugs/heparin/": [
     {
       "url": "/news/heparin/",
@@ -500,6 +1159,37 @@
     {
       "url": "/news/venous-thromboembolism/",
       "title": "pulmonary embolism (venous thromboembolism) News",
+      "count": 1
+    }
+  ],
+  "/drugs/icatibant/": [
+    {
+      "url": "/news/icatibant/",
+      "title": "Icatibant News",
+      "count": 6
+    },
+    {
+      "url": "/news/immune-mediated-necrotizing-myopathy/",
+      "title": "IMNM (immune-mediated necrotizing myopathy) News",
+      "count": 6
+    }
+  ],
+  "/drugs/idelalisib/": [
+    {
+      "url": "/news/idelalisib/",
+      "title": "Idelalisib News",
+      "count": 1
+    },
+    {
+      "url": "/news/hodgkins-lymphoma/",
+      "title": "Hodgkin's lymphoma (hodgkins lymphoma) News",
+      "count": 1
+    }
+  ],
+  "/drugs/imipenem/": [
+    {
+      "url": "/news/imipenem/",
+      "title": "Imipenem News",
       "count": 1
     }
   ],
@@ -522,13 +1212,25 @@
       "count": 2
     },
     {
-      "url": "/news/ambras-type-hypertrichosis-universalis-congenita/",
-      "title": "werewolf syndrome (ambras type hypertrichosis universalis congenita) News",
+      "url": "/news/anaphylaxis/",
+      "title": "anaphylaxis News",
       "count": 1
     },
     {
-      "url": "/news/anaphylaxis/",
-      "title": "anaphylaxis News",
+      "url": "/news/ambras-type-hypertrichosis-universalis-congenita/",
+      "title": "werewolf syndrome (ambras type hypertrichosis universalis congenita) News",
+      "count": 1
+    }
+  ],
+  "/drugs/ipilimumab/": [
+    {
+      "url": "/news/ipilimumab/",
+      "title": "Ipilimumab News",
+      "count": 1
+    },
+    {
+      "url": "/news/melanoma/",
+      "title": "melanoma News",
       "count": 1
     }
   ],
@@ -541,6 +1243,18 @@
     {
       "url": "/news/anaphylaxis/",
       "title": "anaphylaxis News",
+      "count": 1
+    }
+  ],
+  "/drugs/irbesartan/": [
+    {
+      "url": "/news/irbesartan/",
+      "title": "Irbesartan News",
+      "count": 1
+    },
+    {
+      "url": "/news/pulmonary-hypertension-owing-to-lung-disease-andor-hypoxia/",
+      "title": "PH-ILD (pulmonary hypertension owing to lung disease and/or hypoxia) News",
       "count": 1
     }
   ],
@@ -580,6 +1294,47 @@
       "count": 1
     }
   ],
+  "/drugs/labetalol/": [
+    {
+      "url": "/news/labetalol/",
+      "title": "Labetalol News",
+      "count": 1
+    },
+    {
+      "url": "/news/pulmonary-hypertension-owing-to-lung-disease-andor-hypoxia/",
+      "title": "PH-ILD (pulmonary hypertension owing to lung disease and/or hypoxia) News",
+      "count": 1
+    }
+  ],
+  "/drugs/lamivudine/": [
+    {
+      "url": "/news/lamivudine/",
+      "title": "Lamivudine News",
+      "count": 8
+    },
+    {
+      "url": "/news/hiv-infection/",
+      "title": "AIDS (HIV infection) News",
+      "count": 7
+    },
+    {
+      "url": "/news/hepatitis/",
+      "title": "hepatitis News",
+      "count": 1
+    }
+  ],
+  "/drugs/lanadelumab/": [
+    {
+      "url": "/news/lanadelumab/",
+      "title": "Lanadelumab News",
+      "count": 6
+    },
+    {
+      "url": "/news/immune-mediated-necrotizing-myopathy/",
+      "title": "IMNM (immune-mediated necrotizing myopathy) News",
+      "count": 6
+    }
+  ],
   "/drugs/lanreotide/": [
     {
       "url": "/news/lanreotide/",
@@ -590,6 +1345,138 @@
       "url": "/news/ambras-type-hypertrichosis-universalis-congenita/",
       "title": "werewolf syndrome (ambras type hypertrichosis universalis congenita) News",
       "count": 1
+    }
+  ],
+  "/drugs/lapatinib/": [
+    {
+      "url": "/news/lapatinib/",
+      "title": "Lapatinib News",
+      "count": 18
+    },
+    {
+      "url": "/news/breast-cancer/",
+      "title": "breast cancer News",
+      "count": 18
+    }
+  ],
+  "/drugs/ledipasvir/": [
+    {
+      "url": "/news/ledipasvir/",
+      "title": "Ledipasvir News",
+      "count": 1
+    },
+    {
+      "url": "/news/hepatitis/",
+      "title": "hepatitis News",
+      "count": 1
+    }
+  ],
+  "/drugs/levocarnitine/": [
+    {
+      "url": "/news/levocarnitine/",
+      "title": "Levocarnitine News",
+      "count": 1
+    },
+    {
+      "url": "/news/gout/",
+      "title": "gout News",
+      "count": 1
+    }
+  ],
+  "/drugs/levofloxacin/": [
+    {
+      "url": "/news/levofloxacin/",
+      "title": "Levofloxacin News",
+      "count": 1
+    },
+    {
+      "url": "/news/monoclonal-gammopathy/",
+      "title": "monoclonal gammopathy News",
+      "count": 1
+    }
+  ],
+  "/drugs/lifitegrast/": [
+    {
+      "url": "/news/lifitegrast/",
+      "title": "Lifitegrast News",
+      "count": 1
+    },
+    {
+      "url": "/news/palmar-fibromatosis/",
+      "title": "Dupuytren's disease (palmar fibromatosis) News",
+      "count": 1
+    }
+  ],
+  "/drugs/lisinopril/": [
+    {
+      "url": "/news/lisinopril/",
+      "title": "Lisinopril News",
+      "count": 1
+    },
+    {
+      "url": "/news/pulmonary-hypertension-owing-to-lung-disease-andor-hypoxia/",
+      "title": "PH-ILD (pulmonary hypertension owing to lung disease and/or hypoxia) News",
+      "count": 1
+    }
+  ],
+  "/drugs/lopinavir/": [
+    {
+      "url": "/news/lopinavir/",
+      "title": "Lopinavir News",
+      "count": 7
+    },
+    {
+      "url": "/news/hiv-infection/",
+      "title": "AIDS (HIV infection) News",
+      "count": 7
+    }
+  ],
+  "/drugs/losartan/": [
+    {
+      "url": "/news/losartan/",
+      "title": "Losartan News",
+      "count": 1
+    },
+    {
+      "url": "/news/pulmonary-hypertension-owing-to-lung-disease-andor-hypoxia/",
+      "title": "PH-ILD (pulmonary hypertension owing to lung disease and/or hypoxia) News",
+      "count": 1
+    }
+  ],
+  "/drugs/lumacaftor/": [
+    {
+      "url": "/news/lumacaftor/",
+      "title": "Lumacaftor News",
+      "count": 2
+    },
+    {
+      "url": "/news/leprosy/",
+      "title": "leprosy News",
+      "count": 2
+    }
+  ],
+  "/drugs/mercaptopurine/": [
+    {
+      "url": "/news/mercaptopurine/",
+      "title": "Mercaptopurine News",
+      "count": 1
+    },
+    {
+      "url": "/news/hodgkins-lymphoma/",
+      "title": "Hodgkin's lymphoma (hodgkins lymphoma) News",
+      "count": 1
+    }
+  ],
+  "/drugs/mesalazine/": [
+    {
+      "url": "/news/mesalazine/",
+      "title": "Mesalazine News",
+      "count": 2
+    },
+    {
+      "url": "/news/inflammatory-bowel-disease/",
+      "title": "Crohn's (inflammatory bowel disease) News",
+      "count": 2
     }
   ],
   "/drugs/methocarbamol/": [
@@ -608,6 +1495,11 @@
     {
       "url": "/news/methotrexate/",
       "title": "Methotrexate News",
+      "count": 2
+    },
+    {
+      "url": "/news/hodgkins-lymphoma/",
+      "title": "Hodgkin's lymphoma (hodgkins lymphoma) News",
       "count": 1
     },
     {
@@ -640,6 +1532,30 @@
       "count": 9
     }
   ],
+  "/drugs/metolazone/": [
+    {
+      "url": "/news/metolazone/",
+      "title": "Metolazone News",
+      "count": 1
+    },
+    {
+      "url": "/news/pulmonary-hypertension-owing-to-lung-disease-andor-hypoxia/",
+      "title": "PH-ILD (pulmonary hypertension owing to lung disease and/or hypoxia) News",
+      "count": 1
+    }
+  ],
+  "/drugs/metoprolol/": [
+    {
+      "url": "/news/metoprolol/",
+      "title": "Metoprolol News",
+      "count": 1
+    },
+    {
+      "url": "/news/pulmonary-hypertension-owing-to-lung-disease-andor-hypoxia/",
+      "title": "PH-ILD (pulmonary hypertension owing to lung disease and/or hypoxia) News",
+      "count": 1
+    }
+  ],
   "/drugs/mexiletine/": [
     {
       "url": "/news/mexiletine/",
@@ -662,6 +1578,66 @@
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "ADHD (attention deficit-hyperactivity disorder) News",
       "count": 9
+    }
+  ],
+  "/drugs/miglustat/": [
+    {
+      "url": "/news/miglustat/",
+      "title": "Miglustat News",
+      "count": 1
+    },
+    {
+      "url": "/news/gaucher-disease/",
+      "title": "Gaucher's disease (gaucher disease) News",
+      "count": 1
+    }
+  ],
+  "/drugs/mitomycin/": [
+    {
+      "url": "/news/mitomycin/",
+      "title": "Mitomycin News",
+      "count": 2
+    },
+    {
+      "url": "/news/pancreatic-intraductal-papillary-mucinous-neoplasm/",
+      "title": "pancreatic cyst (pancreatic intraductal papillary-mucinous neoplasm) News",
+      "count": 2
+    }
+  ],
+  "/drugs/mogamulizumab/": [
+    {
+      "url": "/news/mogamulizumab/",
+      "title": "Mogamulizumab News",
+      "count": 1
+    },
+    {
+      "url": "/news/human-herpesvirus-8-related-tumor/",
+      "title": "Kaposi sarcoma (human herpesvirus 8-related tumor) News",
+      "count": 1
+    }
+  ],
+  "/drugs/moxifloxacin/": [
+    {
+      "url": "/news/moxifloxacin/",
+      "title": "Moxifloxacin News",
+      "count": 1
+    },
+    {
+      "url": "/news/monoclonal-gammopathy/",
+      "title": "monoclonal gammopathy News",
+      "count": 1
+    }
+  ],
+  "/drugs/nadolol/": [
+    {
+      "url": "/news/nadolol/",
+      "title": "Nadolol News",
+      "count": 1
+    },
+    {
+      "url": "/news/pulmonary-hypertension-owing-to-lung-disease-andor-hypoxia/",
+      "title": "PH-ILD (pulmonary hypertension owing to lung disease and/or hypoxia) News",
+      "count": 1
     }
   ],
   "/drugs/nafarelin/": [
@@ -688,6 +1664,18 @@
       "count": 1
     }
   ],
+  "/drugs/nebivolol/": [
+    {
+      "url": "/news/nebivolol/",
+      "title": "Nebivolol News",
+      "count": 1
+    },
+    {
+      "url": "/news/pulmonary-hypertension-owing-to-lung-disease-andor-hypoxia/",
+      "title": "PH-ILD (pulmonary hypertension owing to lung disease and/or hypoxia) News",
+      "count": 1
+    }
+  ],
   "/drugs/nepafenac/": [
     {
       "url": "/news/nepafenac/",
@@ -698,6 +1686,18 @@
       "url": "/news/eye-disease/",
       "title": "eye conditions (eye disease) News",
       "count": 3
+    }
+  ],
+  "/drugs/nevirapine/": [
+    {
+      "url": "/news/nevirapine/",
+      "title": "Nevirapine News",
+      "count": 7
+    },
+    {
+      "url": "/news/hiv-infection/",
+      "title": "AIDS (HIV infection) News",
+      "count": 7
     }
   ],
   "/drugs/nilotinib/": [
@@ -712,6 +1712,42 @@
       "count": 1
     }
   ],
+  "/drugs/nitrazepam/": [
+    {
+      "url": "/news/nitrazepam/",
+      "title": "Nitrazepam News",
+      "count": 2
+    },
+    {
+      "url": "/news/wernicke-korsakoff-syndrome/",
+      "title": "Korsakoff syndrome (wernicke-korsakoff syndrome) News",
+      "count": 2
+    }
+  ],
+  "/drugs/nitrofurantoin/": [
+    {
+      "url": "/news/nitrofurantoin/",
+      "title": "Nitrofurantoin News",
+      "count": 1
+    },
+    {
+      "url": "/news/gout/",
+      "title": "gout News",
+      "count": 1
+    }
+  ],
+  "/drugs/norfloxacin/": [
+    {
+      "url": "/news/norfloxacin/",
+      "title": "Norfloxacin News",
+      "count": 1
+    },
+    {
+      "url": "/news/monoclonal-gammopathy/",
+      "title": "monoclonal gammopathy News",
+      "count": 1
+    }
+  ],
   "/drugs/nortriptyline/": [
     {
       "url": "/news/nortriptyline/",
@@ -722,6 +1758,18 @@
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "ADHD (attention deficit-hyperactivity disorder) News",
       "count": 9
+    }
+  ],
+  "/drugs/ofloxacin/": [
+    {
+      "url": "/news/ofloxacin/",
+      "title": "Ofloxacin News",
+      "count": 1
+    },
+    {
+      "url": "/news/monoclonal-gammopathy/",
+      "title": "monoclonal gammopathy News",
+      "count": 1
     }
   ],
   "/drugs/olanzapine/": [
@@ -757,6 +1805,66 @@
     {
       "url": "/news/venous-thromboembolism/",
       "title": "pulmonary embolism (venous thromboembolism) News",
+      "count": 1
+    }
+  ],
+  "/drugs/pegaspargase/": [
+    {
+      "url": "/news/pegaspargase/",
+      "title": "Pegaspargase News",
+      "count": 1
+    },
+    {
+      "url": "/news/hodgkins-lymphoma/",
+      "title": "Hodgkin's lymphoma (hodgkins lymphoma) News",
+      "count": 1
+    }
+  ],
+  "/drugs/pembrolizumab/": [
+    {
+      "url": "/news/pembrolizumab/",
+      "title": "Pembrolizumab News",
+      "count": 1
+    },
+    {
+      "url": "/news/lung-cancer/",
+      "title": "lung cancer News",
+      "count": 1
+    }
+  ],
+  "/drugs/perindopril/": [
+    {
+      "url": "/news/perindopril/",
+      "title": "Perindopril News",
+      "count": 1
+    },
+    {
+      "url": "/news/pulmonary-hypertension-owing-to-lung-disease-andor-hypoxia/",
+      "title": "PH-ILD (pulmonary hypertension owing to lung disease and/or hypoxia) News",
+      "count": 1
+    }
+  ],
+  "/drugs/pertuzumab/": [
+    {
+      "url": "/news/pertuzumab/",
+      "title": "Pertuzumab News",
+      "count": 3
+    },
+    {
+      "url": "/news/human-herpesvirus-8-related-tumor/",
+      "title": "Kaposi sarcoma (human herpesvirus 8-related tumor) News",
+      "count": 1
+    }
+  ],
+  "/drugs/pibrentasvir/": [
+    {
+      "url": "/news/pibrentasvir/",
+      "title": "Pibrentasvir News",
+      "count": 1
+    },
+    {
+      "url": "/news/hepatitis/",
+      "title": "hepatitis News",
       "count": 1
     }
   ],
@@ -820,10 +1928,68 @@
       "count": 1
     }
   ],
+  "/drugs/prasugrel/": [
+    {
+      "url": "/news/prasugrel/",
+      "title": "Prasugrel News",
+      "count": 2
+    },
+    {
+      "url": "/news/leprosy/",
+      "title": "leprosy News",
+      "count": 2
+    }
+  ],
+  "/drugs/procarbazine/": [
+    {
+      "url": "/news/procarbazine/",
+      "title": "Procarbazine News",
+      "count": 11
+    },
+    {
+      "url": "/news/lymphoma/",
+      "title": "lymphoma News",
+      "count": 11
+    },
+    {
+      "url": "/news/hodgkins-lymphoma/",
+      "title": "Hodgkin's lymphoma (hodgkins lymphoma) News",
+      "count": 1
+    }
+  ],
+  "/drugs/quinapril/": [
+    {
+      "url": "/news/quinapril/",
+      "title": "Quinapril News",
+      "count": 1
+    },
+    {
+      "url": "/news/pulmonary-hypertension-owing-to-lung-disease-andor-hypoxia/",
+      "title": "PH-ILD (pulmonary hypertension owing to lung disease and/or hypoxia) News",
+      "count": 1
+    }
+  ],
+  "/drugs/raltegravir/": [
+    {
+      "url": "/news/raltegravir/",
+      "title": "Raltegravir News",
+      "count": 7
+    },
+    {
+      "url": "/news/hiv-infection/",
+      "title": "AIDS (HIV infection) News",
+      "count": 7
+    }
+  ],
   "/drugs/ramipril/": [
     {
       "url": "/news/ramipril/",
       "title": "Ramipril News",
+      "count": 2
+    },
+    {
+      "url": "/news/pulmonary-hypertension-owing-to-lung-disease-andor-hypoxia/",
+      "title": "PH-ILD (pulmonary hypertension owing to lung disease and/or hypoxia) News",
       "count": 1
     },
     {
@@ -832,16 +1998,69 @@
       "count": 1
     }
   ],
+  "/drugs/rifabutin/": [
+    {
+      "url": "/news/rifabutin/",
+      "title": "Rifabutin News",
+      "count": 2
+    },
+    {
+      "url": "/news/leprosy/",
+      "title": "leprosy News",
+      "count": 2
+    }
+  ],
+  "/drugs/rilpivirine/": [
+    {
+      "url": "/news/rilpivirine/",
+      "title": "Rilpivirine News",
+      "count": 7
+    },
+    {
+      "url": "/news/hiv-infection/",
+      "title": "AIDS (HIV infection) News",
+      "count": 7
+    }
+  ],
+  "/drugs/ritonavir/": [
+    {
+      "url": "/news/ritonavir/",
+      "title": "Ritonavir News",
+      "count": 8
+    },
+    {
+      "url": "/news/hiv-infection/",
+      "title": "AIDS (HIV infection) News",
+      "count": 7
+    },
+    {
+      "url": "/news/hepatitis/",
+      "title": "hepatitis News",
+      "count": 1
+    }
+  ],
+  "/drugs/rivaroxaban/": [
+    {
+      "url": "/news/rivaroxaban/",
+      "title": "Rivaroxaban News",
+      "count": 1
+    },
+    {
+      "url": "/news/gout/",
+      "title": "gout News",
+      "count": 1
+    }
+  ],
   "/drugs/rivastigmine/": [
     {
       "url": "/news/rivastigmine/",
       "title": "Rivastigmine News",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/alzheimer-disease/",
-      "title": "Alzheimer's (Alzheimer disease) News",
-      "count": 1
+      "title": "dementia (Alzheimer disease) News",
+      "count": 2
     }
   ],
   "/drugs/ropinirole/": [
@@ -896,6 +2115,11 @@
     {
       "url": "/news/solriamfetol/",
       "title": "Solriamfetol News",
+      "count": 18
+    },
+    {
+      "url": "/news/postural-orthostatic-tachycardia-syndrome/",
+      "title": "POTS (postural orthostatic tachycardia syndrome) News",
       "count": 9
     },
     {
@@ -916,6 +2140,18 @@
       "count": 1
     }
   ],
+  "/drugs/tamoxifen/": [
+    {
+      "url": "/news/tamoxifen/",
+      "title": "Tamoxifen News",
+      "count": 18
+    },
+    {
+      "url": "/news/breast-cancer/",
+      "title": "breast cancer News",
+      "count": 18
+    }
+  ],
   "/drugs/tamsulosin/": [
     {
       "url": "/news/tamsulosin/",
@@ -932,12 +2168,29 @@
     {
       "url": "/news/telmisartan/",
       "title": "Telmisartan News",
+      "count": 2
+    },
+    {
+      "url": "/news/pulmonary-hypertension-owing-to-lung-disease-andor-hypoxia/",
+      "title": "PH-ILD (pulmonary hypertension owing to lung disease and/or hypoxia) News",
       "count": 1
     },
     {
       "url": "/news/intracerebral-hemorrhage/",
       "title": "brain bleed (intracerebral hemorrhage) News",
       "count": 1
+    }
+  ],
+  "/drugs/temsirolimus/": [
+    {
+      "url": "/news/temsirolimus/",
+      "title": "Temsirolimus News",
+      "count": 11
+    },
+    {
+      "url": "/news/lymphoma/",
+      "title": "lymphoma News",
+      "count": 11
     }
   ],
   "/drugs/teprotumumab/": [
@@ -976,6 +2229,18 @@
       "count": 1
     }
   ],
+  "/drugs/tezacaftor/": [
+    {
+      "url": "/news/tezacaftor/",
+      "title": "Tezacaftor News",
+      "count": 2
+    },
+    {
+      "url": "/news/leprosy/",
+      "title": "leprosy News",
+      "count": 2
+    }
+  ],
   "/drugs/tolvaptan/": [
     {
       "url": "/news/tolvaptan/",
@@ -985,6 +2250,30 @@
     {
       "url": "/news/ambras-type-hypertrichosis-universalis-congenita/",
       "title": "werewolf syndrome (ambras type hypertrichosis universalis congenita) News",
+      "count": 1
+    }
+  ],
+  "/drugs/trandolapril/": [
+    {
+      "url": "/news/trandolapril/",
+      "title": "Trandolapril News",
+      "count": 1
+    },
+    {
+      "url": "/news/pulmonary-hypertension-owing-to-lung-disease-andor-hypoxia/",
+      "title": "PH-ILD (pulmonary hypertension owing to lung disease and/or hypoxia) News",
+      "count": 1
+    }
+  ],
+  "/drugs/trastuzumab/": [
+    {
+      "url": "/news/trastuzumab/",
+      "title": "Trastuzumab News",
+      "count": 2
+    },
+    {
+      "url": "/news/human-herpesvirus-8-related-tumor/",
+      "title": "Kaposi sarcoma (human herpesvirus 8-related tumor) News",
       "count": 1
     }
   ],
@@ -1012,6 +2301,18 @@
       "count": 1
     }
   ],
+  "/drugs/triamterene/": [
+    {
+      "url": "/news/triamterene/",
+      "title": "Triamterene News",
+      "count": 1
+    },
+    {
+      "url": "/news/pulmonary-hypertension-owing-to-lung-disease-andor-hypoxia/",
+      "title": "PH-ILD (pulmonary hypertension owing to lung disease and/or hypoxia) News",
+      "count": 1
+    }
+  ],
   "/drugs/trihexyphenidyl/": [
     {
       "url": "/news/trihexyphenidyl/",
@@ -1036,15 +2337,104 @@
       "count": 1
     }
   ],
+  "/drugs/tyrosine/": [
+    {
+      "url": "/news/tyrosine/",
+      "title": "Tyrosine News",
+      "count": 9
+    },
+    {
+      "url": "/news/postural-orthostatic-tachycardia-syndrome/",
+      "title": "POTS (postural orthostatic tachycardia syndrome) News",
+      "count": 9
+    }
+  ],
+  "/drugs/valsartan/": [
+    {
+      "url": "/news/valsartan/",
+      "title": "Valsartan News",
+      "count": 1
+    },
+    {
+      "url": "/news/pulmonary-hypertension-owing-to-lung-disease-andor-hypoxia/",
+      "title": "PH-ILD (pulmonary hypertension owing to lung disease and/or hypoxia) News",
+      "count": 1
+    }
+  ],
+  "/drugs/vancomycin/": [
+    {
+      "url": "/news/vancomycin/",
+      "title": "Vancomycin News",
+      "count": 3
+    },
+    {
+      "url": "/news/inflammatory-bowel-disease/",
+      "title": "Crohn's (inflammatory bowel disease) News",
+      "count": 2
+    }
+  ],
+  "/drugs/velpatasvir/": [
+    {
+      "url": "/news/velpatasvir/",
+      "title": "Velpatasvir News",
+      "count": 1
+    },
+    {
+      "url": "/news/hepatitis/",
+      "title": "hepatitis News",
+      "count": 1
+    }
+  ],
   "/drugs/venetoclax/": [
     {
       "url": "/news/venetoclax/",
       "title": "Venetoclax News",
+      "count": 2
+    },
+    {
+      "url": "/news/hodgkins-lymphoma/",
+      "title": "Hodgkin's lymphoma (hodgkins lymphoma) News",
       "count": 1
     },
     {
       "url": "/news/leukemia/",
       "title": "leukemia News",
+      "count": 1
+    }
+  ],
+  "/drugs/verapamil/": [
+    {
+      "url": "/news/verapamil/",
+      "title": "Verapamil News",
+      "count": 1
+    },
+    {
+      "url": "/news/pulmonary-hypertension-owing-to-lung-disease-andor-hypoxia/",
+      "title": "PH-ILD (pulmonary hypertension owing to lung disease and/or hypoxia) News",
+      "count": 1
+    }
+  ],
+  "/drugs/vortioxetine/": [
+    {
+      "url": "/news/vortioxetine/",
+      "title": "Vortioxetine News",
+      "count": 1
+    },
+    {
+      "url": "/news/depression/",
+      "title": "depression News",
+      "count": 1
+    }
+  ],
+  "/drugs/voxilaprevir/": [
+    {
+      "url": "/news/voxilaprevir/",
+      "title": "Voxilaprevir News",
+      "count": 1
+    },
+    {
+      "url": "/news/hepatitis/",
+      "title": "hepatitis News",
       "count": 1
     }
   ],
@@ -1058,6 +2448,30 @@
       "url": "/news/venous-thromboembolism/",
       "title": "pulmonary embolism (venous thromboembolism) News",
       "count": 1
+    }
+  ],
+  "/drugs/zanubrutinib/": [
+    {
+      "url": "/news/zanubrutinib/",
+      "title": "Zanubrutinib News",
+      "count": 11
+    },
+    {
+      "url": "/news/lymphoma/",
+      "title": "lymphoma News",
+      "count": 11
+    }
+  ],
+  "/drugs/zidovudine/": [
+    {
+      "url": "/news/zidovudine/",
+      "title": "Zidovudine News",
+      "count": 7
+    },
+    {
+      "url": "/news/hiv-infection/",
+      "title": "AIDS (HIV infection) News",
+      "count": 7
     }
   ]
 }
