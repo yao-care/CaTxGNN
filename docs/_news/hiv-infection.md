@@ -3,9 +3,9 @@ layout: default
 title: "AIDS (HIV infection) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about AIDS (HIV infection). 7 articles, 18 related drugs."
+description: "Health news about AIDS (HIV infection). 8 articles, 18 related drugs."
 permalink: /news/hiv-infection/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # AIDS (HIV infection) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about AIDS (HIV infection)?">
-<strong>AIDS (HIV infection)</strong> currently has <strong>7 news articles</strong> and 18 related drugs.
+<strong>AIDS (HIV infection)</strong> currently has <strong>8 news articles</strong> and 18 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -46,7 +46,7 @@ This page brings together the latest health news about “AIDS” and lists the 
 </ul>
 </div>
 
-## Related News (7)
+## Related News (8)
 
 ### [AIDS Commission urges youth to prioritise HIV prevention and testing - Ghana News Agency](https://news.google.com/rss/articles/CBMinAFBVV95cUxNcnljWFU3bVYtNTRIbDJfQlJSazM4SnBLMjBFT1VHQlZYMmFYWk5YSWZlMjNnanE5eHN5UnFDa0FiNWUtY045ZHhERlltSnFjLTltN0dVQVVibkYtQ2RLNnp0QzdJWko4SGpvbE9LVHJxUWVyYjdlTHNxbjBiT2k5elJIQ25qVGpLcnZEcGdBYWZtT2t4U0swTUd0V2Y?oc=5)
 
@@ -69,6 +69,14 @@ Source: [Inquirer.net](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaE0x
 2026-12-03
 
 Source: [Nilepost](https://news.google.com/rss/articles/CBMimwFBVV95cUxNZUVaZHRiN0lRVGdHeHg4QVM1SG9iMTBieklmSFlFNmRYQ1c1c3RrOEtqaXNVRUhpUS1Zd2ZqaFNLZ0l4LXppS1N1aGxIY245NlNBZEpaQUw1SlZ3aHUwWENDMXg0ZV9ZN1VfOHdLYnhTQ3ZBSXNVQ0FfMjhXb3dhem9NZmNkU0RaWHNzaVFlTnUxZjZWTEh0NzQ1aw?oc=5)
+
+---
+
+### [On World AIDS Day, IAS-USA Updates HIV Treatment and Prevention Guidance](https://news.google.com/rss/articles/CBMilgFBVV95cUxNWjVIaHExVWpieWg0cHVId1UydE1hLUFsYW44Qk84LXBsWXhNWWVRUjhEU0VRUTgwY1JCUlZNdEVfVzNzXzZ6R3o5dnNCRkZoeERJUzNPc0pOclBqSXB3bVJTSHR1RmpId0MxcV85N3VBMkhJYXAyWlU1WEpTaUcxUlRoUkJ6U0hoZkFGUlg5WkdiQmlXS3c?oc=5)
+
+2026-12-02
+
+Source: [POZ](https://news.google.com/rss/articles/CBMilgFBVV95cUxNWjVIaHExVWpieWg0cHVId1UydE1hLUFsYW44Qk84LXBsWXhNWWVRUjhEU0VRUTgwY1JCUlZNdEVfVzNzXzZ6R3o5dnNCRkZoeERJUzNPc0pOclBqSXB3bVJTSHR1RmpId0MxcV85N3VBMkhJYXAyWlU1WEpTaUcxUlRoUkJ6U0hoZkFGUlg5WkdiQmlXS3c?oc=5)
 
 ---
 

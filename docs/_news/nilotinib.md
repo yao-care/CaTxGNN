@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Nilotinib. 1 predicted indications."
 permalink: /news/nilotinib/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-05
 ---
 
 # Nilotinib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about Nilotinib?">
-<strong>Nilotinib</strong> currently has <strong>1 news articles</strong>, with 1 predicted indications.
+<strong>Nilotinib</strong> currently has <strong>2 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ This page combines the AI-predicted indications for Nilotinib with the latest he
 <p><a href="{{ '/drugs/nilotinib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Darlington teen with blood cancer raises £8,000 after -5C mountain challenge - The Northern Echo](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMzZQekxjRzUtZEpNYzhwNThqV0FQVEZQbHlfSDgyOGliQVJyQ0FJNXljT1p3QVJaQWlBVnZnMXZQMlFReDkta2ZwOTNyOENkT093bTZid3E4eWt1ekhYSGZIYlRwOUZVdGhJcVlnR3E2YXpqOWpPelZtSE9aWU9CTXB1bmgyai13Uzd6eUFwaldlc2FjX3lwbDNoLUZCZXZ1NExXMEx1Wk8?oc=5)
+
+2026-11-28 <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → original (approved) indication</span>
+
+Source: [The Northern Echo](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMzZQekxjRzUtZEpNYzhwNThqV0FQVEZQbHlfSDgyOGliQVJyQ0FJNXljT1p3QVJaQWlBVnZnMXZQMlFReDkta2ZwOTNyOENkT093bTZid3E4eWt1ekhYSGZIYlRwOUZVdGhJcVlnR3E2YXpqOWpPelZtSE9aWU9CTXB1bmgyai13Uzd6eUFwaldlc2FjX3lwbDNoLUZCZXZ1NExXMEx1Wk8?oc=5)
+
+---
 
 ### [UK Mom Says Doctors Initially Dismissed Symptoms Before 2-Year-Old’s Leukemia Diagnosis](https://news.google.com/rss/articles/CBMiswFBVV95cUxPZnMxZlJFTlFrd1JyaXh3QjZWWEpDQnNZRjh2NzNkVmdxT3g0M2ZQOUdhT0RLR3REaXBjaUFTRXVnN09ic2NYOVl4UHMtY01ienlLTTdDbk5VT2tmRWRKMF9lbmt1Y19kZ3RyRkQ3REQ5RnFjX0cxb2JoYnNSU2tBMndNYWF2NjAwZEk5WG1pU29LSVNPQVdCRlEyVGZKd2VUVjFMU2xyYXgxVGZSd2cyOXYxVQ?oc=5)
 

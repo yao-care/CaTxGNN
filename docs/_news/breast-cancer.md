@@ -3,9 +3,9 @@ layout: default
 title: "breast cancer News"
 parent: Health News
 nav_exclude: true
-description: "Health news about breast cancer. 18 articles, 2 related drugs."
+description: "Health news about breast cancer. 21 articles, 2 related drugs."
 permalink: /news/breast-cancer/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # breast cancer News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about breast cancer?">
-<strong>breast cancer</strong> currently has <strong>18 news articles</strong> and 2 related drugs.
+<strong>breast cancer</strong> currently has <strong>21 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “breast cancer” and l
 </ul>
 </div>
 
-## Related News (18)
+## Related News (21)
+
+### [Fighting breast cancer — personally and in the lab - Harvard Gazette](https://news.google.com/rss/articles/CBMinAFBVV95cUxNc2hCSUtncnNpSF90aUpTNUhnZUJaSWdoclRwdmROM29DeDN1dGFJTlk1TlpuV0JHX3Y4WTJ0VGw4bGZoeFlxUUhMOFZyUHJWNV9BMUxMTW9UdVZ0VnNyVnFFUFVESnU2OTE1ajF0VjRWN3hnWVdJUko5V09BWVRwSU1XUURzVWtNSlg3bnlFTVl1NHFFRzR2M3V0SHk?oc=5)
+
+2026-12-04
+
+Source: [Harvard Gazette](https://news.google.com/rss/articles/CBMinAFBVV95cUxNc2hCSUtncnNpSF90aUpTNUhnZUJaSWdoclRwdmROM29DeDN1dGFJTlk1TlpuV0JHX3Y4WTJ0VGw4bGZoeFlxUUhMOFZyUHJWNV9BMUxMTW9UdVZ0VnNyVnFFUFVESnU2OTE1ajF0VjRWN3hnWVdJUko5V09BWVRwSU1XUURzVWtNSlg3bnlFTVl1NHFFRzR2M3V0SHk?oc=5)
+
+---
 
 ### [Experts Weigh T-DXd Use Across the HER2 Spectrum in Metastatic Breast Cancer](https://news.google.com/rss/articles/CBMisAFBVV95cUxPOW5vYVRmdUYwWnV3NVQ0Y0Q0MlREa3QzdUVHaVZhQkthdDdmSlY0bHg3WUxLX3gtX2JTU0FrSzM5LVAtMlFJRlNMZ3hBWmJBN0NubVppNnU5SDRadWlZTldKbGNUMUFhS0xpbUN5WTBOME41MUVWUHFObzhscS1YcWNIaGhSZUE1ejE0RXlPSGxBbUc0R1IwVnh3amVwRFQxbXM3ckYyS0I2ZTdOUUloeA?oc=5)
 
@@ -65,6 +73,14 @@ Source: [OncLive](https://news.google.com/rss/articles/CBMijwFBVV95cUxQN2ZDSUw1b
 
 ---
 
+### [Roswell Park Experts Report Latest Breast Cancer Discoveries at SABCS 2026 | Newswise](https://news.google.com/rss/articles/CBMixgFBVV95cUxQdVoxTGtPWkgzcXp2cVVwNjJtN1duSy1JQmlrREJkbVRTXzA0X1ZHNkNHNDBMSG1rVGlCdXZkTTJLb04wYWl3ZmJ0N0RZWXRnU0pfMXhSd1lCS25MQ3Z1amJFRUpocVQzbXo2MS1sY3B1c3RxTEdrOFRnakVrQllhclE4UlZkY1cwcVFYcUt3Z1IxNUV6TG9GRUlCeEFEa0xoSmJRWXRvME83YU1MU2dnWUIxbGQ1VE9la0M2cFhjSUZhZkpGQnfSAcYBQVVfeXFMUHVaMUxrT1pIM3F6dnFVcDYybTdXbkstSUJpa0RCZG1UU18wNF9WRzZDRzQwTEhta1RpQnV2ZE0yS29OMGFpd2ZidDdEWVl0Z1NKXzF4UndZQktuTEN2dWpiRUVKaHFUM216NjEtbGNwdXN0cUxHazhUZ2pFa0JZYXJROFJWZGNXMHFRWHFLd2dSMTVFekxvRkVJQnhBRGtMaEpiUVl0bzBPN2FNTFNnZ1lCMWxkNVRPZWtDNnBYY0lGYWZKRkJ3?oc=5)
+
+2026-12-03
+
+Source: [Newswise](https://news.google.com/rss/articles/CBMixgFBVV95cUxQdVoxTGtPWkgzcXp2cVVwNjJtN1duSy1JQmlrREJkbVRTXzA0X1ZHNkNHNDBMSG1rVGlCdXZkTTJLb04wYWl3ZmJ0N0RZWXRnU0pfMXhSd1lCS25MQ3Z1amJFRUpocVQzbXo2MS1sY3B1c3RxTEdrOFRnakVrQllhclE4UlZkY1cwcVFYcUt3Z1IxNUV6TG9GRUlCeEFEa0xoSmJRWXRvME83YU1MU2dnWUIxbGQ1VE9la0M2cFhjSUZhZkpGQnfSAcYBQVVfeXFMUHVaMUxrT1pIM3F6dnFVcDYybTdXbkstSUJpa0RCZG1UU18wNF9WRzZDRzQwTEhta1RpQnV2ZE0yS29OMGFpd2ZidDdEWVl0Z1NKXzF4UndZQktuTEN2dWpiRUVKaHFUM216NjEtbGNwdXN0cUxHazhUZ2pFa0JZYXJROFJWZGNXMHFRWHFLd2dSMTVFekxvRkVJQnhBRGtMaEpiUVl0bzBPN2FNTFNnZ1lCMWxkNVRPZWtDNnBYY0lGYWZKRkJ3?oc=5)
+
+---
+
 ### [Imagion Biosystems (ASX:IBX) Opens HER2 Breast Cancer Trial Recruitment in the United States](https://news.google.com/rss/articles/CBMixwFBVV95cUxNSWdkOGN2b0ltc1FXNFlIOXF1bVhMeElSNHhpNUQ0ZzdRQzF2OVhnY1h0cHdzTW5mb0ppWENtQXVJdDlsc3lKejM2TXRTeGRLTEJUVmVUZUtHdlEwWFkwTlFwLS1WODg2SDNKZERXWnp2R19UMGVldkwzVEtXMFZtWk1WUmZiVU9jdlQzOU1COGI4emxrRW5rMVFLbnBGTnNEcUpBdWk1dmhNUmtfLWJVdkpyN3FpS05Tb2x1ZVhfVHd0c2VaRDlr?oc=5)
 
 2026-12-03
@@ -94,6 +110,14 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQd
 2026-12-03
 
 Source: [BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE5oVW1hVmNOWVdmMnNDNWFyZ0c5Y0lORTY5WDFqbTdNRy1jSGdrbVU4N1VEZ05laFBkOUxOV2VDMmtYdU1wQi1MVGV4d3NfWEpPR3NLT1NxaGFsNThSWml3UjBJR2k1UDFaQWdMNjBXQzJWdmg2TEE?oc=5)
+
+---
+
+### [GLP-1 drugs show potential benefits beyond weight loss for breast cancer survivors](https://news.google.com/rss/articles/CBMiygFBVV95cUxNdU5EVy15UThzSFhKNXFLX1ZhczRtd3J4RGtBaEVoYlNQZDRld1MzQV9UbTgtUFN1V1B2TWk1LUJXU0tZcXg0VTBxWEp5YjMxbTdlRm1FWkJ1Y1NMUFBLZmlZdUp3alQxNkY1S2NYSW85MjE2ZzFod2JVWUdUQnNPbDdCNjlPd0RuNlBCOU5KSENDS2tYdzJ0aC11Q2g4SHNOaW1USk5KVjkwNFpST2JObEJqeEd4MXhlbVZfbzFNSDRHMzZXTmUteVR3?oc=5)
+
+2026-12-02
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMiygFBVV95cUxNdU5EVy15UThzSFhKNXFLX1ZhczRtd3J4RGtBaEVoYlNQZDRld1MzQV9UbTgtUFN1V1B2TWk1LUJXU0tZcXg0VTBxWEp5YjMxbTdlRm1FWkJ1Y1NMUFBLZmlZdUp3alQxNkY1S2NYSW85MjE2ZzFod2JVWUdUQnNPbDdCNjlPd0RuNlBCOU5KSENDS2tYdzJ0aC11Q2g4SHNOaW1USk5KVjkwNFpST2JObEJqeEd4MXhlbVZfbzFNSDRHMzZXTmUteVR3?oc=5)
 
 ---
 

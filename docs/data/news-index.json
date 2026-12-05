@@ -1,7 +1,800 @@
 {
-  "generated": "2026-12-04T15:14:04.068421+00:00",
-  "count": 111,
+  "generated": "2026-12-05T01:11:31.819766+00:00",
+  "count": 135,
   "news": [
+    {
+      "id": "a3ff8f2b14b9",
+      "title": "Fighting breast cancer — personally and in the lab - Harvard Gazette",
+      "published": "2026-12-04T21:16:12+00:00",
+      "sources": [
+        {
+          "name": "Harvard Gazette",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNc2hCSUtncnNpSF90aUpTNUhnZUJaSWdoclRwdmROM29DeDN1dGFJTlk1TlpuV0JHX3Y4WTJ0VGw4bGZoeFlxUUhMOFZyUHJWNV9BMUxMTW9UdVZ0VnNyVnFFUFVESnU2OTE1ajF0VjRWN3hnWVdJUko5V09BWVRwSU1XUURzVWtNSlg3bnlFTVl1NHFFRzR2M3V0SHk?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "breast cancer",
+          "keyword": "breast cancer",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "30b2ca40c353",
+      "title": "Dear Santa: A follow-up on my wish list for the bleeding disorders community - Hemophilia News Today",
+      "published": "2026-12-04T19:34:26+00:00",
+      "sources": [
+        {
+          "name": "Hemophilia News Today",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYjFpY3ZNNlNMNk5YNVZwT2JwTnp0eVFaZi05U2JiSTYtV3VIdjhfMzZwT1JmT29zVGZJQkJkQ1IwVzk3WVVCTVp5MXRfbnJTMnVGQkxfbjFhclVsX1B3d2VRSFdLOE1Cb2RrS202cTFNdHc4R2RZMUdxRU9IMlNsZ0toUndPZTdtV1dWZkxvXzc2YWZvcXdGdGwyWWw1NVV1eXc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hemophilia",
+          "keyword": "hemophilia",
+          "related_drugs": [
+            {
+              "slug": "hemin",
+              "name": "Hemin",
+              "url": "/drugs/hemin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "312ebb58bd07",
+      "title": "Learn how to help a Detroit Lakes woman diagnosed with Hodgkin's lymphoma and other ways to Lend A Hand Up",
+      "published": "2026-12-04T17:17:17+00:00",
+      "sources": [
+        {
+          "name": "InForum",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOaHhfT080cU1nQVlod3ExMFYxVzJIN3VKSjlzVXRWdGR0S2tOcDlPc1pBVS1DVGd6TFphckpyVG9TMVdfRTRwcjJOR1FKQUR2dkI1NzBHQVpIZ09nQWZGRlVienR6SWhwMDZ5M0d0dWNKVUhYTUI2cE9sN0tmcEdtNC1kNG1DLTBQMWJ2cFdaS3Z5RGdlZlk5UTFGTk13TS1iMXJDUW9KMTRVVWNwYmd3UEZtbmIwTnBVbXpxNGZjTHNiTV9mRU05WkpnSVQzNW9RSldacDdR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "lymphoma",
+          "keyword": "lymphoma",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "hodgkins lymphoma",
+          "keyword": "Hodgkin's lymphoma",
+          "related_drugs": [
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "idelalisib",
+              "name": "Idelalisib",
+              "url": "/drugs/idelalisib/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "methotrexate",
+              "name": "Methotrexate",
+              "url": "/drugs/methotrexate/"
+            },
+            {
+              "slug": "pegaspargase",
+              "name": "Pegaspargase",
+              "url": "/drugs/pegaspargase/"
+            },
+            {
+              "slug": "venetoclax",
+              "name": "Venetoclax",
+              "url": "/drugs/venetoclax/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "487f604ded54",
+      "title": "Real-world data back benefits of preventive hemophilia B treatment - Hemophilia News Today",
+      "published": "2026-12-04T15:29:30+00:00",
+      "sources": [
+        {
+          "name": "Hemophilia News Today",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRERMTHpfQjhEV190UzhRUThvd2t6SWpZRWRoSHM2d09peEwyZlNmZF9aZHZzeTQxZW1XQ3NOekxXUkI2N0xsaWliT0Z3cUVqMklSVGc0dnJfRkNPLVM5NW5jQTFVZkh3MDhjRzBmcnRmbFBvTTFTX0szeGc1eUV2M3VwWHFYZG9kcW5qT2xDdWFsZTJLdjZMQnFIMXYxSkxKU2NB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hemophilia",
+          "keyword": "hemophilia",
+          "related_drugs": [
+            {
+              "slug": "hemin",
+              "name": "Hemin",
+              "url": "/drugs/hemin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8548326c5184",
+      "title": "Hypertrophic Cardiomyopathy Market Size, Epidemiology,",
+      "published": "2026-12-04T11:20:36+00:00",
+      "sources": [
+        {
+          "name": "openPR.com",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOamZGNE95WGpPRnZlZm13WVRteEFld1k3cTk1TFZ0V2Z0cVNUb2MwSFk2bUlxNFpKYmJhakpLM1JlYkE5Mko2OGRGMDYwZ2ZqSy1nY0FvRDF4T01KTTlHblkxQjFadF9DY2FhWGpUNHZRYkEwMkxpdjJQOHFyS0Nvam1acU5OVFV4QW5tMUZrY3lxdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertrophic cardiomyopathy",
+          "keyword": "hypertrophic cardiomyopathy",
+          "related_drugs": [
+            {
+              "slug": "acetazolamide",
+              "name": "Acetazolamide",
+              "url": "/drugs/acetazolamide/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "cardiomyopathy",
+          "keyword": "cardiomyopathy",
+          "related_drugs": [
+            {
+              "slug": "acetazolamide",
+              "name": "Acetazolamide",
+              "url": "/drugs/acetazolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "deb593a1989f",
+      "title": "Case Report Documents Disseminated Tuberculosis During Corticosteroid Therapy for Alcoholic Hepatitis",
+      "published": "2026-12-03T21:32:18+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNVm00S0NTVGNGRDhPTGphZXBCZXRFanVWUVlDUDZPXzhIQ05pdnc5SWx3YkI0ekREVmt4dTRUdE5wNnNHMWV4REMzdHdxUWN2RmZLSmx0dTJKZDI4Tkc4TEdtV1F2MVVQdmxfdnJkMTVXdzNzc1dBZ0NfTDFORHc5YnlZYTZORXUtU2Jka2V0b1l4ZWtZZzhHMVNjNGpiWmk4Nlp1dTltYWlXcGs1UjlEMFBGaXZOUXRoZ2VzaDF5dWkyZ3p2?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hepatitis",
+          "keyword": "hepatitis",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "tuberculosis",
+          "keyword": "tuberculosis",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "dd5a1327a2d7",
+      "title": "Iraqi Kurdistan: Hemophilia Patients at Risk Due to Medicine Shortage - Direct Relief",
+      "published": "2026-12-03T18:05:00+00:00",
+      "sources": [
+        {
+          "name": "Direct Relief",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQzBVLUxMem8wdHl6NmN0MUpaLUVqeUxFXzdrRXZWR2xyQWZGa3ZwUmxKNU5fdXhQdkVydWtjb0U2WmVOQXJhNHlvQVhwYTN6UTVvbHpSUEhKTmU0RU1FMmRfa0dYQlFSa0lDNm0yZENxenNvcm9PbkY2Qktaa1FoTnM3LThPakM2b0tZ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hemophilia",
+          "keyword": "hemophilia",
+          "related_drugs": [
+            {
+              "slug": "hemin",
+              "name": "Hemin",
+              "url": "/drugs/hemin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4b23dd66e6df",
+      "title": "Roswell Park Experts Report Latest Breast Cancer Discoveries at SABCS 2026 | Newswise",
+      "published": "2026-12-03T17:54:00+00:00",
+      "sources": [
+        {
+          "name": "Newswise",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQdVoxTGtPWkgzcXp2cVVwNjJtN1duSy1JQmlrREJkbVRTXzA0X1ZHNkNHNDBMSG1rVGlCdXZkTTJLb04wYWl3ZmJ0N0RZWXRnU0pfMXhSd1lCS25MQ3Z1amJFRUpocVQzbXo2MS1sY3B1c3RxTEdrOFRnakVrQllhclE4UlZkY1cwcVFYcUt3Z1IxNUV6TG9GRUlCeEFEa0xoSmJRWXRvME83YU1MU2dnWUIxbGQ1VE9la0M2cFhjSUZhZkpGQnfSAcYBQVVfeXFMUHVaMUxrT1pIM3F6dnFVcDYybTdXbkstSUJpa0RCZG1UU18wNF9WRzZDRzQwTEhta1RpQnV2ZE0yS29OMGFpd2ZidDdEWVl0Z1NKXzF4UndZQktuTEN2dWpiRUVKaHFUM216NjEtbGNwdXN0cUxHazhUZ2pFa0JZYXJROFJWZGNXMHFRWHFLd2dSMTVFekxvRkVJQnhBRGtMaEpiUVl0bzBPN2FNTFNnZ1lCMWxkNVRPZWtDNnBYY0lGYWZKRkJ3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "breast cancer",
+          "keyword": "breast cancer",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "c89516fd77e4",
+      "title": "When my walls finally came down, thanks to a support group - Hemophilia News Today",
+      "published": "2026-12-03T16:47:12+00:00",
+      "sources": [
+        {
+          "name": "Hemophilia News Today",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPMlQybHBibjBNWkJoTEZ3Z3Y2U3pYeGtfN0Y5czk3UHRaeUVSYVZtdTZYNk52c2FIUmpLYmVKcVZfa2U4TGJPTmZ3NkNtQmtPdjJtNlNPS2ZBN0NQams1NEFZeWhMUmxnbXpSQ0p3cE1KZ1FDOEduM3JEVGlUSkc2MnRYVHJtUjZUVlE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hemophilia",
+          "keyword": "hemophilia",
+          "related_drugs": [
+            {
+              "slug": "hemin",
+              "name": "Hemin",
+              "url": "/drugs/hemin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cb6d0f17ead9",
+      "title": "Health dept steps up anaemia screening in Kota’s Girdharpura amid hepatitis outbreak - The Times of India",
+      "published": "2026-12-03T15:36:00+00:00",
+      "sources": [
+        {
+          "name": "The Times of India",
+          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQZDJ3aEI3UHF2ZkIyUTBJRXFTRkhHQk5yUGtqWUNQbHdtb3hGQ0t2Q0ZtYTVFT1RCcDU0X05ILU9PTmlGXzhJVy1JcVl5ZXM3cFBmeEh2dTAzT1ZiV1g2MllyTWxjbmxCclRFYVkzWWc0UVZBOVZxd3dHd0JmcU13ZGx6bVRTY3BTWlR3Mmg0R2pVc1ZOVmZHVE1USjFXSVJxSVFHUDRjWUM0OHpzY291WGd2X1kzSzJZOEw4TnJQc0NVQWJRMXJwcEo5alhBbVZKSTV3WDlzWUJUTmwxRmhBX2o1SXc2VmNWMEVzc0d30gHzAUFVX3lxTE1ZcGZCS3VOWXIyTXlVa3p1VktLdk5kU1VjdVdJMWNfUHpZZkVvY3R6Y2RlMHRSMUFFZ0NGeXNpWG5Ucm9qSVQxeHpNQ1BhR3IxRklQWXpqeHFuNjRJUkVPek5XR05ycS1fYXJRcHRSZDBOMm9pTUI0RFRkRUxpc1FWcmZFNml3bXRvSG5taC1hcXRHTDNlaVVTSnBXMENHSkdDTExtc0JhMXpQNmRLeXBCTTk5NjZqU0EyUXduTzljY0FnZlJuaU92ZkFUVXVONnZleHpoM3BKTk9FLU81MDBZTklkb0NKTW0tV09iWFMtd2xBZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hepatitis",
+          "keyword": "hepatitis",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "9511643159b5",
+      "title": "Doctor explains importance of early hepatitis B vaccination in children: Many do not show symptoms | Health - Hindustan Times",
+      "published": "2026-12-03T15:28:59+00:00",
+      "sources": [
+        {
+          "name": "Hindustan Times",
+          "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOZDNjSi1TaXpGUDlfaGNOR1NkZUNxYk5UOTRsREJHNm9lRTJtMlRxOUgwbTc1VXJhaUhCUWliY1FHYWM1MUx1Y1BnSnlkWHkxU0xDSm1ESmZza0RjUXlDX1V0U1lDUFk4S0Y3cmdBamViRmFZYUhpSTBrV2R6TWVSVnY0bG5KREs5Q0FsQjV6LXBWWGM1LUczM0tNcXhObFBrTC1DSUYxSlEtdTI0WEdvSHByaUtzZUlub3hSbFd5WWZNaDVsYXh2c3VBYTlCYm5ZTzFROVVWajhNSlN4dVUzeHR4Z2NIVVhoZ2pxYTVRTzM1a1RIV0VCTVdzdXRHb2fSAf8BQVVfeXFMTmQzY0otU2l6RlA5X2hjTkdTZGVDcWJOVDk0bERCRzZvZUUybTJUcTlIMG03NVVyYWlIQlFpYmNRR2FjNTFMdWNQZ0p5ZFh5MVNMQ0ptREpmc2tEY1F5Q19VdFNZQ1BZOEtGN3JnQWplYkZhWWFIaUkwa1dkek1lUlZ2NGxuSkRLOUNBbEI1ei1wVlhjNS1HMzNLTXF4TmxQa0wtQ0lGMUpRLXUyNFhHb0hwcmlLc2VJbm94UmxXeVlmTWg1bGF4dnN1QWE5QmJuWU8xUTlVVmo4TUpTeHVVM3h0eGdjSFVYaGdqcWE1UU8zNWtUSFdFQk1Xc3V0R29n?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hepatitis",
+          "keyword": "hepatitis",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "43832228f505",
+      "title": "GLP-1 drugs show potential benefits beyond weight loss for breast cancer survivors",
+      "published": "2026-12-02T22:58:00+00:00",
+      "sources": [
+        {
+          "name": "News-Medical",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNdU5EVy15UThzSFhKNXFLX1ZhczRtd3J4RGtBaEVoYlNQZDRld1MzQV9UbTgtUFN1V1B2TWk1LUJXU0tZcXg0VTBxWEp5YjMxbTdlRm1FWkJ1Y1NMUFBLZmlZdUp3alQxNkY1S2NYSW85MjE2ZzFod2JVWUdUQnNPbDdCNjlPd0RuNlBCOU5KSENDS2tYdzJ0aC11Q2g4SHNOaW1USk5KVjkwNFpST2JObEJqeEd4MXhlbVZfbzFNSDRHMzZXTmUteVR3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "breast cancer",
+          "keyword": "breast cancer",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "b6ff08570388",
+      "title": "What hemophilia stories can teach us about difficult infusions - Hemophilia News Today",
+      "published": "2026-12-02T22:45:03+00:00",
+      "sources": [
+        {
+          "name": "Hemophilia News Today",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPd1dwMjNsbDJPSDBjNVNMb0pjMG56SWRnV2lZT0JNaG5fbHcxNmdTZnhlcGp1cGpuQVRkN014d2xWMUlqXzlTZWV3Y2dFRHZDcXVEekh3N3ZqZjNaZkc1RE1TMWlabi1COUptZmtFbi15MHRXTUV1VW1TR0k1SHJsdTdCSFhQYzV6SW5qSk9pTVVKM0Js?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hemophilia",
+          "keyword": "hemophilia",
+          "related_drugs": [
+            {
+              "slug": "hemin",
+              "name": "Hemin",
+              "url": "/drugs/hemin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fafcf23b1beb",
+      "title": "On World AIDS Day, IAS-USA Updates HIV Treatment and Prevention Guidance",
+      "published": "2026-12-02T21:18:01+00:00",
+      "sources": [
+        {
+          "name": "POZ",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNWjVIaHExVWpieWg0cHVId1UydE1hLUFsYW44Qk84LXBsWXhNWWVRUjhEU0VRUTgwY1JCUlZNdEVfVzNzXzZ6R3o5dnNCRkZoeERJUzNPc0pOclBqSXB3bVJTSHR1RmpId0MxcV85N3VBMkhJYXAyWlU1WEpTaUcxUlRoUkJ6U0hoZkFGUlg5WkdiQmlXS3c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "HIV infection",
+          "keyword": "AIDS",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "e82d7f9d0c68",
+      "title": "Variant Reclassification Lowers Genetic Yield in Pediatric Hypertrophic Cardiomyopathy Cohort",
+      "published": "2026-12-02T14:51:46+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUkV6clZDQkwzaDdCQ1k2azBSVHpzNmJ1RTZpR19UbHJETXZyamQyOGFUY2ZITzM4RFFfTnA4Z0xQLVREYlRGbTVWN0Roc0hJcXlxUTBaS0JXcGNFS3NoOC05cDVDeFE3d3BDM1VTcjBxWFpiTGFmRDUwbmgtUVYtMWpsYldBMXpJS1NRUi0xZ09yLXJza0tlaFlWd1VyMlhqbmxzcTN2dGZCOWZtTjJHUThfdlVKR3VOWmc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertrophic cardiomyopathy",
+          "keyword": "hypertrophic cardiomyopathy",
+          "related_drugs": [
+            {
+              "slug": "acetazolamide",
+              "name": "Acetazolamide",
+              "url": "/drugs/acetazolamide/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "cardiomyopathy",
+          "keyword": "cardiomyopathy",
+          "related_drugs": [
+            {
+              "slug": "acetazolamide",
+              "name": "Acetazolamide",
+              "url": "/drugs/acetazolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8e974108da9d",
+      "title": "Health Canada clears first GLP-1 pill for weight and diabetes - Benefits and Pensions Monitor",
+      "published": "2026-12-02T13:15:05+00:00",
+      "sources": [
+        {
+          "name": "Benefits and Pensions Monitor",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNdTBZQkcyWDNZM2J3Q2ZIdklYRkFEZ3N3a1c4YUQ4Z1ZDdWxwNHJqMEQ2dFlVZG5VcUJYa29VTTFQT2NwdE5iVUZocGpGSUJRMTA5N3FTQzZMRW9SbGFqcWlvcW5uTkdLX0ZfdjBibjByYzY3SVpjTjVfUVhpR0NycHhaNmJscjctMmhtTjBnYmJVZTd0RUJJaGhJTThCaGZSVEhhZ1pwdklST1JtbDBybkRBR2Z3dEFwVk5uWnNVU2RzQV9BbGc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "d4035e4430ed",
+      "title": "This convenient laser cap can help change your hair loss - TAG24 NEWS USA INC",
+      "published": "2026-12-02T09:30:00+00:00",
+      "sources": [
+        {
+          "name": "TAG24 NEWS USA INC",
+          "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOeUtpNDdiMXkyMTZEVTI2X01JOEtCc1ZFNTU5Q0hhN1R2MEIxNmVMN1R2RFhnaUZUSGZDZ1hZRTJ1TlYyU3JFQkNuTndlS0Zvazc5Mkh3YlNLZDZtRFgyMmc5NjlnNWdGX3JwYTRWckJCRkJ4dlQxWUdic2x2dFdNNVhheE5CNHQzNnFuSFRwSko0bS1zVFdQeFZzWko1bFdXUEF4cnVFTWZyVF9WQjFwVmRyQnp5OWZvcUVZTnlWOWQ4Nl9lRmhIZGpsTUFPSmROYUhTN0w4QzVKbGRVbHJhd3hRaWVMaDVpUExRME1WNGpRN25GMXVN0gH3AUFVX3lxTE55S2k0N2IxeTIxNkRVMjZfTUk4S0JzVkU1NTlDSGE3VHYwQjE2ZUw3VHZEWGdpRlRIZkNnWFlFMnVOVjJTckVCQ25Od2VLRm9rNzkySHdiU0tkNm1EWDIyZzk2OWc1Z0ZfcnBhNFZyQkJGQnh2VDFZR2JzbHZ0V001WGF4TkI0dDM2cW5IVHBKSjRtLXNUV1B4VnNaSjVsV1dQQXhydUVNZnJUX1ZCMXBWZHJCenk5Zm9xRVlOeVY5ZDg2X2VGaEhkamxNQU9KZE5hSFM3TDhDNUpsZFVscmF3eFFpZUxoNWlQTFEwTVY0alE3bkYxdU0?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "hair loss",
+          "related_drugs": [
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "diazoxide",
+              "name": "Diazoxide",
+              "url": "/drugs/diazoxide/"
+            },
+            {
+              "slug": "dobutamine",
+              "name": "Dobutamine",
+              "url": "/drugs/dobutamine/"
+            },
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            },
+            {
+              "slug": "glycerin",
+              "name": "Glycerin",
+              "url": "/drugs/glycerin/"
+            },
+            {
+              "slug": "iopromide",
+              "name": "Iopromide",
+              "url": "/drugs/iopromide/"
+            },
+            {
+              "slug": "ioversol",
+              "name": "Ioversol",
+              "url": "/drugs/ioversol/"
+            },
+            {
+              "slug": "milrinone",
+              "name": "Milrinone",
+              "url": "/drugs/milrinone/"
+            },
+            {
+              "slug": "naphazoline",
+              "name": "Naphazoline",
+              "url": "/drugs/naphazoline/"
+            },
+            {
+              "slug": "nitroprusside",
+              "name": "Nitroprusside",
+              "url": "/drugs/nitroprusside/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "olsalazine",
+              "name": "Olsalazine",
+              "url": "/drugs/olsalazine/"
+            },
+            {
+              "slug": "sennosides",
+              "name": "Sennosides",
+              "url": "/drugs/sennosides/"
+            },
+            {
+              "slug": "tamsulosin",
+              "name": "Tamsulosin",
+              "url": "/drugs/tamsulosin/"
+            },
+            {
+              "slug": "terazosin",
+              "name": "Terazosin",
+              "url": "/drugs/terazosin/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dac88c5dcb0d",
+      "title": "Hepatitis E in Nigeria: how it spreads, symptoms and why pregnancy is risky - Head Topics",
+      "published": "2026-12-02T05:23:00+00:00",
+      "sources": [
+        {
+          "name": "Head Topics",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSDhOcFRwdmlFaFotUUFBR2xLdkNxNHY4SVhLeDBKaF83U2UzT1dSXzMtbnVZN3o2YTdoRGpXUUVmYk14ZmJrQzBTMFpvbW1SQVVDaGV1S01uSHZ1d3Awb1RGaXV6czZmVjE0bERDczZVX0w5Vy1aeGVuMlJ5WENqMGgtMlhaM0h2VzFYcUdRSmE5RXY5LW9rRFN3?oc=5"
+        },
+        {
+          "name": "Head Topics",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTjJGZll3ZzI1UzRrUGlIdGwyWmxBT2swLXVBTEhRV01wREtxOVVIaHluQ3YyTDNuR3lyUjh5Uk9YamhJM3IxcldhMzdJRlNxMERTYTNHQldpU1NWRW9Xd05LNDVsZUZjZ0V1M01oOHJCTURWQ3JWcGh5OEgweHdRWWh6M1k1REQzU2ZaclpFbDY2ZlRUQk8tSnFvaFlmZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hepatitis",
+          "keyword": "hepatitis",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "f1be0f0d2694",
+      "title": "Retrospective study finds no morbidity reduction from hydrocortisone after distal pancreatectomy",
+      "published": "2026-12-02T02:29:47+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVjdRTGhrUk9Ua0pFSF92MzJkOG15NTdsU0JnUkdSc0laNkxFSktVdnVUa1lfTGR1RXQ1SWtRY2ZUU09mMHE0SndpRG4yV2RINWFWNDFudlF4MnVBWHA5ODZLYW55TS11cy1Xa3RaOG5lRTZ3bzY5UVhvYm81aUlMT3l1RC1ONzhDbUM1STc1bGc0MElfNTV2b3BSUkVpbG1OZmVRZjEtOWx1Smw4N05VYVhqcm9EMlZBMlI5V2pn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "hydrocortisone",
+          "name": "Hydrocortisone",
+          "slug": "hydrocortisone",
+          "url": "/drugs/hydrocortisone/"
+        }
+      ]
+    },
+    {
+      "id": "5806780b2c94",
+      "title": "Efgartigimod Meets Primary Endpoint in Myositis Trial",
+      "published": "2026-12-01T13:19:53+00:00",
+      "sources": [
+        {
+          "name": "Wisevoter",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOcUxkSkNKamxkcXRNMWFZYTcwNmRkQi1YeFcwN1NpOU1BaS1uQVY0bFR3OUZuVkZCYmZJb0daRll6cUFJYkdlOVJmdm5UQmpGbUh0cmFmdmlBZGswbkRveGM4T3ZGc3VYekJMNmhCMnZnM2FjUzhPME1sR3YzWk9xTkdpeDNKSk5WbXRN?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "myositis",
+          "keyword": "myositis",
+          "related_drugs": [
+            {
+              "slug": "indacaterol",
+              "name": "Indacaterol",
+              "url": "/drugs/indacaterol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dc1c0dcb69a0",
+      "title": "Myositis Subtypes Respond to Efgartigimod in Phase 3 Trial",
+      "published": "2026-12-01T12:29:26+00:00",
+      "sources": [
+        {
+          "name": "Medscape",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPN2V6V2JwdWZlRTZHdTVxOGQxQTZaZmZfcjVNNWoyZjRPbFZjWnJwV3hoQkJhNUM2eXJtOVh0cTZyVU1UTWJkWEVwMVExclV6UzJiUnlacW5HNkcyVmk1TEh3TGNuR013Vm13Q1V0bTJQYWRzVXVxaDhQTGo2V2JXYzlhc2I4MVJ3RXZnWDItUmRFenFYRHRyZGRnNTZvYXhx?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "myositis",
+          "keyword": "myositis",
+          "related_drugs": [
+            {
+              "slug": "indacaterol",
+              "name": "Indacaterol",
+              "url": "/drugs/indacaterol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6fc6487ab57d",
+      "title": "Hepatitis B Vaccine Rate Drops in Newborns Following CDC Changes - Hep Treatment News",
+      "published": "2026-12-01T08:06:47+00:00",
+      "sources": [
+        {
+          "name": "Hep Treatment News",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQ3lhOFJPN0MyVFV2OWhFRFRnaXgtdkFBREtMRlU5SG5scWdxcTZLRUZqSThfTUNVN1dtN0M0TUYwYTZUQmFwakd3eEEwZXBfTUozazFrdTN3OVZPTWRoTHo1X3ZoNk41RkV1M0pYd3c3NjF1elpOSmFLMC1heldOTHJSVUk4S0dySm81cDdnV0l0V1MzTGRF?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hepatitis",
+          "keyword": "hepatitis",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "e79cd8a00ab8",
+      "title": "Nobel-winning scientist launches hepatitis C vaccine research at HKBU - Hong Kong Baptist University",
+      "published": "2026-12-01T04:05:51+00:00",
+      "sources": [
+        {
+          "name": "Hong Kong Baptist University – HKBU",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQa2F6bkVDOUw4Y1V4aThrbXpjekdZenE4UGQ2bDh3dUhLdGxfX3lDNlRFbnJqTzliOWFnWXN2UjRtN1hOZHo3QnU1WFZPb2pMbnpvaTZVbUxnY1cxTnZTbWFjcmQya1lFdm5NUXNaQmV2M0JyX3hPRGFJSVNCal9VX0RDMWpockdfY1pJUHQzQnpxb0RaMjJNeTdpdXVZejBjMzZVaTVCRTRsRFd4cUxPMmw3dXpFc1d6Qm1zMTc5YzNpN0dxeDE5R2hMRC1SdXpBZ2NDVjNZa01GNWtN?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hepatitis",
+          "keyword": "hepatitis",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "81e23d0b89ef",
+      "title": "‘It feels like a second chance’: Delta Goodrem on surviving Hodgkin's lymphoma – and the 7 symptoms to know - Women's Health",
+      "published": "2026-11-30T17:10:24+00:00",
+      "sources": [
+        {
+          "name": "Women's Health",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSklyWGpHVWpJWlNjd0Njdi1aZEg3V3U2MUtkMDl5VFlmaF9mWmxEYnU0R3RMeGUyZGRSVGNVU08teXNZOXp3SHBDcWFtMWNQZDhOekUxaUMxMmxBU1FwTEszSFVodlhfX3hZRm5Wd0tOYmVxOElxLTJsellsRC1VOUt5YmpvOGJxWWx2S21GZXNCWUhXVnBSZjY5OA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "lymphoma",
+          "keyword": "lymphoma",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "hodgkins lymphoma",
+          "keyword": "Hodgkin's lymphoma",
+          "related_drugs": [
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "idelalisib",
+              "name": "Idelalisib",
+              "url": "/drugs/idelalisib/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "methotrexate",
+              "name": "Methotrexate",
+              "url": "/drugs/methotrexate/"
+            },
+            {
+              "slug": "pegaspargase",
+              "name": "Pegaspargase",
+              "url": "/drugs/pegaspargase/"
+            },
+            {
+              "slug": "venetoclax",
+              "name": "Venetoclax",
+              "url": "/drugs/venetoclax/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e12f4e65d6f5",
+      "title": "How Long Does the HBV (Hepatitis B Virus) Vaccine Last? - Verywell Health",
+      "published": "2026-11-30T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Verywell Health",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1YVEI5blQyR0ZBZDFQYmFTWndDY0ZqTXM4UDlKY25heGFTX0gxRnlaT0xrUnlaR0l0M1N1QnlXOTZkMXVWaW02TFpILWc2YjlfdzAxWUk5TGR0NHdWbm1TNFRYYk9QMUc4UUJnZGdwSFJJS2FTUUIw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hepatitis",
+          "keyword": "hepatitis",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "13df9c3edac6",
+      "title": "Darlington teen with blood cancer raises £8,000 after -5C mountain challenge - The Northern Echo",
+      "published": "2026-11-28T05:30:00+00:00",
+      "sources": [
+        {
+          "name": "The Northern Echo",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMzZQekxjRzUtZEpNYzhwNThqV0FQVEZQbHlfSDgyOGliQVJyQ0FJNXljT1p3QVJaQWlBVnZnMXZQMlFReDkta2ZwOTNyOENkT093bTZid3E4eWt1ekhYSGZIYlRwOUZVdGhJcVlnR3E2YXpqOWpPelZtSE9aWU9CTXB1bmgyai13Uzd6eUFwaldlc2FjX3lwbDNoLUZCZXZ1NExXMEx1Wk8?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "leukemia",
+          "keyword": "blood cancer",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "f7cd218c59f3",
+      "title": "neffy ® Now Available Without a Prescription Across Canada for the Emergency Treatment of Allergic Reactions (Anaphylaxis) - PR Newswire Canada",
+      "published": "2026-11-09T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "PR Newswire Canada",
+          "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPZDhfR1JhMS1vNGIyVTdOX251bHBJNkxBbUd0Q0VPc1BEWVk5Yk5nMXU2WElNS29LTkFfQU5nSXc0VnJKUURZYmxzWEZBZGlkOGt6QWY5Ukg4N2oxY0NuamNHeVJzTUhza0ViOWpjNGJEQXFXVVRIUXl5Q3ZSSmZqTjRmSHZXeWttbjBRWTI5cGFNWlJjS3VaSWk3TWhRVlhjRFkzNm12eldQSlZZb3NXZWp5TDc5cUlpem9JZ1lqenAzaTNEcVdWMGZMY1ZyZkNBUjlERmNDS1MyLU10d3BVZXVMTkZvTFJILU1nYVNRTzByc1hTYVZTQ3BUNVVMdW9fbVpMOUprTkU?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anaphylaxis",
+          "keyword": "anaphylaxis",
+          "related_drugs": [
+            {
+              "slug": "indacaterol",
+              "name": "Indacaterol",
+              "url": "/drugs/indacaterol/"
+            },
+            {
+              "slug": "ipratropium",
+              "name": "Ipratropium",
+              "url": "/drugs/ipratropium/"
+            },
+            {
+              "slug": "methocarbamol",
+              "name": "Methocarbamol",
+              "url": "/drugs/methocarbamol/"
+            },
+            {
+              "slug": "methotrimeprazine",
+              "name": "Methotrimeprazine",
+              "url": "/drugs/methotrimeprazine/"
+            },
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "9d6b6874a36b",
       "title": "What should inflammatory bowel disease (IBD) research focus on next? Have your say - Crohn's & Colitis UK",
@@ -1369,25 +2162,6 @@
       ]
     },
     {
-      "id": "8e974108da9d",
-      "title": "Health Canada clears first GLP-1 pill for weight and diabetes - Benefits and Pensions Monitor",
-      "published": "2026-12-02T13:15:05+00:00",
-      "sources": [
-        {
-          "name": "Benefits and Pensions Monitor",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNdTBZQkcyWDNZM2J3Q2ZIdklYRkFEZ3N3a1c4YUQ4Z1ZDdWxwNHJqMEQ2dFlVZG5VcUJYa29VTTFQT2NwdE5iVUZocGpGSUJRMTA5N3FTQzZMRW9SbGFqcWlvcW5uTkdLX0ZfdjBibjByYzY3SVpjTjVfUVhpR0NycHhaNmJscjctMmhtTjBnYmJVZTd0RUJJaGhJTThCaGZSVEhhZ1pwdklST1JtbDBybkRBR2Z3dEFwVk5uWnNVU2RzQV9BbGc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "diabetes",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
       "id": "b503025e274a",
       "title": "Narrative Review Maps How Imipenem/Cilastatin May Counter Vancomycin Kidney Injury",
       "published": "2026-12-02T10:44:03+00:00",
@@ -1575,25 +2349,6 @@
           "type": "indication",
           "name": "breast cancer",
           "keyword": "breast cancer",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "6fc6487ab57d",
-      "title": "Hepatitis B Vaccine Rate Drops in Newborns Following CDC Changes - Hep Treatment News",
-      "published": "2026-12-01T08:06:47+00:00",
-      "sources": [
-        {
-          "name": "Hep Treatment News",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQ3lhOFJPN0MyVFV2OWhFRFRnaXgtdkFBREtMRlU5SG5scWdxcTZLRUZqSThfTUNVN1dtN0M0TUYwYTZUQmFwakd3eEEwZXBfTUozazFrdTN3OVZPTWRoTHo1X3ZoNk41RkV1M0pYd3c3NjF1elpOSmFLMC1heldOTHJSVUk4S0dySm81cDdnV0l0V1MzTGRF?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "hepatitis",
-          "keyword": "hepatitis",
           "related_drugs": []
         }
       ]
@@ -2283,51 +3038,6 @@
               "slug": "tezacaftor",
               "name": "Tezacaftor",
               "url": "/drugs/tezacaftor/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "f7cd218c59f3",
-      "title": "neffy ® Now Available Without a Prescription Across Canada for the Emergency Treatment of Allergic Reactions (Anaphylaxis) - PR Newswire Canada",
-      "published": "2026-11-09T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "PR Newswire Canada",
-          "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPZDhfR1JhMS1vNGIyVTdOX251bHBJNkxBbUd0Q0VPc1BEWVk5Yk5nMXU2WElNS29LTkFfQU5nSXc0VnJKUURZYmxzWEZBZGlkOGt6QWY5Ukg4N2oxY0NuamNHeVJzTUhza0ViOWpjNGJEQXFXVVRIUXl5Q3ZSSmZqTjRmSHZXeWttbjBRWTI5cGFNWlJjS3VaSWk3TWhRVlhjRFkzNm12eldQSlZZb3NXZWp5TDc5cUlpem9JZ1lqenAzaTNEcVdWMGZMY1ZyZkNBUjlERmNDS1MyLU10d3BVZXVMTkZvTFJILU1nYVNRTzByc1hTYVZTQ3BUNVVMdW9fbVpMOUprTkU?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "anaphylaxis",
-          "keyword": "anaphylaxis",
-          "related_drugs": [
-            {
-              "slug": "indacaterol",
-              "name": "Indacaterol",
-              "url": "/drugs/indacaterol/"
-            },
-            {
-              "slug": "ipratropium",
-              "name": "Ipratropium",
-              "url": "/drugs/ipratropium/"
-            },
-            {
-              "slug": "methocarbamol",
-              "name": "Methocarbamol",
-              "url": "/drugs/methocarbamol/"
-            },
-            {
-              "slug": "methotrimeprazine",
-              "name": "Methotrimeprazine",
-              "url": "/drugs/methotrimeprazine/"
-            },
-            {
-              "slug": "salbutamol",
-              "name": "Salbutamol",
-              "url": "/drugs/salbutamol/"
             }
           ]
         }

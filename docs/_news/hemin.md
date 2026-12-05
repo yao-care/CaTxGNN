@@ -1,16 +1,141 @@
 ---
-layout: id_redirect
-permalink: /news/hemin/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Hemin News"
+parent: Health News
 nav_exclude: true
+description: "Health news related to Hemin. 10 predicted indications."
+permalink: /news/hemin/
+last_modified_at: 2026-12-05
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/hemin/">
-<meta http-equiv="refresh" content="0; url=/drugs/hemin/">
-<script>location="/drugs/hemin/"</script>
-<a href="/drugs/hemin/">/drugs/hemin/</a>
-</html>
+
+# Hemin News
+
+[← Back to News Overview]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="What news is there about Hemin?">
+<strong>Hemin</strong> currently has <strong>5 news articles</strong>, with 10 predicted indications.
+</p>
+
+<div class="key-takeaway">
+This page combines the AI-predicted indications for Hemin with the latest health news. Indications highlighted in orange have recent news coverage.
+</div>
+
+<div class="drug-info-card">
+<strong>Drug Information</strong>
+<ul>
+<li><strong>Evidence level</strong>: L5</li>
+<li><strong>Predicted indications (10)</strong>:<ul>
+<li>thrombocytopenic purpura</li>
+<li class="indication-matched">hemophilia<span class="indication-tag">📰 hemophilia</span></li>
+<li>C1 inhibitor deficiency</li>
+<li>acquired coagulation factor deficiency</li>
+<li>serpinopathy with toxic serpin polymerization</li>
+<li>hereditary angioedema with C1Inh deficiency</li>
+<li>inherited thrombophilia</li>
+<li>symptomatic form of hemophilia in female carriers</li>
+<li>hereditary von Willebrand disease</li>
+<li>congenital factor XI deficiency</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/hemin/' | relative_url }}">View full drug report →</a></p>
+</div>
+
+## Related News (5)
+
+### [Dear Santa: A follow-up on my wish list for the bleeding disorders community - Hemophilia News Today](https://news.google.com/rss/articles/CBMiogFBVV95cUxPYjFpY3ZNNlNMNk5YNVZwT2JwTnp0eVFaZi05U2JiSTYtV3VIdjhfMzZwT1JmT29zVGZJQkJkQ1IwVzk3WVVCTVp5MXRfbnJTMnVGQkxfbjFhclVsX1B3d2VRSFdLOE1Cb2RrS202cTFNdHc4R2RZMUdxRU9IMlNsZ0toUndPZTdtV1dWZkxvXzc2YWZvcXdGdGwyWWw1NVV1eXc?oc=5)
+
+2026-12-04 <span class="news-indication-tag">hemophilia</span>
+
+<span class="news-basis">Link: “hemophilia” → predicted indication “hemophilia” (L5)</span>
+
+Source: [Hemophilia News Today](https://news.google.com/rss/articles/CBMiogFBVV95cUxPYjFpY3ZNNlNMNk5YNVZwT2JwTnp0eVFaZi05U2JiSTYtV3VIdjhfMzZwT1JmT29zVGZJQkJkQ1IwVzk3WVVCTVp5MXRfbnJTMnVGQkxfbjFhclVsX1B3d2VRSFdLOE1Cb2RrS202cTFNdHc4R2RZMUdxRU9IMlNsZ0toUndPZTdtV1dWZkxvXzc2YWZvcXdGdGwyWWw1NVV1eXc?oc=5)
+
+---
+
+### [Real-world data back benefits of preventive hemophilia B treatment - Hemophilia News Today](https://news.google.com/rss/articles/CBMiowFBVV95cUxPRERMTHpfQjhEV190UzhRUThvd2t6SWpZRWRoSHM2d09peEwyZlNmZF9aZHZzeTQxZW1XQ3NOekxXUkI2N0xsaWliT0Z3cUVqMklSVGc0dnJfRkNPLVM5NW5jQTFVZkh3MDhjRzBmcnRmbFBvTTFTX0szeGc1eUV2M3VwWHFYZG9kcW5qT2xDdWFsZTJLdjZMQnFIMXYxSkxKU2NB?oc=5)
+
+2026-12-04 <span class="news-indication-tag">hemophilia</span>
+
+<span class="news-basis">Link: “hemophilia” → predicted indication “hemophilia” (L5)</span>
+
+Source: [Hemophilia News Today](https://news.google.com/rss/articles/CBMiowFBVV95cUxPRERMTHpfQjhEV190UzhRUThvd2t6SWpZRWRoSHM2d09peEwyZlNmZF9aZHZzeTQxZW1XQ3NOekxXUkI2N0xsaWliT0Z3cUVqMklSVGc0dnJfRkNPLVM5NW5jQTFVZkh3MDhjRzBmcnRmbFBvTTFTX0szeGc1eUV2M3VwWHFYZG9kcW5qT2xDdWFsZTJLdjZMQnFIMXYxSkxKU2NB?oc=5)
+
+---
+
+### [Iraqi Kurdistan: Hemophilia Patients at Risk Due to Medicine Shortage - Direct Relief](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQzBVLUxMem8wdHl6NmN0MUpaLUVqeUxFXzdrRXZWR2xyQWZGa3ZwUmxKNU5fdXhQdkVydWtjb0U2WmVOQXJhNHlvQVhwYTN6UTVvbHpSUEhKTmU0RU1FMmRfa0dYQlFSa0lDNm0yZENxenNvcm9PbkY2Qktaa1FoTnM3LThPakM2b0tZ?oc=5)
+
+2026-12-03 <span class="news-indication-tag">hemophilia</span>
+
+<span class="news-basis">Link: “hemophilia” → predicted indication “hemophilia” (L5)</span>
+
+Source: [Direct Relief](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQzBVLUxMem8wdHl6NmN0MUpaLUVqeUxFXzdrRXZWR2xyQWZGa3ZwUmxKNU5fdXhQdkVydWtjb0U2WmVOQXJhNHlvQVhwYTN6UTVvbHpSUEhKTmU0RU1FMmRfa0dYQlFSa0lDNm0yZENxenNvcm9PbkY2Qktaa1FoTnM3LThPakM2b0tZ?oc=5)
+
+---
+
+### [When my walls finally came down, thanks to a support group - Hemophilia News Today](https://news.google.com/rss/articles/CBMiigFBVV95cUxPMlQybHBibjBNWkJoTEZ3Z3Y2U3pYeGtfN0Y5czk3UHRaeUVSYVZtdTZYNk52c2FIUmpLYmVKcVZfa2U4TGJPTmZ3NkNtQmtPdjJtNlNPS2ZBN0NQams1NEFZeWhMUmxnbXpSQ0p3cE1KZ1FDOEduM3JEVGlUSkc2MnRYVHJtUjZUVlE?oc=5)
+
+2026-12-03 <span class="news-indication-tag">hemophilia</span>
+
+<span class="news-basis">Link: “hemophilia” → predicted indication “hemophilia” (L5)</span>
+
+Source: [Hemophilia News Today](https://news.google.com/rss/articles/CBMiigFBVV95cUxPMlQybHBibjBNWkJoTEZ3Z3Y2U3pYeGtfN0Y5czk3UHRaeUVSYVZtdTZYNk52c2FIUmpLYmVKcVZfa2U4TGJPTmZ3NkNtQmtPdjJtNlNPS2ZBN0NQams1NEFZeWhMUmxnbXpSQ0p3cE1KZ1FDOEduM3JEVGlUSkc2MnRYVHJtUjZUVlE?oc=5)
+
+---
+
+### [What hemophilia stories can teach us about difficult infusions - Hemophilia News Today](https://news.google.com/rss/articles/CBMilAFBVV95cUxPd1dwMjNsbDJPSDBjNVNMb0pjMG56SWRnV2lZT0JNaG5fbHcxNmdTZnhlcGp1cGpuQVRkN014d2xWMUlqXzlTZWV3Y2dFRHZDcXVEekh3N3ZqZjNaZkc1RE1TMWlabi1COUptZmtFbi15MHRXTUV1VW1TR0k1SHJsdTdCSFhQYzV6SW5qSk9pTVVKM0Js?oc=5)
+
+2026-12-02 <span class="news-indication-tag">hemophilia</span>
+
+<span class="news-basis">Link: “hemophilia” → predicted indication “hemophilia” (L5)</span>
+
+Source: [Hemophilia News Today](https://news.google.com/rss/articles/CBMilAFBVV95cUxPd1dwMjNsbDJPSDBjNVNMb0pjMG56SWRnV2lZT0JNaG5fbHcxNmdTZnhlcGp1cGpuQVRkN014d2xWMUlqXzlTZWV3Y2dFRHZDcXVEekh3N3ZqZjNaZkc1RE1TMWlabi1COUptZmtFbi15MHRXTUV1VW1TR0k1SHJsdTdCSFhQYzV6SW5qSk9pTVVKM0Js?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Disclaimer</strong>: The news on this page is collected automatically and is for research reference only; it does not constitute medical advice.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>
