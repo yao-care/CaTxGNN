@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Pimozide. 10 predicted indications."
 permalink: /news/pimozide/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-05
 ---
 
 # Pimozide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about Pimozide?">
-<strong>Pimozide</strong> currently has <strong>9 news articles</strong>, with 10 predicted indications.
+<strong>Pimozide</strong> currently has <strong>14 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Pimozide with the latest hea
 <p><a href="{{ '/drugs/pimozide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (9)
+## Related News (14)
+
+### [Mum with Tourette's battling to raise cash for life-changing watch after watching I Swear - Daily Record](https://news.google.com/rss/articles/CBMimwFBVV95cUxPcjJseUp4MGZiaERJUlF2cG5UQUZJc21Dbkg0RDAxWTRBODNLZHBoN0dkTjVGV2tldDd5Ny1EbjctWGZqMkZVQ3pxUHU2ZmdXRkNndmEwWnhzS210dG1rR0NuUGpKTWlpWUN3Z3hHM1RGTzQzT3I0SlhGRktaNkhwYnlmOW1EYm5WWUhKVUdab0NiR21EY0xHQWw2MNIBmwFBVV95cUxPcjJseUp4MGZiaERJUlF2cG5UQUZJc21Dbkg0RDAxWTRBODNLZHBoN0dkTjVGV2tldDd5Ny1EbjctWGZqMkZVQ3pxUHU2ZmdXRkNndmEwWnhzS210dG1rR0NuUGpKTWlpWUN3Z3hHM1RGTzQzT3I0SlhGRktaNkhwYnlmOW1EYm5WWUhKVUdab0NiR21EY0xHQWw2MA?oc=5)
+
+2026-12-04 <span class="news-indication-tag">Tourette's</span>
+
+<span class="news-basis">Link: “Tourette's” → original (approved) indication</span>
+
+Source: [Daily Record](https://news.google.com/rss/articles/CBMimwFBVV95cUxPcjJseUp4MGZiaERJUlF2cG5UQUZJc21Dbkg0RDAxWTRBODNLZHBoN0dkTjVGV2tldDd5Ny1EbjctWGZqMkZVQ3pxUHU2ZmdXRkNndmEwWnhzS210dG1rR0NuUGpKTWlpWUN3Z3hHM1RGTzQzT3I0SlhGRktaNkhwYnlmOW1EYm5WWUhKVUdab0NiR21EY0xHQWw2MNIBmwFBVV95cUxPcjJseUp4MGZiaERJUlF2cG5UQUZJc21Dbkg0RDAxWTRBODNLZHBoN0dkTjVGV2tldDd5Ny1EbjctWGZqMkZVQ3pxUHU2ZmdXRkNndmEwWnhzS210dG1rR0NuUGpKTWlpWUN3Z3hHM1RGTzQzT3I0SlhGRktaNkhwYnlmOW1EYm5WWUhKVUdab0NiR21EY0xHQWw2MA?oc=5)
+
+---
 
 ### [Civil servant with 'undiagnosed ADHD' who was consistently late to meetings and missed deadlines sues Home Office for disability discrimination - Daily Mail](https://news.google.com/rss/articles/CBMipAFBVV95cUxNWDZyaGRaZlBqNnk3UXEzd2xxTFloVmtVMFVlY3c4eFdZbGh3d1g5UWhXdGQ5OVdJeDJFQlFHOV9PMXVsNklVVmQ0VEFSUnJmODZlSjZ5cVZjdTcwa3R4YzdoQ3dTZkpwZVBOcUwtYzBYeTM0Vms4aDI4WjUydzNlSHVIUEJVZHQtVWlPMjhZV045aVF3dUJiSzItMGlwVjU5SVh4M9IBqgFBVV95cUxNTThrbjFiR3VCX1J4eHhfSGdxMUFNYkxPM01aNENyX0c5bWVqVThWZU1iZHNkdTJoMTVRLUducmlDdFdYN3J1ZUdpM0NHLUlyVUxPenRmT1hDcC1ES3MxbzNpMXhNY1FWLVpzdkJtVHUtVDdJWnV1N2tqb0ozcjlEYkE3dE5saS1wTmlfLUY1cnBWVU9BYVlweU5EdVdWUklKNnZRNkFjWVotUQ?oc=5)
 
@@ -131,6 +141,46 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipAFBVV95cUxNV
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
 
 Source: [New Zealand Doctor](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZFdwOUpHdGhoRWdrck5tNmwxdU5BX2Y0VXJ2OWZfZGNEOF9IZU00LXhWYUpzQ1lmMk9qajFxTUd3WjBlckxQbFMtQ29OeDlSZU5MRl9UcGp5X2tLRDJsRFhMTVQ2b3JOOVpWVzNpd3FVZk5rZTZ0V3NuZXhOSU83RjB4M3U1WXpkVFhycXhmWjRHbzF4NUhvc3QyNHo4Y0FPNy15OVRteHczQQ?oc=5)
+
+---
+
+### [Mum's heartbreaking plea as daughter with Tourette's is left isolated at school - The Bolton News](https://news.google.com/rss/articles/CBMinwFBVV95cUxQdTJ1SFZLUWlwWXFYSmR5dnNfa09OMDhWZ05zRE95WjJPenBlaG93NWZ1ay1ydTdYR1hLaDRGazlCT0ZkV0doUWFQM1NJVG5sVkdnbFVWVGJxRnJRQ3FXY2xSbEpzOVoxbllpWTk2X0tlUzBuWXdfeXVhZ1JMbVR1elEzdGk0SWhhYU5LdF9FaFk3UlVaQ3FFcWVyZjRaajg?oc=5)
+
+2026-12-02 <span class="news-indication-tag">Tourette's</span>
+
+<span class="news-basis">Link: “Tourette's” → original (approved) indication</span>
+
+Source: [The Bolton News](https://news.google.com/rss/articles/CBMinwFBVV95cUxQdTJ1SFZLUWlwWXFYSmR5dnNfa09OMDhWZ05zRE95WjJPenBlaG93NWZ1ay1ydTdYR1hLaDRGazlCT0ZkV0doUWFQM1NJVG5sVkdnbFVWVGJxRnJRQ3FXY2xSbEpzOVoxbllpWTk2X0tlUzBuWXdfeXVhZ1JMbVR1elEzdGk0SWhhYU5LdF9FaFk3UlVaQ3FFcWVyZjRaajg?oc=5)
+
+---
+
+### [Calgarian with Tourette syndrome calls for change at city hall after public hearing cut off](https://news.google.com/rss/articles/CBMiigFBVV95cUxOZ2ZteWVTR0kxd1FwMnNHUWNyemtqUVAxMWtMbkV4SThJUV9fRV9VaXR1ZjVuX0dxQklfeDNiTUpEcDdfd3V0OGw5TC1hdzA5RDNRbmhYeDFvUjZ2QVJ4MndaX1dIcTBZNFFBNDMxYndUOVlGMmQtUHlHLUNITWxpSUxBelQzYVFvSVE?oc=5)
+
+2026-12-01 <span class="news-indication-tag">tourette syndrome</span>
+
+<span class="news-basis">Link: “tourette syndrome” → original (approved) indication</span>
+
+Source: [CBC](https://news.google.com/rss/articles/CBMiigFBVV95cUxOZ2ZteWVTR0kxd1FwMnNHUWNyemtqUVAxMWtMbkV4SThJUV9fRV9VaXR1ZjVuX0dxQklfeDNiTUpEcDdfd3V0OGw5TC1hdzA5RDNRbmhYeDFvUjZ2QVJ4MndaX1dIcTBZNFFBNDMxYndUOVlGMmQtUHlHLUNITWxpSUxBelQzYVFvSVE?oc=5)
+
+---
+
+### ['I just really wanted to stand up and be heard': Public hearing presenter with Tourette's syndrome speaks out - Calgary Herald](https://news.google.com/rss/articles/CBMipwFBVV95cUxNUFR4dzNuSXJRaWZzZ240S2NpUkI2QXllbklRVVRZY1NHX3Jzb0toYU50RkV1UlZPYlZvWk4xZ29FYzNNYmZYcno4Mkc2ZFB0eEdzTENHSGhSbkRUSzFKdmF2U0g1TkRUNElvSjlMWmROU0VVZGtMQXB4UDQ0ajBaUzZ0SU5JOG9QQUM1MDhyMVlicmJqSm40RzN1YmVjaGdsbmpNdHpRZw?oc=5)
+
+2026-11-30 <span class="news-indication-tag">Tourette's</span>
+
+<span class="news-basis">Link: “Tourette's” → original (approved) indication</span>
+
+Source: [Calgary Herald](https://news.google.com/rss/articles/CBMipwFBVV95cUxNUFR4dzNuSXJRaWZzZ240S2NpUkI2QXllbklRVVRZY1NHX3Jzb0toYU50RkV1UlZPYlZvWk4xZ29FYzNNYmZYcno4Mkc2ZFB0eEdzTENHSGhSbkRUSzFKdmF2U0g1TkRUNElvSjlMWmROU0VVZGtMQXB4UDQ0ajBaUzZ0SU5JOG9QQUM1MDhyMVlicmJqSm40RzN1YmVjaGdsbmpNdHpRZw?oc=5) · [Yahoo News Canada](https://news.google.com/rss/articles/CBMie0FVX3lxTE1DMHVWamMtYkN4emlZcnJyUmdwMXBLYXNZUlh2eFpNTjdFV1NiSW5EY09tVkNYcE05a3pNd2NBQ2M5Ml9iOFduRmdNNjh3Z1A5d05HamJZT0RVNEtkVHE3c1Z2c2psTXR5QUprNThmQ2hPeU9lLTB6ODduTQ?oc=5)
+
+---
+
+### [Farkas apologizes to Calgary resident with Tourette syndrome over Friday council mishap - CTV News](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRnJ4ZF9CMGNsUUppQVp2dVd4SlV6U0gyOEFLQU94ckZjWXhqcFd6Z243WUN5ck94MUtHNnQ3aENtVjRFeUFTSm9Jcy11ZWp0UDAySWVoRnpGZ2JjZzIybGNKVWFEQnRrOExwRlRyY0JYZ043TlloeHlkOVFlYU16WVY3amNya3BpR095SndPa29iQ0VKbHgtMEhHeURrMWpPV2F1dVdvdHFVc2QtY09sd1RRX0VXa05lTlpv?oc=5)
+
+2026-11-30 <span class="news-indication-tag">tourette syndrome</span>
+
+<span class="news-basis">Link: “tourette syndrome” → original (approved) indication</span>
+
+Source: [CTV News](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRnJ4ZF9CMGNsUUppQVp2dVd4SlV6U0gyOEFLQU94ckZjWXhqcFd6Z243WUN5ck94MUtHNnQ3aENtVjRFeUFTSm9Jcy11ZWp0UDAySWVoRnpGZ2JjZzIybGNKVWFEQnRrOExwRlRyY0JYZ043TlloeHlkOVFlYU16WVY3amNya3BpR095SndPa29iQ0VKbHgtMEhHeURrMWpPV2F1dVdvdHFVc2QtY09sd1RRX0VXa05lTlpv?oc=5)
 
 ---
 

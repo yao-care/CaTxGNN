@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Canakinumab. 9 predicted indications."
 permalink: /news/canakinumab/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # Canakinumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Canakinumab?">
-<strong>Canakinumab</strong> currently has <strong>1 news articles</strong>, with 9 predicted indications.
+<strong>Canakinumab</strong> currently has <strong>3 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Canakinumab with the latest 
 <p><a href="{{ '/drugs/canakinumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (3)
 
 ### [Gout Therapeutics Market Outlook Reveals Key Emerging Trends Through 2030](https://news.google.com/rss/articles/CBMinAFBVV95cUxNT2t4R2x4VDFPdFpka3l4YW5VVmlrNHg3N3ZmMWYxbkZJRmxYemZzSUNHeFYzVE1VWmhkSmp4TGFPNmdiWDAzRjI2NHhXMGlDdnFOdFU2emZMbU9xaDFpd2tUT0Q3aE81b2RfZTdteVA2LTBZSWdBYnBBT251Z0ZsY1I0NVd6My1WVDAxZWpiS0RkdjZGY0ZzNkVyaUw?oc=5)
 
@@ -50,6 +50,26 @@ This page combines the AI-predicted indications for Canakinumab with the latest 
 <span class="news-basis">Link: “gout” → original (approved) indication</span>
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMinAFBVV95cUxNT2t4R2x4VDFPdFpka3l4YW5VVmlrNHg3N3ZmMWYxbkZJRmxYemZzSUNHeFYzVE1VWmhkSmp4TGFPNmdiWDAzRjI2NHhXMGlDdnFOdFU2emZMbU9xaDFpd2tUT0Q3aE81b2RfZTdteVA2LTBZSWdBYnBBT251Z0ZsY1I0NVd6My1WVDAxZWpiS0RkdjZGY0ZzNkVyaUw?oc=5)
+
+---
+
+### [More Than a Statistic: I was diagnosed with Turner syndrome, but my parents refused abortion - Live Action](https://news.google.com/rss/articles/CBMilwFBVV95cUxOWERBMmYwODZ2QUJFTjVrbGNhVVZfaEFuSmFBWmhPVjltUFJOa0wwLWVrbWdPQm9ueTlDTWxQX3lia0FDdlRXNVJidXNLS0VfMFZkMU9lMjIyT0F2cTU5enhXcU53OXRheUhhcVF5TnY1SWlEeEE4bWUtd2F2V3ZfUTduR3J1YXFsSXhOalFXQTJXdnFUc0FN?oc=5)
+
+2026-12-03 <span class="news-indication-tag">Turner syndrome</span>
+
+<span class="news-basis">Link: “Turner syndrome” → predicted indication “monosomy X” (L5)</span>
+
+Source: [Live Action](https://news.google.com/rss/articles/CBMilwFBVV95cUxOWERBMmYwODZ2QUJFTjVrbGNhVVZfaEFuSmFBWmhPVjltUFJOa0wwLWVrbWdPQm9ueTlDTWxQX3lia0FDdlRXNVJidXNLS0VfMFZkMU9lMjIyT0F2cTU5enhXcU53OXRheUhhcVF5TnY1SWlEeEE4bWUtd2F2V3ZfUTduR3J1YXFsSXhOalFXQTJXdnFUc0FN?oc=5)
+
+---
+
+### [Weekly Recap: Turner syndrome Sogroya approval and 44.8m-share buyback](https://news.google.com/rss/articles/CBMiywFBVV95cUxPTnF2WE5KUk9qNDFINWR1R2xIeU5fTlpfVE05YV8zZm9zdm16YlpFZllxNEROM3NRU0E0NU9jN2pCZFZWMnlva3dRTFc3NXowaXdOUUhESHBRWlF4aVE4TDdfVjhabTFTUGtNYkprRDl4TDhLRHNJWHZlcEY2dUU3b0dudnp6VDJiX2lBOWtON0JSRDE5WF9hY1VEMkZ2MmJ2VXpZV2xOeDBPaWZkRFgtcUx6cmxYVFZHbzFSVFhpMnFVOEJWN3MtOGdpUQ?oc=5)
+
+2026-11-30 <span class="news-indication-tag">Turner syndrome</span>
+
+<span class="news-basis">Link: “Turner syndrome” → predicted indication “monosomy X” (L5)</span>
+
+Source: [TradingView](https://news.google.com/rss/articles/CBMiywFBVV95cUxPTnF2WE5KUk9qNDFINWR1R2xIeU5fTlpfVE05YV8zZm9zdm16YlpFZllxNEROM3NRU0E0NU9jN2pCZFZWMnlva3dRTFc3NXowaXdOUUhESHBRWlF4aVE4TDdfVjhabTFTUGtNYkprRDl4TDhLRHNJWHZlcEY2dUU3b0dudnp6VDJiX2lBOWtON0JSRDE5WF9hY1VEMkZ2MmJ2VXpZV2xOeDBPaWZkRFgtcUx6cmxYVFZHbzFSVFhpMnFVOEJWN3MtOGdpUQ?oc=5)
 
 ---
 

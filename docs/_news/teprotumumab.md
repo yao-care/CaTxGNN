@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Teprotumumab. 10 predicted indications."
 permalink: /news/teprotumumab/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-05
 ---
 
 # Teprotumumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about Teprotumumab?">
-<strong>Teprotumumab</strong> currently has <strong>3 news articles</strong>, with 10 predicted indications.
+<strong>Teprotumumab</strong> currently has <strong>5 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Teprotumumab with the latest
 <p><a href="{{ '/drugs/teprotumumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (5)
+
+### [More Than a Statistic: I was diagnosed with Turner syndrome, but my parents refused abortion - Live Action](https://news.google.com/rss/articles/CBMilwFBVV95cUxOWERBMmYwODZ2QUJFTjVrbGNhVVZfaEFuSmFBWmhPVjltUFJOa0wwLWVrbWdPQm9ueTlDTWxQX3lia0FDdlRXNVJidXNLS0VfMFZkMU9lMjIyT0F2cTU5enhXcU53OXRheUhhcVF5TnY1SWlEeEE4bWUtd2F2V3ZfUTduR3J1YXFsSXhOalFXQTJXdnFUc0FN?oc=5)
+
+2026-12-03 <span class="news-indication-tag">Turner syndrome</span>
+
+<span class="news-basis">Link: “Turner syndrome” → predicted indication “monosomy X” (L5)</span>
+
+Source: [Live Action](https://news.google.com/rss/articles/CBMilwFBVV95cUxOWERBMmYwODZ2QUJFTjVrbGNhVVZfaEFuSmFBWmhPVjltUFJOa0wwLWVrbWdPQm9ueTlDTWxQX3lia0FDdlRXNVJidXNLS0VfMFZkMU9lMjIyT0F2cTU5enhXcU53OXRheUhhcVF5TnY1SWlEeEE4bWUtd2F2V3ZfUTduR3J1YXFsSXhOalFXQTJXdnFUc0FN?oc=5)
+
+---
 
 ### [DWP lists 46 eye conditions that could make you eligible for £700 plus PIP payment - North Wales Live](https://news.google.com/rss/articles/CBMijwFBVV95cUxOQzRFUUF4bjV3SzY5Q1BaaU9KWmtuMTlDZkRKQllBejlCbVE3cXlmclo4WTE4N1BoWVQ1UjJYb0dHQkFwRmhZUDhzRzE4SFpyLUllNUV4VDE5UVFuNEtwZ1ZFNjFxU29vNVRhcWZwVVcxTUhZM3h4UjQ1d0tiQ1RPRHBTc25UMVd1MWt6dXFQUQ?oc=5)
 
@@ -71,6 +81,16 @@ Source: [Chronicle Live](https://news.google.com/rss/articles/CBMikgFBVV95cUxQWV
 <span class="news-basis">Link: “eye conditions” → original (approved) indication</span>
 
 Source: [Manchester Evening News](https://news.google.com/rss/articles/CBMimgFBVV95cUxNUWRuenM3ZWd2WHIzOHRGN041Qm8xbGV3N2t5OTFLcmFGUzFvNDJ0X21IbEZia2FodVE5ZmhibzE5dmgyekNaUWZmc0tNcE5oRHo4QmZSYk90OXFkeWhlRWRXRE1GWmRnNUNkaVk1cXBnN2FzSkQyV2c3YXpWZ05EUldhUnp4Z3UwSWNqUTByWEI4c2FITUlxUzdB0gGfAUFVX3lxTE9yS0Q4V0ZPV19kMlJDcVNSUFBLdVkxRWJmT2pIcGR2dkxPNlpoUlRkWldsZ2xfbHV0aWFSWXp3WWhKbkw4TzVMM3JhVTJBZjVPMDd3WEdXS3cwNnpwMDN0eUJraWxhbmxyaWZzZlUyYnZEWnllMkJ1SG14eVcyRTlUaUxpTTZIM3NGZlJLdF9qRHNicUFLeWZlelBGZjRSVQ?oc=5)
+
+---
+
+### [Weekly Recap: Turner syndrome Sogroya approval and 44.8m-share buyback](https://news.google.com/rss/articles/CBMiywFBVV95cUxPTnF2WE5KUk9qNDFINWR1R2xIeU5fTlpfVE05YV8zZm9zdm16YlpFZllxNEROM3NRU0E0NU9jN2pCZFZWMnlva3dRTFc3NXowaXdOUUhESHBRWlF4aVE4TDdfVjhabTFTUGtNYkprRDl4TDhLRHNJWHZlcEY2dUU3b0dudnp6VDJiX2lBOWtON0JSRDE5WF9hY1VEMkZ2MmJ2VXpZV2xOeDBPaWZkRFgtcUx6cmxYVFZHbzFSVFhpMnFVOEJWN3MtOGdpUQ?oc=5)
+
+2026-11-30 <span class="news-indication-tag">Turner syndrome</span>
+
+<span class="news-basis">Link: “Turner syndrome” → predicted indication “monosomy X” (L5)</span>
+
+Source: [TradingView](https://news.google.com/rss/articles/CBMiywFBVV95cUxPTnF2WE5KUk9qNDFINWR1R2xIeU5fTlpfVE05YV8zZm9zdm16YlpFZllxNEROM3NRU0E0NU9jN2pCZFZWMnlva3dRTFc3NXowaXdOUUhESHBRWlF4aVE4TDdfVjhabTFTUGtNYkprRDl4TDhLRHNJWHZlcEY2dUU3b0dudnp6VDJiX2lBOWtON0JSRDE5WF9hY1VEMkZ2MmJ2VXpZV2xOeDBPaWZkRFgtcUx6cmxYVFZHbzFSVFhpMnFVOEJWN3MtOGdpUQ?oc=5)
 
 ---
 

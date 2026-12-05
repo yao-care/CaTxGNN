@@ -3,9 +3,9 @@ layout: default
 title: "dementia (Alzheimer disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about dementia (Alzheimer disease). 2 articles, 2 related drugs."
+description: "Health news about dementia (Alzheimer disease). 5 articles, 2 related drugs."
 permalink: /news/alzheimer-disease/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # dementia (Alzheimer disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about dementia (Alzheimer disease)?">
-<strong>dementia (Alzheimer disease)</strong> currently has <strong>2 news articles</strong> and 2 related drugs.
+<strong>dementia (Alzheimer disease)</strong> currently has <strong>5 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,31 @@ This page brings together the latest health news about “dementia” and lists 
 </ul>
 </div>
 
-## Related News (2)
+## Related News (5)
+
+### [Popular Joint Pain Supplement Linked to 25% Higher Risk of Dementia Progression, says new Study - Medical Dialogues](https://news.google.com/rss/articles/CBMi8gFBVV95cUxNWm53azlUakZqanM5aWVMM0RzYmwzLW5FY2JiRWVzQU9aY3RlRXp6X2RGMkdpNGNWbXJoRE1GUWR3TDNGODR6Z3ZKbm9mQ3AwSC1WbGs4eV9wUkRiOTJGbzlVdVBkR0hma3NtMEJRNnk2c0I4QXFESWhLR0N5TnJzNk1PTXdTdEdHcXVvWUpDOXlGS0hIQ0h2UVVtbGJ5ME8xWTQwOTFuV3U3YlE0bWo0MzVpRkJfVHBMRmJDeUJ5MVRodHI3YTREdUNzUDNHMWd4eVA4dWd2R0l6UXFHaDYtekV3ZFVmWERmU2k2TmFOU216UdIB8gFBVV95cUxNWm53azlUakZqanM5aWVMM0RzYmwzLW5FY2JiRWVzQU9aY3RlRXp6X2RGMkdpNGNWbXJoRE1GUWR3TDNGODR6Z3ZKbm9mQ3AwSC1WbGs4eV9wUkRiOTJGbzlVdVBkR0hma3NtMEJRNnk2c0I4QXFESWhLR0N5TnJzNk1PTXdTdEdHcXVvWUpDOXlGS0hIQ0h2UVVtbGJ5ME8xWTQwOTFuV3U3YlE0bWo0MzVpRkJfVHBMRmJDeUJ5MVRodHI3YTREdUNzUDNHMWd4eVA4dWd2R0l6UXFHaDYtekV3ZFVmWERmU2k2TmFOU216UQ?oc=5)
+
+2026-12-05
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi8gFBVV95cUxNWm53azlUakZqanM5aWVMM0RzYmwzLW5FY2JiRWVzQU9aY3RlRXp6X2RGMkdpNGNWbXJoRE1GUWR3TDNGODR6Z3ZKbm9mQ3AwSC1WbGs4eV9wUkRiOTJGbzlVdVBkR0hma3NtMEJRNnk2c0I4QXFESWhLR0N5TnJzNk1PTXdTdEdHcXVvWUpDOXlGS0hIQ0h2UVVtbGJ5ME8xWTQwOTFuV3U3YlE0bWo0MzVpRkJfVHBMRmJDeUJ5MVRodHI3YTREdUNzUDNHMWd4eVA4dWd2R0l6UXFHaDYtekV3ZFVmWERmU2k2TmFOU216UdIB8gFBVV95cUxNWm53azlUakZqanM5aWVMM0RzYmwzLW5FY2JiRWVzQU9aY3RlRXp6X2RGMkdpNGNWbXJoRE1GUWR3TDNGODR6Z3ZKbm9mQ3AwSC1WbGs4eV9wUkRiOTJGbzlVdVBkR0hma3NtMEJRNnk2c0I4QXFESWhLR0N5TnJzNk1PTXdTdEdHcXVvWUpDOXlGS0hIQ0h2UVVtbGJ5ME8xWTQwOTFuV3U3YlE0bWo0MzVpRkJfVHBMRmJDeUJ5MVRodHI3YTREdUNzUDNHMWd4eVA4dWd2R0l6UXFHaDYtekV3ZFVmWERmU2k2TmFOU216UQ?oc=5)
+
+---
+
+### [Mum's desperate plea after raising £500k to save daughter, 3, from devastating childhood dementia](https://news.google.com/rss/articles/CBMiswFBVV95cUxNNmlUYjZ5MkFKSjd6SEVZZ3BET0tJRXhlSEdKYlo0M2pUVDhPXzhuQnNzY3NYZnd0cXczSEJlakZwVTZpdEEzSVdycW9YWDV5LTljR0dTY3Z6cEp4dS0yeEZxUjNoRFdpdWRqZnRtZWl3RC15dU81LWxHZ1djekNNOEFEQUhudkZIR3Q4X0FkcU0wQl8yQWNPVjVMU3dQV0RxcHpBY1lHSFA5YTB3YXl4MjFQdw?oc=5)
+
+2026-12-03
+
+Source: [LADbible](https://news.google.com/rss/articles/CBMiswFBVV95cUxNNmlUYjZ5MkFKSjd6SEVZZ3BET0tJRXhlSEdKYlo0M2pUVDhPXzhuQnNzY3NYZnd0cXczSEJlakZwVTZpdEEzSVdycW9YWDV5LTljR0dTY3Z6cEp4dS0yeEZxUjNoRFdpdWRqZnRtZWl3RC15dU81LWxHZ1djekNNOEFEQUhudkZIR3Q4X0FkcU0wQl8yQWNPVjVMU3dQV0RxcHpBY1lHSFA5YTB3YXl4MjFQdw?oc=5)
+
+---
+
+### ['My little girl, 3, has dementia and time is running out to save her' - The Mirror](https://news.google.com/rss/articles/CBMilwFBVV95cUxQQ0tkZmozWjRLOWVwNkxhY1pmY01mTUtpRjktVlBKZVdVWmJhYXVQbjZXNlNkUzg0OWt6bV9WQ2pKWlI3OXNmNWgzR0RsNEV1VGxBaUUxMWVrSE9zSHJCSGkzUUFkcGRuZ2pWNFhxb19DQi1fem5vMi1udjFpWG9ENF9aT2RUWGw5TjFPMjVQenhqRmJqLXQ40gGcAUFVX3lxTFB5QmF0RFdnVkhlNlcwVUtobHFFVFVmS2loTTF3d3llVDZfbEJzNXd2RFZzRFVjRXF1NzBhekFvUkd5WW9ULVZoS2hvc3ZCdWFYdVl1NGlHSkQ5NE9OUEhQNkhRdzB4YzNGNG80SDBrd2dzZV9GcElfM2FQS1duMnlQZ19iR2l3LWRjUVRPckxCOUFKS0xaU2QzWFFoWQ?oc=5)
+
+2026-12-02
+
+Source: [The Mirror](https://news.google.com/rss/articles/CBMilwFBVV95cUxQQ0tkZmozWjRLOWVwNkxhY1pmY01mTUtpRjktVlBKZVdVWmJhYXVQbjZXNlNkUzg0OWt6bV9WQ2pKWlI3OXNmNWgzR0RsNEV1VGxBaUUxMWVrSE9zSHJCSGkzUUFkcGRuZ2pWNFhxb19DQi1fem5vMi1udjFpWG9ENF9aT2RUWGw5TjFPMjVQenhqRmJqLXQ40gGcAUFVX3lxTFB5QmF0RFdnVkhlNlcwVUtobHFFVFVmS2loTTF3d3llVDZfbEJzNXd2RFZzRFVjRXF1NzBhekFvUkd5WW9ULVZoS2hvc3ZCdWFYdVl1NGlHSkQ5NE9OUEhQNkhRdzB4YzNGNG80SDBrd2dzZV9GcElfM2FQS1duMnlQZ19iR2l3LWRjUVRPckxCOUFKS0xaU2QzWFFoWQ?oc=5)
+
+---
 
 ### [Digital games linked to reduced restlessness in people with dementia: Study - Medical Dialogues](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNcWUzWTd5TTY5QWhWNWE1MjdOTDhqOTdicEJneG9rRmZvQ1lFalQzZXQxZmp3c0ZOamFtYUZCWGJkdWc2NS1yRE1KeDJzeHdSQ1dlQk5jczFURWo2a1NBdHpnb2l6eUkxTGFWV0FZeTJ1a1pMU2lDOU8tZmlZaXhUcndFX194cjh0NXBPU2RMVm1UWS1GRnhsV0VFMEg3WnV3aU5NZENaNzRhTDFWdlpZelNkblBMYklYN1VGSGRJYTlKWmVMQmlDdWJWY3Z3R1ZzZ1JCdWdnTWnSAdgBQVVfeXFMTXFlM1k3eU02OUFoVjVhNTI3Tkw4ajk3YnBCZ3hva0Zmb0NZRWpUM2V0MWZqd3NGTmphbWFGQlhiZHVnNjUtckRNSngyc3h3UkNXZUJOY3MxVEVqNmtTQXR6Z29penlJMUxhVldBWXkydWtaTFNpQzlPLWZpWWl4VHJ3RV9feHI4dDVwT1NkTFZtVFktRkZ4bFdFRTBIN1p1d2lOTWRDWjc0YUwxVnZaWXpTZG5QTGJJWDdVRkhkSWE5SlplTEJpQ3ViVmN2d0dWc2dSQnVnZ01p?oc=5)
 

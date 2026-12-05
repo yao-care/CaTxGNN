@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cilastatin. 9 predicted indications."
 permalink: /news/cilastatin/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # Cilastatin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Cilastatin?">
-<strong>Cilastatin</strong> currently has <strong>4 news articles</strong>, with 9 predicted indications.
+<strong>Cilastatin</strong> currently has <strong>5 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Cilastatin with the latest h
 <p><a href="{{ '/drugs/cilastatin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (5)
+
+### [Ray Nicholson: from MRSA infection to starring in The Mosquito Bowl](https://news.google.com/rss/articles/CBMisgFBVV95cUxNYk5xanl6a1MxaW0zM2p1aHJsTEZqTnZQckdzb1owbndxMVNkejFlcHZMMDFGTHRLLVpjU0RwUkVlRG1QTERsRWRZNHoyd1Faa1ByTjhDbWpfYkwwcGx5OEdmZTBWNmlqR1FBTlVHNTZ4SWhVRE1keTVpaGFNY2dka3BOTXN0ZkVNWW0zYjFTLWxTdHRiS1FUQkRHbTE4WEx0bWRDUDlWVVV1dmlPMkMzbUln?oc=5)
+
+2026-12-04 <span class="news-indication-tag">MRSA</span>
+
+<span class="news-basis">Link: “MRSA” → predicted indication “staphylococcus aureus infection” (L3)</span>
+
+Source: [Foro3D](https://news.google.com/rss/articles/CBMisgFBVV95cUxNYk5xanl6a1MxaW0zM2p1aHJsTEZqTnZQckdzb1owbndxMVNkejFlcHZMMDFGTHRLLVpjU0RwUkVlRG1QTERsRWRZNHoyd1Faa1ByTjhDbWpfYkwwcGx5OEdmZTBWNmlqR1FBTlVHNTZ4SWhVRE1keTVpaGFNY2dka3BOTXN0ZkVNWW0zYjFTLWxTdHRiS1FUQkRHbTE4WEx0bWRDUDlWVVV1dmlPMkMzbUln?oc=5)
+
+---
 
 ### [Narrative Review Maps How Imipenem/Cilastatin May Counter Vancomycin Kidney Injury](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMGtJdjYzWGxiVFFGcFZXRGY0emV3bmJid25LeWFOWE1IQWZyS1h0TXJ2eFZPSWdnemZ1ODhhVExtVk05Z2t1Y054Y0lhZC1BSWk0Q204czZEMWJoN2lUcVZCN1U3dDFaVTV2cE9HOFVmQlljc3pHZ0RQNkFZSWo3RC1JVkpJLWN6THc3Uy00TmJ1OFFlWWtOaEdiOU1jbU5LckVBcnhXSFBhQnM?oc=5)
 
