@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Acetazolamide. 10 predicted indications."
 permalink: /news/acetazolamide/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Acetazolamide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Acetazolamide?">
-<strong>Acetazolamide</strong> currently has <strong>4 news articles</strong>, with 10 predicted indications.
+<strong>Acetazolamide</strong> currently has <strong>5 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ This page combines the AI-predicted indications for Acetazolamide with the lates
 <li>distal myopathy, Tateyama type</li>
 <li>cirrhotic cardiomyopathy</li>
 <li class="indication-matched">cardiomyopathy<span class="indication-tag">📰 cardiomyopathy</span></li>
-<li>intestinal obstruction</li>
+<li class="indication-matched">intestinal obstruction<span class="indication-tag">📰 intestinal obstruction</span></li>
 <li class="indication-matched">glycogen storage disease due to acid maltase deficiency, late-onset<span class="indication-tag">📰 Pompe disease</span></li>
 <li>myopathic intestinal pseudoobstruction</li>
 </ul></li>
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Acetazolamide with the lates
 <p><a href="{{ '/drugs/acetazolamide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (5)
+
+### [Bolsonaro leaves the hospital after 16 days admitted for intestinal obstruction and pneumonia](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPRTFETmtacllmeDVCeFVjNnNteDAxdUtIc3J4WTA5Mlk1YS03ZzI4dTU4dXlBWkdEZXZxeFdXVG1NN0RLWVlMZWFvcEV5Wnh0ZGNzMGt0U3BXN0FPZ0FyV3dLR0dwX1pUS09kcmoxOEoxQW80TVB3b3FWVWhPT052RVI2ZGE0Mk9qOEdaYWtDTk01aXhUUnBQbTBNMUVFcWhNWk5rTFU0cF96OUplaHJDdDlYbXJWNUdHWVN1T3FaU0FhNlJheTNxSVRtNXotOEVXc2l2b2t1MNIB1wFBVV95cUxPRTFETmtacllmeDVCeFVjNnNteDAxdUtIc3J4WTA5Mlk1YS03ZzI4dTU4dXlBWkdEZXZxeFdXVG1NN0RLWVlMZWFvcEV5Wnh0ZGNzMGt0U3BXN0FPZ0FyV3dLR0dwX1pUS09kcmoxOEoxQW80TVB3b3FWVWhPT052RVI2ZGE0Mk9qOEdaYWtDTk01aXhUUnBQbTBNMUVFcWhNWk5rTFU0cF96OUplaHJDdDlYbXJWNUdHWVN1T3FaU0FhNlJheTNxSVRtNXotOEVXc2l2b2t1MA?oc=5)
+
+2026-12-06 <span class="news-indication-tag">pneumonia</span> <span class="news-indication-tag">intestinal obstruction</span>
+
+<span class="news-basis">Link: “intestinal obstruction” → predicted indication “intestinal obstruction” (L5)</span>
+
+Source: [Demócrata](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPRTFETmtacllmeDVCeFVjNnNteDAxdUtIc3J4WTA5Mlk1YS03ZzI4dTU4dXlBWkdEZXZxeFdXVG1NN0RLWVlMZWFvcEV5Wnh0ZGNzMGt0U3BXN0FPZ0FyV3dLR0dwX1pUS09kcmoxOEoxQW80TVB3b3FWVWhPT052RVI2ZGE0Mk9qOEdaYWtDTk01aXhUUnBQbTBNMUVFcWhNWk5rTFU0cF96OUplaHJDdDlYbXJWNUdHWVN1T3FaU0FhNlJheTNxSVRtNXotOEVXc2l2b2t1MNIB1wFBVV95cUxPRTFETmtacllmeDVCeFVjNnNteDAxdUtIc3J4WTA5Mlk1YS03ZzI4dTU4dXlBWkdEZXZxeFdXVG1NN0RLWVlMZWFvcEV5Wnh0ZGNzMGt0U3BXN0FPZ0FyV3dLR0dwX1pUS09kcmoxOEoxQW80TVB3b3FWVWhPT052RVI2ZGE0Mk9qOEdaYWtDTk01aXhUUnBQbTBNMUVFcWhNWk5rTFU0cF96OUplaHJDdDlYbXJWNUdHWVN1T3FaU0FhNlJheTNxSVRtNXotOEVXc2l2b2t1MA?oc=5)
+
+---
 
 ### [Hypertrophic Cardiomyopathy Market Size, Epidemiology,](https://news.google.com/rss/articles/CBMikgFBVV95cUxOamZGNE95WGpPRnZlZm13WVRteEFld1k3cTk1TFZ0V2Z0cVNUb2MwSFk2bUlxNFpKYmJhakpLM1JlYkE5Mko2OGRGMDYwZ2ZqSy1nY0FvRDF4T01KTTlHblkxQjFadF9DY2FhWGpUNHZRYkEwMkxpdjJQOHFyS0Nvam1acU5OVFV4QW5tMUZrY3lxdw?oc=5)
 

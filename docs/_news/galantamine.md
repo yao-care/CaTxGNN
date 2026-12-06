@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Galantamine. 9 predicted indications."
 permalink: /news/galantamine/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Galantamine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Galantamine?">
-<strong>Galantamine</strong> currently has <strong>5 news articles</strong>, with 9 predicted indications.
+<strong>Galantamine</strong> currently has <strong>7 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,13 +35,13 @@ This page combines the AI-predicted indications for Galantamine with the latest 
 <li>tremor-nystagmus-duodenal ulcer syndrome</li>
 <li>lingual-facial-buccal dyskinesia</li>
 <li>benign paroxysmal tonic upgaze of childhood with ataxia</li>
-<li>acute intermittent porphyria</li>
+<li class="indication-matched">acute intermittent porphyria<span class="indication-tag">📰 porphyria</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/galantamine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (7)
 
 ### [Popular Joint Pain Supplement Linked to 25% Higher Risk of Dementia Progression, says new Study - Medical Dialogues](https://news.google.com/rss/articles/CBMi8gFBVV95cUxNWm53azlUakZqanM5aWVMM0RzYmwzLW5FY2JiRWVzQU9aY3RlRXp6X2RGMkdpNGNWbXJoRE1GUWR3TDNGODR6Z3ZKbm9mQ3AwSC1WbGs4eV9wUkRiOTJGbzlVdVBkR0hma3NtMEJRNnk2c0I4QXFESWhLR0N5TnJzNk1PTXdTdEdHcXVvWUpDOXlGS0hIQ0h2UVVtbGJ5ME8xWTQwOTFuV3U3YlE0bWo0MzVpRkJfVHBMRmJDeUJ5MVRodHI3YTREdUNzUDNHMWd4eVA4dWd2R0l6UXFHaDYtekV3ZFVmWERmU2k2TmFOU216UdIB8gFBVV95cUxNWm53azlUakZqanM5aWVMM0RzYmwzLW5FY2JiRWVzQU9aY3RlRXp6X2RGMkdpNGNWbXJoRE1GUWR3TDNGODR6Z3ZKbm9mQ3AwSC1WbGs4eV9wUkRiOTJGbzlVdVBkR0hma3NtMEJRNnk2c0I4QXFESWhLR0N5TnJzNk1PTXdTdEdHcXVvWUpDOXlGS0hIQ0h2UVVtbGJ5ME8xWTQwOTFuV3U3YlE0bWo0MzVpRkJfVHBMRmJDeUJ5MVRodHI3YTREdUNzUDNHMWd4eVA4dWd2R0l6UXFHaDYtekV3ZFVmWERmU2k2TmFOU216UQ?oc=5)
 
@@ -60,6 +60,16 @@ Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi8gFBVV95cUx
 <span class="news-basis">Link: “dementia” → original (approved) indication</span>
 
 Source: [LADbible](https://news.google.com/rss/articles/CBMiswFBVV95cUxNNmlUYjZ5MkFKSjd6SEVZZ3BET0tJRXhlSEdKYlo0M2pUVDhPXzhuQnNzY3NYZnd0cXczSEJlakZwVTZpdEEzSVdycW9YWDV5LTljR0dTY3Z6cEp4dS0yeEZxUjNoRFdpdWRqZnRtZWl3RC15dU81LWxHZ1djekNNOEFEQUhudkZIR3Q4X0FkcU0wQl8yQWNPVjVMU3dQV0RxcHpBY1lHSFA5YTB3YXl4MjFQdw?oc=5)
+
+---
+
+### [Living donor liver transplant cures teen’s hard-to-treat AIP - Porphyria News](https://news.google.com/rss/articles/CBMikgFBVV95cUxOUjAzQ0tvUkc4M19CeXduMFJQY3lCSWw2X082WHd1UkNLTEV1NldacThEX0xYRF9qN2J0MHpCeTVUb1Fpb0E0ZElkbFpaZnBCNVJyRm94QmoySFV6UTJ1UmtHR3hTS0RuaTJkaTVZSDFzVDRwRXNTRGtkTUIzbE1ZRXJxUmYxRV9NSnM1amVjTG80Zw?oc=5)
+
+2026-12-03 <span class="news-indication-tag">porphyria</span>
+
+<span class="news-basis">Link: “porphyria” → predicted indication “acute intermittent porphyria” (L5)</span>
+
+Source: [Porphyria News](https://news.google.com/rss/articles/CBMikgFBVV95cUxOUjAzQ0tvUkc4M19CeXduMFJQY3lCSWw2X082WHd1UkNLTEV1NldacThEX0xYRF9qN2J0MHpCeTVUb1Fpb0E0ZElkbFpaZnBCNVJyRm94QmoySFV6UTJ1UmtHR3hTS0RuaTJkaTVZSDFzVDRwRXNTRGtkTUIzbE1ZRXJxUmYxRV9NSnM1amVjTG80Zw?oc=5)
 
 ---
 
@@ -90,6 +100,16 @@ Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi2AFBVV95cUx
 <span class="news-basis">Link: “Alzheimer's” → original (approved) indication</span>
 
 Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPdTA0SDZLVG9ETlVpRkdsUkRBTGQ1cEI2NGhnR3ozazhWajh2ZWtjYUN3X0JtcW9nWWl4X1Utd3B2U1ktblFoTEdxUllmQ3BhdmFUaUx5ZGpBUnE5UXpqQldWVWZnaVJuTUtJMmZUYm9XRGZ3TkxTRTV6bDItU2JtT1dfc0QzTlc3OFh2a2hhVGNwaWFwZGNyclE4X1FQQ01ZYjhxVDJoNGpxLUU0QUlNQnB2WTdUcHlzdzV1bUhSS0lKdERBcHZFM0Ryc2F0T25VNjA5WkJFMW0tcHRvQXF2dy1JQWlrV0E2dmfSAe8BQVVfeXFMTkNpeWYtdjdWbTh2M3BoZV9Kc3hSNnRBeVZYZkx4SmFVUEl0b2ZlYW5BN1RlR0FDUV9WVW8zNWpEa09fVHl1YWl3UDBrQ3Q5Z3V0VmMxMGlDcG5pV1FrX1ZGQjBvVFNDNG9vbXJ5Mjk1SUx2Zmo5V21EbkRQcEhScS0yN2h6VllHUWFhdDc3dDBwbFZXLUlZMm1nU0drSmFQSzNrcTZlY3pyd2psQml2ekNtTTIzMWxWVmU4LU9mQ3paWm5Dbmx1Y0RwS0pjbHdMXzBkS21HQWw4Ym81czVKRmQ2U2NGNlZURE9mZHFCNzA?oc=5)
+
+---
+
+### [Uncertain Dementia Risk Evidence Should Not Drive Menopause Hormone Therapy Decisions](https://news.google.com/rss/articles/CBMirwFBVV95cUxQTWNnRVdSVDBCazl5NldEYzhKeGYyS2VDbWt0bF9iOTB2NEI0dVhLVjFSVTB4TU9CMmNjc0RfTFRxenU3RmVPbTY0TzFkVFhja1oxTlZ4WVNiTFF6Zkx2X3Q3VVhvQ2Z6eGZsR0d3YjBhaDY0cmlPMzloWmJfMWFNUGNVYUJSLWpkRHIxNzVtQ01CSk5DVGV2U2NUcWhtT3NLOVVEQ3lRVmNVNjQtbFZV?oc=5)
+
+2026-12-02 <span class="news-indication-tag">dementia</span>
+
+<span class="news-basis">Link: “dementia” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirwFBVV95cUxQTWNnRVdSVDBCazl5NldEYzhKeGYyS2VDbWt0bF9iOTB2NEI0dVhLVjFSVTB4TU9CMmNjc0RfTFRxenU3RmVPbTY0TzFkVFhja1oxTlZ4WVNiTFF6Zkx2X3Q3VVhvQ2Z6eGZsR0d3YjBhaDY0cmlPMzloWmJfMWFNUGNVYUJSLWpkRHIxNzVtQ01CSk5DVGV2U2NUcWhtT3NLOVVEQ3lRVmNVNjQtbFZV?oc=5)
 
 ---
 

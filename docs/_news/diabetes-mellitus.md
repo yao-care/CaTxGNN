@@ -3,7 +3,7 @@ layout: default
 title: "diabetes (diabetes mellitus) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about diabetes (diabetes mellitus). 2 articles, 4 related drugs."
+description: "Health news about diabetes (diabetes mellitus). 3 articles, 4 related drugs."
 permalink: /news/diabetes-mellitus/
 last_modified_at: 2026-12-06
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about diabetes (diabetes mellitus)?">
-<strong>diabetes (diabetes mellitus)</strong> currently has <strong>2 news articles</strong> and 4 related drugs.
+<strong>diabetes (diabetes mellitus)</strong> currently has <strong>3 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,13 +31,21 @@ This page brings together the latest health news about “diabetes” and lists 
 </ul>
 </div>
 
-## Related News (2)
+## Related News (3)
 
 ### [Diabetes-Related Vision Difficulty in US Adults Stalls After 2006 - India News Network](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQ212UVVST0dDanh5NER6dDl1YXBIbEhaSlhTZnVEUF9LNXcwZnE1akw5QUpZQkFFUFc2eTNlVEk2T2dBcW9BOVNYRDVMc2xOZmpGSVhsYzdYeGxnWnVXSHJpdnF3TDlRLTZ5WnpzYVZ6ekV1RkpyRnpmd3NYVjVkNVVvSUZ5VW03bzdvcGlDM0VYZ3NHX3JFVVVqTTJfTkFWalFQY056YUJQRnc?oc=5)
 
 2026-12-05
 
 Source: [India News Network](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQ212UVVST0dDanh5NER6dDl1YXBIbEhaSlhTZnVEUF9LNXcwZnE1akw5QUpZQkFFUFc2eTNlVEk2T2dBcW9BOVNYRDVMc2xOZmpGSVhsYzdYeGxnWnVXSHJpdnF3TDlRLTZ5WnpzYVZ6ekV1RkpyRnpmd3NYVjVkNVVvSUZ5VW03bzdvcGlDM0VYZ3NHX3JFVVVqTTJfTkFWalFQY056YUJQRnc?oc=5)
+
+---
+
+### [Better pre-pregnancy care needed for Black and Latina women with diabetes, hypertension - UC Berkeley School of Public Health](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRFlhNnk1ZnBJbmdCT2gzYTZ6QjJIcVlTTmhvMVgzQTk5aXhjWkJwUkhIc3RyaTVldllIMnJwQ2ppdEZlc3hBV0NXVjByTFFCZTN5cnNFNHRxVWlCZ0lGRE9PcG9fRWxkRENGNmdMaExNWW5veUlSRzN4Y0lyOTkwVFhSVlp1T1J1Y2gySW0yVmM1Mkc2aUF2YmlDZ1QwOHFneTR4VVJ1Mk8yamc?oc=5)
+
+2026-12-03
+
+Source: [UC Berkeley School of Public Health](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRFlhNnk1ZnBJbmdCT2gzYTZ6QjJIcVlTTmhvMVgzQTk5aXhjWkJwUkhIc3RyaTVldllIMnJwQ2ppdEZlc3hBV0NXVjByTFFCZTN5cnNFNHRxVWlCZ0lGRE9PcG9fRWxkRENGNmdMaExNWW5veUlSRzN4Y0lyOTkwVFhSVlp1T1J1Y2gySW0yVmM1Mkc2aUF2YmlDZ1QwOHFneTR4VVJ1Mk8yamc?oc=5)
 
 ---
 

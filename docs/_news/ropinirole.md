@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ropinirole. 10 predicted indications."
 permalink: /news/ropinirole/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-06
 ---
 
 # Ropinirole News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about Ropinirole?">
-<strong>Ropinirole</strong> currently has <strong>9 news articles</strong>, with 10 predicted indications.
+<strong>Ropinirole</strong> currently has <strong>18 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ This page combines the AI-predicted indications for Ropinirole with the latest h
 <li>faciodigitogenital syndrome</li>
 <li>polymicrogyria, perisylvian, with cerebellar hypoplasia and arthrogryposis</li>
 <li>retinal dystrophy with or without extraocular anomalies</li>
-<li>schizophrenia</li>
+<li class="indication-matched">schizophrenia<span class="indication-tag">📰 psychosis</span></li>
 <li>myopia X-linked</li>
 <li>congenital disorder of glycosylation with defective fucosylation</li>
 <li>atypical glycine encephalopathy</li>
@@ -42,7 +42,87 @@ This page combines the AI-predicted indications for Ropinirole with the latest h
 <p><a href="{{ '/drugs/ropinirole/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (9)
+## Related News (18)
+
+### [James was in a 'living hell' after his schizophrenia diagnosis. More men could be at risk](https://news.google.com/rss/articles/CBMisAFBVV95cUxQYXA3bDRaVXN6Qkk3andnRkZWNS1ZSzAzQkNiQVRiX25yUnFOcVd6WnlZOGgwVXdSaktuNWJnU2lRb29HbXRRZ1ZjMmhaajBNLVdGTkVMdU8tQ0N5SzNzdHRGU0ZUbm4xLUVfWkdMYXp4YjRFWkRhQXAwNHZpNUNpRXQxczBJQXVUWmpiZGhMeFBiOE9wMnBHVkE3N1VZMVFIZkx2Q2thY2FFWV91Y3ZqWQ?oc=5)
+
+2026-12-05 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
+
+Source: [SBS](https://news.google.com/rss/articles/CBMisAFBVV95cUxQYXA3bDRaVXN6Qkk3andnRkZWNS1ZSzAzQkNiQVRiX25yUnFOcVd6WnlZOGgwVXdSaktuNWJnU2lRb29HbXRRZ1ZjMmhaajBNLVdGTkVMdU8tQ0N5SzNzdHRGU0ZUbm4xLUVfWkdMYXp4YjRFWkRhQXAwNHZpNUNpRXQxczBJQXVUWmpiZGhMeFBiOE9wMnBHVkE3N1VZMVFIZkx2Q2thY2FFWV91Y3ZqWQ?oc=5)
+
+---
+
+### [Mom who banned dinosaurs from home after son, 2, would 'roar' instead of talk called it 'Jurassic psychosis'](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMkFFRW11dFAzSEtwMWFNeVRESFQ4LXNiMFd2dk9DYllqU2hORU1WdGhWTmRiVGs2NndoLWEwRXo1bUF2UF9LeXpZQ3ZKNkNoaHFwb1lieGtKeHY2R2k3ZjhCRDRsdHRScFExYnVSR0M2WFBzVkhnTWpLNjhFeVphVGJKOGJPOTg4ZFQ4OU1XVkZPRTlpQm9sRG80cmw0cC03Q2Q0MUx3Sm5yNnFNMVFSVG8wVlJDS2duOTJv?oc=5)
+
+2026-12-05 <span class="news-indication-tag">psychosis</span>
+
+<span class="news-basis">Link: “psychosis” → predicted indication “schizophrenia” (L5)</span>
+
+Source: [UNILAD](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMkFFRW11dFAzSEtwMWFNeVRESFQ4LXNiMFd2dk9DYllqU2hORU1WdGhWTmRiVGs2NndoLWEwRXo1bUF2UF9LeXpZQ3ZKNkNoaHFwb1lieGtKeHY2R2k3ZjhCRDRsdHRScFExYnVSR0M2WFBzVkhnTWpLNjhFeVphVGJKOGJPOTg4ZFQ4OU1XVkZPRTlpQm9sRG80cmw0cC03Q2Q0MUx3Sm5yNnFNMVFSVG8wVlJDS2duOTJv?oc=5)
+
+---
+
+### [From Betel Nuts to Xanomeline-Trospium: The Origin Story of Muscarinic Treatment for Schizophrenia - Psychiatric Times](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPRlctWHI0OGpNRkFmd3duSnEtSmlKNmVzSnhHOVBBelRGVmRHaS1xSzJnRllnQWs1SmRjaUZ4MXhDaTZ1eW1HN3JIVmstVXlVdjlXZlRDaVpEdDdyNExuWGJFTzR6dVdBZUhDQkx5MEVLY0FOM19kQV9SWGFjQUxldG0tS1BuMmtuT2NEMzFkUi1GeWFNTVcwY3BsUUFKVGVsUVZOS3dEQ0w0RGVmUFNlaGxKeFo4QUpjTXBUV0Y4dU5OUFVOX3FlVkVzbnpxSjJP?oc=5)
+
+2026-12-05 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
+
+Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPRlctWHI0OGpNRkFmd3duSnEtSmlKNmVzSnhHOVBBelRGVmRHaS1xSzJnRllnQWs1SmRjaUZ4MXhDaTZ1eW1HN3JIVmstVXlVdjlXZlRDaVpEdDdyNExuWGJFTzR6dVdBZUhDQkx5MEVLY0FOM19kQV9SWGFjQUxldG0tS1BuMmtuT2NEMzFkUi1GeWFNTVcwY3BsUUFKVGVsUVZOS3dEQ0w0RGVmUFNlaGxKeFo4QUpjTXBUV0Y4dU5OUFVOX3FlVkVzbnpxSjJP?oc=5)
+
+---
+
+### [Couple ‘Bans’ Dinosaurs from Home After Son, 2, Started ‘Roaring’ Instead of Talking: ‘Jurassic Psychosis’ (Exclusive)](https://news.google.com/rss/articles/CBMikwFBVV95cUxPS1ltMFlPQ1hEQjVtU2d2MWNpbk00cmp1NnQ0SHBydDNjXzBRUEJqTy1HcjZPMmEzSDV6Z0k4VE1oRXZIY3EzQ1VwUVY5eU5ILWxheXRqNkhpVEQxZl9sMlFzSDdGWkR2Rm1keElWekhSM0hwRDJCdU9aV0k4UmNwWTRnQVA4RFVvdmxLZk9jMEFOM2s?oc=5)
+
+2026-12-05 <span class="news-indication-tag">psychosis</span>
+
+<span class="news-basis">Link: “psychosis” → predicted indication “schizophrenia” (L5)</span>
+
+Source: [People.com](https://news.google.com/rss/articles/CBMikwFBVV95cUxPS1ltMFlPQ1hEQjVtU2d2MWNpbk00cmp1NnQ0SHBydDNjXzBRUEJqTy1HcjZPMmEzSDV6Z0k4VE1oRXZIY3EzQ1VwUVY5eU5ILWxheXRqNkhpVEQxZl9sMlFzSDdGWkR2Rm1keElWekhSM0hwRDJCdU9aV0k4UmNwWTRnQVA4RFVvdmxLZk9jMEFOM2s?oc=5)
+
+---
+
+### [Yunyun Syndrome!? Rhythm Psychosis Update Adds Drunken Goddess Reflux Theme Song 'DEMON'S SHOT' - Final Weapon](https://news.google.com/rss/articles/CBMirgFBVV95cUxOX0dzMnpRYjQzalhaZ2FlRGRqV19Ra3JJcHhrZ0VRWjdDTnMtUmxUOUJncERoTkFxcXhZM2lHMUZrS0NkSHRtTFp0cVp3WU43OEFaLU12Z0wyM1RxdUp4QkV2UVNmTUd2RmRweVhSM2NlQXJPc2ZUb0NtVnJ1Z2RZY1lVSkQwMHlabmw5dUlKNk54STZWcjhRQUVfR1FoX2dWZnpNdk9ieFN1dGFpSWc?oc=5)
+
+2026-12-05 <span class="news-indication-tag">psychosis</span>
+
+<span class="news-basis">Link: “psychosis” → predicted indication “schizophrenia” (L5)</span>
+
+Source: [Final Weapon](https://news.google.com/rss/articles/CBMirgFBVV95cUxOX0dzMnpRYjQzalhaZ2FlRGRqV19Ra3JJcHhrZ0VRWjdDTnMtUmxUOUJncERoTkFxcXhZM2lHMUZrS0NkSHRtTFp0cVp3WU43OEFaLU12Z0wyM1RxdUp4QkV2UVNmTUd2RmRweVhSM2NlQXJPc2ZUb0NtVnJ1Z2RZY1lVSkQwMHlabmw5dUlKNk54STZWcjhRQUVfR1FoX2dWZnpNdk9ieFN1dGFpSWc?oc=5)
+
+---
+
+### [What Is Religious Psychosis? K-Pop Idols’ Beliefs And Fan Perceptions Remain A Hot Topic](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOS2pXYkJxTDhDSEM0NXNXUVF6cDEycndDYW9VVXQ3SUk4anhhZ2kydmd4Qmw5eVBnM1JNS2tvNDdTdkhBYlFkZHhUaERkZ1pTNmQ5RlJDbllpakFkamxITnhZSVREbTcteGlwQ1BITWhNRUZPWmpqV1UwNHU3aTNOSVZjN19ma0RVUUNwVXhaeC1VdXhsd1p6OUFxVzlYYUQ4a196V05DbmI?oc=5)
+
+2026-12-04 <span class="news-indication-tag">psychosis</span>
+
+<span class="news-basis">Link: “psychosis” → predicted indication “schizophrenia” (L5)</span>
+
+Source: [Koreaboo](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOS2pXYkJxTDhDSEM0NXNXUVF6cDEycndDYW9VVXQ3SUk4anhhZ2kydmd4Qmw5eVBnM1JNS2tvNDdTdkhBYlFkZHhUaERkZ1pTNmQ5RlJDbllpakFkamxITnhZSVREbTcteGlwQ1BITWhNRUZPWmpqV1UwNHU3aTNOSVZjN19ma0RVUUNwVXhaeC1VdXhsd1p6OUFxVzlYYUQ4a196V05DbmI?oc=5)
+
+---
+
+### [No doctors, no drugs: centre for people with psychosis cares through creativity - South China Morning Post](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMlhnNzg1Ql9OWmV1WGEtanFnTlhXOVBxeEg2cEl4Uk9xU181VjRNa3pESkxwSmNaX0ZvUEtfM2tfaEZWNk1DdnVrY1F3TmRDWmk0UWZ2UFNEZFZLRTJvM2RsZTA1bUgwa2VVMjNxM0hKNHNBMHlJU2pMNnE2c1o1VVdMeU43N2FXVE5WeHduc2RiTXVCamIteW9vZGRSbjlUZUJGeGhzNmlpNC0xX3llZVFGajU2ZGF2X0NzYno5VFpNQThGMUdNWjJ6SXBXOWlxelHSAdIBQVVfeXFMTV92bWpwRkN0US1fVHU4Y0ZwSFd0NzhacVpBbW1uaF9Hc2N0WnQ2S0ZqdUVsNWVDZDVDVVpzbGhqdUZzRTl2aU9BbWhMZngweXF1endvdTNoa0FwRDhUcHpwUjNNRjl6ZjhUMDM0ekIzeWRFWXFIZ29WNUluRU5NUFlLQXJxZzVsbnRIM2VIODA0X19PODVDVC1fRVVFUWktWU1XQlZ2dFNUZ2QwUUE0cDNNOXNRbEtETzR3TTBYTU8tdGtFRGpqUkQzSzExdThzVW93?oc=5)
+
+2026-12-04 <span class="news-indication-tag">psychosis</span>
+
+<span class="news-basis">Link: “psychosis” → predicted indication “schizophrenia” (L5)</span>
+
+Source: [South China Morning Post](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMlhnNzg1Ql9OWmV1WGEtanFnTlhXOVBxeEg2cEl4Uk9xU181VjRNa3pESkxwSmNaX0ZvUEtfM2tfaEZWNk1DdnVrY1F3TmRDWmk0UWZ2UFNEZFZLRTJvM2RsZTA1bUgwa2VVMjNxM0hKNHNBMHlJU2pMNnE2c1o1VVdMeU43N2FXVE5WeHduc2RiTXVCamIteW9vZGRSbjlUZUJGeGhzNmlpNC0xX3llZVFGajU2ZGF2X0NzYno5VFpNQThGMUdNWjJ6SXBXOWlxelHSAdIBQVVfeXFMTV92bWpwRkN0US1fVHU4Y0ZwSFd0NzhacVpBbW1uaF9Hc2N0WnQ2S0ZqdUVsNWVDZDVDVVpzbGhqdUZzRTl2aU9BbWhMZngweXF1endvdTNoa0FwRDhUcHpwUjNNRjl6ZjhUMDM0ekIzeWRFWXFIZ29WNUluRU5NUFlLQXJxZzVsbnRIM2VIODA0X19PODVDVC1fRVVFUWktWU1XQlZ2dFNUZ2QwUUE0cDNNOXNRbEtETzR3TTBYTU8tdGtFRGpqUkQzSzExdThzVW93?oc=5)
+
+---
+
+### [Narcolepsy Mimicked Psychosis in Lisbon Patient Until Sleep Tests Exposed It, Case Report Says - Tech Times](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPbERodTZnNE9EMWhleDJqWWNneU16bUFVR1NUaWo3VV9VRDdSNnNaRE12NDVEV1pQZG1ILW9MYXVZb2g5NjdfUUZPQUh2TTI4Y2tJTkJ3WGRJdFRjM210N2tCUENMc0dBM1F1aGtYaHFqbDNOOWZaUWw2QTQ2bzhTNEdqZG5scUZ5b1RTcTQ2NG4wT3NlbU5nNUdXUUZjX0lLamotVjRlRlF0OFFqNlRBY3hCQnF6NUZ0blY2MmZZdDVpWFc3amZnQmJYaHFvNXVmdnlXbzRlSjVybzRZS3c?oc=5)
+
+2026-12-03 <span class="news-indication-tag">psychosis</span>
+
+<span class="news-basis">Link: “psychosis” → predicted indication “schizophrenia” (L5)</span>
+
+Source: [Tech Times](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPbERodTZnNE9EMWhleDJqWWNneU16bUFVR1NUaWo3VV9VRDdSNnNaRE12NDVEV1pQZG1ILW9MYXVZb2g5NjdfUUZPQUh2TTI4Y2tJTkJ3WGRJdFRjM210N2tCUENMc0dBM1F1aGtYaHFqbDNOOWZaUWw2QTQ2bzhTNEdqZG5scUZ5b1RTcTQ2NG4wT3NlbU5nNUdXUUZjX0lLamotVjRlRlF0OFFqNlRBY3hCQnF6NUZ0blY2MmZZdDVpWFc3amZnQmJYaHFvNXVmdnlXbzRlSjVybzRZS3c?oc=5)
+
+---
 
 ### [Civil servant with 'undiagnosed ADHD' who was consistently late to meetings and missed deadlines sues Home Office for disability discrimination - Daily Mail](https://news.google.com/rss/articles/CBMipAFBVV95cUxNWDZyaGRaZlBqNnk3UXEzd2xxTFloVmtVMFVlY3c4eFdZbGh3d1g5UWhXdGQ5OVdJeDJFQlFHOV9PMXVsNklVVmQ0VEFSUnJmODZlSjZ5cVZjdTcwa3R4YzdoQ3dTZkpwZVBOcUwtYzBYeTM0Vms4aDI4WjUydzNlSHVIUEJVZHQtVWlPMjhZV045aVF3dUJiSzItMGlwVjU5SVh4M9IBqgFBVV95cUxNTThrbjFiR3VCX1J4eHhfSGdxMUFNYkxPM01aNENyX0c5bWVqVThWZU1iZHNkdTJoMTVRLUducmlDdFdYN3J1ZUdpM0NHLUlyVUxPenRmT1hDcC1ES3MxbzNpMXhNY1FWLVpzdkJtVHUtVDdJWnV1N2tqb0ozcjlEYkE3dE5saS1wTmlfLUY1cnBWVU9BYVlweU5EdVdWUklKNnZRNkFjWVotUQ?oc=5)
 
@@ -131,6 +211,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipAFBVV95cUxNV
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L3)</span>
 
 Source: [New Zealand Doctor](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZFdwOUpHdGhoRWdrck5tNmwxdU5BX2Y0VXJ2OWZfZGNEOF9IZU00LXhWYUpzQ1lmMk9qajFxTUd3WjBlckxQbFMtQ29OeDlSZU5MRl9UcGp5X2tLRDJsRFhMTVQ2b3JOOVpWVzNpd3FVZk5rZTZ0V3NuZXhOSU83RjB4M3U1WXpkVFhycXhmWjRHbzF4NUhvc3QyNHo4Y0FPNy15OVRteHczQQ?oc=5)
+
+---
+
+### [Tobacco could link cannabis and psychosis](https://news.google.com/rss/articles/CBMifEFVX3lxTFA0OUJKb0NFVGdWSU9tLWtwVjZOUUx3OE9TeGotQXdfTWdCY1VXZW8xNl9CeDhZOW1VZVk1Sm5sSk01RnFFLTNfdW85c1NsbXluYkdjX21QbTZoR0c0M3lDeTJiMXBZY2h6V01XTHV0ZWo3Q1BqbEJqSi1DT2s?oc=5)
+
+2026-11-30 <span class="news-indication-tag">psychosis</span>
+
+<span class="news-basis">Link: “psychosis” → predicted indication “schizophrenia” (L5)</span>
+
+Source: [leafie](https://news.google.com/rss/articles/CBMifEFVX3lxTFA0OUJKb0NFVGdWSU9tLWtwVjZOUUx3OE9TeGotQXdfTWdCY1VXZW8xNl9CeDhZOW1VZVk1Sm5sSk01RnFFLTNfdW85c1NsbXluYkdjX21QbTZoR0c0M3lDeTJiMXBZY2h6V01XTHV0ZWo3Q1BqbEJqSi1DT2s?oc=5)
 
 ---
 

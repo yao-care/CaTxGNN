@@ -3,9 +3,9 @@ layout: default
 title: "dementia (Alzheimer disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about dementia (Alzheimer disease). 5 articles, 2 related drugs."
+description: "Health news about dementia (Alzheimer disease). 6 articles, 2 related drugs."
 permalink: /news/alzheimer-disease/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # dementia (Alzheimer disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about dementia (Alzheimer disease)?">
-<strong>dementia (Alzheimer disease)</strong> currently has <strong>5 news articles</strong> and 2 related drugs.
+<strong>dementia (Alzheimer disease)</strong> currently has <strong>6 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ This page brings together the latest health news about “dementia” and lists 
 </ul>
 </div>
 
-## Related News (5)
+## Related News (6)
 
 ### [Popular Joint Pain Supplement Linked to 25% Higher Risk of Dementia Progression, says new Study - Medical Dialogues](https://news.google.com/rss/articles/CBMi8gFBVV95cUxNWm53azlUakZqanM5aWVMM0RzYmwzLW5FY2JiRWVzQU9aY3RlRXp6X2RGMkdpNGNWbXJoRE1GUWR3TDNGODR6Z3ZKbm9mQ3AwSC1WbGs4eV9wUkRiOTJGbzlVdVBkR0hma3NtMEJRNnk2c0I4QXFESWhLR0N5TnJzNk1PTXdTdEdHcXVvWUpDOXlGS0hIQ0h2UVVtbGJ5ME8xWTQwOTFuV3U3YlE0bWo0MzVpRkJfVHBMRmJDeUJ5MVRodHI3YTREdUNzUDNHMWd4eVA4dWd2R0l6UXFHaDYtekV3ZFVmWERmU2k2TmFOU216UdIB8gFBVV95cUxNWm53azlUakZqanM5aWVMM0RzYmwzLW5FY2JiRWVzQU9aY3RlRXp6X2RGMkdpNGNWbXJoRE1GUWR3TDNGODR6Z3ZKbm9mQ3AwSC1WbGs4eV9wUkRiOTJGbzlVdVBkR0hma3NtMEJRNnk2c0I4QXFESWhLR0N5TnJzNk1PTXdTdEdHcXVvWUpDOXlGS0hIQ0h2UVVtbGJ5ME8xWTQwOTFuV3U3YlE0bWo0MzVpRkJfVHBMRmJDeUJ5MVRodHI3YTREdUNzUDNHMWd4eVA4dWd2R0l6UXFHaDYtekV3ZFVmWERmU2k2TmFOU216UQ?oc=5)
 
@@ -70,6 +70,14 @@ Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi2AFBVV95cUx
 2026-12-02
 
 Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPdTA0SDZLVG9ETlVpRkdsUkRBTGQ1cEI2NGhnR3ozazhWajh2ZWtjYUN3X0JtcW9nWWl4X1Utd3B2U1ktblFoTEdxUllmQ3BhdmFUaUx5ZGpBUnE5UXpqQldWVWZnaVJuTUtJMmZUYm9XRGZ3TkxTRTV6bDItU2JtT1dfc0QzTlc3OFh2a2hhVGNwaWFwZGNyclE4X1FQQ01ZYjhxVDJoNGpxLUU0QUlNQnB2WTdUcHlzdzV1bUhSS0lKdERBcHZFM0Ryc2F0T25VNjA5WkJFMW0tcHRvQXF2dy1JQWlrV0E2dmfSAe8BQVVfeXFMTkNpeWYtdjdWbTh2M3BoZV9Kc3hSNnRBeVZYZkx4SmFVUEl0b2ZlYW5BN1RlR0FDUV9WVW8zNWpEa09fVHl1YWl3UDBrQ3Q5Z3V0VmMxMGlDcG5pV1FrX1ZGQjBvVFNDNG9vbXJ5Mjk1SUx2Zmo5V21EbkRQcEhScS0yN2h6VllHUWFhdDc3dDBwbFZXLUlZMm1nU0drSmFQSzNrcTZlY3pyd2psQml2ekNtTTIzMWxWVmU4LU9mQ3paWm5Dbmx1Y0RwS0pjbHdMXzBkS21HQWw4Ym81czVKRmQ2U2NGNlZURE9mZHFCNzA?oc=5)
+
+---
+
+### [Uncertain Dementia Risk Evidence Should Not Drive Menopause Hormone Therapy Decisions](https://news.google.com/rss/articles/CBMirwFBVV95cUxQTWNnRVdSVDBCazl5NldEYzhKeGYyS2VDbWt0bF9iOTB2NEI0dVhLVjFSVTB4TU9CMmNjc0RfTFRxenU3RmVPbTY0TzFkVFhja1oxTlZ4WVNiTFF6Zkx2X3Q3VVhvQ2Z6eGZsR0d3YjBhaDY0cmlPMzloWmJfMWFNUGNVYUJSLWpkRHIxNzVtQ01CSk5DVGV2U2NUcWhtT3NLOVVEQ3lRVmNVNjQtbFZV?oc=5)
+
+2026-12-02
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirwFBVV95cUxQTWNnRVdSVDBCazl5NldEYzhKeGYyS2VDbWt0bF9iOTB2NEI0dVhLVjFSVTB4TU9CMmNjc0RfTFRxenU3RmVPbTY0TzFkVFhja1oxTlZ4WVNiTFF6Zkx2X3Q3VVhvQ2Z6eGZsR0d3YjBhaDY0cmlPMzloWmJfMWFNUGNVYUJSLWpkRHIxNzVtQ01CSk5DVGV2U2NUcWhtT3NLOVVEQ3lRVmNVNjQtbFZV?oc=5)
 
 ---
 
