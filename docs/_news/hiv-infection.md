@@ -3,9 +3,9 @@ layout: default
 title: "AIDS (HIV infection) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about AIDS (HIV infection). 8 articles, 18 related drugs."
+description: "Health news about AIDS (HIV infection). 9 articles, 18 related drugs."
 permalink: /news/hiv-infection/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # AIDS (HIV infection) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about AIDS (HIV infection)?">
-<strong>AIDS (HIV infection)</strong> currently has <strong>8 news articles</strong> and 18 related drugs.
+<strong>AIDS (HIV infection)</strong> currently has <strong>9 news articles</strong> and 18 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -46,7 +46,7 @@ This page brings together the latest health news about “AIDS” and lists the 
 </ul>
 </div>
 
-## Related News (8)
+## Related News (9)
 
 ### [AIDS Commission urges youth to prioritise HIV prevention and testing - Ghana News Agency](https://news.google.com/rss/articles/CBMinAFBVV95cUxNcnljWFU3bVYtNTRIbDJfQlJSazM4SnBLMjBFT1VHQlZYMmFYWk5YSWZlMjNnanE5eHN5UnFDa0FiNWUtY045ZHhERlltSnFjLTltN0dVQVVibkYtQ2RLNnp0QzdJWko4SGpvbE9LVHJxUWVyYjdlTHNxbjBiT2k5elJIQ25qVGpLcnZEcGdBYWZtT2t4U0swTUd0V2Y?oc=5)
 
@@ -85,6 +85,14 @@ Source: [POZ](https://news.google.com/rss/articles/CBMilgFBVV95cUxNWjVIaHExVWpie
 2026-12-02
 
 Source: [Euronews.com](https://news.google.com/rss/articles/CBMixAFBVV95cUxQazlLMmxjYWZzalp2WXhKRE9ndjlDd3hrZzlqb0pFaGM5MHpkWElZMmhpRnBtMXBQRFRvcUhCcm93dnBoMEZ3VlltTjVrSjFTMC1GV0FkSXNWZFR4b3RmYTdyNWtQSWNaM20zVEJRNGFwTDlVZlV5T2lJWUNLaFM1dzJQY0Q0N0ZrbzNiZzh0T0s3VjFMSkQyaVF6MEgtbWc4MU9fdzlEbmt4ZkVkMWdKUzlQNHNxNFV0dWZNaE9iSzE0QV9Z?oc=5)
+
+---
+
+### [﻿World AIDS Day: AHF raises concerns over rising HIV infection - Head Topics](https://news.google.com/rss/articles/CBMilAFBVV95cUxQY2p4VmEyUDFsYzcwM0EwMEkwc3Y4MDJ1OG42RnZrazRIVmhSdXMyMmVUbWRBWExkYVQzbEZkU1RJVmhYZDZfaFdsRkYyUWxrckVsRnlyNGtDYmhzeHNUU1RaYkdBamhkazB3cTE4SXdKLUtBZngxU2l2dDhwc0hJMWR4Mm40OWE3WGlXYWM1MXdjRkY3?oc=5)
+
+2026-12-02
+
+Source: [Head Topics](https://news.google.com/rss/articles/CBMilAFBVV95cUxQY2p4VmEyUDFsYzcwM0EwMEkwc3Y4MDJ1OG42RnZrazRIVmhSdXMyMmVUbWRBWExkYVQzbEZkU1RJVmhYZDZfaFdsRkYyUWxrckVsRnlyNGtDYmhzeHNUU1RaYkdBamhkazB3cTE4SXdKLUtBZngxU2l2dDhwc0hJMWR4Mm40OWE3WGlXYWM1MXdjRkY3?oc=5)
 
 ---
 

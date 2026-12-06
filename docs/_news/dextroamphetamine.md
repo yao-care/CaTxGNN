@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dextroamphetamine. 7 predicted indications."
 permalink: /news/dextroamphetamine/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Dextroamphetamine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Dextroamphetamine?">
-<strong>Dextroamphetamine</strong> currently has <strong>16 news articles</strong>, with 7 predicted indications.
+<strong>Dextroamphetamine</strong> currently has <strong>18 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,13 +33,13 @@ This page combines the AI-predicted indications for Dextroamphetamine with the l
 <li>multiple system atrophy</li>
 <li>variably protease-sensitive prionopathy</li>
 <li class="indication-matched">postural orthostatic tachycardia syndrome<span class="indication-tag">📰 POTS</span></li>
-<li>trichotillomania</li>
+<li class="indication-matched">trichotillomania<span class="indication-tag">📰 trichotillomania</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/dextroamphetamine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (16)
+## Related News (18)
 
 ### [Earthen pots installed in trees to provide safe shelter for birds - Daily Sun](https://news.google.com/rss/articles/CBMivwFBVV95cUxQSjFLUlo3QkdjSUs5SEZkcVdtSTZIeDUycXpPOWs4TzNTaG5YNEE0R2huQ2NTZ2lqeE9DWE0wZ0lzWDlMVEZMWXhMSVB0ZmFRSDFXVDc5V3VHYXlYY0lwbkRRdW9ISmpWeWgzSzVwNmRSLXV6cFV0ZzRLSFJmS3lPMFZibnVXZmpWNnRjQkJ0QUlwSFRibUZ5RXVtUWdrQjBzRm5jai1YM3hBaFo0elVYdEVXVDRPeUI1bHhfUGh4UQ?oc=5)
 
@@ -198,6 +198,26 @@ Source: [RotoWire](https://news.google.com/rss/articles/CBMijwFBVV95cUxOaUExS2Nm
 <span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
 
 Source: [football360.com.au](https://news.google.com/rss/articles/CBMijgFBVV95cUxNQ1lWeGttc2I2M0xjWVpOSlFCT2xWVzAwWUNLaDhCejR5WUFYb3J0THJXMWNxZnlrR1NhRFQwZ0JCRUxHLXJjalBTRHhyNFB2ZjhmcG01TGxfemtiaWlPOVk5MzlYWHNsdnBuMVBzdTZKdU9KT29sbF9GeHlUZkNBb0NISkNfbnBReDZ6T3lR?oc=5)
+
+---
+
+### [Trichotillomania Linked to Higher Hospital Use](https://news.google.com/rss/articles/CBMimwFBVV95cUxNWml5MGZEdzU0STZIM2o5dHZfekhmQkxkOENoVTY3Ynp6MGZ6WVlqRmpkYVMzakFEQUpPZUhlSFN5a04tcVRYbzh4d0NsVG9fODZyb284VW03WmY2MjNYU3QtTEhZSXhpQXNuLUZEQjdPSTNRaWkwS2QxWFZRZ2JYdnZjRXowUkRVWW5aN3BCdXkzdlNRXzRBRnduaw?oc=5)
+
+2026-12-03 <span class="news-indication-tag">trichotillomania</span>
+
+<span class="news-basis">Link: “trichotillomania” → predicted indication “trichotillomania” (L5)</span>
+
+Source: [Wisevoter](https://news.google.com/rss/articles/CBMimwFBVV95cUxNWml5MGZEdzU0STZIM2o5dHZfekhmQkxkOENoVTY3Ynp6MGZ6WVlqRmpkYVMzakFEQUpPZUhlSFN5a04tcVRYbzh4d0NsVG9fODZyb284VW03WmY2MjNYU3QtTEhZSXhpQXNuLUZEQjdPSTNRaWkwS2QxWFZRZ2JYdnZjRXowUkRVWW5aN3BCdXkzdlNRXzRBRnduaw?oc=5)
+
+---
+
+### [Study Ties Trichotillomania Hair-Pulling Diagnosis to 2.3 Times Likelier Hospital and ER Use - Tech Times](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOU01kTGZuZ1lzUWN6Ukk0dUdFRnhMOWEzTnh5Um9hMjlxWFA0dEZlZk9MdXQ1RWxfUjZYX2YwR2xpS2N5dVdBLWZPWjRTY0J3VGl3MUxFWG5xdU1EOG54dU1OdV9xZDJCVmtxREFMTnFzMGhfZ1dFY0QzV1lPMHFWbGtlSVhpdDY0SGNrTkhJY0RNRGktYXVES3JjRUFyT3NGMnkzRE1IcVF1OXJKdFZKWEhibTNacXJOMU1GQ2VqUVAyTmtrY0k5blVXV2Zhem05UVRkMU13?oc=5)
+
+2026-12-03 <span class="news-indication-tag">trichotillomania</span>
+
+<span class="news-basis">Link: “trichotillomania” → predicted indication “trichotillomania” (L5)</span>
+
+Source: [Tech Times](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOU01kTGZuZ1lzUWN6Ukk0dUdFRnhMOWEzTnh5Um9hMjlxWFA0dEZlZk9MdXQ1RWxfUjZYX2YwR2xpS2N5dVdBLWZPWjRTY0J3VGl3MUxFWG5xdU1EOG54dU1OdV9xZDJCVmtxREFMTnFzMGhfZ1dFY0QzV1lPMHFWbGtlSVhpdDY0SGNrTkhJY0RNRGktYXVES3JjRUFyT3NGMnkzRE1IcVF1OXJKdFZKWEhibTNacXJOMU1GQ2VqUVAyTmtrY0k5blVXV2Zhem05UVRkMU13?oc=5)
 
 ---
 

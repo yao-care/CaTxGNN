@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Travoprost. 10 predicted indications."
 permalink: /news/travoprost/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Travoprost News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Travoprost?">
-<strong>Travoprost</strong> currently has <strong>1 news articles</strong>, with 10 predicted indications.
+<strong>Travoprost</strong> currently has <strong>2 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,13 +36,13 @@ This page combines the AI-predicted indications for Travoprost with the latest h
 <li>blue toe syndrome</li>
 <li class="indication-matched">idiopathic spontaneous coronary artery dissection<span class="indication-tag">📰 SCAD</span></li>
 <li>lymphangiectasis</li>
-<li>hemangioendothelioma</li>
+<li class="indication-matched">hemangioendothelioma<span class="indication-tag">📰 hemangioendothelioma</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/travoprost/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
 
 ### [SCAD Returns to Design Miami 2026](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBubmxQclR4UG1wejFQRmcxUjhHRzVKeEh3ZFdOTFB6YnE1a3k1RUhHSU4zYndxaUpYN3Zod3FPemM4WHdEaE83TDNpR2ZvQWR2d0swa19UTm9xdVdJWnhRYXFn?oc=5)
 
@@ -51,6 +51,16 @@ This page combines the AI-predicted indications for Travoprost with the latest h
 <span class="news-basis">Link: “SCAD” → predicted indication “idiopathic spontaneous coronary artery dissection” (L5)</span>
 
 Source: [whitewall.art](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBubmxQclR4UG1wejFQRmcxUjhHRzVKeEh3ZFdOTFB6YnE1a3k1RUhHSU4zYndxaUpYN3Zod3FPemM4WHdEaE83TDNpR2ZvQWR2d0swa19UTm9xdVdJWnhRYXFn?oc=5)
+
+---
+
+### [Multidisciplinary panel issues consensus protocol for sirolimus in kaposiform hemangioendothelioma](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSGZWOG9LVjlhQ1RUa0xxVzdJaGJTWXRKcjREa3JuODZJQmZFSXpFTHdjMDBnN2p4UTFYTkdpSlBOQWRBRzNyNzExMktobTdjbWlMY01ua0RVN01nRkVrMGlCR05TcDhGWjVzN1JlQUdhbVZDZVQ3b1Y1YTZnUHA0cml6V2VkSEtGaHA3WnlrZ0t4R1ZuTzRWZnhVcWZ5V3drQ1JOX2R3Q3ZHWWtZUndhMmJmLXViZVRPd3dsbnhLbXE?oc=5)
+
+2026-12-02 <span class="news-drug-tag">Sirolimus</span> <span class="news-indication-tag">hemangioendothelioma</span>
+
+<span class="news-basis">Link: “hemangioendothelioma” → predicted indication “hemangioendothelioma” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSGZWOG9LVjlhQ1RUa0xxVzdJaGJTWXRKcjREa3JuODZJQmZFSXpFTHdjMDBnN2p4UTFYTkdpSlBOQWRBRzNyNzExMktobTdjbWlMY01ua0RVN01nRkVrMGlCR05TcDhGWjVzN1JlQUdhbVZDZVQ3b1Y1YTZnUHA0cml6V2VkSEtGaHA3WnlrZ0t4R1ZuTzRWZnhVcWZ5V3drQ1JOX2R3Q3ZHWWtZUndhMmJmLXViZVRPd3dsbnhLbXE?oc=5)
 
 ---
 

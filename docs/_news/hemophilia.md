@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about hemophilia. 5 articles, 4 related drugs."
 permalink: /news/hemophilia/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # hemophilia News
@@ -32,19 +32,19 @@ This page brings together the latest health news about “hemophilia” and list
 
 ## Related News (5)
 
+### [Real-world data back benefits of preventive hemophilia B treatment - Hemophilia News Today](https://news.google.com/rss/articles/CBMiowFBVV95cUxPRERMTHpfQjhEV190UzhRUThvd2t6SWpZRWRoSHM2d09peEwyZlNmZF9aZHZzeTQxZW1XQ3NOekxXUkI2N0xsaWliT0Z3cUVqMklSVGc0dnJfRkNPLVM5NW5jQTFVZkh3MDhjRzBmcnRmbFBvTTFTX0szeGc1eUV2M3VwWHFYZG9kcW5qT2xDdWFsZTJLdjZMQnFIMXYxSkxKU2NB?oc=5)
+
+2026-12-05
+
+Source: [Hemophilia News Today](https://news.google.com/rss/articles/CBMiowFBVV95cUxPRERMTHpfQjhEV190UzhRUThvd2t6SWpZRWRoSHM2d09peEwyZlNmZF9aZHZzeTQxZW1XQ3NOekxXUkI2N0xsaWliT0Z3cUVqMklSVGc0dnJfRkNPLVM5NW5jQTFVZkh3MDhjRzBmcnRmbFBvTTFTX0szeGc1eUV2M3VwWHFYZG9kcW5qT2xDdWFsZTJLdjZMQnFIMXYxSkxKU2NB?oc=5)
+
+---
+
 ### [Dear Santa: A follow-up on my wish list for the bleeding disorders community - Hemophilia News Today](https://news.google.com/rss/articles/CBMiogFBVV95cUxPYjFpY3ZNNlNMNk5YNVZwT2JwTnp0eVFaZi05U2JiSTYtV3VIdjhfMzZwT1JmT29zVGZJQkJkQ1IwVzk3WVVCTVp5MXRfbnJTMnVGQkxfbjFhclVsX1B3d2VRSFdLOE1Cb2RrS202cTFNdHc4R2RZMUdxRU9IMlNsZ0toUndPZTdtV1dWZkxvXzc2YWZvcXdGdGwyWWw1NVV1eXc?oc=5)
 
 2026-12-04
 
 Source: [Hemophilia News Today](https://news.google.com/rss/articles/CBMiogFBVV95cUxPYjFpY3ZNNlNMNk5YNVZwT2JwTnp0eVFaZi05U2JiSTYtV3VIdjhfMzZwT1JmT29zVGZJQkJkQ1IwVzk3WVVCTVp5MXRfbnJTMnVGQkxfbjFhclVsX1B3d2VRSFdLOE1Cb2RrS202cTFNdHc4R2RZMUdxRU9IMlNsZ0toUndPZTdtV1dWZkxvXzc2YWZvcXdGdGwyWWw1NVV1eXc?oc=5)
-
----
-
-### [Real-world data back benefits of preventive hemophilia B treatment - Hemophilia News Today](https://news.google.com/rss/articles/CBMiowFBVV95cUxPRERMTHpfQjhEV190UzhRUThvd2t6SWpZRWRoSHM2d09peEwyZlNmZF9aZHZzeTQxZW1XQ3NOekxXUkI2N0xsaWliT0Z3cUVqMklSVGc0dnJfRkNPLVM5NW5jQTFVZkh3MDhjRzBmcnRmbFBvTTFTX0szeGc1eUV2M3VwWHFYZG9kcW5qT2xDdWFsZTJLdjZMQnFIMXYxSkxKU2NB?oc=5)
-
-2026-12-04
-
-Source: [Hemophilia News Today](https://news.google.com/rss/articles/CBMiowFBVV95cUxPRERMTHpfQjhEV190UzhRUThvd2t6SWpZRWRoSHM2d09peEwyZlNmZF9aZHZzeTQxZW1XQ3NOekxXUkI2N0xsaWliT0Z3cUVqMklSVGc0dnJfRkNPLVM5NW5jQTFVZkh3MDhjRzBmcnRmbFBvTTFTX0szeGc1eUV2M3VwWHFYZG9kcW5qT2xDdWFsZTJLdjZMQnFIMXYxSkxKU2NB?oc=5)
 
 ---
 

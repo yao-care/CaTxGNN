@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cladribine. 7 predicted indications."
 permalink: /news/cladribine/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Cladribine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Cladribine?">
-<strong>Cladribine</strong> currently has <strong>2 news articles</strong>, with 7 predicted indications.
+<strong>Cladribine</strong> currently has <strong>3 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ This page combines the AI-predicted indications for Cladribine with the latest h
 <p><a href="{{ '/drugs/cladribine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [Pathology Review and Flow Cytometry Resolved Misdiagnosed Hairy Cell Leukaemia Case](https://news.google.com/rss/articles/CBMirAFBVV95cUxQS21KWHExN2FCSkg4Y0lRY1QtNWFWSjFUYUk0RjdYb3pnd2tROFpfZ2U1eV9EUTAxT0laelJSRjR6bWxVeWZMaHlhOFhmS2ZhTU9uR1VSSXNjZVhTY0VlcEdPbnZURWdTV1ZoMkktSGtvelVuQW5EN0N5SVI2MmZwME9kTUxrLUprSXV1UzJyTjBMTXNpSG5PbFZ1UWlGbTJ5VFJtMzRERnUtYTlH?oc=5)
+
+2026-12-04 <span class="news-indication-tag">hairy cell leukaemia</span>
+
+<span class="news-basis">Link: “hairy cell leukaemia” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirAFBVV95cUxQS21KWHExN2FCSkg4Y0lRY1QtNWFWSjFUYUk0RjdYb3pnd2tROFpfZ2U1eV9EUTAxT0laelJSRjR6bWxVeWZMaHlhOFhmS2ZhTU9uR1VSSXNjZVhTY0VlcEdPbnZURWdTV1ZoMkktSGtvelVuQW5EN0N5SVI2MmZwME9kTUxrLUprSXV1UzJyTjBMTXNpSG5PbFZ1UWlGbTJ5VFJtMzRERnUtYTlH?oc=5)
+
+---
 
 ### [Darlington teen with blood cancer raises £8,000 after -5C mountain challenge - The Northern Echo](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMzZQekxjRzUtZEpNYzhwNThqV0FQVEZQbHlfSDgyOGliQVJyQ0FJNXljT1p3QVJaQWlBVnZnMXZQMlFReDkta2ZwOTNyOENkT093bTZid3E4eWt1ekhYSGZIYlRwOUZVdGhJcVlnR3E2YXpqOWpPelZtSE9aWU9CTXB1bmgyai13Uzd6eUFwaldlc2FjX3lwbDNoLUZCZXZ1NExXMEx1Wk8?oc=5)
 

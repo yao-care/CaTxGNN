@@ -3,9 +3,9 @@ layout: default
 title: "heart failure News"
 parent: Health News
 nav_exclude: true
-description: "Health news about heart failure. 1 articles, 1 related drugs."
+description: "Health news about heart failure. 6 articles, 1 related drugs."
 permalink: /news/heart-failure/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-06
 ---
 
 # heart failure News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about heart failure?">
-<strong>heart failure</strong> currently has <strong>1 news articles</strong> and 1 related drugs.
+<strong>heart failure</strong> currently has <strong>6 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,47 @@ This page brings together the latest health news about “heart failure” and l
 </ul>
 </div>
 
-## Related News (1)
+## Related News (6)
+
+### [Perimenopause may be key window to spot heart failure risk, study suggests - The Eastleigh Voice](https://news.google.com/rss/articles/CBMitwFBVV95cUxORm5xTElDb2E4Q1lLUGFON25ETDlZNjJ3NklNN1ZwaGRaMGhPYjlmdGxHYnpDZXU1anlGMWxGeWQ4SjJtc1M0VmRvS2w0anFOZG4yNFVCTDZrb1BrQngtTGJXLVpJOXF4aDhUZHM4M05PVmlFb2RUSWJVRnZ1c2U2N2NQNUsxRTc4YXh6UDBIV3RMV3pEX0UyTmtieFU4Rl81Uy1WaUtlM25OWEFXT2Q1MUxSRU1ydXM?oc=5)
+
+2026-12-05
+
+Source: [The Eastleigh Voice](https://news.google.com/rss/articles/CBMitwFBVV95cUxORm5xTElDb2E4Q1lLUGFON25ETDlZNjJ3NklNN1ZwaGRaMGhPYjlmdGxHYnpDZXU1anlGMWxGeWQ4SjJtc1M0VmRvS2w0anFOZG4yNFVCTDZrb1BrQngtTGJXLVpJOXF4aDhUZHM4M05PVmlFb2RUSWJVRnZ1c2U2N2NQNUsxRTc4YXh6UDBIV3RMV3pEX0UyTmtieFU4Rl81Uy1WaUtlM25OWEFXT2Q1MUxSRU1ydXM?oc=5)
+
+---
+
+### [LVAD weaning achieves promising long-term outcomes in heart failure patients](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUlkwYUpXMWl6U1hCSzhpbF96MDZUcDc5ZU9DU0lucEF4VThkRjZEcmQtcm9mWDB5MUdpX0pob1B1WDRxU2lQRUNfbFdhQjNfWlNSTy1qb0o5OWdYaUFfRktYQXRnN29PUjdrdEVUUERFbTZTS2ZyOXBNb0VpOW1jV3p2ZlpxYURfcnNkbVhHUjBZX2V4ZEJjRVVPc180SmNrcU82OVRhelpMRkNvbzJMZkZNSEs3Q011M2RRaWNWd25Rdw?oc=5)
+
+2026-12-05
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUlkwYUpXMWl6U1hCSzhpbF96MDZUcDc5ZU9DU0lucEF4VThkRjZEcmQtcm9mWDB5MUdpX0pob1B1WDRxU2lQRUNfbFdhQjNfWlNSTy1qb0o5OWdYaUFfRktYQXRnN29PUjdrdEVUUERFbTZTS2ZyOXBNb0VpOW1jV3p2ZlpxYURfcnNkbVhHUjBZX2V4ZEJjRVVPc180SmNrcU82OVRhelpMRkNvbzJMZkZNSEs3Q011M2RRaWNWd25Rdw?oc=5)
+
+---
+
+### [Predictive Tech: Preventing Heart Failure Crises Before They Start](https://news.google.com/rss/articles/CBMinAFBVV95cUxPVkxjZWNNd1NSdFJ0Smcwb2xFUUlPVHBuNGFQSVU3ZWp3ekNDeDN3WEVHTmxfZDRRb0FpMThIalk1V3hYd1d3TXljM3lobDFwVlNBZXdwNTdhdDdJTW1XaWRuOTkwWlBnenVGT3BHaTRRMU5CU2hTNjVDbUZxRjVXbEh5RVRCUUFOUDVnZGlYM1dDYU41Qk5TT2dYOEk?oc=5)
+
+2026-12-04
+
+Source: [HCPLive](https://news.google.com/rss/articles/CBMinAFBVV95cUxPVkxjZWNNd1NSdFJ0Smcwb2xFUUlPVHBuNGFQSVU3ZWp3ekNDeDN3WEVHTmxfZDRRb0FpMThIalk1V3hYd1d3TXljM3lobDFwVlNBZXdwNTdhdDdJTW1XaWRuOTkwWlBnenVGT3BHaTRRMU5CU2hTNjVDbUZxRjVXbEh5RVRCUUFOUDVnZGlYM1dDYU41Qk5TT2dYOEk?oc=5)
+
+---
+
+### [Albumin K588 Lactylation Promotes Cardiomyocyte Apoptosis in Rat Right Heart Failure](https://news.google.com/rss/articles/CBMirgFBVV95cUxPazNvSFZHQmZORXBzVjVjUkdRVnIyaTN4WFVjclZTMktXeVFqTndMbVFuclBUTlFteWwtejFXTkx4WEUxSlNYNUZSYm0xaEJESzJMTHl2OFJHcXN0US1XWElUUzBKaHF6ZFdnQ1Awa1VkYzFkZmt5VUpEMEIwWnhCRHlpOElGSEc2SWpidjJ2QlMxN1lvSjVLVHdYQU85SnJ3c0NfVkRPQzRsMDg5eGc?oc=5)
+
+2026-12-04
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirgFBVV95cUxPazNvSFZHQmZORXBzVjVjUkdRVnIyaTN4WFVjclZTMktXeVFqTndMbVFuclBUTlFteWwtejFXTkx4WEUxSlNYNUZSYm0xaEJESzJMTHl2OFJHcXN0US1XWElUUzBKaHF6ZFdnQ1Awa1VkYzFkZmt5VUpEMEIwWnhCRHlpOElGSEc2SWpidjJ2QlMxN1lvSjVLVHdYQU85SnJ3c0NfVkRPQzRsMDg5eGc?oc=5)
+
+---
+
+### [Shenfu Decoction Parallels KIT Restoration and SCD Reduction in Heart Failure Rats](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcmRXX3RwVi01bWxFZmpwckxWb2l3SER2M2VzY3RDZ2ZXbkdnVmZEeUtLU0o1aUI5ZEJta25xeHdoRjUyRm1WazY1MnVYc2dFbG5kaGFOVTRPb1h6OEthRmJabHRjdEJBYjU4WXBKd2tqeVZ5cTVEOVltZVc2VW1PcFYtUGtmVG1NTmNrdkR3T0tMR1Rtd0NSTWlkVWpBUjBaVmNUZlRqQ2hXbGs?oc=5)
+
+2026-12-04
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcmRXX3RwVi01bWxFZmpwckxWb2l3SER2M2VzY3RDZ2ZXbkdnVmZEeUtLU0o1aUI5ZEJta25xeHdoRjUyRm1WazY1MnVYc2dFbG5kaGFOVTRPb1h6OEthRmJabHRjdEJBYjU4WXBKd2tqeVZ5cTVEOVltZVc2VW1PcFYtUGtmVG1NTmNrdkR3T0tMR1Rtd0NSTWlkVWpBUjBaVmNUZlRqQ2hXbGs?oc=5)
+
+---
 
 ### [Christmas appeal backed by Basingstoke mum whose baby had heart failure](https://news.google.com/rss/articles/CBMiW0FVX3lxTE90eTMwOGxyd3ZuVEFGd1UzcG5TSi1XN1NLalVKR3RnR3pLcGludEdtSGlLd2Etb2piOHNPSzQwMzVDWTNBWk5rU205YkZ2S0tfQ2VBTDYzZUNhbkk?oc=5)
 

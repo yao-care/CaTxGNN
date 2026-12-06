@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ledipasvir. 10 predicted indications."
 permalink: /news/ledipasvir/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Ledipasvir News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Ledipasvir?">
-<strong>Ledipasvir</strong> currently has <strong>7 news articles</strong>, with 10 predicted indications.
+<strong>Ledipasvir</strong> currently has <strong>19 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,107 @@ This page combines the AI-predicted indications for Ledipasvir with the latest h
 <p><a href="{{ '/drugs/ledipasvir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (7)
+## Related News (19)
+
+### [Elixir Trust Foundation leads Integrated Medical Outreach on hepatitis, HIV, others](https://news.google.com/rss/articles/CBMivAFBVV95cUxQSE5xVEc5TGxjTzlOUURMUWFQMlY1dHFYLUIxeVRzRlFodWwtY3Z1YTJ0cVZfazdqU0FXdml6VHh5V1RCN3VLVU5mUkhIUG43Tk9PSlBkQ1B5T0N5OWFDZGtTMHBZSWQtYUZBRW9SLWxZeEstMUxVWmlqSDhNaFQwMXpyejlnRTJneDB1OXZvTlpLYVFBemhSN0wwZWFYaFBQM2w2QkdhbEFZWXNDUXZkd3NTS3hCYnEtb2xqcg?oc=5)
+
+2026-12-05 <span class="news-indication-tag">hepatitis</span>
+
+<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
+
+Source: [https://www.thevoicenewspapers.com.ng/](https://news.google.com/rss/articles/CBMivAFBVV95cUxQSE5xVEc5TGxjTzlOUURMUWFQMlY1dHFYLUIxeVRzRlFodWwtY3Z1YTJ0cVZfazdqU0FXdml6VHh5V1RCN3VLVU5mUkhIUG43Tk9PSlBkQ1B5T0N5OWFDZGtTMHBZSWQtYUZBRW9SLWxZeEstMUxVWmlqSDhNaFQwMXpyejlnRTJneDB1OXZvTlpLYVFBemhSN0wwZWFYaFBQM2w2QkdhbEFZWXNDUXZkd3NTS3hCYnEtb2xqcg?oc=5)
+
+---
+
+### [Hepatitis B breakthrough offers hope of reducing liver cancer risk - CTV News](https://news.google.com/rss/articles/CBMingFBVV95cUxQRkM5TUZ6OFpRcUlhUDY0Y0VlaDNaTlNuNldaTWpPaV9rQUVqSUJYdktiQk12NFU2MS1kM2FJckpmd1g2c1NGTzktMW01cTZDX3B3cXA5TENIVDJMTEg1VDBKbDhWbGFrV2huSVZ3RmM3OUJhSzVNOFBtSWE4bDdKUk5VZkJaV3BkRFRwUW1xNXItWEQ3eEZ6R2tmQXg3Zw?oc=5)
+
+2026-12-05 <span class="news-indication-tag">hepatitis</span>
+
+<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
+
+Source: [CTV News](https://news.google.com/rss/articles/CBMingFBVV95cUxQRkM5TUZ6OFpRcUlhUDY0Y0VlaDNaTlNuNldaTWpPaV9rQUVqSUJYdktiQk12NFU2MS1kM2FJckpmd1g2c1NGTzktMW01cTZDX3B3cXA5TENIVDJMTEg1VDBKbDhWbGFrV2huSVZ3RmM3OUJhSzVNOFBtSWE4bDdKUk5VZkJaV3BkRFRwUW1xNXItWEQ3eEZ6R2tmQXg3Zw?oc=5)
+
+---
+
+### [Health Canada approves new treatment for Hepatitis B - CTV News](https://news.google.com/rss/articles/CBMimAFBVV95cUxPNVVXUzJfWUJSYlNNVnpuUTlpaEFiQV8weC16R3BpNGdsSWFfRmM0ZHQ5ckl5NGJBTmVadWl1bU5lQjBfR2V6Y2N6endmMHZyRTBrcWlqd1VNcHJwLUVZT2o4Y0xjN190YnYyQjVlbzcxZlh4a3plS2ljVEl1MUVvMW03N1BLTkg0Y05hdE42WXBhdVhQdUwxdw?oc=5)
+
+2026-12-05 <span class="news-indication-tag">hepatitis</span>
+
+<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
+
+Source: [CTV News](https://news.google.com/rss/articles/CBMimAFBVV95cUxPNVVXUzJfWUJSYlNNVnpuUTlpaEFiQV8weC16R3BpNGdsSWFfRmM0ZHQ5ckl5NGJBTmVadWl1bU5lQjBfR2V6Y2N6endmMHZyRTBrcWlqd1VNcHJwLUVZT2o4Y0xjN190YnYyQjVlbzcxZlh4a3plS2ljVEl1MUVvMW03N1BLTkg0Y05hdE42WXBhdVhQdUwxdw?oc=5)
+
+---
+
+### [Nairobi Officials Deny Hepatitis A Outbreak From Piped Water](https://news.google.com/rss/articles/CBMimgFBVV95cUxQZnl5aXVHTk5IcUpJQ1Ayd1ByTXNfSkxJZ2dIX0xhS256Z1ROc1ZGSmEzNmhCVDBpcXFmUWk0eEtpdFFSelJrYVNmcDQxUWNfMDZCT3ZMTmtCVTJJaDVMN3dlSkdrRTIxNXRlbHh3N3BOV1RYUU5YeVhCSFZ3bGRHQ3Q0dm00bUwtdHA4MTBoN3ZJcDFBOTNkazRB?oc=5)
+
+2026-12-05 <span class="news-indication-tag">hepatitis</span>
+
+<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
+
+Source: [https://streamlinefeed.co.ke/](https://news.google.com/rss/articles/CBMimgFBVV95cUxQZnl5aXVHTk5IcUpJQ1Ayd1ByTXNfSkxJZ2dIX0xhS256Z1ROc1ZGSmEzNmhCVDBpcXFmUWk0eEtpdFFSelJrYVNmcDQxUWNfMDZCT3ZMTmtCVTJJaDVMN3dlSkdrRTIxNXRlbHh3N3BOV1RYUU5YeVhCSFZ3bGRHQ3Q0dm00bUwtdHA4MTBoN3ZJcDFBOTNkazRB?oc=5)
+
+---
+
+### [Nairobi Officials Dismiss Hepatitis A Rumours on City's Piped Water](https://news.google.com/rss/articles/CBMiogFBVV95cUxNanpQbTdpdGhXWjEtMW9laGN3ZlF4NjhzOUtGZXRoa2VZWjM1c1R2OUZGaWY4Qk1jN3JwYmdhRWNQVV9IX3pLd05hczVhaVNvdkk4UDU3WENXQ0pIS2RiODdxZWFTaDI1a0tiWGF6cVE4ZnJaQUtmNXdUYXhIbE9fQ3hoMDUyV3FYUWZsN1NXMzY3d2lVNUVhTTRoUnlzR1NvVHc?oc=5)
+
+2026-12-05 <span class="news-indication-tag">hepatitis</span>
+
+<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
+
+Source: [https://streamlinefeed.co.ke/](https://news.google.com/rss/articles/CBMiogFBVV95cUxNanpQbTdpdGhXWjEtMW9laGN3ZlF4NjhzOUtGZXRoa2VZWjM1c1R2OUZGaWY4Qk1jN3JwYmdhRWNQVV9IX3pLd05hczVhaVNvdkk4UDU3WENXQ0pIS2RiODdxZWFTaDI1a0tiWGF6cVE4ZnJaQUtmNXdUYXhIbE9fQ3hoMDUyV3FYUWZsN1NXMzY3d2lVNUVhTTRoUnlzR1NvVHc?oc=5)
+
+---
+
+### [Nairobi Water dismisses Hepatitis A outbreak claims, assures residents tap water is safe - Radio47 - Hapa Ndipo](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeXlJMDMzOHJ5b3hheEJlV3MtNjhFT1NiZHpjb2tXZHRwZTJSTXZfaGp4QWdHeS1ZYV93eHpOOFlZdkdxR1VBRnBodHRVekFVdVBLcU1wS3NzUU93V2txNGtseTVPVjRmdnZrbGhZNk5ZMHU5eE9pa0tpXzlMa2NuN1pERHBwclc0dmplN2N1VmM3TU8zc1JUdGkxQmV2LVE2OGc2ZHpuczZWaHV6Yk9seWJPaFNPTlRwWi00dnJySGNqZw?oc=5)
+
+2026-12-05 <span class="news-indication-tag">hepatitis</span>
+
+<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
+
+Source: [Radio47 - Hapa Ndipo](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeXlJMDMzOHJ5b3hheEJlV3MtNjhFT1NiZHpjb2tXZHRwZTJSTXZfaGp4QWdHeS1ZYV93eHpOOFlZdkdxR1VBRnBodHRVekFVdVBLcU1wS3NzUU93V2txNGtseTVPVjRmdnZrbGhZNk5ZMHU5eE9pa0tpXzlMa2NuN1pERHBwclc0dmplN2N1VmM3TU8zc1JUdGkxQmV2LVE2OGc2ZHpuczZWaHV6Yk9seWJPaFNPTlRwWi00dnJySGNqZw?oc=5)
+
+---
+
+### [Nairobi Water dismisses Hepatitis A contamination claims, assures piped water safe - The Eastleigh Voice](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQmdDWklNWjhwNlBQV0tTV2dRMDV6SlNldjcyVmRsTWVpVTdRTlZVWTBQWEhFSWpsVmVNSXBuOVpMR01ZbER6N2o0VndnazNvZXRTczZhdnp5ZW5HRUE0Z0IwaS1Wd1o2aTNUNks0V2d1VkxPU05kRFlmMV9sYUNiNmtPMlFIWGF3WVBGY0trMEFXVXJMQWR3Z0RCdVpsTWJ0a0NzTW9Gb3BfTEd4WmcyYkJjWGpTVjA3WXhLeFBvZVREZw?oc=5)
+
+2026-12-05 <span class="news-indication-tag">hepatitis</span>
+
+<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
+
+Source: [The Eastleigh Voice](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQmdDWklNWjhwNlBQV0tTV2dRMDV6SlNldjcyVmRsTWVpVTdRTlZVWTBQWEhFSWpsVmVNSXBuOVpMR01ZbER6N2o0VndnazNvZXRTczZhdnp5ZW5HRUE0Z0IwaS1Wd1o2aTNUNks0V2d1VkxPU05kRFlmMV9sYUNiNmtPMlFIWGF3WVBGY0trMEFXVXJMQWR3Z0RCdVpsTWJ0a0NzTW9Gb3BfTEd4WmcyYkJjWGpTVjA3WXhLeFBvZVREZw?oc=5)
+
+---
+
+### [Nairobi Water addresses concerns over safety of city’s piped water amid Hepatitis A outbreak claims - People Daily](https://news.google.com/rss/articles/CBMiywFBVV95cUxQS3Bid01TT0dpQ1llbFZydV8xa2JYYVJ6Q2RabWptLUdHR1VsaThxNnFobElsM29vX2YxT2E5VUZzeDdBeVpZbDVMSkliTnZFZC1CV1RGLVNzT1lWSFluWlRYSlM3VEMzc3pTMUdRWGd5WVkyM3NLcXRXMGFaTC1WQXJCb3RHOWhPZ0J1SERWbmM2SXlSZVNLOEN6Q2FwUzl3M1ExcWMzcXBEVjlSaTA3c2RhbDN3dFNVUmZkaElvZjE0bVJKZUMxQ2w2NA?oc=5)
+
+2026-12-05 <span class="news-indication-tag">hepatitis</span>
+
+<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
+
+Source: [People Daily](https://news.google.com/rss/articles/CBMiywFBVV95cUxQS3Bid01TT0dpQ1llbFZydV8xa2JYYVJ6Q2RabWptLUdHR1VsaThxNnFobElsM29vX2YxT2E5VUZzeDdBeVpZbDVMSkliTnZFZC1CV1RGLVNzT1lWSFluWlRYSlM3VEMzc3pTMUdRWGd5WVkyM3NLcXRXMGFaTC1WQXJCb3RHOWhPZ0J1SERWbmM2SXlSZVNLOEN6Q2FwUzl3M1ExcWMzcXBEVjlSaTA3c2RhbDN3dFNVUmZkaElvZjE0bVJKZUMxQ2w2NA?oc=5)
+
+---
+
+### [Nairobi Water Issues Statement After Reports Of Hepatitis Outbreak From Piped Water - The Kenya Times](https://news.google.com/rss/articles/CBMizwFBVV95cUxOZTF2dWVkSFFDbUN2YWwwOVFiS0pDWW1vUWY2WTNMR2V1ZnlmTG5ONEw2VnZLMEkyMmRtVllPZHZpc0VBa0lMZThuT1FWYnlaeldCeC15UXZJbFNDUUxKRXo1UFk2SkxRaVNmUHV4dVE1M1RPTk1OdGJ0QUZQNnpkQ2JsdXNPNnZzUVNQWE1xaHVMUDdNTEZPVnl6Z0dxVXAxRWIyZTZRbWlWOWprclpQQlpOT1hPQU1Yc2ltQVdOQ0tIdVNCYmRBMUpEZkF2T2c?oc=5)
+
+2026-12-05 <span class="news-indication-tag">hepatitis</span>
+
+<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
+
+Source: [The Kenya Times](https://news.google.com/rss/articles/CBMizwFBVV95cUxOZTF2dWVkSFFDbUN2YWwwOVFiS0pDWW1vUWY2WTNMR2V1ZnlmTG5ONEw2VnZLMEkyMmRtVllPZHZpc0VBa0lMZThuT1FWYnlaeldCeC15UXZJbFNDUUxKRXo1UFk2SkxRaVNmUHV4dVE1M1RPTk1OdGJ0QUZQNnpkQ2JsdXNPNnZzUVNQWE1xaHVMUDdNTEZPVnl6Z0dxVXAxRWIyZTZRbWlWOWprclpQQlpOT1hPQU1Yc2ltQVdOQ0tIdVNCYmRBMUpEZkF2T2c?oc=5)
+
+---
+
+### [Nairobi Water Addresses Claims of Hepatitis A Outbreak in Nairobi - Nairobi Leo](https://news.google.com/rss/articles/CBMirgFBVV95cUxNWHlxdTAyX1VnUGFrcnRELVMzcEZENnZyT0tySTMzWXpHc1E0TUJpNHlGSVVhdUU1MWlUOUlaX3p2MDh6ZzRkS2tDNHhNLTZlSkpSb3BtaFNuZG0td1lyaDJKR3ZYTVRqTzM5Ulk2VGcyNVliMERLaTJYVTY5b2N0X0xRQzFKQ3pfLWpmWEJFS0ZGcmk2aGN0d0tITkxfVTY0UE1TRi1acW9DX2hXdVE?oc=5)
+
+2026-12-05 <span class="news-indication-tag">hepatitis</span>
+
+<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
+
+Source: [Nairobi Leo](https://news.google.com/rss/articles/CBMirgFBVV95cUxNWHlxdTAyX1VnUGFrcnRELVMzcEZENnZyT0tySTMzWXpHc1E0TUJpNHlGSVVhdUU1MWlUOUlaX3p2MDh6ZzRkS2tDNHhNLTZlSkpSb3BtaFNuZG0td1lyaDJKR3ZYTVRqTzM5Ulk2VGcyNVliMERLaTJYVTY5b2N0X0xRQzFKQ3pfLWpmWEJFS0ZGcmk2aGN0d0tITkxfVTY0UE1TRi1acW9DX2hXdVE?oc=5)
+
+---
 
 ### [Case Report Documents Disseminated Tuberculosis During Corticosteroid Therapy for Alcoholic Hepatitis](https://news.google.com/rss/articles/CBMixAFBVV95cUxNVm00S0NTVGNGRDhPTGphZXBCZXRFanVWUVlDUDZPXzhIQ05pdnc5SWx3YkI0ekREVmt4dTRUdE5wNnNHMWV4REMzdHdxUWN2RmZLSmx0dTJKZDI4Tkc4TEdtV1F2MVVQdmxfdnJkMTVXdzNzc1dBZ0NfTDFORHc5YnlZYTZORXUtU2Jka2V0b1l4ZWtZZzhHMVNjNGpiWmk4Nlp1dTltYWlXcGs1UjlEMFBGaXZOUXRoZ2VzaDF5dWkyZ3p2?oc=5)
 
@@ -74,13 +174,23 @@ Source: [Hindustan Times](https://news.google.com/rss/articles/CBMi_wFBVV95cUxOZ
 
 ---
 
+### [﻿World AIDS Day: AHF raises concerns over rising HIV infection - Head Topics](https://news.google.com/rss/articles/CBMilAFBVV95cUxQY2p4VmEyUDFsYzcwM0EwMEkwc3Y4MDJ1OG42RnZrazRIVmhSdXMyMmVUbWRBWExkYVQzbEZkU1RJVmhYZDZfaFdsRkYyUWxrckVsRnlyNGtDYmhzeHNUU1RaYkdBamhkazB3cTE4SXdKLUtBZngxU2l2dDhwc0hJMWR4Mm40OWE3WGlXYWM1MXdjRkY3?oc=5)
+
+2026-12-02 <span class="news-indication-tag">hiv infection</span> <span class="news-indication-tag">HIV infection</span>
+
+<span class="news-basis">Link: “HIV infection” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [Head Topics](https://news.google.com/rss/articles/CBMilAFBVV95cUxQY2p4VmEyUDFsYzcwM0EwMEkwc3Y4MDJ1OG42RnZrazRIVmhSdXMyMmVUbWRBWExkYVQzbEZkU1RJVmhYZDZfaFdsRkYyUWxrckVsRnlyNGtDYmhzeHNUU1RaYkdBamhkazB3cTE4SXdKLUtBZngxU2l2dDhwc0hJMWR4Mm40OWE3WGlXYWM1MXdjRkY3?oc=5)
+
+---
+
 ### [Hepatitis E in Nigeria: how it spreads, symptoms and why pregnancy is risky - Head Topics](https://news.google.com/rss/articles/CBMimgFBVV95cUxPSDhOcFRwdmlFaFotUUFBR2xLdkNxNHY4SVhLeDBKaF83U2UzT1dSXzMtbnVZN3o2YTdoRGpXUUVmYk14ZmJrQzBTMFpvbW1SQVVDaGV1S01uSHZ1d3Awb1RGaXV6czZmVjE0bERDczZVX0w5Vy1aeGVuMlJ5WENqMGgtMlhaM0h2VzFYcUdRSmE5RXY5LW9rRFN3?oc=5)
 
 2026-12-02 <span class="news-indication-tag">hepatitis</span>
 
 <span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
 
-Source: [Head Topics](https://news.google.com/rss/articles/CBMimgFBVV95cUxPSDhOcFRwdmlFaFotUUFBR2xLdkNxNHY4SVhLeDBKaF83U2UzT1dSXzMtbnVZN3o2YTdoRGpXUUVmYk14ZmJrQzBTMFpvbW1SQVVDaGV1S01uSHZ1d3Awb1RGaXV6czZmVjE0bERDczZVX0w5Vy1aeGVuMlJ5WENqMGgtMlhaM0h2VzFYcUdRSmE5RXY5LW9rRFN3?oc=5) · [Head Topics](https://news.google.com/rss/articles/CBMingFBVV95cUxOTjJGZll3ZzI1UzRrUGlIdGwyWmxBT2swLXVBTEhRV01wREtxOVVIaHluQ3YyTDNuR3lyUjh5Uk9YamhJM3IxcldhMzdJRlNxMERTYTNHQldpU1NWRW9Xd05LNDVsZUZjZ0V1M01oOHJCTURWQ3JWcGh5OEgweHdRWWh6M1k1REQzU2ZaclpFbDY2ZlRUQk8tSnFvaFlmZw?oc=5)
+Source: [Head Topics](https://news.google.com/rss/articles/CBMimgFBVV95cUxPSDhOcFRwdmlFaFotUUFBR2xLdkNxNHY4SVhLeDBKaF83U2UzT1dSXzMtbnVZN3o2YTdoRGpXUUVmYk14ZmJrQzBTMFpvbW1SQVVDaGV1S01uSHZ1d3Awb1RGaXV6czZmVjE0bERDczZVX0w5Vy1aeGVuMlJ5WENqMGgtMlhaM0h2VzFYcUdRSmE5RXY5LW9rRFN3?oc=5)
 
 ---
 
@@ -101,6 +211,16 @@ Source: [Hep Treatment News](https://news.google.com/rss/articles/CBMilwFBVV95cU
 <span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
 
 Source: [Hong Kong Baptist University – HKBU](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQa2F6bkVDOUw4Y1V4aThrbXpjekdZenE4UGQ2bDh3dUhLdGxfX3lDNlRFbnJqTzliOWFnWXN2UjRtN1hOZHo3QnU1WFZPb2pMbnpvaTZVbUxnY1cxTnZTbWFjcmQya1lFdm5NUXNaQmV2M0JyX3hPRGFJSVNCal9VX0RDMWpockdfY1pJUHQzQnpxb0RaMjJNeTdpdXVZejBjMzZVaTVCRTRsRFd4cUxPMmw3dXpFc1d6Qm1zMTc5YzNpN0dxeDE5R2hMRC1SdXpBZ2NDVjNZa01GNWtN?oc=5)
+
+---
+
+### [Presence of a Kayser-Fleischer Ring in Acute Viral Hepatitis: An Unusual Presentation](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQ0hleDlsSm5tMkJidDNxMHZycnJlcU9jeUJTbmVRSzZoZlcwOGZkTHFtQlYySk1PZGhBY0p1UjR1VlFQT1h4NnFmS3hrbjlDYkg3T0NwRUxreG1ub21MWER2S2pfdnUyb1N6MlhWZ2pFX3BialY4eS1PX21rTWNTS2dWOUZ6RDVnN19GMmtMWUtZUDFvS2ZKdVItYTg4Y2ZVZmZsaUlEUjRCRWgxbzdBSTNBMDJVMXI4RFRGZUVyNTk?oc=5)
+
+2026-11-30 <span class="news-indication-tag">hepatitis</span>
+
+<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQ0hleDlsSm5tMkJidDNxMHZycnJlcU9jeUJTbmVRSzZoZlcwOGZkTHFtQlYySk1PZGhBY0p1UjR1VlFQT1h4NnFmS3hrbjlDYkg3T0NwRUxreG1ub21MWER2S2pfdnUyb1N6MlhWZ2pFX3BialY4eS1PX21rTWNTS2dWOUZ6RDVnN19GMmtMWUtZUDFvS2ZKdVItYTg4Y2ZVZmZsaUlEUjRCRWgxbzdBSTNBMDJVMXI4RFRGZUVyNTk?oc=5)
 
 ---
 
