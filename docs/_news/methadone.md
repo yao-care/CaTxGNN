@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Methadone?">
-<strong>Methadone</strong> currently has <strong>7 news articles</strong>, with 7 predicted indications.
+<strong>Methadone</strong> currently has <strong>9 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,13 +33,33 @@ This page combines the AI-predicted indications for Methadone with the latest he
 <li>headache disorder</li>
 <li>manic bipolar affective disorder</li>
 <li>trigeminal autonomic cephalalgia</li>
-<li>common cold</li>
+<li class="indication-matched">common cold<span class="indication-tag">📰 common cold</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/methadone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (7)
+## Related News (9)
+
+### [The ‘Mystery Illness’ Making People Sick Is Often the Common Cold—Plus 8 Simple Ways to Feel Better This Week](https://news.google.com/rss/articles/CBMizwFBVV95cUxONW1aM2dydnZUSjROU2xCRzByU0loZXRKZjEyWHRHc2VXeDJCX29ZTjBITEduTDZfWXgtOFZ0NzYxZXZIaFg5YTNta3V5QUk1MHhma1JzdHp1a0M3bllfN2JiMV9nNzZzREZVem11YTlVSVVFdlhkM3V0bE5QdUx6Z2dOQkFUVndLNEVlQzdoQXdkQVZiNVZuZGQ0bW43TlIwbFlSLUdmbUhGMWZVOERuUlZ4ZWg2MTdWeC1JM2tUMk9oNW9DR2JwdEFFbllsZ28?oc=5)
+
+2026-12-06 <span class="news-indication-tag">common cold</span>
+
+<span class="news-basis">Link: “common cold” → predicted indication “common cold” (L5)</span>
+
+Source: [SSBCrack](https://news.google.com/rss/articles/CBMizwFBVV95cUxONW1aM2dydnZUSjROU2xCRzByU0loZXRKZjEyWHRHc2VXeDJCX29ZTjBITEduTDZfWXgtOFZ0NzYxZXZIaFg5YTNta3V5QUk1MHhma1JzdHp1a0M3bllfN2JiMV9nNzZzREZVem11YTlVSVVFdlhkM3V0bE5QdUx6Z2dOQkFUVndLNEVlQzdoQXdkQVZiNVZuZGQ0bW43TlIwbFlSLUdmbUhGMWZVOERuUlZ4ZWg2MTdWeC1JM2tUMk9oNW9DR2JwdEFFbllsZ28?oc=5)
+
+---
+
+### [Mystery Illness: common cold behind 2026 symptoms](https://news.google.com/rss/articles/CBMiSEFVX3lxTE80cHBzZHRfb1RoTUVUZjJOM2tQSDNmekRIdjJ6MFhmVEE3bkFVN0MyRm1SR1F4YWNmTGp2eFlRU1dBVk9GV1Zibg?oc=5)
+
+2026-12-06 <span class="news-indication-tag">common cold</span>
+
+<span class="news-basis">Link: “common cold” → predicted indication “common cold” (L5)</span>
+
+Source: [El-Balad.com](https://news.google.com/rss/articles/CBMiSEFVX3lxTE80cHBzZHRfb1RoTUVUZjJOM2tQSDNmekRIdjJ6MFhmVEE3bkFVN0MyRm1SR1F4YWNmTGp2eFlRU1dBVk9GV1Zibg?oc=5)
+
+---
 
 ### [Mum with Tourette's battling to raise cash for life-changing watch after watching I Swear - Daily Record](https://news.google.com/rss/articles/CBMimwFBVV95cUxPcjJseUp4MGZiaERJUlF2cG5UQUZJc21Dbkg0RDAxWTRBODNLZHBoN0dkTjVGV2tldDd5Ny1EbjctWGZqMkZVQ3pxUHU2ZmdXRkNndmEwWnhzS210dG1rR0NuUGpKTWlpWUN3Z3hHM1RGTzQzT3I0SlhGRktaNkhwYnlmOW1EYm5WWUhKVUdab0NiR21EY0xHQWw2MNIBmwFBVV95cUxPcjJseUp4MGZiaERJUlF2cG5UQUZJc21Dbkg0RDAxWTRBODNLZHBoN0dkTjVGV2tldDd5Ny1EbjctWGZqMkZVQ3pxUHU2ZmdXRkNndmEwWnhzS210dG1rR0NuUGpKTWlpWUN3Z3hHM1RGTzQzT3I0SlhGRktaNkhwYnlmOW1EYm5WWUhKVUdab0NiR21EY0xHQWw2MA?oc=5)
 

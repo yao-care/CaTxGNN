@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Ergometrine?">
-<strong>Ergometrine</strong> currently has <strong>4 news articles</strong>, with 10 predicted indications.
+<strong>Ergometrine</strong> currently has <strong>6 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Ergometrine with the latest 
 <p><a href="{{ '/drugs/ergometrine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (6)
 
 ### [FDA accepts application for potential new inhaled treatment for PAH - Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMipwFBVV95cUxQV2hUTjg4QjliN29WMXljd3hZdU9OTXhXdXU2MW5IQUhkY1JWQWdXQmJxMVZzSndObExFWTVOd2p3QXo0WVNKVEZSek1xRTdJWS0zcVRBTDVIX3FkZzFrdkFwalRneVBqRHhuU0J0dllNc1ZyN3l1QWt0ekt3MXpxci01RXRGVTJFaDM2WkVYb1lSQ2xfa1M0YVNhN1BnSE9ZMGt4M3Qydw?oc=5)
 
@@ -54,6 +54,16 @@ Source: [Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMip
 
 ---
 
+### [Mistaking it for common dermatitis, the man contracted leprosy for two years.](https://news.google.com/rss/articles/CBMimgFBVV95cUxNd2ZnQWxfNUxXcjMybTFlRUhrdHMwMzF1TlR1dENkQzlQSktuMFFPenpicW9NSlREcEptX3RMME5hWU9yTXB0SER1b09uZ0JBMUxCdkdlaTRCWEVFYm9mSXZVSE1YMzlVX3ctUFAzRUItZ1dnQlhUdWl6eVgzTGVmaEZvRHVYYkpQcXNWbWlZX0lFZGRMXzcwVl9n?oc=5)
+
+2026-12-03 <span class="news-indication-tag">leprosy</span> <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxNd2ZnQWxfNUxXcjMybTFlRUhrdHMwMzF1TlR1dENkQzlQSktuMFFPenpicW9NSlREcEptX3RMME5hWU9yTXB0SER1b09uZ0JBMUxCdkdlaTRCWEVFYm9mSXZVSE1YMzlVX3ctUFAzRUItZ1dnQlhUdWl6eVgzTGVmaEZvRHVYYkpQcXNWbWlZX0lFZGRMXzcwVl9n?oc=5)
+
+---
+
 ### [Teaching inclusion, building belonging: challenging stigma against leprosy (Hansen’s disease) through inclusive education - Education International](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQS3otcklZYmQyMWF1QmNPV2NDdWcxTHJoN1RHQ2Jqai1SdXJfNWdndmFVNGVuS2VmZmpibEJFSXVPOUI0YS14aFNIQTI5ZThnbFdyb1JTNGx0X2NhWXJyV2lGT0owZnhfTHZuQTJCdGJaYm1IUjZ2Q3ZoT0J3TEZ1bHNYX0REUDZuYmktRWE5WG9HdzFpOUxlN0JDeVdWTEpYYnRrS2VRTTJvdWtrTV9PbTRDSVVDbmNDRVVMcGZFUTVUUHBCU25Fa1JFZE5yaTdOaVlBSk1MWUx3anBPMnNTeVQ1cmVSa00?oc=5)
 
 2026-12-03 <span class="news-indication-tag">leprosy</span>
@@ -61,6 +71,16 @@ Source: [Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMip
 <span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L5)</span>
 
 Source: [Education International](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQS3otcklZYmQyMWF1QmNPV2NDdWcxTHJoN1RHQ2Jqai1SdXJfNWdndmFVNGVuS2VmZmpibEJFSXVPOUI0YS14aFNIQTI5ZThnbFdyb1JTNGx0X2NhWXJyV2lGT0owZnhfTHZuQTJCdGJaYm1IUjZ2Q3ZoT0J3TEZ1bHNYX0REUDZuYmktRWE5WG9HdzFpOUxlN0JDeVdWTEpYYnRrS2VRTTJvdWtrTV9PbTRDSVVDbmNDRVVMcGZFUTVUUHBCU25Fa1JFZE5yaTdOaVlBSk1MWUx3anBPMnNTeVQ1cmVSa00?oc=5)
+
+---
+
+### [Leprosy has not completely "disappeared" and is easily mistaken for dermatitis.](https://news.google.com/rss/articles/CBMihwFBVV95cUxPWHZyQkF4SzNUcnp1bHlHbTNmYW4wODdkeGxkU2FtN1p3cVJDREpqbFZmSDJxMDRFRWZKU2M4TUMwcUl6cGFIRXRac1V6cDQ2cTBzTEppd0E3djE5X2hidmxFVHpLTzNPUjQ3Skt5U3FmNEJGMUY1OGpEdkR2YmVZMzF6NGZIZ0k?oc=5)
+
+2026-12-03 <span class="news-indication-tag">leprosy</span> <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxPWHZyQkF4SzNUcnp1bHlHbTNmYW4wODdkeGxkU2FtN1p3cVJDREpqbFZmSDJxMDRFRWZKU2M4TUMwcUl6cGFIRXRac1V6cDQ2cTBzTEppd0E3djE5X2hidmxFVHpLTzNPUjQ3Skt5U3FmNEJGMUY1OGpEdkR2YmVZMzF6NGZIZ0k?oc=5)
 
 ---
 
