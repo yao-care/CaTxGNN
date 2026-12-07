@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Prochlorperazine. 10 predicted indications."
 permalink: /news/prochlorperazine/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # Prochlorperazine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Prochlorperazine?">
-<strong>Prochlorperazine</strong> currently has <strong>9 news articles</strong>, with 10 predicted indications.
+<strong>Prochlorperazine</strong> currently has <strong>12 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,15 +42,45 @@ This page combines the AI-predicted indications for Prochlorperazine with the la
 <p><a href="{{ '/drugs/prochlorperazine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (9)
+## Related News (12)
 
-### [James was in a 'living hell' after his schizophrenia diagnosis. More men could be at risk](https://news.google.com/rss/articles/CBMisAFBVV95cUxQYXA3bDRaVXN6Qkk3andnRkZWNS1ZSzAzQkNiQVRiX25yUnFOcVd6WnlZOGgwVXdSaktuNWJnU2lRb29HbXRRZ1ZjMmhaajBNLVdGTkVMdU8tQ0N5SzNzdHRGU0ZUbm4xLUVfWkdMYXp4YjRFWkRhQXAwNHZpNUNpRXQxczBJQXVUWmpiZGhMeFBiOE9wMnBHVkE3N1VZMVFIZkx2Q2thY2FFWV91Y3ZqWQ?oc=5)
+### ['I was scared to go toilet' - Student, 32, reveals ketamine addiction horror that 'destroyed' bladder & caused psychosis - The Irish Sun](https://news.google.com/rss/articles/CBMijgFBVV95cUxQVFVJeTc4Q3N5SFVqRm1UbU44Zl9qM0FCMldpUkJwM0V0cW45bWtjbWQtQkxIR3ZlR01GZFE3c1BYa09PcFA3cXhkS0hqMnR5V2k3VTBqektBbXM5X2U0bk81MFJzYXdjcGIxWFd2WnZGbzdCNHFnZWg2VzhCWFAxMjBSNmlsQnFESWpHMk9R?oc=5)
 
-2026-12-05 <span class="news-indication-tag">schizophrenia</span>
+2026-12-06 <span class="news-drug-tag">Ketamine</span> <span class="news-indication-tag">psychosis</span>
 
-<span class="news-basis">Link: “schizophrenia” → original (approved) indication</span>
+<span class="news-basis">Link: “psychosis” → original (approved) indication</span>
 
-Source: [SBS](https://news.google.com/rss/articles/CBMisAFBVV95cUxQYXA3bDRaVXN6Qkk3andnRkZWNS1ZSzAzQkNiQVRiX25yUnFOcVd6WnlZOGgwVXdSaktuNWJnU2lRb29HbXRRZ1ZjMmhaajBNLVdGTkVMdU8tQ0N5SzNzdHRGU0ZUbm4xLUVfWkdMYXp4YjRFWkRhQXAwNHZpNUNpRXQxczBJQXVUWmpiZGhMeFBiOE9wMnBHVkE3N1VZMVFIZkx2Q2thY2FFWV91Y3ZqWQ?oc=5)
+Source: [The Irish Sun](https://news.google.com/rss/articles/CBMijgFBVV95cUxQVFVJeTc4Q3N5SFVqRm1UbU44Zl9qM0FCMldpUkJwM0V0cW45bWtjbWQtQkxIR3ZlR01GZFE3c1BYa09PcFA3cXhkS0hqMnR5V2k3VTBqektBbXM5X2U0bk81MFJzYXdjcGIxWFd2WnZGbzdCNHFnZWg2VzhCWFAxMjBSNmlsQnFESWpHMk9R?oc=5)
+
+---
+
+### [Childhood Adversity Shows Mixed Links to Social Cognition in Psychosis Risk](https://news.google.com/rss/articles/CBMiogFBVV95cUxNSGpTeTBBMFIzdEthdXRwOUU1MF9MY282UUpWYUVnRGtOZFVteUZlTHNZLU1Zd19DVkVZcFV0QktTWm5vUVVzT185ak84SWRxNkpRRWlSXzMtQjVyV0ZVX1lkcW5heDA0Uk4zYWpGaW1wdjBVNV9ZYVFvWjB5Z3Vrd2hOSFN1cDdUYkhhdUNacHlhbGFrVmh2djVOWVZ2VUJUd3c?oc=5)
+
+2026-12-06 <span class="news-indication-tag">psychosis</span>
+
+<span class="news-basis">Link: “psychosis” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiogFBVV95cUxNSGpTeTBBMFIzdEthdXRwOUU1MF9MY282UUpWYUVnRGtOZFVteUZlTHNZLU1Zd19DVkVZcFV0QktTWm5vUVVzT185ak84SWRxNkpRRWlSXzMtQjVyV0ZVX1lkcW5heDA0Uk4zYWpGaW1wdjBVNV9ZYVFvWjB5Z3Vrd2hOSFN1cDdUYkhhdUNacHlhbGFrVmh2djVOWVZ2VUJUd3c?oc=5)
+
+---
+
+### [Multiple Sclerosis and Secondary Psychosis: Case Report and Literature Review - Cambridge University Press & Assessment](https://news.google.com/rss/articles/CBMi_wFBVV95cUxNMk5XaTk2M3U2TzFuQlB0dktEanFkWXU0Tk9EV2hSY0JFRUNBbFdaeDdfUXhySFlmT25nSWhDQml4eTZiZk93c0N2LTBIcFhFVjVYVUJ5ZjZLMjNaeFpzNzNQSUF2dEVNay01dTJmVng1a3owUmdPUGRjYndXRWw3MXZDOTg0UHVybmdIT0tJeXkxWmdST0FqQ2pTMF92THM0cElCckVET1o2dWwtQ1lpekxEbnBudGwzam9MT2ljZWtRLWtqbXprNHA2bDJMajFHa3FPbEtZVnlJYmdIMVZxX1QtTER1VzRidnE3dWJxR2szbGVhTUpMQ2dtODdyaUk?oc=5)
+
+2026-12-06 <span class="news-indication-tag">psychosis</span> <span class="news-indication-tag">multiple sclerosis</span>
+
+<span class="news-basis">Link: “psychosis” → original (approved) indication</span>
+
+Source: [Cambridge University Press & Assessment](https://news.google.com/rss/articles/CBMi_wFBVV95cUxNMk5XaTk2M3U2TzFuQlB0dktEanFkWXU0Tk9EV2hSY0JFRUNBbFdaeDdfUXhySFlmT25nSWhDQml4eTZiZk93c0N2LTBIcFhFVjVYVUJ5ZjZLMjNaeFpzNzNQSUF2dEVNay01dTJmVng1a3owUmdPUGRjYndXRWw3MXZDOTg0UHVybmdIT0tJeXkxWmdST0FqQ2pTMF92THM0cElCckVET1o2dWwtQ1lpekxEbnBudGwzam9MT2ljZWtRLWtqbXprNHA2bDJMajFHa3FPbEtZVnlJYmdIMVZxX1QtTER1VzRidnE3dWJxR2szbGVhTUpMQ2dtODdyaUk?oc=5)
+
+---
+
+### [After Psychosis And Heart Disease, WHO Warns Cannabis Smoking May Cause Cancer - Health and Me](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPUU1EOTJHbVFnU1p3SVFfbU1pSllid0pIRnE5V0RRdlBwenRyajVCWHR0am4zcjRnV00tNmdxeTJLUDlNZzV2SjBvMFotVTlGSXhLMGZMVHJWMnJJMF9uSHVZXzVfVW83UjVRdHNWUVJaSFN5c2wtdnZJSHQxYi1SRm1mVUk5aXI0WnlLUE9JWC1uMW01STdYZ2ZCektKbHVOSEoyQVQxRDl5YTBrT09FQ1NjSDJIdm5hb1g5V3FHLWc2dXlqN19jMU5rU1VqUU9nUzA2aW5n?oc=5)
+
+2026-12-06 <span class="news-indication-tag">psychosis</span>
+
+<span class="news-basis">Link: “psychosis” → original (approved) indication</span>
+
+Source: [Health and Me](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPUU1EOTJHbVFnU1p3SVFfbU1pSllid0pIRnE5V0RRdlBwenRyajVCWHR0am4zcjRnV00tNmdxeTJLUDlNZzV2SjBvMFotVTlGSXhLMGZMVHJWMnJJMF9uSHVZXzVfVW83UjVRdHNWUVJaSFN5c2wtdnZJSHQxYi1SRm1mVUk5aXI0WnlLUE9JWC1uMW01STdYZ2ZCektKbHVOSEoyQVQxRDl5YTBrT09FQ1NjSDJIdm5hb1g5V3FHLWc2dXlqN19jMU5rU1VqUU9nUzA2aW5n?oc=5)
 
 ---
 

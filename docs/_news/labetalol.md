@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Labetalol. 3 predicted indications."
 permalink: /news/labetalol/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-07
 ---
 
 # Labetalol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Labetalol?">
-<strong>Labetalol</strong> currently has <strong>1 news articles</strong>, with 3 predicted indications.
+<strong>Labetalol</strong> currently has <strong>2 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ This page combines the AI-predicted indications for Labetalol with the latest he
 <p><a href="{{ '/drugs/labetalol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [After nearly two years of efforts, a vital medicine for pregnant women arrives in Romania / Approximately 1.2 million Labetalol tablets could be imported annually](https://news.google.com/rss/articles/CBMipgFBVV95cUxNcFNUVWVBcm43VDNFbHd6cXkyMU85N29vMVlmanJUOEVoVlFzMEpvVjNsbGhrUnZsSUl3U1EwWnl6X3lxMW40ZXJrdWo1Zk9iX0thSWtXOW5Idk96OEhkVEswaVUtUnJibUVXbzhDRE1VajQ1cmRfdGdFY2RuT3Y5YXpnSE9SdkJTeUhfUXlzQVpnRnNFMkxqNnpYRm1FcmxJb3BoT0xB?oc=5)
+
+2026-12-06 <span class="news-drug-tag">Labetalol</span>
+
+<span class="news-basis">Link: “labetalol” → the news mentions this drug</span>
+
+Source: [Informat.ro](https://news.google.com/rss/articles/CBMipgFBVV95cUxNcFNUVWVBcm43VDNFbHd6cXkyMU85N29vMVlmanJUOEVoVlFzMEpvVjNsbGhrUnZsSUl3U1EwWnl6X3lxMW40ZXJrdWo1Zk9iX0thSWtXOW5Idk96OEhkVEswaVUtUnJibUVXbzhDRE1VajQ1cmRfdGdFY2RuT3Y5YXpnSE9SdkJTeUhfUXlzQVpnRnNFMkxqNnpYRm1FcmxJb3BoT0xB?oc=5)
+
+---
 
 ### [IRLA: Q1 2027 BOS data will guide pivotal planning, while PH-ILD development advances on PVR results](https://news.google.com/rss/articles/CBMikwJBVV95cUxPb1Z0dWxuY1EzcHF0dllFU3FnWmhzWm5fWTl5YXZVcmdSNTNVYi02TWRodXFqenN6eTNEVF9tSWM0NjVVNUk2MC1HTFFTVkYzN2pnYlVJN1V4bEpLM1hTQXhhRnVVM2pOb1ZhVzFkUTZnLXdtaWRZcTFudmZFNFdkUHNfaWY3ZmdLdEhWRW40ZVVXektvWVNzOHF5VktJcXlnQWxCX1I4LWU0NkNBSkRjYjB6U01uUVctUDlCYmdaYllxckNtSXpxZ1RFWExobU4tQWNmSkJ5bzlYSzVOeUttSmo2R3FySDhWaXhFTW1oVUREVDNKejBRM1Y3Zy1Id2VjdUFEQVcwSVBjelAyM1dydko3OA?oc=5)
 

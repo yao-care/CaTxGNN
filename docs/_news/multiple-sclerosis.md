@@ -3,9 +3,9 @@ layout: default
 title: "multiple sclerosis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about multiple sclerosis. 5 articles, 2 related drugs."
+description: "Health news about multiple sclerosis. 6 articles, 2 related drugs."
 permalink: /news/multiple-sclerosis/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-07
 ---
 
 # multiple sclerosis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about multiple sclerosis?">
-<strong>multiple sclerosis</strong> currently has <strong>5 news articles</strong> and 2 related drugs.
+<strong>multiple sclerosis</strong> currently has <strong>6 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “multiple sclerosis” 
 </ul>
 </div>
 
-## Related News (5)
+## Related News (6)
+
+### [Multiple Sclerosis and Secondary Psychosis: Case Report and Literature Review - Cambridge University Press & Assessment](https://news.google.com/rss/articles/CBMi_wFBVV95cUxNMk5XaTk2M3U2TzFuQlB0dktEanFkWXU0Tk9EV2hSY0JFRUNBbFdaeDdfUXhySFlmT25nSWhDQml4eTZiZk93c0N2LTBIcFhFVjVYVUJ5ZjZLMjNaeFpzNzNQSUF2dEVNay01dTJmVng1a3owUmdPUGRjYndXRWw3MXZDOTg0UHVybmdIT0tJeXkxWmdST0FqQ2pTMF92THM0cElCckVET1o2dWwtQ1lpekxEbnBudGwzam9MT2ljZWtRLWtqbXprNHA2bDJMajFHa3FPbEtZVnlJYmdIMVZxX1QtTER1VzRidnE3dWJxR2szbGVhTUpMQ2dtODdyaUk?oc=5)
+
+2026-12-06
+
+Source: [Cambridge University Press & Assessment](https://news.google.com/rss/articles/CBMi_wFBVV95cUxNMk5XaTk2M3U2TzFuQlB0dktEanFkWXU0Tk9EV2hSY0JFRUNBbFdaeDdfUXhySFlmT25nSWhDQml4eTZiZk93c0N2LTBIcFhFVjVYVUJ5ZjZLMjNaeFpzNzNQSUF2dEVNay01dTJmVng1a3owUmdPUGRjYndXRWw3MXZDOTg0UHVybmdIT0tJeXkxWmdST0FqQ2pTMF92THM0cElCckVET1o2dWwtQ1lpekxEbnBudGwzam9MT2ljZWtRLWtqbXprNHA2bDJMajFHa3FPbEtZVnlJYmdIMVZxX1QtTER1VzRidnE3dWJxR2szbGVhTUpMQ2dtODdyaUk?oc=5)
+
+---
 
 ### [Off-label drug equally effective in MS with 6-month or 1-year dosing - Multiple Sclerosis News Today](https://news.google.com/rss/articles/CBMizAFBVV95cUxPbTE5ajJqWVJRMDFNZEc2dGpHMlo3SWp4RHF4bDlUNnJHd1hyczZvMkxPLWpGZWx0Mkl6NkIwRVFhRnhUZnUycHhDRWVwVVBUQ05YOXdhUU9wQ24tWlc0X2pLYjh6NzJTX01qT2c0NFJyQ1dBY3NxRXdRanRfMFFkbmhWS29sYXRSYURGZGF3Sy1aLWp6NlQwb3dLRXRVZFF1Rko2REN5WUE2SGZ4LWVucHp1cHFoRVdraUNSY3d0bjR3UnVRN3lDZzVaLVc?oc=5)
 

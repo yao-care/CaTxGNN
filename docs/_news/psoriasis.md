@@ -3,9 +3,9 @@ layout: default
 title: "psoriasis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about psoriasis. 4 articles, 4 related drugs."
+description: "Health news about psoriasis. 7 articles, 4 related drugs."
 permalink: /news/psoriasis/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # psoriasis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about psoriasis?">
-<strong>psoriasis</strong> currently has <strong>4 news articles</strong> and 4 related drugs.
+<strong>psoriasis</strong> currently has <strong>7 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,31 @@ This page brings together the latest health news about “psoriasis” and lists
 </ul>
 </div>
 
-## Related News (4)
+## Related News (7)
+
+### [Coultreon Biopharma Announces Dosing of First Participants in Phase 2 Clinical Trial of COL-5671 in Psoriasis - The Manila Times](https://news.google.com/rss/articles/CBMikAJBVV95cUxPaWpBbGx2Q3h1aEI3WUJvemo4VW56TXNEWWpiZm9EX0F4RmZpVVhwV0ExeE5RN29fVE5zQ3NYcGdIMVJUN0dNamcxR1Z0UXUydGVNODRnRTRRX3NuTV9fUVhSTUZyU18zNkFJYW5qbnNXUnZHaXVfX3lSeXBWRl9BMHVwbF9OX2RZSUxUNVl4dEVEQ0M1cDF3eWRaZm9kOGIwbjFrbHZMdGpVclFHNC1URk1fRWROTnNjN3JFemVhNXZsRy1KdU9UcW8xeXk0XzJZbTNoUDRNY1R1Nl9TSWFDU1NsVkZINmE4b052QS1NaVJJRkV6eWtqdnZKRk5wcVpSbWY4c09vc0VnTGdfWkpwa9IBlgJBVV95cUxOYTJlOXhzYmdLMi0zV3lBQ0pDSElncG1YUWR4RmRWTGJmQkl0bklHNTVKaHo1bkJ1SVFLdWRnLUV2bTFVQzBnRmFvMlJQZUZER1NwaHFtQmNsZFBXZEpFQTRoSXVMQ3o1M04yUzZNUjVsbU1PMEl1SWtjTG84TnZkb1dLSzVudmdpMUNZRThmelVJUFFxQV9wdnRLSU95dG9FUUJfU1U3Yl9jSXREcDAtT3ZzWkZ3VDVBbzB6Yk8xS2o4cmFjUERRdnhQSUxwNjF1WG95dXdlQjB3cXAwdHNLLV93dGVrVWZWMVFtNFk5OUNRZU5KRjF1YnlUX0Y0dUVEakdqQy1XX3RRUzJKTjZORXEwZ0hxQQ?oc=5)
+
+2026-12-07
+
+Source: [The Manila Times](https://news.google.com/rss/articles/CBMikAJBVV95cUxPaWpBbGx2Q3h1aEI3WUJvemo4VW56TXNEWWpiZm9EX0F4RmZpVVhwV0ExeE5RN29fVE5zQ3NYcGdIMVJUN0dNamcxR1Z0UXUydGVNODRnRTRRX3NuTV9fUVhSTUZyU18zNkFJYW5qbnNXUnZHaXVfX3lSeXBWRl9BMHVwbF9OX2RZSUxUNVl4dEVEQ0M1cDF3eWRaZm9kOGIwbjFrbHZMdGpVclFHNC1URk1fRWROTnNjN3JFemVhNXZsRy1KdU9UcW8xeXk0XzJZbTNoUDRNY1R1Nl9TSWFDU1NsVkZINmE4b052QS1NaVJJRkV6eWtqdnZKRk5wcVpSbWY4c09vc0VnTGdfWkpwa9IBlgJBVV95cUxOYTJlOXhzYmdLMi0zV3lBQ0pDSElncG1YUWR4RmRWTGJmQkl0bklHNTVKaHo1bkJ1SVFLdWRnLUV2bTFVQzBnRmFvMlJQZUZER1NwaHFtQmNsZFBXZEpFQTRoSXVMQ3o1M04yUzZNUjVsbU1PMEl1SWtjTG84TnZkb1dLSzVudmdpMUNZRThmelVJUFFxQV9wdnRLSU95dG9FUUJfU1U3Yl9jSXREcDAtT3ZzWkZ3VDVBbzB6Yk8xS2o4cmFjUERRdnhQSUxwNjF1WG95dXdlQjB3cXAwdHNLLV93dGVrVWZWMVFtNFk5OUNRZU5KRjF1YnlUX0Y0dUVEakdqQy1XX3RRUzJKTjZORXEwZ0hxQQ?oc=5)
+
+---
+
+### [Indirect Comparison Suggests Higher 52-Week Psoriasis Maintenance With Xeligekimab Versus Vunakizumab](https://news.google.com/rss/articles/CBMixAFBVV95cUxPdDJ0NDFpZGdXV1lVMXBBR3BzY3FSZzVBdGg1LS1abEN5REtMdGhVUGxfTklaRzF6RlZhbjE4dDRob2RWXzdqNktmM2twaGZ1VVBvYXBmR2dqNUp0RnU0UDdvQmprNlBYVE4tVUhqZnM2clRrclhvVEJ0cU9VbC00cFZCcEhwejJkMGhEckE3MWZpWG8weXpYX0pyLWJleEtKazZvYlNYdFBIdy1ZTzJiSWdiQkpuM0IzMlFGdlJJbHg1cWFt?oc=5)
+
+2026-12-07
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMixAFBVV95cUxPdDJ0NDFpZGdXV1lVMXBBR3BzY3FSZzVBdGg1LS1abEN5REtMdGhVUGxfTklaRzF6RlZhbjE4dDRob2RWXzdqNktmM2twaGZ1VVBvYXBmR2dqNUp0RnU0UDdvQmprNlBYVE4tVUhqZnM2clRrclhvVEJ0cU9VbC00cFZCcEhwejJkMGhEckE3MWZpWG8weXpYX0pyLWJleEtKazZvYlNYdFBIdy1ZTzJiSWdiQkpuM0IzMlFGdlJJbHg1cWFt?oc=5)
+
+---
+
+### [A man with psoriasis was mobilized 13 days after enrolling at university: he went to court but lost - Судово-юридична газета](https://news.google.com/rss/articles/CBMi7AFBVV95cUxOcEIzTDVEWi1IUXJ1X01MdDN5QThMbjNYUUNJZTBXV1NEUnZ2TGR1bjRrU1hjZGhfbjVuYkd6WDNVRUlneXE5Umw5NTRMcWdWd2ZnUEFjY0NpeXVIYlZhUDFsNDc4ZV9JMDJZUV9zWmFZendxa2FtN2s4Ul9VTFVwcmdRRDllLW9zNkdLYmdkRGlDbmRLeHY1alprZmp0Qzk4bWktVUFTTkh6d1ZSVjBCZ3RBV3J5WTdLT2Z2Y0dqdHNzNy00dFBvOE5LbE11Z0pERG9vbTlfZjVNSS1nUWVYVEZEaXJjY1ZjQnpvRg?oc=5)
+
+2026-12-06
+
+Source: [Судово-юридична газета](https://news.google.com/rss/articles/CBMi7AFBVV95cUxOcEIzTDVEWi1IUXJ1X01MdDN5QThMbjNYUUNJZTBXV1NEUnZ2TGR1bjRrU1hjZGhfbjVuYkd6WDNVRUlneXE5Umw5NTRMcWdWd2ZnUEFjY0NpeXVIYlZhUDFsNDc4ZV9JMDJZUV9zWmFZendxa2FtN2s4Ul9VTFVwcmdRRDllLW9zNkdLYmdkRGlDbmRLeHY1alprZmp0Qzk4bWktVUFTTkh6d1ZSVjBCZ3RBV3J5WTdLT2Z2Y0dqdHNzNy00dFBvOE5LbE11Z0pERG9vbTlfZjVNSS1nUWVYVEZEaXJjY1ZjQnpvRg?oc=5)
+
+---
 
 ### [Study Links Itch in Psoriasis to GPR35 Receptor](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUHNqdEoyd2R6a2ZBMWNHVzhHVU5PZ3UybVczOHdIYWdkekZKb19TM2o1S2daY1RycWd5WVM4WG10U0xpZk5GT19TdFdLZ2JiQjRLdTMtRHM4UGlZRHlVM2ZZdTU4T2ZFY2cyc0dyVUcwNm5Fbmh6Qk1XSDY2bE9sX2ZTWkhKUGZBcG5r?oc=5)
 

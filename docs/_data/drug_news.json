@@ -32,12 +32,12 @@
     {
       "url": "/news/acebutolol/",
       "title": "Acebutolol News",
-      "count": 9
+      "count": 13
     },
     {
       "url": "/news/hypertension/",
       "title": "high blood pressure (hypertension) News",
-      "count": 9
+      "count": 13
     }
   ],
   "/drugs/acetazolamide/": [
@@ -155,12 +155,12 @@
     {
       "url": "/news/alpelisib/",
       "title": "Alpelisib News",
-      "count": 1
+      "count": 5
     },
     {
       "url": "/news/pulmonary-hypertension/",
       "title": "pulmonary hypertension News",
-      "count": 1
+      "count": 5
     }
   ],
   "/drugs/alteplase/": [
@@ -179,12 +179,12 @@
     {
       "url": "/news/ambrisentan/",
       "title": "Ambrisentan News",
-      "count": 9
+      "count": 13
     },
     {
       "url": "/news/hypertension/",
       "title": "high blood pressure (hypertension) News",
-      "count": 9
+      "count": 13
     }
   ],
   "/drugs/amifampridine/": [
@@ -227,12 +227,12 @@
     {
       "url": "/news/aminophylline/",
       "title": "Aminophylline News",
-      "count": 1
+      "count": 5
     },
     {
       "url": "/news/pulmonary-hypertension/",
       "title": "pulmonary hypertension News",
-      "count": 1
+      "count": 5
     }
   ],
   "/drugs/amiodarone/": [
@@ -290,17 +290,17 @@
     {
       "url": "/news/aprepitant/",
       "title": "Aprepitant News",
-      "count": 6
+      "count": 10
+    },
+    {
+      "url": "/news/pulmonary-hypertension/",
+      "title": "pulmonary hypertension News",
+      "count": 5
     },
     {
       "url": "/news/leprosy/",
       "title": "leprosy News",
       "count": 4
-    },
-    {
-      "url": "/news/pulmonary-hypertension/",
-      "title": "pulmonary hypertension News",
-      "count": 1
     },
     {
       "url": "/news/ambras-type-hypertrichosis-universalis-congenita/",
@@ -353,12 +353,12 @@
     {
       "url": "/news/atenolol/",
       "title": "Atenolol News",
-      "count": 10
+      "count": 14
     },
     {
       "url": "/news/hypertension/",
       "title": "high blood pressure (hypertension) News",
-      "count": 9
+      "count": 13
     },
     {
       "url": "/news/pulmonary-hypertension-owing-to-lung-disease-andor-hypoxia/",
@@ -563,17 +563,17 @@
     {
       "url": "/news/bicalutamide/",
       "title": "Bicalutamide News",
-      "count": 6
+      "count": 10
+    },
+    {
+      "url": "/news/pulmonary-hypertension/",
+      "title": "pulmonary hypertension News",
+      "count": 5
     },
     {
       "url": "/news/leprosy/",
       "title": "leprosy News",
       "count": 4
-    },
-    {
-      "url": "/news/pulmonary-hypertension/",
-      "title": "pulmonary hypertension News",
-      "count": 1
     },
     {
       "url": "/news/ambras-type-hypertrichosis-universalis-congenita/",
@@ -602,12 +602,12 @@
     {
       "url": "/news/bimatoprost/",
       "title": "Bimatoprost News",
-      "count": 14
+      "count": 18
     },
     {
       "url": "/news/hypertension/",
       "title": "high blood pressure (hypertension) News",
-      "count": 9
+      "count": 13
     },
     {
       "url": "/news/alopecia/",
@@ -624,12 +624,12 @@
     {
       "url": "/news/bisoprolol/",
       "title": "Bisoprolol News",
-      "count": 10
+      "count": 14
     },
     {
       "url": "/news/hypertension/",
       "title": "high blood pressure (hypertension) News",
-      "count": 9
+      "count": 13
     },
     {
       "url": "/news/pulmonary-hypertension-owing-to-lung-disease-andor-hypoxia/",
@@ -641,12 +641,12 @@
     {
       "url": "/news/bosentan/",
       "title": "Bosentan News",
-      "count": 15
+      "count": 19
     },
     {
       "url": "/news/hypertension/",
       "title": "high blood pressure (hypertension) News",
-      "count": 9
+      "count": 13
     },
     {
       "url": "/news/gout/",
@@ -692,12 +692,12 @@
     {
       "url": "/news/bromocriptine/",
       "title": "Bromocriptine News",
-      "count": 9
+      "count": 12
     },
     {
       "url": "/news/schizophrenia/",
       "title": "psychosis (schizophrenia) News",
-      "count": 9
+      "count": 12
     }
   ],
   "/drugs/budesonide/": [
@@ -810,7 +810,12 @@
     {
       "url": "/news/camphor/",
       "title": "Camphor News",
-      "count": 6
+      "count": 10
+    },
+    {
+      "url": "/news/pulmonary-hypertension/",
+      "title": "pulmonary hypertension News",
+      "count": 5
     },
     {
       "url": "/news/tourette-syndrome/",
@@ -821,11 +826,6 @@
       "url": "/news/raynaud-disease/",
       "title": "Raynaud's (raynaud disease) News",
       "count": 3
-    },
-    {
-      "url": "/news/pulmonary-hypertension/",
-      "title": "pulmonary hypertension News",
-      "count": 1
     }
   ],
   "/drugs/canakinumab/": [
@@ -873,12 +873,12 @@
     {
       "url": "/news/captopril/",
       "title": "Captopril News",
-      "count": 10
+      "count": 14
     },
     {
       "url": "/news/hypertension/",
       "title": "high blood pressure (hypertension) News",
-      "count": 9
+      "count": 13
     },
     {
       "url": "/news/pulmonary-hypertension-owing-to-lung-disease-andor-hypoxia/",
@@ -1015,12 +1015,12 @@
     {
       "url": "/news/chlorpromazine/",
       "title": "Chlorpromazine News",
-      "count": 11
+      "count": 14
     },
     {
       "url": "/news/schizophrenia/",
       "title": "psychosis (schizophrenia) News",
-      "count": 9
+      "count": 12
     },
     {
       "url": "/news/psychotic-disorder/",
@@ -1037,12 +1037,12 @@
     {
       "url": "/news/chlorthalidone/",
       "title": "Chlorthalidone News",
-      "count": 16
+      "count": 20
     },
     {
       "url": "/news/hypertension/",
       "title": "high blood pressure (hypertension) News",
-      "count": 9
+      "count": 13
     },
     {
       "url": "/news/heart-failure/",
@@ -1083,12 +1083,12 @@
     {
       "url": "/news/cilazapril/",
       "title": "Cilazapril News",
-      "count": 10
+      "count": 14
     },
     {
       "url": "/news/hypertension/",
       "title": "high blood pressure (hypertension) News",
-      "count": 9
+      "count": 13
     },
     {
       "url": "/news/pulmonary-hypertension-owing-to-lung-disease-andor-hypoxia/",
@@ -1124,12 +1124,12 @@
     {
       "url": "/news/cisatracurium/",
       "title": "Cisatracurium News",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/preeclampsia/",
       "title": "pre-eclampsia (preeclampsia) News",
-      "count": 5
+      "count": 6
     }
   ],
   "/drugs/cladribine/": [
@@ -1206,12 +1206,12 @@
     {
       "url": "/news/clonidine/",
       "title": "Clonidine News",
-      "count": 25
+      "count": 29
     },
     {
       "url": "/news/hypertension/",
       "title": "high blood pressure (hypertension) News",
-      "count": 9
+      "count": 13
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -1436,12 +1436,12 @@
     {
       "url": "/news/dalteparin/",
       "title": "Dalteparin News",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/venous-thromboembolism/",
       "title": "pulmonary embolism (venous thromboembolism) News",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/daptomycin/": [
@@ -1578,12 +1578,17 @@
     {
       "url": "/news/dexrazoxane/",
       "title": "Dexrazoxane News",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/cystitis/",
       "title": "cystitis News",
       "count": 3
+    },
+    {
+      "url": "/news/pyelonephritis/",
+      "title": "pyelonephritis News",
+      "count": 1
     }
   ],
   "/drugs/dextroamphetamine/": [
@@ -1899,12 +1904,12 @@
     {
       "url": "/news/eplerenone/",
       "title": "Eplerenone News",
-      "count": 10
+      "count": 14
     },
     {
       "url": "/news/hypertension/",
       "title": "high blood pressure (hypertension) News",
-      "count": 9
+      "count": 13
     },
     {
       "url": "/news/pulmonary-hypertension-owing-to-lung-disease-andor-hypoxia/",
@@ -1928,34 +1933,34 @@
     {
       "url": "/news/erdafitinib/",
       "title": "Erdafitinib News",
-      "count": 3
+      "count": 7
+    },
+    {
+      "url": "/news/pulmonary-hypertension/",
+      "title": "pulmonary hypertension News",
+      "count": 5
     },
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "arthritis (rheumatoid arthritis) News",
       "count": 2
-    },
-    {
-      "url": "/news/pulmonary-hypertension/",
-      "title": "pulmonary hypertension News",
-      "count": 1
     }
   ],
   "/drugs/ergometrine/": [
     {
       "url": "/news/ergometrine/",
       "title": "Ergometrine News",
-      "count": 6
+      "count": 10
+    },
+    {
+      "url": "/news/pulmonary-hypertension/",
+      "title": "pulmonary hypertension News",
+      "count": 5
     },
     {
       "url": "/news/leprosy/",
       "title": "leprosy News",
       "count": 4
-    },
-    {
-      "url": "/news/pulmonary-hypertension/",
-      "title": "pulmonary hypertension News",
-      "count": 1
     },
     {
       "url": "/news/ambras-type-hypertrichosis-universalis-congenita/",
@@ -1996,12 +2001,12 @@
     {
       "url": "/news/felodipine/",
       "title": "Felodipine News",
-      "count": 10
+      "count": 14
     },
     {
       "url": "/news/hypertension/",
       "title": "high blood pressure (hypertension) News",
-      "count": 9
+      "count": 13
     },
     {
       "url": "/news/pulmonary-hypertension-owing-to-lung-disease-andor-hypoxia/",
@@ -2114,12 +2119,12 @@
     {
       "url": "/news/flupentixol/",
       "title": "Flupentixol News",
-      "count": 9
+      "count": 12
     },
     {
       "url": "/news/schizophrenia/",
       "title": "psychosis (schizophrenia) News",
-      "count": 9
+      "count": 12
     }
   ],
   "/drugs/flutamide/": [
@@ -2442,12 +2447,12 @@
     {
       "url": "/news/heparin/",
       "title": "Heparin News",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/venous-thromboembolism/",
       "title": "pulmonary embolism (venous thromboembolism) News",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/hyaluronidase/": [
@@ -2581,12 +2586,17 @@
     {
       "url": "/news/indacaterol/",
       "title": "Indacaterol News",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/myositis/",
       "title": "myositis News",
       "count": 2
+    },
+    {
+      "url": "/news/chronic-obstructive-pulmonary-disease/",
+      "title": "COPD (chronic obstructive pulmonary disease) News",
+      "count": 1
     },
     {
       "url": "/news/anaphylaxis/",
@@ -2705,12 +2715,12 @@
     {
       "url": "/news/irbesartan/",
       "title": "Irbesartan News",
-      "count": 10
+      "count": 14
     },
     {
       "url": "/news/hypertension/",
       "title": "high blood pressure (hypertension) News",
-      "count": 9
+      "count": 13
     },
     {
       "url": "/news/pulmonary-hypertension-owing-to-lung-disease-andor-hypoxia/",
@@ -2795,11 +2805,18 @@
       "count": 2
     }
   ],
+  "/drugs/ketamine/": [
+    {
+      "url": "/news/ketamine/",
+      "title": "Ketamine News",
+      "count": 1
+    }
+  ],
   "/drugs/labetalol/": [
     {
       "url": "/news/labetalol/",
       "title": "Labetalol News",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/pulmonary-hypertension-owing-to-lung-disease-andor-hypoxia/",
@@ -3074,12 +3091,12 @@
     {
       "url": "/news/memantine/",
       "title": "Memantine News",
-      "count": 1
+      "count": 5
     },
     {
       "url": "/news/pulmonary-hypertension/",
       "title": "pulmonary hypertension News",
-      "count": 1
+      "count": 5
     }
   ],
   "/drugs/meperidine/": [
@@ -3115,7 +3132,7 @@
     {
       "url": "/news/meropenem/",
       "title": "Meropenem News",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/gonococcal-urethritis/",
@@ -3246,12 +3263,12 @@
     {
       "url": "/news/metoprolol/",
       "title": "Metoprolol News",
-      "count": 12
+      "count": 16
     },
     {
       "url": "/news/hypertension/",
       "title": "high blood pressure (hypertension) News",
-      "count": 9
+      "count": 13
     },
     {
       "url": "/news/trichotillomania/",
@@ -3268,12 +3285,12 @@
     {
       "url": "/news/mexiletine/",
       "title": "Mexiletine News",
-      "count": 2
+      "count": 6
     },
     {
       "url": "/news/pulmonary-hypertension/",
       "title": "pulmonary hypertension News",
-      "count": 1
+      "count": 5
     },
     {
       "url": "/news/ambras-type-hypertrichosis-universalis-congenita/",
@@ -3451,24 +3468,24 @@
     {
       "url": "/news/natalizumab/",
       "title": "Natalizumab News",
-      "count": 4
+      "count": 7
     },
     {
       "url": "/news/psoriasis/",
       "title": "psoriasis News",
-      "count": 4
+      "count": 7
     }
   ],
   "/drugs/nebivolol/": [
     {
       "url": "/news/nebivolol/",
       "title": "Nebivolol News",
-      "count": 10
+      "count": 14
     },
     {
       "url": "/news/hypertension/",
       "title": "high blood pressure (hypertension) News",
-      "count": 9
+      "count": 13
     },
     {
       "url": "/news/pulmonary-hypertension-owing-to-lung-disease-andor-hypoxia/",
@@ -3586,29 +3603,29 @@
     {
       "url": "/news/nitroglycerin/",
       "title": "Nitroglycerin News",
-      "count": 1
+      "count": 5
     },
     {
       "url": "/news/pulmonary-hypertension/",
       "title": "pulmonary hypertension News",
-      "count": 1
+      "count": 5
     }
   ],
   "/drugs/nitroprusside/": [
     {
       "url": "/news/nitroprusside/",
       "title": "Nitroprusside News",
+      "count": 9
+    },
+    {
+      "url": "/news/pulmonary-hypertension/",
+      "title": "pulmonary hypertension News",
       "count": 5
     },
     {
       "url": "/news/alopecia/",
       "title": "hair loss (alopecia) News",
       "count": 4
-    },
-    {
-      "url": "/news/pulmonary-hypertension/",
-      "title": "pulmonary hypertension News",
-      "count": 1
     }
   ],
   "/drugs/norfloxacin/": [
@@ -3639,12 +3656,12 @@
     {
       "url": "/news/ocrelizumab/",
       "title": "Ocrelizumab News",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/multiple-sclerosis/",
       "title": "multiple sclerosis News",
-      "count": 5
+      "count": 6
     }
   ],
   "/drugs/ofloxacin/": [
@@ -3675,17 +3692,17 @@
     {
       "url": "/news/olmesartan/",
       "title": "Olmesartan News",
+      "count": 9
+    },
+    {
+      "url": "/news/pulmonary-hypertension/",
+      "title": "pulmonary hypertension News",
       "count": 5
     },
     {
       "url": "/news/alopecia/",
       "title": "hair loss (alopecia) News",
       "count": 4
-    },
-    {
-      "url": "/news/pulmonary-hypertension/",
-      "title": "pulmonary hypertension News",
-      "count": 1
     }
   ],
   "/drugs/olopatadine/": [
@@ -3728,24 +3745,24 @@
     {
       "url": "/news/orlistat/",
       "title": "Orlistat News",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/obesity/",
       "title": "obesity News",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/orphenadrine/": [
     {
       "url": "/news/orphenadrine/",
       "title": "Orphenadrine News",
-      "count": 9
+      "count": 12
     },
     {
       "url": "/news/schizophrenia/",
       "title": "psychosis (schizophrenia) News",
-      "count": 9
+      "count": 12
     }
   ],
   "/drugs/oxazepam/": [
@@ -3781,12 +3798,12 @@
     {
       "url": "/news/papaverine/",
       "title": "Papaverine News",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/venous-thromboembolism/",
       "title": "pulmonary embolism (venous thromboembolism) News",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/pegaspargase/": [
@@ -3829,12 +3846,12 @@
     {
       "url": "/news/perphenazine/",
       "title": "Perphenazine News",
-      "count": 10
+      "count": 13
     },
     {
       "url": "/news/schizophrenia/",
       "title": "psychosis (schizophrenia) News",
-      "count": 9
+      "count": 12
     },
     {
       "url": "/news/anxiety-disorder/",
@@ -4032,7 +4049,12 @@
     {
       "url": "/news/prasugrel/",
       "title": "Prasugrel News",
-      "count": 7
+      "count": 11
+    },
+    {
+      "url": "/news/pulmonary-hypertension/",
+      "title": "pulmonary hypertension News",
+      "count": 5
     },
     {
       "url": "/news/leprosy/",
@@ -4043,11 +4065,6 @@
       "url": "/news/rheumatoid-arthritis/",
       "title": "arthritis (rheumatoid arthritis) News",
       "count": 2
-    },
-    {
-      "url": "/news/pulmonary-hypertension/",
-      "title": "pulmonary hypertension News",
-      "count": 1
     }
   ],
   "/drugs/pravastatin/": [
@@ -4117,12 +4134,12 @@
     {
       "url": "/news/prochlorperazine/",
       "title": "Prochlorperazine News",
-      "count": 9
+      "count": 12
     },
     {
       "url": "/news/schizophrenia/",
       "title": "psychosis (schizophrenia) News",
-      "count": 9
+      "count": 12
     }
   ],
   "/drugs/propafenone/": [
@@ -4339,12 +4356,12 @@
     {
       "url": "/news/risankizumab/",
       "title": "Risankizumab News",
-      "count": 6
+      "count": 9
     },
     {
       "url": "/news/psoriasis/",
       "title": "psoriasis News",
-      "count": 4
+      "count": 7
     },
     {
       "url": "/news/dermatitis/",
@@ -4424,12 +4441,12 @@
     {
       "url": "/news/ropinirole/",
       "title": "Ropinirole News",
-      "count": 18
+      "count": 21
     },
     {
       "url": "/news/schizophrenia/",
       "title": "psychosis (schizophrenia) News",
-      "count": 9
+      "count": 12
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -4453,12 +4470,12 @@
     {
       "url": "/news/rotigotine/",
       "title": "Rotigotine News",
-      "count": 18
+      "count": 21
     },
     {
       "url": "/news/schizophrenia/",
       "title": "psychosis (schizophrenia) News",
-      "count": 9
+      "count": 12
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -4504,24 +4521,24 @@
     {
       "url": "/news/selegiline/",
       "title": "Selegiline News",
-      "count": 9
+      "count": 12
     },
     {
       "url": "/news/schizophrenia/",
       "title": "psychosis (schizophrenia) News",
-      "count": 9
+      "count": 12
     }
   ],
   "/drugs/selpercatinib/": [
     {
       "url": "/news/selpercatinib/",
       "title": "Selpercatinib News",
-      "count": 1
+      "count": 5
     },
     {
       "url": "/news/pulmonary-hypertension/",
       "title": "pulmonary hypertension News",
-      "count": 1
+      "count": 5
     }
   ],
   "/drugs/sennosides/": [
@@ -4605,17 +4622,17 @@
     {
       "url": "/news/siponimod/",
       "title": "Siponimod News",
-      "count": 3
+      "count": 7
+    },
+    {
+      "url": "/news/pulmonary-hypertension/",
+      "title": "pulmonary hypertension News",
+      "count": 5
     },
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "arthritis (rheumatoid arthritis) News",
       "count": 2
-    },
-    {
-      "url": "/news/pulmonary-hypertension/",
-      "title": "pulmonary hypertension News",
-      "count": 1
     }
   ],
   "/drugs/sirolimus/": [
@@ -4723,12 +4740,12 @@
     {
       "url": "/news/telmisartan/",
       "title": "Telmisartan News",
-      "count": 11
+      "count": 15
     },
     {
       "url": "/news/hypertension/",
       "title": "high blood pressure (hypertension) News",
-      "count": 9
+      "count": 13
     },
     {
       "url": "/news/pulmonary-hypertension-owing-to-lung-disease-andor-hypoxia/",
@@ -4926,12 +4943,12 @@
     {
       "url": "/news/travoprost/",
       "title": "Travoprost News",
-      "count": 11
+      "count": 15
     },
     {
       "url": "/news/hypertension/",
       "title": "high blood pressure (hypertension) News",
-      "count": 9
+      "count": 13
     },
     {
       "url": "/news/hemangioendothelioma/",
@@ -5056,12 +5073,12 @@
     {
       "url": "/news/ustekinumab/",
       "title": "Ustekinumab News",
-      "count": 8
+      "count": 11
     },
     {
       "url": "/news/psoriasis/",
       "title": "psoriasis News",
-      "count": 4
+      "count": 7
     },
     {
       "url": "/news/dermatitis/",
@@ -5102,17 +5119,17 @@
     {
       "url": "/news/varenicline/",
       "title": "Varenicline News",
+      "count": 9
+    },
+    {
+      "url": "/news/pulmonary-hypertension/",
+      "title": "pulmonary hypertension News",
       "count": 5
     },
     {
       "url": "/news/alopecia/",
       "title": "hair loss (alopecia) News",
       "count": 4
-    },
-    {
-      "url": "/news/pulmonary-hypertension/",
-      "title": "pulmonary hypertension News",
-      "count": 1
     }
   ],
   "/drugs/velpatasvir/": [
@@ -5206,17 +5223,17 @@
     {
       "url": "/news/warfarin/",
       "title": "Warfarin News",
-      "count": 3
+      "count": 4
+    },
+    {
+      "url": "/news/venous-thromboembolism/",
+      "title": "pulmonary embolism (venous thromboembolism) News",
+      "count": 2
     },
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "arthritis (rheumatoid arthritis) News",
       "count": 2
-    },
-    {
-      "url": "/news/venous-thromboembolism/",
-      "title": "pulmonary embolism (venous thromboembolism) News",
-      "count": 1
     }
   ],
   "/drugs/xylometazoline/": [
@@ -5234,6 +5251,18 @@
       "url": "/news/pharyngitis/",
       "title": "sore throat (pharyngitis) News",
       "count": 2
+    }
+  ],
+  "/drugs/zanamivir/": [
+    {
+      "url": "/news/zanamivir/",
+      "title": "Zanamivir News",
+      "count": 1
+    },
+    {
+      "url": "/news/pyelonephritis/",
+      "title": "pyelonephritis News",
+      "count": 1
     }
   ],
   "/drugs/zanubrutinib/": [
@@ -5286,12 +5315,12 @@
     {
       "url": "/news/zuclopenthixol/",
       "title": "Zuclopenthixol News",
-      "count": 9
+      "count": 12
     },
     {
       "url": "/news/schizophrenia/",
       "title": "psychosis (schizophrenia) News",
-      "count": 9
+      "count": 12
     }
   ]
 }

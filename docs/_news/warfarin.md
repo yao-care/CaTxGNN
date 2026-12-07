@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Warfarin. 7 predicted indications."
 permalink: /news/warfarin/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # Warfarin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Warfarin?">
-<strong>Warfarin</strong> currently has <strong>3 news articles</strong>, with 7 predicted indications.
+<strong>Warfarin</strong> currently has <strong>4 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ This page combines the AI-predicted indications for Warfarin with the latest hea
 <p><a href="{{ '/drugs/warfarin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Catherine O'Hara Cause of Death: Pulmonary Embolism, Her Private Cancer Battle and the Schitt's Creek Star's Final Days](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQYnJrT3BKMERGbTR2SEVUX0Q0cDlSWjZRTHJhZFdTUjJHUllqcUc4QlJBZE9jVzl2VG1INk11UWZ2NF9fcVBmU2RpSThCM1pTWjJkU3V5cVJ4NWNMWEpwcmFIV2k1UE9SM2VtUFE3eTUtMFJKcWFhZng3ZEpwZ1ZyTHJYeFdqTTcxMW9GOEFTZWZHSWhfTzJZcFF3NDlCYzdKb3MxTVc3WnhXSzFQUS1iUk00eEFhQ0U0ZHRtMFZGVE50bWxEZ3hYY1FJVDZGTlRZRTlqbUoyQQ?oc=5)
+
+2026-12-05 <span class="news-indication-tag">pulmonary embolism</span>
+
+<span class="news-basis">Link: “pulmonary embolism” → original (approved) indication</span>
+
+Source: [mcgoo.com.au](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQYnJrT3BKMERGbTR2SEVUX0Q0cDlSWjZRTHJhZFdTUjJHUllqcUc4QlJBZE9jVzl2VG1INk11UWZ2NF9fcVBmU2RpSThCM1pTWjJkU3V5cVJ4NWNMWEpwcmFIV2k1UE9SM2VtUFE3eTUtMFJKcWFhZng3ZEpwZ1ZyTHJYeFdqTTcxMW9GOEFTZWZHSWhfTzJZcFF3NDlCYzdKb3MxTVc3WnhXSzFQUS1iUk00eEFhQ0U0ZHRtMFZGVE50bWxEZ3hYY1FJVDZGTlRZRTlqbUoyQQ?oc=5)
+
+---
 
 ### [Protein Shields Cartilage From Arthritis Damage](https://news.google.com/rss/articles/CBMijAFBVV95cUxQVEVQYWxnaVpKNkZvbHFQc3ZNNkZTRHhOZnBiRlBHT1NBOTRjODFxUjFmeWhSLXA5MFJTdExWa29ZRS03XzNSWURfU0FxaktiRzNabVpyQ3FYSzU5NUNDZ3VjVG9zUnNQZTUyVXk1RDJ0M3Y4RWdBWENhU3NVZk03djk3M3VxQ0dkVWR2NQ?oc=5)
 
