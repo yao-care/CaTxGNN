@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Dasatinib?">
-<strong>Dasatinib</strong> currently has <strong>5 news articles</strong>, with 9 predicted indications.
+<strong>Dasatinib</strong> currently has <strong>9 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Dasatinib with the latest he
 <p><a href="{{ '/drugs/dasatinib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (9)
 
 ### ['I was diagnosed with leukemia 18 years ago, and now I have a wonderful new life.'](https://news.google.com/rss/articles/CBMilwFBVV95cUxPYlQzUmE0bF8wcVlVV1F0V1ppUW5zVVpWdGxiYjRVUnF4eHozYVJxVUxnblFpTjRsUGVfemZPQUI2NXhWMjRkRXE0Y2twME1ySndrQmVrdUZIY1pvcGh0ZkhpQ24wYTNjZmxGQ3c2Z0YxMUpVblNQakdUYlBHbDJ6QlhhemZJRm9FUGFJanJHQmd1eTdDSUdz?oc=5)
 
@@ -50,6 +50,16 @@ This page combines the AI-predicted indications for Dasatinib with the latest he
 <span class="news-basis">Link: “leukemia” → original (approved) indication</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxPYlQzUmE0bF8wcVlVV1F0V1ppUW5zVVpWdGxiYjRVUnF4eHozYVJxVUxnblFpTjRsUGVfemZPQUI2NXhWMjRkRXE0Y2twME1ySndrQmVrdUZIY1pvcGh0ZkhpQ24wYTNjZmxGQ3c2Z0YxMUpVblNQakdUYlBHbDJ6QlhhemZJRm9FUGFJanJHQmd1eTdDSUdz?oc=5)
+
+---
+
+### [Intercellular transfer of stromal CD44 drives transcriptional reprogramming to promote bone-marrow-mediated resistance in chronic myeloid leukemia](https://news.google.com/rss/articles/CBMiX0FVX3lxTE80SjJhZXlHUjlOTmM4eFF0aEt1Q0RJMWhPZzRVWWxySUlSZzdqdVJWTTdZMkVrcXFuTklPM2dZSXFvbF9aR1k5Z2x3LUF4UDhFd05kbHYwdXU4ajdacU5Z?oc=5)
+
+2026-12-07 <span class="news-indication-tag">leukemia</span> <span class="news-indication-tag">chronic myeloid leukemia</span> <span class="news-indication-tag">myeloid leukemia</span>
+
+<span class="news-basis">Link: “leukemia” → original (approved) indication; “chronic myeloid leukemia” → original (approved) indication</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE80SjJhZXlHUjlOTmM4eFF0aEt1Q0RJMWhPZzRVWWxySUlSZzdqdVJWTTdZMkVrcXFuTklPM2dZSXFvbF9aR1k5Z2x3LUF4UDhFd05kbHYwdXU4ajdacU5Z?oc=5)
 
 ---
 
@@ -70,6 +80,36 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMikAJBVV95cUxQaUdoQjl6MD
 <span class="news-basis">Link: “liposarcoma” → predicted indication “liposarcoma” (L4)</span>
 
 Source: [GlobeNewswire](https://news.google.com/rss/articles/CBMijAJBVV95cUxQMVFlaXU1SnV5YjYxeWRRaEVyNUZOUTlVZE1TYVBEdVh6bDFlUVc0dXlFVV8wWm9GOEUxR3dGWXhLUVVtaWNUZGoyVm5GX2ZnWlBZSjhWMXFmMGVNRFlLbzhVT1VCZzJqT0d2c2xOTVJFNE9zcUttUG96QjdFc2JUS3NLSkhnam45S1J0R2t3Y01pc1ZOTG5RYml2dE9VX2lWSHFxcnp4emlkY1BseEUwUVB5aUlmdE5zcXBwYUlTb3ZsZXNJdVJIRUhtbkdSeFFfRTF5V1dfTENpLUdfTWxMamMyeS1PR1hNSzNjQ3pocnJaRGhhNWxKNndhMFFnOEQ2R2RadTgwRHJpdjN3?oc=5)
+
+---
+
+### [Why treatment sequencing deserves greater attention in chronic myeloid leukemia](https://news.google.com/rss/articles/CBMipwFBVV95cUxNRGtFOXpsVHpxbFZVdVB5QWZPanpkWk55SkJhcVJLT1lCd3Q0QVByM3VZQll1VTQ2NDJsb3BIU2ZoWXFlbmwybG1wUXR3QThOM3piMkVEQ3c1YzJHUGRZcWNOSGswRlY3a1dxZ1BvSXQ3b3VqcUFUMktMYXB1eU9pQmp2Rk1sNHREZHA4NjNQcWs1UU95b3ZLUGtMX0ItV1ItZVZ5dlNkYw?oc=5)
+
+2026-12-07 <span class="news-indication-tag">leukemia</span> <span class="news-indication-tag">chronic myeloid leukemia</span> <span class="news-indication-tag">myeloid leukemia</span>
+
+<span class="news-basis">Link: “leukemia” → original (approved) indication; “chronic myeloid leukemia” → original (approved) indication</span>
+
+Source: [BioSpace](https://news.google.com/rss/articles/CBMipwFBVV95cUxNRGtFOXpsVHpxbFZVdVB5QWZPanpkWk55SkJhcVJLT1lCd3Q0QVByM3VZQll1VTQ2NDJsb3BIU2ZoWXFlbmwybG1wUXR3QThOM3piMkVEQ3c1YzJHUGRZcWNOSGswRlY3a1dxZ1BvSXQ3b3VqcUFUMktMYXB1eU9pQmp2Rk1sNHREZHA4NjNQcWs1UU95b3ZLUGtMX0ItV1ItZVZ5dlNkYw?oc=5)
+
+---
+
+### [Roman Reigns Reveals Leukemia Status After WWE Attack](https://news.google.com/rss/articles/CBMiZEFVX3lxTFA3dlFwNHRlWWstcHpTUzViTm83RzVKZE5SWlJIOVlGLUVqZHVFN2VST3J2Ynp1cF9tdlN2RnRXTVBBbVFEQTh0R2NjTlJObjRWVVpRSUp1cm1iQXBqaEhVcmZoMEo?oc=5)
+
+2026-12-07 <span class="news-indication-tag">leukemia</span>
+
+<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
+
+Source: [bsinews.id](https://news.google.com/rss/articles/CBMiZEFVX3lxTFA3dlFwNHRlWWstcHpTUzViTm83RzVKZE5SWlJIOVlGLUVqZHVFN2VST3J2Ynp1cF9tdlN2RnRXTVBBbVFEQTh0R2NjTlJObjRWVVpRSUp1cm1iQXBqaEhVcmZoMEo?oc=5)
+
+---
+
+### [Promote treatment from the beginning, a key challenge in chronic myeloid leukemia](https://news.google.com/rss/articles/CBMitwFBVV95cUxOR1N2VWNCaEkybGNqOTllZUNoc2FSbV9FYXpkbXF2OWpUeFFtUkNHOE52THFEclVXbnp5djhhczdoSFVnYnU1ZGREN1llSl9HelVNek52enoxOWtZdUFiRjFLd1RNYWJLbWFiZ0piZGxmQjFISWdzLUlzaDZhRTdXUFp1NTg3T2trMWdvRHhHSmVVMlFxdVpRZVRzcUtSQThQMjZaRmtFVG9qeDVOd0NQZFBSYnVNLVXSAbwBQVVfeXFMUFRvYmllSVN2elR1ZEhGX3hGQWtVZ0JJWTk4VkhWN3VFVklOZVBSckl2V0lTOE5jREY1VGtKUmFKc1RyMHBqM3YzU1pHQ0Uxb2ZhM05kREJXbHRGV0pKTE5sd2lWU2pXSThfVWF3NUJ2aDY2UC1lZlY0TDdSdVhRTFQzN09UQW1aLXNxb3U5dmV6UVBsOGtnRUlpUXRHS2ZrN0FzSFlGdlJEU2c5dDRMY2JTbGxRdGtYSXk2Q2o?oc=5)
+
+2026-12-04 <span class="news-indication-tag">leukemia</span> <span class="news-indication-tag">chronic myeloid leukemia</span> <span class="news-indication-tag">myeloid leukemia</span>
+
+<span class="news-basis">Link: “leukemia” → original (approved) indication; “chronic myeloid leukemia” → original (approved) indication</span>
+
+Source: [Demócrata](https://news.google.com/rss/articles/CBMitwFBVV95cUxOR1N2VWNCaEkybGNqOTllZUNoc2FSbV9FYXpkbXF2OWpUeFFtUkNHOE52THFEclVXbnp5djhhczdoSFVnYnU1ZGREN1llSl9HelVNek52enoxOWtZdUFiRjFLd1RNYWJLbWFiZ0piZGxmQjFISWdzLUlzaDZhRTdXUFp1NTg3T2trMWdvRHhHSmVVMlFxdVpRZVRzcUtSQThQMjZaRmtFVG9qeDVOd0NQZFBSYnVNLVXSAbwBQVVfeXFMUFRvYmllSVN2elR1ZEhGX3hGQWtVZ0JJWTk4VkhWN3VFVklOZVBSckl2V0lTOE5jREY1VGtKUmFKc1RyMHBqM3YzU1pHQ0Uxb2ZhM05kREJXbHRGV0pKTE5sd2lWU2pXSThfVWF3NUJ2aDY2UC1lZlY0TDdSdVhRTFQzN09UQW1aLXNxb3U5dmV6UVBsOGtnRUlpUXRHS2ZrN0FzSFlGdlJEU2c5dDRMY2JTbGxRdGtYSXk2Q2o?oc=5)
 
 ---
 

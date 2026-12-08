@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Omalizumab. 9 predicted indications."
 permalink: /news/omalizumab/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
 # Omalizumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Omalizumab?">
-<strong>Omalizumab</strong> currently has <strong>2 news articles</strong>, with 9 predicted indications.
+<strong>Omalizumab</strong> currently has <strong>3 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Omalizumab with the latest h
 <p><a href="{{ '/drugs/omalizumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [European Commission Approves Amneal’s Adcomfo®, An Omalizumab Biosimilar To XOLAIR - Legal 500](https://news.google.com/rss/articles/CBMi_AFBVV95cUxPRTJtUmZCdlMtVU9zNGZtbHRPSHRoN0Vyc0JJeTdfOFQ4TER2V0dvbDZFbWNLX29kSC1maDNXd00zXy1JaFpVdzNPRmhvNHdOZGJBOGhKSWxiaHVYUUlFSk5mWWYtVEdqUl82aWVRWnJINkxnSDFuME9nbXVraWczLUhqSC1ZeWpCby1mLVlUX0RqaXpjNk41U281RkRhc3VncXI3eHBLQ2NxN2J6M0RaZmR1NlhLdWlNWjRvNGw0N29aUGU1OVNhcjEwY0pYQnlPb1pROGNXZmxwVkdmNkx0SXV0VkRCbTJVdGt0U2xSNDV2SzQ2R2FVZ1ZJazE?oc=5)
+
+2026-12-07 <span class="news-drug-tag">Omalizumab</span>
+
+<span class="news-basis">Link: “omalizumab” → the news mentions this drug</span>
+
+Source: [Legal 500](https://news.google.com/rss/articles/CBMi_AFBVV95cUxPRTJtUmZCdlMtVU9zNGZtbHRPSHRoN0Vyc0JJeTdfOFQ4TER2V0dvbDZFbWNLX29kSC1maDNXd00zXy1JaFpVdzNPRmhvNHdOZGJBOGhKSWxiaHVYUUlFSk5mWWYtVEdqUl82aWVRWnJINkxnSDFuME9nbXVraWczLUhqSC1ZeWpCby1mLVlUX0RqaXpjNk41U281RkRhc3VncXI3eHBLQ2NxN2J6M0RaZmR1NlhLdWlNWjRvNGw0N29aUGU1OVNhcjEwY0pYQnlPb1pROGNXZmxwVkdmNkx0SXV0VkRCbTJVdGt0U2xSNDV2SzQ2R2FVZ1ZJazE?oc=5)
+
+---
 
 ### [Mistaking it for common dermatitis, the man contracted leprosy for two years.](https://news.google.com/rss/articles/CBMimgFBVV95cUxNd2ZnQWxfNUxXcjMybTFlRUhrdHMwMzF1TlR1dENkQzlQSktuMFFPenpicW9NSlREcEptX3RMME5hWU9yTXB0SER1b09uZ0JBMUxCdkdlaTRCWEVFYm9mSXZVSE1YMzlVX3ctUFAzRUItZ1dnQlhUdWl6eVgzTGVmaEZvRHVYYkpQcXNWbWlZX0lFZGRMXzcwVl9n?oc=5)
 

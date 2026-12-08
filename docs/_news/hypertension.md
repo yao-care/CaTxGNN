@@ -3,7 +3,7 @@ layout: default
 title: "blood pressure (hypertension) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about blood pressure (hypertension). 19 articles, 18 related drugs."
+description: "Health news about blood pressure (hypertension). 20 articles, 18 related drugs."
 permalink: /news/hypertension/
 last_modified_at: 2026-12-08
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about blood pressure (hypertension)?">
-<strong>blood pressure (hypertension)</strong> currently has <strong>19 news articles</strong> and 18 related drugs.
+<strong>blood pressure (hypertension)</strong> currently has <strong>20 news articles</strong> and 18 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -46,7 +46,15 @@ This page brings together the latest health news about “blood pressure” and 
 </ul>
 </div>
 
-## Related News (19)
+## Related News (20)
+
+### [Chronic hypertension and leptomeningeal collateral circulation in acute ischemic stroke](https://news.google.com/rss/articles/CBMiX0FVX3lxTE01amF3ck9SRklsWEEyR3BmSUYtdTRuWGgtOHpVaEVoUXpWRlNqYk02RENoeUhpcTR5WUtmSVk4ak1qOXhPdlNPVGJuNEwtZ2RUdUJvMkFoend0VldwaWtj?oc=5)
+
+2026-12-08
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE01amF3ck9SRklsWEEyR3BmSUYtdTRuWGgtOHpVaEVoUXpWRlNqYk02RENoeUhpcTR5WUtmSVk4ak1qOXhPdlNPVGJuNEwtZ2RUdUJvMkFoend0VldwaWtj?oc=5)
+
+---
 
 ### [Adequate potassium intake reduces sodium levels in the body and lowers blood pressure, study finds - Medical Xpress](https://news.google.com/rss/articles/CBMiiAFBVV95cUxObFNHajI4cTNUaVE1aGc1bTU4TFFITlJ6d3g4QXR0TDFmdWVSRE9nVk5TcjdjRE5uQWluZURabV9iT25aVGNvUUNUZ1ZpRkpIMVFtU1YxdnFYOGV0YTdfdnJuVGJ1M2ZYYXdJbHl4ZUNJZWVwWTVVM21maDBIWVdDUTlLX25zcFl1?oc=5)
 

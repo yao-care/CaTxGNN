@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Famciclovir?">
-<strong>Famciclovir</strong> currently has <strong>3 news articles</strong>, with 9 predicted indications.
+<strong>Famciclovir</strong> currently has <strong>10 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Famciclovir with the latest 
 <li>malignant pleural mesothelioma</li>
 <li>AIDS-related disorder</li>
 <li>malignant epithelioid mesothelioma</li>
-<li>chickenpox</li>
+<li class="indication-matched">chickenpox<span class="indication-tag">📰 chickenpox</span></li>
 <li>sarcomatoid mesothelioma</li>
 <li>malignant visceral pleura tumor</li>
 </ul></li>
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Famciclovir with the latest 
 <p><a href="{{ '/drugs/famciclovir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (10)
+
+### [Michigan health officials tracking chickenpox cases, exposure in Tuscola County - CBS News](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSmpnc3N5YkMzTktuNmtRcHJHMW1tdXJmSURJZndYaFdhZE1yZFpibHdNazhCYXlXWlVsM3Jqa2syakUwTHJSS3RteDVlRmtYd1JzY3loT2RUdlZzdFlnUXNyTjdSLWtISHU3NXZ4TVVlbHFOQzN4X1g2Y3B1RzFqZmswLWhJelIt?oc=5)
+
+2026-12-08 <span class="news-indication-tag">chickenpox</span>
+
+<span class="news-basis">Link: “chickenpox” → predicted indication “chickenpox” (L5)</span>
+
+Source: [CBS News](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSmpnc3N5YkMzTktuNmtRcHJHMW1tdXJmSURJZndYaFdhZE1yZFpibHdNazhCYXlXWlVsM3Jqa2syakUwTHJSS3RteDVlRmtYd1JzY3loT2RUdlZzdFlnUXNyTjdSLWtISHU3NXZ4TVVlbHFOQzN4X1g2Y3B1RzFqZmswLWhJelIt?oc=5)
+
+---
 
 ### [Adults with long COVID have $1,800 in added healthcare costs over 4 years, new data suggest](https://news.google.com/rss/articles/CBMitwFBVV95cUxOU2ZCak9tVUc2QWpQYk84eHppTWhkVU0yYkp6ellILWZULVlna1pCdHNTdkFwY1VnUHQ2amQzRmp6MzJDalZzSGFrT3RtclBJbnFoQkFHOUNEYVN4aVVKOFMtTzhJcm1qRm5jWGxyanp6RmFVSl9aNzRPRWRLczBITlY3RWFLU1hqN09kMWxaS2R4WVIyaDRWQktINmNkU1gwa3pkUDRQbW0wckg4MUMtSmlfOGI0WUE?oc=5)
 
@@ -53,6 +63,16 @@ Source: [CIDRAP](https://news.google.com/rss/articles/CBMitwFBVV95cUxOU2ZCak9tVU
 
 ---
 
+### [Tuscola County Health Department reports two chickenpox cases](https://news.google.com/rss/articles/CBMioAFBVV95cUxPcGhJMVg0dzBXTW1zUDI3Qks0bzBVZTJVeXZ0ZWstTEtscVBaTWNJYWpTYlRjenZUeDdjNWFscXFmQ25LN09ROENUTGJUN0NhSnFGOElqdVBFamdSLVE1ZXptdWN4TVhtdWhLVU95REQxaEM4SXRwd1lLQTJZRC1ZQjZaME9yRkJQSUdHcVo4VFppamFOZU1uQjJTVDA1RHF6?oc=5)
+
+2026-12-07 <span class="news-indication-tag">chickenpox</span>
+
+<span class="news-basis">Link: “chickenpox” → predicted indication “chickenpox” (L5)</span>
+
+Source: [WSMH](https://news.google.com/rss/articles/CBMioAFBVV95cUxPcGhJMVg0dzBXTW1zUDI3Qks0bzBVZTJVeXZ0ZWstTEtscVBaTWNJYWpTYlRjenZUeDdjNWFscXFmQ25LN09ROENUTGJUN0NhSnFGOElqdVBFamdSLVE1ZXptdWN4TVhtdWhLVU95REQxaEM4SXRwd1lLQTJZRC1ZQjZaME9yRkJQSUdHcVo4VFppamFOZU1uQjJTVDA1RHF6?oc=5)
+
+---
+
 ### [Relief from neuropathy and long COVID from Allendale Acupuncture & Wellness rerun (sponsored) - FOX 17 West Michigan News](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOczJxWWp2QXJ0Z1NMaFZwOEsxSUs4Z1RldHVFYmF3U0pSNmZBcThja25BQjV1ZDRnTXhSNFdrVGdlVFhramFRNEs5cEFCNzItOG02MW1zaWNEY1FpRjJPV1o5UWNEd09xWGVPa2RFUk1iaVRXOW8zSDJad1k5SnJ4aWI4LU1adk00OEhYb0lQNW9DWGcxeUtwZnVZODBxeUczWFIzaTJyUmNWbk03X2I1Y2d3NjhFRGxDa3d2QXhReW9hQjBndkIzT242a3pGeWRPWmc?oc=5)
 
 2026-12-07 <span class="news-indication-tag">long COVID</span>
@@ -60,6 +80,56 @@ Source: [CIDRAP](https://news.google.com/rss/articles/CBMitwFBVV95cUxOU2ZCak9tVU
 <span class="news-basis">Link: “long COVID” → predicted indication “sequela of COVID-19” (L5)</span>
 
 Source: [FOX 17 West Michigan News](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOczJxWWp2QXJ0Z1NMaFZwOEsxSUs4Z1RldHVFYmF3U0pSNmZBcThja25BQjV1ZDRnTXhSNFdrVGdlVFhramFRNEs5cEFCNzItOG02MW1zaWNEY1FpRjJPV1o5UWNEd09xWGVPa2RFUk1iaVRXOW8zSDJad1k5SnJ4aWI4LU1adk00OEhYb0lQNW9DWGcxeUtwZnVZODBxeUczWFIzaTJyUmNWbk03X2I1Y2d3NjhFRGxDa3d2QXhReW9hQjBndkIzT242a3pGeWRPWmc?oc=5) · [FOX 17 West Michigan News](https://news.google.com/rss/articles/CBMiswFBVV95cUxOU2xvak5pX3RRazNpbDJMcmpxeVNMSWQxSXRQTFRwbmRxSlNuQjRJdXpSM0VCRWg3N0pLNVBmQlRIckFlOF9nWnYwMC15MlZTc1Y1X01uWklwQWFzeVhNcHE4dGZDMWN4MEtRWHNtWUFjUTE2QjlNZVRkdU1wcmJPRWVNNHo0OVJocThfcnV0a0NDZWh3TlNqVmxuU1NUNnFNLWFOYkYxQ3c3Q210LU9fYThGVQ?oc=5)
+
+---
+
+### [Tuscola County warns of chickenpox exposure at 2 local events - WJRT ABC12](https://news.google.com/rss/articles/CBMi3gFBVV95cUxOaU8xTU1hNHpqc0ZvLUhJSnBReEczLTZHbUgtOThFMjJLZllhd05TNEZMY2lqaU5wOWdGcGczZEJxZ3VUZU1MUC12cFRILXMyUnBIN0dSN084d2VlaUNvZ1kzZ2dyTlByVldpVUJXb0UtX2tfUzJJY0RrRnJzX2NJTGtwSHhwQXFtbFE5dzdSSjRoZnZ0ejZPYXBhQzl5LU1reWtoQ3JxVTlqTmZjaDlUWUlNRC1pX2lzX0M3QWJpUUgtbEpROW91RDBYN2tETzRMVng0MlV6VHBmLWJDcWc?oc=5)
+
+2026-12-07 <span class="news-indication-tag">chickenpox</span>
+
+<span class="news-basis">Link: “chickenpox” → predicted indication “chickenpox” (L5)</span>
+
+Source: [WJRT ABC12](https://news.google.com/rss/articles/CBMi3gFBVV95cUxOaU8xTU1hNHpqc0ZvLUhJSnBReEczLTZHbUgtOThFMjJLZllhd05TNEZMY2lqaU5wOWdGcGczZEJxZ3VUZU1MUC12cFRILXMyUnBIN0dSN084d2VlaUNvZ1kzZ2dyTlByVldpVUJXb0UtX2tfUzJJY0RrRnJzX2NJTGtwSHhwQXFtbFE5dzdSSjRoZnZ0ejZPYXBhQzl5LU1reWtoQ3JxVTlqTmZjaDlUWUlNRC1pX2lzX0M3QWJpUUgtbEpROW91RDBYN2tETzRMVng0MlV6VHBmLWJDcWc?oc=5)
+
+---
+
+### [Two chickenpox cases reported in Tuscola County; health department identifies possible exposure sites](https://news.google.com/rss/articles/CBMiygFBVV95cUxOZXJiaFBjUTdSUVBTaXVYYWhjR1VMc0x4VjY0TUwxVV9VX3cxSlZEdDFpc3JyOWZ5UXF2czUzMFRrUFk5eWd6dk5Wc1E1a3hiYTZFR3E2eDB5MWRHaGwxRkxBYXIzSjFtMTV5T0dObF9HSy1UREZ3a2QwcXZxbUZ0RG1sZDBHZjJvZmFYMjVxbWhhZERzamRvSDA1RGJLenZOOGtMa29RLUE4UFpxZGFTUEE5RWRYek5zT1BQbmlqdEhnSUlKZDl1Z3NR?oc=5)
+
+2026-12-07 <span class="news-indication-tag">chickenpox</span>
+
+<span class="news-basis">Link: “chickenpox” → predicted indication “chickenpox” (L5)</span>
+
+Source: [WNEM](https://news.google.com/rss/articles/CBMiygFBVV95cUxOZXJiaFBjUTdSUVBTaXVYYWhjR1VMc0x4VjY0TUwxVV9VX3cxSlZEdDFpc3JyOWZ5UXF2czUzMFRrUFk5eWd6dk5Wc1E1a3hiYTZFR3E2eDB5MWRHaGwxRkxBYXIzSjFtMTV5T0dObF9HSy1UREZ3a2QwcXZxbUZ0RG1sZDBHZjJvZmFYMjVxbWhhZERzamRvSDA1RGJLenZOOGtMa29RLUE4UFpxZGFTUEE5RWRYek5zT1BQbmlqdEhnSUlKZDl1Z3NR?oc=5)
+
+---
+
+### [Man, 35, dies after two months of non-stop hiccups turned out to be CHICKENPOX attacking his brain - The Sun](https://news.google.com/rss/articles/CBMimgFBVV95cUxOcnZJWnVYcW1TLVN6c0dwbjBuVExOUl9tY01lR0RSeFJDb2FSRzRCUnJRQVdDblZlLWxpVUpBYVNxdVRLb3p2bFVYSXJqcEtNekN6dU12cnJpU1E5azhuUFlDRmhQdmszUFl2VFN0YTV3Z1BqQW5teTU0NWdnd0loVFR6R19UR29wWWJGRjYxWGI2U2RseDFTQ0d3?oc=5)
+
+2026-12-04 <span class="news-indication-tag">chickenpox</span>
+
+<span class="news-basis">Link: “chickenpox” → predicted indication “chickenpox” (L5)</span>
+
+Source: [The Sun](https://news.google.com/rss/articles/CBMimgFBVV95cUxOcnZJWnVYcW1TLVN6c0dwbjBuVExOUl9tY01lR0RSeFJDb2FSRzRCUnJRQVdDblZlLWxpVUpBYVNxdVRLb3p2bFVYSXJqcEtNekN6dU12cnJpU1E5azhuUFlDRmhQdmszUFl2VFN0YTV3Z1BqQW5teTU0NWdnd0loVFR6R19UR29wWWJGRjYxWGI2U2RseDFTQ0d3?oc=5)
+
+---
+
+### [Two Months of Hiccups Signaled Fatal Brainstem Inflammation Tied to the Chickenpox Virus - Medical Daily](https://news.google.com/rss/articles/CBMimwFBVV95cUxPZktSNGRKTzZydE9hMU9jQ0ZsSTJVY3k3TVVfZ3JmWHZjd2FkYWRlOXVaZ2VreVBhalpia2xhaV9DcHlxR0YxNzFPZ1Y3S3RUOTQ3TXNZNTNGM0NockFtNEtJcUs3OEFRSkhoWmFUODdpSnNQck92cmFxU3RreW14eWlKckpubW1KWHFESktVVWZ1YzZPZWlxSDhYOA?oc=5)
+
+2026-12-03 <span class="news-indication-tag">chickenpox</span>
+
+<span class="news-basis">Link: “chickenpox” → predicted indication “chickenpox” (L5)</span>
+
+Source: [Medical Daily](https://news.google.com/rss/articles/CBMimwFBVV95cUxPZktSNGRKTzZydE9hMU9jQ0ZsSTJVY3k3TVVfZ3JmWHZjd2FkYWRlOXVaZ2VreVBhalpia2xhaV9DcHlxR0YxNzFPZ1Y3S3RUOTQ3TXNZNTNGM0NockFtNEtJcUs3OEFRSkhoWmFUODdpSnNQck92cmFxU3RreW14eWlKckpubW1KWHFESktVVWZ1YzZPZWlxSDhYOA?oc=5)
+
+---
+
+### [Wellness Wednesday: Health experts urge chickenpox precautions as holidays near - Yahoo Health](https://news.google.com/rss/articles/CBMivgFBVV95cUxOVkJMSFBaR25fU3lqN3pkaUZjNloxam91NThYRHZsQzR1aWJRUl95MUxQZzVUSll3NDFrbzQ4WHBka0xFQ2J4S2l2eXlFZ0pyMXJFcUlqYnlPMkFJSkJ5LWNZeW1kYTNBM3p5dU1DNVVuOTZDai1SSVQwWDBlUlZKNVVyZm5mVjVQSU1qdUhFa2poVEJYcXNqckp1SDl3OVdoYkhLSTNVQV82NVF3ZjVmcDcxVkE4NHdOU05xZlhn?oc=5)
+
+2026-12-03 <span class="news-indication-tag">chickenpox</span>
+
+<span class="news-basis">Link: “chickenpox” → predicted indication “chickenpox” (L5)</span>
+
+Source: [Yahoo Health](https://news.google.com/rss/articles/CBMivgFBVV95cUxOVkJMSFBaR25fU3lqN3pkaUZjNloxam91NThYRHZsQzR1aWJRUl95MUxQZzVUSll3NDFrbzQ4WHBka0xFQ2J4S2l2eXlFZ0pyMXJFcUlqYnlPMkFJSkJ5LWNZeW1kYTNBM3p5dU1DNVVuOTZDai1SSVQwWDBlUlZKNVVyZm5mVjVQSU1qdUhFa2poVEJYcXNqckp1SDl3OVdoYkhLSTNVQV82NVF3ZjVmcDcxVkE4NHdOU05xZlhn?oc=5)
 
 ---
 

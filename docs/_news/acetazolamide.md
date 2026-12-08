@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Acetazolamide. 10 predicted indications."
 permalink: /news/acetazolamide/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
 # Acetazolamide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Acetazolamide?">
-<strong>Acetazolamide</strong> currently has <strong>5 news articles</strong>, with 10 predicted indications.
+<strong>Acetazolamide</strong> currently has <strong>7 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ This page combines the AI-predicted indications for Acetazolamide with the lates
 <p><a href="{{ '/drugs/acetazolamide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (7)
+
+### [Transthyretin Amyloid Cardiomyopathy (ATTR-CM) Market](https://news.google.com/rss/articles/CBMikAFBVV95cUxNc2RfRVkwZHd2T3VQV2ZUSDVwUWlVMEVSNkpFQnJPazhUVE1Na3FBWVQtS1IyMWhLNlhsbHo3anpZaERCYUxpWXFtVlhzY2Fqc254WXlTRUhUbEpRTXBIbXJrQUJSYVM3N2x6aWNWRnVIRW9CempNRDk4VVlySjhwemZ5Qk15anN4MnF3TURvbnM?oc=5)
+
+2026-12-08 <span class="news-indication-tag">cardiomyopathy</span>
+
+<span class="news-basis">Link: “cardiomyopathy” → predicted indication “cardiomyopathy” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMikAFBVV95cUxNc2RfRVkwZHd2T3VQV2ZUSDVwUWlVMEVSNkpFQnJPazhUVE1Na3FBWVQtS1IyMWhLNlhsbHo3anpZaERCYUxpWXFtVlhzY2Fqc254WXlTRUhUbEpRTXBIbXJrQUJSYVM3N2x6aWNWRnVIRW9CempNRDk4VVlySjhwemZ5Qk15anN4MnF3TURvbnM?oc=5)
+
+---
+
+### [Unmasking Suspected Cardiac Sarcoidosis: A Complex Journey From Myocardial Infarction to Heart Failure and Takotsubo Cardiomyopathy](https://news.google.com/rss/articles/CBMi_gFBVV95cUxQVndCRlR4UU9nMGxjSWRUMWRpdjFiNG1uTS1hYTFLMEVRek1TOWZvTGFVWS1sQ0t6Q1F2WHd3a1c5QXRWOEZZRzJRQ2ZxcnVyNm1DUnFsNkxtYmh0RXRaVFBYd0pvNUhCMFI5XzFjZEwzYThwbzlobTJfWkxfcDcxbGtGNFExaGVwUHdVajJTU3hKZ2JWUXVFUGIxNEJzcjBoQWdJYTRGaXlCLWs5N3E2QTJQSjZrWUJzamVIMzU5RU8wQnhBcjFGd3lLZTNHWlZZS3A0WUdnVFd2R0RsZFdZZEpFcVVlbjg1bEZoRDdVOF9GQTRJeDZDT2IydXhfdw?oc=5)
+
+2026-12-07 <span class="news-indication-tag">heart failure</span> <span class="news-indication-tag">cardiomyopathy</span>
+
+<span class="news-basis">Link: “cardiomyopathy” → predicted indication “cardiomyopathy” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi_gFBVV95cUxQVndCRlR4UU9nMGxjSWRUMWRpdjFiNG1uTS1hYTFLMEVRek1TOWZvTGFVWS1sQ0t6Q1F2WHd3a1c5QXRWOEZZRzJRQ2ZxcnVyNm1DUnFsNkxtYmh0RXRaVFBYd0pvNUhCMFI5XzFjZEwzYThwbzlobTJfWkxfcDcxbGtGNFExaGVwUHdVajJTU3hKZ2JWUXVFUGIxNEJzcjBoQWdJYTRGaXlCLWs5N3E2QTJQSjZrWUJzamVIMzU5RU8wQnhBcjFGd3lLZTNHWlZZS3A0WUdnVFd2R0RsZFdZZEpFcVVlbjg1bEZoRDdVOF9GQTRJeDZDT2IydXhfdw?oc=5)
+
+---
 
 ### [Bolsonaro leaves the hospital after 16 days admitted for intestinal obstruction and pneumonia](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPRTFETmtacllmeDVCeFVjNnNteDAxdUtIc3J4WTA5Mlk1YS03ZzI4dTU4dXlBWkdEZXZxeFdXVG1NN0RLWVlMZWFvcEV5Wnh0ZGNzMGt0U3BXN0FPZ0FyV3dLR0dwX1pUS09kcmoxOEoxQW80TVB3b3FWVWhPT052RVI2ZGE0Mk9qOEdaYWtDTk01aXhUUnBQbTBNMUVFcWhNWk5rTFU0cF96OUplaHJDdDlYbXJWNUdHWVN1T3FaU0FhNlJheTNxSVRtNXotOEVXc2l2b2t1MNIB1wFBVV95cUxPRTFETmtacllmeDVCeFVjNnNteDAxdUtIc3J4WTA5Mlk1YS03ZzI4dTU4dXlBWkdEZXZxeFdXVG1NN0RLWVlMZWFvcEV5Wnh0ZGNzMGt0U3BXN0FPZ0FyV3dLR0dwX1pUS09kcmoxOEoxQW80TVB3b3FWVWhPT052RVI2ZGE0Mk9qOEdaYWtDTk01aXhUUnBQbTBNMUVFcWhNWk5rTFU0cF96OUplaHJDdDlYbXJWNUdHWVN1T3FaU0FhNlJheTNxSVRtNXotOEVXc2l2b2t1MA?oc=5)
 

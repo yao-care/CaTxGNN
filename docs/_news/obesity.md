@@ -3,9 +3,9 @@ layout: default
 title: "obesity News"
 parent: Health News
 nav_exclude: true
-description: "Health news about obesity. 3 articles, 1 related drugs."
+description: "Health news about obesity. 4 articles, 1 related drugs."
 permalink: /news/obesity/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
 # obesity News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="What news is there about obesity?">
-<strong>obesity</strong> currently has <strong>3 news articles</strong> and 1 related drugs.
+<strong>obesity</strong> currently has <strong>4 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “obesity” and lists t
 </ul>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Eli Lilly Expands Pipeline Beyond Obesity With $30 Billion Buyback](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9teHlScUxQZUVIZ3IxeEFjQVpBb25TcmFtQnZ1aUdRNElNbjVaN0JFb2I5NGpKdmpsMnUwVV9XV0x1cGlwbDhHbFEzMmdkQ1RvaUdXMVVCN3M?oc=5)
+
+2026-12-07
+
+Source: [www.tokenpost.com](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9teHlScUxQZUVIZ3IxeEFjQVpBb25TcmFtQnZ1aUdRNElNbjVaN0JFb2I5NGpKdmpsMnUwVV9XV0x1cGlwbDhHbFEzMmdkQ1RvaUdXMVVCN3M?oc=5)
+
+---
 
 ### [Biotech Stocks Open December Strong — Arrowhead’s Obesity Bet, Lilly’s Cancer Test And Vanda’s FDA Deadline Are Up Next](https://news.google.com/rss/articles/CBMiiAJBVV95cUxOQTRBZVhqS2JmUTQwcmktOUgxQXNLeGh5Mk5QYldDVUpfUUYzSkd6YmFtRGYweUNiX0RsYUxQSlJsQnlvWG5rM3gtSnF4bVNXWXFjbVdDaVA2dG43ZXpBUHJsQW1ERDRsUFktTHJNVTJlMzJyMDF3dEs4V3dTUmN3OUprN3ItdWtYWkZkTmc0ZWNtVVdtd2pYdXlXMHNsVGhFaDJ0b3BfRkZQQ0t4Zm9VaWl1N2twMUJ2VEdKb2ZwMlpNWGlTYnJHVjdtT01FZVNaWFVHRE4tM05BSi1VM1d4dXI2REJLMG13OW14SHNnQXotQjRBNDRNNzd6bWo5eC1KRGtmTnRVb3o?oc=5)
 

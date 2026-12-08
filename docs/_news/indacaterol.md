@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Indacaterol. 10 predicted indications."
 permalink: /news/indacaterol/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
 # Indacaterol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="What news is there about Indacaterol?">
-<strong>Indacaterol</strong> currently has <strong>5 news articles</strong>, with 10 predicted indications.
+<strong>Indacaterol</strong> currently has <strong>9 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,37 @@ This page combines the AI-predicted indications for Indacaterol with the latest 
 <p><a href="{{ '/drugs/indacaterol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (9)
+
+### [Bouargoub health center: COPD screening caravan on December 11 - Nessma TV](https://news.google.com/rss/articles/CBMiqgFBVV95cUxObGRSbzFYRi01TDRJb0Nab2VRQnlEOWxjd2R4UllrQjBzRnNVZWxFYVBwVDl4bHlqdzN1OW9PU2NYZ05ZNUF0TFBHWHdCR3JoWkFWWkRWTklKdXhoTEJiaUNENEw2VkNsZEJhSUFDeUpXUzdOU0I4cXZmMEVDVGZoWUxYVHZ1SW1abThiamx5aDlRM1ljSkJOS1RLMkNFeHBNM0lEdV91YXdWd9IBrwFBVV95cUxOblVvNzFTYzlTajQxeVRZNTdoYlJoSHZIeFpJZDlIRE04VzdvbHNJMWFsWnd5bkhna0d1NC01RTRLOENtbFppWGRUMFhneWVlV3JEZ2x0ZGNRWXdTaU1rZ2RBcjVwb2RZODY5N1VPRnRGUnBvTmFWMXg2ekNaQkVESFZoMHJZREpKSDh5TzNTdTd2TlFBcEtRcmFXaEw2Um8yZ3hfb0F4Y2d0RmFVWVlJ?oc=5)
+
+2026-12-08 <span class="news-indication-tag">COPD</span>
+
+<span class="news-basis">Link: “COPD” → original (approved) indication</span>
+
+Source: [Nessma TV](https://news.google.com/rss/articles/CBMiqgFBVV95cUxObGRSbzFYRi01TDRJb0Nab2VRQnlEOWxjd2R4UllrQjBzRnNVZWxFYVBwVDl4bHlqdzN1OW9PU2NYZ05ZNUF0TFBHWHdCR3JoWkFWWkRWTklKdXhoTEJiaUNENEw2VkNsZEJhSUFDeUpXUzdOU0I4cXZmMEVDVGZoWUxYVHZ1SW1abThiamx5aDlRM1ljSkJOS1RLMkNFeHBNM0lEdV91YXdWd9IBrwFBVV95cUxOblVvNzFTYzlTajQxeVRZNTdoYlJoSHZIeFpJZDlIRE04VzdvbHNJMWFsWnd5bkhna0d1NC01RTRLOENtbFppWGRUMFhneWVlV3JEZ2x0ZGNRWXdTaU1rZ2RBcjVwb2RZODY5N1VPRnRGUnBvTmFWMXg2ekNaQkVESFZoMHJZREpKSDh5TzNTdTd2TlFBcEtRcmFXaEw2Um8yZ3hfb0F4Y2d0RmFVWVlJ?oc=5)
+
+---
+
+### [[Interview] Korea expands COPD screening, but access to biologics remains limited - Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX3lxTE4zMjEzX0VvVkV0bXVXQzFKNTFReTJCNUdWS0Z2UElPSUxWSzJWTXpJNS1rbDhUc3MwdE1lcnh6b0pPeUFDWDBCaXVpV0czTmlRaFlMeUoxUVUtZW5hLUkxbEVLcnh6UHFSZGhoR2NR0gFyQVVfeXFMT3hHN1BXOG9HVnI2blB1MEllUjdwdmtnbnl1NzVhT2RSdGNNN3h0LVpYLXhINjRMN2RtSDNsVlZQRlZ5SEhwcVJ0aElOQ3NtNzYza2JCMU1RMlRVb205NVVhTWlqMW4yZlZLbUFscDFLVTF3?oc=5)
+
+2026-12-08 <span class="news-indication-tag">COPD</span>
+
+<span class="news-basis">Link: “COPD” → original (approved) indication</span>
+
+Source: [Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX3lxTE4zMjEzX0VvVkV0bXVXQzFKNTFReTJCNUdWS0Z2UElPSUxWSzJWTXpJNS1rbDhUc3MwdE1lcnh6b0pPeUFDWDBCaXVpV0czTmlRaFlMeUoxUVUtZW5hLUkxbEVLcnh6UHFSZGhoR2NR0gFyQVVfeXFMT3hHN1BXOG9HVnI2blB1MEllUjdwdmtnbnl1NzVhT2RSdGNNN3h0LVpYLXhINjRMN2RtSDNsVlZQRlZ5SEhwcVJ0aElOQ3NtNzYza2JCMU1RMlRVb205NVVhTWlqMW4yZlZLbUFscDFLVTF3?oc=5)
+
+---
+
+### [UK Cohort Links Once-Daily Triple Inhaler to Fewer COPD Exacerbations](https://news.google.com/rss/articles/CBMimgFBVV95cUxNWVlDelhKby1VU0kzeXE1RVlpRk52d3NDRGdBN09PNFFsaG1LRFZXQ3ZLTVV3RUtQWUtzRi04c2tPUmZ4bEgtZ1ZlTVFIdkM4UFppckRmb0VtR2g5ZmRIdnRSRUxSWmhjMnFEZFlUOW1RMjdETkZiWUUwRGpBS3g0Sm4wUzNRYkpwM3lLU2x1NTJ0V0IxeWRRZ3R3?oc=5)
+
+2026-12-07 <span class="news-indication-tag">COPD</span>
+
+<span class="news-basis">Link: “COPD” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimgFBVV95cUxNWVlDelhKby1VU0kzeXE1RVlpRk52d3NDRGdBN09PNFFsaG1LRFZXQ3ZLTVV3RUtQWUtzRi04c2tPUmZ4bEgtZ1ZlTVFIdkM4UFppckRmb0VtR2g5ZmRIdnRSRUxSWmhjMnFEZFlUOW1RMjdETkZiWUUwRGpBS3g0Sm4wUzNRYkpwM3lLU2x1NTJ0V0IxeWRRZ3R3?oc=5)
+
+---
 
 ### [THINK PH – From COPD to Pulmonary Hypertension - European Lung Foundation | ELF](https://news.google.com/rss/articles/CBMikAFBVV95cUxOeFhkR0EzQU9fVXNLaE45MWFFTHZXbEhiRzZtVmFSX2FEWTJqekxONU5NYVJla1EzRjBUVmFyWHptNXA3d0pVN2h4Ujk1dWtPYjR6cnVGdDBNdG5sTVg2dW81WGtJWmhhWDF4Z1NvaWZ3eXVvRXJTSHdzSm51bkt3ZmhaazIwT1J6Y1I2NXc2MjY?oc=5)
 
@@ -51,6 +81,16 @@ This page combines the AI-predicted indications for Indacaterol with the latest 
 <span class="news-basis">Link: “COPD” → original (approved) indication</span>
 
 Source: [European Lung Foundation | ELF](https://news.google.com/rss/articles/CBMikAFBVV95cUxOeFhkR0EzQU9fVXNLaE45MWFFTHZXbEhiRzZtVmFSX2FEWTJqekxONU5NYVJla1EzRjBUVmFyWHptNXA3d0pVN2h4Ujk1dWtPYjR6cnVGdDBNdG5sTVg2dW81WGtJWmhhWDF4Z1NvaWZ3eXVvRXJTSHdzSm51bkt3ZmhaazIwT1J6Y1I2NXc2MjY?oc=5)
+
+---
+
+### [Exdensur (depemokimab injection) receives a positive reimbursement recommendation from CDA-AMC for adults and adolescents with severe eosinophilic asthma](https://news.google.com/rss/articles/CBMimwJBVV95cUxOajh4a2JPdVJtblNCRkZsc2F6WWNiUWhLOGxjVjhaaEtBakhJS1lIX2c0ZkdqMUVtQkxGSHdQbEVWUEVmc1k3OTNyLVBLbUVTY1RiX3JnaVJSRklCXzl3M2EyQ1NiR0pKZVFIRFg4cTFkeHV5Z3c3N1FIaWcxandmazh2VGwxMXFtUEdWWmE3UGR1Y1Nzc1JOMWpQX2w5TnRjMTM5YzRaLWJod3ZxeUFra0pDbHNlSmUyWFhwRUdUMFBlQmhKZmE1Y1U3dGtrNjc5MFg0aFAtemxnSXJMX0FXSmN1cEZ3OEVMTDRZdzRadERMakZ5TW1CR2drR3Fqb3A2M3hrR1NsVHhBRUUzUDJxQ2t4T1hVbml2SnBr?oc=5)
+
+2026-12-02 <span class="news-indication-tag">asthma</span>
+
+<span class="news-basis">Link: “asthma” → original (approved) indication</span>
+
+Source: [BioSpace](https://news.google.com/rss/articles/CBMimwJBVV95cUxOajh4a2JPdVJtblNCRkZsc2F6WWNiUWhLOGxjVjhaaEtBakhJS1lIX2c0ZkdqMUVtQkxGSHdQbEVWUEVmc1k3OTNyLVBLbUVTY1RiX3JnaVJSRklCXzl3M2EyQ1NiR0pKZVFIRFg4cTFkeHV5Z3c3N1FIaWcxandmazh2VGwxMXFtUEdWWmE3UGR1Y1Nzc1JOMWpQX2w5TnRjMTM5YzRaLWJod3ZxeUFra0pDbHNlSmUyWFhwRUdUMFBlQmhKZmE1Y1U3dGtrNjc5MFg0aFAtemxnSXJMX0FXSmN1cEZ3OEVMTDRZdzRadERMakZ5TW1CR2drR3Fqb3A2M3hrR1NsVHhBRUUzUDJxQ2t4T1hVbml2SnBr?oc=5)
 
 ---
 

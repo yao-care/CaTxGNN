@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Galcanezumab. 3 predicted indications."
 permalink: /news/galcanezumab/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
 # Galcanezumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Galcanezumab?">
-<strong>Galcanezumab</strong> currently has <strong>1 news articles</strong>, with 3 predicted indications.
+<strong>Galcanezumab</strong> currently has <strong>2 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ This page combines the AI-predicted indications for Galcanezumab with the latest
 <p><a href="{{ '/drugs/galcanezumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
 
 ### [American Headache Society Launches “Just Ask” Campaign to Empower Clinicians to Start the Conversation About Migraine - Business Wire](https://news.google.com/rss/articles/CBMiggJBVV95cUxPQTFBaFROSVhEZmlva1VFVHRLRThtaG9PS2hoTTFfYTVOMnI2Mk9kTjBKWElQdkxQcUsyM0gtckdFLVR6cXROb01uRXFyT2RTMEthdk1HY2NYYnNJc1FLaTM2Smt0cHMyNDd0c3ZCNmdnN0VfNkZEZHNMWnVVUlkwT3hBQzFiX2c0UHRyXzNlNm1LT2llWGFNV3h6eDZoSEtZejgxdjhVVDFjOGpGS0FiM2FDM1A5WTc5MnZMZ3RHU1RQdlU4U2hFR1Fhd3lScVhkdUc1YVpPYmRnQ1RGVkItT0FhYzVETE9ENTBwUWZWSlVkcnNRNEVwWjRLS0N4d01OT0E?oc=5)
 
@@ -44,6 +44,16 @@ This page combines the AI-predicted indications for Galcanezumab with the latest
 <span class="news-basis">Link: “migraine” → original (approved) indication</span>
 
 Source: [Business Wire](https://news.google.com/rss/articles/CBMiggJBVV95cUxPQTFBaFROSVhEZmlva1VFVHRLRThtaG9PS2hoTTFfYTVOMnI2Mk9kTjBKWElQdkxQcUsyM0gtckdFLVR6cXROb01uRXFyT2RTMEthdk1HY2NYYnNJc1FLaTM2Smt0cHMyNDd0c3ZCNmdnN0VfNkZEZHNMWnVVUlkwT3hBQzFiX2c0UHRyXzNlNm1LT2llWGFNV3h6eDZoSEtZejgxdjhVVDFjOGpGS0FiM2FDM1A5WTc5MnZMZ3RHU1RQdlU4U2hFR1Fhd3lScVhkdUc1YVpPYmRnQ1RGVkItT0FhYzVETE9ENTBwUWZWSlVkcnNRNEVwWjRLS0N4d01OT0E?oc=5)
+
+---
+
+### [When to suspect a brain aneurysm: sudden severe headache is key warning sign - China Labour Bulletin](https://news.google.com/rss/articles/CBMioAFBVV95cUxQLTVFUm9DYWRXelpFZDRwQzZjbUkyMm5pd2lHMHVsVFF1YXF1amIwSThBNUdfbWd3aE96Q21YVkR3QlFqZFRYRmkybGNhdElCMjI2WV93ZTYwQjg0UUg5a1I2LVRlWmNqQVpHM21mV0czVld1UmJaa2hGWTlEUjJaSkxsWm5JNW9OemZxWWdjbW5yQjl4azE2RllnM2ZfRVN3?oc=5)
+
+2026-12-01 <span class="news-indication-tag">headache</span> <span class="news-indication-tag">brain aneurysm</span>
+
+<span class="news-basis">Link: “headache” → original (approved) indication</span>
+
+Source: [China Labour Bulletin](https://news.google.com/rss/articles/CBMioAFBVV95cUxQLTVFUm9DYWRXelpFZDRwQzZjbUkyMm5pd2lHMHVsVFF1YXF1amIwSThBNUdfbWd3aE96Q21YVkR3QlFqZFRYRmkybGNhdElCMjI2WV93ZTYwQjg0UUg5a1I2LVRlWmNqQVpHM21mV0czVld1UmJaa2hGWTlEUjJaSkxsWm5JNW9OemZxWWdjbW5yQjl4azE2RllnM2ZfRVN3?oc=5)
 
 ---
 

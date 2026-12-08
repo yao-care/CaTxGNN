@@ -3,9 +3,9 @@ layout: default
 title: "heart failure News"
 parent: Health News
 nav_exclude: true
-description: "Health news about heart failure. 6 articles, 1 related drugs."
+description: "Health news about heart failure. 7 articles, 1 related drugs."
 permalink: /news/heart-failure/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
 # heart failure News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about heart failure?">
-<strong>heart failure</strong> currently has <strong>6 news articles</strong> and 1 related drugs.
+<strong>heart failure</strong> currently has <strong>7 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “heart failure” and l
 </ul>
 </div>
 
-## Related News (6)
+## Related News (7)
+
+### [Unmasking Suspected Cardiac Sarcoidosis: A Complex Journey From Myocardial Infarction to Heart Failure and Takotsubo Cardiomyopathy](https://news.google.com/rss/articles/CBMi_gFBVV95cUxQVndCRlR4UU9nMGxjSWRUMWRpdjFiNG1uTS1hYTFLMEVRek1TOWZvTGFVWS1sQ0t6Q1F2WHd3a1c5QXRWOEZZRzJRQ2ZxcnVyNm1DUnFsNkxtYmh0RXRaVFBYd0pvNUhCMFI5XzFjZEwzYThwbzlobTJfWkxfcDcxbGtGNFExaGVwUHdVajJTU3hKZ2JWUXVFUGIxNEJzcjBoQWdJYTRGaXlCLWs5N3E2QTJQSjZrWUJzamVIMzU5RU8wQnhBcjFGd3lLZTNHWlZZS3A0WUdnVFd2R0RsZFdZZEpFcVVlbjg1bEZoRDdVOF9GQTRJeDZDT2IydXhfdw?oc=5)
+
+2026-12-07
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi_gFBVV95cUxQVndCRlR4UU9nMGxjSWRUMWRpdjFiNG1uTS1hYTFLMEVRek1TOWZvTGFVWS1sQ0t6Q1F2WHd3a1c5QXRWOEZZRzJRQ2ZxcnVyNm1DUnFsNkxtYmh0RXRaVFBYd0pvNUhCMFI5XzFjZEwzYThwbzlobTJfWkxfcDcxbGtGNFExaGVwUHdVajJTU3hKZ2JWUXVFUGIxNEJzcjBoQWdJYTRGaXlCLWs5N3E2QTJQSjZrWUJzamVIMzU5RU8wQnhBcjFGd3lLZTNHWlZZS3A0WUdnVFd2R0RsZFdZZEpFcVVlbjg1bEZoRDdVOF9GQTRJeDZDT2IydXhfdw?oc=5)
+
+---
 
 ### [Perimenopause may be key window to spot heart failure risk, study suggests - The Eastleigh Voice](https://news.google.com/rss/articles/CBMitwFBVV95cUxORm5xTElDb2E4Q1lLUGFON25ETDlZNjJ3NklNN1ZwaGRaMGhPYjlmdGxHYnpDZXU1anlGMWxGeWQ4SjJtc1M0VmRvS2w0anFOZG4yNFVCTDZrb1BrQngtTGJXLVpJOXF4aDhUZHM4M05PVmlFb2RUSWJVRnZ1c2U2N2NQNUsxRTc4YXh6UDBIV3RMV3pEX0UyTmtieFU4Rl81Uy1WaUtlM25OWEFXT2Q1MUxSRU1ydXM?oc=5)
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Galantamine?">
-<strong>Galantamine</strong> currently has <strong>8 news articles</strong>, with 9 predicted indications.
+<strong>Galantamine</strong> currently has <strong>11 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Galantamine with the latest 
 <p><a href="{{ '/drugs/galantamine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (8)
+## Related News (11)
 
 ### ['Star Trek,' 'X-Men' star Patrick Stewart dies at 86 after 'brief' battle with Alzheimer's, Lewy body dementia - ABC News - Breaking News, Latest News and Videos](https://news.google.com/rss/articles/CBMikwFBVV95cUxQRzJLNHp6alVSZlVLOFkwSnJ2RHlzckk2cVkwTXF6S1ZVVF92WFdmSlFYUTY0eE82VTZjUDVNakRDT3BzX1BhaEI1QnZxNjI2MGFzODk5OTNXWlpMVDZDa3RHZmRnQVZSNEU0Z2pBRnFTRjVadWlScTd2WTdDdmRKRlNha21wN0tZbmV6YnhrMUpwUzDSAZgBQVVfeXFMT0xOem51Znpvd3JDUHhWQ1JrNlhsVFdRdlFlbUw5QTZwdG1PTEFRakpNdjJhYlZFN01aV2lpVDdOZ2JhYk5pWWFzeEtGaHRud3Q4OTBKUDhWUVdWa190d0NuNVlQUXFqSnhwNkVoZGptZlVSY29Wd2U4SlhYcmVyY002elA1bkFOcThQZVlhWElKRGJ3V3dhWU4?oc=5)
 
@@ -50,6 +50,16 @@ This page combines the AI-predicted indications for Galantamine with the latest 
 <span class="news-basis">Link: “Alzheimer's” → original (approved) indication</span>
 
 Source: [ABC News - Breaking News, Latest News and Videos](https://news.google.com/rss/articles/CBMikwFBVV95cUxQRzJLNHp6alVSZlVLOFkwSnJ2RHlzckk2cVkwTXF6S1ZVVF92WFdmSlFYUTY0eE82VTZjUDVNakRDT3BzX1BhaEI1QnZxNjI2MGFzODk5OTNXWlpMVDZDa3RHZmRnQVZSNEU0Z2pBRnFTRjVadWlScTd2WTdDdmRKRlNha21wN0tZbmV6YnhrMUpwUzDSAZgBQVVfeXFMT0xOem51Znpvd3JDUHhWQ1JrNlhsVFdRdlFlbUw5QTZwdG1PTEFRakpNdjJhYlZFN01aV2lpVDdOZ2JhYk5pWWFzeEtGaHRud3Q4OTBKUDhWUVdWa190d0NuNVlQUXFqSnhwNkVoZGptZlVSY29Wd2U4SlhYcmVyY002elA1bkFOcThQZVlhWElKRGJ3V3dhWU4?oc=5)
+
+---
+
+### [A Michigan Mom Says Her 8-Year-Old Has ‘Childhood Dementia' and Could Lose the Ability to Walk, Talk and Recognize Her Parents. Her Dad Left His Job to Fight for a Cure - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizgJBVV95cUxNdEJERlF2Ukx5dXVNWWdZcmJLZ25fWGUycmtDVFMzQnAwSVBXRE5EazJxQnNzRTJRdEdBYmdxMUo4ei1GZENsejRQQ1BNelF5WU1qOEdzYmtUN0hONlJfOElULVE0S2lOZlJSOTFNTEJsUkFYLUNCTE9UQjdFTWhjY0I4NlQ2UUVReXdVY1E3Y25Fc2NfeGx3QmRFX2EwbDVMQlFFd0dtajJXcmpEamtLY2dZZVVlUmFmTWwzMkZjLXo5a0hUV1BiMkU5Wk5oN1l4T1dUU0tXUjEyTUdpdTk0ME9pOEt5YzR3NlU3X1BYa3RnalhuUTQ5aXBWUm1GNW5nR09tUHVhZEI0Y2tZX0FuT1dqb1JKMkkyRmVfaEJwTWp4Ukd0eGI1UzJBLUoyRGFWRzhfdFRfLW91YmQ5dlFURnd0VnFRb2JvNDhBTTBB?oc=5)
+
+2026-12-06 <span class="news-indication-tag">dementia</span> <span class="news-indication-tag">childhood dementia</span>
+
+<span class="news-basis">Link: “dementia” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizgJBVV95cUxNdEJERlF2Ukx5dXVNWWdZcmJLZ25fWGUycmtDVFMzQnAwSVBXRE5EazJxQnNzRTJRdEdBYmdxMUo4ei1GZENsejRQQ1BNelF5WU1qOEdzYmtUN0hONlJfOElULVE0S2lOZlJSOTFNTEJsUkFYLUNCTE9UQjdFTWhjY0I4NlQ2UUVReXdVY1E3Y25Fc2NfeGx3QmRFX2EwbDVMQlFFd0dtajJXcmpEamtLY2dZZVVlUmFmTWwzMkZjLXo5a0hUV1BiMkU5Wk5oN1l4T1dUU0tXUjEyTUdpdTk0ME9pOEt5YzR3NlU3X1BYa3RnalhuUTQ5aXBWUm1GNW5nR09tUHVhZEI0Y2tZX0FuT1dqb1JKMkkyRmVfaEJwTWp4Ukd0eGI1UzJBLUoyRGFWRzhfdFRfLW91YmQ5dlFURnd0VnFRb2JvNDhBTTBB?oc=5)
 
 ---
 
@@ -93,6 +103,16 @@ Source: [The Mirror](https://news.google.com/rss/articles/CBMilwFBVV95cUxQQ0tkZm
 
 ---
 
+### [The early warning signs of my daughter's 'childhood dementia' at age 8 - Daily Mail](https://news.google.com/rss/articles/CBMioAFBVV95cUxQaHo0NGV4R19KSGpjeUNhSUN1czlWYTFXZ1J4dnZnaFFBOFpzMzVEazVuOTdaNFdtbEV3bEpGaVFBRHI1ZVdqS1hRRi1KdVRtejdyTWVqYkNaTU93aWRiWFU0dnJSdnBUNVI0bGZ1VHFuZm56RnhHMnphcXJ3MUNPZnlXMzZPUkFzVExEbWxxeDdkQURGOUNRelczQ3ZVNlpK?oc=5)
+
+2026-12-02 <span class="news-indication-tag">dementia</span> <span class="news-indication-tag">childhood dementia</span>
+
+<span class="news-basis">Link: “dementia” → original (approved) indication</span>
+
+Source: [Daily Mail](https://news.google.com/rss/articles/CBMioAFBVV95cUxQaHo0NGV4R19KSGpjeUNhSUN1czlWYTFXZ1J4dnZnaFFBOFpzMzVEazVuOTdaNFdtbEV3bEpGaVFBRHI1ZVdqS1hRRi1KdVRtejdyTWVqYkNaTU93aWRiWFU0dnJSdnBUNVI0bGZ1VHFuZm56RnhHMnphcXJ3MUNPZnlXMzZPUkFzVExEbWxxeDdkQURGOUNRelczQ3ZVNlpK?oc=5)
+
+---
+
 ### [Digital games linked to reduced restlessness in people with dementia: Study - Medical Dialogues](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNcWUzWTd5TTY5QWhWNWE1MjdOTDhqOTdicEJneG9rRmZvQ1lFalQzZXQxZmp3c0ZOamFtYUZCWGJkdWc2NS1yRE1KeDJzeHdSQ1dlQk5jczFURWo2a1NBdHpnb2l6eUkxTGFWV0FZeTJ1a1pMU2lDOU8tZmlZaXhUcndFX194cjh0NXBPU2RMVm1UWS1GRnhsV0VFMEg3WnV3aU5NZENaNzRhTDFWdlpZelNkblBMYklYN1VGSGRJYTlKWmVMQmlDdWJWY3Z3R1ZzZ1JCdWdnTWnSAdgBQVVfeXFMTXFlM1k3eU02OUFoVjVhNTI3Tkw4ajk3YnBCZ3hva0Zmb0NZRWpUM2V0MWZqd3NGTmphbWFGQlhiZHVnNjUtckRNSngyc3h3UkNXZUJOY3MxVEVqNmtTQXR6Z29penlJMUxhVldBWXkydWtaTFNpQzlPLWZpWWl4VHJ3RV9feHI4dDVwT1NkTFZtVFktRkZ4bFdFRTBIN1p1d2lOTWRDWjc0YUwxVnZaWXpTZG5QTGJJWDdVRkhkSWE5SlplTEJpQ3ViVmN2d0dWc2dSQnVnZ01p?oc=5)
 
 2026-12-02 <span class="news-indication-tag">dementia</span>
@@ -120,6 +140,16 @@ Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi6gFBVV95cUx
 <span class="news-basis">Link: “dementia” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirwFBVV95cUxQTWNnRVdSVDBCazl5NldEYzhKeGYyS2VDbWt0bF9iOTB2NEI0dVhLVjFSVTB4TU9CMmNjc0RfTFRxenU3RmVPbTY0TzFkVFhja1oxTlZ4WVNiTFF6Zkx2X3Q3VVhvQ2Z6eGZsR0d3YjBhaDY0cmlPMzloWmJfMWFNUGNVYUJSLWpkRHIxNzVtQ01CSk5DVGV2U2NUcWhtT3NLOVVEQ3lRVmNVNjQtbFZV?oc=5)
+
+---
+
+### [What is childhood dementia? New treatments are giving families hope - USA Today](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVUtubWxZQnJLODVWRzNvazlBb2laeWRVdDVFUG5yMWxZeTM3Q1hHbVZHVW53VkRIMVJ0LWRyRlRPZVdGUmRpZ3ZZNHZXck9jcjVvSTBIS1dNUGVSVHdlU0Y4anNXTFJhTWpJUnNwTnFXdlQ1bTIyd1h3YjNCTE9PTWpnU21HYlZuNkpWNHptSm92Mnd5a0RjVWdfLS1tWGRqMEp2Q0NCS3Z0a3NCYXQxYWItdm9URmRiYjU4R25YMXo?oc=5)
+
+2026-12-01 <span class="news-indication-tag">dementia</span> <span class="news-indication-tag">childhood dementia</span>
+
+<span class="news-basis">Link: “dementia” → original (approved) indication</span>
+
+Source: [USA Today](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVUtubWxZQnJLODVWRzNvazlBb2laeWRVdDVFUG5yMWxZeTM3Q1hHbVZHVW53VkRIMVJ0LWRyRlRPZVdGUmRpZ3ZZNHZXck9jcjVvSTBIS1dNUGVSVHdlU0Y4anNXTFJhTWpJUnNwTnFXdlQ1bTIyd1h3YjNCTE9PTWpnU21HYlZuNkpWNHptSm92Mnd5a0RjVWdfLS1tWGRqMEp2Q0NCS3Z0a3NCYXQxYWItdm9URmRiYjU4R25YMXo?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Miglustat. 10 predicted indications."
 permalink: /news/miglustat/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-08
 ---
 
 # Miglustat News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Miglustat?">
-<strong>Miglustat</strong> currently has <strong>1 news articles</strong>, with 10 predicted indications.
+<strong>Miglustat</strong> currently has <strong>2 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Miglustat with the latest he
 <p><a href="{{ '/drugs/miglustat/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Hot cross bun MRI sign reported in adult-onset Krabbe disease case](https://news.google.com/rss/articles/CBMilgFBVV95cUxPUGJHMHd5ZWUzVDVheGlhZnBpLUplQ1AzYTd1VENSVTNsSFhBWDJoaHA5bERFdlFzWVhXZ3dhOVp5SC1pNHY5SjhQYlc4OWtkSzdoekgzMXJPdG53a1ktOFEzclZaMS1yYmJWU2ZyUmNteldhdkZKdFJQR3pfdW5oVjM5Zm96SjFTWHItTXVoeF9kUktsenc?oc=5)
+
+2026-12-06 <span class="news-indication-tag">krabbe disease</span>
+
+<span class="news-basis">Link: “krabbe disease” → predicted indication “Krabbe disease” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilgFBVV95cUxPUGJHMHd5ZWUzVDVheGlhZnBpLUplQ1AzYTd1VENSVTNsSFhBWDJoaHA5bERFdlFzWVhXZ3dhOVp5SC1pNHY5SjhQYlc4OWtkSzdoekgzMXJPdG53a1ktOFEzclZaMS1yYmJWU2ZyUmNteldhdkZKdFJQR3pfdW5oVjM5Zm96SjFTWHItTXVoeF9kUktsenc?oc=5)
+
+---
 
 ### [Gaucher's Disease Market Analysis Identifies Major Growth Factors Through 2030](https://news.google.com/rss/articles/CBMimAFBVV95cUxOV1RaNER1d3BaWDVjSm5NVm8xUzV0dW9lZTk4bUwtZjhfY2NETDh6T1NZZUJtajNKbU94UXE3U0hFa1R1ZzBkakpEcFpySmhKM1FldzhQblMwbkRURDYyUk5KRTFQcjQ4dkllNzR2TVBkWF9OVEwxVnp1SHI4UWctRVBtMTM2RE5hMFBHWklBY3VZUlRpLVhSSw?oc=5)
 
