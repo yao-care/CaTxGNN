@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Nebivolol. 4 predicted indications."
 permalink: /news/nebivolol/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
 # Nebivolol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="What news is there about Nebivolol?">
-<strong>Nebivolol</strong> currently has <strong>14 news articles</strong>, with 4 predicted indications.
+<strong>Nebivolol</strong> currently has <strong>20 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,67 @@ This page combines the AI-predicted indications for Nebivolol with the latest he
 <p><a href="{{ '/drugs/nebivolol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (14)
+## Related News (20)
+
+### [Adequate potassium intake reduces sodium levels in the body and lowers blood pressure, study finds - Medical Xpress](https://news.google.com/rss/articles/CBMiiAFBVV95cUxObFNHajI4cTNUaVE1aGc1bTU4TFFITlJ6d3g4QXR0TDFmdWVSRE9nVk5TcjdjRE5uQWluZURabV9iT25aVGNvUUNUZ1ZpRkpIMVFtU1YxdnFYOGV0YTdfdnJuVGJ1M2ZYYXdJbHl4ZUNJZWVwWTVVM21maDBIWVdDUTlLX25zcFl1?oc=5)
+
+2026-12-07 <span class="news-indication-tag">blood pressure</span>
+
+<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMiiAFBVV95cUxObFNHajI4cTNUaVE1aGc1bTU4TFFITlJ6d3g4QXR0TDFmdWVSRE9nVk5TcjdjRE5uQWluZURabV9iT25aVGNvUUNUZ1ZpRkpIMVFtU1YxdnFYOGV0YTdfdnJuVGJ1M2ZYYXdJbHl4ZUNJZWVwWTVVM21maDBIWVdDUTlLX25zcFl1?oc=5)
+
+---
+
+### [Potassium supplements lowered blood pressure and muscle sodium in trial](https://news.google.com/rss/articles/CBMinAFBVV95cUxOSzNyRWxfWHVmNUVnMDZwN0lzZHhKbTlYakdkSEhINjBWVXU3OGFRWEVQenIyeTh5UjhyMkFkUWxxS0gyZGd2VENPc2xPRXV2ZzdZTndMeGVQd1BiYWI1emtRaThtQlFWVGc3bzRkNUFiLVZRZl83OW9EZXlSQW9SVUsxUnF5WHpiN2Y5ak1jelRtTkRIclV0bng5TDA?oc=5)
+
+2026-12-07 <span class="news-indication-tag">blood pressure</span>
+
+<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxOSzNyRWxfWHVmNUVnMDZwN0lzZHhKbTlYakdkSEhINjBWVXU3OGFRWEVQenIyeTh5UjhyMkFkUWxxS0gyZGd2VENPc2xPRXV2ZzdZTndMeGVQd1BiYWI1emtRaThtQlFWVGc3bzRkNUFiLVZRZl83OW9EZXlSQW9SVUsxUnF5WHpiN2Y5ak1jelRtTkRIclV0bng5TDA?oc=5)
+
+---
+
+### [Singapore study highlights role of potassium in managing hypertension](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZFd3VC1EYzMxRjVwa0FRbTY2X3hpSnZfbV81MUZyN1NfMVZqSUVxUGg3OVdoQmEtYlUtbkgyd1NHQnRJMmxBaWh0MnJvYkVVNS1abllmVWQ4RUxKY0lRYzBHbEtsYlNObDg2ZWttNXI4d0FxRVpjWUxycEVIajM5NEoxUmRPRXpWVjJwSVFnaU9pZk9lSnl2eW9VdlBEQmFwNmxiM1g1WGZwMl9qTjBDdlNxUE5yRzFa?oc=5)
+
+2026-12-07 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZFd3VC1EYzMxRjVwa0FRbTY2X3hpSnZfbV81MUZyN1NfMVZqSUVxUGg3OVdoQmEtYlUtbkgyd1NHQnRJMmxBaWh0MnJvYkVVNS1abllmVWQ4RUxKY0lRYzBHbEtsYlNObDg2ZWttNXI4d0FxRVpjWUxycEVIajM5NEoxUmRPRXpWVjJwSVFnaU9pZk9lSnl2eW9VdlBEQmFwNmxiM1g1WGZwMl9qTjBDdlNxUE5yRzFa?oc=5)
+
+---
+
+### [Singapore study finds that adequate potassium intake reduces sodium levels in the body and lowers blood pressure](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9FYkhYV2ZJY1VoaWQxajk1NG5FS1BBaFhXdVNJSFpWVVc4U0RqSjM1S1owWHp3cUNfbkVBcGlDdkoxbUNBcV9NLXV4eDFmUnJMQ3h6Y2ZnOTFZUEpP?oc=5)
+
+2026-12-07 <span class="news-indication-tag">blood pressure</span>
+
+<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
+
+Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9FYkhYV2ZJY1VoaWQxajk1NG5FS1BBaFhXdVNJSFpWVVc4U0RqSjM1S1owWHp3cUNfbkVBcGlDdkoxbUNBcV9NLXV4eDFmUnJMQ3h6Y2ZnOTFZUEpP?oc=5)
+
+---
+
+### [Singapore study: Appropriate potassium supplementation helps reduce sodium and blood pressure](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPaWtsa3BMblM0cjFBSGFsX2o4WEJBbzhMSXI0VWpGWndiNTdNbHU5dlAxTzVxaFZnbmttYXBoZGl6YnFIWXVkSXBQZmNGX0xCR3RxTTFEWjlkNThjYllmMUlfNHdyVmVZR01KUzZtSnFsTWtNMzZVd2lsTk5qNnJDNV9BT19ON01sYXBqV0FGLU9EM3MtUlNwMUk4V015VnRjbWxZNjVvRXlQUWU1MS1OQWV0NHJaN2VFLTV1Z3pfWnZHSGVnc2VqXy1GLW5uUFppY0E?oc=5)
+
+2026-12-07 <span class="news-indication-tag">blood pressure</span>
+
+<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
+
+Source: [联合早报](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPaWtsa3BMblM0cjFBSGFsX2o4WEJBbzhMSXI0VWpGWndiNTdNbHU5dlAxTzVxaFZnbmttYXBoZGl6YnFIWXVkSXBQZmNGX0xCR3RxTTFEWjlkNThjYllmMUlfNHdyVmVZR01KUzZtSnFsTWtNMzZVd2lsTk5qNnJDNV9BT19ON01sYXBqV0FGLU9EM3MtUlNwMUk4V015VnRjbWxZNjVvRXlQUWU1MS1OQWV0NHJaN2VFLTV1Z3pfWnZHSGVnc2VqXy1GLW5uUFppY0E?oc=5)
+
+---
+
+### [Blood Pressure Drugs Prevent More Cardiovascular Events Than Serious Falls Caused](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbHBxaktBeS01TTBfVDd1NUt1S2ZLeW1TTkZFZEhFaHRDSDRVcVlSX0M4dkxlNGswN0tBQXJGSjRjMzRLdFdmZ2lmQk5lY0JZc2FRbXdCX0VPZHhQeDlHMDFrTHRCZTgwbXRxLXcwNndwMkx1dEZtbUV0RUwxenJ3OVZfQW94WWtjMy01TDVTc1BJb2k5T25YSlFOdm90TkJMSkwwX1phcFdoZw?oc=5)
+
+2026-12-06 <span class="news-indication-tag">blood pressure</span>
+
+<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbHBxaktBeS01TTBfVDd1NUt1S2ZLeW1TTkZFZEhFaHRDSDRVcVlSX0M4dkxlNGswN0tBQXJGSjRjMzRLdFdmZ2lmQk5lY0JZc2FRbXdCX0VPZHhQeDlHMDFrTHRCZTgwbXRxLXcwNndwMkx1dEZtbUV0RUwxenJ3OVZfQW94WWtjMy01TDVTc1BJb2k5T25YSlFOdm90TkJMSkwwX1phcFdoZw?oc=5)
+
+---
 
 ### [TRPM6 variant rs3750425 linked to pulmonary hypertension risk in exploratory study](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYkVYVGVZLUNTX21JeW1LRlRlWmJnb3haRE1lYjdBbU1OOVVCSHQ4WmduS3V3c0lWSm9memY2T2xKbVgxemlrYmtKTkVGdlZVaGlXSEFJY1VYaHNwTnEtNXpoYjJZNXcxNWxjMEZzbXlKLWIxV2FybVFEOTVhSHFGS3BYcWZXNjZxZW5xdldxMFk4QXFyemQ4dWduV3RGV2xCYzhlcDZ1WWdXdDQ?oc=5)
 

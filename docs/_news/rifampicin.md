@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Rifampicin. 10 predicted indications."
 permalink: /news/rifampicin/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
 # Rifampicin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Rifampicin?">
-<strong>Rifampicin</strong> currently has <strong>5 news articles</strong>, with 10 predicted indications.
+<strong>Rifampicin</strong> currently has <strong>6 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Rifampicin with the latest h
 <p><a href="{{ '/drugs/rifampicin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (6)
+
+### [Nigeria detected only half of estimated drug-resistant tuberculosis cases – Official - Blueprint Newspapers](https://news.google.com/rss/articles/CBMipwFBVV95cUxQY3RkMi1Fd0NPcDhkalpWY2Z2Q1p2NUVGOTgxcHhXNG91eEpRWHdRZEI1d0Zmc3hsWTdscEV1TFdiSS1EZUZ5VEF6ZGVfeVVoMkgxeF9KZExkbF9uaTN2RnZSaDUwN1lpWUVQOGY0U2RGdWZGNzNqZ0UyRkRwaG9MU296WTRoaUNSMjItbUozX3RnZ3VQalNnb1lyU1FWVkYzd1JpOUVCVQ?oc=5)
+
+2026-12-07 <span class="news-indication-tag">tuberculosis</span>
+
+<span class="news-basis">Link: “tuberculosis” → original (approved) indication</span>
+
+Source: [Blueprint Newspapers](https://news.google.com/rss/articles/CBMipwFBVV95cUxQY3RkMi1Fd0NPcDhkalpWY2Z2Q1p2NUVGOTgxcHhXNG91eEpRWHdRZEI1d0Zmc3hsWTdscEV1TFdiSS1EZUZ5VEF6ZGVfeVVoMkgxeF9KZExkbF9uaTN2RnZSaDUwN1lpWUVQOGY0U2RGdWZGNzNqZ0UyRkRwaG9MU296WTRoaUNSMjItbUozX3RnZ3VQalNnb1lyU1FWVkYzd1JpOUVCVQ?oc=5)
+
+---
 
 ### [Case Report Documents Disseminated Tuberculosis During Corticosteroid Therapy for Alcoholic Hepatitis](https://news.google.com/rss/articles/CBMixAFBVV95cUxNVm00S0NTVGNGRDhPTGphZXBCZXRFanVWUVlDUDZPXzhIQ05pdnc5SWx3YkI0ekREVmt4dTRUdE5wNnNHMWV4REMzdHdxUWN2RmZLSmx0dTJKZDI4Tkc4TEdtV1F2MVVQdmxfdnJkMTVXdzNzc1dBZ0NfTDFORHc5YnlZYTZORXUtU2Jka2V0b1l4ZWtZZzhHMVNjNGpiWmk4Nlp1dTltYWlXcGs1UjlEMFBGaXZOUXRoZ2VzaDF5dWkyZ3p2?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Rifabutin. 10 predicted indications."
 permalink: /news/rifabutin/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
 # Rifabutin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Rifabutin?">
-<strong>Rifabutin</strong> currently has <strong>5 news articles</strong>, with 10 predicted indications.
+<strong>Rifabutin</strong> currently has <strong>10 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ This page combines the AI-predicted indications for Rifabutin with the latest he
 <li>conjunctivitis</li>
 <li class="indication-matched">leprosy<span class="indication-tag">📰 leprosy</span></li>
 <li>endocarditis</li>
-<li>pneumocystosis</li>
+<li class="indication-matched">pneumocystosis<span class="indication-tag">📰 pneumocystis pneumonia</span></li>
 <li>feline acquired immunodeficiency syndrome</li>
 <li>simian immunodeficiency virus infection</li>
 </ul></li>
@@ -42,7 +42,47 @@ This page combines the AI-predicted indications for Rifabutin with the latest he
 <p><a href="{{ '/drugs/rifabutin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (10)
+
+### [Khunti leprosy search campaign to cover every household - Urban Acres](https://news.google.com/rss/articles/CBMiekFVX3lxTE13X0pnNGFWTXpOUTYtT0dhZGM3Z2s1RXhxWjVIcXMzamJuMTlOTElxWWxTYnlGa19keExFbThhX2VMNHJyRk5oZHlKTGtUbl8zRy1aSHM3Q2o4V21mQW1mVXZVYUwyd09PUjJiaVltY1JndDFIamtWWE1R?oc=5)
+
+2026-12-07 <span class="news-indication-tag">leprosy</span>
+
+<span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L5)</span>
+
+Source: [Urban Acres](https://news.google.com/rss/articles/CBMiekFVX3lxTE13X0pnNGFWTXpOUTYtT0dhZGM3Z2s1RXhxWjVIcXMzamJuMTlOTElxWWxTYnlGa19keExFbThhX2VMNHJyRk5oZHlKTGtUbl8zRy1aSHM3Q2o4V21mQW1mVXZVYUwyd09PUjJiaVltY1JndDFIamtWWE1R?oc=5)
+
+---
+
+### [Wakiso Health Officials Raise Alarm Over Rising TB, Leprosy Cases](https://news.google.com/rss/articles/CBMioAFBVV95cUxNZEJBcXFpZld5azkzTTdsaDhNNnVETDMzRGdpZFJKQkxkZWRkZ3FNM1I2blREZmdqOUlmTE5lU0FDd1Z4M0E1czU0THpNLTlQMllWUHNfU2UwSFp1alppTWw1YXUxNnZoaks1ZXZ2WmZGTmVNeDA1TkptWGc2Nkw0N0c2djhZZFl5Rmctb2djV0xBc0Q1YVVfQzZfRElUdl9l0gGoAUFVX3lxTE53UlItQ19CV1BSeGVyX3VLMFA3eG56aTRXMDlWZms1dkNkNVMzaVNBVnZJa09Yb05wTlJOYzVvQjRmS05YaGZzVThxYTRwajNld0NOMWZJQ1hmcVFzcVFnRC1GaE92YUljbE43YXdSd3VvNk1ncEV2T3NvZFQ2U3RmbG5JOVlOUFNwcUdtdUpfdlpvR1Bka1hid1dlNEhfRnlfWmFoTHFieQ?oc=5)
+
+2026-12-07 <span class="news-indication-tag">leprosy</span>
+
+<span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L5)</span>
+
+Source: [Nilepost](https://news.google.com/rss/articles/CBMioAFBVV95cUxNZEJBcXFpZld5azkzTTdsaDhNNnVETDMzRGdpZFJKQkxkZWRkZ3FNM1I2blREZmdqOUlmTE5lU0FDd1Z4M0E1czU0THpNLTlQMllWUHNfU2UwSFp1alppTWw1YXUxNnZoaks1ZXZ2WmZGTmVNeDA1TkptWGc2Nkw0N0c2djhZZFl5Rmctb2djV0xBc0Q1YVVfQzZfRElUdl9l0gGoAUFVX3lxTE53UlItQ19CV1BSeGVyX3VLMFA3eG56aTRXMDlWZms1dkNkNVMzaVNBVnZJa09Yb05wTlJOYzVvQjRmS05YaGZzVThxYTRwajNld0NOMWZJQ1hmcVFzcVFnRC1GaE92YUljbE43YXdSd3VvNk1ncEV2T3NvZFQ2U3RmbG5JOVlOUFNwcUdtdUpfdlpvR1Bka1hid1dlNEhfRnlfWmFoTHFieQ?oc=5)
+
+---
+
+### [Lincoln dig reveals remains of a medieval leprosy hospital](https://news.google.com/rss/articles/CBMivgFBVV95cUxQWDRRWS1KeDhJb29JWmwxYmpCMkM2bFJjclhBcFVQci1vbjMxU1haenlxZHNNR0IxSFZfbGlzN3ZXZS1MTi1fU0ZEaTBVem92TjBzTVhSZVZ0T0hsYnNxemlXWlQzMXVmSFN2ek1sWlVTQ1pTMXNNbjA3bWIwZWdaeXdsdnlLOE5LY0psTS1YXzJrWlJGX3d6ZXZfSXhjdGhFU2k2YVk1RVBaaEc4QkVDVGJsMDQ0cU5VbVBOd2JR?oc=5)
+
+2026-12-06 <span class="news-indication-tag">leprosy</span>
+
+<span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L5)</span>
+
+Source: [KarloBag.eu](https://news.google.com/rss/articles/CBMivgFBVV95cUxQWDRRWS1KeDhJb29JWmwxYmpCMkM2bFJjclhBcFVQci1vbjMxU1haenlxZHNNR0IxSFZfbGlzN3ZXZS1MTi1fU0ZEaTBVem92TjBzTVhSZVZ0T0hsYnNxemlXWlQzMXVmSFN2ek1sWlVTQ1pTMXNNbjA3bWIwZWdaeXdsdnlLOE5LY0psTS1YXzJrWlJGX3d6ZXZfSXhjdGhFU2k2YVk1RVBaaEc4QkVDVGJsMDQ0cU5VbVBOd2JR?oc=5)
+
+---
+
+### [Reported cases of leprosy, 2024 | Global Health - Our World in Data](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOOUhVeFA4N0llTlR5djdyemM1ampfQTk2MFc1V1RodHVmZUZnQnVUMktXTGdQTTJNU3J6bXJmTWRWZjA5VmVxV1gwQWVicEpVbUVQYnhpSkJiNmQ0NF9wZ3VQS29SdHhGcXM3OFNYSUtWOTc0VEUxVHh1TjNGY294NXppTWFiMTdacDJHWnhuQmRZcTVJem4yWVBXNUJMd1VNcXp1bXZEN3NmcGVfYnhhcURXa2gzS2ZGZ3E4SnNsTndaTno1c0JQOVA5V29jbGJZYkVEUVVn?oc=5)
+
+2026-12-06 <span class="news-indication-tag">leprosy</span>
+
+<span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L5)</span>
+
+Source: [Our World in Data](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOOUhVeFA4N0llTlR5djdyemM1ampfQTk2MFc1V1RodHVmZUZnQnVUMktXTGdQTTJNU3J6bXJmTWRWZjA5VmVxV1gwQWVicEpVbUVQYnhpSkJiNmQ0NF9wZ3VQS29SdHhGcXM3OFNYSUtWOTc0VEUxVHh1TjNGY294NXppTWFiMTdacDJHWnhuQmRZcTVJem4yWVBXNUJMd1VNcXp1bXZEN3NmcGVfYnhhcURXa2gzS2ZGZ3E4SnNsTndaTno1c0JQOVA5V29jbGJZYkVEUVVn?oc=5)
+
+---
 
 ### [Mistaking it for common dermatitis, the man contracted leprosy for two years.](https://news.google.com/rss/articles/CBMimgFBVV95cUxNd2ZnQWxfNUxXcjMybTFlRUhrdHMwMzF1TlR1dENkQzlQSktuMFFPenpicW9NSlREcEptX3RMME5hWU9yTXB0SER1b09uZ0JBMUxCdkdlaTRCWEVFYm9mSXZVSE1YMzlVX3ctUFAzRUItZ1dnQlhUdWl6eVgzTGVmaEZvRHVYYkpQcXNWbWlZX0lFZGRMXzcwVl9n?oc=5)
 
@@ -81,6 +121,16 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxPWHZyQk
 <span class="news-basis">Link: “HIV infection” → predicted indication “HIV infectious disease” (L5)</span>
 
 Source: [Head Topics](https://news.google.com/rss/articles/CBMilAFBVV95cUxQY2p4VmEyUDFsYzcwM0EwMEkwc3Y4MDJ1OG42RnZrazRIVmhSdXMyMmVUbWRBWExkYVQzbEZkU1RJVmhYZDZfaFdsRkYyUWxrckVsRnlyNGtDYmhzeHNUU1RaYkdBamhkazB3cTE4SXdKLUtBZngxU2l2dDhwc0hJMWR4Mm40OWE3WGlXYWM1MXdjRkY3?oc=5)
+
+---
+
+### [Pneumocystis Pneumonia and Infected Air Leak Complicate ECMO in Dermatomyositis Case](https://news.google.com/rss/articles/CBMirgFBVV95cUxNNUhGTHZiWUl2V1I5dmhESDRSM09oRmlLVmdHMEQ4Z1FnX1kwZVZneUFYOFVKdjZmcVl4cy1iN3pxNl93bzBBdTNLeHI1TU9XNnVFU29JNFFfckVLSExMdkZYZzRzRlY1Z2ltTDNVMG14TGpDX0Q3ZmR5WTVtek02TjQ5dHpsNHZFemFMUl9OdFE2U01QdTM2UlY4cTRlSkZ3R2w0VXMyZDE3STczckE?oc=5)
+
+2026-12-02 <span class="news-indication-tag">pneumonia</span> <span class="news-indication-tag">pneumocystis pneumonia</span>
+
+<span class="news-basis">Link: “pneumocystis pneumonia” → predicted indication “pneumocystosis” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirgFBVV95cUxNNUhGTHZiWUl2V1I5dmhESDRSM09oRmlLVmdHMEQ4Z1FnX1kwZVZneUFYOFVKdjZmcVl4cy1iN3pxNl93bzBBdTNLeHI1TU9XNnVFU29JNFFfckVLSExMdkZYZzRzRlY1Z2ltTDNVMG14TGpDX0Q3ZmR5WTVtek02TjQ5dHpsNHZFemFMUl9OdFE2U01QdTM2UlY4cTRlSkZ3R2w0VXMyZDE3STczckE?oc=5)
 
 ---
 

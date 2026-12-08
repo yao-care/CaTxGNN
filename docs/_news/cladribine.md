@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cladribine. 7 predicted indications."
 permalink: /news/cladribine/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
 # Cladribine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Cladribine?">
-<strong>Cladribine</strong> currently has <strong>3 news articles</strong>, with 7 predicted indications.
+<strong>Cladribine</strong> currently has <strong>4 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ This page combines the AI-predicted indications for Cladribine with the latest h
 <p><a href="{{ '/drugs/cladribine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### ['I was diagnosed with leukemia 18 years ago, and now I have a wonderful new life.'](https://news.google.com/rss/articles/CBMilwFBVV95cUxPYlQzUmE0bF8wcVlVV1F0V1ppUW5zVVpWdGxiYjRVUnF4eHozYVJxVUxnblFpTjRsUGVfemZPQUI2NXhWMjRkRXE0Y2twME1ySndrQmVrdUZIY1pvcGh0ZkhpQ24wYTNjZmxGQ3c2Z0YxMUpVblNQakdUYlBHbDJ6QlhhemZJRm9FUGFJanJHQmd1eTdDSUdz?oc=5)
+
+2026-12-08 <span class="news-indication-tag">leukemia</span>
+
+<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxPYlQzUmE0bF8wcVlVV1F0V1ppUW5zVVpWdGxiYjRVUnF4eHozYVJxVUxnblFpTjRsUGVfemZPQUI2NXhWMjRkRXE0Y2twME1ySndrQmVrdUZIY1pvcGh0ZkhpQ24wYTNjZmxGQ3c2Z0YxMUpVblNQakdUYlBHbDJ6QlhhemZJRm9FUGFJanJHQmd1eTdDSUdz?oc=5)
+
+---
 
 ### [Pathology Review and Flow Cytometry Resolved Misdiagnosed Hairy Cell Leukaemia Case](https://news.google.com/rss/articles/CBMirAFBVV95cUxQS21KWHExN2FCSkg4Y0lRY1QtNWFWSjFUYUk0RjdYb3pnd2tROFpfZ2U1eV9EUTAxT0laelJSRjR6bWxVeWZMaHlhOFhmS2ZhTU9uR1VSSXNjZVhTY0VlcEdPbnZURWdTV1ZoMkktSGtvelVuQW5EN0N5SVI2MmZwME9kTUxrLUprSXV1UzJyTjBMTXNpSG5PbFZ1UWlGbTJ5VFJtMzRERnUtYTlH?oc=5)
 

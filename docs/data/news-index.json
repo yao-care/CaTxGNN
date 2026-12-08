@@ -1,7 +1,1833 @@
 {
-  "generated": "2026-12-07T08:46:13.353331+00:00",
-  "count": 298,
+  "generated": "2026-12-08T02:27:57.140715+00:00",
+  "count": 337,
   "news": [
+    {
+      "id": "4598f3add1d4",
+      "title": "'I was diagnosed with leukemia 18 years ago, and now I have a wonderful new life.'",
+      "published": "2026-12-08T02:01:25+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYlQzUmE0bF8wcVlVV1F0V1ppUW5zVVpWdGxiYjRVUnF4eHozYVJxVUxnblFpTjRsUGVfemZPQUI2NXhWMjRkRXE0Y2twME1ySndrQmVrdUZIY1pvcGh0ZkhpQ24wYTNjZmxGQ3c2Z0YxMUpVblNQakdUYlBHbDJ6QlhhemZJRm9FUGFJanJHQmd1eTdDSUdz?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "leukemia",
+          "keyword": "leukemia",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "2bdc576d0c26",
+      "title": "Relief from neuropathy and long COVID from Allendale Acupuncture & Wellness rerun (sponsored) - FOX 17 West Michigan News",
+      "published": "2026-12-07T16:55:32+00:00",
+      "sources": [
+        {
+          "name": "FOX 17 West Michigan News",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOczJxWWp2QXJ0Z1NMaFZwOEsxSUs4Z1RldHVFYmF3U0pSNmZBcThja25BQjV1ZDRnTXhSNFdrVGdlVFhramFRNEs5cEFCNzItOG02MW1zaWNEY1FpRjJPV1o5UWNEd09xWGVPa2RFUk1iaVRXOW8zSDJad1k5SnJ4aWI4LU1adk00OEhYb0lQNW9DWGcxeUtwZnVZODBxeUczWFIzaTJyUmNWbk03X2I1Y2d3NjhFRGxDa3d2QXhReW9hQjBndkIzT242a3pGeWRPWmc?oc=5"
+        },
+        {
+          "name": "FOX 17 West Michigan News",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOU2xvak5pX3RRazNpbDJMcmpxeVNMSWQxSXRQTFRwbmRxSlNuQjRJdXpSM0VCRWg3N0pLNVBmQlRIckFlOF9nWnYwMC15MlZTc1Y1X01uWklwQWFzeVhNcHE4dGZDMWN4MEtRWHNtWUFjUTE2QjlNZVRkdU1wcmJPRWVNNHo0OVJocThfcnV0a0NDZWh3TlNqVmxuU1NUNnFNLWFOYkYxQ3c3Q210LU9fYThGVQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sequela of covid-19",
+          "keyword": "long COVID",
+          "related_drugs": [
+            {
+              "slug": "acyclovir",
+              "name": "Acyclovir",
+              "url": "/drugs/acyclovir/"
+            },
+            {
+              "slug": "famciclovir",
+              "name": "Famciclovir",
+              "url": "/drugs/famciclovir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "64261b0ea880",
+      "title": "Adults with long COVID have $1,800 in added healthcare costs over 4 years, new data suggest",
+      "published": "2026-12-07T21:04:16+00:00",
+      "sources": [
+        {
+          "name": "CIDRAP",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOU2ZCak9tVUc2QWpQYk84eHppTWhkVU0yYkp6ellILWZULVlna1pCdHNTdkFwY1VnUHQ2amQzRmp6MzJDalZzSGFrT3RtclBJbnFoQkFHOUNEYVN4aVVKOFMtTzhJcm1qRm5jWGxyanp6RmFVSl9aNzRPRWRLczBITlY3RWFLU1hqN09kMWxaS2R4WVIyaDRWQktINmNkU1gwa3pkUDRQbW0wckg4MUMtSmlfOGI0WUE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sequela of covid-19",
+          "keyword": "long COVID",
+          "related_drugs": [
+            {
+              "slug": "acyclovir",
+              "name": "Acyclovir",
+              "url": "/drugs/acyclovir/"
+            },
+            {
+              "slug": "famciclovir",
+              "name": "Famciclovir",
+              "url": "/drugs/famciclovir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "40cdcbbca4a8",
+      "title": "Adequate potassium intake reduces sodium levels in the body and lowers blood pressure, study finds - Medical Xpress",
+      "published": "2026-12-07T20:20:03+00:00",
+      "sources": [
+        {
+          "name": "Medical Xpress",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObFNHajI4cTNUaVE1aGc1bTU4TFFITlJ6d3g4QXR0TDFmdWVSRE9nVk5TcjdjRE5uQWluZURabV9iT25aVGNvUUNUZ1ZpRkpIMVFtU1YxdnFYOGV0YTdfdnJuVGJ1M2ZYYXdJbHl4ZUNJZWVwWTVVM21maDBIWVdDUTlLX25zcFl1?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "blood pressure",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "32398afdaa0a",
+      "title": "Tonix Secures FDA Alignment for Lyme Disease Trial",
+      "published": "2026-12-07T19:34:00+00:00",
+      "sources": [
+        {
+          "name": "grafa.com",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdHVHbXQ1Y01Hd2lpcEg0WmxseElaTFVnSjFCN1MyMTIybDJiV0pyY3E5SVVnc2EzQjdBaG0ydGlQamduY01qRlNTWGZYY3NjRk0tR2dSZF9VRWtEYWVWaWNQc0RYS0dPR2dST0RCbjBUVmt3eU1kSzFkMlJhSG0zRTAwZHBZUHhLRnZDQTAyYTk?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "lyme disease",
+          "keyword": "lyme disease",
+          "related_drugs": [
+            {
+              "slug": "meropenem",
+              "name": "Meropenem",
+              "url": "/drugs/meropenem/"
+            },
+            {
+              "slug": "pyrazinamide",
+              "name": "Pyrazinamide",
+              "url": "/drugs/pyrazinamide/"
+            },
+            {
+              "slug": "streptomycin",
+              "name": "Streptomycin",
+              "url": "/drugs/streptomycin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "708fcdd16881",
+      "title": "Woman undergoes intensive treatment after developing respiratory failure - The Hindu",
+      "published": "2026-12-07T19:10:23+00:00",
+      "sources": [
+        {
+          "name": "The Hindu",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOR2E5NjV2ekVscDlIOTdYNnZtSXZmUTlTa0R4OWxzRVdoLWlJMzlhbUQ2Z3d0UG5MSWVqN0VpYzJKUXJCMFRHQlhIM0NUekx2TmwtNTRSWkpxY1V2b0VRMWxrTVB1NGJ1cW14STdVRXZURk1jMnFvSWpuNm5SVFFHWkNBTHh6c2hlaDB4NDZkWGlJOGZPVURMUXJ2VDRuaEtRMnJsZmlRdEEzUXBucFM4bkRZY3VNXzEzZlM4Qkxzb3NjeHdoeVpyd19zM3BiaGRqNmY1UEFDR2Rjd9IB2gFBVV95cUxOR2E5NjV2ekVscDlIOTdYNnZtSXZmUTlTa0R4OWxzRVdoLWlJMzlhbUQ2Z3d0UG5MSWVqN0VpYzJKUXJCMFRHQlhIM0NUekx2TmwtNTRSWkpxY1V2b0VRMWxrTVB1NGJ1cW14STdVRXZURk1jMnFvSWpuNm5SVFFHWkNBTHh6c2hlaDB4NDZkWGlJOGZPVURMUXJ2VDRuaEtRMnJsZmlRdEEzUXBucFM4bkRZY3VNXzEzZlM4Qkxzb3NjeHdoeVpyd19zM3BiaGRqNmY1UEFDR2Rjdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "respiratory failure",
+          "keyword": "respiratory failure",
+          "related_drugs": [
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07325f994527",
+      "title": "Potassium supplements lowered blood pressure and muscle sodium in trial",
+      "published": "2026-12-07T19:07:44+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSzNyRWxfWHVmNUVnMDZwN0lzZHhKbTlYakdkSEhINjBWVXU3OGFRWEVQenIyeTh5UjhyMkFkUWxxS0gyZGd2VENPc2xPRXV2ZzdZTndMeGVQd1BiYWI1emtRaThtQlFWVGc3bzRkNUFiLVZRZl83OW9EZXlSQW9SVUsxUnF5WHpiN2Y5ak1jelRtTkRIclV0bng5TDA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "blood pressure",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "783882cd1015",
+      "title": "Singapore study highlights role of potassium in managing hypertension",
+      "published": "2026-12-07T18:41:00+00:00",
+      "sources": [
+        {
+          "name": "News-Medical",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZFd3VC1EYzMxRjVwa0FRbTY2X3hpSnZfbV81MUZyN1NfMVZqSUVxUGg3OVdoQmEtYlUtbkgyd1NHQnRJMmxBaWh0MnJvYkVVNS1abllmVWQ4RUxKY0lRYzBHbEtsYlNObDg2ZWttNXI4d0FxRVpjWUxycEVIajM5NEoxUmRPRXpWVjJwSVFnaU9pZk9lSnl2eW9VdlBEQmFwNmxiM1g1WGZwMl9qTjBDdlNxUE5yRzFa?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "hypertension",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "1127423a6e5d",
+      "title": "Singapore study finds that adequate potassium intake reduces sodium levels in the body and lowers blood pressure",
+      "published": "2026-12-07T18:40:28+00:00",
+      "sources": [
+        {
+          "name": "EurekAlert!",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9FYkhYV2ZJY1VoaWQxajk1NG5FS1BBaFhXdVNJSFpWVVc4U0RqSjM1S1owWHp3cUNfbkVBcGlDdkoxbUNBcV9NLXV4eDFmUnJMQ3h6Y2ZnOTFZUEpP?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "blood pressure",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "cffb0b794ddc",
+      "title": "The Dangers of Lyme Disease Spread Beyond Your Immune System - Men's Health",
+      "published": "2026-12-07T17:51:00+00:00",
+      "sources": [
+        {
+          "name": "Men's Health",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOa3gtMnpVSjZQYWhydzlkZm0wX0FkUEJLNEZJU3ZWV0R5ZFZtR0RNNWw3X1FyUHVxYzZDdHBhYmRaZHRILWVQYkNtSDRXOFBFMWFsdG1JcXRRTDJsMkxZYURYbGRZc2tidUNna1JnTmhHaUZFZHhNUVJReGlYaW1rT1VfUmdTdjg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "lyme disease",
+          "keyword": "lyme disease",
+          "related_drugs": [
+            {
+              "slug": "meropenem",
+              "name": "Meropenem",
+              "url": "/drugs/meropenem/"
+            },
+            {
+              "slug": "pyrazinamide",
+              "name": "Pyrazinamide",
+              "url": "/drugs/pyrazinamide/"
+            },
+            {
+              "slug": "streptomycin",
+              "name": "Streptomycin",
+              "url": "/drugs/streptomycin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cd6e00b0c42d",
+      "title": "Christina Applegate undergoes testing for lupus and Lyme disease after MS misdiagnosis",
+      "published": "2026-12-07T16:53:51+00:00",
+      "sources": [
+        {
+          "name": "Digg",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8wUnpfcW10Ynhmc1JlaUMzZkhZRVRwMHJKelFpWHRycUg2QUxxbGVLNXFDbUlxOU5EcFZoMEFGT012RnVVczlsRzRRVzBValZC?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "lyme disease",
+          "keyword": "lyme disease",
+          "related_drugs": [
+            {
+              "slug": "meropenem",
+              "name": "Meropenem",
+              "url": "/drugs/meropenem/"
+            },
+            {
+              "slug": "pyrazinamide",
+              "name": "Pyrazinamide",
+              "url": "/drugs/pyrazinamide/"
+            },
+            {
+              "slug": "streptomycin",
+              "name": "Streptomycin",
+              "url": "/drugs/streptomycin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8b2cd2fca780",
+      "title": "When a physician’s Lyme disease treatments lead to licensing action: A cautionary case for doctors",
+      "published": "2026-12-07T16:47:46+00:00",
+      "sources": [
+        {
+          "name": "MDLinx",
+          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPOXltTC1JMHkxc0pUdllicXQ0Z3JiRzRyTk94Q1hqWjUtUTR6TXkwek0waGdUT000UHFHclRjeEtIOFNrMGpIZHNPWDhTY0NzYV9nNlNmcnFUNEtPUDNxMjVEeWhWaFhVZVpsa2NzbDFuVmhwVXNvV09MT0gyUFBfVmNRRU5ZZUVwVlZNaU1NcEt6YlVyNEhIemtkX3NwQkltYXJoUHFUTmtSaW5LUTdpR2M0R2VvOExoSzdFVkJoX3hZNXk2X2RxMDBiZmdxSWVHRk9vRGxHbEtMbS1SRmhVbzFkVjdpQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "lyme disease",
+          "keyword": "lyme disease",
+          "related_drugs": [
+            {
+              "slug": "meropenem",
+              "name": "Meropenem",
+              "url": "/drugs/meropenem/"
+            },
+            {
+              "slug": "pyrazinamide",
+              "name": "Pyrazinamide",
+              "url": "/drugs/pyrazinamide/"
+            },
+            {
+              "slug": "streptomycin",
+              "name": "Streptomycin",
+              "url": "/drugs/streptomycin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f4a670f205b1",
+      "title": "Giant Myxoid Liposarcoma of the Small Bowel Mesentery: Rapid Growth During Surveillance and Early Suspected Recurrence Despite Complete Resection",
+      "published": "2026-12-07T15:55:50+00:00",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQaUdoQjl6MDh2VFhONFdSYU15Q2lrSWVlWkk0T3F0S25rOHZlMmJaVHFYbHZzM2toczNRTTBHR205b2Nrd3lLWjFqTE83UjBNcmlnSG9vQmE5UE9ockxQNXh0eUQzMEtPaUVqRTJKR2xnSGRFd2Nqck9CRVNzYUtlZWdSXzFmb2xjbXc5V1MzTlRmc1hYMHpUejJTSGdJMlBXaERlZFRMc0JLMDNjdldTZjFjLVNRaXg2UlJWS3VYTVFjN3RRUjFVTE1uY2cyWURiMDRkeHJaMXZySm1tcGx4bEFMb01Yb1BqX2Vmb1NuMEtlWjJ5YWN1ZTZESGxpUW03MEZjeHdNTS00SW1felpxYw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "liposarcoma",
+          "keyword": "liposarcoma",
+          "related_drugs": [
+            {
+              "slug": "axitinib",
+              "name": "Axitinib",
+              "url": "/drugs/axitinib/"
+            },
+            {
+              "slug": "cabozantinib",
+              "name": "Cabozantinib",
+              "url": "/drugs/cabozantinib/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "imatinib",
+              "name": "Imatinib",
+              "url": "/drugs/imatinib/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "nintedanib",
+              "name": "Nintedanib",
+              "url": "/drugs/nintedanib/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "ponatinib",
+              "name": "Ponatinib",
+              "url": "/drugs/ponatinib/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "romidepsin",
+              "name": "Romidepsin",
+              "url": "/drugs/romidepsin/"
+            },
+            {
+              "slug": "ruxolitinib",
+              "name": "Ruxolitinib",
+              "url": "/drugs/ruxolitinib/"
+            },
+            {
+              "slug": "sirolimus",
+              "name": "Sirolimus",
+              "url": "/drugs/sirolimus/"
+            },
+            {
+              "slug": "sorafenib",
+              "name": "Sorafenib",
+              "url": "/drugs/sorafenib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "temsirolimus",
+              "name": "Temsirolimus",
+              "url": "/drugs/temsirolimus/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f75b6435c32b",
+      "title": "South Africa makes global top 35 for male pattern baldness - Briefly News",
+      "published": "2026-12-07T15:24:12+00:00",
+      "sources": [
+        {
+          "name": "Briefly News",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPd3FabENlcV9FZzhjSDFLTlhwSEIxREt0aUt5X0QyOE1LWHB1YjByYlhkN3ZqRGlyeUZZaFVtOHpKOFR3Tnd5bmsyQ3JjM1NuUkVMQU1TZ0UteVFvRkZ0U09hV0xKcVkwc0xITHZQS1ZGdGlNWmpLQVJ3VnhyVjFsQzhmT0NDMmpzSUZySkVXVVliVlRVT0pIRzhZdXF1eVhCcUdScmxiSVVzVHF2?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "baldness",
+          "related_drugs": [
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "diazoxide",
+              "name": "Diazoxide",
+              "url": "/drugs/diazoxide/"
+            },
+            {
+              "slug": "dobutamine",
+              "name": "Dobutamine",
+              "url": "/drugs/dobutamine/"
+            },
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            },
+            {
+              "slug": "glycerin",
+              "name": "Glycerin",
+              "url": "/drugs/glycerin/"
+            },
+            {
+              "slug": "iopromide",
+              "name": "Iopromide",
+              "url": "/drugs/iopromide/"
+            },
+            {
+              "slug": "ioversol",
+              "name": "Ioversol",
+              "url": "/drugs/ioversol/"
+            },
+            {
+              "slug": "milrinone",
+              "name": "Milrinone",
+              "url": "/drugs/milrinone/"
+            },
+            {
+              "slug": "naphazoline",
+              "name": "Naphazoline",
+              "url": "/drugs/naphazoline/"
+            },
+            {
+              "slug": "nitroprusside",
+              "name": "Nitroprusside",
+              "url": "/drugs/nitroprusside/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "olsalazine",
+              "name": "Olsalazine",
+              "url": "/drugs/olsalazine/"
+            },
+            {
+              "slug": "sennosides",
+              "name": "Sennosides",
+              "url": "/drugs/sennosides/"
+            },
+            {
+              "slug": "tamsulosin",
+              "name": "Tamsulosin",
+              "url": "/drugs/tamsulosin/"
+            },
+            {
+              "slug": "terazosin",
+              "name": "Terazosin",
+              "url": "/drugs/terazosin/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "genetic alopecia",
+          "keyword": "male pattern baldness",
+          "related_drugs": [
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "58ce91fd81e6",
+      "title": "Health Canada approves psoriasis cream for kids as young as 2 years old - Global News",
+      "published": "2026-12-07T15:16:48+00:00",
+      "sources": [
+        {
+          "name": "Global News",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1NRDV0cWhxdElOZzllUXE1ZXk5TVg5VFlidjduS1RkbGwyb0NzSEhLd3JrUUg3dFhyYjFhTThyVWhkVXpJRnA0aEswdDBGSzlrcXZtMlV4cWJaekdXQ181NTFnWXE4TnZLLTlpc2lxdDEtemg4YW1nTWhYbHNKZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "psoriasis",
+          "keyword": "psoriasis",
+          "related_drugs": [
+            {
+              "slug": "natalizumab",
+              "name": "Natalizumab",
+              "url": "/drugs/natalizumab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3be385e819dd",
+      "title": "Khunti leprosy search campaign to cover every household - Urban Acres",
+      "published": "2026-12-07T13:07:44+00:00",
+      "sources": [
+        {
+          "name": "Urban Acres",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE13X0pnNGFWTXpOUTYtT0dhZGM3Z2s1RXhxWjVIcXMzamJuMTlOTElxWWxTYnlGa19keExFbThhX2VMNHJyRk5oZHlKTGtUbl8zRy1aSHM3Q2o4V21mQW1mVXZVYUwyd09PUjJiaVltY1JndDFIamtWWE1R?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "leprosy",
+          "keyword": "leprosy",
+          "related_drugs": [
+            {
+              "slug": "aprepitant",
+              "name": "Aprepitant",
+              "url": "/drugs/aprepitant/"
+            },
+            {
+              "slug": "bicalutamide",
+              "name": "Bicalutamide",
+              "url": "/drugs/bicalutamide/"
+            },
+            {
+              "slug": "ergometrine",
+              "name": "Ergometrine",
+              "url": "/drugs/ergometrine/"
+            },
+            {
+              "slug": "fosaprepitant",
+              "name": "Fosaprepitant",
+              "url": "/drugs/fosaprepitant/"
+            },
+            {
+              "slug": "lumacaftor",
+              "name": "Lumacaftor",
+              "url": "/drugs/lumacaftor/"
+            },
+            {
+              "slug": "prasugrel",
+              "name": "Prasugrel",
+              "url": "/drugs/prasugrel/"
+            },
+            {
+              "slug": "rifabutin",
+              "name": "Rifabutin",
+              "url": "/drugs/rifabutin/"
+            },
+            {
+              "slug": "tezacaftor",
+              "name": "Tezacaftor",
+              "url": "/drugs/tezacaftor/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4a5533ceecd6",
+      "title": "Tonix (TNXP) Aligns With FDA on TNX-4800 Lyme Disease Phase 2 Trial",
+      "published": "2026-12-07T12:36:49+00:00",
+      "sources": [
+        {
+          "name": "GuruFocus",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOaC0xWVN6aS1yU1FzRTNCZ29QVk8wV2ZFZFR5RkM2QXRVSllrcnpLc0lFQ012MXUyaWdpR1k3UzZucVNMUllrdHJhbFNvODV2eWxCWGhtaEtPYzFMUzgzNWxaZkx2UnJnZlgyaTI0TmRKc2lzcnp5emxab0ttM0FCWF90d2xURElqUFhKM2k3cW5JSEN0SXlFeFJBT1FXcUtZM1I4U3p3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "lyme disease",
+          "keyword": "lyme disease",
+          "related_drugs": [
+            {
+              "slug": "meropenem",
+              "name": "Meropenem",
+              "url": "/drugs/meropenem/"
+            },
+            {
+              "slug": "pyrazinamide",
+              "name": "Pyrazinamide",
+              "url": "/drugs/pyrazinamide/"
+            },
+            {
+              "slug": "streptomycin",
+              "name": "Streptomycin",
+              "url": "/drugs/streptomycin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cc71e694773a",
+      "title": "Tonix Pharmaceuticals Announces FDA Alignment on Phase 2 TRAIL Study Design for TNX-4800 Lyme Disease Prevention Trial - Quiver Quantitative",
+      "published": "2026-12-07T12:13:00+00:00",
+      "sources": [
+        {
+          "name": "Quiver Quantitative",
+          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPLXRhd2swUFNMOEJscHQxeExud095djZBVEJ2REVRTHI3ZGVCUkk0YnFyTzI1eXp0LURrWDdzdUlRdndVNWpDYlRhMW9SU0NhQ1h4ODhlaHdJSS1pMXl0LUdCaENNUW9hMzdaWEpRU00zWUJvYXFTd3k1aS12ZUp1MXh6aTBuckdaQXgxSDdwcFFSbDdxWG5PWDExZjlZNHlZVThvcGxQOE45cDdNWGdzV084ak1BX05UN3g4QkpvSll3VXJlTnUtSThXU21qU1VvOFhPVGxESzJFVUZKNHFOU0twRzYzdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "lyme disease",
+          "keyword": "lyme disease",
+          "related_drugs": [
+            {
+              "slug": "meropenem",
+              "name": "Meropenem",
+              "url": "/drugs/meropenem/"
+            },
+            {
+              "slug": "pyrazinamide",
+              "name": "Pyrazinamide",
+              "url": "/drugs/pyrazinamide/"
+            },
+            {
+              "slug": "streptomycin",
+              "name": "Streptomycin",
+              "url": "/drugs/streptomycin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7d3012a70e61",
+      "title": "Singapore study: Appropriate potassium supplementation helps reduce sodium and blood pressure",
+      "published": "2026-12-07T12:05:26+00:00",
+      "sources": [
+        {
+          "name": "联合早报",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPaWtsa3BMblM0cjFBSGFsX2o4WEJBbzhMSXI0VWpGWndiNTdNbHU5dlAxTzVxaFZnbmttYXBoZGl6YnFIWXVkSXBQZmNGX0xCR3RxTTFEWjlkNThjYllmMUlfNHdyVmVZR01KUzZtSnFsTWtNMzZVd2lsTk5qNnJDNV9BT19ON01sYXBqV0FGLU9EM3MtUlNwMUk4V015VnRjbWxZNjVvRXlQUWU1MS1OQWV0NHJaN2VFLTV1Z3pfWnZHSGVnc2VqXy1GLW5uUFppY0E?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "blood pressure",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "60c83b77e565",
+      "title": "First Patient with Dedifferentiated Liposarcoma (DDLPS) Treated in SARATOGA Registrational Trial of Lifileucel",
+      "published": "2026-12-07T12:05:00+00:00",
+      "sources": [
+        {
+          "name": "GlobeNewswire",
+          "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQMVFlaXU1SnV5YjYxeWRRaEVyNUZOUTlVZE1TYVBEdVh6bDFlUVc0dXlFVV8wWm9GOEUxR3dGWXhLUVVtaWNUZGoyVm5GX2ZnWlBZSjhWMXFmMGVNRFlLbzhVT1VCZzJqT0d2c2xOTVJFNE9zcUttUG96QjdFc2JUS3NLSkhnam45S1J0R2t3Y01pc1ZOTG5RYml2dE9VX2lWSHFxcnp4emlkY1BseEUwUVB5aUlmdE5zcXBwYUlTb3ZsZXNJdVJIRUhtbkdSeFFfRTF5V1dfTENpLUdfTWxMamMyeS1PR1hNSzNjQ3pocnJaRGhhNWxKNndhMFFnOEQ2R2RadTgwRHJpdjN3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "liposarcoma",
+          "keyword": "liposarcoma",
+          "related_drugs": [
+            {
+              "slug": "axitinib",
+              "name": "Axitinib",
+              "url": "/drugs/axitinib/"
+            },
+            {
+              "slug": "cabozantinib",
+              "name": "Cabozantinib",
+              "url": "/drugs/cabozantinib/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "imatinib",
+              "name": "Imatinib",
+              "url": "/drugs/imatinib/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "nintedanib",
+              "name": "Nintedanib",
+              "url": "/drugs/nintedanib/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "ponatinib",
+              "name": "Ponatinib",
+              "url": "/drugs/ponatinib/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "romidepsin",
+              "name": "Romidepsin",
+              "url": "/drugs/romidepsin/"
+            },
+            {
+              "slug": "ruxolitinib",
+              "name": "Ruxolitinib",
+              "url": "/drugs/ruxolitinib/"
+            },
+            {
+              "slug": "sirolimus",
+              "name": "Sirolimus",
+              "url": "/drugs/sirolimus/"
+            },
+            {
+              "slug": "sorafenib",
+              "name": "Sorafenib",
+              "url": "/drugs/sorafenib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "temsirolimus",
+              "name": "Temsirolimus",
+              "url": "/drugs/temsirolimus/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "050ebb47e5dc",
+      "title": "Health Canada Approves PrZORYVE® Cream 0.3% for Children Down to 2 Years of Age Living with Plaque Psoriasis - PR Newswire Canada",
+      "published": "2026-12-07T12:00:00+00:00",
+      "sources": [
+        {
+          "name": "PR Newswire Canada",
+          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPV05Ua19sQnl5cTNoZkJFYTJuSVVOLXBqSjZQUHpmMWpkTWJ1ZHJTWmhQbzFOUS1aczVSclYxUmprcDNDSk11azJwM29GOU1fSGNsLUxIRzZ0blc3RWVOOXZIRFVMNm9aNnk1RlAzZnFCQWtPeUxmSWxEOUtITXZjRWYxb2tfRENFbElkUVViZlotZXQ5RzA5aGNoM0RVMEhQYUg2cDE5bVM0M1ozdlJ5NW5wQm02bzdyOHl6Y0tPZ1I1MExpRk9UakxxRkduNkp2dFY0RnNkYjI0ZzYtcHJ0a1dYclVwS3dhdkJYUUtCQXkzTzQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "psoriasis",
+          "keyword": "psoriasis",
+          "related_drugs": [
+            {
+              "slug": "natalizumab",
+              "name": "Natalizumab",
+              "url": "/drugs/natalizumab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d3b1300cd4e5",
+      "title": "Wakiso Health Officials Raise Alarm Over Rising TB, Leprosy Cases",
+      "published": "2026-12-07T10:51:58+00:00",
+      "sources": [
+        {
+          "name": "Nilepost",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZEJBcXFpZld5azkzTTdsaDhNNnVETDMzRGdpZFJKQkxkZWRkZ3FNM1I2blREZmdqOUlmTE5lU0FDd1Z4M0E1czU0THpNLTlQMllWUHNfU2UwSFp1alppTWw1YXUxNnZoaks1ZXZ2WmZGTmVNeDA1TkptWGc2Nkw0N0c2djhZZFl5Rmctb2djV0xBc0Q1YVVfQzZfRElUdl9l0gGoAUFVX3lxTE53UlItQ19CV1BSeGVyX3VLMFA3eG56aTRXMDlWZms1dkNkNVMzaVNBVnZJa09Yb05wTlJOYzVvQjRmS05YaGZzVThxYTRwajNld0NOMWZJQ1hmcVFzcVFnRC1GaE92YUljbE43YXdSd3VvNk1ncEV2T3NvZFQ2U3RmbG5JOVlOUFNwcUdtdUpfdlpvR1Bka1hid1dlNEhfRnlfWmFoTHFieQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "leprosy",
+          "keyword": "leprosy",
+          "related_drugs": [
+            {
+              "slug": "aprepitant",
+              "name": "Aprepitant",
+              "url": "/drugs/aprepitant/"
+            },
+            {
+              "slug": "bicalutamide",
+              "name": "Bicalutamide",
+              "url": "/drugs/bicalutamide/"
+            },
+            {
+              "slug": "ergometrine",
+              "name": "Ergometrine",
+              "url": "/drugs/ergometrine/"
+            },
+            {
+              "slug": "fosaprepitant",
+              "name": "Fosaprepitant",
+              "url": "/drugs/fosaprepitant/"
+            },
+            {
+              "slug": "lumacaftor",
+              "name": "Lumacaftor",
+              "url": "/drugs/lumacaftor/"
+            },
+            {
+              "slug": "prasugrel",
+              "name": "Prasugrel",
+              "url": "/drugs/prasugrel/"
+            },
+            {
+              "slug": "rifabutin",
+              "name": "Rifabutin",
+              "url": "/drugs/rifabutin/"
+            },
+            {
+              "slug": "tezacaftor",
+              "name": "Tezacaftor",
+              "url": "/drugs/tezacaftor/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "649a2786f35a",
+      "title": "Nigeria detected only half of estimated drug-resistant tuberculosis cases – Official - Blueprint Newspapers",
+      "published": "2026-12-07T06:22:50+00:00",
+      "sources": [
+        {
+          "name": "Blueprint Newspapers",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQY3RkMi1Fd0NPcDhkalpWY2Z2Q1p2NUVGOTgxcHhXNG91eEpRWHdRZEI1d0Zmc3hsWTdscEV1TFdiSS1EZUZ5VEF6ZGVfeVVoMkgxeF9KZExkbF9uaTN2RnZSaDUwN1lpWUVQOGY0U2RGdWZGNzNqZ0UyRkRwaG9MU296WTRoaUNSMjItbUozX3RnZ3VQalNnb1lyU1FWVkYzd1JpOUVCVQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "tuberculosis",
+          "keyword": "tuberculosis",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "b8d5887edf28",
+      "title": "Suffolk Closeup: Lyme Disease Update - The South Shore Press",
+      "published": "2026-12-06T23:27:38+00:00",
+      "sources": [
+        {
+          "name": "The South Shore Press",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTk85T2w0OXNZUWJBbzNQajNFMDlleTVLNFA2cmpCUXRpN0laVUJCY3Z0QlNLYmQ4T2pENEFRWGtFanlPMjM0allZaE9SQ043dE9Pdi1NbjE5Y2RZVjdlWnBORUp4UHlHNUZrM0lYZEltSDhGZUl6S3MyU0g3WHRqUkdLOV8wU3llQXc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "lyme disease",
+          "keyword": "lyme disease",
+          "related_drugs": [
+            {
+              "slug": "meropenem",
+              "name": "Meropenem",
+              "url": "/drugs/meropenem/"
+            },
+            {
+              "slug": "pyrazinamide",
+              "name": "Pyrazinamide",
+              "url": "/drugs/pyrazinamide/"
+            },
+            {
+              "slug": "streptomycin",
+              "name": "Streptomycin",
+              "url": "/drugs/streptomycin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2acaba117670",
+      "title": "Blood Pressure Drugs Prevent More Cardiovascular Events Than Serious Falls Caused",
+      "published": "2026-12-06T22:46:46+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbHBxaktBeS01TTBfVDd1NUt1S2ZLeW1TTkZFZEhFaHRDSDRVcVlSX0M4dkxlNGswN0tBQXJGSjRjMzRLdFdmZ2lmQk5lY0JZc2FRbXdCX0VPZHhQeDlHMDFrTHRCZTgwbXRxLXcwNndwMkx1dEZtbUV0RUwxenJ3OVZfQW94WWtjMy01TDVTc1BJb2k5T25YSlFOdm90TkJMSkwwX1phcFdoZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "blood pressure",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "d4fcce47adcc",
+      "title": "Lincoln dig reveals remains of a medieval leprosy hospital",
+      "published": "2026-12-06T14:25:45+00:00",
+      "sources": [
+        {
+          "name": "KarloBag.eu",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWDRRWS1KeDhJb29JWmwxYmpCMkM2bFJjclhBcFVQci1vbjMxU1haenlxZHNNR0IxSFZfbGlzN3ZXZS1MTi1fU0ZEaTBVem92TjBzTVhSZVZ0T0hsYnNxemlXWlQzMXVmSFN2ek1sWlVTQ1pTMXNNbjA3bWIwZWdaeXdsdnlLOE5LY0psTS1YXzJrWlJGX3d6ZXZfSXhjdGhFU2k2YVk1RVBaaEc4QkVDVGJsMDQ0cU5VbVBOd2JR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "leprosy",
+          "keyword": "leprosy",
+          "related_drugs": [
+            {
+              "slug": "aprepitant",
+              "name": "Aprepitant",
+              "url": "/drugs/aprepitant/"
+            },
+            {
+              "slug": "bicalutamide",
+              "name": "Bicalutamide",
+              "url": "/drugs/bicalutamide/"
+            },
+            {
+              "slug": "ergometrine",
+              "name": "Ergometrine",
+              "url": "/drugs/ergometrine/"
+            },
+            {
+              "slug": "fosaprepitant",
+              "name": "Fosaprepitant",
+              "url": "/drugs/fosaprepitant/"
+            },
+            {
+              "slug": "lumacaftor",
+              "name": "Lumacaftor",
+              "url": "/drugs/lumacaftor/"
+            },
+            {
+              "slug": "prasugrel",
+              "name": "Prasugrel",
+              "url": "/drugs/prasugrel/"
+            },
+            {
+              "slug": "rifabutin",
+              "name": "Rifabutin",
+              "url": "/drugs/rifabutin/"
+            },
+            {
+              "slug": "tezacaftor",
+              "name": "Tezacaftor",
+              "url": "/drugs/tezacaftor/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "939291a98497",
+      "title": "'Star Trek,' 'X-Men' star Patrick Stewart dies at 86 after 'brief' battle with Alzheimer's, Lewy body dementia - ABC News - Breaking News, Latest News and Videos",
+      "published": "2026-12-06T11:06:07+00:00",
+      "sources": [
+        {
+          "name": "ABC News - Breaking News, Latest News and Videos",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRzJLNHp6alVSZlVLOFkwSnJ2RHlzckk2cVkwTXF6S1ZVVF92WFdmSlFYUTY0eE82VTZjUDVNakRDT3BzX1BhaEI1QnZxNjI2MGFzODk5OTNXWlpMVDZDa3RHZmRnQVZSNEU0Z2pBRnFTRjVadWlScTd2WTdDdmRKRlNha21wN0tZbmV6YnhrMUpwUzDSAZgBQVVfeXFMT0xOem51Znpvd3JDUHhWQ1JrNlhsVFdRdlFlbUw5QTZwdG1PTEFRakpNdjJhYlZFN01aV2lpVDdOZ2JhYk5pWWFzeEtGaHRud3Q4OTBKUDhWUVdWa190d0NuNVlQUXFqSnhwNkVoZGptZlVSY29Wd2U4SlhYcmVyY002elA1bkFOcThQZVlhWElKRGJ3V3dhWU4?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "Alzheimer disease",
+          "keyword": "Alzheimer's",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "lewy body dementia",
+          "keyword": "lewy body dementia",
+          "related_drugs": [
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b75fa68b75d3",
+      "title": "Are you making your hair loss worse? A dermatologist reveals 6 men's haircare mistakes to avoid",
+      "published": "2026-12-06T07:57:00+00:00",
+      "sources": [
+        {
+          "name": "mensfitness.co.uk",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWEg2MUZZbmZYRjhZUXNDS1JWdHpNNnRNUDJZUkE1amIzR1lNODY3UkdzLURud0xyaE5DTzV5bl9uZ05KbExZYmVHVDNLdnpvbGpVckl4dk1SUTlBTVdtZmFHLTc1eWdpSXc3TS03eHJwcHNvWUNXN3ZhSXZxSUkxQ1YxY2hjVUd5aXRMMEFFWnJsWlJ0T1ZKWDhNdVFGZmtSdGNOOWNGd3FQYldNRXBnY0h5R2t1U05TenlHNkx6Z0V2cGVmVW14QQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "hair loss",
+          "related_drugs": [
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "diazoxide",
+              "name": "Diazoxide",
+              "url": "/drugs/diazoxide/"
+            },
+            {
+              "slug": "dobutamine",
+              "name": "Dobutamine",
+              "url": "/drugs/dobutamine/"
+            },
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            },
+            {
+              "slug": "glycerin",
+              "name": "Glycerin",
+              "url": "/drugs/glycerin/"
+            },
+            {
+              "slug": "iopromide",
+              "name": "Iopromide",
+              "url": "/drugs/iopromide/"
+            },
+            {
+              "slug": "ioversol",
+              "name": "Ioversol",
+              "url": "/drugs/ioversol/"
+            },
+            {
+              "slug": "milrinone",
+              "name": "Milrinone",
+              "url": "/drugs/milrinone/"
+            },
+            {
+              "slug": "naphazoline",
+              "name": "Naphazoline",
+              "url": "/drugs/naphazoline/"
+            },
+            {
+              "slug": "nitroprusside",
+              "name": "Nitroprusside",
+              "url": "/drugs/nitroprusside/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "olsalazine",
+              "name": "Olsalazine",
+              "url": "/drugs/olsalazine/"
+            },
+            {
+              "slug": "sennosides",
+              "name": "Sennosides",
+              "url": "/drugs/sennosides/"
+            },
+            {
+              "slug": "tamsulosin",
+              "name": "Tamsulosin",
+              "url": "/drugs/tamsulosin/"
+            },
+            {
+              "slug": "terazosin",
+              "name": "Terazosin",
+              "url": "/drugs/terazosin/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2e730609bbb2",
+      "title": "Reported cases of leprosy, 2024 | Global Health - Our World in Data",
+      "published": "2026-12-06T03:25:42+00:00",
+      "sources": [
+        {
+          "name": "Our World in Data",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOOUhVeFA4N0llTlR5djdyemM1ampfQTk2MFc1V1RodHVmZUZnQnVUMktXTGdQTTJNU3J6bXJmTWRWZjA5VmVxV1gwQWVicEpVbUVQYnhpSkJiNmQ0NF9wZ3VQS29SdHhGcXM3OFNYSUtWOTc0VEUxVHh1TjNGY294NXppTWFiMTdacDJHWnhuQmRZcTVJem4yWVBXNUJMd1VNcXp1bXZEN3NmcGVfYnhhcURXa2gzS2ZGZ3E4SnNsTndaTno1c0JQOVA5V29jbGJZYkVEUVVn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "leprosy",
+          "keyword": "leprosy",
+          "related_drugs": [
+            {
+              "slug": "aprepitant",
+              "name": "Aprepitant",
+              "url": "/drugs/aprepitant/"
+            },
+            {
+              "slug": "bicalutamide",
+              "name": "Bicalutamide",
+              "url": "/drugs/bicalutamide/"
+            },
+            {
+              "slug": "ergometrine",
+              "name": "Ergometrine",
+              "url": "/drugs/ergometrine/"
+            },
+            {
+              "slug": "fosaprepitant",
+              "name": "Fosaprepitant",
+              "url": "/drugs/fosaprepitant/"
+            },
+            {
+              "slug": "lumacaftor",
+              "name": "Lumacaftor",
+              "url": "/drugs/lumacaftor/"
+            },
+            {
+              "slug": "prasugrel",
+              "name": "Prasugrel",
+              "url": "/drugs/prasugrel/"
+            },
+            {
+              "slug": "rifabutin",
+              "name": "Rifabutin",
+              "url": "/drugs/rifabutin/"
+            },
+            {
+              "slug": "tezacaftor",
+              "name": "Tezacaftor",
+              "url": "/drugs/tezacaftor/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "61a5e5cc786c",
+      "title": "Hepatitis B breakthrough offers hope of reducing liver cancer risk - CTV News",
+      "published": "2026-12-05T20:17:23+00:00",
+      "sources": [
+        {
+          "name": "CTV News",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRkM5TUZ6OFpRcUlhUDY0Y0VlaDNaTlNuNldaTWpPaV9rQUVqSUJYdktiQk12NFU2MS1kM2FJckpmd1g2c1NGTzktMW01cTZDX3B3cXA5TENIVDJMTEg1VDBKbDhWbGFrV2huSVZ3RmM3OUJhSzVNOFBtSWE4bDdKUk5VZkJaV3BkRFRwUW1xNXItWEQ3eEZ6R2tmQXg3Zw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hepatitis",
+          "keyword": "hepatitis",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "fc69036692cb",
+      "title": "Health Canada approves new treatment for Hepatitis B - CTV News",
+      "published": "2026-12-05T16:50:41+00:00",
+      "sources": [
+        {
+          "name": "CTV News",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPNVVXUzJfWUJSYlNNVnpuUTlpaEFiQV8weC16R3BpNGdsSWFfRmM0ZHQ5ckl5NGJBTmVadWl1bU5lQjBfR2V6Y2N6endmMHZyRTBrcWlqd1VNcHJwLUVZT2o4Y0xjN190YnYyQjVlbzcxZlh4a3plS2ljVEl1MUVvMW03N1BLTkg0Y05hdE42WXBhdVhQdUwxdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hepatitis",
+          "keyword": "hepatitis",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "382158a0d9aa",
+      "title": "'Would You Date A Bald Guy?': Man In His 20s Seeks Women's Honest Opinion On Early Hair Loss; Reddit Reacts",
+      "published": "2026-12-05T09:37:06+00:00",
+      "sources": [
+        {
+          "name": "News18",
+          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOcjRNb2NPUzJRMnhWT3NwWnBldDlnR2hHbmZ6bkstVzJ6azBhNElYSVdmUVNFeTJFZFBMM0pnaUVnRHMtN3JQWnJ4Uml4UnpDOXlZMHR0R0RITVE0VzFlU0FuaW5tc0tIcnhaSTg1X3dpcWxZZ2NqYm1xOWpaRHpUUk5VVWY0NlZHaWFMY0tnZzF5OV9SdHRKSXpPSzBiNWF0bTZXcExxVWNkR2pDbmxtX3VTam4weEMwYXgwSDNoeElFMVBYR0hFcHNoYWkyT3BNRUlKUUpYT0lfaW1IZlBneHAxRnNWdGRr0gHoAUFVX3lxTE5yNE1vY09TMlEyeFZPc3BacGV0OWdHaEduZnpuSy1XMnprMGE0SVhJV2ZRU0V5MkVkUEwzSmdpRWdEcy03clBacnhSaXhSekM5eVkwdHRHREhNUTRXMWVTQW5pbm1zS0hyeFpJODVfd2lxbFlnY2pibXE5alpEelRSTlVVZjQ2VkdpYUxjS2dnMXk5X1J0dEpJek9LMGI1YXRtNldwTHFVY2RHakNubG1fdVNqbjB4QzBheDBIM2h4SUUxUFhHSEVwc2hhaTJPcE1FSUpRSlhPSV9pbUhmUGd4cDFGc1Z0ZGs?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "hair loss",
+          "related_drugs": [
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "diazoxide",
+              "name": "Diazoxide",
+              "url": "/drugs/diazoxide/"
+            },
+            {
+              "slug": "dobutamine",
+              "name": "Dobutamine",
+              "url": "/drugs/dobutamine/"
+            },
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            },
+            {
+              "slug": "glycerin",
+              "name": "Glycerin",
+              "url": "/drugs/glycerin/"
+            },
+            {
+              "slug": "iopromide",
+              "name": "Iopromide",
+              "url": "/drugs/iopromide/"
+            },
+            {
+              "slug": "ioversol",
+              "name": "Ioversol",
+              "url": "/drugs/ioversol/"
+            },
+            {
+              "slug": "milrinone",
+              "name": "Milrinone",
+              "url": "/drugs/milrinone/"
+            },
+            {
+              "slug": "naphazoline",
+              "name": "Naphazoline",
+              "url": "/drugs/naphazoline/"
+            },
+            {
+              "slug": "nitroprusside",
+              "name": "Nitroprusside",
+              "url": "/drugs/nitroprusside/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "olsalazine",
+              "name": "Olsalazine",
+              "url": "/drugs/olsalazine/"
+            },
+            {
+              "slug": "sennosides",
+              "name": "Sennosides",
+              "url": "/drugs/sennosides/"
+            },
+            {
+              "slug": "tamsulosin",
+              "name": "Tamsulosin",
+              "url": "/drugs/tamsulosin/"
+            },
+            {
+              "slug": "terazosin",
+              "name": "Terazosin",
+              "url": "/drugs/terazosin/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6bb5b683fd85",
+      "title": "Lump in the Arch of Your Foot? Ledderhose Disease Explained",
+      "published": "2026-12-04T17:30:22+00:00",
+      "sources": [
+        {
+          "name": "YouTube",
+          "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE0wMnpYSElKbnJSZFRwOVNpdjVzUkJyZlNpNXFkd1lISjF0R2dnaDFEM05IRGVVcFpEbW5xaGI5R3hqQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "ledderhose disease",
+          "keyword": "ledderhose disease",
+          "related_drugs": [
+            {
+              "slug": "lifitegrast",
+              "name": "Lifitegrast",
+              "url": "/drugs/lifitegrast/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "407629da707d",
+      "title": "Jerry's Recovery From Respiratory Failure and Severe Infection - Kindred Hospitals",
+      "published": "2026-12-04T16:10:39+00:00",
+      "sources": [
+        {
+          "name": "Kindred Hospitals",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSUxmWjBnUENNamFaZ3E0Tm5uOUpqMHBWd3FxZTU3SjhRb3pGRm12UHlfWDVPdjQ0NFB1U1FodjRwY1NmUkNUd2Z6T0cxOHA5TGZaSE1MQ2ptX2V6aWs4bG1jREpzd3l4MU5PVE4wbmJVbGRoWnRrNjhmQnhGblk1X09jWGlRUUxxRDA1QUZGUXZ5UWJqVEFOMlpzbktZZWl3ZEtJMg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "respiratory failure",
+          "keyword": "respiratory failure",
+          "related_drugs": [
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "946e053448f5",
+      "title": "An electric comb could help reverse baldness. It has outperformed minoxidil in mice",
+      "published": "2026-12-04T09:48:27+00:00",
+      "sources": [
+        {
+          "name": "ThePrint",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPci0tS0Q2SW9NREtfSnJBSjhtQ0RPZzRVQWRjVmFWV0pST1VHNDlqY0ktX0FzTl8xUnExNW12dHc0VXpZNW9WWDN2RVVZTkxXRkttX3VqVGdXUERTV1phNmVCby04R01yakpPeG04U2JfTjhMTXZBQTdwYjIwTVpkUXhlUlp5U3l5eThCclVEcjJfWmRHa0hYczV4ZURLa0ROWE8xZFFKVndEWGdHNS1iRjRlOFNFdG1ZNDNv0gHAAUFVX3lxTE1WZlc2ekI2OWh5Qzl0SFhWUlJlaG4xWng2ZkJ1Ulc1OHg1MmJWSDZoWmtKVUt3akcxLWVIOXRfcC04YmtfTW1LTWNaZ1UtZkVoZGl3ZEtlN0dKWlRZLV9oaVRLRWVHbTZISXZPaFFORXlWSHM2MnJHcDdWSmNOc3ozLWdOWWpuYW0yaEtxeVRXNkpmWm96eHZBcE1iZE1ZYU81MUVremdKUGNJb19SUFhGZV9aNDNmWm5LYmdCdFRlZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "minoxidil",
+          "name": "Minoxidil",
+          "slug": "minoxidil",
+          "url": "/drugs/minoxidil/"
+        },
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "baldness",
+          "related_drugs": [
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "diazoxide",
+              "name": "Diazoxide",
+              "url": "/drugs/diazoxide/"
+            },
+            {
+              "slug": "dobutamine",
+              "name": "Dobutamine",
+              "url": "/drugs/dobutamine/"
+            },
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            },
+            {
+              "slug": "glycerin",
+              "name": "Glycerin",
+              "url": "/drugs/glycerin/"
+            },
+            {
+              "slug": "iopromide",
+              "name": "Iopromide",
+              "url": "/drugs/iopromide/"
+            },
+            {
+              "slug": "ioversol",
+              "name": "Ioversol",
+              "url": "/drugs/ioversol/"
+            },
+            {
+              "slug": "milrinone",
+              "name": "Milrinone",
+              "url": "/drugs/milrinone/"
+            },
+            {
+              "slug": "naphazoline",
+              "name": "Naphazoline",
+              "url": "/drugs/naphazoline/"
+            },
+            {
+              "slug": "nitroprusside",
+              "name": "Nitroprusside",
+              "url": "/drugs/nitroprusside/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "olsalazine",
+              "name": "Olsalazine",
+              "url": "/drugs/olsalazine/"
+            },
+            {
+              "slug": "sennosides",
+              "name": "Sennosides",
+              "url": "/drugs/sennosides/"
+            },
+            {
+              "slug": "tamsulosin",
+              "name": "Tamsulosin",
+              "url": "/drugs/tamsulosin/"
+            },
+            {
+              "slug": "terazosin",
+              "name": "Terazosin",
+              "url": "/drugs/terazosin/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0e402f72e4ea",
+      "title": "TGA strengthens suicide warnings for hair loss and prostate drugs",
+      "published": "2026-12-04T06:30:08+00:00",
+      "sources": [
+        {
+          "name": "AusDoc",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSzFVVUFCOVpLNWxRN0tOSVV5TEV2Q203dG1vWHdWdmpDSGdxMkgzY0VYdjdZQTVkckpodEZfSWt5ZnJzME9BZmpUbHhxTUZULUhYeHQ0aDRTUmM3cWloSnpVS1ZMWGVCMVNLczYxc3hwWV9JMzByNjlvU0NrTDJHN3BXWXFRamp2WU4yN2FTekJmUXU0eklJNnNpbkZNZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "hair loss",
+          "related_drugs": [
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "diazoxide",
+              "name": "Diazoxide",
+              "url": "/drugs/diazoxide/"
+            },
+            {
+              "slug": "dobutamine",
+              "name": "Dobutamine",
+              "url": "/drugs/dobutamine/"
+            },
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            },
+            {
+              "slug": "glycerin",
+              "name": "Glycerin",
+              "url": "/drugs/glycerin/"
+            },
+            {
+              "slug": "iopromide",
+              "name": "Iopromide",
+              "url": "/drugs/iopromide/"
+            },
+            {
+              "slug": "ioversol",
+              "name": "Ioversol",
+              "url": "/drugs/ioversol/"
+            },
+            {
+              "slug": "milrinone",
+              "name": "Milrinone",
+              "url": "/drugs/milrinone/"
+            },
+            {
+              "slug": "naphazoline",
+              "name": "Naphazoline",
+              "url": "/drugs/naphazoline/"
+            },
+            {
+              "slug": "nitroprusside",
+              "name": "Nitroprusside",
+              "url": "/drugs/nitroprusside/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "olsalazine",
+              "name": "Olsalazine",
+              "url": "/drugs/olsalazine/"
+            },
+            {
+              "slug": "sennosides",
+              "name": "Sennosides",
+              "url": "/drugs/sennosides/"
+            },
+            {
+              "slug": "tamsulosin",
+              "name": "Tamsulosin",
+              "url": "/drugs/tamsulosin/"
+            },
+            {
+              "slug": "terazosin",
+              "name": "Terazosin",
+              "url": "/drugs/terazosin/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "702ff54f6299",
+      "title": "Chemotherapy Statistics",
+      "published": "2026-12-03T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Mesothelioma.com",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRdzJ0ckV2LVdnWVFGY19NODN3MFRtYm0wTEJ4cUFhenRQZ2l3c1Q2QXRzdFNtSUNPVUxnVXFuLTFIa3ZTdV9tYWpwa2RwSG5Gb1NIRERjWmN3MFlvSmVTMXprV2Y0MEFtSTQteURqSE8?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pleural mesothelioma",
+          "keyword": "mesothelioma",
+          "related_drugs": [
+            {
+              "slug": "eribulin",
+              "name": "Eribulin",
+              "url": "/drugs/eribulin/"
+            },
+            {
+              "slug": "pralatrexate",
+              "name": "Pralatrexate",
+              "url": "/drugs/pralatrexate/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e54d25d96bc2",
+      "title": "ITP Diagnosis Requires More Than a Low Platelet Count",
+      "published": "2026-12-02T12:40:49+00:00",
+      "sources": [
+        {
+          "name": "Medscape",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNYUdEcEVLWVF6amtWX0JKQ0FSZllySzhlWmdZM3J1d2xFRm9aMktjdEtzYl9lVXl0Q0VZS19fRGVSVXhKTmpnZlhsblhtQXRHWXoyajNoRlNhZHp3RThnU1o5bWxGSjVTMTlJdU9acjd0b0tyOXZfQlBnRDV6Yi1yRmVXUV9qeWg1R2pxaFY0SWpGLWo5Zjk3UVRjN1BuZl9qZ3Bv?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "thrombocytopenia",
+          "keyword": "low platelet count",
+          "related_drugs": [
+            {
+              "slug": "lomitapide",
+              "name": "Lomitapide",
+              "url": "/drugs/lomitapide/"
+            },
+            {
+              "slug": "ribociclib",
+              "name": "Ribociclib",
+              "url": "/drugs/ribociclib/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09ae4a81bcbf",
+      "title": "Novel CUX1::PDGFRA Fusion Responds to Imatinib in Eosinophilic Neoplasm Case",
+      "published": "2026-12-02T11:32:41+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNLVpVUXEtWXd4amwwemxBSXh2dEJ3WVdYY2ZtRmJsZ09FRkVXZ2VVTWpXQ0RQTC1jalpNRVJIN1ljNDJjWDAyMVJiY0hweS1vYkJYOUN1WEhPUENNQ0NLaVNWc1Z1amRVY1BMUlJJN3VvNERUSTdIWEp0dUdQNEN4Q284dm5kYzJlVks1NXdaSXVYSzBRWS1zdE5BM1l4NzU2?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "imatinib",
+          "name": "Imatinib",
+          "slug": "imatinib",
+          "url": "/drugs/imatinib/"
+        }
+      ]
+    },
+    {
+      "id": "892753cbb691",
+      "title": "Urgent warning to Australians taking common medication finasteride as eight suicides are reported - Daily Mail",
+      "published": "2026-12-02T05:25:18+00:00",
+      "sources": [
+        {
+          "name": "Daily Mail",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQTGg4R2d4SEI4UU9xSFNMbDZ2LXRBaDRZQkZJT2x5cVJ1T2ViVl9hcDV2cG5Fam5SNGVjSlMxSE1RSU1yVWR2WG1jd2xjODFWYlp0Y2FWRjg0MFNlc0FuSHlUUjhidDN3WHFvVUhLZzVzbG1oRXNZZ1VpdnI1RDlQRmFOaEp5VGY5TlI4ejVDOVhSOU9ham1KaUU1U29QZklWRFJqcUIwV1R2OG5kNlcyQTQ4c3B3N3JMYmttbWpUaTU3eC1CTjN4Ums1VUJhUEJocTFIZjkxONIB3AFBVV95cUxQbnkzSlJndExTUDI5Z2VZVU9nUnUxUFpmemhDZ1owcklzWWVwU2l6Vko3RDJWUG5YOWNpN1pOLW4tYnp1TGFRd0VYZ0JsZ3M3cUFyMlFPb05iVi03U1VTVmhlZW95bER4SG16eHJoUy1wWkVlR083OHlTLUhMcjFvOFFvM1B3dzI5NU5OTlhEQi1CNnNiWGh2Ym9sTDN0R1hpam9xZzVNSS1QTk15UWtQcDZkTUhWTTZmUEM1MHpCS2MwX21OTHZuQXAzbkFNbEhnOEJObVE2NTNIMFdr?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "finasteride",
+          "name": "Finasteride",
+          "slug": "finasteride",
+          "url": "/drugs/finasteride/"
+        }
+      ]
+    },
+    {
+      "id": "29909cc68ac6",
+      "title": "Pneumocystis Pneumonia and Infected Air Leak Complicate ECMO in Dermatomyositis Case",
+      "published": "2026-12-02T02:39:49+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNUhGTHZiWUl2V1I5dmhESDRSM09oRmlLVmdHMEQ4Z1FnX1kwZVZneUFYOFVKdjZmcVl4cy1iN3pxNl93bzBBdTNLeHI1TU9XNnVFU29JNFFfckVLSExMdkZYZzRzRlY1Z2ltTDNVMG14TGpDX0Q3ZmR5WTVtek02TjQ5dHpsNHZFemFMUl9OdFE2U01QdTM2UlY4cTRlSkZ3R2w0VXMyZDE3STczckE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pneumonia",
+          "keyword": "pneumonia",
+          "related_drugs": [
+            {
+              "slug": "cefprozil",
+              "name": "Cefprozil",
+              "url": "/drugs/cefprozil/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "pneumocystosis",
+          "keyword": "pneumocystis pneumonia",
+          "related_drugs": [
+            {
+              "slug": "dapsone",
+              "name": "Dapsone",
+              "url": "/drugs/dapsone/"
+            },
+            {
+              "slug": "fosaprepitant",
+              "name": "Fosaprepitant",
+              "url": "/drugs/fosaprepitant/"
+            },
+            {
+              "slug": "itraconazole",
+              "name": "Itraconazole",
+              "url": "/drugs/itraconazole/"
+            },
+            {
+              "slug": "metronidazole",
+              "name": "Metronidazole",
+              "url": "/drugs/metronidazole/"
+            },
+            {
+              "slug": "posaconazole",
+              "name": "Posaconazole",
+              "url": "/drugs/posaconazole/"
+            },
+            {
+              "slug": "primaquine",
+              "name": "Primaquine",
+              "url": "/drugs/primaquine/"
+            },
+            {
+              "slug": "rifabutin",
+              "name": "Rifabutin",
+              "url": "/drugs/rifabutin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f7cd218c59f3",
+      "title": "neffy ® Now Available Without a Prescription Across Canada for the Emergency Treatment of Allergic Reactions (Anaphylaxis) - PR Newswire Canada",
+      "published": "2026-11-09T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "PR Newswire Canada",
+          "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPZDhfR1JhMS1vNGIyVTdOX251bHBJNkxBbUd0Q0VPc1BEWVk5Yk5nMXU2WElNS29LTkFfQU5nSXc0VnJKUURZYmxzWEZBZGlkOGt6QWY5Ukg4N2oxY0NuamNHeVJzTUhza0ViOWpjNGJEQXFXVVRIUXl5Q3ZSSmZqTjRmSHZXeWttbjBRWTI5cGFNWlJjS3VaSWk3TWhRVlhjRFkzNm12eldQSlZZb3NXZWp5TDc5cUlpem9JZ1lqenAzaTNEcVdWMGZMY1ZyZkNBUjlERmNDS1MyLU10d3BVZXVMTkZvTFJILU1nYVNRTzByc1hTYVZTQ3BUNVVMdW9fbVpMOUprTkU?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anaphylaxis",
+          "keyword": "anaphylaxis",
+          "related_drugs": [
+            {
+              "slug": "indacaterol",
+              "name": "Indacaterol",
+              "url": "/drugs/indacaterol/"
+            },
+            {
+              "slug": "ipratropium",
+              "name": "Ipratropium",
+              "url": "/drugs/ipratropium/"
+            },
+            {
+              "slug": "methocarbamol",
+              "name": "Methocarbamol",
+              "url": "/drugs/methocarbamol/"
+            },
+            {
+              "slug": "methotrimeprazine",
+              "name": "Methotrimeprazine",
+              "url": "/drugs/methotrimeprazine/"
+            },
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "e7675e6b3b83",
       "title": "Coultreon Biopharma Announces Dosing of First Participants in Phase 2 Clinical Trial of COL-5671 in Psoriasis - The Manila Times",
@@ -466,25 +2292,6 @@
       ]
     },
     {
-      "id": "61a5e5cc786c",
-      "title": "Hepatitis B breakthrough offers hope of reducing liver cancer risk - CTV News",
-      "published": "2026-12-05T20:17:23+00:00",
-      "sources": [
-        {
-          "name": "CTV News",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRkM5TUZ6OFpRcUlhUDY0Y0VlaDNaTlNuNldaTWpPaV9rQUVqSUJYdktiQk12NFU2MS1kM2FJckpmd1g2c1NGTzktMW01cTZDX3B3cXA5TENIVDJMTEg1VDBKbDhWbGFrV2huSVZ3RmM3OUJhSzVNOFBtSWE4bDdKUk5VZkJaV3BkRFRwUW1xNXItWEQ3eEZ6R2tmQXg3Zw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "hepatitis",
-          "keyword": "hepatitis",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
       "id": "a83db2969438",
       "title": "Mom who banned dinosaurs from home after son, 2, would 'roar' instead of talk called it 'Jurassic psychosis'",
       "published": "2026-12-05T19:00:08+00:00",
@@ -596,25 +2403,6 @@
               "url": "/drugs/papaverine/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "fc69036692cb",
-      "title": "Health Canada approves new treatment for Hepatitis B - CTV News",
-      "published": "2026-12-05T16:50:41+00:00",
-      "sources": [
-        {
-          "name": "CTV News",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPNVVXUzJfWUJSYlNNVnpuUTlpaEFiQV8weC16R3BpNGdsSWFfRmM0ZHQ5ckl5NGJBTmVadWl1bU5lQjBfR2V6Y2N6endmMHZyRTBrcWlqd1VNcHJwLUVZT2o4Y0xjN190YnYyQjVlbzcxZlh4a3plS2ljVEl1MUVvMW03N1BLTkg0Y05hdE42WXBhdVhQdUwxdw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "hepatitis",
-          "keyword": "hepatitis",
-          "related_drugs": []
         }
       ]
     },
@@ -1374,51 +3162,6 @@
               "slug": "selegiline",
               "name": "Selegiline",
               "url": "/drugs/selegiline/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "f7cd218c59f3",
-      "title": "neffy ® Now Available Without a Prescription Across Canada for the Emergency Treatment of Allergic Reactions (Anaphylaxis) - PR Newswire Canada",
-      "published": "2026-11-09T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "PR Newswire Canada",
-          "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPZDhfR1JhMS1vNGIyVTdOX251bHBJNkxBbUd0Q0VPc1BEWVk5Yk5nMXU2WElNS29LTkFfQU5nSXc0VnJKUURZYmxzWEZBZGlkOGt6QWY5Ukg4N2oxY0NuamNHeVJzTUhza0ViOWpjNGJEQXFXVVRIUXl5Q3ZSSmZqTjRmSHZXeWttbjBRWTI5cGFNWlJjS3VaSWk3TWhRVlhjRFkzNm12eldQSlZZb3NXZWp5TDc5cUlpem9JZ1lqenAzaTNEcVdWMGZMY1ZyZkNBUjlERmNDS1MyLU10d3BVZXVMTkZvTFJILU1nYVNRTzByc1hTYVZTQ3BUNVVMdW9fbVpMOUprTkU?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "anaphylaxis",
-          "keyword": "anaphylaxis",
-          "related_drugs": [
-            {
-              "slug": "indacaterol",
-              "name": "Indacaterol",
-              "url": "/drugs/indacaterol/"
-            },
-            {
-              "slug": "ipratropium",
-              "name": "Ipratropium",
-              "url": "/drugs/ipratropium/"
-            },
-            {
-              "slug": "methocarbamol",
-              "name": "Methocarbamol",
-              "url": "/drugs/methocarbamol/"
-            },
-            {
-              "slug": "methotrimeprazine",
-              "name": "Methotrimeprazine",
-              "url": "/drugs/methotrimeprazine/"
-            },
-            {
-              "slug": "salbutamol",
-              "name": "Salbutamol",
-              "url": "/drugs/salbutamol/"
             }
           ]
         }

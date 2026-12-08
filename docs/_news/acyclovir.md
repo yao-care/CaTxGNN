@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Acyclovir. 10 predicted indications."
 permalink: /news/acyclovir/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
 # Acyclovir News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Acyclovir?">
-<strong>Acyclovir</strong> currently has <strong>6 news articles</strong>, with 10 predicted indications.
+<strong>Acyclovir</strong> currently has <strong>8 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ This page combines the AI-predicted indications for Acyclovir with the latest he
 <p><a href="{{ '/drugs/acyclovir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (8)
+
+### [Adults with long COVID have $1,800 in added healthcare costs over 4 years, new data suggest](https://news.google.com/rss/articles/CBMitwFBVV95cUxOU2ZCak9tVUc2QWpQYk84eHppTWhkVU0yYkp6ellILWZULVlna1pCdHNTdkFwY1VnUHQ2amQzRmp6MzJDalZzSGFrT3RtclBJbnFoQkFHOUNEYVN4aVVKOFMtTzhJcm1qRm5jWGxyanp6RmFVSl9aNzRPRWRLczBITlY3RWFLU1hqN09kMWxaS2R4WVIyaDRWQktINmNkU1gwa3pkUDRQbW0wckg4MUMtSmlfOGI0WUE?oc=5)
+
+2026-12-07 <span class="news-indication-tag">long COVID</span>
+
+<span class="news-basis">Link: “long COVID” → predicted indication “sequela of COVID-19” (L5)</span>
+
+Source: [CIDRAP](https://news.google.com/rss/articles/CBMitwFBVV95cUxOU2ZCak9tVUc2QWpQYk84eHppTWhkVU0yYkp6ellILWZULVlna1pCdHNTdkFwY1VnUHQ2amQzRmp6MzJDalZzSGFrT3RtclBJbnFoQkFHOUNEYVN4aVVKOFMtTzhJcm1qRm5jWGxyanp6RmFVSl9aNzRPRWRLczBITlY3RWFLU1hqN09kMWxaS2R4WVIyaDRWQktINmNkU1gwa3pkUDRQbW0wckg4MUMtSmlfOGI0WUE?oc=5)
+
+---
+
+### [Relief from neuropathy and long COVID from Allendale Acupuncture & Wellness rerun (sponsored) - FOX 17 West Michigan News](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOczJxWWp2QXJ0Z1NMaFZwOEsxSUs4Z1RldHVFYmF3U0pSNmZBcThja25BQjV1ZDRnTXhSNFdrVGdlVFhramFRNEs5cEFCNzItOG02MW1zaWNEY1FpRjJPV1o5UWNEd09xWGVPa2RFUk1iaVRXOW8zSDJad1k5SnJ4aWI4LU1adk00OEhYb0lQNW9DWGcxeUtwZnVZODBxeUczWFIzaTJyUmNWbk03X2I1Y2d3NjhFRGxDa3d2QXhReW9hQjBndkIzT242a3pGeWRPWmc?oc=5)
+
+2026-12-07 <span class="news-indication-tag">long COVID</span>
+
+<span class="news-basis">Link: “long COVID” → predicted indication “sequela of COVID-19” (L5)</span>
+
+Source: [FOX 17 West Michigan News](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOczJxWWp2QXJ0Z1NMaFZwOEsxSUs4Z1RldHVFYmF3U0pSNmZBcThja25BQjV1ZDRnTXhSNFdrVGdlVFhramFRNEs5cEFCNzItOG02MW1zaWNEY1FpRjJPV1o5UWNEd09xWGVPa2RFUk1iaVRXOW8zSDJad1k5SnJ4aWI4LU1adk00OEhYb0lQNW9DWGcxeUtwZnVZODBxeUczWFIzaTJyUmNWbk03X2I1Y2d3NjhFRGxDa3d2QXhReW9hQjBndkIzT242a3pGeWRPWmc?oc=5) · [FOX 17 West Michigan News](https://news.google.com/rss/articles/CBMiswFBVV95cUxOU2xvak5pX3RRazNpbDJMcmpxeVNMSWQxSXRQTFRwbmRxSlNuQjRJdXpSM0VCRWg3N0pLNVBmQlRIckFlOF9nWnYwMC15MlZTc1Y1X01uWklwQWFzeVhNcHE4dGZDMWN4MEtRWHNtWUFjUTE2QjlNZVRkdU1wcmJPRWVNNHo0OVJocThfcnV0a0NDZWh3TlNqVmxuU1NUNnFNLWFOYkYxQ3c3Q210LU9fYThGVQ?oc=5)
+
+---
 
 ### [About 22 million Americans have common warts; no FDA-approved prescription drug treats them. Both trials are fully enrolled. - Stock Titan](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQb0xJUlUyQ3VZMTdvUGRCR25za0tiUjJJSEdYUVRTelBHSEgtM091SDYxTkJNR0hVTWVJVHdqVm85eE5yay1Ud2VSd2xwY1lpakNYVHlUZzAwanVEaDdJVWFSRWp5R3ktUG5xTVdNNGxhNXFpQWlGZjNmYlFzbTV6bkZKSmxfVjhoR3JQSjJiMTRNVXZPTTVFMm5EcHNuQ3Y1cVRna3FXQThZVGQxTnVWRXE0dDJNU2VHbDhTUVo3eTU?oc=5)
 

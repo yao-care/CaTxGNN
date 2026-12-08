@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ustekinumab. 10 predicted indications."
 permalink: /news/ustekinumab/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
 # Ustekinumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="What news is there about Ustekinumab?">
-<strong>Ustekinumab</strong> currently has <strong>11 news articles</strong>, with 10 predicted indications.
+<strong>Ustekinumab</strong> currently has <strong>13 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ This page combines the AI-predicted indications for Ustekinumab with the latest 
 <p><a href="{{ '/drugs/ustekinumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (11)
+## Related News (13)
+
+### [Health Canada approves psoriasis cream for kids as young as 2 years old - Global News](https://news.google.com/rss/articles/CBMifkFVX3lxTE1NRDV0cWhxdElOZzllUXE1ZXk5TVg5VFlidjduS1RkbGwyb0NzSEhLd3JrUUg3dFhyYjFhTThyVWhkVXpJRnA0aEswdDBGSzlrcXZtMlV4cWJaekdXQ181NTFnWXE4TnZLLTlpc2lxdDEtemg4YW1nTWhYbHNKZw?oc=5)
+
+2026-12-07 <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Link: “psoriasis” → original (approved) indication</span>
+
+Source: [Global News](https://news.google.com/rss/articles/CBMifkFVX3lxTE1NRDV0cWhxdElOZzllUXE1ZXk5TVg5VFlidjduS1RkbGwyb0NzSEhLd3JrUUg3dFhyYjFhTThyVWhkVXpJRnA0aEswdDBGSzlrcXZtMlV4cWJaekdXQ181NTFnWXE4TnZLLTlpc2lxdDEtemg4YW1nTWhYbHNKZw?oc=5)
+
+---
+
+### [Health Canada Approves PrZORYVE® Cream 0.3% for Children Down to 2 Years of Age Living with Plaque Psoriasis - PR Newswire Canada](https://news.google.com/rss/articles/CBMi8wFBVV95cUxPV05Ua19sQnl5cTNoZkJFYTJuSVVOLXBqSjZQUHpmMWpkTWJ1ZHJTWmhQbzFOUS1aczVSclYxUmprcDNDSk11azJwM29GOU1fSGNsLUxIRzZ0blc3RWVOOXZIRFVMNm9aNnk1RlAzZnFCQWtPeUxmSWxEOUtITXZjRWYxb2tfRENFbElkUVViZlotZXQ5RzA5aGNoM0RVMEhQYUg2cDE5bVM0M1ozdlJ5NW5wQm02bzdyOHl6Y0tPZ1I1MExpRk9UakxxRkduNkp2dFY0RnNkYjI0ZzYtcHJ0a1dYclVwS3dhdkJYUUtCQXkzTzQ?oc=5)
+
+2026-12-07 <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Link: “psoriasis” → original (approved) indication</span>
+
+Source: [PR Newswire Canada](https://news.google.com/rss/articles/CBMi8wFBVV95cUxPV05Ua19sQnl5cTNoZkJFYTJuSVVOLXBqSjZQUHpmMWpkTWJ1ZHJTWmhQbzFOUS1aczVSclYxUmprcDNDSk11azJwM29GOU1fSGNsLUxIRzZ0blc3RWVOOXZIRFVMNm9aNnk1RlAzZnFCQWtPeUxmSWxEOUtITXZjRWYxb2tfRENFbElkUVViZlotZXQ5RzA5aGNoM0RVMEhQYUg2cDE5bVM0M1ozdlJ5NW5wQm02bzdyOHl6Y0tPZ1I1MExpRk9UakxxRkduNkp2dFY0RnNkYjI0ZzYtcHJ0a1dYclVwS3dhdkJYUUtCQXkzTzQ?oc=5)
+
+---
 
 ### [Coultreon Biopharma Announces Dosing of First Participants in Phase 2 Clinical Trial of COL-5671 in Psoriasis - The Manila Times](https://news.google.com/rss/articles/CBMikAJBVV95cUxPaWpBbGx2Q3h1aEI3WUJvemo4VW56TXNEWWpiZm9EX0F4RmZpVVhwV0ExeE5RN29fVE5zQ3NYcGdIMVJUN0dNamcxR1Z0UXUydGVNODRnRTRRX3NuTV9fUVhSTUZyU18zNkFJYW5qbnNXUnZHaXVfX3lSeXBWRl9BMHVwbF9OX2RZSUxUNVl4dEVEQ0M1cDF3eWRaZm9kOGIwbjFrbHZMdGpVclFHNC1URk1fRWROTnNjN3JFemVhNXZsRy1KdU9UcW8xeXk0XzJZbTNoUDRNY1R1Nl9TSWFDU1NsVkZINmE4b052QS1NaVJJRkV6eWtqdnZKRk5wcVpSbWY4c09vc0VnTGdfWkpwa9IBlgJBVV95cUxOYTJlOXhzYmdLMi0zV3lBQ0pDSElncG1YUWR4RmRWTGJmQkl0bklHNTVKaHo1bkJ1SVFLdWRnLUV2bTFVQzBnRmFvMlJQZUZER1NwaHFtQmNsZFBXZEpFQTRoSXVMQ3o1M04yUzZNUjVsbU1PMEl1SWtjTG84TnZkb1dLSzVudmdpMUNZRThmelVJUFFxQV9wdnRLSU95dG9FUUJfU1U3Yl9jSXREcDAtT3ZzWkZ3VDVBbzB6Yk8xS2o4cmFjUERRdnhQSUxwNjF1WG95dXdlQjB3cXAwdHNLLV93dGVrVWZWMVFtNFk5OUNRZU5KRjF1YnlUX0Y0dUVEakdqQy1XX3RRUzJKTjZORXEwZ0hxQQ?oc=5)
 

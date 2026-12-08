@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lifitegrast. 6 predicted indications."
 permalink: /news/lifitegrast/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-08
 ---
 
 # Lifitegrast News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Lifitegrast?">
-<strong>Lifitegrast</strong> currently has <strong>1 news articles</strong>, with 6 predicted indications.
+<strong>Lifitegrast</strong> currently has <strong>2 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ This page combines the AI-predicted indications for Lifitegrast with the latest 
 <p><a href="{{ '/drugs/lifitegrast/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Lump in the Arch of Your Foot? Ledderhose Disease Explained](https://news.google.com/rss/articles/CBMiQkFVX3lxTE0wMnpYSElKbnJSZFRwOVNpdjVzUkJyZlNpNXFkd1lISjF0R2dnaDFEM05IRGVVcFpEbW5xaGI5R3hqQQ?oc=5)
+
+2026-12-04 <span class="news-indication-tag">ledderhose disease</span>
+
+<span class="news-basis">Link: “ledderhose disease” → predicted indication “Ledderhose disease” (L5)</span>
+
+Source: [YouTube](https://news.google.com/rss/articles/CBMiQkFVX3lxTE0wMnpYSElKbnJSZFRwOVNpdjVzUkJyZlNpNXFkd1lISjF0R2dnaDFEM05IRGVVcFpEbW5xaGI5R3hqQQ?oc=5)
+
+---
 
 ### [Analysis of the Dupuytren's Disease Market Highlights Major Growth Opportunities and Emerging Trends](https://news.google.com/rss/articles/CBMimwFBVV95cUxNSnpqeG1RSnRBOF9TN2pGZVhnNW81N0FLWHdTRDNkOVFPWjlqWmVaQ0J4NkRiM0tpT3VXNXNPMTA0NXhoNXhiWWdSWl9MbkhTelQwTEpkYjlBX2FSdC05TGs5STYzVzlxQUUzaFkyMlg3WnRvQ1haaVp6RmtEalhSdTdrSDhaYV9oSXVvQUtpX0dJYXNIb1hRckVkbw?oc=5)
 

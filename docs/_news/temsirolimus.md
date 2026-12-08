@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Temsirolimus. 3 predicted indications."
 permalink: /news/temsirolimus/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-08
 ---
 
 # Temsirolimus News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Temsirolimus?">
-<strong>Temsirolimus</strong> currently has <strong>13 news articles</strong>, with 3 predicted indications.
+<strong>Temsirolimus</strong> currently has <strong>15 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -27,7 +27,7 @@ This page combines the AI-predicted indications for Temsirolimus with the latest
 <ul>
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (3)</strong>:<ul>
-<li>liposarcoma</li>
+<li class="indication-matched">liposarcoma<span class="indication-tag">📰 liposarcoma</span></li>
 <li>ovarian myxoid liposarcoma</li>
 <li>vulva sarcoma</li>
 </ul></li>
@@ -35,7 +35,27 @@ This page combines the AI-predicted indications for Temsirolimus with the latest
 <p><a href="{{ '/drugs/temsirolimus/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (13)
+## Related News (15)
+
+### [Giant Myxoid Liposarcoma of the Small Bowel Mesentery: Rapid Growth During Surveillance and Early Suspected Recurrence Despite Complete Resection](https://news.google.com/rss/articles/CBMikAJBVV95cUxQaUdoQjl6MDh2VFhONFdSYU15Q2lrSWVlWkk0T3F0S25rOHZlMmJaVHFYbHZzM2toczNRTTBHR205b2Nrd3lLWjFqTE83UjBNcmlnSG9vQmE5UE9ockxQNXh0eUQzMEtPaUVqRTJKR2xnSGRFd2Nqck9CRVNzYUtlZWdSXzFmb2xjbXc5V1MzTlRmc1hYMHpUejJTSGdJMlBXaERlZFRMc0JLMDNjdldTZjFjLVNRaXg2UlJWS3VYTVFjN3RRUjFVTE1uY2cyWURiMDRkeHJaMXZySm1tcGx4bEFMb01Yb1BqX2Vmb1NuMEtlWjJ5YWN1ZTZESGxpUW03MEZjeHdNTS00SW1felpxYw?oc=5)
+
+2026-12-07 <span class="news-indication-tag">liposarcoma</span>
+
+<span class="news-basis">Link: “liposarcoma” → predicted indication “liposarcoma” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMikAJBVV95cUxQaUdoQjl6MDh2VFhONFdSYU15Q2lrSWVlWkk0T3F0S25rOHZlMmJaVHFYbHZzM2toczNRTTBHR205b2Nrd3lLWjFqTE83UjBNcmlnSG9vQmE5UE9ockxQNXh0eUQzMEtPaUVqRTJKR2xnSGRFd2Nqck9CRVNzYUtlZWdSXzFmb2xjbXc5V1MzTlRmc1hYMHpUejJTSGdJMlBXaERlZFRMc0JLMDNjdldTZjFjLVNRaXg2UlJWS3VYTVFjN3RRUjFVTE1uY2cyWURiMDRkeHJaMXZySm1tcGx4bEFMb01Yb1BqX2Vmb1NuMEtlWjJ5YWN1ZTZESGxpUW03MEZjeHdNTS00SW1felpxYw?oc=5)
+
+---
+
+### [First Patient with Dedifferentiated Liposarcoma (DDLPS) Treated in SARATOGA Registrational Trial of Lifileucel](https://news.google.com/rss/articles/CBMijAJBVV95cUxQMVFlaXU1SnV5YjYxeWRRaEVyNUZOUTlVZE1TYVBEdVh6bDFlUVc0dXlFVV8wWm9GOEUxR3dGWXhLUVVtaWNUZGoyVm5GX2ZnWlBZSjhWMXFmMGVNRFlLbzhVT1VCZzJqT0d2c2xOTVJFNE9zcUttUG96QjdFc2JUS3NLSkhnam45S1J0R2t3Y01pc1ZOTG5RYml2dE9VX2lWSHFxcnp4emlkY1BseEUwUVB5aUlmdE5zcXBwYUlTb3ZsZXNJdVJIRUhtbkdSeFFfRTF5V1dfTENpLUdfTWxMamMyeS1PR1hNSzNjQ3pocnJaRGhhNWxKNndhMFFnOEQ2R2RadTgwRHJpdjN3?oc=5)
+
+2026-12-07 <span class="news-indication-tag">liposarcoma</span>
+
+<span class="news-basis">Link: “liposarcoma” → predicted indication “liposarcoma” (L5)</span>
+
+Source: [GlobeNewswire](https://news.google.com/rss/articles/CBMijAJBVV95cUxQMVFlaXU1SnV5YjYxeWRRaEVyNUZOUTlVZE1TYVBEdVh6bDFlUVc0dXlFVV8wWm9GOEUxR3dGWXhLUVVtaWNUZGoyVm5GX2ZnWlBZSjhWMXFmMGVNRFlLbzhVT1VCZzJqT0d2c2xOTVJFNE9zcUttUG96QjdFc2JUS3NLSkhnam45S1J0R2t3Y01pc1ZOTG5RYml2dE9VX2lWSHFxcnp4emlkY1BseEUwUVB5aUlmdE5zcXBwYUlTb3ZsZXNJdVJIRUhtbkdSeFFfRTF5V1dfTENpLUdfTWxMamMyeS1PR1hNSzNjQ3pocnJaRGhhNWxKNndhMFFnOEQ2R2RadTgwRHJpdjN3?oc=5)
+
+---
 
 ### [Learn how to help a Detroit Lakes woman diagnosed with Hodgkin's lymphoma and other ways to Lend A Hand Up](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOaHhfT080cU1nQVlod3ExMFYxVzJIN3VKSjlzVXRWdGR0S2tOcDlPc1pBVS1DVGd6TFphckpyVG9TMVdfRTRwcjJOR1FKQUR2dkI1NzBHQVpIZ09nQWZGRlVienR6SWhwMDZ5M0d0dWNKVUhYTUI2cE9sN0tmcEdtNC1kNG1DLTBQMWJ2cFdaS3Z5RGdlZlk5UTFGTk13TS1iMXJDUW9KMTRVVWNwYmd3UEZtbmIwTnBVbXpxNGZjTHNiTV9mRU05WkpnSVQzNW9RSldacDdR?oc=5)
 

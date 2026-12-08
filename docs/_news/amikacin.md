@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Amikacin. 10 predicted indications."
 permalink: /news/amikacin/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
 # Amikacin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Amikacin?">
-<strong>Amikacin</strong> currently has <strong>7 news articles</strong>, with 10 predicted indications.
+<strong>Amikacin</strong> currently has <strong>8 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Amikacin with the latest hea
 <p><a href="{{ '/drugs/amikacin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (7)
+## Related News (8)
 
 ### [Death rate from pneumonia, 2021 | Global Health - Our World in Data](https://news.google.com/rss/articles/CBMizgFBVV95cUxOMDJVRkZOYWhTQkNhX3ZwS1l4ZDZoSC0xa010LTE0UVgwM2tRNi0xWHBDTmJxNW05R3VETmo1eXZNaFFsbUtJZXI1c3JXTmx3S3dSNDR6VXlxZVcxT2ZidlVBOFllT3dEcEZ0Q0FkS3FianM4aFFnaXBOb3AwZkpjc3JodDhwNmo1czZPdVFfWGFpY3hEX1d6WnZsdDEySE91VHBmLXEtREI0eWc3eGxuOXE0MmltdzdPMDlieVVQeUU4cWZjc1FwTGNOc291QQ?oc=5)
 
@@ -111,6 +111,16 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMipAJBVV95cUxNUWhJb0xEcG
 <span class="news-basis">Link: “pneumonia” → original (approved) indication</span>
 
 Source: [Hindustan Times](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQREhrenByOXFqOEd0OGw0V3NYb2phNEMtUmlPM1RzWGxheGhvUGpoWFNIU2NheWo3VExfUUNpcDdXamd4YnByZ3NHX1F6QUpDTkZldE5KMVdiNnZmTXk1T0N0MGlBamVxMmRXWDZnV0JaeW81b2lRUnVESk45bTNfa043ZUVnZGZhOU04blVYcWdfMUlNQjM0R3lCcHlQOS1JbEZiS3dEN2hYSFRlQ2dtLWZBaEVuRk1FM2RlMGFMbndlbjZCQ2hNUTVSRS1BQXJVWGFLeEVtWEpscWJHUWVDaVZVcjdpYVVBTEloN2FMTWlXaGcwZXpN0gH8AUFVX3lxTE9EQ3BEQW1xaWlxMWc4YUV1Wm11WERwdVR0MjdkMU5Da3FVclk5Y1Z4aGktY2pVSnVIcGlnaVBadmtWVTFEcy10OVFyZm5fbHdlZk9pM0Nvbm0xQnNSQUdoQ0tfb1p4VlpjZXFJaF9RSzN0NGxLamxnbDlpVzZXYUtSbkdEUl9yeFN1cWdvV0ZvSmRJLWZZdXpJbG55VXR3OWFmRTlrZ20wS2Y4RVB1RVJXTEVXUFlvaVlVU0VOanBHeWloZ0ZKX0tfMFFBTDBkU2Jpdm9tWFVzNEl6WjM2SzBDNFdEU3NHb1RQYUJXN3FYMm1CXzczY21NdnZZRQ?oc=5)
+
+---
+
+### [Pneumocystis Pneumonia and Infected Air Leak Complicate ECMO in Dermatomyositis Case](https://news.google.com/rss/articles/CBMirgFBVV95cUxNNUhGTHZiWUl2V1I5dmhESDRSM09oRmlLVmdHMEQ4Z1FnX1kwZVZneUFYOFVKdjZmcVl4cy1iN3pxNl93bzBBdTNLeHI1TU9XNnVFU29JNFFfckVLSExMdkZYZzRzRlY1Z2ltTDNVMG14TGpDX0Q3ZmR5WTVtek02TjQ5dHpsNHZFemFMUl9OdFE2U01QdTM2UlY4cTRlSkZ3R2w0VXMyZDE3STczckE?oc=5)
+
+2026-12-02 <span class="news-indication-tag">pneumonia</span> <span class="news-indication-tag">pneumocystis pneumonia</span>
+
+<span class="news-basis">Link: “pneumonia” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirgFBVV95cUxNNUhGTHZiWUl2V1I5dmhESDRSM09oRmlLVmdHMEQ4Z1FnX1kwZVZneUFYOFVKdjZmcVl4cy1iN3pxNl93bzBBdTNLeHI1TU9XNnVFU29JNFFfckVLSExMdkZYZzRzRlY1Z2ltTDNVMG14TGpDX0Q3ZmR5WTVtek02TjQ5dHpsNHZFemFMUl9OdFE2U01QdTM2UlY4cTRlSkZ3R2w0VXMyZDE3STczckE?oc=5)
 
 ---
 

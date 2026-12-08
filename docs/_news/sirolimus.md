@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Sirolimus. 6 predicted indications."
 permalink: /news/sirolimus/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
 # Sirolimus News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Sirolimus?">
-<strong>Sirolimus</strong> currently has <strong>1 news articles</strong>, with 6 predicted indications.
+<strong>Sirolimus</strong> currently has <strong>3 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -27,7 +27,7 @@ This page combines the AI-predicted indications for Sirolimus with the latest he
 <ul>
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (6)</strong>:<ul>
-<li>liposarcoma</li>
+<li class="indication-matched">liposarcoma<span class="indication-tag">📰 liposarcoma</span></li>
 <li>ovarian myxoid liposarcoma</li>
 <li>uterine corpus perivascular epithelioid cell tumor</li>
 <li>benign PEComa</li>
@@ -38,7 +38,27 @@ This page combines the AI-predicted indications for Sirolimus with the latest he
 <p><a href="{{ '/drugs/sirolimus/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (3)
+
+### [Giant Myxoid Liposarcoma of the Small Bowel Mesentery: Rapid Growth During Surveillance and Early Suspected Recurrence Despite Complete Resection](https://news.google.com/rss/articles/CBMikAJBVV95cUxQaUdoQjl6MDh2VFhONFdSYU15Q2lrSWVlWkk0T3F0S25rOHZlMmJaVHFYbHZzM2toczNRTTBHR205b2Nrd3lLWjFqTE83UjBNcmlnSG9vQmE5UE9ockxQNXh0eUQzMEtPaUVqRTJKR2xnSGRFd2Nqck9CRVNzYUtlZWdSXzFmb2xjbXc5V1MzTlRmc1hYMHpUejJTSGdJMlBXaERlZFRMc0JLMDNjdldTZjFjLVNRaXg2UlJWS3VYTVFjN3RRUjFVTE1uY2cyWURiMDRkeHJaMXZySm1tcGx4bEFMb01Yb1BqX2Vmb1NuMEtlWjJ5YWN1ZTZESGxpUW03MEZjeHdNTS00SW1felpxYw?oc=5)
+
+2026-12-07 <span class="news-indication-tag">liposarcoma</span>
+
+<span class="news-basis">Link: “liposarcoma” → predicted indication “liposarcoma” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMikAJBVV95cUxQaUdoQjl6MDh2VFhONFdSYU15Q2lrSWVlWkk0T3F0S25rOHZlMmJaVHFYbHZzM2toczNRTTBHR205b2Nrd3lLWjFqTE83UjBNcmlnSG9vQmE5UE9ockxQNXh0eUQzMEtPaUVqRTJKR2xnSGRFd2Nqck9CRVNzYUtlZWdSXzFmb2xjbXc5V1MzTlRmc1hYMHpUejJTSGdJMlBXaERlZFRMc0JLMDNjdldTZjFjLVNRaXg2UlJWS3VYTVFjN3RRUjFVTE1uY2cyWURiMDRkeHJaMXZySm1tcGx4bEFMb01Yb1BqX2Vmb1NuMEtlWjJ5YWN1ZTZESGxpUW03MEZjeHdNTS00SW1felpxYw?oc=5)
+
+---
+
+### [First Patient with Dedifferentiated Liposarcoma (DDLPS) Treated in SARATOGA Registrational Trial of Lifileucel](https://news.google.com/rss/articles/CBMijAJBVV95cUxQMVFlaXU1SnV5YjYxeWRRaEVyNUZOUTlVZE1TYVBEdVh6bDFlUVc0dXlFVV8wWm9GOEUxR3dGWXhLUVVtaWNUZGoyVm5GX2ZnWlBZSjhWMXFmMGVNRFlLbzhVT1VCZzJqT0d2c2xOTVJFNE9zcUttUG96QjdFc2JUS3NLSkhnam45S1J0R2t3Y01pc1ZOTG5RYml2dE9VX2lWSHFxcnp4emlkY1BseEUwUVB5aUlmdE5zcXBwYUlTb3ZsZXNJdVJIRUhtbkdSeFFfRTF5V1dfTENpLUdfTWxMamMyeS1PR1hNSzNjQ3pocnJaRGhhNWxKNndhMFFnOEQ2R2RadTgwRHJpdjN3?oc=5)
+
+2026-12-07 <span class="news-indication-tag">liposarcoma</span>
+
+<span class="news-basis">Link: “liposarcoma” → predicted indication “liposarcoma” (L5)</span>
+
+Source: [GlobeNewswire](https://news.google.com/rss/articles/CBMijAJBVV95cUxQMVFlaXU1SnV5YjYxeWRRaEVyNUZOUTlVZE1TYVBEdVh6bDFlUVc0dXlFVV8wWm9GOEUxR3dGWXhLUVVtaWNUZGoyVm5GX2ZnWlBZSjhWMXFmMGVNRFlLbzhVT1VCZzJqT0d2c2xOTVJFNE9zcUttUG96QjdFc2JUS3NLSkhnam45S1J0R2t3Y01pc1ZOTG5RYml2dE9VX2lWSHFxcnp4emlkY1BseEUwUVB5aUlmdE5zcXBwYUlTb3ZsZXNJdVJIRUhtbkdSeFFfRTF5V1dfTENpLUdfTWxMamMyeS1PR1hNSzNjQ3pocnJaRGhhNWxKNndhMFFnOEQ2R2RadTgwRHJpdjN3?oc=5)
+
+---
 
 ### [Multidisciplinary panel issues consensus protocol for sirolimus in kaposiform hemangioendothelioma](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSGZWOG9LVjlhQ1RUa0xxVzdJaGJTWXRKcjREa3JuODZJQmZFSXpFTHdjMDBnN2p4UTFYTkdpSlBOQWRBRzNyNzExMktobTdjbWlMY01ua0RVN01nRkVrMGlCR05TcDhGWjVzN1JlQUdhbVZDZVQ3b1Y1YTZnUHA0cml6V2VkSEtGaHA3WnlrZ0t4R1ZuTzRWZnhVcWZ5V3drQ1JOX2R3Q3ZHWWtZUndhMmJmLXViZVRPd3dsbnhLbXE?oc=5)
 
