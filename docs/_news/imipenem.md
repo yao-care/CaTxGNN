@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Imipenem. 9 predicted indications."
 permalink: /news/imipenem/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Imipenem News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Imipenem?">
-<strong>Imipenem</strong> currently has <strong>5 news articles</strong>, with 9 predicted indications.
+<strong>Imipenem</strong> currently has <strong>7 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ This page combines the AI-predicted indications for Imipenem with the latest hea
 <li>salmonellosis</li>
 <li class="indication-matched">sinusitis<span class="indication-tag">📰 sinusitis</span></li>
 <li class="indication-matched">chronic rhinosinusitis<span class="indication-tag">📰 chronic rhinosinusitis</span></li>
-<li>typhoid fever</li>
+<li class="indication-matched">typhoid fever<span class="indication-tag">📰 typhoid fever</span></li>
 <li>chronic ethmoidal sinusitis</li>
 <li>paranasal sinus neoplasm (disease)</li>
 <li>eosinophilia-myalgia syndrome</li>
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Imipenem with the latest hea
 <p><a href="{{ '/drugs/imipenem/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (7)
 
 ### [Sinus Dilation Devices Market To 2035: Chronic Sinusitis Burden Supports Growth - News and Statistics](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQNlJnT2FOV2ZfZTdwajRMWU1icVJraDA4QXVUNnBtN1piaDVId3p4NnJMQUl4ajdtS1U3LTVsS1dQY2dJUGVtd1FRZklRb0phYjdvZ2JabU5XU24wU1lMQmxrNkd5YXk0bFZycFFWTU82ZEYteVBleFNkVTJQQ0VjbnRnMDBwQS1nWElKOGdiU0FPVkRFeDBkbDhnTG1GM3FnZ196cl9hWUlmd1hfTXItbk1XV3M0azg3OFpiT1Z2UXoxZE5DX0NULUtYZkFkNTdrTTVKOUtJOGJ0NDJx?oc=5)
 
@@ -60,6 +60,26 @@ Source: [IndexBox](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQNlJnT2FO
 <span class="news-basis">Link: “chronic rhinosinusitis” → predicted indication “chronic rhinosinusitis” (L5)</span>
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxPWWFnQkRwU0hPVGhMamFsMVVwWmRPa2RqRnJ6M2YzY3piRlFrMDRJVHpFbFdjRXlxbmVJUW5Vbl9DOERMdVEzblluWFQwNzFabzdpbm1SMVJ6a2E3Um10WkdXVko2dEJkdUVDNjFPQjNrazVSdFVOb3BqTG93TnF1VldRSkdrRmxMU0xQSHYzYl8tNk1ybksyOQ?oc=5)
+
+---
+
+### [DoH logs recent dengue, typhoid fever cases’ uptick - Daily Tribune](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPT052SThvLXRzOEpfYWhwY3NoTlpQczFzRmtlV3NUa0lwMl95Uk1EdUMyT0tNOFNwWlVwMEd0dW5aZHY3MUpTZmpYUGFPV0lQdmhhT01XdVVlOGVhTktsdzUwYjVuc2tYbU5NNzRHbzdtLTlOUHFNQm1zWlpza2JIZjJhZEhWbktzRlNv?oc=5)
+
+2026-12-06 <span class="news-indication-tag">typhoid fever</span>
+
+<span class="news-basis">Link: “typhoid fever” → predicted indication “typhoid fever” (L5)</span>
+
+Source: [Daily Tribune](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPT052SThvLXRzOEpfYWhwY3NoTlpQczFzRmtlV3NUa0lwMl95Uk1EdUMyT0tNOFNwWlVwMEd0dW5aZHY3MUpTZmpYUGFPV0lQdmhhT01XdVVlOGVhTktsdzUwYjVuc2tYbU5NNzRHbzdtLTlOUHFNQm1zWlpza2JIZjJhZEhWbktzRlNv?oc=5)
+
+---
+
+### [Potential needle-free vaccine for typhoid fever - Gympie Today](https://news.google.com/rss/articles/CBMilgFBVV95cUxQSE5xSVBoUFBxY1labDJYMmxZYzl6QmtqZnRzYzNaVEFYVFphOENwUDQ0MkozcHpXRTl1TWxKNndIUTZXT3dyZ3cwXzl6dVRYTS1ueWp3UlpUNXhHdUxndkMzYm9rbTM3RjJVYlkyR3BwUGpKNDkxYnB6RGo5UGhRNWt6SFR5UHhWRU1TeUZfV2w3WENWQ0E?oc=5)
+
+2026-12-05 <span class="news-indication-tag">typhoid fever</span>
+
+<span class="news-basis">Link: “typhoid fever” → predicted indication “typhoid fever” (L5)</span>
+
+Source: [Gympie Today](https://news.google.com/rss/articles/CBMilgFBVV95cUxQSE5xSVBoUFBxY1labDJYMmxZYzl6QmtqZnRzYzNaVEFYVFphOENwUDQ0MkozcHpXRTl1TWxKNndIUTZXT3dyZ3cwXzl6dVRYTS1ueWp3UlpUNXhHdUxndkMzYm9rbTM3RjJVYlkyR3BwUGpKNDkxYnB6RGo5UGhRNWt6SFR5UHhWRU1TeUZfV2w3WENWQ0E?oc=5)
 
 ---
 

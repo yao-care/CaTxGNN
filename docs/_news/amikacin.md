@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Amikacin. 10 predicted indications."
 permalink: /news/amikacin/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Amikacin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Amikacin?">
-<strong>Amikacin</strong> currently has <strong>8 news articles</strong>, with 10 predicted indications.
+<strong>Amikacin</strong> currently has <strong>10 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page combines the AI-predicted indications for Amikacin with the latest hea
 <li>paratyphoid fever</li>
 <li>diffuse scleroderma</li>
 <li>punctate epithelial keratoconjunctivitis</li>
-<li>typhoid fever</li>
+<li class="indication-matched">typhoid fever<span class="indication-tag">📰 typhoid fever</span></li>
 <li>epiglottitis</li>
 <li>salmonellosis</li>
 <li>congenital analbuminemia</li>
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Amikacin with the latest hea
 <p><a href="{{ '/drugs/amikacin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (8)
+## Related News (10)
+
+### [DoH logs recent dengue, typhoid fever cases’ uptick - Daily Tribune](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPT052SThvLXRzOEpfYWhwY3NoTlpQczFzRmtlV3NUa0lwMl95Uk1EdUMyT0tNOFNwWlVwMEd0dW5aZHY3MUpTZmpYUGFPV0lQdmhhT01XdVVlOGVhTktsdzUwYjVuc2tYbU5NNzRHbzdtLTlOUHFNQm1zWlpza2JIZjJhZEhWbktzRlNv?oc=5)
+
+2026-12-06 <span class="news-indication-tag">typhoid fever</span>
+
+<span class="news-basis">Link: “typhoid fever” → predicted indication “typhoid fever” (L5)</span>
+
+Source: [Daily Tribune](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPT052SThvLXRzOEpfYWhwY3NoTlpQczFzRmtlV3NUa0lwMl95Uk1EdUMyT0tNOFNwWlVwMEd0dW5aZHY3MUpTZmpYUGFPV0lQdmhhT01XdVVlOGVhTktsdzUwYjVuc2tYbU5NNzRHbzdtLTlOUHFNQm1zWlpza2JIZjJhZEhWbktzRlNv?oc=5)
+
+---
 
 ### [Death rate from pneumonia, 2021 | Global Health - Our World in Data](https://news.google.com/rss/articles/CBMizgFBVV95cUxOMDJVRkZOYWhTQkNhX3ZwS1l4ZDZoSC0xa010LTE0UVgwM2tRNi0xWHBDTmJxNW05R3VETmo1eXZNaFFsbUtJZXI1c3JXTmx3S3dSNDR6VXlxZVcxT2ZidlVBOFllT3dEcEZ0Q0FkS3FianM4aFFnaXBOb3AwZkpjc3JodDhwNmo1czZPdVFfWGFpY3hEX1d6WnZsdDEySE91VHBmLXEtREI0eWc3eGxuOXE0MmltdzdPMDlieVVQeUU4cWZjc1FwTGNOc291QQ?oc=5)
 
@@ -71,6 +81,16 @@ Source: [Demócrata](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPRTFETm
 <span class="news-basis">Link: “pneumonia” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirgFBVV95cUxPYi1CY3NXUGNUM0xnLWpwUFNNZ3NGY3plTURHSXBCQ29hcVlOU3JhUkluS2loT0tCOTI2SG1yTjZraWpWdTZmVHJMUDY4ODl5aWZ4Z3V5alFxdFFfa3FZTGN3Q1ZuVEtMdnBRVW9kNEFLM2VIeXg3WklPWURaR2Z4TldJVUd1QTNBeGllSkZzdXc4ZTg1c0xrcTllX01RRWt3R212WnAyVU5OcGluZmc?oc=5)
+
+---
+
+### [Potential needle-free vaccine for typhoid fever - Gympie Today](https://news.google.com/rss/articles/CBMilgFBVV95cUxQSE5xSVBoUFBxY1labDJYMmxZYzl6QmtqZnRzYzNaVEFYVFphOENwUDQ0MkozcHpXRTl1TWxKNndIUTZXT3dyZ3cwXzl6dVRYTS1ueWp3UlpUNXhHdUxndkMzYm9rbTM3RjJVYlkyR3BwUGpKNDkxYnB6RGo5UGhRNWt6SFR5UHhWRU1TeUZfV2w3WENWQ0E?oc=5)
+
+2026-12-05 <span class="news-indication-tag">typhoid fever</span>
+
+<span class="news-basis">Link: “typhoid fever” → predicted indication “typhoid fever” (L5)</span>
+
+Source: [Gympie Today](https://news.google.com/rss/articles/CBMilgFBVV95cUxQSE5xSVBoUFBxY1labDJYMmxZYzl6QmtqZnRzYzNaVEFYVFphOENwUDQ0MkozcHpXRTl1TWxKNndIUTZXT3dyZ3cwXzl6dVRYTS1ueWp3UlpUNXhHdUxndkMzYm9rbTM3RjJVYlkyR3BwUGpKNDkxYnB6RGo5UGhRNWt6SFR5UHhWRU1TeUZfV2w3WENWQ0E?oc=5)
 
 ---
 

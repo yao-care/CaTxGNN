@@ -3,9 +3,9 @@ layout: default
 title: "blood pressure (hypertension) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about blood pressure (hypertension). 20 articles, 18 related drugs."
+description: "Health news about blood pressure (hypertension). 21 articles, 18 related drugs."
 permalink: /news/hypertension/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # blood pressure (hypertension) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about blood pressure (hypertension)?">
-<strong>blood pressure (hypertension)</strong> currently has <strong>20 news articles</strong> and 18 related drugs.
+<strong>blood pressure (hypertension)</strong> currently has <strong>21 news articles</strong> and 18 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -46,13 +46,21 @@ This page brings together the latest health news about “blood pressure” and 
 </ul>
 </div>
 
-## Related News (20)
+## Related News (21)
 
 ### [Chronic hypertension and leptomeningeal collateral circulation in acute ischemic stroke](https://news.google.com/rss/articles/CBMiX0FVX3lxTE01amF3ck9SRklsWEEyR3BmSUYtdTRuWGgtOHpVaEVoUXpWRlNqYk02RENoeUhpcTR5WUtmSVk4ak1qOXhPdlNPVGJuNEwtZ2RUdUJvMkFoend0VldwaWtj?oc=5)
 
 2026-12-08
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE01amF3ck9SRklsWEEyR3BmSUYtdTRuWGgtOHpVaEVoUXpWRlNqYk02RENoeUhpcTR5WUtmSVk4ak1qOXhPdlNPVGJuNEwtZ2RUdUJvMkFoend0VldwaWtj?oc=5)
+
+---
+
+### [A double-edged defect: Ventricular septal defect as a cause of severe pulmonary hypertension and a gate for left ventricular ablation | Skrzyńska-Kowalczyk | Polish Heart Journal (Kardiologia Polska) - Via Medica Journals](https://news.google.com/rss/articles/CBMiekFVX3lxTE43b1ZibHVfRlIxSjl2UnBocnJOLWVBd21NS0xfYU96d2dvVk16aDdBb3pUTGQ2OXdlZk1uemdiWnd2NVJVN2w5NjVKaFNVSFliY1ZUSS1FenJraVVNNU5EOVBScHVXMGMxbExGMWtUNXVTMDB3bTM4OWlB?oc=5)
+
+2026-12-08
+
+Source: [Via Medica Journals](https://news.google.com/rss/articles/CBMiekFVX3lxTE43b1ZibHVfRlIxSjl2UnBocnJOLWVBd21NS0xfYU96d2dvVk16aDdBb3pUTGQ2OXdlZk1uemdiWnd2NVJVN2w5NjVKaFNVSFliY1ZUSS1FenJraVVNNU5EOVBScHVXMGMxbExGMWtUNXVTMDB3bTM4OWlB?oc=5)
 
 ---
 

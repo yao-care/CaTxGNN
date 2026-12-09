@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Piperacillin. 8 predicted indications."
 permalink: /news/piperacillin/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-09
 ---
 
 # Piperacillin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Piperacillin?">
-<strong>Piperacillin</strong> currently has <strong>2 news articles</strong>, with 8 predicted indications.
+<strong>Piperacillin</strong> currently has <strong>3 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ This page combines the AI-predicted indications for Piperacillin with the latest
 <p><a href="{{ '/drugs/piperacillin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [The inspiring teenager helping young arthritis patients through a tough winter](https://news.google.com/rss/articles/CBMiswFBVV95cUxNU1Q3WEp2Nl9HU2lvbFZvVE5tdUJGSVBwd1lLVlU3Y3otRDg0OWJmejdnU3FQMlVFM09KbzFaTVU5VGQ0SklucTVBdjZJYTkyX05oNDBkVHRkSW0yb3o2NUVKeER3SWZxLVhXSnpRdlZoQkhING1kNXNKT3FjVVktVGJQM24zT0ZtZlNnbnNqX0txM0huYXNDX0lHNHBlV3FjOXdITlUyeWRzeWZ6a3k4cUE2OA?oc=5)
+
+2026-12-08 <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [InYourArea](https://news.google.com/rss/articles/CBMiswFBVV95cUxNU1Q3WEp2Nl9HU2lvbFZvVE5tdUJGSVBwd1lLVlU3Y3otRDg0OWJmejdnU3FQMlVFM09KbzFaTVU5VGQ0SklucTVBdjZJYTkyX05oNDBkVHRkSW0yb3o2NUVKeER3SWZxLVhXSnpRdlZoQkhING1kNXNKT3FjVVktVGJQM24zT0ZtZlNnbnNqX0txM0huYXNDX0lHNHBlV3FjOXdITlUyeWRzeWZ6a3k4cUE2OA?oc=5)
+
+---
 
 ### [Protein Shields Cartilage From Arthritis Damage](https://news.google.com/rss/articles/CBMijAFBVV95cUxQVEVQYWxnaVpKNkZvbHFQc3ZNNkZTRHhOZnBiRlBHT1NBOTRjODFxUjFmeWhSLXA5MFJTdExWa29ZRS03XzNSWURfU0FxaktiRzNabVpyQ3FYSzU5NUNDZ3VjVG9zUnNQZTUyVXk1RDJ0M3Y4RWdBWENhU3NVZk03djk3M3VxQ0dkVWR2NQ?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Acetazolamide. 10 predicted indications."
 permalink: /news/acetazolamide/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Acetazolamide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Acetazolamide?">
-<strong>Acetazolamide</strong> currently has <strong>7 news articles</strong>, with 10 predicted indications.
+<strong>Acetazolamide</strong> currently has <strong>8 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Acetazolamide with the lates
 <p><a href="{{ '/drugs/acetazolamide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (7)
+## Related News (8)
 
 ### [Transthyretin Amyloid Cardiomyopathy (ATTR-CM) Market](https://news.google.com/rss/articles/CBMikAFBVV95cUxNc2RfRVkwZHd2T3VQV2ZUSDVwUWlVMEVSNkpFQnJPazhUVE1Na3FBWVQtS1IyMWhLNlhsbHo3anpZaERCYUxpWXFtVlhzY2Fqc254WXlTRUhUbEpRTXBIbXJrQUJSYVM3N2x6aWNWRnVIRW9CempNRDk4VVlySjhwemZ5Qk15anN4MnF3TURvbnM?oc=5)
 
@@ -81,6 +81,16 @@ Source: [Demócrata](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPRTFETm
 <span class="news-basis">Link: “hypertrophic cardiomyopathy” → predicted indication “hypertrophic cardiomyopathy” (L5); “cardiomyopathy” → predicted indication “cardiomyopathy” (L5)</span>
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMikgFBVV95cUxOamZGNE95WGpPRnZlZm13WVRteEFld1k3cTk1TFZ0V2Z0cVNUb2MwSFk2bUlxNFpKYmJhakpLM1JlYkE5Mko2OGRGMDYwZ2ZqSy1nY0FvRDF4T01KTTlHblkxQjFadF9DY2FhWGpUNHZRYkEwMkxpdjJQOHFyS0Nvam1acU5OVFV4QW5tMUZrY3lxdw?oc=5)
+
+---
+
+### [Sustained Wide-Complex Tachycardia as the Initial Presentation of Arrhythmogenic Right Ventricular Cardiomyopathy in an Adolescent: A Case Report](https://news.google.com/rss/articles/CBMikAJBVV95cUxPbVBSTktuVTEzcjhkeU5wT0hWNDBlU1hCMFJSOTU1RGhqb0QzSEU3bC1KNHYxWVB3S0NiSFRlVGJxTjdhZGVUNnJrVEpoTmxTSVhWcnFLcko1OE4taURWUmVXemcxcXI0MHJBc0tYMjRTWGlxUFN4VThncXFNQ0JmU0FBc096TllwMVRyUzJ1T3hoYzg5NHJYeXFkWV9jRV9WMnZ5OUtPdjRyZnk4NU9tdEZZMk1lUlpEOTZBeE9LMEJVWUd2bGlnUGdxV2Z5dEYtZWJTTEotcW5NX0JkNDl0UnNwbnVsbkNxOExyWWFQeE1kMlp4TTJ5OUV6ZmJfQkl2ay1ZRU1GVXZjSHdPd2t6OA?oc=5)
+
+2026-12-04 <span class="news-indication-tag">cardiomyopathy</span> <span class="news-indication-tag">arrhythmogenic right ventricular cardiomyopathy</span>
+
+<span class="news-basis">Link: “cardiomyopathy” → predicted indication “cardiomyopathy” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMikAJBVV95cUxPbVBSTktuVTEzcjhkeU5wT0hWNDBlU1hCMFJSOTU1RGhqb0QzSEU3bC1KNHYxWVB3S0NiSFRlVGJxTjdhZGVUNnJrVEpoTmxTSVhWcnFLcko1OE4taURWUmVXemcxcXI0MHJBc0tYMjRTWGlxUFN4VThncXFNQ0JmU0FBc096TllwMVRyUzJ1T3hoYzg5NHJYeXFkWV9jRV9WMnZ5OUtPdjRyZnk4NU9tdEZZMk1lUlpEOTZBeE9LMEJVWUd2bGlnUGdxV2Z5dEYtZWJTTEotcW5NX0JkNDl0UnNwbnVsbkNxOExyWWFQeE1kMlp4TTJ5OUV6ZmJfQkl2ay1ZRU1GVXZjSHdPd2t6OA?oc=5)
 
 ---
 

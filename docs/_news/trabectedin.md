@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Trabectedin. 1 predicted indications."
 permalink: /news/trabectedin/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Trabectedin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Trabectedin?">
-<strong>Trabectedin</strong> currently has <strong>1 news articles</strong>, with 1 predicted indications.
+<strong>Trabectedin</strong> currently has <strong>2 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Trabectedin with the latest 
 <p><a href="{{ '/drugs/trabectedin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
 
 ### [Canadian hospitals explore new approach to preventing ovarian cancer](https://news.google.com/rss/articles/CBMinwFBVV95cUxNV2NoVm5XcDJXMlZlS20xbzhXUDJibXAwa29rT191YUVTaExyTmxQTDdIUXZpZVNEcENIM2F4dW9GVWdmM3U0M3NzbnQ1SE9WRXNBNzR1aTVLNGROZUdwajEzVmNyUklQMnZ0UWpobXdwZnBxU0I5VUktLTEyd191T1ZtWDVqSGpkLVZhRnQ5dGQ2V24zWGRfX0U4cFdqaFU?oc=5)
 
@@ -42,6 +42,16 @@ This page combines the AI-predicted indications for Trabectedin with the latest 
 <span class="news-basis">Link: “ovarian cancer” → original (approved) indication</span>
 
 Source: [www.hospitalnews.com](https://news.google.com/rss/articles/CBMinwFBVV95cUxNV2NoVm5XcDJXMlZlS20xbzhXUDJibXAwa29rT191YUVTaExyTmxQTDdIUXZpZVNEcENIM2F4dW9GVWdmM3U0M3NzbnQ1SE9WRXNBNzR1aTVLNGROZUdwajEzVmNyUklQMnZ0UWpobXdwZnBxU0I5VUktLTEyd191T1ZtWDVqSGpkLVZhRnQ5dGQ2V24zWGRfX0U4cFdqaFU?oc=5)
+
+---
+
+### [Marlyne Barrett Dies At 48: Chicago Med Star Had Achieved Remission From Uterine And Ovarian Cancer Two Years Ago - Health and Me](https://news.google.com/rss/articles/CBMi_wFBVV95cUxOUUwyY000UkJ2eXBSNHhDV3hEVndxZE9VbDA5VUtjbjV5dHA5NnJwN2dlSXBxcmZiZ21hMC05MEpJb1IzRnFXbGlIMFpkN1kxdjFvbW5ia1Rhd2ZfYm9JY3duaUN4MkJGMVpRU2dKbVVlRUhXZUR3dmVvekZNRmliWkpqYnFoTXg4WENuZGc2RzJ5R2o2ZUNIbVk0cEx6WkZCYk1KWmFuMnUxdDRSTVhQelN1TndCT0k0UlZSZDB3VW8yRlcyVXpjc19kdFRneDgzUVc2TDFTWlh6RmNaMm1fNERqWFN1cWJSVjZ0ZWpEVng2SWJpTTZxSVN4S1NJMTA?oc=5)
+
+2026-12-06 <span class="news-indication-tag">ovarian cancer</span>
+
+<span class="news-basis">Link: “ovarian cancer” → original (approved) indication</span>
+
+Source: [Health and Me](https://news.google.com/rss/articles/CBMi_wFBVV95cUxOUUwyY000UkJ2eXBSNHhDV3hEVndxZE9VbDA5VUtjbjV5dHA5NnJwN2dlSXBxcmZiZ21hMC05MEpJb1IzRnFXbGlIMFpkN1kxdjFvbW5ia1Rhd2ZfYm9JY3duaUN4MkJGMVpRU2dKbVVlRUhXZUR3dmVvekZNRmliWkpqYnFoTXg4WENuZGc2RzJ5R2o2ZUNIbVk0cEx6WkZCYk1KWmFuMnUxdDRSTVhQelN1TndCT0k0UlZSZDB3VW8yRlcyVXpjc19kdFRneDgzUVc2TDFTWlh6RmNaMm1fNERqWFN1cWJSVjZ0ZWpEVng2SWJpTTZxSVN4S1NJMTA?oc=5)
 
 ---
 

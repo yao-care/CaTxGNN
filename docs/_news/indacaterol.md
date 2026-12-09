@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Indacaterol. 10 predicted indications."
 permalink: /news/indacaterol/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Indacaterol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Indacaterol?">
-<strong>Indacaterol</strong> currently has <strong>9 news articles</strong>, with 10 predicted indications.
+<strong>Indacaterol</strong> currently has <strong>8 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,14 +35,14 @@ This page combines the AI-predicted indications for Indacaterol with the latest 
 <li>hypertrichosis (disease)</li>
 <li>bronchial disease</li>
 <li class="indication-matched">myositis<span class="indication-tag">📰 myositis</span></li>
-<li class="indication-matched">anaphylaxis<span class="indication-tag">📰 anaphylaxis</span></li>
+<li>anaphylaxis</li>
 <li>Ambras type hypertrichosis universalis congenita</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/indacaterol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (9)
+## Related News (8)
 
 ### [Bouargoub health center: COPD screening caravan on December 11 - Nessma TV](https://news.google.com/rss/articles/CBMiqgFBVV95cUxObGRSbzFYRi01TDRJb0Nab2VRQnlEOWxjd2R4UllrQjBzRnNVZWxFYVBwVDl4bHlqdzN1OW9PU2NYZ05ZNUF0TFBHWHdCR3JoWkFWWkRWTklKdXhoTEJiaUNENEw2VkNsZEJhSUFDeUpXUzdOU0I4cXZmMEVDVGZoWUxYVHZ1SW1abThiamx5aDlRM1ljSkJOS1RLMkNFeHBNM0lEdV91YXdWd9IBrwFBVV95cUxOblVvNzFTYzlTajQxeVRZNTdoYlJoSHZIeFpJZDlIRE04VzdvbHNJMWFsWnd5bkhna0d1NC01RTRLOENtbFppWGRUMFhneWVlV3JEZ2x0ZGNRWXdTaU1rZ2RBcjVwb2RZODY5N1VPRnRGUnBvTmFWMXg2ekNaQkVESFZoMHJZREpKSDh5TzNTdTd2TlFBcEtRcmFXaEw2Um8yZ3hfb0F4Y2d0RmFVWVlJ?oc=5)
 
@@ -121,16 +121,6 @@ Source: [Medscape](https://news.google.com/rss/articles/CBMioAFBVV95cUxPN2V6V2Jw
 <span class="news-basis">Link: “werewolf syndrome” → predicted indication “Ambras type hypertrichosis universalis congenita” (L5)</span>
 
 Source: [The Mirror](https://news.google.com/rss/articles/CBMijgFBVV95cUxPelJrYjJJNUg4dXl2M0xySnVPYUlVZXJMcjhYVkZKZy00RklFYS1YNWdlVzNyc3hEemZtZXNNTXdNbEM2VjAydU1CYnRVaG1OdUZPeldmbUp0OXVwS0VSamZibTlSdVN6dEZveGhaeUxDMG9odkNqOTBsaFRFdDEzUWN3RlBmNkk2dzZxdE530gGTAUFVX3lxTE1GamZ0RnlhbXE4NTY4elp0aDRUSi1qWk1Ja2J1WWZpZmVGUmo3eEdDWllTWHRmWkxPYzdRaEpMY0RZS2tjRlZEa01hZGU2QjkyTWRubmdrVzRHSGpIM002X3ZZYzYweHNzTm4zZ1hHa2pOMm13MzNlbUg0dG1ydVZWNlRNSmY4SXA4R2xXLVNGbnlDQQ?oc=5)
-
----
-
-### [neffy ® Now Available Without a Prescription Across Canada for the Emergency Treatment of Allergic Reactions (Anaphylaxis) - PR Newswire Canada](https://news.google.com/rss/articles/CBMiiAJBVV95cUxPZDhfR1JhMS1vNGIyVTdOX251bHBJNkxBbUd0Q0VPc1BEWVk5Yk5nMXU2WElNS29LTkFfQU5nSXc0VnJKUURZYmxzWEZBZGlkOGt6QWY5Ukg4N2oxY0NuamNHeVJzTUhza0ViOWpjNGJEQXFXVVRIUXl5Q3ZSSmZqTjRmSHZXeWttbjBRWTI5cGFNWlJjS3VaSWk3TWhRVlhjRFkzNm12eldQSlZZb3NXZWp5TDc5cUlpem9JZ1lqenAzaTNEcVdWMGZMY1ZyZkNBUjlERmNDS1MyLU10d3BVZXVMTkZvTFJILU1nYVNRTzByc1hTYVZTQ3BUNVVMdW9fbVpMOUprTkU?oc=5)
-
-2026-11-09 <span class="news-indication-tag">anaphylaxis</span>
-
-<span class="news-basis">Link: “anaphylaxis” → predicted indication “anaphylaxis” (L5)</span>
-
-Source: [PR Newswire Canada](https://news.google.com/rss/articles/CBMiiAJBVV95cUxPZDhfR1JhMS1vNGIyVTdOX251bHBJNkxBbUd0Q0VPc1BEWVk5Yk5nMXU2WElNS29LTkFfQU5nSXc0VnJKUURZYmxzWEZBZGlkOGt6QWY5Ukg4N2oxY0NuamNHeVJzTUhza0ViOWpjNGJEQXFXVVRIUXl5Q3ZSSmZqTjRmSHZXeWttbjBRWTI5cGFNWlJjS3VaSWk3TWhRVlhjRFkzNm12eldQSlZZb3NXZWp5TDc5cUlpem9JZ1lqenAzaTNEcVdWMGZMY1ZyZkNBUjlERmNDS1MyLU10d3BVZXVMTkZvTFJILU1nYVNRTzByc1hTYVZTQ3BUNVVMdW9fbVpMOUprTkU?oc=5)
 
 ---
 
