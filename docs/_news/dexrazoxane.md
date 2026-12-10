@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dexrazoxane. 10 predicted indications."
 permalink: /news/dexrazoxane/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-10
 ---
 
 # Dexrazoxane News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="What news is there about Dexrazoxane?">
-<strong>Dexrazoxane</strong> currently has <strong>4 news articles</strong>, with 10 predicted indications.
+<strong>Dexrazoxane</strong> currently has <strong>6 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ This page combines the AI-predicted indications for Dexrazoxane with the latest 
 <p><a href="{{ '/drugs/dexrazoxane/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (6)
+
+### [The Interstitial Cystitis Drugs Market is projected to grow to $1.82 billion by 2030, expanding at a CAGR of 4.8% - The National Law Review](https://news.google.com/rss/articles/CBMitwFBVV95cUxPLXBGMkRqc1pQb0NTVm9pNmdQNGhhTDNSem1BMWo4c3hGaE1RWk9JQ2tiM2VIdEVjbEJjZmVSQWdnRWVMVlVPcHBVR3NaZEQxMHJRRWpUamozNFJ3Ulp6TTR6SDVWR0tOb0czYUNVX0FHSElnejZXbE1aQ2ZQRVRjaHVCU3hXSU1BQWREeEk5TEFfSWN5NmltNmd0eGZEMFd1TVdyTENaRDVOZGlsLWxSUjNfQ1RwME0?oc=5)
+
+2026-12-10 <span class="news-indication-tag">cystitis</span>
+
+<span class="news-basis">Link: “cystitis” → predicted indication “cystitis” (L5)</span>
+
+Source: [The National Law Review](https://news.google.com/rss/articles/CBMitwFBVV95cUxPLXBGMkRqc1pQb0NTVm9pNmdQNGhhTDNSem1BMWo4c3hGaE1RWk9JQ2tiM2VIdEVjbEJjZmVSQWdnRWVMVlVPcHBVR3NaZEQxMHJRRWpUamozNFJ3Ulp6TTR6SDVWR0tOb0czYUNVX0FHSElnejZXbE1aQ2ZQRVRjaHVCU3hXSU1BQWREeEk5TEFfSWN5NmltNmd0eGZEMFd1TVdyTENaRDVOZGlsLWxSUjNfQ1RwME0?oc=5)
+
+---
+
+### [Migratory Polyarthritis With Suspected Bilateral Pyelonephritis and Acute Kidney Injury in a Patient With Poorly Controlled Diabetes: A Diagnostic Challenge](https://news.google.com/rss/articles/CBMinwJBVV95cUxQRnk2dkpfS081aVB0Zm9UWmV4Q2hnbDk1OUNGU2FpR2hzcnRERzFVbmQ1bXdnZVJzUDItQ3VBSXR0bkxVX3NmbTQ4cXBjdm5WRUJlQ2dSb3JoV0VKYTRORWJoSG0tcWRCOC02NU5MWW56ZzllbHR2M0RXVE9BTkhmTUE2T0d1a3hXRFJWLWhSVnVTeHhmanNBS2NYQUo3N0h0S3o5eVkxUUo5MWNBWWdPMTlnRTJ5V01RcUYwelhZT3huMXFnOUhYcTVrQ1VXUFM3OVFVeURJZlZxNWl3dUJ4Tlp5ZDJKNEVLQWlMWG9YMUtPeThJZ2IwS3FRdXJHZXNsQVl4S0hKdFoxVEcwRTFuZDNMc3RibnlqQ1lORHpVSQ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">pyelonephritis</span>
+
+<span class="news-basis">Link: “pyelonephritis” → predicted indication “pyelonephritis” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMinwJBVV95cUxQRnk2dkpfS081aVB0Zm9UWmV4Q2hnbDk1OUNGU2FpR2hzcnRERzFVbmQ1bXdnZVJzUDItQ3VBSXR0bkxVX3NmbTQ4cXBjdm5WRUJlQ2dSb3JoV0VKYTRORWJoSG0tcWRCOC02NU5MWW56ZzllbHR2M0RXVE9BTkhmTUE2T0d1a3hXRFJWLWhSVnVTeHhmanNBS2NYQUo3N0h0S3o5eVkxUUo5MWNBWWdPMTlnRTJ5V01RcUYwelhZT3huMXFnOUhYcTVrQ1VXUFM3OVFVeURJZlZxNWl3dUJ4Tlp5ZDJKNEVLQWlMWG9YMUtPeThJZ2IwS3FRdXJHZXNsQVl4S0hKdFoxVEcwRTFuZDNMc3RibnlqQ1lORHpVSQ?oc=5)
+
+---
 
 ### [Meta-Analysis Finds Limited Support for Several Pyelonephritis Imaging Criteria](https://news.google.com/rss/articles/CBMipwFBVV95cUxNLUhYMTdaaS1EUkY2dXNzaTBSbGVrSmdVcGI5aTBhYV8xMlRrT1Z3LWFzN0ZBTUt5UUJqS2Jfbm54SGNMQk1vYVljU2xLeTRiOHoyUmtxMjB3RUVYVUVrYWFOMUphUklzQmpvWm55bUVwS2F3aV9oMmhOTHBVYkdjMTlpakxUT3NEREtyX0pGNTVvM0wzTzE4YVVjV3gzYTdMSmw1UUg0bw?oc=5)
 

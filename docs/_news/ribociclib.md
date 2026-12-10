@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Ribociclib?">
-<strong>Ribociclib</strong> currently has <strong>9 news articles</strong>, with 4 predicted indications.
+<strong>Ribociclib</strong> currently has <strong>10 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ This page combines the AI-predicted indications for Ribociclib with the latest h
 <p><a href="{{ '/drugs/ribociclib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (9)
+## Related News (10)
+
+### [ESMO 2026 Breast Cancer Highlights: Neoadjuvant T-DXd, Ribociclib Survival, and a New HER2-Low ADC - Oncology News Central](https://news.google.com/rss/articles/CBMivwFBVV95cUxOcGx5UG9Tb2pnWnpwX0JkNmRDTHBMdlY5Zk1sSkNGcVpJX0lBYUhUa00xRzd5em40dkJxeEw4OFFiS3JTdVhTZlZTU3hlSVd6VGFYYmd4QTh4OVQwSTdvczhHdUtDWWgzNnQ5bTNyWjRNWnBzSnFzU3dxLXBCaGVXcTloVlNYSklTZTUzTmlCRFdwUDJsNHhiRjNwbDAyNTRqZ1dBX2VNc1FMX0NkQW9hMXZZTEJsU2Qta25acEVlYw?oc=5)
+
+2026-12-09 <span class="news-drug-tag">Ribociclib</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “ribociclib” → the news mentions this drug</span>
+
+Source: [Oncology News Central](https://news.google.com/rss/articles/CBMivwFBVV95cUxOcGx5UG9Tb2pnWnpwX0JkNmRDTHBMdlY5Zk1sSkNGcVpJX0lBYUhUa00xRzd5em40dkJxeEw4OFFiS3JTdVhTZlZTU3hlSVd6VGFYYmd4QTh4OVQwSTdvczhHdUtDWWgzNnQ5bTNyWjRNWnBzSnFzU3dxLXBCaGVXcTloVlNYSklTZTUzTmlCRFdwUDJsNHhiRjNwbDAyNTRqZ1dBX2VNc1FMX0NkQW9hMXZZTEJsU2Qta25acEVlYw?oc=5)
+
+---
 
 ### [TuHURA Biosciences Initiates its Phase 1b Trial of TBS-2025, its VISTA- Inhibiting Antibody, for the Treatment of mutNPM1 relapsed/refractory (r/r) Acute Myeloid Leukemia (AML) - PR Newswire](https://news.google.com/rss/articles/CBMixwJBVV95cUxPNlh1ZTFwRUlzY0VnRlVXOVZpNW05RXJzbmlSZDNmblAwWnhkRHc3U3JZX0Q0eVR3NTFuTkY0YmVQc2pudl9VVm01Y2xubk9TUklob1JzMkRjX2VSb2pwOTJVamxpc1k4Q1BhS0tmQ2VnRjk5UVRnSU9jRjNjZjlKTUxHNElPYUc1RkNPLUo3YWZfZk15N2loQTVzN0N1dm9tT1lyYjR2a0xqNE5NUnZqODhhWGR0WmhmQ0JsQWhCZ2NOemd5NExrLVpoMUVFV1VjVVB0UlhRSUlDU2pGcXpzU0tBeHlSLTFtY3lZRUFUaFdWcGhKUVBCSFA2OGVwaU15c2xrWEtqZFFGS1dreU8zU1RZTElqVURBTlFqaUZNLUFyUmxzZTRad2VTUnNnOVZCdF9LUHQ2T2htY19pdTdVT05aelQ3NWM?oc=5)
 

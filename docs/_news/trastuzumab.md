@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Trastuzumab. 6 predicted indications."
 permalink: /news/trastuzumab/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-10
 ---
 
 # Trastuzumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Trastuzumab?">
-<strong>Trastuzumab</strong> currently has <strong>2 news articles</strong>, with 6 predicted indications.
+<strong>Trastuzumab</strong> currently has <strong>3 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ This page combines the AI-predicted indications for Trastuzumab with the latest 
 <p><a href="{{ '/drugs/trastuzumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [TUXEDO-4: Trastuzumab Deruxtecan Shows Intracranial Activity in HER2-Low Breast Cancer](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9jV2puLTc2S1MwTXg2aXZ2T1NNT2ZPS3FlTG1nYmZveTRIUDlvemJfSEpNLXRuV3pBU2c5ejZPNUZ6dWk5UmF5UUs2S3BCMHFrdFJ5a0hNQ1ludw?oc=5)
+
+2026-12-09 <span class="news-drug-tag">Trastuzumab</span> <span class="news-drug-tag">Trastuzumab Deruxtecan</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “trastuzumab” → the news mentions this drug</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9jV2puLTc2S1MwTXg2aXZ2T1NNT2ZPS3FlTG1nYmZveTRIUDlvemJfSEpNLXRuV3pBU2c5ejZPNUZ6dWk5UmF5UUs2S3BCMHFrdFJ5a0hNQ1ludw?oc=5)
+
+---
 
 ### [INSPIRE-LM Phase II: Intrathecal Trastuzumab–Pertuzumab After Radiotherapy Achieves 79% One-Year Survival in HER2+ Leptomeningeal Metastases](https://news.google.com/rss/articles/CBMiXEFVX3lxTFB2OEdJU1VNYmRlOEdUcXNGWFFfTENJMVJUblhZYUVJOUMzTVJZb1NCU3V0a3dxQ095Wms1ZF9Fbkx6MVZTTmRod1RlVDVVa2ZPLVd4cXNYVmZkeGFM?oc=5)
 

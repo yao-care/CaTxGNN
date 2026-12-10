@@ -20,12 +20,12 @@
     {
       "url": "/news/acarbose/",
       "title": "Acarbose News",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "diabetes (diabetes mellitus) News",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/acebutolol/": [
@@ -110,6 +110,13 @@
     {
       "url": "/news/adalimumab/",
       "title": "Adalimumab News",
+      "count": 1
+    }
+  ],
+  "/drugs/adenine/": [
+    {
+      "url": "/news/adenine/",
+      "title": "Adenine News",
       "count": 1
     }
   ],
@@ -462,7 +469,7 @@
     {
       "url": "/news/atorvastatin/",
       "title": "Atorvastatin News",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/hiv-infectious-disease/",
@@ -1273,6 +1280,18 @@
       "count": 1
     }
   ],
+  "/drugs/chlordiazepoxide/": [
+    {
+      "url": "/news/chlordiazepoxide/",
+      "title": "Chlordiazepoxide News",
+      "count": 6
+    },
+    {
+      "url": "/news/sleep-disorder-initiating-and-maintaining-sleep/",
+      "title": "insomnia (sleep disorder, initiating and maintaining sleep) News",
+      "count": 6
+    }
+  ],
   "/drugs/chlorpromazine/": [
     {
       "url": "/news/chlorpromazine/",
@@ -1859,6 +1878,11 @@
     {
       "url": "/news/darolutamide/",
       "title": "Darolutamide News",
+      "count": 2
+    },
+    {
+      "url": "/news/homozygous-familial-hypercholesterolemia/",
+      "title": "homozygous familial hypercholesterolemia News",
       "count": 1
     },
     {
@@ -1987,17 +2011,17 @@
     {
       "url": "/news/dexrazoxane/",
       "title": "Dexrazoxane News",
-      "count": 4
+      "count": 6
     },
     {
       "url": "/news/cystitis/",
       "title": "cystitis News",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/pyelonephritis/",
       "title": "pyelonephritis News",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/dextroamphetamine/": [
@@ -2038,12 +2062,17 @@
     {
       "url": "/news/diazepam/",
       "title": "Diazepam News",
-      "count": 11
+      "count": 17
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "ADHD (attention deficit-hyperactivity disorder) News",
       "count": 11
+    },
+    {
+      "url": "/news/sleep-disorder-initiating-and-maintaining-sleep/",
+      "title": "insomnia (sleep disorder, initiating and maintaining sleep) News",
+      "count": 6
     }
   ],
   "/drugs/diazoxide/": [
@@ -2246,7 +2275,7 @@
     {
       "url": "/news/dorzolamide/",
       "title": "Dorzolamide News",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/alopecia/",
@@ -2256,7 +2285,7 @@
     {
       "url": "/news/respiratory-failure/",
       "title": "respiratory failure News",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/doxycycline/": [
@@ -2571,6 +2600,18 @@
       "url": "/news/liposarcoma/",
       "title": "liposarcoma News",
       "count": 2
+    }
+  ],
+  "/drugs/evolocumab/": [
+    {
+      "url": "/news/evolocumab/",
+      "title": "Evolocumab News",
+      "count": 1
+    },
+    {
+      "url": "/news/homozygous-familial-hypercholesterolemia/",
+      "title": "homozygous familial hypercholesterolemia News",
+      "count": 1
     }
   ],
   "/drugs/famciclovir/": [
@@ -3319,12 +3360,12 @@
     {
       "url": "/news/indacaterol/",
       "title": "Indacaterol News",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/myositis/",
       "title": "myositis News",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/chronic-obstructive-pulmonary-disease/",
@@ -3709,12 +3750,12 @@
     {
       "url": "/news/lapatinib/",
       "title": "Lapatinib News",
-      "count": 21
+      "count": 31
     },
     {
       "url": "/news/breast-cancer/",
       "title": "breast cancer News",
-      "count": 21
+      "count": 31
     }
   ],
   "/drugs/laronidase/": [
@@ -3837,6 +3878,18 @@
     {
       "url": "/news/monoclonal-gammopathy/",
       "title": "monoclonal gammopathy News",
+      "count": 1
+    }
+  ],
+  "/drugs/levothyroxine/": [
+    {
+      "url": "/news/levothyroxine/",
+      "title": "Levothyroxine News",
+      "count": 1
+    },
+    {
+      "url": "/news/thyroid-disorder/",
+      "title": "hyperthyroidism (thyroid disorder) News",
       "count": 1
     }
   ],
@@ -4510,6 +4563,18 @@
       "count": 3
     }
   ],
+  "/drugs/nimodipine/": [
+    {
+      "url": "/news/nimodipine/",
+      "title": "Nimodipine News",
+      "count": 1
+    },
+    {
+      "url": "/news/homozygous-familial-hypercholesterolemia/",
+      "title": "homozygous familial hypercholesterolemia News",
+      "count": 1
+    }
+  ],
   "/drugs/nintedanib/": [
     {
       "url": "/news/nintedanib/",
@@ -4725,6 +4790,13 @@
       "url": "/news/dermatitis/",
       "title": "dermatitis News",
       "count": 2
+    }
+  ],
+  "/drugs/omeprazole/": [
+    {
+      "url": "/news/omeprazole/",
+      "title": "Omeprazole News",
+      "count": 1
     }
   ],
   "/drugs/orlistat/": [
@@ -5040,12 +5112,12 @@
     {
       "url": "/news/pioglitazone/",
       "title": "Pioglitazone News",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "diabetes (diabetes mellitus) News",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/piperacillin/": [
@@ -5180,7 +5252,7 @@
     {
       "url": "/news/prasugrel/",
       "title": "Prasugrel News",
-      "count": 17
+      "count": 18
     },
     {
       "url": "/news/leprosy/",
@@ -5196,6 +5268,11 @@
       "url": "/news/rheumatoid-arthritis/",
       "title": "arthritis (rheumatoid arthritis) News",
       "count": 3
+    },
+    {
+      "url": "/news/homozygous-familial-hypercholesterolemia/",
+      "title": "homozygous familial hypercholesterolemia News",
+      "count": 1
     }
   ],
   "/drugs/pravastatin/": [
@@ -5341,10 +5418,27 @@
       "count": 5
     }
   ],
+  "/drugs/propylthiouracil/": [
+    {
+      "url": "/news/propylthiouracil/",
+      "title": "Propylthiouracil News",
+      "count": 1
+    },
+    {
+      "url": "/news/thyroid-disorder/",
+      "title": "hyperthyroidism (thyroid disorder) News",
+      "count": 1
+    }
+  ],
   "/drugs/prucalopride/": [
     {
       "url": "/news/prucalopride/",
       "title": "Prucalopride News",
+      "count": 2
+    },
+    {
+      "url": "/news/homozygous-familial-hypercholesterolemia/",
+      "title": "homozygous familial hypercholesterolemia News",
       "count": 1
     },
     {
@@ -5507,6 +5601,11 @@
     {
       "url": "/news/remdesivir/",
       "title": "Remdesivir News",
+      "count": 2
+    },
+    {
+      "url": "/news/homozygous-familial-hypercholesterolemia/",
+      "title": "homozygous familial hypercholesterolemia News",
       "count": 1
     },
     {
@@ -5531,7 +5630,7 @@
     {
       "url": "/news/ribociclib/",
       "title": "Ribociclib News",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/myeloid-leukemia/",
@@ -5548,12 +5647,17 @@
     {
       "url": "/news/rifabutin/",
       "title": "Rifabutin News",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/leprosy/",
       "title": "leprosy News",
       "count": 8
+    },
+    {
+      "url": "/news/endocarditis/",
+      "title": "endocarditis News",
+      "count": 1
     },
     {
       "url": "/news/pneumocystosis/",
@@ -5936,6 +6040,18 @@
       "count": 1
     }
   ],
+  "/drugs/sincalide/": [
+    {
+      "url": "/news/sincalide/",
+      "title": "Sincalide News",
+      "count": 1
+    },
+    {
+      "url": "/news/homozygous-familial-hypercholesterolemia/",
+      "title": "homozygous familial hypercholesterolemia News",
+      "count": 1
+    }
+  ],
   "/drugs/siponimod/": [
     {
       "url": "/news/siponimod/",
@@ -6102,12 +6218,12 @@
     {
       "url": "/news/tamoxifen/",
       "title": "Tamoxifen News",
-      "count": 21
+      "count": 31
     },
     {
       "url": "/news/breast-cancer/",
       "title": "breast cancer News",
-      "count": 21
+      "count": 31
     }
   ],
   "/drugs/tamsulosin/": [
@@ -6414,7 +6530,7 @@
     {
       "url": "/news/trastuzumab/",
       "title": "Trastuzumab News",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/human-herpesvirus-8-related-tumor/",
@@ -6772,12 +6888,12 @@
     {
       "url": "/news/zanamivir/",
       "title": "Zanamivir News",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/pyelonephritis/",
       "title": "pyelonephritis News",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/zanubrutinib/": [

@@ -3,9 +3,9 @@ layout: default
 title: "cystitis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about cystitis. 3 articles, 1 related drugs."
+description: "Health news about cystitis. 4 articles, 1 related drugs."
 permalink: /news/cystitis/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-10
 ---
 
 # cystitis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about cystitis?">
-<strong>cystitis</strong> currently has <strong>3 news articles</strong> and 1 related drugs.
+<strong>cystitis</strong> currently has <strong>4 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “cystitis” and lists 
 </ul>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [The Interstitial Cystitis Drugs Market is projected to grow to $1.82 billion by 2030, expanding at a CAGR of 4.8% - The National Law Review](https://news.google.com/rss/articles/CBMitwFBVV95cUxPLXBGMkRqc1pQb0NTVm9pNmdQNGhhTDNSem1BMWo4c3hGaE1RWk9JQ2tiM2VIdEVjbEJjZmVSQWdnRWVMVlVPcHBVR3NaZEQxMHJRRWpUamozNFJ3Ulp6TTR6SDVWR0tOb0czYUNVX0FHSElnejZXbE1aQ2ZQRVRjaHVCU3hXSU1BQWREeEk5TEFfSWN5NmltNmd0eGZEMFd1TVdyTENaRDVOZGlsLWxSUjNfQ1RwME0?oc=5)
+
+2026-12-10
+
+Source: [The National Law Review](https://news.google.com/rss/articles/CBMitwFBVV95cUxPLXBGMkRqc1pQb0NTVm9pNmdQNGhhTDNSem1BMWo4c3hGaE1RWk9JQ2tiM2VIdEVjbEJjZmVSQWdnRWVMVlVPcHBVR3NaZEQxMHJRRWpUamozNFJ3Ulp6TTR6SDVWR0tOb0czYUNVX0FHSElnejZXbE1aQ2ZQRVRjaHVCU3hXSU1BQWREeEk5TEFfSWN5NmltNmd0eGZEMFd1TVdyTENaRDVOZGlsLWxSUjNfQ1RwME0?oc=5)
+
+---
 
 ### [NHS Inpatient Cost-Savings After RADA 16 Application for Radiation Cystitis](https://news.google.com/rss/articles/CBMitAFBVV95cUxQUnl4LWxjZG9sUEdPR0pBUFdPV3o5OTgzTm80aUJvQTlLRTlkRC1jOGlLTUJOUmdUVHJNWEtBaFpyMWQ3eVBiVWVsZmRvRjYwSmNGZTdNTlZVX25YR0lqcWw4WUlSWDNQb2xJRGdqd2FqR0JRajNWeEFER3pmVVVNLWtyMDVVdmRDZ2M4Q0NRVXREdGJuLTlUa2ZDOHBwOUJVTXBxM201bU03dm9rakZHeEZfZWM?oc=5)
 

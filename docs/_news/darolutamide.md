@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Darolutamide. 3 predicted indications."
 permalink: /news/darolutamide/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-10
 ---
 
 # Darolutamide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Darolutamide?">
-<strong>Darolutamide</strong> currently has <strong>1 news articles</strong>, with 3 predicted indications.
+<strong>Darolutamide</strong> currently has <strong>2 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -27,7 +27,7 @@ This page combines the AI-predicted indications for Darolutamide with the latest
 <ul>
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (3)</strong>:<ul>
-<li>homozygous familial hypercholesterolemia</li>
+<li class="indication-matched">homozygous familial hypercholesterolemia<span class="indication-tag">📰 homozygous familial hypercholesterolemia</span></li>
 <li>multiple endocrine neoplasia</li>
 <li>HIV infectious disease</li>
 </ul></li>
@@ -35,7 +35,17 @@ This page combines the AI-predicted indications for Darolutamide with the latest
 <p><a href="{{ '/drugs/darolutamide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Homozygous Familial Hypercholesterolemia Market Size,](https://news.google.com/rss/articles/CBMikgFBVV95cUxOLXY3QzY3NHhtSURLaVpqckhKZUp0UDFqVFRmQ3o3MFBWdzg0SUdKZHJWZnR3ZUxxckRVRkRJZVJINERLSk9FMHhyRG16b3gtRHdSbVNha3I5aHFWRzd3Vy1VOTRGMjJhWXBMNkZ0Y0xzUndiLVoxYUh2VWQtUzBGSUI2bXlUUWJRTjVYR1M2RjRydw?oc=5)
+
+2026-12-09 <span class="news-indication-tag">homozygous familial hypercholesterolemia</span>
+
+<span class="news-basis">Link: “homozygous familial hypercholesterolemia” → predicted indication “homozygous familial hypercholesterolemia” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMikgFBVV95cUxOLXY3QzY3NHhtSURLaVpqckhKZUp0UDFqVFRmQ3o3MFBWdzg0SUdKZHJWZnR3ZUxxckRVRkRJZVJINERLSk9FMHhyRG16b3gtRHdSbVNha3I5aHFWRzd3Vy1VOTRGMjJhWXBMNkZ0Y0xzUndiLVoxYUh2VWQtUzBGSUI2bXlUUWJRTjVYR1M2RjRydw?oc=5)
+
+---
 
 ### [﻿World AIDS Day: AHF raises concerns over rising HIV infection - Head Topics](https://news.google.com/rss/articles/CBMilAFBVV95cUxQY2p4VmEyUDFsYzcwM0EwMEkwc3Y4MDJ1OG42RnZrazRIVmhSdXMyMmVUbWRBWExkYVQzbEZkU1RJVmhYZDZfaFdsRkYyUWxrckVsRnlyNGtDYmhzeHNUU1RaYkdBamhkazB3cTE4SXdKLUtBZngxU2l2dDhwc0hJMWR4Mm40OWE3WGlXYWM1MXdjRkY3?oc=5)
 

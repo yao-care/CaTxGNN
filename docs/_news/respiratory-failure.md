@@ -3,9 +3,9 @@ layout: default
 title: "respiratory failure News"
 parent: Health News
 nav_exclude: true
-description: "Health news about respiratory failure. 2 articles, 1 related drugs."
+description: "Health news about respiratory failure. 3 articles, 1 related drugs."
 permalink: /news/respiratory-failure/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-10
 ---
 
 # respiratory failure News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about respiratory failure?">
-<strong>respiratory failure</strong> currently has <strong>2 news articles</strong> and 1 related drugs.
+<strong>respiratory failure</strong> currently has <strong>3 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “respiratory failure”
 </ul>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [Looking Beyond the Lungs: A Case Report of Bedside Echocardiography in an 18-Year-Old Athlete With Hypoxemic Respiratory Failure and Acute Severe Mitral Regurgitation](https://news.google.com/rss/articles/CBMirAJBVV95cUxNek1pYjVxNFlxd0s5dGdxTEgyM0xPVkZIS1FUU0I3UWVqWTlfNVdqa1Y5bmxtTDJQOVNrX21VdWJFZE91RERtdEFNY201enhYaGpqc05MYWdSQTRHRE1aZklJNmZ0Sm5rWlh4bVBmUWVpWDBtdldSSVRmZ21NOVJ3d3FmcnB1Y3c2RS1QNDJsOHZRbDNEOFUtcVNDa0JORTdiSDQxMUc0b2t0SGtxaUYyZUVRQkwzMXktb0FIUXdvWVpORVRxblIyZFhCUVpneWpWMl9WVDNQSFJqTjVKMnJNdEdLdzlKVmxUb19Hc01aSHMxZWVvakdEMkx0T2ppUFZlTXNQRE9QUXBqS3JJS0QzS2IxeVRYV3J2ckxnb3MxU09sRVRFcnpheTlhQ2I?oc=5)
+
+2026-12-10
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMirAJBVV95cUxNek1pYjVxNFlxd0s5dGdxTEgyM0xPVkZIS1FUU0I3UWVqWTlfNVdqa1Y5bmxtTDJQOVNrX21VdWJFZE91RERtdEFNY201enhYaGpqc05MYWdSQTRHRE1aZklJNmZ0Sm5rWlh4bVBmUWVpWDBtdldSSVRmZ21NOVJ3d3FmcnB1Y3c2RS1QNDJsOHZRbDNEOFUtcVNDa0JORTdiSDQxMUc0b2t0SGtxaUYyZUVRQkwzMXktb0FIUXdvWVpORVRxblIyZFhCUVpneWpWMl9WVDNQSFJqTjVKMnJNdEdLdzlKVmxUb19Hc01aSHMxZWVvakdEMkx0T2ppUFZlTXNQRE9QUXBqS3JJS0QzS2IxeVRYV3J2ckxnb3MxU09sRVRFcnpheTlhQ2I?oc=5)
+
+---
 
 ### [Woman undergoes intensive treatment after developing respiratory failure - The Hindu](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOR2E5NjV2ekVscDlIOTdYNnZtSXZmUTlTa0R4OWxzRVdoLWlJMzlhbUQ2Z3d0UG5MSWVqN0VpYzJKUXJCMFRHQlhIM0NUekx2TmwtNTRSWkpxY1V2b0VRMWxrTVB1NGJ1cW14STdVRXZURk1jMnFvSWpuNm5SVFFHWkNBTHh6c2hlaDB4NDZkWGlJOGZPVURMUXJ2VDRuaEtRMnJsZmlRdEEzUXBucFM4bkRZY3VNXzEzZlM4Qkxzb3NjeHdoeVpyd19zM3BiaGRqNmY1UEFDR2Rjd9IB2gFBVV95cUxOR2E5NjV2ekVscDlIOTdYNnZtSXZmUTlTa0R4OWxzRVdoLWlJMzlhbUQ2Z3d0UG5MSWVqN0VpYzJKUXJCMFRHQlhIM0NUekx2TmwtNTRSWkpxY1V2b0VRMWxrTVB1NGJ1cW14STdVRXZURk1jMnFvSWpuNm5SVFFHWkNBTHh6c2hlaDB4NDZkWGlJOGZPVURMUXJ2VDRuaEtRMnJsZmlRdEEzUXBucFM4bkRZY3VNXzEzZlM4Qkxzb3NjeHdoeVpyd19zM3BiaGRqNmY1UEFDR2Rjdw?oc=5)
 
