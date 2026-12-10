@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Raltitrexed. 10 predicted indications."
 permalink: /news/raltitrexed/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-10
 ---
 
 # Raltitrexed News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Raltitrexed?">
-<strong>Raltitrexed</strong> currently has <strong>2 news articles</strong>, with 10 predicted indications.
+<strong>Raltitrexed</strong> currently has <strong>4 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -28,7 +28,7 @@ This page combines the AI-predicted indications for Raltitrexed with the latest 
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (10)</strong>:<ul>
 <li>sclerosing cholangitis</li>
-<li>myelodysplastic syndrome</li>
+<li class="indication-matched">myelodysplastic syndrome<span class="indication-tag">📰 myelodysplastic syndrome</span></li>
 <li>sickle cell-hemoglobin E disease syndrome</li>
 <li>sickle cell-hemoglobin c disease syndrome</li>
 <li>sickle cell-hemoglobin d disease syndrome</li>
@@ -42,7 +42,27 @@ This page combines the AI-predicted indications for Raltitrexed with the latest 
 <p><a href="{{ '/drugs/raltitrexed/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (4)
+
+### [Myelodysplastic Syndrome Market: Bristol Myers Squibb](https://news.google.com/rss/articles/CBMikgFBVV95cUxNY3RZOXR3dzJENkRtY0VBNVF2RkdrTjFaaDFnUXBDT1VsZ2ppcUpSanlOSFpGQkVob0FnU19HdURubVRSZkxmUUY3SFpudzN3OVlZM1c2SFhfcngtWERkcWVVZk52bnJqMk9xcDk2TDNucl9YV290MldTMVlqc2FqSHVPSlZ6OExKYThWWlNTMTFKQQ?oc=5)
+
+2026-12-09 <span class="news-indication-tag">myelodysplastic syndrome</span>
+
+<span class="news-basis">Link: “myelodysplastic syndrome” → predicted indication “myelodysplastic syndrome” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMikgFBVV95cUxNY3RZOXR3dzJENkRtY0VBNVF2RkdrTjFaaDFnUXBDT1VsZ2ppcUpSanlOSFpGQkVob0FnU19HdURubVRSZkxmUUY3SFpudzN3OVlZM1c2SFhfcngtWERkcWVVZk52bnJqMk9xcDk2TDNucl9YV290MldTMVlqc2FqSHVPSlZ6OExKYThWWlNTMTFKQQ?oc=5)
+
+---
+
+### [Myelodysplastic Syndrome: Marty's Story - BMT InfoNet](https://news.google.com/rss/articles/CBMieEFVX3lxTE1TNVA5dTNSSlVYTmNESUZhVnJiYjloUFMtbWFWMnMtS0NqLTBXbnp5WmFnS2dINlVseHZ2dHpXb3UwV05fckxWTGJOUFdZTElOOE5aQ1RXbVZSY3o4WmpDem1uUTdHNHpvUWVleUxvN1VsVV85eFZZUA?oc=5)
+
+2026-12-08 <span class="news-indication-tag">myelodysplastic syndrome</span>
+
+<span class="news-basis">Link: “myelodysplastic syndrome” → predicted indication “myelodysplastic syndrome” (L5)</span>
+
+Source: [BMT InfoNet](https://news.google.com/rss/articles/CBMieEFVX3lxTE1TNVA5dTNSSlVYTmNESUZhVnJiYjloUFMtbWFWMnMtS0NqLTBXbnp5WmFnS2dINlVseHZ2dHpXb3UwV05fckxWTGJOUFdZTElOOE5aQ1RXbVZSY3o4WmpDem1uUTdHNHpvUWVleUxvN1VsVV85eFZZUA?oc=5)
+
+---
 
 ### [Chemotherapy Statistics](https://news.google.com/rss/articles/CBMicEFVX3lxTFBRdzJ0ckV2LVdnWVFGY19NODN3MFRtYm0wTEJ4cUFhenRQZ2l3c1Q2QXRzdFNtSUNPVUxnVXFuLTFIa3ZTdV9tYWpwa2RwSG5Gb1NIRERjWmN3MFlvSmVTMXprV2Y0MEFtSTQteURqSE8?oc=5)
 

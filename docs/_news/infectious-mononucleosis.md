@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "kissing disease (infectious mononucleosis) News"
+title: "mononucleosis (infectious mononucleosis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about kissing disease (infectious mononucleosis). 1 articles, 1 related drugs."
+description: "Health news about mononucleosis (infectious mononucleosis). 3 articles, 1 related drugs."
 permalink: /news/infectious-mononucleosis/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-10
 ---
 
-# kissing disease (infectious mononucleosis) News
+# mononucleosis (infectious mononucleosis) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about kissing disease (infectious mononucleosis)?">
-<strong>kissing disease (infectious mononucleosis)</strong> currently has <strong>1 news articles</strong> and 1 related drugs.
+<p class="key-answer" data-question="What news is there about mononucleosis (infectious mononucleosis)?">
+<strong>mononucleosis (infectious mononucleosis)</strong> currently has <strong>3 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “kissing disease” and lists the drugs in the CaTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “mononucleosis” and lists the drugs in the CaTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,23 @@ This page brings together the latest health news about “kissing disease” and
 </ul>
 </div>
 
-## Related News (1)
+## Related News (3)
+
+### [Identifying Multiple Sclerosis Risk Factors Following Infectious Mononucleosis - Neurology Advisor](https://news.google.com/rss/articles/CBMikAFBVV95cUxPRDB6VkZLcUE5SFExcFVMb0dQai1vbFNZRWhvUDFvdVBROE9YSkFOZzZXVVBwUmVUVFFackNDTGc5TkNULS03cWFFMEpHakZMZTFPb1VEMnpCRU9sZzdHSkVGZ0N3V1lqVFFEejdxeEZ6VzM5eE4xLWtrMURZQjc0MnpkWkZJUE1ucDhnT1A1QWo?oc=5)
+
+2026-12-09
+
+Source: [Neurology Advisor](https://news.google.com/rss/articles/CBMikAFBVV95cUxPRDB6VkZLcUE5SFExcFVMb0dQai1vbFNZRWhvUDFvdVBROE9YSkFOZzZXVVBwUmVUVFFackNDTGc5TkNULS03cWFFMEpHakZMZTFPb1VEMnpCRU9sZzdHSkVGZ0N3V1lqVFFEejdxeEZ6VzM5eE4xLWtrMURZQjc0MnpkWkZJUE1ucDhnT1A1QWo?oc=5)
+
+---
+
+### [Sara Dagenais Reports Her Son's Recovery From Mononucleosis](https://news.google.com/rss/articles/CBMicEFVX3lxTE9zUTNYa3F3b29Cem1jRkQydldGTmdZaDRKclpaVWRWWGJTMmRGNU1xQmZ1VUp0SGRCUXZkUkw5R002RTRieFFLTHY1R2ZqcTR5NEtvY1U2YzhHQmd2eWFyZFprLW96ZS1QTlVBdkY4XzA?oc=5)
+
+2026-12-03
+
+Source: [cwibc.co.id](https://news.google.com/rss/articles/CBMicEFVX3lxTE9zUTNYa3F3b29Cem1jRkQydldGTmdZaDRKclpaVWRWWGJTMmRGNU1xQmZ1VUp0SGRCUXZkUkw5R002RTRieFFLTHY1R2ZqcTR5NEtvY1U2YzhHQmd2eWFyZFprLW96ZS1QTlVBdkY4XzA?oc=5)
+
+---
 
 ### [‘Kissing disease’ virus among cancer-linked infections in Cyprus](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWGlZTkF5SVhUSnYycG9yRV96QkdGYWN3V2V4SVkxNlQ1Vm5YR29XNlBzUXl5NGNFd19iRE1vUG0yXzVWcGNEZDY1Ukl0OWpJTGV3MXZCem5RTnBqYlFud2xfOFNCNUFPWFlSTUY2MVk1LTZzb09sWkNqTWU5cnFteWJnZHhJbEtG?oc=5)
 

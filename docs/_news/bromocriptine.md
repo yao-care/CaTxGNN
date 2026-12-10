@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Bromocriptine. 10 predicted indications."
 permalink: /news/bromocriptine/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-10
 ---
 
 # Bromocriptine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="What news is there about Bromocriptine?">
-<strong>Bromocriptine</strong> currently has <strong>12 news articles</strong>, with 10 predicted indications.
+<strong>Bromocriptine</strong> currently has <strong>16 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ This page combines the AI-predicted indications for Bromocriptine with the lates
 <p><a href="{{ '/drugs/bromocriptine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (12)
+## Related News (16)
+
+### [Lightheadedness May Affect Real-World Walking Activity in People With Parkinson's - Cleveland Clinic](https://news.google.com/rss/articles/CBMivAFBVV95cUxOMFZqTkhIWE5WWHBBSGFMbjNMYlBaMF93ZTFyc09nU1VjZlFZdUVzcjg5M2xfdmM2eEo0X3BtWE4zb3B2QzAwSWpQRXlqWkI1V09QOF9YY3NMN2tBaFdjTkVGSUtRMFd2VDl2U0h4VldWb2VDeGt3eU9lRGp1Q0ZTN2ItU0FuZ0RvNnBvemtPT2g4YmhQakgxQ1gwazRTejdUV2JoYktwODVOV3B1QXRHQnlXSm51TWp0bVZjRA?oc=5)
+
+2026-12-09 <span class="news-indication-tag">Parkinson's</span>
+
+<span class="news-basis">Link: “Parkinson's” → original (approved) indication</span>
+
+Source: [Cleveland Clinic](https://news.google.com/rss/articles/CBMivAFBVV95cUxOMFZqTkhIWE5WWHBBSGFMbjNMYlBaMF93ZTFyc09nU1VjZlFZdUVzcjg5M2xfdmM2eEo0X3BtWE4zb3B2QzAwSWpQRXlqWkI1V09QOF9YY3NMN2tBaFdjTkVGSUtRMFd2VDl2U0h4VldWb2VDeGt3eU9lRGp1Q0ZTN2ItU0FuZ0RvNnBvemtPT2g4YmhQakgxQ1gwazRTejdUV2JoYktwODVOV3B1QXRHQnlXSm51TWp0bVZjRA?oc=5)
+
+---
+
+### [Routine Clinical Measures Predict Fall Risk in Parkinson Disease - Neurology Advisor](https://news.google.com/rss/articles/CBMiogFBVV95cUxNaEw2VHFYVUI4SzlCQjBqYkQ0cGY3TWlXY0toMFlhZ3VXQWlrTzNRRTZzcXIzVGFDbFNSWndCaExPcE82QklQNzQ2UklTMUJza1RvdmcwOFZvMWhYMUdROTVYLWVJeXIxY1J0UFJ6eDN6X3BkRDlFVjF6TlhnX0pnNFBlNng2TmR4Z0dBWjdRNkpLQUhTeUJyNFJBWkx1LTRPSVE?oc=5)
+
+2026-12-08 <span class="news-indication-tag">parkinson disease</span>
+
+<span class="news-basis">Link: “parkinson disease” → original (approved) indication</span>
+
+Source: [Neurology Advisor](https://news.google.com/rss/articles/CBMiogFBVV95cUxNaEw2VHFYVUI4SzlCQjBqYkQ0cGY3TWlXY0toMFlhZ3VXQWlrTzNRRTZzcXIzVGFDbFNSWndCaExPcE82QklQNzQ2UklTMUJza1RvdmcwOFZvMWhYMUdROTVYLWVJeXIxY1J0UFJ6eDN6X3BkRDlFVjF6TlhnX0pnNFBlNng2TmR4Z0dBWjdRNkpLQUhTeUJyNFJBWkx1LTRPSVE?oc=5)
+
+---
 
 ### ['I was scared to go toilet' - Student, 32, reveals ketamine addiction horror that 'destroyed' bladder & caused psychosis - The Irish Sun](https://news.google.com/rss/articles/CBMijgFBVV95cUxQVFVJeTc4Q3N5SFVqRm1UbU44Zl9qM0FCMldpUkJwM0V0cW45bWtjbWQtQkxIR3ZlR01GZFE3c1BYa09PcFA3cXhkS0hqMnR5V2k3VTBqektBbXM5X2U0bk81MFJzYXdjcGIxWFd2WnZGbzdCNHFnZWg2VzhCWFAxMjBSNmlsQnFESWpHMk9R?oc=5)
 
@@ -144,6 +164,16 @@ Source: [South China Morning Post](https://news.google.com/rss/articles/CBMi0gFB
 
 ---
 
+### [Alterity Therapeutics (ASX:ATH): Parkinson's Drug Developer Edges Closer to Late-Stage Trials - Kalkine Media](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQzROUHZKR2oxQ2hVU0t2SzYxRlRFS1lnb09iTnJUN3h6djBCelFRem9EeUtQbUhjMnpmT18yN1VNWDVLNk5XaTJiT01NeWloMmFkajZpRFJjYXgwcWJTVlgyUUVhWk15WGt1ZDBUT29jSVZKUTJSekFuX2hfeTBsdDJQN2RZT2tDV3BKb1NvNnNqaTdRUnFMN3pIWWdDeUZTN21YQUc0Q2lYRUFfS0pWdFBnNVhkYTVpLWIySl9tYlk2V01XZUVfMQ?oc=5)
+
+2026-12-04 <span class="news-indication-tag">Parkinson's</span>
+
+<span class="news-basis">Link: “Parkinson's” → original (approved) indication</span>
+
+Source: [Kalkine Media](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQzROUHZKR2oxQ2hVU0t2SzYxRlRFS1lnb09iTnJUN3h6djBCelFRem9EeUtQbUhjMnpmT18yN1VNWDVLNk5XaTJiT01NeWloMmFkajZpRFJjYXgwcWJTVlgyUUVhWk15WGt1ZDBUT29jSVZKUTJSekFuX2hfeTBsdDJQN2RZT2tDV3BKb1NvNnNqaTdRUnFMN3pIWWdDeUZTN21YQUc0Q2lYRUFfS0pWdFBnNVhkYTVpLWIySl9tYlk2V01XZUVfMQ?oc=5)
+
+---
+
 ### [Narcolepsy Mimicked Psychosis in Lisbon Patient Until Sleep Tests Exposed It, Case Report Says - Tech Times](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPbERodTZnNE9EMWhleDJqWWNneU16bUFVR1NUaWo3VV9VRDdSNnNaRE12NDVEV1pQZG1ILW9MYXVZb2g5NjdfUUZPQUh2TTI4Y2tJTkJ3WGRJdFRjM210N2tCUENMc0dBM1F1aGtYaHFqbDNOOWZaUWw2QTQ2bzhTNEdqZG5scUZ5b1RTcTQ2NG4wT3NlbU5nNUdXUUZjX0lLamotVjRlRlF0OFFqNlRBY3hCQnF6NUZ0blY2MmZZdDVpWFc3amZnQmJYaHFvNXVmdnlXbzRlSjVybzRZS3c?oc=5)
 
 2026-12-03 <span class="news-indication-tag">psychosis</span>
@@ -151,6 +181,16 @@ Source: [South China Morning Post](https://news.google.com/rss/articles/CBMi0gFB
 <span class="news-basis">Link: “psychosis” → predicted indication “schizophrenia” (L5)</span>
 
 Source: [Tech Times](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPbERodTZnNE9EMWhleDJqWWNneU16bUFVR1NUaWo3VV9VRDdSNnNaRE12NDVEV1pQZG1ILW9MYXVZb2g5NjdfUUZPQUh2TTI4Y2tJTkJ3WGRJdFRjM210N2tCUENMc0dBM1F1aGtYaHFqbDNOOWZaUWw2QTQ2bzhTNEdqZG5scUZ5b1RTcTQ2NG4wT3NlbU5nNUdXUUZjX0lLamotVjRlRlF0OFFqNlRBY3hCQnF6NUZ0blY2MmZZdDVpWFc3amZnQmJYaHFvNXVmdnlXbzRlSjVybzRZS3c?oc=5)
+
+---
+
+### [More Timely Access to VYALEV® for Eligible Quebecers Living with Advanced Parkinson's Disease - Investing News Network](https://news.google.com/rss/articles/CBMivgFBVV95cUxPblFxSWhWN01zdjVtUkJEY2dOY2JiNUtETGtESTIwMXdsM044ZkZjVTk1MXFnQlJNWlhNeGpHeTVHNEh4ZERtZFBwN3BSbHNRRVdfTUVUVXZudUxGd01WUUZPY3dnZVFZeTVhRjlFQTNuSmw2VHlTSEdOSmZRSkVPX2lpalZtLTRMendtd2JUQzNFWEZqQzBkTUdFU04yTGxpcE1XaDFZbnJLQXQtUy1NSW5JNXFnTi16ODVreDFB?oc=5)
+
+2026-12-03 <span class="news-indication-tag">Parkinson's</span>
+
+<span class="news-basis">Link: “Parkinson's” → original (approved) indication</span>
+
+Source: [Investing News Network](https://news.google.com/rss/articles/CBMivgFBVV95cUxPblFxSWhWN01zdjVtUkJEY2dOY2JiNUtETGtESTIwMXdsM044ZkZjVTk1MXFnQlJNWlhNeGpHeTVHNEh4ZERtZFBwN3BSbHNRRVdfTUVUVXZudUxGd01WUUZPY3dnZVFZeTVhRjlFQTNuSmw2VHlTSEdOSmZRSkVPX2lpalZtLTRMendtd2JUQzNFWEZqQzBkTUdFU04yTGxpcE1XaDFZbnJLQXQtUy1NSW5JNXFnTi16ODVreDFB?oc=5)
 
 ---
 

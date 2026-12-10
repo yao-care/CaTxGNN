@@ -1,0 +1,76 @@
+---
+layout: default
+title: "Parkinson's (Parkinson disease) News"
+parent: Health News
+nav_exclude: true
+description: "Health news about Parkinson's (Parkinson disease). 4 articles, 7 related drugs."
+permalink: /news/parkinson-disease/
+last_modified_at: 2026-12-10
+---
+
+# Parkinson's (Parkinson disease) News
+
+[← Back to News Overview]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="What news is there about Parkinson's (Parkinson disease)?">
+<strong>Parkinson's (Parkinson disease)</strong> currently has <strong>4 news articles</strong> and 7 related drugs.
+</p>
+
+<div class="key-takeaway">
+This page brings together the latest health news about “Parkinson's” and lists the drugs in the CaTxGNN database whose predicted indications include this disease.
+</div>
+
+<div class="related-drugs-card">
+<strong>Drugs whose approved use mentions this disease</strong>
+<p>The approved-use text of the following drugs mentions this disease. This is an existing use, not a prediction:</p>
+<ul>
+<li><a href="{{ '/drugs/benzatropine/' | relative_url }}">Benzatropine</a></li>
+<li><a href="{{ '/drugs/bromocriptine/' | relative_url }}">Bromocriptine</a></li>
+<li><a href="{{ '/drugs/levodopa/' | relative_url }}">Levodopa</a></li>
+<li><a href="{{ '/drugs/orphenadrine/' | relative_url }}">Orphenadrine</a></li>
+<li><a href="{{ '/drugs/rasagiline/' | relative_url }}">Rasagiline</a></li>
+<li><a href="{{ '/drugs/ropinirole/' | relative_url }}">Ropinirole</a></li>
+<li><a href="{{ '/drugs/safinamide/' | relative_url }}">Safinamide</a></li>
+</ul>
+</div>
+
+## Related News (4)
+
+### [Lightheadedness May Affect Real-World Walking Activity in People With Parkinson's - Cleveland Clinic](https://news.google.com/rss/articles/CBMivAFBVV95cUxOMFZqTkhIWE5WWHBBSGFMbjNMYlBaMF93ZTFyc09nU1VjZlFZdUVzcjg5M2xfdmM2eEo0X3BtWE4zb3B2QzAwSWpQRXlqWkI1V09QOF9YY3NMN2tBaFdjTkVGSUtRMFd2VDl2U0h4VldWb2VDeGt3eU9lRGp1Q0ZTN2ItU0FuZ0RvNnBvemtPT2g4YmhQakgxQ1gwazRTejdUV2JoYktwODVOV3B1QXRHQnlXSm51TWp0bVZjRA?oc=5)
+
+2026-12-09
+
+Source: [Cleveland Clinic](https://news.google.com/rss/articles/CBMivAFBVV95cUxOMFZqTkhIWE5WWHBBSGFMbjNMYlBaMF93ZTFyc09nU1VjZlFZdUVzcjg5M2xfdmM2eEo0X3BtWE4zb3B2QzAwSWpQRXlqWkI1V09QOF9YY3NMN2tBaFdjTkVGSUtRMFd2VDl2U0h4VldWb2VDeGt3eU9lRGp1Q0ZTN2ItU0FuZ0RvNnBvemtPT2g4YmhQakgxQ1gwazRTejdUV2JoYktwODVOV3B1QXRHQnlXSm51TWp0bVZjRA?oc=5)
+
+---
+
+### [Routine Clinical Measures Predict Fall Risk in Parkinson Disease - Neurology Advisor](https://news.google.com/rss/articles/CBMiogFBVV95cUxNaEw2VHFYVUI4SzlCQjBqYkQ0cGY3TWlXY0toMFlhZ3VXQWlrTzNRRTZzcXIzVGFDbFNSWndCaExPcE82QklQNzQ2UklTMUJza1RvdmcwOFZvMWhYMUdROTVYLWVJeXIxY1J0UFJ6eDN6X3BkRDlFVjF6TlhnX0pnNFBlNng2TmR4Z0dBWjdRNkpLQUhTeUJyNFJBWkx1LTRPSVE?oc=5)
+
+2026-12-08
+
+Source: [Neurology Advisor](https://news.google.com/rss/articles/CBMiogFBVV95cUxNaEw2VHFYVUI4SzlCQjBqYkQ0cGY3TWlXY0toMFlhZ3VXQWlrTzNRRTZzcXIzVGFDbFNSWndCaExPcE82QklQNzQ2UklTMUJza1RvdmcwOFZvMWhYMUdROTVYLWVJeXIxY1J0UFJ6eDN6X3BkRDlFVjF6TlhnX0pnNFBlNng2TmR4Z0dBWjdRNkpLQUhTeUJyNFJBWkx1LTRPSVE?oc=5)
+
+---
+
+### [Alterity Therapeutics (ASX:ATH): Parkinson's Drug Developer Edges Closer to Late-Stage Trials - Kalkine Media](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQzROUHZKR2oxQ2hVU0t2SzYxRlRFS1lnb09iTnJUN3h6djBCelFRem9EeUtQbUhjMnpmT18yN1VNWDVLNk5XaTJiT01NeWloMmFkajZpRFJjYXgwcWJTVlgyUUVhWk15WGt1ZDBUT29jSVZKUTJSekFuX2hfeTBsdDJQN2RZT2tDV3BKb1NvNnNqaTdRUnFMN3pIWWdDeUZTN21YQUc0Q2lYRUFfS0pWdFBnNVhkYTVpLWIySl9tYlk2V01XZUVfMQ?oc=5)
+
+2026-12-04
+
+Source: [Kalkine Media](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQzROUHZKR2oxQ2hVU0t2SzYxRlRFS1lnb09iTnJUN3h6djBCelFRem9EeUtQbUhjMnpmT18yN1VNWDVLNk5XaTJiT01NeWloMmFkajZpRFJjYXgwcWJTVlgyUUVhWk15WGt1ZDBUT29jSVZKUTJSekFuX2hfeTBsdDJQN2RZT2tDV3BKb1NvNnNqaTdRUnFMN3pIWWdDeUZTN21YQUc0Q2lYRUFfS0pWdFBnNVhkYTVpLWIySl9tYlk2V01XZUVfMQ?oc=5)
+
+---
+
+### [More Timely Access to VYALEV® for Eligible Quebecers Living with Advanced Parkinson's Disease - Investing News Network](https://news.google.com/rss/articles/CBMivgFBVV95cUxPblFxSWhWN01zdjVtUkJEY2dOY2JiNUtETGtESTIwMXdsM044ZkZjVTk1MXFnQlJNWlhNeGpHeTVHNEh4ZERtZFBwN3BSbHNRRVdfTUVUVXZudUxGd01WUUZPY3dnZVFZeTVhRjlFQTNuSmw2VHlTSEdOSmZRSkVPX2lpalZtLTRMendtd2JUQzNFWEZqQzBkTUdFU04yTGxpcE1XaDFZbnJLQXQtUy1NSW5JNXFnTi16ODVreDFB?oc=5)
+
+2026-12-03
+
+Source: [Investing News Network](https://news.google.com/rss/articles/CBMivgFBVV95cUxPblFxSWhWN01zdjVtUkJEY2dOY2JiNUtETGtESTIwMXdsM044ZkZjVTk1MXFnQlJNWlhNeGpHeTVHNEh4ZERtZFBwN3BSbHNRRVdfTUVUVXZudUxGd01WUUZPY3dnZVFZeTVhRjlFQTNuSmw2VHlTSEdOSmZRSkVPX2lpalZtLTRMendtd2JUQzNFWEZqQzBkTUdFU04yTGxpcE1XaDFZbnJLQXQtUy1NSW5JNXFnTi16ODVreDFB?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Disclaimer</strong>: The news on this page is collected automatically and is for research reference only; it does not constitute medical advice.
+</div>

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cobimetinib. 9 predicted indications."
 permalink: /news/cobimetinib/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-10
 ---
 
 # Cobimetinib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Cobimetinib?">
-<strong>Cobimetinib</strong> currently has <strong>1 news articles</strong>, with 9 predicted indications.
+<strong>Cobimetinib</strong> currently has <strong>4 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -27,7 +27,7 @@ This page combines the AI-predicted indications for Cobimetinib with the latest 
 <ul>
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (9)</strong>:<ul>
-<li>amyotrophic lateral sclerosis</li>
+<li class="indication-matched">amyotrophic lateral sclerosis<span class="indication-tag">📰 motor neurone disease</span></li>
 <li>bilateral parasagittal parieto-occipital polymicrogyria</li>
 <li>axial spondylometaphyseal dysplasia</li>
 <li>Mills syndrome</li>
@@ -41,7 +41,37 @@ This page combines the AI-predicted indications for Cobimetinib with the latest 
 <p><a href="{{ '/drugs/cobimetinib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (4)
+
+### [JAI & BERINA ARROW on the Reality of Living With Motor Neurone Disease - YouTube](https://news.google.com/rss/articles/CBMiO0FVX3lxTE9TWGZtZ2htc1ptT1NjS1JIdzRaLW5lZWwxdUFMcVJwS1NKc2RMdmhXUG1PMDB4X01MTG1Z?oc=5)
+
+2026-12-09 <span class="news-indication-tag">motor neurone disease</span>
+
+<span class="news-basis">Link: “motor neurone disease” → predicted indication “amyotrophic lateral sclerosis” (L5)</span>
+
+Source: [Howl.Link](https://news.google.com/rss/articles/CBMiO0FVX3lxTE9TWGZtZ2htc1ptT1NjS1JIdzRaLW5lZWwxdUFMcVJwS1NKc2RMdmhXUG1PMDB4X01MTG1Z?oc=5)
+
+---
+
+### [Ayrshire women features on AI-supported charity single for Motor Neurone Disease - Daily Record](https://news.google.com/rss/articles/CBMikgFBVV95cUxNN05kMmpUNGx3Nko2b0gxMVZqVW01aldab2pNNjNsY0FNZkpsUGp1eXBsTW5fT2YzZzRzSVpENkNodjd5UmlHYXpoSXAzS3VQWkJvVmtyZmVJR2ttb3YtbnhFNUpSVzVkM0s3REJtQXU3LUo3dHNrMVh4R0psbHNsaWhWTGFkTmtrMERoSGVLVFo1UdIBkgFBVV95cUxNN05kMmpUNGx3Nko2b0gxMVZqVW01aldab2pNNjNsY0FNZkpsUGp1eXBsTW5fT2YzZzRzSVpENkNodjd5UmlHYXpoSXAzS3VQWkJvVmtyZmVJR2ttb3YtbnhFNUpSVzVkM0s3REJtQXU3LUo3dHNrMVh4R0psbHNsaWhWTGFkTmtrMERoSGVLVFo1UQ?oc=5)
+
+2026-12-09 <span class="news-indication-tag">motor neurone disease</span>
+
+<span class="news-basis">Link: “motor neurone disease” → predicted indication “amyotrophic lateral sclerosis” (L5)</span>
+
+Source: [Daily Record](https://news.google.com/rss/articles/CBMikgFBVV95cUxNN05kMmpUNGx3Nko2b0gxMVZqVW01aldab2pNNjNsY0FNZkpsUGp1eXBsTW5fT2YzZzRzSVpENkNodjd5UmlHYXpoSXAzS3VQWkJvVmtyZmVJR2ttb3YtbnhFNUpSVzVkM0s3REJtQXU3LUo3dHNrMVh4R0psbHNsaWhWTGFkTmtrMERoSGVLVFo1UdIBkgFBVV95cUxNN05kMmpUNGx3Nko2b0gxMVZqVW01aldab2pNNjNsY0FNZkpsUGp1eXBsTW5fT2YzZzRzSVpENkNodjd5UmlHYXpoSXAzS3VQWkJvVmtyZmVJR2ttb3YtbnhFNUpSVzVkM0s3REJtQXU3LUo3dHNrMVh4R0psbHNsaWhWTGFkTmtrMERoSGVLVFo1UQ?oc=5)
+
+---
+
+### [Lionesses hero welcomes baby girl with husband amid Motor Neurone Disease battle - The Sun](https://news.google.com/rss/articles/CBMilwFBVV95cUxOa2RvenpkWUFhSmRJWWJmb203NWRzWl9UQVlOTnVOOFdXaDBLdXI1YXJtcFhWcDRWaXdENExGU24tMFNzbmMxMEtReXRFNHFKOS0tZTlfTEtDb3FxOWI3SWwwX1NibGlTSVFSR3RYY2dsdTJIZnU3dDhFQVlLeFlwNHJRTWlMUmQxTVJDYU5QekRqY2FEMVRz?oc=5)
+
+2026-12-08 <span class="news-indication-tag">motor neurone disease</span>
+
+<span class="news-basis">Link: “motor neurone disease” → predicted indication “amyotrophic lateral sclerosis” (L5)</span>
+
+Source: [The Sun](https://news.google.com/rss/articles/CBMilwFBVV95cUxOa2RvenpkWUFhSmRJWWJmb203NWRzWl9UQVlOTnVOOFdXaDBLdXI1YXJtcFhWcDRWaXdENExGU24tMFNzbmMxMEtReXRFNHFKOS0tZTlfTEtDb3FxOWI3SWwwX1NibGlTSVFSR3RYY2dsdTJIZnU3dDhFQVlLeFlwNHJRTWlMUmQxTVJDYU5QekRqY2FEMVRz?oc=5) · [The Sun](https://news.google.com/rss/articles/CBMilgFBVV95cUxNalIxZk1HY3RRdTNYNHZFV0RfbTM1WUhhUEExcnd6N2lJazlYUXdIc3ptZTczUFFJMkRXdmNYMG9wc2gyQXk2N1JOS2pVajhETUJ1U3NFUDlNRFZWUl9xenM4Vk1YaGQ4a1FFSGVfSnVfeGZTbUZsRF9xd3VlU09RWWZRTk5iWkExbUhaZWtPcEEwMXBxd3c?oc=5)
+
+---
 
 ### [OncLive Weekly News Quiz (12/4/2026): Did You Miss Crucial CNS Lymphoma, Endometrial, Uveal Melanoma, and Lung Cancer Updates?](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOZGdfbE1yZmJhaF9fY1ZlemlCV1BPbC1OTmlsWEU2eUZkNWZZNEd2eENsQXJ0dkNVREtsNWd6bHJKNjkxU0FTLV9GdkQwWnZMNXlYWmxDUVFGR1A5R3JBOTBtb1FCXzM1aXlGemtzelNDWUt3TXN3N3VKNTJtT0twNDZEMHZyQVRTWFFnNjlnQWh5VHROV3dOWnBMbzVvV0lfaTRxNVdqRjdzTXQ4eVAxNGR0WXNjVllPeXBhTzVBT3RCMjlyR3U2ZDc2eElJamVkS0ljeXlPZkxuQmVaNFppNUp3?oc=5)
 

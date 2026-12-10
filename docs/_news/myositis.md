@@ -3,9 +3,9 @@ layout: default
 title: "myositis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about myositis. 2 articles, 1 related drugs."
+description: "Health news about myositis. 5 articles, 1 related drugs."
 permalink: /news/myositis/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-10
 ---
 
 # myositis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about myositis?">
-<strong>myositis</strong> currently has <strong>2 news articles</strong> and 1 related drugs.
+<strong>myositis</strong> currently has <strong>5 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,31 @@ This page brings together the latest health news about “myositis” and lists 
 </ul>
 </div>
 
-## Related News (2)
+## Related News (5)
+
+### [Peter Frampton Auctions Signed Eventide Rose Bundle to Benefit Myositis Research - Premier Guitar](https://news.google.com/rss/articles/CBMitgFBVV95cUxNU3hZcXpHaTJ6dHEtYXhpOS1qM1RYUDNRWjg3TUJmc2lVWDNiSU54aWJtaEtac0RnS1NfZU41bXZUVUxVaE04eU95eGRxcGVBX3Yta3AzRFhEREtWRF9WcVl2cUUzaERDUkNEbXhJSkFSbmFfQmNBaml3VWVLRW1UZ0V2Z3JKTXVHOHhMY0M2VTBVRjRwTmNfenEwZVZUREItR2FELW56X1d6ZGdVWHhITHlJQ3N3dw?oc=5)
+
+2026-12-09
+
+Source: [Premier Guitar](https://news.google.com/rss/articles/CBMitgFBVV95cUxNU3hZcXpHaTJ6dHEtYXhpOS1qM1RYUDNRWjg3TUJmc2lVWDNiSU54aWJtaEtac0RnS1NfZU41bXZUVUxVaE04eU95eGRxcGVBX3Yta3AzRFhEREtWRF9WcVl2cUUzaERDUkNEbXhJSkFSbmFfQmNBaml3VWVLRW1UZ0V2Z3JKTXVHOHhMY0M2VTBVRjRwTmNfenEwZVZUREItR2FELW56X1d6ZGdVWHhITHlJQ3N3dw?oc=5)
+
+---
+
+### [Exagen stock sets December 15 webcast on myositis platform](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMTNNU25naGpvMjJCT0x4eXFsUmQxakVPWmI0U29SdUdoYzBRMnVKX1cwWDB5UFhyZkhwbl91b2FhdHV3cTdyS09rSnpRVVRkTU1WZFpodTg1MGhfeTI2QmY3dmcwTGJ3a2JfbmwwaThIR1dKRFpWeTV6OHR3azd6a19GaXplc2hSdjRxU2kwb2RLYm9mVng1YjhWcV91dWNVV1F2M05qY25BSnNlcmZ3M0tZZ3VVOEt6?oc=5)
+
+2026-12-08
+
+Source: [ad-hoc-news.de](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMTNNU25naGpvMjJCT0x4eXFsUmQxakVPWmI0U29SdUdoYzBRMnVKX1cwWDB5UFhyZkhwbl91b2FhdHV3cTdyS09rSnpRVVRkTU1WZFpodTg1MGhfeTI2QmY3dmcwTGJ3a2JfbmwwaThIR1dKRFpWeTV6OHR3azd6a19GaXplc2hSdjRxU2kwb2RLYm9mVng1YjhWcV91dWNVV1F2M05qY25BSnNlcmZ3M0tZZ3VVOEt6?oc=5)
+
+---
+
+### [Autoimmune necrotising myositis is more severe in older people taking statins - Institut Myologie](https://news.google.com/rss/articles/CBMizgFBVV95cUxPMWJJNHNzVmotZTVEeWZhTkU0eEE5MWQxdjZxYmJncGlfUXRxczROeTNPNE94NF9EdHZ2VWNSUHFaQXg4TEhQVkVZb3V1ZjhCSGg4bUVVSEMyMEJ0c1FlSHRQNjVnSjAxZmNDZTJWUTk3VUNhR1FORDZMamtyazVqOFVRNmt3UVBvTTRHUFR3RHU5SzlCRUFPaFlmdTA5S3N6SHpRVnZfR2NEMk9hQ3o5NzNpMnR2VWt2eU5mQ1pwSjNtWGtwMUYyaUo2cjdSQQ?oc=5)
+
+2026-12-07
+
+Source: [Institut Myologie](https://news.google.com/rss/articles/CBMizgFBVV95cUxPMWJJNHNzVmotZTVEeWZhTkU0eEE5MWQxdjZxYmJncGlfUXRxczROeTNPNE94NF9EdHZ2VWNSUHFaQXg4TEhQVkVZb3V1ZjhCSGg4bUVVSEMyMEJ0c1FlSHRQNjVnSjAxZmNDZTJWUTk3VUNhR1FORDZMamtyazVqOFVRNmt3UVBvTTRHUFR3RHU5SzlCRUFPaFlmdTA5S3N6SHpRVnZfR2NEMk9hQ3o5NzNpMnR2VWt2eU5mQ1pwSjNtWGtwMUYyaUo2cjdSQQ?oc=5)
+
+---
 
 ### [Efgartigimod Meets Primary Endpoint in Myositis Trial](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOcUxkSkNKamxkcXRNMWFZYTcwNmRkQi1YeFcwN1NpOU1BaS1uQVY0bFR3OUZuVkZCYmZJb0daRll6cUFJYkdlOVJmdm5UQmpGbUh0cmFmdmlBZGswbkRveGM4T3ZGc3VYekJMNmhCMnZnM2FjUzhPME1sR3YzWk9xTkdpeDNKSk5WbXRN?oc=5)
 

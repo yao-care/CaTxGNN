@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lurbinectedin. 10 predicted indications."
 permalink: /news/lurbinectedin/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # Lurbinectedin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about Lurbinectedin?">
-<strong>Lurbinectedin</strong> currently has <strong>4 news articles</strong>, with 10 predicted indications.
+<strong>Lurbinectedin</strong> currently has <strong>7 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page combines the AI-predicted indications for Lurbinectedin with the lates
 <li>multiple endocrine neoplasia</li>
 <li>HIV infectious disease</li>
 <li class="indication-matched">rheumatoid arthritis<span class="indication-tag">📰 arthritis</span></li>
-<li>amyotrophic lateral sclerosis</li>
+<li class="indication-matched">amyotrophic lateral sclerosis<span class="indication-tag">📰 motor neurone disease</span></li>
 <li>cytomegalovirus infection</li>
 <li>feline acquired immunodeficiency syndrome</li>
 <li>simian immunodeficiency virus infection</li>
@@ -42,7 +42,27 @@ This page combines the AI-predicted indications for Lurbinectedin with the lates
 <p><a href="{{ '/drugs/lurbinectedin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (7)
+
+### [JAI & BERINA ARROW on the Reality of Living With Motor Neurone Disease - YouTube](https://news.google.com/rss/articles/CBMiO0FVX3lxTE9TWGZtZ2htc1ptT1NjS1JIdzRaLW5lZWwxdUFMcVJwS1NKc2RMdmhXUG1PMDB4X01MTG1Z?oc=5)
+
+2026-12-09 <span class="news-indication-tag">motor neurone disease</span>
+
+<span class="news-basis">Link: “motor neurone disease” → predicted indication “amyotrophic lateral sclerosis” (L5)</span>
+
+Source: [Howl.Link](https://news.google.com/rss/articles/CBMiO0FVX3lxTE9TWGZtZ2htc1ptT1NjS1JIdzRaLW5lZWwxdUFMcVJwS1NKc2RMdmhXUG1PMDB4X01MTG1Z?oc=5)
+
+---
+
+### [Ayrshire women features on AI-supported charity single for Motor Neurone Disease - Daily Record](https://news.google.com/rss/articles/CBMikgFBVV95cUxNN05kMmpUNGx3Nko2b0gxMVZqVW01aldab2pNNjNsY0FNZkpsUGp1eXBsTW5fT2YzZzRzSVpENkNodjd5UmlHYXpoSXAzS3VQWkJvVmtyZmVJR2ttb3YtbnhFNUpSVzVkM0s3REJtQXU3LUo3dHNrMVh4R0psbHNsaWhWTGFkTmtrMERoSGVLVFo1UdIBkgFBVV95cUxNN05kMmpUNGx3Nko2b0gxMVZqVW01aldab2pNNjNsY0FNZkpsUGp1eXBsTW5fT2YzZzRzSVpENkNodjd5UmlHYXpoSXAzS3VQWkJvVmtyZmVJR2ttb3YtbnhFNUpSVzVkM0s3REJtQXU3LUo3dHNrMVh4R0psbHNsaWhWTGFkTmtrMERoSGVLVFo1UQ?oc=5)
+
+2026-12-09 <span class="news-indication-tag">motor neurone disease</span>
+
+<span class="news-basis">Link: “motor neurone disease” → predicted indication “amyotrophic lateral sclerosis” (L5)</span>
+
+Source: [Daily Record](https://news.google.com/rss/articles/CBMikgFBVV95cUxNN05kMmpUNGx3Nko2b0gxMVZqVW01aldab2pNNjNsY0FNZkpsUGp1eXBsTW5fT2YzZzRzSVpENkNodjd5UmlHYXpoSXAzS3VQWkJvVmtyZmVJR2ttb3YtbnhFNUpSVzVkM0s3REJtQXU3LUo3dHNrMVh4R0psbHNsaWhWTGFkTmtrMERoSGVLVFo1UdIBkgFBVV95cUxNN05kMmpUNGx3Nko2b0gxMVZqVW01aldab2pNNjNsY0FNZkpsUGp1eXBsTW5fT2YzZzRzSVpENkNodjd5UmlHYXpoSXAzS3VQWkJvVmtyZmVJR2ttb3YtbnhFNUpSVzVkM0s3REJtQXU3LUo3dHNrMVh4R0psbHNsaWhWTGFkTmtrMERoSGVLVFo1UQ?oc=5)
+
+---
 
 ### [The inspiring teenager helping young arthritis patients through a tough winter](https://news.google.com/rss/articles/CBMiswFBVV95cUxNU1Q3WEp2Nl9HU2lvbFZvVE5tdUJGSVBwd1lLVlU3Y3otRDg0OWJmejdnU3FQMlVFM09KbzFaTVU5VGQ0SklucTVBdjZJYTkyX05oNDBkVHRkSW0yb3o2NUVKeER3SWZxLVhXSnpRdlZoQkhING1kNXNKT3FjVVktVGJQM24zT0ZtZlNnbnNqX0txM0huYXNDX0lHNHBlV3FjOXdITlUyeWRzeWZ6a3k4cUE2OA?oc=5)
 
@@ -51,6 +71,16 @@ This page combines the AI-predicted indications for Lurbinectedin with the lates
 <span class="news-basis">Link: “arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
 
 Source: [InYourArea](https://news.google.com/rss/articles/CBMiswFBVV95cUxNU1Q3WEp2Nl9HU2lvbFZvVE5tdUJGSVBwd1lLVlU3Y3otRDg0OWJmejdnU3FQMlVFM09KbzFaTVU5VGQ0SklucTVBdjZJYTkyX05oNDBkVHRkSW0yb3o2NUVKeER3SWZxLVhXSnpRdlZoQkhING1kNXNKT3FjVVktVGJQM24zT0ZtZlNnbnNqX0txM0huYXNDX0lHNHBlV3FjOXdITlUyeWRzeWZ6a3k4cUE2OA?oc=5)
+
+---
+
+### [Lionesses hero welcomes baby girl with husband amid Motor Neurone Disease battle - The Sun](https://news.google.com/rss/articles/CBMilwFBVV95cUxOa2RvenpkWUFhSmRJWWJmb203NWRzWl9UQVlOTnVOOFdXaDBLdXI1YXJtcFhWcDRWaXdENExGU24tMFNzbmMxMEtReXRFNHFKOS0tZTlfTEtDb3FxOWI3SWwwX1NibGlTSVFSR3RYY2dsdTJIZnU3dDhFQVlLeFlwNHJRTWlMUmQxTVJDYU5QekRqY2FEMVRz?oc=5)
+
+2026-12-08 <span class="news-indication-tag">motor neurone disease</span>
+
+<span class="news-basis">Link: “motor neurone disease” → predicted indication “amyotrophic lateral sclerosis” (L5)</span>
+
+Source: [The Sun](https://news.google.com/rss/articles/CBMilwFBVV95cUxOa2RvenpkWUFhSmRJWWJmb203NWRzWl9UQVlOTnVOOFdXaDBLdXI1YXJtcFhWcDRWaXdENExGU24tMFNzbmMxMEtReXRFNHFKOS0tZTlfTEtDb3FxOWI3SWwwX1NibGlTSVFSR3RYY2dsdTJIZnU3dDhFQVlLeFlwNHJRTWlMUmQxTVJDYU5QekRqY2FEMVRz?oc=5) · [The Sun](https://news.google.com/rss/articles/CBMilgFBVV95cUxNalIxZk1HY3RRdTNYNHZFV0RfbTM1WUhhUEExcnd6N2lJazlYUXdIc3ptZTczUFFJMkRXdmNYMG9wc2gyQXk2N1JOS2pVajhETUJ1U3NFUDlNRFZWUl9xenM4Vk1YaGQ4a1FFSGVfSnVfeGZTbUZsRF9xd3VlU09RWWZRTk5iWkExbUhaZWtPcEEwMXBxd3c?oc=5)
 
 ---
 

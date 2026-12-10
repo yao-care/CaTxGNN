@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lactulose. 8 predicted indications."
 permalink: /news/lactulose/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-10
 ---
 
 # Lactulose News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Lactulose?">
-<strong>Lactulose</strong> currently has <strong>7 news articles</strong>, with 8 predicted indications.
+<strong>Lactulose</strong> currently has <strong>8 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ This page combines the AI-predicted indications for Lactulose with the latest he
 <p><a href="{{ '/drugs/lactulose/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (7)
+## Related News (8)
+
+### [When to consider genetic testing in patients with kidney stones - Urology Times](https://news.google.com/rss/articles/CBMingFBVV95cUxOb0FYZkZtRV9ycnEzQV9WOHlxWDgyaUpyUlk2dTJ0eEwxb2w2M3FqdmgybGNuS2h3a2M3V0s1Y050cmZfb182ZXZfbWdEVEtLMWVFZVk2LThuczhLMkM2NnVJNmxZTHdnYzZfV3Azbi1FZkNYeml6dzU0eFIwWkx2MlE5aFctVEJZUUJXZVc5UHF5NVA3a2kyeUpadUFXUQ?oc=5)
+
+2026-12-08 <span class="news-indication-tag">kidney stones</span>
+
+<span class="news-basis">Link: “kidney stones” → predicted indication “nephrolithiasis” (L5)</span>
+
+Source: [Urology Times](https://news.google.com/rss/articles/CBMingFBVV95cUxOb0FYZkZtRV9ycnEzQV9WOHlxWDgyaUpyUlk2dTJ0eEwxb2w2M3FqdmgybGNuS2h3a2M3V0s1Y050cmZfb182ZXZfbWdEVEtLMWVFZVk2LThuczhLMkM2NnVJNmxZTHdnYzZfV3Azbi1FZkNYeml6dzU0eFIwWkx2MlE5aFctVEJZUUJXZVc5UHF5NVA3a2kyeUpadUFXUQ?oc=5)
+
+---
 
 ### [FDA Approved OncoSil Post-Approval Study Protocol for Distal Cholangiocarcinoma in the U.S](https://news.google.com/rss/articles/CBMid0FVX3lxTE5jaTdfcE9JRXN5Tm5UbzNoZERSZkUtLWNHVVdUYUJ0TFZZYW1IUDJOZkltZ2tCR2R3ck5NUGhiR1NsY1R3RUxvblVrVmZwem5WVkZSRkRWNmtLQ1hfNEtvejloQVZybzVLdzkzekxzbl9TMUo1X0VR?oc=5)
 

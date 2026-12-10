@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dalbavancin. 10 predicted indications."
 permalink: /news/dalbavancin/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-10
 ---
 
 # Dalbavancin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Dalbavancin?">
-<strong>Dalbavancin</strong> currently has <strong>2 news articles</strong>, with 10 predicted indications.
+<strong>Dalbavancin</strong> currently has <strong>4 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Dalbavancin with the latest 
 <p><a href="{{ '/drugs/dalbavancin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (4)
+
+### [Identifying Multiple Sclerosis Risk Factors Following Infectious Mononucleosis - Neurology Advisor](https://news.google.com/rss/articles/CBMikAFBVV95cUxPRDB6VkZLcUE5SFExcFVMb0dQai1vbFNZRWhvUDFvdVBROE9YSkFOZzZXVVBwUmVUVFFackNDTGc5TkNULS03cWFFMEpHakZMZTFPb1VEMnpCRU9sZzdHSkVGZ0N3V1lqVFFEejdxeEZ6VzM5eE4xLWtrMURZQjc0MnpkWkZJUE1ucDhnT1A1QWo?oc=5)
+
+2026-12-09 <span class="news-indication-tag">multiple sclerosis</span> <span class="news-indication-tag">infectious mononucleosis</span>
+
+<span class="news-basis">Link: “infectious mononucleosis” → predicted indication “infectious mononucleosis” (L5)</span>
+
+Source: [Neurology Advisor](https://news.google.com/rss/articles/CBMikAFBVV95cUxPRDB6VkZLcUE5SFExcFVMb0dQai1vbFNZRWhvUDFvdVBROE9YSkFOZzZXVVBwUmVUVFFackNDTGc5TkNULS03cWFFMEpHakZMZTFPb1VEMnpCRU9sZzdHSkVGZ0N3V1lqVFFEejdxeEZ6VzM5eE4xLWtrMURZQjc0MnpkWkZJUE1ucDhnT1A1QWo?oc=5)
+
+---
 
 ### [Chagas disease diagnosis depends on clinical scenario and region, review finds](https://news.google.com/rss/articles/CBMipAFBVV95cUxQdUE3V1hJNk9UT0kyRWtILUtueVh0UGtnM0ttOVNiOE9EQXJSeVhuQkVPYnpXeUxuOFBUUFpkalRiZnlGRFBVUm43UWt3N0xkQzlkQmVYZi1sSmt1V0ZfNUM2NTZYYWJQUUpzN29oU2lJbFo2NXZlbVV5ZmlGUmdhd2xodDZBek5QXzJaRlBuTHNyUW85RUk2cmN0WjA3MWo0RG9sdw?oc=5)
 
@@ -51,6 +61,16 @@ This page combines the AI-predicted indications for Dalbavancin with the latest 
 <span class="news-basis">Link: “Chagas disease” → predicted indication “Chagas cardiomyopathy” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipAFBVV95cUxQdUE3V1hJNk9UT0kyRWtILUtueVh0UGtnM0ttOVNiOE9EQXJSeVhuQkVPYnpXeUxuOFBUUFpkalRiZnlGRFBVUm43UWt3N0xkQzlkQmVYZi1sSmt1V0ZfNUM2NTZYYWJQUUpzN29oU2lJbFo2NXZlbVV5ZmlGUmdhd2xodDZBek5QXzJaRlBuTHNyUW85RUk2cmN0WjA3MWo0RG9sdw?oc=5)
+
+---
+
+### [Sara Dagenais Reports Her Son's Recovery From Mononucleosis](https://news.google.com/rss/articles/CBMicEFVX3lxTE9zUTNYa3F3b29Cem1jRkQydldGTmdZaDRKclpaVWRWWGJTMmRGNU1xQmZ1VUp0SGRCUXZkUkw5R002RTRieFFLTHY1R2ZqcTR5NEtvY1U2YzhHQmd2eWFyZFprLW96ZS1QTlVBdkY4XzA?oc=5)
+
+2026-12-03 <span class="news-indication-tag">mononucleosis</span>
+
+<span class="news-basis">Link: “mononucleosis” → predicted indication “infectious mononucleosis” (L5)</span>
+
+Source: [cwibc.co.id](https://news.google.com/rss/articles/CBMicEFVX3lxTE9zUTNYa3F3b29Cem1jRkQydldGTmdZaDRKclpaVWRWWGJTMmRGNU1xQmZ1VUp0SGRCUXZkUkw5R002RTRieFFLTHY1R2ZqcTR5NEtvY1U2YzhHQmd2eWFyZFprLW96ZS1QTlVBdkY4XzA?oc=5)
 
 ---
 

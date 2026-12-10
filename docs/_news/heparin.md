@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Heparin. 2 predicted indications."
 permalink: /news/heparin/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-10
 ---
 
 # Heparin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="What news is there about Heparin?">
-<strong>Heparin</strong> currently has <strong>2 news articles</strong>, with 2 predicted indications.
+<strong>Heparin</strong> currently has <strong>3 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ This page combines the AI-predicted indications for Heparin with the latest heal
 <p><a href="{{ '/drugs/heparin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [Venous Thromboembolism in Multiple Myeloma Occurs Primarily After Diagnosis, ASH Research Shows - Physicians Weekly](https://news.google.com/rss/articles/CBMizAFBVV95cUxNN3dPMGZiTWpXVGtnOTRtN2w3MzJqTmdhdTAxaWpqekFfVXpHNlh6Zks0cGd6VXl6VmlLTloweHM5NUx3X01nbmFWS0t5STJTUFhIbl9CNlZNRDlVRTdmUkQ2YXNtdHBhdVV3VnZrQXF1MldYeUpEaHRmTzVjZGVueVBmZGFvTkxwQm5feS1UY3ZXQVVnTjlfZ0ttZ2dQSGZhQ0NVZjN6MlR6VEJpcFhPTWpmaEdNNllhQ09FOTE3S0Q2MlpFRlV3NkFqRzc?oc=5)
+
+2026-12-09 <span class="news-indication-tag">multiple myeloma</span> <span class="news-indication-tag">venous thromboembolism</span>
+
+<span class="news-basis">Link: “venous thromboembolism” → original (approved) indication</span>
+
+Source: [Physicians Weekly](https://news.google.com/rss/articles/CBMizAFBVV95cUxNN3dPMGZiTWpXVGtnOTRtN2w3MzJqTmdhdTAxaWpqekFfVXpHNlh6Zks0cGd6VXl6VmlLTloweHM5NUx3X01nbmFWS0t5STJTUFhIbl9CNlZNRDlVRTdmUkQ2YXNtdHBhdVV3VnZrQXF1MldYeUpEaHRmTzVjZGVueVBmZGFvTkxwQm5feS1UY3ZXQVVnTjlfZ0ttZ2dQSGZhQ0NVZjN6MlR6VEJpcFhPTWpmaEdNNllhQ09FOTE3S0Q2MlpFRlV3NkFqRzc?oc=5)
+
+---
 
 ### [Catherine O'Hara Cause of Death: Pulmonary Embolism, Her Private Cancer Battle and the Schitt's Creek Star's Final Days](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQYnJrT3BKMERGbTR2SEVUX0Q0cDlSWjZRTHJhZFdTUjJHUllqcUc4QlJBZE9jVzl2VG1INk11UWZ2NF9fcVBmU2RpSThCM1pTWjJkU3V5cVJ4NWNMWEpwcmFIV2k1UE9SM2VtUFE3eTUtMFJKcWFhZng3ZEpwZ1ZyTHJYeFdqTTcxMW9GOEFTZWZHSWhfTzJZcFF3NDlCYzdKb3MxTVc3WnhXSzFQUS1iUk00eEFhQ0U0ZHRtMFZGVE50bWxEZ3hYY1FJVDZGTlRZRTlqbUoyQQ?oc=5)
 

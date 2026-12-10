@@ -3,9 +3,9 @@ layout: default
 title: "multiple sclerosis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about multiple sclerosis. 6 articles, 2 related drugs."
+description: "Health news about multiple sclerosis. 13 articles, 2 related drugs."
 permalink: /news/multiple-sclerosis/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-10
 ---
 
 # multiple sclerosis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="What news is there about multiple sclerosis?">
-<strong>multiple sclerosis</strong> currently has <strong>6 news articles</strong> and 2 related drugs.
+<strong>multiple sclerosis</strong> currently has <strong>13 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,63 @@ This page brings together the latest health news about “multiple sclerosis” 
 </ul>
 </div>
 
-## Related News (6)
+## Related News (13)
+
+### [Indapta Therapeutics Announces Publication Showing Allogeneic g-NK Cells Selectively Eliminate CNS-Reactive Immune Cells in Multiple Sclerosis](https://news.google.com/rss/articles/CBMijwJBVV95cUxON09YTlNmWjMtczVPZU1jS3I5TzlBdU9LdHNRREZFSVVFYnBxYllLV3E3VzF2RmR4WVl4OTdGdWlINlZmOThYYk56eGNzSU4wTm80RkZ6dTJ5MFRNc0xtaktodi1rV2Rad21xMzY1bkdtZU1sOFVCR2dTRXItVVRUSDJfQjBJRVAxRFJSRDBkYnM5ZG5XRTVGcWFqb0lRSlRodmNfcTYxVGFGZTh4dzQ2TUJUdHgwUGlxdHVEaG5UdTZzSWc4OTBUNTlLTEFZdnNEc3dhSnE2eU9EQU5hblVyNzBxaU9NYlNhdklGSmgyQWxFa3JwVjNJanA4QXoxNFJDd29TTVltaXJScTJmTWlV?oc=5)
+
+2026-12-10
+
+Source: [BioSpace](https://news.google.com/rss/articles/CBMijwJBVV95cUxON09YTlNmWjMtczVPZU1jS3I5TzlBdU9LdHNRREZFSVVFYnBxYllLV3E3VzF2RmR4WVl4OTdGdWlINlZmOThYYk56eGNzSU4wTm80RkZ6dTJ5MFRNc0xtaktodi1rV2Rad21xMzY1bkdtZU1sOFVCR2dTRXItVVRUSDJfQjBJRVAxRFJSRDBkYnM5ZG5XRTVGcWFqb0lRSlRodmNfcTYxVGFGZTh4dzQ2TUJUdHgwUGlxdHVEaG5UdTZzSWc4OTBUNTlLTEFZdnNEc3dhSnE2eU9EQU5hblVyNzBxaU9NYlNhdklGSmgyQWxFa3JwVjNJanA4QXoxNFJDd29TTVltaXJScTJmTWlV?oc=5)
+
+---
+
+### [Roche buys Progentos in up to $1.45 billion deal to expand multiple sclerosis pipeline](https://news.google.com/rss/articles/CBMi_gFBVV95cUxQdTNJeHIyY18zek1kVVpaT0F6d1ZrbWF6NFM0QXI1ZmlOQzVEcnhOQnNMRjNDMVhIZm56ZXZJTklQdlVfRGs0VmQ4czFpMEJERXFzVHFHVFh6dGRGX3hUNDdnNnVJRXdSWTBPdGlzMDhiMlNpaDhkWExUOWRaa3BCb1lsdmkzWjlTbzltQWNmNmJwR2VONVFydzBBaTZtR05TX2tpSmdZTGxIYVp2N09qbTYwVzduVUk0STMwMUNVbUUwR25McFpFemM3WHY5U2hYaUdQdV9vUjRsVGFVVGQ3bzN1dHZPUGhPOWctSC0wTld4TjZ4cmwxdWc4cUwyZ9IBgwJBVV95cUxNSEFMUWgxR3M0NmFmeEhMUUJWZFZrVnhyMm1FeEVCOU5vZG5ERmo3SDZZU21Kb0IyNzRrOVBCNE1SVlJuSndCWlF3eTRqX3BjaUpMMUtyUE9vQURLLUpfS05OQ3lEU3R1RktLTkltcU5LVkU0bWtwUDhYX3RFQVNfbkljYXVwYzBxZHBaMWF3VmlpbWhQZWFsVWJpWE4ya1VsUkRGSzk3Z3d6WGlldDI1anlZZ2pvcWN2ZnViOXc1UWM0aGR3RUVySk9KRmNRZUhfLTRZZDRHX0Q2U2tMOXlzVDlJbmV5OGlINTVfWFpQZjNwV0FjbzdyVHZvNUZFaVNaZndn?oc=5)
+
+2026-12-09
+
+Source: [ETPharma](https://news.google.com/rss/articles/CBMi_gFBVV95cUxQdTNJeHIyY18zek1kVVpaT0F6d1ZrbWF6NFM0QXI1ZmlOQzVEcnhOQnNMRjNDMVhIZm56ZXZJTklQdlVfRGs0VmQ4czFpMEJERXFzVHFHVFh6dGRGX3hUNDdnNnVJRXdSWTBPdGlzMDhiMlNpaDhkWExUOWRaa3BCb1lsdmkzWjlTbzltQWNmNmJwR2VONVFydzBBaTZtR05TX2tpSmdZTGxIYVp2N09qbTYwVzduVUk0STMwMUNVbUUwR25McFpFemM3WHY5U2hYaUdQdV9vUjRsVGFVVGQ3bzN1dHZPUGhPOWctSC0wTld4TjZ4cmwxdWc4cUwyZ9IBgwJBVV95cUxNSEFMUWgxR3M0NmFmeEhMUUJWZFZrVnhyMm1FeEVCOU5vZG5ERmo3SDZZU21Kb0IyNzRrOVBCNE1SVlJuSndCWlF3eTRqX3BjaUpMMUtyUE9vQURLLUpfS05OQ3lEU3R1RktLTkltcU5LVkU0bWtwUDhYX3RFQVNfbkljYXVwYzBxZHBaMWF3VmlpbWhQZWFsVWJpWE4ya1VsUkRGSzk3Z3d6WGlldDI1anlZZ2pvcWN2ZnViOXc1UWM0aGR3RUVySk9KRmNRZUhfLTRZZDRHX0Q2U2tMOXlzVDlJbmV5OGlINTVfWFpQZjNwV0FjbzdyVHZvNUZFaVNaZndn?oc=5)
+
+---
+
+### [Jekyll-and-Hyde cells could be key to new multiple sclerosis treatments - Medical Xpress](https://news.google.com/rss/articles/CBMif0FVX3lxTE1zVUQyMXdxdTJQTUlXY1BOSGg5X2p4WjR3THVOSzR1VW00Y2FIbnlmcE9xWVJxaks4VGpFaUY0NmhkTHBZWkFROWprX0ROVkI3dVpfYWZZbVVWM3B6N255c0xtdFJhMlgtdG80RnZfQ1VyRFJDQkNuX1JkSkJLYW8?oc=5)
+
+2026-12-09
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMif0FVX3lxTE1zVUQyMXdxdTJQTUlXY1BOSGg5X2p4WjR3THVOSzR1VW00Y2FIbnlmcE9xWVJxaks4VGpFaUY0NmhkTHBZWkFROWprX0ROVkI3dVpfYWZZbVVWM3B6N255c0xtdFJhMlgtdG80RnZfQ1VyRFJDQkNuX1JkSkJLYW8?oc=5)
+
+---
+
+### [Multiple Sclerosis (MS) Diet - Mass General Brigham](https://news.google.com/rss/articles/CBMigwFBVV95cUxNdnNVaEZPYmY4U2dCNDlMQ3dISWY1QlJjLXdoa1JueHpBcUhpd21SeDZYQzU4WjZUaGJzbGZ2N19ockt5UlJNWmVtaWtkMnR5MzhEOTVWWHRPYWU2Q1JJdmU1QXpNaVU5S2YzcjUydzNpb2NIWXJvQmo3TVRhSkpZTktSdw?oc=5)
+
+2026-12-09
+
+Source: [Mass General Brigham](https://news.google.com/rss/articles/CBMigwFBVV95cUxNdnNVaEZPYmY4U2dCNDlMQ3dISWY1QlJjLXdoa1JueHpBcUhpd21SeDZYQzU4WjZUaGJzbGZ2N19ockt5UlJNWmVtaWtkMnR5MzhEOTVWWHRPYWU2Q1JJdmU1QXpNaVU5S2YzcjUydzNpb2NIWXJvQmo3TVRhSkpZTktSdw?oc=5)
+
+---
+
+### [Does Roche Holding (SWX:ROP) Have A New Multiple Sclerosis Growth Angle? - Yahoo Finance](https://news.google.com/rss/articles/CBMikAFBVV95cUxNQm9Ta21fNS1ZNHRVZWxoWklDQ29mS2otaWJoUkoyalJnaWZWZFF2T1RuSTRsQzlTLVN5NjZwQjNSUVRnaUJqbG5FME45LVJlMG5rdEhFNkdQTnQtbWdFZVU2NXNIeW9DdmFFNGVsUkxMVTEzbXFabTV5TTZKcnVkMEdOWW51VjdSczBHWVJ0WXY?oc=5)
+
+2026-12-09
+
+Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMikAFBVV95cUxNQm9Ta21fNS1ZNHRVZWxoWklDQ29mS2otaWJoUkoyalJnaWZWZFF2T1RuSTRsQzlTLVN5NjZwQjNSUVRnaUJqbG5FME45LVJlMG5rdEhFNkdQTnQtbWdFZVU2NXNIeW9DdmFFNGVsUkxMVTEzbXFabTV5TTZKcnVkMEdOWW51VjdSczBHWVJ0WXY?oc=5)
+
+---
+
+### [Roche (RHHBY) To Acquire Progentos, Advancing Experimental Multiple Sclerosis Therapy](https://news.google.com/rss/articles/CBMisAFBVV95cUxQTGdudjJnYkozYlVhOXdTSjNoVjF2ckQwaFJPTC1keUQzVVJkN0hEVUZTaUN1NF9Yd0tsT0ZSd2s5S0ZrNVB3VGprZndhdGx2MHZweExPQUh2Uzg3aEN0cE1TR1AxSjVXdF9DQTczOWpzQnl6QXduRkRsbGwwOFgzbTBLSTEyZ0hsdkFSWGlQSGxvWVFoaUtybG8wakFIZ3MxZDBKNUtIakpieGplRGU4cg?oc=5)
+
+2026-12-09
+
+Source: [Nasdaq](https://news.google.com/rss/articles/CBMisAFBVV95cUxQTGdudjJnYkozYlVhOXdTSjNoVjF2ckQwaFJPTC1keUQzVVJkN0hEVUZTaUN1NF9Yd0tsT0ZSd2s5S0ZrNVB3VGprZndhdGx2MHZweExPQUh2Uzg3aEN0cE1TR1AxSjVXdF9DQTczOWpzQnl6QXduRkRsbGwwOFgzbTBLSTEyZ0hsdkFSWGlQSGxvWVFoaUtybG8wakFIZ3MxZDBKNUtIakpieGplRGU4cg?oc=5)
+
+---
+
+### [Identifying Multiple Sclerosis Risk Factors Following Infectious Mononucleosis - Neurology Advisor](https://news.google.com/rss/articles/CBMikAFBVV95cUxPRDB6VkZLcUE5SFExcFVMb0dQai1vbFNZRWhvUDFvdVBROE9YSkFOZzZXVVBwUmVUVFFackNDTGc5TkNULS03cWFFMEpHakZMZTFPb1VEMnpCRU9sZzdHSkVGZ0N3V1lqVFFEejdxeEZ6VzM5eE4xLWtrMURZQjc0MnpkWkZJUE1ucDhnT1A1QWo?oc=5)
+
+2026-12-09
+
+Source: [Neurology Advisor](https://news.google.com/rss/articles/CBMikAFBVV95cUxPRDB6VkZLcUE5SFExcFVMb0dQai1vbFNZRWhvUDFvdVBROE9YSkFOZzZXVVBwUmVUVFFackNDTGc5TkNULS03cWFFMEpHakZMZTFPb1VEMnpCRU9sZzdHSkVGZ0N3V1lqVFFEejdxeEZ6VzM5eE4xLWtrMURZQjc0MnpkWkZJUE1ucDhnT1A1QWo?oc=5)
+
+---
 
 ### [Multiple Sclerosis and Secondary Psychosis: Case Report and Literature Review - Cambridge University Press & Assessment](https://news.google.com/rss/articles/CBMi_wFBVV95cUxNMk5XaTk2M3U2TzFuQlB0dktEanFkWXU0Tk9EV2hSY0JFRUNBbFdaeDdfUXhySFlmT25nSWhDQml4eTZiZk93c0N2LTBIcFhFVjVYVUJ5ZjZLMjNaeFpzNzNQSUF2dEVNay01dTJmVng1a3owUmdPUGRjYndXRWw3MXZDOTg0UHVybmdIT0tJeXkxWmdST0FqQ2pTMF92THM0cElCckVET1o2dWwtQ1lpekxEbnBudGwzam9MT2ljZWtRLWtqbXprNHA2bDJMajFHa3FPbEtZVnlJYmdIMVZxX1QtTER1VzRidnE3dWJxR2szbGVhTUpMQ2dtODdyaUk?oc=5)
 

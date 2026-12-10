@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cabozantinib. 5 predicted indications."
 permalink: /news/cabozantinib/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-10
 ---
 
 # Cabozantinib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Cabozantinib?">
-<strong>Cabozantinib</strong> currently has <strong>2 news articles</strong>, with 5 predicted indications.
+<strong>Cabozantinib</strong> currently has <strong>5 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -29,7 +29,7 @@ This page combines the AI-predicted indications for Cabozantinib with the latest
 <li><strong>Predicted indications (5)</strong>:<ul>
 <li class="indication-matched">liposarcoma<span class="indication-tag">📰 liposarcoma</span></li>
 <li>ovarian myxoid liposarcoma</li>
-<li>amyotrophic lateral sclerosis</li>
+<li class="indication-matched">amyotrophic lateral sclerosis<span class="indication-tag">📰 motor neurone disease</span></li>
 <li>bilateral parasagittal parieto-occipital polymicrogyria</li>
 <li>angiolipoma</li>
 </ul></li>
@@ -37,7 +37,37 @@ This page combines the AI-predicted indications for Cabozantinib with the latest
 <p><a href="{{ '/drugs/cabozantinib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (5)
+
+### [JAI & BERINA ARROW on the Reality of Living With Motor Neurone Disease - YouTube](https://news.google.com/rss/articles/CBMiO0FVX3lxTE9TWGZtZ2htc1ptT1NjS1JIdzRaLW5lZWwxdUFMcVJwS1NKc2RMdmhXUG1PMDB4X01MTG1Z?oc=5)
+
+2026-12-09 <span class="news-indication-tag">motor neurone disease</span>
+
+<span class="news-basis">Link: “motor neurone disease” → predicted indication “amyotrophic lateral sclerosis” (L5)</span>
+
+Source: [Howl.Link](https://news.google.com/rss/articles/CBMiO0FVX3lxTE9TWGZtZ2htc1ptT1NjS1JIdzRaLW5lZWwxdUFMcVJwS1NKc2RMdmhXUG1PMDB4X01MTG1Z?oc=5)
+
+---
+
+### [Ayrshire women features on AI-supported charity single for Motor Neurone Disease - Daily Record](https://news.google.com/rss/articles/CBMikgFBVV95cUxNN05kMmpUNGx3Nko2b0gxMVZqVW01aldab2pNNjNsY0FNZkpsUGp1eXBsTW5fT2YzZzRzSVpENkNodjd5UmlHYXpoSXAzS3VQWkJvVmtyZmVJR2ttb3YtbnhFNUpSVzVkM0s3REJtQXU3LUo3dHNrMVh4R0psbHNsaWhWTGFkTmtrMERoSGVLVFo1UdIBkgFBVV95cUxNN05kMmpUNGx3Nko2b0gxMVZqVW01aldab2pNNjNsY0FNZkpsUGp1eXBsTW5fT2YzZzRzSVpENkNodjd5UmlHYXpoSXAzS3VQWkJvVmtyZmVJR2ttb3YtbnhFNUpSVzVkM0s3REJtQXU3LUo3dHNrMVh4R0psbHNsaWhWTGFkTmtrMERoSGVLVFo1UQ?oc=5)
+
+2026-12-09 <span class="news-indication-tag">motor neurone disease</span>
+
+<span class="news-basis">Link: “motor neurone disease” → predicted indication “amyotrophic lateral sclerosis” (L5)</span>
+
+Source: [Daily Record](https://news.google.com/rss/articles/CBMikgFBVV95cUxNN05kMmpUNGx3Nko2b0gxMVZqVW01aldab2pNNjNsY0FNZkpsUGp1eXBsTW5fT2YzZzRzSVpENkNodjd5UmlHYXpoSXAzS3VQWkJvVmtyZmVJR2ttb3YtbnhFNUpSVzVkM0s3REJtQXU3LUo3dHNrMVh4R0psbHNsaWhWTGFkTmtrMERoSGVLVFo1UdIBkgFBVV95cUxNN05kMmpUNGx3Nko2b0gxMVZqVW01aldab2pNNjNsY0FNZkpsUGp1eXBsTW5fT2YzZzRzSVpENkNodjd5UmlHYXpoSXAzS3VQWkJvVmtyZmVJR2ttb3YtbnhFNUpSVzVkM0s3REJtQXU3LUo3dHNrMVh4R0psbHNsaWhWTGFkTmtrMERoSGVLVFo1UQ?oc=5)
+
+---
+
+### [Lionesses hero welcomes baby girl with husband amid Motor Neurone Disease battle - The Sun](https://news.google.com/rss/articles/CBMilwFBVV95cUxOa2RvenpkWUFhSmRJWWJmb203NWRzWl9UQVlOTnVOOFdXaDBLdXI1YXJtcFhWcDRWaXdENExGU24tMFNzbmMxMEtReXRFNHFKOS0tZTlfTEtDb3FxOWI3SWwwX1NibGlTSVFSR3RYY2dsdTJIZnU3dDhFQVlLeFlwNHJRTWlMUmQxTVJDYU5QekRqY2FEMVRz?oc=5)
+
+2026-12-08 <span class="news-indication-tag">motor neurone disease</span>
+
+<span class="news-basis">Link: “motor neurone disease” → predicted indication “amyotrophic lateral sclerosis” (L5)</span>
+
+Source: [The Sun](https://news.google.com/rss/articles/CBMilwFBVV95cUxOa2RvenpkWUFhSmRJWWJmb203NWRzWl9UQVlOTnVOOFdXaDBLdXI1YXJtcFhWcDRWaXdENExGU24tMFNzbmMxMEtReXRFNHFKOS0tZTlfTEtDb3FxOWI3SWwwX1NibGlTSVFSR3RYY2dsdTJIZnU3dDhFQVlLeFlwNHJRTWlMUmQxTVJDYU5QekRqY2FEMVRz?oc=5) · [The Sun](https://news.google.com/rss/articles/CBMilgFBVV95cUxNalIxZk1HY3RRdTNYNHZFV0RfbTM1WUhhUEExcnd6N2lJazlYUXdIc3ptZTczUFFJMkRXdmNYMG9wc2gyQXk2N1JOS2pVajhETUJ1U3NFUDlNRFZWUl9xenM4Vk1YaGQ4a1FFSGVfSnVfeGZTbUZsRF9xd3VlU09RWWZRTk5iWkExbUhaZWtPcEEwMXBxd3c?oc=5)
+
+---
 
 ### [Giant Myxoid Liposarcoma of the Small Bowel Mesentery: Rapid Growth During Surveillance and Early Suspected Recurrence Despite Complete Resection](https://news.google.com/rss/articles/CBMikAJBVV95cUxQaUdoQjl6MDh2VFhONFdSYU15Q2lrSWVlWkk0T3F0S25rOHZlMmJaVHFYbHZzM2toczNRTTBHR205b2Nrd3lLWjFqTE83UjBNcmlnSG9vQmE5UE9ockxQNXh0eUQzMEtPaUVqRTJKR2xnSGRFd2Nqck9CRVNzYUtlZWdSXzFmb2xjbXc5V1MzTlRmc1hYMHpUejJTSGdJMlBXaERlZFRMc0JLMDNjdldTZjFjLVNRaXg2UlJWS3VYTVFjN3RRUjFVTE1uY2cyWURiMDRkeHJaMXZySm1tcGx4bEFMb01Yb1BqX2Vmb1NuMEtlWjJ5YWN1ZTZESGxpUW03MEZjeHdNTS00SW1felpxYw?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Clofarabine. 8 predicted indications."
 permalink: /news/clofarabine/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-10
 ---
 
 # Clofarabine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Clofarabine?">
-<strong>Clofarabine</strong> currently has <strong>3 news articles</strong>, with 8 predicted indications.
+<strong>Clofarabine</strong> currently has <strong>12 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -29,7 +29,7 @@ This page combines the AI-predicted indications for Clofarabine with the latest 
 <li><strong>Predicted indications (8)</strong>:<ul>
 <li class="indication-matched">myeloid leukemia<span class="indication-tag">📰 myeloid leukemia</span></li>
 <li>ganglioneuroblastoma (disease)</li>
-<li>neuroblastoma</li>
+<li class="indication-matched">neuroblastoma<span class="indication-tag">📰 neuroblastoma</span></li>
 <li>vertebral anomalies and variable endocrine and T-cell dysfunction</li>
 <li>retroperitoneal neoplasm</li>
 <li>blast phase chronic myelogenous leukemia, BCR-ABL1 positive</li>
@@ -40,7 +40,97 @@ This page combines the AI-predicted indications for Clofarabine with the latest 
 <p><a href="{{ '/drugs/clofarabine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (12)
+
+### [TuHURA Biosciences Initiates its Phase 1b Trial of TBS-2025, its VISTA- Inhibiting Antibody, for the Treatment of mutNPM1 relapsed/refractory (r/r) Acute Myeloid Leukemia (AML) - PR Newswire](https://news.google.com/rss/articles/CBMixwJBVV95cUxPNlh1ZTFwRUlzY0VnRlVXOVZpNW05RXJzbmlSZDNmblAwWnhkRHc3U3JZX0Q0eVR3NTFuTkY0YmVQc2pudl9VVm01Y2xubk9TUklob1JzMkRjX2VSb2pwOTJVamxpc1k4Q1BhS0tmQ2VnRjk5UVRnSU9jRjNjZjlKTUxHNElPYUc1RkNPLUo3YWZfZk15N2loQTVzN0N1dm9tT1lyYjR2a0xqNE5NUnZqODhhWGR0WmhmQ0JsQWhCZ2NOemd5NExrLVpoMUVFV1VjVVB0UlhRSUlDU2pGcXpzU0tBeHlSLTFtY3lZRUFUaFdWcGhKUVBCSFA2OGVwaU15c2xrWEtqZFFGS1dreU8zU1RZTElqVURBTlFqaUZNLUFyUmxzZTRad2VTUnNnOVZCdF9LUHQ2T2htY19pdTdVT05aelQ3NWM?oc=5)
+
+2026-12-09 <span class="news-indication-tag">leukemia</span> <span class="news-indication-tag">myeloid leukemia</span>
+
+<span class="news-basis">Link: “myeloid leukemia” → predicted indication “myeloid leukemia” (L1)</span>
+
+Source: [PR Newswire](https://news.google.com/rss/articles/CBMixwJBVV95cUxPNlh1ZTFwRUlzY0VnRlVXOVZpNW05RXJzbmlSZDNmblAwWnhkRHc3U3JZX0Q0eVR3NTFuTkY0YmVQc2pudl9VVm01Y2xubk9TUklob1JzMkRjX2VSb2pwOTJVamxpc1k4Q1BhS0tmQ2VnRjk5UVRnSU9jRjNjZjlKTUxHNElPYUc1RkNPLUo3YWZfZk15N2loQTVzN0N1dm9tT1lyYjR2a0xqNE5NUnZqODhhWGR0WmhmQ0JsQWhCZ2NOemd5NExrLVpoMUVFV1VjVVB0UlhRSUlDU2pGcXpzU0tBeHlSLTFtY3lZRUFUaFdWcGhKUVBCSFA2OGVwaU15c2xrWEtqZFFGS1dreU8zU1RZTElqVURBTlFqaUZNLUFyUmxzZTRad2VTUnNnOVZCdF9LUHQ2T2htY19pdTdVT05aelQ3NWM?oc=5)
+
+---
+
+### [Arianna's Story from Neuroblastoma Diagnosis to Cancer-Free - Alex’s Lemonade Stand Foundation](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNR2VRX3BEUy1HaGkydjJmQ0U3M1B1U2o5aVlhTlpKR09HMTliVktBQUxsOFA5ZnBtcjRRbURRUTJZRjcwRVFwMlFEQ2ZXV25YYk1VSEpvT1l3b0ZjY2QzZDY3VllDX2JOZG9hblhRVWlBblJBaWJxdG1oXzBOcFNURUpORDVjYUFy?oc=5)
+
+2026-12-09 <span class="news-indication-tag">neuroblastoma</span>
+
+<span class="news-basis">Link: “neuroblastoma” → predicted indication “neuroblastoma” (L5)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNR2VRX3BEUy1HaGkydjJmQ0U3M1B1U2o5aVlhTlpKR09HMTliVktBQUxsOFA5ZnBtcjRRbURRUTJZRjcwRVFwMlFEQ2ZXV25YYk1VSEpvT1l3b0ZjY2QzZDY3VllDX2JOZG9hblhRVWlBblJBaWJxdG1oXzBOcFNURUpORDVjYUFy?oc=5)
+
+---
+
+### [Growth in the Neuroblastoma Market Driven by Increasing Investment and Innovation](https://news.google.com/rss/articles/CBMilgFBVV95cUxNaUQ5eERrNnFULVZ0ekxzU2h3T3l4LXltWU1BeFNSeTVNVl85T1NOYTNCZFRHbmFjblF2RXFubmJXN0prSy1HZlRWd00wS2FrUS1uOUZzVF9pTXBYRVEwU0l1R2NLZXJCVmVmVUFVNVZ4TjFNcGI0bU9BMzFCVVdRRThBM1Fncm4wRkdrdGlXVUxBd0Z1amc?oc=5)
+
+2026-12-09 <span class="news-indication-tag">neuroblastoma</span>
+
+<span class="news-basis">Link: “neuroblastoma” → predicted indication “neuroblastoma” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMilgFBVV95cUxNaUQ5eERrNnFULVZ0ekxzU2h3T3l4LXltWU1BeFNSeTVNVl85T1NOYTNCZFRHbmFjblF2RXFubmJXN0prSy1HZlRWd00wS2FrUS1uOUZzVF9pTXBYRVEwU0l1R2NLZXJCVmVmVUFVNVZ4TjFNcGI0bU9BMzFCVVdRRThBM1Fncm4wRkdrdGlXVUxBd0Z1amc?oc=5)
+
+---
+
+### [The Pediatric Neuroblastoma Treatment Market is Projected to Grow at a 9.2% CAGR Until 2030](https://news.google.com/rss/articles/CBMimAFBVV95cUxNNmYwR00tSzJkS0dsdHBrZnFVMmthTUlCVzJEY0gyenVTdTlMV3BLajNDLXZIZ2tyTUNDSm1rdldXQnNfb1Q1ckxvclJSMDNjWWVFYlFabUk3VnJjNm4xamozSVZzdmtqS0RmR3ZqN1Y3UDhaMXpuNnBkT1NObW1LaVdiZGJESGctMGx4c1VfdGpybEFMVlNOcg?oc=5)
+
+2026-12-09 <span class="news-indication-tag">neuroblastoma</span>
+
+<span class="news-basis">Link: “neuroblastoma” → predicted indication “neuroblastoma” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxNNmYwR00tSzJkS0dsdHBrZnFVMmthTUlCVzJEY0gyenVTdTlMV3BLajNDLXZIZ2tyTUNDSm1rdldXQnNfb1Q1ckxvclJSMDNjWWVFYlFabUk3VnJjNm4xamozSVZzdmtqS0RmR3ZqN1Y3UDhaMXpuNnBkT1NObW1LaVdiZGJESGctMGx4c1VfdGpybEFMVlNOcg?oc=5)
+
+---
+
+### [Targeting homologous recombination dependency and global genome nucleotide excision repair deficiency is synthetic lethal in TP53 mutated acute myeloid leukemia cells](https://news.google.com/rss/articles/CBMiX0FVX3lxTE56ZUR0bmVXVlkxaVJFZG9JakZPVGRZVTNGc0ZlVHl2RlNrR3NGZmdOZUZHQWgzeG1mbzBMa0Zrdm9HNDltZ2pLeEM3MGlxSVd0OW92RHl0QjNMUzV3RHJn?oc=5)
+
+2026-12-09 <span class="news-indication-tag">leukemia</span> <span class="news-indication-tag">myeloid leukemia</span>
+
+<span class="news-basis">Link: “myeloid leukemia” → predicted indication “myeloid leukemia” (L1)</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE56ZUR0bmVXVlkxaVJFZG9JakZPVGRZVTNGc0ZlVHl2RlNrR3NGZmdOZUZHQWgzeG1mbzBMa0Zrdm9HNDltZ2pLeEM3MGlxSVd0OW92RHl0QjNMUzV3RHJn?oc=5)
+
+---
+
+### [When the Nose Turns Black: Rhizopus Rhino-Orbital Mucormycosis During Induction Chemotherapy for Acute Myeloid Leukemia](https://news.google.com/rss/articles/CBMi7gFBVV95cUxPcmtLUUNtT0ZwUDVmX3lwNDd6UGVTdGE4azJFRWFvRzVyOE9IYUtpS2Rma1h0S0gzcE5WREU1czl6dTJHenc1dkFjZ1Rlb0l6Sm50ZHctT2NBN2hhYXJCNXpZbm9GendhOE9SYVFkOTB4ZlNiNElQaGpueWhEaGxKa2NOU2lSaGExdjhKMzZiOXdpTWgtTXJWZ2RFUHhCRVprRW1JYmt2bXdxSVdVbkZfeW5hbkctdk81UVc1SFI2dmZXdlBhZW1wZGRsRGtYN2paQXViMTJSNlpUb2JDdU5pdFVPQ2FHbnVScF8xeEtB?oc=5)
+
+2026-12-08 <span class="news-indication-tag">leukemia</span> <span class="news-indication-tag">myeloid leukemia</span>
+
+<span class="news-basis">Link: “myeloid leukemia” → predicted indication “myeloid leukemia” (L1)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi7gFBVV95cUxPcmtLUUNtT0ZwUDVmX3lwNDd6UGVTdGE4azJFRWFvRzVyOE9IYUtpS2Rma1h0S0gzcE5WREU1czl6dTJHenc1dkFjZ1Rlb0l6Sm50ZHctT2NBN2hhYXJCNXpZbm9GendhOE9SYVFkOTB4ZlNiNElQaGpueWhEaGxKa2NOU2lSaGExdjhKMzZiOXdpTWgtTXJWZ2RFUHhCRVprRW1JYmt2bXdxSVdVbkZfeW5hbkctdk81UVc1SFI2dmZXdlBhZW1wZGRsRGtYN2paQXViMTJSNlpUb2JDdU5pdFVPQ2FHbnVScF8xeEtB?oc=5)
+
+---
+
+### [Second relapse of acute myeloid leukemia. 6-year-old Vladyslav is awaiting qualification for innovative therapy - Cancer Fighters](https://news.google.com/rss/articles/CBMickFVX3lxTE1vN0RuR3AwZlB0Q0pLR2ltQlBJMXo0YU9CX0REdHI3Q1AzNFNLbk1pb1VKU0lZUHRnazdsSVFsckk1cURFVVk0ZmZCVXpXTjRWekl1Wm1XV3JQY0pTWWFLU1hsSWFxSVdGaHdpRTJEa2ExUQ?oc=5)
+
+2026-12-08 <span class="news-indication-tag">leukemia</span> <span class="news-indication-tag">myeloid leukemia</span>
+
+<span class="news-basis">Link: “myeloid leukemia” → predicted indication “myeloid leukemia” (L1)</span>
+
+Source: [Cancer Fighters](https://news.google.com/rss/articles/CBMickFVX3lxTE1vN0RuR3AwZlB0Q0pLR2ltQlBJMXo0YU9CX0REdHI3Q1AzNFNLbk1pb1VKU0lZUHRnazdsSVFsckk1cURFVVk0ZmZCVXpXTjRWekl1Wm1XV3JQY0pTWWFLU1hsSWFxSVdGaHdpRTJEa2ExUQ?oc=5)
+
+---
+
+### [Identification of poor prognosis and immune evasion phenotypes in acute myeloid leukemia using scores related to antigen processing and presentation pathways](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbFpEVElNVjJrdjI5UDJOcjlMZ3N6dGNRc0dodXVoTjNuN181dHFxa2xYd0REM1FQSTZ3MTI3Vm1ETDFoU0h2Z1ZvYUN6aDN2Rm9RU3FLa1dvZXRlX0M1elVHazZMRU9fY3BBRFVIMlBNeEJRMlgzZS1ndkgxTkIzV2NiMW5scXBOOTQ4eUlXMVlGNml4SVFuRHg5WXBIY3BmMktNT25fMWVHZw?oc=5)
+
+2026-12-08 <span class="news-indication-tag">leukemia</span> <span class="news-indication-tag">myeloid leukemia</span>
+
+<span class="news-basis">Link: “myeloid leukemia” → predicted indication “myeloid leukemia” (L1)</span>
+
+Source: [springermedicine.com](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbFpEVElNVjJrdjI5UDJOcjlMZ3N6dGNRc0dodXVoTjNuN181dHFxa2xYd0REM1FQSTZ3MTI3Vm1ETDFoU0h2Z1ZvYUN6aDN2Rm9RU3FLa1dvZXRlX0M1elVHazZMRU9fY3BBRFVIMlBNeEJRMlgzZS1ndkgxTkIzV2NiMW5scXBOOTQ4eUlXMVlGNml4SVFuRHg5WXBIY3BmMktNT25fMWVHZw?oc=5)
+
+---
+
+### [Read News and Stories about Neuroblastoma Day](https://news.google.com/rss/articles/CBMiVkFVX3lxTFAxdVl4bmkzaTZjREtkXzZwLVJyM1g2YktVbHZPdVZYSUJXV2o4NEpYZ3BHYVlBWjNjUnVLc3NGOE83cUpueGI0aVJGUUxadjhIemExczln?oc=5)
+
+2026-12-07 <span class="news-indication-tag">neuroblastoma</span>
+
+<span class="news-basis">Link: “neuroblastoma” → predicted indication “neuroblastoma” (L5)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiVkFVX3lxTFAxdVl4bmkzaTZjREtkXzZwLVJyM1g2YktVbHZPdVZYSUJXV2o4NEpYZ3BHYVlBWjNjUnVLc3NGOE83cUpueGI0aVJGUUxadjhIemExczln?oc=5)
+
+---
 
 ### [Intercellular transfer of stromal CD44 drives transcriptional reprogramming to promote bone-marrow-mediated resistance in chronic myeloid leukemia](https://news.google.com/rss/articles/CBMiX0FVX3lxTE80SjJhZXlHUjlOTmM4eFF0aEt1Q0RJMWhPZzRVWWxySUlSZzdqdVJWTTdZMkVrcXFuTklPM2dZSXFvbF9aR1k5Z2x3LUF4UDhFd05kbHYwdXU4ajdacU5Z?oc=5)
 

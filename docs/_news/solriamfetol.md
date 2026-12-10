@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Solriamfetol. 10 predicted indications."
 permalink: /news/solriamfetol/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-10
 ---
 
 # Solriamfetol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Solriamfetol?">
-<strong>Solriamfetol</strong> currently has <strong>25 news articles</strong>, with 10 predicted indications.
+<strong>Solriamfetol</strong> currently has <strong>32 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ This page combines the AI-predicted indications for Solriamfetol with the latest
 <li>chondromyxoid fibroma</li>
 <li>specific developmental disorder</li>
 <li>variably protease-sensitive prionopathy</li>
-<li>multiple system atrophy</li>
+<li class="indication-matched">multiple system atrophy<span class="indication-tag">📰 multiple system atrophy</span></li>
 <li class="indication-matched">postural orthostatic tachycardia syndrome<span class="indication-tag">📰 POTS</span></li>
 <li>disorder of peroxisomal alpha-, beta- and omega-oxidation</li>
 </ul></li>
@@ -42,7 +42,57 @@ This page combines the AI-predicted indications for Solriamfetol with the latest
 <p><a href="{{ '/drugs/solriamfetol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (25)
+## Related News (32)
+
+### [Charity football match raises $6,720 for multiple system atrophy awareness - Neos Kosmos](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOaUxfaTNuTF9iN0UwTFl1QWtyMlRsYnlFUHlOS1VTUklOZTM1NHdZaEZydzlqVDhBa0tFMWxXME1uWEFYSHZzb0ljX3E1LWt4TmE3aGYtbkZ4Ykl3Wl8wNURRMUVfV3k1TXdCUUZKNEpuendPNWUxZVVkOEE0ZDRPTDlnanZhM3BlTjB5dGNiWUg5UlloZGRfeElPVkR5UDJtTEowMzdvR3N4Q1NaTzk4cm5Pa2dIR3Qtb3Y5Vk0yNWJILXc?oc=5)
+
+2026-12-09 <span class="news-indication-tag">multiple system atrophy</span>
+
+<span class="news-basis">Link: “multiple system atrophy” → predicted indication “multiple system atrophy” (L5)</span>
+
+Source: [Neos Kosmos](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOaUxfaTNuTF9iN0UwTFl1QWtyMlRsYnlFUHlOS1VTUklOZTM1NHdZaEZydzlqVDhBa0tFMWxXME1uWEFYSHZzb0ljX3E1LWt4TmE3aGYtbkZ4Ykl3Wl8wNURRMUVfV3k1TXdCUUZKNEpuendPNWUxZVVkOEE0ZDRPTDlnanZhM3BlTjB5dGNiWUg5UlloZGRfeElPVkR5UDJtTEowMzdvR3N4Q1NaTzk4cm5Pa2dIR3Qtb3Y5Vk0yNWJILXc?oc=5)
+
+---
+
+### [FDA Approves Atomoxetine Oral Solution for ADHD - Drug Topics](https://news.google.com/rss/articles/CBMihgFBVV95cUxOanR0NXZIbk1XX2ZhdEdiWHVMY2tpbk93R2dQS2p4Q3J1TjlMOUU1d1M2UWlKaUQxNG9pelJ1d1Vsc0t0cVdPbkp2dndxVlV2VllnSnZuWHpCeWRZVGtkZEhuV1RVbm1xQ1FjS1dGajZlTEFOYm4xUGZqbFJFcVlTR0ZlVVZ3UQ?oc=5)
+
+2026-12-08 <span class="news-drug-tag">Atomoxetine</span> <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L2)</span>
+
+Source: [Drug Topics](https://news.google.com/rss/articles/CBMihgFBVV95cUxOanR0NXZIbk1XX2ZhdEdiWHVMY2tpbk93R2dQS2p4Q3J1TjlMOUU1d1M2UWlKaUQxNG9pelJ1d1Vsc0t0cVdPbkp2dndxVlV2VllnSnZuWHpCeWRZVGtkZEhuV1RVbm1xQ1FjS1dGajZlTEFOYm4xUGZqbFJFcVlTR0ZlVVZ3UQ?oc=5)
+
+---
+
+### [Alterity Therapeutics (ASX:ATH): New Phase 2 Analyses Extend Multiple System Atrophy Research](https://news.google.com/rss/articles/CBMixwFBVV95cUxOU0JLSUdYQ3d4MUd4V2tEcTlxeVlwaDdXYzJXRU54bzZnQ1pGM042a21lOGdzYnBjTVRfNWVzdF93QjlKY29KcXRvb3dFT2s1T2FPSmFnUlAtdWE5cnBpazhyWWZFYXJ5Q1VhcTJuazh6TENMNXdrTHhRbXJGY0Q2cFpEaTlhb1BKYUx5SGYzVEJXQnBfTWFldGxUVmdjdEtycHppaWNaa01ZdGxmMkpSdXZwQTZYazNhMDJmRHpOT25xd0ZzZldR?oc=5)
+
+2026-12-08 <span class="news-indication-tag">multiple system atrophy</span>
+
+<span class="news-basis">Link: “multiple system atrophy” → predicted indication “multiple system atrophy” (L5)</span>
+
+Source: [Kalkine](https://news.google.com/rss/articles/CBMixwFBVV95cUxOU0JLSUdYQ3d4MUd4V2tEcTlxeVlwaDdXYzJXRU54bzZnQ1pGM042a21lOGdzYnBjTVRfNWVzdF93QjlKY29KcXRvb3dFT2s1T2FPSmFnUlAtdWE5cnBpazhyWWZFYXJ5Q1VhcTJuazh6TENMNXdrTHhRbXJGY0Q2cFpEaTlhb1BKYUx5SGYzVEJXQnBfTWFldGxUVmdjdEtycHppaWNaa01ZdGxmMkpSdXZwQTZYazNhMDJmRHpOT25xd0ZzZldR?oc=5)
+
+---
+
+### [Depression Preceding the First Documented Signs of Parkinsonism in Clinically Probable Parkinsonian-Type Multiple System Atrophy: A Case Report](https://news.google.com/rss/articles/CBMipwJBVV95cUxNTm42elZ0ZHo5MEhNSlNNQlV1cXp3Z1B6b0lYNUFFbzVBMlBxQklDNzVKU091dnE1djMtZHpYMFJqV2VGZFNVZU5QSW93S0lPOVpjbElWY2hQNXlieWEzVjhHNDh4RlBKREpJZUhmek9VWl9qYm1BamdjcURxXzZ5TTdSeTBxRVVLODU3bHdxLTJTdWktcFhNRjBPelBaanpia1djMFd2b1RIdVVfRWh0UkJ0cEF0NDJPT0FuUXY2VGtfd19NTjczd2lHcGR0amEzY28yZ2FNNGhFbVpfVld6dk9hVVBwX21RWVhaY0MxQjMzbG1HbkRiWU9GX2pXRWJMM2cyZkNfT1hJNlV3MTE4SGdMZUNFbmZBSlFYRVVCRzc5SURJUndJ?oc=5)
+
+2026-12-08 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">multiple system atrophy</span>
+
+<span class="news-basis">Link: “multiple system atrophy” → predicted indication “multiple system atrophy” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMipwJBVV95cUxNTm42elZ0ZHo5MEhNSlNNQlV1cXp3Z1B6b0lYNUFFbzVBMlBxQklDNzVKU091dnE1djMtZHpYMFJqV2VGZFNVZU5QSW93S0lPOVpjbElWY2hQNXlieWEzVjhHNDh4RlBKREpJZUhmek9VWl9qYm1BamdjcURxXzZ5TTdSeTBxRVVLODU3bHdxLTJTdWktcFhNRjBPelBaanpia1djMFd2b1RIdVVfRWh0UkJ0cEF0NDJPT0FuUXY2VGtfd19NTjczd2lHcGR0amEzY28yZ2FNNGhFbVpfVld6dk9hVVBwX21RWVhaY0MxQjMzbG1HbkRiWU9GX2pXRWJMM2cyZkNfT1hJNlV3MTE4SGdMZUNFbmZBSlFYRVVCRzc5SURJUndJ?oc=5)
+
+---
+
+### [FDA Approves Atomoxetine Oral Solution Arayhu for ADHD - Pharmacy Times](https://news.google.com/rss/articles/CBMikwFBVV95cUxQMmVlWm8yODFDeXNIS3Z0UnZmNTJlMFUzUlhKaXlPcVV1TFZyWktwOFJTRkgwTHFTTFcxbDREQVpmLWlMcU5xRWxEcjNnWUlIazUzOE5xNldPQ3lzV3owNmlWbWZLSGs4U25yRnRIWVUxbkJ3a09SZlVCQXZTQ0ZCb055d1FyRUNoc01IUWQ4WW4zeGs?oc=5)
+
+2026-12-07 <span class="news-drug-tag">Atomoxetine</span> <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L2)</span>
+
+Source: [Pharmacy Times](https://news.google.com/rss/articles/CBMikwFBVV95cUxQMmVlWm8yODFDeXNIS3Z0UnZmNTJlMFUzUlhKaXlPcVV1TFZyWktwOFJTRkgwTHFTTFcxbDREQVpmLWlMcU5xRWxEcjNnWUlIazUzOE5xNldPQ3lzV3owNmlWbWZLSGs4U25yRnRIWVUxbkJ3a09SZlVCQXZTQ0ZCb055d1FyRUNoc01IUWQ4WW4zeGs?oc=5)
+
+---
 
 ### [Earthen pots installed in trees to provide safe shelter for birds - Daily Sun](https://news.google.com/rss/articles/CBMivwFBVV95cUxQSjFLUlo3QkdjSUs5SEZkcVdtSTZIeDUycXpPOWs4TzNTaG5YNEE0R2huQ2NTZ2lqeE9DWE0wZ0lzWDlMVEZMWXhMSVB0ZmFRSDFXVDc5V3VHYXlYY0lwbkRRdW9ISmpWeWgzSzVwNmRSLXV6cFV0ZzRLSFJmS3lPMFZibnVXZmpWNnRjQkJ0QUlwSFRibUZ5RXVtUWdrQjBzRm5jai1YM3hBaFo0elVYdEVXVDRPeUI1bHhfUGh4UQ?oc=5)
 
@@ -174,6 +224,16 @@ Source: [Paddy Power News](https://news.google.com/rss/articles/CBMitAFBVV95cUxN
 
 ---
 
+### [Why Alterity Therapeutics (ASX:ATH) is seeking a path to fund its Phase 3 trial in multiple system atrophy](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQMUgwT21CVW50cXpIUlA0MFVhRzl2RUp1OXcxZWxYSFlmQmJUV09tSHVudk8wWTdPbjM3R2RoVFJSSG1xaF9BLXV2U3VTUzhJTlBTbVVSbkVGSk8yb1JaQXNiYnFmdms4ZGR5enR5U0R1a2RJcDJCN2JSYjJNdTItOVhLcG9zXzJuV29ZQ2dPdjJlZEtLbWxCTmQxQnNIYTZFd0lVMVNNU05Jc0Vrak5wWGUxVEs4ekdFTWRYQ1h1dlRYZmstTDZ3S2FHcVZpZWlsSnhaakdBc3NpQQ?oc=5)
+
+2026-12-04 <span class="news-indication-tag">multiple system atrophy</span>
+
+<span class="news-basis">Link: “multiple system atrophy” → predicted indication “multiple system atrophy” (L5)</span>
+
+Source: [Kalkine](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQMUgwT21CVW50cXpIUlA0MFVhRzl2RUp1OXcxZWxYSFlmQmJUV09tSHVudk8wWTdPbjM3R2RoVFJSSG1xaF9BLXV2U3VTUzhJTlBTbVVSbkVGSk8yb1JaQXNiYnFmdms4ZGR5enR5U0R1a2RJcDJCN2JSYjJNdTItOVhLcG9zXzJuV29ZQ2dPdjJlZEtLbWxCTmQxQnNIYTZFd0lVMVNNU05Jc0Vrak5wWGUxVEs4ekdFTWRYQ1h1dlRYZmstTDZ3S2FHcVZpZWlsSnhaakdBc3NpQQ?oc=5)
+
+---
+
 ### [Stars' Mikko Rantanen: Pots goal in loss - CBS Sports](https://news.google.com/rss/articles/CBMijgFBVV95cUxPV040eUV2aWh2NWU0WllPMDdFZlhveE8tak50Q3pyWjJoZHVrZGcxOGQ1eWFCYUQ1eHExYjZnSVBNbFhEbHJrQWZOVkpENmd3OVdqdklKSUFOVFFqT3I1M0tQRXBBRTRab21LQTJCUDZLcnA0ZnlFbXZMU0ltNXBNYXJ4NFdrYnh5WUFzYmxR?oc=5)
 
 2026-12-04 <span class="news-indication-tag">POTS</span>
@@ -201,6 +261,16 @@ Source: [RotoWire](https://news.google.com/rss/articles/CBMijwFBVV95cUxOaUExS2Nm
 <span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
 
 Source: [football360.com.au](https://news.google.com/rss/articles/CBMijgFBVV95cUxNQ1lWeGttc2I2M0xjWVpOSlFCT2xWVzAwWUNLaDhCejR5WUFYb3J0THJXMWNxZnlrR1NhRFQwZ0JCRUxHLXJjalBTRHhyNFB2ZjhmcG01TGxfemtiaWlPOVk5MzlYWHNsdnBuMVBzdTZKdU9KT29sbF9GeHlUZkNBb0NISkNfbnBReDZ6T3lR?oc=5)
+
+---
+
+### [What Does Alterity Therapeutics' (ASX:ATH) FDA Meeting Outcome Mean for Its Multiple System Atrophy Program?](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNVjBPcGFCdHRybmpVWUd4dUJCdnNrblAwNE9QblEyWDhrUDJYd2pDem9HY0k4SENTcndwM1czdV9DOFpYTVlOQURCemZnbE8tUm9CemRpU3BhMDdkaDhVVlBfSGExbExvMUVuMC1BbHc4a29ybV9PTGp0cG5FSlk1RmVQYW05eC15dG15dzk1OEd4Y3Zuc1h4Z1A5eEV0c29QMmNiMWlsSEdYRXJONDlYU2JKYzVzVTRocUx6Wjl3SXdSS2p5VGVzbkJuRS1YTHE4ZXlibXF4MTZIQQ?oc=5)
+
+2026-12-04 <span class="news-indication-tag">multiple system atrophy</span>
+
+<span class="news-basis">Link: “multiple system atrophy” → predicted indication “multiple system atrophy” (L5)</span>
+
+Source: [Kalkine](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNVjBPcGFCdHRybmpVWUd4dUJCdnNrblAwNE9QblEyWDhrUDJYd2pDem9HY0k4SENTcndwM1czdV9DOFpYTVlOQURCemZnbE8tUm9CemRpU3BhMDdkaDhVVlBfSGExbExvMUVuMC1BbHc4a29ybV9PTGp0cG5FSlk1RmVQYW05eC15dG15dzk1OEd4Y3Zuc1h4Z1A5eEV0c29QMmNiMWlsSEdYRXJONDlYU2JKYzVzVTRocUx6Wjl3SXdSS2p5VGVzbkJuRS1YTHE4ZXlibXF4MTZIQQ?oc=5)
 
 ---
 
