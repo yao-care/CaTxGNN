@@ -3,9 +3,9 @@ layout: default
 title: "glaucoma News"
 parent: Health News
 nav_exclude: true
-description: "Health news about glaucoma. 1 articles, 7 related drugs."
+description: "Health news about glaucoma. 2 articles, 7 related drugs."
 permalink: /news/glaucoma/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-11
 ---
 
 # glaucoma News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about glaucoma?">
-<strong>glaucoma</strong> currently has <strong>1 news articles</strong> and 7 related drugs.
+<strong>glaucoma</strong> currently has <strong>2 news articles</strong> and 7 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,15 @@ This page brings together the latest health news about “glaucoma” and lists 
 </ul>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Case report: combined MIGS surgery controlled refractory glaucoma in nanophthalmos](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdVdGNmg5NEJjblMxOFcwZkNCZDdUcVJndlloUms0TGRRN2xuSHpFZTNTSm83QkFQNUZOZ0VnMTQ2cjE4a3lFMU5QWWgtTUJWRC1nT2JQcldhdGc1a0dBQmFWR2hpRHJLUjAxX20wc0pFeWZXdDMwVVJYRkhvVGtkR3ZvZkpFeW9lYnprY2pYbnFZT2dCcXQtV2xVN3p4QWo5MmF6c2FDUlRWZw?oc=5)
+
+2026-12-08
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdVdGNmg5NEJjblMxOFcwZkNCZDdUcVJndlloUms0TGRRN2xuSHpFZTNTSm83QkFQNUZOZ0VnMTQ2cjE4a3lFMU5QWWgtTUJWRC1nT2JQcldhdGc1a0dBQmFWR2hpRHJLUjAxX20wc0pFeWZXdDMwVVJYRkhvVGtkR3ZvZkpFeW9lYnprY2pYbnFZT2dCcXQtV2xVN3p4QWo5MmF6c2FDUlRWZw?oc=5)
+
+---
 
 ### [Higher Prevalence of Glaucoma in Adults with Sjögren’s Disease](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZVRlYnRYV0tLMmFONWl1MGRabXNhUHg2dEZ2ZlN0RGtFVWJIR2Zmc0ZiU1RFN3QzVVI2WVY4VWhkNmplRk9CcjVETXAtZjZzNEk0VjJ1amJJa2dDTk1xQUR1UW9RZG1VM1dSZzNpR2M2UEdUYURlQldHNVlFYzVVOVYydjRHY096d1NvQjduMVVBeFhmSnVSSlB0Yy1EbE84X0FOamxDRnRKQ2s?oc=5)
 

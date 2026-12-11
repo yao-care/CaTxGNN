@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ropinirole. 10 predicted indications."
 permalink: /news/ropinirole/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # Ropinirole News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Ropinirole?">
-<strong>Ropinirole</strong> currently has <strong>27 news articles</strong>, with 10 predicted indications.
+<strong>Ropinirole</strong> currently has <strong>36 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,97 @@ This page combines the AI-predicted indications for Ropinirole with the latest h
 <p><a href="{{ '/drugs/ropinirole/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (27)
+## Related News (36)
+
+### [HKUMed-Led Study Finds Little Added ADHD or Autism Risk From Antidepressants in Pregnancy - The University of Hong Kong (HKU)](https://news.google.com/rss/articles/CBMipgFBVV95cUxPQlFJUmVpMDR4bEhtc2hQSi16OThBTWEweVV3VVhuMzhkVVFqaGwwbmhtMllUcG9GZmU0VW9ZeHBQeFgwVVhxZlMxaEtEOEFUWHN6TE5RblBIeU56SnBLMlVGaGtvN3IxWU03UHQyRUh1eHc0Vzk5N0lwVy1lSUF2QjBmcjJEYk1OeVB4eHpxUzBIQ0hTODYyM2NKd2txWXptUkFVSzVR?oc=5)
+
+2026-12-11 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L3)</span>
+
+Source: [The University of Hong Kong (HKU)](https://news.google.com/rss/articles/CBMipgFBVV95cUxPQlFJUmVpMDR4bEhtc2hQSi16OThBTWEweVV3VVhuMzhkVVFqaGwwbmhtMllUcG9GZmU0VW9ZeHBQeFgwVVhxZlMxaEtEOEFUWHN6TE5RblBIeU56SnBLMlVGaGtvN3IxWU03UHQyRUh1eHc0Vzk5N0lwVy1lSUF2QjBmcjJEYk1OeVB4eHpxUzBIQ0hTODYyM2NKd2txWXptUkFVSzVR?oc=5)
+
+---
+
+### [Nicky Hilton Told 'ADHD Is No Excuse' After Her 'Painful And Embarrassing' Admission Amid Lobster Salad Scandal - The Blast](https://news.google.com/rss/articles/CBMihAFBVV95cUxQR0Eya2FWWWFndmdmRzZZS0ZxN3hQLVljVFp2YVk5bVJZbEZrSE94cG9CRlB2bXFKdEZKbkJyT1JzNXA4NmJYbHp6MTRyN25LeU5YYVNPREdTTmpIS0tqb0N3V2dMQTFFZ09XRmZ5TmVEUmZOTWUyOWR2dTU2dGVRQlJueFk?oc=5)
+
+2026-12-10 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L3)</span>
+
+Source: [The Blast](https://news.google.com/rss/articles/CBMihAFBVV95cUxQR0Eya2FWWWFndmdmRzZZS0ZxN3hQLVljVFp2YVk5bVJZbEZrSE94cG9CRlB2bXFKdEZKbkJyT1JzNXA4NmJYbHp6MTRyN25LeU5YYVNPREdTTmpIS0tqb0N3V2dMQTFFZ09XRmZ5TmVEUmZOTWUyOWR2dTU2dGVRQlJueFk?oc=5)
+
+---
+
+### [Samuel Neuhut, MD, on Bipolar Depression, Lithium, and First-Episode Psychosis - Psychiatric Times](https://news.google.com/rss/articles/CBMisgFBVV95cUxOWWxhbDV5bEE1MkhxeXR4dFc0c1hHaDRzS1RxTE5jR2VSNjVFM01SUEdNZENQdEZpaVhfNS1tbXg2c19wcmQ2N1JGNUxJNHY2RjNZNmJ4bHI0UzRPVUtkQWpLVWx0XzFLVFRiY3FxWVFZMEZxVXhyZXRfYXNqeHpvWWFNQnBkZVBpSHZNUjZvRGd0cnBXV3BYNFhmQXlCcEJCVWYzWUtnRzhGM2hmWjJueDdR?oc=5)
+
+2026-12-10 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">psychosis</span> <span class="news-indication-tag">bipolar</span>
+
+<span class="news-basis">Link: “psychosis” → predicted indication “schizophrenia” (L5)</span>
+
+Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMisgFBVV95cUxOWWxhbDV5bEE1MkhxeXR4dFc0c1hHaDRzS1RxTE5jR2VSNjVFM01SUEdNZENQdEZpaVhfNS1tbXg2c19wcmQ2N1JGNUxJNHY2RjNZNmJ4bHI0UzRPVUtkQWpLVWx0XzFLVFRiY3FxWVFZMEZxVXhyZXRfYXNqeHpvWWFNQnBkZVBpSHZNUjZvRGd0cnBXV3BYNFhmQXlCcEJCVWYzWUtnRzhGM2hmWjJueDdR?oc=5)
+
+---
+
+### [ADHD medication during pregnancy: found no increased risk of neurodevelopmental disorders in the child - Folkehelseinstituttet](https://news.google.com/rss/articles/CBMizwFBVV95cUxNN1g0Z25rYVZyVGlqbUQ2cjRQNmJNMmZoSl96VUhQMmhHUjVpTDIxZnVidVNQZmZfR2RSRjJKZTZmSC1HVGNONkU5NVlQUW9TZk9DbGN5OTJBUm51emJJd0JLVTJzTVM0MGlGSnBGQ1U5ZjRVUHNOclhpb2FBSXlHdE12ZGVqQ2tiSi02Y1JsekdvSFNFLVhBWDNfalVDdl9nTERRS0t0RVRsLU1oZXN1WXU5cjB2Nnc3Y1p1ZGFyZnh4OVRPN2NBckVYcThtY00?oc=5)
+
+2026-12-10 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L3)</span>
+
+Source: [Folkehelseinstituttet - FHI](https://news.google.com/rss/articles/CBMizwFBVV95cUxNN1g0Z25rYVZyVGlqbUQ2cjRQNmJNMmZoSl96VUhQMmhHUjVpTDIxZnVidVNQZmZfR2RSRjJKZTZmSC1HVGNONkU5NVlQUW9TZk9DbGN5OTJBUm51emJJd0JLVTJzTVM0MGlGSnBGQ1U5ZjRVUHNOclhpb2FBSXlHdE12ZGVqQ2tiSi02Y1JsekdvSFNFLVhBWDNfalVDdl9nTERRS0t0RVRsLU1oZXN1WXU5cjB2Nnc3Y1p1ZGFyZnh4OVRPN2NBckVYcThtY00?oc=5)
+
+---
+
+### [HKU study finds little link between pregnancy antidepressants and autism or ADHD - The Standard (HK)](https://news.google.com/rss/articles/CBMiywFBVV95cUxPOVdleU9TcWtvcWNwdHR5d2xvX3VoMS1FZ2p4SVY5d2VYQUg2UmoyeUdwUXFWcHZHenEtbzIxTG04bHdIWEdRM0dqdXRsYU8xSVQwdTBMcVpHN3otSW50bGMxM0x0U1ctTThWYVd4dTluaXYyVFpncXZVdngzTWJseV9IMUlyREF6aXpDYWJNWkVrVjZIVnVtZmI3V3laZnlIVjg4VEtfOThlMV9FWEpnQWxVY0paLWdncjAwdkNUZm5aVWFiOHNYS01BZw?oc=5)
+
+2026-12-10 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L3)</span>
+
+Source: [The Standard (HK)](https://news.google.com/rss/articles/CBMiywFBVV95cUxPOVdleU9TcWtvcWNwdHR5d2xvX3VoMS1FZ2p4SVY5d2VYQUg2UmoyeUdwUXFWcHZHenEtbzIxTG04bHdIWEdRM0dqdXRsYU8xSVQwdTBMcVpHN3otSW50bGMxM0x0U1ctTThWYVd4dTluaXYyVFpncXZVdngzTWJseV9IMUlyREF6aXpDYWJNWkVrVjZIVnVtZmI3V3laZnlIVjg4VEtfOThlMV9FWEpnQWxVY0paLWdncjAwdkNUZm5aVWFiOHNYS01BZw?oc=5)
+
+---
+
+### [9 'Widespread' ADHD Misconceptions Experts Just Debunked - HuffPost UK](https://news.google.com/rss/articles/CBMijwFBVV95cUxQVFYwQ3dYUk0xeHNiTklQZE5pSnRwT0hTcDduS1FwUVhlSmh4Z0ZnWTJkREFPODNBOHZrc2drR19PYVNYVWM1OXBmYlpMNVVSNWFsbF9lU1dZTWJIYkxQcHl0Zzh5UUtaZEVlWUF1Rzg5ckNIel9UQkg2ajZxVGkwMTJ3bXJPVW1BdjQzYlhHVQ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L3)</span>
+
+Source: [HuffPost UK](https://news.google.com/rss/articles/CBMijwFBVV95cUxQVFYwQ3dYUk0xeHNiTklQZE5pSnRwT0hTcDduS1FwUVhlSmh4Z0ZnWTJkREFPODNBOHZrc2drR19PYVNYVWM1OXBmYlpMNVVSNWFsbF9lU1dZTWJIYkxQcHl0Zzh5UUtaZEVlWUF1Rzg5ckNIel9UQkg2ajZxVGkwMTJ3bXJPVW1BdjQzYlhHVQ?oc=5)
+
+---
+
+### [Antidepressants in pregnancy pose little autism, ADHD risk to children: study - South China Morning Post](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPamdWenNRYU1Ncm53X3RjMjY3RThkVG5pTTNWanJCN2VMWDhMdHhOYWtGYWRBSjZxTnU2dWczTGVWa05rUjZRSWp1X0lSQm1FZUpzZ3N2N1JMS0pMejRkN2ZuMUNCc1RVLWVkSVdPRHRrUG02OWVNTWR1Zm1XYk5nN1pEdlMwcXNBaG01dnNKTF9wdWE4emRkdkxVNHBtU2N3bl9KOE15aGQ1MXhLU0FHTEpyb0tYT2pXTjdvQ3RSZlFvYlZLS2tMaWlvRGptTHlNdnZYSlo0NkVYQ2fSAdsBQVVfeXFMTzk1a1BjaHRWNWJObzY4NGYtdE9UaUZPdjVNZ2U4bkdIemZYOFFzVDFoY293ZHFPejd1M1BOQm5GM2Y3MUlIamx6ZWZqbVJNY3BpRXItVk5RMWU4cTYxQmdEcmxmYTI4YkVPeGktNFlnVXJTd1plTnZuMnBLOXJScm1mU1hPdGhXQndlWlZkRXpnYjhKblFkR2ptTTBGbGpRYV90RjlmNm10NDhWYTF0eXFaQXMtcU5nTWd6eWd0WnppVDZQeS1aWC0yZUMzSXJrMnVXM3pZV054bk1V?oc=5)
+
+2026-12-10 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L3)</span>
+
+Source: [South China Morning Post](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPamdWenNRYU1Ncm53X3RjMjY3RThkVG5pTTNWanJCN2VMWDhMdHhOYWtGYWRBSjZxTnU2dWczTGVWa05rUjZRSWp1X0lSQm1FZUpzZ3N2N1JMS0pMejRkN2ZuMUNCc1RVLWVkSVdPRHRrUG02OWVNTWR1Zm1XYk5nN1pEdlMwcXNBaG01dnNKTF9wdWE4emRkdkxVNHBtU2N3bl9KOE15aGQ1MXhLU0FHTEpyb0tYT2pXTjdvQ3RSZlFvYlZLS2tMaWlvRGptTHlNdnZYSlo0NkVYQ2fSAdsBQVVfeXFMTzk1a1BjaHRWNWJObzY4NGYtdE9UaUZPdjVNZ2U4bkdIemZYOFFzVDFoY293ZHFPejd1M1BOQm5GM2Y3MUlIamx6ZWZqbVJNY3BpRXItVk5RMWU4cTYxQmdEcmxmYTI4YkVPeGktNFlnVXJTd1plTnZuMnBLOXJScm1mU1hPdGhXQndlWlZkRXpnYjhKblFkR2ptTTBGbGpRYV90RjlmNm10NDhWYTF0eXFaQXMtcU5nTWd6eWd0WnppVDZQeS1aWC0yZUMzSXJrMnVXM3pZV054bk1V?oc=5)
+
+---
+
+### [Reassuring Safety Data on Prenatal ADHD Rx Use](https://news.google.com/rss/articles/CBMiowFBVV95cUxNRVNjM0pVa0hpczJjOHRYdThDV2RSUjhHRFkxdkNUb3djLWl4T0QzYThmU24xQlJVV0M0eUNNUE5rUzFjeUlaSlc5UWVCeXFLTEYwc2l5elV1clBhYnFXaTRPb1pKelZoNTAxMjd3YURpc3BUczZjVXlwNW5obFNHRURFRDdOT1dBYkNlTGw1bFJLVjNLcFZIcHFaUjB2NFBGczIw?oc=5)
+
+2026-12-10 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L3)</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMiowFBVV95cUxNRVNjM0pVa0hpczJjOHRYdThDV2RSUjhHRFkxdkNUb3djLWl4T0QzYThmU24xQlJVV0M0eUNNUE5rUzFjeUlaSlc5UWVCeXFLTEYwc2l5elV1clBhYnFXaTRPb1pKelZoNTAxMjd3YURpc3BUczZjVXlwNW5obFNHRURFRDdOT1dBYkNlTGw1bFJLVjNLcFZIcHFaUjB2NFBGczIw?oc=5)
+
+---
+
+### [Nicky Hilton reveals ADHD diagnosis amid lobster salad scandal - Page Six](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPWkx6Z0dTRVgydGZKOUh5MG9qdVFoXzBad2ttTTJYZUl3RkhSNThzLVFpeTI2UEg3OVBPaVdRb3ptZlRURTdIWTZ2aENsb3ltdlNYWTQwUjRFcEktRmlwcmR4YVdHVmw2NjJEQnRLYnB2SHZlcERCX1RHN2dOZThKNW1rWmNiMmZJRVQyb1BtSUd4Q3JfaTRzeDhvdU5ybVQ5VDRKZHBHY1Z3VmdWN2YzbTljNktNX0R0dTB3dkpjemV4Y3p0M3lKejlwb3dBY2tGOHFDOW9hc2plMk40Vk9WbzFuMmQ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L3)</span>
+
+Source: [Page Six](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPWkx6Z0dTRVgydGZKOUh5MG9qdVFoXzBad2ttTTJYZUl3RkhSNThzLVFpeTI2UEg3OVBPaVdRb3ptZlRURTdIWTZ2aENsb3ltdlNYWTQwUjRFcEktRmlwcmR4YVdHVmw2NjJEQnRLYnB2SHZlcERCX1RHN2dOZThKNW1rWmNiMmZJRVQyb1BtSUd4Q3JfaTRzeDhvdU5ybVQ5VDRKZHBHY1Z3VmdWN2YzbTljNktNX0R0dTB3dkpjemV4Y3p0M3lKejlwb3dBY2tGOHFDOW9hc2plMk40Vk9WbzFuMmQ?oc=5)
+
+---
 
 ### [Lightheadedness May Affect Real-World Walking Activity in People With Parkinson's - Cleveland Clinic](https://news.google.com/rss/articles/CBMivAFBVV95cUxOMFZqTkhIWE5WWHBBSGFMbjNMYlBaMF93ZTFyc09nU1VjZlFZdUVzcjg5M2xfdmM2eEo0X3BtWE4zb3B2QzAwSWpQRXlqWkI1V09QOF9YY3NMN2tBaFdjTkVGSUtRMFd2VDl2U0h4VldWb2VDeGt3eU9lRGp1Q0ZTN2ItU0FuZ0RvNnBvemtPT2g4YmhQakgxQ1gwazRTejdUV2JoYktwODVOV3B1QXRHQnlXSm51TWp0bVZjRA?oc=5)
 

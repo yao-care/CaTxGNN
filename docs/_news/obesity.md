@@ -3,9 +3,9 @@ layout: default
 title: "obesity News"
 parent: Health News
 nav_exclude: true
-description: "Health news about obesity. 4 articles, 1 related drugs."
+description: "Health news about obesity. 5 articles, 1 related drugs."
 permalink: /news/obesity/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-11
 ---
 
 # obesity News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about obesity?">
-<strong>obesity</strong> currently has <strong>4 news articles</strong> and 1 related drugs.
+<strong>obesity</strong> currently has <strong>5 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “obesity” and lists t
 </ul>
 </div>
 
-## Related News (4)
+## Related News (5)
+
+### [Obesity: it’s not just about medication – ‘magnets’ for weight loss are on the way - Il Sole 24 ORE](https://news.google.com/rss/articles/CBMilwFBVV95cUxQRXA1REY3bDNHX2FNa3ExNlhiZ3NRemctNTQwMWNQU0VyMk9ZX3M2eFN6R0RpVTY1U2hHZm9CQWlpRjF4VWdWZWNwU2c1LUhPcFhPb1Q0c3RUQktibHNDSWVUUGdHanQ3cEtfQmVSNG9iUHd3ZWt1eGtkOERXcHhxWGhHcGFkNU1CbGxRaFZiZUFZcE5za1Z3?oc=5)
+
+2026-12-11
+
+Source: [Il Sole 24 ORE](https://news.google.com/rss/articles/CBMilwFBVV95cUxQRXA1REY3bDNHX2FNa3ExNlhiZ3NRemctNTQwMWNQU0VyMk9ZX3M2eFN6R0RpVTY1U2hHZm9CQWlpRjF4VWdWZWNwU2c1LUhPcFhPb1Q0c3RUQktibHNDSWVUUGdHanQ3cEtfQmVSNG9iUHd3ZWt1eGtkOERXcHhxWGhHcGFkNU1CbGxRaFZiZUFZcE5za1Z3?oc=5)
+
+---
 
 ### [Eli Lilly Expands Pipeline Beyond Obesity With $30 Billion Buyback](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9teHlScUxQZUVIZ3IxeEFjQVpBb25TcmFtQnZ1aUdRNElNbjVaN0JFb2I5NGpKdmpsMnUwVV9XV0x1cGlwbDhHbFEzMmdkQ1RvaUdXMVVCN3M?oc=5)
 

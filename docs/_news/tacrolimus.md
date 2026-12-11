@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Tacrolimus. 2 predicted indications."
 permalink: /news/tacrolimus/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-11
 ---
 
 # Tacrolimus News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Tacrolimus?">
-<strong>Tacrolimus</strong> currently has <strong>2 news articles</strong>, with 2 predicted indications.
+<strong>Tacrolimus</strong> currently has <strong>5 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,37 @@ This page combines the AI-predicted indications for Tacrolimus with the latest h
 <p><a href="{{ '/drugs/tacrolimus/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (5)
+
+### [Large-scale study finds strong link between childhood eczema and allergic contact rashes - Medical Xpress](https://news.google.com/rss/articles/CBMigwFBVV95cUxPSjNOQVRVQklpam1yVjRaVUNCQXRseFh3NHpTdk5qWEVXeVdmSW9CaEtleENpYVdnZEVNUEFyb2pjOWZkU3RHQ19aRUtlaFRnVW5QMVFvVXd0RVBpMHV5dWl2c19oamZ3UnJPQVV6TFd0ZENZSzhLQmk2RFVxalJYbDZETQ?oc=5)
+
+2026-12-09 <span class="news-indication-tag">eczema</span>
+
+<span class="news-basis">Link: “eczema” → original (approved) indication</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMigwFBVV95cUxPSjNOQVRVQklpam1yVjRaVUNCQXRseFh3NHpTdk5qWEVXeVdmSW9CaEtleENpYVdnZEVNUEFyb2pjOWZkU3RHQ19aRUtlaFRnVW5QMVFvVXd0RVBpMHV5dWl2c19oamZ3UnJPQVV6TFd0ZENZSzhLQmk2RFVxalJYbDZETQ?oc=5)
+
+---
+
+### [Kuwait’s Farwaniya Hospital earns international accreditation for eczema care - Times Kuwait](https://news.google.com/rss/articles/CBMiowFBVV95cUxOTFh1c2NhZDhIaTRQVnVKTjU0S1d5WGVCdzVuekNMLUFUQjVhQVE4N1pNWXkxckduTV9ub3BlZmhadUdsSC15SUtYeXBiSjNzdFJuczQ1V3hKU09ZRjhyOFU5NTRTNEtpNXFOc1hXbHNXN2I1dkxJZWZ4QUxUUDlxcl9HS1RDX09TRUkwWUZlRmdMN0RZM0tHOGR4bGZhM0xnMzY0?oc=5)
+
+2026-12-09 <span class="news-indication-tag">eczema</span>
+
+<span class="news-basis">Link: “eczema” → original (approved) indication</span>
+
+Source: [Times Kuwait](https://news.google.com/rss/articles/CBMiowFBVV95cUxOTFh1c2NhZDhIaTRQVnVKTjU0S1d5WGVCdzVuekNMLUFUQjVhQVE4N1pNWXkxckduTV9ub3BlZmhadUdsSC15SUtYeXBiSjNzdFJuczQ1V3hKU09ZRjhyOFU5NTRTNEtpNXFOc1hXbHNXN2I1dkxJZWZ4QUxUUDlxcl9HS1RDX09TRUkwWUZlRmdMN0RZM0tHOGR4bGZhM0xnMzY0?oc=5)
+
+---
+
+### [Eczema on black skin: Pictures, symptoms, and treatment - Medical News Today](https://news.google.com/rss/articles/CBMiXEFVX3lxTE12UWNuY2xyWjBnQl9kR3ZuNkJQY2EtdzhXY3lEMGNSMmxSZktvQ3gtTEg0X05lU3FkcnNxY0pvaUgwaFNEaXdIWGtLY1RXSC1KaUxpc0JudXY1TzVi?oc=5)
+
+2026-12-08 <span class="news-indication-tag">eczema</span>
+
+<span class="news-basis">Link: “eczema” → original (approved) indication</span>
+
+Source: [Medical News Today](https://news.google.com/rss/articles/CBMiXEFVX3lxTE12UWNuY2xyWjBnQl9kR3ZuNkJQY2EtdzhXY3lEMGNSMmxSZktvQ3gtTEg0X05lU3FkcnNxY0pvaUgwaFNEaXdIWGtLY1RXSC1KaUxpc0JudXY1TzVi?oc=5)
+
+---
 
 ### [Mistaking it for common dermatitis, the man contracted leprosy for two years.](https://news.google.com/rss/articles/CBMimgFBVV95cUxNd2ZnQWxfNUxXcjMybTFlRUhrdHMwMzF1TlR1dENkQzlQSktuMFFPenpicW9NSlREcEptX3RMME5hWU9yTXB0SER1b09uZ0JBMUxCdkdlaTRCWEVFYm9mSXZVSE1YMzlVX3ctUFAzRUItZ1dnQlhUdWl6eVgzTGVmaEZvRHVYYkpQcXNWbWlZX0lFZGRMXzcwVl9n?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Tretinoin. 9 predicted indications."
 permalink: /news/tretinoin/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # Tretinoin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Tretinoin?">
-<strong>Tretinoin</strong> currently has <strong>21 news articles</strong>, with 9 predicted indications.
+<strong>Tretinoin</strong> currently has <strong>22 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -29,7 +29,7 @@ This page combines the AI-predicted indications for Tretinoin with the latest he
 <li><strong>Predicted indications (9)</strong>:<ul>
 <li>rheumatoid nodulosis</li>
 <li>rheumatoid factor-positive polyarticular juvenile idiopathic arthritis</li>
-<li>juvenile idiopathic arthritis</li>
+<li class="indication-matched">juvenile idiopathic arthritis<span class="indication-tag">📰 juvenile idiopathic arthritis</span></li>
 <li>juvenile chronic polyarthritis</li>
 <li>juvenile arthritis due to defect in LACC1</li>
 <li class="indication-matched">osteoarthritis<span class="indication-tag">📰 osteoarthritis</span></li>
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Tretinoin with the latest he
 <p><a href="{{ '/drugs/tretinoin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (21)
+## Related News (22)
+
+### [Growth in the Systemic Juvenile Idiopathic Arthritis Market Driven by Increased Investment and Innovation](https://news.google.com/rss/articles/CBMimwFBVV95cUxNSndLbmExWkJ1NTV6dnhBT3FxSUU1cTFWeWlFRm1RSnlRY3dfS1g5dUtrZzF5UXV5eldsaFE0UDRRRnNHV3NWaXhFM3EwZGxIQWRYWm5IbWlTaWRxRUJ1Z0FUTDdnNnF2T0JFZm9lS0hoTjBVQW5nZVFFbW8zajJ2M04xME4yTml4X2g5X1k5bWRpY0FJQjZ0eGV4TQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">juvenile idiopathic arthritis</span>
+
+<span class="news-basis">Link: “juvenile idiopathic arthritis” → predicted indication “juvenile idiopathic arthritis” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimwFBVV95cUxNSndLbmExWkJ1NTV6dnhBT3FxSUU1cTFWeWlFRm1RSnlRY3dfS1g5dUtrZzF5UXV5eldsaFE0UDRRRnNHV3NWaXhFM3EwZGxIQWRYWm5IbWlTaWRxRUJ1Z0FUTDdnNnF2T0JFZm9lS0hoTjBVQW5nZVFFbW8zajJ2M04xME4yTml4X2g5X1k5bWRpY0FJQjZ0eGV4TQ?oc=5)
+
+---
 
 ### [Sylvester Researchers Contribute to 150+ Blood Cancer Presentations at ASH 2026 - Mirage News](https://news.google.com/rss/articles/CBMiiAFBVV95cUxON1NkemRIUWNXenVkTmtWOXRBdDhOMHJvN2NYaEo2QU02b3V5SThtdWlPX0NTcURaQjFpck9ldjZ1TkdOSzFObERPbWYxRG8tdzRybDg0M0s3Smw2anNqTVJwTHpGNnBKVWs4dDJ0UVhzMFRTam1jR3YzQlBZQnZIa0ZvWFo1ejBr?oc=5)
 

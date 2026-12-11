@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Meropenem. 7 predicted indications."
 permalink: /news/meropenem/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-11
 ---
 
 # Meropenem News
@@ -41,6 +41,16 @@ This page combines the AI-predicted indications for Meropenem with the latest he
 
 ## Related News (10)
 
+### [Christina Applegate undergoes testing for lupus and Lyme disease after MS misdiagnosis](https://news.google.com/rss/articles/CBMiUEFVX3lxTE8wUnpfcW10Ynhmc1JlaUMzZkhZRVRwMHJKelFpWHRycUg2QUxxbGVLNXFDbUlxOU5EcFZoMEFGT012RnVVczlsRzRRVzBValZC?oc=5)
+
+2026-12-11 <span class="news-indication-tag">lyme disease</span>
+
+<span class="news-basis">Link: “lyme disease” → predicted indication “Lyme disease” (L5)</span>
+
+Source: [Digg](https://news.google.com/rss/articles/CBMiUEFVX3lxTE8wUnpfcW10Ynhmc1JlaUMzZkhZRVRwMHJKelFpWHRycUg2QUxxbGVLNXFDbUlxOU5EcFZoMEFGT012RnVVczlsRzRRVzBValZC?oc=5)
+
+---
+
 ### [Tonix Secures FDA Alignment for Lyme Disease Trial](https://news.google.com/rss/articles/CBMikAFBVV95cUxNdHVHbXQ1Y01Hd2lpcEg0WmxseElaTFVnSjFCN1MyMTIybDJiV0pyY3E5SVVnc2EzQjdBaG0ydGlQamduY01qRlNTWGZYY3NjRk0tR2dSZF9VRWtEYWVWaWNQc0RYS0dPR2dST0RCbjBUVmt3eU1kSzFkMlJhSG0zRTAwZHBZUHhLRnZDQTAyYTk?oc=5)
 
 2026-12-07 <span class="news-indication-tag">lyme disease</span>
@@ -58,16 +68,6 @@ Source: [grafa.com](https://news.google.com/rss/articles/CBMikAFBVV95cUxNdHVHbXQ
 <span class="news-basis">Link: “lyme disease” → predicted indication “Lyme disease” (L5)</span>
 
 Source: [Men's Health](https://news.google.com/rss/articles/CBMihwFBVV95cUxOa3gtMnpVSjZQYWhydzlkZm0wX0FkUEJLNEZJU3ZWV0R5ZFZtR0RNNWw3X1FyUHVxYzZDdHBhYmRaZHRILWVQYkNtSDRXOFBFMWFsdG1JcXRRTDJsMkxZYURYbGRZc2tidUNna1JnTmhHaUZFZHhNUVJReGlYaW1rT1VfUmdTdjg?oc=5)
-
----
-
-### [Christina Applegate undergoes testing for lupus and Lyme disease after MS misdiagnosis](https://news.google.com/rss/articles/CBMiUEFVX3lxTE8wUnpfcW10Ynhmc1JlaUMzZkhZRVRwMHJKelFpWHRycUg2QUxxbGVLNXFDbUlxOU5EcFZoMEFGT012RnVVczlsRzRRVzBValZC?oc=5)
-
-2026-12-07 <span class="news-indication-tag">lyme disease</span>
-
-<span class="news-basis">Link: “lyme disease” → predicted indication “Lyme disease” (L5)</span>
-
-Source: [Digg](https://news.google.com/rss/articles/CBMiUEFVX3lxTE8wUnpfcW10Ynhmc1JlaUMzZkhZRVRwMHJKelFpWHRycUg2QUxxbGVLNXFDbUlxOU5EcFZoMEFGT012RnVVczlsRzRRVzBValZC?oc=5)
 
 ---
 

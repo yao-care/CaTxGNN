@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "cholangiocarcinoma (bile duct neoplasm) News"
+title: "bile duct cancer (bile duct neoplasm) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about cholangiocarcinoma (bile duct neoplasm). 6 articles, 1 related drugs."
+description: "Health news about bile duct cancer (bile duct neoplasm). 12 articles, 1 related drugs."
 permalink: /news/bile-duct-neoplasm/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-11
 ---
 
-# cholangiocarcinoma (bile duct neoplasm) News
+# bile duct cancer (bile duct neoplasm) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about cholangiocarcinoma (bile duct neoplasm)?">
-<strong>cholangiocarcinoma (bile duct neoplasm)</strong> currently has <strong>6 news articles</strong> and 1 related drugs.
+<p class="key-answer" data-question="What news is there about bile duct cancer (bile duct neoplasm)?">
+<strong>bile duct cancer (bile duct neoplasm)</strong> currently has <strong>12 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “cholangiocarcinoma” and lists the drugs in the CaTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “bile duct cancer” and lists the drugs in the CaTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,47 @@ This page brings together the latest health news about “cholangiocarcinoma” 
 </ul>
 </div>
 
-## Related News (6)
+## Related News (12)
+
+### [KKU Joins Forces with Udon Thani Network to Upgrade Liver Fluke-Free Fermented Fish Production, Aiming to Cut Bile Duct Cancer Risk and Build Sustainable Community Well-Being - มหาวิทยาลัยขอนแก่น (KKU)](https://news.google.com/rss/articles/CBMiR0FVX3lxTE5nczloNHJ6WXJ6bVRsQ0QxVXBqYXI3czR0ejlRTGMyTG9IdWRGRHpvYU5MZUV2MnJwZEJndUVwMXNpVm5Hb1lj?oc=5)
+
+2026-12-11
+
+Source: [มหาวิทยาลัยขอนแก่น (KKU)](https://news.google.com/rss/articles/CBMiR0FVX3lxTE5nczloNHJ6WXJ6bVRsQ0QxVXBqYXI3czR0ejlRTGMyTG9IdWRGRHpvYU5MZUV2MnJwZEJndUVwMXNpVm5Hb1lj?oc=5)
+
+---
+
+### [‘We Work Together As a Team’: Complex Surgery Brings Hope to Patient with Rare, Aggressive Bile Duct Cancer - University of Colorado Anschutz](https://news.google.com/rss/articles/CBMijgFBVV95cUxQMW91WC1VRW0tOW5ZdVB3WnBvUXEtOFJaSmNrYVItRFNRbzRiVS1oS0NRUUkxMHNqSWNEbkl6bXhSZUFWMDhIbWlwc1hJWlZiVDRMVlRyMjZSU3ExOFJ4SGVNMzdBdUNoNDMtZ2VuREJScmQ3WGE4OGVNWk9CUzJTVldSa1NwcERLbVphZGlR0gGOAUFVX3lxTFAxb3VYLVVFbS05bll1UHdacG9RcS04UlpKY2thUi1EU1FvNGJVLWhLQ1FRSTEwc2pJY0RuSXpteFJlQVYwOEhtaXBzWElaVmJUNExWVHIyNlJTcTE4UnhIZU0zN0F1Q2g0My1nZW5EQlJyZDdYYTg4ZU1aT0JTMlNWV1JrU3BwREttWmFkaVE?oc=5)
+
+2026-12-10
+
+Source: [University of Colorado Anschutz](https://news.google.com/rss/articles/CBMijgFBVV95cUxQMW91WC1VRW0tOW5ZdVB3WnBvUXEtOFJaSmNrYVItRFNRbzRiVS1oS0NRUUkxMHNqSWNEbkl6bXhSZUFWMDhIbWlwc1hJWlZiVDRMVlRyMjZSU3ExOFJ4SGVNMzdBdUNoNDMtZ2VuREJScmQ3WGE4OGVNWk9CUzJTVldSa1NwcERLbVphZGlR0gGOAUFVX3lxTFAxb3VYLVVFbS05bll1UHdacG9RcS04UlpKY2thUi1EU1FvNGJVLWhLQ1FRSTEwc2pJY0RuSXpteFJlQVYwOEhtaXBzWElaVmJUNExWVHIyNlJTcTE4UnhIZU0zN0F1Q2g0My1nZW5EQlJyZDdYYTg4ZU1aT0JTMlNWV1JrU3BwREttWmFkaVE?oc=5)
+
+---
+
+### [Mayo Clinic Develops Machine Learning Method With 84% Accuracy For Bile Duct Cancer Molecular Subtyping - Pulse 2.0](https://news.google.com/rss/articles/CBMivwFBVV95cUxNLUxlWTdWbEtVSEdkVUgybTlPWE9JLXdjcUhUcGprcndzZWV0X3lyemFYTFRQN05VNE14Y1VnZFY5aDI1UzZoOTBZWGRpc2NISU45VFI5OHpjaGoxT1dkMGJDSFFQTE5pRUlveS10T0hIQmR4TFFWeWxlMjVPeHBnVEE2dDEwdVFlYUNuazgxeDZFNUVNVWhpWW9hY2pnbkxCeTdtS2Jtd0pIeFNXRHdKMzllVzE2eDhTalRhMGhhcw?oc=5)
+
+2026-12-10
+
+Source: [Pulse 2.0](https://news.google.com/rss/articles/CBMivwFBVV95cUxNLUxlWTdWbEtVSEdkVUgybTlPWE9JLXdjcUhUcGprcndzZWV0X3lyemFYTFRQN05VNE14Y1VnZFY5aDI1UzZoOTBZWGRpc2NISU45VFI5OHpjaGoxT1dkMGJDSFFQTE5pRUlveS10T0hIQmR4TFFWeWxlMjVPeHBnVEE2dDEwdVFlYUNuazgxeDZFNUVNVWhpWW9hY2pnbkxCeTdtS2Jtd0pIeFNXRHdKMzllVzE2eDhTalRhMGhhcw?oc=5)
+
+---
+
+### [GENFIT Reports Two Confirmed Partial Responses for GNS561 With Trametinib in Advanced Bile Duct Cancer](https://news.google.com/rss/articles/CBMinAFBVV95cUxPXzNsZFc4MnJsT2x6T0pFMFFOY2dHSGxlSFlvNGx6YkZwNlVBckI5SnF0N0llR1Y0YzFJSFVlbm5fRDRoRnlpcWhsVGs4eXJfVDFIUDd3NWtRWEx4WnJkTWZWSTkxbko3VXRxaENhXzhHcG9ianZEMURhc1NQS080N0hrVE5Xc1FobXE3Y3VMLVdWaUlxak9lUEQ0N1M?oc=5)
+
+2026-12-10
+
+Source: [Wisevoter](https://news.google.com/rss/articles/CBMinAFBVV95cUxPXzNsZFc4MnJsT2x6T0pFMFFOY2dHSGxlSFlvNGx6YkZwNlVBckI5SnF0N0llR1Y0YzFJSFVlbm5fRDRoRnlpcWhsVGs4eXJfVDFIUDd3NWtRWEx4WnJkTWZWSTkxbko3VXRxaENhXzhHcG9ianZEMURhc1NQS080N0hrVE5Xc1FobXE3Y3VMLVdWaUlxak9lUEQ0N1M?oc=5)
+
+---
+
+### [Trial will compare two endoscopic ablation therapies for bile duct cancer](https://news.google.com/rss/articles/CBMinwFBVV95cUxQSkJ5czVMaTNtdlVSRlc0YXBzRlFoMFk0NnlYUjUwdmdBZmVSRGl2VDBjNFdtTGhUVlRHWTIwU2lENEdaWGdZa2dwXzJTTkQxN3ZiTW8yY2hGWjZubmg1YlRIaUNsc2hzbVVnVzVGWVJtNFBkU3o1RWZqYlotcndWZHRYY21IX3JDOGlNdTFZeG9DNU9qdVhxSFpRVEpGUW8?oc=5)
+
+2026-12-09
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxQSkJ5czVMaTNtdlVSRlc0YXBzRlFoMFk0NnlYUjUwdmdBZmVSRGl2VDBjNFdtTGhUVlRHWTIwU2lENEdaWGdZa2dwXzJTTkQxN3ZiTW8yY2hGWjZubmg1YlRIaUNsc2hzbVVnVzVGWVJtNFBkU3o1RWZqYlotcndWZHRYY21IX3JDOGlNdTFZeG9DNU9qdVhxSFpRVEpGUW8?oc=5)
+
+---
 
 ### [FDA Approved OncoSil Post-Approval Study Protocol for Distal Cholangiocarcinoma in the U.S](https://news.google.com/rss/articles/CBMid0FVX3lxTE5jaTdfcE9JRXN5Tm5UbzNoZERSZkUtLWNHVVdUYUJ0TFZZYW1IUDJOZkltZ2tCR2R3ck5NUGhiR1NsY1R3RUxvblVrVmZwem5WVkZSRkRWNmtLQ1hfNEtvejloQVZybzVLdzkzekxzbl9TMUo1X0VR?oc=5)
 
@@ -61,6 +101,14 @@ Source: [The Manila Times](https://news.google.com/rss/articles/CBMigwJBVV95cUxO
 2026-12-05
 
 Source: [Oncodaily](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBkT2ctYzJ1WW52NHllX0ZZN0o0MUhNOHRJcWk2aHFXUjFTQ2gzVU8xelRWTTRoODNtSFgyeEJxVmFVR0p1QjBYanY0bGtfUm5ERTNZOXpzY1lBRWxnck5R?oc=5)
+
+---
+
+### [Machine learning simplifies classification of rare bile duct cancer subtypes](https://news.google.com/rss/articles/CBMiwgFBVV95cUxORXd0WmxTOHVNZVZJSkFCU0VLQUZTeVVkSXpMX01HaGJBdnE1dmNLeFJrbEt6LU90eTIyZG5Zdjl2a1FZU2pjS1RLWTl2eXpVR1ZaWkJYczhwS01HRm95UTlXdmdqLXN3Zkd1N2R0eW4tMVNVQTk3X096NFRIRGFoQjhSdzFfYk1raDVPSjRJNEhKVkhlakUyb3o1NzJJcnpkQzRyVDBrbDRJRmxBbkdRQ0FUWlRtU1ZUc05FOU5QS0tlUQ?oc=5)
+
+2026-12-04
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMiwgFBVV95cUxORXd0WmxTOHVNZVZJSkFCU0VLQUZTeVVkSXpMX01HaGJBdnE1dmNLeFJrbEt6LU90eTIyZG5Zdjl2a1FZU2pjS1RLWTl2eXpVR1ZaWkJYczhwS01HRm95UTlXdmdqLXN3Zkd1N2R0eW4tMVNVQTk3X096NFRIRGFoQjhSdzFfYk1raDVPSjRJNEhKVkhlakUyb3o1NzJJcnpkQzRyVDBrbDRJRmxBbkdRQ0FUWlRtU1ZUc05FOU5QS0tlUQ?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Streptomycin. 10 predicted indications."
 permalink: /news/streptomycin/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-11
 ---
 
 # Streptomycin News
@@ -44,6 +44,16 @@ This page combines the AI-predicted indications for Streptomycin with the latest
 
 ## Related News (8)
 
+### [Christina Applegate undergoes testing for lupus and Lyme disease after MS misdiagnosis](https://news.google.com/rss/articles/CBMiUEFVX3lxTE8wUnpfcW10Ynhmc1JlaUMzZkhZRVRwMHJKelFpWHRycUg2QUxxbGVLNXFDbUlxOU5EcFZoMEFGT012RnVVczlsRzRRVzBValZC?oc=5)
+
+2026-12-11 <span class="news-indication-tag">lyme disease</span>
+
+<span class="news-basis">Link: “lyme disease” → predicted indication “Lyme disease” (L5)</span>
+
+Source: [Digg](https://news.google.com/rss/articles/CBMiUEFVX3lxTE8wUnpfcW10Ynhmc1JlaUMzZkhZRVRwMHJKelFpWHRycUg2QUxxbGVLNXFDbUlxOU5EcFZoMEFGT012RnVVczlsRzRRVzBValZC?oc=5)
+
+---
+
 ### [Chagas disease diagnosis depends on clinical scenario and region, review finds](https://news.google.com/rss/articles/CBMipAFBVV95cUxQdUE3V1hJNk9UT0kyRWtILUtueVh0UGtnM0ttOVNiOE9EQXJSeVhuQkVPYnpXeUxuOFBUUFpkalRiZnlGRFBVUm43UWt3N0xkQzlkQmVYZi1sSmt1V0ZfNUM2NTZYYWJQUUpzN29oU2lJbFo2NXZlbVV5ZmlGUmdhd2xodDZBek5QXzJaRlBuTHNyUW85RUk2cmN0WjA3MWo0RG9sdw?oc=5)
 
 2026-12-07 <span class="news-indication-tag">Chagas disease</span>
@@ -71,16 +81,6 @@ Source: [grafa.com](https://news.google.com/rss/articles/CBMikAFBVV95cUxNdHVHbXQ
 <span class="news-basis">Link: “lyme disease” → predicted indication “Lyme disease” (L5)</span>
 
 Source: [Men's Health](https://news.google.com/rss/articles/CBMihwFBVV95cUxOa3gtMnpVSjZQYWhydzlkZm0wX0FkUEJLNEZJU3ZWV0R5ZFZtR0RNNWw3X1FyUHVxYzZDdHBhYmRaZHRILWVQYkNtSDRXOFBFMWFsdG1JcXRRTDJsMkxZYURYbGRZc2tidUNna1JnTmhHaUZFZHhNUVJReGlYaW1rT1VfUmdTdjg?oc=5)
-
----
-
-### [Christina Applegate undergoes testing for lupus and Lyme disease after MS misdiagnosis](https://news.google.com/rss/articles/CBMiUEFVX3lxTE8wUnpfcW10Ynhmc1JlaUMzZkhZRVRwMHJKelFpWHRycUg2QUxxbGVLNXFDbUlxOU5EcFZoMEFGT012RnVVczlsRzRRVzBValZC?oc=5)
-
-2026-12-07 <span class="news-indication-tag">lyme disease</span>
-
-<span class="news-basis">Link: “lyme disease” → predicted indication “Lyme disease” (L5)</span>
-
-Source: [Digg](https://news.google.com/rss/articles/CBMiUEFVX3lxTE8wUnpfcW10Ynhmc1JlaUMzZkhZRVRwMHJKelFpWHRycUg2QUxxbGVLNXFDbUlxOU5EcFZoMEFGT012RnVVczlsRzRRVzBValZC?oc=5)
 
 ---
 

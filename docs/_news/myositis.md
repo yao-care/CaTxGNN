@@ -3,9 +3,9 @@ layout: default
 title: "myositis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about myositis. 6 articles, 1 related drugs."
+description: "Health news about myositis. 7 articles, 1 related drugs."
 permalink: /news/myositis/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # myositis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about myositis?">
-<strong>myositis</strong> currently has <strong>6 news articles</strong> and 1 related drugs.
+<strong>myositis</strong> currently has <strong>7 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,21 @@ This page brings together the latest health news about “myositis” and lists 
 </ul>
 </div>
 
-## Related News (6)
+## Related News (7)
 
 ### [The Myositis Association awards $575,000 to fuel new discoveries - The Des Moines Register](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVHlLQmVmZXRoMHZLNWd3Mm9ZaXlQdm9TY2JjcnJRNk0yY3Y0Z1NKVm5YWkp0TXFZT0xXMlowMU9Jc2FUN0ktMFhfampBWm54MkRGeTdOMVJweEtPeVRaamxnTll5d3ptTmM5Nkxlakw2WjUtVENxQ2RyTW5aREdMTWRiTzBUOXVFMHF0TDFxTW5SaWlFdmtSTDlXc2E0dmRwd3BJaC1jVWdFQ2pLemxCTnBjMlpQS01GT0EwNmJWclNZQQ?oc=5)
 
 2026-12-10
 
 Source: [The Des Moines Register](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVHlLQmVmZXRoMHZLNWd3Mm9ZaXlQdm9TY2JjcnJRNk0yY3Y0Z1NKVm5YWkp0TXFZT0xXMlowMU9Jc2FUN0ktMFhfampBWm54MkRGeTdOMVJweEtPeVRaamxnTll5d3ptTmM5Nkxlakw2WjUtVENxQ2RyTW5aREdMTWRiTzBUOXVFMHF0TDFxTW5SaWlFdmtSTDlXc2E0dmRwd3BJaC1jVWdFQ2pLemxCTnBjMlpQS01GT0EwNmJWclNZQQ?oc=5)
+
+---
+
+### [The Myositis Association awards $575,000 to fuel new discoveries - EIN News](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZmp0NzBiRmo3Qm9yNmMwR0U5dm9GNGs0UFBpaVQ4bVlONTlEUG1ZSUJMd3QzSXlXVWk5T2MybkVPVnhOcTQ3ZUlqc2hsNG9zazRNQzRCNWxFV01PaHlHeGdob0pYbm1odFMwR3k5Mks4aWRDWU5NRkxZLWZmR1BSQ0hnQlU3ZFlzWEppUS1VelQ3eEZqWDNkVFQ5UUtKS1NWdGRma3hkOV8?oc=5)
+
+2026-12-10
+
+Source: [EIN News](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZmp0NzBiRmo3Qm9yNmMwR0U5dm9GNGs0UFBpaVQ4bVlONTlEUG1ZSUJMd3QzSXlXVWk5T2MybkVPVnhOcTQ3ZUlqc2hsNG9zazRNQzRCNWxFV01PaHlHeGdob0pYbm1odFMwR3k5Mks4aWRDWU5NRkxZLWZmR1BSQ0hnQlU3ZFlzWEppUS1VelQ3eEZqWDNkVFQ5UUtKS1NWdGRma3hkOV8?oc=5)
 
 ---
 

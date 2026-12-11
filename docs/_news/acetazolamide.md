@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Acetazolamide. 10 predicted indications."
 permalink: /news/acetazolamide/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-11
 ---
 
 # Acetazolamide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about Acetazolamide?">
-<strong>Acetazolamide</strong> currently has <strong>8 news articles</strong>, with 10 predicted indications.
+<strong>Acetazolamide</strong> currently has <strong>9 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Acetazolamide with the lates
 <p><a href="{{ '/drugs/acetazolamide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (8)
+## Related News (9)
 
 ### [Transthyretin Amyloid Cardiomyopathy (ATTR-CM) Market](https://news.google.com/rss/articles/CBMikAFBVV95cUxNc2RfRVkwZHd2T3VQV2ZUSDVwUWlVMEVSNkpFQnJPazhUVE1Na3FBWVQtS1IyMWhLNlhsbHo3anpZaERCYUxpWXFtVlhzY2Fqc254WXlTRUhUbEpRTXBIbXJrQUJSYVM3N2x6aWNWRnVIRW9CempNRDk4VVlySjhwemZ5Qk15anN4MnF3TURvbnM?oc=5)
 
@@ -61,6 +61,16 @@ Source: [openPR.com](https://news.google.com/rss/articles/CBMikAFBVV95cUxNc2RfRV
 <span class="news-basis">Link: “cardiomyopathy” → predicted indication “cardiomyopathy” (L5)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMi_gFBVV95cUxQVndCRlR4UU9nMGxjSWRUMWRpdjFiNG1uTS1hYTFLMEVRek1TOWZvTGFVWS1sQ0t6Q1F2WHd3a1c5QXRWOEZZRzJRQ2ZxcnVyNm1DUnFsNkxtYmh0RXRaVFBYd0pvNUhCMFI5XzFjZEwzYThwbzlobTJfWkxfcDcxbGtGNFExaGVwUHdVajJTU3hKZ2JWUXVFUGIxNEJzcjBoQWdJYTRGaXlCLWs5N3E2QTJQSjZrWUJzamVIMzU5RU8wQnhBcjFGd3lLZTNHWlZZS3A0WUdnVFd2R0RsZFdZZEpFcVVlbjg1bEZoRDdVOF9GQTRJeDZDT2IydXhfdw?oc=5)
+
+---
+
+### [Lower Free Light Chain Ratio Associated With Hypertrophic Cardiomyopathy in Exploratory Study](https://news.google.com/rss/articles/CBMiugFBVV95cUxPVGI1OWVvYjViVkxMOE9QTEg5Q2NYT25IMWd3Tng4MGR5ZnJoVTdoNFN6dTRkTmZaand2dHhyTUF4ZVVNTW9ncHBuSWRCU1JjX1B4OEYtWjFmVEs2cGs1cVQ2MDZVOE5iOXloTjQ0bmxGTTFBSG9wOS1kX2tic1JWM0FkNWEzM0g0X256NU5TSG5ZWHltZ0JRRTFYWVBoY3E1a1JHeUZ6Z2JINTlOVXRIZ2o3X3lSSVdJR1E?oc=5)
+
+2026-12-06 <span class="news-indication-tag">hypertrophic cardiomyopathy</span> <span class="news-indication-tag">cardiomyopathy</span>
+
+<span class="news-basis">Link: “hypertrophic cardiomyopathy” → predicted indication “hypertrophic cardiomyopathy” (L5); “cardiomyopathy” → predicted indication “cardiomyopathy” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiugFBVV95cUxPVGI1OWVvYjViVkxMOE9QTEg5Q2NYT25IMWd3Tng4MGR5ZnJoVTdoNFN6dTRkTmZaand2dHhyTUF4ZVVNTW9ncHBuSWRCU1JjX1B4OEYtWjFmVEs2cGs1cVQ2MDZVOE5iOXloTjQ0bmxGTTFBSG9wOS1kX2tic1JWM0FkNWEzM0g0X256NU5TSG5ZWHltZ0JRRTFYWVBoY3E1a1JHeUZ6Z2JINTlOVXRIZ2o3X3lSSVdJR1E?oc=5)
 
 ---
 

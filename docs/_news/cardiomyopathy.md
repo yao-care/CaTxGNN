@@ -3,9 +3,9 @@ layout: default
 title: "cardiomyopathy News"
 parent: Health News
 nav_exclude: true
-description: "Health news about cardiomyopathy. 5 articles, 1 related drugs."
+description: "Health news about cardiomyopathy. 6 articles, 1 related drugs."
 permalink: /news/cardiomyopathy/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-11
 ---
 
 # cardiomyopathy News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about cardiomyopathy?">
-<strong>cardiomyopathy</strong> currently has <strong>5 news articles</strong> and 1 related drugs.
+<strong>cardiomyopathy</strong> currently has <strong>6 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “cardiomyopathy” and 
 </ul>
 </div>
 
-## Related News (5)
+## Related News (6)
 
 ### [Transthyretin Amyloid Cardiomyopathy (ATTR-CM) Market](https://news.google.com/rss/articles/CBMikAFBVV95cUxNc2RfRVkwZHd2T3VQV2ZUSDVwUWlVMEVSNkpFQnJPazhUVE1Na3FBWVQtS1IyMWhLNlhsbHo3anpZaERCYUxpWXFtVlhzY2Fqc254WXlTRUhUbEpRTXBIbXJrQUJSYVM3N2x6aWNWRnVIRW9CempNRDk4VVlySjhwemZ5Qk15anN4MnF3TURvbnM?oc=5)
 
@@ -45,6 +45,14 @@ Source: [openPR.com](https://news.google.com/rss/articles/CBMikAFBVV95cUxNc2RfRV
 2026-12-07
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMi_gFBVV95cUxQVndCRlR4UU9nMGxjSWRUMWRpdjFiNG1uTS1hYTFLMEVRek1TOWZvTGFVWS1sQ0t6Q1F2WHd3a1c5QXRWOEZZRzJRQ2ZxcnVyNm1DUnFsNkxtYmh0RXRaVFBYd0pvNUhCMFI5XzFjZEwzYThwbzlobTJfWkxfcDcxbGtGNFExaGVwUHdVajJTU3hKZ2JWUXVFUGIxNEJzcjBoQWdJYTRGaXlCLWs5N3E2QTJQSjZrWUJzamVIMzU5RU8wQnhBcjFGd3lLZTNHWlZZS3A0WUdnVFd2R0RsZFdZZEpFcVVlbjg1bEZoRDdVOF9GQTRJeDZDT2IydXhfdw?oc=5)
+
+---
+
+### [Lower Free Light Chain Ratio Associated With Hypertrophic Cardiomyopathy in Exploratory Study](https://news.google.com/rss/articles/CBMiugFBVV95cUxPVGI1OWVvYjViVkxMOE9QTEg5Q2NYT25IMWd3Tng4MGR5ZnJoVTdoNFN6dTRkTmZaand2dHhyTUF4ZVVNTW9ncHBuSWRCU1JjX1B4OEYtWjFmVEs2cGs1cVQ2MDZVOE5iOXloTjQ0bmxGTTFBSG9wOS1kX2tic1JWM0FkNWEzM0g0X256NU5TSG5ZWHltZ0JRRTFYWVBoY3E1a1JHeUZ6Z2JINTlOVXRIZ2o3X3lSSVdJR1E?oc=5)
+
+2026-12-06
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiugFBVV95cUxPVGI1OWVvYjViVkxMOE9QTEg5Q2NYT25IMWd3Tng4MGR5ZnJoVTdoNFN6dTRkTmZaand2dHhyTUF4ZVVNTW9ncHBuSWRCU1JjX1B4OEYtWjFmVEs2cGs1cVQ2MDZVOE5iOXloTjQ0bmxGTTFBSG9wOS1kX2tic1JWM0FkNWEzM0g0X256NU5TSG5ZWHltZ0JRRTFYWVBoY3E1a1JHeUZ6Z2JINTlOVXRIZ2o3X3lSSVdJR1E?oc=5)
 
 ---
 

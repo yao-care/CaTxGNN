@@ -3,9 +3,9 @@ layout: default
 title: "epilepsy News"
 parent: Health News
 nav_exclude: true
-description: "Health news about epilepsy. 1 articles, 5 related drugs."
+description: "Health news about epilepsy. 3 articles, 5 related drugs."
 permalink: /news/epilepsy/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # epilepsy News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about epilepsy?">
-<strong>epilepsy</strong> currently has <strong>1 news articles</strong> and 5 related drugs.
+<strong>epilepsy</strong> currently has <strong>3 news articles</strong> and 5 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,23 @@ This page brings together the latest health news about “epilepsy” and lists 
 </ul>
 </div>
 
-## Related News (1)
+## Related News (3)
+
+### [Bride calls off wedding over groom’s epilepsy, hair patch in UP](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPLWxockZsdkF1WEhjWkY0a2JFTExTQ1ktSmQxTHR1cDU3NTZfcFBqVko3azg0alBvOG14S3IyZlFaY0htUUVoTXdCMmVLOGdSNUt4WFEwSWNhek5Kb3EzNDlwZVFkWl9vdDZmdVgtdTliQXhPMF9VS3kyNDFYRVlHV1NydkFESUJPMXY2eHk1bUhDQWZCZ0xqYkwwTDR1ZGdBel9NcnN1NGM1Zw?oc=5)
+
+2026-12-09
+
+Source: [Inshorts](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPLWxockZsdkF1WEhjWkY0a2JFTExTQ1ktSmQxTHR1cDU3NTZfcFBqVko3azg0alBvOG14S3IyZlFaY0htUUVoTXdCMmVLOGdSNUt4WFEwSWNhek5Kb3EzNDlwZVFkWl9vdDZmdVgtdTliQXhPMF9VS3kyNDFYRVlHV1NydkFESUJPMXY2eHk1bUhDQWZCZ0xqYkwwTDR1ZGdBel9NcnN1NGM1Zw?oc=5)
+
+---
+
+### [UP: Bride Calls Off Wedding After Learning Groom Has Epilepsy And Wears Hair Patch To Hide Baldness - Asianet Newsable](https://news.google.com/rss/articles/CBMiywFBVV95cUxOYmFQZERoS0thTEpoVWlDclRWY214cHA0TDllWUFnYlJOT2dqWTBQeDd0cklXZEZjdkZTXzBXdUVTdGxWR2FESDJnUkloQ1JYcWt2cVA4MzdOa0VhTnpJLVNLNzdXaE80eWtPX0lrNHd5WE9hUDNQanBsR0IyUF94b3ZkWnZ2UnlnbmQ2QmQxWXFIYVVid2ZISlNITGp3YmNqTjJKNjRjZVJYRmVpakRQZml4TFNEX0MwY0U2SzFVNTRhSFEwb0VIbDVMVdIB0AFBVV95cUxQaFlIWVBHWUU2YURiamM4SVVCLUl5eG8yOFgtb056UkkzY01ZNFppNTByTXNJWnZzc09CamUwZlJBRFg5alI4bmxWWmR1R3ZzSGhNbDNtcTJOUm5ISGJzSWRVOWI1dDZhdlk1dTA2Y0lYdDVkMk9rMjBQNHYxWGlLenNPQm5ONGNZZ1BaVUxudG5ZNXhQcmR1T3pfVDZxVm04UjJXbXpUTzExeVREeHltNW9Gc1F3V1ZYRDFFWFlLaHo2N1Njc3FBY1RLVlp6UmMz?oc=5)
+
+2026-12-09
+
+Source: [Asianet Newsable](https://news.google.com/rss/articles/CBMiywFBVV95cUxOYmFQZERoS0thTEpoVWlDclRWY214cHA0TDllWUFnYlJOT2dqWTBQeDd0cklXZEZjdkZTXzBXdUVTdGxWR2FESDJnUkloQ1JYcWt2cVA4MzdOa0VhTnpJLVNLNzdXaE80eWtPX0lrNHd5WE9hUDNQanBsR0IyUF94b3ZkWnZ2UnlnbmQ2QmQxWXFIYVVid2ZISlNITGp3YmNqTjJKNjRjZVJYRmVpakRQZml4TFNEX0MwY0U2SzFVNTRhSFEwb0VIbDVMVdIB0AFBVV95cUxQaFlIWVBHWUU2YURiamM4SVVCLUl5eG8yOFgtb056UkkzY01ZNFppNTByTXNJWnZzc09CamUwZlJBRFg5alI4bmxWWmR1R3ZzSGhNbDNtcTJOUm5ISGJzSWRVOWI1dDZhdlk1dTA2Y0lYdDVkMk9rMjBQNHYxWGlLenNPQm5ONGNZZ1BaVUxudG5ZNXhQcmR1T3pfVDZxVm04UjJXbXpUTzExeVREeHltNW9Gc1F3V1ZYRDFFWFlLaHo2N1Njc3FBY1RLVlp6UmMz?oc=5)
+
+---
 
 ### [NEURELIS TO PARTICIPATE IN AMERICAN EPILEPSY SOCIETY ANNUAL MEETING - PR Newswire](https://news.google.com/rss/articles/CBMiwAFBVV95cUxONXd6THNPYmtpVWFSWXNjcC1SNWtQQmZ2dE1vTHBMZXRvajFzUFRmMkY2SXJIdmRVYzZRSzloVnROSWw2aGhtLXpjWjNCd0wxMHFKcUN5ZXBfa3hKTEplVGRsci1qa0RRM1VCbDlJZjFDZVBWWXhYNGotSHZCMUFhWElRd3RoQU1sRG9oUkpnVk1PVV9wTmRKVmlMaDhGbWRzalZoSGRzeGIyNHZwUUpVNllGYTVLWEphN1NUX3o4eEE?oc=5)
 

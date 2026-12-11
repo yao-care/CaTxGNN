@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Indacaterol. 10 predicted indications."
 permalink: /news/indacaterol/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # Indacaterol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Indacaterol?">
-<strong>Indacaterol</strong> currently has <strong>12 news articles</strong>, with 10 predicted indications.
+<strong>Indacaterol</strong> currently has <strong>13 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Indacaterol with the latest 
 <p><a href="{{ '/drugs/indacaterol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (12)
+## Related News (13)
 
 ### [The Myositis Association awards $575,000 to fuel new discoveries - The Des Moines Register](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVHlLQmVmZXRoMHZLNWd3Mm9ZaXlQdm9TY2JjcnJRNk0yY3Y0Z1NKVm5YWkp0TXFZT0xXMlowMU9Jc2FUN0ktMFhfampBWm54MkRGeTdOMVJweEtPeVRaamxnTll5d3ptTmM5Nkxlakw2WjUtVENxQ2RyTW5aREdMTWRiTzBUOXVFMHF0TDFxTW5SaWlFdmtSTDlXc2E0dmRwd3BJaC1jVWdFQ2pLemxCTnBjMlpQS01GT0EwNmJWclNZQQ?oc=5)
 
@@ -51,6 +51,16 @@ This page combines the AI-predicted indications for Indacaterol with the latest 
 <span class="news-basis">Link: “myositis” → predicted indication “myositis” (L5)</span>
 
 Source: [The Des Moines Register](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVHlLQmVmZXRoMHZLNWd3Mm9ZaXlQdm9TY2JjcnJRNk0yY3Y0Z1NKVm5YWkp0TXFZT0xXMlowMU9Jc2FUN0ktMFhfampBWm54MkRGeTdOMVJweEtPeVRaamxnTll5d3ptTmM5Nkxlakw2WjUtVENxQ2RyTW5aREdMTWRiTzBUOXVFMHF0TDFxTW5SaWlFdmtSTDlXc2E0dmRwd3BJaC1jVWdFQ2pLemxCTnBjMlpQS01GT0EwNmJWclNZQQ?oc=5)
+
+---
+
+### [The Myositis Association awards $575,000 to fuel new discoveries - EIN News](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZmp0NzBiRmo3Qm9yNmMwR0U5dm9GNGs0UFBpaVQ4bVlONTlEUG1ZSUJMd3QzSXlXVWk5T2MybkVPVnhOcTQ3ZUlqc2hsNG9zazRNQzRCNWxFV01PaHlHeGdob0pYbm1odFMwR3k5Mks4aWRDWU5NRkxZLWZmR1BSQ0hnQlU3ZFlzWEppUS1VelQ3eEZqWDNkVFQ5UUtKS1NWdGRma3hkOV8?oc=5)
+
+2026-12-10 <span class="news-indication-tag">myositis</span>
+
+<span class="news-basis">Link: “myositis” → predicted indication “myositis” (L5)</span>
+
+Source: [EIN News](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZmp0NzBiRmo3Qm9yNmMwR0U5dm9GNGs0UFBpaVQ4bVlONTlEUG1ZSUJMd3QzSXlXVWk5T2MybkVPVnhOcTQ3ZUlqc2hsNG9zazRNQzRCNWxFV01PaHlHeGdob0pYbm1odFMwR3k5Mks4aWRDWU5NRkxZLWZmR1BSQ0hnQlU3ZFlzWEppUS1VelQ3eEZqWDNkVFQ5UUtKS1NWdGRma3hkOV8?oc=5)
 
 ---
 

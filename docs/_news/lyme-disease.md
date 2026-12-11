@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about lyme disease. 7 articles, 3 related drugs."
 permalink: /news/lyme-disease/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-11
 ---
 
 # lyme disease News
@@ -34,6 +34,14 @@ This page brings together the latest health news about “lyme disease” and li
 
 ## Related News (7)
 
+### [Christina Applegate undergoes testing for lupus and Lyme disease after MS misdiagnosis](https://news.google.com/rss/articles/CBMiUEFVX3lxTE8wUnpfcW10Ynhmc1JlaUMzZkhZRVRwMHJKelFpWHRycUg2QUxxbGVLNXFDbUlxOU5EcFZoMEFGT012RnVVczlsRzRRVzBValZC?oc=5)
+
+2026-12-11
+
+Source: [Digg](https://news.google.com/rss/articles/CBMiUEFVX3lxTE8wUnpfcW10Ynhmc1JlaUMzZkhZRVRwMHJKelFpWHRycUg2QUxxbGVLNXFDbUlxOU5EcFZoMEFGT012RnVVczlsRzRRVzBValZC?oc=5)
+
+---
+
 ### [Tonix Secures FDA Alignment for Lyme Disease Trial](https://news.google.com/rss/articles/CBMikAFBVV95cUxNdHVHbXQ1Y01Hd2lpcEg0WmxseElaTFVnSjFCN1MyMTIybDJiV0pyY3E5SVVnc2EzQjdBaG0ydGlQamduY01qRlNTWGZYY3NjRk0tR2dSZF9VRWtEYWVWaWNQc0RYS0dPR2dST0RCbjBUVmt3eU1kSzFkMlJhSG0zRTAwZHBZUHhLRnZDQTAyYTk?oc=5)
 
 2026-12-07
@@ -47,14 +55,6 @@ Source: [grafa.com](https://news.google.com/rss/articles/CBMikAFBVV95cUxNdHVHbXQ
 2026-12-07
 
 Source: [Men's Health](https://news.google.com/rss/articles/CBMihwFBVV95cUxOa3gtMnpVSjZQYWhydzlkZm0wX0FkUEJLNEZJU3ZWV0R5ZFZtR0RNNWw3X1FyUHVxYzZDdHBhYmRaZHRILWVQYkNtSDRXOFBFMWFsdG1JcXRRTDJsMkxZYURYbGRZc2tidUNna1JnTmhHaUZFZHhNUVJReGlYaW1rT1VfUmdTdjg?oc=5)
-
----
-
-### [Christina Applegate undergoes testing for lupus and Lyme disease after MS misdiagnosis](https://news.google.com/rss/articles/CBMiUEFVX3lxTE8wUnpfcW10Ynhmc1JlaUMzZkhZRVRwMHJKelFpWHRycUg2QUxxbGVLNXFDbUlxOU5EcFZoMEFGT012RnVVczlsRzRRVzBValZC?oc=5)
-
-2026-12-07
-
-Source: [Digg](https://news.google.com/rss/articles/CBMiUEFVX3lxTE8wUnpfcW10Ynhmc1JlaUMzZkhZRVRwMHJKelFpWHRycUg2QUxxbGVLNXFDbUlxOU5EcFZoMEFGT012RnVVczlsRzRRVzBValZC?oc=5)
 
 ---
 
