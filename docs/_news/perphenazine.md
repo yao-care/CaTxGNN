@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Perphenazine. 9 predicted indications."
 permalink: /news/perphenazine/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
 # Perphenazine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="What news is there about Perphenazine?">
-<strong>Perphenazine</strong> currently has <strong>32 news articles</strong>, with 9 predicted indications.
+<strong>Perphenazine</strong> currently has <strong>33 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Perphenazine with the latest
 <p><a href="{{ '/drugs/perphenazine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (32)
+## Related News (33)
 
 ### [Anxiety May Start In The Heart, Not Only The Mind](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5odVZZVldmLVA1b0ZLV1F4ZlV1RXdEYkEzMmQtdlVrazhqbEYxZnZmVUVpTUN0TTZGRE9YVlFpX2lrS0V6M3dWQ0hUTWI2RTdDdzZ6YWZkREtQdm5ZSDY0?oc=5)
 
@@ -160,6 +160,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilAFBVV95cUxNT
 <span class="news-basis">Link: “anxiety disorder” → original (approved) indication; “anxiety” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdjkxNjY2dGVrTUltV3dDbm5iVmNwQ2FqZXhnXzVhQXk1UjRWdWgtTEtfblhGdHhmYi1FdWFUb3Z4VXJaUVdwVFRGcWtvTnRCYlBDaXBYWnVsdVJYRUlNVXhORi0wSjRDQzZSU0pmbzJiZmtHdGdTTUE3ZGUwNjZUOUc1b3Y5cGlqNWJGSlVrcE1tT1Uzd2czcG0wZGtVSkR3ZG5fOUh4OGt1NE02SXRuNVBkLWNCTmlETjl6dVpwcGdjV3VnV2EzeQ?oc=5)
+
+---
+
+### [Muscarinic Agonism in Schizophrenia: Mechanism and Strategy - Psychiatric Times](https://news.google.com/rss/articles/CBMinAFBVV95cUxNbTYzUGpyc0VwRmtUVW9udmFFNTZqRUVnLWw4WHN4TzREeFVpRjJfbFR0clcxeE9obEZzNlJaanRwd3pkZ3lQcDFXVURYN290bWdWWjlIM3FXSFV2NWp4MENENlFfaWpzVWpyei16XzA3THZpMDh3UldOQktZVWp4MG5HWWd5MFhuQTRhTU9vUGRxc2l2dktDS0dYRTY?oc=5)
+
+2026-12-10 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → original (approved) indication</span>
+
+Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMinAFBVV95cUxNbTYzUGpyc0VwRmtUVW9udmFFNTZqRUVnLWw4WHN4TzREeFVpRjJfbFR0clcxeE9obEZzNlJaanRwd3pkZ3lQcDFXVURYN290bWdWWjlIM3FXSFV2NWp4MENENlFfaWpzVWpyei16XzA3THZpMDh3UldOQktZVWp4MG5HWWd5MFhuQTRhTU9vUGRxc2l2dktDS0dYRTY?oc=5)
 
 ---
 

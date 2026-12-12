@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Aztreonam. 10 predicted indications."
 permalink: /news/aztreonam/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-12
 ---
 
 # Aztreonam News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Aztreonam?">
-<strong>Aztreonam</strong> currently has <strong>3 news articles</strong>, with 10 predicted indications.
+<strong>Aztreonam</strong> currently has <strong>4 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Aztreonam with the latest he
 <p><a href="{{ '/drugs/aztreonam/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Is It Time to Screen for Monoclonal Gammopathy of Undetermined Significance? - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOVE9WS3hiOTJiWHpWbzhHRUFuX19aY3gxR011RTJQTmc5cnkxNjk3VXBsYkVqRGluWXpldHVhS0w5Q2x3YkRFM0pkalZlcUxNdHRjallPczBpcUdXU0VvWEIzYVhlZ2l2Z1g3VlpLRlpyT1V1ZE5SRFp5X0tLMGJGWGhUWDNGRlpNLXBzcnZUZ1g3RlFuOURjM2laZENxNVp1WFMtOEhtRHE5aUVCVFVSWnhJdUluMWNqa2l0OThQeE5jTzQ1X0gtVndwT01RM2xwa25Zb2x3?oc=5)
+
+2026-12-11 <span class="news-indication-tag">monoclonal gammopathy</span>
+
+<span class="news-basis">Link: “monoclonal gammopathy” → predicted indication “monoclonal gammopathy” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOVE9WS3hiOTJiWHpWbzhHRUFuX19aY3gxR011RTJQTmc5cnkxNjk3VXBsYkVqRGluWXpldHVhS0w5Q2x3YkRFM0pkalZlcUxNdHRjallPczBpcUdXU0VvWEIzYVhlZ2l2Z1g3VlpLRlpyT1V1ZE5SRFp5X0tLMGJGWGhUWDNGRlpNLXBzcnZUZ1g3RlFuOURjM2laZENxNVp1WFMtOEhtRHE5aUVCVFVSWnhJdUluMWNqa2l0OThQeE5jTzQ1X0gtVndwT01RM2xwa25Zb2x3?oc=5)
+
+---
 
 ### [Gonorrhoea: how it spreads, symptoms, testing, treatment and prevention - Head Topics](https://news.google.com/rss/articles/CBMinAFBVV95cUxPSHYxajVVbWdUTFpGV2FyVFR3WjhQV25VbDZaNVlsbHUxZURoX1pqUTJoM0xTd011UGFVckdaQnFHZWZrcV80aWNRV214cXkzZTZMSmp4TGFjVmFhT2V0ZU5xMEh1c1lzY1BtYnhDWFVjYXo3bk1DWktsclY4N3RsSFZzYjcxOVVXeGJEYTU4djdjNUVVQmIwV1FiSjc?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cefprozil. 10 predicted indications."
 permalink: /news/cefprozil/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-12
 ---
 
 # Cefprozil News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Cefprozil?">
-<strong>Cefprozil</strong> currently has <strong>10 news articles</strong>, with 10 predicted indications.
+<strong>Cefprozil</strong> currently has <strong>11 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Cefprozil with the latest he
 <p><a href="{{ '/drugs/cefprozil/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (10)
+## Related News (11)
+
+### [The boy was breathing with a wheezing sound and turning blue due to an illness easily mistaken for pneumonia.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPeDQ4XzRhNUdwNTJnVlgwYnNoSVd5dkdZeW5nZlhaMWFKcXFhdEZUb1JkZzBRTE50N2JhcDZwbDJaZklyRlhadkU3LWRSbXJmbmh2TEZvVk50QUs5b2g4TjdYcnJ0QnMxZzd2SWs1b0VHNDZMOTE2WkFURTNsUlRpQ1E1Q0ZqbHZJbXBr?oc=5)
+
+2026-12-11 <span class="news-indication-tag">pneumonia</span>
+
+<span class="news-basis">Link: “pneumonia” → predicted indication “pneumonia” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPeDQ4XzRhNUdwNTJnVlgwYnNoSVd5dkdZeW5nZlhaMWFKcXFhdEZUb1JkZzBRTE50N2JhcDZwbDJaZklyRlhadkU3LWRSbXJmbmh2TEZvVk50QUs5b2g4TjdYcnJ0QnMxZzd2SWs1b0VHNDZMOTE2WkFURTNsUlRpQ1E1Q0ZqbHZJbXBr?oc=5)
+
+---
 
 ### [Death rate from pneumonia, 2021 | Global Health - Our World in Data](https://news.google.com/rss/articles/CBMizgFBVV95cUxOMDJVRkZOYWhTQkNhX3ZwS1l4ZDZoSC0xa010LTE0UVgwM2tRNi0xWHBDTmJxNW05R3VETmo1eXZNaFFsbUtJZXI1c3JXTmx3S3dSNDR6VXlxZVcxT2ZidlVBOFllT3dEcEZ0Q0FkS3FianM4aFFnaXBOb3AwZkpjc3JodDhwNmo1czZPdVFfWGFpY3hEX1d6WnZsdDEySE91VHBmLXEtREI0eWc3eGxuOXE0MmltdzdPMDlieVVQeUU4cWZjc1FwTGNOc291QQ?oc=5)
 

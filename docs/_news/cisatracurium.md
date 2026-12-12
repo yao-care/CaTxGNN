@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cisatracurium. 10 predicted indications."
 permalink: /news/cisatracurium/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-12
 ---
 
 # Cisatracurium News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="What news is there about Cisatracurium?">
-<strong>Cisatracurium</strong> currently has <strong>6 news articles</strong>, with 10 predicted indications.
+<strong>Cisatracurium</strong> currently has <strong>8 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,13 +36,23 @@ This page combines the AI-predicted indications for Cisatracurium with the lates
 <li>migraine with brainstem aura</li>
 <li>mild pre-eclampsia</li>
 <li>severe pre-eclampsia</li>
-<li>neurocirculatory asthenia</li>
+<li class="indication-matched">neurocirculatory asthenia<span class="indication-tag">📰 soldier's heart</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/cisatracurium/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (8)
+
+### [The soldier's heart resonates with the language of dance.](https://news.google.com/rss/articles/CBMifEFVX3lxTE5TUHI4RzJEME9wNW0tamY2UU40ZmRac3pfZE9veHVuZnd3aWpoc0VvSjJ4dWZxb0d5RjBnX01PQmpzMFA2QU80WC1LU0tFeURZR3BJeWRST0x1M1RULW96VG56NFd6X0pZR0RVU1c3TVc4QndQckZnX01vRUc?oc=5)
+
+2026-12-11 <span class="news-indication-tag">soldier's heart</span>
+
+<span class="news-basis">Link: “soldier's heart” → predicted indication “neurocirculatory asthenia” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMifEFVX3lxTE5TUHI4RzJEME9wNW0tamY2UU40ZmRac3pfZE9veHVuZnd3aWpoc0VvSjJ4dWZxb0d5RjBnX01PQmpzMFA2QU80WC1LU0tFeURZR3BJeWRST0x1M1RULW96VG56NFd6X0pZR0RVU1c3TVc4QndQckZnX01vRUc?oc=5)
+
+---
 
 ### [Interval between fetal growth restriction and preeclampsia linked to biphasic risks](https://news.google.com/rss/articles/CBMirAFBVV95cUxOUHpLUHhHNDRFc29iZUp2RDhyLXNWQWFhcW9ScmtQdVN3MzZxZmJjTl9zTHdoTDlRQWJDQnlONkNQdHJ5ZUJuX2FnVzRpdXA5UkdsZUNqX2Qxb19OaHFzTFhHUHRUajFwcTFTNmZ6S0E1eWtxNVlyVlVBWGp4UU84OWdwTHM4SV9SaEsxRllfQnNQbXBGTFIxVlNsakYzVnNmU1RWU0ZBZHExd2Q0?oc=5)
 
@@ -51,6 +61,16 @@ This page combines the AI-predicted indications for Cisatracurium with the lates
 <span class="news-basis">Link: “preeclampsia” → predicted indication “preeclampsia” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirAFBVV95cUxOUHpLUHhHNDRFc29iZUp2RDhyLXNWQWFhcW9ScmtQdVN3MzZxZmJjTl9zTHdoTDlRQWJDQnlONkNQdHJ5ZUJuX2FnVzRpdXA5UkdsZUNqX2Qxb19OaHFzTFhHUHRUajFwcTFTNmZ6S0E1eWtxNVlyVlVBWGp4UU84OWdwTHM4SV9SaEsxRllfQnNQbXBGTFIxVlNsakYzVnNmU1RWU0ZBZHExd2Q0?oc=5)
+
+---
+
+### [Headaches and numbness in hands and feet during pregnancy put a 31-year-old pregnant woman in critical condition due to preeclampsia.](https://news.google.com/rss/articles/CBMiogFBVV95cUxPZFFRem9PRWVERmduTENDd3ZNTHVVcDRHSnBBMldwMGZjQ1Zrd2JrTjZTV0pRV1NwODlNWTZjeTJNamwtU1Z3RjgtV2dDd2I4WDZRMWtrMEJlUXJnZk03UDAwQkZIMGpZbGkwOEFhMC1yNDhhUnVGTUJGeFlYZzlBcnRWZWFIWEdzdkswd2tSVTJtNXhWR2VKUDlmWUlpWFJOLVE?oc=5)
+
+2026-12-06 <span class="news-indication-tag">preeclampsia</span>
+
+<span class="news-basis">Link: “preeclampsia” → predicted indication “preeclampsia” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxPZFFRem9PRWVERmduTENDd3ZNTHVVcDRHSnBBMldwMGZjQ1Zrd2JrTjZTV0pRV1NwODlNWTZjeTJNamwtU1Z3RjgtV2dDd2I4WDZRMWtrMEJlUXJnZk03UDAwQkZIMGpZbGkwOEFhMC1yNDhhUnVGTUJGeFlYZzlBcnRWZWFIWEdzdkswd2tSVTJtNXhWR2VKUDlmWUlpWFJOLVE?oc=5)
 
 ---
 

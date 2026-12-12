@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Natalizumab. 5 predicted indications."
 permalink: /news/natalizumab/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
 # Natalizumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="What news is there about Natalizumab?">
-<strong>Natalizumab</strong> currently has <strong>10 news articles</strong>, with 5 predicted indications.
+<strong>Natalizumab</strong> currently has <strong>12 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,27 @@ This page combines the AI-predicted indications for Natalizumab with the latest 
 <p><a href="{{ '/drugs/natalizumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (10)
+## Related News (12)
+
+### [Vitiligo: When a Society Turns a Normal Skin Condition to a Social Problem](https://news.google.com/rss/articles/CBMirwFBVV95cUxNOXVkX2pPX3p6T3pLekxSbFhYWXFFeW1fRFU3RURzQlBSeUU4YlNSU0VwZWVweFJ6ZmotOFVTWVZ4QmxoRGloY19NYlJzWks4bG5zNXJ0Z29PVEtPXzhVY1I1TExGdHp1VFVkQmI1U3BEemJOUUI0N29mMkc2WTNHZTUyZ3BlY2IxWUZrT3l2LWV2enhnV2lCVkpoNHRmMzNraHRHcnF2NlZHU21sUTNB?oc=5)
+
+2026-12-12 <span class="news-indication-tag">skin condition</span>
+
+<span class="news-basis">Link: “skin condition” → predicted indication “psoriasis” (L4)</span>
+
+Source: [Countercurrents](https://news.google.com/rss/articles/CBMirwFBVV95cUxNOXVkX2pPX3p6T3pLekxSbFhYWXFFeW1fRFU3RURzQlBSeUU4YlNSU0VwZWVweFJ6ZmotOFVTWVZ4QmxoRGloY19NYlJzWks4bG5zNXJ0Z29PVEtPXzhVY1I1TExGdHp1VFVkQmI1U3BEemJOUUI0N29mMkc2WTNHZTUyZ3BlY2IxWUZrT3l2LWV2enhnV2lCVkpoNHRmMzNraHRHcnF2NlZHU21sUTNB?oc=5)
+
+---
+
+### [Simone Biles reveals her years long silent battle with a frustrating skin condition: “I Googled it!”](https://news.google.com/rss/articles/CBMihgFBVV95cUxOZHpQYjRGX2FMLWFvSmM4WGR4TG5IYjVZZWd4bUhtTFZZWlZPUDg0dUFMd0FXSTd3VmJMTjZiNWJCTS1Ub0tDY21lOUY3YjhPclptNGd5NEdESnpDLTFGX2dvZ09QNWs4WFJOWW05b05uT0ZsMDRHRGxNeFFDRlNqbmdGazhldw?oc=5)
+
+2026-12-12 <span class="news-indication-tag">skin condition</span>
+
+<span class="news-basis">Link: “skin condition” → predicted indication “psoriasis” (L4)</span>
+
+Source: [https://latination.com/](https://news.google.com/rss/articles/CBMihgFBVV95cUxOZHpQYjRGX2FMLWFvSmM4WGR4TG5IYjVZZWd4bUhtTFZZWlZPUDg0dUFMd0FXSTd3VmJMTjZiNWJCTS1Ub0tDY21lOUY3YjhPclptNGd5NEdESnpDLTFGX2dvZ09QNWs4WFJOWW05b05uT0ZsMDRHRGxNeFFDRlNqbmdGazhldw?oc=5)
+
+---
 
 ### [Umbrella Review Finds Strongest Periodontitis Associations in Arthritis, Psoriasis](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZUZsdFUycHNpeHl1Q1BTdTVGOEVZZ2huTVgzUjBSSXplR2VpVDM5YkxYdk5YN1RjV1dBNW9vdTdtRU51MVB6M015Q0t0X0ZKdnJiTzlQb1NKWTlZMWlTZFJ4VDNKanowNzA0WkctVEJoYVI5UWs0dEIyUzBTNkthSXo0WTJUbmxfbGZZOTVTMzdHZXd0UUhzTUs2T1pfaHA4S3hhaHNVV0dsUQ?oc=5)
 

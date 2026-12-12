@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Indacaterol. 10 predicted indications."
 permalink: /news/indacaterol/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
 # Indacaterol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="What news is there about Indacaterol?">
-<strong>Indacaterol</strong> currently has <strong>13 news articles</strong>, with 10 predicted indications.
+<strong>Indacaterol</strong> currently has <strong>14 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Indacaterol with the latest 
 <p><a href="{{ '/drugs/indacaterol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (13)
+## Related News (14)
 
 ### [The Myositis Association awards $575,000 to fuel new discoveries - The Des Moines Register](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVHlLQmVmZXRoMHZLNWd3Mm9ZaXlQdm9TY2JjcnJRNk0yY3Y0Z1NKVm5YWkp0TXFZT0xXMlowMU9Jc2FUN0ktMFhfampBWm54MkRGeTdOMVJweEtPeVRaamxnTll5d3ptTmM5Nkxlakw2WjUtVENxQ2RyTW5aREdMTWRiTzBUOXVFMHF0TDFxTW5SaWlFdmtSTDlXc2E0dmRwd3BJaC1jVWdFQ2pLemxCTnBjMlpQS01GT0EwNmJWclNZQQ?oc=5)
 
@@ -81,6 +81,16 @@ Source: [Premier Guitar](https://news.google.com/rss/articles/CBMitgFBVV95cUxNU3
 <span class="news-basis">Link: “COPD” → original (approved) indication</span>
 
 Source: [Nessma TV](https://news.google.com/rss/articles/CBMiqgFBVV95cUxObGRSbzFYRi01TDRJb0Nab2VRQnlEOWxjd2R4UllrQjBzRnNVZWxFYVBwVDl4bHlqdzN1OW9PU2NYZ05ZNUF0TFBHWHdCR3JoWkFWWkRWTklKdXhoTEJiaUNENEw2VkNsZEJhSUFDeUpXUzdOU0I4cXZmMEVDVGZoWUxYVHZ1SW1abThiamx5aDlRM1ljSkJOS1RLMkNFeHBNM0lEdV91YXdWd9IBrwFBVV95cUxOblVvNzFTYzlTajQxeVRZNTdoYlJoSHZIeFpJZDlIRE04VzdvbHNJMWFsWnd5bkhna0d1NC01RTRLOENtbFppWGRUMFhneWVlV3JEZ2x0ZGNRWXdTaU1rZ2RBcjVwb2RZODY5N1VPRnRGUnBvTmFWMXg2ekNaQkVESFZoMHJZREpKSDh5TzNTdTd2TlFBcEtRcmFXaEw2Um8yZ3hfb0F4Y2d0RmFVWVlJ?oc=5)
+
+---
+
+### [Staph Bacteria Can Signal Worse COPD Flare-Up Outcomes](https://news.google.com/rss/articles/CBMiowFBVV95cUxNbXkzbEpkV3FiWlI3SVBja2F6RHpGQ2x6RzVwVFVlemVGTEozbTF6a1NhMVkwZ1ZHWXVjNVIyUkZaZG95YmNWZHJEMW1rVU8zMk5aLWptOGZsMXpCZkUyTkhvcUhfalBPX2RxbjEtR052azVWdXNGZTVoWkNsWC1OZ2RpY1lkOWpXbGFrVzRJZ1Rmd283RHplNXNPYUt2NWZVWUhn?oc=5)
+
+2026-12-08 <span class="news-indication-tag">COPD</span>
+
+<span class="news-basis">Link: “COPD” → original (approved) indication</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMiowFBVV95cUxNbXkzbEpkV3FiWlI3SVBja2F6RHpGQ2x6RzVwVFVlemVGTEozbTF6a1NhMVkwZ1ZHWXVjNVIyUkZaZG95YmNWZHJEMW1rVU8zMk5aLWptOGZsMXpCZkUyTkhvcUhfalBPX2RxbjEtR052azVWdXNGZTVoWkNsWC1OZ2RpY1lkOWpXbGFrVzRJZ1Rmd283RHplNXNPYUt2NWZVWUhn?oc=5)
 
 ---
 

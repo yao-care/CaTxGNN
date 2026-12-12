@@ -3,9 +3,9 @@ layout: default
 title: "insomnia (sleep disorder, initiating and maintaining sleep) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about insomnia (sleep disorder, initiating and maintaining sleep). 6 articles, 3 related drugs."
+description: "Health news about insomnia (sleep disorder, initiating and maintaining sleep). 7 articles, 3 related drugs."
 permalink: /news/sleep-disorder-initiating-and-maintaining-sleep/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-12
 ---
 
 # insomnia (sleep disorder, initiating and maintaining sleep) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about insomnia (sleep disorder, initiating and maintaining sleep)?">
-<strong>insomnia (sleep disorder, initiating and maintaining sleep)</strong> currently has <strong>6 news articles</strong> and 3 related drugs.
+<strong>insomnia (sleep disorder, initiating and maintaining sleep)</strong> currently has <strong>7 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ This page brings together the latest health news about “insomnia” and lists 
 </ul>
 </div>
 
-## Related News (6)
+## Related News (7)
 
 ### [Insomnia Cookies Dropped The Dessert Version Of Spotify Wrapped](https://news.google.com/rss/articles/CBMilwFBVV95cUxOR1lyNU9nOFFSZmU3WmZtQWRKVmZkMXF6Zm5yRllCdVpmdDFTV3BZd1Jwc18zQmkxZ3ZNS2JSZUlfNHYyNkVCRzJabm9UWnp1RzBlaWRMcmFwLUhlY0lqeWFnVHk2aHFPS3NLb2RFcU1DdUc4TkZUR0ZUQnNzd3RJQ21zc1NCbjI1Mzd0NkxIZkR6Q2VzLUFr?oc=5)
 
@@ -78,6 +78,14 @@ Source: [SSBCrack](https://news.google.com/rss/articles/CBMipwFBVV95cUxPc2hfYzMx
 2026-12-10
 
 Source: [Quiver Quantitative](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMmUxZ0QwZTVtaHBuRU1wMDJCV0oycGdqZng2X0lVWVF3MzBxR0JVdm1MbTl6TXF3bUYybXpDTm5xLWxRbUxybVhjdHpqZDNLVmMwa2N4eXVsWkNrbkQ0a0tiN2ktWlhZM3VuYzg4Z3JVVGlmSTBySUxJeUM1UHc4MVg1b3RSblZ1a1QwT2gtNTZiQk45bnBuZDF3V1cwWUxCREY3RmxVemZ1WUNnNDlzRjBWeXc2Q3RFRWE5M08xYXE4Y0tNLWk4UUE0alE4cmwy?oc=5)
+
+---
+
+### [The Molecular Night Shift: Cloud-Clone Maps the Biology Behind Sleeplessness - EIN News](https://news.google.com/rss/articles/CBMiuAFBVV95cUxONkh6U2d3ZE1jZkQ0MnZBWVZubENGVGZTU1o0bUgwMnNzOXktTEhDelgzQWNEd3E5dE5jajd5Qlc2LWdXU0U4dDFMZnBTZWhnY1pGbEg5WkJZbGNuV1JjdUtzWXBNUVlFdWtsNVltV2NZMWZUaDF2eHZVWVFETFVicE9sOTRxM2htaW8xc3pzdmJPWlgzdGxZVHJoMlVTOHlmRnBFUTdsRWRkTnVnUG1iMEFLOFUzMDFY?oc=5)
+
+2026-12-09
+
+Source: [EIN News](https://news.google.com/rss/articles/CBMiuAFBVV95cUxONkh6U2d3ZE1jZkQ0MnZBWVZubENGVGZTU1o0bUgwMnNzOXktTEhDelgzQWNEd3E5dE5jajd5Qlc2LWdXU0U4dDFMZnBTZWhnY1pGbEg5WkJZbGNuV1JjdUtzWXBNUVlFdWtsNVltV2NZMWZUaDF2eHZVWVFETFVicE9sOTRxM2htaW8xc3pzdmJPWlgzdGxZVHJoMlVTOHlmRnBFUTdsRWRkTnVnUG1iMEFLOFUzMDFY?oc=5)
 
 ---
 

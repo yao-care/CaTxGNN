@@ -3,9 +3,9 @@ layout: default
 title: "pneumonia News"
 parent: Health News
 nav_exclude: true
-description: "Health news about pneumonia. 8 articles, 4 related drugs."
+description: "Health news about pneumonia. 9 articles, 4 related drugs."
 permalink: /news/pneumonia/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-12
 ---
 
 # pneumonia News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about pneumonia?">
-<strong>pneumonia</strong> currently has <strong>8 news articles</strong> and 4 related drugs.
+<strong>pneumonia</strong> currently has <strong>9 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,15 @@ This page brings together the latest health news about “pneumonia” and lists
 </ul>
 </div>
 
-## Related News (8)
+## Related News (9)
+
+### [The boy was breathing with a wheezing sound and turning blue due to an illness easily mistaken for pneumonia.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPeDQ4XzRhNUdwNTJnVlgwYnNoSVd5dkdZeW5nZlhaMWFKcXFhdEZUb1JkZzBRTE50N2JhcDZwbDJaZklyRlhadkU3LWRSbXJmbmh2TEZvVk50QUs5b2g4TjdYcnJ0QnMxZzd2SWs1b0VHNDZMOTE2WkFURTNsUlRpQ1E1Q0ZqbHZJbXBr?oc=5)
+
+2026-12-11
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPeDQ4XzRhNUdwNTJnVlgwYnNoSVd5dkdZeW5nZlhaMWFKcXFhdEZUb1JkZzBRTE50N2JhcDZwbDJaZklyRlhadkU3LWRSbXJmbmh2TEZvVk50QUs5b2g4TjdYcnJ0QnMxZzd2SWs1b0VHNDZMOTE2WkFURTNsUlRpQ1E1Q0ZqbHZJbXBr?oc=5)
+
+---
 
 ### [Death rate from pneumonia, 2021 | Global Health - Our World in Data](https://news.google.com/rss/articles/CBMizgFBVV95cUxOMDJVRkZOYWhTQkNhX3ZwS1l4ZDZoSC0xa010LTE0UVgwM2tRNi0xWHBDTmJxNW05R3VETmo1eXZNaFFsbUtJZXI1c3JXTmx3S3dSNDR6VXlxZVcxT2ZidlVBOFllT3dEcEZ0Q0FkS3FianM4aFFnaXBOb3AwZkpjc3JodDhwNmo1czZPdVFfWGFpY3hEX1d6WnZsdDEySE91VHBmLXEtREI0eWc3eGxuOXE0MmltdzdPMDlieVVQeUU4cWZjc1FwTGNOc291QQ?oc=5)
 

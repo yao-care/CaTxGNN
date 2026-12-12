@@ -3,9 +3,9 @@ layout: default
 title: "common cold News"
 parent: Health News
 nav_exclude: true
-description: "Health news about common cold. 2 articles, 5 related drugs."
+description: "Health news about common cold. 3 articles, 5 related drugs."
 permalink: /news/common-cold/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-12
 ---
 
 # common cold News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about common cold?">
-<strong>common cold</strong> currently has <strong>2 news articles</strong> and 5 related drugs.
+<strong>common cold</strong> currently has <strong>3 news articles</strong> and 5 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,15 @@ This page brings together the latest health news about “common cold” and lis
 </ul>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [How you can tell the difference between 'Perijove' Covid and common cold or flu as cases surge](https://news.google.com/rss/articles/CBMikgFBVV95cUxOZHhOeFBfR2xuQm9kc3RMdmtPdmpiUzh0a0ZrY3AyMzB1dV9nN3NXUVZnT08tOV96emRNYVUtTGRWNE4xV1RBUGx1OUhrc1ZPTWh6UnhmZ2trZHY1S0Y0S0Q0N2RtVFlsaV9yX1U2RmtRVndXXzNENVZ6eDlTUFI5b1J5V21qSjRnMTQ3UlpJbEFPQQ?oc=5)
+
+2026-12-11
+
+Source: [Tyla](https://news.google.com/rss/articles/CBMikgFBVV95cUxOZHhOeFBfR2xuQm9kc3RMdmtPdmpiUzh0a0ZrY3AyMzB1dV9nN3NXUVZnT08tOV96emRNYVUtTGRWNE4xV1RBUGx1OUhrc1ZPTWh6UnhmZ2trZHY1S0Y0S0Q0N2RtVFlsaV9yX1U2RmtRVndXXzNENVZ6eDlTUFI5b1J5V21qSjRnMTQ3UlpJbEFPQQ?oc=5)
+
+---
 
 ### [The ‘Mystery Illness’ Making People Sick Is Often the Common Cold—Plus 8 Simple Ways to Feel Better This Week](https://news.google.com/rss/articles/CBMizwFBVV95cUxONW1aM2dydnZUSjROU2xCRzByU0loZXRKZjEyWHRHc2VXeDJCX29ZTjBITEduTDZfWXgtOFZ0NzYxZXZIaFg5YTNta3V5QUk1MHhma1JzdHp1a0M3bllfN2JiMV9nNzZzREZVem11YTlVSVVFdlhkM3V0bE5QdUx6Z2dOQkFUVndLNEVlQzdoQXdkQVZiNVZuZGQ0bW43TlIwbFlSLUdmbUhGMWZVOERuUlZ4ZWg2MTdWeC1JM2tUMk9oNW9DR2JwdEFFbllsZ28?oc=5)
 

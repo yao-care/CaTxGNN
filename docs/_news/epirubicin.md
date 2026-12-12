@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Epirubicin. 7 predicted indications."
 permalink: /news/epirubicin/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-12
 ---
 
 # Epirubicin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Epirubicin?">
-<strong>Epirubicin</strong> currently has <strong>8 news articles</strong>, with 7 predicted indications.
+<strong>Epirubicin</strong> currently has <strong>10 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -29,7 +29,7 @@ This page combines the AI-predicted indications for Epirubicin with the latest h
 <li><strong>Predicted indications (7)</strong>:<ul>
 <li>primary pulmonary lymphoma</li>
 <li>well-differentiated fetal adenocarcinoma of the lung</li>
-<li>small cell lung carcinoma</li>
+<li class="indication-matched">small cell lung carcinoma<span class="indication-tag">📰 small cell lung cancer</span></li>
 <li>pulmonary blastoma</li>
 <li>lung mixed small cell and squamous cell carcinoma</li>
 <li class="indication-matched">myeloid leukemia<span class="indication-tag">📰 myeloid leukemia</span></li>
@@ -39,7 +39,27 @@ This page combines the AI-predicted indications for Epirubicin with the latest h
 <p><a href="{{ '/drugs/epirubicin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (8)
+## Related News (10)
+
+### [Bjørn Henning Grønberg: Celebrating Nina Levin’s Research Completion in Small Cell Lung Cancer](https://news.google.com/rss/articles/CBMifEFVX3lxTFBDRWQtNDNLQl9rNnNyaWsxWDlldk5LME11UHl3NzJHQmpGVU5uWmVYSkE1Nkp3aEJ5U20xRGM0bjgyMEx0ZTRHWGdXSFYyS3ZlVnpDTmVaMGp5aGRkTkZZODl5V2dwUXlQWDdmVHJhenhnTWFCMWJUd3hYU2I?oc=5)
+
+2026-12-11 <span class="news-indication-tag">lung cancer</span> <span class="news-indication-tag">small cell lung cancer</span>
+
+<span class="news-basis">Link: “small cell lung cancer” → predicted indication “small cell lung carcinoma” (L5)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMifEFVX3lxTFBDRWQtNDNLQl9rNnNyaWsxWDlldk5LME11UHl3NzJHQmpGVU5uWmVYSkE1Nkp3aEJ5U20xRGM0bjgyMEx0ZTRHWGdXSFYyS3ZlVnpDTmVaMGp5aGRkTkZZODl5V2dwUXlQWDdmVHJhenhnTWFCMWJUd3hYU2I?oc=5)
+
+---
+
+### [UK Approves Taletrectinib for Advanced ROS1-Positive Non-Small Cell Lung Cancer](https://news.google.com/rss/articles/CBMieEFVX3lxTFBrTkNCWWhMZXZrSGwzaTNUWlJKYzdnQ3pDdFo5cVZGYlhwUjNzYlNyeWNUUEp5WEtuUW5MbVFlX3Vrd0RsOWxRYnlKdTJIM1ZEdUFfa3VMUlk5cUVzdVR5RG5zWmxIbUtDUkZEQTJsU1I4WlNGTTc3RQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">lung cancer</span> <span class="news-indication-tag">small cell lung cancer</span>
+
+<span class="news-basis">Link: “small cell lung cancer” → predicted indication “small cell lung carcinoma” (L5)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMieEFVX3lxTFBrTkNCWWhMZXZrSGwzaTNUWlJKYzdnQ3pDdFo5cVZGYlhwUjNzYlNyeWNUUEp5WEtuUW5MbVFlX3Vrd0RsOWxRYnlKdTJIM1ZEdUFfa3VMUlk5cUVzdVR5RG5zWmxIbUtDUkZEQTJsU1I4WlNGTTc3RQ?oc=5)
+
+---
 
 ### [TuHURA Biosciences Initiates its Phase 1b Trial of TBS-2025, its VISTA- Inhibiting Antibody, for the Treatment of mutNPM1 relapsed/refractory (r/r) Acute Myeloid Leukemia (AML) - PR Newswire](https://news.google.com/rss/articles/CBMixwJBVV95cUxPNlh1ZTFwRUlzY0VnRlVXOVZpNW05RXJzbmlSZDNmblAwWnhkRHc3U3JZX0Q0eVR3NTFuTkY0YmVQc2pudl9VVm01Y2xubk9TUklob1JzMkRjX2VSb2pwOTJVamxpc1k4Q1BhS0tmQ2VnRjk5UVRnSU9jRjNjZjlKTUxHNElPYUc1RkNPLUo3YWZfZk15N2loQTVzN0N1dm9tT1lyYjR2a0xqNE5NUnZqODhhWGR0WmhmQ0JsQWhCZ2NOemd5NExrLVpoMUVFV1VjVVB0UlhRSUlDU2pGcXpzU0tBeHlSLTFtY3lZRUFUaFdWcGhKUVBCSFA2OGVwaU15c2xrWEtqZFFGS1dreU8zU1RZTElqVURBTlFqaUZNLUFyUmxzZTRad2VTUnNnOVZCdF9LUHQ2T2htY19pdTdVT05aelQ3NWM?oc=5)
 

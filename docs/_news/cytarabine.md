@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cytarabine. 9 predicted indications."
 permalink: /news/cytarabine/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-12
 ---
 
 # Cytarabine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Cytarabine?">
-<strong>Cytarabine</strong> currently has <strong>23 news articles</strong>, with 9 predicted indications.
+<strong>Cytarabine</strong> currently has <strong>28 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -27,7 +27,7 @@ This page combines the AI-predicted indications for Cytarabine with the latest h
 <ul>
 <li><strong>Evidence level</strong>: L4</li>
 <li><strong>Predicted indications (9)</strong>:<ul>
-<li>small cell lung carcinoma</li>
+<li class="indication-matched">small cell lung carcinoma<span class="indication-tag">📰 small cell lung cancer</span></li>
 <li>primary pulmonary lymphoma</li>
 <li>well-differentiated fetal adenocarcinoma of the lung</li>
 <li>pulmonary blastoma</li>
@@ -41,7 +41,37 @@ This page combines the AI-predicted indications for Cytarabine with the latest h
 <p><a href="{{ '/drugs/cytarabine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (23)
+## Related News (28)
+
+### [Bjørn Henning Grønberg: Celebrating Nina Levin’s Research Completion in Small Cell Lung Cancer](https://news.google.com/rss/articles/CBMifEFVX3lxTFBDRWQtNDNLQl9rNnNyaWsxWDlldk5LME11UHl3NzJHQmpGVU5uWmVYSkE1Nkp3aEJ5U20xRGM0bjgyMEx0ZTRHWGdXSFYyS3ZlVnpDTmVaMGp5aGRkTkZZODl5V2dwUXlQWDdmVHJhenhnTWFCMWJUd3hYU2I?oc=5)
+
+2026-12-11 <span class="news-indication-tag">lung cancer</span> <span class="news-indication-tag">small cell lung cancer</span>
+
+<span class="news-basis">Link: “small cell lung cancer” → predicted indication “small cell lung carcinoma” (L4)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMifEFVX3lxTFBDRWQtNDNLQl9rNnNyaWsxWDlldk5LME11UHl3NzJHQmpGVU5uWmVYSkE1Nkp3aEJ5U20xRGM0bjgyMEx0ZTRHWGdXSFYyS3ZlVnpDTmVaMGp5aGRkTkZZODl5V2dwUXlQWDdmVHJhenhnTWFCMWJUd3hYU2I?oc=5)
+
+---
+
+### [UK Approves Taletrectinib for Advanced ROS1-Positive Non-Small Cell Lung Cancer](https://news.google.com/rss/articles/CBMieEFVX3lxTFBrTkNCWWhMZXZrSGwzaTNUWlJKYzdnQ3pDdFo5cVZGYlhwUjNzYlNyeWNUUEp5WEtuUW5MbVFlX3Vrd0RsOWxRYnlKdTJIM1ZEdUFfa3VMUlk5cUVzdVR5RG5zWmxIbUtDUkZEQTJsU1I4WlNGTTc3RQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">lung cancer</span> <span class="news-indication-tag">small cell lung cancer</span>
+
+<span class="news-basis">Link: “small cell lung cancer” → predicted indication “small cell lung carcinoma” (L4)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMieEFVX3lxTFBrTkNCWWhMZXZrSGwzaTNUWlJKYzdnQ3pDdFo5cVZGYlhwUjNzYlNyeWNUUEp5WEtuUW5MbVFlX3Vrd0RsOWxRYnlKdTJIM1ZEdUFfa3VMUlk5cUVzdVR5RG5zWmxIbUtDUkZEQTJsU1I4WlNGTTc3RQ?oc=5)
+
+---
+
+### [ASH 2026: Sylvester researchers contribute to more than 150 presentations exploring advances in blood cancer care](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5PVGgtX0lqTlhycjFhYU8xVUsybTNTM3JIY0ZnZWVhelBTRjN0ckJROU45eHRfRjRrTmJDQnNnRC1KZkdlYjZxbF8zYlZuN3U1T19EQVU3dVg1YUlu?oc=5)
+
+2026-12-10 <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → original (approved) indication</span>
+
+Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5PVGgtX0lqTlhycjFhYU8xVUsybTNTM3JIY0ZnZWVhelBTRjN0ckJROU45eHRfRjRrTmJDQnNnRC1KZkdlYjZxbF8zYlZuN3U1T19EQVU3dVg1YUlu?oc=5)
+
+---
 
 ### [Sylvester Researchers Contribute to 150+ Blood Cancer Presentations at ASH 2026 - Mirage News](https://news.google.com/rss/articles/CBMiiAFBVV95cUxON1NkemRIUWNXenVkTmtWOXRBdDhOMHJvN2NYaEo2QU02b3V5SThtdWlPX0NTcURaQjFpck9ldjZ1TkdOSzFObERPbWYxRG8tdzRybDg0M0s3Smw2anNqTVJwTHpGNnBKVWs4dDJ0UVhzMFRTam1jR3YzQlBZQnZIa0ZvWFo1ejBr?oc=5)
 
@@ -60,6 +90,16 @@ Source: [Mirage News](https://news.google.com/rss/articles/CBMiiAFBVV95cUxON1Nke
 <span class="news-basis">Link: “blood cancer” → original (approved) indication</span>
 
 Source: [Newswise](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOQmctbEQyQlVFcHFYdEttVkVCcDdTT0VvMXQtNDI2NjBrZUpiREYyaDVaaXZpd1R1NlZjREJTX2xsclpsdVpRbG9lSk1mVENDb3hUWXp1aXRnQ1ZtZXZodEdjRDc4aFV4N0diQTJJNEs0emVQNjFITUxsWUxqcmtVR1lDWVhDMW90V0F4UTM1UVFxa21Ob3NLRHNaZnNZdUdKX2MtYW1lMUsxajE3TmhHQ0p2UEVPSm5EQ1RXVDhSMVdGY08wUVAzS2RwYkg4a29fcnFPYWltd3hCTmxOUy1z0gHfAUFVX3lxTE5CZy1sRDJCVUVwcVh0S21WRUJwN1NPRW8xdC00MjY2MGtlSmJERjJoNVppdml3VHU2VmNEQlNfbGxyWmx1WlFsb2VKTWZUQ0NveFRZenVpdGdDVm1ldmh0R2NENzhoVXg3R2JBMkk0SzR6ZVA2MUhNTGxZTGpya1VHWUNZWEMxb3RXQXhRMzVRUXFrbU5vc0tEc1pmc1l1R0pfYy1hbWUxSzFqMTdOaEdDSnZQRU9KbkRDVFdUOFIxV0ZjTzBRUDNLZHBiSDhrb19ycU9haW13eEJObE5TLXM?oc=5)
+
+---
+
+### [Sylvester Researchers Will Bring Broad Blood Cancer Portfolio to ASH 2026 - University of Miami](https://news.google.com/rss/articles/CBMingFBVV95cUxOd0tuUVVRclRqY0xzS1JMT1hpVlNOQWN2b0ZQcDVMSUVpMWpsQU1zamd0d21oa0F1eXA2aWVCVlZGalllcXhnZGhfd0RreFN1cHNpZ01ZTUh2bmNkLWVJWEVrcENnR3lDcloxUl9NNVdMemFjVmducHRUeWNULVpLRDdVOVpNN2hTbFJyZERVcXF4Zi1zY05kdXpkNzQ0Zw?oc=5)
+
+2026-12-09 <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → original (approved) indication</span>
+
+Source: [University of Miami](https://news.google.com/rss/articles/CBMingFBVV95cUxOd0tuUVVRclRqY0xzS1JMT1hpVlNOQWN2b0ZQcDVMSUVpMWpsQU1zamd0d21oa0F1eXA2aWVCVlZGalllcXhnZGhfd0RreFN1cHNpZ01ZTUh2bmNkLWVJWEVrcENnR3lDcloxUl9NNVdMemFjVmducHRUeWNULVpLRDdVOVpNN2hTbFJyZERVcXF4Zi1zY05kdXpkNzQ0Zw?oc=5)
 
 ---
 
@@ -160,6 +200,16 @@ Source: [Cancer Fighters](https://news.google.com/rss/articles/CBMickFVX3lxTE1vN
 <span class="news-basis">Link: “leukemia” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirAFBVV95cUxNRThUNGE3TllCMW9rQ0E2VUJrVkw3aWRBTXgxYjBFdFJVTWt0MTJhVlM4OHRNbURzYUNoakN5R1ZjMkhMSXNWLTlrWWFxTUx2N2VJUDA5bnZ5c0VfMFIxY3JieG9FMmVWd3Bndm9MODY0MU5iLWw4SGduakFTT3BNOEtyXzZMM3JlakRLWlpIQlJGcTliTGFDUXdNbHJxb1BEVDNia3o2Nng1Zjd5?oc=5)
+
+---
+
+### [Dana-Farber to Present Blood Cancer Advances at ASH 2026 - Mirage News](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNaHBFTFFXTjVlLXUxNDYtVGgwamZ5RWpmOEFIRnFva3YtWE1YQmZ2dUZCbDQ1NmZqYlp5M09TWXFCb1BZTVRESDZ1a2JtSk5jN0lZbktHSWNLdW9DUFhJZUJNbGQzQ1pRV1lUWnhUYlJmQmtZam5HZHRsRjFnTkd4dGlXTDNFbUhoeG1Z?oc=5)
+
+2026-12-08 <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → original (approved) indication</span>
+
+Source: [Mirage News](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNaHBFTFFXTjVlLXUxNDYtVGgwamZ5RWpmOEFIRnFva3YtWE1YQmZ2dUZCbDQ1NmZqYlp5M09TWXFCb1BZTVRESDZ1a2JtSk5jN0lZbktHSWNLdW9DUFhJZUJNbGQzQ1pRV1lUWnhUYlJmQmtZam5HZHRsRjFnTkd4dGlXTDNFbUhoeG1Z?oc=5)
 
 ---
 

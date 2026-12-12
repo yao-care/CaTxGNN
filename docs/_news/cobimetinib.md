@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cobimetinib. 9 predicted indications."
 permalink: /news/cobimetinib/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-12
 ---
 
 # Cobimetinib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Cobimetinib?">
-<strong>Cobimetinib</strong> currently has <strong>4 news articles</strong>, with 9 predicted indications.
+<strong>Cobimetinib</strong> currently has <strong>6 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Cobimetinib with the latest 
 <p><a href="{{ '/drugs/cobimetinib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (6)
+
+### [Intismeran plus pembrolizumab lowers melanoma recurrence in phase 3 trial](https://news.google.com/rss/articles/CBMilAFBVV95cUxQc1NHU2htU3hkZFpralczV2xZTG9fNy03ZHV0SGt6ZHdZd3QzNXIwYzJ2Y3l4YVdtaFNNVU5OdVFuZ29FeFJMdVVVTHAtN2s0Qm1LMjU5MlV1MzR6bmtJQXdJdVMxekQ4RHBocE9fa3k1RlNaZmRjeUJZekRhcUZKczc5WXc3MUxuazhuR0Y5RDJvLTRK?oc=5)
+
+2026-12-12 <span class="news-drug-tag">Pembrolizumab</span> <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Link: “melanoma” → original (approved) indication</span>
+
+Source: [findarticles.com](https://news.google.com/rss/articles/CBMilAFBVV95cUxQc1NHU2htU3hkZFpralczV2xZTG9fNy03ZHV0SGt6ZHdZd3QzNXIwYzJ2Y3l4YVdtaFNNVU5OdVFuZ29FeFJMdVVVTHAtN2s0Qm1LMjU5MlV1MzR6bmtJQXdJdVMxekQ4RHBocE9fa3k1RlNaZmRjeUJZekRhcUZKczc5WXc3MUxuazhuR0Y5RDJvLTRK?oc=5)
+
+---
 
 ### [JAI & BERINA ARROW on the Reality of Living With Motor Neurone Disease - YouTube](https://news.google.com/rss/articles/CBMiO0FVX3lxTE9TWGZtZ2htc1ptT1NjS1JIdzRaLW5lZWwxdUFMcVJwS1NKc2RMdmhXUG1PMDB4X01MTG1Z?oc=5)
 
@@ -60,6 +70,16 @@ Source: [Howl.Link](https://news.google.com/rss/articles/CBMiO0FVX3lxTE9TWGZtZ2h
 <span class="news-basis">Link: “motor neurone disease” → predicted indication “amyotrophic lateral sclerosis” (L5)</span>
 
 Source: [Daily Record](https://news.google.com/rss/articles/CBMikgFBVV95cUxNN05kMmpUNGx3Nko2b0gxMVZqVW01aldab2pNNjNsY0FNZkpsUGp1eXBsTW5fT2YzZzRzSVpENkNodjd5UmlHYXpoSXAzS3VQWkJvVmtyZmVJR2ttb3YtbnhFNUpSVzVkM0s3REJtQXU3LUo3dHNrMVh4R0psbHNsaWhWTGFkTmtrMERoSGVLVFo1UdIBkgFBVV95cUxNN05kMmpUNGx3Nko2b0gxMVZqVW01aldab2pNNjNsY0FNZkpsUGp1eXBsTW5fT2YzZzRzSVpENkNodjd5UmlHYXpoSXAzS3VQWkJvVmtyZmVJR2ttb3YtbnhFNUpSVzVkM0s3REJtQXU3LUo3dHNrMVh4R0psbHNsaWhWTGFkTmtrMERoSGVLVFo1UQ?oc=5)
+
+---
+
+### [Melanoma has attacked further organs and taken away Jadwiga’s ability to walk. The 40-year-old mother needs help to continue her treatment - Cancer Fighters](https://news.google.com/rss/articles/CBMibkFVX3lxTE1MQVlBUUZYbVNyREJXd04xRDZwWWtWT3pzQTJjTUoyRDRTamNubk9pU2hFd1RnR1FLeDZLSGxsLURZdHRZTVFvSTY3cmgweThvMWFkQVNTZm5GdEdzWVNsSXgyOUJGTTQtNFBDTUNB?oc=5)
+
+2026-12-09 <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Link: “melanoma” → original (approved) indication</span>
+
+Source: [Cancer Fighters](https://news.google.com/rss/articles/CBMibkFVX3lxTE1MQVlBUUZYbVNyREJXd04xRDZwWWtWT3pzQTJjTUoyRDRTamNubk9pU2hFd1RnR1FLeDZLSGxsLURZdHRZTVFvSTY3cmgweThvMWFkQVNTZm5GdEdzWVNsSXgyOUJGTTQtNFBDTUNB?oc=5)
 
 ---
 

@@ -1,16 +1,106 @@
 ---
-layout: id_redirect
-permalink: /news/chlorambucil/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Chlorambucil News"
+parent: Health News
 nav_exclude: true
+description: "Health news related to Chlorambucil. 5 predicted indications."
+permalink: /news/chlorambucil/
+last_modified_at: 2026-12-12
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/chlorambucil/">
-<meta http-equiv="refresh" content="0; url=/drugs/chlorambucil/">
-<script>location="/drugs/chlorambucil/"</script>
-<a href="/drugs/chlorambucil/">/drugs/chlorambucil/</a>
-</html>
+
+# Chlorambucil News
+
+[← Back to News Overview]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="What news is there about Chlorambucil?">
+<strong>Chlorambucil</strong> currently has <strong>2 news articles</strong>, with 5 predicted indications.
+</p>
+
+<div class="key-takeaway">
+This page combines the AI-predicted indications for Chlorambucil with the latest health news. Indications highlighted in orange have recent news coverage.
+</div>
+
+<div class="drug-info-card">
+<strong>Drug Information</strong>
+<ul>
+<li><strong>Evidence level</strong>: L5</li>
+<li><strong>Predicted indications (5)</strong>:<ul>
+<li>ALK-positive large B-cell lymphoma</li>
+<li>primary pulmonary lymphoma</li>
+<li>well-differentiated fetal adenocarcinoma of the lung</li>
+<li>pulmonary blastoma</li>
+<li class="indication-matched">small cell lung carcinoma<span class="indication-tag">📰 small cell lung cancer</span></li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/chlorambucil/' | relative_url }}">View full drug report →</a></p>
+</div>
+
+## Related News (2)
+
+### [Bjørn Henning Grønberg: Celebrating Nina Levin’s Research Completion in Small Cell Lung Cancer](https://news.google.com/rss/articles/CBMifEFVX3lxTFBDRWQtNDNLQl9rNnNyaWsxWDlldk5LME11UHl3NzJHQmpGVU5uWmVYSkE1Nkp3aEJ5U20xRGM0bjgyMEx0ZTRHWGdXSFYyS3ZlVnpDTmVaMGp5aGRkTkZZODl5V2dwUXlQWDdmVHJhenhnTWFCMWJUd3hYU2I?oc=5)
+
+2026-12-11 <span class="news-indication-tag">lung cancer</span> <span class="news-indication-tag">small cell lung cancer</span>
+
+<span class="news-basis">Link: “small cell lung cancer” → predicted indication “small cell lung carcinoma” (L5)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMifEFVX3lxTFBDRWQtNDNLQl9rNnNyaWsxWDlldk5LME11UHl3NzJHQmpGVU5uWmVYSkE1Nkp3aEJ5U20xRGM0bjgyMEx0ZTRHWGdXSFYyS3ZlVnpDTmVaMGp5aGRkTkZZODl5V2dwUXlQWDdmVHJhenhnTWFCMWJUd3hYU2I?oc=5)
+
+---
+
+### [UK Approves Taletrectinib for Advanced ROS1-Positive Non-Small Cell Lung Cancer](https://news.google.com/rss/articles/CBMieEFVX3lxTFBrTkNCWWhMZXZrSGwzaTNUWlJKYzdnQ3pDdFo5cVZGYlhwUjNzYlNyeWNUUEp5WEtuUW5MbVFlX3Vrd0RsOWxRYnlKdTJIM1ZEdUFfa3VMUlk5cUVzdVR5RG5zWmxIbUtDUkZEQTJsU1I4WlNGTTc3RQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">lung cancer</span> <span class="news-indication-tag">small cell lung cancer</span>
+
+<span class="news-basis">Link: “small cell lung cancer” → predicted indication “small cell lung carcinoma” (L5)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMieEFVX3lxTFBrTkNCWWhMZXZrSGwzaTNUWlJKYzdnQ3pDdFo5cVZGYlhwUjNzYlNyeWNUUEp5WEtuUW5MbVFlX3Vrd0RsOWxRYnlKdTJIM1ZEdUFfa3VMUlk5cUVzdVR5RG5zWmxIbUtDUkZEQTJsU1I4WlNGTTc3RQ?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Disclaimer</strong>: The news on this page is collected automatically and is for research reference only; it does not constitute medical advice.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

@@ -3,9 +3,9 @@ layout: default
 title: "pre-eclampsia (preeclampsia) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about pre-eclampsia (preeclampsia). 6 articles, 1 related drugs."
+description: "Health news about pre-eclampsia (preeclampsia). 7 articles, 1 related drugs."
 permalink: /news/preeclampsia/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-12
 ---
 
 # pre-eclampsia (preeclampsia) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="What news is there about pre-eclampsia (preeclampsia)?">
-<strong>pre-eclampsia (preeclampsia)</strong> currently has <strong>6 news articles</strong> and 1 related drugs.
+<strong>pre-eclampsia (preeclampsia)</strong> currently has <strong>7 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,21 @@ This page brings together the latest health news about “pre-eclampsia” and l
 </ul>
 </div>
 
-## Related News (6)
+## Related News (7)
 
 ### [Interval between fetal growth restriction and preeclampsia linked to biphasic risks](https://news.google.com/rss/articles/CBMirAFBVV95cUxOUHpLUHhHNDRFc29iZUp2RDhyLXNWQWFhcW9ScmtQdVN3MzZxZmJjTl9zTHdoTDlRQWJDQnlONkNQdHJ5ZUJuX2FnVzRpdXA5UkdsZUNqX2Qxb19OaHFzTFhHUHRUajFwcTFTNmZ6S0E1eWtxNVlyVlVBWGp4UU84OWdwTHM4SV9SaEsxRllfQnNQbXBGTFIxVlNsakYzVnNmU1RWU0ZBZHExd2Q0?oc=5)
 
 2026-12-06
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirAFBVV95cUxOUHpLUHhHNDRFc29iZUp2RDhyLXNWQWFhcW9ScmtQdVN3MzZxZmJjTl9zTHdoTDlRQWJDQnlONkNQdHJ5ZUJuX2FnVzRpdXA5UkdsZUNqX2Qxb19OaHFzTFhHUHRUajFwcTFTNmZ6S0E1eWtxNVlyVlVBWGp4UU84OWdwTHM4SV9SaEsxRllfQnNQbXBGTFIxVlNsakYzVnNmU1RWU0ZBZHExd2Q0?oc=5)
+
+---
+
+### [Headaches and numbness in hands and feet during pregnancy put a 31-year-old pregnant woman in critical condition due to preeclampsia.](https://news.google.com/rss/articles/CBMiogFBVV95cUxPZFFRem9PRWVERmduTENDd3ZNTHVVcDRHSnBBMldwMGZjQ1Zrd2JrTjZTV0pRV1NwODlNWTZjeTJNamwtU1Z3RjgtV2dDd2I4WDZRMWtrMEJlUXJnZk03UDAwQkZIMGpZbGkwOEFhMC1yNDhhUnVGTUJGeFlYZzlBcnRWZWFIWEdzdkswd2tSVTJtNXhWR2VKUDlmWUlpWFJOLVE?oc=5)
+
+2026-12-06
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxPZFFRem9PRWVERmduTENDd3ZNTHVVcDRHSnBBMldwMGZjQ1Zrd2JrTjZTV0pRV1NwODlNWTZjeTJNamwtU1Z3RjgtV2dDd2I4WDZRMWtrMEJlUXJnZk03UDAwQkZIMGpZbGkwOEFhMC1yNDhhUnVGTUJGeFlYZzlBcnRWZWFIWEdzdkswd2tSVTJtNXhWR2VKUDlmWUlpWFJOLVE?oc=5)
 
 ---
 

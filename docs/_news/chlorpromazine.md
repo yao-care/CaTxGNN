@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Chlorpromazine. 9 predicted indications."
 permalink: /news/chlorpromazine/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
 # Chlorpromazine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="What news is there about Chlorpromazine?">
-<strong>Chlorpromazine</strong> currently has <strong>20 news articles</strong>, with 9 predicted indications.
+<strong>Chlorpromazine</strong> currently has <strong>21 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Chlorpromazine with the late
 <p><a href="{{ '/drugs/chlorpromazine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (20)
+## Related News (21)
 
 ### [Saumu Mbuvi Opens Up About Living With Bipolar Disorder, Urges Kenyans to Prioritise Mental Health](https://news.google.com/rss/articles/CBMizAFBVV95cUxQdTdYU2RzbEFoMm8tV0Z6T2RaNXE3ZHFMc3EweC03ZHNpY1VzZ3loWVktQ3k0eDVES2YzWXRQXzgySmU0X3pObkNmYTd5cktUdnBlRzhOV3Fnal9ieUdTQ2U0LUZhdVlEdmlPbUpsRVVYQjZSYkhhcVFTZDk5U2R1TlNSTURldXVLNVhoTWRlT1U0TG5oT0NvVXlfMFBIZVA3bUMxRzU1b1JkNDc4R2pFMTRDN3VPSzY5RXdmZ1JyZkVpZnRzRnNJRmRfb20?oc=5)
 
@@ -90,6 +90,16 @@ Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMirwFBVV95cUx
 <span class="news-basis">Link: “bipolar” → original (approved) indication</span>
 
 Source: [kalkine.com](https://news.google.com/rss/articles/CBMizgFBVV95cUxNNHprb0JmNkp6N1Y3ejlyU0NEN0JMcTdSU3RsUDlVV3RiekpQRnA5bWk1aUZnSFZqejNfdDFLV1V0MlRFZnFMNWRqeUotdnRNUXFHSTBnMlpTVnNLYmdrdlhSS29mdVNzY04xT042em4wSThrM1N3aHB4RWdMcFB5NVFNMVk0ZS1XNnNyT1NaOXktZWpaTkZILURMYWd1TUNSMlltS0c2bzlhWmxvZzNFalYxVmRMSmxwaGhDNXhHRkJQdzIwLU1SZlREbjNodw?oc=5)
+
+---
+
+### [Muscarinic Agonism in Schizophrenia: Mechanism and Strategy - Psychiatric Times](https://news.google.com/rss/articles/CBMinAFBVV95cUxNbTYzUGpyc0VwRmtUVW9udmFFNTZqRUVnLWw4WHN4TzREeFVpRjJfbFR0clcxeE9obEZzNlJaanRwd3pkZ3lQcDFXVURYN290bWdWWjlIM3FXSFV2NWp4MENENlFfaWpzVWpyei16XzA3THZpMDh3UldOQktZVWp4MG5HWWd5MFhuQTRhTU9vUGRxc2l2dktDS0dYRTY?oc=5)
+
+2026-12-10 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → original (approved) indication</span>
+
+Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMinAFBVV95cUxNbTYzUGpyc0VwRmtUVW9udmFFNTZqRUVnLWw4WHN4TzREeFVpRjJfbFR0clcxeE9obEZzNlJaanRwd3pkZ3lQcDFXVURYN290bWdWWjlIM3FXSFV2NWp4MENENlFfaWpzVWpyei16XzA3THZpMDh3UldOQktZVWp4MG5HWWd5MFhuQTRhTU9vUGRxc2l2dktDS0dYRTY?oc=5)
 
 ---
 

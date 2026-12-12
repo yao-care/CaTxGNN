@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Daunorubicin. 10 predicted indications."
 permalink: /news/daunorubicin/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-12
 ---
 
 # Daunorubicin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Daunorubicin?">
-<strong>Daunorubicin</strong> currently has <strong>7 news articles</strong>, with 10 predicted indications.
+<strong>Daunorubicin</strong> currently has <strong>9 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ This page combines the AI-predicted indications for Daunorubicin with the latest
 <li>ALK-positive large B-cell lymphoma</li>
 <li>adenosarcoma</li>
 <li>retroperitoneal neoplasm</li>
-<li>small cell lung carcinoma</li>
+<li class="indication-matched">small cell lung carcinoma<span class="indication-tag">📰 small cell lung cancer</span></li>
 <li>primary pulmonary lymphoma</li>
 <li>pulmonary blastoma</li>
 </ul></li>
@@ -42,7 +42,27 @@ This page combines the AI-predicted indications for Daunorubicin with the latest
 <p><a href="{{ '/drugs/daunorubicin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (7)
+## Related News (9)
+
+### [Bjørn Henning Grønberg: Celebrating Nina Levin’s Research Completion in Small Cell Lung Cancer](https://news.google.com/rss/articles/CBMifEFVX3lxTFBDRWQtNDNLQl9rNnNyaWsxWDlldk5LME11UHl3NzJHQmpGVU5uWmVYSkE1Nkp3aEJ5U20xRGM0bjgyMEx0ZTRHWGdXSFYyS3ZlVnpDTmVaMGp5aGRkTkZZODl5V2dwUXlQWDdmVHJhenhnTWFCMWJUd3hYU2I?oc=5)
+
+2026-12-11 <span class="news-indication-tag">lung cancer</span> <span class="news-indication-tag">small cell lung cancer</span>
+
+<span class="news-basis">Link: “small cell lung cancer” → predicted indication “small cell lung carcinoma” (L5)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMifEFVX3lxTFBDRWQtNDNLQl9rNnNyaWsxWDlldk5LME11UHl3NzJHQmpGVU5uWmVYSkE1Nkp3aEJ5U20xRGM0bjgyMEx0ZTRHWGdXSFYyS3ZlVnpDTmVaMGp5aGRkTkZZODl5V2dwUXlQWDdmVHJhenhnTWFCMWJUd3hYU2I?oc=5)
+
+---
+
+### [UK Approves Taletrectinib for Advanced ROS1-Positive Non-Small Cell Lung Cancer](https://news.google.com/rss/articles/CBMieEFVX3lxTFBrTkNCWWhMZXZrSGwzaTNUWlJKYzdnQ3pDdFo5cVZGYlhwUjNzYlNyeWNUUEp5WEtuUW5MbVFlX3Vrd0RsOWxRYnlKdTJIM1ZEdUFfa3VMUlk5cUVzdVR5RG5zWmxIbUtDUkZEQTJsU1I4WlNGTTc3RQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">lung cancer</span> <span class="news-indication-tag">small cell lung cancer</span>
+
+<span class="news-basis">Link: “small cell lung cancer” → predicted indication “small cell lung carcinoma” (L5)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMieEFVX3lxTFBrTkNCWWhMZXZrSGwzaTNUWlJKYzdnQ3pDdFo5cVZGYlhwUjNzYlNyeWNUUEp5WEtuUW5MbVFlX3Vrd0RsOWxRYnlKdTJIM1ZEdUFfa3VMUlk5cUVzdVR5RG5zWmxIbUtDUkZEQTJsU1I4WlNGTTc3RQ?oc=5)
+
+---
 
 ### [Arianna's Story from Neuroblastoma Diagnosis to Cancer-Free - Alex’s Lemonade Stand Foundation](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNR2VRX3BEUy1HaGkydjJmQ0U3M1B1U2o5aVlhTlpKR09HMTliVktBQUxsOFA5ZnBtcjRRbURRUTJZRjcwRVFwMlFEQ2ZXV25YYk1VSEpvT1l3b0ZjY2QzZDY3VllDX2JOZG9hblhRVWlBblJBaWJxdG1oXzBOcFNURUpORDVjYUFy?oc=5)
 
