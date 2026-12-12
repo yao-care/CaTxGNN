@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Entacapone. 10 predicted indications."
 permalink: /news/entacapone/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-12
 ---
 
 # Entacapone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Entacapone?">
-<strong>Entacapone</strong> currently has <strong>1 news articles</strong>, with 10 predicted indications.
+<strong>Entacapone</strong> currently has <strong>2 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -29,7 +29,7 @@ This page combines the AI-predicted indications for Entacapone with the latest h
 <li><strong>Predicted indications (10)</strong>:<ul>
 <li>PLA2G6-associated neurodegeneration</li>
 <li>Rasmussen subacute encephalitis</li>
-<li>myelitis</li>
+<li class="indication-matched">myelitis<span class="indication-tag">📰 myelitis</span></li>
 <li>paralysis agitans, juvenile, of Hunt</li>
 <li>transaldolase deficiency</li>
 <li>lethal infantile mitochondrial myopathy</li>
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Entacapone with the latest h
 <p><a href="{{ '/drugs/entacapone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Simultaneous Lung and Central Nervous System Involvement in Aquaporin-4-Positive Neuromyelitis Optica Spectrum Disorder (NMOSD): A Case of Organizing Pneumonia With Optic Neuritis and Myelitis](https://news.google.com/rss/articles/CBMizAJBVV95cUxOcUpWVXptNTBkM1lkMVl0RXppanRrbTYzMGxYLV9JT2diaTZkcGs5LVlOX2NGaDdib2VRSWRreEoyS0lpUzdxSEhaS0hLcnZOc0N1RS0xdTRLSF9TTm9HMF83b1J3WVJoNnJLR1hUUWNFRHB5T2J4TnQyUkY3VjNTbnlQUHhyeG5xNS1UZGhmQktnc2xWLS1jakFPc2p4bURTUUJqQVZ0SDhwV1hKbndXd2FBR0F1VU9HOVdLNDFIUkJsZWxxQXBsZkJGMnZVSS1sRGNqQXloUlNNQ2ZheXZBX3lDcUdTNlM3R0NHYlU3QVB4SVczOHFUQ2I1TmRlYlRjdE9NR0dTMXBVbzc1ZUxrMWNIVEZQbHZEaW9ab0J1d2t3SDJFRFNUZ1o5eWFDV2FxUmhqcjh4Wkk5YlZkS0RZeFlYNXF2TVFDc1Z2MA?oc=5)
+
+2026-12-11 <span class="news-indication-tag">pneumonia</span> <span class="news-indication-tag">myelitis</span> <span class="news-indication-tag">optic neuritis</span>
+
+<span class="news-basis">Link: “myelitis” → predicted indication “myelitis” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMizAJBVV95cUxOcUpWVXptNTBkM1lkMVl0RXppanRrbTYzMGxYLV9JT2diaTZkcGs5LVlOX2NGaDdib2VRSWRreEoyS0lpUzdxSEhaS0hLcnZOc0N1RS0xdTRLSF9TTm9HMF83b1J3WVJoNnJLR1hUUWNFRHB5T2J4TnQyUkY3VjNTbnlQUHhyeG5xNS1UZGhmQktnc2xWLS1jakFPc2p4bURTUUJqQVZ0SDhwV1hKbndXd2FBR0F1VU9HOVdLNDFIUkJsZWxxQXBsZkJGMnZVSS1sRGNqQXloUlNNQ2ZheXZBX3lDcUdTNlM3R0NHYlU3QVB4SVczOHFUQ2I1TmRlYlRjdE9NR0dTMXBVbzc1ZUxrMWNIVEZQbHZEaW9ab0J1d2t3SDJFRFNUZ1o5eWFDV2FxUmhqcjh4Wkk5YlZkS0RZeFlYNXF2TVFDc1Z2MA?oc=5)
+
+---
 
 ### ['Star Trek,' 'X-Men' star Patrick Stewart dies at 86 after 'brief' battle with Alzheimer's, Lewy body dementia - ABC News - Breaking News, Latest News and Videos](https://news.google.com/rss/articles/CBMikwFBVV95cUxQRzJLNHp6alVSZlVLOFkwSnJ2RHlzckk2cVkwTXF6S1ZVVF92WFdmSlFYUTY0eE82VTZjUDVNakRDT3BzX1BhaEI1QnZxNjI2MGFzODk5OTNXWlpMVDZDa3RHZmRnQVZSNEU0Z2pBRnFTRjVadWlScTd2WTdDdmRKRlNha21wN0tZbmV6YnhrMUpwUzDSAZgBQVVfeXFMT0xOem51Znpvd3JDUHhWQ1JrNlhsVFdRdlFlbUw5QTZwdG1PTEFRakpNdjJhYlZFN01aV2lpVDdOZ2JhYk5pWWFzeEtGaHRud3Q4OTBKUDhWUVdWa190d0NuNVlQUXFqSnhwNkVoZGptZlVSY29Wd2U4SlhYcmVyY002elA1bkFOcThQZVlhWElKRGJ3V3dhWU4?oc=5)
 

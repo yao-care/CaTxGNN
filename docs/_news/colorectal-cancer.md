@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "colorectal cancer News"
+title: "colon cancer (colorectal cancer) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about colorectal cancer. 1 articles, 2 related drugs."
+description: "Health news about colon cancer (colorectal cancer). 2 articles, 2 related drugs."
 permalink: /news/colorectal-cancer/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-12
 ---
 
-# colorectal cancer News
+# colon cancer (colorectal cancer) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about colorectal cancer?">
-<strong>colorectal cancer</strong> currently has <strong>1 news articles</strong> and 2 related drugs.
+<p class="key-answer" data-question="What news is there about colon cancer (colorectal cancer)?">
+<strong>colon cancer (colorectal cancer)</strong> currently has <strong>2 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “colorectal cancer” and lists the drugs in the CaTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “colon cancer” and lists the drugs in the CaTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “colorectal cancer” a
 </ul>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [COLON CANCER WAKE-UP CALL!! Treated For Ulcers, Typhoid For Years Before Colon Cancer Bombshell… Rwanyekiro Turns Ordeal Into Awareness Campaign! - Red Pepper](https://news.google.com/rss/articles/CBMiggJBVV95cUxORm5ENGk1djItZVJPMHVISjRmSnctaUpqTFdFMUpaUEZadTZUU0xvNHJEWXd4WXhqeDljOXd4c3lzTmNxM1FwWG15eFNiSVIxYnJsb2dtOU1yYkN6dC1ibC1SZzd5R3FJbWZnVEFLQ3l3Z0RzLVh5cTRUNTZRQk5tb1VkQzlwNjNGdTRLMzVLdHJ1Ym9nVVZFa3E5Unp6Ym5DN2pZMnN6QWV3QVNWWEJ4Rk5VOFNhTDlkNzFyc2pKR1R2NU4tYWpzMWVIQkxfZk0temVCZkVTQlZxUmFmMTl0UkJmbVNNR2J1bHUwbDdWajUta0R4UXRMM0R4T1BoVmY3dEE?oc=5)
+
+2026-12-12
+
+Source: [Red Pepper](https://news.google.com/rss/articles/CBMiggJBVV95cUxORm5ENGk1djItZVJPMHVISjRmSnctaUpqTFdFMUpaUEZadTZUU0xvNHJEWXd4WXhqeDljOXd4c3lzTmNxM1FwWG15eFNiSVIxYnJsb2dtOU1yYkN6dC1ibC1SZzd5R3FJbWZnVEFLQ3l3Z0RzLVh5cTRUNTZRQk5tb1VkQzlwNjNGdTRLMzVLdHJ1Ym9nVVZFa3E5Unp6Ym5DN2pZMnN6QWV3QVNWWEJ4Rk5VOFNhTDlkNzFyc2pKR1R2NU4tYWpzMWVIQkxfZk0temVCZkVTQlZxUmFmMTl0UkJmbVNNR2J1bHUwbDdWajUta0R4UXRMM0R4T1BoVmY3dEE?oc=5)
+
+---
 
 ### [Cord-blood-derived natural killer cells plus cetuximab for ctDNA-positive molecular residual disease in colorectal cancer: a phase 1 trial](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5sZjhxa05QOWpMekZlYnRvVVdzUUl5NlpwaUxwc24wVTctem9pNkNUdVJaeFA3dGZmVnl0ZFl0WTR6ZXFLWkJoSzdBWGVLQ2Q0MmdnemxDczlmVWM4bjhj?oc=5)
 

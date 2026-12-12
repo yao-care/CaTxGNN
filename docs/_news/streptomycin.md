@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Streptomycin. 10 predicted indications."
 permalink: /news/streptomycin/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
 # Streptomycin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="What news is there about Streptomycin?">
-<strong>Streptomycin</strong> currently has <strong>8 news articles</strong>, with 10 predicted indications.
+<strong>Streptomycin</strong> currently has <strong>9 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ This page combines the AI-predicted indications for Streptomycin with the latest
 <li>infective urethral stricture</li>
 <li>otitis externa</li>
 <li>Chagas cardiomyopathy</li>
-<li>infection-related hemolytic uremic syndrome</li>
+<li class="indication-matched">infection-related hemolytic uremic syndrome<span class="indication-tag">📰 hemolytic uremic syndrome</span></li>
 <li>Lyme disease</li>
 <li>infectious otitis interna</li>
 </ul></li>
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Streptomycin with the latest
 <p><a href="{{ '/drugs/streptomycin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (8)
+## Related News (9)
+
+### [Four Cases Show Diagnostic Challenges in Atypical Hemolytic Uremic Syndrome](https://news.google.com/rss/articles/CBMiogFBVV95cUxNaUp3Rnl0UVpSbmF5UnNpcVBHU0dXV2N1SDJJTUpNQm84R3dKcV9EQjdReXBPa3R5S0RkOWdSVUxEdkwwcFJfbF9Sd0gzQlRHcXU5ejc5d19Hb2hFSTVmZFlwZmh6LS15bWFPX0xDcEtVMkdCaWNwN1JaSjFFYXZqcmlYU2YzaW16Mmx2cGRhWS13SE4zUjZMalJTTHhTM3E1M0E?oc=5)
+
+2026-12-12 <span class="news-indication-tag">hemolytic uremic syndrome</span>
+
+<span class="news-basis">Link: “hemolytic uremic syndrome” → predicted indication “infection-related hemolytic uremic syndrome” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiogFBVV95cUxNaUp3Rnl0UVpSbmF5UnNpcVBHU0dXV2N1SDJJTUpNQm84R3dKcV9EQjdReXBPa3R5S0RkOWdSVUxEdkwwcFJfbF9Sd0gzQlRHcXU5ejc5d19Hb2hFSTVmZFlwZmh6LS15bWFPX0xDcEtVMkdCaWNwN1JaSjFFYXZqcmlYU2YzaW16Mmx2cGRhWS13SE4zUjZMalJTTHhTM3E1M0E?oc=5)
+
+---
 
 ### [Christina Applegate undergoes testing for lupus and Lyme disease after MS misdiagnosis](https://news.google.com/rss/articles/CBMiUEFVX3lxTE8wUnpfcW10Ynhmc1JlaUMzZkhZRVRwMHJKelFpWHRycUg2QUxxbGVLNXFDbUlxOU5EcFZoMEFGT012RnVVczlsRzRRVzBValZC?oc=5)
 

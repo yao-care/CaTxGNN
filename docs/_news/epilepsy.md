@@ -3,9 +3,9 @@ layout: default
 title: "epilepsy News"
 parent: Health News
 nav_exclude: true
-description: "Health news about epilepsy. 3 articles, 5 related drugs."
+description: "Health news about epilepsy. 5 articles, 5 related drugs."
 permalink: /news/epilepsy/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
 # epilepsy News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="What news is there about epilepsy?">
-<strong>epilepsy</strong> currently has <strong>3 news articles</strong> and 5 related drugs.
+<strong>epilepsy</strong> currently has <strong>5 news articles</strong> and 5 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,23 @@ This page brings together the latest health news about “epilepsy” and lists 
 </ul>
 </div>
 
-## Related News (3)
+## Related News (5)
+
+### [Greg Dickerson’s Health: About the Late Celtics Reporter’s Epilepsy & Medical History - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOYVk2bjhxdjQtQ3FHQl9kMTdvMHYzQ2Ewak43VXh6TDRoNkZUZEw5bzEwSjE4Y01OMnQzZUUxOUhUNUQ2UkRta1lYclZWTjJ0Q3BtbGJvZnMwWWJJeGZuZGk0X2F1TGFXUXpqR0NlSzNWSWhOM1g2bzdjS2lmUEdmRnA1QnZaSm1oZklXSFFPTkNaMlVaTkZIdDdPeVFzNUt0d0pERTBTLXoyeFN5a3Z1TFNXMlNVUHRmbTRaY1c0REdxd0s4RHpWNlBVcHFZWlg0ay13WGpVZGJMSnM?oc=5)
+
+2026-12-10
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOYVk2bjhxdjQtQ3FHQl9kMTdvMHYzQ2Ewak43VXh6TDRoNkZUZEw5bzEwSjE4Y01OMnQzZUUxOUhUNUQ2UkRta1lYclZWTjJ0Q3BtbGJvZnMwWWJJeGZuZGk0X2F1TGFXUXpqR0NlSzNWSWhOM1g2bzdjS2lmUEdmRnA1QnZaSm1oZklXSFFPTkNaMlVaTkZIdDdPeVFzNUt0d0pERTBTLXoyeFN5a3Z1TFNXMlNVUHRmbTRaY1c0REdxd0s4RHpWNlBVcHFZWlg0ay13WGpVZGJMSnM?oc=5)
+
+---
+
+### [Did Greg Dickerson have epilepsy? What he said about his seizures and Tourette syndrome](https://news.google.com/rss/articles/CBMirAFBVV95cUxNT2NkY2hrNWJ0SHNxWExkdDB1ekZPWEJFcjFnRnp0V3R5NjlrdGdTUm9iS0hCc0ZOenR3NXpEcXllTlRRMm9uYUF1a0lKS3d2bUV1ektEVEdyVldrM0dDeXRWSFRXNXRqSXhTTk9XalFpN2R5b05pZzA0ZmhzNm9nZW1kM3M3c2pNTENsWV9JUENkeHRCb3JHNTM0eU1QRlBuYjFhMFJnblljQzFS?oc=5)
+
+2026-12-10
+
+Source: [Nacionale](https://news.google.com/rss/articles/CBMirAFBVV95cUxNT2NkY2hrNWJ0SHNxWExkdDB1ekZPWEJFcjFnRnp0V3R5NjlrdGdTUm9iS0hCc0ZOenR3NXpEcXllTlRRMm9uYUF1a0lKS3d2bUV1ektEVEdyVldrM0dDeXRWSFRXNXRqSXhTTk9XalFpN2R5b05pZzA0ZmhzNm9nZW1kM3M3c2pNTENsWV9JUENkeHRCb3JHNTM0eU1QRlBuYjFhMFJnblljQzFS?oc=5)
+
+---
 
 ### [Bride calls off wedding over groom’s epilepsy, hair patch in UP](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPLWxockZsdkF1WEhjWkY0a2JFTExTQ1ktSmQxTHR1cDU3NTZfcFBqVko3azg0alBvOG14S3IyZlFaY0htUUVoTXdCMmVLOGdSNUt4WFEwSWNhek5Kb3EzNDlwZVFkWl9vdDZmdVgtdTliQXhPMF9VS3kyNDFYRVlHV1NydkFESUJPMXY2eHk1bUhDQWZCZ0xqYkwwTDR1ZGdBel9NcnN1NGM1Zw?oc=5)
 

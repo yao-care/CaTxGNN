@@ -3,9 +3,9 @@ layout: default
 title: "low platelet count (thrombocytopenia) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about low platelet count (thrombocytopenia). 1 articles, 4 related drugs."
+description: "Health news about low platelet count (thrombocytopenia). 2 articles, 4 related drugs."
 permalink: /news/thrombocytopenia/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-12
 ---
 
 # low platelet count (thrombocytopenia) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about low platelet count (thrombocytopenia)?">
-<strong>low platelet count (thrombocytopenia)</strong> currently has <strong>1 news articles</strong> and 4 related drugs.
+<strong>low platelet count (thrombocytopenia)</strong> currently has <strong>2 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,15 @@ This page brings together the latest health news about “low platelet count” 
 </ul>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Probable Teicoplanin-Induced Thrombocytopenia Following Re-exposure in an Elderly Patient With Urosepsis and Osteomyelitis: A Case Report](https://news.google.com/rss/articles/CBMihgJBVV95cUxON1pUdVhVb0JJa0FnODdtUTJoenl1NGZSRU5CZG43WXpWb3RwMXZGREg1NFhOVkVQak84S2ZxUHpGd3FJLUhEdm5NQVp5Z3RsX1ZIUXREbFY3ZnlTUVRyLWZFSWVtY1RFampzLWxSZVpoMVJHVG03RGJGdVZBbFpvdmhzUEVhRlhLSzdLRFZwMVV4cFRoWWdwaEdYRDZhVVBIMy1vZ1lUWndrc2JndlBvSmwwMlpwTTdtc2lGaldOU3paSVNZUmVZckhpal9CNDhVNFhjcWhuN0g5bUxWcDF1U01wcUxJWWN1LVZTdzVNMVQ2ajNNQXgtOFNpeHhWVFY2eU1OTFF3?oc=5)
+
+2026-12-09
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMihgJBVV95cUxON1pUdVhVb0JJa0FnODdtUTJoenl1NGZSRU5CZG43WXpWb3RwMXZGREg1NFhOVkVQak84S2ZxUHpGd3FJLUhEdm5NQVp5Z3RsX1ZIUXREbFY3ZnlTUVRyLWZFSWVtY1RFampzLWxSZVpoMVJHVG03RGJGdVZBbFpvdmhzUEVhRlhLSzdLRFZwMVV4cFRoWWdwaEdYRDZhVVBIMy1vZ1lUWndrc2JndlBvSmwwMlpwTTdtc2lGaldOU3paSVNZUmVZckhpal9CNDhVNFhjcWhuN0g5bUxWcDF1U01wcUxJWWN1LVZTdzVNMVQ2ajNNQXgtOFNpeHhWVFY2eU1OTFF3?oc=5)
+
+---
 
 ### [ITP Diagnosis Requires More Than a Low Platelet Count](https://news.google.com/rss/articles/CBMiowFBVV95cUxNYUdEcEVLWVF6amtWX0JKQ0FSZllySzhlWmdZM3J1d2xFRm9aMktjdEtzYl9lVXl0Q0VZS19fRGVSVXhKTmpnZlhsblhtQXRHWXoyajNoRlNhZHp3RThnU1o5bWxGSjVTMTlJdU9acjd0b0tyOXZfQlBnRDV6Yi1yRmVXUV9qeWg1R2pxaFY0SWpGLWo5Zjk3UVRjN1BuZl9qZ3Bv?oc=5)
 

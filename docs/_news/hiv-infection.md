@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "AIDS (HIV infection) News"
+title: "hiv infection (HIV infection) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about AIDS (HIV infection). 10 articles, 18 related drugs."
+description: "Health news about hiv infection (HIV infection). 11 articles, 18 related drugs."
 permalink: /news/hiv-infection/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-12
 ---
 
-# AIDS (HIV infection) News
+# hiv infection (HIV infection) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about AIDS (HIV infection)?">
-<strong>AIDS (HIV infection)</strong> currently has <strong>10 news articles</strong> and 18 related drugs.
+<p class="key-answer" data-question="What news is there about hiv infection (HIV infection)?">
+<strong>hiv infection (HIV infection)</strong> currently has <strong>11 news articles</strong> and 18 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “AIDS” and lists the drugs in the CaTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “hiv infection” and lists the drugs in the CaTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -46,7 +46,15 @@ This page brings together the latest health news about “AIDS” and lists the 
 </ul>
 </div>
 
-## Related News (10)
+## Related News (11)
+
+### [Cerebral Toxoplasmosis As the Initial Presentation of Advanced HIV Infection in an Elderly Patient: A Case Report](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQVEFnSFppdTA0NUcwT0h3WklwRmcxTTdsMDZVMjhJbnlLVEF6d3JYd0NBS3h2dThWd2NJNFg1aW5OWkZiRks1YUdtRDhTZU5BWkQtbjlIVjcwZjB3YlVqWXJrdjVaQTNsR2xPaXpXX2VSb3RvcGI3V1BSS0hIc3U0bzI3cE1PMlIwaTVjelhfZFZLR3FCMWEwWm1EdVhIaklyR1RtcHY2NWhpZ2xKT00xa2NYcnVIeHVCNDlVQ0FzRlJ0NFhLYmh5SjRVcjNsa0FGZHBwQVd0VVoxN3duVjVxVDdxWmJVUQ?oc=5)
+
+2026-12-08
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQVEFnSFppdTA0NUcwT0h3WklwRmcxTTdsMDZVMjhJbnlLVEF6d3JYd0NBS3h2dThWd2NJNFg1aW5OWkZiRks1YUdtRDhTZU5BWkQtbjlIVjcwZjB3YlVqWXJrdjVaQTNsR2xPaXpXX2VSb3RvcGI3V1BSS0hIc3U0bzI3cE1PMlIwaTVjelhfZFZLR3FCMWEwWm1EdVhIaklyR1RtcHY2NWhpZ2xKT00xa2NYcnVIeHVCNDlVQ0FzRlJ0NFhLYmh5SjRVcjNsa0FGZHBwQVd0VVoxN3duVjVxVDdxWmJVUQ?oc=5)
+
+---
 
 ### [AIDS Commission urges youth to prioritise HIV prevention and testing - Ghana News Agency](https://news.google.com/rss/articles/CBMinAFBVV95cUxNcnljWFU3bVYtNTRIbDJfQlJSazM4SnBLMjBFT1VHQlZYMmFYWk5YSWZlMjNnanE5eHN5UnFDa0FiNWUtY045ZHhERlltSnFjLTltN0dVQVVibkYtQ2RLNnp0QzdJWko4SGpvbE9LVHJxUWVyYjdlTHNxbjBiT2k5elJIQ25qVGpLcnZEcGdBYWZtT2t4U0swTUd0V2Y?oc=5)
 

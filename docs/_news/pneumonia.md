@@ -3,7 +3,7 @@ layout: default
 title: "pneumonia News"
 parent: Health News
 nav_exclude: true
-description: "Health news about pneumonia. 9 articles, 4 related drugs."
+description: "Health news about pneumonia. 10 articles, 4 related drugs."
 permalink: /news/pneumonia/
 last_modified_at: 2026-12-12
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about pneumonia?">
-<strong>pneumonia</strong> currently has <strong>9 news articles</strong> and 4 related drugs.
+<strong>pneumonia</strong> currently has <strong>10 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -39,13 +39,21 @@ This page brings together the latest health news about “pneumonia” and lists
 </ul>
 </div>
 
-## Related News (9)
+## Related News (10)
 
 ### [The boy was breathing with a wheezing sound and turning blue due to an illness easily mistaken for pneumonia.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPeDQ4XzRhNUdwNTJnVlgwYnNoSVd5dkdZeW5nZlhaMWFKcXFhdEZUb1JkZzBRTE50N2JhcDZwbDJaZklyRlhadkU3LWRSbXJmbmh2TEZvVk50QUs5b2g4TjdYcnJ0QnMxZzd2SWs1b0VHNDZMOTE2WkFURTNsUlRpQ1E1Q0ZqbHZJbXBr?oc=5)
 
 2026-12-11
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPeDQ4XzRhNUdwNTJnVlgwYnNoSVd5dkdZeW5nZlhaMWFKcXFhdEZUb1JkZzBRTE50N2JhcDZwbDJaZklyRlhadkU3LWRSbXJmbmh2TEZvVk50QUs5b2g4TjdYcnJ0QnMxZzd2SWs1b0VHNDZMOTE2WkFURTNsUlRpQ1E1Q0ZqbHZJbXBr?oc=5)
+
+---
+
+### [Simultaneous Lung and Central Nervous System Involvement in Aquaporin-4-Positive Neuromyelitis Optica Spectrum Disorder (NMOSD): A Case of Organizing Pneumonia With Optic Neuritis and Myelitis](https://news.google.com/rss/articles/CBMizAJBVV95cUxOcUpWVXptNTBkM1lkMVl0RXppanRrbTYzMGxYLV9JT2diaTZkcGs5LVlOX2NGaDdib2VRSWRreEoyS0lpUzdxSEhaS0hLcnZOc0N1RS0xdTRLSF9TTm9HMF83b1J3WVJoNnJLR1hUUWNFRHB5T2J4TnQyUkY3VjNTbnlQUHhyeG5xNS1UZGhmQktnc2xWLS1jakFPc2p4bURTUUJqQVZ0SDhwV1hKbndXd2FBR0F1VU9HOVdLNDFIUkJsZWxxQXBsZkJGMnZVSS1sRGNqQXloUlNNQ2ZheXZBX3lDcUdTNlM3R0NHYlU3QVB4SVczOHFUQ2I1TmRlYlRjdE9NR0dTMXBVbzc1ZUxrMWNIVEZQbHZEaW9ab0J1d2t3SDJFRFNUZ1o5eWFDV2FxUmhqcjh4Wkk5YlZkS0RZeFlYNXF2TVFDc1Z2MA?oc=5)
+
+2026-12-11
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMizAJBVV95cUxOcUpWVXptNTBkM1lkMVl0RXppanRrbTYzMGxYLV9JT2diaTZkcGs5LVlOX2NGaDdib2VRSWRreEoyS0lpUzdxSEhaS0hLcnZOc0N1RS0xdTRLSF9TTm9HMF83b1J3WVJoNnJLR1hUUWNFRHB5T2J4TnQyUkY3VjNTbnlQUHhyeG5xNS1UZGhmQktnc2xWLS1jakFPc2p4bURTUUJqQVZ0SDhwV1hKbndXd2FBR0F1VU9HOVdLNDFIUkJsZWxxQXBsZkJGMnZVSS1sRGNqQXloUlNNQ2ZheXZBX3lDcUdTNlM3R0NHYlU3QVB4SVczOHFUQ2I1TmRlYlRjdE9NR0dTMXBVbzc1ZUxrMWNIVEZQbHZEaW9ab0J1d2t3SDJFRFNUZ1o5eWFDV2FxUmhqcjh4Wkk5YlZkS0RZeFlYNXF2TVFDc1Z2MA?oc=5)
 
 ---
 

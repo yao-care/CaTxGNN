@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about Zuclopenthixol?">
-<strong>Zuclopenthixol</strong> currently has <strong>14 news articles</strong>, with 9 predicted indications.
+<strong>Zuclopenthixol</strong> currently has <strong>15 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Zuclopenthixol with the late
 <p><a href="{{ '/drugs/zuclopenthixol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (14)
+## Related News (15)
 
 ### [Muscarinic Agonism in Schizophrenia: Mechanism and Strategy - Psychiatric Times](https://news.google.com/rss/articles/CBMinAFBVV95cUxNbTYzUGpyc0VwRmtUVW9udmFFNTZqRUVnLWw4WHN4TzREeFVpRjJfbFR0clcxeE9obEZzNlJaanRwd3pkZ3lQcDFXVURYN290bWdWWjlIM3FXSFV2NWp4MENENlFfaWpzVWpyei16XzA3THZpMDh3UldOQktZVWp4MG5HWWd5MFhuQTRhTU9vUGRxc2l2dktDS0dYRTY?oc=5)
 
@@ -60,6 +60,16 @@ Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMinAFBVV95cUx
 <span class="news-basis">Link: “psychosis” → original (approved) indication</span>
 
 Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMisgFBVV95cUxOWWxhbDV5bEE1MkhxeXR4dFc0c1hHaDRzS1RxTE5jR2VSNjVFM01SUEdNZENQdEZpaVhfNS1tbXg2c19wcmQ2N1JGNUxJNHY2RjNZNmJ4bHI0UzRPVUtkQWpLVWx0XzFLVFRiY3FxWVFZMEZxVXhyZXRfYXNqeHpvWWFNQnBkZVBpSHZNUjZvRGd0cnBXV3BYNFhmQXlCcEJCVWYzWUtnRzhGM2hmWjJueDdR?oc=5)
+
+---
+
+### [New framework spots treatment resistance early in psychosis patients](https://news.google.com/rss/articles/CBMitwFBVV95cUxQbXRnaERxS3U0cGtKMDltNm5PNXRTUlYzc0RpaWVLdmtCeTdscy1qRm9xTTBvVENJVV96Mmp2b3hpWmhWdGlVakNVSUVrNWZwNGZVTU1HQ09SMnV3UDVLNnB3c28zR2o0djkyc3I1U1E4NmdwallobGFncUdhWjJCWXRkTUdTQWZDXzU3d1p0ZU9BSHFzMl9rc3lWQUFrNzJJNGZDYjE4UnZsYmZ6WS15ejQyZHRCaHM?oc=5)
+
+2026-12-08 <span class="news-indication-tag">psychosis</span>
+
+<span class="news-basis">Link: “psychosis” → original (approved) indication</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMitwFBVV95cUxQbXRnaERxS3U0cGtKMDltNm5PNXRTUlYzc0RpaWVLdmtCeTdscy1qRm9xTTBvVENJVV96Mmp2b3hpWmhWdGlVakNVSUVrNWZwNGZVTU1HQ09SMnV3UDVLNnB3c28zR2o0djkyc3I1U1E4NmdwallobGFncUdhWjJCWXRkTUdTQWZDXzU3d1p0ZU9BSHFzMl9rc3lWQUFrNzJJNGZDYjE4UnZsYmZ6WS15ejQyZHRCaHM?oc=5)
 
 ---
 

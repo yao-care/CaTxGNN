@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Siltuximab. 8 predicted indications."
 permalink: /news/siltuximab/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-12
 ---
 
 # Siltuximab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Siltuximab?">
-<strong>Siltuximab</strong> currently has <strong>9 news articles</strong>, with 8 predicted indications.
+<strong>Siltuximab</strong> currently has <strong>10 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ This page combines the AI-predicted indications for Siltuximab with the latest h
 <p><a href="{{ '/drugs/siltuximab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (9)
+## Related News (10)
+
+### [Glue traps can be death traps for wildlife - Inyo Register](https://news.google.com/rss/articles/CBMixAFBVV95cUxORUxMZmhtLUFKdi1IdTZpS2ltVUM4NDFTYnhHNFVMc1ZfNjNrRnhNQTNDMEhWeHpOMk9uamZQWFhaLXFGd0FxQmxEaWViQ2p4S29YVU4zYndtS3BidHpmTzRrUkd6NEFSa21ZVDdLVGRSYmNncTRodUtsM0ZmZzB2OFFmOWh3alJuWHNaMUZFZUJoUnhadlRDOW9PSjBLb1JYYXdETUJvQmM2Wm54NVkzSU5LNjZiX1NEbXJrR0V0UkttWExu?oc=5)
+
+2026-12-10 <span class="news-indication-tag">TRAPS</span>
+
+<span class="news-basis">Link: “TRAPS” → predicted indication “autosomal dominant familial periodic fever” (L5)</span>
+
+Source: [Inyo Register](https://news.google.com/rss/articles/CBMixAFBVV95cUxORUxMZmhtLUFKdi1IdTZpS2ltVUM4NDFTYnhHNFVMc1ZfNjNrRnhNQTNDMEhWeHpOMk9uamZQWFhaLXFGd0FxQmxEaWViQ2p4S29YVU4zYndtS3BidHpmTzRrUkd6NEFSa21ZVDdLVGRSYmNncTRodUtsM0ZmZzB2OFFmOWh3alJuWHNaMUZFZUJoUnhadlRDOW9PSjBLb1JYYXdETUJvQmM2Wm54NVkzSU5LNjZiX1NEbXJrR0V0UkttWExu?oc=5)
+
+---
 
 ### [4 High-Yield Telecom Stocks Retirees Should Buy Next Week, and None Are Yield Traps - 24/7 Wall St.](https://news.google.com/rss/articles/CBMixAFBVV95cUxQaU10aXN5eUtjaTM4WVgwTnljN050amVsY242VGJWaGsyaU1rWE04T2tGWm9ZUC0yOGdWUVdFSzN1TEYzeHVBQm9mQ2tmWElycTRrWk5FQmFTX0o5TU9aLWwtQmFzRl96ckJXeVZWNVpSWU95OWdnRmpYTmZEWlZuUkxQazltQUtGMzBLMDZOQ21YNzlNWTBFeXQ1UlhQMFlMYngzVV91a0l0THVyR3o1clNyeDNzYnFNbW03WHdZU3Zlb0I3?oc=5)
 

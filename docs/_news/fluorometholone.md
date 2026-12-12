@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Fluorometholone. 9 predicted indications."
 permalink: /news/fluorometholone/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-12
 ---
 
 # Fluorometholone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about Fluorometholone?">
-<strong>Fluorometholone</strong> currently has <strong>5 news articles</strong>, with 9 predicted indications.
+<strong>Fluorometholone</strong> currently has <strong>6 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Fluorometholone with the lat
 <li>infective urethral stricture</li>
 <li>post-infectious syndrome</li>
 <li>punctate epithelial keratoconjunctivitis</li>
-<li>infection-related hemolytic uremic syndrome</li>
+<li class="indication-matched">infection-related hemolytic uremic syndrome<span class="indication-tag">📰 hemolytic uremic syndrome</span></li>
 <li>Chagas cardiomyopathy</li>
 <li>glaucomatocyclitic crisis</li>
 </ul></li>
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Fluorometholone with the lat
 <p><a href="{{ '/drugs/fluorometholone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (6)
+
+### [Four Cases Show Diagnostic Challenges in Atypical Hemolytic Uremic Syndrome](https://news.google.com/rss/articles/CBMiogFBVV95cUxNaUp3Rnl0UVpSbmF5UnNpcVBHU0dXV2N1SDJJTUpNQm84R3dKcV9EQjdReXBPa3R5S0RkOWdSVUxEdkwwcFJfbF9Sd0gzQlRHcXU5ejc5d19Hb2hFSTVmZFlwZmh6LS15bWFPX0xDcEtVMkdCaWNwN1JaSjFFYXZqcmlYU2YzaW16Mmx2cGRhWS13SE4zUjZMalJTTHhTM3E1M0E?oc=5)
+
+2026-12-12 <span class="news-indication-tag">hemolytic uremic syndrome</span>
+
+<span class="news-basis">Link: “hemolytic uremic syndrome” → predicted indication “infection-related hemolytic uremic syndrome” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiogFBVV95cUxNaUp3Rnl0UVpSbmF5UnNpcVBHU0dXV2N1SDJJTUpNQm84R3dKcV9EQjdReXBPa3R5S0RkOWdSVUxEdkwwcFJfbF9Sd0gzQlRHcXU5ejc5d19Hb2hFSTVmZFlwZmh6LS15bWFPX0xDcEtVMkdCaWNwN1JaSjFFYXZqcmlYU2YzaW16Mmx2cGRhWS13SE4zUjZMalJTTHhTM3E1M0E?oc=5)
+
+---
 
 ### [How the CLARITY trials tested oral brepocitinib in uveitis - Ophthalmology Times](https://news.google.com/rss/articles/CBMiigFBVV95cUxQZUxBVndCazFYZUJNdmFtNDdQUnNwU2pMVHlkQWRVRVUzT21YZmt4UHlUckxScjdqeVI2S0VKM3RTSHVyN08tV3NlZk45OFdxbWpZam5UMGVFNldQVEtHZVhkdmpuc3pTSlN2QkIxaDJoU1VmM0dpdHR1VGlHT0hwbVl3cGxlZG1ZM3c?oc=5)
 

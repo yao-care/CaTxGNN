@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Avatrombopag. 9 predicted indications."
 permalink: /news/avatrombopag/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-12
 ---
 
 # Avatrombopag News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Avatrombopag?">
-<strong>Avatrombopag</strong> currently has <strong>3 news articles</strong>, with 9 predicted indications.
+<strong>Avatrombopag</strong> currently has <strong>5 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ This page combines the AI-predicted indications for Avatrombopag with the latest
 <p><a href="{{ '/drugs/avatrombopag/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (5)
+
+### [Granules gets U.S FDA tentative nod for Avatrombopag tablets - The Hindu](https://news.google.com/rss/articles/CBMixgFBVV95cUxNNlNNcjhINUVOeTVEbmQ3U2M4bE02N2pHNmJlN1Y0a05feFNjUEczSmNqZ1pTdWg2RGllVi14NVBqazhrSjlOR1ZrSmxGMnhxaHFsRTBiU052Qm9NU1kzbGFULVAwRG5yS3BaWU42TnFqeklBeEVyZHpwODJHV05qVTNHR2NtVkh3enZJa0JEREZxQzdETDViVVFzY2J5RktzNVRMTDlPLS1pci1yVG9KMkJENWRfYVdWb3BULVZJU2RGU3RRMGfSAcYBQVVfeXFMTTZTTXI4SDVFTnk1RG5kN1NjOGxNNjdqRzZiZTdWNGtOX3hTY1BHM0pjamdaU3VoNkRpZVYteDVQams4a0o5TkdWa0psRjJ4cWhxbEUwYlNOdkJvTVNZM2xhVC1QMERucktwWllONk5xanpJQXhFcmR6cDgyR1dOalUzR0djbVZId3p2SWtCRERGcUM3REw1YlVRc2NieUZLczVUTEw5Ty0taXItclRvSjJCRDVkX2FXVm9wVC1WSVNkRlN0UTBn?oc=5)
+
+2026-12-11 <span class="news-drug-tag">Avatrombopag</span>
+
+<span class="news-basis">Link: “avatrombopag” → the news mentions this drug</span>
+
+Source: [The Hindu](https://news.google.com/rss/articles/CBMixgFBVV95cUxNNlNNcjhINUVOeTVEbmQ3U2M4bE02N2pHNmJlN1Y0a05feFNjUEczSmNqZ1pTdWg2RGllVi14NVBqazhrSjlOR1ZrSmxGMnhxaHFsRTBiU052Qm9NU1kzbGFULVAwRG5yS3BaWU42TnFqeklBeEVyZHpwODJHV05qVTNHR2NtVkh3enZJa0JEREZxQzdETDViVVFzY2J5RktzNVRMTDlPLS1pci1yVG9KMkJENWRfYVdWb3BULVZJU2RGU3RRMGfSAcYBQVVfeXFMTTZTTXI4SDVFTnk1RG5kN1NjOGxNNjdqRzZiZTdWNGtOX3hTY1BHM0pjamdaU3VoNkRpZVYteDVQams4a0o5TkdWa0psRjJ4cWhxbEUwYlNOdkJvTVNZM2xhVC1QMERucktwWllONk5xanpJQXhFcmR6cDgyR1dOalUzR0djbVZId3p2SWtCRERGcUM3REw1YlVRc2NieUZLczVUTEw5Ty0taXItclRvSjJCRDVkX2FXVm9wVC1WSVNkRlN0UTBn?oc=5)
+
+---
+
+### [Granules gets USFDA tentative approval for Avatrombopag tablets 20 mg - Indian Pharma Post](https://news.google.com/rss/articles/CBMiswFBVV95cUxQUmhMalp3RFBJQ3M0QkFRVVFqN21GWnFvZFI2NWRxdFMyRnRpN3N4aHctRk5LMUVCUC04ekF0d01FZUo5bFk3dHQtQzFXckpvaXVVdlhUUERKWWZRd2FGUjhiYXR4T0NmUGF3dXU4VTRueGxiekNRZlBXeHBMX3k1WV9uMjB4Smsxb1ZpNl8ta3FIUzNnenJIaGVqdmQ3SUladV92VUg5TF9LeHN5Z1pqdlFTd9IBugFBVV95cUxPQ29MWWtXVEZfWjlZZFh6X2ZGWG9BZFB0NUNMNm8xd0hSVUxRemZUZDdtTVRzZk91ZDVvWE9XNFM3NUJTTWNBX2ZmdGpFbTd1eGtQMTNpb1RUWUFSU1E0M01sQjEzZ0pIN0IyRUNCQUhhV01EQWxBMnRVMmFqWl9LZzd1UXpGMVRzQ3VjWEg4aXNyUHRvWnlkaDJxRks5cWxVSHNTVFFnVmwtWFMxVXZLczRzTXM0WlB6dGc?oc=5)
+
+2026-12-10 <span class="news-drug-tag">Avatrombopag</span>
+
+<span class="news-basis">Link: “avatrombopag” → the news mentions this drug</span>
+
+Source: [Indian Pharma Post](https://news.google.com/rss/articles/CBMiswFBVV95cUxQUmhMalp3RFBJQ3M0QkFRVVFqN21GWnFvZFI2NWRxdFMyRnRpN3N4aHctRk5LMUVCUC04ekF0d01FZUo5bFk3dHQtQzFXckpvaXVVdlhUUERKWWZRd2FGUjhiYXR4T0NmUGF3dXU4VTRueGxiekNRZlBXeHBMX3k1WV9uMjB4Smsxb1ZpNl8ta3FIUzNnenJIaGVqdmQ3SUladV92VUg5TF9LeHN5Z1pqdlFTd9IBugFBVV95cUxPQ29MWWtXVEZfWjlZZFh6X2ZGWG9BZFB0NUNMNm8xd0hSVUxRemZUZDdtTVRzZk91ZDVvWE9XNFM3NUJTTWNBX2ZmdGpFbTd1eGtQMTNpb1RUWUFSU1E0M01sQjEzZ0pIN0IyRUNCQUhhV01EQWxBMnRVMmFqWl9LZzd1UXpGMVRzQ3VjWEg4aXNyUHRvWnlkaDJxRks5cWxVSHNTVFFnVmwtWFMxVXZLczRzTXM0WlB6dGc?oc=5) · [Indian Pharma Post](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPYUM5TVVjNC1DdEMzRG9pbmhVLVNMYnA3VUJwR0x4eTRtcm9yb1BRV053S05feXR2LU9qZTZ5dmtWeEM1azl0dnB5dF96YjBCS3dDMU11YjRBQUE4R0ZmR2FmZWlsdDFCYXEwOVlTWkVLU2VzZnY3U0lrWkRFOFVtaXg0UHh6Zi1Xel80UWhKd1hodmhoZ3JWTXBIMDdOTTNteTdreHNQcjRLVWdUT01ZTWRmSnlMWVlfVFZaMGFMbGhpNVNpNTd3N0VzdlpEV25aQUZwMNIB1AFBVV95cUxPYUM5TVVjNC1DdEMzRG9pbmhVLVNMYnA3VUJwR0x4eTRtcm9yb1BRV053S05feXR2LU9qZTZ5dmtWeEM1azl0dnB5dF96YjBCS3dDMU11YjRBQUE4R0ZmR2FmZWlsdDFCYXEwOVlTWkVLU2VzZnY3U0lrWkRFOFVtaXg0UHh6Zi1Xel80UWhKd1hodmhoZ3JWTXBIMDdOTTNteTdreHNQcjRLVWdUT01ZTWRmSnlMWVlfVFZaMGFMbGhpNVNpNTd3N0VzdlpEV25aQUZwMA?oc=5)
+
+---
 
 ### [JAI & BERINA ARROW on the Reality of Living With Motor Neurone Disease - YouTube](https://news.google.com/rss/articles/CBMiO0FVX3lxTE9TWGZtZ2htc1ptT1NjS1JIdzRaLW5lZWwxdUFMcVJwS1NKc2RMdmhXUG1PMDB4X01MTG1Z?oc=5)
 

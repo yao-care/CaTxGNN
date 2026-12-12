@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about Perphenazine?">
-<strong>Perphenazine</strong> currently has <strong>33 news articles</strong>, with 9 predicted indications.
+<strong>Perphenazine</strong> currently has <strong>34 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Perphenazine with the latest
 <p><a href="{{ '/drugs/perphenazine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (33)
+## Related News (34)
 
 ### [Anxiety May Start In The Heart, Not Only The Mind](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5odVZZVldmLVA1b0ZLV1F4ZlV1RXdEYkEzMmQtdlVrazhqbEYxZnZmVUVpTUN0TTZGRE9YVlFpX2lrS0V6M3dWQ0hUTWI2RTdDdzZ6YWZkREtQdm5ZSDY0?oc=5)
 
@@ -240,6 +240,16 @@ Source: [cbs19.tv](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQUV9WUmds
 <span class="news-basis">Link: “anxiety” → original (approved) indication</span>
 
 Source: [ESPN](https://news.google.com/rss/articles/CBMipwFBVV95cUxPZ3h4ZnVYcE5XamdSb0hRZzZoS0dzWlQzSlZkdy1oZTF5UFJBREZOR2xfSXVrZXZBY2ZyNkNtYTdXeUtBTGdsNVMyM2pKWUhrNzI4cnphSFRYV2czZW9XZkwtaERYb0tWbk96VDV3cWpyakhyb1RaaE9USE9GNXVyWWhPV24wVmpEaUwzVzF2N1M5dGdVbXQyUGx6WVZheTB1c3pEMVJNZw?oc=5)
+
+---
+
+### [New framework spots treatment resistance early in psychosis patients](https://news.google.com/rss/articles/CBMitwFBVV95cUxQbXRnaERxS3U0cGtKMDltNm5PNXRTUlYzc0RpaWVLdmtCeTdscy1qRm9xTTBvVENJVV96Mmp2b3hpWmhWdGlVakNVSUVrNWZwNGZVTU1HQ09SMnV3UDVLNnB3c28zR2o0djkyc3I1U1E4NmdwallobGFncUdhWjJCWXRkTUdTQWZDXzU3d1p0ZU9BSHFzMl9rc3lWQUFrNzJJNGZDYjE4UnZsYmZ6WS15ejQyZHRCaHM?oc=5)
+
+2026-12-08 <span class="news-indication-tag">psychosis</span>
+
+<span class="news-basis">Link: “psychosis” → original (approved) indication</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMitwFBVV95cUxQbXRnaERxS3U0cGtKMDltNm5PNXRTUlYzc0RpaWVLdmtCeTdscy1qRm9xTTBvVENJVV96Mmp2b3hpWmhWdGlVakNVSUVrNWZwNGZVTU1HQ09SMnV3UDVLNnB3c28zR2o0djkyc3I1U1E4NmdwallobGFncUdhWjJCWXRkTUdTQWZDXzU3d1p0ZU9BSHFzMl9rc3lWQUFrNzJJNGZDYjE4UnZsYmZ6WS15ejQyZHRCaHM?oc=5)
 
 ---
 

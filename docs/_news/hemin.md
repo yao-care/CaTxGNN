@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Hemin. 10 predicted indications."
 permalink: /news/hemin/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-12
 ---
 
 # Hemin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Hemin?">
-<strong>Hemin</strong> currently has <strong>6 news articles</strong>, with 10 predicted indications.
+<strong>Hemin</strong> currently has <strong>7 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -27,7 +27,7 @@ This page combines the AI-predicted indications for Hemin with the latest health
 <ul>
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (10)</strong>:<ul>
-<li>thrombocytopenic purpura</li>
+<li class="indication-matched">thrombocytopenic purpura<span class="indication-tag">📰 thrombocytopenic purpura</span></li>
 <li class="indication-matched">hemophilia<span class="indication-tag">📰 hemophilia</span></li>
 <li>C1 inhibitor deficiency</li>
 <li>acquired coagulation factor deficiency</li>
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Hemin with the latest health
 <p><a href="{{ '/drugs/hemin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (7)
+
+### [The Thrombotic Thrombocytopenic Purpura (TTP) Market is Projected to Grow at a 4.3% CAGR Until 2030](https://news.google.com/rss/articles/CBMijwFBVV95cUxQUWF0eVJ6TUpNWUtQTnRNNGNKNEpnNWliV0FiYWRKME5UM2VpcUVVdE5UTmR6QzJoU1ZQdm5QT1B5a1J5VFpkREJGN3pMX29iSmpORTMzMHJHdGJvNHNQanVCZ1pfeXFacmlSZ3Z1c1JZVGlRbm9zSGRUaUlETXIwMHltZklzREdLSFdGeFRSdw?oc=5)
+
+2026-12-11 <span class="news-indication-tag">thrombotic thrombocytopenic purpura</span> <span class="news-indication-tag">thrombocytopenic purpura</span>
+
+<span class="news-basis">Link: “thrombocytopenic purpura” → predicted indication “thrombocytopenic purpura” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMijwFBVV95cUxQUWF0eVJ6TUpNWUtQTnRNNGNKNEpnNWliV0FiYWRKME5UM2VpcUVVdE5UTmR6QzJoU1ZQdm5QT1B5a1J5VFpkREJGN3pMX29iSmpORTMzMHJHdGJvNHNQanVCZ1pfeXFacmlSZ3Z1c1JZVGlRbm9zSGRUaUlETXIwMHltZklzREdLSFdGeFRSdw?oc=5)
+
+---
 
 ### [Real-world data back benefits of preventive hemophilia B treatment - Hemophilia News Today](https://news.google.com/rss/articles/CBMiowFBVV95cUxPRERMTHpfQjhEV190UzhRUThvd2t6SWpZRWRoSHM2d09peEwyZlNmZF9aZHZzeTQxZW1XQ3NOekxXUkI2N0xsaWliT0Z3cUVqMklSVGc0dnJfRkNPLVM5NW5jQTFVZkh3MDhjRzBmcnRmbFBvTTFTX0szeGc1eUV2M3VwWHFYZG9kcW5qT2xDdWFsZTJLdjZMQnFIMXYxSkxKU2NB?oc=5)
 
