@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lanadelumab. 9 predicted indications."
 permalink: /news/lanadelumab/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-13
 ---
 
 # Lanadelumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Lanadelumab?">
-<strong>Lanadelumab</strong> currently has <strong>6 news articles</strong>, with 9 predicted indications.
+<strong>Lanadelumab</strong> currently has <strong>9 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -28,7 +28,7 @@ This page combines the AI-predicted indications for Lanadelumab with the latest 
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (9)</strong>:<ul>
 <li>serpinopathy with toxic serpin polymerization</li>
-<li>pancreatitis</li>
+<li class="indication-matched">pancreatitis<span class="indication-tag">📰 pancreatitis</span></li>
 <li>pseudo-von Willebrand disease</li>
 <li>primary release disorder of platelets</li>
 <li class="indication-matched">immune-mediated necrotizing myopathy<span class="indication-tag">📰 IMNM</span></li>
@@ -41,7 +41,37 @@ This page combines the AI-predicted indications for Lanadelumab with the latest 
 <p><a href="{{ '/drugs/lanadelumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (9)
+
+### [Study Combines Genetic and Protein Data to Refine Pancreatitis Risk](https://news.google.com/rss/articles/CBMilwFBVV95cUxPWExiWGJGbWdaTmFSdmVUYkVmMWI1NFNaLXJld1ZLOTZEUmRfNEJPMFdqc0RvTG1VTjNJdUtwU3lzOWY4bDFPU1VmbUtjZ2laR05XelhSazRCb0dickM0QzJCdDR1d3JMbHFPSzZEaFlnSUozLThqMm92V3lHSS1IeXNZd0tMWFZTWjVqNW9VYjFTbDloM0N3?oc=5)
+
+2026-12-12 <span class="news-indication-tag">pancreatitis</span>
+
+<span class="news-basis">Link: “pancreatitis” → predicted indication “pancreatitis” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxPWExiWGJGbWdaTmFSdmVUYkVmMWI1NFNaLXJld1ZLOTZEUmRfNEJPMFdqc0RvTG1VTjNJdUtwU3lzOWY4bDFPU1VmbUtjZ2laR05XelhSazRCb0dickM0QzJCdDR1d3JMbHFPSzZEaFlnSUozLThqMm92V3lHSS1IeXNZd0tMWFZTWjVqNW9VYjFTbDloM0N3?oc=5)
+
+---
+
+### [Acute Pancreatitis Associated With Semaglutide Use in a Patient Without Traditional Risk Factors: A Case Report - Pharmacy Times](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPSGpsNEhzQjhvc0hzNGhZaWNEb2FjVU1ITllHZGR0ZUFLTGJUQWg5NlJLelBqYXZsMHpCRXY2U0NVdGxYS04xSHJ6ZjktSDZzaDByT2U4bm5GT0JBNFhxRXMxQjdDMEZ5ejBqUmg1aWZfUFVCc1R3WnZDMExPMlFFY0gxR3dMQ3hwU0NjWUd4TXZJd2h2S1JqQjQ0VHhVeVA0TzJuYzBzU0ZnUmo0STZXVTVMRnRuQnZGc1dHbFVhb013TGNHUDlGdHMwOGl2bmttdWp4TVlOem01djNmcmc?oc=5)
+
+2026-12-11 <span class="news-indication-tag">pancreatitis</span>
+
+<span class="news-basis">Link: “pancreatitis” → predicted indication “pancreatitis” (L5)</span>
+
+Source: [Pharmacy Times](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPSGpsNEhzQjhvc0hzNGhZaWNEb2FjVU1ITllHZGR0ZUFLTGJUQWg5NlJLelBqYXZsMHpCRXY2U0NVdGxYS04xSHJ6ZjktSDZzaDByT2U4bm5GT0JBNFhxRXMxQjdDMEZ5ejBqUmg1aWZfUFVCc1R3WnZDMExPMlFFY0gxR3dMQ3hwU0NjWUd4TXZJd2h2S1JqQjQ0VHhVeVA0TzJuYzBzU0ZnUmo0STZXVTVMRnRuQnZGc1dHbFVhb013TGNHUDlGdHMwOGl2bmttdWp4TVlOem01djNmcmc?oc=5)
+
+---
+
+### [Patient transferred for acute pancreatitis treatment, Osceola AR - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivgFBVV95cUxOYlE1VVE0bmxVeGNmU1JOeXJSWXhWRU1WcTlzQktsUmRRUGNFWXpHdDJobTA5SU94X3FCSGdlTlVKQVp2WVU3czNacDd0ZTJwUFhoMjktbDl4YVVpYy1ldmc3bWpCNWc2TElwM0xjSFhqaDEzSzlZa2FZdFlvY1ZTdlVUWktVM2U5YnNrM0ZvbXBoYU5Mc3dfSlpBLVNPdnR4RVpJZDRUV2VqeW9acVpoaVpMZHBQQ3NvQjNOV0hn?oc=5)
+
+2026-12-11 <span class="news-indication-tag">pancreatitis</span>
+
+<span class="news-basis">Link: “pancreatitis” → predicted indication “pancreatitis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivgFBVV95cUxOYlE1VVE0bmxVeGNmU1JOeXJSWXhWRU1WcTlzQktsUmRRUGNFWXpHdDJobTA5SU94X3FCSGdlTlVKQVp2WVU3czNacDd0ZTJwUFhoMjktbDl4YVVpYy1ldmc3bWpCNWc2TElwM0xjSFhqaDEzSzlZa2FZdFlvY1ZTdlVUWktVM2U5YnNrM0ZvbXBoYU5Mc3dfSlpBLVNPdnR4RVpJZDRUV2VqeW9acVpoaVpMZHBQQ3NvQjNOV0hn?oc=5)
+
+---
 
 ### [IMNM270115C00014000 Interactive Stock Chart | IMNM Jan 2027 14.000 call Stock - Yahoo Finance](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1SckZ6b2YxYzhwcWFYZzVhTUpHWS13QXl2TFVmWEtWNFhsZ0JQSGdZYU5kRkNma3BjTE1TTkxYVUJHYkJ4VXpidDJ2b2FRYk1kN1MxcW10UnNNY0E2a215bg?oc=5)
 

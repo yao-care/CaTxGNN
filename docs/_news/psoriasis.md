@@ -3,9 +3,9 @@ layout: default
 title: "skin condition (psoriasis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about skin condition (psoriasis). 12 articles, 4 related drugs."
+description: "Health news about skin condition (psoriasis). 19 articles, 4 related drugs."
 permalink: /news/psoriasis/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # skin condition (psoriasis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about skin condition (psoriasis)?">
-<strong>skin condition (psoriasis)</strong> currently has <strong>12 news articles</strong> and 4 related drugs.
+<strong>skin condition (psoriasis)</strong> currently has <strong>19 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,15 @@ This page brings together the latest health news about “skin condition” and 
 </ul>
 </div>
 
-## Related News (12)
+## Related News (19)
+
+### [Envudeucitinib for Psoriasis: What ONWARD1 and ONWARD2 Showed - Dermatology Times](https://news.google.com/rss/articles/CBMilAFBVV95cUxPOW5KOWc4enhfY0J0aEhRNThqaVlYVk5Ec1lLNkM1amdIOVhGV29uZWJMVkNnNlBiTzJ6eTc5cU1Ub1FSVEExbk0yV3pabXlkMmlMSG9xWXNZZHNHeElCUUtpSW9jRDJsU0M4Zy1wSXBRNG1PUndmZTVIY1M3YTQ5bjZZamdGczluMWJnWEVIcG9yNS1H?oc=5)
+
+2026-12-12
+
+Source: [Dermatology Times](https://news.google.com/rss/articles/CBMilAFBVV95cUxPOW5KOWc4enhfY0J0aEhRNThqaVlYVk5Ec1lLNkM1amdIOVhGV29uZWJMVkNnNlBiTzJ6eTc5cU1Ub1FSVEExbk0yV3pabXlkMmlMSG9xWXNZZHNHeElCUUtpSW9jRDJsU0M4Zy1wSXBRNG1PUndmZTVIY1M3YTQ5bjZZamdGczluMWJnWEVIcG9yNS1H?oc=5)
+
+---
 
 ### [Vitiligo: When a Society Turns a Normal Skin Condition to a Social Problem](https://news.google.com/rss/articles/CBMirwFBVV95cUxNOXVkX2pPX3p6T3pLekxSbFhYWXFFeW1fRFU3RURzQlBSeUU4YlNSU0VwZWVweFJ6ZmotOFVTWVZ4QmxoRGloY19NYlJzWks4bG5zNXJ0Z29PVEtPXzhVY1I1TExGdHp1VFVkQmI1U3BEemJOUUI0N29mMkc2WTNHZTUyZ3BlY2IxWUZrT3l2LWV2enhnV2lCVkpoNHRmMzNraHRHcnF2NlZHU21sUTNB?oc=5)
 
@@ -49,11 +57,59 @@ Source: [Countercurrents](https://news.google.com/rss/articles/CBMirwFBVV95cUxNO
 
 ---
 
+### [Zydus sets sights on J&J's psoriasis stronghold with Tremfya biosimilar](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOMmU5U1NvMzEzNjI4MnI5TFVkNUJyUURmRUUyUERpODE3WHdlNW9vVV9WV2tqN1d1dmtWcU9hU3pMNFg1WEZzTmQtdDQxTXR1aF9nS0JNbG1tcE1vbndYQkZGYzZBejF6c3FFdHdtd0gyeUUwTjBfVlR2QmVyN0VuYVNMX2E4em8zdGFnbVd3ZkswQ1ZDZWs0Rm1NMURVOFV5bkVUSGROTkpkWVIwSWdVQl9XT3UwQ3Y0WXRrT1lOVUx1WklHNFJkWWs2cElqMHJTVmlPT1RldTJHTzND0gHiAUFVX3lxTE03dEZkSTN4YnUzTUZSWXFjTk5tb2w5WHRHcDQyaEx1Q0lraFZhZDgyRHVqcVp6dUoycFZER0g0REVicF9ReGxsUjVqdVN5V1VaMVZSNGFUZ01kcUZxdzFxSW5mS1RrSjdta2ZoSldtNklBWWtXSnhrYUY4NHhQNmtiSnBLWUZpUkxQUlBpa05GWjF2VE1vZ2tjUXB5TWlQS3BhaV9BbFhNbGNxYlNFTldhVzFUZ1RvMVpmdU10ZG1OUk5GenVVNUpQSjhVR0JzOHBMZXJVdGpPNkhaSzFkbGVObkE?oc=5)
+
+2026-12-12
+
+Source: [ETPharma](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOMmU5U1NvMzEzNjI4MnI5TFVkNUJyUURmRUUyUERpODE3WHdlNW9vVV9WV2tqN1d1dmtWcU9hU3pMNFg1WEZzTmQtdDQxTXR1aF9nS0JNbG1tcE1vbndYQkZGYzZBejF6c3FFdHdtd0gyeUUwTjBfVlR2QmVyN0VuYVNMX2E4em8zdGFnbVd3ZkswQ1ZDZWs0Rm1NMURVOFV5bkVUSGROTkpkWVIwSWdVQl9XT3UwQ3Y0WXRrT1lOVUx1WklHNFJkWWs2cElqMHJTVmlPT1RldTJHTzND0gHiAUFVX3lxTE03dEZkSTN4YnUzTUZSWXFjTk5tb2w5WHRHcDQyaEx1Q0lraFZhZDgyRHVqcVp6dUoycFZER0g0REVicF9ReGxsUjVqdVN5V1VaMVZSNGFUZ01kcUZxdzFxSW5mS1RrSjdta2ZoSldtNklBWWtXSnhrYUY4NHhQNmtiSnBLWUZpUkxQUlBpa05GWjF2VE1vZ2tjUXB5TWlQS3BhaV9BbFhNbGNxYlNFTldhVzFUZ1RvMVpmdU10ZG1OUk5GenVVNUpQSjhVR0JzOHBMZXJVdGpPNkhaSzFkbGVObkE?oc=5)
+
+---
+
 ### [Simone Biles reveals her years long silent battle with a frustrating skin condition: “I Googled it!”](https://news.google.com/rss/articles/CBMihgFBVV95cUxOZHpQYjRGX2FMLWFvSmM4WGR4TG5IYjVZZWd4bUhtTFZZWlZPUDg0dUFMd0FXSTd3VmJMTjZiNWJCTS1Ub0tDY21lOUY3YjhPclptNGd5NEdESnpDLTFGX2dvZ09QNWs4WFJOWW05b05uT0ZsMDRHRGxNeFFDRlNqbmdGazhldw?oc=5)
 
 2026-12-12
 
 Source: [https://latination.com/](https://news.google.com/rss/articles/CBMihgFBVV95cUxOZHpQYjRGX2FMLWFvSmM4WGR4TG5IYjVZZWd4bUhtTFZZWlZPUDg0dUFMd0FXSTd3VmJMTjZiNWJCTS1Ub0tDY21lOUY3YjhPclptNGd5NEdESnpDLTFGX2dvZ09QNWs4WFJOWW05b05uT0ZsMDRHRGxNeFFDRlNqbmdGazhldw?oc=5)
+
+---
+
+### [Oruka Therapeutics to Report Week 52 EVERLAST-A Phase 2a Data for ORKA-001 in Moderate-to-Severe Plaque Psoriasis on December 14, 2026 - Quiver Quantitative](https://news.google.com/rss/articles/CBMi_gFBVV95cUxQM0hyTHd1aHNjcTJkS2dtRE93Ti1qdzlXcXFwaXg2NVF3NmFnMGpDWmpIcjJ4ZDVHT0JYQTlGbzNfZkZkXzVMY2FsZ0tHMFR4cFQxandScm5DOXI0ZE1qY3dPRkNKdEVaeG92M1R1WnBwN1dSUmtITE0zQXdTc1FNWGNZZWFMdXV1eW92VlExVTlzYzdOX3BISlktbU5zNTdBeXAybVpRSkcxLWpDVm1OTFk4OG12ZlZQc0RsSy1tODU0elpaZkJtb2hYcUVxc3hEcGZnQ3g3emZ2WDcyeE90aXlMWU5IWVNOQzlRRllCOHBhdm9jTy1ySHBweUF4Zw?oc=5)
+
+2026-12-11
+
+Source: [Quiver Quantitative](https://news.google.com/rss/articles/CBMi_gFBVV95cUxQM0hyTHd1aHNjcTJkS2dtRE93Ti1qdzlXcXFwaXg2NVF3NmFnMGpDWmpIcjJ4ZDVHT0JYQTlGbzNfZkZkXzVMY2FsZ0tHMFR4cFQxandScm5DOXI0ZE1qY3dPRkNKdEVaeG92M1R1WnBwN1dSUmtITE0zQXdTc1FNWGNZZWFMdXV1eW92VlExVTlzYzdOX3BISlktbU5zNTdBeXAybVpRSkcxLWpDVm1OTFk4OG12ZlZQc0RsSy1tODU0elpaZkJtb2hYcUVxc3hEcGZnQ3g3emZ2WDcyeE90aXlMWU5IWVNOQzlRRllCOHBhdm9jTy1ySHBweUF4Zw?oc=5)
+
+---
+
+### [Why Did Alumis (NASDAQ:ALMS) Lose 21% Even After a Psoriasis Filing, as It Trims About One-Third of Staff?](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOZFBYTEZVY0pHUENVMkszTHhfREIzSWYtRDhzY0lFUURJdVROQk52dkIzU1lxQVRkNG1OX0RYVkd4aWY5TTEwVmJxczYyTEdjbG9sWS1rbkNXR0tkdWt1Y3ljRmJRQWpCZko5Ni1INDNzNm9XRlRNd3RVU1ZvQU1YVjExME1WaGg5WXdpUXkwMUwtUTBiWktpcHJQSHF1aTRxeEMxUTFDckpVcmdvcHg2X3JfNVJWcHdYWjhLbFFINUsxTDAwOU9DdVdzejVlcDVF?oc=5)
+
+2026-12-11
+
+Source: [kalkine.ca](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOZFBYTEZVY0pHUENVMkszTHhfREIzSWYtRDhzY0lFUURJdVROQk52dkIzU1lxQVRkNG1OX0RYVkd4aWY5TTEwVmJxczYyTEdjbG9sWS1rbkNXR0tkdWt1Y3ljRmJRQWpCZko5Ni1INDNzNm9XRlRNd3RVU1ZvQU1YVjExME1WaGg5WXdpUXkwMUwtUTBiWktpcHJQSHF1aTRxeEMxUTFDckpVcmdvcHg2X3JfNVJWcHdYWjhLbFFINUsxTDAwOU9DdVdzejVlcDVF?oc=5)
+
+---
+
+### [Innovent, Rani Therapeutics Partner on Oral Psoriasis Biologic - Contract Pharma](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOElZZV9xN2RHT1otQ0xGMndsWDV5NG1vOUF0VE1lS2MxMDUtRFM3cFZEUERLeGR4UlJxVnI3eWhZc19yTnlsUFRjY2gwYmZ2TlFOb2VIRV9RdU1NMHcxaWtIUnFkd0RqenJ6dXo0WE1mTUZrOWpkb0N1TWlkVVNiWU1iQzBsS1ltbF9falNSRGRtcXR3NzNRdG9wX3E5dDFLUnF2dFJEMnM5OGM?oc=5)
+
+2026-12-11
+
+Source: [Contract Pharma](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOElZZV9xN2RHT1otQ0xGMndsWDV5NG1vOUF0VE1lS2MxMDUtRFM3cFZEUERLeGR4UlJxVnI3eWhZc19yTnlsUFRjY2gwYmZ2TlFOb2VIRV9RdU1NMHcxaWtIUnFkd0RqenJ6dXo0WE1mTUZrOWpkb0N1TWlkVVNiWU1iQzBsS1ltbF9falNSRGRtcXR3NzNRdG9wX3E5dDFLUnF2dFJEMnM5OGM?oc=5)
+
+---
+
+### [J&J wins Korean approval for 1st oral IL-23 receptor-targeting drug for psoriasis - Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX3lxTFBuek9oUHd4WUNYc1pZY3VPbmNTay1CS0VWa0Nrd081UGFGbHZRSjBIaUR3emt6Z3dHY0k0dXdhLWtPamR1dHFhTFh5Slp2SVJJYmJ2ZmdjYkhhMXdfMFVBeVBSeDVIdGJHdE9MLXJB0gFyQVVfeXFMTTZ5QjdvaWNuZzJXNTJkTkczVEUwT25lV3RxeVdLd1VtQ1lKOUNtSm9rbmtnTTVrTFNDWUE0bHJMZEdTNmw1Z0I0eFpselg3VWZpSmFsSzhmSXJLVjBINnZMNWh1V2drVFhEeldCN0RzdV9B?oc=5)
+
+2026-12-11
+
+Source: [Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX3lxTFBuek9oUHd4WUNYc1pZY3VPbmNTay1CS0VWa0Nrd081UGFGbHZRSjBIaUR3emt6Z3dHY0k0dXdhLWtPamR1dHFhTFh5Slp2SVJJYmJ2ZmdjYkhhMXdfMFVBeVBSeDVIdGJHdE9MLXJB0gFyQVVfeXFMTTZ5QjdvaWNuZzJXNTJkTkczVEUwT25lV3RxeVdLd1VtQ1lKOUNtSm9rbmtnTTVrTFNDWUE0bHJMZEdTNmw1Z0I0eFpselg3VWZpSmFsSzhmSXJLVjBINnZMNWh1V2drVFhEeldCN0RzdV9B?oc=5)
+
+---
+
+### [Biologic-Naive Psoriasis: Shorter Disease Duration Predicts Earlier Clearance](https://news.google.com/rss/articles/CBMirgFBVV95cUxOZVlWQ0p0b2trVWRXQzIyU0NuZFUwOFd4aW4zcmlEWDFJSDBGZ2t2cXJkZ05ZMUs0c2lDNDlxcFhZcENEcDdieTFfYnBNYmE5d1B6OTlsblIwLS1kem92U09qMlRDZXdveFk0Zlh6V1dzODlyTHhhTEkwaFBxdG45Qkk0d0FBeWVvV3hQdjR3ZVczSlF1V2ZFdXdhMV96Y013cGxpVm5GbjVMYWdXU0E?oc=5)
+
+2026-12-11
+
+Source: [DocWireNews](https://news.google.com/rss/articles/CBMirgFBVV95cUxOZVlWQ0p0b2trVWRXQzIyU0NuZFUwOFd4aW4zcmlEWDFJSDBGZ2t2cXJkZ05ZMUs0c2lDNDlxcFhZcENEcDdieTFfYnBNYmE5d1B6OTlsblIwLS1kem92U09qMlRDZXdveFk0Zlh6V1dzODlyTHhhTEkwaFBxdG45Qkk0d0FBeWVvV3hQdjR3ZVczSlF1V2ZFdXdhMV96Y013cGxpVm5GbjVMYWdXU0E?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Vortioxetine. 2 predicted indications."
 permalink: /news/vortioxetine/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-13
 ---
 
 # Vortioxetine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="What news is there about Vortioxetine?">
-<strong>Vortioxetine</strong> currently has <strong>6 news articles</strong>, with 2 predicted indications.
+<strong>Vortioxetine</strong> currently has <strong>9 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ This page combines the AI-predicted indications for Vortioxetine with the latest
 <p><a href="{{ '/drugs/vortioxetine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (9)
 
 ### [Review Proposes BCI Standards for Depression and Anxiety Research](https://news.google.com/rss/articles/CBMilAFBVV95cUxNTHp2NFktRGhFdTdPQjcwOVlTck15QkQyb0ZTVU01YWFuZ21XV0lRdDhVS0ZsQUZrVHlrTEJzb1RLWHhIdy1lay03V3hPMnZzZ3pjZXFiQVRFSTI3QmRSVExIX1RYcE1DOXItbG1PWm9ZazhPYzhWV0ZmSUlkd3N3Q3RPSG1KMlI4X2JaWHNIc29fLXJ6?oc=5)
 
@@ -73,6 +73,36 @@ Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMisgFBVV95cUx
 <span class="news-basis">Link: “depression” → original (approved) indication</span>
 
 Source: [MedicalResearch.com](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVTJCLWV4dllqNnprWnU4M3JBVDZXU2s3QlMxcTZJamVJc3hadjU1dlQ0YUhKekp1OUhfMm8tYU5MWG1kV3hodGRzSENlc2xJZHNBX3IyNldqaGdpbE90U1FFVnFQS0REdlBOakJyRnZhd2o2dnNpZGVuOFlvYjNaRS1KS05zS3NZeldqdll6d0s3Nnlkc25lQ3lkbG9ETUxMYktqdjJxcXAyaTFhWkRRU1hrMjh4OG5NQUlqUXJ3cGVIOEZDOW9SRl9qSndpS3R2OUVac3RR?oc=5)
+
+---
+
+### [Gan Mi-yeon Opens Up About Panic Disorder and Depression](https://news.google.com/rss/articles/CBMijgFBVV95cUxPWnRhTGJITW81clhSVVFXN2dVSnFTRmpsSDNNU3NpZ2JHR2JpeFFsMXNlT1ZZaWtrZUlJMXZ6YnFReWY5eXpPTHZtYWtrYlFETVFnVnNKWFE5eGJpaENBNF8yZ01rVHJ4OFE0QW9RUG5GdHhsZUhac1pzWGREMFV4OHk4aXVnVkZJdXdlTk1R?oc=5)
+
+2026-12-09 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">panic disorder</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication</span>
+
+Source: [조선일보](https://news.google.com/rss/articles/CBMijgFBVV95cUxPWnRhTGJITW81clhSVVFXN2dVSnFTRmpsSDNNU3NpZ2JHR2JpeFFsMXNlT1ZZaWtrZUlJMXZ6YnFReWY5eXpPTHZtYWtrYlFETVFnVnNKWFE5eGJpaENBNF8yZ01rVHJ4OFE0QW9RUG5GdHhsZUhac1pzWGREMFV4OHk4aXVnVkZJdXdlTk1R?oc=5)
+
+---
+
+### [Kan Miyoun and Hwang Baul share struggles with panic disorder and depression](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVGJLS29qV1I1T2lVU3MyYzA5bEVrTExTYVItOUd3RUlNT3JTVjNUWHZYdEtZandWTjZWd2JlZlpoRXJMRzVqbFlqNk83aTBSd3VWQl9oUlNZMW41OFp4dk5YTzI5NlEyRk5uZ0dmNF9lajN0ZlhvbmNtMGM4NWZlWEN4NkczZnJ40gGcAUFVX3lxTE5sUzhNeC01X0JiZmczSVRobzl3WXFBMGhMOFJWYTg4eDB1YjlQQXo5WHg0SkZpWlhKZWVXYnBWWTNHb0NDelY4UXhCQ0tKeHpsRVhJVTk2N3J1OUc1NG9WZW1FUWRNTTg2eG1DSE5yRmNfd3hpZ2FrdXhiMDQxeXVLQUJxRWN4Qy1hNVlRRDVJM095c0RWNmhyWk8xOA?oc=5)
+
+2026-12-08 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">panic disorder</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication</span>
+
+Source: [Chosunbiz](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVGJLS29qV1I1T2lVU3MyYzA5bEVrTExTYVItOUd3RUlNT3JTVjNUWHZYdEtZandWTjZWd2JlZlpoRXJMRzVqbFlqNk83aTBSd3VWQl9oUlNZMW41OFp4dk5YTzI5NlEyRk5uZ0dmNF9lajN0ZlhvbmNtMGM4NWZlWEN4NkczZnJ40gGcAUFVX3lxTE5sUzhNeC01X0JiZmczSVRobzl3WXFBMGhMOFJWYTg4eDB1YjlQQXo5WHg0SkZpWlhKZWVXYnBWWTNHb0NDelY4UXhCQ0tKeHpsRVhJVTk2N3J1OUc1NG9WZW1FUWRNTTg2eG1DSE5yRmNfd3hpZ2FrdXhiMDQxeXVLQUJxRWN4Qy1hNVlRRDVJM095c0RWNmhyWk8xOA?oc=5)
+
+---
+
+### [Kang Mi-yeon and Hwang Ba-ul share their struggles with panic disorder and depression: "I was so anxious I couldn't even close my eyes"](https://news.google.com/rss/articles/CBMid0FVX3lxTE5lRjNSTXRZMHl6SzYyT3RXLU53R1BXaFd5UmFjZGZSRXBweVRvRjNrNWpTOTF3SGplMVRyTmlETFlsOHBic2hfNWhSSFlfV2V0VUxwOWZiU1VzZWhXNkhDSlBlLWkzdEE4amRtME43Vm90SmdrX00w?oc=5)
+
+2026-12-08 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">panic disorder</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication</span>
+
+Source: [스타뉴스](https://news.google.com/rss/articles/CBMid0FVX3lxTE5lRjNSTXRZMHl6SzYyT3RXLU53R1BXaFd5UmFjZGZSRXBweVRvRjNrNWpTOTF3SGplMVRyTmlETFlsOHBic2hfNWhSSFlfV2V0VUxwOWZiU1VzZWhXNkhDSlBlLWkzdEE4amRtME43Vm90SmdrX00w?oc=5)
 
 ---
 

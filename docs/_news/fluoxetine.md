@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Fluoxetine. 8 predicted indications."
 permalink: /news/fluoxetine/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-13
 ---
 
 # Fluoxetine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="What news is there about Fluoxetine?">
-<strong>Fluoxetine</strong> currently has <strong>20 news articles</strong>, with 8 predicted indications.
+<strong>Fluoxetine</strong> currently has <strong>27 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,14 +33,14 @@ This page combines the AI-predicted indications for Fluoxetine with the latest h
 <li>paranoid personality disorder</li>
 <li>benign paroxysmal torticollis of infancy</li>
 <li class="indication-matched">manic bipolar affective disorder<span class="indication-tag">📰 bipolar mania</span></li>
-<li>phobic disorder</li>
+<li class="indication-matched">phobic disorder<span class="indication-tag">📰 phobia</span></li>
 <li>Ohdo syndrome and variants</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/fluoxetine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (20)
+## Related News (27)
 
 ### [Anxiety May Start In The Heart, Not Only The Mind](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5odVZZVldmLVA1b0ZLV1F4ZlV1RXdEYkEzMmQtdlVrazhqbEYxZnZmVUVpTUN0TTZGRE9YVlFpX2lrS0V6M3dWQ0hUTWI2RTdDdzZ6YWZkREtQdm5ZSDY0?oc=5)
 
@@ -109,6 +109,16 @@ Source: [Newsmax](https://news.google.com/rss/articles/CBMimwFBVV95cUxPWUZvU2NIa
 <span class="news-basis">Link: “anxiety” → original (approved) indication</span>
 
 Source: [WDET 101.9 FM](https://news.google.com/rss/articles/CBMinAFBVV95cUxPZWE3bE1GQUpQWUszOU1MOHVtT2xUZVVKWmd0Qlk2Y050LUViTlE0eHNWRVIzZzFBMGdFS09xem9MM2RiSW41bVBiLXhYd0pmblVmWmhlSzU5bE1wTENmMWdXUlZQRlRQQzJYdzUweDVGS3dRRlR1WXk0OVR1SHJqN0pOdXdNeUEtdjk5M2pyVm5BakZtTUhTaWt5ckU?oc=5)
+
+---
+
+### [Kim Woo-bin Confesses Attention Phobia During Filming](https://news.google.com/rss/articles/CBMijgFBVV95cUxOQXFMcElWeXU3dW5JZkhXNjBvNVZ3eVpidUVUZ1ZLNDI3bzdkdGlKdjVqejFLTG5OWXVBOHRiQXZ2RGt0MkN1clhmU2FJS1BqUjRBaUI1VzFFY1hHWFRVbFUzUG9XZDJTcGdSSlVqLTVaSzV1d0JyRTRLZVd2bFNJLXA4T1dPR0RLSzRERmxB?oc=5)
+
+2026-12-11 <span class="news-indication-tag">phobia</span>
+
+<span class="news-basis">Link: “phobia” → predicted indication “phobic disorder” (L5)</span>
+
+Source: [조선일보](https://news.google.com/rss/articles/CBMijgFBVV95cUxOQXFMcElWeXU3dW5JZkhXNjBvNVZ3eVpidUVUZ1ZLNDI3bzdkdGlKdjVqejFLTG5OWXVBOHRiQXZ2RGt0MkN1clhmU2FJS1BqUjRBaUI1VzFFY1hHWFRVbFUzUG9XZDJTcGdSSlVqLTVaSzV1d0JyRTRLZVd2bFNJLXA4T1dPR0RLSzRERmxB?oc=5)
 
 ---
 
@@ -222,6 +232,46 @@ Source: [cbs19.tv](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQUV9WUmds
 
 ---
 
+### [Lily-Rose Depp reveals her unusual phobia of cheese, admitting she finds it disgusting but somehow makes an exception for pizza! - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMimwJBVV95cUxNTFNvVmNocjNLSElOR2dkbzBlaUR2ZFotZDU1d240eXlNVXFUbW1PZWMyc2RmQkp4bVo2SkdDQk5OQ1lDbFBuajl2RU1OR3JaSWxST1k1ZTZTRjcxX2FLNmNPVVpqcEZaaklnaDJvVlR4ZE9SbFphcy1LdkluSmQ1aVdPYzRCN0E0X3ZxREhmdVdqcVFQWW51eC1wVGZBTGZSWm1SeFQxUE5aWXlKZmtUWTVxRVJBMk9IV2dHcHQ0eUJLanlDM19MeXVLS2lLTVpLOEU3UjZvMmZrVXJRdTVBQ0pZbnpHUnVTbFVVLW43bVpwdlpuenVRMzVvUEVZcV9Qb1BWOFpObV96V2o0X1FpOXZ0VEd3WEFTVklV?oc=5)
+
+2026-12-09 <span class="news-indication-tag">phobia</span>
+
+<span class="news-basis">Link: “phobia” → predicted indication “phobic disorder” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMimwJBVV95cUxNTFNvVmNocjNLSElOR2dkbzBlaUR2ZFotZDU1d240eXlNVXFUbW1PZWMyc2RmQkp4bVo2SkdDQk5OQ1lDbFBuajl2RU1OR3JaSWxST1k1ZTZTRjcxX2FLNmNPVVpqcEZaaklnaDJvVlR4ZE9SbFphcy1LdkluSmQ1aVdPYzRCN0E0X3ZxREhmdVdqcVFQWW51eC1wVGZBTGZSWm1SeFQxUE5aWXlKZmtUWTVxRVJBMk9IV2dHcHQ0eUJLanlDM19MeXVLS2lLTVpLOEU3UjZvMmZrVXJRdTVBQ0pZbnpHUnVTbFVVLW43bVpwdlpuenVRMzVvUEVZcV9Qb1BWOFpObV96V2o0X1FpOXZ0VEd3WEFTVklV?oc=5)
+
+---
+
+### [Kim Min-su retires after 13-year career, opens up about panic disorder](https://news.google.com/rss/articles/CBMif0FVX3lxTE9lS3lTTUxKanRiLTFZR1N1REFfYXBSbVJxTEM0YkJKNjBVaUJTTExRV2FkLUxlZzhYV1cxSGpGcU9FSUpCNW5aZ1VrNUxRd1d4V3prN1ZaZm5HcHlTY2JYRnZHZFJtOG5aQTU2ZktjM1lSNjFKdzFOTmdkMmR0cUHSAZMBQVVfeXFMTk9mWS1oemtpVTNBbFNaQnVNQ1hzUlZhSEhaRVhpYjJTQkRXbzNpU0FKTlZwRWpNRzk5LUZOUnJEWHROZWFiX2N2SGhBQ2FJOVEwMzg0Y3N3THVmbGstWk4zV1g3LTJHTDN3T3hOMzQ5VkVEeEFWS19qeEZibTZSYlFINlZwMkVmaGJTa3p5dmxRZ0lJ?oc=5)
+
+2026-12-09 <span class="news-indication-tag">panic disorder</span>
+
+<span class="news-basis">Link: “panic disorder” → original (approved) indication</span>
+
+Source: [Chosunbiz](https://news.google.com/rss/articles/CBMif0FVX3lxTE9lS3lTTUxKanRiLTFZR1N1REFfYXBSbVJxTEM0YkJKNjBVaUJTTExRV2FkLUxlZzhYV1cxSGpGcU9FSUpCNW5aZ1VrNUxRd1d4V3prN1ZaZm5HcHlTY2JYRnZHZFJtOG5aQTU2ZktjM1lSNjFKdzFOTmdkMmR0cUHSAZMBQVVfeXFMTk9mWS1oemtpVTNBbFNaQnVNQ1hzUlZhSEhaRVhpYjJTQkRXbzNpU0FKTlZwRWpNRzk5LUZOUnJEWHROZWFiX2N2SGhBQ2FJOVEwMzg0Y3N3THVmbGstWk4zV1g3LTJHTDN3T3hOMzQ5VkVEeEFWS19qeEZibTZSYlFINlZwMkVmaGJTa3p5dmxRZ0lJ?oc=5)
+
+---
+
+### [Gan Mi-yeon Opens Up About Panic Disorder and Depression](https://news.google.com/rss/articles/CBMijgFBVV95cUxPWnRhTGJITW81clhSVVFXN2dVSnFTRmpsSDNNU3NpZ2JHR2JpeFFsMXNlT1ZZaWtrZUlJMXZ6YnFReWY5eXpPTHZtYWtrYlFETVFnVnNKWFE5eGJpaENBNF8yZ01rVHJ4OFE0QW9RUG5GdHhsZUhac1pzWGREMFV4OHk4aXVnVkZJdXdlTk1R?oc=5)
+
+2026-12-09 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">panic disorder</span>
+
+<span class="news-basis">Link: “panic disorder” → original (approved) indication</span>
+
+Source: [조선일보](https://news.google.com/rss/articles/CBMijgFBVV95cUxPWnRhTGJITW81clhSVVFXN2dVSnFTRmpsSDNNU3NpZ2JHR2JpeFFsMXNlT1ZZaWtrZUlJMXZ6YnFReWY5eXpPTHZtYWtrYlFETVFnVnNKWFE5eGJpaENBNF8yZ01rVHJ4OFE0QW9RUG5GdHhsZUhac1pzWGREMFV4OHk4aXVnVkZJdXdlTk1R?oc=5)
+
+---
+
+### [Kan Miyoun and Hwang Baul share struggles with panic disorder and depression](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVGJLS29qV1I1T2lVU3MyYzA5bEVrTExTYVItOUd3RUlNT3JTVjNUWHZYdEtZandWTjZWd2JlZlpoRXJMRzVqbFlqNk83aTBSd3VWQl9oUlNZMW41OFp4dk5YTzI5NlEyRk5uZ0dmNF9lajN0ZlhvbmNtMGM4NWZlWEN4NkczZnJ40gGcAUFVX3lxTE5sUzhNeC01X0JiZmczSVRobzl3WXFBMGhMOFJWYTg4eDB1YjlQQXo5WHg0SkZpWlhKZWVXYnBWWTNHb0NDelY4UXhCQ0tKeHpsRVhJVTk2N3J1OUc1NG9WZW1FUWRNTTg2eG1DSE5yRmNfd3hpZ2FrdXhiMDQxeXVLQUJxRWN4Qy1hNVlRRDVJM095c0RWNmhyWk8xOA?oc=5)
+
+2026-12-08 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">panic disorder</span>
+
+<span class="news-basis">Link: “panic disorder” → original (approved) indication</span>
+
+Source: [Chosunbiz](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVGJLS29qV1I1T2lVU3MyYzA5bEVrTExTYVItOUd3RUlNT3JTVjNUWHZYdEtZandWTjZWd2JlZlpoRXJMRzVqbFlqNk83aTBSd3VWQl9oUlNZMW41OFp4dk5YTzI5NlEyRk5uZ0dmNF9lajN0ZlhvbmNtMGM4NWZlWEN4NkczZnJ40gGcAUFVX3lxTE5sUzhNeC01X0JiZmczSVRobzl3WXFBMGhMOFJWYTg4eDB1YjlQQXo5WHg0SkZpWlhKZWVXYnBWWTNHb0NDelY4UXhCQ0tKeHpsRVhJVTk2N3J1OUc1NG9WZW1FUWRNTTg2eG1DSE5yRmNfd3hpZ2FrdXhiMDQxeXVLQUJxRWN4Qy1hNVlRRDVJM095c0RWNmhyWk8xOA?oc=5)
+
+---
+
 ### [Scott Parker felt 'anxiety' in stadium as West Ham's Championship woes deepened](https://news.google.com/rss/articles/CBMipwFBVV95cUxPZ3h4ZnVYcE5XamdSb0hRZzZoS0dzWlQzSlZkdy1oZTF5UFJBREZOR2xfSXVrZXZBY2ZyNkNtYTdXeUtBTGdsNVMyM2pKWUhrNzI4cnphSFRYV2czZW9XZkwtaERYb0tWbk96VDV3cWpyakhyb1RaaE9USE9GNXVyWWhPV24wVmpEaUwzVzF2N1M5dGdVbXQyUGx6WVZheTB1c3pEMVJNZw?oc=5)
 
 2026-12-08 <span class="news-indication-tag">anxiety</span>
@@ -229,6 +279,26 @@ Source: [cbs19.tv](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQUV9WUmds
 <span class="news-basis">Link: “anxiety” → original (approved) indication</span>
 
 Source: [ESPN](https://news.google.com/rss/articles/CBMipwFBVV95cUxPZ3h4ZnVYcE5XamdSb0hRZzZoS0dzWlQzSlZkdy1oZTF5UFJBREZOR2xfSXVrZXZBY2ZyNkNtYTdXeUtBTGdsNVMyM2pKWUhrNzI4cnphSFRYV2czZW9XZkwtaERYb0tWbk96VDV3cWpyakhyb1RaaE9USE9GNXVyWWhPV24wVmpEaUwzVzF2N1M5dGdVbXQyUGx6WVZheTB1c3pEMVJNZw?oc=5)
+
+---
+
+### [Kang Mi-yeon and Hwang Ba-ul share their struggles with panic disorder and depression: "I was so anxious I couldn't even close my eyes"](https://news.google.com/rss/articles/CBMid0FVX3lxTE5lRjNSTXRZMHl6SzYyT3RXLU53R1BXaFd5UmFjZGZSRXBweVRvRjNrNWpTOTF3SGplMVRyTmlETFlsOHBic2hfNWhSSFlfV2V0VUxwOWZiU1VzZWhXNkhDSlBlLWkzdEE4amRtME43Vm90SmdrX00w?oc=5)
+
+2026-12-08 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">panic disorder</span>
+
+<span class="news-basis">Link: “panic disorder” → original (approved) indication</span>
+
+Source: [스타뉴스](https://news.google.com/rss/articles/CBMid0FVX3lxTE5lRjNSTXRZMHl6SzYyT3RXLU53R1BXaFd5UmFjZGZSRXBweVRvRjNrNWpTOTF3SGplMVRyTmlETFlsOHBic2hfNWhSSFlfV2V0VUxwOWZiU1VzZWhXNkhDSlBlLWkzdEE4amRtME43Vm90SmdrX00w?oc=5)
+
+---
+
+### [Can Inositol Relieve Panic and Anxiety? - Verywell Mind](https://news.google.com/rss/articles/CBMie0FVX3lxTE5jakhzcnpUSGhXeFpmenExMHkxdzZKemlWbWpSalRXRmo0bGpNWW4yRjZSRmZBamRuVTBSLW5mY0xvUmVMRkFTM3I3NXAyMEFEclBOZTg2RElBMFRYbFpfTzcyZzFIX2dPWkNBSjhMWEtITjh1aGNaM2tWaw?oc=5)
+
+2026-12-08 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [Verywell Mind](https://news.google.com/rss/articles/CBMie0FVX3lxTE5jakhzcnpUSGhXeFpmenExMHkxdzZKemlWbWpSalRXRmo0bGpNWW4yRjZSRmZBamRuVTBSLW5mY0xvUmVMRkFTM3I3NXAyMEFEclBOZTg2RElBMFRYbFpfTzcyZzFIX2dPWkNBSjhMWEtITjh1aGNaM2tWaw?oc=5)
 
 ---
 

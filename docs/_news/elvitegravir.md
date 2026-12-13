@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Elvitegravir. 3 predicted indications."
 permalink: /news/elvitegravir/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Elvitegravir News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about Elvitegravir?">
-<strong>Elvitegravir</strong> currently has <strong>11 news articles</strong>, with 3 predicted indications.
+<strong>Elvitegravir</strong> currently has <strong>12 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ This page combines the AI-predicted indications for Elvitegravir with the latest
 <p><a href="{{ '/drugs/elvitegravir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (11)
+## Related News (12)
+
+### [SAVVY SENIOR: Listen Up! Tips for Buying OTC Hearing Aids - Clinton Herald](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNRm45QUVPbXlwMnNaNDZjcGNzTEctY05PdXZZZUhTblh1cnNIc0F6RFF0RjlvVDRhZ2d2ZVFiLUhiMk1ueUQwc05tY1ppTW9xeHZPZjRDcEQ4X2FTQ0tTOExSUFFZeVBZc1J6TVRDV3ZOU2Q2aVRKSk5hMXNxM08zVkdkYjI5bnVKUEI3NlFtS3h0dmpEV1h6NlVzemJlSDFDb3FTcnVFRXEwUnRORzZqaDVhVTFRV1llTDFOUDJIUDhyd0UwNkp0YVBDbHlBbUsxaV9JVzJZT2lJUUM1X0FfUG52TGktdw?oc=5)
+
+2026-12-12 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → original (approved) indication</span>
+
+Source: [Clinton Herald](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNRm45QUVPbXlwMnNaNDZjcGNzTEctY05PdXZZZUhTblh1cnNIc0F6RFF0RjlvVDRhZ2d2ZVFiLUhiMk1ueUQwc05tY1ppTW9xeHZPZjRDcEQ4X2FTQ0tTOExSUFFZeVBZc1J6TVRDV3ZOU2Q2aVRKSk5hMXNxM08zVkdkYjI5bnVKUEI3NlFtS3h0dmpEV1h6NlVzemJlSDFDb3FTcnVFRXEwUnRORzZqaDVhVTFRV1llTDFOUDJIUDhyd0UwNkp0YVBDbHlBbUsxaV9JVzJZT2lJUUM1X0FfUG52TGktdw?oc=5)
+
+---
 
 ### [Cerebral Toxoplasmosis As the Initial Presentation of Advanced HIV Infection in an Elderly Patient: A Case Report](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQVEFnSFppdTA0NUcwT0h3WklwRmcxTTdsMDZVMjhJbnlLVEF6d3JYd0NBS3h2dThWd2NJNFg1aW5OWkZiRks1YUdtRDhTZU5BWkQtbjlIVjcwZjB3YlVqWXJrdjVaQTNsR2xPaXpXX2VSb3RvcGI3V1BSS0hIc3U0bzI3cE1PMlIwaTVjelhfZFZLR3FCMWEwWm1EdVhIaklyR1RtcHY2NWhpZ2xKT00xa2NYcnVIeHVCNDlVQ0FzRlJ0NFhLYmh5SjRVcjNsa0FGZHBwQVd0VVoxN3duVjVxVDdxWmJVUQ?oc=5)
 

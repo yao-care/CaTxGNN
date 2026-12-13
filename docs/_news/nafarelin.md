@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Nafarelin. 9 predicted indications."
 permalink: /news/nafarelin/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-13
 ---
 
 # Nafarelin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about Nafarelin?">
-<strong>Nafarelin</strong> currently has <strong>1 news articles</strong>, with 9 predicted indications.
+<strong>Nafarelin</strong> currently has <strong>2 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page combines the AI-predicted indications for Nafarelin with the latest he
 <li>Ambras type hypertrichosis universalis congenita</li>
 <li>malformation syndrome with odontal and/or periodontal component</li>
 <li>hypertrichosis (disease)</li>
-<li>pelvic organ prolapse</li>
+<li class="indication-matched">pelvic organ prolapse<span class="indication-tag">📰 pelvic organ prolapse</span></li>
 <li>syndrome with a Dandy-Walker malformation as major feature</li>
 <li>female genital tuberculosis</li>
 <li>physiological sexual disorder</li>
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Nafarelin with the latest he
 <p><a href="{{ '/drugs/nafarelin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Pelvic Organ Prolapse Fibroblast Signals Diverge Across Cohorts and Processing Contexts](https://news.google.com/rss/articles/CBMisgFBVV95cUxQMmtaR2U0VVJrdm00NU1aZHNsT3U3dmxiR3lmU0U5aF9lR09iaEN0ZmFSdERHc2x2c2xGYmNhM0xySHFLRjl1SXpEZzZlRURqZGt0VU9famFaRFRIeUdOeFc5YXdZZ21kUUZrQS1xMnV4REJKNzM1UjZFdHFWanpPajVjdEczWG16RkVIelA0RThSdXNvVnczN1lpR3dFbE8yMmtGbmpLS1lvRGdWNmttQlp3?oc=5)
+
+2026-12-06 <span class="news-indication-tag">pelvic organ prolapse</span>
+
+<span class="news-basis">Link: “pelvic organ prolapse” → predicted indication “pelvic organ prolapse” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMisgFBVV95cUxQMmtaR2U0VVJrdm00NU1aZHNsT3U3dmxiR3lmU0U5aF9lR09iaEN0ZmFSdERHc2x2c2xGYmNhM0xySHFLRjl1SXpEZzZlRURqZGt0VU9famFaRFRIeUdOeFc5YXdZZ21kUUZrQS1xMnV4REJKNzM1UjZFdHFWanpPajVjdEczWG16RkVIelA0RThSdXNvVnczN1lpR3dFbE8yMmtGbmpLS1lvRGdWNmttQlp3?oc=5)
+
+---
 
 ### ['World's hairiest man' shares heartbreaking story of living with 'werewolf syndrome' - The Mirror](https://news.google.com/rss/articles/CBMijgFBVV95cUxPelJrYjJJNUg4dXl2M0xySnVPYUlVZXJMcjhYVkZKZy00RklFYS1YNWdlVzNyc3hEemZtZXNNTXdNbEM2VjAydU1CYnRVaG1OdUZPeldmbUp0OXVwS0VSamZibTlSdVN6dEZveGhaeUxDMG9odkNqOTBsaFRFdDEzUWN3RlBmNkk2dzZxdE530gGTAUFVX3lxTE1GamZ0RnlhbXE4NTY4elp0aDRUSi1qWk1Ja2J1WWZpZmVGUmo3eEdDWllTWHRmWkxPYzdRaEpMY0RZS2tjRlZEa01hZGU2QjkyTWRubmdrVzRHSGpIM002X3ZZYzYweHNzTm4zZ1hHa2pOMm13MzNlbUg0dG1ydVZWNlRNSmY4SXA4R2xXLVNGbnlDQQ?oc=5)
 
