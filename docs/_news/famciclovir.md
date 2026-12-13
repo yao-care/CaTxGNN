@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Famciclovir. 9 predicted indications."
 permalink: /news/famciclovir/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-13
 ---
 
 # Famciclovir News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Famciclovir?">
-<strong>Famciclovir</strong> currently has <strong>10 news articles</strong>, with 9 predicted indications.
+<strong>Famciclovir</strong> currently has <strong>15 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page combines the AI-predicted indications for Famciclovir with the latest 
 <li>post-infectious neuralgia</li>
 <li>sequela of COVID-19</li>
 <li>hepatitis C induced liver cirrhosis</li>
-<li>malignant pleural mesothelioma</li>
+<li class="indication-matched">malignant pleural mesothelioma<span class="indication-tag">📰 malignant pleural mesothelioma</span></li>
 <li>AIDS-related disorder</li>
 <li>malignant epithelioid mesothelioma</li>
 <li class="indication-matched">chickenpox<span class="indication-tag">📰 chickenpox</span></li>
@@ -41,7 +41,47 @@ This page combines the AI-predicted indications for Famciclovir with the latest 
 <p><a href="{{ '/drugs/famciclovir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (10)
+## Related News (15)
+
+### [BioVie targets 2027 launches of Phase 3 trials for Bezisterim in Parkinson’s disease and long COVID.](https://news.google.com/rss/articles/CBMihwFBVV95cUxQdmppT3VtYlpYLVlHRi1QeGpDUFFJbThnTWo1bFNYNDZmOEpmUXFWYnh5dm1seGxBU0NnQnJiQzNPVC1VaDk1V3VrdUVKTGdCQWFWNHZYbkFvY1dGc0pUOEhCNnRpajBTRkVOenNKZkxvczljV0lBbUg0NURhMWJxTUxvU2ZLekU?oc=5)
+
+2026-12-12 <span class="news-indication-tag">long COVID</span>
+
+<span class="news-basis">Link: “long COVID” → predicted indication “sequela of COVID-19” (L5)</span>
+
+Source: [Pluang](https://news.google.com/rss/articles/CBMihwFBVV95cUxQdmppT3VtYlpYLVlHRi1QeGpDUFFJbThnTWo1bFNYNDZmOEpmUXFWYnh5dm1seGxBU0NnQnJiQzNPVC1VaDk1V3VrdUVKTGdCQWFWNHZYbkFvY1dGc0pUOEhCNnRpajBTRkVOenNKZkxvczljV0lBbUg0NURhMWJxTUxvU2ZLekU?oc=5)
+
+---
+
+### [Weight loss drugs may help with long COVID](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRmFPMWJnT19RRWtHbDMtUTQ1d0tHLUFJNUc2U3BaUExTandMeDZGcXR5alJFVzdROFFfUWxmc01xdXk2QnRQeURENEJxZjMwLU5MRm5FUDJaR0FKTVN2ZkhmQUMtbEJsaVhaT3FlSEpMMlhPc00xVXlLZzVvYUJreE1naHNKbG9ORUVEcXdIMGhiaXVVcEMyRXJFTTdGcDY2Ym1aSnlVekpHM1Y1WUMwTUN3eWdtQTRJeVhVMU92TDhjWmM?oc=5)
+
+2026-12-11 <span class="news-indication-tag">long COVID</span>
+
+<span class="news-basis">Link: “long COVID” → predicted indication “sequela of COVID-19” (L5)</span>
+
+Source: [WXOW](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRmFPMWJnT19RRWtHbDMtUTQ1d0tHLUFJNUc2U3BaUExTandMeDZGcXR5alJFVzdROFFfUWxmc01xdXk2QnRQeURENEJxZjMwLU5MRm5FUDJaR0FKTVN2ZkhmQUMtbEJsaVhaT3FlSEpMMlhPc00xVXlLZzVvYUJreE1naHNKbG9ORUVEcXdIMGhiaXVVcEMyRXJFTTdGcDY2Ym1aSnlVekpHM1Y1WUMwTUN3eWdtQTRJeVhVMU92TDhjWmM?oc=5)
+
+---
+
+### [New study looks at GLP-1s as possible long COVID treatment - Modern Ghana](https://news.google.com/rss/articles/CBMiX0FVX3lxTE45VEh1SlMwbjJ3MjFCSHRlT295YzVhOXhkazM2Tk1TS2l4MVg3eVh4NjhJTkVmX25STDNHUVA2ZGJUblIxcmt3bmRCNDVtbkpnQmlJNnBMY0VvZ2FGc0Vn0gFcQVVfeXFMUGl4X1BzNEZ5Tl8zbWF5ZlZlaXh3OXBzbjZjZURTbUZubERwbTVvQnQtc1o0dWRLbkhOaFBHWWRfZjRYVUs5LTN0eEZmdWtBbjRZQUtMNHlKS0JiMks?oc=5)
+
+2026-12-11 <span class="news-indication-tag">long COVID</span>
+
+<span class="news-basis">Link: “long COVID” → predicted indication “sequela of COVID-19” (L5)</span>
+
+Source: [Modern Ghana](https://news.google.com/rss/articles/CBMiX0FVX3lxTE45VEh1SlMwbjJ3MjFCSHRlT295YzVhOXhkazM2Tk1TS2l4MVg3eVh4NjhJTkVmX25STDNHUVA2ZGJUblIxcmt3bmRCNDVtbkpnQmlJNnBMY0VvZ2FGc0Vn0gFcQVVfeXFMUGl4X1BzNEZ5Tl8zbWF5ZlZlaXh3OXBzbjZjZURTbUZubERwbTVvQnQtc1o0dWRLbkhOaFBHWWRfZjRYVUs5LTN0eEZmdWtBbjRZQUtMNHlKS0JiMks?oc=5)
+
+---
+
+### [New study looks at GLP-1s as possible long COVID treatment - ABC News - Breaking News, Latest News and Videos](https://news.google.com/rss/articles/CBMiTEFVX3lxTFBwRVFoTnp0NXNHQll0THRGZlozTXd4SGpjVkpPRzIxb3QwUmltamlYa2Zud3FlN1dNU2lNYzljVlFXQ2JoUjVfVEpKOGM?oc=5)
+
+2026-12-11 <span class="news-indication-tag">long COVID</span>
+
+<span class="news-basis">Link: “long COVID” → predicted indication “sequela of COVID-19” (L5)</span>
+
+Source: [ABC News - Breaking News, Latest News and Videos](https://news.google.com/rss/articles/CBMiTEFVX3lxTFBwRVFoTnp0NXNHQll0THRGZlozTXd4SGpjVkpPRzIxb3QwUmltamlYa2Zud3FlN1dNU2lNYzljVlFXQ2JoUjVfVEpKOGM?oc=5)
+
+---
 
 ### [Michigan health officials tracking chickenpox cases, exposure in Tuscola County - CBS News](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSmpnc3N5YkMzTktuNmtRcHJHMW1tdXJmSURJZndYaFdhZE1yZFpibHdNazhCYXlXWlVsM3Jqa2syakUwTHJSS3RteDVlRmtYd1JzY3loT2RUdlZzdFlnUXNyTjdSLWtISHU3NXZ4TVVlbHFOQzN4X1g2Y3B1RzFqZmswLWhJelIt?oc=5)
 
@@ -50,6 +90,16 @@ This page combines the AI-predicted indications for Famciclovir with the latest 
 <span class="news-basis">Link: “chickenpox” → predicted indication “chickenpox” (L5)</span>
 
 Source: [CBS News](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSmpnc3N5YkMzTktuNmtRcHJHMW1tdXJmSURJZndYaFdhZE1yZFpibHdNazhCYXlXWlVsM3Jqa2syakUwTHJSS3RteDVlRmtYd1JzY3loT2RUdlZzdFlnUXNyTjdSLWtISHU3NXZ4TVVlbHFOQzN4X1g2Y3B1RzFqZmswLWhJelIt?oc=5)
+
+---
+
+### [Duration of First-Line Chemotherapy as a Critical Independent Prognostic Factor in Malignant Pleural Mesothelioma: Insights from a Resource-Challenged Setting](https://news.google.com/rss/articles/CBMitAJBVV95cUxPRzlScmNUNXFnUW1HbVBkd1N0OXZHaDdaQnVpdnl4d3JERHhXb0lMRmVuY1AtSVpWNE5MLWlLbmlESWI2MVVydDZ1WXNLcDVuVVY4clYwTUJCRlB0blNyakxTQ3ZSQmFNWGt6RTFkUXBzcl9XV0QtT1duajB0ZjNuZUFNSjR2REpSZ2RSc2JQSDBJVlFxT1h1bzcxVTF4NU1ERWVvOWdOQXBXZFk3czhpOHlVNmtfdkpIZ2FXTWJidlFVOWRHVXZuOGoyWkxycG5wdUlBeDVrM0VZMTZUNkVWZXFpRjdyLUk0S2QtUU9IR2hfMWs5Uk00cE9nbU1kNVhYQ1pjQ2NqRDVDX21Xbk9lUzE3VktoTHNsWXFHVnYtbHdmb2FyNFkxNUVRNFNGUWZvUkdtRw?oc=5)
+
+2026-12-08 <span class="news-indication-tag">pleural mesothelioma</span> <span class="news-indication-tag">malignant pleural mesothelioma</span>
+
+<span class="news-basis">Link: “malignant pleural mesothelioma” → predicted indication “malignant pleural mesothelioma” (L5)</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMitAJBVV95cUxPRzlScmNUNXFnUW1HbVBkd1N0OXZHaDdaQnVpdnl4d3JERHhXb0lMRmVuY1AtSVpWNE5MLWlLbmlESWI2MVVydDZ1WXNLcDVuVVY4clYwTUJCRlB0blNyakxTQ3ZSQmFNWGt6RTFkUXBzcl9XV0QtT1duajB0ZjNuZUFNSjR2REpSZ2RSc2JQSDBJVlFxT1h1bzcxVTF4NU1ERWVvOWdOQXBXZFk3czhpOHlVNmtfdkpIZ2FXTWJidlFVOWRHVXZuOGoyWkxycG5wdUlBeDVrM0VZMTZUNkVWZXFpRjdyLUk0S2QtUU9IR2hfMWs5Uk00cE9nbU1kNVhYQ1pjQ2NqRDVDX21Xbk9lUzE3VktoTHNsWXFHVnYtbHdmb2FyNFkxNUVRNFNGUWZvUkdtRw?oc=5)
 
 ---
 

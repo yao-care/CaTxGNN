@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Galantamine. 9 predicted indications."
 permalink: /news/galantamine/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Galantamine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about Galantamine?">
-<strong>Galantamine</strong> currently has <strong>16 news articles</strong>, with 9 predicted indications.
+<strong>Galantamine</strong> currently has <strong>21 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,37 @@ This page combines the AI-predicted indications for Galantamine with the latest 
 <p><a href="{{ '/drugs/galantamine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (16)
+## Related News (21)
+
+### [Ondansetron Trial Recruits Volunteers for Parkinson's and Lewy Body Dementia Hallucinations](https://news.google.com/rss/articles/CBMimwFBVV95cUxNeUZhejdSUU1NenRQQmN0TlV5eFpia0ZDTjJOQU9PRmdEVzh3eWlnekpLcVNpbmY0RXptM29jWUtSZmZMS3VKbTk3NmVWSjF1WjZYNFozenNlTnpMSkZfR013OWxEUjBkZ19tWU1NMDRHQzhFUkU1azdBUlZtQjZqR1lleTVod2R1c0g4ancwSFJnbmhTcnBBeFdoNA?oc=5)
+
+2026-12-12 <span class="news-indication-tag">dementia</span> <span class="news-indication-tag">Parkinson's</span> <span class="news-indication-tag">lewy body dementia</span>
+
+<span class="news-basis">Link: “dementia” → original (approved) indication</span>
+
+Source: [Wisevoter](https://news.google.com/rss/articles/CBMimwFBVV95cUxNeUZhejdSUU1NenRQQmN0TlV5eFpia0ZDTjJOQU9PRmdEVzh3eWlnekpLcVNpbmY0RXptM29jWUtSZmZMS3VKbTk3NmVWSjF1WjZYNFozenNlTnpMSkZfR013OWxEUjBkZ19tWU1NMDRHQzhFUkU1azdBUlZtQjZqR1lleTVod2R1c0g4ancwSFJnbmhTcnBBeFdoNA?oc=5)
+
+---
+
+### [Volunteers sought in Weston for dementia hallucination drug trial](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1PUE4yQm5LeElacC03MTJUVW9Ed3lSaC11dzZzM2lJcDVCZnJyUGREX3Z0eHo3c3Y0X1lHWEJzRGdpcjRGSUFOR3k2eVVyd1pFaThCSFJIV1lVY1U?oc=5)
+
+2026-12-12 <span class="news-indication-tag">dementia</span>
+
+<span class="news-basis">Link: “dementia” → original (approved) indication</span>
+
+Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1PUE4yQm5LeElacC03MTJUVW9Ed3lSaC11dzZzM2lJcDVCZnJyUGREX3Z0eHo3c3Y0X1lHWEJzRGdpcjRGSUFOR3k2eVVyd1pFaThCSFJIV1lVY1U?oc=5)
+
+---
+
+### [Why Lewy body dementia is more difficult to diagnose in women - Medical Xpress](https://news.google.com/rss/articles/CBMihAFBVV95cUxOUUxpMUkyM2E3Y3FCcXEzRHBXRFNYNmFpU1Z6TnBtWjFZUmtlWnJOalJTeV9ZQzNGMDJ6QWhqby1lank3akxVckJkUzZKM1pNZjdRUU9ZdHZTR0pYTjVGLWFOOUFUdm9mX2FZa0wyVmw0ZXFTT3dLSkJvdUpzMnBTMzFQRlE?oc=5)
+
+2026-12-11 <span class="news-indication-tag">dementia</span> <span class="news-indication-tag">lewy body dementia</span>
+
+<span class="news-basis">Link: “dementia” → original (approved) indication</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMihAFBVV95cUxOUUxpMUkyM2E3Y3FCcXEzRHBXRFNYNmFpU1Z6TnBtWjFZUmtlWnJOalJTeV9ZQzNGMDJ6QWhqby1lank3akxVckJkUzZKM1pNZjdRUU9ZdHZTR0pYTjVGLWFOOUFUdm9mX2FZa0wyVmw0ZXFTT3dLSkJvdUpzMnBTMzFQRlE?oc=5)
+
+---
 
 ### [This simple weekly habit is linked to up to 67% lower dementia risk - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTFBfNmpyTkloaUx3eXUyOTVVc0tiSWZNNjIycWdMMU5Xc0JGOTV5RDNtRC1ZUmpxdV9RRGx5cFRWZ2FrcVJmS3htaWdocW9teUtYallaMXFTalZBQ1Rud3lPY2E1R2JoYjNjRzhkZUdIUQ?oc=5)
 
@@ -50,6 +80,26 @@ This page combines the AI-predicted indications for Galantamine with the latest 
 <span class="news-basis">Link: “dementia” → original (approved) indication</span>
 
 Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTFBfNmpyTkloaUx3eXUyOTVVc0tiSWZNNjIycWdMMU5Xc0JGOTV5RDNtRC1ZUmpxdV9RRGx5cFRWZ2FrcVJmS3htaWdocW9teUtYallaMXFTalZBQ1Rud3lPY2E1R2JoYjNjRzhkZUdIUQ?oc=5)
+
+---
+
+### ['Star Trek,' 'X-Men' star Patrick Stewart dies at 86 after 'brief' battle with Alzheimer's, Lewy body dementia - ABC News - Breaking News, Latest News and Videos](https://news.google.com/rss/articles/CBMikwFBVV95cUxQRzJLNHp6alVSZlVLOFkwSnJ2RHlzckk2cVkwTXF6S1ZVVF92WFdmSlFYUTY0eE82VTZjUDVNakRDT3BzX1BhaEI1QnZxNjI2MGFzODk5OTNXWlpMVDZDa3RHZmRnQVZSNEU0Z2pBRnFTRjVadWlScTd2WTdDdmRKRlNha21wN0tZbmV6YnhrMUpwUzDSAZgBQVVfeXFMT0xOem51Znpvd3JDUHhWQ1JrNlhsVFdRdlFlbUw5QTZwdG1PTEFRakpNdjJhYlZFN01aV2lpVDdOZ2JhYk5pWWFzeEtGaHRud3Q4OTBKUDhWUVdWa190d0NuNVlQUXFqSnhwNkVoZGptZlVSY29Wd2U4SlhYcmVyY002elA1bkFOcThQZVlhWElKRGJ3V3dhWU4?oc=5)
+
+2026-12-10 <span class="news-indication-tag">Alzheimer's</span> <span class="news-indication-tag">lewy body dementia</span>
+
+<span class="news-basis">Link: “Alzheimer's” → original (approved) indication</span>
+
+Source: [ABC News - Breaking News, Latest News and Videos](https://news.google.com/rss/articles/CBMikwFBVV95cUxQRzJLNHp6alVSZlVLOFkwSnJ2RHlzckk2cVkwTXF6S1ZVVF92WFdmSlFYUTY0eE82VTZjUDVNakRDT3BzX1BhaEI1QnZxNjI2MGFzODk5OTNXWlpMVDZDa3RHZmRnQVZSNEU0Z2pBRnFTRjVadWlScTd2WTdDdmRKRlNha21wN0tZbmV6YnhrMUpwUzDSAZgBQVVfeXFMT0xOem51Znpvd3JDUHhWQ1JrNlhsVFdRdlFlbUw5QTZwdG1PTEFRakpNdjJhYlZFN01aV2lpVDdOZ2JhYk5pWWFzeEtGaHRud3Q4OTBKUDhWUVdWa190d0NuNVlQUXFqSnhwNkVoZGptZlVSY29Wd2U4SlhYcmVyY002elA1bkFOcThQZVlhWElKRGJ3V3dhWU4?oc=5)
+
+---
+
+### [Agitation, Hallucinations, and Psychosis: What Dementia Caregivers Need to Know - Being Patient](https://news.google.com/rss/articles/CBMihgFBVV95cUxQTHJGOU43NWNURUNOVTJMN2w1WnVndlNNQTlENnhteThRMkZtZk9mcHd0NmVlSkR4MzVjSVdkVHFoYjg2V3R3SUJqcVA4MzlpejNyLTdqczFHRlRaakNTSkFLRExVME9Ca1pFZk1QVFZQeXhEcTdXWDBWaTFQMDBybXRKVG1ZZw?oc=5)
+
+2026-12-10 <span class="news-indication-tag">dementia</span> <span class="news-indication-tag">psychosis</span>
+
+<span class="news-basis">Link: “dementia” → original (approved) indication</span>
+
+Source: [Being Patient](https://news.google.com/rss/articles/CBMihgFBVV95cUxQTHJGOU43NWNURUNOVTJMN2w1WnVndlNNQTlENnhteThRMkZtZk9mcHd0NmVlSkR4MzVjSVdkVHFoYjg2V3R3SUJqcVA4MzlpejNyLTdqczFHRlRaakNTSkFLRExVME9Ca1pFZk1QVFZQeXhEcTdXWDBWaTFQMDBybXRKVG1ZZw?oc=5)
 
 ---
 
@@ -73,6 +123,16 @@ Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMitwFBVV95cUx
 
 ---
 
+### [Lewy Body Dementia Treatment Market Drivers: Increasing](https://news.google.com/rss/articles/CBMilAFBVV95cUxQRlNoV2JlQW90YzhvZlBHYTdzZWhlYWlGWGE5ekx0NzlFNTVNXzJmT1QxMGZoMV9jWG9PdDBXYkhiVm1GOVZmY0hnVnVxOFJNY0RueWxoX2VUREg2OHNnd00ycHk4S3FZN2xaalg0UFlVV3FEUFZRLXktSHhLTnpnWVhGNnNhUGI1QmZ3RVRUUTZrRUNy?oc=5)
+
+2026-12-08 <span class="news-indication-tag">dementia</span> <span class="news-indication-tag">lewy body dementia</span>
+
+<span class="news-basis">Link: “dementia” → original (approved) indication</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMilAFBVV95cUxQRlNoV2JlQW90YzhvZlBHYTdzZWhlYWlGWGE5ekx0NzlFNTVNXzJmT1QxMGZoMV9jWG9PdDBXYkhiVm1GOVZmY0hnVnVxOFJNY0RueWxoX2VUREg2OHNnd00ycHk4S3FZN2xaalg0UFlVV3FEUFZRLXktSHhLTnpnWVhGNnNhUGI1QmZ3RVRUUTZrRUNy?oc=5)
+
+---
+
 ### [When Medicines Stop Being Enough: How Advanced Therapies Are Changing The Treatment of Movement Disorders - ETV Bharat](https://news.google.com/rss/articles/CBMirgFBVV95cUxPTlpKaEI3TXFqbVhwMDNBOEJjcFNFQ1BaUDY3VmZuVHFDRjRkUlJsUHBzVmNoTnlGQTBJS1hBUjRaRGxvNFAyVURYdzB0Mi1XX0ZCQ0ZuQzJ0Um9Fdm01OUZyZkhwb2gxNURaNU1YQmdmdllZdGpObWc1S1BfbGN4bXozSEJ4eFlpSmJ0UXdrMDNPNTBKY0hGamF1YkZid2Z0SlpPamh2dGxlVjdGanfSAbMBQVVfeXFMTml4SDZKRjBCVDNzS3RDOGRXS3VJS3ktSzYxVmIyZGkyeEJiR0puMW82ZDFGNXk0Z1A5QzVQSzJNNWRFenJnekFqQlAzeWNfTWdwc1JPNTZiOWJwUGRqQzl2eTgwRDBwOHFWR2dkeUpzUUdkZEcyWHBYdzZYbVNCcjVUYThJN3pudUlSa05TTUxmaWJ6WlNnNzRxcnd4aHh0Wk5MZDhIb0NEMWo4MXl0NG1IcU0?oc=5)
 
 2026-12-07 <span class="news-indication-tag">movement disorders</span>
@@ -80,16 +140,6 @@ Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMitwFBVV95cUx
 <span class="news-basis">Link: “movement disorders” → predicted indication “extrapyramidal and movement disease” (L5)</span>
 
 Source: [ETV Bharat](https://news.google.com/rss/articles/CBMirgFBVV95cUxPTlpKaEI3TXFqbVhwMDNBOEJjcFNFQ1BaUDY3VmZuVHFDRjRkUlJsUHBzVmNoTnlGQTBJS1hBUjRaRGxvNFAyVURYdzB0Mi1XX0ZCQ0ZuQzJ0Um9Fdm01OUZyZkhwb2gxNURaNU1YQmdmdllZdGpObWc1S1BfbGN4bXozSEJ4eFlpSmJ0UXdrMDNPNTBKY0hGamF1YkZid2Z0SlpPamh2dGxlVjdGanfSAbMBQVVfeXFMTml4SDZKRjBCVDNzS3RDOGRXS3VJS3ktSzYxVmIyZGkyeEJiR0puMW82ZDFGNXk0Z1A5QzVQSzJNNWRFenJnekFqQlAzeWNfTWdwc1JPNTZiOWJwUGRqQzl2eTgwRDBwOHFWR2dkeUpzUUdkZEcyWHBYdzZYbVNCcjVUYThJN3pudUlSa05TTUxmaWJ6WlNnNzRxcnd4aHh0Wk5MZDhIb0NEMWo4MXl0NG1IcU0?oc=5)
-
----
-
-### ['Star Trek,' 'X-Men' star Patrick Stewart dies at 86 after 'brief' battle with Alzheimer's, Lewy body dementia - ABC News - Breaking News, Latest News and Videos](https://news.google.com/rss/articles/CBMikwFBVV95cUxQRzJLNHp6alVSZlVLOFkwSnJ2RHlzckk2cVkwTXF6S1ZVVF92WFdmSlFYUTY0eE82VTZjUDVNakRDT3BzX1BhaEI1QnZxNjI2MGFzODk5OTNXWlpMVDZDa3RHZmRnQVZSNEU0Z2pBRnFTRjVadWlScTd2WTdDdmRKRlNha21wN0tZbmV6YnhrMUpwUzDSAZgBQVVfeXFMT0xOem51Znpvd3JDUHhWQ1JrNlhsVFdRdlFlbUw5QTZwdG1PTEFRakpNdjJhYlZFN01aV2lpVDdOZ2JhYk5pWWFzeEtGaHRud3Q4OTBKUDhWUVdWa190d0NuNVlQUXFqSnhwNkVoZGptZlVSY29Wd2U4SlhYcmVyY002elA1bkFOcThQZVlhWElKRGJ3V3dhWU4?oc=5)
-
-2026-12-06 <span class="news-indication-tag">Alzheimer's</span> <span class="news-indication-tag">lewy body dementia</span>
-
-<span class="news-basis">Link: “Alzheimer's” → original (approved) indication</span>
-
-Source: [ABC News - Breaking News, Latest News and Videos](https://news.google.com/rss/articles/CBMikwFBVV95cUxQRzJLNHp6alVSZlVLOFkwSnJ2RHlzckk2cVkwTXF6S1ZVVF92WFdmSlFYUTY0eE82VTZjUDVNakRDT3BzX1BhaEI1QnZxNjI2MGFzODk5OTNXWlpMVDZDa3RHZmRnQVZSNEU0Z2pBRnFTRjVadWlScTd2WTdDdmRKRlNha21wN0tZbmV6YnhrMUpwUzDSAZgBQVVfeXFMT0xOem51Znpvd3JDUHhWQ1JrNlhsVFdRdlFlbUw5QTZwdG1PTEFRakpNdjJhYlZFN01aV2lpVDdOZ2JhYk5pWWFzeEtGaHRud3Q4OTBKUDhWUVdWa190d0NuNVlQUXFqSnhwNkVoZGptZlVSY29Wd2U4SlhYcmVyY002elA1bkFOcThQZVlhWElKRGJ3V3dhWU4?oc=5)
 
 ---
 

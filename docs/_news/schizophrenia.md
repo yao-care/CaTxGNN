@@ -3,9 +3,9 @@ layout: default
 title: "psychosis (schizophrenia) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about psychosis (schizophrenia). 15 articles, 10 related drugs."
+description: "Health news about psychosis (schizophrenia). 16 articles, 10 related drugs."
 permalink: /news/schizophrenia/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # psychosis (schizophrenia) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about psychosis (schizophrenia)?">
-<strong>psychosis (schizophrenia)</strong> currently has <strong>15 news articles</strong> and 10 related drugs.
+<strong>psychosis (schizophrenia)</strong> currently has <strong>16 news articles</strong> and 10 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -46,7 +46,7 @@ This page brings together the latest health news about “psychosis” and lists
 </ul>
 </div>
 
-## Related News (15)
+## Related News (16)
 
 ### [Muscarinic Agonism in Schizophrenia: Mechanism and Strategy - Psychiatric Times](https://news.google.com/rss/articles/CBMinAFBVV95cUxNbTYzUGpyc0VwRmtUVW9udmFFNTZqRUVnLWw4WHN4TzREeFVpRjJfbFR0clcxeE9obEZzNlJaanRwd3pkZ3lQcDFXVURYN290bWdWWjlIM3FXSFV2NWp4MENENlFfaWpzVWpyei16XzA3THZpMDh3UldOQktZVWp4MG5HWWd5MFhuQTRhTU9vUGRxc2l2dktDS0dYRTY?oc=5)
 
@@ -61,6 +61,14 @@ Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMinAFBVV95cUx
 2026-12-10
 
 Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMisgFBVV95cUxOWWxhbDV5bEE1MkhxeXR4dFc0c1hHaDRzS1RxTE5jR2VSNjVFM01SUEdNZENQdEZpaVhfNS1tbXg2c19wcmQ2N1JGNUxJNHY2RjNZNmJ4bHI0UzRPVUtkQWpLVWx0XzFLVFRiY3FxWVFZMEZxVXhyZXRfYXNqeHpvWWFNQnBkZVBpSHZNUjZvRGd0cnBXV3BYNFhmQXlCcEJCVWYzWUtnRzhGM2hmWjJueDdR?oc=5)
+
+---
+
+### [Agitation, Hallucinations, and Psychosis: What Dementia Caregivers Need to Know - Being Patient](https://news.google.com/rss/articles/CBMihgFBVV95cUxQTHJGOU43NWNURUNOVTJMN2w1WnVndlNNQTlENnhteThRMkZtZk9mcHd0NmVlSkR4MzVjSVdkVHFoYjg2V3R3SUJqcVA4MzlpejNyLTdqczFHRlRaakNTSkFLRExVME9Ca1pFZk1QVFZQeXhEcTdXWDBWaTFQMDBybXRKVG1ZZw?oc=5)
+
+2026-12-10
+
+Source: [Being Patient](https://news.google.com/rss/articles/CBMihgFBVV95cUxQTHJGOU43NWNURUNOVTJMN2w1WnVndlNNQTlENnhteThRMkZtZk9mcHd0NmVlSkR4MzVjSVdkVHFoYjg2V3R3SUJqcVA4MzlpejNyLTdqczFHRlRaakNTSkFLRExVME9Ca1pFZk1QVFZQeXhEcTdXWDBWaTFQMDBybXRKVG1ZZw?oc=5)
 
 ---
 

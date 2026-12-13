@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Streptomycin. 10 predicted indications."
 permalink: /news/streptomycin/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Streptomycin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about Streptomycin?">
-<strong>Streptomycin</strong> currently has <strong>9 news articles</strong>, with 10 predicted indications.
+<strong>Streptomycin</strong> currently has <strong>10 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Streptomycin with the latest
 <p><a href="{{ '/drugs/streptomycin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (9)
+## Related News (10)
+
+### [Christina Applegate undergoes testing for lupus and Lyme disease after MS misdiagnosis](https://news.google.com/rss/articles/CBMiUEFVX3lxTE8wUnpfcW10Ynhmc1JlaUMzZkhZRVRwMHJKelFpWHRycUg2QUxxbGVLNXFDbUlxOU5EcFZoMEFGT012RnVVczlsRzRRVzBValZC?oc=5)
+
+2026-12-12 <span class="news-indication-tag">lyme disease</span>
+
+<span class="news-basis">Link: “lyme disease” → predicted indication “Lyme disease” (L5)</span>
+
+Source: [Digg](https://news.google.com/rss/articles/CBMiUEFVX3lxTE8wUnpfcW10Ynhmc1JlaUMzZkhZRVRwMHJKelFpWHRycUg2QUxxbGVLNXFDbUlxOU5EcFZoMEFGT012RnVVczlsRzRRVzBValZC?oc=5)
+
+---
 
 ### [Four Cases Show Diagnostic Challenges in Atypical Hemolytic Uremic Syndrome](https://news.google.com/rss/articles/CBMiogFBVV95cUxNaUp3Rnl0UVpSbmF5UnNpcVBHU0dXV2N1SDJJTUpNQm84R3dKcV9EQjdReXBPa3R5S0RkOWdSVUxEdkwwcFJfbF9Sd0gzQlRHcXU5ejc5d19Hb2hFSTVmZFlwZmh6LS15bWFPX0xDcEtVMkdCaWNwN1JaSjFFYXZqcmlYU2YzaW16Mmx2cGRhWS13SE4zUjZMalJTTHhTM3E1M0E?oc=5)
 
@@ -54,13 +64,13 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiogFBVV95cUxNa
 
 ---
 
-### [Christina Applegate undergoes testing for lupus and Lyme disease after MS misdiagnosis](https://news.google.com/rss/articles/CBMiUEFVX3lxTE8wUnpfcW10Ynhmc1JlaUMzZkhZRVRwMHJKelFpWHRycUg2QUxxbGVLNXFDbUlxOU5EcFZoMEFGT012RnVVczlsRzRRVzBValZC?oc=5)
+### [How Lyme disease evades the immune system — and why it matters - Waco Tribune](https://news.google.com/rss/articles/CBMijgFBVV95cUxPcmQ5OTVqQm44eVRTX0g5SXVEa0RZLWxmcjVHVm9zVGRudVU0OUxlRERnTFVJLVhYZ2tlVHhld3pkMWx4MFpva01nV1I2NERPclFBOU5CV1FnZE5QMGRwVXc3enMwYkI0TUQ2RkJ2UGV2d3RMVGEyakItMEJnMFp0YlhzaE44VGluTHVuMVhn?oc=5)
 
 2026-12-11 <span class="news-indication-tag">lyme disease</span>
 
 <span class="news-basis">Link: “lyme disease” → predicted indication “Lyme disease” (L5)</span>
 
-Source: [Digg](https://news.google.com/rss/articles/CBMiUEFVX3lxTE8wUnpfcW10Ynhmc1JlaUMzZkhZRVRwMHJKelFpWHRycUg2QUxxbGVLNXFDbUlxOU5EcFZoMEFGT012RnVVczlsRzRRVzBValZC?oc=5)
+Source: [Waco Tribune-Herald](https://news.google.com/rss/articles/CBMijgFBVV95cUxPcmQ5OTVqQm44eVRTX0g5SXVEa0RZLWxmcjVHVm9zVGRudVU0OUxlRERnTFVJLVhYZ2tlVHhld3pkMWx4MFpva01nV1I2NERPclFBOU5CV1FnZE5QMGRwVXc3enMwYkI0TUQ2RkJ2UGV2d3RMVGEyakItMEJnMFp0YlhzaE44VGluTHVuMVhn?oc=5)
 
 ---
 

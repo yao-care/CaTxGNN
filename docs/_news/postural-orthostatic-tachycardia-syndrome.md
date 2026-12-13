@@ -3,9 +3,9 @@ layout: default
 title: "POTS (postural orthostatic tachycardia syndrome) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about POTS (postural orthostatic tachycardia syndrome). 16 articles, 4 related drugs."
+description: "Health news about POTS (postural orthostatic tachycardia syndrome). 17 articles, 4 related drugs."
 permalink: /news/postural-orthostatic-tachycardia-syndrome/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-13
 ---
 
 # POTS (postural orthostatic tachycardia syndrome) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about POTS (postural orthostatic tachycardia syndrome)?">
-<strong>POTS (postural orthostatic tachycardia syndrome)</strong> currently has <strong>16 news articles</strong> and 4 related drugs.
+<strong>POTS (postural orthostatic tachycardia syndrome)</strong> currently has <strong>17 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ This page brings together the latest health news about “POTS” and lists the 
 </ul>
 </div>
 
-## Related News (16)
+## Related News (17)
+
+### [Spanish Study Reports Cognitive Differences in Long COVID and POTS](https://news.google.com/rss/articles/CBMilgFBVV95cUxNNDBQclpPUU9hTG1OXzdCSkFXVGdGdUtyV09lbVh4Um1LaGJIZDkwNktsS01yQ0RfMFB3dWZhaDcyM091bUdZWjhienp6Y0hDb2dRV2dpaXVlbm5vOHB0VWRjYUdBdV9mMUNGMDJYNUk3aWhkX194REc1RHdidFlpU0Y4NzVSSHF3N0pFN0NVWHdBT3lrbHc?oc=5)
+
+2026-12-12
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilgFBVV95cUxNNDBQclpPUU9hTG1OXzdCSkFXVGdGdUtyV09lbVh4Um1LaGJIZDkwNktsS01yQ0RfMFB3dWZhaDcyM091bUdZWjhienp6Y0hDb2dRV2dpaXVlbm5vOHB0VWRjYUdBdV9mMUNGMDJYNUk3aWhkX194REc1RHdidFlpU0Y4NzVSSHF3N0pFN0NVWHdBT3lrbHc?oc=5)
+
+---
 
 ### [Earthen pots installed in trees to provide safe shelter for birds - Daily Sun](https://news.google.com/rss/articles/CBMivwFBVV95cUxQSjFLUlo3QkdjSUs5SEZkcVdtSTZIeDUycXpPOWs4TzNTaG5YNEE0R2huQ2NTZ2lqeE9DWE0wZ0lzWDlMVEZMWXhMSVB0ZmFRSDFXVDc5V3VHYXlYY0lwbkRRdW9ISmpWeWgzSzVwNmRSLXV6cFV0ZzRLSFJmS3lPMFZibnVXZmpWNnRjQkJ0QUlwSFRibUZ5RXVtUWdrQjBzRm5jai1YM3hBaFo0elVYdEVXVDRPeUI1bHhfUGh4UQ?oc=5)
 

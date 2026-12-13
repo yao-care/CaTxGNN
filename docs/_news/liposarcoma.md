@@ -3,9 +3,9 @@ layout: default
 title: "liposarcoma News"
 parent: Health News
 nav_exclude: true
-description: "Health news about liposarcoma. 2 articles, 18 related drugs."
+description: "Health news about liposarcoma. 4 articles, 18 related drugs."
 permalink: /news/liposarcoma/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-13
 ---
 
 # liposarcoma News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about liposarcoma?">
-<strong>liposarcoma</strong> currently has <strong>2 news articles</strong> and 18 related drugs.
+<strong>liposarcoma</strong> currently has <strong>4 news articles</strong> and 18 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -53,13 +53,29 @@ This page brings together the latest health news about “liposarcoma” and lis
 </ul>
 </div>
 
-## Related News (2)
+## Related News (4)
+
+### [Lifileucel Shows 50% Response Rate in Refractory UPS and Liposarcoma - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMimAFBVV95cUxOaEctdTNTNzJFcGdDSE9VWVgtMXlEMzQ5SnBCMXhnbVBwUjZlRWtwY1pMV2Z6SElvMTNaWEc4SERkMUpZWE41SUZ5ajNwZUFDTlpjNVVxNUM4ck9Pem1rdXNHZGFhV3hFMV9IamUxMzlfSEhGM3h2cWJsbUl4V0VJQnM2TmNQLUhQWGVJcGR1cXU2TUpyVW9vMg?oc=5)
+
+2026-12-10
+
+Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMimAFBVV95cUxOaEctdTNTNzJFcGdDSE9VWVgtMXlEMzQ5SnBCMXhnbVBwUjZlRWtwY1pMV2Z6SElvMTNaWEc4SERkMUpZWE41SUZ5ajNwZUFDTlpjNVVxNUM4ck9Pem1rdXNHZGFhV3hFMV9IamUxMzlfSEhGM3h2cWJsbUl4V0VJQnM2TmNQLUhQWGVJcGR1cXU2TUpyVW9vMg?oc=5)
+
+---
 
 ### [Giant Myxoid Liposarcoma of the Small Bowel Mesentery: Rapid Growth During Surveillance and Early Suspected Recurrence Despite Complete Resection](https://news.google.com/rss/articles/CBMikAJBVV95cUxQaUdoQjl6MDh2VFhONFdSYU15Q2lrSWVlWkk0T3F0S25rOHZlMmJaVHFYbHZzM2toczNRTTBHR205b2Nrd3lLWjFqTE83UjBNcmlnSG9vQmE5UE9ockxQNXh0eUQzMEtPaUVqRTJKR2xnSGRFd2Nqck9CRVNzYUtlZWdSXzFmb2xjbXc5V1MzTlRmc1hYMHpUejJTSGdJMlBXaERlZFRMc0JLMDNjdldTZjFjLVNRaXg2UlJWS3VYTVFjN3RRUjFVTE1uY2cyWURiMDRkeHJaMXZySm1tcGx4bEFMb01Yb1BqX2Vmb1NuMEtlWjJ5YWN1ZTZESGxpUW03MEZjeHdNTS00SW1felpxYw?oc=5)
 
 2026-12-07
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMikAJBVV95cUxQaUdoQjl6MDh2VFhONFdSYU15Q2lrSWVlWkk0T3F0S25rOHZlMmJaVHFYbHZzM2toczNRTTBHR205b2Nrd3lLWjFqTE83UjBNcmlnSG9vQmE5UE9ockxQNXh0eUQzMEtPaUVqRTJKR2xnSGRFd2Nqck9CRVNzYUtlZWdSXzFmb2xjbXc5V1MzTlRmc1hYMHpUejJTSGdJMlBXaERlZFRMc0JLMDNjdldTZjFjLVNRaXg2UlJWS3VYTVFjN3RRUjFVTE1uY2cyWURiMDRkeHJaMXZySm1tcGx4bEFMb01Yb1BqX2Vmb1NuMEtlWjJ5YWN1ZTZESGxpUW03MEZjeHdNTS00SW1felpxYw?oc=5)
+
+---
+
+### [First Patient with Dedifferentiated Liposarcoma (DDLPS) Treated in SARATOGA Registrational Trial of Lifileucel - Yahoo Finance](https://news.google.com/rss/articles/CBMirgFBVV95cUxQVnFadkx0dmJZUk1lc1Q3dW1ybHIxMGtkQ1BkLXBQbDFnUDlIWnlibUJjVXhSUFpvS0h3ZWRhelJvOW1HU0NUQWNOclA4X2dCNjJQbTg1c0tOUzhUV2JyWU9kVmdKSTVucHNVQ21Hcy1BVURRT1M2QzhHS2E2a3VvaU1KOTdyaXdXRzRqa1haRnVTM0tRRHZSTTc2VUdMUzhsNFRMMDN3TF8xTGFqUFE?oc=5)
+
+2026-12-07
+
+Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMirgFBVV95cUxQVnFadkx0dmJZUk1lc1Q3dW1ybHIxMGtkQ1BkLXBQbDFnUDlIWnlibUJjVXhSUFpvS0h3ZWRhelJvOW1HU0NUQWNOclA4X2dCNjJQbTg1c0tOUzhUV2JyWU9kVmdKSTVucHNVQ21Hcy1BVURRT1M2QzhHS2E2a3VvaU1KOTdyaXdXRzRqa1haRnVTM0tRRHZSTTc2VUdMUzhsNFRMMDN3TF8xTGFqUFE?oc=5)
 
 ---
 

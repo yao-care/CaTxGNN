@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ampicillin. 9 predicted indications."
 permalink: /news/ampicillin/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-13
 ---
 
 # Ampicillin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Ampicillin?">
-<strong>Ampicillin</strong> currently has <strong>3 news articles</strong>, with 9 predicted indications.
+<strong>Ampicillin</strong> currently has <strong>4 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -27,7 +27,7 @@ This page combines the AI-predicted indications for Ampicillin with the latest h
 <ul>
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (9)</strong>:<ul>
-<li>laryngitis</li>
+<li class="indication-matched">laryngitis<span class="indication-tag">📰 laryngitis</span></li>
 <li>Ureaplasma urethritis</li>
 <li class="indication-matched">chronic rhinosinusitis<span class="indication-tag">📰 chronic rhinosinusitis</span></li>
 <li>chronic ethmoidal sinusitis</li>
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Ampicillin with the latest h
 <p><a href="{{ '/drugs/ampicillin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Francesco Demuro suffers from laryngitis; the tenor's concert in Olbia has been postponed to a later date. - L'Unione Sarda](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNT210OW1pUklROXF1cW9NaWxsU2tOczlVVndGS0x3cnd1THc2QWVVUWhPVGVDUVRBUVAybnJncmlYZEtEQmxoSEM3UnJhRjg4cGFfNkhYOGJSQXRUS0F2QUJVVFV2enRXa1AyQTVWMFJuMk9ZOE1lZjdvS1lnTTVidGZ3VENfZVF4LWM2YmhlbURjT1F1WExzVjRHSUdLbGhoY0V0QnR5VGpnOTRPWUdTUjRUaFl5N1Q3T0RBcVBSZGg3ZWpWSVNORXVOZ3gzaklzbHg4T29jMG1SSVh5Yzk1RzNn0gHiAUFVX3lxTE1PbXQ5bWlSSVE5cXVxb01pbGxTa05zOVVWd0ZLTHdyd3VMdzZBZVVRaE9UZUNRVEFRUDJucmdyaVhkS0RCbGhIQzdScmFGODhwYV82SFg4YlJBdFRLQXZBQlVUVXZ6dFdrUDJBNVYwUm4yT1k4TWVmN29LWWdNNWJ0ZndUQ19lUXgtYzZiaGVtRGNPUXVYTHNWNEdJR0tsaGhjRXRCdHlUamc5NE9ZR1NSNFRoWXk3VDdPREFxUFJkaDdlalZJU05FdU5neDNqSXNseDhPb2MwbVJJWHljOTVHM2c?oc=5)
+
+2026-12-08 <span class="news-indication-tag">laryngitis</span>
+
+<span class="news-basis">Link: “laryngitis” → predicted indication “laryngitis” (L5)</span>
+
+Source: [L'Unione Sarda](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNT210OW1pUklROXF1cW9NaWxsU2tOczlVVndGS0x3cnd1THc2QWVVUWhPVGVDUVRBUVAybnJncmlYZEtEQmxoSEM3UnJhRjg4cGFfNkhYOGJSQXRUS0F2QUJVVFV2enRXa1AyQTVWMFJuMk9ZOE1lZjdvS1lnTTVidGZ3VENfZVF4LWM2YmhlbURjT1F1WExzVjRHSUdLbGhoY0V0QnR5VGpnOTRPWUdTUjRUaFl5N1Q3T0RBcVBSZGg3ZWpWSVNORXVOZ3gzaklzbHg4T29jMG1SSVh5Yzk1RzNn0gHiAUFVX3lxTE1PbXQ5bWlSSVE5cXVxb01pbGxTa05zOVVWd0ZLTHdyd3VMdzZBZVVRaE9UZUNRVEFRUDJucmdyaVhkS0RCbGhIQzdScmFGODhwYV82SFg4YlJBdFRLQXZBQlVUVXZ6dFdrUDJBNVYwUm4yT1k4TWVmN29LWWdNNWJ0ZndUQ19lUXgtYzZiaGVtRGNPUXVYTHNWNEdJR0tsaGhjRXRCdHlUamc5NE9ZR1NSNFRoWXk3VDdPREFxUFJkaDdlalZJU05FdU5neDNqSXNseDhPb2MwbVJJWHljOTVHM2c?oc=5)
+
+---
 
 ### [Sinus Dilation Devices Market To 2035: Chronic Sinusitis Burden Supports Growth - News and Statistics](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQNlJnT2FOV2ZfZTdwajRMWU1icVJraDA4QXVUNnBtN1piaDVId3p4NnJMQUl4ajdtS1U3LTVsS1dQY2dJUGVtd1FRZklRb0phYjdvZ2JabU5XU24wU1lMQmxrNkd5YXk0bFZycFFWTU82ZEYteVBleFNkVTJQQ0VjbnRnMDBwQS1nWElKOGdiU0FPVkRFeDBkbDhnTG1GM3FnZ196cl9hWUlmd1hfTXItbk1XV3M0azg3OFpiT1Z2UXoxZE5DX0NULUtYZkFkNTdrTTVKOUtJOGJ0NDJx?oc=5)
 

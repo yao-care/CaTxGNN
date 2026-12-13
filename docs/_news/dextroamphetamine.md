@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dextroamphetamine. 7 predicted indications."
 permalink: /news/dextroamphetamine/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-13
 ---
 
 # Dextroamphetamine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Dextroamphetamine?">
-<strong>Dextroamphetamine</strong> currently has <strong>23 news articles</strong>, with 7 predicted indications.
+<strong>Dextroamphetamine</strong> currently has <strong>24 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ This page combines the AI-predicted indications for Dextroamphetamine with the l
 <p><a href="{{ '/drugs/dextroamphetamine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (23)
+## Related News (24)
+
+### [Spanish Study Reports Cognitive Differences in Long COVID and POTS](https://news.google.com/rss/articles/CBMilgFBVV95cUxNNDBQclpPUU9hTG1OXzdCSkFXVGdGdUtyV09lbVh4Um1LaGJIZDkwNktsS01yQ0RfMFB3dWZhaDcyM091bUdZWjhienp6Y0hDb2dRV2dpaXVlbm5vOHB0VWRjYUdBdV9mMUNGMDJYNUk3aWhkX194REc1RHdidFlpU0Y4NzVSSHF3N0pFN0NVWHdBT3lrbHc?oc=5)
+
+2026-12-12 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilgFBVV95cUxNNDBQclpPUU9hTG1OXzdCSkFXVGdGdUtyV09lbVh4Um1LaGJIZDkwNktsS01yQ0RfMFB3dWZhaDcyM091bUdZWjhienp6Y0hDb2dRV2dpaXVlbm5vOHB0VWRjYUdBdV9mMUNGMDJYNUk3aWhkX194REc1RHdidFlpU0Y4NzVSSHF3N0pFN0NVWHdBT3lrbHc?oc=5)
+
+---
 
 ### [Charity football match raises $6,720 for multiple system atrophy awareness - Neos Kosmos](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOaUxfaTNuTF9iN0UwTFl1QWtyMlRsYnlFUHlOS1VTUklOZTM1NHdZaEZydzlqVDhBa0tFMWxXME1uWEFYSHZzb0ljX3E1LWt4TmE3aGYtbkZ4Ykl3Wl8wNURRMUVfV3k1TXdCUUZKNEpuendPNWUxZVVkOEE0ZDRPTDlnanZhM3BlTjB5dGNiWUg5UlloZGRfeElPVkR5UDJtTEowMzdvR3N4Q1NaTzk4cm5Pa2dIR3Qtb3Y5Vk0yNWJILXc?oc=5)
 

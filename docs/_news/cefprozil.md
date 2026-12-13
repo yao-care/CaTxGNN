@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cefprozil. 10 predicted indications."
 permalink: /news/cefprozil/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Cefprozil News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about Cefprozil?">
-<strong>Cefprozil</strong> currently has <strong>12 news articles</strong>, with 10 predicted indications.
+<strong>Cefprozil</strong> currently has <strong>13 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ This page combines the AI-predicted indications for Cefprozil with the latest he
 <li>xanthogranulomatous pyelonephritis</li>
 <li>uterine inflammatory disease</li>
 <li class="indication-matched">pneumonia<span class="indication-tag">📰 pneumonia</span></li>
-<li>laryngitis</li>
+<li class="indication-matched">laryngitis<span class="indication-tag">📰 laryngitis</span></li>
 <li>urogenital tuberculosis</li>
 <li>abdominal tuberculosis</li>
 </ul></li>
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Cefprozil with the latest he
 <p><a href="{{ '/drugs/cefprozil/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (12)
+## Related News (13)
 
 ### [The boy was breathing with a wheezing sound and turning blue due to an illness easily mistaken for pneumonia.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPeDQ4XzRhNUdwNTJnVlgwYnNoSVd5dkdZeW5nZlhaMWFKcXFhdEZUb1JkZzBRTE50N2JhcDZwbDJaZklyRlhadkU3LWRSbXJmbmh2TEZvVk50QUs5b2g4TjdYcnJ0QnMxZzd2SWs1b0VHNDZMOTE2WkFURTNsUlRpQ1E1Q0ZqbHZJbXBr?oc=5)
 
@@ -61,6 +61,16 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPeDQ4Xz
 <span class="news-basis">Link: “pneumonia” → predicted indication “pneumonia” (L5)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMizAJBVV95cUxOcUpWVXptNTBkM1lkMVl0RXppanRrbTYzMGxYLV9JT2diaTZkcGs5LVlOX2NGaDdib2VRSWRreEoyS0lpUzdxSEhaS0hLcnZOc0N1RS0xdTRLSF9TTm9HMF83b1J3WVJoNnJLR1hUUWNFRHB5T2J4TnQyUkY3VjNTbnlQUHhyeG5xNS1UZGhmQktnc2xWLS1jakFPc2p4bURTUUJqQVZ0SDhwV1hKbndXd2FBR0F1VU9HOVdLNDFIUkJsZWxxQXBsZkJGMnZVSS1sRGNqQXloUlNNQ2ZheXZBX3lDcUdTNlM3R0NHYlU3QVB4SVczOHFUQ2I1TmRlYlRjdE9NR0dTMXBVbzc1ZUxrMWNIVEZQbHZEaW9ab0J1d2t3SDJFRFNUZ1o5eWFDV2FxUmhqcjh4Wkk5YlZkS0RZeFlYNXF2TVFDc1Z2MA?oc=5)
+
+---
+
+### [Francesco Demuro suffers from laryngitis; the tenor's concert in Olbia has been postponed to a later date. - L'Unione Sarda](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNT210OW1pUklROXF1cW9NaWxsU2tOczlVVndGS0x3cnd1THc2QWVVUWhPVGVDUVRBUVAybnJncmlYZEtEQmxoSEM3UnJhRjg4cGFfNkhYOGJSQXRUS0F2QUJVVFV2enRXa1AyQTVWMFJuMk9ZOE1lZjdvS1lnTTVidGZ3VENfZVF4LWM2YmhlbURjT1F1WExzVjRHSUdLbGhoY0V0QnR5VGpnOTRPWUdTUjRUaFl5N1Q3T0RBcVBSZGg3ZWpWSVNORXVOZ3gzaklzbHg4T29jMG1SSVh5Yzk1RzNn0gHiAUFVX3lxTE1PbXQ5bWlSSVE5cXVxb01pbGxTa05zOVVWd0ZLTHdyd3VMdzZBZVVRaE9UZUNRVEFRUDJucmdyaVhkS0RCbGhIQzdScmFGODhwYV82SFg4YlJBdFRLQXZBQlVUVXZ6dFdrUDJBNVYwUm4yT1k4TWVmN29LWWdNNWJ0ZndUQ19lUXgtYzZiaGVtRGNPUXVYTHNWNEdJR0tsaGhjRXRCdHlUamc5NE9ZR1NSNFRoWXk3VDdPREFxUFJkaDdlalZJU05FdU5neDNqSXNseDhPb2MwbVJJWHljOTVHM2c?oc=5)
+
+2026-12-08 <span class="news-indication-tag">laryngitis</span>
+
+<span class="news-basis">Link: “laryngitis” → predicted indication “laryngitis” (L5)</span>
+
+Source: [L'Unione Sarda](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNT210OW1pUklROXF1cW9NaWxsU2tOczlVVndGS0x3cnd1THc2QWVVUWhPVGVDUVRBUVAybnJncmlYZEtEQmxoSEM3UnJhRjg4cGFfNkhYOGJSQXRUS0F2QUJVVFV2enRXa1AyQTVWMFJuMk9ZOE1lZjdvS1lnTTVidGZ3VENfZVF4LWM2YmhlbURjT1F1WExzVjRHSUdLbGhoY0V0QnR5VGpnOTRPWUdTUjRUaFl5N1Q3T0RBcVBSZGg3ZWpWSVNORXVOZ3gzaklzbHg4T29jMG1SSVh5Yzk1RzNn0gHiAUFVX3lxTE1PbXQ5bWlSSVE5cXVxb01pbGxTa05zOVVWd0ZLTHdyd3VMdzZBZVVRaE9UZUNRVEFRUDJucmdyaVhkS0RCbGhIQzdScmFGODhwYV82SFg4YlJBdFRLQXZBQlVUVXZ6dFdrUDJBNVYwUm4yT1k4TWVmN29LWWdNNWJ0ZndUQ19lUXgtYzZiaGVtRGNPUXVYTHNWNEdJR0tsaGhjRXRCdHlUamc5NE9ZR1NSNFRoWXk3VDdPREFxUFJkaDdlalZJU05FdU5neDNqSXNseDhPb2MwbVJJWHljOTVHM2c?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dexrazoxane. 10 predicted indications."
 permalink: /news/dexrazoxane/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-13
 ---
 
 # Dexrazoxane News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Dexrazoxane?">
-<strong>Dexrazoxane</strong> currently has <strong>6 news articles</strong>, with 10 predicted indications.
+<strong>Dexrazoxane</strong> currently has <strong>7 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Dexrazoxane with the latest 
 <li>conjunctivitis</li>
 <li>epiglottitis</li>
 <li>peritonitis</li>
-<li>laryngitis</li>
+<li class="indication-matched">laryngitis<span class="indication-tag">📰 laryngitis</span></li>
 <li>urinary tract infection (disease)</li>
 <li class="indication-matched">pyelonephritis<span class="indication-tag">📰 pyelonephritis</span></li>
 <li class="indication-matched">cystitis<span class="indication-tag">📰 cystitis</span></li>
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Dexrazoxane with the latest 
 <p><a href="{{ '/drugs/dexrazoxane/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (7)
 
 ### [The Interstitial Cystitis Drugs Market is projected to grow to $1.82 billion by 2030, expanding at a CAGR of 4.8% - The National Law Review](https://news.google.com/rss/articles/CBMitwFBVV95cUxPLXBGMkRqc1pQb0NTVm9pNmdQNGhhTDNSem1BMWo4c3hGaE1RWk9JQ2tiM2VIdEVjbEJjZmVSQWdnRWVMVlVPcHBVR3NaZEQxMHJRRWpUamozNFJ3Ulp6TTR6SDVWR0tOb0czYUNVX0FHSElnejZXbE1aQ2ZQRVRjaHVCU3hXSU1BQWREeEk5TEFfSWN5NmltNmd0eGZEMFd1TVdyTENaRDVOZGlsLWxSUjNfQ1RwME0?oc=5)
 
@@ -61,6 +61,16 @@ Source: [The National Law Review](https://news.google.com/rss/articles/CBMitwFBV
 <span class="news-basis">Link: “pyelonephritis” → predicted indication “pyelonephritis” (L5)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMinwJBVV95cUxQRnk2dkpfS081aVB0Zm9UWmV4Q2hnbDk1OUNGU2FpR2hzcnRERzFVbmQ1bXdnZVJzUDItQ3VBSXR0bkxVX3NmbTQ4cXBjdm5WRUJlQ2dSb3JoV0VKYTRORWJoSG0tcWRCOC02NU5MWW56ZzllbHR2M0RXVE9BTkhmTUE2T0d1a3hXRFJWLWhSVnVTeHhmanNBS2NYQUo3N0h0S3o5eVkxUUo5MWNBWWdPMTlnRTJ5V01RcUYwelhZT3huMXFnOUhYcTVrQ1VXUFM3OVFVeURJZlZxNWl3dUJ4Tlp5ZDJKNEVLQWlMWG9YMUtPeThJZ2IwS3FRdXJHZXNsQVl4S0hKdFoxVEcwRTFuZDNMc3RibnlqQ1lORHpVSQ?oc=5)
+
+---
+
+### [Francesco Demuro suffers from laryngitis; the tenor's concert in Olbia has been postponed to a later date. - L'Unione Sarda](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNT210OW1pUklROXF1cW9NaWxsU2tOczlVVndGS0x3cnd1THc2QWVVUWhPVGVDUVRBUVAybnJncmlYZEtEQmxoSEM3UnJhRjg4cGFfNkhYOGJSQXRUS0F2QUJVVFV2enRXa1AyQTVWMFJuMk9ZOE1lZjdvS1lnTTVidGZ3VENfZVF4LWM2YmhlbURjT1F1WExzVjRHSUdLbGhoY0V0QnR5VGpnOTRPWUdTUjRUaFl5N1Q3T0RBcVBSZGg3ZWpWSVNORXVOZ3gzaklzbHg4T29jMG1SSVh5Yzk1RzNn0gHiAUFVX3lxTE1PbXQ5bWlSSVE5cXVxb01pbGxTa05zOVVWd0ZLTHdyd3VMdzZBZVVRaE9UZUNRVEFRUDJucmdyaVhkS0RCbGhIQzdScmFGODhwYV82SFg4YlJBdFRLQXZBQlVUVXZ6dFdrUDJBNVYwUm4yT1k4TWVmN29LWWdNNWJ0ZndUQ19lUXgtYzZiaGVtRGNPUXVYTHNWNEdJR0tsaGhjRXRCdHlUamc5NE9ZR1NSNFRoWXk3VDdPREFxUFJkaDdlalZJU05FdU5neDNqSXNseDhPb2MwbVJJWHljOTVHM2c?oc=5)
+
+2026-12-08 <span class="news-indication-tag">laryngitis</span>
+
+<span class="news-basis">Link: “laryngitis” → predicted indication “laryngitis” (L5)</span>
+
+Source: [L'Unione Sarda](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNT210OW1pUklROXF1cW9NaWxsU2tOczlVVndGS0x3cnd1THc2QWVVUWhPVGVDUVRBUVAybnJncmlYZEtEQmxoSEM3UnJhRjg4cGFfNkhYOGJSQXRUS0F2QUJVVFV2enRXa1AyQTVWMFJuMk9ZOE1lZjdvS1lnTTVidGZ3VENfZVF4LWM2YmhlbURjT1F1WExzVjRHSUdLbGhoY0V0QnR5VGpnOTRPWUdTUjRUaFl5N1Q3T0RBcVBSZGg3ZWpWSVNORXVOZ3gzaklzbHg4T29jMG1SSVh5Yzk1RzNn0gHiAUFVX3lxTE1PbXQ5bWlSSVE5cXVxb01pbGxTa05zOVVWd0ZLTHdyd3VMdzZBZVVRaE9UZUNRVEFRUDJucmdyaVhkS0RCbGhIQzdScmFGODhwYV82SFg4YlJBdFRLQXZBQlVUVXZ6dFdrUDJBNVYwUm4yT1k4TWVmN29LWWdNNWJ0ZndUQ19lUXgtYzZiaGVtRGNPUXVYTHNWNEdJR0tsaGhjRXRCdHlUamc5NE9ZR1NSNFRoWXk3VDdPREFxUFJkaDdlalZJU05FdU5neDNqSXNseDhPb2MwbVJJWHljOTVHM2c?oc=5)
 
 ---
 
