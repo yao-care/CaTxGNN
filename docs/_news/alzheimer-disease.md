@@ -3,7 +3,7 @@ layout: default
 title: "dementia (Alzheimer disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about dementia (Alzheimer disease). 17 articles, 2 related drugs."
+description: "Health news about dementia (Alzheimer disease). 19 articles, 2 related drugs."
 permalink: /news/alzheimer-disease/
 last_modified_at: 2026-12-13
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about dementia (Alzheimer disease)?">
-<strong>dementia (Alzheimer disease)</strong> currently has <strong>17 news articles</strong> and 2 related drugs.
+<strong>dementia (Alzheimer disease)</strong> currently has <strong>19 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ This page brings together the latest health news about “dementia” and lists 
 </ul>
 </div>
 
-## Related News (17)
+## Related News (19)
 
 ### [Ondansetron Trial Recruits Volunteers for Parkinson's and Lewy Body Dementia Hallucinations](https://news.google.com/rss/articles/CBMimwFBVV95cUxNeUZhejdSUU1NenRQQmN0TlV5eFpia0ZDTjJOQU9PRmdEVzh3eWlnekpLcVNpbmY0RXptM29jWUtSZmZMS3VKbTk3NmVWSjF1WjZYNFozenNlTnpMSkZfR013OWxEUjBkZ19tWU1NMDRHQzhFUkU1azdBUlZtQjZqR1lleTVod2R1c0g4ancwSFJnbmhTcnBBeFdoNA?oc=5)
 
@@ -65,6 +65,14 @@ Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTFBfNmp
 
 ---
 
+### [Poststroke Dementia Declines, Excess Risk Persists](https://news.google.com/rss/articles/CBMioAFBVV95cUxPZmk0SllIdVNwekxMLTFGR2ZnZHVsdmhhRGhuQ0ttNDN4blN5dGdZRGdlaHJvVXRybG9zaVI0d2NKaDBQbmo2T2dIS3N1LW81UDh1c2JsQ0IzU2Z3bGpNRHdDd21uelVOVDVzdXptVThxR0szam5pTklBUHdiaVBYeUhjb3NVZGQtbXA4ZDVWZGhXZEJrZE5tbHRvd2Y0RURP?oc=5)
+
+2026-12-10
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMioAFBVV95cUxPZmk0SllIdVNwekxMLTFGR2ZnZHVsdmhhRGhuQ0ttNDN4blN5dGdZRGdlaHJvVXRybG9zaVI0d2NKaDBQbmo2T2dIS3N1LW81UDh1c2JsQ0IzU2Z3bGpNRHdDd21uelVOVDVzdXptVThxR0szam5pTklBUHdiaVBYeUhjb3NVZGQtbXA4ZDVWZGhXZEJrZE5tbHRvd2Y0RURP?oc=5)
+
+---
+
 ### ['Star Trek,' 'X-Men' star Patrick Stewart dies at 86 after 'brief' battle with Alzheimer's, Lewy body dementia - ABC News - Breaking News, Latest News and Videos](https://news.google.com/rss/articles/CBMikwFBVV95cUxQRzJLNHp6alVSZlVLOFkwSnJ2RHlzckk2cVkwTXF6S1ZVVF92WFdmSlFYUTY0eE82VTZjUDVNakRDT3BzX1BhaEI1QnZxNjI2MGFzODk5OTNXWlpMVDZDa3RHZmRnQVZSNEU0Z2pBRnFTRjVadWlScTd2WTdDdmRKRlNha21wN0tZbmV6YnhrMUpwUzDSAZgBQVVfeXFMT0xOem51Znpvd3JDUHhWQ1JrNlhsVFdRdlFlbUw5QTZwdG1PTEFRakpNdjJhYlZFN01aV2lpVDdOZ2JhYk5pWWFzeEtGaHRud3Q4OTBKUDhWUVdWa190d0NuNVlQUXFqSnhwNkVoZGptZlVSY29Wd2U4SlhYcmVyY002elA1bkFOcThQZVlhWElKRGJ3V3dhWU4?oc=5)
 
 2026-12-10
@@ -78,6 +86,14 @@ Source: [ABC News - Breaking News, Latest News and Videos](https://news.google.c
 2026-12-10
 
 Source: [Being Patient](https://news.google.com/rss/articles/CBMihgFBVV95cUxQTHJGOU43NWNURUNOVTJMN2w1WnVndlNNQTlENnhteThRMkZtZk9mcHd0NmVlSkR4MzVjSVdkVHFoYjg2V3R3SUJqcVA4MzlpejNyLTdqczFHRlRaakNTSkFLRExVME9Ca1pFZk1QVFZQeXhEcTdXWDBWaTFQMDBybXRKVG1ZZw?oc=5)
+
+---
+
+### [Dementia Risk Elevated After Stroke, With Time-Varying Hazard Ratios - Neurology Advisor](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZUczVWg0Rjc3am5DdnhDdFJ0U3VHMU5veXdDUnJZZXBPeDdhUHRKNmFUbkZzaHY3XzVCZDNkNVRZMC1Tc3FNRTdVZWZ3aVV0Z0FsbnJNUGl0REdXQnlGOWpHdTdncVNtZ280Tkw0aWxoSF8xVi1oU2c4a1lsWkxtM0pVb2dQM29YSVRUekFYSDNxdTlONHZ2c2FqM3BheXEwMzQ0Q2ktSEV3Zw?oc=5)
+
+2026-12-09
+
+Source: [Neurology Advisor](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZUczVWg0Rjc3am5DdnhDdFJ0U3VHMU5veXdDUnJZZXBPeDdhUHRKNmFUbkZzaHY3XzVCZDNkNVRZMC1Tc3FNRTdVZWZ3aVV0Z0FsbnJNUGl0REdXQnlGOWpHdTdncVNtZ280Tkw0aWxoSF8xVi1oU2c4a1lsWkxtM0pVb2dQM29YSVRUekFYSDNxdTlONHZ2c2FqM3BheXEwMzQ0Q2ktSEV3Zw?oc=5)
 
 ---
 

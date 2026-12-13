@@ -3,9 +3,9 @@ layout: default
 title: "heart failure News"
 parent: Health News
 nav_exclude: true
-description: "Health news about heart failure. 7 articles, 1 related drugs."
+description: "Health news about heart failure. 9 articles, 1 related drugs."
 permalink: /news/heart-failure/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-13
 ---
 
 # heart failure News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about heart failure?">
-<strong>heart failure</strong> currently has <strong>7 news articles</strong> and 1 related drugs.
+<strong>heart failure</strong> currently has <strong>9 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ This page brings together the latest health news about “heart failure” and l
 </ul>
 </div>
 
-## Related News (7)
+## Related News (9)
+
+### [Sleep medication may nearly double risk of heart failure - OnlineKhabar English News](https://news.google.com/rss/articles/CBMimgFBVV95cUxPTloxSF9tUFhFSGNBLURNTW9CWjVpR2JEbVRwaXVVcEtHSnd0Z29QVXpIbUs3QUVKaDU0Zl9DV1F2b21HMjE5YWpBVk1NVGlSSFh4SDdIVmpLZHVUNVV0LTNRd2w4aC1xZnIxZDlvb2dzSGFLSmp2dm1FSnBBNUZKU3pnMDFoRUNodUJyNmpueWNaVXdDakNYMEF3?oc=5)
+
+2026-12-13
+
+Source: [OnlineKhabar English News](https://news.google.com/rss/articles/CBMimgFBVV95cUxPTloxSF9tUFhFSGNBLURNTW9CWjVpR2JEbVRwaXVVcEtHSnd0Z29QVXpIbUs3QUVKaDU0Zl9DV1F2b21HMjE5YWpBVk1NVGlSSFh4SDdIVmpLZHVUNVV0LTNRd2w4aC1xZnIxZDlvb2dzSGFLSmp2dm1FSnBBNUZKU3pnMDFoRUNodUJyNmpueWNaVXdDakNYMEF3?oc=5)
+
+---
+
+### [Midlife sleep drug could almost double risk of heart failure - The Telegraph](https://news.google.com/rss/articles/CBMinAFBVV95cUxPYmxBWnNpYzNMeTE2ODVaMTBTV3hLV0pGazBzWXlNcWVOeVE3enBLWDJfNl9qYjF4VzloNUFrLTMzV0w1ZDZLakpMb0NQbGkyLTZZemR2TzdSMU42YmNLZ213eW9hZUlXSDhUOE1jWlc4RWQ1R2pWcmwzQTFMN0NoR2I0QnV0cUpqeXhSY0N2VWVlalRubW55b0lScG0?oc=5)
+
+2026-12-12
+
+Source: [The Telegraph](https://news.google.com/rss/articles/CBMinAFBVV95cUxPYmxBWnNpYzNMeTE2ODVaMTBTV3hLV0pGazBzWXlNcWVOeVE3enBLWDJfNl9qYjF4VzloNUFrLTMzV0w1ZDZLakpMb0NQbGkyLTZZemR2TzdSMU42YmNLZ213eW9hZUlXSDhUOE1jWlc4RWQ1R2pWcmwzQTFMN0NoR2I0QnV0cUpqeXhSY0N2VWVlalRubW55b0lScG0?oc=5)
+
+---
 
 ### [Unmasking Suspected Cardiac Sarcoidosis: A Complex Journey From Myocardial Infarction to Heart Failure and Takotsubo Cardiomyopathy](https://news.google.com/rss/articles/CBMi_gFBVV95cUxQVndCRlR4UU9nMGxjSWRUMWRpdjFiNG1uTS1hYTFLMEVRek1TOWZvTGFVWS1sQ0t6Q1F2WHd3a1c5QXRWOEZZRzJRQ2ZxcnVyNm1DUnFsNkxtYmh0RXRaVFBYd0pvNUhCMFI5XzFjZEwzYThwbzlobTJfWkxfcDcxbGtGNFExaGVwUHdVajJTU3hKZ2JWUXVFUGIxNEJzcjBoQWdJYTRGaXlCLWs5N3E2QTJQSjZrWUJzamVIMzU5RU8wQnhBcjFGd3lLZTNHWlZZS3A0WUdnVFd2R0RsZFdZZEpFcVVlbjg1bEZoRDdVOF9GQTRJeDZDT2IydXhfdw?oc=5)
 

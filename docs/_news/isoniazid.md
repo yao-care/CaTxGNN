@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Isoniazid. 1 predicted indications."
 permalink: /news/isoniazid/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-13
 ---
 
 # Isoniazid News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Isoniazid?">
-<strong>Isoniazid</strong> currently has <strong>3 news articles</strong>, with 1 predicted indications.
+<strong>Isoniazid</strong> currently has <strong>4 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ This page combines the AI-predicted indications for Isoniazid with the latest he
 <p><a href="{{ '/drugs/isoniazid/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Recurrent bowel perforations after HIV therapy raise tuberculosis IRIS diagnostic puzzle](https://news.google.com/rss/articles/CBMiswFBVV95cUxPN3c3MmVfR0xjbHpGb0xNS3F5U0xMdDVqSzRXRS1ENVhDNFJYUU1wVHNWZXNpVmRvTmdKaU11bVRWeE9LZWk4NXJwM3praVZQYlFpQXd4VUxpTUJHTDFET2JDdW54bjJVaDZJdVBSUUNfY3puWE50RDFjemlEV3RHUk9ab25UR2lWNGNvMTJ3UlhqeGVpYlJFSkJHVnlWS2RkMXNJOUJDdmtOQzVONHdNV1Y4VQ?oc=5)
+
+2026-12-09 <span class="news-indication-tag">tuberculosis</span>
+
+<span class="news-basis">Link: “tuberculosis” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiswFBVV95cUxPN3c3MmVfR0xjbHpGb0xNS3F5U0xMdDVqSzRXRS1ENVhDNFJYUU1wVHNWZXNpVmRvTmdKaU11bVRWeE9LZWk4NXJwM3praVZQYlFpQXd4VUxpTUJHTDFET2JDdW54bjJVaDZJdVBSUUNfY3puWE50RDFjemlEV3RHUk9ab25UR2lWNGNvMTJ3UlhqeGVpYlJFSkJHVnlWS2RkMXNJOUJDdmtOQzVONHdNV1Y4VQ?oc=5)
+
+---
 
 ### [Nigeria detected only half of estimated drug-resistant tuberculosis cases – Official - Blueprint Newspapers](https://news.google.com/rss/articles/CBMipwFBVV95cUxQY3RkMi1Fd0NPcDhkalpWY2Z2Q1p2NUVGOTgxcHhXNG91eEpRWHdRZEI1d0Zmc3hsWTdscEV1TFdiSS1EZUZ5VEF6ZGVfeVVoMkgxeF9KZExkbF9uaTN2RnZSaDUwN1lpWUVQOGY0U2RGdWZGNzNqZ0UyRkRwaG9MU296WTRoaUNSMjItbUozX3RnZ3VQalNnb1lyU1FWVkYzd1JpOUVCVQ?oc=5)
 

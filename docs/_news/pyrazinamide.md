@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Pyrazinamide?">
-<strong>Pyrazinamide</strong> currently has <strong>11 news articles</strong>, with 10 predicted indications.
+<strong>Pyrazinamide</strong> currently has <strong>12 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Pyrazinamide with the latest
 <p><a href="{{ '/drugs/pyrazinamide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (11)
+## Related News (12)
 
 ### [Christina Applegate undergoes testing for lupus and Lyme disease after MS misdiagnosis](https://news.google.com/rss/articles/CBMiUEFVX3lxTE8wUnpfcW10Ynhmc1JlaUMzZkhZRVRwMHJKelFpWHRycUg2QUxxbGVLNXFDbUlxOU5EcFZoMEFGT012RnVVczlsRzRRVzBValZC?oc=5)
 
@@ -61,6 +61,16 @@ Source: [Digg](https://news.google.com/rss/articles/CBMiUEFVX3lxTE8wUnpfcW10Ynhm
 <span class="news-basis">Link: “lyme disease” → predicted indication “Lyme disease” (L5)</span>
 
 Source: [Waco Tribune-Herald](https://news.google.com/rss/articles/CBMijgFBVV95cUxPcmQ5OTVqQm44eVRTX0g5SXVEa0RZLWxmcjVHVm9zVGRudVU0OUxlRERnTFVJLVhYZ2tlVHhld3pkMWx4MFpva01nV1I2NERPclFBOU5CV1FnZE5QMGRwVXc3enMwYkI0TUQ2RkJ2UGV2d3RMVGEyakItMEJnMFp0YlhzaE44VGluTHVuMVhn?oc=5)
+
+---
+
+### [Recurrent bowel perforations after HIV therapy raise tuberculosis IRIS diagnostic puzzle](https://news.google.com/rss/articles/CBMiswFBVV95cUxPN3c3MmVfR0xjbHpGb0xNS3F5U0xMdDVqSzRXRS1ENVhDNFJYUU1wVHNWZXNpVmRvTmdKaU11bVRWeE9LZWk4NXJwM3praVZQYlFpQXd4VUxpTUJHTDFET2JDdW54bjJVaDZJdVBSUUNfY3puWE50RDFjemlEV3RHUk9ab25UR2lWNGNvMTJ3UlhqeGVpYlJFSkJHVnlWS2RkMXNJOUJDdmtOQzVONHdNV1Y4VQ?oc=5)
+
+2026-12-09 <span class="news-indication-tag">tuberculosis</span>
+
+<span class="news-basis">Link: “tuberculosis” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiswFBVV95cUxPN3c3MmVfR0xjbHpGb0xNS3F5U0xMdDVqSzRXRS1ENVhDNFJYUU1wVHNWZXNpVmRvTmdKaU11bVRWeE9LZWk4NXJwM3praVZQYlFpQXd4VUxpTUJHTDFET2JDdW54bjJVaDZJdVBSUUNfY3puWE50RDFjemlEV3RHUk9ab25UR2lWNGNvMTJ3UlhqeGVpYlJFSkJHVnlWS2RkMXNJOUJDdmtOQzVONHdNV1Y4VQ?oc=5)
 
 ---
 

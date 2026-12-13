@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Raltitrexed?">
-<strong>Raltitrexed</strong> currently has <strong>8 news articles</strong>, with 10 predicted indications.
+<strong>Raltitrexed</strong> currently has <strong>9 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Raltitrexed with the latest 
 <p><a href="{{ '/drugs/raltitrexed/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (8)
+## Related News (9)
+
+### [Young Patient’s Small-Bowel Cancer Arose Within Unclassified Polyposis](https://news.google.com/rss/articles/CBMimgFBVV95cUxPUU1aZVZMSVFDRnhsOWFrdzlidm04TndkNnNiQXJPVVphUkVBamRXMnkxUDJsQ0o0SFF6d0g1MEt1alNwYUhfMWdob1JrcW9sUkpaZWRzNlg4UHJ0WWUyODROckE1ZzZ5d2tXLTZIY1BhVk43NnAtTTlubGhHVzl3dWpRazlkWXhqckJwQWhFLUV0bHZvaGV2YjRR?oc=5)
+
+2026-12-12 <span class="news-indication-tag">bowel cancer</span>
+
+<span class="news-basis">Link: “bowel cancer” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimgFBVV95cUxPUU1aZVZMSVFDRnhsOWFrdzlidm04TndkNnNiQXJPVVphUkVBamRXMnkxUDJsQ0o0SFF6d0g1MEt1alNwYUhfMWdob1JrcW9sUkpaZWRzNlg4UHJ0WWUyODROckE1ZzZ5d2tXLTZIY1BhVk43NnAtTTlubGhHVzl3dWpRazlkWXhqckJwQWhFLUV0bHZvaGV2YjRR?oc=5)
+
+---
 
 ### [COLON CANCER WAKE-UP CALL!! Treated For Ulcers, Typhoid For Years Before Colon Cancer Bombshell… Rwanyekiro Turns Ordeal Into Awareness Campaign! - Red Pepper](https://news.google.com/rss/articles/CBMiggJBVV95cUxORm5ENGk1djItZVJPMHVISjRmSnctaUpqTFdFMUpaUEZadTZUU0xvNHJEWXd4WXhqeDljOXd4c3lzTmNxM1FwWG15eFNiSVIxYnJsb2dtOU1yYkN6dC1ibC1SZzd5R3FJbWZnVEFLQ3l3Z0RzLVh5cTRUNTZRQk5tb1VkQzlwNjNGdTRLMzVLdHJ1Ym9nVVZFa3E5Unp6Ym5DN2pZMnN6QWV3QVNWWEJ4Rk5VOFNhTDlkNzFyc2pKR1R2NU4tYWpzMWVIQkxfZk0temVCZkVTQlZxUmFmMTl0UkJmbVNNR2J1bHUwbDdWajUta0R4UXRMM0R4T1BoVmY3dEE?oc=5)
 

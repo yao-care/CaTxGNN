@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Chlorthalidone?">
-<strong>Chlorthalidone</strong> currently has <strong>30 news articles</strong>, with 9 predicted indications.
+<strong>Chlorthalidone</strong> currently has <strong>32 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ This page combines the AI-predicted indications for Chlorthalidone with the late
 <p><a href="{{ '/drugs/chlorthalidone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (30)
+## Related News (32)
+
+### [Sleep medication may nearly double risk of heart failure - OnlineKhabar English News](https://news.google.com/rss/articles/CBMimgFBVV95cUxPTloxSF9tUFhFSGNBLURNTW9CWjVpR2JEbVRwaXVVcEtHSnd0Z29QVXpIbUs3QUVKaDU0Zl9DV1F2b21HMjE5YWpBVk1NVGlSSFh4SDdIVmpLZHVUNVV0LTNRd2w4aC1xZnIxZDlvb2dzSGFLSmp2dm1FSnBBNUZKU3pnMDFoRUNodUJyNmpueWNaVXdDakNYMEF3?oc=5)
+
+2026-12-13 <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → original (approved) indication</span>
+
+Source: [OnlineKhabar English News](https://news.google.com/rss/articles/CBMimgFBVV95cUxPTloxSF9tUFhFSGNBLURNTW9CWjVpR2JEbVRwaXVVcEtHSnd0Z29QVXpIbUs3QUVKaDU0Zl9DV1F2b21HMjE5YWpBVk1NVGlSSFh4SDdIVmpLZHVUNVV0LTNRd2w4aC1xZnIxZDlvb2dzSGFLSmp2dm1FSnBBNUZKU3pnMDFoRUNodUJyNmpueWNaVXdDakNYMEF3?oc=5)
+
+---
+
+### [Midlife sleep drug could almost double risk of heart failure - The Telegraph](https://news.google.com/rss/articles/CBMinAFBVV95cUxPYmxBWnNpYzNMeTE2ODVaMTBTV3hLV0pGazBzWXlNcWVOeVE3enBLWDJfNl9qYjF4VzloNUFrLTMzV0w1ZDZLakpMb0NQbGkyLTZZemR2TzdSMU42YmNLZ213eW9hZUlXSDhUOE1jWlc4RWQ1R2pWcmwzQTFMN0NoR2I0QnV0cUpqeXhSY0N2VWVlalRubW55b0lScG0?oc=5)
+
+2026-12-12 <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → original (approved) indication</span>
+
+Source: [The Telegraph](https://news.google.com/rss/articles/CBMinAFBVV95cUxPYmxBWnNpYzNMeTE2ODVaMTBTV3hLV0pGazBzWXlNcWVOeVE3enBLWDJfNl9qYjF4VzloNUFrLTMzV0w1ZDZLakpMb0NQbGkyLTZZemR2TzdSMU42YmNLZ213eW9hZUlXSDhUOE1jWlc4RWQ1R2pWcmwzQTFMN0NoR2I0QnV0cUpqeXhSY0N2VWVlalRubW55b0lScG0?oc=5)
+
+---
 
 ### [Wearable Device May Help Detect Hidden, Curable Cause of High Blood Pressure](https://news.google.com/rss/articles/CBMipAFBVV95cUxPcXhfMkRPbTNzNUtwVER0Y1c0OVVtb0tZcERNeW1DRjhqdXE2NXNuZE5YeE9penR2WlBTbllISndxZDlpQXROejZVNVhMNXJoWkY2VFI1MDNXOUN0Uk9WRHhzTmgzNF92NGZuaGhycUU5RnRIdTlycE1RNURaYWdaaWdJbGlBdW5LRHdNclJESDRPOVlFTDRoRGwyei0yQmRRQ3pTZA?oc=5)
 

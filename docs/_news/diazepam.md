@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Diazepam. 10 predicted indications."
 permalink: /news/diazepam/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Diazepam News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about Diazepam?">
-<strong>Diazepam</strong> currently has <strong>26 news articles</strong>, with 10 predicted indications.
+<strong>Diazepam</strong> currently has <strong>28 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ This page combines the AI-predicted indications for Diazepam with the latest hea
 <p><a href="{{ '/drugs/diazepam/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (26)
+## Related News (28)
+
+### [3,000 Years of Strange Insomnia Remedies...](https://news.google.com/rss/articles/CBMikgFBVV95cUxNX1Q4bmc2RURhSVRSRmc1WHJOaHFGYmtJck85OV9xc1A4aS1BR2Z2Tlphb3pZc0xmTHhYSnlQRlFEUlVEWngteFZKb2I2SzhqUUFvbklfT191N3MtcGx2cjNTaGpqTWRsQXpFUzVfMFRkYXJmakVIRnB4TVFUVHFrTjF6YXIzX2ZheVFaNDZfaEU3QQ?oc=5)
+
+2026-12-13 <span class="news-indication-tag">insomnia</span>
+
+<span class="news-basis">Link: “insomnia” → predicted indication “sleep disorder, initiating and maintaining sleep” (L5)</span>
+
+Source: [www.jordannews.jo](https://news.google.com/rss/articles/CBMikgFBVV95cUxNX1Q4bmc2RURhSVRSRmc1WHJOaHFGYmtJck85OV9xc1A4aS1BR2Z2Tlphb3pZc0xmTHhYSnlQRlFEUlVEWngteFZKb2I2SzhqUUFvbklfT191N3MtcGx2cjNTaGpqTWRsQXpFUzVfMFRkYXJmakVIRnB4TVFUVHFrTjF6YXIzX2ZheVFaNDZfaEU3QQ?oc=5)
+
+---
+
+### [Gillian Chung Says She Used To Suffer From Long-Term Insomnia, Now Sniffs Fruits To Help Her Sleep - 8 Days](https://news.google.com/rss/articles/CBMiekFVX3lxTE9HMmwtanJYVWJtYXdWNEN3eFBrUGcybnVCT0tVc3VFMnFRMkJuNDE4MTZSV0ZBTE9XdnU0SGd4UVBGZGx2T2xmZjBPQVVXWDdYM3dFSHdJaG9rU2toTUhXbTF3S1dyaEdlQTlLRVRUMklkUm55bGhiNlN3?oc=5)
+
+2026-12-12 <span class="news-indication-tag">insomnia</span>
+
+<span class="news-basis">Link: “insomnia” → predicted indication “sleep disorder, initiating and maintaining sleep” (L5)</span>
+
+Source: [8 Days](https://news.google.com/rss/articles/CBMiekFVX3lxTE9HMmwtanJYVWJtYXdWNEN3eFBrUGcybnVCT0tVc3VFMnFRMkJuNDE4MTZSV0ZBTE9XdnU0SGd4UVBGZGx2T2xmZjBPQVVXWDdYM3dFSHdJaG9rU2toTUhXbTF3S1dyaEdlQTlLRVRUMklkUm55bGhiNlN3?oc=5)
+
+---
 
 ### [HKUMed-Led Study Finds Little Added ADHD or Autism Risk From Antidepressants in Pregnancy - The University of Hong Kong (HKU)](https://news.google.com/rss/articles/CBMipgFBVV95cUxPQlFJUmVpMDR4bEhtc2hQSi16OThBTWEweVV3VVhuMzhkVVFqaGwwbmhtMllUcG9GZmU0VW9ZeHBQeFgwVVhxZlMxaEtEOEFUWHN6TE5RblBIeU56SnBLMlVGaGtvN3IxWU03UHQyRUh1eHc0Vzk5N0lwVy1lSUF2QjBmcjJEYk1OeVB4eHpxUzBIQ0hTODYyM2NKd2txWXptUkFVSzVR?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Chlordiazepoxide. 10 predicted indications."
 permalink: /news/chlordiazepoxide/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Chlordiazepoxide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about Chlordiazepoxide?">
-<strong>Chlordiazepoxide</strong> currently has <strong>7 news articles</strong>, with 10 predicted indications.
+<strong>Chlordiazepoxide</strong> currently has <strong>9 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ This page combines the AI-predicted indications for Chlordiazepoxide with the la
 <p><a href="{{ '/drugs/chlordiazepoxide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (7)
+## Related News (9)
+
+### [3,000 Years of Strange Insomnia Remedies...](https://news.google.com/rss/articles/CBMikgFBVV95cUxNX1Q4bmc2RURhSVRSRmc1WHJOaHFGYmtJck85OV9xc1A4aS1BR2Z2Tlphb3pZc0xmTHhYSnlQRlFEUlVEWngteFZKb2I2SzhqUUFvbklfT191N3MtcGx2cjNTaGpqTWRsQXpFUzVfMFRkYXJmakVIRnB4TVFUVHFrTjF6YXIzX2ZheVFaNDZfaEU3QQ?oc=5)
+
+2026-12-13 <span class="news-indication-tag">insomnia</span>
+
+<span class="news-basis">Link: “insomnia” → predicted indication “sleep disorder, initiating and maintaining sleep” (L5)</span>
+
+Source: [www.jordannews.jo](https://news.google.com/rss/articles/CBMikgFBVV95cUxNX1Q4bmc2RURhSVRSRmc1WHJOaHFGYmtJck85OV9xc1A4aS1BR2Z2Tlphb3pZc0xmTHhYSnlQRlFEUlVEWngteFZKb2I2SzhqUUFvbklfT191N3MtcGx2cjNTaGpqTWRsQXpFUzVfMFRkYXJmakVIRnB4TVFUVHFrTjF6YXIzX2ZheVFaNDZfaEU3QQ?oc=5)
+
+---
+
+### [Gillian Chung Says She Used To Suffer From Long-Term Insomnia, Now Sniffs Fruits To Help Her Sleep - 8 Days](https://news.google.com/rss/articles/CBMiekFVX3lxTE9HMmwtanJYVWJtYXdWNEN3eFBrUGcybnVCT0tVc3VFMnFRMkJuNDE4MTZSV0ZBTE9XdnU0SGd4UVBGZGx2T2xmZjBPQVVXWDdYM3dFSHdJaG9rU2toTUhXbTF3S1dyaEdlQTlLRVRUMklkUm55bGhiNlN3?oc=5)
+
+2026-12-12 <span class="news-indication-tag">insomnia</span>
+
+<span class="news-basis">Link: “insomnia” → predicted indication “sleep disorder, initiating and maintaining sleep” (L5)</span>
+
+Source: [8 Days](https://news.google.com/rss/articles/CBMiekFVX3lxTE9HMmwtanJYVWJtYXdWNEN3eFBrUGcybnVCT0tVc3VFMnFRMkJuNDE4MTZSV0ZBTE9XdnU0SGd4UVBGZGx2T2xmZjBPQVVXWDdYM3dFSHdJaG9rU2toTUhXbTF3S1dyaEdlQTlLRVRUMklkUm55bGhiNlN3?oc=5)
+
+---
 
 ### [Insomnia Cookies Dropped The Dessert Version Of Spotify Wrapped](https://news.google.com/rss/articles/CBMilwFBVV95cUxOR1lyNU9nOFFSZmU3WmZtQWRKVmZkMXF6Zm5yRllCdVpmdDFTV3BZd1Jwc18zQmkxZ3ZNS2JSZUlfNHYyNkVCRzJabm9UWnp1RzBlaWRMcmFwLUhlY0lqeWFnVHk2aHFPS3NLb2RFcU1DdUc4TkZUR0ZUQnNzd3RJQ21zc1NCbjI1Mzd0NkxIZkR6Q2VzLUFr?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "insomnia (sleep disorder, initiating and maintaining sleep) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about insomnia (sleep disorder, initiating and maintaining sleep). 7 articles, 3 related drugs."
+description: "Health news about insomnia (sleep disorder, initiating and maintaining sleep). 9 articles, 3 related drugs."
 permalink: /news/sleep-disorder-initiating-and-maintaining-sleep/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # insomnia (sleep disorder, initiating and maintaining sleep) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about insomnia (sleep disorder, initiating and maintaining sleep)?">
-<strong>insomnia (sleep disorder, initiating and maintaining sleep)</strong> currently has <strong>7 news articles</strong> and 3 related drugs.
+<strong>insomnia (sleep disorder, initiating and maintaining sleep)</strong> currently has <strong>9 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,23 @@ This page brings together the latest health news about “insomnia” and lists 
 </ul>
 </div>
 
-## Related News (7)
+## Related News (9)
+
+### [3,000 Years of Strange Insomnia Remedies...](https://news.google.com/rss/articles/CBMikgFBVV95cUxNX1Q4bmc2RURhSVRSRmc1WHJOaHFGYmtJck85OV9xc1A4aS1BR2Z2Tlphb3pZc0xmTHhYSnlQRlFEUlVEWngteFZKb2I2SzhqUUFvbklfT191N3MtcGx2cjNTaGpqTWRsQXpFUzVfMFRkYXJmakVIRnB4TVFUVHFrTjF6YXIzX2ZheVFaNDZfaEU3QQ?oc=5)
+
+2026-12-13
+
+Source: [www.jordannews.jo](https://news.google.com/rss/articles/CBMikgFBVV95cUxNX1Q4bmc2RURhSVRSRmc1WHJOaHFGYmtJck85OV9xc1A4aS1BR2Z2Tlphb3pZc0xmTHhYSnlQRlFEUlVEWngteFZKb2I2SzhqUUFvbklfT191N3MtcGx2cjNTaGpqTWRsQXpFUzVfMFRkYXJmakVIRnB4TVFUVHFrTjF6YXIzX2ZheVFaNDZfaEU3QQ?oc=5)
+
+---
+
+### [Gillian Chung Says She Used To Suffer From Long-Term Insomnia, Now Sniffs Fruits To Help Her Sleep - 8 Days](https://news.google.com/rss/articles/CBMiekFVX3lxTE9HMmwtanJYVWJtYXdWNEN3eFBrUGcybnVCT0tVc3VFMnFRMkJuNDE4MTZSV0ZBTE9XdnU0SGd4UVBGZGx2T2xmZjBPQVVXWDdYM3dFSHdJaG9rU2toTUhXbTF3S1dyaEdlQTlLRVRUMklkUm55bGhiNlN3?oc=5)
+
+2026-12-12
+
+Source: [8 Days](https://news.google.com/rss/articles/CBMiekFVX3lxTE9HMmwtanJYVWJtYXdWNEN3eFBrUGcybnVCT0tVc3VFMnFRMkJuNDE4MTZSV0ZBTE9XdnU0SGd4UVBGZGx2T2xmZjBPQVVXWDdYM3dFSHdJaG9rU2toTUhXbTF3S1dyaEdlQTlLRVRUMklkUm55bGhiNlN3?oc=5)
+
+---
 
 ### [Insomnia Cookies Dropped The Dessert Version Of Spotify Wrapped](https://news.google.com/rss/articles/CBMilwFBVV95cUxOR1lyNU9nOFFSZmU3WmZtQWRKVmZkMXF6Zm5yRllCdVpmdDFTV3BZd1Jwc18zQmkxZ3ZNS2JSZUlfNHYyNkVCRzJabm9UWnp1RzBlaWRMcmFwLUhlY0lqeWFnVHk2aHFPS3NLb2RFcU1DdUc4TkZUR0ZUQnNzd3RJQ21zc1NCbjI1Mzd0NkxIZkR6Q2VzLUFr?oc=5)
 

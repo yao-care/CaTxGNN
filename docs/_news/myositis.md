@@ -3,9 +3,9 @@ layout: default
 title: "myositis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about myositis. 7 articles, 1 related drugs."
+description: "Health news about myositis. 9 articles, 1 related drugs."
 permalink: /news/myositis/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-13
 ---
 
 # myositis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="What news is there about myositis?">
-<strong>myositis</strong> currently has <strong>7 news articles</strong> and 1 related drugs.
+<strong>myositis</strong> currently has <strong>9 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ This page brings together the latest health news about “myositis” and lists 
 </ul>
 </div>
 
-## Related News (7)
+## Related News (9)
+
+### [Eventide and Peter Frampton Auction Signed Rose Pedal to Fund Myositis Research](https://news.google.com/rss/articles/CBMijAFBVV95cUxQWFJWTWJ3am9UT0RQdWN3WlRta1RYUTRrTmNmdjlYU3FIVktlVS1TblhyYlpCYzZhUG9PMGZFbFlvMzJ0LTdfeVJBV0otOU5ieUpKU3piby1hbzNjNDdUVEZmNXg3eDRkbXdWYnRINnlFMlFFTjg4ZlliUXRfclEzMTF1b21vaGREQlE3cQ?oc=5)
+
+2026-12-11
+
+Source: [Wisevoter](https://news.google.com/rss/articles/CBMijAFBVV95cUxQWFJWTWJ3am9UT0RQdWN3WlRta1RYUTRrTmNmdjlYU3FIVktlVS1TblhyYlpCYzZhUG9PMGZFbFlvMzJ0LTdfeVJBV0otOU5ieUpKU3piby1hbzNjNDdUVEZmNXg3eDRkbXdWYnRINnlFMlFFTjg4ZlliUXRfclEzMTF1b21vaGREQlE3cQ?oc=5)
+
+---
+
+### [Peter Frampton Charity Auction Offers Signed Eventide Rose Pedal to Support Myositis Research](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMmhObi04MkxQaVRwaGwzTm9HRW5sS050VG5VVUdyZ0pvRkFYLXFkR3Z1QTAwQXpqUlE0RURsZVk2LVRkTDlRZ1FFT3d5NFpjZXNWZ1J6dkxZenpYMHZFN0Q4SmxhQnM4Q0pQaTI1U0dURUN4b1RROXAxY0pTN1ZmOEZDUkVSd25jaFF1OUlBM2FHN0I2cGF2WG5vSFNnVGN3Z0c0SEVkNWhCeC1xcmhVV0tEeVlCYTBhdWdvWDJrTC0?oc=5)
+
+2026-12-11
+
+Source: [K104.7](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMmhObi04MkxQaVRwaGwzTm9HRW5sS050VG5VVUdyZ0pvRkFYLXFkR3Z1QTAwQXpqUlE0RURsZVk2LVRkTDlRZ1FFT3d5NFpjZXNWZ1J6dkxZenpYMHZFN0Q4SmxhQnM4Q0pQaTI1U0dURUN4b1RROXAxY0pTN1ZmOEZDUkVSd25jaFF1OUlBM2FHN0I2cGF2WG5vSFNnVGN3Z0c0SEVkNWhCeC1xcmhVV0tEeVlCYTBhdWdvWDJrTC0?oc=5)
+
+---
 
 ### [The Myositis Association awards $575,000 to fuel new discoveries - The Des Moines Register](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVHlLQmVmZXRoMHZLNWd3Mm9ZaXlQdm9TY2JjcnJRNk0yY3Y0Z1NKVm5YWkp0TXFZT0xXMlowMU9Jc2FUN0ktMFhfampBWm54MkRGeTdOMVJweEtPeVRaamxnTll5d3ptTmM5Nkxlakw2WjUtVENxQ2RyTW5aREdMTWRiTzBUOXVFMHF0TDFxTW5SaWlFdmtSTDlXc2E0dmRwd3BJaC1jVWdFQ2pLemxCTnBjMlpQS01GT0EwNmJWclNZQQ?oc=5)
 
