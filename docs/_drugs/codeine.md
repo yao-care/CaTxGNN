@@ -5,7 +5,7 @@ parent: Model Prediction Only (L5)
 nav_order: 221
 evidence_level: L5
 indication_count: 3
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-15
 description: "Codeine: predicted new indication Nasal cavity disease (evidence level L5). Approved use: Allergic rhinitis, vasomotor rhinitis, pharyngitis, common cold…"
 monitor_inn: "CODEINE"
 predicted_indications: ["nasal cavity disease", "trigeminal autonomic cephalalgia", "allergic urticaria"]
@@ -51,7 +51,7 @@ The TxGNN model predicts it may be useful for **nasal cavity disease**, but ther
 | Predicted New Indication | Nasal cavity disease |
 | TxGNN Prediction Score | 0.9993 |
 | Evidence Level | L5 |
-| Canada Market Status | Marketed (marketed DINs on record: at least 19; cancelled: 1) |
+| Canada Market Status | Marketed (marketed DINs on record: at least 18; cancelled: 2) |
 | Number of DINs | at least 20 |
 | Recommended Decision | Hold |
 
@@ -109,7 +109,6 @@ The records do not include dosage form or approved indication text.
 | 00789828 | TRIATEC-30 | ACETAMINOPHEN; CODEINE PHOSPHATE | Marketed |
 | 00816027 | PMS-ACETAMINOPHEN WITH CODEINE ELIXIR | ACETAMINOPHEN; CODEINE PHOSPHATE | Marketed |
 | 02009757 | CODEINE 30 | CODEINE PHOSPHATE | Marketed |
-| 02047667 | MERSYNDOL WITH CODEINE | ACETAMINOPHEN; CODEINE PHOSPHATE; DOXYLAMINE SUCCINATE | Marketed |
 | 02154234 | ACETAMINOPHEN, CAFFEINE AND CODEINE PHOSPHATE TABLETS | ACETAMINOPHEN; CAFFEINE; CODEINE PHOSPHATE | Marketed |
 | 02163748 | CODEINE CONTIN 100MG CONTROLLED RELEASE TAB | CODEINE (CODEINE MONOHYDRATE, CODEINE SULFATE TRIHYDRATE) | Marketed |
 | 02163780 | CODEINE CONTIN 150MG CONTROLLED RELEASE TAB | CODEINE (CODEINE MONOHYDRATE, CODEINE SULFATE TRIHYDRATE) | Marketed |
@@ -117,6 +116,7 @@ The records do not include dosage form or approved indication text.
 | 02169126 | TEVA-COTRIDIN | CODEINE PHOSPHATE; PSEUDOEPHEDRINE HYDROCHLORIDE; TRIPROLIDINE HYDROCHLORIDE | Marketed |
 | 02198630 | CALMYLIN ACE | CODEINE PHOSPHATE; GUAIFENESIN; PHENIRAMINE MALEATE | Marketed |
 | 02230302 | CODEINE CONTIN 50MG CONTROLLED RELEASE TAB | CODEINE (CODEINE MONOHYDRATE, CODEINE SULFATE TRIHYDRATE) | Marketed |
+| 02047667 | MERSYNDOL WITH CODEINE | ACETAMINOPHEN; CODEINE PHOSPHATE; DOXYLAMINE SUCCINATE | Cancelled post market |
 | 02099748 | COUGH SYRUP WITH CODEINE | CODEINE PHOSPHATE; GUAIFENESIN; PSEUDOEPHEDRINE HYDROCHLORIDE | Cancelled post market |
 
 Source: Health Canada Drug Product Database (DPD); product names, active ingredients and status as recorded in the DPD, sorted by status and then by DIN.

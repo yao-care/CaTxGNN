@@ -5,7 +5,7 @@ parent: Model Prediction Only (L5)
 nav_order: 651
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-15
 description: "Nilotinib: predicted new indication Dermatofibrosarcoma protuberans (evidence level L5). Approved use: Chronic myelogenous leukemia, BCR-ABL1 positive"
 monitor_inn: "NILOTINIB"
 predicted_indications: ["dermatofibrosarcoma protuberans"]
@@ -50,8 +50,8 @@ but currently there are **0 registered clinical trials** and **1 publication** (
 | Predicted New Indication | Dermatofibrosarcoma protuberans |
 | TxGNN Prediction Score | 0.9931 |
 | Evidence Level | L5 |
-| Canada Market Status | Marketed (marketed DINs: 6 of 6) |
-| Number of DINs | 6 (marketed: 6) |
+| Canada Market Status | Marketed (marketed DINs: 8 of 8) |
+| Number of DINs | 8 (marketed: 8) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?
@@ -82,6 +82,8 @@ Currently no related clinical trials registered.
 | 02550903 | APO-NILOTINIB | NILOTINIB (NILOTINIB HYDROCHLORIDE MONOHYDRATE) | Marketed |
 | 02556634 | REDDY-NILOTINIB | NILOTINIB (NILOTINIB HYDROCHLORIDE MONOHYDRATE) | Marketed |
 | 02556642 | REDDY-NILOTINIB | NILOTINIB (NILOTINIB HYDROCHLORIDE MONOHYDRATE) | Marketed |
+| 02564947 | PMS-NILOTINIB | NILOTINIB (NILOTINIB HYDROCHLORIDE DIHYDRATE) | Marketed |
+| 02565005 | PMS-NILOTINIB | NILOTINIB (NILOTINIB HYDROCHLORIDE DIHYDRATE) | Marketed |
 
 Source: Health Canada Drug Product Database (DPD); product names, active ingredients and status as recorded in the DPD, sorted by status and then by DIN.
 

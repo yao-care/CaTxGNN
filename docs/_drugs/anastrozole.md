@@ -7,8 +7,8 @@ evidence_level: L5
 indication_count: 5
 monitor_inn: "Anastrozole"
 predicted_indications: ["neuroblastoma", "vertebral anomalies and variable endocrine and T-cell dysfunction", "ganglioneuroblastoma (disease)", "retroperitoneal neoplasm", "monocytic leukemia"]
-last_modified_at: 2026-11-24
-description: "Anastrozole: predicted new indication Neuroblastoma (evidence level L5). In Canada: 19 DINs (18 marketed, 1 dormant)"
+last_modified_at: 2026-12-15
+description: "Anastrozole: predicted new indication Neuroblastoma (evidence level L5). In Canada: 20 DINs (19 marketed, 1 dormant)"
 ---
 
 # Anastrozole
@@ -50,8 +50,8 @@ There are currently **0 clinical trials** and **0 publications** supporting this
 | Predicted New Indication | Neuroblastoma |
 | TxGNN Prediction Score | 0.9953 |
 | Evidence Level | L5 |
-| Canada Market Status | Marketed (marketed DINs: 18 of 19; dormant: 1) |
-| Number of DINs | 19 (marketed: 18) |
+| Canada Market Status | Marketed (marketed DINs: 19 of 20; dormant: 1) |
+| Number of DINs | 20 (marketed: 19) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?
@@ -92,6 +92,7 @@ Currently no related literature available.
 | 02529904 | ANASTROZOLE | ANASTROZOLE | Marketed |
 | 02540584 | JAMP ANASTROZOLE TABLETS | ANASTROZOLE | Marketed |
 | 02553686 | AG-ANASTROZOLE TABLETS | ANASTROZOLE | Marketed |
+| 02565358 | NRA-ANASTROZOLE | ANASTROZOLE | Marketed |
 | 02534118 | AG-ANASTROZOLE | ANASTROZOLE | Dormant |
 
 Source: Health Canada Drug Product Database (DPD); product names, active ingredients and status as recorded in the DPD, sorted by status and then by DIN.

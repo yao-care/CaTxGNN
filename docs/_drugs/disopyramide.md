@@ -5,7 +5,7 @@ parent: Model Prediction Only (L5)
 nav_order: 292
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-15
 description: "Disopyramide: predicted new indication Tourette syndrome (evidence level L5). Approved use: Not stated in the data compiled for this report (disopyramide is gene…"
 monitor_inn: "DISOPYRAMIDE"
 predicted_indications: ["Tourette syndrome", "attention deficit-hyperactivity disorder", "trichotillomania", "attention deficit hyperactivity disorder, inattentive type", "faciodigitogenital syndrome", "specific developmental disorder", "idiopathic neonatal atrial flutter", "chondromyxoid fibroma", "multifocal atrial tachycardia (disease)", "trigeminal nerve neoplasm"]
@@ -56,7 +56,7 @@ Disopyramide is a class Ia antiarrhythmic drug. The TxGNN model predicts it may 
 | Predicted New Indication | Tourette syndrome |
 | TxGNN Prediction Score | 0.9986 |
 | Evidence Level | L5 |
-| Canada Market Status | Approved but not marketed (approvals on record: 1) |
+| Canada Market Status | Not marketed (licenses canceled: 1 of 1) |
 | Number of DINs | 1 (marketed: 0) |
 | Recommended Decision | Hold |
 
@@ -92,7 +92,7 @@ Currently no related literature available for Tourette syndrome.
 
 | DIN | Product Name | Active Ingredients (DPD) | Status |
 |------|------|------|------|
-| 02224801 | RYTHMODAN | DISOPYRAMIDE | Dormant |
+| 02224801 | RYTHMODAN | DISOPYRAMIDE | Cancelled post market |
 
 Source: Health Canada Drug Product Database (DPD); product names, active ingredients and status as recorded in the DPD, sorted by status and then by DIN.
 

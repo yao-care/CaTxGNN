@@ -5,10 +5,10 @@ parent: Model Prediction Only (L5)
 nav_order: 611
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-15
 monitor_inn: "Metronidazole"
 predicted_indications: ["pneumocystosis", "punctate epithelial keratoconjunctivitis", "ulcerative proctosigmoiditis", "nocardiosis", "postmenopausal atrophic vaginitis", "Cryptococcal meningitis", "papillary conjunctivitis", "myiasis", "cap polyposis", "ulceration of vulva"]
-description: "Metronidazole: predicted new indication Pneumocystosis (evidence level L5). In Canada: 15 DINs (15 marketed)"
+description: "Metronidazole: predicted new indication Pneumocystosis (evidence level L5). In Canada: 18 DINs (18 marketed)"
 ---
 
 # Metronidazole
@@ -52,8 +52,8 @@ The prediction is therefore best treated as a computational signal rather than a
 | Predicted New Indication | Pneumocystosis |
 | TxGNN Prediction Score | 0.9999 |
 | Evidence Level | L5 |
-| Canada Market Status | Marketed (marketed DINs: 15 of 15) |
-| Number of DINs | 15 (marketed: 15) |
+| Canada Market Status | Marketed (marketed DINs: 18 of 18) |
+| Number of DINs | 18 (marketed: 18) |
 | Recommended Decision | Hold |
 
 ---
@@ -111,6 +111,9 @@ Clinical trials: currently no related clinical trials registered.
 | 02519755 | M-METRONIDAZOLE | METRONIDAZOLE | Marketed |
 | 02534592 | METRONIDAZOLE | METRONIDAZOLE | Marketed |
 | 02535807 | MINT-METRONIDAZOLE | METRONIDAZOLE | Marketed |
+| 02564343 | PMS-METRONIDAZOLE GEL | METRONIDAZOLE | Marketed |
+| 02567342 | TARO-METRONIDAZOLE GEL | METRONIDAZOLE | Marketed |
+| 02567350 | TARO-METRONIDAZOLE GEL | METRONIDAZOLE | Marketed |
 
 Source: Health Canada Drug Product Database (DPD); product names, active ingredients and status as recorded in the DPD, sorted by status and then by DIN.
 

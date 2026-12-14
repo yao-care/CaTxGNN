@@ -5,7 +5,7 @@ parent: Model Prediction Only (L5)
 nav_order: 11
 evidence_level: L5
 indication_count: 3
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-15
 description: "Abacavir: predicted new indication Feline acquired immunodeficiency syndrome (evidence level L5). Approved use: HIV infectious disease"
 monitor_inn: "ABACAVIR"
 predicted_indications: ["feline acquired immunodeficiency syndrome", "simian immunodeficiency virus infection", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter"]
@@ -50,8 +50,8 @@ but there are currently **no clinical trials** and only **1 publication** (a pre
 | Predicted New Indication | Feline acquired immunodeficiency syndrome |
 | TxGNN Prediction Score | 0.9979 |
 | Evidence Level | L5 |
-| Canada Market Status | Marketed (marketed DINs: 8 of 9; dormant: 1) |
-| Number of DINs | 9 (marketed: 8) |
+| Canada Market Status | Marketed (marketed DINs: 7 of 9; dormant: 1; cancelled: 1) |
+| Number of DINs | 9 (marketed: 7) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?
@@ -88,9 +88,9 @@ Currently no related clinical trials registered.
 | 02430932 | TRIUMEQ | ABACAVIR (ABACAVIR SULFATE); DOLUTEGRAVIR (DOLUTEGRAVIR SODIUM); LAMIVUDINE | Marketed |
 | 02450682 | MYLAN-ABACAVIR/LAMIVUDINE | ABACAVIR (ABACAVIR SULFATE); LAMIVUDINE | Marketed |
 | 02454513 | AURO-ABACAVIR/LAMIVUDINE | ABACAVIR (ABACAVIR SULFATE); LAMIVUDINE | Marketed |
-| 02480956 | MINT-ABACAVIR | ABACAVIR (ABACAVIR SULFATE) | Marketed |
 | 02497654 | JAMP ABACAVIR / LAMIVUDINE | ABACAVIR (ABACAVIR SULFATE); LAMIVUDINE | Marketed |
 | 02399539 | APO-ABACAVIR-LAMIVUDINE | ABACAVIR (ABACAVIR SULFATE); LAMIVUDINE | Dormant |
+| 02480956 | MINT-ABACAVIR | ABACAVIR (ABACAVIR SULFATE) | Cancelled post market |
 
 Source: Health Canada Drug Product Database (DPD); product names, active ingredients and status as recorded in the DPD, sorted by status and then by DIN.
 

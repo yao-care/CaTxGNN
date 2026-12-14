@@ -5,10 +5,10 @@ parent: Model Prediction Only (L5)
 nav_order: 794
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-15
 monitor_inn: "RANIBIZUMAB"
 predicted_indications: ["immature cataract", "mature cataract", "tetanic cataract", "diabetes mellitus type 2 associated cataract", "craniostenosis cataract", "cortical cataract", "nuclear senile cataract", "senile cataract", "hemorrhagic disease of newborn"]
-description: "Ranibizumab: predicted new indication Immature cataract (evidence level L5). In Canada: 4 DINs (4 marketed)"
+description: "Ranibizumab: predicted new indication Immature cataract (evidence level L5). In Canada: 4 DINs (3 marketed)"
 ---
 
 # Ranibizumab
@@ -49,8 +49,8 @@ This is largely an extension within the drug's existing disease family rather th
 | Predicted New Indication | Immature cataract |
 | TxGNN Prediction Score | 0.9999 |
 | Evidence Level | L5 (based on literature titles; full study designs not verified) |
-| Canada Market Status | Marketed (marketed DINs: 4 of 4) |
-| Number of DINs | 4 (marketed: 4) |
+| Canada Market Status | Marketed (marketed DINs: 3 of 4; cancelled: 1) |
+| Number of DINs | 4 (marketed: 3) |
 | Recommended Decision | Proceed with Guardrails |
 
 ## Why is This Prediction Reasonable?
@@ -87,9 +87,9 @@ Currently no related clinical trials registered for this indication in the compi
 | DIN | Product Name | Active Ingredients (DPD) | Status |
 |------|------|------|------|
 | 02296810 | LUCENTIS | RANIBIZUMAB | Marketed |
-| 02425629 | LUCENTIS | RANIBIZUMAB | Marketed |
 | 02525852 | MELVIZO | RANIBIZUMAB | Marketed |
 | 02542250 | RANOPTO | RANIBIZUMAB | Marketed |
+| 02425629 | LUCENTIS | RANIBIZUMAB | Cancelled post market |
 
 Source: Health Canada Drug Product Database (DPD); product names, active ingredients and status as recorded in the DPD, sorted by status and then by DIN.
 

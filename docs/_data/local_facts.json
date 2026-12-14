@@ -12,13 +12,13 @@
  "public_pages": 932,
  "licence_snapshot": "ca_licenses.json.gz",
  "licence": {
-  "drugs_with_data": 808,
-  "drugs_with_current": 795,
+  "drugs_with_data": 807,
+  "drugs_with_current": 794,
   "drugs_none_current": 13,
-  "drugs_without_data": 124,
+  "drugs_without_data": 125,
   "drugs_partial": 0,
-  "items_total": 4107,
-  "items_current": 3948
+  "items_total": 4110,
+  "items_current": 3942
  },
  "reviews": {
   "records": 1454,
@@ -89,6 +89,15 @@
    "i": "familial visceral myopathy"
   },
   {
+   "t": "Anastrozole",
+   "u": "/drugs/anastrozole/",
+   "l": "L5",
+   "lt": 20,
+   "lv": 19,
+   "r": 1,
+   "i": "neuroblastoma"
+  },
+  {
    "t": "Clobetasol Propionate",
    "u": "/drugs/clobetasol-propionate/",
    "l": "L5",
@@ -96,15 +105,6 @@
    "lv": 19,
    "r": 3,
    "i": "vulvar inverted follicular keratosis"
-  },
-  {
-   "t": "Clopidogrel",
-   "u": "/drugs/clopidogrel/",
-   "l": "L5",
-   "lt": 19,
-   "lv": 19,
-   "r": 2,
-   "i": "migraine with brainstem aura"
   }
  ],
  "no_current": [

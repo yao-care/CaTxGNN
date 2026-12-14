@@ -5,10 +5,10 @@ parent: Model Prediction Only (L5)
 nav_order: 496
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-15
 monitor_inn: "IRINOTECAN"
 predicted_indications: ["female breast carcinoma"]
-description: "Irinotecan: predicted new indication Female breast carcinoma (evidence level L5). In Canada: 9 DINs (6 marketed, 2 dormant)"
+description: "Irinotecan: predicted new indication Female breast carcinoma (evidence level L5). In Canada: 9 DINs (5 marketed, 3 dormant)"
 ---
 
 # Irinotecan
@@ -50,8 +50,8 @@ The supporting evidence is mostly early-phase: **9 clinical trials** (only 2 dir
 | Predicted New Indication | Female breast carcinoma |
 | TxGNN Prediction Score | 0.9908 |
 | Evidence Level | L5 |
-| Canada Market Status | Marketed (marketed DINs: 6 of 9; dormant: 2; cancelled: 1) |
-| Number of DINs | 9 (marketed: 6) |
+| Canada Market Status | Marketed (marketed DINs: 5 of 9; dormant: 3; cancelled: 1) |
+| Number of DINs | 9 (marketed: 5) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?
@@ -98,11 +98,11 @@ Direct evidence for irinotecan itself in breast cancer is limited to early-phase
 | DIN | Product Name | Active Ingredients (DPD) | Status |
 |------|------|------|------|
 | 02258218 | IRINOTECAN HYDROCHLORIDE INJECTION USP | IRINOTECAN HYDROCHLORIDE | Marketed |
-| 02312409 | IRINOTECAN FOR INJECTION | IRINOTECAN HYDROCHLORIDE | Marketed |
 | 02357585 | IRINOTECAN HYDROCHLORIDE INJECTION USP | IRINOTECAN HYDROCHLORIDE (IRINOTECAN HYDROCHLORIDE TRIHYDRATE) | Marketed |
 | 02452421 | IRINOTECAN HYDROCHLORIDE INJECTION, USP | IRINOTECAN HYDROCHLORIDE (IRINOTECAN HYDROCHLORIDE TRIHYDRATE) | Marketed |
 | 02528789 | IRINOTECAN HYDROCHLORIDE INJECTION | IRINOTECAN HYDROCHLORIDE | Marketed |
 | 02528800 | IRINOTECAN HYDROCHLORIDE INJECTION | IRINOTECAN HYDROCHLORIDE | Marketed |
+| 02312409 | IRINOTECAN FOR INJECTION | IRINOTECAN HYDROCHLORIDE | Dormant |
 | 02501279 | IRINOTECAN HYDROCHLORIDE INJECTION | IRINOTECAN HYDROCHLORIDE | Dormant |
 | 02501295 | IRINOTECAN HYDROCHLORIDE INJECTION | IRINOTECAN HYDROCHLORIDE | Dormant |
 | 02467135 | ONIVYDE | IRINOTECAN (IRINOTECAN SUCROSE OCTASULFATE) | Cancelled post market |

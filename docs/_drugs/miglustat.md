@@ -5,7 +5,7 @@ parent: Model Prediction Only (L5)
 nav_order: 617
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-15
 description: "Miglustat: predicted new indication Autosomal ichthyosis syndrome with fatal disease course (evidence level L5). Approved use: Gaucher disease"
 monitor_inn: "Miglustat"
 predicted_indications: ["autosomal ichthyosis syndrome with fatal disease course", "cholesteryl ester storage disease", "Krabbe disease", "metachromatic leukodystrophy", "Wolman disease with hypolipoproteinemia and acanthocytosis", "encephalopathy due to prosaposin deficiency", "Tay-Sachs disease", "benign neoplasm of adrenal gland", "recessive X-linked ichthyosis", "fatty acid hydroxylase-associated neurodegeneration"]
@@ -50,8 +50,8 @@ Miglustat is an oral drug originally used for Gaucher disease and Niemann-Pick d
 | Predicted New Indication | Autosomal ichthyosis syndrome with fatal disease course |
 | TxGNN Prediction Score | 0.9983 |
 | Evidence Level | L5 |
-| Canada Market Status | Marketed (marketed DINs: 3 of 3) |
-| Number of DINs | 3 (marketed: 3) |
+| Canada Market Status | Marketed (marketed DINs: 4 of 4) |
+| Number of DINs | 4 (marketed: 4) |
 | Recommended Decision | Hold |
 
 ---
@@ -87,6 +87,7 @@ Currently no related literature available.
 | 02250519 | ZAVESCA | MIGLUSTAT | Marketed |
 | 02456257 | SANDOZ MIGLUSTAT | MIGLUSTAT | Marketed |
 | 02556812 | OPFOLDA | MIGLUSTAT | Marketed |
+| 02573490 | WAYMADE-MIGLUSTAT | MIGLUSTAT | Marketed |
 
 Source: Health Canada Drug Product Database (DPD); product names, active ingredients and status as recorded in the DPD, sorted by status and then by DIN.
 

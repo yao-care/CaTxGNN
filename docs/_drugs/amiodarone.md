@@ -5,10 +5,10 @@ parent: Model Prediction Only (L5)
 nav_order: 52
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-15
 monitor_inn: "Amiodarone"
 predicted_indications: ["catecholaminergic polymorphic ventricular tachycardia", "incessant infant ventricular tachycardia", "obsolete bundle branch block", "rheumatoid arthritis", "brachydactyly-syndactyly syndrome", "heparin cofactor 2 deficiency", "trichotillomania", "colobomatous microphthalmia-rhizomelic dysplasia syndrome", "gout"]
-description: "Amiodarone: predicted new indication Catecholaminergic polymorphic ventricular tachycardia (evidence level L5). In Canada: 12 DINs (12 marketed)"
+description: "Amiodarone: predicted new indication Catecholaminergic polymorphic ventricular tachycardia (evidence level L5). In Canada: 13 DINs (13 marketed)"
 ---
 
 # Amiodarone
@@ -49,8 +49,8 @@ The TxGNN model predicts it may be effective for **catecholaminergic polymorphic
 | Predicted New Indication | Catecholaminergic polymorphic ventricular tachycardia |
 | TxGNN Prediction Score | 0.9978 |
 | Evidence Level | L5 |
-| Canada Market Status | Marketed (marketed DINs: 12 of 12) |
-| Number of DINs | 12 (marketed: 12) |
+| Canada Market Status | Marketed (marketed DINs: 13 of 13) |
+| Number of DINs | 13 (marketed: 13) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?
@@ -97,6 +97,7 @@ None of these publications shows a benefit of amiodarone in catecholaminergic po
 | 02364336 | AMIODARONE | AMIODARONE HYDROCHLORIDE | Marketed |
 | 02385465 | AMIODARONE | AMIODARONE HYDROCHLORIDE | Marketed |
 | 02531844 | JAMP AMIODARONE | AMIODARONE HYDROCHLORIDE | Marketed |
+| 02568667 | AMIODARONE | AMIODARONE HYDROCHLORIDE | Marketed |
 
 Source: Health Canada Drug Product Database (DPD); product names, active ingredients and status as recorded in the DPD, sorted by status and then by DIN.
 

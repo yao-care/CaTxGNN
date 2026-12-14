@@ -5,7 +5,7 @@ parent: Model Prediction Only (L5)
 nav_order: 796
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-15
 description: "Ranolazine: predicted new indication Nephrogenic syndrome of inappropriate antidiuresis (evidence level L5). Approved use: Not stated in the Canadian license records compiled for this report (…"
 monitor_inn: "RANOLAZINE"
 predicted_indications: ["nephrogenic syndrome of inappropriate antidiuresis"]
@@ -48,8 +48,8 @@ Ranolazine is a drug marketed in Canada, and it is known to be used for chronic 
 | Predicted New Indication | Nephrogenic syndrome of inappropriate antidiuresis |
 | TxGNN Prediction Score | 0.9965 |
 | Evidence Level | L5 |
-| Canada Market Status | Marketed (marketed DINs: 3 of 3) |
-| Number of DINs | 3 (marketed: 3) |
+| Canada Market Status | Marketed (marketed DINs: 5 of 5) |
+| Number of DINs | 5 (marketed: 5) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?
@@ -76,6 +76,8 @@ Currently no related literature available.
 |------|------|------|------|
 | 02510219 | CORZYNA | RANOLAZINE | Marketed |
 | 02510227 | CORZYNA | RANOLAZINE | Marketed |
+| 02558947 | CORZYNA | RANOLAZINE | Marketed |
+| 02558955 | CORZYNA | RANOLAZINE | Marketed |
 | 02562448 | MAR-RANOLAZINE XR | RANOLAZINE | Marketed |
 
 Source: Health Canada Drug Product Database (DPD); product names, active ingredients and status as recorded in the DPD, sorted by status and then by DIN.

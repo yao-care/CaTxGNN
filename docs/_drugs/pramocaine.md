@@ -5,7 +5,7 @@ parent: Model Prediction Only (L5)
 nav_order: 760
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-15
 description: "Pramocaine: predicted new indication Papillary conjunctivitis (evidence level L5). Approved use: Dermatitis, exanthem, tinea infections, otitis externa, hemorrhoids…"
 monitor_inn: "Pramocaine"
 predicted_indications: ["papillary conjunctivitis"]
@@ -50,8 +50,8 @@ but **no clinical trials and no publications** currently support this direction,
 | Predicted New Indication | Papillary conjunctivitis |
 | TxGNN Prediction Score | 0.9915 |
 | Evidence Level | L5 |
-| Canada Market Status | Marketed (marketed DINs: 12 of 12) |
-| Number of DINs | 12 (marketed: 12) |
+| Canada Market Status | Marketed (marketed DINs: 13 of 13) |
+| Number of DINs | 13 (marketed: 13) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?
@@ -105,6 +105,7 @@ The table below lists each DIN with its current status in the DPD. The data comp
 | 02318482 | GOLD BOND ANTI-ITCH LOTION | DIMETHICONE; MENTHOL; PRAMOXINE HYDROCHLORIDE | Marketed |
 | 02484889 | ITCH RELIEF MOISTURIZING CREAM | PRAMOXINE HYDROCHLORIDE | Marketed |
 | 02486881 | ITCH RELIEF MOISTURIZING LOTION | PRAMOXINE HYDROCHLORIDE | Marketed |
+| 02562243 | PREPARATION H CREAM | GLYCERINE; PHENYLEPHRINE HYDROCHLORIDE; PRAMOXINE HYDROCHLORIDE; WHITE PETROLATUM | Marketed |
 
 Source: Health Canada Drug Product Database (DPD); product names, active ingredients and status as recorded in the DPD, sorted by status and then by DIN.
 

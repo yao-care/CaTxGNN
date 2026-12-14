@@ -5,7 +5,7 @@ parent: Model Prediction Only (L5)
 nav_order: 327
 evidence_level: L5
 indication_count: 3
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-15
 description: "Emtricitabine: predicted new indication Feline acquired immunodeficiency syndrome (evidence level L5). Approved use: HIV infectious disease"
 monitor_inn: "EMTRICITABINE"
 predicted_indications: ["feline acquired immunodeficiency syndrome", "simian immunodeficiency virus infection", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter"]
@@ -52,7 +52,7 @@ but there are **0 clinical trials** and only **1 publication** (a veterinary stu
 | Predicted New Indication | Feline acquired immunodeficiency syndrome |
 | TxGNN Prediction Score | 0.9992 |
 | Evidence Level | L5 |
-| Canada Market Status | Marketed (marketed DINs on record: at least 20) |
+| Canada Market Status | Marketed (marketed DINs on record: at least 19; cancelled: 1) |
 | Number of DINs | at least 20 |
 | Recommended Decision | Hold |
 
@@ -125,8 +125,8 @@ For the second-ranked prediction (SIV infection), selected preclinical publicati
 | 02487012 | JAMP EMTRICITABINE/TENOFOVIR DISOPROXIL FUMARATE | EMTRICITABINE; TENOFOVIR DISOPROXIL FUMARATE | Marketed |
 | 02490684 | AURO-EMTRICITABINE-TENOFOVIR | EMTRICITABINE; TENOFOVIR DISOPROXIL FUMARATE | Marketed |
 | 02496356 | AG-EMTRICITABINE / TENOFOVIR DISOPROXIL FUMARATE | EMTRICITABINE; TENOFOVIR DISOPROXIL FUMARATE | Marketed |
-| 02519461 | JAMP EFAVIRENZ/EMTRICITABINE/TENOFOVIR DISOPROXIL FUMARATE | EFAVIRENZ; EMTRICITABINE; TENOFOVIR DISOPROXIL FUMARATE | Marketed |
 | 02521547 | MINT-EMTRICITABINE/TENOFOVIR | EMTRICITABINE; TENOFOVIR DISOPROXIL FUMARATE | Marketed |
+| 02519461 | JAMP EFAVIRENZ/EMTRICITABINE/TENOFOVIR DISOPROXIL FUMARATE | EFAVIRENZ; EMTRICITABINE; TENOFOVIR DISOPROXIL FUMARATE | Cancelled post market |
 
 Source: Health Canada Drug Product Database (DPD); product names, active ingredients and status as recorded in the DPD, sorted by status and then by DIN.
 

@@ -5,7 +5,7 @@ parent: Model Prediction Only (L5)
 nav_order: 45
 evidence_level: L5
 indication_count: 5
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-15
 description: "Ambrisentan: predicted new indication Pulmonary arteriovenous malformation (evidence level L5). Approved use: Pulmonary arterial hypertension"
 monitor_inn: "AMBRISENTAN"
 predicted_indications: ["pulmonary arteriovenous malformation (disease)", "malformation syndrome with odontal and/or periodontal component", "hypotrichosis simplex of the scalp", "hypertrichosis (disease)", "syndrome with a Dandy-Walker malformation as major feature"]
@@ -52,8 +52,8 @@ This prediction is best viewed as a hypothesis, not a validated new use.
 | Predicted New Indication | Pulmonary arteriovenous malformation |
 | TxGNN Prediction Score | 0.9941 |
 | Evidence Level | L5 |
-| Canada Market Status | Marketed (marketed DINs: 4 of 4) |
-| Number of DINs | 4 (marketed: 4) |
+| Canada Market Status | Marketed (marketed DINs: 6 of 6) |
+| Number of DINs | 6 (marketed: 6) |
 | Recommended Decision | Hold |
 
 ---
@@ -92,6 +92,8 @@ Currently no related clinical trials registered.
 | 02307073 | VOLIBRIS | AMBRISENTAN | Marketed |
 | 02475375 | APO-AMBRISENTAN | AMBRISENTAN | Marketed |
 | 02475383 | APO-AMBRISENTAN | AMBRISENTAN | Marketed |
+| 02527081 | AURO-AMBRISENTAN | AMBRISENTAN | Marketed |
+| 02527103 | AURO-AMBRISENTAN | AMBRISENTAN | Marketed |
 
 Source: Health Canada Drug Product Database (DPD); product names, active ingredients and status as recorded in the DPD, sorted by status and then by DIN.
 

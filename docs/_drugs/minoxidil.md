@@ -5,10 +5,10 @@ parent: Moderate Evidence (L3-L4)
 nav_order: 620
 evidence_level: L4
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-15
 monitor_inn: "MINOXIDIL"
 predicted_indications: ["hypotrichosis simplex of the scalp", "congenital hypotrichosis milia", "diffuse alopecia areata", "pseudopelade of Brocq", "pulmonary arterial hypertension", "pulmonary arteriovenous malformation (disease)", "pulmonary arterial hypertension associated with congenital heart disease", "primary hereditary glaucoma", "pulmonary arterial hypertension associated with schistosomiasis", "pulmonary arterial hypertension associated with HIV infection"]
-description: "Minoxidil: predicted new indication Hypotrichosis simplex of the scalp (evidence level L4). In Canada: 10 DINs (9 marketed, 1 dormant)"
+description: "Minoxidil: predicted new indication Hypotrichosis simplex of the scalp (evidence level L4). In Canada: 10 DINs (10 marketed)"
 ---
 
 # Minoxidil
@@ -50,8 +50,8 @@ Support is limited: there are **no registered clinical trials** and **3 small ca
 | Predicted New Indication | Hypotrichosis simplex of the scalp |
 | TxGNN Prediction Score | 1.0000 |
 | Evidence Level | L4 |
-| Canada Market Status | Marketed (marketed DINs: 9 of 10; dormant: 1) |
-| Number of DINs | 10 (marketed: 9) |
+| Canada Market Status | Marketed (marketed DINs: 10 of 10) |
+| Number of DINs | 10 (marketed: 10) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?
@@ -86,10 +86,10 @@ Currently no related clinical trials registered.
 | 02356597 | HAIR REGROWTH FORMULA | MINOXIDIL | Marketed |
 | 02368684 | MEN'S ROGAINE FOAM 5% | MINOXIDIL | Marketed |
 | 02424703 | WOMEN'S ROGAINE FOAM 5% | MINOXIDIL | Marketed |
+| 02529238 | JAMP MINOXIDIL SOLUTION | MINOXIDIL | Marketed |
 | 02551446 | MEN'S HAIR REGROWTH TREATMENT | MINOXIDIL | Marketed |
 | 02551659 | WOMEN'S HAIR REGROWTH TREATMENT | MINOXIDIL | Marketed |
 | 02553465 | MEN'S GLN-MINOXIDIL | MINOXIDIL | Marketed |
-| 02529238 | JAMP MINOXIDIL SOLUTION | MINOXIDIL | Dormant |
 
 Source: Health Canada Drug Product Database (DPD); product names, active ingredients and status as recorded in the DPD, sorted by status and then by DIN.
 

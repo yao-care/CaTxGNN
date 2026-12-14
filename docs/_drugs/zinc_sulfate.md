@@ -5,10 +5,10 @@ parent: Model Prediction Only (L5)
 nav_order: 993
 evidence_level: L5
 indication_count: 4
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-15
 monitor_inn: "ZINC SULFATE"
 predicted_indications: ["pharyngitis", "nasal cavity disease", "acute laryngopharyngitis", "congenital prothrombin deficiency"]
-description: "Zinc Sulfate: predicted new indication Pharyngitis (evidence level L5). In Canada: 14 DINs (14 marketed)"
+description: "Zinc Sulfate: predicted new indication Pharyngitis (evidence level L5). In Canada: 14 DINs (13 marketed)"
 ---
 
 # Zinc Sulfate
@@ -52,8 +52,8 @@ One trial of zinc lozenges addressed postoperative sore throat, a related but di
 | Predicted New Indication | Pharyngitis |
 | TxGNN Prediction Score | 0.9985 |
 | Evidence Level | L5 |
-| Canada Market Status | Marketed (marketed DINs: 14 of 14) |
-| Number of DINs | 14 (marketed: 14) |
+| Canada Market Status | Marketed (marketed DINs: 13 of 14; cancelled: 1) |
+| Number of DINs | 14 (marketed: 13) |
 | Recommended Decision | Hold |
 
 ---
@@ -94,7 +94,6 @@ The high TxGNN score is a computational output and is not clinical evidence. The
 | 01945904 | ANUSOL PLUS SUPPOSITORIES | PRAMOXINE HYDROCHLORIDE; ZINC SULFATE | Marketed |
 | 01945912 | ANUSOL PLUS OINTMENT | PRAMOXINE HYDROCHLORIDE; ZINC SULFATE | Marketed |
 | 02128446 | ANODAN-HC OINTMENT | HYDROCORTISONE ACETATE; ZINC SULFATE | Marketed |
-| 02144093 | VISINE FOR ALLERGY 3 SYMPTOM RELIEF | TETRAHYDROZOLINE HYDROCHLORIDE; ZINC SULFATE | Marketed |
 | 02234466 | PROCTODAN-HC OINTMENT | HYDROCORTISONE ACETATE; PRAMOXINE HYDROCHLORIDE; ZINC SULFATE | Marketed |
 | 02236399 | ANODAN-HC 10MG SUPPOSITORIES | HYDROCORTISONE ACETATE; ZINC SULFATE | Marketed |
 | 02240851 | PROCTODAN-HC SUPPOSITORIES | HYDROCORTISONE ACETATE; PRAMOXINE HYDROCHLORIDE; ZINC SULFATE | Marketed |
@@ -103,6 +102,7 @@ The high TxGNN score is a computational output and is not clinical evidence. The
 | 02338602 | VISINE MULTI-SYMPTOM | TETRAHYDROZOLINE HYDROCHLORIDE; ZINC SULFATE | Marketed |
 | 02387239 | JAMPZINC-HC | HYDROCORTISONE ACETATE; ZINC SULFATE MONOHYDRATE | Marketed |
 | 02448955 | 8-SYMPTOM RELIEF | TETRAHYDROZOLINE HYDROCHLORIDE; ZINC SULFATE | Marketed |
+| 02144093 | VISINE FOR ALLERGY 3 SYMPTOM RELIEF | TETRAHYDROZOLINE HYDROCHLORIDE; ZINC SULFATE | Cancelled post market |
 
 Source: Health Canada Drug Product Database (DPD); product names, active ingredients and status as recorded in the DPD, sorted by status and then by DIN.
 

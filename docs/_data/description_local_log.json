@@ -82,9 +82,9 @@
       "date": "2026-11-19"
     },
     "amiodarone": {
-      "tail": "In Canada: 12 DINs (12 marketed)",
+      "tail": "In Canada: 13 DINs (13 marketed)",
       "original": "Approved use: Not recorded in the local data",
-      "date": "2026-11-19"
+      "date": "2026-12-14"
     },
     "amlodipine": {
       "tail": "In Canada: at least 20 DINs",
@@ -102,9 +102,9 @@
       "date": "2026-11-19"
     },
     "anastrozole": {
-      "tail": "In Canada: 19 DINs (18 marketed, 1 dormant)",
+      "tail": "In Canada: 20 DINs (19 marketed, 1 dormant)",
       "original": "Approved use: Not recorded in the local data",
-      "date": "2026-11-19"
+      "date": "2026-12-14"
     },
     "apixaban": {
       "tail": "In Canada: at least 20 DINs",
@@ -217,9 +217,9 @@
       "date": "2026-11-19"
     },
     "bleomycin": {
-      "tail": "In Canada: 2 DINs (2 marketed)",
+      "tail": "In Canada: 3 DINs (3 marketed)",
       "original": "Approved use: Not recorded in the local data",
-      "date": "2026-11-19"
+      "date": "2026-12-14"
     },
     "brigatinib": {
       "tail": "In Canada: 4 DINs (4 marketed)",
@@ -887,9 +887,9 @@
       "date": "2026-11-25"
     },
     "guselkumab": {
-      "tail": "In Canada: 5 DINs (5 marketed)",
+      "tail": "In Canada: 6 DINs (6 marketed)",
       "original": "Approved use: Not recorded in the local data",
-      "date": "2026-11-25"
+      "date": "2026-12-14"
     },
     "haloperidol": {
       "tail": "In Canada: 9 DINs (9 marketed)",
@@ -1002,9 +1002,9 @@
       "date": "2026-11-19"
     },
     "irinotecan": {
-      "tail": "In Canada: 9 DINs (6 marketed, 2 dormant)",
+      "tail": "In Canada: 9 DINs (5 marketed, 3 dormant)",
       "original": "Approved use: Not recorded in the local data",
-      "date": "2026-11-19"
+      "date": "2026-12-14"
     },
     "iron": {
       "tail": "In Canada: 14 DINs (12 marketed, 2 dormant)",
@@ -1247,9 +1247,9 @@
       "date": "2026-11-19"
     },
     "methadone": {
-      "tail": "In Canada: 19 DINs (19 marketed)",
+      "tail": "In Canada: at least 20 DINs",
       "original": "Approved use: Not recorded in the local data",
-      "date": "2026-11-19"
+      "date": "2026-12-14"
     },
     "methazolamide": {
       "tail": "In Canada: 1 DIN (1 marketed)",
@@ -1277,9 +1277,9 @@
       "date": "2026-11-19"
     },
     "metronidazole": {
-      "tail": "In Canada: 15 DINs (15 marketed)",
+      "tail": "In Canada: 18 DINs (18 marketed)",
       "original": "Approved use: Not recorded in the local data",
-      "date": "2026-11-19"
+      "date": "2026-12-14"
     },
     "mexiletine": {
       "tail": "In Canada: 4 DINs (4 marketed)",
@@ -1307,9 +1307,9 @@
       "date": "2026-11-19"
     },
     "minoxidil": {
-      "tail": "In Canada: 10 DINs (9 marketed, 1 dormant)",
+      "tail": "In Canada: 10 DINs (10 marketed)",
       "original": "Approved use: Not recorded in the local data",
-      "date": "2026-11-19"
+      "date": "2026-12-14"
     },
     "mirtazapine": {
       "tail": "In Canada: at least 20 DINs",
@@ -1697,9 +1697,9 @@
       "date": "2026-11-19"
     },
     "ranibizumab": {
-      "tail": "In Canada: 4 DINs (4 marketed)",
+      "tail": "In Canada: 4 DINs (3 marketed)",
       "original": "Approved use: Not recorded in the local data",
-      "date": "2026-11-19"
+      "date": "2026-12-14"
     },
     "ranitidine": {
       "tail": "In Canada: 5 DINs (5 marketed)",
@@ -1952,9 +1952,9 @@
       "date": "2026-11-19"
     },
     "tetryzoline": {
-      "tail": "In Canada: 10 DINs (10 marketed)",
+      "tail": "In Canada: 10 DINs (9 marketed)",
       "original": "Approved use: Not recorded in the local data",
-      "date": "2026-11-19"
+      "date": "2026-12-14"
     },
     "thiamine": {
       "tail": "In Canada: 11 DINs (9 marketed, 2 dormant)",
@@ -2167,9 +2167,9 @@
       "date": "2026-11-19"
     },
     "zinc_sulfate": {
-      "tail": "In Canada: 14 DINs (14 marketed)",
+      "tail": "In Canada: 14 DINs (13 marketed)",
       "original": "Approved use: Not recorded in the local data",
-      "date": "2026-11-19"
+      "date": "2026-12-14"
     },
     "ziprasidone": {
       "tail": "In Canada: 8 DINs (8 marketed)",
@@ -5539,6 +5539,83 @@
       "date": "2026-11-25",
       "from": "\"Zolmitriptan: predicted new indication Atrophoderma vermiculata (evidence level L5). In Canada: 16 DINs (13 marketed, 3 dormant)\"",
       "to": "\"Zolmitriptan: predicted new indication Atrophoderma vermiculata (evidence level L5). In Canada: 17 DINs (14 marketed, 3 dormant)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/amiodarone.md",
+      "date": "2026-12-14",
+      "from": "\"Amiodarone: predicted new indication Catecholaminergic polymorphic ventricular tachycardia (evidence level L5). In Canada: 12 DINs (12 marketed)\"",
+      "to": "\"Amiodarone: predicted new indication Catecholaminergic polymorphic ventricular tachycardia (evidence level L5). In Canada: 13 DINs (13 marketed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/anastrozole.md",
+      "date": "2026-12-14",
+      "from": "\"Anastrozole: predicted new indication Neuroblastoma (evidence level L5). In Canada: 19 DINs (18 marketed, 1 dormant)\"",
+      "to": "\"Anastrozole: predicted new indication Neuroblastoma (evidence level L5). In Canada: 20 DINs (19 marketed, 1 dormant)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/bleomycin.md",
+      "date": "2026-12-14",
+      "from": "\"Bleomycin: predicted new indication cauda equina neoplasm (evidence level L5). In Canada: 2 DINs (2 marketed)\"",
+      "to": "\"Bleomycin: predicted new indication cauda equina neoplasm (evidence level L5). In Canada: 3 DINs (3 marketed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/guselkumab.md",
+      "date": "2026-12-14",
+      "from": "\"Guselkumab: predicted new indication Drug-induced osteoporosis (evidence level L5). In Canada: 5 DINs (5 marketed)\"",
+      "to": "\"Guselkumab: predicted new indication Drug-induced osteoporosis (evidence level L5). In Canada: 6 DINs (6 marketed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/irinotecan.md",
+      "date": "2026-12-14",
+      "from": "\"Irinotecan: predicted new indication Female breast carcinoma (evidence level L5). In Canada: 9 DINs (6 marketed, 2 dormant)\"",
+      "to": "\"Irinotecan: predicted new indication Female breast carcinoma (evidence level L5). In Canada: 9 DINs (5 marketed, 3 dormant)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/methadone.md",
+      "date": "2026-12-14",
+      "from": "\"Methadone: predicted new indication Tourette syndrome (evidence level L4). In Canada: 19 DINs (19 marketed)\"",
+      "to": "\"Methadone: predicted new indication Tourette syndrome (evidence level L4). In Canada: at least 20 DINs\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/metronidazole.md",
+      "date": "2026-12-14",
+      "from": "\"Metronidazole: predicted new indication Pneumocystosis (evidence level L5). In Canada: 15 DINs (15 marketed)\"",
+      "to": "\"Metronidazole: predicted new indication Pneumocystosis (evidence level L5). In Canada: 18 DINs (18 marketed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/minoxidil.md",
+      "date": "2026-12-14",
+      "from": "\"Minoxidil: predicted new indication Hypotrichosis simplex of the scalp (evidence level L4). In Canada: 10 DINs (9 marketed, 1 dormant)\"",
+      "to": "\"Minoxidil: predicted new indication Hypotrichosis simplex of the scalp (evidence level L4). In Canada: 10 DINs (10 marketed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/ranibizumab.md",
+      "date": "2026-12-14",
+      "from": "\"Ranibizumab: predicted new indication Immature cataract (evidence level L5). In Canada: 4 DINs (4 marketed)\"",
+      "to": "\"Ranibizumab: predicted new indication Immature cataract (evidence level L5). In Canada: 4 DINs (3 marketed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/tetryzoline.md",
+      "date": "2026-12-14",
+      "from": "\"Tetryzoline: predicted new indication Nasal cavity disease (evidence level L5). In Canada: 10 DINs (10 marketed)\"",
+      "to": "\"Tetryzoline: predicted new indication Nasal cavity disease (evidence level L5). In Canada: 10 DINs (9 marketed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/zinc_sulfate.md",
+      "date": "2026-12-14",
+      "from": "\"Zinc Sulfate: predicted new indication Pharyngitis (evidence level L5). In Canada: 14 DINs (14 marketed)\"",
+      "to": "\"Zinc Sulfate: predicted new indication Pharyngitis (evidence level L5). In Canada: 14 DINs (13 marketed)\"",
       "tool": ".claude/drug_meta_description.py --apply"
     }
   ]

@@ -5,7 +5,7 @@ parent: Model Prediction Only (L5)
 nav_order: 594
 evidence_level: L5
 indication_count: 6
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-15
 description: "Mesalazine: predicted new indication Congenital hypotrichosis with juvenile macular dystrophy (evidence level L5). Approved use: Ulcerative colitis, inflammatory bowel disease…"
 monitor_inn: "MESALAZINE"
 predicted_indications: ["congenital hypotrichosis with juvenile macular dystrophy", "osteoarthritis", "rheumatoid arthritis", "seborrheic keratosis", "vulvar inverted follicular keratosis", "pseudoachondroplasia"]
@@ -52,8 +52,8 @@ Among the other predictions, **rheumatoid arthritis** has the most supporting ma
 | Predicted New Indication | Congenital hypotrichosis with juvenile macular dystrophy |
 | TxGNN Prediction Score | 0.9965 |
 | Evidence Level | L5 |
-| Canada Market Status | Marketed (marketed DINs: 19 of 19) |
-| Number of DINs | 19 (marketed: 19) |
+| Canada Market Status | Marketed (marketed DINs: 18 of 19; cancelled: 1) |
+| Number of DINs | 19 (marketed: 18) |
 | Recommended Decision | Hold |
 
 ---
@@ -114,7 +114,6 @@ Mesalazine is marketed in Canada with valid single-ingredient authorizations; th
 | 02099683 | PENTASA | MESALAZINE | Marketed |
 | 02112760 | SALOFALK | MESALAZINE | Marketed |
 | 02112787 | SALOFALK | MESALAZINE | Marketed |
-| 02112795 | SALOFALK | MESALAZINE | Marketed |
 | 02112809 | SALOFALK | MESALAZINE | Marketed |
 | 02153521 | PENTASA | MESALAZINE | Marketed |
 | 02153556 | PENTASA | MESALAZINE | Marketed |
@@ -130,6 +129,7 @@ Mesalazine is marketed in Canada with valid single-ingredient authorizations; th
 | 02529610 | OCTASA | MESALAZINE | Marketed |
 | 02545012 | MEZERA | MESALAZINE | Marketed |
 | 02562367 | ZDS-MESALAMINE SUPPOSITORIES | MESALAZINE | Marketed |
+| 02112795 | SALOFALK | MESALAZINE | Cancelled post market |
 
 Source: Health Canada Drug Product Database (DPD); product names, active ingredients and status as recorded in the DPD, sorted by status and then by DIN.
 
