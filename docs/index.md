@@ -75,45 +75,39 @@ Reports by evidence level:
 
 <!-- local-home:end -->
 
-## Overview
+<!-- home-lists:start（母目錄 .claude/gen_home_lists_20261214.py 產生，勿手改；清單內容由 docs/_data/local_facts.json 經 Liquid 帶入，資料檔重算後自動更新）-->
+### Medicines with the most DINs in these data
 
-This system analyzes Health Canada registered drugs to identify potential new therapeutic uses.
+| Medicine | DINs marketed | Evidence level |
+|---|---|---|
+{% for d in site.data.local_facts.top_licensed %}| [{{ d.t }}]({{ d.u | relative_url }}) | {{ d.lv }} of {{ d.lt }} | {{ d.l }} |
+{% endfor %}
+{% if site.data.local_facts.no_current.size > 0 %}
+### Medicines with no marketed DIN
 
-## Statistics
+These medicines appear in these data, but none of their DINs has the status Marketed in Health Canada's Drug Product Database.
 
-| Metric | Value |
-|--------|-------|
-| Drug Reports | {{ site.data.drug_stats.total_drugs }} |
-| Mapped to DrugBank | 1,266 |
-| Mapping Rate | 86.7% |
-| Predicted New Indications (known uses excluded) | {{ site.data.site_stats.indications }} |
+| Medicine | DINs in these data | Evidence level |
+|---|---|---|
+{% for d in site.data.local_facts.no_current %}| [{{ d.t }}]({{ d.u | relative_url }}) | {{ d.lt }} | {{ d.l }} |
+{% endfor %}{% if site.data.local_facts.no_current_more > 0 %}
+…and {{ site.data.local_facts.no_current_more }} more.
+{% endif %}{% endif %}
+{% if site.data.local_facts.recent_licence_reviews.size > 0 %}
+### Latest corrections in the review logs
 
-## FHIR API
+Facts on a report page that were checked against Health Canada's Drug Product Database (DPD) and corrected; each page lists its corrections in its Review Log.
 
-Access drug repurposing data via FHIR R4 API:
+| Medicine | Corrected on |
+|---|---|
+{% for d in site.data.local_facts.recent_licence_reviews limit: 8 %}| [{{ d.t }}]({{ d.u | relative_url }}) | {{ d.d }} |
+{% endfor %}{% endif %}
+<!-- home-lists:end -->
 
-- **Capability Statement**: [/fhir/metadata](/fhir/metadata)
-- **MedicationKnowledge**: Drug information with DrugBank mappings
-- **ClinicalUseDefinition**: Predicted therapeutic indications
+## More about this site
 
-## Data Sources
-
-- **Drug Data**: [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html)
-- **Knowledge Graph**: [TxGNN](https://github.com/mims-harvard/TxGNN)
-- **Drug Identifiers**: [DrugBank](https://go.drugbank.com/)
+How the predictions are made is on [Methodology]({{ '/methodology/' | relative_url }}); the data behind them on [Data Sources]({{ '/sources/' | relative_url }}); the FHIR R4 API and open data files on [Downloads]({{ '/downloads/' | relative_url }}); the developer and contact details on [About]({{ '/about/' | relative_url }}).
 
 ## Disclaimer
 
 This content is for **research purposes only**. Predictions are computational and have not been validated for clinical use. Always consult healthcare professionals before making any medical decisions.
-
-## Contact
-
-- GitHub: [yao-care/CaTxGNN](https://github.com/yao-care/CaTxGNN)
-- Website: [yao.care](https://yao.care)
-
----
-
-## About the Developer
-
-This platform is developed and operated by **藥提醒科技有限公司** (yao.care). See the
-<a href="{{ '/about/' | relative_url }}">About</a> page for the full company and methodology background.
