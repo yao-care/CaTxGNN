@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Olanzapine. 2 predicted indications."
 permalink: /news/olanzapine/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-14
 ---
 
 # Olanzapine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="What news is there about Olanzapine?">
-<strong>Olanzapine</strong> currently has <strong>7 news articles</strong>, with 2 predicted indications.
+<strong>Olanzapine</strong> currently has <strong>11 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,47 @@ This page combines the AI-predicted indications for Olanzapine with the latest h
 <p><a href="{{ '/drugs/olanzapine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (7)
+## Related News (11)
+
+### [Review Identifies Seven Consistent NSSI Correlates in Bipolar Disorder](https://news.google.com/rss/articles/CBMimwFBVV95cUxNMUxSNG5GeEtKbFpQT1FmakVRM2ZWR2hMZVkzUmcweER3VjQzYjk1NEZ6bFpYaEpjYVpkTEtMd0t5STNPZjJ0emtvQkJmdVZUM2Z2a091d19BN2oyUk5waS14TmpLS2tJRHlQczlMLXE5T2hDUXBMLVB5bktjUXRCQWF4T254ZzNEbHRPNkp5TmJlLU9ickd4QkJ4QQ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">bipolar disorder</span>
+
+<span class="news-basis">Link: “bipolar disorder” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxNMUxSNG5GeEtKbFpQT1FmakVRM2ZWR2hMZVkzUmcweER3VjQzYjk1NEZ6bFpYaEpjYVpkTEtMd0t5STNPZjJ0emtvQkJmdVZUM2Z2a091d19BN2oyUk5waS14TmpLS2tJRHlQczlMLXE5T2hDUXBMLVB5bktjUXRCQWF4T254ZzNEbHRPNkp5TmJlLU9ickd4QkJ4QQ?oc=5)
+
+---
+
+### [LAKERS VS THUNDER ENDING MADE ME LOOK BIPOLAR😭🔥 #lakers #thunder #NBA #insane #cinema - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPVXJTWjVYTjZQekYzdUhOQVYyQW9UVDBHYkpMUWhreUNCOXJsUVI4cGlzQ3pSN3UyeXR3UXhnRXMzN2JSOEoxc3BoRE1lZmNReDE1QTNpeFpidGV1MTFKN0F5b2MxcWl0ZC1Cd29ZZ0lmaXM1WG42aGxsTlZQdGVfQ2NsU09VUnJaMHNGZEdWMmNJZkZad1p0ZEo2TnFaY2xRWEpjSy1IdFRfZG1teDFQSGlxZUNSWWdIaEJBTVlObDdVWno3YmVhcGRqak0tLTFmdWIzdGMyUzBpdw?oc=5)
+
+2026-12-14 <span class="news-indication-tag">bipolar</span>
+
+<span class="news-basis">Link: “bipolar” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPVXJTWjVYTjZQekYzdUhOQVYyQW9UVDBHYkpMUWhreUNCOXJsUVI4cGlzQ3pSN3UyeXR3UXhnRXMzN2JSOEoxc3BoRE1lZmNReDE1QTNpeFpidGV1MTFKN0F5b2MxcWl0ZC1Cd29ZZ0lmaXM1WG42aGxsTlZQdGVfQ2NsU09VUnJaMHNGZEdWMmNJZkZad1p0ZEo2TnFaY2xRWEpjSy1IdFRfZG1teDFQSGlxZUNSWWdIaEJBTVlObDdVWno3YmVhcGRqak0tLTFmdWIzdGMyUzBpdw?oc=5)
+
+---
+
+### [TNI WhatsApp Group Poll: Bipolar Political System in India - The News Insight](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTllWRmR2NWZDMWJlUGJIdURlRGVFay1jb1Y4SkUyajNVSHRSMl91RWk0THZpaHlzRTl4bmRheFJXOUNPMUJkUG9ENkJMY0Q3SDFHZVFhWE1sNnNlWGE5ZWdxUmRVVWt4M0Z5SW9YVVpiX29SQURLUHdLREtmUkhITFRGMVBDNWhDalJr?oc=5)
+
+2026-12-12 <span class="news-indication-tag">bipolar</span>
+
+<span class="news-basis">Link: “bipolar” → original (approved) indication</span>
+
+Source: [The News Insight](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTllWRmR2NWZDMWJlUGJIdURlRGVFay1jb1Y4SkUyajNVSHRSMl91RWk0THZpaHlzRTl4bmRheFJXOUNPMUJkUG9ENkJMY0Q3SDFHZVFhWE1sNnNlWGE5ZWdxUmRVVWt4M0Z5SW9YVVpiX29SQURLUHdLREtmUkhITFRGMVBDNWhDalJr?oc=5)
+
+---
+
+### [female with bipolar disorder in crisis at apartment, Jersey City NJ - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSDByMjZuNlRTcGlzazZjQlo2bDdON3hZZ0hYREN5d1lwWXc4WUgtTThHTkxtOWpEUW16QWNyelhfaE9reElhc1EzMDNCT0xpa3lEVXZmblF1UUdpQVFUeUY2QjZvQlowbk5aQktWX01SdGJyaXlTdmZlWkozY3c4N3M0NXNfQ29qUGpLX3A3SmVqVjgtSTA1bDYxTWdFLTdwSl9YYTFfdzl1bWNHbEtrZEpvQXc0MTlrYlFRZ19aLU1TZw?oc=5)
+
+2026-12-12 <span class="news-indication-tag">bipolar disorder</span>
+
+<span class="news-basis">Link: “bipolar disorder” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSDByMjZuNlRTcGlzazZjQlo2bDdON3hZZ0hYREN5d1lwWXc4WUgtTThHTkxtOWpEUW16QWNyelhfaE9reElhc1EzMDNCT0xpa3lEVXZmblF1UUdpQVFUeUY2QjZvQlowbk5aQktWX01SdGJyaXlTdmZlWkozY3c4N3M0NXNfQ29qUGpLX3A3SmVqVjgtSTA1bDYxTWdFLTdwSl9YYTFfdzl1bWNHbEtrZEpvQXc0MTlrYlFRZ19aLU1TZw?oc=5)
+
+---
 
 ### [Saumu Mbuvi Opens Up About Living With Bipolar Disorder, Urges Kenyans to Prioritise Mental Health](https://news.google.com/rss/articles/CBMizAFBVV95cUxQdTdYU2RzbEFoMm8tV0Z6T2RaNXE3ZHFMc3EweC03ZHNpY1VzZ3loWVktQ3k0eDVES2YzWXRQXzgySmU0X3pObkNmYTd5cktUdnBlRzhOV3Fnal9ieUdTQ2U0LUZhdVlEdmlPbUpsRVVYQjZSYkhhcVFTZDk5U2R1TlNSTURldXVLNVhoTWRlT1U0TG5oT0NvVXlfMFBIZVA3bUMxRzU1b1JkNDc4R2pFMTRDN3VPSzY5RXdmZ1JyZkVpZnRzRnNJRmRfb20?oc=5)
 

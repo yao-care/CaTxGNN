@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "bile duct cancer (bile duct neoplasm) News"
+title: "cholangiocarcinoma (bile duct neoplasm) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about bile duct cancer (bile duct neoplasm). 12 articles, 1 related drugs."
+description: "Health news about cholangiocarcinoma (bile duct neoplasm). 14 articles, 1 related drugs."
 permalink: /news/bile-duct-neoplasm/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-14
 ---
 
-# bile duct cancer (bile duct neoplasm) News
+# cholangiocarcinoma (bile duct neoplasm) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about bile duct cancer (bile duct neoplasm)?">
-<strong>bile duct cancer (bile duct neoplasm)</strong> currently has <strong>12 news articles</strong> and 1 related drugs.
+<p class="key-answer" data-question="What news is there about cholangiocarcinoma (bile duct neoplasm)?">
+<strong>cholangiocarcinoma (bile duct neoplasm)</strong> currently has <strong>14 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “bile duct cancer” and lists the drugs in the CaTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “cholangiocarcinoma” and lists the drugs in the CaTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,23 @@ This page brings together the latest health news about “bile duct cancer” an
 </ul>
 </div>
 
-## Related News (12)
+## Related News (14)
+
+### [Immune Suppression Linked to Poorer Cholangiocarcinoma Outcomes](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPM0RoMmItZExwVzI4dkw3dmlqUWpqV2J2UUFkMEtLWFEwLTZ1TzhXeGZXTlBFTmxfeXcxekFKQXItbXBoaUttUXZncEpubWl0LXlKZnlSVUFqbEpMb3ZhYTJFaDJXOHotTDFsaU0yb3JUby1ERV8zX0c5NnRVQ0M2WXlVSmxhd1FFdUpkSTkwTklrWV9vWjQxUWZqOWlyU19YT1ZGZTROS2R0TW8?oc=5)
+
+2026-12-13
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPM0RoMmItZExwVzI4dkw3dmlqUWpqV2J2UUFkMEtLWFEwLTZ1TzhXeGZXTlBFTmxfeXcxekFKQXItbXBoaUttUXZncEpubWl0LXlKZnlSVUFqbEpMb3ZhYTJFaDJXOHotTDFsaU0yb3JUby1ERV8zX0c5NnRVQ0M2WXlVSmxhd1FFdUpkSTkwTklrWV9vWjQxUWZqOWlyU19YT1ZGZTROS2R0TW8?oc=5)
+
+---
+
+### [Bile Duct Cancer Market Size, Share & Growth Report, 2027-2036 - SNS Insider](https://news.google.com/rss/articles/CBMickFVX3lxTE9WYUQtMjM5NTZIZWlnQUpPNHJJSEZEci00ckJRQjdubm9Ib2JhMm11Mkp0ZWQ4SUpRbkE4dWg4M1pRZXBaWGFlVjNuaDlMa1B5ZjNOM3NqNVFvVnZyMkRNYUc4SUQ2ZlczczM1Q3N3RGl2Zw?oc=5)
+
+2026-12-11
+
+Source: [SNS Insider](https://news.google.com/rss/articles/CBMickFVX3lxTE9WYUQtMjM5NTZIZWlnQUpPNHJJSEZEci00ckJRQjdubm9Ib2JhMm11Mkp0ZWQ4SUpRbkE4dWg4M1pRZXBaWGFlVjNuaDlMa1B5ZjNOM3NqNVFvVnZyMkRNYUc4SUQ2ZlczczM1Q3N3RGl2Zw?oc=5)
+
+---
 
 ### [KKU Joins Forces with Udon Thani Network to Upgrade Liver Fluke-Free Fermented Fish Production, Aiming to Cut Bile Duct Cancer Risk and Build Sustainable Community Well-Being - มหาวิทยาลัยขอนแก่น (KKU)](https://news.google.com/rss/articles/CBMiR0FVX3lxTE5nczloNHJ6WXJ6bVRsQ0QxVXBqYXI3czR0ejlRTGMyTG9IdWRGRHpvYU5MZUV2MnJwZEJndUVwMXNpVm5Hb1lj?oc=5)
 

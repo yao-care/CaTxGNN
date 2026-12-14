@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Tretinoin. 9 predicted indications."
 permalink: /news/tretinoin/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-14
 ---
 
 # Tretinoin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about Tretinoin?">
-<strong>Tretinoin</strong> currently has <strong>25 news articles</strong>, with 9 predicted indications.
+<strong>Tretinoin</strong> currently has <strong>28 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,37 @@ This page combines the AI-predicted indications for Tretinoin with the latest he
 <p><a href="{{ '/drugs/tretinoin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (25)
+## Related News (28)
+
+### [Adia Med Receives IRB Approval for Osteoarthritis Study, Targeting a Condition That Affects Nearly 600 Million People Worldwide - The Globe and Mail](https://news.google.com/rss/articles/CBMisAJBVV95cUxOQ19tWF9kOFVDdHhLd1lVRkxZWjA2Y2RPRXRIMXdoSkhybTdpY0JOYVAwcGNWRzVVd0pIbGROQzkzYks3SlVRZE5KcHlfeGFBVmhraVJoTWswQ1k3WEdzbVdMYTZwRTd0cHJOblNGUE9kT3ppOUhJOFBoY1VBNUZHNGt5Y18wdGR1dDhSdl8yRUUtaVRmUmNuMS0tdTA3THdKQ2YyZXJHZ19yNXpKdE13WWtKaUdYcTVHOVAxWjdkSnFNS0Npa3Q4NHQwOXRxdkNUQjlnS1Jydk5RLWxRQUNwcXZYZHItcTE1UzNxM0xPZ2gwRWJiNmRiVWhFTXBpdDYzOEx4NS1VX1VNY1pUR043N1BveFFKNm14Y3dNWnVTWWVXZDAydnpwNjdQMDFrRGVF?oc=5)
+
+2026-12-14 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [The Globe and Mail](https://news.google.com/rss/articles/CBMisAJBVV95cUxOQ19tWF9kOFVDdHhLd1lVRkxZWjA2Y2RPRXRIMXdoSkhybTdpY0JOYVAwcGNWRzVVd0pIbGROQzkzYks3SlVRZE5KcHlfeGFBVmhraVJoTWswQ1k3WEdzbVdMYTZwRTd0cHJOblNGUE9kT3ppOUhJOFBoY1VBNUZHNGt5Y18wdGR1dDhSdl8yRUUtaVRmUmNuMS0tdTA3THdKQ2YyZXJHZ19yNXpKdE13WWtKaUdYcTVHOVAxWjdkSnFNS0Npa3Q4NHQwOXRxdkNUQjlnS1Jydk5RLWxRQUNwcXZYZHItcTE1UzNxM0xPZ2gwRWJiNmRiVWhFTXBpdDYzOEx4NS1VX1VNY1pUR043N1BveFFKNm14Y3dNWnVTWWVXZDAydnpwNjdQMDFrRGVF?oc=5) · [TradingView](https://news.google.com/rss/articles/CBMimAJBVV95cUxNSnc5Mmo5WlZVWE1iLXpzXzU5dlNXLU5ueG83bndrZFZDVGxIU1BZZGFoUUgyQkxfNW52Ti0tR1k3Q0dmZXBVZ3ZyaFQ0RG90MWtjaTQ4WnRmaDVDSkVRRG92NkZjODlBZmdMNTlfeS1KU042cDcyZnRlWEs1TWpySWtPNnVwZzVoczVCM1ZCMktzWWJaMVk3MVlIZ0ZESHkwQ2J5QjZOZlpaOTZJYUNJTTVmSWZzVWlVOElmUjYzWFZWbXY4aFlfNUM5b1ZOcHJQWjdHUzh1Y1phdGM4OE9Cd2RXWjFiWFVzOWZmeDNYN3FkN0NuSmtPSWpxVEtEU3NMSnVaemljaHd5MlJOZGtuS3N1MVRBaC03?oc=5)
+
+---
+
+### [Exercise Therapy for Juvenile Arthritis Shows Promising Evidence](https://news.google.com/rss/articles/CBMirwFBVV95cUxQQTI0RkFoZDJRekVZa182c1VLMzNlUXF4dUxrWFd1QnJlY0hQZG9PXzBHelExbkpfV3ZGWlZjdGZ0bl9fbEExTUQ5QU11UEh5eGdFbm53cW1uV0RhOGUwX2lVanpTVFhWR0VOTVpSZV9KLVN5ekM2MFZJdkk0Q19ESm1XMjR2OHVGa0V2UHpTQmJQd2VUSnZxWVpBOEtCWjBaRnNGSF9SRWEzblBOT3Bn?oc=5)
+
+2026-12-14 <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">juvenile arthritis</span>
+
+<span class="news-basis">Link: “juvenile arthritis” → predicted indication “juvenile idiopathic arthritis” (L5)</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMirwFBVV95cUxQQTI0RkFoZDJRekVZa182c1VLMzNlUXF4dUxrWFd1QnJlY0hQZG9PXzBHelExbkpfV3ZGWlZjdGZ0bl9fbEExTUQ5QU11UEh5eGdFbm53cW1uV0RhOGUwX2lVanpTVFhWR0VOTVpSZV9KLVN5ekM2MFZJdkk0Q19ESm1XMjR2OHVGa0V2UHpTQmJQd2VUSnZxWVpBOEtCWjBaRnNGSF9SRWEzblBOT3Bn?oc=5)
+
+---
+
+### [An Experimental New Pill Protects Aging Joints From Osteoarthritis in Mice](https://news.google.com/rss/articles/CBMipgFBVV95cUxNZ2U3WWdEbG54V1N1OHU2YlZXWEFFRW5VbFJuaXlBVDNQLS1vaVdJdnhuRjZ2R01TdzZiR0xCUnhlel9qUmhVbFlDdUN6aW15dXRldDNkcjBSYjQ4ZVF0VGh0cTQ2VHpjWVBoR3hEdFBmbjlQSjYtTm41cERleDktVmZPTndDS0kxYkpCa09uQ2pJVy1UV21YTzg1UTRaVFpHVUpyOFN3?oc=5)
+
+2026-12-14 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [ScienceAlert](https://news.google.com/rss/articles/CBMipgFBVV95cUxNZ2U3WWdEbG54V1N1OHU2YlZXWEFFRW5VbFJuaXlBVDNQLS1vaVdJdnhuRjZ2R01TdzZiR0xCUnhlel9qUmhVbFlDdUN6aW15dXRldDNkcjBSYjQ4ZVF0VGh0cTQ2VHpjWVBoR3hEdFBmbjlQSjYtTm41cERleDktVmZPTndDS0kxYkpCa09uQ2pJVy1UV21YTzg1UTRaVFpHVUpyOFN3?oc=5)
+
+---
 
 ### [Growth in the Systemic Juvenile Idiopathic Arthritis Market Driven by Increased Investment and Innovation](https://news.google.com/rss/articles/CBMimwFBVV95cUxNSndLbmExWkJ1NTV6dnhBT3FxSUU1cTFWeWlFRm1RSnlRY3dfS1g5dUtrZzF5UXV5eldsaFE0UDRRRnNHV3NWaXhFM3EwZGxIQWRYWm5IbWlTaWRxRUJ1Z0FUTDdnNnF2T0JFZm9lS0hoTjBVQW5nZVFFbW8zajJ2M04xME4yTml4X2g5X1k5bWRpY0FJQjZ0eGV4TQ?oc=5)
 
