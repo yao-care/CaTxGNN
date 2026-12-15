@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Raltitrexed. 10 predicted indications."
 permalink: /news/raltitrexed/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 ---
 
 # Raltitrexed News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="What news is there about Raltitrexed?">
-<strong>Raltitrexed</strong> currently has <strong>10 news articles</strong>, with 10 predicted indications.
+<strong>Raltitrexed</strong> currently has <strong>12 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Raltitrexed with the latest 
 <p><a href="{{ '/drugs/raltitrexed/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (10)
+## Related News (12)
 
 ### [Young Patient’s Small-Bowel Cancer Arose Within Unclassified Polyposis](https://news.google.com/rss/articles/CBMimgFBVV95cUxPUU1aZVZMSVFDRnhsOWFrdzlidm04TndkNnNiQXJPVVphUkVBamRXMnkxUDJsQ0o0SFF6d0g1MEt1alNwYUhfMWdob1JrcW9sUkpaZWRzNlg4UHJ0WWUyODROckE1ZzZ5d2tXLTZIY1BhVk43NnAtTTlubGhHVzl3dWpRazlkWXhqckJwQWhFLUV0bHZvaGV2YjRR?oc=5)
 
@@ -74,6 +74,16 @@ Source: [CASRAI](https://news.google.com/rss/articles/CBMinAFBVV95cUxNRXZoN3RFZX
 
 ---
 
+### [Caroline was exhausted - it was bowel cancer that killed her in weeks - Daily Mail](https://news.google.com/rss/articles/CBMipwFBVV95cUxQUEg5VTBqQkwwWk9nQ1BWbGoySEVlTUlVcmlWdmJYX055NkVQNWZydnE2dHlXOTRCaThNSmVybXdBWmRzSVZmUXdzdFdoSnF2Xy1oY2QtMUpZQVhIZjlNUGp2S0hUOHZBc3cwLV9Dbnlsa2d4RXZETi1pMUNZSkFsbTdENkZ5Q0lFZ2toaWNTeDRBS3JOOG9vemI5WTlJQXVybS1ZUzQtRQ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">bowel cancer</span>
+
+<span class="news-basis">Link: “bowel cancer” → original (approved) indication</span>
+
+Source: [Daily Mail](https://news.google.com/rss/articles/CBMipwFBVV95cUxQUEg5VTBqQkwwWk9nQ1BWbGoySEVlTUlVcmlWdmJYX055NkVQNWZydnE2dHlXOTRCaThNSmVybXdBWmRzSVZmUXdzdFdoSnF2Xy1oY2QtMUpZQVhIZjlNUGp2S0hUOHZBc3cwLV9Dbnlsa2d4RXZETi1pMUNZSkFsbTdENkZ5Q0lFZ2toaWNTeDRBS3JOOG9vemI5WTlJQXVybS1ZUzQtRQ?oc=5)
+
+---
+
 ### [$140 Million in Series E Financing to Advance Mesothelioma Treatment Development - Vivace Therapeutics](https://news.google.com/rss/articles/CBMiekFVX3lxTFBNYWtFR0JubnZNc3JGY20wZlVsT1l3ZS13VmJmMXp2RUFzT3ZTTHl4aUpldmNkTG45eTdOYWl3Z2lEdWNGd1ZybDBCWnZsVW93VkZjNjNjWXRCeG5RaUtoMXJlZUV4M3hpWVhfcWpTWXZNT3FieDQ4enBn?oc=5)
 
 2026-12-09 <span class="news-indication-tag">mesothelioma</span>
@@ -101,6 +111,16 @@ Source: [Clinical Trials Arena](https://news.google.com/rss/articles/CBMiigFBVV9
 <span class="news-basis">Link: “myelodysplastic syndrome” → predicted indication “myelodysplastic syndrome” (L5)</span>
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMikgFBVV95cUxNY3RZOXR3dzJENkRtY0VBNVF2RkdrTjFaaDFnUXBDT1VsZ2ppcUpSanlOSFpGQkVob0FnU19HdURubVRSZkxmUUY3SFpudzN3OVlZM1c2SFhfcngtWERkcWVVZk52bnJqMk9xcDk2TDNucl9YV290MldTMVlqc2FqSHVPSlZ6OExKYThWWlNTMTFKQQ?oc=5)
+
+---
+
+### [Metastatic Colorectal Cancer and Nausea: Management and Nutrition Tips - Everyday Health](https://news.google.com/rss/articles/CBMijAFBVV95cUxPTkZOc3VtMmU0eS01WlFxSy11Mzk2WkFnWXRER2dZNDVYbWdNTkl6b1pRRzIxbUxKY0NHTExpR1ZjbVlmT1BuWjI5bEQ0dEdfTHNWY0RadW1BZGJocEQ4R1FVaW84YWkyTUd0ZFMwVUl0bzRHN2RScE9NM1FFUFZ3NXl6U0xGMFNDdUxvUA?oc=5)
+
+2026-12-09 <span class="news-indication-tag">colorectal cancer</span>
+
+<span class="news-basis">Link: “colorectal cancer” → original (approved) indication</span>
+
+Source: [Everyday Health](https://news.google.com/rss/articles/CBMijAFBVV95cUxPTkZOc3VtMmU0eS01WlFxSy11Mzk2WkFnWXRER2dZNDVYbWdNTkl6b1pRRzIxbUxKY0NHTExpR1ZjbVlmT1BuWjI5bEQ0dEdfTHNWY0RadW1BZGJocEQ4R1FVaW84YWkyTUd0ZFMwVUl0bzRHN2RScE9NM1FFUFZ3NXl6U0xGMFNDdUxvUA?oc=5)
 
 ---
 

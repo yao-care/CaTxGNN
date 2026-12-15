@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Vancomycin. 10 predicted indications."
 permalink: /news/vancomycin/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-15
 ---
 
 # Vancomycin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about Vancomycin?">
-<strong>Vancomycin</strong> currently has <strong>10 news articles</strong>, with 10 predicted indications.
+<strong>Vancomycin</strong> currently has <strong>11 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Vancomycin with the latest h
 <p><a href="{{ '/drugs/vancomycin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (10)
+## Related News (11)
 
 ### [COLON CANCER WAKE-UP CALL!! Treated For Ulcers, Typhoid For Years Before Colon Cancer Bombshell… Rwanyekiro Turns Ordeal Into Awareness Campaign! - Red Pepper](https://news.google.com/rss/articles/CBMiggJBVV95cUxORm5ENGk1djItZVJPMHVISjRmSnctaUpqTFdFMUpaUEZadTZUU0xvNHJEWXd4WXhqeDljOXd4c3lzTmNxM1FwWG15eFNiSVIxYnJsb2dtOU1yYkN6dC1ibC1SZzd5R3FJbWZnVEFLQ3l3Z0RzLVh5cTRUNTZRQk5tb1VkQzlwNjNGdTRLMzVLdHJ1Ym9nVVZFa3E5Unp6Ym5DN2pZMnN6QWV3QVNWWEJ4Rk5VOFNhTDlkNzFyc2pKR1R2NU4tYWpzMWVIQkxfZk0temVCZkVTQlZxUmFmMTl0UkJmbVNNR2J1bHUwbDdWajUta0R4UXRMM0R4T1BoVmY3dEE?oc=5)
 
@@ -91,6 +91,16 @@ Source: [Capital FM Africa](https://news.google.com/rss/articles/CBMirAFBVV95cUx
 <span class="news-basis">Link: “typhoid” → predicted indication “typhoid fever” (L5)</span>
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMilwFBVV95cUxOdWxpbFRwVDhMOGZzMHRpVGFDRXJhc1ptZDRrNjl3d0kzcWNDb3BmaWJkZi1QRFZIRjhVUDM5VkpyNTBWd3FFTHhZSl9mUHRvT2lKNlpQX2xXOXpRVTJZWm5pcHNwTDFyb2RTMW5JZEozNUctWkZrZmdla0dMY3NmVlhMSERaeVZXeENwOEtxNkhza1ZQRTdz?oc=5)
+
+---
+
+### [As IBD Reaches 4.1 Million U.S. Adults, Allsup Shares Four Ways to Strengthen Crohn’s and Colitis SSDI Claims - Business Insider](https://news.google.com/rss/articles/CBMilgJBVV95cUxNVGlwcmxhR2pRdXI3aWxvWk9zbzcxM2RHTXkxdW9veVBjMXNtUzN3QlUxdFhfQ21VZlFTOVhxdHZ5QjBOZS0zOFJuQmpBSXR0a3hJXzRMbUg2bktDYW5IYUVKYXU0WndIRF91Ni1DY1p4aUpET1Bsd2lqaHRCY0JjUG5DVDNydF9EVDNScXQtNG5Pa3VKQ3dXT0RURkJPZGF2UDZ6dlhGOVR6bzU2TUJJaDU0eHlyTEQtUHhFOENXSWMySHVVY19TVWRMMTNTVUgtakFrNmh3MWFSaUlWSm9pdENaOU9MTlQzcUpsaHVCNDR1THhnN0tBdjVPdmVaRVhpNTVKcEtxT0Zaai1zcWdYLV9JRVBYdw?oc=5)
+
+2026-12-09 <span class="news-indication-tag">colitis</span>
+
+<span class="news-basis">Link: “colitis” → original (approved) indication</span>
+
+Source: [Business Insider](https://news.google.com/rss/articles/CBMilgJBVV95cUxNVGlwcmxhR2pRdXI3aWxvWk9zbzcxM2RHTXkxdW9veVBjMXNtUzN3QlUxdFhfQ21VZlFTOVhxdHZ5QjBOZS0zOFJuQmpBSXR0a3hJXzRMbUg2bktDYW5IYUVKYXU0WndIRF91Ni1DY1p4aUpET1Bsd2lqaHRCY0JjUG5DVDNydF9EVDNScXQtNG5Pa3VKQ3dXT0RURkJPZGF2UDZ6dlhGOVR6bzU2TUJJaDU0eHlyTEQtUHhFOENXSWMySHVVY19TVWRMMTNTVUgtakFrNmh3MWFSaUlWSm9pdENaOU9MTlQzcUpsaHVCNDR1THhnN0tBdjVPdmVaRVhpNTVKcEtxT0Zaai1zcWdYLV9JRVBYdw?oc=5)
 
 ---
 

@@ -32,12 +32,12 @@
     {
       "url": "/news/acarbose/",
       "title": "Acarbose News",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "diabetes (diabetes mellitus) News",
-      "count": 9
+      "count": 10
     }
   ],
   "/drugs/acebutolol/": [
@@ -56,12 +56,17 @@
     {
       "url": "/news/acetazolamide/",
       "title": "Acetazolamide News",
-      "count": 13
+      "count": 16
     },
     {
       "url": "/news/cardiomyopathy/",
       "title": "cardiomyopathy News",
       "count": 10
+    },
+    {
+      "url": "/news/intestinal-obstruction/",
+      "title": "bowel obstruction (intestinal obstruction) News",
+      "count": 4
     },
     {
       "url": "/news/hypertrophic-cardiomyopathy/",
@@ -72,11 +77,6 @@
       "url": "/news/glycogen-storage-disease-due-to-acid-maltase-deficiency-late-onset/",
       "title": "Pompe disease (glycogen storage disease due to acid maltase deficiency, late-onset) News",
       "count": 2
-    },
-    {
-      "url": "/news/intestinal-obstruction/",
-      "title": "intestinal obstruction News",
-      "count": 1
     }
   ],
   "/drugs/acetylcysteine/": [
@@ -338,7 +338,12 @@
     {
       "url": "/news/amlodipine/",
       "title": "Amlodipine News",
-      "count": 5
+      "count": 14
+    },
+    {
+      "url": "/news/intracerebral-hemorrhage/",
+      "title": "bleed on the brain (intracerebral hemorrhage) News",
+      "count": 10
     },
     {
       "url": "/news/mri-defined-brain-infarct/",
@@ -353,11 +358,6 @@
     {
       "url": "/news/pulmonary-hypertension-owing-to-lung-disease-andor-hypoxia/",
       "title": "PH-ILD (pulmonary hypertension owing to lung disease and/or hypoxia) News",
-      "count": 1
-    },
-    {
-      "url": "/news/intracerebral-hemorrhage/",
-      "title": "brain bleed (intracerebral hemorrhage) News",
       "count": 1
     }
   ],
@@ -983,12 +983,12 @@
     {
       "url": "/news/budesonide/",
       "title": "Budesonide News",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/inflammatory-bowel-disease/",
-      "title": "Crohn's (inflammatory bowel disease) News",
-      "count": 2
+      "title": "colitis (inflammatory bowel disease) News",
+      "count": 3
     },
     {
       "url": "/news/fibroepithelial-polyp/",
@@ -1452,7 +1452,7 @@
     {
       "url": "/news/chlorpromazine/",
       "title": "Chlorpromazine News",
-      "count": 28
+      "count": 33
     },
     {
       "url": "/news/schizophrenia/",
@@ -1462,7 +1462,7 @@
     {
       "url": "/news/bipolar-disorder/",
       "title": "bipolar (bipolar disorder) News",
-      "count": 11
+      "count": 16
     },
     {
       "url": "/news/psychotic-disorder/",
@@ -1761,7 +1761,7 @@
     {
       "url": "/news/clozapine/",
       "title": "Clozapine News",
-      "count": 48
+      "count": 50
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -1771,7 +1771,7 @@
     {
       "url": "/news/bipolar-disorder/",
       "title": "bipolar (bipolar disorder) News",
-      "count": 11
+      "count": 16
     },
     {
       "url": "/news/tourette-syndrome/",
@@ -1924,12 +1924,12 @@
     {
       "url": "/news/cyclosporine/",
       "title": "Cyclosporine News",
-      "count": 5
+      "count": 16
     },
     {
       "url": "/news/brain-aneurysm/",
       "title": "intracranial aneurysm (brain aneurysm) News",
-      "count": 5
+      "count": 16
     }
   ],
   "/drugs/cysteamine/": [
@@ -2997,7 +2997,12 @@
     {
       "url": "/news/fidaxomicin/",
       "title": "Fidaxomicin News",
-      "count": 1
+      "count": 7
+    },
+    {
+      "url": "/news/toxin-mediated-infectious-botulism/",
+      "title": "botulism (toxin-mediated infectious botulism) News",
+      "count": 6
     },
     {
       "url": "/news/hordeolum/",
@@ -4275,12 +4280,12 @@
     {
       "url": "/news/lapatinib/",
       "title": "Lapatinib News",
-      "count": 34
+      "count": 44
     },
     {
       "url": "/news/breast-cancer/",
       "title": "breast cancer News",
-      "count": 34
+      "count": 44
     }
   ],
   "/drugs/laronidase/": [
@@ -4679,7 +4684,7 @@
     {
       "url": "/news/mesalazine/",
       "title": "Mesalazine News",
-      "count": 21
+      "count": 22
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -4693,8 +4698,8 @@
     },
     {
       "url": "/news/inflammatory-bowel-disease/",
-      "title": "Crohn's (inflammatory bowel disease) News",
-      "count": 2
+      "title": "colitis (inflammatory bowel disease) News",
+      "count": 3
     }
   ],
   "/drugs/metformin/": [
@@ -5366,12 +5371,12 @@
     {
       "url": "/news/olanzapine/",
       "title": "Olanzapine News",
-      "count": 11
+      "count": 16
     },
     {
       "url": "/news/bipolar-disorder/",
       "title": "bipolar (bipolar disorder) News",
-      "count": 11
+      "count": 16
     },
     {
       "url": "/news/manic-bipolar-affective-disorder/",
@@ -5825,12 +5830,12 @@
     {
       "url": "/news/pioglitazone/",
       "title": "Pioglitazone News",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "diabetes (diabetes mellitus) News",
-      "count": 9
+      "count": 10
     }
   ],
   "/drugs/piperacillin/": [
@@ -6300,17 +6305,17 @@
     {
       "url": "/news/raltitrexed/",
       "title": "Raltitrexed News",
-      "count": 10
+      "count": 12
+    },
+    {
+      "url": "/news/colorectal-cancer/",
+      "title": "bowel cancer (colorectal cancer) News",
+      "count": 5
     },
     {
       "url": "/news/pleural-mesothelioma/",
       "title": "mesothelioma (pleural mesothelioma) News",
       "count": 4
-    },
-    {
-      "url": "/news/colorectal-cancer/",
-      "title": "bowel cancer (colorectal cancer) News",
-      "count": 3
     },
     {
       "url": "/news/myelodysplastic-syndrome/",
@@ -6327,7 +6332,12 @@
     {
       "url": "/news/ramipril/",
       "title": "Ramipril News",
-      "count": 3
+      "count": 12
+    },
+    {
+      "url": "/news/intracerebral-hemorrhage/",
+      "title": "bleed on the brain (intracerebral hemorrhage) News",
+      "count": 10
     },
     {
       "url": "/news/cerebral-artery-occlusion/",
@@ -6337,11 +6347,6 @@
     {
       "url": "/news/pulmonary-hypertension-owing-to-lung-disease-andor-hypoxia/",
       "title": "PH-ILD (pulmonary hypertension owing to lung disease and/or hypoxia) News",
-      "count": 1
-    },
-    {
-      "url": "/news/intracerebral-hemorrhage/",
-      "title": "brain bleed (intracerebral hemorrhage) News",
       "count": 1
     }
   ],
@@ -6790,12 +6795,12 @@
     {
       "url": "/news/serine/",
       "title": "Serine News",
-      "count": 1
+      "count": 4
     },
     {
       "url": "/news/intestinal-obstruction/",
-      "title": "intestinal obstruction News",
-      "count": 1
+      "title": "bowel obstruction (intestinal obstruction) News",
+      "count": 4
     }
   ],
   "/drugs/sertraline/": [
@@ -7068,12 +7073,12 @@
     {
       "url": "/news/tamoxifen/",
       "title": "Tamoxifen News",
-      "count": 34
+      "count": 44
     },
     {
       "url": "/news/breast-cancer/",
       "title": "breast cancer News",
-      "count": 34
+      "count": 44
     }
   ],
   "/drugs/tamsulosin/": [
@@ -7097,12 +7102,17 @@
     {
       "url": "/news/telmisartan/",
       "title": "Telmisartan News",
-      "count": 25
+      "count": 34
     },
     {
       "url": "/news/hypertension/",
       "title": "high blood pressure (hypertension) News",
       "count": 22
+    },
+    {
+      "url": "/news/intracerebral-hemorrhage/",
+      "title": "bleed on the brain (intracerebral hemorrhage) News",
+      "count": 10
     },
     {
       "url": "/news/cerebral-artery-occlusion/",
@@ -7112,11 +7122,6 @@
     {
       "url": "/news/pulmonary-hypertension-owing-to-lung-disease-andor-hypoxia/",
       "title": "PH-ILD (pulmonary hypertension owing to lung disease and/or hypoxia) News",
-      "count": 1
-    },
-    {
-      "url": "/news/intracerebral-hemorrhage/",
-      "title": "brain bleed (intracerebral hemorrhage) News",
       "count": 1
     }
   ],
@@ -7289,12 +7294,12 @@
     {
       "url": "/news/tipiracil/",
       "title": "Tipiracil News",
-      "count": 3
+      "count": 5
     },
     {
       "url": "/news/colorectal-cancer/",
       "title": "bowel cancer (colorectal cancer) News",
-      "count": 3
+      "count": 5
     }
   ],
   "/drugs/tizanidine/": [
@@ -7366,24 +7371,24 @@
     {
       "url": "/news/topotecan/",
       "title": "Topotecan News",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/ovarian-cancer/",
       "title": "ovarian cancer News",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/trabectedin/": [
     {
       "url": "/news/trabectedin/",
       "title": "Trabectedin News",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/ovarian-cancer/",
       "title": "ovarian cancer News",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/tramadol/": [
@@ -7636,7 +7641,7 @@
     {
       "url": "/news/vancomycin/",
       "title": "Vancomycin News",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/typhoid-fever/",
@@ -7645,8 +7650,8 @@
     },
     {
       "url": "/news/inflammatory-bowel-disease/",
-      "title": "Crohn's (inflammatory bowel disease) News",
-      "count": 2
+      "title": "colitis (inflammatory bowel disease) News",
+      "count": 3
     }
   ],
   "/drugs/varenicline/": [

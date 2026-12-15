@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Tamoxifen. 3 predicted indications."
 permalink: /news/tamoxifen/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 ---
 
 # Tamoxifen News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="What news is there about Tamoxifen?">
-<strong>Tamoxifen</strong> currently has <strong>34 news articles</strong>, with 3 predicted indications.
+<strong>Tamoxifen</strong> currently has <strong>44 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,107 @@ This page combines the AI-predicted indications for Tamoxifen with the latest he
 <p><a href="{{ '/drugs/tamoxifen/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (34)
+## Related News (44)
+
+### [Why Every Patient With Breast Cancer Should Be Screened for Financial Toxicity - Oncology Nursing News](https://news.google.com/rss/articles/CBMitAFBVV95cUxOYTRRTnIyUjFBM00wQWRQbmZrOG5xN3BGeXQwN01zT0ZlWjNtQjBObXlQOEtRcEpaTXI1S0lkdDIxY3B5TWFvWVFDZ0ZqbWV2TjY1Y2tnbm03bzBKTWtBUmNiQ2NsQ0J4em9ZaTZiSzNoWnZ5RUpLWXpMczZ1Ui14MlpWOURmaXYtZFpkLWV3aDI5U211cFJPN2t0UkZlTnR5dlJOTjI2WmxISmFVd1JIam1ZNG0?oc=5)
+
+2026-12-15 <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → original (approved) indication</span>
+
+Source: [Oncology Nursing News](https://news.google.com/rss/articles/CBMitAFBVV95cUxOYTRRTnIyUjFBM00wQWRQbmZrOG5xN3BGeXQwN01zT0ZlWjNtQjBObXlQOEtRcEpaTXI1S0lkdDIxY3B5TWFvWVFDZ0ZqbWV2TjY1Y2tnbm03bzBKTWtBUmNiQ2NsQ0J4em9ZaTZiSzNoWnZ5RUpLWXpMczZ1Ui14MlpWOURmaXYtZFpkLWV3aDI5U211cFJPN2t0UkZlTnR5dlJOTjI2WmxISmFVd1JIam1ZNG0?oc=5)
+
+---
+
+### [Genentech’s Wilserdly approved by FDA for early-stage ER-positive breast cancer](https://news.google.com/rss/articles/CBMirwFBVV95cUxPZWJ5WFEtYUZRSlBnRkI4T0FUcDBvSTVtT1pYdlhTeVc4ZUd4ZXc3Um9uc3dYcmFlRWpPc1NHcVJvQmFXMkJiTDZtUnpIQ1BVRkJETDNGaE5zSW14MXFJSnlfX2FIMXJRNnhDOTFRSkVFSENMNlo2NWdHYmQ1YTZaTVc3cFZpYnRkSkhLME5IRjZJVFZEOGdhRFFBektEUDZSbTNsVFNLZ2s5dmVWaGVB?oc=5)
+
+2026-12-15 <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → original (approved) indication</span>
+
+Source: [PMLiVE](https://news.google.com/rss/articles/CBMirwFBVV95cUxPZWJ5WFEtYUZRSlBnRkI4T0FUcDBvSTVtT1pYdlhTeVc4ZUd4ZXc3Um9uc3dYcmFlRWpPc1NHcVJvQmFXMkJiTDZtUnpIQ1BVRkJETDNGaE5zSW14MXFJSnlfX2FIMXJRNnhDOTFRSkVFSENMNlo2NWdHYmQ1YTZaTVc3cFZpYnRkSkhLME5IRjZJVFZEOGdhRFFBektEUDZSbTNsVFNLZ2s5dmVWaGVB?oc=5)
+
+---
+
+### [Blood Test Uses Epigenetic Signatures To Detect Early Breast Cancer - Technology Networks](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOb3UyWGJtV04zd1pxMTQyU29YR1FiTkxJSUNlT3lQWUZ5azhpWXVXMlZkRmY3QVc1R0IyOU44bEdiTHJYV1V2RE5vVFBLSUhQbUliMEVtRjNQVkV1U1VWNUx2YWhEWXpyQ1ZzNjh5YVc5ZEJDTk1xaWlHRW5NeDJtWkFaMmczUzh3WXprOEIyS2ZBanpOaFRkSHpmY2tlRHd6YktEdzlYbFphbzBEa2RCb2ZGOXZ6TDFi?oc=5)
+
+2026-12-15 <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → original (approved) indication</span>
+
+Source: [Technology Networks](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOb3UyWGJtV04zd1pxMTQyU29YR1FiTkxJSUNlT3lQWUZ5azhpWXVXMlZkRmY3QVc1R0IyOU44bEdiTHJYV1V2RE5vVFBLSUhQbUliMEVtRjNQVkV1U1VWNUx2YWhEWXpyQ1ZzNjh5YVc5ZEJDTk1xaWlHRW5NeDJtWkFaMmczUzh3WXprOEIyS2ZBanpOaFRkSHpmY2tlRHd6YktEdzlYbFphbzBEa2RCb2ZGOXZ6TDFi?oc=5)
+
+---
+
+### [❄️ Breast cancer: freeze the tumor?](https://news.google.com/rss/articles/CBMikAFBVV95cUxPRDlBcHNBNjZETm53TnZleHJNNTQyb1NIZHZBZEJYZk9VbGViYmNuc2xJQXNUZUlYTXl0bzU0a21uZElvQU5VMGZSaDdlOVlrRkFhekZHbDRJSzRMSmp6cUZwc1JCZWI4a1FKZVBGR3pqdjRGaHdWb0J3MXdkdHllWWp1LTF2U1hGZTIxWGtsRjk?oc=5)
+
+2026-12-15 <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → original (approved) indication</span>
+
+Source: [Techno-Science](https://news.google.com/rss/articles/CBMikAFBVV95cUxPRDlBcHNBNjZETm53TnZleHJNNTQyb1NIZHZBZEJYZk9VbGViYmNuc2xJQXNUZUlYTXl0bzU0a21uZElvQU5VMGZSaDdlOVlrRkFhekZHbDRJSzRMSmp6cUZwc1JCZWI4a1FKZVBGR3pqdjRGaHdWb0J3MXdkdHllWWp1LTF2U1hGZTIxWGtsRjk?oc=5)
+
+---
+
+### [6 Key Takeaways from SABCS 2026 - Breast Cancer Research Foundation | BCRF](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5OVVVUdXlWRlVFSDc0c0JMeDZCOE1KbjRNWXM1WUlCWmY0MU8xRmZCYksxZWEzeEVIUjVNallJUDVBWjIzTDFHLVpjMmthNjNGTllHLV83VkdFbURLbEs0TUJZNmNSb2tM?oc=5)
+
+2026-12-15 <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → original (approved) indication</span>
+
+Source: [Breast Cancer Research Foundation | BCRF](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5OVVVUdXlWRlVFSDc0c0JMeDZCOE1KbjRNWXM1WUlCWmY0MU8xRmZCYksxZWEzeEVIUjVNallJUDVBWjIzTDFHLVpjMmthNjNGTllHLV83VkdFbURLbEs0TUJZNmNSb2tM?oc=5)
+
+---
+
+### [Redefining fractionation paradigms in breast cancer radiotherapy with hypofractionation: A narrative review](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9FeU5TaGFlNzRYNmR0eWFpaU5GdXdWTEcxQ2dJbGdtSGtDNHRzTm51SWFVekdQMk5ONUNmcDFIVjZ2TmlNMFpQbms3cVZ2c3huMmFEdFZ4cGk?oc=5)
+
+2026-12-15 <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → original (approved) indication</span>
+
+Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9FeU5TaGFlNzRYNmR0eWFpaU5GdXdWTEcxQ2dJbGdtSGtDNHRzTm51SWFVekdQMk5ONUNmcDFIVjZ2TmlNMFpQbms3cVZ2c3huMmFEdFZ4cGk?oc=5)
+
+---
+
+### [WGS-Based Version of Haystack MRD Test Shows Ability to Predict Distant Relapse in Breast Cancer ‘Edge Cases’](https://news.google.com/rss/articles/CBMiugFBVV95cUxNNVlfUFZYX1VZYTlseWcwYkFXc3gxeTlQWC1TSHpmNFpTeFFkQV9odDN5YURYQTVrUmtlRGRaeThRWEMyWW1DdlBIUTEzQVJIUGI0WHNPUEVjeGRvNUp5M1hNQ01GMnJtS3hhdzJlNE03NGhqSU9qZmR1QXd5dlV2bGQtTjlLN3FDYTlGdWZ6S2FIU2h5M01iQkpHbHdDTjBWbmZkWnltNzBqeFpEci1VdEV5QW00OHZfZkE?oc=5)
+
+2026-12-14 <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → original (approved) indication</span>
+
+Source: [GenomeWeb](https://news.google.com/rss/articles/CBMiugFBVV95cUxNNVlfUFZYX1VZYTlseWcwYkFXc3gxeTlQWC1TSHpmNFpTeFFkQV9odDN5YURYQTVrUmtlRGRaeThRWEMyWW1DdlBIUTEzQVJIUGI0WHNPUEVjeGRvNUp5M1hNQ01GMnJtS3hhdzJlNE03NGhqSU9qZmR1QXd5dlV2bGQtTjlLN3FDYTlGdWZ6S2FIU2h5M01iQkpHbHdDTjBWbmZkWnltNzBqeFpEci1VdEV5QW00OHZfZkE?oc=5)
+
+---
+
+### [Abirami Sivapiragasam: Rethinking Chemotherapy in Older Patients With Breast Cancer](https://news.google.com/rss/articles/CBMifEFVX3lxTE5FWldjQlc5Y0h3eXFTRmpnTGpuYTNSMHZ3TVB2ZDVoMFREcHQ4Mm90bFEzZE9sUHNfWlBGV3plU3Jydk9wcjdrb0JhMUlZNUE1TTZCZTVwcE9RQUs1THh0YkN2MkplQTk2dEcxOTZRNl95VXNDR1Y2a2hsZXU?oc=5)
+
+2026-12-14 <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → original (approved) indication</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMifEFVX3lxTE5FWldjQlc5Y0h3eXFTRmpnTGpuYTNSMHZ3TVB2ZDVoMFREcHQ4Mm90bFEzZE9sUHNfWlBGV3plU3Jydk9wcjdrb0JhMUlZNUE1TTZCZTVwcE9RQUs1THh0YkN2MkplQTk2dEcxOTZRNl95VXNDR1Y2a2hsZXU?oc=5)
+
+---
+
+### [Postpartum Breast Cancer: Understanding the Link](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPakVsV3pJOHNVeko3X2YzQWN2dm5xM2lQVHd3ZXVJZnlMVjRkdGJ0Sl9pdG5wOENBakdrT2hXMksyX3hGUHV1Um1LN1dJSmg1enZ3WENIcWg3akdGblBWM3g0bHVwY1F1dUVkZTMxTW5WNENyUE9RSjh6RU40YVpEbDZxMUhYOTMzLXA3eWlHOGh6ekxDVXpNU0lUb3NLVjBCWkhoUFJwQ0Q4QQ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → original (approved) indication</span>
+
+Source: [HealthCentral](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPakVsV3pJOHNVeko3X2YzQWN2dm5xM2lQVHd3ZXVJZnlMVjRkdGJ0Sl9pdG5wOENBakdrT2hXMksyX3hGUHV1Um1LN1dJSmg1enZ3WENIcWg3akdGblBWM3g0bHVwY1F1dUVkZTMxTW5WNENyUE9RSjh6RU40YVpEbDZxMUhYOTMzLXA3eWlHOGh6ekxDVXpNU0lUb3NLVjBCWkhoUFJwQ0Q4QQ?oc=5)
+
+---
+
+### [Breast Cancer Screening in Younger Women Rose Modestly After Updated Guidance - MedPage Today](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9zU2xNTDJOeTB2Z1lsNDVLMUQzT0hDVHlZem40eFhqR2xWXzJYWVNEUHEtOUN6OUQ2LVhhOVlna2ZMMWpJTTJ4UGRFMXloV3JKZGNjOXZ3TDIxbUdTcnhyTk9WU2c?oc=5)
+
+2026-12-14 <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → original (approved) indication</span>
+
+Source: [MedPage Today](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9zU2xNTDJOeTB2Z1lsNDVLMUQzT0hDVHlZem40eFhqR2xWXzJYWVNEUHEtOUN6OUQ2LVhhOVlna2ZMMWpJTTJ4UGRFMXloV3JKZGNjOXZ3TDIxbUdTcnhyTk9WU2c?oc=5)
+
+---
 
 ### [Avenzo broadens Phase I/II ORION-1 breast cancer trial into Europe - Clinical Trials Arena](https://news.google.com/rss/articles/CBMihAFBVV95cUxPZkE3YnE4MEg0ME4yUUZXeHFTbzdfRzljMW8wZTRHM29lM1F0SWtBNWlEYWpjOEptTUNHemd0M1hrdVdMek5ra0J4ZEJWOS1jakpzdkJtYXMyc0F3S0ZMTDBhd1dnYW9VTS1XcjNKR1hkbFc2UVVqTGNZMWprdUFkSm1yT3U?oc=5)
 

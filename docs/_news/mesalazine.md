@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Mesalazine. 6 predicted indications."
 permalink: /news/mesalazine/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 ---
 
 # Mesalazine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="What news is there about Mesalazine?">
-<strong>Mesalazine</strong> currently has <strong>21 news articles</strong>, with 6 predicted indications.
+<strong>Mesalazine</strong> currently has <strong>22 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ This page combines the AI-predicted indications for Mesalazine with the latest h
 <p><a href="{{ '/drugs/mesalazine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (21)
+## Related News (22)
 
 ### [Drivers of the Arthritis Monoclonal Antibodies Market:](https://news.google.com/rss/articles/CBMikwFBVV95cUxPbWg4UVNCYUpRYjk1V1lfOHFNcXVzUWZJWTU0Q3hWX3loeG1IM0F4b3BpYzRJaTlfYk0tLTZDYnJyYkg5TXFtdi0xMzlmRmlaSWt6aDJHOS0xU0V5MXlPVV9Od0RNOXdVbE1VbmFiUTVXNFNUMVJpbGZzMU04YlhWR2s2NzVqVHU3TnB4enFWcHhBcHM?oc=5)
 
@@ -177,6 +177,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZ
 <span class="news-basis">Link: “arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
 
 Source: [GlobeNewswire](https://news.google.com/rss/articles/CBMiyAJBVV95cUxQSHR4WVI1bUEwQkNnQWtaVS1OZFFWSklCZmpfbXRua1F5Y2xzN0N3cjlZT3RIYW16MWgxWVJaMUp5VW1Fci10XzF5TUJ0SXhnU1gtNHE1aTlHQlh3QllVWmpzQUQ3OHIwYkNtSVdBZDEwWlE0SWNReGZwY3dXSkJqRFN3N1hTYWdacncycXlIa3RvWmhBanJVUmRFNkdNaXRSSDl0NFdHeDM0NXM1M0xnTVU3TWdycUhsUWZnemxZTW5aMzUxUFl0VnBQaXR2cDJ5NU00RHB4WUNtVWxJOHhUQU1JQ0FKa2hPQ3RuWmZFLXRnM2l4dWdCUkVUQjJIc2thWTlpLVhfN1dFWlVIU2VOQ01NV1FNLW1qaS1aVDVYSEEzcmJBRTVqSG5EUk1ab0V2RC1HSHRUQlNwNkxYc09vci1vLTdzU1RO?oc=5)
+
+---
+
+### [As IBD Reaches 4.1 Million U.S. Adults, Allsup Shares Four Ways to Strengthen Crohn’s and Colitis SSDI Claims - Business Insider](https://news.google.com/rss/articles/CBMilgJBVV95cUxNVGlwcmxhR2pRdXI3aWxvWk9zbzcxM2RHTXkxdW9veVBjMXNtUzN3QlUxdFhfQ21VZlFTOVhxdHZ5QjBOZS0zOFJuQmpBSXR0a3hJXzRMbUg2bktDYW5IYUVKYXU0WndIRF91Ni1DY1p4aUpET1Bsd2lqaHRCY0JjUG5DVDNydF9EVDNScXQtNG5Pa3VKQ3dXT0RURkJPZGF2UDZ6dlhGOVR6bzU2TUJJaDU0eHlyTEQtUHhFOENXSWMySHVVY19TVWRMMTNTVUgtakFrNmh3MWFSaUlWSm9pdENaOU9MTlQzcUpsaHVCNDR1THhnN0tBdjVPdmVaRVhpNTVKcEtxT0Zaai1zcWdYLV9JRVBYdw?oc=5)
+
+2026-12-09 <span class="news-indication-tag">colitis</span>
+
+<span class="news-basis">Link: “colitis” → original (approved) indication</span>
+
+Source: [Business Insider](https://news.google.com/rss/articles/CBMilgJBVV95cUxNVGlwcmxhR2pRdXI3aWxvWk9zbzcxM2RHTXkxdW9veVBjMXNtUzN3QlUxdFhfQ21VZlFTOVhxdHZ5QjBOZS0zOFJuQmpBSXR0a3hJXzRMbUg2bktDYW5IYUVKYXU0WndIRF91Ni1DY1p4aUpET1Bsd2lqaHRCY0JjUG5DVDNydF9EVDNScXQtNG5Pa3VKQ3dXT0RURkJPZGF2UDZ6dlhGOVR6bzU2TUJJaDU0eHlyTEQtUHhFOENXSWMySHVVY19TVWRMMTNTVUgtakFrNmh3MWFSaUlWSm9pdENaOU9MTlQzcUpsaHVCNDR1THhnN0tBdjVPdmVaRVhpNTVKcEtxT0Zaai1zcWdYLV9JRVBYdw?oc=5)
 
 ---
 

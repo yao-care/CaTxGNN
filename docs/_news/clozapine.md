@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Clozapine. 9 predicted indications."
 permalink: /news/clozapine/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 ---
 
 # Clozapine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="What news is there about Clozapine?">
-<strong>Clozapine</strong> currently has <strong>48 news articles</strong>, with 9 predicted indications.
+<strong>Clozapine</strong> currently has <strong>50 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,57 @@ This page combines the AI-predicted indications for Clozapine with the latest he
 <p><a href="{{ '/drugs/clozapine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (48)
+## Related News (50)
+
+### [nanocrystals from self-trapped excitons to bipolar resistive random-access memory](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5uNEtlb01feUU2T1JqdTA0WHVLN295OGMxX2NkNXpnN0hNMWdTbHdjbXRPaW5jSWdHZEtoTGkzQ2dVZmR6TWJVVkZVY2xBU09iMjh5eGFEcENVMk9rVjZN?oc=5)
+
+2026-12-15 <span class="news-indication-tag">bipolar</span>
+
+<span class="news-basis">Link: “bipolar” → predicted indication “bipolar disorder” (L5)</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5uNEtlb01feUU2T1JqdTA0WHVLN295OGMxX2NkNXpnN0hNMWdTbHdjbXRPaW5jSWdHZEtoTGkzQ2dVZmR6TWJVVkZVY2xBU09iMjh5eGFEcENVMk9rVjZN?oc=5)
+
+---
+
+### [Overview of the Bipolar Disorder Drugs and Treatment Market Highlighting Major Trends and Industry Progress](https://news.google.com/rss/articles/CBMimwFBVV95cUxNekRBMVhJWXUtY3dwb1ZqV2FfMlpNNzlyRHRrRmxlSjI3Y1JMRUJnaGcwa1d3TDNyNXFaMFNtY2IzdnN5czNpSHliQXRMazFKalFhbmkwMG5XWHhJbmgyZHFRdEJuS0hCbmQ4X1ZGeEx6cS1sQXY4aVlfYThEOVhkTGp4UHlhdUFsNjRvVFZEQS04OHczYWRiZUZoNA?oc=5)
+
+2026-12-15 <span class="news-indication-tag">bipolar disorder</span>
+
+<span class="news-basis">Link: “bipolar disorder” → predicted indication “bipolar disorder” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimwFBVV95cUxNekRBMVhJWXUtY3dwb1ZqV2FfMlpNNzlyRHRrRmxlSjI3Y1JMRUJnaGcwa1d3TDNyNXFaMFNtY2IzdnN5czNpSHliQXRMazFKalFhbmkwMG5XWHhJbmgyZHFRdEJuS0hCbmQ4X1ZGeEx6cS1sQXY4aVlfYThEOVhkTGp4UHlhdUFsNjRvVFZEQS04OHczYWRiZUZoNA?oc=5)
+
+---
+
+### [BSP’s fall in UP raises concerns for BJP over emerging bipolar politics](https://news.google.com/rss/articles/CBMingFBVV95cUxOMmVzdnJFazE1X2taejIyQjZjWC1HdjFzWHNTN2VQa0YzR2tNWm9PWTU0MUlhemhzb3NSODdqakV4UnJZSWpFTUgxVkdwc0xMcTlpZnZVWS15YVQ0S01Sclg5bnFGNkdiSVplLU1mY004RkRldVNacGtEeGpvajREZC03ZzZubnpZSzZSWmdkZG5iTmFKUmdGaTZhZ1pBZw?oc=5)
+
+2026-12-14 <span class="news-indication-tag">bipolar</span>
+
+<span class="news-basis">Link: “bipolar” → predicted indication “bipolar disorder” (L5)</span>
+
+Source: [FlipItMoney](https://news.google.com/rss/articles/CBMingFBVV95cUxOMmVzdnJFazE1X2taejIyQjZjWC1HdjFzWHNTN2VQa0YzR2tNWm9PWTU0MUlhemhzb3NSODdqakV4UnJZSWpFTUgxVkdwc0xMcTlpZnZVWS15YVQ0S01Sclg5bnFGNkdiSVplLU1mY004RkRldVNacGtEeGpvajREZC03ZzZubnpZSzZSWmdkZG5iTmFKUmdGaTZhZ1pBZw?oc=5)
+
+---
+
+### [‘Bipolar Blonde’ not your typical mental health book](https://news.google.com/rss/articles/CBMihwFBVV95cUxQVk5EdmdKUXlqdjI1Yi1KdEc2WGdTQXo0dVgwU1lHRVQ4R2JQcEw1Ql9JbVRvdTk3WGFoQUhIMlc4aWhfZTQ2RkxTNXdERFpBbTZYTjBhY2R5MnRqNklzZS1Gdlg5eThTSXptQ2dBOFNJQ1FjM2tBUlVuNU1jMzd2a1ZnQ0hsMVnSAYwBQVVfeXFMTUxGckJEd1RGRFNMZEFFSnk2YnJlblJacjU1VGVNNGt3cF9aWFI3ZUVBT2tYMFg0ajRFeTltVE5WeTVlSm03R3VjZVhqc0plRWsxM2JNQjVGX25XV2NsazhrVkoxUC1GWGFyV0NDSGJLWGlHN1FYX0trUTJtZWtHQ2NJc2cxMXM4OUdBTDY?oc=5)
+
+2026-12-14 <span class="news-indication-tag">bipolar</span>
+
+<span class="news-basis">Link: “bipolar” → predicted indication “bipolar disorder” (L5)</span>
+
+Source: [WFLA](https://news.google.com/rss/articles/CBMihwFBVV95cUxQVk5EdmdKUXlqdjI1Yi1KdEc2WGdTQXo0dVgwU1lHRVQ4R2JQcEw1Ql9JbVRvdTk3WGFoQUhIMlc4aWhfZTQ2RkxTNXdERFpBbTZYTjBhY2R5MnRqNklzZS1Gdlg5eThTSXptQ2dBOFNJQ1FjM2tBUlVuNU1jMzd2a1ZnQ0hsMVnSAYwBQVVfeXFMTUxGckJEd1RGRFNMZEFFSnk2YnJlblJacjU1VGVNNGt3cF9aWFI3ZUVBT2tYMFg0ajRFeTltVE5WeTVlSm03R3VjZVhqc0plRWsxM2JNQjVGX25XV2NsazhrVkoxUC1GWGFyV0NDSGJLWGlHN1FYX0trUTJtZWtHQ2NJc2cxMXM4OUdBTDY?oc=5)
+
+---
+
+### [BSP’s decline in Uttar Pradesh brings bipolar polity worries for BJP - The Hindu](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQbElBc3pwbllQRF9rZndsbnBZMzJOeVAySEhFUmIzS29Edjl0RlBxVjVVcWkyVE1oZFM4TkVWLXM1OVhZenpUdy1xYWlYbkZ3R0NkZmNHdlg0Y09kUWZXUXRGc291MDkyZjJKN1E4WnV3bF9xNlIwZkluc0QzbkE5bUFqczdDdTZRY1ZDZ2c5Rzc5NHBpTHd0dXIyMGFqR1JvYkFkeXJwVHQ0LXJqWHQxYkJlVUNxZF92dmQ4dEJxR05BZlYwQ191UmFnb0JPR3NDODBvN1d2aHJaMlhHOEHSAeQBQVVfeXFMT3dkMjJxSTNxZ2NoazBsUXRuZHF5QUVUUEQ5N3BxRUJRZ0QyYlByMF9LallWaUlSR1V2N0YxTjVORmdLdnFmcnB5eUowSEV1ZURNS3BsZ0JMdXpZQktKWGVVQlFyNTBGY0dlYjg4ZjV4anNoZWEtR2JaYjhKcVFXalZqYVREbjlmUlpscWc1OUs0dTJuY3VQdFpfU1hyNk5hQjZNQVZTcXB3Q0RfSnJUOTJpTDBtY01IanFpTG9tR0cwUHhvTTBzVzNxX1hsTFhwRU1icnY3SW9oQjBVOVc3LXF6OVpS?oc=5)
+
+2026-12-14 <span class="news-indication-tag">bipolar</span>
+
+<span class="news-basis">Link: “bipolar” → predicted indication “bipolar disorder” (L5)</span>
+
+Source: [The Hindu](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQbElBc3pwbllQRF9rZndsbnBZMzJOeVAySEhFUmIzS29Edjl0RlBxVjVVcWkyVE1oZFM4TkVWLXM1OVhZenpUdy1xYWlYbkZ3R0NkZmNHdlg0Y09kUWZXUXRGc291MDkyZjJKN1E4WnV3bF9xNlIwZkluc0QzbkE5bUFqczdDdTZRY1ZDZ2c5Rzc5NHBpTHd0dXIyMGFqR1JvYkFkeXJwVHQ0LXJqWHQxYkJlVUNxZF92dmQ4dEJxR05BZlYwQ191UmFnb0JPR3NDODBvN1d2aHJaMlhHOEHSAeQBQVVfeXFMT3dkMjJxSTNxZ2NoazBsUXRuZHF5QUVUUEQ5N3BxRUJRZ0QyYlByMF9LallWaUlSR1V2N0YxTjVORmdLdnFmcnB5eUowSEV1ZURNS3BsZ0JMdXpZQktKWGVVQlFyNTBGY0dlYjg4ZjV4anNoZWEtR2JaYjhKcVFXalZqYVREbjlmUlpscWc1OUs0dTJuY3VQdFpfU1hyNk5hQjZNQVZTcXB3Q0RfSnJUOTJpTDBtY01IanFpTG9tR0cwUHhvTTBzVzNxX1hsTFhwRU1icnY3SW9oQjBVOVc3LXF6OVpS?oc=5)
+
+---
 
 ### [Can I treat my ADHD without medication? - Loma Linda University](https://news.google.com/rss/articles/CBMigAFBVV95cUxOclhfN1FpN0JncldTOVNuUjNwRUJ3QWVxYTlJTWVhbzUzMFJydVJwS201MENOSEI0MHdydWJ0bXptMlZLVTRweWh6WktsNFd2YV90UGJxTWRpY0JjZHFFdWhFVERlYjVFczMyRE5KdVFYYnk4Ty03R1lWclFudEUxSQ?oc=5)
 
@@ -490,36 +540,6 @@ Source: [The Bolton News](https://news.google.com/rss/articles/CBMinwFBVV95cUxQd
 <span class="news-basis">Link: “bipolar disorder” → predicted indication “bipolar disorder” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMivgFBVV95cUxQcmlpMVlBcEJxQmh0UkdVbGRUeWdZa2x5cHpDN21BRWpIY0l6VWNLTm5MRTFaTjlZeHdCVUV2a3lZeVgtMU9QV200ZWtQUEpDbXpkRU4xeFNBSElIRXM3WkNvb202X2Rnbmc4cG5fd2RRSVBvN0VLTk5ld0RRbzU3R3ZPQVV0cXRuZUxIV0thWHJPLXg4TGVSQmI2dEhobko4LVQ4QkN4WXRQRkN2b0pMMldib0V2N2dyeFdmbENR?oc=5)
-
----
-
-### [Calgarian with Tourette syndrome calls for change at city hall after public hearing cut off](https://news.google.com/rss/articles/CBMiigFBVV95cUxOZ2ZteWVTR0kxd1FwMnNHUWNyemtqUVAxMWtMbkV4SThJUV9fRV9VaXR1ZjVuX0dxQklfeDNiTUpEcDdfd3V0OGw5TC1hdzA5RDNRbmhYeDFvUjZ2QVJ4MndaX1dIcTBZNFFBNDMxYndUOVlGMmQtUHlHLUNITWxpSUxBelQzYVFvSVE?oc=5)
-
-2026-12-01 <span class="news-indication-tag">tourette syndrome</span>
-
-<span class="news-basis">Link: “tourette syndrome” → predicted indication “Tourette syndrome” (L5)</span>
-
-Source: [CBC](https://news.google.com/rss/articles/CBMiigFBVV95cUxOZ2ZteWVTR0kxd1FwMnNHUWNyemtqUVAxMWtMbkV4SThJUV9fRV9VaXR1ZjVuX0dxQklfeDNiTUpEcDdfd3V0OGw5TC1hdzA5RDNRbmhYeDFvUjZ2QVJ4MndaX1dIcTBZNFFBNDMxYndUOVlGMmQtUHlHLUNITWxpSUxBelQzYVFvSVE?oc=5)
-
----
-
-### ['I just really wanted to stand up and be heard': Public hearing presenter with Tourette's syndrome speaks out - Calgary Herald](https://news.google.com/rss/articles/CBMipwFBVV95cUxNUFR4dzNuSXJRaWZzZ240S2NpUkI2QXllbklRVVRZY1NHX3Jzb0toYU50RkV1UlZPYlZvWk4xZ29FYzNNYmZYcno4Mkc2ZFB0eEdzTENHSGhSbkRUSzFKdmF2U0g1TkRUNElvSjlMWmROU0VVZGtMQXB4UDQ0ajBaUzZ0SU5JOG9QQUM1MDhyMVlicmJqSm40RzN1YmVjaGdsbmpNdHpRZw?oc=5)
-
-2026-11-30 <span class="news-indication-tag">Tourette's</span>
-
-<span class="news-basis">Link: “Tourette's” → predicted indication “Tourette syndrome” (L5)</span>
-
-Source: [Calgary Herald](https://news.google.com/rss/articles/CBMipwFBVV95cUxNUFR4dzNuSXJRaWZzZ240S2NpUkI2QXllbklRVVRZY1NHX3Jzb0toYU50RkV1UlZPYlZvWk4xZ29FYzNNYmZYcno4Mkc2ZFB0eEdzTENHSGhSbkRUSzFKdmF2U0g1TkRUNElvSjlMWmROU0VVZGtMQXB4UDQ0ajBaUzZ0SU5JOG9QQUM1MDhyMVlicmJqSm40RzN1YmVjaGdsbmpNdHpRZw?oc=5) · [Yahoo News Canada](https://news.google.com/rss/articles/CBMie0FVX3lxTE1DMHVWamMtYkN4emlZcnJyUmdwMXBLYXNZUlh2eFpNTjdFV1NiSW5EY09tVkNYcE05a3pNd2NBQ2M5Ml9iOFduRmdNNjh3Z1A5d05HamJZT0RVNEtkVHE3c1Z2c2psTXR5QUprNThmQ2hPeU9lLTB6ODduTQ?oc=5)
-
----
-
-### [Farkas apologizes to Calgary resident with Tourette syndrome over Friday council mishap - CTV News](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRnJ4ZF9CMGNsUUppQVp2dVd4SlV6U0gyOEFLQU94ckZjWXhqcFd6Z243WUN5ck94MUtHNnQ3aENtVjRFeUFTSm9Jcy11ZWp0UDAySWVoRnpGZ2JjZzIybGNKVWFEQnRrOExwRlRyY0JYZ043TlloeHlkOVFlYU16WVY3amNya3BpR095SndPa29iQ0VKbHgtMEhHeURrMWpPV2F1dVdvdHFVc2QtY09sd1RRX0VXa05lTlpv?oc=5)
-
-2026-11-30 <span class="news-indication-tag">tourette syndrome</span>
-
-<span class="news-basis">Link: “tourette syndrome” → predicted indication “Tourette syndrome” (L5)</span>
-
-Source: [CTV News](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRnJ4ZF9CMGNsUUppQVp2dVd4SlV6U0gyOEFLQU94ckZjWXhqcFd6Z243WUN5ck94MUtHNnQ3aENtVjRFeUFTSm9Jcy11ZWp0UDAySWVoRnpGZ2JjZzIybGNKVWFEQnRrOExwRlRyY0JYZ043TlloeHlkOVFlYU16WVY3amNya3BpR095SndPa29iQ0VKbHgtMEhHeURrMWpPV2F1dVdvdHFVc2QtY09sd1RRX0VXa05lTlpv?oc=5)
 
 ---
 
