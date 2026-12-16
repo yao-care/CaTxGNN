@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Nebivolol. 4 predicted indications."
 permalink: /news/nebivolol/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-16
 ---
 
 # Nebivolol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Nebivolol?">
-<strong>Nebivolol</strong> currently has <strong>23 news articles</strong>, with 4 predicted indications.
+<strong>Nebivolol</strong> currently has <strong>24 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ This page combines the AI-predicted indications for Nebivolol with the latest he
 <p><a href="{{ '/drugs/nebivolol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (23)
+## Related News (24)
+
+### [Researchers identify vascular mechanism linking osteoarthritis and hypertension](https://news.google.com/rss/articles/CBMixgFBVV95cUxNN2pidV84eUZEa2dhZk5TenJxamYwa0hFWHNCa09jeUZMcUNwTURJV3U1bGVzZVA5SUlhR2NIU1hHNll5em5fczBObm5XMTdIRDR5dld0c3ZselhzdTNIMXoydDFMWTFZUnd1anhQVHFXX053aVFzenU5ZnhjUUhfZUduTWxCRU9WUEdIQnhCZFFlVzRkR0xQM2VQOC1KN3lXWDNWbGVjU3U2TTAzOVc0R25XS1pYeEEwYVNrSXZvTDl2QVZIVVE?oc=5)
+
+2026-12-12 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMixgFBVV95cUxNN2pidV84eUZEa2dhZk5TenJxamYwa0hFWHNCa09jeUZMcUNwTURJV3U1bGVzZVA5SUlhR2NIU1hHNll5em5fczBObm5XMTdIRDR5dld0c3ZselhzdTNIMXoydDFMWTFZUnd1anhQVHFXX053aVFzenU5ZnhjUUhfZUduTWxCRU9WUEdIQnhCZFFlVzRkR0xQM2VQOC1KN3lXWDNWbGVjU3U2TTAzOVc0R25XS1pYeEEwYVNrSXZvTDl2QVZIVVE?oc=5)
+
+---
 
 ### [Wearable Device May Help Detect Hidden, Curable Cause of High Blood Pressure](https://news.google.com/rss/articles/CBMipAFBVV95cUxPcXhfMkRPbTNzNUtwVER0Y1c0OVVtb0tZcERNeW1DRjhqdXE2NXNuZE5YeE9penR2WlBTbllISndxZDlpQXROejZVNVhMNXJoWkY2VFI1MDNXOUN0Uk9WRHhzTmgzNF92NGZuaGhycUU5RnRIdTlycE1RNURaYWdaaWdJbGlBdW5LRHdNclJESDRPOVlFTDRoRGwyei0yQmRRQ3pTZA?oc=5)
 

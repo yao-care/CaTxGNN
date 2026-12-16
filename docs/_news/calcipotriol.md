@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Calcipotriol. 10 predicted indications."
 permalink: /news/calcipotriol/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-16
 ---
 
 # Calcipotriol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about Calcipotriol?">
-<strong>Calcipotriol</strong> currently has <strong>1 news articles</strong>, with 10 predicted indications.
+<strong>Calcipotriol</strong> currently has <strong>2 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -29,7 +29,7 @@ This page combines the AI-predicted indications for Calcipotriol with the latest
 <li><strong>Predicted indications (10)</strong>:<ul>
 <li>seborrheic keratosis</li>
 <li>vulvar inverted follicular keratosis</li>
-<li>vulvovaginitis</li>
+<li class="indication-matched">vulvovaginitis<span class="indication-tag">📰 vaginitis</span></li>
 <li>vulvitis</li>
 <li class="indication-matched">vulvar neoplasm<span class="indication-tag">📰 vulvar cancer</span></li>
 <li>ulceration of vulva</li>
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Calcipotriol with the latest
 <p><a href="{{ '/drugs/calcipotriol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [From Pathogen to Infectious Disease Diagnosis: Rapid PCR Guides Vaginitis Treatment - Contagion Live](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQeXBDS2dWWkF5b2JPS2xSU0ZsWW1sN0Jzdnp5U2J4aTlRdElSNWlXcURTTWFVUm5ZZzhfdmw0eERGYVhGbVo0OU5JdkN4U0JEd0ROV2pWTnNwdkNObTBVV0xHT19NclI5cVo1b0NPTzBxZEFxSlRmV21nYV9zMDN6QmZvUnVVbG1mMXpQUk9oM0JKdDRKS2RIc1A1SURnMmt2U3pzYnpFanpmVHh1Y3pLQ2RwejRIak1k?oc=5)
+
+2026-12-14 <span class="news-indication-tag">vaginitis</span>
+
+<span class="news-basis">Link: “vaginitis” → predicted indication “vulvovaginitis” (L5)</span>
+
+Source: [Contagion Live](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQeXBDS2dWWkF5b2JPS2xSU0ZsWW1sN0Jzdnp5U2J4aTlRdElSNWlXcURTTWFVUm5ZZzhfdmw0eERGYVhGbVo0OU5JdkN4U0JEd0ROV2pWTnNwdkNObTBVV0xHT19NclI5cVo1b0NPTzBxZEFxSlRmV21nYV9zMDN6QmZvUnVVbG1mMXpQUk9oM0JKdDRKS2RIc1A1SURnMmt2U3pzYnpFanpmVHh1Y3pLQ2RwejRIak1k?oc=5)
+
+---
 
 ### [Case report describes paraneoplastic encephalitis mimicking bipolar disorder after vulvar cancer](https://news.google.com/rss/articles/CBMivgFBVV95cUxQcmlpMVlBcEJxQmh0UkdVbGRUeWdZa2x5cHpDN21BRWpIY0l6VWNLTm5MRTFaTjlZeHdCVUV2a3lZeVgtMU9QV200ZWtQUEpDbXpkRU4xeFNBSElIRXM3WkNvb202X2Rnbmc4cG5fd2RRSVBvN0VLTk5ld0RRbzU3R3ZPQVV0cXRuZUxIV0thWHJPLXg4TGVSQmI2dEhobko4LVQ4QkN4WXRQRkN2b0pMMldib0V2N2dyeFdmbENR?oc=5)
 

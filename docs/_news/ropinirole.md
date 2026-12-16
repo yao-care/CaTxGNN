@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ropinirole. 10 predicted indications."
 permalink: /news/ropinirole/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-16
 ---
 
 # Ropinirole News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="What news is there about Ropinirole?">
-<strong>Ropinirole</strong> currently has <strong>48 news articles</strong>, with 10 predicted indications.
+<strong>Ropinirole</strong> currently has <strong>49 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Ropinirole with the latest h
 <p><a href="{{ '/drugs/ropinirole/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (48)
+## Related News (49)
 
 ### [Can I treat my ADHD without medication? - Loma Linda University](https://news.google.com/rss/articles/CBMigAFBVV95cUxOclhfN1FpN0JncldTOVNuUjNwRUJ3QWVxYTlJTWVhbzUzMFJydVJwS201MENOSEI0MHdydWJ0bXptMlZLVTRweWh6WktsNFd2YV90UGJxTWRpY0JjZHFFdWhFVERlYjVFczMyRE5KdVFYYnk4Ty03R1lWclFudEUxSQ?oc=5)
 
@@ -171,6 +171,16 @@ Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMisgFBVV95cUx
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L3)</span>
 
 Source: [Folkehelseinstituttet - FHI](https://news.google.com/rss/articles/CBMizwFBVV95cUxNN1g0Z25rYVZyVGlqbUQ2cjRQNmJNMmZoSl96VUhQMmhHUjVpTDIxZnVidVNQZmZfR2RSRjJKZTZmSC1HVGNONkU5NVlQUW9TZk9DbGN5OTJBUm51emJJd0JLVTJzTVM0MGlGSnBGQ1U5ZjRVUHNOclhpb2FBSXlHdE12ZGVqQ2tiSi02Y1JsekdvSFNFLVhBWDNfalVDdl9nTERRS0t0RVRsLU1oZXN1WXU5cjB2Nnc3Y1p1ZGFyZnh4OVRPN2NBckVYcThtY00?oc=5)
+
+---
+
+### [Newron Pharmaceuticals Anticipates Three Pivotal Phase 3 Data Readouts in 2027 for Evenamide in Treatment-Resistant Schizophrenia - Yahoo Finance UK](https://news.google.com/rss/articles/CBMingFBVV95cUxNZHJEeVp4YXlZWlkzWlRnRWExM0d1ZzZ1ZlYtSk1La09fMDBQVEc3UTE5MG9iVDhOeVdPZFc0WVZVa1pPZ0d1XzJHRHU3VnFGbnMwWERISDNvb2FwdHBZVUVlM3daV0hwUGNoLWVDQm1rdVBadlhmVEpOLTFwREEtZzhxOHFoZnJYN295QUNReWpQLUQ0VFpsMDk5dG9Bdw?oc=5)
+
+2026-12-10 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
+
+Source: [Yahoo Finance UK](https://news.google.com/rss/articles/CBMingFBVV95cUxNZHJEeVp4YXlZWlkzWlRnRWExM0d1ZzZ1ZlYtSk1La09fMDBQVEc3UTE5MG9iVDhOeVdPZFc0WVZVa1pPZ0d1XzJHRHU3VnFGbnMwWERISDNvb2FwdHBZVUVlM3daV0hwUGNoLWVDQm1rdVBadlhmVEpOLTFwREEtZzhxOHFoZnJYN295QUNReWpQLUQ0VFpsMDk5dG9Bdw?oc=5)
 
 ---
 

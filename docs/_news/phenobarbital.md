@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Phenobarbital. 3 predicted indications."
 permalink: /news/phenobarbital/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-16
 ---
 
 # Phenobarbital News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about Phenobarbital?">
-<strong>Phenobarbital</strong> currently has <strong>6 news articles</strong>, with 3 predicted indications.
+<strong>Phenobarbital</strong> currently has <strong>7 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ This page combines the AI-predicted indications for Phenobarbital with the lates
 <p><a href="{{ '/drugs/phenobarbital/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (7)
+
+### [EMA Widens Epilepsy Options in Dravet’s, CDKL5 Disorder](https://news.google.com/rss/articles/CBMiogFBVV95cUxNUW9nXzdzZ1lTVFRlbGJ2NzBVTDhxcHU5bW1IMFpGU0V2V05mUkRwYnNqdFFfajk5dTJCLU1Sc3NiRndNdGRZLTNhUDZhNUkzV3V3Ymk4WjJqb3E4T196LWJnemJnMUNpQVpuX3FIYkw0Q2RwN3JuNnQtdDkxRk13N1pXOEJxZ3p5X0M5UjdYckhHaWhkcGNqYjltUEE4blZHWWc?oc=5)
+
+2026-12-15 <span class="news-indication-tag">epilepsy</span>
+
+<span class="news-basis">Link: “epilepsy” → original (approved) indication</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMiogFBVV95cUxNUW9nXzdzZ1lTVFRlbGJ2NzBVTDhxcHU5bW1IMFpGU0V2V05mUkRwYnNqdFFfajk5dTJCLU1Sc3NiRndNdGRZLTNhUDZhNUkzV3V3Ymk4WjJqb3E4T196LWJnemJnMUNpQVpuX3FIYkw0Q2RwN3JuNnQtdDkxRk13N1pXOEJxZ3p5X0M5UjdYckhHaWhkcGNqYjltUEE4blZHWWc?oc=5)
+
+---
 
 ### [Greg Dickerson’s Health: About the Late Celtics Reporter’s Epilepsy & Medical History - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOYVk2bjhxdjQtQ3FHQl9kMTdvMHYzQ2Ewak43VXh6TDRoNkZUZEw5bzEwSjE4Y01OMnQzZUUxOUhUNUQ2UkRta1lYclZWTjJ0Q3BtbGJvZnMwWWJJeGZuZGk0X2F1TGFXUXpqR0NlSzNWSWhOM1g2bzdjS2lmUEdmRnA1QnZaSm1oZklXSFFPTkNaMlVaTkZIdDdPeVFzNUt0d0pERTBTLXoyeFN5a3Z1TFNXMlNVUHRmbTRaY1c0REdxd0s4RHpWNlBVcHFZWlg0ay13WGpVZGJMSnM?oc=5)
 

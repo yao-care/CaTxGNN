@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Orphenadrine. 7 predicted indications."
 permalink: /news/orphenadrine/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-16
 ---
 
 # Orphenadrine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="What news is there about Orphenadrine?">
-<strong>Orphenadrine</strong> currently has <strong>22 news articles</strong>, with 7 predicted indications.
+<strong>Orphenadrine</strong> currently has <strong>23 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ This page combines the AI-predicted indications for Orphenadrine with the latest
 <p><a href="{{ '/drugs/orphenadrine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (22)
+## Related News (23)
 
 ### [Ondansetron Trial Recruits Volunteers for Parkinson's and Lewy Body Dementia Hallucinations](https://news.google.com/rss/articles/CBMimwFBVV95cUxNeUZhejdSUU1NenRQQmN0TlV5eFpia0ZDTjJOQU9PRmdEVzh3eWlnekpLcVNpbmY0RXptM29jWUtSZmZMS3VKbTk3NmVWSjF1WjZYNFozenNlTnpMSkZfR013OWxEUjBkZ19tWU1NMDRHQzhFUkU1azdBUlZtQjZqR1lleTVod2R1c0g4ancwSFJnbmhTcnBBeFdoNA?oc=5)
 
@@ -68,6 +68,16 @@ Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMinAFBVV95cUx
 <span class="news-basis">Link: “psychosis” → predicted indication “schizophrenia” (L5)</span>
 
 Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMisgFBVV95cUxOWWxhbDV5bEE1MkhxeXR4dFc0c1hHaDRzS1RxTE5jR2VSNjVFM01SUEdNZENQdEZpaVhfNS1tbXg2c19wcmQ2N1JGNUxJNHY2RjNZNmJ4bHI0UzRPVUtkQWpLVWx0XzFLVFRiY3FxWVFZMEZxVXhyZXRfYXNqeHpvWWFNQnBkZVBpSHZNUjZvRGd0cnBXV3BYNFhmQXlCcEJCVWYzWUtnRzhGM2hmWjJueDdR?oc=5)
+
+---
+
+### [Newron Pharmaceuticals Anticipates Three Pivotal Phase 3 Data Readouts in 2027 for Evenamide in Treatment-Resistant Schizophrenia - Yahoo Finance UK](https://news.google.com/rss/articles/CBMingFBVV95cUxNZHJEeVp4YXlZWlkzWlRnRWExM0d1ZzZ1ZlYtSk1La09fMDBQVEc3UTE5MG9iVDhOeVdPZFc0WVZVa1pPZ0d1XzJHRHU3VnFGbnMwWERISDNvb2FwdHBZVUVlM3daV0hwUGNoLWVDQm1rdVBadlhmVEpOLTFwREEtZzhxOHFoZnJYN295QUNReWpQLUQ0VFpsMDk5dG9Bdw?oc=5)
+
+2026-12-10 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
+
+Source: [Yahoo Finance UK](https://news.google.com/rss/articles/CBMingFBVV95cUxNZHJEeVp4YXlZWlkzWlRnRWExM0d1ZzZ1ZlYtSk1La09fMDBQVEc3UTE5MG9iVDhOeVdPZFc0WVZVa1pPZ0d1XzJHRHU3VnFGbnMwWERISDNvb2FwdHBZVUVlM3daV0hwUGNoLWVDQm1rdVBadlhmVEpOLTFwREEtZzhxOHFoZnJYN295QUNReWpQLUQ0VFpsMDk5dG9Bdw?oc=5)
 
 ---
 

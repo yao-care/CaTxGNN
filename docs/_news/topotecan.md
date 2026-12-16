@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Topotecan. 2 predicted indications."
 permalink: /news/topotecan/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # Topotecan News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about Topotecan?">
-<strong>Topotecan</strong> currently has <strong>3 news articles</strong>, with 2 predicted indications.
+<strong>Topotecan</strong> currently has <strong>2 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,17 +34,7 @@ This page combines the AI-predicted indications for Topotecan with the latest he
 <p><a href="{{ '/drugs/topotecan/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
-
-### [Two provinces open public coverage for ovarian cancer drug - Benefits and Pensions Monitor](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNaFd3ZUNyZi1JMU5mSE9PQ3hCTFk1bUM4NWxhUkt3ZFN6d05CLUFjMmdXRDluR2ZtbTYxcG5NaDNBak00dFFfeTdjRlRPek16ZUZRYjFnRGw2cHl5TjRfQ3BsN0pfWk84MEljZU9qUC1yeXIxMkd1cXpSbzhJbzU5eXB0amlwWG84a2ZlTF9QRm5hWVlBNXZLclpwbURQWDU1VWRBSTFxeDVqV3Blb0RfV0JKTExmS3plZHRIV0htUkhSQQ?oc=5)
-
-2026-12-15 <span class="news-indication-tag">ovarian cancer</span>
-
-<span class="news-basis">Link: “ovarian cancer” → original (approved) indication</span>
-
-Source: [Benefits and Pensions Monitor](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNaFd3ZUNyZi1JMU5mSE9PQ3hCTFk1bUM4NWxhUkt3ZFN6d05CLUFjMmdXRDluR2ZtbTYxcG5NaDNBak00dFFfeTdjRlRPek16ZUZRYjFnRGw2cHl5TjRfQ3BsN0pfWk84MEljZU9qUC1yeXIxMkd1cXpSbzhJbzU5eXB0amlwWG84a2ZlTF9QRm5hWVlBNXZLclpwbURQWDU1VWRBSTFxeDVqV3Blb0RfV0JKTExmS3plZHRIV0htUkhSQQ?oc=5)
-
----
+## Related News (2)
 
 ### [Canadian hospitals explore new approach to preventing ovarian cancer](https://news.google.com/rss/articles/CBMinwFBVV95cUxNV2NoVm5XcDJXMlZlS20xbzhXUDJibXAwa29rT191YUVTaExyTmxQTDdIUXZpZVNEcENIM2F4dW9GVWdmM3U0M3NzbnQ1SE9WRXNBNzR1aTVLNGROZUdwajEzVmNyUklQMnZ0UWpobXdwZnBxU0I5VUktLTEyd191T1ZtWDVqSGpkLVZhRnQ5dGQ2V24zWGRfX0U4cFdqaFU?oc=5)
 

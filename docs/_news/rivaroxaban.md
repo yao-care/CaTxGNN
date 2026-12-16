@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Rivaroxaban. 4 predicted indications."
 permalink: /news/rivaroxaban/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-16
 ---
 
 # Rivaroxaban News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="What news is there about Rivaroxaban?">
-<strong>Rivaroxaban</strong> currently has <strong>20 news articles</strong>, with 4 predicted indications.
+<strong>Rivaroxaban</strong> currently has <strong>21 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ This page combines the AI-predicted indications for Rivaroxaban with the latest 
 <p><a href="{{ '/drugs/rivaroxaban/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (20)
+## Related News (21)
+
+### [Risk of Clinically Relevant Bleeding Is Lower With Apixaban Than With Rivaroxaban for Symptomatic Acute VTE - American Academy Of Family Physicians | AAFP](https://news.google.com/rss/articles/CBMihwFBVV95cUxQZmx3S0ctU0tvY3g5UUxlRS1Dak5SUld4NURvczJmSHVXY3MtOWY4UG40MlpDVlktVHdxNkdHVmY5d3dRRnZINzlDOTVmbzZsOU4waGFNbXVYN2VRRVlhZzV0WkYtcllVY2oyUFk2Z0JiVXJSYW5OVlpvbUkwZ0Zld21VVGlGaHM?oc=5)
+
+2026-12-15 <span class="news-drug-tag">Apixaban</span> <span class="news-drug-tag">Rivaroxaban</span>
+
+<span class="news-basis">Link: “rivaroxaban” → the news mentions this drug</span>
+
+Source: [American Academy Of Family Physicians | AAFP](https://news.google.com/rss/articles/CBMihwFBVV95cUxQZmx3S0ctU0tvY3g5UUxlRS1Dak5SUld4NURvczJmSHVXY3MtOWY4UG40MlpDVlktVHdxNkdHVmY5d3dRRnZINzlDOTVmbzZsOU4waGFNbXVYN2VRRVlhZzV0WkYtcllVY2oyUFk2Z0JiVXJSYW5OVlpvbUkwZ0Zld21VVGlGaHM?oc=5)
+
+---
 
 ### [Drivers of the Arthritis Monoclonal Antibodies Market:](https://news.google.com/rss/articles/CBMikwFBVV95cUxPbWg4UVNCYUpRYjk1V1lfOHFNcXVzUWZJWTU0Q3hWX3loeG1IM0F4b3BpYzRJaTlfYk0tLTZDYnJyYkg5TXFtdi0xMzlmRmlaSWt6aDJHOS0xU0V5MXlPVV9Od0RNOXdVbE1VbmFiUTVXNFNUMVJpbGZzMU04YlhWR2s2NzVqVHU3TnB4enFWcHhBcHM?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "Turner syndrome (monosomy x) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about Turner syndrome (monosomy x). 2 articles, 3 related drugs."
+description: "Health news about Turner syndrome (monosomy x). 3 articles, 3 related drugs."
 permalink: /news/monosomy-x/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-16
 ---
 
 # Turner syndrome (monosomy x) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Turner syndrome (monosomy x)?">
-<strong>Turner syndrome (monosomy x)</strong> currently has <strong>2 news articles</strong> and 3 related drugs.
+<strong>Turner syndrome (monosomy x)</strong> currently has <strong>3 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ This page brings together the latest health news about “Turner syndrome” and
 </ul>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [Turner Syndrome Case Reveals Unusual Cervical Tumor Immune Pattern](https://news.google.com/rss/articles/CBMilgFBVV95cUxOLUhxRFNGRVVFV0ZQQlozaHU4YmpiTXFmamU5UmVZN0p3MzZjaVUwcDdqRGdoVm4tVHBIWDROV3J6WmFOMlNiUnRYYThwQ2RlYWFycGpSRVVoZEVEUzlpWElBMWtjQm1VNV8wazBldjR2aWNkY1d0UU5rT2xkT2J0NlkySUpvWXgzM1c4NHZ2RUJ3WHVYTWc?oc=5)
+
+2026-12-16
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilgFBVV95cUxOLUhxRFNGRVVFV0ZQQlozaHU4YmpiTXFmamU5UmVZN0p3MzZjaVUwcDdqRGdoVm4tVHBIWDROV3J6WmFOMlNiUnRYYThwQ2RlYWFycGpSRVVoZEVEUzlpWElBMWtjQm1VNV8wazBldjR2aWNkY1d0UU5rT2xkT2J0NlkySUpvWXgzM1c4NHZ2RUJ3WHVYTWc?oc=5)
+
+---
 
 ### [More Than a Statistic: I was diagnosed with Turner syndrome, but my parents refused abortion - Live Action](https://news.google.com/rss/articles/CBMilwFBVV95cUxOWERBMmYwODZ2QUJFTjVrbGNhVVZfaEFuSmFBWmhPVjltUFJOa0wwLWVrbWdPQm9ueTlDTWxQX3lia0FDdlRXNVJidXNLS0VfMFZkMU9lMjIyT0F2cTU5enhXcU53OXRheUhhcVF5TnY1SWlEeEE4bWUtd2F2V3ZfUTduR3J1YXFsSXhOalFXQTJXdnFUc0FN?oc=5)
 

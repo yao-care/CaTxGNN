@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Chlorthalidone. 9 predicted indications."
 permalink: /news/chlorthalidone/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-16
 ---
 
 # Chlorthalidone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Chlorthalidone?">
-<strong>Chlorthalidone</strong> currently has <strong>32 news articles</strong>, with 9 predicted indications.
+<strong>Chlorthalidone</strong> currently has <strong>35 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ This page combines the AI-predicted indications for Chlorthalidone with the late
 <p><a href="{{ '/drugs/chlorthalidone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (32)
+## Related News (35)
+
+### [Red Cell Distribution Width and Left Ventricular Function in Children With Heart Failure](https://news.google.com/rss/articles/CBMixgFBVV95cUxNOXlfZ3RpelhuLW9IMEg4eDExZUZqYnVjdmVHWHVPOHdSZFZOeUszVkgtXzNxYklwV24xenNKSnE5OGhnQzMydDNNRTVHX2VkTlFfcVZZaHBadWFpZjVSMzNtVV9zdk1zY0RjR08zeUhFZ1J2U2hfMzNrdEtsNm9uRm1xdWlpeUdRWlRDOW1nbkhRckZFX2R2bDB5Tk4xNmhGS0pIaUp3QUFXaGVOY2dGLUdRczY1NHNTaEV6eFNDMjByV1kzMHc?oc=5)
+
+2026-12-14 <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMixgFBVV95cUxNOXlfZ3RpelhuLW9IMEg4eDExZUZqYnVjdmVHWHVPOHdSZFZOeUszVkgtXzNxYklwV24xenNKSnE5OGhnQzMydDNNRTVHX2VkTlFfcVZZaHBadWFpZjVSMzNtVV9zdk1zY0RjR08zeUhFZ1J2U2hfMzNrdEtsNm9uRm1xdWlpeUdRWlRDOW1nbkhRckZFX2R2bDB5Tk4xNmhGS0pIaUp3QUFXaGVOY2dGLUdRczY1NHNTaEV6eFNDMjByV1kzMHc?oc=5)
+
+---
+
+### [Early PCI Linked to Higher Adverse Event Risk in NSTEMI Patients With Stable Heart Failure: Study - Medical Dialogues](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOemRXVGRSTEp2MFFOUUU1Ti1HenBCZHNDTXdLemFubnBzZmVqUFlzbkZaWXQxMnRCYzBVLVo2d1RXaUM0YkpHMDlHMndZRnFqN1ZFT2ZGYXl2UmtWZGE5dXJIT3N2MkppVzVXWTZKd0dBYnF2Q3B4b3JfdURsc1NfdjZGbnhNNGw3VW9GeTB4VnBpZUlROUl4OUo1MlpZZnNBV3M4XzZGUWdJcFdwMXk5aVZCNnVmeXhwZl9YRjFjdzFEeG13b25RVHdzR0VwT1JoT2JzVmlPa0NKZ1dfRzhFY0tja1h3N3fSAewBQVVfeXFMTllLeWRKQVRndDlMMm9rT0pyOC00Wm9MTGhqTFctYkVhSXA1cjNZZERJeEJPcDdscWFYOE5SU1BBbjJNQWROdWc5M2laTlVhXzdDX0xmLUZlUnpfYkx0bVIzY3MtenZITjExa1ZkMG5yMWp5b0liQ3hBdlZZMEhyX1pxUk1xQVRKOFdVYlFuOUUwNHJpalBMaGxwWTlpTU5HeEt5M2Q1MHVnZDU5Nk95TXNrTTNUc3ZWVk9fY1JPUzVtZU9hZ043aEhsTWc4bzlfZFViR250MjFJaWdFQ3VFNmhfSjVoMDBHRGFuOW4?oc=5)
+
+2026-12-14 <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → original (approved) indication</span>
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOemRXVGRSTEp2MFFOUUU1Ti1HenBCZHNDTXdLemFubnBzZmVqUFlzbkZaWXQxMnRCYzBVLVo2d1RXaUM0YkpHMDlHMndZRnFqN1ZFT2ZGYXl2UmtWZGE5dXJIT3N2MkppVzVXWTZKd0dBYnF2Q3B4b3JfdURsc1NfdjZGbnhNNGw3VW9GeTB4VnBpZUlROUl4OUo1MlpZZnNBV3M4XzZGUWdJcFdwMXk5aVZCNnVmeXhwZl9YRjFjdzFEeG13b25RVHdzR0VwT1JoT2JzVmlPa0NKZ1dfRzhFY0tja1h3N3fSAewBQVVfeXFMTllLeWRKQVRndDlMMm9rT0pyOC00Wm9MTGhqTFctYkVhSXA1cjNZZERJeEJPcDdscWFYOE5SU1BBbjJNQWROdWc5M2laTlVhXzdDX0xmLUZlUnpfYkx0bVIzY3MtenZITjExa1ZkMG5yMWp5b0liQ3hBdlZZMEhyX1pxUk1xQVRKOFdVYlFuOUUwNHJpalBMaGxwWTlpTU5HeEt5M2Q1MHVnZDU5Nk95TXNrTTNUc3ZWVk9fY1JPUzVtZU9hZ043aEhsTWc4bzlfZFViR250MjFJaWdFQ3VFNmhfSjVoMDBHRGFuOW4?oc=5)
+
+---
 
 ### [Sleep medication may nearly double risk of heart failure - OnlineKhabar English News](https://news.google.com/rss/articles/CBMimgFBVV95cUxPTloxSF9tUFhFSGNBLURNTW9CWjVpR2JEbVRwaXVVcEtHSnd0Z29QVXpIbUs3QUVKaDU0Zl9DV1F2b21HMjE5YWpBVk1NVGlSSFh4SDdIVmpLZHVUNVV0LTNRd2w4aC1xZnIxZDlvb2dzSGFLSmp2dm1FSnBBNUZKU3pnMDFoRUNodUJyNmpueWNaVXdDakNYMEF3?oc=5)
 
@@ -60,6 +80,16 @@ Source: [OnlineKhabar English News](https://news.google.com/rss/articles/CBMimgF
 <span class="news-basis">Link: “heart failure” → original (approved) indication</span>
 
 Source: [The Telegraph](https://news.google.com/rss/articles/CBMinAFBVV95cUxPYmxBWnNpYzNMeTE2ODVaMTBTV3hLV0pGazBzWXlNcWVOeVE3enBLWDJfNl9qYjF4VzloNUFrLTMzV0w1ZDZLakpMb0NQbGkyLTZZemR2TzdSMU42YmNLZ213eW9hZUlXSDhUOE1jWlc4RWQ1R2pWcmwzQTFMN0NoR2I0QnV0cUpqeXhSY0N2VWVlalRubW55b0lScG0?oc=5)
+
+---
+
+### [Researchers identify vascular mechanism linking osteoarthritis and hypertension](https://news.google.com/rss/articles/CBMixgFBVV95cUxNN2pidV84eUZEa2dhZk5TenJxamYwa0hFWHNCa09jeUZMcUNwTURJV3U1bGVzZVA5SUlhR2NIU1hHNll5em5fczBObm5XMTdIRDR5dld0c3ZselhzdTNIMXoydDFMWTFZUnd1anhQVHFXX053aVFzenU5ZnhjUUhfZUduTWxCRU9WUEdIQnhCZFFlVzRkR0xQM2VQOC1KN3lXWDNWbGVjU3U2TTAzOVc0R25XS1pYeEEwYVNrSXZvTDl2QVZIVVE?oc=5)
+
+2026-12-12 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMixgFBVV95cUxNN2pidV84eUZEa2dhZk5TenJxamYwa0hFWHNCa09jeUZMcUNwTURJV3U1bGVzZVA5SUlhR2NIU1hHNll5em5fczBObm5XMTdIRDR5dld0c3ZselhzdTNIMXoydDFMWTFZUnd1anhQVHFXX053aVFzenU5ZnhjUUhfZUduTWxCRU9WUEdIQnhCZFFlVzRkR0xQM2VQOC1KN3lXWDNWbGVjU3U2TTAzOVc0R25XS1pYeEEwYVNrSXZvTDl2QVZIVVE?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "heart failure News"
 parent: Health News
 nav_exclude: true
-description: "Health news about heart failure. 9 articles, 1 related drugs."
+description: "Health news about heart failure. 11 articles, 1 related drugs."
 permalink: /news/heart-failure/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-16
 ---
 
 # heart failure News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about heart failure?">
-<strong>heart failure</strong> currently has <strong>9 news articles</strong> and 1 related drugs.
+<strong>heart failure</strong> currently has <strong>11 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ This page brings together the latest health news about “heart failure” and l
 </ul>
 </div>
 
-## Related News (9)
+## Related News (11)
+
+### [Red Cell Distribution Width and Left Ventricular Function in Children With Heart Failure](https://news.google.com/rss/articles/CBMixgFBVV95cUxNOXlfZ3RpelhuLW9IMEg4eDExZUZqYnVjdmVHWHVPOHdSZFZOeUszVkgtXzNxYklwV24xenNKSnE5OGhnQzMydDNNRTVHX2VkTlFfcVZZaHBadWFpZjVSMzNtVV9zdk1zY0RjR08zeUhFZ1J2U2hfMzNrdEtsNm9uRm1xdWlpeUdRWlRDOW1nbkhRckZFX2R2bDB5Tk4xNmhGS0pIaUp3QUFXaGVOY2dGLUdRczY1NHNTaEV6eFNDMjByV1kzMHc?oc=5)
+
+2026-12-14
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMixgFBVV95cUxNOXlfZ3RpelhuLW9IMEg4eDExZUZqYnVjdmVHWHVPOHdSZFZOeUszVkgtXzNxYklwV24xenNKSnE5OGhnQzMydDNNRTVHX2VkTlFfcVZZaHBadWFpZjVSMzNtVV9zdk1zY0RjR08zeUhFZ1J2U2hfMzNrdEtsNm9uRm1xdWlpeUdRWlRDOW1nbkhRckZFX2R2bDB5Tk4xNmhGS0pIaUp3QUFXaGVOY2dGLUdRczY1NHNTaEV6eFNDMjByV1kzMHc?oc=5)
+
+---
+
+### [Early PCI Linked to Higher Adverse Event Risk in NSTEMI Patients With Stable Heart Failure: Study - Medical Dialogues](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOemRXVGRSTEp2MFFOUUU1Ti1HenBCZHNDTXdLemFubnBzZmVqUFlzbkZaWXQxMnRCYzBVLVo2d1RXaUM0YkpHMDlHMndZRnFqN1ZFT2ZGYXl2UmtWZGE5dXJIT3N2MkppVzVXWTZKd0dBYnF2Q3B4b3JfdURsc1NfdjZGbnhNNGw3VW9GeTB4VnBpZUlROUl4OUo1MlpZZnNBV3M4XzZGUWdJcFdwMXk5aVZCNnVmeXhwZl9YRjFjdzFEeG13b25RVHdzR0VwT1JoT2JzVmlPa0NKZ1dfRzhFY0tja1h3N3fSAewBQVVfeXFMTllLeWRKQVRndDlMMm9rT0pyOC00Wm9MTGhqTFctYkVhSXA1cjNZZERJeEJPcDdscWFYOE5SU1BBbjJNQWROdWc5M2laTlVhXzdDX0xmLUZlUnpfYkx0bVIzY3MtenZITjExa1ZkMG5yMWp5b0liQ3hBdlZZMEhyX1pxUk1xQVRKOFdVYlFuOUUwNHJpalBMaGxwWTlpTU5HeEt5M2Q1MHVnZDU5Nk95TXNrTTNUc3ZWVk9fY1JPUzVtZU9hZ043aEhsTWc4bzlfZFViR250MjFJaWdFQ3VFNmhfSjVoMDBHRGFuOW4?oc=5)
+
+2026-12-14
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOemRXVGRSTEp2MFFOUUU1Ti1HenBCZHNDTXdLemFubnBzZmVqUFlzbkZaWXQxMnRCYzBVLVo2d1RXaUM0YkpHMDlHMndZRnFqN1ZFT2ZGYXl2UmtWZGE5dXJIT3N2MkppVzVXWTZKd0dBYnF2Q3B4b3JfdURsc1NfdjZGbnhNNGw3VW9GeTB4VnBpZUlROUl4OUo1MlpZZnNBV3M4XzZGUWdJcFdwMXk5aVZCNnVmeXhwZl9YRjFjdzFEeG13b25RVHdzR0VwT1JoT2JzVmlPa0NKZ1dfRzhFY0tja1h3N3fSAewBQVVfeXFMTllLeWRKQVRndDlMMm9rT0pyOC00Wm9MTGhqTFctYkVhSXA1cjNZZERJeEJPcDdscWFYOE5SU1BBbjJNQWROdWc5M2laTlVhXzdDX0xmLUZlUnpfYkx0bVIzY3MtenZITjExa1ZkMG5yMWp5b0liQ3hBdlZZMEhyX1pxUk1xQVRKOFdVYlFuOUUwNHJpalBMaGxwWTlpTU5HeEt5M2Q1MHVnZDU5Nk95TXNrTTNUc3ZWVk9fY1JPUzVtZU9hZ043aEhsTWc4bzlfZFViR250MjFJaWdFQ3VFNmhfSjVoMDBHRGFuOW4?oc=5)
+
+---
 
 ### [Sleep medication may nearly double risk of heart failure - OnlineKhabar English News](https://news.google.com/rss/articles/CBMimgFBVV95cUxPTloxSF9tUFhFSGNBLURNTW9CWjVpR2JEbVRwaXVVcEtHSnd0Z29QVXpIbUs3QUVKaDU0Zl9DV1F2b21HMjE5YWpBVk1NVGlSSFh4SDdIVmpLZHVUNVV0LTNRd2w4aC1xZnIxZDlvb2dzSGFLSmp2dm1FSnBBNUZKU3pnMDFoRUNodUJyNmpueWNaVXdDakNYMEF3?oc=5)
 

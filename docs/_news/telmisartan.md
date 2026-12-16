@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Telmisartan. 9 predicted indications."
 permalink: /news/telmisartan/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # Telmisartan News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about Telmisartan?">
-<strong>Telmisartan</strong> currently has <strong>34 news articles</strong>, with 9 predicted indications.
+<strong>Telmisartan</strong> currently has <strong>35 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Telmisartan with the latest 
 <p><a href="{{ '/drugs/telmisartan/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (34)
+## Related News (35)
 
 ### [Man arrested after assault leaves victim with bleed on the brain](https://news.google.com/rss/articles/CBMiO0FVX3lxTFBsRndiVnJBWU1rcXZMNzN6Sm5mNjRpWFdVN1hVd0tXMTlJamx3a2FvNW41TjhXQVB6am1Z?oc=5)
 
@@ -124,6 +124,16 @@ Source: [Moneycontrol.com](https://news.google.com/rss/articles/CBMipAJBVV95cUxN
 <span class="news-basis">Link: “brain bleed” → predicted indication “intracerebral hemorrhage” (L5)</span>
 
 Source: [KBTX News 3](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMVJZaUxyMnVKS3lHQVA5R3dzSVh0Zjk2d244SUdoN3RXYVNrNWxqcnl0T3NPdjU4QkdOWThsenBhWHNoUDhaeV9OWUNWVzlzeUZsSDdrN2h6Z2c5MjJLSFY3aG1GTWNMWnJUU3M3blh2N1hJYnhCaTZONXhWN2ZMTEp6Q1dfdTFzeUVqaUNJV0pmMWU5NkZSRUQyc0Vfd3dUaEVxaG1JMDR3VnlsbFoySXAwSDA1RnY2ZGtVOFY0NnF5Qm8?oc=5) · [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYWFLODJLTDQ1d1pYbW1XazZwUVd0R1B6TlhubnFIa1VoMkM1bV9GUG9TX2l1d0U3RFJ1aW9CdFdfMTVGelk0VnN2MnRzY3BpekV3MTl2QlZ4eTgwZk1nRzIxdmt3SlUtN1Z6MW5tZmlEbGJGOFdha3VnZk1Uelp5dHZqZkhWWF9sQThLbXRxSVJNOF9vVVhVRExGUC1rYTgzT2JiUTV3WHR2WDZOSm10T3NCYU9WR3RlVk5kNzB3aVFiVFJEeVVnZw?oc=5) · [FOX5 Vegas](https://news.google.com/rss/articles/CBMitgFBVV95cUxOUkNfblJ1Q0tkd0RMUEJwYi01X2ZLaTlKUGlMX190d3kyRDVjWGdXaFdQaF9XZ3phN1kyMHJEZUNaTzE2TDJhTE43dVpUSGZleU5PR0xTQmhaZ1hDVGN0TU1RaC1JNHdQdXFwcG8xemJrVDZUZVBWVk9YWmc0OW5Tc3NYVTJHUlQzUHhfWEYwU09SZWM4ZTN3QlRrdWRtVXdaU0lBS2R6QWlnTkl3Y2k4TWdkdWpiZw?oc=5) · [Alaska's News Source](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNaHJJZWJ2V3JsTUdod2M1bFVVRjV6UkVBY2xya3ZFZlNNSl9KVEVQaWw0S19EOGQ3RWpMX2NmYmd3UFR5YzU0WklSVWFNZHJvbVowTG8xbi1jMjRuZ3ZMOEp1ZVZLQW5KS2Z1RDZZN3otRWltSF9MVEtRWEZiOFk3dWpLV2d6bDRjVEVCaTdtd3pTQkhjUWZVSWdkV2JYS3Mtel9KQ1VpOHBWREp3UlVUWTZDTWp6dXBTdjB3bjFKaUg?oc=5) · [WOWT](https://news.google.com/rss/articles/CBMirwFBVV95cUxOeU9PTENIZkk0M29zQnlSUVlaQVFMaGRQeDhRN0JsSGlGc1lVS3VKUzRqbUhsc3ZVeDNBanJPXzB5S25RZ3E1UWd0aFF4MnRBWEZ0YUZYRUlRNGxUQzk0LWZ1eGdjbUtIa0xlZWZpdW8ydTJaRlRoc3FEcWxDcV9rcGJReFNvbVcwYnRGVlN5M0plcWRNSzF5ZHhJS1RGdFFpZ0duek5GODYySnNoNkpR?oc=5) · [WCAX](https://news.google.com/rss/articles/CBMirwFBVV95cUxPa0c1alFJMFN0YkVDQ0J5YlUyX0tIOUVTcjR4alhtd255bVFmZmlmRHZqbVFkSUJndE5ndjdnWVFCUmo3ajlWaEI2ZG1uTUxDWXNYbU12RHE3QmxYVV8tZW4xclRlZ1JUWGRhdVNVZzNyaVB0cFh2ZVZtUnRpT0pqanNVcVFRUkFRR1RFb0pwekllblVReGJDQ1h2SXAzbEwwbDhhZlNUNHlmWmhuZ3Zz?oc=5)
+
+---
+
+### [Researchers identify vascular mechanism linking osteoarthritis and hypertension](https://news.google.com/rss/articles/CBMixgFBVV95cUxNN2pidV84eUZEa2dhZk5TenJxamYwa0hFWHNCa09jeUZMcUNwTURJV3U1bGVzZVA5SUlhR2NIU1hHNll5em5fczBObm5XMTdIRDR5dld0c3ZselhzdTNIMXoydDFMWTFZUnd1anhQVHFXX053aVFzenU5ZnhjUUhfZUduTWxCRU9WUEdIQnhCZFFlVzRkR0xQM2VQOC1KN3lXWDNWbGVjU3U2TTAzOVc0R25XS1pYeEEwYVNrSXZvTDl2QVZIVVE?oc=5)
+
+2026-12-12 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMixgFBVV95cUxNN2pidV84eUZEa2dhZk5TenJxamYwa0hFWHNCa09jeUZMcUNwTURJV3U1bGVzZVA5SUlhR2NIU1hHNll5em5fczBObm5XMTdIRDR5dld0c3ZselhzdTNIMXoydDFMWTFZUnd1anhQVHFXX053aVFzenU5ZnhjUUhfZUduTWxCRU9WUEdIQnhCZFFlVzRkR0xQM2VQOC1KN3lXWDNWbGVjU3U2TTAzOVc0R25XS1pYeEEwYVNrSXZvTDl2QVZIVVE?oc=5)
 
 ---
 
