@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Scopolamine?">
-<strong>Scopolamine</strong> currently has <strong>1 news articles</strong>, with 6 predicted indications.
+<strong>Scopolamine</strong> currently has <strong>2 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ This page combines the AI-predicted indications for Scopolamine with the latest 
 <p><a href="{{ '/drugs/scopolamine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Colon Archaea Help Protect Against Irritable Bowel Disease](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdnUyRVNuSVlkRHkyLTF0MmpHR3FjWE1sM2lLM2haVHMyOUJlTkFGbGZac3pKZVlKc0hwTkRFZU9Cd1FmSGpqeTV2dXhWN29aejF6a2dxVHZjRlVQTldYZzZIaF9na1paYVpEYTE5V0xQRXZmd3NvMGlUeXQ4NDFfVGNHUUdXdXpVUThQNGRKaVBqejByODZ4WlFyanJKanZyZl93QWIzNUhTMWPSAbABQVVfeXFMUF9HRE1GU1p2N0JqRkpDSGgybWw1YkpGVlpqb0ljOE9taVU4cXNGdnVVUklsVG51X2JCbHZ4SVRKOVpYUGQyVGhLX3BpMjZRMnc5RGdkX3ZkWVBSUzdwcFFiVmQwM2xEajZGWWxXQTNhZU4tckVJakp4OXcwTFh5Q1dnRUhLaVkxRUVDaTVvSzJiUHE4MkpNZVFzNEtiUV9wWl96dUJ0blpvelZoeTFZUWg?oc=5)
+
+2026-12-15 <span class="news-indication-tag">irritable bowel</span>
+
+<span class="news-basis">Link: “irritable bowel” → original (approved) indication</span>
+
+Source: [Labroots](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdnUyRVNuSVlkRHkyLTF0MmpHR3FjWE1sM2lLM2haVHMyOUJlTkFGbGZac3pKZVlKc0hwTkRFZU9Cd1FmSGpqeTV2dXhWN29aejF6a2dxVHZjRlVQTldYZzZIaF9na1paYVpEYTE5V0xQRXZmd3NvMGlUeXQ4NDFfVGNHUUdXdXpVUThQNGRKaVBqejByODZ4WlFyanJKanZyZl93QWIzNUhTMWPSAbABQVVfeXFMUF9HRE1GU1p2N0JqRkpDSGgybWw1YkpGVlpqb0ljOE9taVU4cXNGdnVVUklsVG51X2JCbHZ4SVRKOVpYUGQyVGhLX3BpMjZRMnc5RGdkX3ZkWVBSUzdwcFFiVmQwM2xEajZGWWxXQTNhZU4tckVJakp4OXcwTFh5Q1dnRUhLaVkxRUVDaTVvSzJiUHE4MkpNZVFzNEtiUV9wWl96dUJ0blpvelZoeTFZUWg?oc=5)
+
+---
 
 ### [Vernal Keratoconjunctivitis Market Forecast to Reach US$ 671.7 Million, Supported by 5.2% Annual Growth - Market.us Media](https://news.google.com/rss/articles/CBMickFVX3lxTE0tWUFSQV9GWXlWYlBMWm5XaVYxUi1fcGdMeXAzTnpnX0lqRDVqYnlPQnp1SUtmUV95cGtkYWlpYWZ2ZUI4eVVzR3RiTEVUcjR5R0RsRnpUclNWMzJxVGNQSS1mLTB0b2FxOW40c2JYUm5ndw?oc=5)
 

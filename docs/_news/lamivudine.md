@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Lamivudine?">
-<strong>Lamivudine</strong> currently has <strong>45 news articles</strong>, with 5 predicted indications.
+<strong>Lamivudine</strong> currently has <strong>47 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,27 @@ This page combines the AI-predicted indications for Lamivudine with the latest h
 <p><a href="{{ '/drugs/lamivudine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (45)
+## Related News (47)
+
+### [Gilead Concludes Pan-Canadian Negotiations for HEPCLUDEX® (bulevirtide), Advancing Public Access for Canadians with Hepatitis Delta - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMilgFBVV95cUxNT043SnJaNVVUeU05MFhHTFNmMnZWRTFNZWY5eTJRM2ZQZmNHNlJRa2JYdVFrZTRYb2JXT3BXMlJMNExDWkVEZDEtVTlUcWJ4alVNVUFHNUhmcHczWTZqdXFMdlpRaXV0NjBuaW5mWElydXVMdWNLNTN6Y3FMeFpuMEdOUEI3ak5zb0NhUHVLbFA3dm83d2c?oc=5)
+
+2026-12-16 <span class="news-indication-tag">hepatitis</span>
+
+<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
+
+Source: [Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMilgFBVV95cUxNT043SnJaNVVUeU05MFhHTFNmMnZWRTFNZWY5eTJRM2ZQZmNHNlJRa2JYdVFrZTRYb2JXT3BXMlJMNExDWkVEZDEtVTlUcWJ4alVNVUFHNUhmcHczWTZqdXFMdlpRaXV0NjBuaW5mWElydXVMdWNLNTN6Y3FMeFpuMEdOUEI3ak5zb0NhUHVLbFA3dm83d2c?oc=5)
+
+---
+
+### [Hepatitis Therapeutics Market Growth Factors: How the Rise](https://news.google.com/rss/articles/CBMimAFBVV95cUxORkt2VUtJeWY3OU9ReXgwZ0VvSEI0dUNpdmVvbEtXZTBMRFZOTzFyTUdzbmk0YUk2bV9nTG9ScW1MRGVEVVp4dWV1ODlDdUtJWGxER3NocXpXNUVUVDZ3UjJJTEV1UXowaXpEY2k5cEl2RFN6TnZ4YlN2ZlRUbm5zcVRKYk15UXhtNVkwY2I1bDUtSXJsNDBtSg?oc=5)
+
+2026-12-16 <span class="news-indication-tag">hepatitis</span>
+
+<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxORkt2VUtJeWY3OU9ReXgwZ0VvSEI0dUNpdmVvbEtXZTBMRFZOTzFyTUdzbmk0YUk2bV9nTG9ScW1MRGVEVVp4dWV1ODlDdUtJWGxER3NocXpXNUVUVDZ3UjJJTEV1UXowaXpEY2k5cEl2RFN6TnZ4YlN2ZlRUbm5zcVRKYk15UXhtNVkwY2I1bDUtSXJsNDBtSg?oc=5)
+
+---
 
 ### [Rectovesical and Rectourethral Fistula With Genitourinary Tuberculosis Secondary to Disseminated Tuberculosis in a Patient With Advanced HIV Infection](https://news.google.com/rss/articles/CBMimAJBVV95cUxPX1pIUm5vVXRkY0NqU0N1d3VFMjZrVEZORk9TaHYwNzRCSFlVcFNaTXA2R1JlNUg0X1kwZFNLS2w0WkNQbENEMmRSSFd3MHl5SlJrc3hfNnY3eldFLVloazA1eFR6UzNwQk04OGdlUHloUFNjaWlpOW95Vk43VTFmTFI2YVdUYWotczJtdjVYSVdLVEl4NUJsVHBaV1hQWVExSkk3QnRWS0gycnFLWkpRZ3VsYmVVT1NmWTZhU1BuLWV5RzUzdDMwc0ZsTEZ5SHd0aGRHRGROOFlMSlFfaVhjOTZodHRJaWxfeVU4SEJ5ZGp2YnVLVkd5RXNpMG95czBPSTkyaWpQZzdVNS1oRGRrWHhMblFab3RS?oc=5)
 

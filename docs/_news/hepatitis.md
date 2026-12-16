@@ -3,9 +3,9 @@ layout: default
 title: "hepatitis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about hepatitis. 32 articles, 7 related drugs."
+description: "Health news about hepatitis. 34 articles, 7 related drugs."
 permalink: /news/hepatitis/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-16
 ---
 
 # hepatitis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about hepatitis?">
-<strong>hepatitis</strong> currently has <strong>32 news articles</strong> and 7 related drugs.
+<strong>hepatitis</strong> currently has <strong>34 news articles</strong> and 7 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,23 @@ This page brings together the latest health news about “hepatitis” and lists
 </ul>
 </div>
 
-## Related News (32)
+## Related News (34)
+
+### [Gilead Concludes Pan-Canadian Negotiations for HEPCLUDEX® (bulevirtide), Advancing Public Access for Canadians with Hepatitis Delta - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMilgFBVV95cUxNT043SnJaNVVUeU05MFhHTFNmMnZWRTFNZWY5eTJRM2ZQZmNHNlJRa2JYdVFrZTRYb2JXT3BXMlJMNExDWkVEZDEtVTlUcWJ4alVNVUFHNUhmcHczWTZqdXFMdlpRaXV0NjBuaW5mWElydXVMdWNLNTN6Y3FMeFpuMEdOUEI3ak5zb0NhUHVLbFA3dm83d2c?oc=5)
+
+2026-12-16
+
+Source: [Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMilgFBVV95cUxNT043SnJaNVVUeU05MFhHTFNmMnZWRTFNZWY5eTJRM2ZQZmNHNlJRa2JYdVFrZTRYb2JXT3BXMlJMNExDWkVEZDEtVTlUcWJ4alVNVUFHNUhmcHczWTZqdXFMdlpRaXV0NjBuaW5mWElydXVMdWNLNTN6Y3FMeFpuMEdOUEI3ak5zb0NhUHVLbFA3dm83d2c?oc=5)
+
+---
+
+### [Hepatitis Therapeutics Market Growth Factors: How the Rise](https://news.google.com/rss/articles/CBMimAFBVV95cUxORkt2VUtJeWY3OU9ReXgwZ0VvSEI0dUNpdmVvbEtXZTBMRFZOTzFyTUdzbmk0YUk2bV9nTG9ScW1MRGVEVVp4dWV1ODlDdUtJWGxER3NocXpXNUVUVDZ3UjJJTEV1UXowaXpEY2k5cEl2RFN6TnZ4YlN2ZlRUbm5zcVRKYk15UXhtNVkwY2I1bDUtSXJsNDBtSg?oc=5)
+
+2026-12-16
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxORkt2VUtJeWY3OU9ReXgwZ0VvSEI0dUNpdmVvbEtXZTBMRFZOTzFyTUdzbmk0YUk2bV9nTG9ScW1MRGVEVVp4dWV1ODlDdUtJWGxER3NocXpXNUVUVDZ3UjJJTEV1UXowaXpEY2k5cEl2RFN6TnZ4YlN2ZlRUbm5zcVRKYk15UXhtNVkwY2I1bDUtSXJsNDBtSg?oc=5)
+
+---
 
 ### [The tough year of 1976 when George Harrison was effectively sued for catching hepatitis - Far Out Magazine](https://news.google.com/rss/articles/CBMimgFBVV95cUxObHNPR0oyYVhXTWstdkhGWWVaQ05oc2luZUo0SkJfNzNlZUVobkZYRU9jMHdrMDR0NURyUGgtZ2szdDNSLXE1VHl5Mkl6bC12SWhaNjVRYlk4QWwtT2RIQTM3RWhJalBESjFaazlZcGIwaDY5NXFUOHRKUk9sdVAwLUxxc3ZCMVQ4SGYySFhFVXdKUFM2NmZOTkd3?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Fidaxomicin. 9 predicted indications."
 permalink: /news/fidaxomicin/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # Fidaxomicin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about Fidaxomicin?">
-<strong>Fidaxomicin</strong> currently has <strong>7 news articles</strong>, with 9 predicted indications.
+<strong>Fidaxomicin</strong> currently has <strong>8 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page combines the AI-predicted indications for Fidaxomicin with the latest 
 <li>staphylococcal scalded skin syndrome</li>
 <li>bullous impetigo</li>
 <li>inhalational botulism</li>
-<li>impetigo</li>
+<li class="indication-matched">impetigo<span class="indication-tag">📰 impetigo</span></li>
 <li class="indication-matched">toxin-mediated infectious botulism<span class="indication-tag">📰 botulism</span></li>
 <li>vulvovaginal candidiasis</li>
 <li class="indication-matched">hordeolum<span class="indication-tag">📰 stye</span></li>
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Fidaxomicin with the latest 
 <p><a href="{{ '/drugs/fidaxomicin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (7)
+## Related News (8)
 
 ### [N.Y.C. Spa Owner Sentenced to 6 Months After Client Suffers Botulism from Black Market Botox Injection](https://news.google.com/rss/articles/CBMiogFBVV95cUxNRkJVLXRfMmcxTUNOR3dQQmg5Z0pXdlFObVNZckJ1TTh0ZWtOU09NcVloVkJzUXpaWHM4T2dUNU55RTl1RmI1V25md0tHTy1sSEYzc0xhNHFZTDhiMUczQkVIUHhQMjBVZGtHRzZxeTQ0LThTV3JkblJpWHc4UXZtU2NDM0RsVXJ0T3MxZzNJRXVqMmdwR1ZCVklKV0JKbXN4Zmc?oc=5)
 
@@ -100,6 +100,16 @@ Source: [Food Poisoning Bulletin](https://news.google.com/rss/articles/CBMioAFBV
 <span class="news-basis">Link: “botulism” → predicted indication “toxin-mediated infectious botulism” (L5)</span>
 
 Source: [Yahoo](https://news.google.com/rss/articles/CBMikwFBVV95cUxOWkNCMVd3TUNzRUoyU3N2VUotdzI3cTFXc0c5WWpXNW9aWDBxclNGdm1XcHFITkloQ09zVURoR3BCVUlTWGNVV0FmVjkyc3pySGVYVHFydklYREd5X1Z2QW9vTG9uQkdXMDdhSVVvbElCNDNsUVZZaWlXNkU5QW9udUhUb0x3aUx1dFRTMmE1NWY3T1k?oc=5)
+
+---
+
+### [Impetigo Market Report Covers Key Segments, Regional Developments, and Leading Competitors - EIN Presswire](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQSUJYVVdMc19Bb3BxY1ZuQlZfWlVqLTJNQ2Nubk9nQ1lfVVpQMF9TRjEtU3p4Qk1TZlFYb08yN05QM0JZUFN3S2hLZTBpZHJJMDFhTXhDRzRxaF9UZ0RKZmFrcjVSU2R1OWpockl3cS1rSmRVeS1GbFFGbG5RM20zMWhEMDlYUjFiTmQ2eWIwcXVDYWVuWFR5UzN5dW9kZFR4TTZFOXBkLVBqOWtZaHJfQVZBTjhaRG9uanhzSFIxOGJnWnZ3OFdRaXlPdXlvTFJT?oc=5)
+
+2026-12-14 <span class="news-indication-tag">impetigo</span>
+
+<span class="news-basis">Link: “impetigo” → predicted indication “impetigo” (L5)</span>
+
+Source: [EIN Presswire](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQSUJYVVdMc19Bb3BxY1ZuQlZfWlVqLTJNQ2Nubk9nQ1lfVVpQMF9TRjEtU3p4Qk1TZlFYb08yN05QM0JZUFN3S2hLZTBpZHJJMDFhTXhDRzRxaF9UZ0RKZmFrcjVSU2R1OWpockl3cS1rSmRVeS1GbFFGbG5RM20zMWhEMDlYUjFiTmQ2eWIwcXVDYWVuWFR5UzN5dW9kZFR4TTZFOXBkLVBqOWtZaHJfQVZBTjhaRG9uanhzSFIxOGJnWnZ3OFdRaXlPdXlvTFJT?oc=5)
 
 ---
 

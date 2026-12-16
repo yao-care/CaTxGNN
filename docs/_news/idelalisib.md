@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Idelalisib. 6 predicted indications."
 permalink: /news/idelalisib/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-16
 ---
 
 # Idelalisib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Idelalisib?">
-<strong>Idelalisib</strong> currently has <strong>11 news articles</strong>, with 6 predicted indications.
+<strong>Idelalisib</strong> currently has <strong>12 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -32,13 +32,23 @@ This page combines the AI-predicted indications for Idelalisib with the latest h
 <li class="indication-matched">myeloid leukemia<span class="indication-tag">📰 myeloid leukemia</span></li>
 <li>chronic myelogenous leukemia, BCR-ABL1 positive</li>
 <li>small intestinal Burkitt lymphoma</li>
-<li>colon adenocarcinoma</li>
+<li class="indication-matched">colon adenocarcinoma<span class="indication-tag">📰 colon adenocarcinoma</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/idelalisib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (11)
+## Related News (12)
+
+### [Beyond Distal Intestinal Obstruction Syndrome: A Case of Intussusception Revealing Colon Adenocarcinoma in Cystic Fibrosis](https://news.google.com/rss/articles/CBMi8gFBVV95cUxNTkRkYXFiMTQxamxNR05JSWF3am9DRzZ2NHR2WUc2S2tkblZWc3h3Wk16dks0SHpwRXJxakx6TE05ZGV2TEp0N0hwTzZXdzBKRWVvTWMyekxJQlUxMDZ4TlpnUGdLa3JkcUJWQ0phSTlHdnRIM0VhMkEwTzFJaXJRcmY4Q3JRMjJfc0hFTk9BX0N2eU5ncmptSTJWUERJNDRhc05LZ2pyY1VhVVVQMTBSTWNiSU5vbldXRWowRDZ1aVFkNXlyVW5xblNlWTF1emY2OTlCVFZOZGpCSzhEVzU2Q29qOUFJeXpIUDB0aTNhNWR1Zw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">intestinal obstruction</span> <span class="news-indication-tag">colon adenocarcinoma</span>
+
+<span class="news-basis">Link: “colon adenocarcinoma” → predicted indication “colon adenocarcinoma” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi8gFBVV95cUxNTkRkYXFiMTQxamxNR05JSWF3am9DRzZ2NHR2WUc2S2tkblZWc3h3Wk16dks0SHpwRXJxakx6TE05ZGV2TEp0N0hwTzZXdzBKRWVvTWMyekxJQlUxMDZ4TlpnUGdLa3JkcUJWQ0phSTlHdnRIM0VhMkEwTzFJaXJRcmY4Q3JRMjJfc0hFTk9BX0N2eU5ncmptSTJWUERJNDRhc05LZ2pyY1VhVVVQMTBSTWNiSU5vbldXRWowRDZ1aVFkNXlyVW5xblNlWTF1emY2OTlCVFZOZGpCSzhEVzU2Q29qOUFJeXpIUDB0aTNhNWR1Zw?oc=5)
+
+---
 
 ### [TuHURA Biosciences Initiates its Phase 1b Trial of TBS-2025, its VISTA- Inhibiting Antibody, for the Treatment of mutNPM1 relapsed/refractory (r/r) Acute Myeloid Leukemia (AML) - PR Newswire](https://news.google.com/rss/articles/CBMixwJBVV95cUxPNlh1ZTFwRUlzY0VnRlVXOVZpNW05RXJzbmlSZDNmblAwWnhkRHc3U3JZX0Q0eVR3NTFuTkY0YmVQc2pudl9VVm01Y2xubk9TUklob1JzMkRjX2VSb2pwOTJVamxpc1k4Q1BhS0tmQ2VnRjk5UVRnSU9jRjNjZjlKTUxHNElPYUc1RkNPLUo3YWZfZk15N2loQTVzN0N1dm9tT1lyYjR2a0xqNE5NUnZqODhhWGR0WmhmQ0JsQWhCZ2NOemd5NExrLVpoMUVFV1VjVVB0UlhRSUlDU2pGcXpzU0tBeHlSLTFtY3lZRUFUaFdWcGhKUVBCSFA2OGVwaU15c2xrWEtqZFFGS1dreU8zU1RZTElqVURBTlFqaUZNLUFyUmxzZTRad2VTUnNnOVZCdF9LUHQ2T2htY19pdTdVT05aelQ3NWM?oc=5)
 

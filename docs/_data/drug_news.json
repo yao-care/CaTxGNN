@@ -32,12 +32,12 @@
     {
       "url": "/news/acarbose/",
       "title": "Acarbose News",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "diabetes (diabetes mellitus) News",
-      "count": 10
+      "count": 11
     }
   ],
   "/drugs/acebutolol/": [
@@ -56,7 +56,7 @@
     {
       "url": "/news/acetazolamide/",
       "title": "Acetazolamide News",
-      "count": 16
+      "count": 19
     },
     {
       "url": "/news/cardiomyopathy/",
@@ -66,7 +66,7 @@
     {
       "url": "/news/intestinal-obstruction/",
       "title": "bowel obstruction (intestinal obstruction) News",
-      "count": 4
+      "count": 7
     },
     {
       "url": "/news/hypertrophic-cardiomyopathy/",
@@ -343,12 +343,12 @@
     {
       "url": "/news/amlodipine/",
       "title": "Amlodipine News",
-      "count": 14
+      "count": 15
     },
     {
       "url": "/news/intracerebral-hemorrhage/",
       "title": "bleed on the brain (intracerebral hemorrhage) News",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/mri-defined-brain-infarct/",
@@ -399,12 +399,17 @@
     {
       "url": "/news/amylmetacresol/",
       "title": "Amylmetacresol News",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/uveitis/",
       "title": "uveitis News",
       "count": 9
+    },
+    {
+      "url": "/news/irritable-bowel-syndrome/",
+      "title": "irritable bowel (irritable bowel syndrome) News",
+      "count": 1
     }
   ],
   "/drugs/anastrozole/": [
@@ -881,12 +886,12 @@
     {
       "url": "/news/biotin/",
       "title": "Biotin News",
-      "count": 2
+      "count": 6
     },
     {
       "url": "/news/dyspepsia/",
       "title": "indigestion (dyspepsia) News",
-      "count": 2
+      "count": 6
     }
   ],
   "/drugs/bisoprolol/": [
@@ -1155,12 +1160,12 @@
     {
       "url": "/news/caffeine/",
       "title": "Caffeine News",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/neuralgia/",
       "title": "nerve pain (neuralgia) News",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/calcipotriol/": [
@@ -1467,12 +1472,12 @@
     {
       "url": "/news/chlordiazepoxide/",
       "title": "Chlordiazepoxide News",
-      "count": 9
+      "count": 12
     },
     {
       "url": "/news/sleep-disorder-initiating-and-maintaining-sleep/",
       "title": "insomnia (sleep disorder, initiating and maintaining sleep) News",
-      "count": 9
+      "count": 12
     }
   ],
   "/drugs/chlorpromazine/": [
@@ -1501,7 +1506,7 @@
     {
       "url": "/news/chlorthalidone/",
       "title": "Chlorthalidone News",
-      "count": 35
+      "count": 36
     },
     {
       "url": "/news/hypertension/",
@@ -1511,7 +1516,7 @@
     {
       "url": "/news/heart-failure/",
       "title": "heart failure News",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/pulmonary-hypertension-owing-to-lung-disease-andor-hypoxia/",
@@ -1603,12 +1608,17 @@
     {
       "url": "/news/cisatracurium/",
       "title": "Cisatracurium News",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/preeclampsia/",
       "title": "pre-eclampsia (preeclampsia) News",
       "count": 7
+    },
+    {
+      "url": "/news/irritable-bowel-syndrome/",
+      "title": "irritable bowel (irritable bowel syndrome) News",
+      "count": 1
     },
     {
       "url": "/news/neurocirculatory-asthenia/",
@@ -1710,14 +1720,14 @@
       "count": 50
     },
     {
-      "url": "/news/attention-deficit-hyperactivity-disorder/",
-      "title": "ADHD (attention deficit-hyperactivity disorder) News",
+      "url": "/news/anxiety-disorder/",
+      "title": "anxiety (anxiety disorder) News",
       "count": 26
     },
     {
-      "url": "/news/anxiety-disorder/",
-      "title": "anxiety (anxiety disorder) News",
-      "count": 25
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "ADHD (attention deficit-hyperactivity disorder) News",
+      "count": 26
     },
     {
       "url": "/news/anxiety/",
@@ -1932,12 +1942,24 @@
     {
       "url": "/news/cyclobenzaprine/",
       "title": "Cyclobenzaprine News",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/neuralgia/",
       "title": "nerve pain (neuralgia) News",
-      "count": 3
+      "count": 4
+    }
+  ],
+  "/drugs/cyclopentolate/": [
+    {
+      "url": "/news/cyclopentolate/",
+      "title": "Cyclopentolate News",
+      "count": 1
+    },
+    {
+      "url": "/news/irritable-bowel-syndrome/",
+      "title": "irritable bowel (irritable bowel syndrome) News",
+      "count": 1
     }
   ],
   "/drugs/cyclophosphamide/": [
@@ -2288,12 +2310,12 @@
     {
       "url": "/news/dexrazoxane/",
       "title": "Dexrazoxane News",
-      "count": 8
+      "count": 10
     },
     {
       "url": "/news/cystitis/",
       "title": "cystitis News",
-      "count": 4
+      "count": 6
     },
     {
       "url": "/news/pyelonephritis/",
@@ -2349,7 +2371,7 @@
     {
       "url": "/news/diazepam/",
       "title": "Diazepam News",
-      "count": 35
+      "count": 38
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -2359,7 +2381,7 @@
     {
       "url": "/news/sleep-disorder-initiating-and-maintaining-sleep/",
       "title": "insomnia (sleep disorder, initiating and maintaining sleep) News",
-      "count": 9
+      "count": 12
     }
   ],
   "/drugs/diazoxide/": [
@@ -2533,12 +2555,12 @@
     {
       "url": "/news/domperidone/",
       "title": "Domperidone News",
-      "count": 2
+      "count": 6
     },
     {
       "url": "/news/dyspepsia/",
       "title": "indigestion (dyspepsia) News",
-      "count": 2
+      "count": 6
     }
   ],
   "/drugs/donepezil/": [
@@ -3036,12 +3058,17 @@
     {
       "url": "/news/fidaxomicin/",
       "title": "Fidaxomicin News",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/toxin-mediated-infectious-botulism/",
       "title": "botulism (toxin-mediated infectious botulism) News",
       "count": 6
+    },
+    {
+      "url": "/news/impetigo/",
+      "title": "impetigo News",
+      "count": 1
     },
     {
       "url": "/news/hordeolum/",
@@ -3189,12 +3216,12 @@
     {
       "url": "/news/fluoxetine/",
       "title": "Fluoxetine News",
-      "count": 28
+      "count": 29
     },
     {
       "url": "/news/anxiety-disorder/",
       "title": "anxiety (anxiety disorder) News",
-      "count": 25
+      "count": 26
     },
     {
       "url": "/news/phobic-disorder/",
@@ -3264,12 +3291,12 @@
     {
       "url": "/news/fluvoxamine/",
       "title": "Fluvoxamine News",
-      "count": 26
+      "count": 27
     },
     {
       "url": "/news/anxiety-disorder/",
       "title": "anxiety (anxiety disorder) News",
-      "count": 25
+      "count": 26
     },
     {
       "url": "/news/anxiety/",
@@ -3436,12 +3463,12 @@
     {
       "url": "/news/galantamine/",
       "title": "Galantamine News",
-      "count": 23
+      "count": 24
     },
     {
       "url": "/news/alzheimer-disease/",
       "title": "dementia (Alzheimer disease) News",
-      "count": 19
+      "count": 20
     },
     {
       "url": "/news/lingual-facial-buccal-dyskinesia/",
@@ -3543,12 +3570,12 @@
     {
       "url": "/news/glecaprevir/",
       "title": "Glecaprevir News",
-      "count": 33
+      "count": 35
     },
     {
       "url": "/news/hepatitis/",
       "title": "hepatitis News",
-      "count": 32
+      "count": 34
     },
     {
       "url": "/news/hiv-infectious-disease/",
@@ -3556,16 +3583,33 @@
       "count": 1
     }
   ],
+  "/drugs/glucagon/": [
+    {
+      "url": "/news/glucagon/",
+      "title": "Glucagon News",
+      "count": 1
+    },
+    {
+      "url": "/news/irritable-bowel-syndrome/",
+      "title": "irritable bowel (irritable bowel syndrome) News",
+      "count": 1
+    }
+  ],
   "/drugs/glycerin/": [
     {
       "url": "/news/glycerin/",
       "title": "Glycerin News",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/alopecia/",
       "title": "baldness (alopecia) News",
       "count": 15
+    },
+    {
+      "url": "/news/irritable-bowel-syndrome/",
+      "title": "irritable bowel (irritable bowel syndrome) News",
+      "count": 1
     }
   ],
   "/drugs/granisetron/": [
@@ -3773,7 +3817,7 @@
     {
       "url": "/news/idelalisib/",
       "title": "Idelalisib News",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/myeloid-leukemia/",
@@ -3789,6 +3833,11 @@
       "url": "/news/hodgkins-lymphoma/",
       "title": "Hodgkin's lymphoma (hodgkins lymphoma) News",
       "count": 3
+    },
+    {
+      "url": "/news/colon-adenocarcinoma/",
+      "title": "colon adenocarcinoma News",
+      "count": 1
     }
   ],
   "/drugs/ifosfamide/": [
@@ -3844,14 +3893,14 @@
       "count": 50
     },
     {
-      "url": "/news/attention-deficit-hyperactivity-disorder/",
-      "title": "ADHD (attention deficit-hyperactivity disorder) News",
+      "url": "/news/anxiety-disorder/",
+      "title": "anxiety (anxiety disorder) News",
       "count": 26
     },
     {
-      "url": "/news/anxiety-disorder/",
-      "title": "anxiety (anxiety disorder) News",
-      "count": 25
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "ADHD (attention deficit-hyperactivity disorder) News",
+      "count": 26
     },
     {
       "url": "/news/anxiety/",
@@ -3892,12 +3941,12 @@
     {
       "url": "/news/indacaterol/",
       "title": "Indacaterol News",
-      "count": 16
+      "count": 20
     },
     {
       "url": "/news/myositis/",
       "title": "myositis News",
-      "count": 9
+      "count": 13
     },
     {
       "url": "/news/chronic-obstructive-pulmonary-disease/",
@@ -4050,7 +4099,7 @@
     {
       "url": "/news/iron/",
       "title": "Iron News",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/vitamin-deficiency-disorder/",
@@ -4246,12 +4295,12 @@
     {
       "url": "/news/lamivudine/",
       "title": "Lamivudine News",
-      "count": 45
+      "count": 47
     },
     {
       "url": "/news/hepatitis/",
       "title": "hepatitis News",
-      "count": 32
+      "count": 34
     },
     {
       "url": "/news/hiv-infection/",
@@ -4360,12 +4409,12 @@
     {
       "url": "/news/ledipasvir/",
       "title": "Ledipasvir News",
-      "count": 33
+      "count": 35
     },
     {
       "url": "/news/hepatitis/",
       "title": "hepatitis News",
-      "count": 32
+      "count": 34
     },
     {
       "url": "/news/chronic-hepatitis-b-virus-infection/",
@@ -4796,12 +4845,17 @@
     {
       "url": "/news/methocarbamol/",
       "title": "Methocarbamol News",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/uveitis/",
       "title": "uveitis News",
       "count": 9
+    },
+    {
+      "url": "/news/irritable-bowel-syndrome/",
+      "title": "irritable bowel (irritable bowel syndrome) News",
+      "count": 1
     },
     {
       "url": "/news/ventricular-tachycardia/",
@@ -4939,12 +4993,12 @@
     {
       "url": "/news/midazolam/",
       "title": "Midazolam News",
-      "count": 25
+      "count": 26
     },
     {
       "url": "/news/anxiety-disorder/",
       "title": "anxiety (anxiety disorder) News",
-      "count": 25
+      "count": 26
     },
     {
       "url": "/news/anxiety/",
@@ -5028,12 +5082,12 @@
     {
       "url": "/news/moclobemide/",
       "title": "Moclobemide News",
-      "count": 25
+      "count": 26
     },
     {
       "url": "/news/anxiety-disorder/",
       "title": "anxiety (anxiety disorder) News",
-      "count": 25
+      "count": 26
     },
     {
       "url": "/news/anxiety/",
@@ -5550,12 +5604,12 @@
     {
       "url": "/news/oxazepam/",
       "title": "Oxazepam News",
-      "count": 25
+      "count": 26
     },
     {
       "url": "/news/anxiety-disorder/",
       "title": "anxiety (anxiety disorder) News",
-      "count": 25
+      "count": 26
     },
     {
       "url": "/news/anxiety/",
@@ -5709,12 +5763,12 @@
     {
       "url": "/news/perphenazine/",
       "title": "Perphenazine News",
-      "count": 43
+      "count": 44
     },
     {
       "url": "/news/anxiety-disorder/",
       "title": "anxiety (anxiety disorder) News",
-      "count": 25
+      "count": 26
     },
     {
       "url": "/news/schizophrenia/",
@@ -5830,12 +5884,12 @@
     {
       "url": "/news/pibrentasvir/",
       "title": "Pibrentasvir News",
-      "count": 33
+      "count": 35
     },
     {
       "url": "/news/hepatitis/",
       "title": "hepatitis News",
-      "count": 32
+      "count": 34
     },
     {
       "url": "/news/hiv-infectious-disease/",
@@ -5891,12 +5945,12 @@
     {
       "url": "/news/pioglitazone/",
       "title": "Pioglitazone News",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "diabetes (diabetes mellitus) News",
-      "count": 10
+      "count": 11
     }
   ],
   "/drugs/piperacillin/": [
@@ -6109,12 +6163,12 @@
     {
       "url": "/news/prilocaine/",
       "title": "Prilocaine News",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/neuralgia/",
       "title": "nerve pain (neuralgia) News",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/manic-bipolar-affective-disorder/",
@@ -6383,12 +6437,12 @@
     {
       "url": "/news/raltitrexed/",
       "title": "Raltitrexed News",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/colorectal-cancer/",
       "title": "bowel cancer (colorectal cancer) News",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/pleural-mesothelioma/",
@@ -6410,12 +6464,12 @@
     {
       "url": "/news/ramipril/",
       "title": "Ramipril News",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/intracerebral-hemorrhage/",
       "title": "bleed on the brain (intracerebral hemorrhage) News",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/cerebral-artery-occlusion/",
@@ -6636,12 +6690,12 @@
     {
       "url": "/news/ritonavir/",
       "title": "Ritonavir News",
-      "count": 45
+      "count": 47
     },
     {
       "url": "/news/hepatitis/",
       "title": "hepatitis News",
-      "count": 32
+      "count": 34
     },
     {
       "url": "/news/hiv-infection/",
@@ -6680,17 +6734,29 @@
     {
       "url": "/news/rivastigmine/",
       "title": "Rivastigmine News",
-      "count": 21
+      "count": 22
     },
     {
       "url": "/news/alzheimer-disease/",
       "title": "dementia (Alzheimer disease) News",
-      "count": 19
+      "count": 20
     },
     {
       "url": "/news/glaucoma/",
       "title": "glaucoma News",
       "count": 2
+    }
+  ],
+  "/drugs/rocuronium/": [
+    {
+      "url": "/news/rocuronium/",
+      "title": "Rocuronium News",
+      "count": 1
+    },
+    {
+      "url": "/news/irritable-bowel-syndrome/",
+      "title": "irritable bowel (irritable bowel syndrome) News",
+      "count": 1
     }
   ],
   "/drugs/romidepsin/": [
@@ -6825,6 +6891,11 @@
     {
       "url": "/news/scopolamine/",
       "title": "Scopolamine News",
+      "count": 2
+    },
+    {
+      "url": "/news/irritable-bowel-syndrome/",
+      "title": "irritable bowel (irritable bowel syndrome) News",
       "count": 1
     },
     {
@@ -6885,12 +6956,12 @@
     {
       "url": "/news/serine/",
       "title": "Serine News",
-      "count": 4
+      "count": 7
     },
     {
       "url": "/news/intestinal-obstruction/",
       "title": "bowel obstruction (intestinal obstruction) News",
-      "count": 4
+      "count": 7
     }
   ],
   "/drugs/sertraline/": [
@@ -7192,7 +7263,7 @@
     {
       "url": "/news/telmisartan/",
       "title": "Telmisartan News",
-      "count": 35
+      "count": 36
     },
     {
       "url": "/news/hypertension/",
@@ -7202,7 +7273,7 @@
     {
       "url": "/news/intracerebral-hemorrhage/",
       "title": "bleed on the brain (intracerebral hemorrhage) News",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/cerebral-artery-occlusion/",
@@ -7317,6 +7388,18 @@
       "count": 1
     }
   ],
+  "/drugs/tetracaine/": [
+    {
+      "url": "/news/tetracaine/",
+      "title": "Tetracaine News",
+      "count": 1
+    },
+    {
+      "url": "/news/irritable-bowel-syndrome/",
+      "title": "irritable bowel (irritable bowel syndrome) News",
+      "count": 1
+    }
+  ],
   "/drugs/tetracycline/": [
     {
       "url": "/news/tetracycline/",
@@ -7384,12 +7467,12 @@
     {
       "url": "/news/tipiracil/",
       "title": "Tipiracil News",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/colorectal-cancer/",
       "title": "bowel cancer (colorectal cancer) News",
-      "count": 5
+      "count": 6
     }
   ],
   "/drugs/tizanidine/": [
@@ -7655,6 +7738,18 @@
       "count": 1
     }
   ],
+  "/drugs/tropicamide/": [
+    {
+      "url": "/news/tropicamide/",
+      "title": "Tropicamide News",
+      "count": 1
+    },
+    {
+      "url": "/news/irritable-bowel-syndrome/",
+      "title": "irritable bowel (irritable bowel syndrome) News",
+      "count": 1
+    }
+  ],
   "/drugs/tyrosine/": [
     {
       "url": "/news/tyrosine/",
@@ -7770,12 +7865,12 @@
     {
       "url": "/news/velpatasvir/",
       "title": "Velpatasvir News",
-      "count": 33
+      "count": 35
     },
     {
       "url": "/news/hepatitis/",
       "title": "hepatitis News",
-      "count": 32
+      "count": 34
     },
     {
       "url": "/news/hiv-infectious-disease/",
@@ -7857,12 +7952,12 @@
     {
       "url": "/news/voxilaprevir/",
       "title": "Voxilaprevir News",
-      "count": 33
+      "count": 35
     },
     {
       "url": "/news/hepatitis/",
       "title": "hepatitis News",
-      "count": 32
+      "count": 34
     },
     {
       "url": "/news/chronic-hepatitis-b-virus-infection/",
