@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cabotegravir. 5 predicted indications."
 permalink: /news/cabotegravir/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-17
 ---
 
 # Cabotegravir News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="What news is there about Cabotegravir?">
-<strong>Cabotegravir</strong> currently has <strong>16 news articles</strong>, with 5 predicted indications.
+<strong>Cabotegravir</strong> currently has <strong>17 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ This page combines the AI-predicted indications for Cabotegravir with the latest
 <p><a href="{{ '/drugs/cabotegravir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (16)
+## Related News (17)
+
+### [EULAR 2026: Redefining Inflammatory Arthritis Care](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWVFtV3VBOG9wMWp2NF9RdDRXS0VxWFowckV1TkRBeXZ6ZXJiVG5BcUxCbXFqMUNFeHpQbVIyb2kwSzZNWUlrUFBCZlR1X1RVNmd2UU9YZ2dwWkNxdzhkVzlwazR6Y3pxUlYzbFRZaE1HcWk3ZXQ5dTlobkJfWm1jMjlTcGVTUWFTRzhRdXktY0hWVXYxV0tCd3lHaV8xQ3VyQkRvNkJIbU5KOUtiRXo0TW9YS0YzM05J?oc=5)
+
+2026-12-15 <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWVFtV3VBOG9wMWp2NF9RdDRXS0VxWFowckV1TkRBeXZ6ZXJiVG5BcUxCbXFqMUNFeHpQbVIyb2kwSzZNWUlrUFBCZlR1X1RVNmd2UU9YZ2dwWkNxdzhkVzlwazR6Y3pxUlYzbFRZaE1HcWk3ZXQ5dTlobkJfWm1jMjlTcGVTUWFTRzhRdXktY0hWVXYxV0tCd3lHaV8xQ3VyQkRvNkJIbU5KOUtiRXo0TW9YS0YzM05J?oc=5)
+
+---
 
 ### [Drivers of the Arthritis Monoclonal Antibodies Market:](https://news.google.com/rss/articles/CBMikwFBVV95cUxPbWg4UVNCYUpRYjk1V1lfOHFNcXVzUWZJWTU0Q3hWX3loeG1IM0F4b3BpYzRJaTlfYk0tLTZDYnJyYkg5TXFtdi0xMzlmRmlaSWt6aDJHOS0xU0V5MXlPVV9Od0RNOXdVbE1VbmFiUTVXNFNUMVJpbGZzMU04YlhWR2s2NzVqVHU3TnB4enFWcHhBcHM?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Bromocriptine. 10 predicted indications."
 permalink: /news/bromocriptine/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Bromocriptine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Bromocriptine?">
-<strong>Bromocriptine</strong> currently has <strong>23 news articles</strong>, with 10 predicted indications.
+<strong>Bromocriptine</strong> currently has <strong>24 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Bromocriptine with the lates
 <p><a href="{{ '/drugs/bromocriptine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (23)
+## Related News (24)
+
+### [Luye Pharma Announces U.S. FDA Approval of Supplemental New Drug Application for ERZOFRI® (paliperidone palmitate), Expanding Maintenance Dosing Options for Adults with Schizophrenia and Schizoaffective Disorder - Yahoo Finance](https://news.google.com/rss/articles/CBMikgFBVV95cUxPbXdfdUh6aTJmdEhudC1UOHI4TFY5SUY2c3dDMU9mOE0xT2F5c2x3bWlVQ3h6NkplZ1BPTThEVUJfTEdiOWFnODVPRzVFNGhTbk9raFRrdF9UazhPTE14YmxuWXNVZlk1djQ3X3lBRENLbEJVN0xZTFZ5QTM4aENMU3NJVGd3ZXUxR1RfMjJadlo2dw?oc=5)
+
+2026-12-15 <span class="news-drug-tag">Paliperidone</span> <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
+
+Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMikgFBVV95cUxPbXdfdUh6aTJmdEhudC1UOHI4TFY5SUY2c3dDMU9mOE0xT2F5c2x3bWlVQ3h6NkplZ1BPTThEVUJfTEdiOWFnODVPRzVFNGhTbk9raFRrdF9UazhPTE14YmxuWXNVZlk1djQ3X3lBRENLbEJVN0xZTFZ5QTM4aENMU3NJVGd3ZXUxR1RfMjJadlo2dw?oc=5)
+
+---
 
 ### [Ondansetron Trial Recruits Volunteers for Parkinson's and Lewy Body Dementia Hallucinations](https://news.google.com/rss/articles/CBMimwFBVV95cUxNeUZhejdSUU1NenRQQmN0TlV5eFpia0ZDTjJOQU9PRmdEVzh3eWlnekpLcVNpbmY0RXptM29jWUtSZmZMS3VKbTk3NmVWSjF1WjZYNFozenNlTnpMSkZfR013OWxEUjBkZ19tWU1NMDRHQzhFUkU1azdBUlZtQjZqR1lleTVod2R1c0g4ancwSFJnbmhTcnBBeFdoNA?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Acetazolamide. 10 predicted indications."
 permalink: /news/acetazolamide/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Acetazolamide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Acetazolamide?">
-<strong>Acetazolamide</strong> currently has <strong>19 news articles</strong>, with 10 predicted indications.
+<strong>Acetazolamide</strong> currently has <strong>21 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ This page combines the AI-predicted indications for Acetazolamide with the lates
 <p><a href="{{ '/drugs/acetazolamide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (19)
+## Related News (21)
+
+### [GLP-1 Drugs Linked to Lower Bowel Obstruction Hazard After Bariatric Surgery](https://news.google.com/rss/articles/CBMiowFBVV95cUxQbEhBZWJUOGxDSkZLVGprbTRpX0t4WGYwSVNQWjNYUUtJXzd1UGZwdEc0TDdLbU5JUmJrbGhlb0ZFZ0tLck9VSmN4Z1lIcFhBVE52UElMM1A0WWdRb19oUy1zTjdScFVVRHplVmc3VFAzakxFdF95Z2N4ckhHVkhaeUpFYjhGYXUzZ0FsOUcwN2xJcnlDUS1tLXlDTWU2T0VNRTE4?oc=5)
+
+2026-12-17 <span class="news-indication-tag">bowel obstruction</span>
+
+<span class="news-basis">Link: “bowel obstruction” → predicted indication “intestinal obstruction” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiowFBVV95cUxQbEhBZWJUOGxDSkZLVGprbTRpX0t4WGYwSVNQWjNYUUtJXzd1UGZwdEc0TDdLbU5JUmJrbGhlb0ZFZ0tLck9VSmN4Z1lIcFhBVE52UElMM1A0WWdRb19oUy1zTjdScFVVRHplVmc3VFAzakxFdF95Z2N4ckhHVkhaeUpFYjhGYXUzZ0FsOUcwN2xJcnlDUS1tLXlDTWU2T0VNRTE4?oc=5)
+
+---
+
+### [Gastrointestinal Sarcoidosis With Suspected Small Bowel Obstruction: A Case Report and Literature Review](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPUVVwZUVib0lNSVdfT0JsNmNGVU1aT2VLbC13REJKOVQ4Q19odUQ2SnRvVlNyUTUtcXdYejVGTjFKMWlYcnBLUy13RlQ1bTgyOVFYc3VFVkc4b042bVFpNUlKQzJwOHdjdW9PY2RIbWdMOGtPMjNNNUdEV3QwLTlqUUp2VmJmb1QtSUI4UUJsSnFXZ25lSE1NbE9WQ29ZaFNGc2NVeTlXc2llNUdReTN6Z3pzWG1vV2dVY1ctU1pvUUhfbV9zS1M5VkRwbHN2ck91SnRKSmpIc21BZw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">bowel obstruction</span>
+
+<span class="news-basis">Link: “bowel obstruction” → predicted indication “intestinal obstruction” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPUVVwZUVib0lNSVdfT0JsNmNGVU1aT2VLbC13REJKOVQ4Q19odUQ2SnRvVlNyUTUtcXdYejVGTjFKMWlYcnBLUy13RlQ1bTgyOVFYc3VFVkc4b042bVFpNUlKQzJwOHdjdW9PY2RIbWdMOGtPMjNNNUdEV3QwLTlqUUp2VmJmb1QtSUI4UUJsSnFXZ25lSE1NbE9WQ29ZaFNGc2NVeTlXc2llNUdReTN6Z3pzWG1vV2dVY1ctU1pvUUhfbV9zS1M5VkRwbHN2ck91SnRKSmpIc21BZw?oc=5)
+
+---
 
 ### [Beyond Distal Intestinal Obstruction Syndrome: A Case of Intussusception Revealing Colon Adenocarcinoma in Cystic Fibrosis](https://news.google.com/rss/articles/CBMi8gFBVV95cUxNTkRkYXFiMTQxamxNR05JSWF3am9DRzZ2NHR2WUc2S2tkblZWc3h3Wk16dks0SHpwRXJxakx6TE05ZGV2TEp0N0hwTzZXdzBKRWVvTWMyekxJQlUxMDZ4TlpnUGdLa3JkcUJWQ0phSTlHdnRIM0VhMkEwTzFJaXJRcmY4Q3JRMjJfc0hFTk9BX0N2eU5ncmptSTJWUERJNDRhc05LZ2pyY1VhVVVQMTBSTWNiSU5vbldXRWowRDZ1aVFkNXlyVW5xblNlWTF1emY2OTlCVFZOZGpCSzhEVzU2Q29qOUFJeXpIUDB0aTNhNWR1Zw?oc=5)
 

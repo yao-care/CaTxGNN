@@ -3,9 +3,9 @@ layout: default
 title: "epilepsy News"
 parent: Health News
 nav_exclude: true
-description: "Health news about epilepsy. 6 articles, 5 related drugs."
+description: "Health news about epilepsy. 7 articles, 5 related drugs."
 permalink: /news/epilepsy/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # epilepsy News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about epilepsy?">
-<strong>epilepsy</strong> currently has <strong>6 news articles</strong> and 5 related drugs.
+<strong>epilepsy</strong> currently has <strong>7 news articles</strong> and 5 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,15 @@ This page brings together the latest health news about “epilepsy” and lists 
 </ul>
 </div>
 
-## Related News (6)
+## Related News (7)
+
+### [Harmony Biosciences to pay up to $1.14 billion for epilepsy drugmaker Neurelis - 101 WIXX](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaE55cTA5a2ViMFhWc3VoYzdHLWdaU3BBRm92c01nSm1RZzhlS0lKakxsY18xZlNMTGJxamdqcnVRVzhiZjY2V29OU2dmNzFMZHphTEFITGFTTjZZM3lwWGtCRjJPLXZ4c0hBOFZ4eHlVM0sxR3dCeWl4MXFZTnpNQmRHNkV6NzNWeDR6VjZzcHBvX0czUEs5ZW5Ld3dzZkNzRFB3aUdGdlR1QQ?oc=5)
+
+2026-12-16
+
+Source: [101 WIXX](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaE55cTA5a2ViMFhWc3VoYzdHLWdaU3BBRm92c01nSm1RZzhlS0lKakxsY18xZlNMTGJxamdqcnVRVzhiZjY2V29OU2dmNzFMZHphTEFITGFTTjZZM3lwWGtCRjJPLXZ4c0hBOFZ4eHlVM0sxR3dCeWl4MXFZTnpNQmRHNkV6NzNWeDR6VjZzcHBvX0czUEs5ZW5Ld3dzZkNzRFB3aUdGdlR1QQ?oc=5)
+
+---
 
 ### [EMA Widens Epilepsy Options in Dravet’s, CDKL5 Disorder](https://news.google.com/rss/articles/CBMiogFBVV95cUxNUW9nXzdzZ1lTVFRlbGJ2NzBVTDhxcHU5bW1IMFpGU0V2V05mUkRwYnNqdFFfajk5dTJCLU1Sc3NiRndNdGRZLTNhUDZhNUkzV3V3Ymk4WjJqb3E4T196LWJnemJnMUNpQVpuX3FIYkw0Q2RwN3JuNnQtdDkxRk13N1pXOEJxZ3p5X0M5UjdYckhHaWhkcGNqYjltUEE4blZHWWc?oc=5)
 

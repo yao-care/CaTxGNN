@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Prochlorperazine. 10 predicted indications."
 permalink: /news/prochlorperazine/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Prochlorperazine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Prochlorperazine?">
-<strong>Prochlorperazine</strong> currently has <strong>19 news articles</strong>, with 10 predicted indications.
+<strong>Prochlorperazine</strong> currently has <strong>20 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Prochlorperazine with the la
 <p><a href="{{ '/drugs/prochlorperazine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (19)
+## Related News (20)
+
+### [Luye Pharma Announces U.S. FDA Approval of Supplemental New Drug Application for ERZOFRI® (paliperidone palmitate), Expanding Maintenance Dosing Options for Adults with Schizophrenia and Schizoaffective Disorder - Yahoo Finance](https://news.google.com/rss/articles/CBMikgFBVV95cUxPbXdfdUh6aTJmdEhudC1UOHI4TFY5SUY2c3dDMU9mOE0xT2F5c2x3bWlVQ3h6NkplZ1BPTThEVUJfTEdiOWFnODVPRzVFNGhTbk9raFRrdF9UazhPTE14YmxuWXNVZlk1djQ3X3lBRENLbEJVN0xZTFZ5QTM4aENMU3NJVGd3ZXUxR1RfMjJadlo2dw?oc=5)
+
+2026-12-15 <span class="news-drug-tag">Paliperidone</span> <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → original (approved) indication</span>
+
+Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMikgFBVV95cUxPbXdfdUh6aTJmdEhudC1UOHI4TFY5SUY2c3dDMU9mOE0xT2F5c2x3bWlVQ3h6NkplZ1BPTThEVUJfTEdiOWFnODVPRzVFNGhTbk9raFRrdF9UazhPTE14YmxuWXNVZlk1djQ3X3lBRENLbEJVN0xZTFZ5QTM4aENMU3NJVGd3ZXUxR1RfMjJadlo2dw?oc=5)
+
+---
 
 ### [Lumateperone in Bipolar Mania: Early Response and Remaining Evidence Gaps - Psychiatric Times](https://news.google.com/rss/articles/CBMirwFBVV95cUxNdE0yQlhtZ2ZZZ2wxYlh2dVpHM1VNLUZMWFVKWXJQWlowSXJ2RDdWbDNJRFltU3JkY2lJb1h6a2o5bDV3Z3ZxeThpYzR2Ml9yMmRlcG9nd0pzX0o5NTRiU2hmemZaWnBNcElsRGFvcFctbDVNdi04Z2RCY0tidFJjZENXcmhTRVpsUGhmeVZYUE9EUWxhQWVRX1hVYWpUVVB1Mk1Vek5sU0NOOVdFVlJZ?oc=5)
 

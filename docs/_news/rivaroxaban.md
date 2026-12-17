@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Rivaroxaban. 4 predicted indications."
 permalink: /news/rivaroxaban/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Rivaroxaban News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Rivaroxaban?">
-<strong>Rivaroxaban</strong> currently has <strong>21 news articles</strong>, with 4 predicted indications.
+<strong>Rivaroxaban</strong> currently has <strong>22 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,7 @@ This page combines the AI-predicted indications for Rivaroxaban with the latest 
 <p><a href="{{ '/drugs/rivaroxaban/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (21)
+## Related News (22)
 
 ### [Risk of Clinically Relevant Bleeding Is Lower With Apixaban Than With Rivaroxaban for Symptomatic Acute VTE - American Academy Of Family Physicians | AAFP](https://news.google.com/rss/articles/CBMihwFBVV95cUxQZmx3S0ctU0tvY3g5UUxlRS1Dak5SUld4NURvczJmSHVXY3MtOWY4UG40MlpDVlktVHdxNkdHVmY5d3dRRnZINzlDOTVmbzZsOU4waGFNbXVYN2VRRVlhZzV0WkYtcllVY2oyUFk2Z0JiVXJSYW5OVlpvbUkwZ0Zld21VVGlGaHM?oc=5)
 
@@ -45,6 +45,16 @@ This page combines the AI-predicted indications for Rivaroxaban with the latest 
 <span class="news-basis">Link: “rivaroxaban” → the news mentions this drug</span>
 
 Source: [American Academy Of Family Physicians | AAFP](https://news.google.com/rss/articles/CBMihwFBVV95cUxQZmx3S0ctU0tvY3g5UUxlRS1Dak5SUld4NURvczJmSHVXY3MtOWY4UG40MlpDVlktVHdxNkdHVmY5d3dRRnZINzlDOTVmbzZsOU4waGFNbXVYN2VRRVlhZzV0WkYtcllVY2oyUFk2Z0JiVXJSYW5OVlpvbUkwZ0Zld21VVGlGaHM?oc=5)
+
+---
+
+### [EULAR 2026: Redefining Inflammatory Arthritis Care](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWVFtV3VBOG9wMWp2NF9RdDRXS0VxWFowckV1TkRBeXZ6ZXJiVG5BcUxCbXFqMUNFeHpQbVIyb2kwSzZNWUlrUFBCZlR1X1RVNmd2UU9YZ2dwWkNxdzhkVzlwazR6Y3pxUlYzbFRZaE1HcWk3ZXQ5dTlobkJfWm1jMjlTcGVTUWFTRzhRdXktY0hWVXYxV0tCd3lHaV8xQ3VyQkRvNkJIbU5KOUtiRXo0TW9YS0YzM05J?oc=5)
+
+2026-12-15 <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWVFtV3VBOG9wMWp2NF9RdDRXS0VxWFowckV1TkRBeXZ6ZXJiVG5BcUxCbXFqMUNFeHpQbVIyb2kwSzZNWUlrUFBCZlR1X1RVNmd2UU9YZ2dwWkNxdzhkVzlwazR6Y3pxUlYzbFRZaE1HcWk3ZXQ5dTlobkJfWm1jMjlTcGVTUWFTRzhRdXktY0hWVXYxV0tCd3lHaV8xQ3VyQkRvNkJIbU5KOUtiRXo0TW9YS0YzM05J?oc=5)
 
 ---
 

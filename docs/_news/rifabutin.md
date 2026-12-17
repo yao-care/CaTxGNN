@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Rifabutin. 10 predicted indications."
 permalink: /news/rifabutin/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-17
 ---
 
 # Rifabutin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="What news is there about Rifabutin?">
-<strong>Rifabutin</strong> currently has <strong>12 news articles</strong>, with 10 predicted indications.
+<strong>Rifabutin</strong> currently has <strong>13 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Rifabutin with the latest he
 <p><a href="{{ '/drugs/rifabutin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (12)
+## Related News (13)
+
+### [Indolent Presentation of Cardiobacterium Endocarditis](https://news.google.com/rss/articles/CBMisAFBVV95cUxORXl0c25vbkpwTzRYTWtmRVpSZWJKZnRPYkZiWjRtdHlUREJBMGgtc1VvQWl3Q2N1VDFyc0pub1FwZHFPbDQxWHhzVHYyZlNSYm82dTI1bE1ZREY5UWFpQU52ZXZNS1FOZlktWjM4V0xEUWNESVhxVFJMSkMzbjk5aXBWNGtsRDZkR0w2QWhLTlZObEsxR2pCcHZZVG5Ua29JaWRTZWFncjJRVWN3UTN3ZA?oc=5)
+
+2026-12-15 <span class="news-indication-tag">endocarditis</span>
+
+<span class="news-basis">Link: “endocarditis” → predicted indication “endocarditis” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMisAFBVV95cUxORXl0c25vbkpwTzRYTWtmRVpSZWJKZnRPYkZiWjRtdHlUREJBMGgtc1VvQWl3Q2N1VDFyc0pub1FwZHFPbDQxWHhzVHYyZlNSYm82dTI1bE1ZREY5UWFpQU52ZXZNS1FOZlktWjM4V0xEUWNESVhxVFJMSkMzbjk5aXBWNGtsRDZkR0w2QWhLTlZObEsxR2pCcHZZVG5Ua29JaWRTZWFncjJRVWN3UTN3ZA?oc=5)
+
+---
 
 ### [EMA Recommends Conditional Approval of Yorlivi for Primary Sclerosing Cholangitis](https://news.google.com/rss/articles/CBMinAFBVV95cUxNRXZoN3RFZXd2X3BrMHMtLUVBUXRzQjdlZ1k4TC1KX2hFSG82bWwtRjZJclU1SFdTc3NZTmkwdFY3cTRaMXYtc0Y2Q0QtM0VyeE5XOWlrTS1YR1hQR3dpSjl3X2FfcHlEZzBoMTFJUTBwdV85TDZxWnE2cmI5S2VPZzc3eTJoSmk4MV9SMnNsTUQ4eVpDc001TjJFZ0k?oc=5)
 

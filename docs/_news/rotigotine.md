@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Rotigotine. 10 predicted indications."
 permalink: /news/rotigotine/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Rotigotine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Rotigotine?">
-<strong>Rotigotine</strong> currently has <strong>44 news articles</strong>, with 10 predicted indications.
+<strong>Rotigotine</strong> currently has <strong>46 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ This page combines the AI-predicted indications for Rotigotine with the latest h
 <p><a href="{{ '/drugs/rotigotine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (44)
+## Related News (46)
+
+### [Why Do ADHD and Mood Disorders So Often Overlap?](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBqVl9uQjNhRUlITGt6ZDFvUHQyallsZDdmOTJOQXdVQ0RTWlo3a09EOTJzVTJkeEtpNzJwbk9rc0RMTDI3WkVxRS12LUEzR2FGWS1TbEoxV0pPeUxiSVIzSy1nTXhRaUE?oc=5)
+
+2026-12-16 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
+
+Source: [ADDitude](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBqVl9uQjNhRUlITGt6ZDFvUHQyallsZDdmOTJOQXdVQ0RTWlo3a09EOTJzVTJkeEtpNzJwbk9rc0RMTDI3WkVxRS12LUEzR2FGWS1TbEoxV0pPeUxiSVIzSy1nTXhRaUE?oc=5)
+
+---
+
+### [Luye Pharma Announces U.S. FDA Approval of Supplemental New Drug Application for ERZOFRI® (paliperidone palmitate), Expanding Maintenance Dosing Options for Adults with Schizophrenia and Schizoaffective Disorder - Yahoo Finance](https://news.google.com/rss/articles/CBMikgFBVV95cUxPbXdfdUh6aTJmdEhudC1UOHI4TFY5SUY2c3dDMU9mOE0xT2F5c2x3bWlVQ3h6NkplZ1BPTThEVUJfTEdiOWFnODVPRzVFNGhTbk9raFRrdF9UazhPTE14YmxuWXNVZlk1djQ3X3lBRENLbEJVN0xZTFZ5QTM4aENMU3NJVGd3ZXUxR1RfMjJadlo2dw?oc=5)
+
+2026-12-15 <span class="news-drug-tag">Paliperidone</span> <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
+
+Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMikgFBVV95cUxPbXdfdUh6aTJmdEhudC1UOHI4TFY5SUY2c3dDMU9mOE0xT2F5c2x3bWlVQ3h6NkplZ1BPTThEVUJfTEdiOWFnODVPRzVFNGhTbk9raFRrdF9UazhPTE14YmxuWXNVZlk1djQ3X3lBRENLbEJVN0xZTFZ5QTM4aENMU3NJVGd3ZXUxR1RfMjJadlo2dw?oc=5)
+
+---
 
 ### [Can I treat my ADHD without medication? - Loma Linda University](https://news.google.com/rss/articles/CBMigAFBVV95cUxOclhfN1FpN0JncldTOVNuUjNwRUJ3QWVxYTlJTWVhbzUzMFJydVJwS201MENOSEI0MHdydWJ0bXptMlZLVTRweWh6WktsNFd2YV90UGJxTWRpY0JjZHFFdWhFVERlYjVFczMyRE5KdVFYYnk4Ty03R1lWclFudEUxSQ?oc=5)
 

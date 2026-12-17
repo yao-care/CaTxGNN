@@ -3,9 +3,9 @@ layout: default
 title: "psychosis (schizophrenia) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about psychosis (schizophrenia). 18 articles, 10 related drugs."
+description: "Health news about psychosis (schizophrenia). 19 articles, 10 related drugs."
 permalink: /news/schizophrenia/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # psychosis (schizophrenia) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about psychosis (schizophrenia)?">
-<strong>psychosis (schizophrenia)</strong> currently has <strong>18 news articles</strong> and 10 related drugs.
+<strong>psychosis (schizophrenia)</strong> currently has <strong>19 news articles</strong> and 10 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -46,7 +46,15 @@ This page brings together the latest health news about “psychosis” and lists
 </ul>
 </div>
 
-## Related News (18)
+## Related News (19)
+
+### [Luye Pharma Announces U.S. FDA Approval of Supplemental New Drug Application for ERZOFRI® (paliperidone palmitate), Expanding Maintenance Dosing Options for Adults with Schizophrenia and Schizoaffective Disorder - Yahoo Finance](https://news.google.com/rss/articles/CBMikgFBVV95cUxPbXdfdUh6aTJmdEhudC1UOHI4TFY5SUY2c3dDMU9mOE0xT2F5c2x3bWlVQ3h6NkplZ1BPTThEVUJfTEdiOWFnODVPRzVFNGhTbk9raFRrdF9UazhPTE14YmxuWXNVZlk1djQ3X3lBRENLbEJVN0xZTFZ5QTM4aENMU3NJVGd3ZXUxR1RfMjJadlo2dw?oc=5)
+
+2026-12-15
+
+Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMikgFBVV95cUxPbXdfdUh6aTJmdEhudC1UOHI4TFY5SUY2c3dDMU9mOE0xT2F5c2x3bWlVQ3h6NkplZ1BPTThEVUJfTEdiOWFnODVPRzVFNGhTbk9raFRrdF9UazhPTE14YmxuWXNVZlk1djQ3X3lBRENLbEJVN0xZTFZ5QTM4aENMU3NJVGd3ZXUxR1RfMjJadlo2dw?oc=5)
+
+---
 
 ### [Muscarinic Agonism in Schizophrenia: Mechanism and Strategy - Psychiatric Times](https://news.google.com/rss/articles/CBMinAFBVV95cUxNbTYzUGpyc0VwRmtUVW9udmFFNTZqRUVnLWw4WHN4TzREeFVpRjJfbFR0clcxeE9obEZzNlJaanRwd3pkZ3lQcDFXVURYN290bWdWWjlIM3FXSFV2NWp4MENENlFfaWpzVWpyei16XzA3THZpMDh3UldOQktZVWp4MG5HWWd5MFhuQTRhTU9vUGRxc2l2dktDS0dYRTY?oc=5)
 

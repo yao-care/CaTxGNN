@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Clozapine. 9 predicted indications."
 permalink: /news/clozapine/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-17
 ---
 
 # Clozapine News
@@ -31,7 +31,7 @@ This page combines the AI-predicted indications for Clozapine with the latest he
 <li>Tourette syndrome</li>
 <li class="indication-matched">trichotillomania<span class="indication-tag">📰 trichotillomania</span></li>
 <li>schizophreniform disorder</li>
-<li class="indication-matched">bipolar disorder<span class="indication-tag">📰 bipolar disorder</span></li>
+<li class="indication-matched">bipolar disorder<span class="indication-tag">📰 bipolar</span></li>
 <li>major affective disorder</li>
 <li class="indication-matched">attention deficit-hyperactivity disorder<span class="indication-tag">📰 ADHD</span></li>
 <li>attention deficit hyperactivity disorder, inattentive type</li>
@@ -42,6 +42,46 @@ This page combines the AI-predicted indications for Clozapine with the latest he
 </div>
 
 ## Related News (50)
+
+### [Lithium for bipolar disorder too often treated as a last resort - Healthcare Today](https://news.google.com/rss/articles/CBMioAFBVV95cUxOU1B5RFk3YVRqOFBoaUJabmpBMlI4NjVwakVIRmtPSTZwUFZzcjZlNWtudG9SUGlXVGgtRjZGdWZDSXVtNTgwQVE0YThMNGYyUDJnekd5ajdzLVNDcEZGV3F6V2VCd0ZGZEFKYXZOcFgyNzlsbEJYdUFEdEdWUjVhUVFFcDdGd0s1dG10eVZSTVVJZGg3b3JqNlBLSzZsaTk0?oc=5)
+
+2026-12-17 <span class="news-indication-tag">bipolar disorder</span>
+
+<span class="news-basis">Link: “bipolar disorder” → predicted indication “bipolar disorder” (L5)</span>
+
+Source: [Healthcare Today](https://news.google.com/rss/articles/CBMioAFBVV95cUxOU1B5RFk3YVRqOFBoaUJabmpBMlI4NjVwakVIRmtPSTZwUFZzcjZlNWtudG9SUGlXVGgtRjZGdWZDSXVtNTgwQVE0YThMNGYyUDJnekd5ajdzLVNDcEZGV3F6V2VCd0ZGZEFKYXZOcFgyNzlsbEJYdUFEdEdWUjVhUVFFcDdGd0s1dG10eVZSTVVJZGg3b3JqNlBLSzZsaTk0?oc=5)
+
+---
+
+### [Why Do ADHD and Mood Disorders So Often Overlap?](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBqVl9uQjNhRUlITGt6ZDFvUHQyallsZDdmOTJOQXdVQ0RTWlo3a09EOTJzVTJkeEtpNzJwbk9rc0RMTDI3WkVxRS12LUEzR2FGWS1TbEoxV0pPeUxiSVIzSy1nTXhRaUE?oc=5)
+
+2026-12-16 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
+
+Source: [ADDitude](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBqVl9uQjNhRUlITGt6ZDFvUHQyallsZDdmOTJOQXdVQ0RTWlo3a09EOTJzVTJkeEtpNzJwbk9rc0RMTDI3WkVxRS12LUEzR2FGWS1TbEoxV0pPeUxiSVIzSy1nTXhRaUE?oc=5)
+
+---
+
+### [5 Ways You Can Help a Loved One With Bipolar Disorder - Yahoo News Singapore](https://news.google.com/rss/articles/CBMib0FVX3lxTFB2OXhQNkFQUFVJMG1wRUpkYTJXWmdGS3phb2xnUEFuLWRmWjFzSzh4R0h5MU9KWlZndTM0ZFBSSndWZlRYd0xzLW9WYmx1U19hd3FiWkF0Rmk5dHMtODJaT192RGdzamp1SXVmZ2hySQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">bipolar disorder</span>
+
+<span class="news-basis">Link: “bipolar disorder” → predicted indication “bipolar disorder” (L5)</span>
+
+Source: [Yahoo News Singapore](https://news.google.com/rss/articles/CBMib0FVX3lxTFB2OXhQNkFQUFVJMG1wRUpkYTJXWmdGS3phb2xnUEFuLWRmWjFzSzh4R0h5MU9KWlZndTM0ZFBSSndWZlRYd0xzLW9WYmx1U19hd3FiWkF0Rmk5dHMtODJaT192RGdzamp1SXVmZ2hySQ?oc=5)
+
+---
+
+### [Bipolar Study Finds No Corrected Link Between Metabolites and Temperament](https://news.google.com/rss/articles/CBMinwFBVV95cUxPaUwwZkNFQ1RWYVNCeDhxajl3cVV3WFd5anV5cnlsMVFxeGNoaVFYTmFYTERNUXdYSWlxdnVRdGJVcEJWbWE2dnhTRnhpbC04V1U5UlRrLUlYanhKNFc3V3BkLXhMbllLTUlHb3FuUjNhUVdJQ3FWX1U4Q2ZxV0dQVFRWcUpuVHNLdndPZHdySzFlanNIWG5lQXdqRVpFWGM?oc=5)
+
+2026-12-16 <span class="news-indication-tag">bipolar</span>
+
+<span class="news-basis">Link: “bipolar” → predicted indication “bipolar disorder” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxPaUwwZkNFQ1RWYVNCeDhxajl3cVV3WFd5anV5cnlsMVFxeGNoaVFYTmFYTERNUXdYSWlxdnVRdGJVcEJWbWE2dnhTRnhpbC04V1U5UlRrLUlYanhKNFc3V3BkLXhMbllLTUlHb3FuUjNhUVdJQ3FWX1U4Q2ZxV0dQVFRWcUpuVHNLdndPZHdySzFlanNIWG5lQXdqRVpFWGM?oc=5)
+
+---
 
 ### [nanocrystals from self-trapped excitons to bipolar resistive random-access memory](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5uNEtlb01feUU2T1JqdTA0WHVLN295OGMxX2NkNXpnN0hNMWdTbHdjbXRPaW5jSWdHZEtoTGkzQ2dVZmR6TWJVVkZVY2xBU09iMjh5eGFEcENVMk9rVjZN?oc=5)
 
@@ -500,46 +540,6 @@ Source: [Borneo Bulletin](https://news.google.com/rss/articles/CBMijAFBVV95cUxPU
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
 
 Source: [Newswav](https://news.google.com/rss/articles/CBMitwFBVV95cUxNVGJ0SW5iblFyNk02MmtENDVSaUlVcUxqU01ya0xGVlRCVUJ5NmZER3dtMnk1NnZWdWN1WWJZYkFfOGp5OFBZdjlmVFVXVEJOMl80a1RKdUIyOVNxOG9sNmhVdFZZblF3WlpjaTlQOGc3V1k0SVVaazlaYUJjazBfQlBENWlhZy15OTBxeFh0YklXQ19EeW03bHg0ay1VODVpMU1CWVFpZzAycjhVaVJ1OHJkaHNWUWM?oc=5) · [world of buzz](https://news.google.com/rss/articles/CBMiywFBVV95cUxQc0laWTQ3aDJNUXNadUhDbEdKc0M4M29hX1JIek9RUk5mak01MWlyUGpoeWdZT0tvckxSZTIzSWdUYVpsMWRHZW1iN3drREt5cWpiZk9tbTgwNDhGSTU0c1ZOVzZDSlFUZExsdkJpeEk0SmE1LUQxcXBqV1pGaXlHOWFaRTFFUWpWYWUwLThUbUFDUHFSa0Z5ZnMxUmhmQm9manZsaHZiN2lBM05oSDRrUXF5NVdmdE00VDFrRVBTYVVDMkRWQ2FCWTllUQ?oc=5)
-
----
-
-### [Insufficient Evidence of Systemic Autism and ADHD Overdiagnosis, Debate Argues](https://news.google.com/rss/articles/CBMipAFBVV95cUxNVC0zVV9PaTlXZExHMEZfcGpFUzZxWU1rRkxhZnVqYWhpNEUzZ3BVYzkxdGlLektHZm9uOWdrbERUZGo4VzJlX1VGaUxCVklnTWZFeEY0QlBEYlRjU3RSbVQ2VGc1eUx6SWlFUjY2NWZZMWVXQXdyV2NaUDdvd05KWDhNUDRRa1JsRDg3NmVtZk1NZWQ2Nzh5cUtTOW52SkdnQXhLeg?oc=5)
-
-2026-12-03 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipAFBVV95cUxNVC0zVV9PaTlXZExHMEZfcGpFUzZxWU1rRkxhZnVqYWhpNEUzZ3BVYzkxdGlLektHZm9uOWdrbERUZGo4VzJlX1VGaUxCVklnTWZFeEY0QlBEYlRjU3RSbVQ2VGc1eUx6SWlFUjY2NWZZMWVXQXdyV2NaUDdvd05KWDhNUDRRa1JsRDg3NmVtZk1NZWQ2Nzh5cUtTOW52SkdnQXhLeg?oc=5)
-
----
-
-### [GPs look for further training as ADHD clinics offer wider access - New Zealand Doctor](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZFdwOUpHdGhoRWdrck5tNmwxdU5BX2Y0VXJ2OWZfZGNEOF9IZU00LXhWYUpzQ1lmMk9qajFxTUd3WjBlckxQbFMtQ29OeDlSZU5MRl9UcGp5X2tLRDJsRFhMTVQ2b3JOOVpWVzNpd3FVZk5rZTZ0V3NuZXhOSU83RjB4M3U1WXpkVFhycXhmWjRHbzF4NUhvc3QyNHo4Y0FPNy15OVRteHczQQ?oc=5)
-
-2026-12-03 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
-
-Source: [New Zealand Doctor](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZFdwOUpHdGhoRWdrck5tNmwxdU5BX2Y0VXJ2OWZfZGNEOF9IZU00LXhWYUpzQ1lmMk9qajFxTUd3WjBlckxQbFMtQ29OeDlSZU5MRl9UcGp5X2tLRDJsRFhMTVQ2b3JOOVpWVzNpd3FVZk5rZTZ0V3NuZXhOSU83RjB4M3U1WXpkVFhycXhmWjRHbzF4NUhvc3QyNHo4Y0FPNy15OVRteHczQQ?oc=5)
-
----
-
-### [Mum's heartbreaking plea as daughter with Tourette's is left isolated at school - The Bolton News](https://news.google.com/rss/articles/CBMinwFBVV95cUxQdTJ1SFZLUWlwWXFYSmR5dnNfa09OMDhWZ05zRE95WjJPenBlaG93NWZ1ay1ydTdYR1hLaDRGazlCT0ZkV0doUWFQM1NJVG5sVkdnbFVWVGJxRnJRQ3FXY2xSbEpzOVoxbllpWTk2X0tlUzBuWXdfeXVhZ1JMbVR1elEzdGk0SWhhYU5LdF9FaFk3UlVaQ3FFcWVyZjRaajg?oc=5)
-
-2026-12-02 <span class="news-indication-tag">Tourette's</span>
-
-<span class="news-basis">Link: “Tourette's” → predicted indication “Tourette syndrome” (L5)</span>
-
-Source: [The Bolton News](https://news.google.com/rss/articles/CBMinwFBVV95cUxQdTJ1SFZLUWlwWXFYSmR5dnNfa09OMDhWZ05zRE95WjJPenBlaG93NWZ1ay1ydTdYR1hLaDRGazlCT0ZkV0doUWFQM1NJVG5sVkdnbFVWVGJxRnJRQ3FXY2xSbEpzOVoxbllpWTk2X0tlUzBuWXdfeXVhZ1JMbVR1elEzdGk0SWhhYU5LdF9FaFk3UlVaQ3FFcWVyZjRaajg?oc=5)
-
----
-
-### [Case report describes paraneoplastic encephalitis mimicking bipolar disorder after vulvar cancer](https://news.google.com/rss/articles/CBMivgFBVV95cUxQcmlpMVlBcEJxQmh0UkdVbGRUeWdZa2x5cHpDN21BRWpIY0l6VWNLTm5MRTFaTjlZeHdCVUV2a3lZeVgtMU9QV200ZWtQUEpDbXpkRU4xeFNBSElIRXM3WkNvb202X2Rnbmc4cG5fd2RRSVBvN0VLTk5ld0RRbzU3R3ZPQVV0cXRuZUxIV0thWHJPLXg4TGVSQmI2dEhobko4LVQ4QkN4WXRQRkN2b0pMMldib0V2N2dyeFdmbENR?oc=5)
-
-2026-12-02 <span class="news-indication-tag">vulvar cancer</span> <span class="news-indication-tag">bipolar disorder</span>
-
-<span class="news-basis">Link: “bipolar disorder” → predicted indication “bipolar disorder” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMivgFBVV95cUxQcmlpMVlBcEJxQmh0UkdVbGRUeWdZa2x5cHpDN21BRWpIY0l6VWNLTm5MRTFaTjlZeHdCVUV2a3lZeVgtMU9QV200ZWtQUEpDbXpkRU4xeFNBSElIRXM3WkNvb202X2Rnbmc4cG5fd2RRSVBvN0VLTk5ld0RRbzU3R3ZPQVV0cXRuZUxIV0thWHJPLXg4TGVSQmI2dEhobko4LVQ4QkN4WXRQRkN2b0pMMldib0V2N2dyeFdmbENR?oc=5)
 
 ---
 

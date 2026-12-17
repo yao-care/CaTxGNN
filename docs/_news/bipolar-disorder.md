@@ -3,9 +3,9 @@ layout: default
 title: "bipolar (bipolar disorder) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about bipolar (bipolar disorder). 16 articles, 3 related drugs."
+description: "Health news about bipolar (bipolar disorder). 19 articles, 3 related drugs."
 permalink: /news/bipolar-disorder/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-17
 ---
 
 # bipolar (bipolar disorder) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about bipolar (bipolar disorder)?">
-<strong>bipolar (bipolar disorder)</strong> currently has <strong>16 news articles</strong> and 3 related drugs.
+<strong>bipolar (bipolar disorder)</strong> currently has <strong>19 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,31 @@ This page brings together the latest health news about “bipolar” and lists t
 </ul>
 </div>
 
-## Related News (16)
+## Related News (19)
+
+### [Lithium for bipolar disorder too often treated as a last resort - Healthcare Today](https://news.google.com/rss/articles/CBMioAFBVV95cUxOU1B5RFk3YVRqOFBoaUJabmpBMlI4NjVwakVIRmtPSTZwUFZzcjZlNWtudG9SUGlXVGgtRjZGdWZDSXVtNTgwQVE0YThMNGYyUDJnekd5ajdzLVNDcEZGV3F6V2VCd0ZGZEFKYXZOcFgyNzlsbEJYdUFEdEdWUjVhUVFFcDdGd0s1dG10eVZSTVVJZGg3b3JqNlBLSzZsaTk0?oc=5)
+
+2026-12-17
+
+Source: [Healthcare Today](https://news.google.com/rss/articles/CBMioAFBVV95cUxOU1B5RFk3YVRqOFBoaUJabmpBMlI4NjVwakVIRmtPSTZwUFZzcjZlNWtudG9SUGlXVGgtRjZGdWZDSXVtNTgwQVE0YThMNGYyUDJnekd5ajdzLVNDcEZGV3F6V2VCd0ZGZEFKYXZOcFgyNzlsbEJYdUFEdEdWUjVhUVFFcDdGd0s1dG10eVZSTVVJZGg3b3JqNlBLSzZsaTk0?oc=5)
+
+---
+
+### [5 Ways You Can Help a Loved One With Bipolar Disorder - Yahoo News Singapore](https://news.google.com/rss/articles/CBMib0FVX3lxTFB2OXhQNkFQUFVJMG1wRUpkYTJXWmdGS3phb2xnUEFuLWRmWjFzSzh4R0h5MU9KWlZndTM0ZFBSSndWZlRYd0xzLW9WYmx1U19hd3FiWkF0Rmk5dHMtODJaT192RGdzamp1SXVmZ2hySQ?oc=5)
+
+2026-12-16
+
+Source: [Yahoo News Singapore](https://news.google.com/rss/articles/CBMib0FVX3lxTFB2OXhQNkFQUFVJMG1wRUpkYTJXWmdGS3phb2xnUEFuLWRmWjFzSzh4R0h5MU9KWlZndTM0ZFBSSndWZlRYd0xzLW9WYmx1U19hd3FiWkF0Rmk5dHMtODJaT192RGdzamp1SXVmZ2hySQ?oc=5)
+
+---
+
+### [Bipolar Study Finds No Corrected Link Between Metabolites and Temperament](https://news.google.com/rss/articles/CBMinwFBVV95cUxPaUwwZkNFQ1RWYVNCeDhxajl3cVV3WFd5anV5cnlsMVFxeGNoaVFYTmFYTERNUXdYSWlxdnVRdGJVcEJWbWE2dnhTRnhpbC04V1U5UlRrLUlYanhKNFc3V3BkLXhMbllLTUlHb3FuUjNhUVdJQ3FWX1U4Q2ZxV0dQVFRWcUpuVHNLdndPZHdySzFlanNIWG5lQXdqRVpFWGM?oc=5)
+
+2026-12-16
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxPaUwwZkNFQ1RWYVNCeDhxajl3cVV3WFd5anV5cnlsMVFxeGNoaVFYTmFYTERNUXdYSWlxdnVRdGJVcEJWbWE2dnhTRnhpbC04V1U5UlRrLUlYanhKNFc3V3BkLXhMbllLTUlHb3FuUjNhUVdJQ3FWX1U4Q2ZxV0dQVFRWcUpuVHNLdndPZHdySzFlanNIWG5lQXdqRVpFWGM?oc=5)
+
+---
 
 ### [nanocrystals from self-trapped excitons to bipolar resistive random-access memory](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5uNEtlb01feUU2T1JqdTA0WHVLN295OGMxX2NkNXpnN0hNMWdTbHdjbXRPaW5jSWdHZEtoTGkzQ2dVZmR6TWJVVkZVY2xBU09iMjh5eGFEcENVMk9rVjZN?oc=5)
 

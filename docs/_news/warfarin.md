@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Warfarin. 7 predicted indications."
 permalink: /news/warfarin/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Warfarin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Warfarin?">
-<strong>Warfarin</strong> currently has <strong>21 news articles</strong>, with 7 predicted indications.
+<strong>Warfarin</strong> currently has <strong>22 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ This page combines the AI-predicted indications for Warfarin with the latest hea
 <p><a href="{{ '/drugs/warfarin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (21)
+## Related News (22)
 
 ### [Venous thromboembolism prevention through... : Nursing Made Incredibly Easy!](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNaXVQMkx5OGpjZm9VZFpjZ3FXWmJwZjZ5SmhMdGt1bW5ZMlNVb0dYaWFsaUkzUENXbGNHam9oQ1FzSDhiQTczX2lCZUN6UGxyNWsyWng3US1MYVpQUDQtQU9JWWpib1NDQ2k5azdyVHZNalUwb2Zad3dMQ2VLY3cxQmtZNkJRb2NlWkFIUzBycUpNVEEzQXVxSmJIR3ZhZ2VhTTFfbFhWWTBmT1ZvMmhsTEw1SXRlRFBpSldWY1VmTWFvVDFjUm4zZktseUJ6Q0xKbUd4VFZWcmZtS0tvaXpUNWN3?oc=5)
 
@@ -48,6 +48,16 @@ This page combines the AI-predicted indications for Warfarin with the latest hea
 <span class="news-basis">Link: “venous thromboembolism” → original (approved) indication</span>
 
 Source: [Ovid](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNaXVQMkx5OGpjZm9VZFpjZ3FXWmJwZjZ5SmhMdGt1bW5ZMlNVb0dYaWFsaUkzUENXbGNHam9oQ1FzSDhiQTczX2lCZUN6UGxyNWsyWng3US1MYVpQUDQtQU9JWWpib1NDQ2k5azdyVHZNalUwb2Zad3dMQ2VLY3cxQmtZNkJRb2NlWkFIUzBycUpNVEEzQXVxSmJIR3ZhZ2VhTTFfbFhWWTBmT1ZvMmhsTEw1SXRlRFBpSldWY1VmTWFvVDFjUm4zZktseUJ6Q0xKbUd4VFZWcmZtS0tvaXpUNWN3?oc=5)
+
+---
+
+### [EULAR 2026: Redefining Inflammatory Arthritis Care](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWVFtV3VBOG9wMWp2NF9RdDRXS0VxWFowckV1TkRBeXZ6ZXJiVG5BcUxCbXFqMUNFeHpQbVIyb2kwSzZNWUlrUFBCZlR1X1RVNmd2UU9YZ2dwWkNxdzhkVzlwazR6Y3pxUlYzbFRZaE1HcWk3ZXQ5dTlobkJfWm1jMjlTcGVTUWFTRzhRdXktY0hWVXYxV0tCd3lHaV8xQ3VyQkRvNkJIbU5KOUtiRXo0TW9YS0YzM05J?oc=5)
+
+2026-12-15 <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWVFtV3VBOG9wMWp2NF9RdDRXS0VxWFowckV1TkRBeXZ6ZXJiVG5BcUxCbXFqMUNFeHpQbVIyb2kwSzZNWUlrUFBCZlR1X1RVNmd2UU9YZ2dwWkNxdzhkVzlwazR6Y3pxUlYzbFRZaE1HcWk3ZXQ5dTlobkJfWm1jMjlTcGVTUWFTRzhRdXktY0hWVXYxV0tCd3lHaV8xQ3VyQkRvNkJIbU5KOUtiRXo0TW9YS0YzM05J?oc=5)
 
 ---
 

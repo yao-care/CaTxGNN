@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dexrazoxane. 10 predicted indications."
 permalink: /news/dexrazoxane/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Dexrazoxane News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Dexrazoxane?">
-<strong>Dexrazoxane</strong> currently has <strong>10 news articles</strong>, with 10 predicted indications.
+<strong>Dexrazoxane</strong> currently has <strong>11 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Dexrazoxane with the latest 
 <p><a href="{{ '/drugs/dexrazoxane/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (10)
+## Related News (11)
+
+### [When a UTI could be a kidney infection - Free Malaysia Today](https://news.google.com/rss/articles/CBMiogFBVV95cUxPSV9QRTNLSlFlTnhlYWVrZVd0ZlZRdlBXR2JITjhMcFBzZnpqaXIwVjJ1ejJYc1FmdTd2QnZiR3JjQnlpZlJrZFJRbUNzRzlMdDlVZEx6TlBkLUM4b2Ffcno5WlhQOHF1aE5ndXE1VldmNENTZDVRNG54cHhWbmtzelJhNktiaFNrUEhfNE5oUDRSUHIyWHlVcFdrcHFBWVVMNGc?oc=5)
+
+2026-12-17 <span class="news-indication-tag">kidney infection</span>
+
+<span class="news-basis">Link: “kidney infection” → predicted indication “pyelonephritis” (L5)</span>
+
+Source: [Free Malaysia Today](https://news.google.com/rss/articles/CBMiogFBVV95cUxPSV9QRTNLSlFlTnhlYWVrZVd0ZlZRdlBXR2JITjhMcFBzZnpqaXIwVjJ1ejJYc1FmdTd2QnZiR3JjQnlpZlJrZFJRbUNzRzlMdDlVZEx6TlBkLUM4b2Ffcno5WlhQOHF1aE5ndXE1VldmNENTZDVRNG54cHhWbmtzelJhNktiaFNrUEhfNE5oUDRSUHIyWHlVcFdrcHFBWVVMNGc?oc=5)
+
+---
 
 ### [Growth of the Interstitial Cystitis Drugs Market Driven by Increasing Applications and Rising Demand](https://news.google.com/rss/articles/CBMilgFBVV95cUxPMHhWb0FyTTdkRlA4THB4VGw4b2pZbmViVUVyQVhrenlGa2RMYzIxRmZMdEpTUHNWM3djVDFsS0kzbnFMNmpsSzZpU2NCWTZwWk90YzVSMlBmejB1VUdzZmJic2M5UUdiZDhpcnVaQVhhMXNWc1MtS1RfZ1dZTXB0TU5rUXIyX1h6Y1RxeTlpN011NGxRSGc?oc=5)
 

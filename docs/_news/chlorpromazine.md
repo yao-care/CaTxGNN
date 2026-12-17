@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Chlorpromazine. 9 predicted indications."
 permalink: /news/chlorpromazine/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Chlorpromazine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Chlorpromazine?">
-<strong>Chlorpromazine</strong> currently has <strong>34 news articles</strong>, with 9 predicted indications.
+<strong>Chlorpromazine</strong> currently has <strong>38 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,47 @@ This page combines the AI-predicted indications for Chlorpromazine with the late
 <p><a href="{{ '/drugs/chlorpromazine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (34)
+## Related News (38)
+
+### [Lithium for bipolar disorder too often treated as a last resort - Healthcare Today](https://news.google.com/rss/articles/CBMioAFBVV95cUxOU1B5RFk3YVRqOFBoaUJabmpBMlI4NjVwakVIRmtPSTZwUFZzcjZlNWtudG9SUGlXVGgtRjZGdWZDSXVtNTgwQVE0YThMNGYyUDJnekd5ajdzLVNDcEZGV3F6V2VCd0ZGZEFKYXZOcFgyNzlsbEJYdUFEdEdWUjVhUVFFcDdGd0s1dG10eVZSTVVJZGg3b3JqNlBLSzZsaTk0?oc=5)
+
+2026-12-17 <span class="news-indication-tag">bipolar disorder</span>
+
+<span class="news-basis">Link: “bipolar disorder” → original (approved) indication</span>
+
+Source: [Healthcare Today](https://news.google.com/rss/articles/CBMioAFBVV95cUxOU1B5RFk3YVRqOFBoaUJabmpBMlI4NjVwakVIRmtPSTZwUFZzcjZlNWtudG9SUGlXVGgtRjZGdWZDSXVtNTgwQVE0YThMNGYyUDJnekd5ajdzLVNDcEZGV3F6V2VCd0ZGZEFKYXZOcFgyNzlsbEJYdUFEdEdWUjVhUVFFcDdGd0s1dG10eVZSTVVJZGg3b3JqNlBLSzZsaTk0?oc=5)
+
+---
+
+### [5 Ways You Can Help a Loved One With Bipolar Disorder - Yahoo News Singapore](https://news.google.com/rss/articles/CBMib0FVX3lxTFB2OXhQNkFQUFVJMG1wRUpkYTJXWmdGS3phb2xnUEFuLWRmWjFzSzh4R0h5MU9KWlZndTM0ZFBSSndWZlRYd0xzLW9WYmx1U19hd3FiWkF0Rmk5dHMtODJaT192RGdzamp1SXVmZ2hySQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">bipolar disorder</span>
+
+<span class="news-basis">Link: “bipolar disorder” → original (approved) indication</span>
+
+Source: [Yahoo News Singapore](https://news.google.com/rss/articles/CBMib0FVX3lxTFB2OXhQNkFQUFVJMG1wRUpkYTJXWmdGS3phb2xnUEFuLWRmWjFzSzh4R0h5MU9KWlZndTM0ZFBSSndWZlRYd0xzLW9WYmx1U19hd3FiWkF0Rmk5dHMtODJaT192RGdzamp1SXVmZ2hySQ?oc=5)
+
+---
+
+### [Bipolar Study Finds No Corrected Link Between Metabolites and Temperament](https://news.google.com/rss/articles/CBMinwFBVV95cUxPaUwwZkNFQ1RWYVNCeDhxajl3cVV3WFd5anV5cnlsMVFxeGNoaVFYTmFYTERNUXdYSWlxdnVRdGJVcEJWbWE2dnhTRnhpbC04V1U5UlRrLUlYanhKNFc3V3BkLXhMbllLTUlHb3FuUjNhUVdJQ3FWX1U4Q2ZxV0dQVFRWcUpuVHNLdndPZHdySzFlanNIWG5lQXdqRVpFWGM?oc=5)
+
+2026-12-16 <span class="news-indication-tag">bipolar</span>
+
+<span class="news-basis">Link: “bipolar” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxPaUwwZkNFQ1RWYVNCeDhxajl3cVV3WFd5anV5cnlsMVFxeGNoaVFYTmFYTERNUXdYSWlxdnVRdGJVcEJWbWE2dnhTRnhpbC04V1U5UlRrLUlYanhKNFc3V3BkLXhMbllLTUlHb3FuUjNhUVdJQ3FWX1U4Q2ZxV0dQVFRWcUpuVHNLdndPZHdySzFlanNIWG5lQXdqRVpFWGM?oc=5)
+
+---
+
+### [Luye Pharma Announces U.S. FDA Approval of Supplemental New Drug Application for ERZOFRI® (paliperidone palmitate), Expanding Maintenance Dosing Options for Adults with Schizophrenia and Schizoaffective Disorder - Yahoo Finance](https://news.google.com/rss/articles/CBMikgFBVV95cUxPbXdfdUh6aTJmdEhudC1UOHI4TFY5SUY2c3dDMU9mOE0xT2F5c2x3bWlVQ3h6NkplZ1BPTThEVUJfTEdiOWFnODVPRzVFNGhTbk9raFRrdF9UazhPTE14YmxuWXNVZlk1djQ3X3lBRENLbEJVN0xZTFZ5QTM4aENMU3NJVGd3ZXUxR1RfMjJadlo2dw?oc=5)
+
+2026-12-15 <span class="news-drug-tag">Paliperidone</span> <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → original (approved) indication</span>
+
+Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMikgFBVV95cUxPbXdfdUh6aTJmdEhudC1UOHI4TFY5SUY2c3dDMU9mOE0xT2F5c2x3bWlVQ3h6NkplZ1BPTThEVUJfTEdiOWFnODVPRzVFNGhTbk9raFRrdF9UazhPTE14YmxuWXNVZlk1djQ3X3lBRENLbEJVN0xZTFZ5QTM4aENMU3NJVGd3ZXUxR1RfMjJadlo2dw?oc=5)
+
+---
 
 ### [nanocrystals from self-trapped excitons to bipolar resistive random-access memory](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5uNEtlb01feUU2T1JqdTA0WHVLN295OGMxX2NkNXpnN0hNMWdTbHdjbXRPaW5jSWdHZEtoTGkzQ2dVZmR6TWJVVkZVY2xBU09iMjh5eGFEcENVMk9rVjZN?oc=5)
 

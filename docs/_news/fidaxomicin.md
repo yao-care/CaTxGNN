@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Fidaxomicin?">
-<strong>Fidaxomicin</strong> currently has <strong>9 news articles</strong>, with 9 predicted indications.
+<strong>Fidaxomicin</strong> currently has <strong>17 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,87 @@ This page combines the AI-predicted indications for Fidaxomicin with the latest 
 <p><a href="{{ '/drugs/fidaxomicin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (9)
+## Related News (17)
+
+### [France recalls Auchan and Lidl tortillas over botulism suspicion - Daily Voice Of Asia](https://news.google.com/rss/articles/CBMimwFBVV95cUxQRjUwMzE4U3l5ckdpTHRVRERfc2NYMWtaUXNTaDcwVzhmM2UtcE5CUUtJRlhTVFhibVpEMS0zNEg3bFRwbzNfeXNDTWxrY1dGZGk3M1pIR21OdTg3YnhSeXptdGZLX3MxUkFobnRodkhGNDFQQW5YUGZWelYwbEZwcE81UU9xQ3ZlbEVYbFVpZFFLbGxNYVFXdWdGaw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">botulism</span>
+
+<span class="news-basis">Link: “botulism” → predicted indication “toxin-mediated infectious botulism” (L5)</span>
+
+Source: [Daily Voice Of Asia](https://news.google.com/rss/articles/CBMimwFBVV95cUxQRjUwMzE4U3l5ckdpTHRVRERfc2NYMWtaUXNTaDcwVzhmM2UtcE5CUUtJRlhTVFhibVpEMS0zNEg3bFRwbzNfeXNDTWxrY1dGZGk3M1pIR21OdTg3YnhSeXptdGZLX3MxUkFobnRodkhGNDFQQW5YUGZWelYwbEZwcE81UU9xQ3ZlbEVYbFVpZFFLbGxNYVFXdWdGaw?oc=5)
+
+---
+
+### [Hay Cubes Recalled Due to Potential Botulism Contamination](https://news.google.com/rss/articles/CBMilgFBVV95cUxNMmFaSnlZTmF4QUdCQjJ0eU9WelNDcVVJR1BxdDFmNEk0WG1iNjdhdzVqbEozOU5OLXQ2NGRXajRvcy1udjdQNkU3UmpoYTBUaUg0VDluYnZQQU5XMUo5eGllOExPazVrdENjUkc2dGg5a0xhU01acXF4TWd1SFVkM3huZUNBeTRObnd4NkVIRHRtaFk0Vmc?oc=5)
+
+2026-12-16 <span class="news-indication-tag">botulism</span>
+
+<span class="news-basis">Link: “botulism” → predicted indication “toxin-mediated infectious botulism” (L5)</span>
+
+Source: [EquiManagement](https://news.google.com/rss/articles/CBMilgFBVV95cUxNMmFaSnlZTmF4QUdCQjJ0eU9WelNDcVVJR1BxdDFmNEk0WG1iNjdhdzVqbEozOU5OLXQ2NGRXajRvcy1udjdQNkU3UmpoYTBUaUg0VDluYnZQQU5XMUo5eGllOExPazVrdENjUkc2dGg5a0xhU01acXF4TWd1SFVkM3huZUNBeTRObnd4NkVIRHRtaFk0Vmc?oc=5)
+
+---
+
+### [Bakreu Dried Taranka and Goby Sold Nationwide Were Not Properly Gutted, Raising Botulism Concerns for Shoppers - Medical Daily](https://news.google.com/rss/articles/CBMiekFVX3lxTE9FdWRmUTQ1R0lPT295VnE4S0otYjJpb0kwTU9haVNfVWl0amd2eFJOeHZIaGQxZ0lqb2g5MXhTcGpHcXkyTkFHNHdrNE9LblJ3Zk5UdXBWM3pvVWluanFsc2o5MnBUQ2drNWpVazZ5SlU4TFB4SF9nTmZB?oc=5)
+
+2026-12-16 <span class="news-indication-tag">botulism</span>
+
+<span class="news-basis">Link: “botulism” → predicted indication “toxin-mediated infectious botulism” (L5)</span>
+
+Source: [Medical Daily](https://news.google.com/rss/articles/CBMiekFVX3lxTE9FdWRmUTQ1R0lPT295VnE4S0otYjJpb0kwTU9haVNfVWl0amd2eFJOeHZIaGQxZ0lqb2g5MXhTcGpHcXkyTkFHNHdrNE9LblJ3Zk5UdXBWM3pvVWluanFsc2o5MnBUQ2drNWpVazZ5SlU4TFB4SF9nTmZB?oc=5)
+
+---
+
+### [Botulism warning Issued by Questions surround Tufts E. coli outbreak; France](https://news.google.com/rss/articles/CBMilgFBVV95cUxNQW0tWHNWRXZQclRfNnlHc19zalROSi10NC1RS1VQblNoLWRPV1hDX3pqZTU2c0tNdEVnbzZobVRGTS1NQ1F3SjdyLVBLODlxamZJR2pxZlB1SzZkMWxITXgxUXhaU0RYMVVnUnp1M0pRSV9jamRRdm56SGNrOHB2VEJyd28yeWQ4TlNJM0NWOEl2M3JCb0E?oc=5)
+
+2026-12-16 <span class="news-indication-tag">botulism</span>
+
+<span class="news-basis">Link: “botulism” → predicted indication “toxin-mediated infectious botulism” (L5)</span>
+
+Source: [cedarnews.net](https://news.google.com/rss/articles/CBMilgFBVV95cUxNQW0tWHNWRXZQclRfNnlHc19zalROSi10NC1RS1VQblNoLWRPV1hDX3pqZTU2c0tNdEVnbzZobVRGTS1NQ1F3SjdyLVBLODlxamZJR2pxZlB1SzZkMWxITXgxUXhaU0RYMVVnUnp1M0pRSV9jamRRdm56SGNrOHB2VEJyd28yeWQ4TlNJM0NWOEl2M3JCb0E?oc=5)
+
+---
+
+### [Questions surround Tufts E. coli outbreak; France issues botulism warning - Food Safety News](https://news.google.com/rss/articles/CBMisAFBVV95cUxNbWZUbzVsdTRLT19TbGE1bjhPbV92YmR4cThnVHRIUDZMWlFOeHdBZHRxZk9oelUzRzRHbEZYSE1yTy04N1hFbE5ETE5Id1p4TGZ2empiMEZvRkVVek1SdkZrYlgtbGtlVzROb3l3WktSUmpUeTFhWk5tUUhpdmxuNmQwakNqZHg4Y0hPVUlGWkRKUXhhb3hlSUt0M1docVIwak1tbm1WSjUxaFVwNnNFcA?oc=5)
+
+2026-12-16 <span class="news-indication-tag">botulism</span>
+
+<span class="news-basis">Link: “botulism” → predicted indication “toxin-mediated infectious botulism” (L5)</span>
+
+Source: [Food Safety News](https://news.google.com/rss/articles/CBMisAFBVV95cUxNbWZUbzVsdTRLT19TbGE1bjhPbV92YmR4cThnVHRIUDZMWlFOeHdBZHRxZk9oelUzRzRHbEZYSE1yTy04N1hFbE5ETE5Id1p4TGZ2empiMEZvRkVVek1SdkZrYlgtbGtlVzROb3l3WktSUmpUeTFhWk5tUUhpdmxuNmQwakNqZHg4Y0hPVUlGWkRKUXhhb3hlSUt0M1docVIwak1tbm1WSjUxaFVwNnNFcA?oc=5)
+
+---
+
+### [Esthetician Gets 6 Months in Prison For Unlawfully Administering Non-Genuine Botox And Causing A Victim To Suffer From Botulism - Yonkers Times](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPV055QW5jalIxX0JRQnFLS09Jd0k5b0I3d2syNTNHRVgta0UzTzRyUjhwN3h5aFNzNnh6ZEw4ak9Ma2w2RlRpWmV4SWdqbFJmd1V5bTZmVE9YdjgxUXpob1dFcHF2WmJrMXhNVWJZLVZlWjdhRDhUN21pR3pPX3JDUUZnWDFLX2MxMUQxZnpTazNfWF9yLUloRGthVVNrRkotNGU2aWp6NEFSN2N4azdyUkR3cVFwWjJkbzBnZ0F3SVpCMW05dnR6UWxpSzRnR0Y3WHBMdzV4TzVyelpFMGdyb0hPTzhBVHVQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">botulism</span>
+
+<span class="news-basis">Link: “botulism” → predicted indication “toxin-mediated infectious botulism” (L5)</span>
+
+Source: [Yonkers Times](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPV055QW5jalIxX0JRQnFLS09Jd0k5b0I3d2syNTNHRVgta0UzTzRyUjhwN3h5aFNzNnh6ZEw4ak9Ma2w2RlRpWmV4SWdqbFJmd1V5bTZmVE9YdjgxUXpob1dFcHF2WmJrMXhNVWJZLVZlWjdhRDhUN21pR3pPX3JDUUZnWDFLX2MxMUQxZnpTazNfWF9yLUloRGthVVNrRkotNGU2aWp6NEFSN2N4azdyUkR3cVFwWjJkbzBnZ0F3SVpCMW05dnR6UWxpSzRnR0Y3WHBMdzV4TzVyelpFMGdyb0hPTzhBVHVQ?oc=5)
+
+---
+
+### [Seafood products sold in KY recalled over mishandling that can lead to botulism - Lexington Herald Leader](https://news.google.com/rss/articles/CBMibEFVX3lxTE8xZ3c4djhpZ1o4RU1ackFEdEJjTXlzLUpnblNoYTJGQnpNUzhUUnFSeVpxamViREtsZGJLTkRZeF91TkFXTnMzYVZUTzhrQURPb0NYWGlPUVRGaksxT2l5Smo5Yk9KMi1jRUREStIBbEFVX3lxTFBlV2JldmNZTVFzZzhwSDZIbWV3dVQ4QU1ZX1BpcmNzOXA4em1aRC1TZ05YVTJDQ0ZickJyWW8tX1F5UzUwSm82R1NXQUE4N3c1c3E0ZHVRaEVhNmRkclhDa3k5blVTQllxalpzQQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">botulism</span>
+
+<span class="news-basis">Link: “botulism” → predicted indication “toxin-mediated infectious botulism” (L5)</span>
+
+Source: [Lexington Herald Leader](https://news.google.com/rss/articles/CBMibEFVX3lxTE8xZ3c4djhpZ1o4RU1ackFEdEJjTXlzLUpnblNoYTJGQnpNUzhUUnFSeVpxamViREtsZGJLTkRZeF91TkFXTnMzYVZUTzhrQURPb0NYWGlPUVRGaksxT2l5Smo5Yk9KMi1jRUREStIBbEFVX3lxTFBlV2JldmNZTVFzZzhwSDZIbWV3dVQ4QU1ZX1BpcmNzOXA4em1aRC1TZ05YVTJDQ0ZickJyWW8tX1F5UzUwSm82R1NXQUE4N3c1c3E0ZHVRaEVhNmRkclhDa3k5blVTQllxalpzQQ?oc=5)
+
+---
+
+### [NYC Esthetician Sentenced Over Fake Botox Botulism Case](https://news.google.com/rss/articles/CBMitwFBVV95cUxNWDFIcm1qbEFaMmtqY1Z3eTNaYXJBT1dFR1UtUzJnbm0zczF5WmxCUzBnaVBJaGVwTC1UbEdaMkRKYV9uWjVnTFNmdHBnMTBmYjlPWS1GVXFUcWgwRGtsc19tQm1EcG8tUzBNYS1lRmJZUl8ySjhtSkt1SjlweTN1cEM3SjJsSzVLLXBUTncxakZPY1lnOE1MdEIweVktYUVCd1pxc285LWxqYVRVcms0NnNHYnh0LXc?oc=5)
+
+2026-12-15 <span class="news-indication-tag">botulism</span>
+
+<span class="news-basis">Link: “botulism” → predicted indication “toxin-mediated infectious botulism” (L5)</span>
+
+Source: [Hoodline](https://news.google.com/rss/articles/CBMitwFBVV95cUxNWDFIcm1qbEFaMmtqY1Z3eTNaYXJBT1dFR1UtUzJnbm0zczF5WmxCUzBnaVBJaGVwTC1UbEdaMkRKYV9uWjVnTFNmdHBnMTBmYjlPWS1GVXFUcWgwRGtsc19tQm1EcG8tUzBNYS1lRmJZUl8ySjhtSkt1SjlweTN1cEM3SjJsSzVLLXBUTncxakZPY1lnOE1MdEIweVktYUVCd1pxc285LWxqYVRVcms0NnNHYnh0LXc?oc=5)
+
+---
 
 ### [N.Y.C. Spa Owner Sentenced to 6 Months After Client Suffers Botulism from Black Market Botox Injection](https://news.google.com/rss/articles/CBMiogFBVV95cUxNRkJVLXRfMmcxTUNOR3dQQmg5Z0pXdlFObVNZckJ1TTh0ZWtOU09NcVloVkJzUXpaWHM4T2dUNU55RTl1RmI1V25md0tHTy1sSEYzc0xhNHFZTDhiMUczQkVIUHhQMjBVZGtHRzZxeTQ0LThTV3JkblJpWHc4UXZtU2NDM0RsVXJ0T3MxZzNJRXVqMmdwR1ZCVklKV0JKbXN4Zmc?oc=5)
 

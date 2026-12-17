@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about bleed on the brain (intracerebral hemorrhage). 11 articles, 3 related drugs."
 permalink: /news/intracerebral-hemorrhage/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # bleed on the brain (intracerebral hemorrhage) News
@@ -34,11 +34,11 @@ This page brings together the latest health news about “bleed on the brain” 
 
 ## Related News (11)
 
-### [Man arrested after assault leaves victim with bleed on the brain](https://news.google.com/rss/articles/CBMiO0FVX3lxTFBsRndiVnJBWU1rcXZMNzN6Sm5mNjRpWFdVN1hVd0tXMTlJamx3a2FvNW41TjhXQVB6am1Z?oc=5)
+### [Man arrested after assault leaves victim with bleed on the brain](https://news.google.com/rss/articles/CBMijwFBVV95cUxOWTlwZFU2YzdRNjVOMjBmY3hucERBc29DUnJMa210SjVSSExETkxSMzROM2NNbUVyajdHeEFtSzhEN21zZ0JkN0tSdHpHREVjX1NXR0JhVGl2MUJXWTU4Rkl1X0xGWDZUT0tSSE5CdXhpYm03UGJodkFXTENkYjNaZGRVRDdDUk5iY2R5c3VjVQ?oc=5)
 
 2026-12-15
 
-Source: [Howl.Link](https://news.google.com/rss/articles/CBMiO0FVX3lxTFBsRndiVnJBWU1rcXZMNzN6Sm5mNjRpWFdVN1hVd0tXMTlJamx3a2FvNW41TjhXQVB6am1Z?oc=5) · [EDP24](https://news.google.com/rss/articles/CBMijwFBVV95cUxOWTlwZFU2YzdRNjVOMjBmY3hucERBc29DUnJMa210SjVSSExETkxSMzROM2NNbUVyajdHeEFtSzhEN21zZ0JkN0tSdHpHREVjX1NXR0JhVGl2MUJXWTU4Rkl1X0xGWDZUT0tSSE5CdXhpYm03UGJodkFXTENkYjNaZGRVRDdDUk5iY2R5c3VjVQ?oc=5)
+Source: [EDP24](https://news.google.com/rss/articles/CBMijwFBVV95cUxOWTlwZFU2YzdRNjVOMjBmY3hucERBc29DUnJMa210SjVSSExETkxSMzROM2NNbUVyajdHeEFtSzhEN21zZ0JkN0tSdHpHREVjX1NXR0JhVGl2MUJXWTU4Rkl1X0xGWDZUT0tSSE5CdXhpYm03UGJodkFXTENkYjNaZGRVRDdDUk5iY2R5c3VjVQ?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Celecoxib. 7 predicted indications."
 permalink: /news/celecoxib/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-17
 ---
 
 # Celecoxib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="What news is there about Celecoxib?">
-<strong>Celecoxib</strong> currently has <strong>16 news articles</strong>, with 7 predicted indications.
+<strong>Celecoxib</strong> currently has <strong>19 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,37 @@ This page combines the AI-predicted indications for Celecoxib with the latest he
 <p><a href="{{ '/drugs/celecoxib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (16)
+## Related News (19)
+
+### [Axial Spondyloarthritis: Healthy Life Possible with Timely Diagnosis and Treatment - The Cliff News](https://news.google.com/rss/articles/CBMivAFBVV95cUxOb2YzUzh2VDV2SDRZTU01TXhpajVUZFFZQnZIeUlnYUd5OUFVcWhzZ3Q0VXBOOHd6V3g1M0FCbkdTSC1iTlA2ejJfdHU0ZmRKSWoxUnRQb3pOVC0zZllNSmNmSVN6NUJJNmhSdmN6WkFJMFpINmVwb2lISkowSDFEZFVTM3BuSGxxY1pSU25kTE05ZW9rMEZaYVp3a0QtRU9FWW9EZF83aW8tbmRDN19iTzRLQmp5T0t6ajRuUA?oc=5)
+
+2026-12-17 <span class="news-indication-tag">axial spondyloarthritis</span>
+
+<span class="news-basis">Link: “axial spondyloarthritis” → original (approved) indication</span>
+
+Source: [The Cliff News](https://news.google.com/rss/articles/CBMivAFBVV95cUxOb2YzUzh2VDV2SDRZTU01TXhpajVUZFFZQnZIeUlnYUd5OUFVcWhzZ3Q0VXBOOHd6V3g1M0FCbkdTSC1iTlA2ejJfdHU0ZmRKSWoxUnRQb3pOVC0zZllNSmNmSVN6NUJJNmhSdmN6WkFJMFpINmVwb2lISkowSDFEZFVTM3BuSGxxY1pSU25kTE05ZW9rMEZaYVp3a0QtRU9FWW9EZF83aW8tbmRDN19iTzRLQmp5T0t6ajRuUA?oc=5)
+
+---
+
+### [EULAR 2026: Redefining Inflammatory Arthritis Care](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWVFtV3VBOG9wMWp2NF9RdDRXS0VxWFowckV1TkRBeXZ6ZXJiVG5BcUxCbXFqMUNFeHpQbVIyb2kwSzZNWUlrUFBCZlR1X1RVNmd2UU9YZ2dwWkNxdzhkVzlwazR6Y3pxUlYzbFRZaE1HcWk3ZXQ5dTlobkJfWm1jMjlTcGVTUWFTRzhRdXktY0hWVXYxV0tCd3lHaV8xQ3VyQkRvNkJIbU5KOUtiRXo0TW9YS0YzM05J?oc=5)
+
+2026-12-15 <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → original (approved) indication</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWVFtV3VBOG9wMWp2NF9RdDRXS0VxWFowckV1TkRBeXZ6ZXJiVG5BcUxCbXFqMUNFeHpQbVIyb2kwSzZNWUlrUFBCZlR1X1RVNmd2UU9YZ2dwWkNxdzhkVzlwazR6Y3pxUlYzbFRZaE1HcWk3ZXQ5dTlobkJfWm1jMjlTcGVTUWFTRzhRdXktY0hWVXYxV0tCd3lHaV8xQ3VyQkRvNkJIbU5KOUtiRXo0TW9YS0YzM05J?oc=5)
+
+---
+
+### [Axial Spondyloarthritis Treatment Guidelines Updated With NSAIDs as First-Line Therapy](https://news.google.com/rss/articles/CBMiigFBVV95cUxQX2h6SUhkRm9LRDNuaWZtamcwYms0am1xaGpJUlFRMF9DMDN3dXh0cV9jYVBxVHE0NG8yVzN2RVkwanFlb0pWMVJkQlJSam5ZczlYWVB6dHFQSjF1cmVzX2puUmpxVWpSaWV1TVoxVkVKOGNFY0ZtV3pCWEp4QVhpY0FpUFYyVnlreUE?oc=5)
+
+2026-12-15 <span class="news-indication-tag">axial spondyloarthritis</span>
+
+<span class="news-basis">Link: “axial spondyloarthritis” → original (approved) indication</span>
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxQX2h6SUhkRm9LRDNuaWZtamcwYms0am1xaGpJUlFRMF9DMDN3dXh0cV9jYVBxVHE0NG8yVzN2RVkwanFlb0pWMVJkQlJSam5ZczlYWVB6dHFQSjF1cmVzX2puUmpxVWpSaWV1TVoxVkVKOGNFY0ZtV3pCWEp4QVhpY0FpUFYyVnlreUE?oc=5)
+
+---
 
 ### [Drivers of the Arthritis Monoclonal Antibodies Market:](https://news.google.com/rss/articles/CBMikwFBVV95cUxPbWg4UVNCYUpRYjk1V1lfOHFNcXVzUWZJWTU0Q3hWX3loeG1IM0F4b3BpYzRJaTlfYk0tLTZDYnJyYkg5TXFtdi0xMzlmRmlaSWt6aDJHOS0xU0V5MXlPVV9Od0RNOXdVbE1VbmFiUTVXNFNUMVJpbGZzMU04YlhWR2s2NzVqVHU3TnB4enFWcHhBcHM?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lacosamide. 10 predicted indications."
 permalink: /news/lacosamide/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Lacosamide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Lacosamide?">
-<strong>Lacosamide</strong> currently has <strong>17 news articles</strong>, with 10 predicted indications.
+<strong>Lacosamide</strong> currently has <strong>18 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Lacosamide with the latest h
 <p><a href="{{ '/drugs/lacosamide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (17)
+## Related News (18)
+
+### [Harmony Biosciences to pay up to $1.14 billion for epilepsy drugmaker Neurelis - 101 WIXX](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaE55cTA5a2ViMFhWc3VoYzdHLWdaU3BBRm92c01nSm1RZzhlS0lKakxsY18xZlNMTGJxamdqcnVRVzhiZjY2V29OU2dmNzFMZHphTEFITGFTTjZZM3lwWGtCRjJPLXZ4c0hBOFZ4eHlVM0sxR3dCeWl4MXFZTnpNQmRHNkV6NzNWeDR6VjZzcHBvX0czUEs5ZW5Ld3dzZkNzRFB3aUdGdlR1QQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">epilepsy</span>
+
+<span class="news-basis">Link: “epilepsy” → original (approved) indication</span>
+
+Source: [101 WIXX](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaE55cTA5a2ViMFhWc3VoYzdHLWdaU3BBRm92c01nSm1RZzhlS0lKakxsY18xZlNMTGJxamdqcnVRVzhiZjY2V29OU2dmNzFMZHphTEFITGFTTjZZM3lwWGtCRjJPLXZ4c0hBOFZ4eHlVM0sxR3dCeWl4MXFZTnpNQmRHNkV6NzNWeDR6VjZzcHBvX0czUEs5ZW5Ld3dzZkNzRFB3aUdGdlR1QQ?oc=5)
+
+---
 
 ### [EMA Widens Epilepsy Options in Dravet’s, CDKL5 Disorder](https://news.google.com/rss/articles/CBMiogFBVV95cUxNUW9nXzdzZ1lTVFRlbGJ2NzBVTDhxcHU5bW1IMFpGU0V2V05mUkRwYnNqdFFfajk5dTJCLU1Sc3NiRndNdGRZLTNhUDZhNUkzV3V3Ymk4WjJqb3E4T196LWJnemJnMUNpQVpuX3FIYkw0Q2RwN3JuNnQtdDkxRk13N1pXOEJxZ3p5X0M5UjdYckhHaWhkcGNqYjltUEE4blZHWWc?oc=5)
 
