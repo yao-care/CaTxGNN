@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Bosentan?">
-<strong>Bosentan</strong> currently has <strong>43 news articles</strong>, with 8 predicted indications.
+<strong>Bosentan</strong> currently has <strong>50 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,77 @@ This page combines the AI-predicted indications for Bosentan with the latest hea
 <p><a href="{{ '/drugs/bosentan/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (43)
+## Related News (50)
+
+### [In Classical Orthostatic Hypotension, Larger Blood Pressure Falls Tracked Recognized Complaints](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNjcycjNtcExPamxyLVJNQktMOGJLTV9VX3Jrb2tPTjYzeXZoWjNOTHlhNmJvUnh6MmtWajgtcjAtbWJUZEpXUnJsLTFodE5ETlBBWFloM2d1d1hoT04ya3QyU21WNVBaa0xyZG1CR195Z3psZlFJcldUWmRJcC1DemhNcGZtUGZKS29XODNsWjZPa3J2QUFRU2JlY3BibHNxNUFXenp5Zkw4YlliU3Q3NEJHZjAzU3NacDhR?oc=5)
+
+2026-12-17 <span class="news-indication-tag">blood pressure</span>
+
+<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNjcycjNtcExPamxyLVJNQktMOGJLTV9VX3Jrb2tPTjYzeXZoWjNOTHlhNmJvUnh6MmtWajgtcjAtbWJUZEpXUnJsLTFodE5ETlBBWFloM2d1d1hoT04ya3QyU21WNVBaa0xyZG1CR195Z3psZlFJcldUWmRJcC1DemhNcGZtUGZKS29XODNsWjZPa3J2QUFRU2JlY3BibHNxNUFXenp5Zkw4YlliU3Q3NEJHZjAzU3NacDhR?oc=5)
+
+---
+
+### [83-year-old woman with low blood pressure at Crownview Ct, Grand Rapids MI - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPeXlJUFF3aWVmaGxjVG15T0V3YUw3X0c2aGlianFCYkkzSmFXY2xHUXN3b25uTnhiTGh2YWdhTkVTMzdCaXVDWWxOcTdvQklOdjRpSnE1LWdGenFFVUxGOW1DWk5XTXdWM01PUmNmOXhQN0d6alVxdUNwN0xZRzZnYWdYYkZWUGZqQlJNRmxQekp4QXBZaGM2bHJMclg5V2YyX042eHUwYWJmSzRFM3dmNUJCX29JWEpSVFJGaXpibW9iV1dlS1paVHhydjdzZ3o5?oc=5)
+
+2026-12-17 <span class="news-indication-tag">blood pressure</span> <span class="news-indication-tag">low blood pressure</span>
+
+<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPeXlJUFF3aWVmaGxjVG15T0V3YUw3X0c2aGlianFCYkkzSmFXY2xHUXN3b25uTnhiTGh2YWdhTkVTMzdCaXVDWWxOcTdvQklOdjRpSnE1LWdGenFFVUxGOW1DWk5XTXdWM01PUmNmOXhQN0d6alVxdUNwN0xZRzZnYWdYYkZWUGZqQlJNRmxQekp4QXBZaGM2bHJMclg5V2YyX042eHUwYWJmSzRFM3dmNUJCX29JWEpSVFJGaXpibW9iV1dlS1paVHhydjdzZ3o5?oc=5) · [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizAFBVV95cUxNZDNzUTB4XzZqbEZpVW9ZS3lUcmNjeHFWdUsxTEtZNmpqUTVCQlVCdUdwdnNKSzNXeFJzb2xBUXpnSzY3TWIwU1pzYVFpcWxzTU54el9pdzZrdVk4b3QzSlZ1NjFtc2N0RTJuMDNQODFsNG5ENUdNaU9LZkp0TDBVc0c1MnNJemlUSGxOcWlrclNrMUozS0RpOFhVbUtvdy1tbDdVQVFkLWJRVGttNmlnZUFZWTdGVnRuLUx4aE5Ma2FheXZINGRTWF9fQzE?oc=5) · [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivwFBVV95cUxNQXczZ21yZDIzWi1RSmpCajBqQjZxNFpPeUJIeUV5RHhGSmVQRUFydUFvSTc3T2dCSGoxa1ZWQ0tKMGkwVmF0UHRrbzNudi1PWXQ0TzZJUlNNNnV6b2tTRngtaUdncURCaEZ6cF9FcFRPV0Rac0tlMElnQ19paDJVejNmTVowVmI1MVltb1BIanFlTGZaZVEtR1VhNDVxdHAxNXR0SEVCU2dUMm5mZml4TGhxU1JBVmZqdDdhbVREaw?oc=5)
+
+---
+
+### [69-year-old man with low blood pressure and breathing trouble, Southington CT - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxQbGNLclRpWE5OMkt4eUZBdU1Oa2FLVThBQVhCcUFkV1J4bG1jMFBGcDA3aFZOQTFmQmhCd3JxSDYtX3EwMjFDUEtJeWhBOF9JTW9McUhHcUFDb1BJc1UzMm5kNVNVQ0luVDhXN3lSeWxNa1FYT0xBLUdUZ2FGNnlyTnlldEhnNWtfQi1Ia3JwR0FsZGtCU2ZBWHZJMm9sbzd0clBaNXJXVXBQd1Q4eE9CakxxSFo2M1NBRVhoM2xjWVZRelpndkthb0FfRUZaWHc?oc=5)
+
+2026-12-17 <span class="news-indication-tag">blood pressure</span> <span class="news-indication-tag">low blood pressure</span>
+
+<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxQbGNLclRpWE5OMkt4eUZBdU1Oa2FLVThBQVhCcUFkV1J4bG1jMFBGcDA3aFZOQTFmQmhCd3JxSDYtX3EwMjFDUEtJeWhBOF9JTW9McUhHcUFDb1BJc1UzMm5kNVNVQ0luVDhXN3lSeWxNa1FYT0xBLUdUZ2FGNnlyTnlldEhnNWtfQi1Ia3JwR0FsZGtCU2ZBWHZJMm9sbzd0clBaNXJXVXBQd1Q4eE9CakxxSFo2M1NBRVhoM2xjWVZRelpndkthb0FfRUZaWHc?oc=5)
+
+---
+
+### [COVID Patients Might Have Doubled Risk Of Rheumatoid Arthritis, Other Rheumatic Diseases - U.S. News & World Report](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPaVZ2MWp0d3BXVm9aTnFpUHRTbkllR2dVUkFCeGNIZGhTb1g3aTFzT0pyZ21XMHUyd0l4WWJveE9UeGQxa0pNTm1fRW1Ba0RENGprdGdSWEl1VDNLWXNXMWFnRVZGSzluSkFyVFBFQmJsU1hHZWdORTVHZkNjMU1fREN4RnpHRGZ1UXl0RG9CNkppUVV3aEtmM1dVdkdJTUNyNVNReWRxeDFBNkV0MHNCTFlGaTdqLUNmNjBWVzM0RTRiU0c2Rkowd2hyM05ibjFTQWtTZkc2bXZGOVpJM2Zraw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">rheumatoid arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L4)</span>
+
+Source: [U.S. News & World Report](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPaVZ2MWp0d3BXVm9aTnFpUHRTbkllR2dVUkFCeGNIZGhTb1g3aTFzT0pyZ21XMHUyd0l4WWJveE9UeGQxa0pNTm1fRW1Ba0RENGprdGdSWEl1VDNLWXNXMWFnRVZGSzluSkFyVFBFQmJsU1hHZWdORTVHZkNjMU1fREN4RnpHRGZ1UXl0RG9CNkppUVV3aEtmM1dVdkdJTUNyNVNReWRxeDFBNkV0MHNCTFlGaTdqLUNmNjBWVzM0RTRiU0c2Rkowd2hyM05ibjFTQWtTZkc2bXZGOVpJM2Zraw?oc=5)
+
+---
+
+### [Man with extremely low blood pressure at care home, Conyers GA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPV3BhOTJ2dmxEem1sM0QtaFdoYmlUM2lCOWJfb0ZYMER6dFhiMHZUZnpNUTFZbzc5ZkJ3SDBLRTdsclFjVF9CTVhueUFXeVJHUmJWT2JXLUQycnZHVHNQWk5Kb3djU29pS0N4SGc0UFBVeGYyRjFnR1ZEdTZhcWk5QXFVRXcxQ2JHclFjaGQtaWVGdzZNS1AzTVpmd1JCdU11Uy1FVjFsWUFlMWxfT1JyTmJHbmdTYS0xSDBN?oc=5)
+
+2026-12-17 <span class="news-indication-tag">blood pressure</span> <span class="news-indication-tag">low blood pressure</span>
+
+<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPV3BhOTJ2dmxEem1sM0QtaFdoYmlUM2lCOWJfb0ZYMER6dFhiMHZUZnpNUTFZbzc5ZkJ3SDBLRTdsclFjVF9CTVhueUFXeVJHUmJWT2JXLUQycnZHVHNQWk5Kb3djU29pS0N4SGc0UFBVeGYyRjFnR1ZEdTZhcWk5QXFVRXcxQ2JHclFjaGQtaWVGdzZNS1AzTVpmd1JCdU11Uy1FVjFsWUFlMWxfT1JyTmJHbmdTYS0xSDBN?oc=5)
+
+---
+
+### [Longer Fasting Linked to Low Blood Pressure in Surgical Children in Uganda](https://news.google.com/rss/articles/CBMioAFBVV95cUxNaTVvTkd5dG9vcS1EdTBBWlM1NnNXSjR2SXdzeTBlVmRDRnVpdThWSGlIZEw5eFlIbEVZajlfVkJfQ1ZIcGp5a21aOVh5eEFuOEpSWEtEbmNHM2RKZ2JCNFpELUVud2Y5S3FmQXRpR3IycE51REJtOW9vWW5QYVViNGpxX1pfSmpjX1lFOE85OE5BeldVREZDMmFMS2NtR2hR?oc=5)
+
+2026-12-17 <span class="news-indication-tag">blood pressure</span> <span class="news-indication-tag">low blood pressure</span>
+
+<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxNaTVvTkd5dG9vcS1EdTBBWlM1NnNXSjR2SXdzeTBlVmRDRnVpdThWSGlIZEw5eFlIbEVZajlfVkJfQ1ZIcGp5a21aOVh5eEFuOEpSWEtEbmNHM2RKZ2JCNFpELUVud2Y5S3FmQXRpR3IycE51REJtOW9vWW5QYVViNGpxX1pfSmpjX1lFOE85OE5BeldVREZDMmFMS2NtR2hR?oc=5)
+
+---
+
+### [Haryana minister Anil Vij hospitalised due to low blood pressure](https://news.google.com/rss/articles/CBMioAFBVV95cUxOY3ZPUGpDM0lKUEJZeEx1XzNUYVl6Tm4yZ0pNRDZjZG5iY29yMlBOblNQSzdiMHJGYWE0VUVZdDFuUTNUdjdXNUExeEtINDNSYW1yYy1qcmdkNzlZajJyX2NuVEItVGhNcjJfN2I5cmNZanVNbzZjV2t1Vmg0bWY3OWwxRUVib05ydWxLR1M0amxiZ3V1Vko1ZTNlalVzYmdw0gGmAUFVX3lxTE02SE9vOTZUYkxWb1RNeHVuTjg5Rk5uZTBUa21IZ1ZGZV9MU3RCc0x2YU8zOHlhRDFCU2k5MzJfbDF6bG9Eejg4amhORFZtdTZtTjEyX3cxajU5dG5SMXhqWnJCejg1bnA1QTJ4LXBEWlFpVkxlTGM4bkhNMlZabk1fc3lJX1F1ajFJQ3ZlMmt3VXJXOVBtdXZnc0k2dWNNd1FodUhNTVE?oc=5)
+
+2026-12-16 <span class="news-indication-tag">blood pressure</span> <span class="news-indication-tag">low blood pressure</span>
+
+<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
+
+Source: [ThePrint](https://news.google.com/rss/articles/CBMioAFBVV95cUxOY3ZPUGpDM0lKUEJZeEx1XzNUYVl6Tm4yZ0pNRDZjZG5iY29yMlBOblNQSzdiMHJGYWE0VUVZdDFuUTNUdjdXNUExeEtINDNSYW1yYy1qcmdkNzlZajJyX2NuVEItVGhNcjJfN2I5cmNZanVNbzZjV2t1Vmg0bWY3OWwxRUVib05ydWxLR1M0amxiZ3V1Vko1ZTNlalVzYmdw0gGmAUFVX3lxTE02SE9vOTZUYkxWb1RNeHVuTjg5Rk5uZTBUa21IZ1ZGZV9MU3RCc0x2YU8zOHlhRDFCU2k5MzJfbDF6bG9Eejg4amhORFZtdTZtTjEyX3cxajU5dG5SMXhqWnJCejg1bnA1QTJ4LXBEWlFpVkxlTGM4bkhNMlZabk1fc3lJX1F1ajFJQ3ZlMmt3VXJXOVBtdXZnc0k2dWNNd1FodUhNTVE?oc=5)
+
+---
 
 ### [EULAR 2026: Redefining Inflammatory Arthritis Care](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWVFtV3VBOG9wMWp2NF9RdDRXS0VxWFowckV1TkRBeXZ6ZXJiVG5BcUxCbXFqMUNFeHpQbVIyb2kwSzZNWUlrUFBCZlR1X1RVNmd2UU9YZ2dwWkNxdzhkVzlwazR6Y3pxUlYzbFRZaE1HcWk3ZXQ5dTlobkJfWm1jMjlTcGVTUWFTRzhRdXktY0hWVXYxV0tCd3lHaV8xQ3VyQkRvNkJIbU5KOUtiRXo0TW9YS0YzM05J?oc=5)
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Propafenone?">
-<strong>Propafenone</strong> currently has <strong>6 news articles</strong>, with 6 predicted indications.
+<strong>Propafenone</strong> currently has <strong>7 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ This page combines the AI-predicted indications for Propafenone with the latest 
 <p><a href="{{ '/drugs/propafenone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (7)
+
+### [Common Drugs for Allergies, Motion Sickness Linked to Irregular Heartbeat - Everyday Health](https://news.google.com/rss/articles/CBMixwFBVV95cUxOdHE1R0lOdlR5dGowT1E4RGxPM2I5QkJuUXQ0VHUyRDNwX012Y0JvZzB2NE1Xd1FpWjFVV2d6TmM4RDdPZXlHR1FFUk9ZdXVCeFFyeEJWcUF1NE40cHBvR1VOVHlCY2pyREwwOFN1SHRIRjlYVXNqSVdlcnVpWFliaU5iMTF1QTVvX3FVRlFyeHplWnFTYzFoX1B5Q3hiSndPOEhlNDFRb01LU3VEdThJWFNzNDk3aGJ4ZTNxcG5jWU1sNzdDWDJr?oc=5)
+
+2026-12-15 <span class="news-indication-tag">irregular heartbeat</span>
+
+<span class="news-basis">Link: “irregular heartbeat” → original (approved) indication</span>
+
+Source: [Everyday Health](https://news.google.com/rss/articles/CBMixwFBVV95cUxOdHE1R0lOdlR5dGowT1E4RGxPM2I5QkJuUXQ0VHUyRDNwX012Y0JvZzB2NE1Xd1FpWjFVV2d6TmM4RDdPZXlHR1FFUk9ZdXVCeFFyeEJWcUF1NE40cHBvR1VOVHlCY2pyREwwOFN1SHRIRjlYVXNqSVdlcnVpWFliaU5iMTF1QTVvX3FVRlFyeHplWnFTYzFoX1B5Q3hiSndPOEhlNDFRb01LU3VEdThJWFNzNDk3aGJ4ZTNxcG5jWU1sNzdDWDJr?oc=5)
+
+---
 
 ### [Telemetry linked a centenarian’s fainting to pauses after atrial fibrillation](https://news.google.com/rss/articles/CBMiowFBVV95cUxQcG1GSG1OcGc3azVWT3RVZTFSNEw3SUhMUENuNmY0TXlIWk5pWjI2TWxod3daeXJad09JSXJlUzctNGY1ZWhaNkx5RGNHRXJTN1MxZkxkU05pbU9qUTZOWHcybVJYa3NneHE1ZW5BWVRTa0JUM1dubW1hNzFMblNJRzZ1YmhjSDNXWWk0WEtucjU1dl96Q2pmSWpUWEZWTG0xUWxz?oc=5)
 

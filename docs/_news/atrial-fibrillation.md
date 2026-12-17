@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "atrial fibrillation News"
+title: "irregular heartbeat (atrial fibrillation) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about atrial fibrillation. 1 articles, 4 related drugs."
+description: "Health news about irregular heartbeat (atrial fibrillation). 2 articles, 4 related drugs."
 permalink: /news/atrial-fibrillation/
 last_modified_at: 2026-12-17
 ---
 
-# atrial fibrillation News
+# irregular heartbeat (atrial fibrillation) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about atrial fibrillation?">
-<strong>atrial fibrillation</strong> currently has <strong>1 news articles</strong> and 4 related drugs.
+<p class="key-answer" data-question="What news is there about irregular heartbeat (atrial fibrillation)?">
+<strong>irregular heartbeat (atrial fibrillation)</strong> currently has <strong>2 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “atrial fibrillation” and lists the drugs in the CaTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “irregular heartbeat” and lists the drugs in the CaTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -33,7 +33,15 @@ This page brings together the latest health news about “atrial fibrillation”
 </ul>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Common Drugs for Allergies, Motion Sickness Linked to Irregular Heartbeat - Everyday Health](https://news.google.com/rss/articles/CBMixwFBVV95cUxOdHE1R0lOdlR5dGowT1E4RGxPM2I5QkJuUXQ0VHUyRDNwX012Y0JvZzB2NE1Xd1FpWjFVV2d6TmM4RDdPZXlHR1FFUk9ZdXVCeFFyeEJWcUF1NE40cHBvR1VOVHlCY2pyREwwOFN1SHRIRjlYVXNqSVdlcnVpWFliaU5iMTF1QTVvX3FVRlFyeHplWnFTYzFoX1B5Q3hiSndPOEhlNDFRb01LU3VEdThJWFNzNDk3aGJ4ZTNxcG5jWU1sNzdDWDJr?oc=5)
+
+2026-12-15
+
+Source: [Everyday Health](https://news.google.com/rss/articles/CBMixwFBVV95cUxOdHE1R0lOdlR5dGowT1E4RGxPM2I5QkJuUXQ0VHUyRDNwX012Y0JvZzB2NE1Xd1FpWjFVV2d6TmM4RDdPZXlHR1FFUk9ZdXVCeFFyeEJWcUF1NE40cHBvR1VOVHlCY2pyREwwOFN1SHRIRjlYVXNqSVdlcnVpWFliaU5iMTF1QTVvX3FVRlFyeHplWnFTYzFoX1B5Q3hiSndPOEhlNDFRb01LU3VEdThJWFNzNDk3aGJ4ZTNxcG5jWU1sNzdDWDJr?oc=5)
+
+---
 
 ### [Telemetry linked a centenarian’s fainting to pauses after atrial fibrillation](https://news.google.com/rss/articles/CBMiowFBVV95cUxQcG1GSG1OcGc3azVWT3RVZTFSNEw3SUhMUENuNmY0TXlIWk5pWjI2TWxod3daeXJad09JSXJlUzctNGY1ZWhaNkx5RGNHRXJTN1MxZkxkU05pbU9qUTZOWHcybVJYa3NneHE1ZW5BWVRTa0JUM1dubW1hNzFMblNJRzZ1YmhjSDNXWWk0WEtucjU1dl96Q2pmSWpUWEZWTG0xUWxz?oc=5)
 

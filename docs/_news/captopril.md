@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Captopril. 3 predicted indications."
 permalink: /news/captopril/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Captopril News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Captopril?">
-<strong>Captopril</strong> currently has <strong>24 news articles</strong>, with 3 predicted indications.
+<strong>Captopril</strong> currently has <strong>30 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,67 @@ This page combines the AI-predicted indications for Captopril with the latest he
 <p><a href="{{ '/drugs/captopril/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (24)
+## Related News (30)
+
+### [In Classical Orthostatic Hypotension, Larger Blood Pressure Falls Tracked Recognized Complaints](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNjcycjNtcExPamxyLVJNQktMOGJLTV9VX3Jrb2tPTjYzeXZoWjNOTHlhNmJvUnh6MmtWajgtcjAtbWJUZEpXUnJsLTFodE5ETlBBWFloM2d1d1hoT04ya3QyU21WNVBaa0xyZG1CR195Z3psZlFJcldUWmRJcC1DemhNcGZtUGZKS29XODNsWjZPa3J2QUFRU2JlY3BibHNxNUFXenp5Zkw4YlliU3Q3NEJHZjAzU3NacDhR?oc=5)
+
+2026-12-17 <span class="news-indication-tag">blood pressure</span>
+
+<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNjcycjNtcExPamxyLVJNQktMOGJLTV9VX3Jrb2tPTjYzeXZoWjNOTHlhNmJvUnh6MmtWajgtcjAtbWJUZEpXUnJsLTFodE5ETlBBWFloM2d1d1hoT04ya3QyU21WNVBaa0xyZG1CR195Z3psZlFJcldUWmRJcC1DemhNcGZtUGZKS29XODNsWjZPa3J2QUFRU2JlY3BibHNxNUFXenp5Zkw4YlliU3Q3NEJHZjAzU3NacDhR?oc=5)
+
+---
+
+### [83-year-old woman with low blood pressure at Crownview Ct, Grand Rapids MI - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPeXlJUFF3aWVmaGxjVG15T0V3YUw3X0c2aGlianFCYkkzSmFXY2xHUXN3b25uTnhiTGh2YWdhTkVTMzdCaXVDWWxOcTdvQklOdjRpSnE1LWdGenFFVUxGOW1DWk5XTXdWM01PUmNmOXhQN0d6alVxdUNwN0xZRzZnYWdYYkZWUGZqQlJNRmxQekp4QXBZaGM2bHJMclg5V2YyX042eHUwYWJmSzRFM3dmNUJCX29JWEpSVFJGaXpibW9iV1dlS1paVHhydjdzZ3o5?oc=5)
+
+2026-12-17 <span class="news-indication-tag">blood pressure</span> <span class="news-indication-tag">low blood pressure</span>
+
+<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPeXlJUFF3aWVmaGxjVG15T0V3YUw3X0c2aGlianFCYkkzSmFXY2xHUXN3b25uTnhiTGh2YWdhTkVTMzdCaXVDWWxOcTdvQklOdjRpSnE1LWdGenFFVUxGOW1DWk5XTXdWM01PUmNmOXhQN0d6alVxdUNwN0xZRzZnYWdYYkZWUGZqQlJNRmxQekp4QXBZaGM2bHJMclg5V2YyX042eHUwYWJmSzRFM3dmNUJCX29JWEpSVFJGaXpibW9iV1dlS1paVHhydjdzZ3o5?oc=5) · [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizAFBVV95cUxNZDNzUTB4XzZqbEZpVW9ZS3lUcmNjeHFWdUsxTEtZNmpqUTVCQlVCdUdwdnNKSzNXeFJzb2xBUXpnSzY3TWIwU1pzYVFpcWxzTU54el9pdzZrdVk4b3QzSlZ1NjFtc2N0RTJuMDNQODFsNG5ENUdNaU9LZkp0TDBVc0c1MnNJemlUSGxOcWlrclNrMUozS0RpOFhVbUtvdy1tbDdVQVFkLWJRVGttNmlnZUFZWTdGVnRuLUx4aE5Ma2FheXZINGRTWF9fQzE?oc=5) · [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivwFBVV95cUxNQXczZ21yZDIzWi1RSmpCajBqQjZxNFpPeUJIeUV5RHhGSmVQRUFydUFvSTc3T2dCSGoxa1ZWQ0tKMGkwVmF0UHRrbzNudi1PWXQ0TzZJUlNNNnV6b2tTRngtaUdncURCaEZ6cF9FcFRPV0Rac0tlMElnQ19paDJVejNmTVowVmI1MVltb1BIanFlTGZaZVEtR1VhNDVxdHAxNXR0SEVCU2dUMm5mZml4TGhxU1JBVmZqdDdhbVREaw?oc=5)
+
+---
+
+### [69-year-old man with low blood pressure and breathing trouble, Southington CT - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxQbGNLclRpWE5OMkt4eUZBdU1Oa2FLVThBQVhCcUFkV1J4bG1jMFBGcDA3aFZOQTFmQmhCd3JxSDYtX3EwMjFDUEtJeWhBOF9JTW9McUhHcUFDb1BJc1UzMm5kNVNVQ0luVDhXN3lSeWxNa1FYT0xBLUdUZ2FGNnlyTnlldEhnNWtfQi1Ia3JwR0FsZGtCU2ZBWHZJMm9sbzd0clBaNXJXVXBQd1Q4eE9CakxxSFo2M1NBRVhoM2xjWVZRelpndkthb0FfRUZaWHc?oc=5)
+
+2026-12-17 <span class="news-indication-tag">blood pressure</span> <span class="news-indication-tag">low blood pressure</span>
+
+<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxQbGNLclRpWE5OMkt4eUZBdU1Oa2FLVThBQVhCcUFkV1J4bG1jMFBGcDA3aFZOQTFmQmhCd3JxSDYtX3EwMjFDUEtJeWhBOF9JTW9McUhHcUFDb1BJc1UzMm5kNVNVQ0luVDhXN3lSeWxNa1FYT0xBLUdUZ2FGNnlyTnlldEhnNWtfQi1Ia3JwR0FsZGtCU2ZBWHZJMm9sbzd0clBaNXJXVXBQd1Q4eE9CakxxSFo2M1NBRVhoM2xjWVZRelpndkthb0FfRUZaWHc?oc=5)
+
+---
+
+### [Man with extremely low blood pressure at care home, Conyers GA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPV3BhOTJ2dmxEem1sM0QtaFdoYmlUM2lCOWJfb0ZYMER6dFhiMHZUZnpNUTFZbzc5ZkJ3SDBLRTdsclFjVF9CTVhueUFXeVJHUmJWT2JXLUQycnZHVHNQWk5Kb3djU29pS0N4SGc0UFBVeGYyRjFnR1ZEdTZhcWk5QXFVRXcxQ2JHclFjaGQtaWVGdzZNS1AzTVpmd1JCdU11Uy1FVjFsWUFlMWxfT1JyTmJHbmdTYS0xSDBN?oc=5)
+
+2026-12-17 <span class="news-indication-tag">blood pressure</span> <span class="news-indication-tag">low blood pressure</span>
+
+<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPV3BhOTJ2dmxEem1sM0QtaFdoYmlUM2lCOWJfb0ZYMER6dFhiMHZUZnpNUTFZbzc5ZkJ3SDBLRTdsclFjVF9CTVhueUFXeVJHUmJWT2JXLUQycnZHVHNQWk5Kb3djU29pS0N4SGc0UFBVeGYyRjFnR1ZEdTZhcWk5QXFVRXcxQ2JHclFjaGQtaWVGdzZNS1AzTVpmd1JCdU11Uy1FVjFsWUFlMWxfT1JyTmJHbmdTYS0xSDBN?oc=5)
+
+---
+
+### [Longer Fasting Linked to Low Blood Pressure in Surgical Children in Uganda](https://news.google.com/rss/articles/CBMioAFBVV95cUxNaTVvTkd5dG9vcS1EdTBBWlM1NnNXSjR2SXdzeTBlVmRDRnVpdThWSGlIZEw5eFlIbEVZajlfVkJfQ1ZIcGp5a21aOVh5eEFuOEpSWEtEbmNHM2RKZ2JCNFpELUVud2Y5S3FmQXRpR3IycE51REJtOW9vWW5QYVViNGpxX1pfSmpjX1lFOE85OE5BeldVREZDMmFMS2NtR2hR?oc=5)
+
+2026-12-17 <span class="news-indication-tag">blood pressure</span> <span class="news-indication-tag">low blood pressure</span>
+
+<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxNaTVvTkd5dG9vcS1EdTBBWlM1NnNXSjR2SXdzeTBlVmRDRnVpdThWSGlIZEw5eFlIbEVZajlfVkJfQ1ZIcGp5a21aOVh5eEFuOEpSWEtEbmNHM2RKZ2JCNFpELUVud2Y5S3FmQXRpR3IycE51REJtOW9vWW5QYVViNGpxX1pfSmpjX1lFOE85OE5BeldVREZDMmFMS2NtR2hR?oc=5)
+
+---
+
+### [Haryana minister Anil Vij hospitalised due to low blood pressure](https://news.google.com/rss/articles/CBMioAFBVV95cUxOY3ZPUGpDM0lKUEJZeEx1XzNUYVl6Tm4yZ0pNRDZjZG5iY29yMlBOblNQSzdiMHJGYWE0VUVZdDFuUTNUdjdXNUExeEtINDNSYW1yYy1qcmdkNzlZajJyX2NuVEItVGhNcjJfN2I5cmNZanVNbzZjV2t1Vmg0bWY3OWwxRUVib05ydWxLR1M0amxiZ3V1Vko1ZTNlalVzYmdw0gGmAUFVX3lxTE02SE9vOTZUYkxWb1RNeHVuTjg5Rk5uZTBUa21IZ1ZGZV9MU3RCc0x2YU8zOHlhRDFCU2k5MzJfbDF6bG9Eejg4amhORFZtdTZtTjEyX3cxajU5dG5SMXhqWnJCejg1bnA1QTJ4LXBEWlFpVkxlTGM4bkhNMlZabk1fc3lJX1F1ajFJQ3ZlMmt3VXJXOVBtdXZnc0k2dWNNd1FodUhNTVE?oc=5)
+
+2026-12-16 <span class="news-indication-tag">blood pressure</span> <span class="news-indication-tag">low blood pressure</span>
+
+<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
+
+Source: [ThePrint](https://news.google.com/rss/articles/CBMioAFBVV95cUxOY3ZPUGpDM0lKUEJZeEx1XzNUYVl6Tm4yZ0pNRDZjZG5iY29yMlBOblNQSzdiMHJGYWE0VUVZdDFuUTNUdjdXNUExeEtINDNSYW1yYy1qcmdkNzlZajJyX2NuVEItVGhNcjJfN2I5cmNZanVNbzZjV2t1Vmg0bWY3OWwxRUVib05ydWxLR1M0amxiZ3V1Vko1ZTNlalVzYmdw0gGmAUFVX3lxTE02SE9vOTZUYkxWb1RNeHVuTjg5Rk5uZTBUa21IZ1ZGZV9MU3RCc0x2YU8zOHlhRDFCU2k5MzJfbDF6bG9Eejg4amhORFZtdTZtTjEyX3cxajU5dG5SMXhqWnJCejg1bnA1QTJ4LXBEWlFpVkxlTGM4bkhNMlZabk1fc3lJX1F1ajFJQ3ZlMmt3VXJXOVBtdXZnc0k2dWNNd1FodUhNTVE?oc=5)
+
+---
 
 ### [Researchers identify vascular mechanism linking osteoarthritis and hypertension](https://news.google.com/rss/articles/CBMixgFBVV95cUxNN2pidV84eUZEa2dhZk5TenJxamYwa0hFWHNCa09jeUZMcUNwTURJV3U1bGVzZVA5SUlhR2NIU1hHNll5em5fczBObm5XMTdIRDR5dld0c3ZselhzdTNIMXoydDFMWTFZUnd1anhQVHFXX053aVFzenU5ZnhjUUhfZUduTWxCRU9WUEdIQnhCZFFlVzRkR0xQM2VQOC1KN3lXWDNWbGVjU3U2TTAzOVc0R25XS1pYeEEwYVNrSXZvTDl2QVZIVVE?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Procarbazine. 5 predicted indications."
 permalink: /news/procarbazine/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-17
 ---
 
 # Procarbazine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Procarbazine?">
-<strong>Procarbazine</strong> currently has <strong>17 news articles</strong>, with 5 predicted indications.
+<strong>Procarbazine</strong> currently has <strong>18 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ This page combines the AI-predicted indications for Procarbazine with the latest
 <p><a href="{{ '/drugs/procarbazine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (17)
+## Related News (18)
+
+### [AbbVie, Genmab Report Phase 3 Lymphoma Trial Meets Goal](https://news.google.com/rss/articles/CBMisgFBVV95cUxPZmtHNDBSZGdLWm9UaW0zek5yLUo3RXphX3RBazR1Y2lMOFF5dEE3QVd2VVZQTVVXdC1VLUhwUUpvVlI3cWxveXJQSjNOcFh3WFZwT21yTkxnaXkzUTB2U3EtdkZkZE4weU5OWnJFYTFTTnpaM0RVNDhtcEU3OXYyMkxUd1RtRWJuUVY5bkdSMnR4OWtoWDNqeEtEQnZ0WGpreVE5Ti1Jc3JKSnVpNmVPQ19R?oc=5)
+
+2026-12-12 <span class="news-indication-tag">lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
+
+Source: [StockTitan](https://news.google.com/rss/articles/CBMisgFBVV95cUxPZmtHNDBSZGdLWm9UaW0zek5yLUo3RXphX3RBazR1Y2lMOFF5dEE3QVd2VVZQTVVXdC1VLUhwUUpvVlI3cWxveXJQSjNOcFh3WFZwT21yTkxnaXkzUTB2U3EtdkZkZE4weU5OWnJFYTFTTnpaM0RVNDhtcEU3OXYyMkxUd1RtRWJuUVY5bkdSMnR4OWtoWDNqeEtEQnZ0WGpreVE5Ti1Jc3JKSnVpNmVPQ19R?oc=5)
+
+---
 
 ### [Arianna's Story from Neuroblastoma Diagnosis to Cancer-Free - Alex’s Lemonade Stand Foundation](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNR2VRX3BEUy1HaGkydjJmQ0U3M1B1U2o5aVlhTlpKR09HMTliVktBQUxsOFA5ZnBtcjRRbURRUTJZRjcwRVFwMlFEQ2ZXV25YYk1VSEpvT1l3b0ZjY2QzZDY3VllDX2JOZG9hblhRVWlBblJBaWJxdG1oXzBOcFNURUpORDVjYUFy?oc=5)
 

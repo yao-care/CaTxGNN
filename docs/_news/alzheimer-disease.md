@@ -3,9 +3,9 @@ layout: default
 title: "dementia (Alzheimer disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about dementia (Alzheimer disease). 20 articles, 2 related drugs."
+description: "Health news about dementia (Alzheimer disease). 22 articles, 2 related drugs."
 permalink: /news/alzheimer-disease/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # dementia (Alzheimer disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about dementia (Alzheimer disease)?">
-<strong>dementia (Alzheimer disease)</strong> currently has <strong>20 news articles</strong> and 2 related drugs.
+<strong>dementia (Alzheimer disease)</strong> currently has <strong>22 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,23 @@ This page brings together the latest health news about “dementia” and lists 
 </ul>
 </div>
 
-## Related News (20)
+## Related News (22)
+
+### [Dementia Delusions: Families Should Validate Fear Instead of Arguing Over Facts](https://news.google.com/rss/articles/CBMiigFBVV95cUxQaV9ESGs3QXpCaWpTdGFYS3U2MXNfMERRczVJWXVrUjBUY1JkaHJWNTUzNlROS0dCSE1jRW1wOVkwdC1adFlYelNoWi1yeEY0bmZyQ1hZM1BvNG9wU2JQVVV0cVBuNnFVQ0V2OXVpVlRXQ2xfUzhSaWpIM2dMZlBlclN6TE1CWWw5T1E?oc=5)
+
+2026-12-16
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxQaV9ESGs3QXpCaWpTdGFYS3U2MXNfMERRczVJWXVrUjBUY1JkaHJWNTUzNlROS0dCSE1jRW1wOVkwdC1adFlYelNoWi1yeEY0bmZyQ1hZM1BvNG9wU2JQVVV0cVBuNnFVQ0V2OXVpVlRXQ2xfUzhSaWpIM2dMZlBlclN6TE1CWWw5T1E?oc=5)
+
+---
+
+### [Acute Kidney Injury Risk Rises Before and After Dementia Diagnosis, Study of 846,610 Records Finds](https://news.google.com/rss/articles/CBMiigFBVV95cUxPRDkxb0luRU95aTdkUzdoaElTa1NMdkVOdm5xaExZbkp3MnVvV3lkc3NtQVU0bTA1RW41QWRuWnVnLTJ5a1V2NkRjZ0MxZkxPSDFic2xsaUFUQXBoMmh6OHZfU0VSV0Z1Sm16UzR5QVkyZk1HZFRLTW5OXzNPREYwZXdzOXN6R0dZTlE?oc=5)
+
+2026-12-16
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxPRDkxb0luRU95aTdkUzdoaElTa1NMdkVOdm5xaExZbkp3MnVvV3lkc3NtQVU0bTA1RW41QWRuWnVnLTJ5a1V2NkRjZ0MxZkxPSDFic2xsaUFUQXBoMmh6OHZfU0VSV0Z1Sm16UzR5QVkyZk1HZFRLTW5OXzNPREYwZXdzOXN6R0dZTlE?oc=5)
+
+---
 
 ### [After Shingles, Neuralgia Linked to Higher Dementia, Stroke and Mortality Hazards](https://news.google.com/rss/articles/CBMipwFBVV95cUxNOFZYWEVPbFFMTno2TXZUVUZNZGZOZG5WVWRGMDVDTkpTSFB4RTYyaTRCM3g2T2FRVnR1eTdhTUxoQUZTdmZwbWRyUHRxUUhBMkkwbzNXTXBfWW1zcndWckNrSk1lQTRnVUVQdHk4eC1OWnpzZUZHX2l3V3o2djF5QVJCVTJfTk50czBvUWhLY0h5eUF4NWpBZGxLdUZJeEwxbFl0MERsaw?oc=5)
 

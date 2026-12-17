@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Zanubrutinib. 6 predicted indications."
 permalink: /news/zanubrutinib/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-17
 ---
 
 # Zanubrutinib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Zanubrutinib?">
-<strong>Zanubrutinib</strong> currently has <strong>25 news articles</strong>, with 6 predicted indications.
+<strong>Zanubrutinib</strong> currently has <strong>26 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ This page combines the AI-predicted indications for Zanubrutinib with the latest
 <p><a href="{{ '/drugs/zanubrutinib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (25)
+## Related News (26)
+
+### [AbbVie, Genmab Report Phase 3 Lymphoma Trial Meets Goal](https://news.google.com/rss/articles/CBMisgFBVV95cUxPZmtHNDBSZGdLWm9UaW0zek5yLUo3RXphX3RBazR1Y2lMOFF5dEE3QVd2VVZQTVVXdC1VLUhwUUpvVlI3cWxveXJQSjNOcFh3WFZwT21yTkxnaXkzUTB2U3EtdkZkZE4weU5OWnJFYTFTTnpaM0RVNDhtcEU3OXYyMkxUd1RtRWJuUVY5bkdSMnR4OWtoWDNqeEtEQnZ0WGpreVE5Ti1Jc3JKSnVpNmVPQ19R?oc=5)
+
+2026-12-12 <span class="news-indication-tag">lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
+
+Source: [StockTitan](https://news.google.com/rss/articles/CBMisgFBVV95cUxPZmtHNDBSZGdLWm9UaW0zek5yLUo3RXphX3RBazR1Y2lMOFF5dEE3QVd2VVZQTVVXdC1VLUhwUUpvVlI3cWxveXJQSjNOcFh3WFZwT21yTkxnaXkzUTB2U3EtdkZkZE4weU5OWnJFYTFTTnpaM0RVNDhtcEU3OXYyMkxUd1RtRWJuUVY5bkdSMnR4OWtoWDNqeEtEQnZ0WGpreVE5Ti1Jc3JKSnVpNmVPQ19R?oc=5)
+
+---
 
 ### [TuHURA Biosciences Initiates its Phase 1b Trial of TBS-2025, its VISTA- Inhibiting Antibody, for the Treatment of mutNPM1 relapsed/refractory (r/r) Acute Myeloid Leukemia (AML) - PR Newswire](https://news.google.com/rss/articles/CBMixwJBVV95cUxPNlh1ZTFwRUlzY0VnRlVXOVZpNW05RXJzbmlSZDNmblAwWnhkRHc3U3JZX0Q0eVR3NTFuTkY0YmVQc2pudl9VVm01Y2xubk9TUklob1JzMkRjX2VSb2pwOTJVamxpc1k4Q1BhS0tmQ2VnRjk5UVRnSU9jRjNjZjlKTUxHNElPYUc1RkNPLUo3YWZfZk15N2loQTVzN0N1dm9tT1lyYjR2a0xqNE5NUnZqODhhWGR0WmhmQ0JsQWhCZ2NOemd5NExrLVpoMUVFV1VjVVB0UlhRSUlDU2pGcXpzU0tBeHlSLTFtY3lZRUFUaFdWcGhKUVBCSFA2OGVwaU15c2xrWEtqZFFGS1dreU8zU1RZTElqVURBTlFqaUZNLUFyUmxzZTRad2VTUnNnOVZCdF9LUHQ2T2htY19pdTdVT05aelQ3NWM?oc=5)
 

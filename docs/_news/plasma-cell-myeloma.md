@@ -3,7 +3,7 @@ layout: default
 title: "myeloma (plasma cell myeloma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about myeloma (plasma cell myeloma). 25 articles, 1 related drugs."
+description: "Health news about myeloma (plasma cell myeloma). 26 articles, 1 related drugs."
 permalink: /news/plasma-cell-myeloma/
 last_modified_at: 2026-12-17
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about myeloma (plasma cell myeloma)?">
-<strong>myeloma (plasma cell myeloma)</strong> currently has <strong>25 news articles</strong> and 1 related drugs.
+<strong>myeloma (plasma cell myeloma)</strong> currently has <strong>26 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “myeloma” and lists t
 </ul>
 </div>
 
-## Related News (25)
+## Related News (26)
 
 ### [Beyond Watch and Wait: Personalizing Treatment for Smoldering Myeloma - Inside Precision Medicine](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPR2pKNS01YlFOY09VUVM1WDJEZUdZVlU5MEZvSndoMVZEektTU2Y3U0RnaEVkeXZxRmdDRjFmLW5OSkFZaTViMnlnclIwckwwdFF5bC10MFZWSmtBVzZSbFhNdVU3NmlTNWVsYWRvRlhxeVRBcDFDZXd3YS1pdkNOdUtKMnR2bktreWtpN3J1OW50RGVMenotTlcySHFiVURFTF92bGtDaDFsc24ydmJkSmlFTk83eG41S0Z0LXRXc1FGMGs?oc=5)
 
@@ -69,6 +69,14 @@ Source: [University of Miami](https://news.google.com/rss/articles/CBMiaEFVX3lxT
 2026-12-15
 
 Source: [Medscape](https://news.google.com/rss/articles/CBMirgFBVV95cUxNSUprRGZkV3ZMa2NBQThMNm1Qc3JrYjhHN0hNZV9sc0MzZWlERURySVBsbHgzbkt1OFkwTkZlSXpvcVhKRW8xM0dXcnZVdHVJSWJhc0NVWEJHb2U3OFNhLTM1cmYtQ05qalFhSWU1UTlvdXlSNjV6WkRaY2pJVzc5R0JwX0c2YjYwMlRRdkFGRVB0SnNJWmYtSXJ4S1lKR1BhaEVSVmJxZDFTa3JzTEE?oc=5)
+
+---
+
+### [Miguel Bronchud: Anitocabtagene Autoleucel in Patients With Relapsed or Refractory Multiple Myeloma](https://news.google.com/rss/articles/CBMiYkFVX3lxTE00eXNJNVlySTRVOERyZFFxc2psZ1ZpcEtuUWRIeUktVlk4OXZQNWVsQ0JmQlB0WUtDYlo0V2VuaS1vUmhyM2N1dnA4XzdMUkJoZEM0UEtDTnlRUEY5SERVUHBR?oc=5)
+
+2026-12-14
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiYkFVX3lxTE00eXNJNVlySTRVOERyZFFxc2psZ1ZpcEtuUWRIeUktVlk4OXZQNWVsQ0JmQlB0WUtDYlo0V2VuaS1vUmhyM2N1dnA4XzdMUkJoZEM0UEtDTnlRUEY5SERVUHBR?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Avatrombopag. 9 predicted indications."
 permalink: /news/avatrombopag/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-17
 ---
 
 # Avatrombopag News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Avatrombopag?">
-<strong>Avatrombopag</strong> currently has <strong>6 news articles</strong>, with 9 predicted indications.
+<strong>Avatrombopag</strong> currently has <strong>7 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Avatrombopag with the latest
 <p><a href="{{ '/drugs/avatrombopag/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (7)
 
 ### [Granules India Arm Gets Tentative USFDA Approval for Avatrombopag in USD 550 Million Market - Dalal Street Investment Journal](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPOVpYUldqa1FWQnlPV3RraHBLWjMwdG1SVzBOdDZKaFViUVh4YkZvWjVmX216MDNXQktoZWotSlIyQmhpaGhoMjFfWnhxMGxuSGZvRzduR3ZsN3hCdGRsZFdDSDI2MVhIa18zcXZsTkI3UXF1U0lUcnB3MDFGUlFjRlU5Nkszc3dRM0k2dkZyZTdkaEtmbmozYm9PblE2U3IyTFdzTmF1SWF5QUdReFQ1VUI3dWlqUFpzRzBwUG1KWU41aHJSSFhuTFFtWGdQNGZTU1J1Q1E4QQ?oc=5)
 
@@ -60,6 +60,16 @@ Source: [Dalal Street Investment Journal](https://news.google.com/rss/articles/C
 <span class="news-basis">Link: “avatrombopag” → the news mentions this drug</span>
 
 Source: [The Hindu](https://news.google.com/rss/articles/CBMixgFBVV95cUxNNlNNcjhINUVOeTVEbmQ3U2M4bE02N2pHNmJlN1Y0a05feFNjUEczSmNqZ1pTdWg2RGllVi14NVBqazhrSjlOR1ZrSmxGMnhxaHFsRTBiU052Qm9NU1kzbGFULVAwRG5yS3BaWU42TnFqeklBeEVyZHpwODJHV05qVTNHR2NtVkh3enZJa0JEREZxQzdETDViVVFzY2J5RktzNVRMTDlPLS1pci1yVG9KMkJENWRfYVdWb3BULVZJU2RGU3RRMGfSAcYBQVVfeXFMTTZTTXI4SDVFTnk1RG5kN1NjOGxNNjdqRzZiZTdWNGtOX3hTY1BHM0pjamdaU3VoNkRpZVYteDVQams4a0o5TkdWa0psRjJ4cWhxbEUwYlNOdkJvTVNZM2xhVC1QMERucktwWllONk5xanpJQXhFcmR6cDgyR1dOalUzR0djbVZId3p2SWtCRERGcUM3REw1YlVRc2NieUZLczVUTEw5Ty0taXItclRvSjJCRDVkX2FXVm9wVC1WSVNkRlN0UTBn?oc=5)
+
+---
+
+### [Granules India Arm Gets Tentative USFDA Approval for Avatrombopag in USD 550 Million Market - Dalal Street Investment Journal](https://news.google.com/rss/articles/CBMizwFBVV95cUxNSTFaZ2pfVW9WQS11bzM1RWpoaFRTbGtjSFE5c3A5ZDA3MmlPWlBMd1Q1Ulk2dEZfQzk1WWNhZi1GeTV0LVl4czN1bnZlcXRic0pSdXdlLWFlM1o1MzRqZVdEa3l1TmI0NlpqVWxNUC1iMW5sTW1hU2hDSjdPYmRlRnptakdJRGVFMVJIMF9BWUpKRUdxT3RuX19fcll0OFVaMmlkRWw3Z2lQWHBZQ1o0cGdNemUtN2NtZFo5NHdYeXJvU0F0YzV0aExPZ1N1VDA?oc=5)
+
+2026-12-11 <span class="news-drug-tag">Avatrombopag</span>
+
+<span class="news-basis">Link: “avatrombopag” → the news mentions this drug</span>
+
+Source: [Dalal Street Investment Journal](https://news.google.com/rss/articles/CBMizwFBVV95cUxNSTFaZ2pfVW9WQS11bzM1RWpoaFRTbGtjSFE5c3A5ZDA3MmlPWlBMd1Q1Ulk2dEZfQzk1WWNhZi1GeTV0LVl4czN1bnZlcXRic0pSdXdlLWFlM1o1MzRqZVdEa3l1TmI0NlpqVWxNUC1iMW5sTW1hU2hDSjdPYmRlRnptakdJRGVFMVJIMF9BWUpKRUdxT3RuX19fcll0OFVaMmlkRWw3Z2lQWHBZQ1o0cGdNemUtN2NtZFo5NHdYeXJvU0F0YzV0aExPZ1N1VDA?oc=5)
 
 ---
 

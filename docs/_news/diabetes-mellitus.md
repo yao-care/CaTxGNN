@@ -3,9 +3,9 @@ layout: default
 title: "diabetes (diabetes mellitus) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about diabetes (diabetes mellitus). 11 articles, 4 related drugs."
+description: "Health news about diabetes (diabetes mellitus). 12 articles, 4 related drugs."
 permalink: /news/diabetes-mellitus/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # diabetes (diabetes mellitus) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about diabetes (diabetes mellitus)?">
-<strong>diabetes (diabetes mellitus)</strong> currently has <strong>11 news articles</strong> and 4 related drugs.
+<strong>diabetes (diabetes mellitus)</strong> currently has <strong>12 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “diabetes” and lists 
 </ul>
 </div>
 
-## Related News (11)
+## Related News (12)
+
+### [7 Nutrients People With Diabetes Are Most Likely To Be Deficient In—And How To Get Enough](https://news.google.com/rss/articles/CBMigwFBVV95cUxQUlZacDFxTDdJd2V5Vl9VQ09aaFVRNm1rclpycXV6NXduSFozVUNSVTB4LTJ1c2ZyLWtzWk9oazN0Z1A3ejlRWlZ1Si1iZFVuQ3VqOGNPR01DLUY0aGF3MkZ6ZmZZLVRDY000cmlmTmZ5RzFmVjAtQ2xTOUN5VHZhSWFfQQ?oc=5)
+
+2026-12-13
+
+Source: [Health.com](https://news.google.com/rss/articles/CBMigwFBVV95cUxQUlZacDFxTDdJd2V5Vl9VQ09aaFVRNm1rclpycXV6NXduSFozVUNSVTB4LTJ1c2ZyLWtzWk9oazN0Z1A3ejlRWlZ1Si1iZFVuQ3VqOGNPR01DLUY0aGF3MkZ6ZmZZLVRDY000cmlmTmZ5RzFmVjAtQ2xTOUN5VHZhSWFfQQ?oc=5)
+
+---
 
 ### [Mental Disorders Linked to Worse Outcomes in People With Diabetes, Study Finds](https://news.google.com/rss/articles/CBMijgFBVV95cUxObm5WaFNscGJxN0FWTkE4azZNMEFaUmVEN2NMVWVNUm1VZ25HTmxPMEZwYXNERXR2a2k5UlJIX0VJdm9nbWlNS0J0LXNoSHYzclhTbXN2RWc4a2tHOWNjTnZHYVZ3VTFHb0FCRnJtVzNLNUpEaVNWb2N6MTN4SGUxOFZiZUZWU1RtOEpBNFBn?oc=5)
 

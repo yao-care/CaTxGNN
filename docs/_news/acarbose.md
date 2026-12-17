@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Acarbose?">
-<strong>Acarbose</strong> currently has <strong>13 news articles</strong>, with 9 predicted indications.
+<strong>Acarbose</strong> currently has <strong>14 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Acarbose with the latest hea
 <p><a href="{{ '/drugs/acarbose/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (13)
+## Related News (14)
 
 ### [New Celine Dion Doc to Chronicle Pop Icon’s Return to the Stage Following Stiff Person Syndrome Diagnosis - The Hollywood Reporter](https://news.google.com/rss/articles/CBMiswFBVV95cUxQbWc1clVVaE9wX0YtSnRyaF9zWE42elVlSVlqcDYwMFBzQWNZOEpUWnVPdk9XZnFFLVhnZmFrczQ2OU96b1l4T0J3VHljMDBOWm5VWVRpWVFvV256aF8wd1hGRjg3eXVvSFFweHNYRktHM3JDbk5oeG5nNUlIQ3JLWjBlU2R0aDI5MEVzb0NKLWxfNDZNX0NLRjF6NmV0Q1JfeG03RU55RDRQUVBhSFVuelRhaw?oc=5)
 
@@ -60,6 +60,16 @@ Source: [The Hollywood Reporter](https://news.google.com/rss/articles/CBMiswFBVV
 <span class="news-basis">Link: “stiff person syndrome” → predicted indication “classic stiff person syndrome” (L5)</span>
 
 Source: [Yahoo News Canada](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNcDNfUDluMUFvVFpMMTJCNndlWlFXeDdzaWNDejloakRpRGI5aWJtQ05xNUZjNmozTm96eUhRLTlvSEdpTmoxZVpmTDlFZWhpbHJrNlQ1bmVEMlZKTFNsdzVLZUpFSkhZN2MzVi1FV21kTnJRNlkxOGpHTTdjUGRteXJuUmlSRFJHLW9XV2NDX0tQRzQ5ODVoQTUtSlZJMWRxb0JHdjJZbG5CcW14anpRdHFlRjhDTXU1RFBrVm9oRm5TNmJfYjNDWC16OVNadDlGUXpseElzTk5XNGRMWll6Yg?oc=5)
+
+---
+
+### [7 Nutrients People With Diabetes Are Most Likely To Be Deficient In—And How To Get Enough](https://news.google.com/rss/articles/CBMigwFBVV95cUxQUlZacDFxTDdJd2V5Vl9VQ09aaFVRNm1rclpycXV6NXduSFozVUNSVTB4LTJ1c2ZyLWtzWk9oazN0Z1A3ejlRWlZ1Si1iZFVuQ3VqOGNPR01DLUY0aGF3MkZ6ZmZZLVRDY000cmlmTmZ5RzFmVjAtQ2xTOUN5VHZhSWFfQQ?oc=5)
+
+2026-12-13 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Health.com](https://news.google.com/rss/articles/CBMigwFBVV95cUxQUlZacDFxTDdJd2V5Vl9VQ09aaFVRNm1rclpycXV6NXduSFozVUNSVTB4LTJ1c2ZyLWtzWk9oazN0Z1A3ejlRWlZ1Si1iZFVuQ3VqOGNPR01DLUY0aGF3MkZ6ZmZZLVRDY000cmlmTmZ5RzFmVjAtQ2xTOUN5VHZhSWFfQQ?oc=5)
 
 ---
 
