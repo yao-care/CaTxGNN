@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Natalizumab. 5 predicted indications."
 permalink: /news/natalizumab/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-17
 ---
 
 # Natalizumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Natalizumab?">
-<strong>Natalizumab</strong> currently has <strong>19 news articles</strong>, with 5 predicted indications.
+<strong>Natalizumab</strong> currently has <strong>22 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,37 @@ This page combines the AI-predicted indications for Natalizumab with the latest 
 <p><a href="{{ '/drugs/natalizumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (19)
+## Related News (22)
+
+### [Eric Omondi steps in to aid 23-year-old Nairobi man battling severe lifelong skin condition - Pulse Kenya](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPUGEyT3BSbU5uVGt3NE1mMlVhZ1AwQmJkX3ZzNVo4TUlMV2JUYjRuQ0R6bUVBVDVrSUpoTTZla01iVFcybFhmcmpPb2trYlNGaHhiVEYyb193ODl1NERzeFRLcGFQMkJPQklpcW1qNUtXMU5zeGFKZFFNMXJjRzJrQzRmR2lqaGV4QnBrdURaSnZwVjJka3FnTGpra1FlWFFUV2ZPck5TbDVnMVVoeEk4V3RfQ0lZemNabEZqRWMyN0k2dlRaa1FqZG1rRFJiMVVmNGpSZ0J2Z1Q?oc=5)
+
+2026-12-16 <span class="news-indication-tag">skin condition</span>
+
+<span class="news-basis">Link: “skin condition” → predicted indication “psoriasis” (L4)</span>
+
+Source: [Pulse Kenya](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPUGEyT3BSbU5uVGt3NE1mMlVhZ1AwQmJkX3ZzNVo4TUlMV2JUYjRuQ0R6bUVBVDVrSUpoTTZla01iVFcybFhmcmpPb2trYlNGaHhiVEYyb193ODl1NERzeFRLcGFQMkJPQklpcW1qNUtXMU5zeGFKZFFNMXJjRzJrQzRmR2lqaGV4QnBrdURaSnZwVjJka3FnTGpra1FlWFFUV2ZPck5TbDVnMVVoeEk4V3RfQ0lZemNabEZqRWMyN0k2dlRaa1FqZG1rRFJiMVVmNGpSZ0J2Z1Q?oc=5)
+
+---
+
+### ["We leave no one": Eric admits 23-year-old battling skin condition to hospital - Tuko News](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZmZkMGRJNlZzZDdna0dCclFWY3ByazdNVlBnRUhwQkZ4NURGUTNQZTA2OVhEMHgteGtMZEkzUXYyRk5SOUR4bWU1a2NtTXFDMzZYcERwTjZFN2pqQ0d2eGhEOWhWTWszaEp2eFBPa3huU1ExekFwU0Zfc3U3QmNVSFNpNkdjcXdaZ3Jmb1NZTUZjTkpoNklvZ0FkYVE0T0tOSHhSRENBaEYtTkpDNENaRmxOMkhhbnphUGZn?oc=5)
+
+2026-12-16 <span class="news-indication-tag">skin condition</span>
+
+<span class="news-basis">Link: “skin condition” → predicted indication “psoriasis” (L4)</span>
+
+Source: [Tuko News](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZmZkMGRJNlZzZDdna0dCclFWY3ByazdNVlBnRUhwQkZ4NURGUTNQZTA2OVhEMHgteGtMZEkzUXYyRk5SOUR4bWU1a2NtTXFDMzZYcERwTjZFN2pqQ0d2eGhEOWhWTWszaEp2eFBPa3huU1ExekFwU0Zfc3U3QmNVSFNpNkdjcXdaZ3Jmb1NZTUZjTkpoNklvZ0FkYVE0T0tOSHhSRENBaEYtTkpDNENaRmxOMkhhbnphUGZn?oc=5)
+
+---
+
+### [Eric Omondi explains how Samuel’s rare skin condition started - K24 Digital](https://news.google.com/rss/articles/CBMipwFBVV95cUxQMzhtNW1nWllXNFZNNklMNG1WRlhpNmxKWUdIbng5Y1JHRzZYVXVaMDA2UXdZN2tlRjIydEdpM1BwbGMwZFVxMW16QUI0N0I5enhlSjB5NUZIbjBRTWhBNWd4NGY5Vmt6UE9xdnUtVW9VRFNlTUlEU1BuazVHUkYtRjZXb2xBTk1EOFVJR2NhYlQwaGpPbHdZWEJIOXZLM0lmaHg2WGJTTQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">skin condition</span>
+
+<span class="news-basis">Link: “skin condition” → predicted indication “psoriasis” (L4)</span>
+
+Source: [K24 Digital](https://news.google.com/rss/articles/CBMipwFBVV95cUxQMzhtNW1nWllXNFZNNklMNG1WRlhpNmxKWUdIbng5Y1JHRzZYVXVaMDA2UXdZN2tlRjIydEdpM1BwbGMwZFVxMW16QUI0N0I5enhlSjB5NUZIbjBRTWhBNWd4NGY5Vmt6UE9xdnUtVW9VRFNlTUlEU1BuazVHUkYtRjZXb2xBTk1EOFVJR2NhYlQwaGpPbHdZWEJIOXZLM0lmaHg2WGJTTQ?oc=5)
+
+---
 
 ### [Envudeucitinib for Psoriasis: What ONWARD1 and ONWARD2 Showed - Dermatology Times](https://news.google.com/rss/articles/CBMilAFBVV95cUxPOW5KOWc4enhfY0J0aEhRNThqaVlYVk5Ec1lLNkM1amdIOVhGV29uZWJMVkNnNlBiTzJ6eTc5cU1Ub1FSVEExbk0yV3pabXlkMmlMSG9xWXNZZHNHeElCUUtpSW9jRDJsU0M4Zy1wSXBRNG1PUndmZTVIY1M3YTQ5bjZZamdGczluMWJnWEVIcG9yNS1H?oc=5)
 

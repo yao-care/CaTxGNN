@@ -3,9 +3,9 @@ layout: default
 title: "NSCLC (lung cancer) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about NSCLC (lung cancer). 9 articles, 4 related drugs."
+description: "Health news about NSCLC (lung cancer). 16 articles, 4 related drugs."
 permalink: /news/lung-cancer/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-17
 ---
 
 # NSCLC (lung cancer) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about NSCLC (lung cancer)?">
-<strong>NSCLC (lung cancer)</strong> currently has <strong>9 news articles</strong> and 4 related drugs.
+<strong>NSCLC (lung cancer)</strong> currently has <strong>16 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,65 @@ This page brings together the latest health news about “NSCLC” and lists the
 </ul>
 </div>
 
-## Related News (9)
+## Related News (16)
+
+### [Sevabertinib shows durable responses in HER2-mutant lung cancer — News-Medical](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQmU0NzRpMHp4aFRORE51LXZ5WlhIU3doSTRzZGJXYURWZGJnanFTM2t4YXpwd21wUmM1b05DQ3BuMWlvRV9nUVdRUzJ4ZlRqR1FqWW5tYXVpTTlZV0JGNXVZSDhMYk9MOFNhcUpkMnlnT2xiVnpuT0w1eTZVMnViaTIweDg5cnNJeWdXSjNTMnZQcHJlcVcwdnB3ZjFtQzZJbEtMUzV1Z2hpY3pWbmJkMHkwWW9NeHBiZzhr?oc=5)
+
+2026-12-17
+
+Source: [UA.NEWS](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQmU0NzRpMHp4aFRORE51LXZ5WlhIU3doSTRzZGJXYURWZGJnanFTM2t4YXpwd21wUmM1b05DQ3BuMWlvRV9nUVdRUzJ4ZlRqR1FqWW5tYXVpTTlZV0JGNXVZSDhMYk9MOFNhcUpkMnlnT2xiVnpuT0w1eTZVMnViaTIweDg5cnNJeWdXSjNTMnZQcHJlcVcwdnB3ZjFtQzZJbEtMUzV1Z2hpY3pWbmJkMHkwWW9NeHBiZzhr?oc=5)
+
+---
+
+### [Lung Cancer Antibody Review Finds Progress, but Global Survival Evidence Remains Mixed](https://news.google.com/rss/articles/CBMirwFBVV95cUxNQW0tdlczanM3MnJrdUx2LW1yMU80U3Jrd0RqUWZmcEZ6V3Z2ZjBqVmczblpBYVpLVGNNNERQdU11WkliaDJyWU1FTkhESmRmd3hBWkhIdEZyOFRYS2xMa2x2VHZCcndQcXVhMFluakJUbDlaTFdzOEF6RlY4dHBNVGkwRjBrcmhhdmVtMXJxM3R4S09vOUJpR0taX3ZWQVpicG1lMjVyZDBmT1QzdDE0?oc=5)
+
+2026-12-16
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirwFBVV95cUxNQW0tdlczanM3MnJrdUx2LW1yMU80U3Jrd0RqUWZmcEZ6V3Z2ZjBqVmczblpBYVpLVGNNNERQdU11WkliaDJyWU1FTkhESmRmd3hBWkhIdEZyOFRYS2xMa2x2VHZCcndQcXVhMFluakJUbDlaTFdzOEF6RlY4dHBNVGkwRjBrcmhhdmVtMXJxM3R4S09vOUJpR0taX3ZWQVpicG1lMjVyZDBmT1QzdDE0?oc=5)
+
+---
+
+### [Simple Breath Test May Detect Early-Stage Lung Cancer Faster, Study Suggests](https://news.google.com/rss/articles/CBMipAFBVV95cUxQWTJGOF9DSDFqM2N3ei1QN2NtX3J3cGlNd1BHd0RCcWw1RF9JNUgwbGE3UWVoX1pXczBuTGZEMjZlc0ZJS0FROUVLalY4MXk4WW1aR0NDcW5ob1JkNVREQld4NFFNeWZ4WVpnOFU2bU11NFNueFBid2lTdWJvY2dERHItdDJJMzJkQWdLY0VDU0xfbHJuNVNUbnBERXlpa0NjYzNkUQ?oc=5)
+
+2026-12-16
+
+Source: [SSBCrack](https://news.google.com/rss/articles/CBMipAFBVV95cUxQWTJGOF9DSDFqM2N3ei1QN2NtX3J3cGlNd1BHd0RCcWw1RF9JNUgwbGE3UWVoX1pXczBuTGZEMjZlc0ZJS0FROUVLalY4MXk4WW1aR0NDcW5ob1JkNVREQld4NFFNeWZ4WVpnOFU2bU11NFNueFBid2lTdWJvY2dERHItdDJJMzJkQWdLY0VDU0xfbHJuNVNUbnBERXlpa0NjYzNkUQ?oc=5)
+
+---
+
+### [Anticancer Agent Taletrectinib Authorised as Monotherapy for Advanced ROS1-Positive Non-Small Cell Lung Cancer in United Kingdom - JCN Newswire](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQTDJiWnVVNGRIejY1XzE1ZDlDV0VKZWZsT1JHbGxWV0g4VWRjTXAwaFQ4aXFFMWlHdEtQd2c0MWh1RW8zTmdiXzNPc29sOUdqQ3Q4LXBybDRXdk8yclk4ZE13eERfOVppR0J1Vzc2UDR5Yi1wMVNDVVhLY1luaE9vSHdFbGlpMVlBSnFER0NxX21tb2VyMTR2YnQ2Ukg0WVpoVmpLenF1MEJwcTREcEtYbWVmdmFGLVdfdHhiTHB3cTUyQ1hra2o4RVlRRGRublNsdWVpRDFEM2dxa0N3QkFncnhuc24?oc=5)
+
+2026-12-16
+
+Source: [JCN Newswire](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQTDJiWnVVNGRIejY1XzE1ZDlDV0VKZWZsT1JHbGxWV0g4VWRjTXAwaFQ4aXFFMWlHdEtQd2c0MWh1RW8zTmdiXzNPc29sOUdqQ3Q4LXBybDRXdk8yclk4ZE13eERfOVppR0J1Vzc2UDR5Yi1wMVNDVVhLY1luaE9vSHdFbGlpMVlBSnFER0NxX21tb2VyMTR2YnQ2Ukg0WVpoVmpLenF1MEJwcTREcEtYbWVmdmFGLVdfdHhiTHB3cTUyQ1hra2o4RVlRRGRublNsdWVpRDFEM2dxa0N3QkFncnhuc24?oc=5)
+
+---
+
+### [Review Maps How DNA Methylation May Shape Lung Cancer Spread](https://news.google.com/rss/articles/CBMijgFBVV95cUxNOVpQakIyZ0pBMVZhNUl5ZVZPVWRxTl9CX1NoZkRxU0dMU1B6Q1RKel9ULTN5N000T1U3MnZIRzZndndRTER6bnFiY1FxdUlrVG1TRV92ajZSeEp4MC03SzA5Q3dyTmcyQzBOT2xOaFU3eEVlN3hzZndFYWwyRVhFTUJveDNBcHltcm0yNFZB?oc=5)
+
+2026-12-16
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijgFBVV95cUxNOVpQakIyZ0pBMVZhNUl5ZVZPVWRxTl9CX1NoZkRxU0dMU1B6Q1RKel9ULTN5N000T1U3MnZIRzZndndRTER6bnFiY1FxdUlrVG1TRV92ajZSeEp4MC03SzA5Q3dyTmcyQzBOT2xOaFU3eEVlN3hzZndFYWwyRVhFTUJveDNBcHltcm0yNFZB?oc=5)
+
+---
+
+### [Zidesamtinib Is Added to NCCN Guidelines for Pretreated ROS1-Positive NSCLC - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMikwFBVV95cUxNck9SUWNvZk1udW13bExuSFBDdl9sMlZUVnlLbk5wU0RCY2FSNExMZ1JIUmZVLUFQckc2WEw5VnVlSUE5dHRybEY0UjhsSU10M0VyTjBoQjI2c0RoSkRqOV9WbWM2NTd5ek5TTGRhOV9xNV9Qcmwyd2lfeElXSUFqaHpFS3l0cHFjY0dFWWtQNVdnTWs?oc=5)
+
+2026-12-16
+
+Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMikwFBVV95cUxNck9SUWNvZk1udW13bExuSFBDdl9sMlZUVnlLbk5wU0RCY2FSNExMZ1JIUmZVLUFQckc2WEw5VnVlSUE5dHRybEY0UjhsSU10M0VyTjBoQjI2c0RoSkRqOV9WbWM2NTd5ek5TTGRhOV9xNV9Qcmwyd2lfeElXSUFqaHpFS3l0cHFjY0dFWWtQNVdnTWs?oc=5)
+
+---
+
+### [Washington Post. . Affectionately nicknamed the “Pink Man,” Harold Alford has dedicated more than 20 years to raising funds for improved cancer services across regional Queensland, Australia.
+
+Despite now facing his own diagnosis of lung cancer, Harold has no intention of giving up the fight.](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNdnJWc196bmxPVHBhaTFyS1VueHJnc0YzUHBjWE81MnFGNW1lV0ZQQ2FmbjRMdkYwSERyWWZSOEVZNXJIaXQ3NTdqZ3lDV2tvWjNXNEQ0SXQ3Zk5OZ3VmdF9TaUl6dk93ZDE3RmY1XzAyRTNZaWpTMVYyLUJmY0d3bVM1X2ZJc0VFM2c0RkdyMDF1cFVJUWEweng4RUVHanRIalRGMUFuaUxvdHk3OFpScWVFa1hjbExoalpiOENPLVFlNWJhbHk1My11eFpkV3ZoY0lLalFaWGF0c016ZEE?oc=5)
+
+2026-12-15
+
+Source: [Facebook](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNdnJWc196bmxPVHBhaTFyS1VueHJnc0YzUHBjWE81MnFGNW1lV0ZQQ2FmbjRMdkYwSERyWWZSOEVZNXJIaXQ3NTdqZ3lDV2tvWjNXNEQ0SXQ3Zk5OZ3VmdF9TaUl6dk93ZDE3RmY1XzAyRTNZaWpTMVYyLUJmY0d3bVM1X2ZJc0VFM2c0RkdyMDF1cFVJUWEweng4RUVHanRIalRGMUFuaUxvdHk3OFpScWVFa1hjbExoalpiOENPLVFlNWJhbHk1My11eFpkV3ZoY0lLalFaWGF0c016ZEE?oc=5)
+
+---
 
 ### [PET/CT Measures Were Associated With Pathology in 51 NSCLC Patients](https://news.google.com/rss/articles/CBMilwFBVV95cUxNTVVxdVBYVUxIZWNUSTRNbE0xMzZmb2RuNHk1MXFydTlGa2NVMlZYUUxhZjlOMU1yb2ktZGE5M1h5Qy1HWHdpX25GdEJrRDU1ODRTdTNSZE1YUzA5MDlJRm5EMjBtU1czYVRlRkRrTmNyVWN5anNGTXVHY2c4bXZ4UFlmZEJ5b2dHTGUtdzZKLW1rSnhPY2hZ?oc=5)
 

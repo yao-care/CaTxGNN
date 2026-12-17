@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Pioglitazone. 9 predicted indications."
 permalink: /news/pioglitazone/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Pioglitazone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Pioglitazone?">
-<strong>Pioglitazone</strong> currently has <strong>11 news articles</strong>, with 9 predicted indications.
+<strong>Pioglitazone</strong> currently has <strong>13 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -28,7 +28,7 @@ This page combines the AI-predicted indications for Pioglitazone with the latest
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (9)</strong>:<ul>
 <li>opsismodysplasia</li>
-<li>classic stiff person syndrome</li>
+<li class="indication-matched">classic stiff person syndrome<span class="indication-tag">📰 stiff person syndrome</span></li>
 <li>focal stiff limb syndrome</li>
 <li>thiamine-responsive dysfunction syndrome</li>
 <li>drug-induced localized lipodystrophy</li>
@@ -41,7 +41,27 @@ This page combines the AI-predicted indications for Pioglitazone with the latest
 <p><a href="{{ '/drugs/pioglitazone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (11)
+## Related News (13)
+
+### [New Celine Dion Doc to Chronicle Pop Icon’s Return to the Stage Following Stiff Person Syndrome Diagnosis - The Hollywood Reporter](https://news.google.com/rss/articles/CBMiswFBVV95cUxQbWc1clVVaE9wX0YtSnRyaF9zWE42elVlSVlqcDYwMFBzQWNZOEpUWnVPdk9XZnFFLVhnZmFrczQ2OU96b1l4T0J3VHljMDBOWm5VWVRpWVFvV256aF8wd1hGRjg3eXVvSFFweHNYRktHM3JDbk5oeG5nNUlIQ3JLWjBlU2R0aDI5MEVzb0NKLWxfNDZNX0NLRjF6NmV0Q1JfeG03RU55RDRQUVBhSFVuelRhaw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">stiff person syndrome</span>
+
+<span class="news-basis">Link: “stiff person syndrome” → predicted indication “classic stiff person syndrome” (L5)</span>
+
+Source: [The Hollywood Reporter](https://news.google.com/rss/articles/CBMiswFBVV95cUxQbWc1clVVaE9wX0YtSnRyaF9zWE42elVlSVlqcDYwMFBzQWNZOEpUWnVPdk9XZnFFLVhnZmFrczQ2OU96b1l4T0J3VHljMDBOWm5VWVRpWVFvV256aF8wd1hGRjg3eXVvSFFweHNYRktHM3JDbk5oeG5nNUlIQ3JLWjBlU2R0aDI5MEVzb0NKLWxfNDZNX0NLRjF6NmV0Q1JfeG03RU55RDRQUVBhSFVuelRhaw?oc=5)
+
+---
+
+### [New Céline Dion documentary follows on-stage comeback after stiff person syndrome diagnosis: 'Another chance' - Yahoo News Canada](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNcDNfUDluMUFvVFpMMTJCNndlWlFXeDdzaWNDejloakRpRGI5aWJtQ05xNUZjNmozTm96eUhRLTlvSEdpTmoxZVpmTDlFZWhpbHJrNlQ1bmVEMlZKTFNsdzVLZUpFSkhZN2MzVi1FV21kTnJRNlkxOGpHTTdjUGRteXJuUmlSRFJHLW9XV2NDX0tQRzQ5ODVoQTUtSlZJMWRxb0JHdjJZbG5CcW14anpRdHFlRjhDTXU1RFBrVm9oRm5TNmJfYjNDWC16OVNadDlGUXpseElzTk5XNGRMWll6Yg?oc=5)
+
+2026-12-16 <span class="news-indication-tag">stiff person syndrome</span>
+
+<span class="news-basis">Link: “stiff person syndrome” → predicted indication “classic stiff person syndrome” (L5)</span>
+
+Source: [Yahoo News Canada](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNcDNfUDluMUFvVFpMMTJCNndlWlFXeDdzaWNDejloakRpRGI5aWJtQ05xNUZjNmozTm96eUhRLTlvSEdpTmoxZVpmTDlFZWhpbHJrNlQ1bmVEMlZKTFNsdzVLZUpFSkhZN2MzVi1FV21kTnJRNlkxOGpHTTdjUGRteXJuUmlSRFJHLW9XV2NDX0tQRzQ5ODVoQTUtSlZJMWRxb0JHdjJZbG5CcW14anpRdHFlRjhDTXU1RFBrVm9oRm5TNmJfYjNDWC16OVNadDlGUXpseElzTk5XNGRMWll6Yg?oc=5)
+
+---
 
 ### [Mental Disorders Linked to Worse Outcomes in People With Diabetes, Study Finds](https://news.google.com/rss/articles/CBMijgFBVV95cUxObm5WaFNscGJxN0FWTkE4azZNMEFaUmVEN2NMVWVNUm1VZ25HTmxPMEZwYXNERXR2a2k5UlJIX0VJdm9nbWlNS0J0LXNoSHYzclhTbXN2RWc4a2tHOWNjTnZHYVZ3VTFHb0FCRnJtVzNLNUpEaVNWb2N6MTN4SGUxOFZiZUZWU1RtOEpBNFBn?oc=5)
 

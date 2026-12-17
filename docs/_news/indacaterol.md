@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Indacaterol. 10 predicted indications."
 permalink: /news/indacaterol/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Indacaterol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Indacaterol?">
-<strong>Indacaterol</strong> currently has <strong>20 news articles</strong>, with 10 predicted indications.
+<strong>Indacaterol</strong> currently has <strong>24 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,14 +35,14 @@ This page combines the AI-predicted indications for Indacaterol with the latest 
 <li>hypertrichosis (disease)</li>
 <li>bronchial disease</li>
 <li class="indication-matched">myositis<span class="indication-tag">📰 myositis</span></li>
-<li>anaphylaxis</li>
+<li class="indication-matched">anaphylaxis<span class="indication-tag">📰 severe allergic reaction</span></li>
 <li>Ambras type hypertrichosis universalis congenita</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/indacaterol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (20)
+## Related News (24)
 
 ### [Argenx reports positive Phase 3 data for efgartigimod in myositis](https://news.google.com/rss/articles/CBMiugFBVV95cUxPdUxZR2pjbERnSHRfR2FVTTJNcDF4Z2dRWnJhQ1FGMjVYeFZBd3ZLNE9LbjNoRWpuQ05vLVc5TjVUcFBoVG9rdmlpZVJHdEVNb1hwdmNOVk5fRklXMFpUTkt2dmxhV1NadE92ZnE0UllyMjhldlBJNmVVR3FNVjlPNF9GcTFtcTdJVW5Ha29XZlVfaHFjZXFYdWFyUm9QMHFFX0lYeW9tUHd5ek5oVG5OaE1hcThwLWxHR0E?oc=5)
 
@@ -54,6 +54,36 @@ Source: [scanx.trade](https://news.google.com/rss/articles/CBMiugFBVV95cUxPdUxZR
 
 ---
 
+### [Asthma drug may slow disease progression in scleroderma - Scleroderma News](https://news.google.com/rss/articles/CBMijwFBVV95cUxQOFV5Nnc2N3JJSnBCZks3aHhfNEFiTzhZQlhZUFVManZMbGJOZnVCUVlrWjE4dk95OWVMUVdfeUtwaS1PNnpjODVOb0dpVkJaS0FoMHJCazkxbERUNUN2TFJoWlhDQU5Gdkp6bTFKUVBhU0RudjFLMDFyMkR6YWo2WTZxd28wVTlQRzRBbld3SQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">asthma</span>
+
+<span class="news-basis">Link: “asthma” → original (approved) indication</span>
+
+Source: [Scleroderma News](https://news.google.com/rss/articles/CBMijwFBVV95cUxQOFV5Nnc2N3JJSnBCZks3aHhfNEFiTzhZQlhZUFVManZMbGJOZnVCUVlrWjE4dk95OWVMUVdfeUtwaS1PNnpjODVOb0dpVkJaS0FoMHJCazkxbERUNUN2TFJoWlhDQU5Gdkp6bTFKUVBhU0RudjFLMDFyMkR6YWo2WTZxd28wVTlQRzRBbld3SQ?oc=5)
+
+---
+
+### [Elderly man suffers severe anaphylactic shock after being stung by a bee.](https://news.google.com/rss/articles/CBMid0FVX3lxTE05Y2JyVE5OYnZFRndZQTdYaXF4NTljVENLcXg0Smxpc29LRWZUX3BSZFFNTDlYOWFvLXJ3cTEyYllGUmZaUk5YM2Zndm9rS193MTRKODlvbDhKUndFRUhFbHFBaGhrM3lxSklFS0pVY3hfZmpzWC1z?oc=5)
+
+2026-12-15 <span class="news-indication-tag">anaphylactic shock</span>
+
+<span class="news-basis">Link: “anaphylactic shock” → predicted indication “anaphylaxis” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMid0FVX3lxTE05Y2JyVE5OYnZFRndZQTdYaXF4NTljVENLcXg0Smxpc29LRWZUX3BSZFFNTDlYOWFvLXJ3cTEyYllGUmZaUk5YM2Zndm9rS193MTRKODlvbDhKUndFRUhFbHFBaGhrM3lxSklFS0pVY3hfZmpzWC1z?oc=5)
+
+---
+
+### [Pregnant Lumberton Mom, 40, Dies After Severe Allergic Reaction, Baby Girl Survives: Family](https://news.google.com/rss/articles/CBMifEFVX3lxTE5EZmRFWkR3TUl5anhGMDAzWHNZVU1mOEtaLU1aOTFQdy1ZcHdEb09Ob1FMSTh5Sm8xUWROOUFxczRqQ21YSGRKdWNBeEtVU3pGQmNVX3BBLVpGV19PQ0ZlUlJwdnk1OUJueWk1WVhxYWlkVzVBbEpXRkFIelk?oc=5)
+
+2026-12-14 <span class="news-indication-tag">severe allergic reaction</span>
+
+<span class="news-basis">Link: “severe allergic reaction” → predicted indication “anaphylaxis” (L5)</span>
+
+Source: [DailyVoice.com](https://news.google.com/rss/articles/CBMifEFVX3lxTE5EZmRFWkR3TUl5anhGMDAzWHNZVU1mOEtaLU1aOTFQdy1ZcHdEb09Ob1FMSTh5Sm8xUWROOUFxczRqQ21YSGRKdWNBeEtVU3pGQmNVX3BBLVpGV19PQ0ZlUlJwdnk1OUJueWk1WVhxYWlkVzVBbEpXRkFIelk?oc=5)
+
+---
+
 ### [When Strength Suddenly Slips Away: Larisa’s Journey to a Myositis Diagnosis](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNa1dsRVZfQUZyNnZuenJrZFVwMFJKT0prOGFRQjNLRWNieTd2VFVHbzNUdzFtdFdaV24yWk9NVXRLSk5IUDcwX2gtT3otNmtGX0FmbUNpeDZlZVB1c1dVNU1FYllJZ1lJZ3NmRnJzclJabnVDVGpCbEE3allDc1lFS1RDMGQxRlZLXzZja29wVkhOSzFENTZGQkJvTS15el9IM2plZml3ZGVtMlk4WVdkX00xUk1WV25OaE1PTTB2aGQwSWdENGx1Mms4cGIydWw3RFE1WlFSZjVBa2tjM2U0?oc=5)
 
 2026-12-13 <span class="news-indication-tag">myositis</span>
@@ -61,6 +91,16 @@ Source: [scanx.trade](https://news.google.com/rss/articles/CBMiugFBVV95cUxPdUxZR
 <span class="news-basis">Link: “myositis” → predicted indication “myositis” (L5)</span>
 
 Source: [Argenx](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNa1dsRVZfQUZyNnZuenJrZFVwMFJKT0prOGFRQjNLRWNieTd2VFVHbzNUdzFtdFdaV24yWk9NVXRLSk5IUDcwX2gtT3otNmtGX0FmbUNpeDZlZVB1c1dVNU1FYllJZ1lJZ3NmRnJzclJabnVDVGpCbEE3allDc1lFS1RDMGQxRlZLXzZja29wVkhOSzFENTZGQkJvTS15el9IM2plZml3ZGVtMlk4WVdkX00xUk1WV25OaE1PTTB2aGQwSWdENGx1Mms4cGIydWw3RFE1WlFSZjVBa2tjM2U0?oc=5)
+
+---
+
+### [Respiratory disease - Asthma, COPD, Pneumonia](https://news.google.com/rss/articles/CBMimwFBVV95cUxQRk9jYlBneG9MOGVZRW5XZ09ERndYdjJUTkxXbEhDcGx0S2RoajlNSDNLOC15MlBNeXV2eGVlSE9JU3JBM01kdmw3OTNheGtOUWgxOGY3ZGp6bnZUS20wc3VOdjNaVzRMWW16QVpGZlpaQmltWldwLTNKd0lWZUh1bWZvZjVHN1NKd1RtN01GNjBOLVFSWkRMTHc0VQ?oc=5)
+
+2026-12-12 <span class="news-indication-tag">COPD</span> <span class="news-indication-tag">asthma</span> <span class="news-indication-tag">pneumonia</span>
+
+<span class="news-basis">Link: “COPD” → original (approved) indication; “asthma” → original (approved) indication</span>
+
+Source: [Britannica](https://news.google.com/rss/articles/CBMimwFBVV95cUxQRk9jYlBneG9MOGVZRW5XZ09ERndYdjJUTkxXbEhDcGx0S2RoajlNSDNLOC15MlBNeXV2eGVlSE9JU3JBM01kdmw3OTNheGtOUWgxOGY3ZGp6bnZUS20wc3VOdjNaVzRMWW16QVpGZlpaQmltWldwLTNKd0lWZUh1bWZvZjVHN1NKd1RtN01GNjBOLVFSWkRMTHc0VQ?oc=5)
 
 ---
 

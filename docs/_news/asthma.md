@@ -3,9 +3,9 @@ layout: default
 title: "asthma News"
 parent: Health News
 nav_exclude: true
-description: "Health news about asthma. 1 articles, 5 related drugs."
+description: "Health news about asthma. 3 articles, 5 related drugs."
 permalink: /news/asthma/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-17
 ---
 
 # asthma News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about asthma?">
-<strong>asthma</strong> currently has <strong>1 news articles</strong> and 5 related drugs.
+<strong>asthma</strong> currently has <strong>3 news articles</strong> and 5 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,23 @@ This page brings together the latest health news about “asthma” and lists th
 </ul>
 </div>
 
-## Related News (1)
+## Related News (3)
+
+### [Asthma drug may slow disease progression in scleroderma - Scleroderma News](https://news.google.com/rss/articles/CBMijwFBVV95cUxQOFV5Nnc2N3JJSnBCZks3aHhfNEFiTzhZQlhZUFVManZMbGJOZnVCUVlrWjE4dk95OWVMUVdfeUtwaS1PNnpjODVOb0dpVkJaS0FoMHJCazkxbERUNUN2TFJoWlhDQU5Gdkp6bTFKUVBhU0RudjFLMDFyMkR6YWo2WTZxd28wVTlQRzRBbld3SQ?oc=5)
+
+2026-12-15
+
+Source: [Scleroderma News](https://news.google.com/rss/articles/CBMijwFBVV95cUxQOFV5Nnc2N3JJSnBCZks3aHhfNEFiTzhZQlhZUFVManZMbGJOZnVCUVlrWjE4dk95OWVMUVdfeUtwaS1PNnpjODVOb0dpVkJaS0FoMHJCazkxbERUNUN2TFJoWlhDQU5Gdkp6bTFKUVBhU0RudjFLMDFyMkR6YWo2WTZxd28wVTlQRzRBbld3SQ?oc=5)
+
+---
+
+### [Respiratory disease - Asthma, COPD, Pneumonia](https://news.google.com/rss/articles/CBMimwFBVV95cUxQRk9jYlBneG9MOGVZRW5XZ09ERndYdjJUTkxXbEhDcGx0S2RoajlNSDNLOC15MlBNeXV2eGVlSE9JU3JBM01kdmw3OTNheGtOUWgxOGY3ZGp6bnZUS20wc3VOdjNaVzRMWW16QVpGZlpaQmltWldwLTNKd0lWZUh1bWZvZjVHN1NKd1RtN01GNjBOLVFSWkRMTHc0VQ?oc=5)
+
+2026-12-12
+
+Source: [Britannica](https://news.google.com/rss/articles/CBMimwFBVV95cUxQRk9jYlBneG9MOGVZRW5XZ09ERndYdjJUTkxXbEhDcGx0S2RoajlNSDNLOC15MlBNeXV2eGVlSE9JU3JBM01kdmw3OTNheGtOUWgxOGY3ZGp6bnZUS20wc3VOdjNaVzRMWW16QVpGZlpaQmltWldwLTNKd0lWZUh1bWZvZjVHN1NKd1RtN01GNjBOLVFSWkRMTHc0VQ?oc=5)
+
+---
 
 ### [Exdensur (depemokimab injection) receives a positive reimbursement recommendation from CDA-AMC for adults and adolescents with severe eosinophilic asthma](https://news.google.com/rss/articles/CBMimwJBVV95cUxOajh4a2JPdVJtblNCRkZsc2F6WWNiUWhLOGxjVjhaaEtBakhJS1lIX2c0ZkdqMUVtQkxGSHdQbEVWUEVmc1k3OTNyLVBLbUVTY1RiX3JnaVJSRklCXzl3M2EyQ1NiR0pKZVFIRFg4cTFkeHV5Z3c3N1FIaWcxandmazh2VGwxMXFtUEdWWmE3UGR1Y1Nzc1JOMWpQX2w5TnRjMTM5YzRaLWJod3ZxeUFra0pDbHNlSmUyWFhwRUdUMFBlQmhKZmE1Y1U3dGtrNjc5MFg0aFAtemxnSXJMX0FXSmN1cEZ3OEVMTDRZdzRadERMakZ5TW1CR2drR3Fqb3A2M3hrR1NsVHhBRUUzUDJxQ2t4T1hVbml2SnBr?oc=5)
 

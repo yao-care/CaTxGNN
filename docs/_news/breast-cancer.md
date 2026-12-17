@@ -3,9 +3,9 @@ layout: default
 title: "breast cancer News"
 parent: Health News
 nav_exclude: true
-description: "Health news about breast cancer. 44 articles, 2 related drugs."
+description: "Health news about breast cancer. 45 articles, 2 related drugs."
 permalink: /news/breast-cancer/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-17
 ---
 
 # breast cancer News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about breast cancer?">
-<strong>breast cancer</strong> currently has <strong>44 news articles</strong> and 2 related drugs.
+<strong>breast cancer</strong> currently has <strong>45 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ This page brings together the latest health news about “breast cancer” and l
 </ul>
 </div>
 
-## Related News (44)
+## Related News (45)
 
 ### [Why Every Patient With Breast Cancer Should Be Screened for Financial Toxicity - Oncology Nursing News](https://news.google.com/rss/articles/CBMitAFBVV95cUxOYTRRTnIyUjFBM00wQWRQbmZrOG5xN3BGeXQwN01zT0ZlWjNtQjBObXlQOEtRcEpaTXI1S0lkdDIxY3B5TWFvWVFDZ0ZqbWV2TjY1Y2tnbm03bzBKTWtBUmNiQ2NsQ0J4em9ZaTZiSzNoWnZ5RUpLWXpMczZ1Ui14MlpWOURmaXYtZFpkLWV3aDI5U211cFJPN2t0UkZlTnR5dlJOTjI2WmxISmFVd1JIam1ZNG0?oc=5)
 
@@ -110,6 +110,14 @@ Source: [HealthCentral](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPakV
 2026-12-14
 
 Source: [MedPage Today](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9zU2xNTDJOeTB2Z1lsNDVLMUQzT0hDVHlZem40eFhqR2xWXzJYWVNEUHEtOUN6OUQ2LVhhOVlna2ZMMWpJTTJ4UGRFMXloV3JKZGNjOXZ3TDIxbUdTcnhyTk9WU2c?oc=5)
+
+---
+
+### [Giredestrant Plus Everolimus Doubles Complete ctDNA Clearance in ESR1-Mutated Breast Cancer - Pharmacy Times](https://news.google.com/rss/articles/CBMixAFBVV95cUxPUlNSMTNEd0h6OFNDWFRDd3E2UkloV0k4WjRHRWxodjV4N1BZTHdCN2V5VEtRTjNQaHd5VHNHeWxLXzBMZGxDcnlqSkY5WTdvMVY3azFsTV9rdDc3dGN4Vng0eEVlX0RrY3ZkWU5NczFWMkMyYjc0Z2VoMlZBLVpiNXJDM1Y5d0RXRTU5SDB1cTJtamdLeGw1Mko2SndNY195U1JUQlYzMm5xVFlLbERhWnJNLUdMTEU2Tnp0MFZCaS1NWHBG?oc=5)
+
+2026-12-12
+
+Source: [Pharmacy Times](https://news.google.com/rss/articles/CBMixAFBVV95cUxPUlNSMTNEd0h6OFNDWFRDd3E2UkloV0k4WjRHRWxodjV4N1BZTHdCN2V5VEtRTjNQaHd5VHNHeWxLXzBMZGxDcnlqSkY5WTdvMVY3azFsTV9rdDc3dGN4Vng0eEVlX0RrY3ZkWU5NczFWMkMyYjc0Z2VoMlZBLVpiNXJDM1Y5d0RXRTU5SDB1cTJtamdLeGw1Mko2SndNY195U1JUQlYzMm5xVFlLbERhWnJNLUdMTEU2Tnp0MFZCaS1NWHBG?oc=5)
 
 ---
 

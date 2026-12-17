@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Imipenem. 9 predicted indications."
 permalink: /news/imipenem/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Imipenem News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Imipenem?">
-<strong>Imipenem</strong> currently has <strong>19 news articles</strong>, with 9 predicted indications.
+<strong>Imipenem</strong> currently has <strong>21 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Imipenem with the latest hea
 <p><a href="{{ '/drugs/imipenem/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (19)
+## Related News (21)
 
 ### [Free typhoid jabs for Nairobi food handlers: 3 days left to visit City Hall](https://news.google.com/rss/articles/CBMiowFBVV95cUxNUE04OHhEOUNvX2d5bHYzSTE0bmtad2ZlNE1zY19oYzNXaWRGRzN6djhNWVRyelRlUU9nMF8wVjU3Z1Fza3VvRVIwcnA1TjVFSzNxMDVNQjd5RGxFM0lZRUtBWUhYSjFQMnViZzZzNW1XdVJoazVSRmd2SDExMzh0QXVYYlBOWlBLNHVWeWJHd2RKLU1GUmt0LTFTV2VibW1NNlpz?oc=5)
 
@@ -80,6 +80,26 @@ Source: [www.biofarma.co.id](https://news.google.com/rss/articles/CBMixwFBVV95cU
 <span class="news-basis">Link: “typhoid fever” → predicted indication “typhoid fever” (L5)</span>
 
 Source: [The Spokesman-Review](https://news.google.com/rss/articles/CBMingFBVV95cUxNVlVfbXF6cmlTME1vLVZIQWFkdHMwSXNlUk9HcnJZLUYwSzI5U0tmQTdmMm9uYzc5ZGhEZWZuQy0tb2JBLS1IYVc5ZjI5RFhYcThad1ZvTnNIem5wc09ZcnIzTWhGdFhXVnJlZVFXM1VfYXYtUVZGZnFNSndzNkxFSGtyY0FCa1FsMXNhcjNEYmJIYW5FV1hoNmxlaDJQZw?oc=5)
+
+---
+
+### [Sinusitis Treatment Market Growth, Demand and Forecast - SNS Insider](https://news.google.com/rss/articles/CBMibkFVX3lxTE5paVQ5SkFWWW15NHdraU41MFBhRWx0Z0xiVU1TeWt2SVlTUVU3cDZsVHA2Y3kzNGp2V3FoQUhLejRHM0hGRDBQbW9rcUdRLXc5VjFIYVZwSHNKdVZBS1RlZ0tfUlk4UVVtSjZvWGd3?oc=5)
+
+2026-12-15 <span class="news-indication-tag">sinusitis</span>
+
+<span class="news-basis">Link: “sinusitis” → predicted indication “sinusitis” (L5)</span>
+
+Source: [SNS Insider](https://news.google.com/rss/articles/CBMibkFVX3lxTE5paVQ5SkFWWW15NHdraU41MFBhRWx0Z0xiVU1TeWt2SVlTUVU3cDZsVHA2Y3kzNGp2V3FoQUhLejRHM0hGRDBQbW9rcUdRLXc5VjFIYVZwSHNKdVZBS1RlZ0tfUlk4UVVtSjZvWGd3?oc=5)
+
+---
+
+### [Fortis Mohali Performs Endoscopic Surgery for Allergic Fungal Sinusitis Extending Towards the Skull Base - :: India News Calling ::](https://news.google.com/rss/articles/CBMi-gFBVV95cUxQZ1Zzdm5NblJKak5vaEs1WHZRZ2pxRUVMQ0FxWVBfYnlBUHVJREZsQXREbzhjb2E2UHVSMlVLVVFCejNnSVkzU0tkWnFHc2pfejhrWHlnTzB4VElzU0N5ZDlNOF9xak9GenhsMjl6WThFc25MSDdqbmVQTG1xRnpVRTZPc2h1VVlyWkxGUE0xOUNYMjdjdDhmYjdHQ2FxMWNwRXdFVlJ5VVdoT19WZHpPQWk0ZG50ODlkNUlYY3Zjd2R1bHE0X2Z2eWRTNnIzVGlycV8xdVhyREVUNU5DR3EwaEYyN3pMMF9lekFRZlBqSFlhcFVVNmxHdDFn?oc=5)
+
+2026-12-14 <span class="news-indication-tag">sinusitis</span>
+
+<span class="news-basis">Link: “sinusitis” → predicted indication “sinusitis” (L5)</span>
+
+Source: [:: India News Calling ::](https://news.google.com/rss/articles/CBMi-gFBVV95cUxQZ1Zzdm5NblJKak5vaEs1WHZRZ2pxRUVMQ0FxWVBfYnlBUHVJREZsQXREbzhjb2E2UHVSMlVLVVFCejNnSVkzU0tkWnFHc2pfejhrWHlnTzB4VElzU0N5ZDlNOF9xak9GenhsMjl6WThFc25MSDdqbmVQTG1xRnpVRTZPc2h1VVlyWkxGUE0xOUNYMjdjdDhmYjdHQ2FxMWNwRXdFVlJ5VVdoT19WZHpPQWk0ZG50ODlkNUlYY3Zjd2R1bHE0X2Z2eWRTNnIzVGlycV8xdVhyREVUNU5DR3EwaEYyN3pMMF9lekFRZlBqSFlhcFVVNmxHdDFn?oc=5) · [:: India News Calling ::](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPeElQV0ZGeEVVejJUZFp4UDUtbEJBRGo0UURxZUU5WTdSRnJMTGdRek53Nm1lUDRQSTJIa2tUSkx3RlJUeHdTWGRwSDZiaGNVdVoteWIwd25mRHF6U0FDaDd2U1U2ZDRMdERDQ0FObngxbG5ud055NFlzaTJtQjlxbXZFYUVyUXhrOVl3dW5aOGZWWmQ3RS1fc05BQ0JMUkp1VERlWEhuTlRXM25YdHpzTzRzWXFBMWh1TlhtTFQyUmpQT19rdlBuQnRNUk5CWFFQOVAxY05fRjhXN2pOYWxmYjQ0ZWc?oc=5)
 
 ---
 

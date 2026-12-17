@@ -3,9 +3,9 @@ layout: default
 title: "skin condition (psoriasis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about skin condition (psoriasis). 19 articles, 4 related drugs."
+description: "Health news about skin condition (psoriasis). 22 articles, 4 related drugs."
 permalink: /news/psoriasis/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-17
 ---
 
 # skin condition (psoriasis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about skin condition (psoriasis)?">
-<strong>skin condition (psoriasis)</strong> currently has <strong>19 news articles</strong> and 4 related drugs.
+<strong>skin condition (psoriasis)</strong> currently has <strong>22 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,31 @@ This page brings together the latest health news about “skin condition” and 
 </ul>
 </div>
 
-## Related News (19)
+## Related News (22)
+
+### [Eric Omondi steps in to aid 23-year-old Nairobi man battling severe lifelong skin condition - Pulse Kenya](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPUGEyT3BSbU5uVGt3NE1mMlVhZ1AwQmJkX3ZzNVo4TUlMV2JUYjRuQ0R6bUVBVDVrSUpoTTZla01iVFcybFhmcmpPb2trYlNGaHhiVEYyb193ODl1NERzeFRLcGFQMkJPQklpcW1qNUtXMU5zeGFKZFFNMXJjRzJrQzRmR2lqaGV4QnBrdURaSnZwVjJka3FnTGpra1FlWFFUV2ZPck5TbDVnMVVoeEk4V3RfQ0lZemNabEZqRWMyN0k2dlRaa1FqZG1rRFJiMVVmNGpSZ0J2Z1Q?oc=5)
+
+2026-12-16
+
+Source: [Pulse Kenya](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPUGEyT3BSbU5uVGt3NE1mMlVhZ1AwQmJkX3ZzNVo4TUlMV2JUYjRuQ0R6bUVBVDVrSUpoTTZla01iVFcybFhmcmpPb2trYlNGaHhiVEYyb193ODl1NERzeFRLcGFQMkJPQklpcW1qNUtXMU5zeGFKZFFNMXJjRzJrQzRmR2lqaGV4QnBrdURaSnZwVjJka3FnTGpra1FlWFFUV2ZPck5TbDVnMVVoeEk4V3RfQ0lZemNabEZqRWMyN0k2dlRaa1FqZG1rRFJiMVVmNGpSZ0J2Z1Q?oc=5)
+
+---
+
+### ["We leave no one": Eric admits 23-year-old battling skin condition to hospital - Tuko News](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZmZkMGRJNlZzZDdna0dCclFWY3ByazdNVlBnRUhwQkZ4NURGUTNQZTA2OVhEMHgteGtMZEkzUXYyRk5SOUR4bWU1a2NtTXFDMzZYcERwTjZFN2pqQ0d2eGhEOWhWTWszaEp2eFBPa3huU1ExekFwU0Zfc3U3QmNVSFNpNkdjcXdaZ3Jmb1NZTUZjTkpoNklvZ0FkYVE0T0tOSHhSRENBaEYtTkpDNENaRmxOMkhhbnphUGZn?oc=5)
+
+2026-12-16
+
+Source: [Tuko News](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZmZkMGRJNlZzZDdna0dCclFWY3ByazdNVlBnRUhwQkZ4NURGUTNQZTA2OVhEMHgteGtMZEkzUXYyRk5SOUR4bWU1a2NtTXFDMzZYcERwTjZFN2pqQ0d2eGhEOWhWTWszaEp2eFBPa3huU1ExekFwU0Zfc3U3QmNVSFNpNkdjcXdaZ3Jmb1NZTUZjTkpoNklvZ0FkYVE0T0tOSHhSRENBaEYtTkpDNENaRmxOMkhhbnphUGZn?oc=5)
+
+---
+
+### [Eric Omondi explains how Samuel’s rare skin condition started - K24 Digital](https://news.google.com/rss/articles/CBMipwFBVV95cUxQMzhtNW1nWllXNFZNNklMNG1WRlhpNmxKWUdIbng5Y1JHRzZYVXVaMDA2UXdZN2tlRjIydEdpM1BwbGMwZFVxMW16QUI0N0I5enhlSjB5NUZIbjBRTWhBNWd4NGY5Vmt6UE9xdnUtVW9VRFNlTUlEU1BuazVHUkYtRjZXb2xBTk1EOFVJR2NhYlQwaGpPbHdZWEJIOXZLM0lmaHg2WGJTTQ?oc=5)
+
+2026-12-15
+
+Source: [K24 Digital](https://news.google.com/rss/articles/CBMipwFBVV95cUxQMzhtNW1nWllXNFZNNklMNG1WRlhpNmxKWUdIbng5Y1JHRzZYVXVaMDA2UXdZN2tlRjIydEdpM1BwbGMwZFVxMW16QUI0N0I5enhlSjB5NUZIbjBRTWhBNWd4NGY5Vmt6UE9xdnUtVW9VRFNlTUlEU1BuazVHUkYtRjZXb2xBTk1EOFVJR2NhYlQwaGpPbHdZWEJIOXZLM0lmaHg2WGJTTQ?oc=5)
+
+---
 
 ### [Envudeucitinib for Psoriasis: What ONWARD1 and ONWARD2 Showed - Dermatology Times](https://news.google.com/rss/articles/CBMilAFBVV95cUxPOW5KOWc4enhfY0J0aEhRNThqaVlYVk5Ec1lLNkM1amdIOVhGV29uZWJMVkNnNlBiTzJ6eTc5cU1Ub1FSVEExbk0yV3pabXlkMmlMSG9xWXNZZHNHeElCUUtpSW9jRDJsU0M4Zy1wSXBRNG1PUndmZTVIY1M3YTQ5bjZZamdGczluMWJnWEVIcG9yNS1H?oc=5)
 

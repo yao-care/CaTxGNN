@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Imipramine. 7 predicted indications."
 permalink: /news/imipramine/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Imipramine News
@@ -41,6 +41,16 @@ This page combines the AI-predicted indications for Imipramine with the latest h
 
 ## Related News (50)
 
+### [Mum given months to live after sore throat was dismissed as anxiety - Discover SWNS](https://news.google.com/rss/articles/CBMipAFBVV95cUxPM3NINGs4RVFMOV9jSjlKZmtTUV9aR1pmaFc3bEhkTEloRTljSDlGdFo4c3o0Z19KYVJTWkl3VTJDb2EzcUs4bWZfZTBiai1NZUlxY2thOUYzUlBiSnVadEhMWW9mc1h1YnByV04yR2gzc29JaHpmMnBmalF1NV9fODFlamJacXBlM3B1NWJKMS1KeDNqTzkyUURqS2FQcTdud2l5LQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">anxiety</span> <span class="news-indication-tag">sore throat</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [Discover SWNS](https://news.google.com/rss/articles/CBMipAFBVV95cUxPM3NINGs4RVFMOV9jSjlKZmtTUV9aR1pmaFc3bEhkTEloRTljSDlGdFo4c3o0Z19KYVJTWkl3VTJDb2EzcUs4bWZfZTBiai1NZUlxY2thOUYzUlBiSnVadEhMWW9mc1h1YnByV04yR2gzc29JaHpmMnBmalF1NV9fODFlamJacXBlM3B1NWJKMS1KeDNqTzkyUURqS2FQcTdud2l5LQ?oc=5)
+
+---
+
 ### [Magnesium supplements promise better sleep and less anxiety, but the evidence doesn't match the hype](https://news.google.com/rss/articles/CBMilAJBVV95cUxNVWEtY2JmUmlNemR2b2hsdTN4Mmh5MGMwOWFfNjRtaHBtMzIxekJaaWxOQ0Q1eUd2OUxTMFBib1JfRUktNU5lbFBGX2xJSml1cy1GWmtWd3lOV19DSDBsUGdIYzl6cFlFLTcySE5RTHFOdGRVczdFV1hKZHdCVk1nVTlXaDFhS1BXT1g2aU9YQ09iZDBBVFJ6clZmV2l5am80Vjh3MzM4Sk9tQ1FQTW1vRDhkMXk2SndfVVVoMnFxR0dCMHNZa1AzdTl1Q0diVS1aQ3RyRmh0TTV5TU9NaEZCUy14VWhQbXlva1B3UXVPY3lUeDhZZDg2YnBWdEk4VXNaV0wtM09wd05NdTJVbEh3NXRJWVg?oc=5)
 
 2026-12-16 <span class="news-indication-tag">anxiety</span>
@@ -48,6 +58,16 @@ This page combines the AI-predicted indications for Imipramine with the latest h
 <span class="news-basis">Link: “anxiety” → original (approved) indication</span>
 
 Source: [GreenevilleSun.com](https://news.google.com/rss/articles/CBMilAJBVV95cUxNVWEtY2JmUmlNemR2b2hsdTN4Mmh5MGMwOWFfNjRtaHBtMzIxekJaaWxOQ0Q1eUd2OUxTMFBib1JfRUktNU5lbFBGX2xJSml1cy1GWmtWd3lOV19DSDBsUGdIYzl6cFlFLTcySE5RTHFOdGRVczdFV1hKZHdCVk1nVTlXaDFhS1BXT1g2aU9YQ09iZDBBVFJ6clZmV2l5am80Vjh3MzM4Sk9tQ1FQTW1vRDhkMXk2SndfVVVoMnFxR0dCMHNZa1AzdTl1Q0diVS1aQ3RyRmh0TTV5TU9NaEZCUy14VWhQbXlva1B3UXVPY3lUeDhZZDg2YnBWdEk4VXNaV0wtM09wd05NdTJVbEh3NXRJWVg?oc=5)
+
+---
+
+### ['My partner struggled to swallow but was told it was anxiety - now she's dying' - The Mirror](https://news.google.com/rss/articles/CBMikwFBVV95cUxQcmFiRTlxNENPbWlGU2t6aHJZc2VRM2FKNEJ0RzRBS05Kd04tQlBfQ19PQS1FWDdNWW9qbUY0UWZlTGtZV1MtTjQ3Nms4TGV3NUZ4cTVDcXpvNWVoaFFNQmtDOFBzQWZhd1hHSjVhMHRNTERZZ3h5a0NxYm9OS1NwR25WSUhOdDU5T09aRi04N0dvM00?oc=5)
+
+2026-12-15 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [The Mirror](https://news.google.com/rss/articles/CBMikwFBVV95cUxQcmFiRTlxNENPbWlGU2t6aHJZc2VRM2FKNEJ0RzRBS05Kd04tQlBfQ19PQS1FWDdNWW9qbUY0UWZlTGtZV1MtTjQ3Nms4TGV3NUZ4cTVDcXpvNWVoaFFNQmtDOFBzQWZhd1hHSjVhMHRNTERZZ3h5a0NxYm9OS1NwR25WSUhOdDU5T09aRi04N0dvM00?oc=5)
 
 ---
 
@@ -518,26 +538,6 @@ Source: [HuffPost UK](https://news.google.com/rss/articles/CBMiswFBVV95cUxPVC1wR
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L3)</span>
 
 Source: [The Mirror](https://news.google.com/rss/articles/CBMigAFBVV95cUxNRGhpZ0k4dnkzWjhDdlV2c2k1dXltNER3MkhmQktBMmVraGprcmZpQVh1T3BtaEQ4a3h6YXZmOEtMaDFVS0hHT1pwRWlNVkJlMGJZN0l2WTJzaVJlaFNqd1puQngzUHNUM1BOYU5ROTk4T0FEa1pmQks0b3NUWkZBUNIBhgFBVV95cUxPdDlaNHA0bnZpZURoQ2taaDFvTnFKeFRMbW1hTXp6YlVfN00xNE5WZTVqa0Y2TnI2TFp3WTRqbHYwLWx4M1lKYVM5T2d4TFFmRjRCUXBoTHhMOHkzdEpaOEwxYnlIck9jdFlGb3pLQ1JpVUdzQlFtd05IUUxReExSbDc0clZYQQ?oc=5)
-
----
-
-### [Undiagnosed ADHD may lead to illicit drug use: Experts - Borneo Bulletin](https://news.google.com/rss/articles/CBMijAFBVV95cUxPU1hSd1FRanB4XzNUSFo3SnpYT0xSaUFhRnBvb05TdWtMazFHYWtMeHVmQVpOcklJSkg2UVhqTnJJSG5IUlEzY1RrM1FYU1V5c25LaWFJa1NlSW1VTWRWTHBtcGQtcVZxaEs1amtzVzBGcjEwRmo5V0Z1TVhQczhfRkV5dHkzeDlORDBmTw?oc=5)
-
-2026-12-03 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L3)</span>
-
-Source: [Borneo Bulletin](https://news.google.com/rss/articles/CBMijAFBVV95cUxPU1hSd1FRanB4XzNUSFo3SnpYT0xSaUFhRnBvb05TdWtMazFHYWtMeHVmQVpOcklJSkg2UVhqTnJJSG5IUlEzY1RrM1FYU1V5c25LaWFJa1NlSW1VTWRWTHBtcGQtcVZxaEs1amtzVzBGcjEwRmo5V0Z1TVhQczhfRkV5dHkzeDlORDBmTw?oc=5)
-
----
-
-### [M’sian Man With Autism & ADHD Earns First-Class UK Degree & Bags Malaysia’s 9th Chess International Master Title](https://news.google.com/rss/articles/CBMitwFBVV95cUxNVGJ0SW5iblFyNk02MmtENDVSaUlVcUxqU01ya0xGVlRCVUJ5NmZER3dtMnk1NnZWdWN1WWJZYkFfOGp5OFBZdjlmVFVXVEJOMl80a1RKdUIyOVNxOG9sNmhVdFZZblF3WlpjaTlQOGc3V1k0SVVaazlaYUJjazBfQlBENWlhZy15OTBxeFh0YklXQ19EeW03bHg0ay1VODVpMU1CWVFpZzAycjhVaVJ1OHJkaHNWUWM?oc=5)
-
-2026-12-03 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L3)</span>
-
-Source: [Newswav](https://news.google.com/rss/articles/CBMitwFBVV95cUxNVGJ0SW5iblFyNk02MmtENDVSaUlVcUxqU01ya0xGVlRCVUJ5NmZER3dtMnk1NnZWdWN1WWJZYkFfOGp5OFBZdjlmVFVXVEJOMl80a1RKdUIyOVNxOG9sNmhVdFZZblF3WlpjaTlQOGc3V1k0SVVaazlaYUJjazBfQlBENWlhZy15OTBxeFh0YklXQ19EeW03bHg0ay1VODVpMU1CWVFpZzAycjhVaVJ1OHJkaHNWUWM?oc=5) · [world of buzz](https://news.google.com/rss/articles/CBMiywFBVV95cUxQc0laWTQ3aDJNUXNadUhDbEdKc0M4M29hX1JIek9RUk5mak01MWlyUGpoeWdZT0tvckxSZTIzSWdUYVpsMWRHZW1iN3drREt5cWpiZk9tbTgwNDhGSTU0c1ZOVzZDSlFUZExsdkJpeEk0SmE1LUQxcXBqV1pGaXlHOWFaRTFFUWpWYWUwLThUbUFDUHFSa0Z5ZnMxUmhmQm9manZsaHZiN2lBM05oSDRrUXF5NVdmdE00VDFrRVBTYVVDMkRWQ2FCWTllUQ?oc=5)
 
 ---
 

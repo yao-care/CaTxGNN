@@ -3,9 +3,9 @@ layout: default
 title: "small cell lung cancer (small cell lung carcinoma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about small cell lung cancer (small cell lung carcinoma). 2 articles, 10 related drugs."
+description: "Health news about small cell lung cancer (small cell lung carcinoma). 3 articles, 10 related drugs."
 permalink: /news/small-cell-lung-carcinoma/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-17
 ---
 
 # small cell lung cancer (small cell lung carcinoma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about small cell lung cancer (small cell lung carcinoma)?">
-<strong>small cell lung cancer (small cell lung carcinoma)</strong> currently has <strong>2 news articles</strong> and 10 related drugs.
+<strong>small cell lung cancer (small cell lung carcinoma)</strong> currently has <strong>3 news articles</strong> and 10 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -46,7 +46,15 @@ This page brings together the latest health news about “small cell lung cancer
 </ul>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [Anticancer Agent Taletrectinib Authorised as Monotherapy for Advanced ROS1-Positive Non-Small Cell Lung Cancer in United Kingdom - JCN Newswire](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQTDJiWnVVNGRIejY1XzE1ZDlDV0VKZWZsT1JHbGxWV0g4VWRjTXAwaFQ4aXFFMWlHdEtQd2c0MWh1RW8zTmdiXzNPc29sOUdqQ3Q4LXBybDRXdk8yclk4ZE13eERfOVppR0J1Vzc2UDR5Yi1wMVNDVVhLY1luaE9vSHdFbGlpMVlBSnFER0NxX21tb2VyMTR2YnQ2Ukg0WVpoVmpLenF1MEJwcTREcEtYbWVmdmFGLVdfdHhiTHB3cTUyQ1hra2o4RVlRRGRublNsdWVpRDFEM2dxa0N3QkFncnhuc24?oc=5)
+
+2026-12-16
+
+Source: [JCN Newswire](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQTDJiWnVVNGRIejY1XzE1ZDlDV0VKZWZsT1JHbGxWV0g4VWRjTXAwaFQ4aXFFMWlHdEtQd2c0MWh1RW8zTmdiXzNPc29sOUdqQ3Q4LXBybDRXdk8yclk4ZE13eERfOVppR0J1Vzc2UDR5Yi1wMVNDVVhLY1luaE9vSHdFbGlpMVlBSnFER0NxX21tb2VyMTR2YnQ2Ukg0WVpoVmpLenF1MEJwcTREcEtYbWVmdmFGLVdfdHhiTHB3cTUyQ1hra2o4RVlRRGRublNsdWVpRDFEM2dxa0N3QkFncnhuc24?oc=5)
+
+---
 
 ### [Bjørn Henning Grønberg: Celebrating Nina Levin’s Research Completion in Small Cell Lung Cancer](https://news.google.com/rss/articles/CBMifEFVX3lxTFBDRWQtNDNLQl9rNnNyaWsxWDlldk5LME11UHl3NzJHQmpGVU5uWmVYSkE1Nkp3aEJ5U20xRGM0bjgyMEx0ZTRHWGdXSFYyS3ZlVnpDTmVaMGp5aGRkTkZZODl5V2dwUXlQWDdmVHJhenhnTWFCMWJUd3hYU2I?oc=5)
 

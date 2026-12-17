@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Travoprost. 10 predicted indications."
 permalink: /news/travoprost/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Travoprost News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Travoprost?">
-<strong>Travoprost</strong> currently has <strong>28 news articles</strong>, with 10 predicted indications.
+<strong>Travoprost</strong> currently has <strong>29 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Travoprost with the latest h
 <p><a href="{{ '/drugs/travoprost/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (28)
+## Related News (29)
 
 ### [Review Finds Uneven Evidence for Senescent Macrophages Across Vascular Disease](https://news.google.com/rss/articles/CBMipgFBVV95cUxQWm9NQ0ZKT0xZQS1tWDJiWGxKbko2SXdORUVNd25Xam5GRlZyeUdyT1V3X2VodnNMOU9TZFVwSDBJZFFIOUhGM29XWjRHX20yRkVwcjJwZXl1aXg5UHF2NzRDcm9aU2VFaGJuVUM3V0hybXdNRFhZaV9IUzFUTXdhWTlZMmU2SFVGcXZNMHdIOWJKakNOVThaR0lRLWtaSjJheGI2dzFB?oc=5)
 
@@ -61,6 +61,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipgFBVV95cUxQW
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [News-Medical](https://news.google.com/rss/articles/CBMixgFBVV95cUxNN2pidV84eUZEa2dhZk5TenJxamYwa0hFWHNCa09jeUZMcUNwTURJV3U1bGVzZVA5SUlhR2NIU1hHNll5em5fczBObm5XMTdIRDR5dld0c3ZselhzdTNIMXoydDFMWTFZUnd1anhQVHFXX053aVFzenU5ZnhjUUhfZUduTWxCRU9WUEdIQnhCZFFlVzRkR0xQM2VQOC1KN3lXWDNWbGVjU3U2TTAzOVc0R25XS1pYeEEwYVNrSXZvTDl2QVZIVVE?oc=5)
+
+---
+
+### [Breakthrough Women in Science & Medicine Series Spotlights Sex-Specific Cardiovascular Risks, Updated Clinical Guidelines, and SCAD Research Led by Mayo Clinic's Sharonne N. Hayes MD - The Manila Times](https://news.google.com/rss/articles/CBMi6gJBVV95cUxOTlpZdWU5cjVYbW5uRVVGSWdZams3T0IyemV3VXJvdnREY0RyUkwtdWtGZHkteFpoLWlkNFBqRjdWQVAyYS1XTURRQ04zSWtHUWM1VHpwUGJqenk0ZzFLeXItZUpBb3JJZV9ta1JVNUZLZTNLYmR6a3BFaHFKSjRLRE9tVWhzLUlHcHNVSTQ2UG1nQ1pmbWR5Z3F6cDJ4Nlp6cjI4OTREcDVfbS10clJjVThjLS14OGJBVllhaGJsTTgtSW4xWWQzMXFlY0JYZ25TaUI0YkJyQ0RxdGFrMWl4OUpaaFRJRjFYSVk0aEUzTTVvT2Nfd2FRajRmamplbWU5aXB2Z2pxbzZBSWdZUlh0Y05FdDA2UTFHYnBqT1g1dEJOUUdTNzJuQlNaRHZwdUV4ZEFDMG9MWEVfOGFHYlE5bjBxZ3p2OUlQTFVFY3ZZcnBDaUxnVl8yUy1vX1o1TGZGSlhvSFIzMm1RUdIB7wJBVV95cUxOTjI3MlZDbmo5aU56blB3bGZxRmt0OEd1OGh6TkFEc0Z2ZjNLTnppNlhfaGxxTkJOM29hanhqTTRuU1BwcGduTWs3Z3NrbW5YdzJWYzZJb0I5bkZ5amk4VUh0SnJPVmNpdWdCLWxoZTJUT2p1SUk2cWNLUVVfVEIwa0J2UWx2aXZDSldSYmp4LTJzaGE3QWtWMUVwZWEzV2duLXRvWnZKTm5QZVNNRmpxdEFXTUJWczFYaGZyeGs2WWdsRlZwMElsaFJMdVNJZDAwV2U4bWNqZngtdWNJbXlEcFRJSzViMWxRdjU0OGplUVp5bTB1dEQ0Q0xMWnotQTFYMXV5V2J1eGJEanJFbkxqWjhmYmxRVURsSVZ2dDRKTm1JVHU5ejcwbzhXR1RXTWpza1l5dFNnWWp0aWVqNFIyTHdlNk1QUHlvU3RfZ3FzYzE5NUxua0c3OElkTE42djMzY3ppNURUU3R5YWU1Zkhr?oc=5)
+
+2026-12-10 <span class="news-indication-tag">SCAD</span>
+
+<span class="news-basis">Link: “SCAD” → predicted indication “idiopathic spontaneous coronary artery dissection” (L5)</span>
+
+Source: [The Manila Times](https://news.google.com/rss/articles/CBMi6gJBVV95cUxOTlpZdWU5cjVYbW5uRVVGSWdZams3T0IyemV3VXJvdnREY0RyUkwtdWtGZHkteFpoLWlkNFBqRjdWQVAyYS1XTURRQ04zSWtHUWM1VHpwUGJqenk0ZzFLeXItZUpBb3JJZV9ta1JVNUZLZTNLYmR6a3BFaHFKSjRLRE9tVWhzLUlHcHNVSTQ2UG1nQ1pmbWR5Z3F6cDJ4Nlp6cjI4OTREcDVfbS10clJjVThjLS14OGJBVllhaGJsTTgtSW4xWWQzMXFlY0JYZ25TaUI0YkJyQ0RxdGFrMWl4OUpaaFRJRjFYSVk0aEUzTTVvT2Nfd2FRajRmamplbWU5aXB2Z2pxbzZBSWdZUlh0Y05FdDA2UTFHYnBqT1g1dEJOUUdTNzJuQlNaRHZwdUV4ZEFDMG9MWEVfOGFHYlE5bjBxZ3p2OUlQTFVFY3ZZcnBDaUxnVl8yUy1vX1o1TGZGSlhvSFIzMm1RUdIB7wJBVV95cUxOTjI3MlZDbmo5aU56blB3bGZxRmt0OEd1OGh6TkFEc0Z2ZjNLTnppNlhfaGxxTkJOM29hanhqTTRuU1BwcGduTWs3Z3NrbW5YdzJWYzZJb0I5bkZ5amk4VUh0SnJPVmNpdWdCLWxoZTJUT2p1SUk2cWNLUVVfVEIwa0J2UWx2aXZDSldSYmp4LTJzaGE3QWtWMUVwZWEzV2duLXRvWnZKTm5QZVNNRmpxdEFXTUJWczFYaGZyeGs2WWdsRlZwMElsaFJMdVNJZDAwV2U4bWNqZngtdWNJbXlEcFRJSzViMWxRdjU0OGplUVp5bTB1dEQ0Q0xMWnotQTFYMXV5V2J1eGJEanJFbkxqWjhmYmxRVURsSVZ2dDRKTm1JVHU5ejcwbzhXR1RXTWpza1l5dFNnWWp0aWVqNFIyTHdlNk1QUHlvU3RfZ3FzYzE5NUxua0c3OElkTE42djMzY3ppNURUU3R5YWU1Zkhr?oc=5)
 
 ---
 

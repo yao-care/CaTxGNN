@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Tamoxifen. 3 predicted indications."
 permalink: /news/tamoxifen/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-17
 ---
 
 # Tamoxifen News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about Tamoxifen?">
-<strong>Tamoxifen</strong> currently has <strong>44 news articles</strong>, with 3 predicted indications.
+<strong>Tamoxifen</strong> currently has <strong>45 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ This page combines the AI-predicted indications for Tamoxifen with the latest he
 <p><a href="{{ '/drugs/tamoxifen/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (44)
+## Related News (45)
 
 ### [Why Every Patient With Breast Cancer Should Be Screened for Financial Toxicity - Oncology Nursing News](https://news.google.com/rss/articles/CBMitAFBVV95cUxOYTRRTnIyUjFBM00wQWRQbmZrOG5xN3BGeXQwN01zT0ZlWjNtQjBObXlQOEtRcEpaTXI1S0lkdDIxY3B5TWFvWVFDZ0ZqbWV2TjY1Y2tnbm03bzBKTWtBUmNiQ2NsQ0J4em9ZaTZiSzNoWnZ5RUpLWXpMczZ1Ui14MlpWOURmaXYtZFpkLWV3aDI5U211cFJPN2t0UkZlTnR5dlJOTjI2WmxISmFVd1JIam1ZNG0?oc=5)
 
@@ -134,6 +134,16 @@ Source: [HealthCentral](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPakV
 <span class="news-basis">Link: “breast cancer” → original (approved) indication</span>
 
 Source: [MedPage Today](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9zU2xNTDJOeTB2Z1lsNDVLMUQzT0hDVHlZem40eFhqR2xWXzJYWVNEUHEtOUN6OUQ2LVhhOVlna2ZMMWpJTTJ4UGRFMXloV3JKZGNjOXZ3TDIxbUdTcnhyTk9WU2c?oc=5)
+
+---
+
+### [Giredestrant Plus Everolimus Doubles Complete ctDNA Clearance in ESR1-Mutated Breast Cancer - Pharmacy Times](https://news.google.com/rss/articles/CBMixAFBVV95cUxPUlNSMTNEd0h6OFNDWFRDd3E2UkloV0k4WjRHRWxodjV4N1BZTHdCN2V5VEtRTjNQaHd5VHNHeWxLXzBMZGxDcnlqSkY5WTdvMVY3azFsTV9rdDc3dGN4Vng0eEVlX0RrY3ZkWU5NczFWMkMyYjc0Z2VoMlZBLVpiNXJDM1Y5d0RXRTU5SDB1cTJtamdLeGw1Mko2SndNY195U1JUQlYzMm5xVFlLbERhWnJNLUdMTEU2Tnp0MFZCaS1NWHBG?oc=5)
+
+2026-12-12 <span class="news-drug-tag">Everolimus</span> <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → original (approved) indication</span>
+
+Source: [Pharmacy Times](https://news.google.com/rss/articles/CBMixAFBVV95cUxPUlNSMTNEd0h6OFNDWFRDd3E2UkloV0k4WjRHRWxodjV4N1BZTHdCN2V5VEtRTjNQaHd5VHNHeWxLXzBMZGxDcnlqSkY5WTdvMVY3azFsTV9rdDc3dGN4Vng0eEVlX0RrY3ZkWU5NczFWMkMyYjc0Z2VoMlZBLVpiNXJDM1Y5d0RXRTU5SDB1cTJtamdLeGw1Mko2SndNY195U1JUQlYzMm5xVFlLbERhWnJNLUdMTEU2Tnp0MFZCaS1NWHBG?oc=5)
 
 ---
 

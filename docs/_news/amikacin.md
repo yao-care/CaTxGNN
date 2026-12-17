@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Amikacin. 10 predicted indications."
 permalink: /news/amikacin/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Amikacin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Amikacin?">
-<strong>Amikacin</strong> currently has <strong>22 news articles</strong>, with 10 predicted indications.
+<strong>Amikacin</strong> currently has <strong>24 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Amikacin with the latest hea
 <p><a href="{{ '/drugs/amikacin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (22)
+## Related News (24)
 
 ### [Free typhoid jabs for Nairobi food handlers: 3 days left to visit City Hall](https://news.google.com/rss/articles/CBMiowFBVV95cUxNUE04OHhEOUNvX2d5bHYzSTE0bmtad2ZlNE1zY19oYzNXaWRGRzN6djhNWVRyelRlUU9nMF8wVjU3Z1Fza3VvRVIwcnA1TjVFSzNxMDVNQjd5RGxFM0lZRUtBWUhYSjFQMnViZzZzNW1XdVJoazVSRmd2SDExMzh0QXVYYlBOWlBLNHVWeWJHd2RKLU1GUmt0LTFTV2VibW1NNlpz?oc=5)
 
@@ -114,6 +114,16 @@ Source: [streamlinefeed.co.ke](https://news.google.com/rss/articles/CBMiqAFBVV95
 
 ---
 
+### [Respiratory disease - Asthma, COPD, Pneumonia](https://news.google.com/rss/articles/CBMimwFBVV95cUxQRk9jYlBneG9MOGVZRW5XZ09ERndYdjJUTkxXbEhDcGx0S2RoajlNSDNLOC15MlBNeXV2eGVlSE9JU3JBM01kdmw3OTNheGtOUWgxOGY3ZGp6bnZUS20wc3VOdjNaVzRMWW16QVpGZlpaQmltWldwLTNKd0lWZUh1bWZvZjVHN1NKd1RtN01GNjBOLVFSWkRMTHc0VQ?oc=5)
+
+2026-12-12 <span class="news-indication-tag">COPD</span> <span class="news-indication-tag">asthma</span> <span class="news-indication-tag">pneumonia</span>
+
+<span class="news-basis">Link: “pneumonia” → original (approved) indication</span>
+
+Source: [Britannica](https://news.google.com/rss/articles/CBMimwFBVV95cUxQRk9jYlBneG9MOGVZRW5XZ09ERndYdjJUTkxXbEhDcGx0S2RoajlNSDNLOC15MlBNeXV2eGVlSE9JU3JBM01kdmw3OTNheGtOUWgxOGY3ZGp6bnZUS20wc3VOdjNaVzRMWW16QVpGZlpaQmltWldwLTNKd0lWZUh1bWZvZjVHN1NKd1RtN01GNjBOLVFSWkRMTHc0VQ?oc=5)
+
+---
+
 ### [City Hall steps up festive season food safety with free typhoid vaccination for food handlers - TV47 Digital](https://news.google.com/rss/articles/CBMixAFBVV95cUxPUjlhWnk3a0gzbXNTZmdZZ0NWWHhBOENNNXpGNUtJU2taZXd1XzUxR2lDT0o1WFRqd19XTWFOc3kzUjZSUnUtd2YxZmJSYVV6Y0xXczVKWW96QkVvVUlTWFB5ZDVvY0V3ZlREanRUUUc4VnJtUWRGNFBoeTAzTXBpWlNGOUxqeVdDRExlUTYwU1dIUzlqRUpvSDlUODZoMHVJUTBYWEhKU2R4cGFsSHV1WFFuUzRScGVjdEd4WmN4SUVNZ3V5?oc=5)
 
 2026-12-12 <span class="news-indication-tag">typhoid</span>
@@ -161,6 +171,16 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMizAJBVV95cUxOcUpWVXptNT
 <span class="news-basis">Link: “typhoid” → predicted indication “typhoid fever” (L5)</span>
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMilwFBVV95cUxOdWxpbFRwVDhMOGZzMHRpVGFDRXJhc1ptZDRrNjl3d0kzcWNDb3BmaWJkZi1QRFZIRjhVUDM5VkpyNTBWd3FFTHhZSl9mUHRvT2lKNlpQX2xXOXpRVTJZWm5pcHNwTDFyb2RTMW5JZEozNUctWkZrZmdla0dMY3NmVlhMSERaeVZXeENwOEtxNkhza1ZQRTdz?oc=5)
+
+---
+
+### [Timeline for Pneumonia Recovery and How to Get Better Faster - Verywell Health](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ZVEt6N1lnV2swYTVneXlBNGJQeVVJNEdaQWhYRFAyalBIMUdlekFBQ3NITjcxcTZ3QVh0V09WZklqOFEwcW50NVFUdWQySXdrV1R2dEIzUUl6aGhxU0VmbEVsOGxVU1Nh?oc=5)
+
+2026-12-10 <span class="news-indication-tag">pneumonia</span>
+
+<span class="news-basis">Link: “pneumonia” → original (approved) indication</span>
+
+Source: [Verywell Health](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ZVEt6N1lnV2swYTVneXlBNGJQeVVJNEdaQWhYRFAyalBIMUdlekFBQ3NITjcxcTZ3QVh0V09WZklqOFEwcW50NVFUdWQySXdrV1R2dEIzUUl6aGhxU0VmbEVsOGxVU1Nh?oc=5)
 
 ---
 

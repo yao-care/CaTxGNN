@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Fidaxomicin. 9 predicted indications."
 permalink: /news/fidaxomicin/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Fidaxomicin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Fidaxomicin?">
-<strong>Fidaxomicin</strong> currently has <strong>8 news articles</strong>, with 9 predicted indications.
+<strong>Fidaxomicin</strong> currently has <strong>9 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Fidaxomicin with the latest 
 <p><a href="{{ '/drugs/fidaxomicin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (8)
+## Related News (9)
 
 ### [N.Y.C. Spa Owner Sentenced to 6 Months After Client Suffers Botulism from Black Market Botox Injection](https://news.google.com/rss/articles/CBMiogFBVV95cUxNRkJVLXRfMmcxTUNOR3dQQmg5Z0pXdlFObVNZckJ1TTh0ZWtOU09NcVloVkJzUXpaWHM4T2dUNU55RTl1RmI1V25md0tHTy1sSEYzc0xhNHFZTDhiMUczQkVIUHhQMjBVZGtHRzZxeTQ0LThTV3JkblJpWHc4UXZtU2NDM0RsVXJ0T3MxZzNJRXVqMmdwR1ZCVklKV0JKbXN4Zmc?oc=5)
 
@@ -110,6 +110,16 @@ Source: [Yahoo](https://news.google.com/rss/articles/CBMikwFBVV95cUxOWkNCMVd3TUN
 <span class="news-basis">Link: “impetigo” → predicted indication “impetigo” (L5)</span>
 
 Source: [EIN Presswire](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQSUJYVVdMc19Bb3BxY1ZuQlZfWlVqLTJNQ2Nubk9nQ1lfVVpQMF9TRjEtU3p4Qk1TZlFYb08yN05QM0JZUFN3S2hLZTBpZHJJMDFhTXhDRzRxaF9UZ0RKZmFrcjVSU2R1OWpockl3cS1rSmRVeS1GbFFGbG5RM20zMWhEMDlYUjFiTmQ2eWIwcXVDYWVuWFR5UzN5dW9kZFR4TTZFOXBkLVBqOWtZaHJfQVZBTjhaRG9uanhzSFIxOGJnWnZ3OFdRaXlPdXlvTFJT?oc=5)
+
+---
+
+### [Whitney Schmitt and her daughter Forest Ryan, 7, explore the straw-bale-stye accessory dwelling unit - Columbia Missourian](https://news.google.com/rss/articles/CBMilgJBVV95cUxPSW9MV1F5R2c1MlJjWnREeWtRS2VNSjNyLUcwSERxRWprbWhuS3hMYU5UbGY1VmFtaFVURU1lUUcxUldZZ1lNLWhwR3cyT24yQWwxMmYwYm12NklQeUVjWk83a0JwMHlyTDFObFFhbUtFYTkzZUVMTVRKVklnNl9Uem9sOThNMkswM1B3MjFNYUx1aks1NGJyckQtaS04d3BjbWhYTUlqM3B4YnJyMVpxRzhSa1pPM3l4VjFWWlNwaWVXTF96bHh1RmVCbFRnSHc3WFI5ZzZMRDUzNEMxQ2RERzQ0UnZoTEF3bWZlcWZhUFl5amdxNkwweGp4c0FNSjJrMHBPMk4yQU9NVGsxclVEby1fbzB2dw?oc=5)
+
+2026-12-13 <span class="news-indication-tag">stye</span>
+
+<span class="news-basis">Link: “stye” → predicted indication “hordeolum” (L5)</span>
+
+Source: [Columbia Missourian](https://news.google.com/rss/articles/CBMilgJBVV95cUxPSW9MV1F5R2c1MlJjWnREeWtRS2VNSjNyLUcwSERxRWprbWhuS3hMYU5UbGY1VmFtaFVURU1lUUcxUldZZ1lNLWhwR3cyT24yQWwxMmYwYm12NklQeUVjWk83a0JwMHlyTDFObFFhbUtFYTkzZUVMTVRKVklnNl9Uem9sOThNMkswM1B3MjFNYUx1aks1NGJyckQtaS04d3BjbWhYTUlqM3B4YnJyMVpxRzhSa1pPM3l4VjFWWlNwaWVXTF96bHh1RmVCbFRnSHc3WFI5ZzZMRDUzNEMxQ2RERzQ0UnZoTEF3bWZlcWZhUFl5amdxNkwweGp4c0FNSjJrMHBPMk4yQU9NVGsxclVEby1fbzB2dw?oc=5)
 
 ---
 
