@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Chlorthalidone. 9 predicted indications."
 permalink: /news/chlorthalidone/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Chlorthalidone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Chlorthalidone?">
-<strong>Chlorthalidone</strong> currently has <strong>42 news articles</strong>, with 9 predicted indications.
+<strong>Chlorthalidone</strong> currently has <strong>43 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Chlorthalidone with the late
 <p><a href="{{ '/drugs/chlorthalidone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (42)
+## Related News (43)
+
+### [Implantation of novel defibrillator wire helps heart failure patients - Vanderbilt Health News](https://news.google.com/rss/articles/CBMipgFBVV95cUxQRnh5cTYtM1dMR2ZCSFdoZ3RsZWpSRmgzUnRLQXlYelJ6NEg5ZTlmYUJ3ekc4S0V3dmFHR2ZLd3hIVHdoZ090ZGxyQ2FHQlFsOHVEeG8wWGNaZUJ5d05aYmhkWl9YRHVINFRadTZqbHJDRVJScXZaQ1U2VDVZTWktT2xaRDBUdUExdnJpbmxydnozanU3RDdnWWJrbnRtUVNCTVQtNmRR?oc=5)
+
+2026-12-17 <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → original (approved) indication</span>
+
+Source: [Vanderbilt Health News](https://news.google.com/rss/articles/CBMipgFBVV95cUxQRnh5cTYtM1dMR2ZCSFdoZ3RsZWpSRmgzUnRLQXlYelJ6NEg5ZTlmYUJ3ekc4S0V3dmFHR2ZLd3hIVHdoZ090ZGxyQ2FHQlFsOHVEeG8wWGNaZUJ5d05aYmhkWl9YRHVINFRadTZqbHJDRVJScXZaQ1U2VDVZTWktT2xaRDBUdUExdnJpbmxydnozanU3RDdnWWJrbnRtUVNCTVQtNmRR?oc=5)
+
+---
 
 ### [In Classical Orthostatic Hypotension, Larger Blood Pressure Falls Tracked Recognized Complaints](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNjcycjNtcExPamxyLVJNQktMOGJLTV9VX3Jrb2tPTjYzeXZoWjNOTHlhNmJvUnh6MmtWajgtcjAtbWJUZEpXUnJsLTFodE5ETlBBWFloM2d1d1hoT04ya3QyU21WNVBaa0xyZG1CR195Z3psZlFJcldUWmRJcC1DemhNcGZtUGZKS29XODNsWjZPa3J2QUFRU2JlY3BibHNxNUFXenp5Zkw4YlliU3Q3NEJHZjAzU3NacDhR?oc=5)
 

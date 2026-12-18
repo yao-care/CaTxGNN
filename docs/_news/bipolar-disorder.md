@@ -3,9 +3,9 @@ layout: default
 title: "bipolar (bipolar disorder) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about bipolar (bipolar disorder). 19 articles, 3 related drugs."
+description: "Health news about bipolar (bipolar disorder). 23 articles, 3 related drugs."
 permalink: /news/bipolar-disorder/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # bipolar (bipolar disorder) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about bipolar (bipolar disorder)?">
-<strong>bipolar (bipolar disorder)</strong> currently has <strong>19 news articles</strong> and 3 related drugs.
+<strong>bipolar (bipolar disorder)</strong> currently has <strong>23 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,39 @@ This page brings together the latest health news about “bipolar” and lists t
 </ul>
 </div>
 
-## Related News (19)
+## Related News (23)
+
+### [Gene-expression patterns align with cortical differences in adult bipolar disorder](https://news.google.com/rss/articles/CBMiqwFBVV95cUxONDJCT19Lb2FCS1FZUDVIV0ZjNjJveHJQTHctX3ZaWlFGc1ZtVXFSNUhMeHJJMFJ2SUU2ZGdpUnRVdWZJSEY5cTNneGxYN0tLVkRoTDlEdFQ1V2I5THl0RWMyQWRSTmdhUmFkZjhFamY1WU9zcUVNWUROcHJydGlLbENnV1l4dEN6elVSbVdhZ2p4TnRjQmdhZTBYMDVGYlVsWlI3THhVN1hUdEk?oc=5)
+
+2026-12-18
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxONDJCT19Lb2FCS1FZUDVIV0ZjNjJveHJQTHctX3ZaWlFGc1ZtVXFSNUhMeHJJMFJ2SUU2ZGdpUnRVdWZJSEY5cTNneGxYN0tLVkRoTDlEdFQ1V2I5THl0RWMyQWRSTmdhUmFkZjhFamY1WU9zcUVNWUROcHJydGlLbENnV1l4dEN6elVSbVdhZ2p4TnRjQmdhZTBYMDVGYlVsWlI3THhVN1hUdEk?oc=5)
+
+---
+
+### [Man with bipolar breaks items at Westwood Square, Toledo OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitwFBVV95cUxNalNCWTRzNjJIVVFCcVQzY0lKTG96dW5VQ2NWSG82MjdQbHlGQnBFZ2ZGNGJkby0wUFFDTDVZWHpjeHpiQkNIeEFQV1lhQkw2UEgzSzB0SHREODhSWnBsb0ZvZTBnendBRHQ5N05rcnFIMk54WlRJVU1nTXlyUG1qNnJ0MFdPTFpNZDJKaVRRa3VFZDJRVDBQQV9JU2J1TWtBa1NVQ0ZDSU1ISmwtcmJLMzV1OEdEb1U?oc=5)
+
+2026-12-18
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitwFBVV95cUxNalNCWTRzNjJIVVFCcVQzY0lKTG96dW5VQ2NWSG82MjdQbHlGQnBFZ2ZGNGJkby0wUFFDTDVZWHpjeHpiQkNIeEFQV1lhQkw2UEgzSzB0SHREODhSWnBsb0ZvZTBnendBRHQ5N05rcnFIMk54WlRJVU1nTXlyUG1qNnJ0MFdPTFpNZDJKaVRRa3VFZDJRVDBQQV9JU2J1TWtBa1NVQ0ZDSU1ISmwtcmJLMzV1OEdEb1U?oc=5)
+
+---
+
+### [Single-Use Advanced Bipolar Instruments Market in Russia: Size, Trends and Forecast to 2035](https://news.google.com/rss/articles/CBMixgFBVV95cUxPRXdtVE92TUxsRjVQM2FhalFsTnRJZmdKa05wVE1zdlZjMkhpLXAya1N4OVJYc0RoTkRjOTVBdXRJN3RBZHRjYlMzbUZvSzgtQW8wNm0zcF9SdDBtaW1NWjVaa2FMVUlNUmVQLVlaTDdJUVBmTVNkeWpIaFFxTmROYjQ2WWp0N3JJcW92TkxPWnltWG1rdmFLZWpzSndaZjRCX3FGbjU3T1MzbWlqYlBpRXNUa0NCZkxwS1VSSHMtWXBQbnlyMmc?oc=5)
+
+2026-12-17
+
+Source: [IndexBox](https://news.google.com/rss/articles/CBMixgFBVV95cUxPRXdtVE92TUxsRjVQM2FhalFsTnRJZmdKa05wVE1zdlZjMkhpLXAya1N4OVJYc0RoTkRjOTVBdXRJN3RBZHRjYlMzbUZvSzgtQW8wNm0zcF9SdDBtaW1NWjVaa2FMVUlNUmVQLVlaTDdJUVBmTVNkeWpIaFFxTmROYjQ2WWp0N3JJcW92TkxPWnltWG1rdmFLZWpzSndaZjRCX3FGbjU3T1MzbWlqYlBpRXNUa0NCZkxwS1VSSHMtWXBQbnlyMmc?oc=5)
+
+---
+
+### [Observation transport for female with bipolar and autism, Scottsdale AZ - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxQM1U3WDZqY21Qek1nVGxwYjlyQWFEZVQ3ZDI0ZmtiTTZUWmRwcjFaTlNYUXBDakw1SkhDaU9QT00takNpUzF4VkxWMG5LbXFyNUpqeGVyZklDN1lqRjN6Y2I2QVZ5T0w5NjRFZ2E1QURidVV5bFNleXpYZFB3WHBNY2VJd09qM1pVSEt5SFNqT0NtbTNkR3hDUy1ZUzNXN2hlRVF0eWNaVElTSDd4aEwzRXdPUlpRRWxVcE9vUHVsMUpIeFNMZXNn?oc=5)
+
+2026-12-17
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxQM1U3WDZqY21Qek1nVGxwYjlyQWFEZVQ3ZDI0ZmtiTTZUWmRwcjFaTlNYUXBDakw1SkhDaU9QT00takNpUzF4VkxWMG5LbXFyNUpqeGVyZklDN1lqRjN6Y2I2QVZ5T0w5NjRFZ2E1QURidVV5bFNleXpYZFB3WHBNY2VJd09qM1pVSEt5SFNqT0NtbTNkR3hDUy1ZUzNXN2hlRVF0eWNaVElTSDd4aEwzRXdPUlpRRWxVcE9vUHVsMUpIeFNMZXNn?oc=5)
+
+---
 
 ### [Lithium for bipolar disorder too often treated as a last resort - Healthcare Today](https://news.google.com/rss/articles/CBMioAFBVV95cUxOU1B5RFk3YVRqOFBoaUJabmpBMlI4NjVwakVIRmtPSTZwUFZzcjZlNWtudG9SUGlXVGgtRjZGdWZDSXVtNTgwQVE0YThMNGYyUDJnekd5ajdzLVNDcEZGV3F6V2VCd0ZGZEFKYXZOcFgyNzlsbEJYdUFEdEdWUjVhUVFFcDdGd0s1dG10eVZSTVVJZGg3b3JqNlBLSzZsaTk0?oc=5)
 

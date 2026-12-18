@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Acetazolamide. 10 predicted indications."
 permalink: /news/acetazolamide/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Acetazolamide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Acetazolamide?">
-<strong>Acetazolamide</strong> currently has <strong>21 news articles</strong>, with 10 predicted indications.
+<strong>Acetazolamide</strong> currently has <strong>23 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Acetazolamide with the lates
 <p><a href="{{ '/drugs/acetazolamide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (21)
+## Related News (23)
+
+### [Woman with abdominal pain suspected bowel obstruction en route, Minneapolis MN - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOUi1yWXFGWnZWcndwSHFLcGp2QVV6VDVYcTdtSWd4QnFQWHkxNzZPNWZVMTAzRDJYdnZkdXBJSTZxeVQ0ZEtTZXpkRlZ2NU9mSGJ3LVdkVndtbGhhYng0WVU1YmZmdUJ4Zzg4QnN5NEdNSnpxbFMwLURuOGplNDBDSjJvUDU5MlZaNVBvQ2ZVWUNpcHFLNnVOdzg1czZERS1ZY1pXR3d6dTFhZEJKTU5rRHZwU3dmTkk3S0dhd3lHV19LeG9jNFp2eWxVc2txNnpBZnota2hR?oc=5)
+
+2026-12-17 <span class="news-indication-tag">bowel obstruction</span>
+
+<span class="news-basis">Link: “bowel obstruction” → predicted indication “intestinal obstruction” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOUi1yWXFGWnZWcndwSHFLcGp2QVV6VDVYcTdtSWd4QnFQWHkxNzZPNWZVMTAzRDJYdnZkdXBJSTZxeVQ0ZEtTZXpkRlZ2NU9mSGJ3LVdkVndtbGhhYng0WVU1YmZmdUJ4Zzg4QnN5NEdNSnpxbFMwLURuOGplNDBDSjJvUDU5MlZaNVBvQ2ZVWUNpcHFLNnVOdzg1czZERS1ZY1pXR3d6dTFhZEJKTU5rRHZwU3dmTkk3S0dhd3lHV19LeG9jNFp2eWxVc2txNnpBZnota2hR?oc=5)
+
+---
 
 ### [GLP-1 Drugs Linked to Lower Bowel Obstruction Hazard After Bariatric Surgery](https://news.google.com/rss/articles/CBMiowFBVV95cUxQbEhBZWJUOGxDSkZLVGprbTRpX0t4WGYwSVNQWjNYUUtJXzd1UGZwdEc0TDdLbU5JUmJrbGhlb0ZFZ0tLck9VSmN4Z1lIcFhBVE52UElMM1A0WWdRb19oUy1zTjdScFVVRHplVmc3VFAzakxFdF95Z2N4ckhHVkhaeUpFYjhGYXUzZ0FsOUcwN2xJcnlDUS1tLXlDTWU2T0VNRTE4?oc=5)
 
@@ -91,6 +101,16 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “bowel obstruction” → predicted indication “intestinal obstruction” (L5)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMi7wFBVV95cUxPTGktc19tb1VTd1g1LUpBVWl0ek1pQnlVdEx6VzdnOWplbUVHWW93OVU5T0l1M3pmWk5FN2JacDNrYWZiaGJ3YWRBS0NkXzlXNXdWUTcwUV9ERE0wTGRiaTF6bF9rcVg2ZTNSMVAxZUNNQ05tS3l5SUUwNWJDOFh4TW44eXMxY0daSDJiR0tjM2VNOWR6Y0xMbjNQOGZ6X0RRSjNGLUFNQ0s1X1ZncDhBalIzRVcyc0VLREwxdHE0dll0SkRIVEdXakswNnpnMWlOR0R0VWdSWERVM2haVjhFVjhFQ3dnaU9iQ2ZXcEl4OA?oc=5)
+
+---
+
+### [Broad Ligament Internal Hernia as a Cause of Small Bowel Obstruction](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVHg2dnh0Vk8xb25BU29SU1pYRUszWTN3U3kxMzJZb2hObnpFTUNzWWotRmNaRVBDY0xvQ1BXbnZxbkxjcm1fZEctNS1NVG0tRW5ZU2FPVXVkZ1VyYmxGalREbGlEQW43YWtKbU5kdFc1aW5wMl9rWTJ6RnJCRW1KMUIxM2pxQ0ZCWDVWZlh6Zzg4UFFNei05Y3FzcDg0Nk9yMFNET0VtcFFod2M?oc=5)
+
+2026-12-15 <span class="news-indication-tag">bowel obstruction</span>
+
+<span class="news-basis">Link: “bowel obstruction” → predicted indication “intestinal obstruction” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVHg2dnh0Vk8xb25BU29SU1pYRUszWTN3U3kxMzJZb2hObnpFTUNzWWotRmNaRVBDY0xvQ1BXbnZxbkxjcm1fZEctNS1NVG0tRW5ZU2FPVXVkZ1VyYmxGalREbGlEQW43YWtKbU5kdFc1aW5wMl9rWTJ6RnJCRW1KMUIxM2pxQ0ZCWDVWZlh6Zzg4UFFNei05Y3FzcDg0Nk9yMFNET0VtcFFod2M?oc=5)
 
 ---
 

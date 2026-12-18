@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cyclosporine. 7 predicted indications."
 permalink: /news/cyclosporine/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Cyclosporine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Cyclosporine?">
-<strong>Cyclosporine</strong> currently has <strong>22 news articles</strong>, with 7 predicted indications.
+<strong>Cyclosporine</strong> currently has <strong>24 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,27 @@ This page combines the AI-predicted indications for Cyclosporine with the latest
 <p><a href="{{ '/drugs/cyclosporine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (22)
+## Related News (24)
+
+### [‘A Lot of Life Ahead’: Holy Cross’ Braylon Thornberry Focuses on Recovery After Brain Aneurysm - LINK nky](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNckVsUC00TllVMVY1UFc3TUwtRk1BQTRGNUthZ2V1NU4yZXRnOV9hWFEzVzM2UW5WM1NSM2NQXzhDbXJDdFFNdUl6NzA2RS1lMDhiemFpcUNrNzQ0YzFxQmtrdHdGRThsSmt0ZmtfSHhZMWhJZXkwNDdDUlBJQXdYaFpqVVZDNGdicnRpNnFlUHNybEpqb21uMk11Q0pTbDBnbmFYMDNOc2QzLUNXNzRpaWk2ajJaX2lPYVNaeFlaOTJ4VkhXWXVqbQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">brain aneurysm</span>
+
+<span class="news-basis">Link: “brain aneurysm” → predicted indication “brain aneurysm” (L5)</span>
+
+Source: [LINK nky](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNckVsUC00TllVMVY1UFc3TUwtRk1BQTRGNUthZ2V1NU4yZXRnOV9hWFEzVzM2UW5WM1NSM2NQXzhDbXJDdFFNdUl6NzA2RS1lMDhiemFpcUNrNzQ0YzFxQmtrdHdGRThsSmt0ZmtfSHhZMWhJZXkwNDdDUlBJQXdYaFpqVVZDNGdicnRpNnFlUHNybEpqb21uMk11Q0pTbDBnbmFYMDNOc2QzLUNXNzRpaWk2ajJaX2lPYVNaeFlaOTJ4VkhXWXVqbQ?oc=5)
+
+---
+
+### [Castle Rock Teen Fights For Recovery After Soccer-Field Brain Aneurysm](https://news.google.com/rss/articles/CBMiogFBVV95cUxNTDV1ZGdTWDM0TmlYaEVMc0wxcG9tTHR3QlRWd0ZYMndsM2QyTlEtTXltbmRJX1laTXo5emdRVFA2WkpXVkduTGZ3eVlCOGd4MDY2SE5VdktjOU1zVmZuLVloak9YRVhsdVhmZlBUaTVoNF9iSk1sV0I0LVRzdXpRa2ZMV3dQb29qV2FwZmFIS3FuWDRJT1RZbjhHUi1TYWtjUGc?oc=5)
+
+2026-12-17 <span class="news-indication-tag">brain aneurysm</span>
+
+<span class="news-basis">Link: “brain aneurysm” → predicted indication “brain aneurysm” (L5)</span>
+
+Source: [Hoodline](https://news.google.com/rss/articles/CBMiogFBVV95cUxNTDV1ZGdTWDM0TmlYaEVMc0wxcG9tTHR3QlRWd0ZYMndsM2QyTlEtTXltbmRJX1laTXo5emdRVFA2WkpXVkduTGZ3eVlCOGd4MDY2SE5VdktjOU1zVmZuLVloak9YRVhsdVhmZlBUaTVoNF9iSk1sV0I0LVRzdXpRa2ZMV3dQb29qV2FwZmFIS3FuWDRJT1RZbjhHUi1TYWtjUGc?oc=5)
+
+---
 
 ### [Penélope Cruz Recalls ‘Crying’ on Set After Brain Aneurysm Scare While Filming ‘La Bola Negra’: ‘I Was Praying With the Fear of Dying’ - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMilAJBVV95cUxOeF9pVXlDN0R3UmpERzBSMTY4aDRJMmU0ZHRRQmJzenllYXhUdW1sWktlUk45NGlQRU14OTVYOXJOdHhLc3V1TzRGUlc5cWxfNUFjNHZ2NFJNRER5TnQwcjFwYW5PWHJuZkpFSDJlZGpMNmVGN3Y5TUE2d1VRVWh3ME4zQjA4bG9ESlRMLXZqVTU5dUt0Zkc2bGNfcy1BVFQ5alBva043bDVTekljWlJ2UEh3aWpBY0pvcnl1RFBXU1pESWhJVE1Ca2xZNVNMY0dEam45bEZsUXMwWkk2SExXZlU3Y29jNVdEM3FNc2M5RGVicTdTYmQwaEFxYW9DOUlWcEVEUWtkQmVsQ1Zyc2FxQlNUVkk?oc=5)
 
@@ -81,13 +101,13 @@ Source: [Stomp Singapore](https://news.google.com/rss/articles/CBMivgFBVV95cUxNT
 
 ---
 
-### [Castle Rock teen remains hospitalized after brain aneurysm ruptures during soccer practice – FOX31 Denver](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUjZQZkhsODZpanF2a2pQdTFNeHZTclFaVWM0by1LbWZ2bldLY1hpWDVlV0tMM2R4LXVvNmpvVEhZYzRTcDU3NjlSR1ZpS1NfSl9QMGdWZkFmaFlkdFNMbGNXV1NSWkVFRkxFVENlaU4yNWo5dlQ3dGNNWkpQUUZBd0ctQ3BkdW9VcW1wbmUxOWR2cTFMaHhVektiTjFMVFdUd003Q1hQSXZ2eUZ6Vk9GSm5IaXFxaVpkREJqaEhIaGc?oc=5)
+### [Castle Rock teen remains hospitalized after brain aneurysm ruptures during soccer practice](https://news.google.com/rss/articles/CBMijwFBVV95cUxNMlpDbVpsWkJOenRET25za0lUeWJJQl80cTdDbFJXYlkyUXNRbE9MZjdYZUFrTks3S1JfSjVidzUyMmtmdnNheDdqMGxqa2t5OVY2VDhRS1Y4dVRkNjNwZGM4Smh5S2xieDhDcGdVMmhuZWN5dTJVRGx2S0ZEanBQRF84MWdmd0JDUTJ0LWYyNA?oc=5)
 
 2026-12-16 <span class="news-indication-tag">brain aneurysm</span>
 
 <span class="news-basis">Link: “brain aneurysm” → predicted indication “brain aneurysm” (L5)</span>
 
-Source: [KDVR](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUjZQZkhsODZpanF2a2pQdTFNeHZTclFaVWM0by1LbWZ2bldLY1hpWDVlV0tMM2R4LXVvNmpvVEhZYzRTcDU3NjlSR1ZpS1NfSl9QMGdWZkFmaFlkdFNMbGNXV1NSWkVFRkxFVENlaU4yNWo5dlQ3dGNNWkpQUUZBd0ctQ3BkdW9VcW1wbmUxOWR2cTFMaHhVektiTjFMVFdUd003Q1hQSXZ2eUZ6Vk9GSm5IaXFxaVpkREJqaEhIaGc?oc=5) · [Yahoo](https://news.google.com/rss/articles/CBMijwFBVV95cUxNMlpDbVpsWkJOenRET25za0lUeWJJQl80cTdDbFJXYlkyUXNRbE9MZjdYZUFrTks3S1JfSjVidzUyMmtmdnNheDdqMGxqa2t5OVY2VDhRS1Y4dVRkNjNwZGM4Smh5S2xieDhDcGdVMmhuZWN5dTJVRGx2S0ZEanBQRF84MWdmd0JDUTJ0LWYyNA?oc=5) · [KDVR](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPejhNQ2QwVWtFbUpxVlRkRmZuQUoyZHl6UDlOYnpZNy0zSlBYZjFhU00wUjJ5OWwyUVY2bG1mTXJwejdmVlpJbVBzR1kzUTQ4anFTaU1jMTFKbE9vaGNmbmVYTFZJbFktcUxsa1Rjb0ZYX3NySlhESUlOOUYzMDE1YUxKVUlVbkRFSmZrMzFWZUl5Q2gzVGs5ZnJ0NHdOelRLUGFTeUlyTlJjODVaelVsYU1qd3RGc3JpQmNZ0gHAAUFVX3lxTFBUMGRjajdjNEdYb1ZFSmo3Z182ZnI0eXo3NU1YOHRaN1h6XzZEYmVqN1pBYk1zNXNvbFFRTzlsVUJKN1pXNzAzU005VjM1Z1Y3Nmtwd0ZEVTI2U1c1bTAxUnlJa3FjaWxpZ1R6N1hRSGxYTGN0M2N5OXZsTGp4WUt1cUo3a0FuR0RTVWhjQWJZelJNUm5aSmV2c3ZwVnVhaFB1ek5LR0szVFBxTjl5M2hoUTduY1BPbVB2a3lnaUdibg?oc=5)
+Source: [Yahoo](https://news.google.com/rss/articles/CBMijwFBVV95cUxNMlpDbVpsWkJOenRET25za0lUeWJJQl80cTdDbFJXYlkyUXNRbE9MZjdYZUFrTks3S1JfSjVidzUyMmtmdnNheDdqMGxqa2t5OVY2VDhRS1Y4dVRkNjNwZGM4Smh5S2xieDhDcGdVMmhuZWN5dTJVRGx2S0ZEanBQRF84MWdmd0JDUTJ0LWYyNA?oc=5) · [KDVR](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUjZQZkhsODZpanF2a2pQdTFNeHZTclFaVWM0by1LbWZ2bldLY1hpWDVlV0tMM2R4LXVvNmpvVEhZYzRTcDU3NjlSR1ZpS1NfSl9QMGdWZkFmaFlkdFNMbGNXV1NSWkVFRkxFVENlaU4yNWo5dlQ3dGNNWkpQUUZBd0ctQ3BkdW9VcW1wbmUxOWR2cTFMaHhVektiTjFMVFdUd003Q1hQSXZ2eUZ6Vk9GSm5IaXFxaVpkREJqaEhIaGc?oc=5) · [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi5gFBVV95cUxObXhFYml5STVhV1AxWEV5LUE2Y0czdTJFdmFab1NRdEJiWVUxWlk5Qmh4eHpjdDg3azlfS0dhWHUzbktvNy1kMGZPNU1BRjgxeEY1MmNPeDh6VzNuajJWMGNsdklUYWx1SVdxV292YjNBRldKSk9JV3hPZmYyMUM3eWd2RU01cU83QUhYNWlEZkZobi1pU1pnLXJQRWJmMkZZa3ZpX1oyekdBeUQ2aHBLc2R2SVk0UGl0UjVMb2xfaXNCXzh3eVMtOGwwOGQxUzRGQnY1Yl8xY25JQWltZ3RoWk0tcW9yZw?oc=5)
 
 ---
 

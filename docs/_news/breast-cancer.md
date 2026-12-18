@@ -3,7 +3,7 @@ layout: default
 title: "breast cancer News"
 parent: Health News
 nav_exclude: true
-description: "Health news about breast cancer. 47 articles, 2 related drugs."
+description: "Health news about breast cancer. 50 articles, 2 related drugs."
 permalink: /news/breast-cancer/
 last_modified_at: 2026-12-18
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about breast cancer?">
-<strong>breast cancer</strong> currently has <strong>47 news articles</strong> and 2 related drugs.
+<strong>breast cancer</strong> currently has <strong>50 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,63 @@ This page brings together the latest health news about “breast cancer” and l
 </ul>
 </div>
 
-## Related News (47)
+## Related News (50)
+
+### [Male Breast Cancer: Leone on Endocrine Therapy and the ETHAN Trial - Targeted Onc](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSDdEYzFSbmdseF9rdTlIRW1kRGRnNENhU1Z5dVhwLVJDYXM3WUFzQkVaS3dIWGVZRzlURkVuMWdGN3N2aGVWeDFwSFJqUkNoY19KRnhYWG80YXFpb25jaktWTTVBZEl4MGJiRkFiU2RBT2lveXp0R3dfa1RrcDZmT0Q1TUxqVm9o?oc=5)
+
+2026-12-18
+
+Source: [Targeted Onc](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSDdEYzFSbmdseF9rdTlIRW1kRGRnNENhU1Z5dVhwLVJDYXM3WUFzQkVaS3dIWGVZRzlURkVuMWdGN3N2aGVWeDFwSFJqUkNoY19KRnhYWG80YXFpb25jaktWTTVBZEl4MGJiRkFiU2RBT2lveXp0R3dfa1RrcDZmT0Q1TUxqVm9o?oc=5)
+
+---
+
+### [England Widens Access to Life-Extending Breast Cancer Drug After Campaign](https://news.google.com/rss/articles/CBMiygFBVV95cUxOYmZHdlpqSm1SVUNvNTFWbXF4a2s5WVJGTzU4c3E3SlJTNkNEbXlpOTM0aTRlTnNNazBGZkN3Mjl4Zm1EVlVrTXhfUGUzeW5MdEtEa2NSVFFBY2htZlllQzlrblV2M1p6UTFwaFFtbEUzcWlhNW9Ra2JQSlJSd1Y2cWItZG1odTkwRTg5T0VlZWJBUFFyM3BVNlhkQ3VHbDFpODZhZ0RSMUlJRlJJQUc3YnA3X2FxMFpLejhUdU9GbThOdDYxWGhCLV9B?oc=5)
+
+2026-12-18
+
+Source: [Bloomberg](https://news.google.com/rss/articles/CBMiygFBVV95cUxOYmZHdlpqSm1SVUNvNTFWbXF4a2s5WVJGTzU4c3E3SlJTNkNEbXlpOTM0aTRlTnNNazBGZkN3Mjl4Zm1EVlVrTXhfUGUzeW5MdEtEa2NSVFFBY2htZlllQzlrblV2M1p6UTFwaFFtbEUzcWlhNW9Ra2JQSlJSd1Y2cWItZG1odTkwRTg5T0VlZWJBUFFyM3BVNlhkQ3VHbDFpODZhZ0RSMUlJRlJJQUc3YnA3X2FxMFpLejhUdU9GbThOdDYxWGhCLV9B?oc=5) · [Bloomberg](https://news.google.com/rss/articles/CBMi5gFBVV95cUxOSUYyeE1QT3ltZlp5S2VxdjZ6dm9zTnZ6VF9Ib1hkZnp0UEJxWksyWTdKck1wd0FHVUI3bjFFWTBSY1hNTjFvUllHV2s5N3FmNHcyZFJmY2l0UnFabVczdHpBY19xek9yQzVFZDlNS092SkdSUmM5YWFTNlcyVjNWaFhnTWxCcjJFUUt4TWItUkJVd25pQlVpa2lEM01qYVBIRktZaTNkdVlISURVWDVobkFHMFhhemwyWjJyLXZpdGlPYzg3TVhQU0NBZUNZNTY2R1pISDBkVUF3cnAtTWVtcXJvQmN3dw?oc=5)
+
+---
+
+### [Krystina Alabado Reveals Breast Cancer Diagnosis: 'Cancer Will Not Stop Me'](https://news.google.com/rss/articles/CBMiYEFVX3lxTE4xUzE5MTV5cF9OUlRSOEIzYWVFblhvYzRuODVVNHdXLTdXNkxNUkwwQnVrM0djM0JWV2duVGFGTUlmWG5welJMUzNvT2tKTldRVFhhWHhLMlJIbEwyWWpDRw?oc=5)
+
+2026-12-18
+
+Source: [IMDb](https://news.google.com/rss/articles/CBMiYEFVX3lxTE4xUzE5MTV5cF9OUlRSOEIzYWVFblhvYzRuODVVNHdXLTdXNkxNUkwwQnVrM0djM0JWV2duVGFGTUlmWG5welJMUzNvT2tKTldRVFhhWHhLMlJIbEwyWWpDRw?oc=5)
+
+---
+
+### [Dr Jhaveri on Final OS Data for Imlunestrant in ESR1-Mutated Breast Cancer](https://news.google.com/rss/articles/CBMipgFBVV95cUxPcGJmZHRGcWV2UjZCeTA0SjJDM2ROTHNmSWJfUV8tRzliXzYtWnB1cDR0VGtOaU1jalVzUVU1OHlGRldoaWZmOWQwOWxma1d0UG5SSjZIZjVFVkN6eWo4MFhBTExHR0x0TlRJNTNfTllTR2U5dXJaR2x3ZXo2UU96bFl4ekRXVjJvUjJSXzZ6bHM4M0hJQXR4SFRKN2s4NnY5NDBzMU1B?oc=5)
+
+2026-12-17
+
+Source: [OncLive](https://news.google.com/rss/articles/CBMipgFBVV95cUxPcGJmZHRGcWV2UjZCeTA0SjJDM2ROTHNmSWJfUV8tRzliXzYtWnB1cDR0VGtOaU1jalVzUVU1OHlGRldoaWZmOWQwOWxma1d0UG5SSjZIZjVFVkN6eWo4MFhBTExHR0x0TlRJNTNfTllTR2U5dXJaR2x3ZXo2UU96bFl4ekRXVjJvUjJSXzZ6bHM4M0hJQXR4SFRKN2s4NnY5NDBzMU1B?oc=5)
+
+---
+
+### [Breast cancer helped Jenna Anderbery discover what matters most in her life - UCLA Health](https://news.google.com/rss/articles/CBMinAFBVV95cUxOd2ZwcmhLa21WMlFLc2xRLWhhNDFmWGhqb24yaVZlYVRjSGFRUGNlTXRLdVVPZ2JtTDI3dUFHWG5ZQmRPSVRHekZPVHFHTnNVMUpqQ1F1MHUtYnQ5LWdtbElkTnJvX01yWlBXMW0wcXBHcndhTXpVYmFkcXo4SVhyY3ZQTUdSU015X3A0TGM4MTd1QjFpbnpjRFp4bE8?oc=5)
+
+2026-12-17
+
+Source: [UCLA Health](https://news.google.com/rss/articles/CBMinAFBVV95cUxOd2ZwcmhLa21WMlFLc2xRLWhhNDFmWGhqb24yaVZlYVRjSGFRUGNlTXRLdVVPZ2JtTDI3dUFHWG5ZQmRPSVRHekZPVHFHTnNVMUpqQ1F1MHUtYnQ5LWdtbElkTnJvX01yWlBXMW0wcXBHcndhTXpVYmFkcXo4SVhyY3ZQTUdSU015X3A0TGM4MTd1QjFpbnpjRFp4bE8?oc=5)
+
+---
+
+### [Dr Kalinsky on Expert Consensus and Evolving Questions in Breast Cancer Management](https://news.google.com/rss/articles/CBMisAFBVV95cUxQZ3ExaU94OFJTZjgwODNicFM0dHVoYlpLZzhuLWRmdkI5SGtaWUlnQTJwT3NYbWtVeldFZExYcERyT0VrZFB3NTVnMUFGUC14NUlabUhQTWZ0TjhkNFIyb0U5eUhmcVZkOV9wRHdkbWpEUXF1RVlJR1NaMUJwbGp2M2ZCd3JVSU5abFNnY1FoVXlZc1ZTbXp3TWJiQUxpeWxFS2RZMjV0STBQdjRKSEpDQw?oc=5)
+
+2026-12-17
+
+Source: [OncLive](https://news.google.com/rss/articles/CBMisAFBVV95cUxQZ3ExaU94OFJTZjgwODNicFM0dHVoYlpLZzhuLWRmdkI5SGtaWUlnQTJwT3NYbWtVeldFZExYcERyT0VrZFB3NTVnMUFGUC14NUlabUhQTWZ0TjhkNFIyb0U5eUhmcVZkOV9wRHdkbWpEUXF1RVlJR1NaMUJwbGp2M2ZCd3JVSU5abFNnY1FoVXlZc1ZTbXp3TWJiQUxpeWxFS2RZMjV0STBQdjRKSEpDQw?oc=5)
+
+---
+
+### [University of South Alabama investigators awarded grants to advance breast cancer research](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5VR2s2NXpEYlF5bVpISTh1dzkwcGV3Wjc3LXhRbWRJSm5lT0xHZnVoVGhkbmI5d3ZNNjRmNFlMRnpHVzdEd3dBSFoteC05U1IyQUIweGxYZ1U4NGxB?oc=5)
+
+2026-12-17
+
+Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5VR2s2NXpEYlF5bVpISTh1dzkwcGV3Wjc3LXhRbWRJSm5lT0xHZnVoVGhkbmI5d3ZNNjRmNFlMRnpHVzdEd3dBSFoteC05U1IyQUIweGxYZ1U4NGxB?oc=5)
+
+---
 
 ### [Patient perspectives on secondary risk reduction in breast cancer care in Ireland](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBFM0loUk56TXBaa1RZcGo1eWQ1VGtEZHB1amR2bEpNN24yazJUODJ3OWI5TW5Pc0hIZDdjQ2MzR082SVVLeEVSNkNZcEJ6ZXNfRmxrenVOVnNPOFdfSzlZ?oc=5)
 
@@ -374,38 +430,6 @@ Source: [Black Doctor](https://news.google.com/rss/articles/CBMifkFVX3lxTE10OWRw
 2026-12-01
 
 Source: [DocWireNews](https://news.google.com/rss/articles/CBMitgFBVV95cUxOZk4xcWVNVFVTaFI2Qlp5RW84Y2ozeU5ra0pvX0RpWjdiQ1hsaUJsZWtINEI3aG5UZWF2SGsxSlZvZGVpdy12WWYtbjFlSDN2VVlvNTNmTjFMeE5KUTNDeGRiV19jVFpZMjJ6NVIxN2ExMHJKcGZ3LU1mNjI4UEI2R1NyVmpJQ2ZERFk0R0FCR2FNTGlUeERjaEV4ZVVqSGd5by1lNTRONUNJUDBGM1h5b0ZvRkQzQQ?oc=5)
-
----
-
-### [Breast Cancer and GLP-1s: Weight Loss, Safety, and Next Steps](https://news.google.com/rss/articles/CBMinwFBVV95cUxPSksxckpwNFNnVVRWQmhjWFZmYXpub3NEX0xRb09uV2pXdWV6cFdIOE5fWFN4T2V6NXUtUGpTbDZUdTR2aG43MFpFTGowWFBheGxtREVlRS1RUVMxYjNGcHd2dWdoSDR4cnpfeDB3S29Yb0F5aFdxNHNPZlhDdkZOVC1udmJJOVZrWXJ6Yk1idTRTWUVPQ3FpR1NXQk5ZMk0?oc=5)
-
-2026-11-30
-
-Source: [Healthline](https://news.google.com/rss/articles/CBMinwFBVV95cUxPSksxckpwNFNnVVRWQmhjWFZmYXpub3NEX0xRb09uV2pXdWV6cFdIOE5fWFN4T2V6NXUtUGpTbDZUdTR2aG43MFpFTGowWFBheGxtREVlRS1RUVMxYjNGcHd2dWdoSDR4cnpfeDB3S29Yb0F5aFdxNHNPZlhDdkZOVC1udmJJOVZrWXJ6Yk1idTRTWUVPQ3FpR1NXQk5ZMk0?oc=5)
-
----
-
-### [FDA approves Guardant Health test for AstraZeneca's camizestrant in breast cancer](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWmdVX2l4WVBKOFdWM0pxVkZSYnpkOXhNZDZkc0FHbF9CWnBFNlJnNzM0VDNNcFREMlRRMXZmelRXR24wenBuSlpBanFlRThoRzRUTndkczMtZmp3U1ZBa3JvY3NDQmdDMTFkenZtNTZjbmRMOGxnZFNLZ1FISDVxRjRzZDRZQWxnNjJld1E2cC15dlV1b0lROHZPQkVqeTRjQmc3M29UVTFGWkprQTFFNHUteVNrT0V0cVdLZ21DNEY?oc=5)
-
-2026-11-30
-
-Source: [scanx.trade](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWmdVX2l4WVBKOFdWM0pxVkZSYnpkOXhNZDZkc0FHbF9CWnBFNlJnNzM0VDNNcFREMlRRMXZmelRXR24wenBuSlpBanFlRThoRzRUTndkczMtZmp3U1ZBa3JvY3NDQmdDMTFkenZtNTZjbmRMOGxnZFNLZ1FISDVxRjRzZDRZQWxnNjJld1E2cC15dlV1b0lROHZPQkVqeTRjQmc3M29UVTFGWkprQTFFNHUteVNrT0V0cVdLZ21DNEY?oc=5)
-
----
-
-### [ESMO 2026 Redefines Early Breast Cancer Care: New Standards for HER2-Positive, Triple-Negative and HR-Positive Disease](https://news.google.com/rss/articles/CBMidkFVX3lxTFBsRS1ET3FRZlZNdnRSQjViQ3dHT2lfLUhpUC1BbDZmbVhGeElmbGdHZHVfQ0ZjNm1mSzVkOXBKQ0FxazhYdFJTNG9WR3pVS09kckp5N192M2E2REZ0QmxGZVlVV2NVc0pmREotaEg2OHZHU3EydWc?oc=5)
-
-2026-11-27
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMidkFVX3lxTFBsRS1ET3FRZlZNdnRSQjViQ3dHT2lfLUhpUC1BbDZmbVhGeElmbGdHZHVfQ0ZjNm1mSzVkOXBKQ0FxazhYdFJTNG9WR3pVS09kckp5N192M2E2REZ0QmxGZVlVV2NVc0pmREotaEg2OHZHU3EydWc?oc=5)
-
----
-
-### [Public drug coverage lags Health Canada breast cancer approvals: report - Benefits and Pensions Monitor](https://news.google.com/rss/articles/CBMi7wFBVV95cUxOa2pTcERXY1h0M1UzenpNQzVCUlNVby1BcG5KOTdrd0RpckVRUHdNS1Rmb3VwNnI0ZVR2RmctNDNpMVFTUjRSU3FfWE8xdW5mdm9KQkxnZE9qUGhwTi1qMGNFSTNhVnVhZDFPRncyT1lQaUszVjNFdUY0VkVLSlFaN0VnTGxURXVFdjJ4cnQ5ajdfbXBuUmthOXdfcW1qTFhkdUhISndZaFhjNVVJcDFoeFpzZnExOTRIWjZ2c3plRFNxbEhBdXdQNFBKdFZUci1EQTVpbFBMUXM0TGFRYWNON2l3Z3dPMUg5ZzVvQXViOA?oc=5)
-
-2026-11-24
-
-Source: [Benefits and Pensions Monitor](https://news.google.com/rss/articles/CBMi7wFBVV95cUxOa2pTcERXY1h0M1UzenpNQzVCUlNVby1BcG5KOTdrd0RpckVRUHdNS1Rmb3VwNnI0ZVR2RmctNDNpMVFTUjRSU3FfWE8xdW5mdm9KQkxnZE9qUGhwTi1qMGNFSTNhVnVhZDFPRncyT1lQaUszVjNFdUY0VkVLSlFaN0VnTGxURXVFdjJ4cnQ5ajdfbXBuUmthOXdfcW1qTFhkdUhISndZaFhjNVVJcDFoeFpzZnExOTRIWjZ2c3plRFNxbEhBdXdQNFBKdFZUci1EQTVpbFBMUXM0TGFRYWNON2l3Z3dPMUg5ZzVvQXViOA?oc=5)
 
 ---
 

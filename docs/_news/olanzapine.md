@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Olanzapine. 2 predicted indications."
 permalink: /news/olanzapine/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Olanzapine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Olanzapine?">
-<strong>Olanzapine</strong> currently has <strong>19 news articles</strong>, with 2 predicted indications.
+<strong>Olanzapine</strong> currently has <strong>24 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,57 @@ This page combines the AI-predicted indications for Olanzapine with the latest h
 <p><a href="{{ '/drugs/olanzapine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (19)
+## Related News (24)
+
+### [Gene-expression patterns align with cortical differences in adult bipolar disorder](https://news.google.com/rss/articles/CBMiqwFBVV95cUxONDJCT19Lb2FCS1FZUDVIV0ZjNjJveHJQTHctX3ZaWlFGc1ZtVXFSNUhMeHJJMFJ2SUU2ZGdpUnRVdWZJSEY5cTNneGxYN0tLVkRoTDlEdFQ1V2I5THl0RWMyQWRSTmdhUmFkZjhFamY1WU9zcUVNWUROcHJydGlLbENnV1l4dEN6elVSbVdhZ2p4TnRjQmdhZTBYMDVGYlVsWlI3THhVN1hUdEk?oc=5)
+
+2026-12-18 <span class="news-indication-tag">bipolar disorder</span>
+
+<span class="news-basis">Link: “bipolar disorder” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxONDJCT19Lb2FCS1FZUDVIV0ZjNjJveHJQTHctX3ZaWlFGc1ZtVXFSNUhMeHJJMFJ2SUU2ZGdpUnRVdWZJSEY5cTNneGxYN0tLVkRoTDlEdFQ1V2I5THl0RWMyQWRSTmdhUmFkZjhFamY1WU9zcUVNWUROcHJydGlLbENnV1l4dEN6elVSbVdhZ2p4TnRjQmdhZTBYMDVGYlVsWlI3THhVN1hUdEk?oc=5)
+
+---
+
+### [Man with bipolar breaks items at Westwood Square, Toledo OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitwFBVV95cUxNalNCWTRzNjJIVVFCcVQzY0lKTG96dW5VQ2NWSG82MjdQbHlGQnBFZ2ZGNGJkby0wUFFDTDVZWHpjeHpiQkNIeEFQV1lhQkw2UEgzSzB0SHREODhSWnBsb0ZvZTBnendBRHQ5N05rcnFIMk54WlRJVU1nTXlyUG1qNnJ0MFdPTFpNZDJKaVRRa3VFZDJRVDBQQV9JU2J1TWtBa1NVQ0ZDSU1ISmwtcmJLMzV1OEdEb1U?oc=5)
+
+2026-12-18 <span class="news-indication-tag">bipolar</span>
+
+<span class="news-basis">Link: “bipolar” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitwFBVV95cUxNalNCWTRzNjJIVVFCcVQzY0lKTG96dW5VQ2NWSG82MjdQbHlGQnBFZ2ZGNGJkby0wUFFDTDVZWHpjeHpiQkNIeEFQV1lhQkw2UEgzSzB0SHREODhSWnBsb0ZvZTBnendBRHQ5N05rcnFIMk54WlRJVU1nTXlyUG1qNnJ0MFdPTFpNZDJKaVRRa3VFZDJRVDBQQV9JU2J1TWtBa1NVQ0ZDSU1ISmwtcmJLMzV1OEdEb1U?oc=5)
+
+---
+
+### [Single-Use Advanced Bipolar Instruments Market in Russia: Size, Trends and Forecast to 2035](https://news.google.com/rss/articles/CBMixgFBVV95cUxPRXdtVE92TUxsRjVQM2FhalFsTnRJZmdKa05wVE1zdlZjMkhpLXAya1N4OVJYc0RoTkRjOTVBdXRJN3RBZHRjYlMzbUZvSzgtQW8wNm0zcF9SdDBtaW1NWjVaa2FMVUlNUmVQLVlaTDdJUVBmTVNkeWpIaFFxTmROYjQ2WWp0N3JJcW92TkxPWnltWG1rdmFLZWpzSndaZjRCX3FGbjU3T1MzbWlqYlBpRXNUa0NCZkxwS1VSSHMtWXBQbnlyMmc?oc=5)
+
+2026-12-17 <span class="news-indication-tag">bipolar</span>
+
+<span class="news-basis">Link: “bipolar” → original (approved) indication</span>
+
+Source: [IndexBox](https://news.google.com/rss/articles/CBMixgFBVV95cUxPRXdtVE92TUxsRjVQM2FhalFsTnRJZmdKa05wVE1zdlZjMkhpLXAya1N4OVJYc0RoTkRjOTVBdXRJN3RBZHRjYlMzbUZvSzgtQW8wNm0zcF9SdDBtaW1NWjVaa2FMVUlNUmVQLVlaTDdJUVBmTVNkeWpIaFFxTmROYjQ2WWp0N3JJcW92TkxPWnltWG1rdmFLZWpzSndaZjRCX3FGbjU3T1MzbWlqYlBpRXNUa0NCZkxwS1VSSHMtWXBQbnlyMmc?oc=5)
+
+---
+
+### [Olanzapine Market Size, Share & Forecast 2036](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBXRUtPMVNRNlpiVklINzBld3NJenJKWnpaOU40OExQV09EbGlvQklEUEtDWGFIbFhuMnRVcjFPYTk1R2c4aWVDX1QwMlYzMUNHOWlWc1pFYU5qVUE?oc=5)
+
+2026-12-17 <span class="news-drug-tag">Olanzapine</span>
+
+<span class="news-basis">Link: “olanzapine” → the news mentions this drug</span>
+
+Source: [Fact.MR](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBXRUtPMVNRNlpiVklINzBld3NJenJKWnpaOU40OExQV09EbGlvQklEUEtDWGFIbFhuMnRVcjFPYTk1R2c4aWVDX1QwMlYzMUNHOWlWc1pFYU5qVUE?oc=5)
+
+---
+
+### [Observation transport for female with bipolar and autism, Scottsdale AZ - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxQM1U3WDZqY21Qek1nVGxwYjlyQWFEZVQ3ZDI0ZmtiTTZUWmRwcjFaTlNYUXBDakw1SkhDaU9QT00takNpUzF4VkxWMG5LbXFyNUpqeGVyZklDN1lqRjN6Y2I2QVZ5T0w5NjRFZ2E1QURidVV5bFNleXpYZFB3WHBNY2VJd09qM1pVSEt5SFNqT0NtbTNkR3hDUy1ZUzNXN2hlRVF0eWNaVElTSDd4aEwzRXdPUlpRRWxVcE9vUHVsMUpIeFNMZXNn?oc=5)
+
+2026-12-17 <span class="news-indication-tag">bipolar</span>
+
+<span class="news-basis">Link: “bipolar” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxQM1U3WDZqY21Qek1nVGxwYjlyQWFEZVQ3ZDI0ZmtiTTZUWmRwcjFaTlNYUXBDakw1SkhDaU9QT00takNpUzF4VkxWMG5LbXFyNUpqeGVyZklDN1lqRjN6Y2I2QVZ5T0w5NjRFZ2E1QURidVV5bFNleXpYZFB3WHBNY2VJd09qM1pVSEt5SFNqT0NtbTNkR3hDUy1ZUzNXN2hlRVF0eWNaVElTSDd4aEwzRXdPUlpRRWxVcE9vUHVsMUpIeFNMZXNn?oc=5)
+
+---
 
 ### [Lithium for bipolar disorder too often treated as a last resort - Healthcare Today](https://news.google.com/rss/articles/CBMioAFBVV95cUxOU1B5RFk3YVRqOFBoaUJabmpBMlI4NjVwakVIRmtPSTZwUFZzcjZlNWtudG9SUGlXVGgtRjZGdWZDSXVtNTgwQVE0YThMNGYyUDJnekd5ajdzLVNDcEZGV3F6V2VCd0ZGZEFKYXZOcFgyNzlsbEJYdUFEdEdWUjVhUVFFcDdGd0s1dG10eVZSTVVJZGg3b3JqNlBLSzZsaTk0?oc=5)
 

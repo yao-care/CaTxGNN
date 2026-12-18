@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Alectinib?">
-<strong>Alectinib</strong> currently has <strong>22 news articles</strong>, with 9 predicted indications.
+<strong>Alectinib</strong> currently has <strong>23 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,13 +35,13 @@ This page combines the AI-predicted indications for Alectinib with the latest he
 <li>lung germ cell tumor</li>
 <li>Leukomelanoderma-infantilism-intellectual disability-hypodontia-hypotrichosis syndrome</li>
 <li>inclusion body myopathy with early-onset Paget disease with or without frontotemporal dementia</li>
-<li>junctional epidermolysis bullosa</li>
+<li class="indication-matched">junctional epidermolysis bullosa<span class="indication-tag">📰 butterfly skin</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/alectinib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (22)
+## Related News (23)
 
 ### [Gencurix Receives First MFDS Approval for Lung Cancer ‘MET Exon 14 Skipping’ Diagnostic Product](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9qOV9IRnVzWGhIN0RPWVYtcEZ6X3h5RWtHY0NBTlZTaVRHcG9CTkJsNTNKVmhGREt2MTdPa0YyUXo1dkRTNm9ILWE4Y1NyNjQ?oc=5)
 
@@ -100,6 +100,16 @@ Source: [OncLive](https://news.google.com/rss/articles/CBMingFBVV95cUxQR0ZuWTBJT
 <span class="news-basis">Link: “NSCLC” → original (approved) indication</span>
 
 Source: [OncLive](https://news.google.com/rss/articles/CBMimgFBVV95cUxQTXVOQV9xMnR5TnI4UkRCVnNDZk93MmtXTDd3eExrblNoSU8tczI1UTFLTUNtOWdsSmxpN3FNQzlVQWVkelV3MHhJX0EwY3Z0akRxdTRuN3hpWDhHSmk2Yko2c1JVSjdfZmNockdncEEyYVVETlBOQnJZVENtUV9LZ1FBRUx0WG5TV0U2WlJBbDJjNW5CRVlObVVn?oc=5)
+
+---
+
+### [Butterfly skin (2026) by Timothy Archer - For Sale](https://news.google.com/rss/articles/CBMia0FVX3lxTE5YdEcxNVZzVS1qRDd2YXpFdHNxV0tmdUdJdlZma0ZTeUE2aVljS3BTWXpYSUlkc0JaWWxMRW9HZzBaak42eTlhdlN2WlgwdVcycGotdjZaZlVxRXhpVnNxSEk1dm9Rc3NtZE8w?oc=5)
+
+2026-12-17 <span class="news-indication-tag">butterfly skin</span>
+
+<span class="news-basis">Link: “butterfly skin” → predicted indication “junctional epidermolysis bullosa” (L5)</span>
+
+Source: [Artsy](https://news.google.com/rss/articles/CBMia0FVX3lxTE5YdEcxNVZzVS1qRDd2YXpFdHNxV0tmdUdJdlZma0ZTeUE2aVljS3BTWXpYSUlkc0JaWWxMRW9HZzBaak42eTlhdlN2WlgwdVcycGotdjZaZlVxRXhpVnNxSEk1dm9Rc3NtZE8w?oc=5)
 
 ---
 

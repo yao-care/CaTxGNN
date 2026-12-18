@@ -3,9 +3,9 @@ layout: default
 title: "botulism (toxin-mediated infectious botulism) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about botulism (toxin-mediated infectious botulism). 14 articles, 1 related drugs."
+description: "Health news about botulism (toxin-mediated infectious botulism). 18 articles, 1 related drugs."
 permalink: /news/toxin-mediated-infectious-botulism/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # botulism (toxin-mediated infectious botulism) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about botulism (toxin-mediated infectious botulism)?">
-<strong>botulism (toxin-mediated infectious botulism)</strong> currently has <strong>14 news articles</strong> and 1 related drugs.
+<strong>botulism (toxin-mediated infectious botulism)</strong> currently has <strong>18 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,31 @@ This page brings together the latest health news about “botulism” and lists 
 </ul>
 </div>
 
-## Related News (14)
+## Related News (18)
+
+### [Ukraine disease report reveals three botulism deaths - Food Safety News](https://news.google.com/rss/articles/CBMilwFBVV95cUxOQnlTd3pVZF85Y3U5RkdFZVNMaC1zV1Z1cnRFNTBJWEJMcWlMU2dWQW0wNnBOQlVvcjl0czh6S1pjN205U1pEOXBaSTF5aUdBRFA0Umk1ZUtYOTRjWUM5WFdwRGRVS1ZuZThPOFlFRmFhaGNLMlFqZENXUzZ1dWxpUjdCcWdJdHhnQkVrN09ZNFlGQ0lUcGRv?oc=5)
+
+2026-12-18
+
+Source: [Food Safety News](https://news.google.com/rss/articles/CBMilwFBVV95cUxOQnlTd3pVZF85Y3U5RkdFZVNMaC1zV1Z1cnRFNTBJWEJMcWlMU2dWQW0wNnBOQlVvcjl0czh6S1pjN205U1pEOXBaSTF5aUdBRFA0Umk1ZUtYOTRjWUM5WFdwRGRVS1ZuZThPOFlFRmFhaGNLMlFqZENXUzZ1dWxpUjdCcWdJdHhnQkVrN09ZNFlGQ0lUcGRv?oc=5)
+
+---
+
+### [Target Can't Exit Consumers' Baby Formula Botulism Case](https://news.google.com/rss/articles/CBMimgFBVV95cUxPNUFTamNFRjZzUzRRY0dfM2ZhdWhUdk1Hc0tyTUNFUXZEUUJOUmlTbWczXzFSOWlZMzNoYmJjX2w4WDREVkJ5UjhJcnZaZ0c0dWI5MTM1eU85VVhZRDk3U3VvQU41YVN2MXpneVhWSnkyVGNRTjdBZVJLM2RrbjZrUVF6TU1TZDZGTl9RUmlNUkVfS2JLLXFLaTdn0gFWQVVfeXFMT2NFb2QwTHhCR0tPQkQ5QmxjOFJKUkJKN2xCRWIwY3AwSmdvWWpIYmdrWXUzbnZIYmRUN1hTQzZRUURDLURSSlJMcFJpc3ZWdnBFMG4wWkE?oc=5)
+
+2026-12-18
+
+Source: [Law360](https://news.google.com/rss/articles/CBMimgFBVV95cUxPNUFTamNFRjZzUzRRY0dfM2ZhdWhUdk1Hc0tyTUNFUXZEUUJOUmlTbWczXzFSOWlZMzNoYmJjX2w4WDREVkJ5UjhJcnZaZ0c0dWI5MTM1eU85VVhZRDk3U3VvQU41YVN2MXpneVhWSnkyVGNRTjdBZVJLM2RrbjZrUVF6TU1TZDZGTl9RUmlNUkVfS2JLLXFLaTdn0gFWQVVfeXFMT2NFb2QwTHhCR0tPQkQ5QmxjOFJKUkJKN2xCRWIwY3AwSmdvWWpIYmdrWXUzbnZIYmRUN1hTQzZRUURDLURSSlJMcFJpc3ZWdnBFMG4wWkE?oc=5)
+
+---
+
+### [France: Food alert due to risk of botulism in Spanish tortillas - Atlas Global de Riesgo](https://news.google.com/rss/articles/CBMimgFBVV95cUxOMUo2NnRUdEZ4QjVzbHlvcW1pa2R5cURjNWtkWjJuMmV5LVdoanBPS1NwdUpRaWZKWkxlcm81WlEwUHVScjV3M1JrU0w5NmwwM3hSSHBpOEpVMFphX3RsN3lkSUV6UDR0MndSY1FnWnZWN2l3ODkxcXRPdWx6NUExYkpKVHpWVGdaa3c4TEhHYzJJdE5RamNzcVZB?oc=5)
+
+2026-12-17
+
+Source: [Atlas Global de Riesgo](https://news.google.com/rss/articles/CBMimgFBVV95cUxOMUo2NnRUdEZ4QjVzbHlvcW1pa2R5cURjNWtkWjJuMmV5LVdoanBPS1NwdUpRaWZKWkxlcm81WlEwUHVScjV3M1JrU0w5NmwwM3hSSHBpOEpVMFphX3RsN3lkSUV6UDR0MndSY1FnWnZWN2l3ODkxcXRPdWx6NUExYkpKVHpWVGdaa3c4TEhHYzJJdE5RamNzcVZB?oc=5)
+
+---
 
 ### [France recalls Auchan and Lidl tortillas over botulism suspicion - Daily Voice Of Asia](https://news.google.com/rss/articles/CBMimwFBVV95cUxQRjUwMzE4U3l5ckdpTHRVRERfc2NYMWtaUXNTaDcwVzhmM2UtcE5CUUtJRlhTVFhibVpEMS0zNEg3bFRwbzNfeXNDTWxrY1dGZGk3M1pIR21OdTg3YnhSeXptdGZLX3MxUkFobnRodkhGNDFQQW5YUGZWelYwbEZwcE81UU9xQ3ZlbEVYbFVpZFFLbGxNYVFXdWdGaw?oc=5)
 
@@ -42,9 +66,17 @@ Source: [Daily Voice Of Asia](https://news.google.com/rss/articles/CBMimwFBVV95c
 
 ### [Hay Cubes Recalled Due to Potential Botulism Contamination](https://news.google.com/rss/articles/CBMilgFBVV95cUxNMmFaSnlZTmF4QUdCQjJ0eU9WelNDcVVJR1BxdDFmNEk0WG1iNjdhdzVqbEozOU5OLXQ2NGRXajRvcy1udjdQNkU3UmpoYTBUaUg0VDluYnZQQU5XMUo5eGllOExPazVrdENjUkc2dGg5a0xhU01acXF4TWd1SFVkM3huZUNBeTRObnd4NkVIRHRtaFk0Vmc?oc=5)
 
-2026-12-16
+2026-12-17
 
 Source: [EquiManagement](https://news.google.com/rss/articles/CBMilgFBVV95cUxNMmFaSnlZTmF4QUdCQjJ0eU9WelNDcVVJR1BxdDFmNEk0WG1iNjdhdzVqbEozOU5OLXQ2NGRXajRvcy1udjdQNkU3UmpoYTBUaUg0VDluYnZQQU5XMUo5eGllOExPazVrdENjUkc2dGg5a0xhU01acXF4TWd1SFVkM3huZUNBeTRObnd4NkVIRHRtaFk0Vmc?oc=5)
+
+---
+
+### [USDA Lists a New Botulism Outbreak Investigation With the Food Source Unknown, and No Product, States or Case Count Has Been Released - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiowJBVV95cUxOcFhOblNidkJFR3pXSDBfZW1ieTNVNmZpbnB3dnpmNXNYU1BtUzNGbVlvU25PM0xUeTFFLTk4aElkRWZES0tyQVVQMGVVeDI0Yk9QU1hYOGF6Ump1WmlJRDh4RWxsWjlUYXVXOVNNZk9TWVpNZzM4WDJBbHVNX29hdjJtVGpibDFCQm1lT2xMdmV3Z1JYbDZ3Sm1Vd1djd3I5QmVLQ3FKMVBKNDRmNk5YRmpLa1FqTWV5Nl9HTjhxTDZHV3FwNDVCLWVTdVBhUnh6Tkk0cUFVZVNVSjJEbEx0ZUlJV3BLdkRPLTNmUDRWYVphQkRGaEVSVWhHMEZxNk9uWFhLaWtINTBIb3VReTNSWTlHMHlIekZsRkhtZXhRWHZnc3M?oc=5)
+
+2026-12-16
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiowJBVV95cUxOcFhOblNidkJFR3pXSDBfZW1ieTNVNmZpbnB3dnpmNXNYU1BtUzNGbVlvU25PM0xUeTFFLTk4aElkRWZES0tyQVVQMGVVeDI0Yk9QU1hYOGF6Ump1WmlJRDh4RWxsWjlUYXVXOVNNZk9TWVpNZzM4WDJBbHVNX29hdjJtVGpibDFCQm1lT2xMdmV3Z1JYbDZ3Sm1Vd1djd3I5QmVLQ3FKMVBKNDRmNk5YRmpLa1FqTWV5Nl9HTjhxTDZHV3FwNDVCLWVTdVBhUnh6Tkk0cUFVZVNVSjJEbEx0ZUlJV3BLdkRPLTNmUDRWYVphQkRGaEVSVWhHMEZxNk9uWFhLaWtINTBIb3VReTNSWTlHMHlIekZsRkhtZXhRWHZnc3M?oc=5)
 
 ---
 
