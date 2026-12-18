@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Daunorubicin. 10 predicted indications."
 permalink: /news/daunorubicin/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Daunorubicin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Daunorubicin?">
-<strong>Daunorubicin</strong> currently has <strong>10 news articles</strong>, with 10 predicted indications.
+<strong>Daunorubicin</strong> currently has <strong>11 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Daunorubicin with the latest
 <p><a href="{{ '/drugs/daunorubicin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (10)
+## Related News (11)
+
+### [Immunohistochemical evaluation of p16 expression patterns in non-small cell lung carcinoma from a tertiary care center in South India](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9DazdJMDY3elFUWXhydFNCY3FYazdSSE9QVVZ1UTYycy1KamJGVXo5Yk05b1ZqQ1hFNjlxejJpRVZXTmcxUUl3ck1YN2kzcUVfQWpHclhTZDA3V05OYjlj?oc=5)
+
+2026-12-17 <span class="news-indication-tag">lung carcinoma</span> <span class="news-indication-tag">small cell lung carcinoma</span>
+
+<span class="news-basis">Link: “small cell lung carcinoma” → predicted indication “small cell lung carcinoma” (L5)</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9DazdJMDY3elFUWXhydFNCY3FYazdSSE9QVVZ1UTYycy1KamJGVXo5Yk05b1ZqQ1hFNjlxejJpRVZXTmcxUUl3ck1YN2kzcUVfQWpHclhTZDA3V05OYjlj?oc=5)
+
+---
 
 ### [Anticancer Agent Taletrectinib Authorised as Monotherapy for Advanced ROS1-Positive Non-Small Cell Lung Cancer in United Kingdom - JCN Newswire](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQTDJiWnVVNGRIejY1XzE1ZDlDV0VKZWZsT1JHbGxWV0g4VWRjTXAwaFQ4aXFFMWlHdEtQd2c0MWh1RW8zTmdiXzNPc29sOUdqQ3Q4LXBybDRXdk8yclk4ZE13eERfOVppR0J1Vzc2UDR5Yi1wMVNDVVhLY1luaE9vSHdFbGlpMVlBSnFER0NxX21tb2VyMTR2YnQ2Ukg0WVpoVmpLenF1MEJwcTREcEtYbWVmdmFGLVdfdHhiTHB3cTUyQ1hra2o4RVlRRGRublNsdWVpRDFEM2dxa0N3QkFncnhuc24?oc=5)
 

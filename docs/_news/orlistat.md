@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Orlistat. 1 predicted indications."
 permalink: /news/orlistat/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-18
 ---
 
 # Orlistat News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="What news is there about Orlistat?">
-<strong>Orlistat</strong> currently has <strong>7 news articles</strong>, with 1 predicted indications.
+<strong>Orlistat</strong> currently has <strong>8 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ This page combines the AI-predicted indications for Orlistat with the latest hea
 <p><a href="{{ '/drugs/orlistat/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (7)
+## Related News (8)
+
+### [The Military Medical Commission Recognized a Man with Grade II Obesity and Schizotypal Disorder as Fit for Service: Why He Lost the Court Case - Судово-юридична газета](https://news.google.com/rss/articles/CBMi8wFBVV95cUxOSVp0MHVWZ20tVU1veFlkZTRkTDZMRG80d1dGdWhSeHB6dFN1RTFYMkVHdFlPMXJzVkowMThxS2p2X1dua1pnMjJKUWFzbVZSeUpOTEVRZ1ZtZ05ZOUZTU0VCRkdCV2VYVmJ5amJpY2p6LXJEc1dRa2xYdGZuTVlySzVBSHlZMEZfWGd6bXNZYzhrVWhsWl9WMUpCaVVpNW1WcTE0cmhsX1IyT1o3a2E5azJuTGFqWERwSDhOQ1RLSVRBdGtYaDRUbU1yVk82bGdIXzlVNzVYQkVmQV9fRWE3Um1Hek5ucFZYMzdtOV9DQkRQOWc?oc=5)
+
+2026-12-14 <span class="news-indication-tag">obesity</span> <span class="news-indication-tag">schizotypal</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [Судово-юридична газета](https://news.google.com/rss/articles/CBMi8wFBVV95cUxOSVp0MHVWZ20tVU1veFlkZTRkTDZMRG80d1dGdWhSeHB6dFN1RTFYMkVHdFlPMXJzVkowMThxS2p2X1dua1pnMjJKUWFzbVZSeUpOTEVRZ1ZtZ05ZOUZTU0VCRkdCV2VYVmJ5amJpY2p6LXJEc1dRa2xYdGZuTVlySzVBSHlZMEZfWGd6bXNZYzhrVWhsWl9WMUpCaVVpNW1WcTE0cmhsX1IyT1o3a2E5azJuTGFqWERwSDhOQ1RLSVRBdGtYaDRUbU1yVk82bGdIXzlVNzVYQkVmQV9fRWE3Um1Hek5ucFZYMzdtOV9DQkRQOWc?oc=5)
+
+---
 
 ### [Obesity: it’s not just about medication – ‘magnets’ for weight loss are on the way - Il Sole 24 ORE](https://news.google.com/rss/articles/CBMilwFBVV95cUxQRXA1REY3bDNHX2FNa3ExNlhiZ3NRemctNTQwMWNQU0VyMk9ZX3M2eFN6R0RpVTY1U2hHZm9CQWlpRjF4VWdWZWNwU2c1LUhPcFhPb1Q0c3RUQktibHNDSWVUUGdHanQ3cEtfQmVSNG9iUHd3ZWt1eGtkOERXcHhxWGhHcGFkNU1CbGxRaFZiZUFZcE5za1Z3?oc=5)
 

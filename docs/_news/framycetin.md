@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Framycetin. 7 predicted indications."
 permalink: /news/framycetin/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-18
 ---
 
 # Framycetin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="What news is there about Framycetin?">
-<strong>Framycetin</strong> currently has <strong>3 news articles</strong>, with 7 predicted indications.
+<strong>Framycetin</strong> currently has <strong>4 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ This page combines the AI-predicted indications for Framycetin with the latest h
 <p><a href="{{ '/drugs/framycetin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [CHMP recommends approval of Dr. Falk Pharma’s norucholic acid (Yorlivi®) in primary sclerosing cholangitis - Yahoo Finance UK](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQUxSSUdnNldoNEhLWTlQY2wtMUs2R0NLb1Btb00zaExmUG9vRWliSUtrOFFwQ3JCdU5XSDAtS0ZSaUh5dHhzNVNtWVFkb1kyRFg2aHJTYnpKYUt2TzFuNTdwWUVnTzFMU2IzMXdqN3ZfSVhFLTVvRGJtdHBDdWNabkdoLXNFVWQz?oc=5)
+
+2026-12-14 <span class="news-indication-tag">sclerosing cholangitis</span>
+
+<span class="news-basis">Link: “sclerosing cholangitis” → predicted indication “sclerosing cholangitis” (L5)</span>
+
+Source: [Yahoo Finance UK](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQUxSSUdnNldoNEhLWTlQY2wtMUs2R0NLb1Btb00zaExmUG9vRWliSUtrOFFwQ3JCdU5XSDAtS0ZSaUh5dHhzNVNtWVFkb1kyRFg2aHJTYnpKYUt2TzFuNTdwWUVnTzFMU2IzMXdqN3ZfSVhFLTVvRGJtdHBDdWNabkdoLXNFVWQz?oc=5)
+
+---
 
 ### [EMA Recommends Conditional Approval of Yorlivi for Primary Sclerosing Cholangitis](https://news.google.com/rss/articles/CBMinAFBVV95cUxNRXZoN3RFZXd2X3BrMHMtLUVBUXRzQjdlZ1k4TC1KX2hFSG82bWwtRjZJclU1SFdTc3NZTmkwdFY3cTRaMXYtc0Y2Q0QtM0VyeE5XOWlrTS1YR1hQR3dpSjl3X2FfcHlEZzBoMTFJUTBwdV85TDZxWnE2cmI5S2VPZzc3eTJoSmk4MV9SMnNsTUQ4eVpDc001TjJFZ0k?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Difluprednate. 10 predicted indications."
 permalink: /news/difluprednate/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-18
 ---
 
 # Difluprednate News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Difluprednate?">
-<strong>Difluprednate</strong> currently has <strong>3 news articles</strong>, with 10 predicted indications.
+<strong>Difluprednate</strong> currently has <strong>6 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -28,11 +28,11 @@ This page combines the AI-predicted indications for Difluprednate with the lates
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (10)</strong>:<ul>
 <li>familial adrenal hypoplasia with absent pituitary luteinizing hormone</li>
-<li>seborrheic keratosis</li>
+<li class="indication-matched">seborrheic keratosis<span class="indication-tag">📰 seborrheic keratoses</span></li>
 <li>PAGOD syndrome</li>
 <li>vulvar inverted follicular keratosis</li>
 <li>adrenocortical insufficiency</li>
-<li>seborrheic dermatitis</li>
+<li class="indication-matched">seborrheic dermatitis<span class="indication-tag">📰 seborrheic dermatitis</span></li>
 <li>46,XY disorder of sex development</li>
 <li class="indication-matched">necrobiosis lipoidica<span class="indication-tag">📰 necrobiosis lipoidica</span></li>
 <li class="indication-matched">nephrotic syndrome<span class="indication-tag">📰 nephrotic syndrome</span></li>
@@ -42,7 +42,37 @@ This page combines the AI-predicted indications for Difluprednate with the lates
 <p><a href="{{ '/drugs/difluprednate/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (6)
+
+### [When Seborrheic Keratoses Run Wild: A Florid Pseudo-Sign of Leser-Trélat With Pubic and Inguinal Involvement](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPWHdSRmFRLV8xSFBUdi1Kd1hOelV5YTRlOFhOZmZJeDdzdWJlTUo0ZmVZN1kySGpUQXlZWlQwUW1rWVp0Yk9SSVcxekZhRzFTc3UwbjNsNWJXeEt3SlUzVjctZmdIVV9acjRRT3NmX3dBZFF6SVNFSGNqSFMzSDI5LVJzQ3NkbHdFSWczRU1JbjZ5OTFZYU1xN0dPaXN4dXlXTkxxS1Y3TU85M0xSMl9nT1prUWRaRjB6NnB2LTZRaVIxWjl3TjVwcnZ0Qjk2b2x2MU1EMnBjZGota0RNOFE?oc=5)
+
+2026-12-15 <span class="news-indication-tag">seborrheic keratoses</span>
+
+<span class="news-basis">Link: “seborrheic keratoses” → predicted indication “seborrheic keratosis” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPWHdSRmFRLV8xSFBUdi1Kd1hOelV5YTRlOFhOZmZJeDdzdWJlTUo0ZmVZN1kySGpUQXlZWlQwUW1rWVp0Yk9SSVcxekZhRzFTc3UwbjNsNWJXeEt3SlUzVjctZmdIVV9acjRRT3NmX3dBZFF6SVNFSGNqSFMzSDI5LVJzQ3NkbHdFSWczRU1JbjZ5OTFZYU1xN0dPaXN4dXlXTkxxS1Y3TU85M0xSMl9nT1prUWRaRjB6NnB2LTZRaVIxWjl3TjVwcnZ0Qjk2b2x2MU1EMnBjZGota0RNOFE?oc=5)
+
+---
+
+### [Topical PDE4 Inhibition Evidence in Seborrheic Dermatitis - Dermatology Times](https://news.google.com/rss/articles/CBMimwFBVV95cUxNZmwyeUxZbUIwWGg3MTBXLVlQRl9nUmthWXpNMXNvQnloZ1c0MTFwRkpoMjhxV0NnTmIxX3JUSFFqclhyVTh4LVdSMThsbnVPaHlkV2ZuS3VqM05IOXMwWHNUdnlBMWV0YXNPa1FqdTBvTGtGSkYybW4weWRPSGxaVDFTNWtwbTJRWXdrWm9mWkJDS0NaeHJjT2FrYw?oc=5)
+
+2026-12-11 <span class="news-indication-tag">dermatitis</span> <span class="news-indication-tag">seborrheic dermatitis</span>
+
+<span class="news-basis">Link: “seborrheic dermatitis” → predicted indication “seborrheic dermatitis” (L5)</span>
+
+Source: [Dermatology Times](https://news.google.com/rss/articles/CBMimwFBVV95cUxNZmwyeUxZbUIwWGg3MTBXLVlQRl9nUmthWXpNMXNvQnloZ1c0MTFwRkpoMjhxV0NnTmIxX3JUSFFqclhyVTh4LVdSMThsbnVPaHlkV2ZuS3VqM05IOXMwWHNUdnlBMWV0YXNPa1FqdTBvTGtGSkYybW4weWRPSGxaVDFTNWtwbTJRWXdrWm9mWkJDS0NaeHJjT2FrYw?oc=5)
+
+---
+
+### [Topical Corticosteroid Stewardship in Seborrheic Dermatitis - Dermatology Times](https://news.google.com/rss/articles/CBMingFBVV95cUxQRWdVNVU4TklnVUpGRlZIVEgwcms4bTNKU2luc2swdFF6bUNSVlA1QTBfSzQtRUI2N3ZJck5SVG5KUEhaRU5rMHprSU91Ykdhc2hLNXFSUzcwN3B5R21YTkNKRHJXU2FuMEhuWFBqYTA5WWVaODBLMjZxSmljQVdMUU1FdlNSa0JlbTUyUl8ydGVnenVLM05kcnJnVlJ4UQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">dermatitis</span> <span class="news-indication-tag">seborrheic dermatitis</span>
+
+<span class="news-basis">Link: “seborrheic dermatitis” → predicted indication “seborrheic dermatitis” (L5)</span>
+
+Source: [Dermatology Times](https://news.google.com/rss/articles/CBMingFBVV95cUxQRWdVNVU4TklnVUpGRlZIVEgwcms4bTNKU2luc2swdFF6bUNSVlA1QTBfSzQtRUI2N3ZJck5SVG5KUEhaRU5rMHprSU91Ykdhc2hLNXFSUzcwN3B5R21YTkNKRHJXU2FuMEhuWFBqYTA5WWVaODBLMjZxSmljQVdMUU1FdlNSa0JlbTUyUl8ydGVnenVLM05kcnJnVlJ4UQ?oc=5)
+
+---
 
 ### [Nephrotic Syndrome Market: How Innovative Formulations Are Fueling Industry Growth](https://news.google.com/rss/articles/CBMikwFBVV95cUxPTUIzTktwUHNMamxjUV81c3Q4eHNhVG5kbjlUOEJxSXVOdjhSV1pKamo3YUNPZ1Naa2MwOGRMSWNIUXdQMVU4RHNBUDJueTg0bzhuTUJ6TG5FY2RNRUM4VGcwWXdBcjA3cF9CTVQtdGV2U1BtelFXWGVGVExyZFQxS2N6cVNfWnpkc0NDZHhtb09wQWc?oc=5)
 

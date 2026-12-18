@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Elvitegravir. 3 predicted indications."
 permalink: /news/elvitegravir/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Elvitegravir News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Elvitegravir?">
-<strong>Elvitegravir</strong> currently has <strong>14 news articles</strong>, with 3 predicted indications.
+<strong>Elvitegravir</strong> currently has <strong>15 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ This page combines the AI-predicted indications for Elvitegravir with the latest
 <p><a href="{{ '/drugs/elvitegravir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (14)
+## Related News (15)
+
+### [People's Pharmacy: Reader recommends barnyard beauty aids - The Crescent](https://news.google.com/rss/articles/CBMi_AFBVV95cUxNQ0pza01UbUhMSFY0a2gwMHBWOVVYVE5JTlRhMVZ4QVZnSGxZOHJ4bGNxVGVsVFFOM2txeVVFRGxaVEFOa0h0R09qQXlnQ0xLZzZad0YwWDQycVhOdlBGaVdfTmFCdlV2YWxXQXRzS090emYxU2NXNUtzWEhINlhLTm5TUHU4T19VQ3dvbmJxMUFubFNHMDRkSEdfU2Y2b0JjeENFVGZRUGVHSWZNUWZDRkFKUTZvcFB5UVlSZE9VS2R5SVFzUm5zekE1VGxldHdVbGF2YU9sUmtSYVhnc0o0VjU3NXJxdnJBNHlXR3VRS2c3c1d0Qi1lU1BzM0Y?oc=5)
+
+2026-12-16 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → original (approved) indication</span>
+
+Source: [The Crescent-News](https://news.google.com/rss/articles/CBMi_AFBVV95cUxNQ0pza01UbUhMSFY0a2gwMHBWOVVYVE5JTlRhMVZ4QVZnSGxZOHJ4bGNxVGVsVFFOM2txeVVFRGxaVEFOa0h0R09qQXlnQ0xLZzZad0YwWDQycVhOdlBGaVdfTmFCdlV2YWxXQXRzS090emYxU2NXNUtzWEhINlhLTm5TUHU4T19VQ3dvbmJxMUFubFNHMDRkSEdfU2Y2b0JjeENFVGZRUGVHSWZNUWZDRkFKUTZvcFB5UVlSZE9VS2R5SVFzUm5zekE1VGxldHdVbGF2YU9sUmtSYVhnc0o0VjU3NXJxdnJBNHlXR3VRS2c3c1d0Qi1lU1BzM0Y?oc=5)
+
+---
 
 ### [People's Pharmacy: Reader recommends barnyard beauty aids - The Crescent](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPQlY1ZXpDaXhfUWpFTk1CZ05WT3BrN2x3aGJHUjhObEprcmR6THdWM3pUZXQxSXVId181RFYycnlFeDRyZEttZnFNWnhybTJxN3BQWXNSQURaNUlEckM1ek5FNGYyMmNpbDZVTGZoQ2NPck1mOUY5YlAyUnFsRVlXaVhRMEl0SE9XUk1PN1diZ0lnQTNaMjFsc0tPc3ViOHFoMkg0bVd6S0JqWTRCNnBXWDZpRVhyY1c5VjhlLVByZVJQVTUzSjlHVy1KYkN3NmgxdXFONjB2YmxXeFVock1CSjlXeVNnLWNuT0dSTWREZng0WE5scjJuVjhYNA?oc=5)
 

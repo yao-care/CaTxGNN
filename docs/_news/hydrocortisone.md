@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Hydrocortisone. 9 predicted indications."
 permalink: /news/hydrocortisone/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-18
 ---
 
 # Hydrocortisone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Hydrocortisone?">
-<strong>Hydrocortisone</strong> currently has <strong>1 news articles</strong>, with 9 predicted indications.
+<strong>Hydrocortisone</strong> currently has <strong>2 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -27,7 +27,7 @@ This page combines the AI-predicted indications for Hydrocortisone with the late
 <ul>
 <li><strong>Evidence level</strong>: L2</li>
 <li><strong>Predicted indications (9)</strong>:<ul>
-<li>alopecia areata</li>
+<li class="indication-matched">alopecia areata<span class="indication-tag">📰 alopecia areata</span></li>
 <li>alopecia mucinosa</li>
 <li>telogen effluvium</li>
 <li>Quinquaud's folliculitis decalvans</li>
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Hydrocortisone with the late
 <p><a href="{{ '/drugs/hydrocortisone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [How Likely Is an Alopecia Areata Relapse? - Cleveland Clinic Health Essentials](https://news.google.com/rss/articles/CBMib0FVX3lxTE5CUXVhUzBST0VRRWVnZlV4RmQwV25LWHRuUzRJVFhUSE16RGpYLTB5Y2RZbVFBYUJmTW1weEpVN3VHTE1mNng2bFoycXN6MzVTSEJYZEJBVENuQjhuNi1BRzZ3VUFpZlFQY253Qy0yYw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
+
+<span class="news-basis">Link: “alopecia areata” → predicted indication “alopecia areata” (L2)</span>
+
+Source: [Cleveland Clinic Health Essentials](https://news.google.com/rss/articles/CBMib0FVX3lxTE5CUXVhUzBST0VRRWVnZlV4RmQwV25LWHRuUzRJVFhUSE16RGpYLTB5Y2RZbVFBYUJmTW1weEpVN3VHTE1mNng2bFoycXN6MzVTSEJYZEJBVENuQjhuNi1BRzZ3VUFpZlFQY253Qy0yYw?oc=5)
+
+---
 
 ### [Retrospective study finds no morbidity reduction from hydrocortisone after distal pancreatectomy](https://news.google.com/rss/articles/CBMivgFBVV95cUxOVjdRTGhrUk9Ua0pFSF92MzJkOG15NTdsU0JnUkdSc0laNkxFSktVdnVUa1lfTGR1RXQ1SWtRY2ZUU09mMHE0SndpRG4yV2RINWFWNDFudlF4MnVBWHA5ODZLYW55TS11cy1Xa3RaOG5lRTZ3bzY5UVhvYm81aUlMT3l1RC1ONzhDbUM1STc1bGc0MElfNTV2b3BSUkVpbG1OZmVRZjEtOWx1Smw4N05VYVhqcm9EMlZBMlI5V2pn?oc=5)
 

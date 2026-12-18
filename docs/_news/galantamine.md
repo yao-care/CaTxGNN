@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Galantamine. 9 predicted indications."
 permalink: /news/galantamine/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Galantamine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Galantamine?">
-<strong>Galantamine</strong> currently has <strong>30 news articles</strong>, with 9 predicted indications.
+<strong>Galantamine</strong> currently has <strong>31 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Galantamine with the latest 
 <p><a href="{{ '/drugs/galantamine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (30)
+## Related News (31)
 
 ### [Dementia Delusions: Families Should Validate Fear Instead of Arguing Over Facts](https://news.google.com/rss/articles/CBMiigFBVV95cUxQaV9ESGs3QXpCaWpTdGFYS3U2MXNfMERRczVJWXVrUjBUY1JkaHJWNTUzNlROS0dCSE1jRW1wOVkwdC1adFlYelNoWi1yeEY0bmZyQ1hZM1BvNG9wU2JQVVV0cVBuNnFVQ0V2OXVpVlRXQ2xfUzhSaWpIM2dMZlBlclN6TE1CWWw5T1E?oc=5)
 
@@ -110,6 +110,16 @@ Source: [Pharmacy Times](https://news.google.com/rss/articles/CBMingFBVV95cUxOaD
 <span class="news-basis">Link: “dementia” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipwFBVV95cUxNOFZYWEVPbFFMTno2TXZUVUZNZGZOZG5WVWRGMDVDTkpTSFB4RTYyaTRCM3g2T2FRVnR1eTdhTUxoQUZTdmZwbWRyUHRxUUhBMkkwbzNXTXBfWW1zcndWckNrSk1lQTRnVUVQdHk4eC1OWnpzZUZHX2l3V3o2djF5QVJCVTJfTk50czBvUWhLY0h5eUF4NWpBZGxLdUZJeEwxbFl0MERsaw?oc=5)
+
+---
+
+### ['My daughter's struggle to learn her ABCs was a sign of childhood dementia' - The Mirror](https://news.google.com/rss/articles/CBMilAFBVV95cUxONnJQMG9CZ0tHY0NuVGtDU3g4LWFna0djUFZmTlF5a005SEpySmd6LUFtejZNRDRXZEFEOVgyTUt5RVFZUllETE1QZ1paWldmWXNCN3ZhbmdpYi1FdWJfUDB4RjNrUFl4V0YzcmZ0bXUzcE5ORW9KbTdEWW9jbk02NjN1WFlLWl9lUEtHQ1Nrd3RwZkQ3?oc=5)
+
+2026-12-14 <span class="news-indication-tag">dementia</span> <span class="news-indication-tag">childhood dementia</span>
+
+<span class="news-basis">Link: “dementia” → original (approved) indication</span>
+
+Source: [The Mirror](https://news.google.com/rss/articles/CBMilAFBVV95cUxONnJQMG9CZ0tHY0NuVGtDU3g4LWFna0djUFZmTlF5a005SEpySmd6LUFtejZNRDRXZEFEOVgyTUt5RVFZUllETE1QZ1paWldmWXNCN3ZhbmdpYi1FdWJfUDB4RjNrUFl4V0YzcmZ0bXUzcE5ORW9KbTdEWW9jbk02NjN1WFlLWl9lUEtHQ1Nrd3RwZkQ3?oc=5)
 
 ---
 

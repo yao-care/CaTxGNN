@@ -3,9 +3,9 @@ layout: default
 title: "breast cancer News"
 parent: Health News
 nav_exclude: true
-description: "Health news about breast cancer. 45 articles, 2 related drugs."
+description: "Health news about breast cancer. 47 articles, 2 related drugs."
 permalink: /news/breast-cancer/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # breast cancer News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about breast cancer?">
-<strong>breast cancer</strong> currently has <strong>45 news articles</strong> and 2 related drugs.
+<strong>breast cancer</strong> currently has <strong>47 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “breast cancer” and l
 </ul>
 </div>
 
-## Related News (45)
+## Related News (47)
+
+### [Patient perspectives on secondary risk reduction in breast cancer care in Ireland](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBFM0loUk56TXBaa1RZcGo1eWQ1VGtEZHB1amR2bEpNN24yazJUODJ3OWI5TW5Pc0hIZDdjQ2MzR082SVVLeEVSNkNZcEJ6ZXNfRmxrenVOVnNPOFdfSzlZ?oc=5)
+
+2026-12-17
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBFM0loUk56TXBaa1RZcGo1eWQ1VGtEZHB1amR2bEpNN24yazJUODJ3OWI5TW5Pc0hIZDdjQ2MzR082SVVLeEVSNkNZcEJ6ZXNfRmxrenVOVnNPOFdfSzlZ?oc=5)
+
+---
 
 ### [Why Every Patient With Breast Cancer Should Be Screened for Financial Toxicity - Oncology Nursing News](https://news.google.com/rss/articles/CBMitAFBVV95cUxOYTRRTnIyUjFBM00wQWRQbmZrOG5xN3BGeXQwN01zT0ZlWjNtQjBObXlQOEtRcEpaTXI1S0lkdDIxY3B5TWFvWVFDZ0ZqbWV2TjY1Y2tnbm03bzBKTWtBUmNiQ2NsQ0J4em9ZaTZiSzNoWnZ5RUpLWXpMczZ1Ui14MlpWOURmaXYtZFpkLWV3aDI5U211cFJPN2t0UkZlTnR5dlJOTjI2WmxISmFVd1JIam1ZNG0?oc=5)
 
@@ -110,6 +118,14 @@ Source: [HealthCentral](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPakV
 2026-12-14
 
 Source: [MedPage Today](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9zU2xNTDJOeTB2Z1lsNDVLMUQzT0hDVHlZem40eFhqR2xWXzJYWVNEUHEtOUN6OUQ2LVhhOVlna2ZMMWpJTTJ4UGRFMXloV3JKZGNjOXZ3TDIxbUdTcnhyTk9WU2c?oc=5)
+
+---
+
+### [As the Guardian’s advice columnist I know words can heal – and harm. Why didn’t the doctor who told me I had breast cancer? - The Guardian](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNQmwzMkk1U3NsSEc2MVVua0IwTFJfb25yTE5JYzJ1djdiOHJYWWxHSE1oeFh3LU04bmRWOHVxdVB2WGJmOEFpOUpiM2w0Y3E1S1JDeGxNOWsyOHpqLV9mQWlTby1sUjBWTzJXc0FOcldMNUhiWmFaQXpNa1RhVmJTVFExNEo0cF9DTVMyZWdwZHJwc3h6RWdLUGFXWkJqYkh0ZW02bXY2eWFNaW5vOWV0OEFWQnR3UnNIS0E2aE11YUVSRWFSakZyTXVmM25WSlJKZEI0Vm5wWmk?oc=5)
+
+2026-12-13
+
+Source: [The Guardian](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNQmwzMkk1U3NsSEc2MVVua0IwTFJfb25yTE5JYzJ1djdiOHJYWWxHSE1oeFh3LU04bmRWOHVxdVB2WGJmOEFpOUpiM2w0Y3E1S1JDeGxNOWsyOHpqLV9mQWlTby1sUjBWTzJXc0FOcldMNUhiWmFaQXpNa1RhVmJTVFExNEo0cF9DTVMyZWdwZHJwc3h6RWdLUGFXWkJqYkh0ZW02bXY2eWFNaW5vOWV0OEFWQnR3UnNIS0E2aE11YUVSRWFSakZyTXVmM25WSlJKZEI0Vm5wWmk?oc=5)
 
 ---
 

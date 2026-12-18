@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lidocaine. 10 predicted indications."
 permalink: /news/lidocaine/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-18
 ---
 
 # Lidocaine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Lidocaine?">
-<strong>Lidocaine</strong> currently has <strong>2 news articles</strong>, with 10 predicted indications.
+<strong>Lidocaine</strong> currently has <strong>3 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,14 +35,24 @@ This page combines the AI-predicted indications for Lidocaine with the latest he
 <li>conjunctival disorder</li>
 <li class="indication-matched">nephrotic syndrome<span class="indication-tag">📰 nephrotic syndrome</span></li>
 <li>non-human animal disease</li>
-<li>tinea corporis</li>
+<li class="indication-matched">tinea corporis<span class="indication-tag">📰 ringworm</span></li>
 <li>sporadic idiopathic steroid-resistant nephrotic syndrome</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/lidocaine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [Ziggy the hedgehog was left with hardly any prickles by ringworm](https://news.google.com/rss/articles/CBMioAFBVV95cUxNQVRsOVpwaWlPMlFqMTQtY3hQWDBzU0NmZnN5ZTZqYjFlUE9YVm9mVzNkd0J1Uzg1MGNxeC1KeVFfZFVWMHYwZzFoejE4dlluTGZRcmxFM1ZQTExiMXk4Tmg4VVlva1NCTTFDWElJSDhYMHFSR2t2WkkzZzE0cDl0eUR0MnNfem9VeXRGYjBmMjdmT2U0QVhONWNfbkVnU2dC?oc=5)
+
+2026-12-15 <span class="news-indication-tag">ringworm</span>
+
+<span class="news-basis">Link: “ringworm” → predicted indication “tinea corporis” (L5)</span>
+
+Source: [CornishStuff](https://news.google.com/rss/articles/CBMioAFBVV95cUxNQVRsOVpwaWlPMlFqMTQtY3hQWDBzU0NmZnN5ZTZqYjFlUE9YVm9mVzNkd0J1Uzg1MGNxeC1KeVFfZFVWMHYwZzFoejE4dlluTGZRcmxFM1ZQTExiMXk4Tmg4VVlva1NCTTFDWElJSDhYMHFSR2t2WkkzZzE0cDl0eUR0MnNfem9VeXRGYjBmMjdmT2U0QVhONWNfbkVnU2dC?oc=5)
+
+---
 
 ### [Nephrotic Syndrome Market: How Innovative Formulations Are Fueling Industry Growth](https://news.google.com/rss/articles/CBMikwFBVV95cUxPTUIzTktwUHNMamxjUV81c3Q4eHNhVG5kbjlUOEJxSXVOdjhSV1pKamo3YUNPZ1Naa2MwOGRMSWNIUXdQMVU4RHNBUDJueTg0bzhuTUJ6TG5FY2RNRUM4VGcwWXdBcjA3cF9CTVQtdGV2U1BtelFXWGVGVExyZFQxS2N6cVNfWnpkc0NDZHhtb09wQWc?oc=5)
 

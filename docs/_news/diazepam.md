@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Diazepam. 10 predicted indications."
 permalink: /news/diazepam/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Diazepam News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Diazepam?">
-<strong>Diazepam</strong> currently has <strong>39 news articles</strong>, with 10 predicted indications.
+<strong>Diazepam</strong> currently has <strong>41 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Diazepam with the latest hea
 <p><a href="{{ '/drugs/diazepam/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (39)
+## Related News (41)
+
+### [Asthma drug linked to sleeplessness and nightmares in children - The Times](https://news.google.com/rss/articles/CBMirgFBVV95cUxPSmlEU2YxY1B0dk90eVRXVGtjLXMzZjF6LUJ2UVA1R0c0SUltbEttdlRSTHhyOTNLZlRSdnZISFBhZk1DZ28wa2x2OENiNHhCN3k4R0FQWGlIRkNndUNESVFkMDhWcS14MFJpd05BSHVXUzRfR2VoTURmQ29vbFh4OXdvb19Zam05cjUzcEZwTkstNmxFVHR6QUYyZ3loZTVocW1PWHF6d2steEZiQWc?oc=5)
+
+2026-12-17 <span class="news-indication-tag">asthma</span> <span class="news-indication-tag">sleeplessness</span>
+
+<span class="news-basis">Link: “sleeplessness” → predicted indication “sleep disorder, initiating and maintaining sleep” (L5)</span>
+
+Source: [The Times](https://news.google.com/rss/articles/CBMirgFBVV95cUxPSmlEU2YxY1B0dk90eVRXVGtjLXMzZjF6LUJ2UVA1R0c0SUltbEttdlRSTHhyOTNLZlRSdnZISFBhZk1DZ28wa2x2OENiNHhCN3k4R0FQWGlIRkNndUNESVFkMDhWcS14MFJpd05BSHVXUzRfR2VoTURmQ29vbFh4OXdvb19Zam05cjUzcEZwTkstNmxFVHR6QUYyZ3loZTVocW1PWHF6d2steEZiQWc?oc=5)
+
+---
 
 ### [Why Do ADHD and Mood Disorders So Often Overlap?](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBqVl9uQjNhRUlITGt6ZDFvUHQyallsZDdmOTJOQXdVQ0RTWlo3a09EOTJzVTJkeEtpNzJwbk9rc0RMTDI3WkVxRS12LUEzR2FGWS1TbEoxV0pPeUxiSVIzSy1nTXhRaUE?oc=5)
 
@@ -61,6 +71,16 @@ Source: [ADDitude](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBqVl9uQjNh
 <span class="news-basis">Link: “insomnia” → predicted indication “sleep disorder, initiating and maintaining sleep” (L5)</span>
 
 Source: [New Zealand Doctor](https://news.google.com/rss/articles/CBMisgFBVV95cUxOYzloZGFLLTFsODhDQ3NlQWNsNXloZUYxTnF0VU93b19OMXBManp3d1BjOENaZGhhdWtuRVNreG1weGxQZzVNMVRWU3c2dklPQUI1Y1ZUVHpGdjlsVVpzcUhQUkduc0Y4MDcyYl9iaThvcGFhX3RjUUFSRVlSTHpvZ3VraDA0U3Q0SU5zZFZHTU8wazBpLVBwNzFmMmJOc3Z1SHd0bC00ZF9BOHBOVjlzRDln?oc=5)
+
+---
+
+### [Person refusing care after sleeplessness for four days, Panama City FL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxNWTA2d2xXMEFGR29pQVdacWdWbHNzRXI1WnN5c0tQMHVQaXN4MmU5Vzl3LTJaU0JRZVhuVTAtOHRHWURIcU1XOVFHTkNKTm02QlE1UjkyMG9IUzhDa21ndHE3VWlLd2g1bjdsSlVJQy1rV2YyYVE2UU42Rkx1T0dGMGhSSTBoMW9JT0Q3N0hxX1JBRHZjMHlNVVhqU3pkZk9zZm55dEtTeFBYdmNHMVUtUzRqcF95SVhTSHlzd0ptUW41Si1VNEE?oc=5)
+
+2026-12-16 <span class="news-indication-tag">sleeplessness</span>
+
+<span class="news-basis">Link: “sleeplessness” → predicted indication “sleep disorder, initiating and maintaining sleep” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxNWTA2d2xXMEFGR29pQVdacWdWbHNzRXI1WnN5c0tQMHVQaXN4MmU5Vzl3LTJaU0JRZVhuVTAtOHRHWURIcU1XOVFHTkNKTm02QlE1UjkyMG9IUzhDa21ndHE3VWlLd2g1bjdsSlVJQy1rV2YyYVE2UU42Rkx1T0dGMGhSSTBoMW9JT0Q3N0hxX1JBRHZjMHlNVVhqU3pkZk9zZm55dEtTeFBYdmNHMVUtUzRqcF95SVhTSHlzd0ptUW41Si1VNEE?oc=5)
 
 ---
 

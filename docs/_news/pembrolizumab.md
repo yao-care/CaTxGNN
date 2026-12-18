@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Pembrolizumab. 9 predicted indications."
 permalink: /news/pembrolizumab/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Pembrolizumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Pembrolizumab?">
-<strong>Pembrolizumab</strong> currently has <strong>17 news articles</strong>, with 9 predicted indications.
+<strong>Pembrolizumab</strong> currently has <strong>23 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,67 @@ This page combines the AI-predicted indications for Pembrolizumab with the lates
 <p><a href="{{ '/drugs/pembrolizumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (17)
+## Related News (23)
+
+### [Gencurix Receives First MFDS Approval for Lung Cancer ‘MET Exon 14 Skipping’ Diagnostic Product](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9qOV9IRnVzWGhIN0RPWVYtcEZ6X3h5RWtHY0NBTlZTaVRHcG9CTkJsNTNKVmhGREt2MTdPa0YyUXo1dkRTNm9ILWE4Y1NyNjQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">lung cancer</span>
+
+<span class="news-basis">Link: “lung cancer” → original (approved) indication</span>
+
+Source: [매일경제](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9qOV9IRnVzWGhIN0RPWVYtcEZ6X3h5RWtHY0NBTlZTaVRHcG9CTkJsNTNKVmhGREt2MTdPa0YyUXo1dkRTNm9ILWE4Y1NyNjQ?oc=5)
+
+---
+
+### [circNTNG1 Overexpression Slows Lung Cancer Cell Growth in Lab and Mice](https://news.google.com/rss/articles/CBMimwFBVV95cUxNVmdKOHhoczd5T3NmSWViNWVXNVYxSERyemM1UFR1N0dVN0J3UG5RZGt2VWlMbVZlalktYlZOWVo2TlprWmVmc0RJX1VfTDM1QzQ2cF9WVXhDZ3FSTlI1UVFxNF9EbWU0ckVtRlZPYXJVb2RRQkI3NGVnSHdaSXVpUkRoYlpoQzA2bFNpWDJ3Z3RVdmt4VGM0RHhRVQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">lung cancer</span>
+
+<span class="news-basis">Link: “lung cancer” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxNVmdKOHhoczd5T3NmSWViNWVXNVYxSERyemM1UFR1N0dVN0J3UG5RZGt2VWlMbVZlalktYlZOWVo2TlprWmVmc0RJX1VfTDM1QzQ2cF9WVXhDZ3FSTlI1UVFxNF9EbWU0ckVtRlZPYXJVb2RRQkI3NGVnSHdaSXVpUkRoYlpoQzA2bFNpWDJ3Z3RVdmt4VGM0RHhRVQ?oc=5)
+
+---
+
+### [Immunohistochemical evaluation of p16 expression patterns in non-small cell lung carcinoma from a tertiary care center in South India](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9DazdJMDY3elFUWXhydFNCY3FYazdSSE9QVVZ1UTYycy1KamJGVXo5Yk05b1ZqQ1hFNjlxejJpRVZXTmcxUUl3ck1YN2kzcUVfQWpHclhTZDA3V05OYjlj?oc=5)
+
+2026-12-17 <span class="news-indication-tag">lung carcinoma</span> <span class="news-indication-tag">small cell lung carcinoma</span>
+
+<span class="news-basis">Link: “lung carcinoma” → original (approved) indication; “small cell lung carcinoma” → original (approved) indication</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9DazdJMDY3elFUWXhydFNCY3FYazdSSE9QVVZ1UTYycy1KamJGVXo5Yk05b1ZqQ1hFNjlxejJpRVZXTmcxUUl3ck1YN2kzcUVfQWpHclhTZDA3V05OYjlj?oc=5)
+
+---
+
+### [DLL3 Was Common in a U.S. Small-Cell Lung Cancer Cohort](https://news.google.com/rss/articles/CBMihgFBVV95cUxOOE92YVZyYW83TE5JTW5xejVVNm1tYnVMY0NsR2VfdGpsQ1YyUXlONF9HQzJONUxDY2dXeFhybVd1YlR1bUxMNmVONUVtNTZ2OHNzTnBxaDNlemlJajN6SmFZcmxMZF8xcFc3cENNcG93Z0VlQVdZNVJPRU0tZ2hMaWJsSnBvZw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">lung cancer</span>
+
+<span class="news-basis">Link: “lung cancer” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMihgFBVV95cUxOOE92YVZyYW83TE5JTW5xejVVNm1tYnVMY0NsR2VfdGpsQ1YyUXlONF9HQzJONUxDY2dXeFhybVd1YlR1bUxMNmVONUVtNTZ2OHNzTnBxaDNlemlJajN6SmFZcmxMZF8xcFc3cENNcG93Z0VlQVdZNVJPRU0tZ2hMaWJsSnBvZw?oc=5)
+
+---
+
+### [DESTINY-Lung04 and First-Line Trial Comparisons in HER2-Mutant NSCLC](https://news.google.com/rss/articles/CBMingFBVV95cUxQR0ZuWTBJT1FPc0VYelo5NXhiUm9feUZ6UWRmRmcxUUR3dVBjWGlQd20wVWpJMnVoNmdDYkZ4RXFsR0dVZEFZTW51SDBnYmNsT0MzVzhnN1A2SF9zaG1LQnp0M3A4c3hPWjJRd3NYRU53amJ3Q1F6NV9ZTzhnZ19QOVRxZy05bm9ZRjI2SGZ2eUpqSHpEYnhETWFiV3h1UQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">NSCLC</span>
+
+<span class="news-basis">Link: “NSCLC” → original (approved) indication</span>
+
+Source: [OncLive](https://news.google.com/rss/articles/CBMingFBVV95cUxQR0ZuWTBJT1FPc0VYelo5NXhiUm9feUZ6UWRmRmcxUUR3dVBjWGlQd20wVWpJMnVoNmdDYkZ4RXFsR0dVZEFZTW51SDBnYmNsT0MzVzhnN1A2SF9zaG1LQnp0M3A4c3hPWjJRd3NYRU53amJ3Q1F6NV9ZTzhnZ19QOVRxZy05bm9ZRjI2SGZ2eUpqSHpEYnhETWFiV3h1UQ?oc=5)
+
+---
+
+### [First-Line Zongertinib and Sevabertinib Data in HER2-Mutant NSCLC](https://news.google.com/rss/articles/CBMimgFBVV95cUxQTXVOQV9xMnR5TnI4UkRCVnNDZk93MmtXTDd3eExrblNoSU8tczI1UTFLTUNtOWdsSmxpN3FNQzlVQWVkelV3MHhJX0EwY3Z0akRxdTRuN3hpWDhHSmk2Yko2c1JVSjdfZmNockdncEEyYVVETlBOQnJZVENtUV9LZ1FBRUx0WG5TV0U2WlJBbDJjNW5CRVlObVVn?oc=5)
+
+2026-12-17 <span class="news-indication-tag">NSCLC</span>
+
+<span class="news-basis">Link: “NSCLC” → original (approved) indication</span>
+
+Source: [OncLive](https://news.google.com/rss/articles/CBMimgFBVV95cUxQTXVOQV9xMnR5TnI4UkRCVnNDZk93MmtXTDd3eExrblNoSU8tczI1UTFLTUNtOWdsSmxpN3FNQzlVQWVkelV3MHhJX0EwY3Z0akRxdTRuN3hpWDhHSmk2Yko2c1JVSjdfZmNockdncEEyYVVETlBOQnJZVENtUV9LZ1FBRUx0WG5TV0U2WlJBbDJjNW5CRVlObVVn?oc=5)
+
+---
 
 ### [Sevabertinib shows durable responses in HER2-mutant lung cancer — News-Medical](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQmU0NzRpMHp4aFRORE51LXZ5WlhIU3doSTRzZGJXYURWZGJnanFTM2t4YXpwd21wUmM1b05DQ3BuMWlvRV9nUVdRUzJ4ZlRqR1FqWW5tYXVpTTlZV0JGNXVZSDhMYk9MOFNhcUpkMnlnT2xiVnpuT0w1eTZVMnViaTIweDg5cnNJeWdXSjNTMnZQcHJlcVcwdnB3ZjFtQzZJbEtMUzV1Z2hpY3pWbmJkMHkwWW9NeHBiZzhr?oc=5)
 
