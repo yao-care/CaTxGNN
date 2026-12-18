@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Pimozide. 10 predicted indications."
 permalink: /news/pimozide/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Pimozide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Pimozide?">
-<strong>Pimozide</strong> currently has <strong>39 news articles</strong>, with 10 predicted indications.
+<strong>Pimozide</strong> currently has <strong>42 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Pimozide with the latest hea
 <p><a href="{{ '/drugs/pimozide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (39)
+## Related News (42)
 
 ### [Why Do ADHD and Mood Disorders So Often Overlap?](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBqVl9uQjNhRUlITGt6ZDFvUHQyallsZDdmOTJOQXdVQ0RTWlo3a09EOTJzVTJkeEtpNzJwbk9rc0RMTDI3WkVxRS12LUEzR2FGWS1TbEoxV0pPeUxiSVIzSy1nTXhRaUE?oc=5)
 
@@ -54,6 +54,26 @@ Source: [ADDitude](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBqVl9uQjNh
 
 ---
 
+### [Manic episode with substance use in Minneapolis, Minneapolis MN - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMVhrOGl1dW5pY1U0SUZKbk90NGFkUXRDMkdieXdwQnlyeUR5REl4N0ZuNlM1V2Z0NVBjOEJuazF3U0FDNXdES1NyQVpNaDJKbDZtaEVWTVpVbC1aS1FFdVU4a1EySWVzYkxseGdueFdzYkpEV2N3S0pPMWpldFRZYlZ5TGgxMDI1eTFBWmF6QXpvZzQwSXItRzhfQ3VlaTNPTEZXemJrcGJZczFTSUQ3ZEhNaTNyalBRakRRbnY3RWFSZw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">manic episode</span>
+
+<span class="news-basis">Link: “manic episode” → predicted indication “manic bipolar affective disorder” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMVhrOGl1dW5pY1U0SUZKbk90NGFkUXRDMkdieXdwQnlyeUR5REl4N0ZuNlM1V2Z0NVBjOEJuazF3U0FDNXdES1NyQVpNaDJKbDZtaEVWTVpVbC1aS1FFdVU4a1EySWVzYkxseGdueFdzYkpEV2N3S0pPMWpldFRZYlZ5TGgxMDI1eTFBWmF6QXpvZzQwSXItRzhfQ3VlaTNPTEZXemJrcGJZczFTSUQ3ZEhNaTNyalBRakRRbnY3RWFSZw?oc=5)
+
+---
+
+### [Queensland tribunal permanently bars teacher over violent manic episode - The Educator](https://news.google.com/rss/articles/CBMivgFBVV95cUxOd2szaXVmWGFnQVYySDI4aDlGSHNZTWExTVVkcHVkWW9ITDNvaV91WkJhUmpFX2FqY2NyU094T04zbUpvY2RtQVlpM2Y1VDliM2dxdnlwbHBwWTItU1NFeTNuNGdsVU4xTFRkUVdoU21vVDR6VVppRWpCMTN6MXMyMG9BV0dPNm9KQkZ0YW9NU2FBd1dYWG14VE4za0d4eUJqWmpqMHRkRkxaTGVmaVk0dFM1U2JpVUFhYlNRUEN3?oc=5)
+
+2026-12-14 <span class="news-indication-tag">manic episode</span>
+
+<span class="news-basis">Link: “manic episode” → predicted indication “manic bipolar affective disorder” (L5)</span>
+
+Source: [The Educator](https://news.google.com/rss/articles/CBMivgFBVV95cUxOd2szaXVmWGFnQVYySDI4aDlGSHNZTWExTVVkcHVkWW9ITDNvaV91WkJhUmpFX2FqY2NyU094T04zbUpvY2RtQVlpM2Y1VDliM2dxdnlwbHBwWTItU1NFeTNuNGdsVU4xTFRkUVdoU21vVDR6VVppRWpCMTN6MXMyMG9BV0dPNm9KQkZ0YW9NU2FBd1dYWG14VE4za0d4eUJqWmpqMHRkRkxaTGVmaVk0dFM1U2JpVUFhYlNRUEN3?oc=5)
+
+---
+
 ### [Can I treat my ADHD without medication? - Loma Linda University](https://news.google.com/rss/articles/CBMigAFBVV95cUxOclhfN1FpN0JncldTOVNuUjNwRUJ3QWVxYTlJTWVhbzUzMFJydVJwS201MENOSEI0MHdydWJ0bXptMlZLVTRweWh6WktsNFd2YV90UGJxTWRpY0JjZHFFdWhFVERlYjVFczMyRE5KdVFYYnk4Ty03R1lWclFudEUxSQ?oc=5)
 
 2026-12-14 <span class="news-indication-tag">ADHD</span>
@@ -61,6 +81,16 @@ Source: [ADDitude](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBqVl9uQjNh
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
 
 Source: [Loma Linda University](https://news.google.com/rss/articles/CBMigAFBVV95cUxOclhfN1FpN0JncldTOVNuUjNwRUJ3QWVxYTlJTWVhbzUzMFJydVJwS201MENOSEI0MHdydWJ0bXptMlZLVTRweWh6WktsNFd2YV90UGJxTWRpY0JjZHFFdWhFVERlYjVFczMyRE5KdVFYYnk4Ty03R1lWclFudEUxSQ?oc=5)
+
+---
+
+### [Woman having manic episode during welfare check, Houston TX - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitwFBVV95cUxPajRubTJjTUJwOFh5dldyX2lndTQ0dWdMU3hmZGdRdGxEakFWRUNOQlRvY00tME4zSG02dnY3Y3phMkxKZER4N2JZUFRwT0ZvakZnSWhNb25jSE1DUFdZM3JKYVhrZWpiRkl3UHBWZVFBZ1lhd3k0bzQ5NjBhcnQ1V3ZGX1BMTlNlb0JzOG9ySWZ4N2ZaZDQ2aHBxVUpGNEZOakFRZGZnbVgxWTcwcEItSkNVNmx2S2M?oc=5)
+
+2026-12-14 <span class="news-indication-tag">manic episode</span>
+
+<span class="news-basis">Link: “manic episode” → predicted indication “manic bipolar affective disorder” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitwFBVV95cUxPajRubTJjTUJwOFh5dldyX2lndTQ0dWdMU3hmZGdRdGxEakFWRUNOQlRvY00tME4zSG02dnY3Y3phMkxKZER4N2JZUFRwT0ZvakZnSWhNb25jSE1DUFdZM3JKYVhrZWpiRkl3UHBWZVFBZ1lhd3k0bzQ5NjBhcnQ1V3ZGX1BMTlNlb0JzOG9ySWZ4N2ZaZDQ2aHBxVUpGNEZOakFRZGZnbVgxWTcwcEItSkNVNmx2S2M?oc=5)
 
 ---
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Rivastigmine?">
-<strong>Rivastigmine</strong> currently has <strong>25 news articles</strong>, with 1 predicted indications.
+<strong>Rivastigmine</strong> currently has <strong>26 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ This page combines the AI-predicted indications for Rivastigmine with the latest
 <p><a href="{{ '/drugs/rivastigmine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (25)
+## Related News (26)
+
+### [AI Speech Analysis Could Detect Early Signs of Dementia in Under a Minute](https://news.google.com/rss/articles/CBMiogFBVV95cUxONmJycDJfTjFaMmZMSXNWWS1YQnhadzhNZ1R6c2M0SFphY3lRTmwwbkJRTjNKV2Y1UzkyN3ppeWZrcXhfdnRmRTdCdHJzbk93Uk1fQ2lpZzdOV3o2RmJycERWOUZCRnN1Q3VfNkxJU0FKZ0R2UFQxYlllUkxIYmRheE9SbWZTOWpJTzFZaEt3Mlo4YXM3QmwwM3hrWVp3Y1lCenc?oc=5)
+
+2026-12-18 <span class="news-indication-tag">dementia</span>
+
+<span class="news-basis">Link: “dementia” → original (approved) indication</span>
+
+Source: [SSBCrack](https://news.google.com/rss/articles/CBMiogFBVV95cUxONmJycDJfTjFaMmZMSXNWWS1YQnhadzhNZ1R6c2M0SFphY3lRTmwwbkJRTjNKV2Y1UzkyN3ppeWZrcXhfdnRmRTdCdHJzbk93Uk1fQ2lpZzdOV3o2RmJycERWOUZCRnN1Q3VfNkxJU0FKZ0R2UFQxYlllUkxIYmRheE9SbWZTOWpJTzFZaEt3Mlo4YXM3QmwwM3hrWVp3Y1lCenc?oc=5)
+
+---
 
 ### [Dementia Delusions: Families Should Validate Fear Instead of Arguing Over Facts](https://news.google.com/rss/articles/CBMiigFBVV95cUxQaV9ESGs3QXpCaWpTdGFYS3U2MXNfMERRczVJWXVrUjBUY1JkaHJWNTUzNlROS0dCSE1jRW1wOVkwdC1adFlYelNoWi1yeEY0bmZyQ1hZM1BvNG9wU2JQVVV0cVBuNnFVQ0V2OXVpVlRXQ2xfUzhSaWpIM2dMZlBlclN6TE1CWWw5T1E?oc=5)
 

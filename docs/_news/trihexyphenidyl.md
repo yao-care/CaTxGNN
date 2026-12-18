@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Trihexyphenidyl. 10 predicted indications."
 permalink: /news/trihexyphenidyl/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Trihexyphenidyl News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Trihexyphenidyl?">
-<strong>Trihexyphenidyl</strong> currently has <strong>28 news articles</strong>, with 10 predicted indications.
+<strong>Trihexyphenidyl</strong> currently has <strong>29 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Trihexyphenidyl with the lat
 <p><a href="{{ '/drugs/trihexyphenidyl/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (28)
+## Related News (29)
 
 ### [Why Do ADHD and Mood Disorders So Often Overlap?](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBqVl9uQjNhRUlITGt6ZDFvUHQyallsZDdmOTJOQXdVQ0RTWlo3a09EOTJzVTJkeEtpNzJwbk9rc0RMTDI3WkVxRS12LUEzR2FGWS1TbEoxV0pPeUxiSVIzSy1nTXhRaUE?oc=5)
 
@@ -51,6 +51,16 @@ This page combines the AI-predicted indications for Trihexyphenidyl with the lat
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
 
 Source: [ADDitude](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBqVl9uQjNhRUlITGt6ZDFvUHQyallsZDdmOTJOQXdVQ0RTWlo3a09EOTJzVTJkeEtpNzJwbk9rc0RMTDI3WkVxRS12LUEzR2FGWS1TbEoxV0pPeUxiSVIzSy1nTXhRaUE?oc=5)
+
+---
+
+### [Sepsis Mimic: Aquaporin-4-Positive Neuromyelitis Optica With Longitudinally Extensive Transverse Myelitis (LETM)](https://news.google.com/rss/articles/CBMi-wFBVV95cUxNUS1DcXJHdlNoWFJIR054NWpUM3RSUXBMZXQ3ZTNRQ3V3SmtteUdGWjgzRHdaN1ByWkwtazBlNThkd3BsQnljTWlZdnRNQkFjdTktd2RJVGNTRTBaMFBQV0pVYXBmaVdnSDdIU3EzclNjbk1FektOMjdNazFaOW9uanRhbFowdlhPblZacUpmdDdoenV1dDFkZzJzaUxOMXJOQjB2Q1Ryd2VRR2hfYjVGUkFZZkt1VXd0TWZJRWZIajFGdkd2bVAweUVSOEVsSVUtSks0ZGotaHJQVmo0bzB4UENkQmdpUGJUUTVDZHJ6WGlBT3VJcVR1VWpzTQ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">myelitis</span>
+
+<span class="news-basis">Link: “myelitis” → predicted indication “myelitis” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi-wFBVV95cUxNUS1DcXJHdlNoWFJIR054NWpUM3RSUXBMZXQ3ZTNRQ3V3SmtteUdGWjgzRHdaN1ByWkwtazBlNThkd3BsQnljTWlZdnRNQkFjdTktd2RJVGNTRTBaMFBQV0pVYXBmaVdnSDdIU3EzclNjbk1FektOMjdNazFaOW9uanRhbFowdlhPblZacUpmdDdoenV1dDFkZzJzaUxOMXJOQjB2Q1Ryd2VRR2hfYjVGUkFZZkt1VXd0TWZJRWZIajFGdkd2bVAweUVSOEVsSVUtSks0ZGotaHJQVmo0bzB4UENkQmdpUGJUUTVDZHJ6WGlBT3VJcVR1VWpzTQ?oc=5)
 
 ---
 

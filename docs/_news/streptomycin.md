@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Streptomycin. 10 predicted indications."
 permalink: /news/streptomycin/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Streptomycin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Streptomycin?">
-<strong>Streptomycin</strong> currently has <strong>14 news articles</strong>, with 10 predicted indications.
+<strong>Streptomycin</strong> currently has <strong>17 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,37 @@ This page combines the AI-predicted indications for Streptomycin with the latest
 <p><a href="{{ '/drugs/streptomycin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (14)
+## Related News (17)
+
+### [Integrated sentinel surveillance for Lyme disease in Ontario: Results from a pilot initiative](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRkxRTFJoZzl1aFgyLVB4NXc1YmpVdEZ3UzAzLVZRanBpVTVoVnFESHo2X3lUVWxKcGNxaGhkc25IX1RLUnI2em9wNnJYV041bENLYXUyWkI3Vk1FWWd6YldYWDFkVm10d1BTOHUyTkZhQklka2oySWI3N0RLNmdnbDdVdXdJN19J?oc=5)
+
+2026-12-18 <span class="news-indication-tag">lyme disease</span>
+
+<span class="news-basis">Link: “lyme disease” → predicted indication “Lyme disease” (L5)</span>
+
+Source: [PLOS](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRkxRTFJoZzl1aFgyLVB4NXc1YmpVdEZ3UzAzLVZRanBpVTVoVnFESHo2X3lUVWxKcGNxaGhkc25IX1RLUnI2em9wNnJYV041bENLYXUyWkI3Vk1FWWd6YldYWDFkVm10d1BTOHUyTkZhQklka2oySWI3N0RLNmdnbDdVdXdJN19J?oc=5)
+
+---
+
+### ['People don't feel listened to': Survey seeks experiences of people with Lyme disease and tick-borne illnesses in N.S. - Halifax Examiner](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPQnM1b21RcGtLR19ZTVNLbU9xa2Y3UWJoZTlBaWljUXlwS0U1NFEyUFpTZlFwbjBNOURSOFM4cDh3aGdjNVBKajVjWU5ScFIybzBzVEVMTVFiRE9kRWZBRGlwUHcwQmZkUU52MzR3TFlZYWEybVd2b2ZjdlJmVnBxNEJHdTZXQzhrekpLVFgwY0tHQkx2d2pKVnZISkdSM1pXTENUTmlhWEFfSURyNWYwVEw1a19ENTUtSTdNNmllMDY2a21fa3pvbnpGV1FteVdjbW15NjNmeUNrUHQzaXdBWGRFclVsV0E?oc=5)
+
+2026-12-18 <span class="news-indication-tag">lyme disease</span>
+
+<span class="news-basis">Link: “lyme disease” → predicted indication “Lyme disease” (L5)</span>
+
+Source: [Halifax Examiner](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPQnM1b21RcGtLR19ZTVNLbU9xa2Y3UWJoZTlBaWljUXlwS0U1NFEyUFpTZlFwbjBNOURSOFM4cDh3aGdjNVBKajVjWU5ScFIybzBzVEVMTVFiRE9kRWZBRGlwUHcwQmZkUU52MzR3TFlZYWEybVd2b2ZjdlJmVnBxNEJHdTZXQzhrekpLVFgwY0tHQkx2d2pKVnZISkdSM1pXTENUTmlhWEFfSURyNWYwVEw1a19ENTUtSTdNNmllMDY2a21fa3pvbnpGV1FteVdjbW15NjNmeUNrUHQzaXdBWGRFclVsV0E?oc=5)
+
+---
+
+### [Inside URI's tick lab lyme disease](https://news.google.com/rss/articles/CBMingFBVV95cUxPdUFiZ2V2NmhiSkswNmF4cUtob1htZ29iVm9MR1JxME1FQmFiWjdrLXBsV3Mwa2luMVR1cWt2aFY2bWczM2NGQ0FzWGV4MU9MYnR0UG9Qem9sTUR0Z3ZlUGdKZ21SVkFGU19BNlFuWC13NHp0QU01cHc3OXdKT250Q1NiZ0htdGZ5Mkd2Tkl2WTdLY2xySHRsTHoxV1gxUQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">lyme disease</span>
+
+<span class="news-basis">Link: “lyme disease” → predicted indication “Lyme disease” (L5)</span>
+
+Source: [spectrumnewsnecn.com](https://news.google.com/rss/articles/CBMingFBVV95cUxPdUFiZ2V2NmhiSkswNmF4cUtob1htZ29iVm9MR1JxME1FQmFiWjdrLXBsV3Mwa2luMVR1cWt2aFY2bWczM2NGQ0FzWGV4MU9MYnR0UG9Qem9sTUR0Z3ZlUGdKZ21SVkFGU19BNlFuWC13NHp0QU01cHc3OXdKT250Q1NiZ0htdGZ5Mkd2Tkl2WTdLY2xySHRsTHoxV1gxUQ?oc=5)
+
+---
 
 ### [New Lyme Disease Vaccine Could Be Approved in Some Markets in 2027, Drug Companies Say - The Trek](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZS12WkprTVBaTnZmd1Q1ZFBDU2p5WGRwRkFiekMyZnRBWkY0QW02VU05RU1zSHF5SjI2dDcwQU92TXE4eG5KRm9naHlReGdLVS02YmFZc2U3N0FFTkFNN1lDLWxvNm1BSzZUaFY3S01HMWJKV2lxem5GODZkTU1xbmR5NHlJR1BybmlPUklfU3lBWEVZcmNaR0lMWGFyOXRNYjFMZkRwTkUtX29Qcm1tRkVkZlNaRDZtZndUVzdYYzE?oc=5)
 

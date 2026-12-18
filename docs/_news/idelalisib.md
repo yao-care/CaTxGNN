@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Idelalisib. 6 predicted indications."
 permalink: /news/idelalisib/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-18
 ---
 
 # Idelalisib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Idelalisib?">
-<strong>Idelalisib</strong> currently has <strong>12 news articles</strong>, with 6 predicted indications.
+<strong>Idelalisib</strong> currently has <strong>18 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -27,7 +27,7 @@ This page combines the AI-predicted indications for Idelalisib with the latest h
 <ul>
 <li><strong>Evidence level</strong>: L3</li>
 <li><strong>Predicted indications (6)</strong>:<ul>
-<li>mantle cell lymphoma</li>
+<li class="indication-matched">mantle cell lymphoma<span class="indication-tag">📰 mantle cell lymphoma</span></li>
 <li>Hodgkins lymphoma</li>
 <li class="indication-matched">myeloid leukemia<span class="indication-tag">📰 myeloid leukemia</span></li>
 <li>chronic myelogenous leukemia, BCR-ABL1 positive</li>
@@ -38,7 +38,27 @@ This page combines the AI-predicted indications for Idelalisib with the latest h
 <p><a href="{{ '/drugs/idelalisib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (12)
+## Related News (18)
+
+### [Long-Term CAR T, Chemo-Free Options Reshape Mantle Cell Lymphoma Care - Oncology Nursing News](https://news.google.com/rss/articles/CBMipwFBVV95cUxOZ3UtaGk1WXUwRDhGXzB3TE9iWWhOZV9BQWJlQkpKNjY5RzY5bk5vNzJhUDZBajk4aWpJaGJ1QURfLVJiM28zTEhVaURZNXlyTnJTZmF5Z3NWQUI3ODdxWWZiRWNuOGtodWpxc21zbVFfNFR4ajBra21JeWVXRno5T3Jwc2ZKM1VJRHlCVEtaNzR3dFlEVmxnVjBaRWs5SmhodUEyTjRidw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">mantle cell lymphoma</span>
+
+<span class="news-basis">Link: “mantle cell lymphoma” → predicted indication “mantle cell lymphoma” (L3)</span>
+
+Source: [Oncology Nursing News](https://news.google.com/rss/articles/CBMipwFBVV95cUxOZ3UtaGk1WXUwRDhGXzB3TE9iWWhOZV9BQWJlQkpKNjY5RzY5bk5vNzJhUDZBajk4aWpJaGJ1QURfLVJiM28zTEhVaURZNXlyTnJTZmF5Z3NWQUI3ODdxWWZiRWNuOGtodWpxc21zbVFfNFR4ajBra21JeWVXRno5T3Jwc2ZKM1VJRHlCVEtaNzR3dFlEVmxnVjBaRWs5SmhodUEyTjRidw?oc=5)
+
+---
+
+### [The Mantle Cell Lymphoma Therapeutics Market is Projected to Grow to $3.81 Billion by 2030](https://news.google.com/rss/articles/CBMimAFBVV95cUxNRmR2R2JzRmRPZE56N0JaUEZyYm5YMW9PNG1OU0hOMjhjMWJ4ZDFKMnV5VnNyX094UkhOME1IOEhFYUNXTTFROTl5RUJYUzZKUjloN29GUldzSDFFZmdnRFRvTGRnMnFMSmotUFBIZ0Y3SjFGNG9TNTh4TWF0MVpSYUhQTWQzR3Z3V216Z0tBMU5wajk0ZExVMQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">mantle cell lymphoma</span>
+
+<span class="news-basis">Link: “mantle cell lymphoma” → predicted indication “mantle cell lymphoma” (L3)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxNRmR2R2JzRmRPZE56N0JaUEZyYm5YMW9PNG1OU0hOMjhjMWJ4ZDFKMnV5VnNyX094UkhOME1IOEhFYUNXTTFROTl5RUJYUzZKUjloN29GUldzSDFFZmdnRFRvTGRnMnFMSmotUFBIZ0Y3SjFGNG9TNTh4TWF0MVpSYUhQTWQzR3Z3V216Z0tBMU5wajk0ZExVMQ?oc=5)
+
+---
 
 ### [Beyond Distal Intestinal Obstruction Syndrome: A Case of Intussusception Revealing Colon Adenocarcinoma in Cystic Fibrosis](https://news.google.com/rss/articles/CBMi8gFBVV95cUxNTkRkYXFiMTQxamxNR05JSWF3am9DRzZ2NHR2WUc2S2tkblZWc3h3Wk16dks0SHpwRXJxakx6TE05ZGV2TEp0N0hwTzZXdzBKRWVvTWMyekxJQlUxMDZ4TlpnUGdLa3JkcUJWQ0phSTlHdnRIM0VhMkEwTzFJaXJRcmY4Q3JRMjJfc0hFTk9BX0N2eU5ncmptSTJWUERJNDRhc05LZ2pyY1VhVVVQMTBSTWNiSU5vbldXRWowRDZ1aVFkNXlyVW5xblNlWTF1emY2OTlCVFZOZGpCSzhEVzU2Q29qOUFJeXpIUDB0aTNhNWR1Zw?oc=5)
 
@@ -47,6 +67,46 @@ This page combines the AI-predicted indications for Idelalisib with the latest h
 <span class="news-basis">Link: “colon adenocarcinoma” → predicted indication “colon adenocarcinoma” (L5)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMi8gFBVV95cUxNTkRkYXFiMTQxamxNR05JSWF3am9DRzZ2NHR2WUc2S2tkblZWc3h3Wk16dks0SHpwRXJxakx6TE05ZGV2TEp0N0hwTzZXdzBKRWVvTWMyekxJQlUxMDZ4TlpnUGdLa3JkcUJWQ0phSTlHdnRIM0VhMkEwTzFJaXJRcmY4Q3JRMjJfc0hFTk9BX0N2eU5ncmptSTJWUERJNDRhc05LZ2pyY1VhVVVQMTBSTWNiSU5vbldXRWowRDZ1aVFkNXlyVW5xblNlWTF1emY2OTlCVFZOZGpCSzhEVzU2Q29qOUFJeXpIUDB0aTNhNWR1Zw?oc=5)
+
+---
+
+### [LV20.19 CAR T-Cell Therapy Yields Long-Term Remissions in Relapsed/Refractory Mantle Cell Lymphoma](https://news.google.com/rss/articles/CBMisAFBVV95cUxOWEZlRHNMN1ZfQmc3V3dnNkpnWW5hLXpVeXJxT1R3dDY2SlZKel9FWG51cHFDamIzTG5ubk5TYmowRkV4d0Q5SlFaVkNIR0VxV0Z0M0p3WmFlaWdOejVVbTFHWHk5TmdmalJZSTB5OWZ0c0R0OEtFTTMyLWFia0NRN1ZrdXJFRjBia2pTcWlQRG1COXFPUmdIRjFkMjdyX0ZyamhJWGk2Z3RFX3E2OXRUbA?oc=5)
+
+2026-12-15 <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">mantle cell lymphoma</span>
+
+<span class="news-basis">Link: “mantle cell lymphoma” → predicted indication “mantle cell lymphoma” (L3)</span>
+
+Source: [OncLive](https://news.google.com/rss/articles/CBMisAFBVV95cUxOWEZlRHNMN1ZfQmc3V3dnNkpnWW5hLXpVeXJxT1R3dDY2SlZKel9FWG51cHFDamIzTG5ubk5TYmowRkV4d0Q5SlFaVkNIR0VxV0Z0M0p3WmFlaWdOejVVbTFHWHk5TmdmalJZSTB5OWZ0c0R0OEtFTTMyLWFia0NRN1ZrdXJFRjBia2pTcWlQRG1COXFPUmdIRjFkMjdyX0ZyamhJWGk2Z3RFX3E2OXRUbA?oc=5)
+
+---
+
+### [Read News and Stories about treatment-naive mantle cell lymphoma](https://news.google.com/rss/articles/CBMib0FVX3lxTE1HM09xOTBlN3UzUV9ibXV4akR1dHRWNF9NUEFQNnFPMERkVDYzRHRGTEdNbXhjS2x2UTJ1RGFUSXRfLTJIOTFPZVVacnBudE5aX0IyRy12d0ZRcUlHR01uejZVSTNMOEtuc2pBcnpmRQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">mantle cell lymphoma</span>
+
+<span class="news-basis">Link: “mantle cell lymphoma” → predicted indication “mantle cell lymphoma” (L3)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMib0FVX3lxTE1HM09xOTBlN3UzUV9ibXV4akR1dHRWNF9NUEFQNnFPMERkVDYzRHRGTEdNbXhjS2x2UTJ1RGFUSXRfLTJIOTFPZVVacnBudE5aX0IyRy12d0ZRcUlHR01uejZVSTNMOEtuc2pBcnpmRQ?oc=5)
+
+---
+
+### [Zanubrutinib Better than Chemo in Untreated Mantle Cell Lymphoma - Inside Precision Medicine](https://news.google.com/rss/articles/CBMivgFBVV95cUxQNlQwREcwYnFQSFFtYWl4eXcyRzhKM29tbjR4Nkw3cDY0bWJXSC1FUVFuLXlPaTVHZDd5UDhsRlBYQ0ROWXZteXBWSHhQclVSMWFGSTRtdGtISTVWZlVNMjY2QUpWSDVuWkZub3Y4WmtoVDhBU3EtbVhpNjhxS1MwT1p5eVYwbFIwMWJpS3FlOVJJZkJVSS12bDRsMHk2dWwtYXpwSnRUOWVyZEZUdHRzQ1NQUlZ6c09hSHZHekdB?oc=5)
+
+2026-12-15 <span class="news-drug-tag">Zanubrutinib</span> <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">mantle cell lymphoma</span>
+
+<span class="news-basis">Link: “mantle cell lymphoma” → predicted indication “mantle cell lymphoma” (L3)</span>
+
+Source: [Inside Precision Medicine](https://news.google.com/rss/articles/CBMivgFBVV95cUxQNlQwREcwYnFQSFFtYWl4eXcyRzhKM29tbjR4Nkw3cDY0bWJXSC1FUVFuLXlPaTVHZDd5UDhsRlBYQ0ROWXZteXBWSHhQclVSMWFGSTRtdGtISTVWZlVNMjY2QUpWSDVuWkZub3Y4WmtoVDhBU3EtbVhpNjhxS1MwT1p5eVYwbFIwMWJpS3FlOVJJZkJVSS12bDRsMHk2dWwtYXpwSnRUOWVyZEZUdHRzQ1NQUlZ6c09hSHZHekdB?oc=5)
+
+---
+
+### [Miguel Bronchud on Chemotherapy-Free Treatment for Newly Diagnosed Mantle Cell Lymphoma](https://news.google.com/rss/articles/CBMibEFVX3lxTFBLdXJWTHA0NTk5QVUtei1pNkplMGdJY25YT2lpNG8zaXczOHdzUXNrR3pnZTFicHpiZDdTR0dSVDZUTnluX1lOWFNrTy03UDh4STNySUpoM1JJTlE5cGNYVlZ3dEhDWmd1ZnNGUQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">mantle cell lymphoma</span>
+
+<span class="news-basis">Link: “mantle cell lymphoma” → predicted indication “mantle cell lymphoma” (L3)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMibEFVX3lxTFBLdXJWTHA0NTk5QVUtei1pNkplMGdJY25YT2lpNG8zaXczOHdzUXNrR3pnZTFicHpiZDdTR0dSVDZUTnluX1lOWFNrTy03UDh4STNySUpoM1JJTlE5cGNYVlZ3dEhDWmd1ZnNGUQ?oc=5)
 
 ---
 

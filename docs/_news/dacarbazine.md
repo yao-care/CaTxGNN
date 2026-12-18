@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dacarbazine. 1 predicted indications."
 permalink: /news/dacarbazine/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Dacarbazine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Dacarbazine?">
-<strong>Dacarbazine</strong> currently has <strong>16 news articles</strong>, with 1 predicted indications.
+<strong>Dacarbazine</strong> currently has <strong>27 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,117 @@ This page combines the AI-predicted indications for Dacarbazine with the latest 
 <p><a href="{{ '/drugs/dacarbazine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (16)
+## Related News (27)
+
+### [What to Know About Breyanzi, a CAR T-Cell Therapy for Large B-Cell Lymphoma - Everyday Health](https://news.google.com/rss/articles/CBMilwFBVV95cUxPd0lGTDQ3VTNnOHh0a3B6N2UwY2daSklBd0hLZzFEdTQ0THR1MFRONGNBWDE4X1FPVFFGX0hZWmYwN0tYemJQSnpnR2dzcHJsd2h2dDkwRE9oWFFYQWsyVU1uT3NPY0JHcXhzR0pXVXUzX0YxV0drOEQ2VnFhbHN3Sk5BcVZoYTdTakxqWk1zUXBIR3JuNDBR?oc=5)
+
+2026-12-18 <span class="news-indication-tag">lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
+
+Source: [Everyday Health](https://news.google.com/rss/articles/CBMilwFBVV95cUxPd0lGTDQ3VTNnOHh0a3B6N2UwY2daSklBd0hLZzFEdTQ0THR1MFRONGNBWDE4X1FPVFFGX0hZWmYwN0tYemJQSnpnR2dzcHJsd2h2dDkwRE9oWFFYQWsyVU1uT3NPY0JHcXhzR0pXVXUzX0YxV0drOEQ2VnFhbHN3Sk5BcVZoYTdTakxqWk1zUXBIR3JuNDBR?oc=5)
+
+---
+
+### [Brandon Blackstock cause of death: Kelly Clarkson's ex kept melanoma private for three years — what coroner confirmed](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOWVE4VmFEalItSDVoQzZDZmZZd2hua0hCNGQ5a2RyZ0QzOFpydm1kaW9JbE5PZGZ6S0JCbnY4Y0pidFNvc2d0YXRKY3RwUzBUQm1PZzZUQzZFQkZDYXVpT3IzMGlCWThmQ3FZbFZmVlFjMUpTUGwwUFVJUm9RSmRVMU9sNWp6VlE5MVBIa0s4TGRvaXhNUTNiQkYtUDc4UHY5X3k2aTIyVlBabDJwX1JNNUhlTW5CX3FsWVBTRkd1NFE0SWtPbjJJWWtJWUFwWmpabHF1eHFn?oc=5)
+
+2026-12-18 <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Link: “melanoma” → original (approved) indication</span>
+
+Source: [www.mcgoo.com.au](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOWVE4VmFEalItSDVoQzZDZmZZd2hua0hCNGQ5a2RyZ0QzOFpydm1kaW9JbE5PZGZ6S0JCbnY4Y0pidFNvc2d0YXRKY3RwUzBUQm1PZzZUQzZFQkZDYXVpT3IzMGlCWThmQ3FZbFZmVlFjMUpTUGwwUFVJUm9RSmRVMU9sNWp6VlE5MVBIa0s4TGRvaXhNUTNiQkYtUDc4UHY5X3k2aTIyVlBabDJwX1JNNUhlTW5CX3FsWVBTRkd1NFE0SWtPbjJJWWtJWUFwWmpabHF1eHFn?oc=5)
+
+---
+
+### [Research Aims To Improve Melanoma Immunotherapy Care - Mirage News](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPM3d3RldZSE43cl9lREh4eHhkdzR1UUlJQVZZR1kxem1sWlFTSVAtc0I4Q0xLejBUWFJKV1p4RWdkdW5QdDk2WTBnbG5odU9RdzhqU0s5bl9Oa2lQcmtFWGlXcFdlZ0FISmpKSkViZzdtT01CT2psU3liTUZiVXhja3VmVEc4Z08yZ25z?oc=5)
+
+2026-12-18 <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Link: “melanoma” → original (approved) indication</span>
+
+Source: [Mirage News](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPM3d3RldZSE43cl9lREh4eHhkdzR1UUlJQVZZR1kxem1sWlFTSVAtc0I4Q0xLejBUWFJKV1p4RWdkdW5QdDk2WTBnbG5odU9RdzhqU0s5bl9Oa2lQcmtFWGlXcFdlZ0FISmpKSkViZzdtT01CT2psU3liTUZiVXhja3VmVEc4Z08yZ25z?oc=5)
+
+---
+
+### [Merck and Moderna say skin cancer treatment shows promising results in a late-stage trial for melanoma](https://news.google.com/rss/articles/CBMirwJBVV95cUxNNnJ4b0VhTUFfOHVVNm44NF9BUmlBSjdHNjZibGMwekVtQjYxS3RyS1Y5Q29HTjBYT3RSbWtFUC1uVXFnT1JETFFKWEpibnMxZzI0MG0ybHg3d01pSFl4VEVNN2RUS3ZFMDlLcUt6cGJXQnJudmg0ZWp0Q0Q0M1AwVUpqR2pjU2h0cGpXVk95MWMzLS1IMDdkbDFtRE4xbHBCZ2xyNlE0NzF4UXZLbEQ4RkdfWUp4dmJtRTFJRU1TVnIyTXdQSGRKNElBUXkzT0JJWVdDeldpNHJOUEZsaFlvWTN4R0VmR3JZWWZUdGUya3JtOWxVN2x3RGN6bXpGQ0xLY2NnUVJ1TldQYlJjVDFqc01HRmtsR0ZXOGp0NUZKZXFFQXgxQlpIS0pvQkI1QTQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Link: “melanoma” → original (approved) indication</span>
+
+Source: [KHOU](https://news.google.com/rss/articles/CBMirwJBVV95cUxNNnJ4b0VhTUFfOHVVNm44NF9BUmlBSjdHNjZibGMwekVtQjYxS3RyS1Y5Q29HTjBYT3RSbWtFUC1uVXFnT1JETFFKWEpibnMxZzI0MG0ybHg3d01pSFl4VEVNN2RUS3ZFMDlLcUt6cGJXQnJudmg0ZWp0Q0Q0M1AwVUpqR2pjU2h0cGpXVk95MWMzLS1IMDdkbDFtRE4xbHBCZ2xyNlE0NzF4UXZLbEQ4RkdfWUp4dmJtRTFJRU1TVnIyTXdQSGRKNElBUXkzT0JJWVdDeldpNHJOUEZsaFlvWTN4R0VmR3JZWWZUdGUya3JtOWxVN2x3RGN6bXpGQ0xLY2NnUVJ1TldQYlJjVDFqc01HRmtsR0ZXOGp0NUZKZXFFQXgxQlpIS0pvQkI1QTQ?oc=5)
+
+---
+
+### [Long-Term CAR T, Chemo-Free Options Reshape Mantle Cell Lymphoma Care - Oncology Nursing News](https://news.google.com/rss/articles/CBMipwFBVV95cUxOZ3UtaGk1WXUwRDhGXzB3TE9iWWhOZV9BQWJlQkpKNjY5RzY5bk5vNzJhUDZBajk4aWpJaGJ1QURfLVJiM28zTEhVaURZNXlyTnJTZmF5Z3NWQUI3ODdxWWZiRWNuOGtodWpxc21zbVFfNFR4ajBra21JeWVXRno5T3Jwc2ZKM1VJRHlCVEtaNzR3dFlEVmxnVjBaRWs5SmhodUEyTjRidw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">mantle cell lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
+
+Source: [Oncology Nursing News](https://news.google.com/rss/articles/CBMipwFBVV95cUxOZ3UtaGk1WXUwRDhGXzB3TE9iWWhOZV9BQWJlQkpKNjY5RzY5bk5vNzJhUDZBajk4aWpJaGJ1QURfLVJiM28zTEhVaURZNXlyTnJTZmF5Z3NWQUI3ODdxWWZiRWNuOGtodWpxc21zbVFfNFR4ajBra21JeWVXRno5T3Jwc2ZKM1VJRHlCVEtaNzR3dFlEVmxnVjBaRWs5SmhodUEyTjRidw?oc=5)
+
+---
+
+### [The Mantle Cell Lymphoma Therapeutics Market is Projected to Grow to $3.81 Billion by 2030](https://news.google.com/rss/articles/CBMimAFBVV95cUxNRmR2R2JzRmRPZE56N0JaUEZyYm5YMW9PNG1OU0hOMjhjMWJ4ZDFKMnV5VnNyX094UkhOME1IOEhFYUNXTTFROTl5RUJYUzZKUjloN29GUldzSDFFZmdnRFRvTGRnMnFMSmotUFBIZ0Y3SjFGNG9TNTh4TWF0MVpSYUhQTWQzR3Z3V216Z0tBMU5wajk0ZExVMQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">mantle cell lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxNRmR2R2JzRmRPZE56N0JaUEZyYm5YMW9PNG1OU0hOMjhjMWJ4ZDFKMnV5VnNyX094UkhOME1IOEhFYUNXTTFROTl5RUJYUzZKUjloN29GUldzSDFFZmdnRFRvTGRnMnFMSmotUFBIZ0Y3SjFGNG9TNTh4TWF0MVpSYUhQTWQzR3Z3V216Z0tBMU5wajk0ZExVMQ?oc=5)
+
+---
+
+### [Pulmonary and Gastrointestinal Amyloidosis Mimicking Sarcoidosis in a Young Adult With Suspected Mucosa-Associated Lymphoid Tissue (MALT) Lymphoma](https://news.google.com/rss/articles/CBMikAJBVV95cUxNV19nRUxfYkN0dmI4aWtPV0VldjV4QTlhQ1pkQmhiRE1ORC0xaGVzQV9QVEdVRVVQZFBNelFqUGUxTTN5bkZGcUpjZFN0V0R1cFVKQnBoZWZ5dE50dlZ3SHlqVEYzSXdscGNzck1OcWp3RzdGcjlkNDhmRVVyMWpPQjMwaUxRM2NIQUpKWDc4dDVqQm1HTGM4ZXNhMG5RRTg2YmZLeHJkbXBSM0hqUm40TzBtdy1lLVZ3VlZNUUZNcThFbTY2VFJ1RENmXzVaNXNWUWlaUlZxTmtLd0ZXaDdhWExKTXZyR3hIWGMzcDVDbDRjU1NwVUZlV2hFTkVnSFYySjFmMmh5Y2Flbm5yY2g0Nw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMikAJBVV95cUxNV19nRUxfYkN0dmI4aWtPV0VldjV4QTlhQ1pkQmhiRE1ORC0xaGVzQV9QVEdVRVVQZFBNelFqUGUxTTN5bkZGcUpjZFN0V0R1cFVKQnBoZWZ5dE50dlZ3SHlqVEYzSXdscGNzck1OcWp3RzdGcjlkNDhmRVVyMWpPQjMwaUxRM2NIQUpKWDc4dDVqQm1HTGM4ZXNhMG5RRTg2YmZLeHJkbXBSM0hqUm40TzBtdy1lLVZ3VlZNUUZNcThFbTY2VFJ1RENmXzVaNXNWUWlaUlZxTmtLd0ZXaDdhWExKTXZyR3hIWGMzcDVDbDRjU1NwVUZlV2hFTkVnSFYySjFmMmh5Y2Flbm5yY2g0Nw?oc=5)
+
+---
+
+### [LV20.19 CAR T-Cell Therapy Yields Long-Term Remissions in Relapsed/Refractory Mantle Cell Lymphoma](https://news.google.com/rss/articles/CBMisAFBVV95cUxOWEZlRHNMN1ZfQmc3V3dnNkpnWW5hLXpVeXJxT1R3dDY2SlZKel9FWG51cHFDamIzTG5ubk5TYmowRkV4d0Q5SlFaVkNIR0VxV0Z0M0p3WmFlaWdOejVVbTFHWHk5TmdmalJZSTB5OWZ0c0R0OEtFTTMyLWFia0NRN1ZrdXJFRjBia2pTcWlQRG1COXFPUmdIRjFkMjdyX0ZyamhJWGk2Z3RFX3E2OXRUbA?oc=5)
+
+2026-12-15 <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">mantle cell lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
+
+Source: [OncLive](https://news.google.com/rss/articles/CBMisAFBVV95cUxOWEZlRHNMN1ZfQmc3V3dnNkpnWW5hLXpVeXJxT1R3dDY2SlZKel9FWG51cHFDamIzTG5ubk5TYmowRkV4d0Q5SlFaVkNIR0VxV0Z0M0p3WmFlaWdOejVVbTFHWHk5TmdmalJZSTB5OWZ0c0R0OEtFTTMyLWFia0NRN1ZrdXJFRjBia2pTcWlQRG1COXFPUmdIRjFkMjdyX0ZyamhJWGk2Z3RFX3E2OXRUbA?oc=5)
+
+---
+
+### [Read News and Stories about treatment-naive mantle cell lymphoma](https://news.google.com/rss/articles/CBMib0FVX3lxTE1HM09xOTBlN3UzUV9ibXV4akR1dHRWNF9NUEFQNnFPMERkVDYzRHRGTEdNbXhjS2x2UTJ1RGFUSXRfLTJIOTFPZVVacnBudE5aX0IyRy12d0ZRcUlHR01uejZVSTNMOEtuc2pBcnpmRQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">mantle cell lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMib0FVX3lxTE1HM09xOTBlN3UzUV9ibXV4akR1dHRWNF9NUEFQNnFPMERkVDYzRHRGTEdNbXhjS2x2UTJ1RGFUSXRfLTJIOTFPZVVacnBudE5aX0IyRy12d0ZRcUlHR01uejZVSTNMOEtuc2pBcnpmRQ?oc=5)
+
+---
+
+### [Zanubrutinib Better than Chemo in Untreated Mantle Cell Lymphoma - Inside Precision Medicine](https://news.google.com/rss/articles/CBMivgFBVV95cUxQNlQwREcwYnFQSFFtYWl4eXcyRzhKM29tbjR4Nkw3cDY0bWJXSC1FUVFuLXlPaTVHZDd5UDhsRlBYQ0ROWXZteXBWSHhQclVSMWFGSTRtdGtISTVWZlVNMjY2QUpWSDVuWkZub3Y4WmtoVDhBU3EtbVhpNjhxS1MwT1p5eVYwbFIwMWJpS3FlOVJJZkJVSS12bDRsMHk2dWwtYXpwSnRUOWVyZEZUdHRzQ1NQUlZ6c09hSHZHekdB?oc=5)
+
+2026-12-15 <span class="news-drug-tag">Zanubrutinib</span> <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">mantle cell lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
+
+Source: [Inside Precision Medicine](https://news.google.com/rss/articles/CBMivgFBVV95cUxQNlQwREcwYnFQSFFtYWl4eXcyRzhKM29tbjR4Nkw3cDY0bWJXSC1FUVFuLXlPaTVHZDd5UDhsRlBYQ0ROWXZteXBWSHhQclVSMWFGSTRtdGtISTVWZlVNMjY2QUpWSDVuWkZub3Y4WmtoVDhBU3EtbVhpNjhxS1MwT1p5eVYwbFIwMWJpS3FlOVJJZkJVSS12bDRsMHk2dWwtYXpwSnRUOWVyZEZUdHRzQ1NQUlZ6c09hSHZHekdB?oc=5)
+
+---
+
+### [Miguel Bronchud on Chemotherapy-Free Treatment for Newly Diagnosed Mantle Cell Lymphoma](https://news.google.com/rss/articles/CBMibEFVX3lxTFBLdXJWTHA0NTk5QVUtei1pNkplMGdJY25YT2lpNG8zaXczOHdzUXNrR3pnZTFicHpiZDdTR0dSVDZUTnluX1lOWFNrTy03UDh4STNySUpoM1JJTlE5cGNYVlZ3dEhDWmd1ZnNGUQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">mantle cell lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMibEFVX3lxTFBLdXJWTHA0NTk5QVUtei1pNkplMGdJY25YT2lpNG8zaXczOHdzUXNrR3pnZTFicHpiZDdTR0dSVDZUTnluX1lOWFNrTy03UDh4STNySUpoM1JJTlE5cGNYVlZ3dEhDWmd1ZnNGUQ?oc=5)
+
+---
 
 ### [AbbVie, Genmab Report Phase 3 Lymphoma Trial Meets Goal](https://news.google.com/rss/articles/CBMisgFBVV95cUxPZmtHNDBSZGdLWm9UaW0zek5yLUo3RXphX3RBazR1Y2lMOFF5dEE3QVd2VVZQTVVXdC1VLUhwUUpvVlI3cWxveXJQSjNOcFh3WFZwT21yTkxnaXkzUTB2U3EtdkZkZE4weU5OWnJFYTFTTnpaM0RVNDhtcEU3OXYyMkxUd1RtRWJuUVY5bkdSMnR4OWtoWDNqeEtEQnZ0WGpreVE5Ti1Jc3JKSnVpNmVPQ19R?oc=5)
 

@@ -47,6 +47,16 @@ Source: [Targeted Onc](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSDdE
 
 ---
 
+### [Decoding the mechanism of anti-hormonal resistance: A new treatment direction for advanced breast cancer.](https://news.google.com/rss/articles/CBMingFBVV95cUxQdUNJX0RLb2lWR2xHa0d5ZDBoT1pHckEzUzNUVmpRZzRjeXJzcFJITlJwSDRndnRjQTZLWGdqRnd5bjNlZm1yVDQzWUh3d0h4UXRqdE53OGFYX1ZrS1NUdkgwc1dMTGxzUENtSUkzUzVCcnFRVEd4Z3JMZFQtTDhTWTNnQlFhS0tKc0lBVG1HNHFjOWwwRFMyQkJCTUhPZw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → original (approved) indication</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxQdUNJX0RLb2lWR2xHa0d5ZDBoT1pHckEzUzNUVmpRZzRjeXJzcFJITlJwSDRndnRjQTZLWGdqRnd5bjNlZm1yVDQzWUh3d0h4UXRqdE53OGFYX1ZrS1NUdkgwc1dMTGxzUENtSUkzUzVCcnFRVEd4Z3JMZFQtTDhTWTNnQlFhS0tKc0lBVG1HNHFjOWwwRFMyQkJCTUhPZw?oc=5)
+
+---
+
 ### [England Widens Access to Life-Extending Breast Cancer Drug After Campaign](https://news.google.com/rss/articles/CBMiygFBVV95cUxOYmZHdlpqSm1SVUNvNTFWbXF4a2s5WVJGTzU4c3E3SlJTNkNEbXlpOTM0aTRlTnNNazBGZkN3Mjl4Zm1EVlVrTXhfUGUzeW5MdEtEa2NSVFFBY2htZlllQzlrblV2M1p6UTFwaFFtbEUzcWlhNW9Ra2JQSlJSd1Y2cWItZG1odTkwRTg5T0VlZWJBUFFyM3BVNlhkQ3VHbDFpODZhZ0RSMUlJRlJJQUc3YnA3X2FxMFpLejhUdU9GbThOdDYxWGhCLV9B?oc=5)
 
 2026-12-18 <span class="news-indication-tag">breast cancer</span>
@@ -114,6 +124,16 @@ Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5VR2s2N
 <span class="news-basis">Link: “breast cancer” → original (approved) indication</span>
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBFM0loUk56TXBaa1RZcGo1eWQ1VGtEZHB1amR2bEpNN24yazJUODJ3OWI5TW5Pc0hIZDdjQ2MzR082SVVLeEVSNkNZcEJ6ZXNfRmxrenVOVnNPOFdfSzlZ?oc=5)
+
+---
+
+### [Gilberto Lopes: STOP-HER2 Study Explores Safe Treatment Discontinuation in Metastatic Breast Cancer](https://news.google.com/rss/articles/CBMickFVX3lxTFBkdEw1VEt5NGQzUFhCY0o4VWVMNHpPUk1NblNsTnNScjZQUmV0VFNlVi1iT1Q0YzVaVUpacXVNVmUySXRoa1gyRkNfbWpvLUJqOTJ6REIyaEl5V2NhUVZ5STZOeU5yTFdnbnB5Z2p2RVhEQQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → original (approved) indication</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMickFVX3lxTFBkdEw1VEt5NGQzUFhCY0o4VWVMNHpPUk1NblNsTnNScjZQUmV0VFNlVi1iT1Q0YzVaVUpacXVNVmUySXRoa1gyRkNfbWpvLUJqOTJ6REIyaEl5V2NhUVZ5STZOeU5yTFdnbnB5Z2p2RVhEQQ?oc=5)
 
 ---
 
@@ -234,6 +254,16 @@ Source: [The Guardian](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNQmwz
 <span class="news-basis">Link: “breast cancer” → original (approved) indication</span>
 
 Source: [Pharmacy Times](https://news.google.com/rss/articles/CBMixAFBVV95cUxPUlNSMTNEd0h6OFNDWFRDd3E2UkloV0k4WjRHRWxodjV4N1BZTHdCN2V5VEtRTjNQaHd5VHNHeWxLXzBMZGxDcnlqSkY5WTdvMVY3azFsTV9rdDc3dGN4Vng0eEVlX0RrY3ZkWU5NczFWMkMyYjc0Z2VoMlZBLVpiNXJDM1Y5d0RXRTU5SDB1cTJtamdLeGw1Mko2SndNY195U1JUQlYzMm5xVFlLbERhWnJNLUdMTEU2Tnp0MFZCaS1NWHBG?oc=5)
+
+---
+
+### [She stopped treatment for Stage 4 breast cancer. She’s still okay. - The Boston Globe](https://news.google.com/rss/articles/CBMikgFBVV95cUxNaEpWdzQtRFQ5VGJDQ2Z3UDFDN3pLZXd1NHhKNm1hbzd1WWpsYTFjMkRTWVBmS0JYdUsxTDVYb24wZkJXY3BlRWQtMm1peWN5eDRNUGkyR0c3eUxTRkdCVHRoNnF1dkpGY1dULVBTeE14T2lESUxsdFhYV3VWQkZsMkVYU2VSNGs2YXdnQWJoT18tdw?oc=5)
+
+2026-12-12 <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → original (approved) indication</span>
+
+Source: [The Boston Globe](https://news.google.com/rss/articles/CBMikgFBVV95cUxNaEpWdzQtRFQ5VGJDQ2Z3UDFDN3pLZXd1NHhKNm1hbzd1WWpsYTFjMkRTWVBmS0JYdUsxTDVYb24wZkJXY3BlRWQtMm1peWN5eDRNUGkyR0c3eUxTRkdCVHRoNnF1dkpGY1dULVBTeE14T2lESUxsdFhYV3VWQkZsMkVYU2VSNGs2YXdnQWJoT18tdw?oc=5)
 
 ---
 
@@ -504,36 +534,6 @@ Source: [Medscape](https://news.google.com/rss/articles/CBMipgFBVV95cUxNTzRtTHpz
 <span class="news-basis">Link: “breast cancer” → original (approved) indication</span>
 
 Source: [Oncodaily](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1Tem1LWS1TTFRCODgyV2Z6ZE5mSVpDUHBBd3FRUDRGRXlvQ25OVmFnUmNnWlJxSDlHWjR1VGhwRGt2djNMbUtTSHFBam1Mcl9WTkV4NzNDU2gtZTNzdDRTeg?oc=5)
-
----
-
-### [Flatiron Health Announces Research at the 2026 San Antonio Breast Cancer Symposium Examining Biomarker Testing, Treatment Decisions and Patient Outcomes](https://news.google.com/rss/articles/CBMigwJBVV95cUxORkRWdGJYQjNJUUNLZFZRUElZSjFrb0MybTBySHpndkNFc3lRZ3drUW92VGJUWXNiMjVWRUNtOEl0MktKSlcxMnE0ZHR4bGdqazRqcDNUdGZEeXBFT0l4Y3Z5eGxRU3JUWDBUbnJmNWZJTV8zYWVBZVNwZDFyc1FxYklwb2IxdDRoaE1pajExamI1UjJvU3NDcTRvQTBXTHRDN1N6eGZfRmdGclNEcE5zT2JnUzhjTlpHcThYN0RiQ3FpQ2JxUktWNFN4dmJUNzBWNEx4SWwyQjdqd0dGVXcxWG1TcGVubnhsUU1iaWVoU05YRDhaZnBKc1d2eE9OenFpU2pF?oc=5)
-
-2026-12-01 <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → original (approved) indication</span>
-
-Source: [01net](https://news.google.com/rss/articles/CBMigwJBVV95cUxORkRWdGJYQjNJUUNLZFZRUElZSjFrb0MybTBySHpndkNFc3lRZ3drUW92VGJUWXNiMjVWRUNtOEl0MktKSlcxMnE0ZHR4bGdqazRqcDNUdGZEeXBFT0l4Y3Z5eGxRU3JUWDBUbnJmNWZJTV8zYWVBZVNwZDFyc1FxYklwb2IxdDRoaE1pajExamI1UjJvU3NDcTRvQTBXTHRDN1N6eGZfRmdGclNEcE5zT2JnUzhjTlpHcThYN0RiQ3FpQ2JxUktWNFN4dmJUNzBWNEx4SWwyQjdqd0dGVXcxWG1TcGVubnhsUU1iaWVoU05YRDhaZnBKc1d2eE9OenFpU2pF?oc=5)
-
----
-
-### [New Hormone Therapy May Help Keep Breast Cancer From Coming Back - Black Doctor](https://news.google.com/rss/articles/CBMifkFVX3lxTE10OWRwemZSLUphZmh4Q3YwX3puZWY1YzBLNV9Vd25zanpVcTY1SWxvRVRaN25leVVoNjlDbDREdkF3WGM3djJibV9WQnJlT2xLTjRTWEYzalRfRndUQng2SlItZDVESFpObTlMdGdDQXZrbTNHTHRfb2lYNnJmUQ?oc=5)
-
-2026-12-01 <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → original (approved) indication</span>
-
-Source: [Black Doctor](https://news.google.com/rss/articles/CBMifkFVX3lxTE10OWRwemZSLUphZmh4Q3YwX3puZWY1YzBLNV9Vd25zanpVcTY1SWxvRVRaN25leVVoNjlDbDREdkF3WGM3djJibV9WQnJlT2xLTjRTWEYzalRfRndUQng2SlItZDVESFpObTlMdGdDQXZrbTNHTHRfb2lYNnJmUQ?oc=5)
-
----
-
-### [Low-Risk Patients With Breast Cancer May Avoid Whole-Breast Irradiation | Breast Cancers Today](https://news.google.com/rss/articles/CBMitgFBVV95cUxOZk4xcWVNVFVTaFI2Qlp5RW84Y2ozeU5ra0pvX0RpWjdiQ1hsaUJsZWtINEI3aG5UZWF2SGsxSlZvZGVpdy12WWYtbjFlSDN2VVlvNTNmTjFMeE5KUTNDeGRiV19jVFpZMjJ6NVIxN2ExMHJKcGZ3LU1mNjI4UEI2R1NyVmpJQ2ZERFk0R0FCR2FNTGlUeERjaEV4ZVVqSGd5by1lNTRONUNJUDBGM1h5b0ZvRkQzQQ?oc=5)
-
-2026-12-01 <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → original (approved) indication</span>
-
-Source: [DocWireNews](https://news.google.com/rss/articles/CBMitgFBVV95cUxOZk4xcWVNVFVTaFI2Qlp5RW84Y2ozeU5ra0pvX0RpWjdiQ1hsaUJsZWtINEI3aG5UZWF2SGsxSlZvZGVpdy12WWYtbjFlSDN2VVlvNTNmTjFMeE5KUTNDeGRiV19jVFpZMjJ6NVIxN2ExMHJKcGZ3LU1mNjI4UEI2R1NyVmpJQ2ZERFk0R0FCR2FNTGlUeERjaEV4ZVVqSGd5by1lNTRONUNJUDBGM1h5b0ZvRkQzQQ?oc=5)
 
 ---
 

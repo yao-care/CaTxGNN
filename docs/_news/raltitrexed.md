@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Raltitrexed?">
-<strong>Raltitrexed</strong> currently has <strong>14 news articles</strong>, with 10 predicted indications.
+<strong>Raltitrexed</strong> currently has <strong>21 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,77 @@ This page combines the AI-predicted indications for Raltitrexed with the latest 
 <p><a href="{{ '/drugs/raltitrexed/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (14)
+## Related News (21)
+
+### [The Malignant Mesothelioma Market Is Projected to Grow to $3.53 Billion by 2030, Expanding at a 6.3% CAGR - The National Law Review](https://news.google.com/rss/articles/CBMitAFBVV95cUxPdk8yeTAyWnpxdjhsa3VBTnMtSkpDbUhPckg4OFNsNW83N0dXWGpEcmR4bEc2SmtIU2M0Y1ZqUUhfTVlkMUo5UFAwSko1M3BfanNxazdhSGJSZVRBZU5jbVp0V1JJRlBGc1dqaW5GVG1HZEtSV0VIbGFWTldhWkxGNVRSQ1pNS0c5eEFBYnBTZnFBMHFqUEVlckthai1iTjhWaTV1MVcxTW4ybmRSUVJRVUhKcmc?oc=5)
+
+2026-12-18 <span class="news-indication-tag">mesothelioma</span>
+
+<span class="news-basis">Link: “mesothelioma” → original (approved) indication</span>
+
+Source: [The National Law Review](https://news.google.com/rss/articles/CBMitAFBVV95cUxPdk8yeTAyWnpxdjhsa3VBTnMtSkpDbUhPckg4OFNsNW83N0dXWGpEcmR4bEc2SmtIU2M0Y1ZqUUhfTVlkMUo5UFAwSko1M3BfanNxazdhSGJSZVRBZU5jbVp0V1JJRlBGc1dqaW5GVG1HZEtSV0VIbGFWTldhWkxGNVRSQ1pNS0c5eEFBYnBTZnFBMHFqUEVlckthai1iTjhWaTV1MVcxTW4ybmRSUVJRVUhKcmc?oc=5)
+
+---
+
+### [Immunotherapy Gives Hope for Pericardial Mesothelioma](https://news.google.com/rss/articles/CBMingFBVV95cUxONTJCeC1pRUU2TnMxdjk2d00tOU12WFdJOHF1REF2VUlldHBGU1V2cThqTmtlNVA2TDJsX1o2VVlEWVBjblM2cVdWVE9sZndTUmRUb2lDV19YTFN5Y2JCNkRrV0NuYTMxZVNVZFhkcHVtMl9jdUp1VEhKSEVZamxobWJzZFo0eVBuY0ZlSGhmaGZoSHpwNU1BRE1BTk5lZw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">mesothelioma</span> <span class="news-indication-tag">pericardial mesothelioma</span>
+
+<span class="news-basis">Link: “mesothelioma” → original (approved) indication</span>
+
+Source: [Mesothelioma.net](https://news.google.com/rss/articles/CBMingFBVV95cUxONTJCeC1pRUU2TnMxdjk2d00tOU12WFdJOHF1REF2VUlldHBGU1V2cThqTmtlNVA2TDJsX1o2VVlEWVBjblM2cVdWVE9sZndTUmRUb2lDV19YTFN5Y2JCNkRrV0NuYTMxZVNVZFhkcHVtMl9jdUp1VEhKSEVZamxobWJzZFo0eVBuY0ZlSGhmaGZoSHpwNU1BRE1BTk5lZw?oc=5)
+
+---
+
+### [12 Great Holiday Gifts for Cancer Patients Receiving Treatment](https://news.google.com/rss/articles/CBMifEFVX3lxTFBZQ1hWdDdpSXRSSk9WZHF3ZUhXSkpxYlplTGVCMlBlVENFWXlpNU0tSFZmZUU4em1ySWZjLUJvQTNkN1BYN1VhY25pSXJsM1hORF9OcXFUd1Z2WDJsRzBPNnFjZkZVRUNXUzVuTHVIQmI2T2syUnpRQ1RXc3M?oc=5)
+
+2026-12-18 <span class="news-indication-tag">mesothelioma</span>
+
+<span class="news-basis">Link: “mesothelioma” → original (approved) indication</span>
+
+Source: [Mesothelioma.com](https://news.google.com/rss/articles/CBMifEFVX3lxTFBZQ1hWdDdpSXRSSk9WZHF3ZUhXSkpxYlplTGVCMlBlVENFWXlpNU0tSFZmZUU4em1ySWZjLUJvQTNkN1BYN1VhY25pSXJsM1hORF9OcXFUd1Z2WDJsRzBPNnFjZkZVRUNXUzVuTHVIQmI2T2syUnpRQ1RXc3M?oc=5)
+
+---
+
+### [Mesothelioma patients need faster diagnosis and better access to cancer centers - Managed Healthcare Executive](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSTJ4Rlc3Rk5MYlh2ZGhVTEdUVjhrNTNFZlRYeW0zMVdFSXhubkk2c3VLUnBxT042a2ZYWThQeWxCd0txUWs0WXlUQ0U0Ti1pYUtJMUpSRDBoNGZZQkVUcmdnMWtPNlR0M3hmYll1enRmSkpHdmFaUVN5Qi1CeUVqMHJyYWtNSG5rVXppQm1DSXIzVHRrUDIxYWRVTkkxVExPVmlpZjFrQVhydTFQZ3UyV2FSaHpISkxiV0ZYbjVtaUVGbk1aNTR6eg?oc=5)
+
+2026-12-17 <span class="news-indication-tag">mesothelioma</span>
+
+<span class="news-basis">Link: “mesothelioma” → original (approved) indication</span>
+
+Source: [Managed Healthcare Executive](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSTJ4Rlc3Rk5MYlh2ZGhVTEdUVjhrNTNFZlRYeW0zMVdFSXhubkk2c3VLUnBxT042a2ZYWThQeWxCd0txUWs0WXlUQ0U0Ti1pYUtJMUpSRDBoNGZZQkVUcmdnMWtPNlR0M3hmYll1enRmSkpHdmFaUVN5Qi1CeUVqMHJyYWtNSG5rVXppQm1DSXIzVHRrUDIxYWRVTkkxVExPVmlpZjFrQVhydTFQZ3UyV2FSaHpISkxiV0ZYbjVtaUVGbk1aNTR6eg?oc=5)
+
+---
+
+### [Study Shows Mesothelioma Care Differs Between China and the US](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTEthX1REQjc0azlGcTJJVkJySDRQT0xVM3dKTVUtdFpTUF9GRHVsWjRWTU5QQmU5SzJMQmV2dmpRc0pDekM3UGVWTjd5Wlc0eDZrY0V5OUIzVS1lUnZzd0k5YjcxN01aSk51QV9LVVdrMUFreE5lazNaM3VCSDVOdl9pUENBV0pNeDhUMk1ZcTZDVXhOUkRGb1h5eEVuRlNfVy1zdmhsbXF1Zw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">mesothelioma</span>
+
+<span class="news-basis">Link: “mesothelioma” → original (approved) indication</span>
+
+Source: [Mesothelioma.net](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTEthX1REQjc0azlGcTJJVkJySDRQT0xVM3dKTVUtdFpTUF9GRHVsWjRWTU5QQmU5SzJMQmV2dmpRc0pDekM3UGVWTjd5Wlc0eDZrY0V5OUIzVS1lUnZzd0k5YjcxN01aSk51QV9LVVdrMUFreE5lazNaM3VCSDVOdl9pUENBV0pNeDhUMk1ZcTZDVXhOUkRGb1h5eEVuRlNfVy1zdmhsbXF1Zw?oc=5)
+
+---
+
+### [Mesothelioma Veterans Center Adds Challenge Coin to Free Veterans Packet - Corsicana Daily Sun](https://news.google.com/rss/articles/CBMi-AFBVV95cUxQOXZ3b2JNWE43c2x2bHpFV20zVS0xaGgwR2RCUFZoa3puQllTb1FpeVUwZ3MxXzZ3Zi1hb2lQeGxLeDFaeVF5YUJIM1hUTV9NN0phdE1wNjVERzR4UjRQckFMOGwzQk42RnpnSFZkRmd6Q0FfS2JyTllYRzhBRHJtamE0d01pcEIwbWlDNnFHYTFEc0FZWDY2X1Q5a2NqYVZ3ZEVpY19IS19EbFJIeG9YaW5kOUh3RUs2ZnBVbV9BV1FrS29MLVNsQmZrY1cwQWNTMXhQNEk4Qjd3ODF4YXJXZ054UWlwYS0zOGtYbmFlT2VucmtDazZibw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">mesothelioma</span>
+
+<span class="news-basis">Link: “mesothelioma” → original (approved) indication</span>
+
+Source: [Corsicana Daily Sun](https://news.google.com/rss/articles/CBMi-AFBVV95cUxQOXZ3b2JNWE43c2x2bHpFV20zVS0xaGgwR2RCUFZoa3puQllTb1FpeVUwZ3MxXzZ3Zi1hb2lQeGxLeDFaeVF5YUJIM1hUTV9NN0phdE1wNjVERzR4UjRQckFMOGwzQk42RnpnSFZkRmd6Q0FfS2JyTllYRzhBRHJtamE0d01pcEIwbWlDNnFHYTFEc0FZWDY2X1Q5a2NqYVZ3ZEVpY19IS19EbFJIeG9YaW5kOUh3RUs2ZnBVbV9BV1FrS29MLVNsQmZrY1cwQWNTMXhQNEk4Qjd3ODF4YXJXZ054UWlwYS0zOGtYbmFlT2VucmtDazZibw?oc=5)
+
+---
+
+### [Mesothelioma Hope's 2026 Year in Review: National Recognition, Original Research, and Expanded Patient Support - Corsicana Daily Sun](https://news.google.com/rss/articles/CBMipgJBVV95cUxObTB2VHp6TDMyVFZnYUctOGZla3otSHZCTzU1bVhINllJNGlwOFFxc2E5cnFWZ29lX3FmdFNHZDBlV0NXR3d6dHVud1VmVVFvU3ljVmQzUUhDc21mMkRJOW9IM2plLUVDR3FycVVnNE5zNklmMVJtdmNSQ3BPUnhLZzBtTDBTeVQzaXJiaXpZZ3RuVnJ1SHIzSHpzYm5ZVU1hYWtrRlNiZW82UG42RE5Ma09QWUNZd0FWb0NWWllHMFIyLVd3NGR0Vy1oMG5RUWtqeUVPbkdLYTFSU1N2YzNNYjZ3enpxTmtZMmVTQnZBMnNBRGNvQ2U0aDlUMVpWSUx3M2x5eUFQdkwxVnJCdl9obEdZLVVoNTBBc1lIOWdEOU1UaFdiZFE?oc=5)
+
+2026-12-17 <span class="news-indication-tag">mesothelioma</span>
+
+<span class="news-basis">Link: “mesothelioma” → original (approved) indication</span>
+
+Source: [Corsicana Daily Sun](https://news.google.com/rss/articles/CBMipgJBVV95cUxObTB2VHp6TDMyVFZnYUctOGZla3otSHZCTzU1bVhINllJNGlwOFFxc2E5cnFWZ29lX3FmdFNHZDBlV0NXR3d6dHVud1VmVVFvU3ljVmQzUUhDc21mMkRJOW9IM2plLUVDR3FycVVnNE5zNklmMVJtdmNSQ3BPUnhLZzBtTDBTeVQzaXJiaXpZZ3RuVnJ1SHIzSHpzYm5ZVU1hYWtrRlNiZW82UG42RE5Ma09QWUNZd0FWb0NWWllHMFIyLVd3NGR0Vy1oMG5RUWtqeUVPbkdLYTFSU1N2YzNNYjZ3enpxTmtZMmVTQnZBMnNBRGNvQ2U0aDlUMVpWSUx3M2x5eUFQdkwxVnJCdl9obEdZLVVoNTBBc1lIOWdEOU1UaFdiZFE?oc=5)
+
+---
 
 ### ['My daughter died two months after bowel cancer diagnosis - we missed the signs' - The Mirror](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVVV6b3hMcnhTTjdEdklJR0w4WnMzVHVuVWV5UWhWdktnMjJGOTg1cGZ5NHk2a3NXbnZkN3pjY2lMTkF0MHBoSHNSQmZVVHVLMmpVb0ExUHlKVTFwNFM1SC1aenhCNFcwa2g3TEtLMG5UcG90ck9DUFlYcHdHMWpibWZSM2kzOHpFNmo0?oc=5)
 
