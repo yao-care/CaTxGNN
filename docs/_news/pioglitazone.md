@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Pioglitazone. 9 predicted indications."
 permalink: /news/pioglitazone/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Pioglitazone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Pioglitazone?">
-<strong>Pioglitazone</strong> currently has <strong>13 news articles</strong>, with 9 predicted indications.
+<strong>Pioglitazone</strong> currently has <strong>15 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ This page combines the AI-predicted indications for Pioglitazone with the latest
 <p><a href="{{ '/drugs/pioglitazone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (13)
+## Related News (15)
+
+### [Kyverna Shares Jump 25% as FDA Grants Priority Review to First CAR T-Cell Candidate for Stiff Person Syndrome - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE90cWZNblJoSFNtdmxxSGlmX1pMSGtnVi1uN0hCcE9XakxmaEdxLTktNENQZnlYMkd0Y3oyWXNKUmR5X09lNXBaS1otWVFVeklZWXFyR2xZQlRqc0JfaUk3Z3ZrRi1RaTBTMTJfQllOblRRYTVmeHc?oc=5)
+
+2026-12-18 <span class="news-indication-tag">stiff person syndrome</span>
+
+<span class="news-basis">Link: “stiff person syndrome” → predicted indication “classic stiff person syndrome” (L5)</span>
+
+Source: [BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE90cWZNblJoSFNtdmxxSGlmX1pMSGtnVi1uN0hCcE9XakxmaEdxLTktNENQZnlYMkd0Y3oyWXNKUmR5X09lNXBaS1otWVFVeklZWXFyR2xZQlRqc0JfaUk3Z3ZrRi1RaTBTMTJfQllOblRRYTVmeHc?oc=5)
+
+---
+
+### [KYTX Stock On Track For Best Week In Over A Year After FDA Accepts Stiff Person Syndrome Therapy Application, Grants Priority Review](https://news.google.com/rss/articles/CBMioAJBVV95cUxNd0d1b0d6ZEtpX2J2aGx0c3R2Um9fS1RkSUxaenNlM2d0Q2x4Z3o5azdwQnFhWGkydzJiODBsOW94bjJ3V1I1SGZuenB2cWJ2cVZpTEdIbG9oQ2hIZXFVTlJNZnN2Y0JDUEgxcmRJWlFjcUt4eHM1Y0NLeE01ZG1rRGladlNnNk1tQi1nRlZSOG9QQjRhTFBaa2FCUmg4RXRXX0EybHRHV3FjLWJqd3FMQXBUdl9wdWc2Z0p0ejBRRU43SVlOcUwzaGNJbzV2ZFBXcHNaREU1RV9RVFlXQXkwR1g4WHcwR2J3UGxMckN6UktfMjVVNm01WjVkUGJGMXdFRURGQU0wNGFITEI5V0hGNVRUd0U3M1ZLdjFWR29CV0k?oc=5)
+
+2026-12-17 <span class="news-indication-tag">stiff person syndrome</span>
+
+<span class="news-basis">Link: “stiff person syndrome” → predicted indication “classic stiff person syndrome” (L5)</span>
+
+Source: [Stocktwits](https://news.google.com/rss/articles/CBMioAJBVV95cUxNd0d1b0d6ZEtpX2J2aGx0c3R2Um9fS1RkSUxaenNlM2d0Q2x4Z3o5azdwQnFhWGkydzJiODBsOW94bjJ3V1I1SGZuenB2cWJ2cVZpTEdIbG9oQ2hIZXFVTlJNZnN2Y0JDUEgxcmRJWlFjcUt4eHM1Y0NLeE01ZG1rRGladlNnNk1tQi1nRlZSOG9QQjRhTFBaa2FCUmg4RXRXX0EybHRHV3FjLWJqd3FMQXBUdl9wdWc2Z0p0ejBRRU43SVlOcUwzaGNJbzV2ZFBXcHNaREU1RV9RVFlXQXkwR1g4WHcwR2J3UGxMckN6UktfMjVVNm01WjVkUGJGMXdFRURGQU0wNGFITEI5V0hGNVRUd0U3M1ZLdjFWR29CV0k?oc=5) · [TradingView](https://news.google.com/rss/articles/CBMinAJBVV95cUxONGdGRWltSS14eUhfeGFsaVNKVGRkZXNhaEwzMVRQYXloejdndEZrV2pxQ0lVLVJnMGRjMWdqMDZSZ0dCUE8zZUtHb1ljX0NhaTZ3dVZTWWV1eEMzdE1yZFNLWmpCcEJxS21sZ1FLMmpaRU95QmtyZ1dlRGwzdEFaZUZwSWJFaWV0TzFoaUtGVW1LT2I0d3NQN0FiRmd0ZmNDa3JhdTQ2OWRMNzg0WHRoZU41eUROTkdnSUVLSjhibEpMWDU4alJRal8zOGV6ay1XZmlJTDQ1N1FTcVQtZUZ3R1Z3dHVobFptTGRyNWhwVEZUQ0lUaEpQZUU1NEVfUTNha0NQY2JnNW1yOFk1cktBc2pZakEwc29oVjRaSg?oc=5) · [Yahoo Finance](https://news.google.com/rss/articles/CBMilgFBVV95cUxPSGxWdm4zTnBSWjd4WWdwcFF0cXhKa2htQXR2cXliWHR1U0oyS1RQdUxJLThvYks1dmtqVy1EdThIQ1ZLSU00a3VGYWFwZEtRT3FQLWt2eDRFc3JBNDVVOEJIdXdmS09JSTdwcUJVZEhCYldZdFE4RUFJdC0wQnUwQTB2ZUpQcnR4YnJyM2FOOUJyYzkydUE?oc=5)
+
+---
 
 ### [New Celine Dion Doc to Chronicle Pop Icon’s Return to the Stage Following Stiff Person Syndrome Diagnosis - The Hollywood Reporter](https://news.google.com/rss/articles/CBMiswFBVV95cUxQbWc1clVVaE9wX0YtSnRyaF9zWE42elVlSVlqcDYwMFBzQWNZOEpUWnVPdk9XZnFFLVhnZmFrczQ2OU96b1l4T0J3VHljMDBOWm5VWVRpWVFvV256aF8wd1hGRjg3eXVvSFFweHNYRktHM3JDbk5oeG5nNUlIQ3JLWjBlU2R0aDI5MEVzb0NKLWxfNDZNX0NLRjF6NmV0Q1JfeG03RU55RDRQUVBhSFVuelRhaw?oc=5)
 

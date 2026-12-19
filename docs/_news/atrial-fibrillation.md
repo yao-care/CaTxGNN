@@ -3,9 +3,9 @@ layout: default
 title: "irregular heartbeat (atrial fibrillation) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about irregular heartbeat (atrial fibrillation). 2 articles, 4 related drugs."
+description: "Health news about irregular heartbeat (atrial fibrillation). 3 articles, 4 related drugs."
 permalink: /news/atrial-fibrillation/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-19
 ---
 
 # irregular heartbeat (atrial fibrillation) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about irregular heartbeat (atrial fibrillation)?">
-<strong>irregular heartbeat (atrial fibrillation)</strong> currently has <strong>2 news articles</strong> and 4 related drugs.
+<strong>irregular heartbeat (atrial fibrillation)</strong> currently has <strong>3 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,15 @@ This page brings together the latest health news about “irregular heartbeat”
 </ul>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [One-Day Heart Monitoring Found Atrial Fibrillation in 1.4% After Stroke](https://news.google.com/rss/articles/CBMimwFBVV95cUxPNjVjMm9wN1VIeXdaLU9XekZfLW9EY3hDOHlPWFNFMGJZTHZueGgxWTViTXZfWWRwRnlIdW4yOW9TZVo0V0NBQnZXOFBOeGE0ZVRYTzY5enVkRFpCRjRIclVXbW1TSHlRTzRmVm5rMC1nWFRfRDREUjhOaHFnM2Z1SGwzNHBoc0tKdEpucVVlV0VIbDhlMHYzWS1vRQ?oc=5)
+
+2026-12-18
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxPNjVjMm9wN1VIeXdaLU9XekZfLW9EY3hDOHlPWFNFMGJZTHZueGgxWTViTXZfWWRwRnlIdW4yOW9TZVo0V0NBQnZXOFBOeGE0ZVRYTzY5enVkRFpCRjRIclVXbW1TSHlRTzRmVm5rMC1nWFRfRDREUjhOaHFnM2Z1SGwzNHBoc0tKdEpucVVlV0VIbDhlMHYzWS1vRQ?oc=5)
+
+---
 
 ### [Common Drugs for Allergies, Motion Sickness Linked to Irregular Heartbeat - Everyday Health](https://news.google.com/rss/articles/CBMixwFBVV95cUxOdHE1R0lOdlR5dGowT1E4RGxPM2I5QkJuUXQ0VHUyRDNwX012Y0JvZzB2NE1Xd1FpWjFVV2d6TmM4RDdPZXlHR1FFUk9ZdXVCeFFyeEJWcUF1NE40cHBvR1VOVHlCY2pyREwwOFN1SHRIRjlYVXNqSVdlcnVpWFliaU5iMTF1QTVvX3FVRlFyeHplWnFTYzFoX1B5Q3hiSndPOEhlNDFRb01LU3VEdThJWFNzNDk3aGJ4ZTNxcG5jWU1sNzdDWDJr?oc=5)
 

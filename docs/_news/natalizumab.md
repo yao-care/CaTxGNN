@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Natalizumab. 5 predicted indications."
 permalink: /news/natalizumab/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-19
 ---
 
 # Natalizumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Natalizumab?">
-<strong>Natalizumab</strong> currently has <strong>22 news articles</strong>, with 5 predicted indications.
+<strong>Natalizumab</strong> currently has <strong>23 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ This page combines the AI-predicted indications for Natalizumab with the latest 
 <p><a href="{{ '/drugs/natalizumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (22)
+## Related News (23)
+
+### [Lee Jung-jae's Skin Condition Sparks Sympathy After Split From Jung Woo-sung](https://news.google.com/rss/articles/CBMijgFBVV95cUxQSEtINk5oMFdjSVhyUzFXbWVLeWUwdVhycWJ0RHFtN1dBMU0yaWdfazQwcVc5VFg0V1dBb0ZwdWU1RURvVFNPUTdnNTFlN05hZVJmd1NyUUhJclFDWXJLQmlIeWFzQW00SXRsS19vd1E4TjF0SV9yVGNKOU9jU2o5VEVNTElxbFRzX0ttU0hB?oc=5)
+
+2026-12-19 <span class="news-indication-tag">skin condition</span>
+
+<span class="news-basis">Link: “skin condition” → predicted indication “psoriasis” (L4)</span>
+
+Source: [조선일보](https://news.google.com/rss/articles/CBMijgFBVV95cUxQSEtINk5oMFdjSVhyUzFXbWVLeWUwdVhycWJ0RHFtN1dBMU0yaWdfazQwcVc5VFg0V1dBb0ZwdWU1RURvVFNPUTdnNTFlN05hZVJmd1NyUUhJclFDWXJLQmlIeWFzQW00SXRsS19vd1E4TjF0SV9yVGNKOU9jU2o5VEVNTElxbFRzX0ttU0hB?oc=5)
+
+---
 
 ### [Eric Omondi steps in to aid 23-year-old Nairobi man battling severe lifelong skin condition - Pulse Kenya](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPUGEyT3BSbU5uVGt3NE1mMlVhZ1AwQmJkX3ZzNVo4TUlMV2JUYjRuQ0R6bUVBVDVrSUpoTTZla01iVFcybFhmcmpPb2trYlNGaHhiVEYyb193ODl1NERzeFRLcGFQMkJPQklpcW1qNUtXMU5zeGFKZFFNMXJjRzJrQzRmR2lqaGV4QnBrdURaSnZwVjJka3FnTGpra1FlWFFUV2ZPck5TbDVnMVVoeEk4V3RfQ0lZemNabEZqRWMyN0k2dlRaa1FqZG1rRFJiMVVmNGpSZ0J2Z1Q?oc=5)
 

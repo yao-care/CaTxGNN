@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Atomoxetine. 10 predicted indications."
 permalink: /news/atomoxetine/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Atomoxetine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Atomoxetine?">
-<strong>Atomoxetine</strong> currently has <strong>17 news articles</strong>, with 10 predicted indications.
+<strong>Atomoxetine</strong> currently has <strong>18 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,13 +36,23 @@ This page combines the AI-predicted indications for Atomoxetine with the latest 
 <li>Tourette syndrome</li>
 <li>transient tic disorder</li>
 <li>cerebellar ataxia</li>
-<li>autosomal dominant cerebellar ataxia</li>
+<li class="indication-matched">autosomal dominant cerebellar ataxia<span class="indication-tag">📰 spinocerebellar ataxia</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/atomoxetine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (17)
+## Related News (18)
+
+### [Spinocerebellar Ataxia Market Gains Momentum in 2026 as](https://news.google.com/rss/articles/CBMilgFBVV95cUxObUdDOWdvSndBa2hxaTZhQ2puckw4VWljM1BlRVlUZVZyVjFsdTZqVWd6U29YYlBrdWZIdXJOMnZhdjFnQUhRQ2R1QmtDNkxYcUJvMDdhWDZpSXZhQmN3clp2S1pYUmZfQm9IcmE1TUxiWS0yTXZ6UmxGa24xUWNlMHJzT0s5NkpVMlpfNEtHN0tXbDlWMUE?oc=5)
+
+2026-12-18 <span class="news-indication-tag">spinocerebellar ataxia</span>
+
+<span class="news-basis">Link: “spinocerebellar ataxia” → predicted indication “autosomal dominant cerebellar ataxia” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMilgFBVV95cUxObUdDOWdvSndBa2hxaTZhQ2puckw4VWljM1BlRVlUZVZyVjFsdTZqVWd6U29YYlBrdWZIdXJOMnZhdjFnQUhRQ2R1QmtDNkxYcUJvMDdhWDZpSXZhQmN3clp2S1pYUmZfQm9IcmE1TUxiWS0yTXZ6UmxGa24xUWNlMHJzT0s5NkpVMlpfNEtHN0tXbDlWMUE?oc=5)
+
+---
 
 ### [Manic episode with substance use in Minneapolis, Minneapolis MN - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMVhrOGl1dW5pY1U0SUZKbk90NGFkUXRDMkdieXdwQnlyeUR5REl4N0ZuNlM1V2Z0NVBjOEJuazF3U0FDNXdES1NyQVpNaDJKbDZtaEVWTVpVbC1aS1FFdVU4a1EySWVzYkxseGdueFdzYkpEV2N3S0pPMWpldFRZYlZ5TGgxMDI1eTFBWmF6QXpvZzQwSXItRzhfQ3VlaTNPTEZXemJrcGJZczFTSUQ3ZEhNaTNyalBRakRRbnY3RWFSZw?oc=5)
 

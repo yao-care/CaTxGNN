@@ -3,9 +3,9 @@ layout: default
 title: "skin condition (psoriasis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about skin condition (psoriasis). 22 articles, 4 related drugs."
+description: "Health news about skin condition (psoriasis). 23 articles, 4 related drugs."
 permalink: /news/psoriasis/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-19
 ---
 
 # skin condition (psoriasis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about skin condition (psoriasis)?">
-<strong>skin condition (psoriasis)</strong> currently has <strong>22 news articles</strong> and 4 related drugs.
+<strong>skin condition (psoriasis)</strong> currently has <strong>23 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,15 @@ This page brings together the latest health news about “skin condition” and 
 </ul>
 </div>
 
-## Related News (22)
+## Related News (23)
+
+### [Lee Jung-jae's Skin Condition Sparks Sympathy After Split From Jung Woo-sung](https://news.google.com/rss/articles/CBMijgFBVV95cUxQSEtINk5oMFdjSVhyUzFXbWVLeWUwdVhycWJ0RHFtN1dBMU0yaWdfazQwcVc5VFg0V1dBb0ZwdWU1RURvVFNPUTdnNTFlN05hZVJmd1NyUUhJclFDWXJLQmlIeWFzQW00SXRsS19vd1E4TjF0SV9yVGNKOU9jU2o5VEVNTElxbFRzX0ttU0hB?oc=5)
+
+2026-12-19
+
+Source: [조선일보](https://news.google.com/rss/articles/CBMijgFBVV95cUxQSEtINk5oMFdjSVhyUzFXbWVLeWUwdVhycWJ0RHFtN1dBMU0yaWdfazQwcVc5VFg0V1dBb0ZwdWU1RURvVFNPUTdnNTFlN05hZVJmd1NyUUhJclFDWXJLQmlIeWFzQW00SXRsS19vd1E4TjF0SV9yVGNKOU9jU2o5VEVNTElxbFRzX0ttU0hB?oc=5)
+
+---
 
 ### [Eric Omondi steps in to aid 23-year-old Nairobi man battling severe lifelong skin condition - Pulse Kenya](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPUGEyT3BSbU5uVGt3NE1mMlVhZ1AwQmJkX3ZzNVo4TUlMV2JUYjRuQ0R6bUVBVDVrSUpoTTZla01iVFcybFhmcmpPb2trYlNGaHhiVEYyb193ODl1NERzeFRLcGFQMkJPQklpcW1qNUtXMU5zeGFKZFFNMXJjRzJrQzRmR2lqaGV4QnBrdURaSnZwVjJka3FnTGpra1FlWFFUV2ZPck5TbDVnMVVoeEk4V3RfQ0lZemNabEZqRWMyN0k2dlRaa1FqZG1rRFJiMVVmNGpSZ0J2Z1Q?oc=5)
 

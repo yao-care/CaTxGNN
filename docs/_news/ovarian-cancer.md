@@ -3,9 +3,9 @@ layout: default
 title: "ovarian cancer News"
 parent: Health News
 nav_exclude: true
-description: "Health news about ovarian cancer. 2 articles, 3 related drugs."
+description: "Health news about ovarian cancer. 3 articles, 3 related drugs."
 permalink: /news/ovarian-cancer/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-19
 ---
 
 # ovarian cancer News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about ovarian cancer?">
-<strong>ovarian cancer</strong> currently has <strong>2 news articles</strong> and 3 related drugs.
+<strong>ovarian cancer</strong> currently has <strong>3 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “ovarian cancer” and 
 </ul>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [Nearly half of ovarian cancer cases are diagnosed in ER, missing critical treatment window, study finds - ABC News - Breaking News, Latest News and Videos](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSEpiQUFUQXR0V0VQMkhRREp4WlliV2xnOEJMSkJWWTY5R0ZITlUwcEFIcU1fTTk4RzY5TlFrQ0VFdW1VS3ZWbG55c256SmxyNnljbzVvWDQ0eEw3XzVvd1k0c3FiUmFxb09lekhRMXM0bDBydEtleGNnQTZYeUhFa1ZKazlGci04SWJOcy1lYjJBU00yYVVjUmpYUU15QWVnVnhjQXAyVGpwSzTSAbABQVVfeXFMTXRMVGRLVno1eDBocXBEaFVMU1NCZ0R0c1d0S1NQR0ROWkVuRHJvYmNTWmVqR2dTR214UjkwYlNkMEJjS0dvMHc4TTk2UF9oLUVCTGxYbVp6RmRLTjRTSzlDRlZac0JhN0FDWWpya1Z1NE1JdFk3NDJYZ3BGdmEybXpvb0hCVE8tOFhwdzhvV29TRDQwLWhnNHN5WDVMM0s5eDJmd1hjZVMzbGZ1bGVmMWQ?oc=5)
+
+2026-12-16
+
+Source: [ABC News - Breaking News, Latest News and Videos](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSEpiQUFUQXR0V0VQMkhRREp4WlliV2xnOEJMSkJWWTY5R0ZITlUwcEFIcU1fTTk4RzY5TlFrQ0VFdW1VS3ZWbG55c256SmxyNnljbzVvWDQ0eEw3XzVvd1k0c3FiUmFxb09lekhRMXM0bDBydEtleGNnQTZYeUhFa1ZKazlGci04SWJOcy1lYjJBU00yYVVjUmpYUU15QWVnVnhjQXAyVGpwSzTSAbABQVVfeXFMTXRMVGRLVno1eDBocXBEaFVMU1NCZ0R0c1d0S1NQR0ROWkVuRHJvYmNTWmVqR2dTR214UjkwYlNkMEJjS0dvMHc4TTk2UF9oLUVCTGxYbVp6RmRLTjRTSzlDRlZac0JhN0FDWWpya1Z1NE1JdFk3NDJYZ3BGdmEybXpvb0hCVE8tOFhwdzhvV29TRDQwLWhnNHN5WDVMM0s5eDJmd1hjZVMzbGZ1bGVmMWQ?oc=5)
+
+---
 
 ### [Canadian hospitals explore new approach to preventing ovarian cancer](https://news.google.com/rss/articles/CBMinwFBVV95cUxNV2NoVm5XcDJXMlZlS20xbzhXUDJibXAwa29rT191YUVTaExyTmxQTDdIUXZpZVNEcENIM2F4dW9GVWdmM3U0M3NzbnQ1SE9WRXNBNzR1aTVLNGROZUdwajEzVmNyUklQMnZ0UWpobXdwZnBxU0I5VUktLTEyd191T1ZtWDVqSGpkLVZhRnQ5dGQ2V24zWGRfX0U4cFdqaFU?oc=5)
 

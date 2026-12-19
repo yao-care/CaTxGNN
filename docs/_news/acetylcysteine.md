@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Acetylcysteine. 10 predicted indications."
 permalink: /news/acetylcysteine/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-19
 ---
 
 # Acetylcysteine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Acetylcysteine?">
-<strong>Acetylcysteine</strong> currently has <strong>10 news articles</strong>, with 10 predicted indications.
+<strong>Acetylcysteine</strong> currently has <strong>12 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ This page combines the AI-predicted indications for Acetylcysteine with the late
 <p><a href="{{ '/drugs/acetylcysteine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (10)
+## Related News (12)
+
+### [Thinking it was just a sore throat from the cold weather, the man had to have the pus drained before he could open his mouth.](https://news.google.com/rss/articles/CBMinwFBVV95cUxQeWJDWjgtdXUyRlhLN3BhRHV3aXFJa3RUMVE5QmxhbW9ZYWJ3UkJOeWQ4UlFXMFhiYnB0WFQxekZxZjRGYUFjV1JVVXpiVjRjazZZN2xmcmJLdW1QUXFiM01yOFNReXBqbHRBN3Bqb0ZNVG5ZckFlNmZoWnBiLUdFSGZ4UlFpZW1oVGF3NmxBS3J2SWRwWFlISHhNUzFMSTg?oc=5)
+
+2026-12-18 <span class="news-indication-tag">sore throat</span>
+
+<span class="news-basis">Link: “sore throat” → predicted indication “pharyngitis” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxQeWJDWjgtdXUyRlhLN3BhRHV3aXFJa3RUMVE5QmxhbW9ZYWJ3UkJOeWQ4UlFXMFhiYnB0WFQxekZxZjRGYUFjV1JVVXpiVjRjazZZN2xmcmJLdW1QUXFiM01yOFNReXBqbHRBN3Bqb0ZNVG5ZckFlNmZoWnBiLUdFSGZ4UlFpZW1oVGF3NmxBS3J2SWRwWFlISHhNUzFMSTg?oc=5)
+
+---
+
+### [Know the Signs of Strep Not Every Sore Throat Calls for a Strep Test or Antibiotics - Phoebe Putney Health System](https://news.google.com/rss/articles/CBMiugFBVV95cUxQMFJMdVg5LURiYTV3WWlabURIUFM0NnRJSnJva0o2el82TjdyUDFjVzdoZmJjR1k5eUp6Q0M4YWhZcXpDZU5mZ19fNU5HdFk3bXg4RUt5Yk9tNVBTcXpKamVVLUhxazFkRXZtVzhvUm1PeFAwNWwtUzlfQkpFa0J1bVNTZ0E5czBTZEo1NWw1STc3UXAtejZ5UHpvcldCT1RzcE9oaDFJMzY3c0E3T3JBcEtSNXIyRWZQdVE?oc=5)
+
+2026-12-17 <span class="news-indication-tag">sore throat</span>
+
+<span class="news-basis">Link: “sore throat” → predicted indication “pharyngitis” (L5)</span>
+
+Source: [Phoebe Putney Health System](https://news.google.com/rss/articles/CBMiugFBVV95cUxQMFJMdVg5LURiYTV3WWlabURIUFM0NnRJSnJva0o2el82TjdyUDFjVzdoZmJjR1k5eUp6Q0M4YWhZcXpDZU5mZ19fNU5HdFk3bXg4RUt5Yk9tNVBTcXpKamVVLUhxazFkRXZtVzhvUm1PeFAwNWwtUzlfQkpFa0J1bVNTZ0E5czBTZEo1NWw1STc3UXAtejZ5UHpvcldCT1RzcE9oaDFJMzY3c0E3T3JBcEtSNXIyRWZQdVE?oc=5)
+
+---
 
 ### [Acharya Balkrishna shares simple sore throat remedy: Salt and turmeric gargle explained - The Statesman](https://news.google.com/rss/articles/CBMi4gFBVV95cUxPcGRaWU5PQTZTZ1ZxOXFJOFJaTzJyX292SG1sR3hRT1pvWVhUbXJGclBzT2w0VFh4YTE1dEtUZVZQSkN6bzJMa0xpSEQwV0h3NHVybkwzYmNzM1M3N3Z1bHdzZHJEcmtrRmVZX3JqTjlJbTg5Nzhibi1td0Fta29WdEJaVlhqSlA3bjJ0Z3Q5SnB1UDFYUHBTN1Z2T1oxVlppT2FfME00TVp3bjQyVWtiRnJPWHlEZEgzdG9ZX3E5dGhOUTBRUzIyeHh4dmFRNE81VURKVG9zWXlzSGxrR29fUzhn0gHnAUFVX3lxTFBxZDhNNEtaQTJBUjNiZW5WNWlPeXZhbm9xcW1uVjBRdzdRbEgxZVpFU1ZpMjE0ZEtPWS1jNXFTY01ueFhJWmxMbXlQbEs4cWsyMm4xQkJMRk4xMm9ndFEweWppNjJYdXF3UjNUbTlTSXRiU20tcnhyT0huSzZMQTJUaUlqcVZSZnZlVm5YeElOcmxXclcxdUdvY0lhUktCQzVMX0FzM1lZdUdibnROdVI3LTM3YUJoY2ljTjc4bkZJbE5CQ3pCWWc0WDRZeU9jcGU1TE1yQkFXWTR4NVQtTUtMYVctbkplYw?oc=5)
 

@@ -1,7 +1,1760 @@
 {
-  "generated": "2026-12-18T22:19:33.622528+00:00",
-  "count": 1103,
+  "generated": "2026-12-19T05:36:39.053562+00:00",
+  "count": 1129,
   "news": [
+    {
+      "id": "de24f036d4bd",
+      "title": "Umar Khalid to get electric kettle, plastic chair in jail after citing sinusitis and neck pain",
+      "published": "2026-12-19T04:47:55+00:00",
+      "sources": [
+        {
+          "name": "Moneycontrol.com",
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxORzQwX1c5U08xVEV3a2tvckozYXAzNkVQYmJMTUFUdTNRdXhSZzk0S1VZRExnUUwxVjRpcjNRbGRldVFqSFdkNC02MXFLeWRZWi1GRHBoWkVwV2V6REdfVllUd21CT296UEZwb0Q4T2ZIRUx1cS1OT3hEQmFMU09MOHZ2eEI0MnIzckFMZnJ3SFA1d184X3QxSjdfT3VyellBV2EwMU9iempud1F1MHhlVzVYbk9ycTV1bTc0OEJTNVVSX2N0LXh3dktVNHdDM3JWQXBUYlJoN0tRWjhwR0pUbklQd9IB6AFBVV95cUxNTTY1Rmxrc3JzRDM2S2hUNmN5bHc0WThSWHFHRC16bTV5a2laZlJ1X19GY2doYWhYcDRZSUJWUE9YWHBZMUczN0V2RUJFMEJESTlPdjRnMWszTmVXWmlHQXNhZ0lMaGRrVzZiNWVkM2w0LUhSbFFjVjNqU1FGenFKeWkwS2VsTVJWaGVrd091am9EeFJQbmdXNFZSdVc5dDVvejljaUx2Slo1U0xVX3hWT00yM3huWmVlWHdxa1F6SUh5cGU5dEJROHlRLW5CYlM2MVJtQ2JNbGh1U3BKaVZYYThGN3FfSF91?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sinusitis",
+          "keyword": "sinusitis",
+          "related_drugs": [
+            {
+              "slug": "cilastatin",
+              "name": "Cilastatin",
+              "url": "/drugs/cilastatin/"
+            },
+            {
+              "slug": "colistin",
+              "name": "Colistin",
+              "url": "/drugs/colistin/"
+            },
+            {
+              "slug": "imipenem",
+              "name": "Imipenem",
+              "url": "/drugs/imipenem/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d3478bcf2816",
+      "title": "Lee Jung-jae's Skin Condition Sparks Sympathy After Split From Jung Woo-sung",
+      "published": "2026-12-19T00:24:00+00:00",
+      "sources": [
+        {
+          "name": "조선일보",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSEtINk5oMFdjSVhyUzFXbWVLeWUwdVhycWJ0RHFtN1dBMU0yaWdfazQwcVc5VFg0V1dBb0ZwdWU1RURvVFNPUTdnNTFlN05hZVJmd1NyUUhJclFDWXJLQmlIeWFzQW00SXRsS19vd1E4TjF0SV9yVGNKOU9jU2o5VEVNTElxbFRzX0ttU0hB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "psoriasis",
+          "keyword": "skin condition",
+          "related_drugs": [
+            {
+              "slug": "natalizumab",
+              "name": "Natalizumab",
+              "url": "/drugs/natalizumab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6a9afec08bd9",
+      "title": "Immune‐related toxicity in non‐small cell lung cancer: a multinational analysis of clinical architecture, outcomes, and risk prediction",
+      "published": "2026-12-18T22:33:02+00:00",
+      "sources": [
+        {
+          "name": "EurekAlert!",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5jbV9VMDNiZkFMZHVxTElKQWlDX01FME5iOWRJT25RQnV0MVh4VERiSER3Wld6ZjNPbm5LRWFSYV9SN3dIZHUyeDlRWThoTmVQOWxxTGp5MlN4Qndp?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "lung cancer",
+          "keyword": "lung cancer",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "small cell lung carcinoma",
+          "keyword": "small cell lung cancer",
+          "related_drugs": [
+            {
+              "slug": "chlorambucil",
+              "name": "Chlorambucil",
+              "url": "/drugs/chlorambucil/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "epirubicin",
+              "name": "Epirubicin",
+              "url": "/drugs/epirubicin/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "mitoxantrone",
+              "name": "Mitoxantrone",
+              "url": "/drugs/mitoxantrone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "54282d8bdfe6",
+      "title": "Dan Aykroyd Explains His Ankle Fusion Surgery Due to a Staph Infection",
+      "published": "2026-12-18T20:10:21+00:00",
+      "sources": [
+        {
+          "name": "Yahoo",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcEszZEpwSnJwSlc5SkVGSlJQdFUyM1BfNWlwVHNYY05RQl9lUHdvbjktWEVlMVJCdWJKcWxkdFhJWlB4Vnl2S0Utc01wS0t0Y2ZZX0hKTXNaYW80d3VrNTA2bmdDNHgtWjVyZlNUZHVVdEZyUUluclBQT3JNcENMd254SUljMFFHSm9xdElSb1duR0lVX2hQVTJhT2VqVVQyNFBlS2NR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "staphylococcus aureus infection",
+          "keyword": "staph infection",
+          "related_drugs": [
+            {
+              "slug": "cilastatin",
+              "name": "Cilastatin",
+              "url": "/drugs/cilastatin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "364ac52aca13",
+      "title": "Restarting the Clock: Valve Cultures and Antibiotic Duration After Endocarditis Surgery",
+      "published": "2026-12-18T19:01:29+00:00",
+      "sources": [
+        {
+          "name": "IDSA",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxONEZ2c2hQTDhtZlV5Q3RucWw3T1h3NTRtZGJ3U21lU1dPdC1LQ0l1REd5bThsQXdXaWxuVlVOenZYQnJpclpXZXJaWUxGYkd2bFF0LWxlYUNmVG9uazlJX2hpLVl1ZDhpQS1fWmZUeUp2Ui1wQkNBQ2REWTJNTHJLLWRLczU0M0g1MGhpd2lGdkZpM1hBVjFfX0MwaW9Tc2tnWC1adjM2N2s3N0FKMkdDZ2gxOFNZM0VRa185YlNRNU44cHppTXFQMXU4d2s5UQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "endocarditis",
+          "keyword": "endocarditis",
+          "related_drugs": [
+            {
+              "slug": "rifabutin",
+              "name": "Rifabutin",
+              "url": "/drugs/rifabutin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8cb6b341af2c",
+      "title": "One-Day Heart Monitoring Found Atrial Fibrillation in 1.4% After Stroke",
+      "published": "2026-12-18T17:53:40+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNjVjMm9wN1VIeXdaLU9XekZfLW9EY3hDOHlPWFNFMGJZTHZueGgxWTViTXZfWWRwRnlIdW4yOW9TZVo0V0NBQnZXOFBOeGE0ZVRYTzY5enVkRFpCRjRIclVXbW1TSHlRTzRmVm5rMC1nWFRfRDREUjhOaHFnM2Z1SGwzNHBoc0tKdEpucVVlV0VIbDhlMHYzWS1vRQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "atrial fibrillation",
+          "keyword": "atrial fibrillation",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "a8645a9942d6",
+      "title": "Oscar Arrieta: Timely Access to Diagnosis and Treatment Remains Crucial for Limited-Stage Small Cell Lung Cancer in LMICs",
+      "published": "2026-12-18T17:16:03+00:00",
+      "sources": [
+        {
+          "name": "Oncodaily",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1GdjkxMUhjakl4T1lOc0pOV0FDTDNEZTZrSE9DQ1pfeGFSZ0VMSU9JUUUwSkJZa001cmlJd3d2VFZJZU4tRmhoTlcwNmR1MF9nQVJ4YzdyUTgzZUEwMDVLZk9jRW9EVTBqdnAzLWxYVQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "lung cancer",
+          "keyword": "lung cancer",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "small cell lung carcinoma",
+          "keyword": "small cell lung cancer",
+          "related_drugs": [
+            {
+              "slug": "chlorambucil",
+              "name": "Chlorambucil",
+              "url": "/drugs/chlorambucil/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "epirubicin",
+              "name": "Epirubicin",
+              "url": "/drugs/epirubicin/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "mitoxantrone",
+              "name": "Mitoxantrone",
+              "url": "/drugs/mitoxantrone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0eb065335420",
+      "title": "Insights into the Small Cell Lung Cancer Therapeutics Market Emphasizing Key Segments and Regional Expansion",
+      "published": "2026-12-18T16:49:22+00:00",
+      "sources": [
+        {
+          "name": "openPR.com",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYXc3bWJxZnY3VzFGWnBBWmZPWkJtcVU3Z1JqdUpEMWpFQlF3R3Z1c29VcjhzbVFlUENNaFEybzNjTklxVXFpMngtRWprNzBWUHloenhuSzkwRHd1MGlkWUMyZ3JrV1FIOHEwdHliWUI3WVRnemNzeHNHYU13Y2NPUWlKV2gxQXJSS05EQmRZYW9fRldTcmVMSURDb1o?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "lung cancer",
+          "keyword": "lung cancer",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "small cell lung carcinoma",
+          "keyword": "small cell lung cancer",
+          "related_drugs": [
+            {
+              "slug": "chlorambucil",
+              "name": "Chlorambucil",
+              "url": "/drugs/chlorambucil/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "epirubicin",
+              "name": "Epirubicin",
+              "url": "/drugs/epirubicin/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "mitoxantrone",
+              "name": "Mitoxantrone",
+              "url": "/drugs/mitoxantrone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "51ae15f577da",
+      "title": "Nanobiotix Shares Plunge 35% as J&J-Partnered Head and Neck Cancer Trial Slips to Late 2028 - BigGo Finance",
+      "published": "2026-12-18T15:55:00+00:00",
+      "sources": [
+        {
+          "name": "BigGo Finance",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBVSWFicHU3RXpFRFRGSml1NFRJSXdNakZfWXh0eC1KTFN0dWpFOFNwcm9YY2pkcUxrdUZEenZtam1IYTVOX0U5N2M5Rk9MNGc2Q055REdBNjFOSFRNeVg4OGJZY3JIUVhHTVd6YW5qT01tdUFQUmc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "head and neck cancer",
+          "keyword": "head and neck cancer",
+          "related_drugs": [
+            {
+              "slug": "dactinomycin",
+              "name": "Dactinomycin",
+              "url": "/drugs/dactinomycin/"
+            },
+            {
+              "slug": "mitoxantrone",
+              "name": "Mitoxantrone",
+              "url": "/drugs/mitoxantrone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5646f7abbd88",
+      "title": "HER2-Mutant NSCLC: Individualizing First-Line Treatment Selection",
+      "published": "2026-12-18T14:56:10+00:00",
+      "sources": [
+        {
+          "name": "OncLive",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVkFCYlowNXNheTRmR3NnTkpub3kyMGJDZjVfcUFOSXJWVzdCRExtZXNoSHpLRWdvZkVlbWFUYnhqOEJUYmI5aV92STM0QXotS1RPUDVZRnc3V3Bja01QYlRrZm9fYjN4d0V2WFE0R0JUbFF5eS1ybVdpYnh0UEUtdzNPUzRUYTVKNVFCRXRpT2Q5TWt5RnY0WQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "lung cancer",
+          "keyword": "NSCLC",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "34a5907eadb8",
+      "title": "Electric kettle for sinusitis, chair for neck pain: Delhi court grants Umar Khalid’s plea - Telegraph India",
+      "published": "2026-12-18T14:02:44+00:00",
+      "sources": [
+        {
+          "name": "Telegraph India",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNX1Q1U1UxdlA0OXQ0dnFkYUVLVGt6bDVfOWNTRkZkcjFCYUlJYVVCQTBGWkRjTjloek8zcXl4cV92SGF2NDlCanAxdllTejYzVlBvb2NCLWhNTW1VeXo4MTl0dU9VNnRPeURWcUl4NjMzWXNxRUMycFRJZEN5MFFIMkFyRnhsU2NmY0g4Q1VEZUtGYnNwVi1pUXcwUGFJaXRQNXdUQ3FWZWY2YUlva1J3aVJMT0dNSGs3aGFoTXFEZm1JUjcyVHFxbkJLRTljVzVq0gHWAUFVX3lxTE9TUHY3dnBHYWxUb1J2SmpPV3JqcTFpbm5IVThWcUIwQ1Jod2hnTGhobC1vSEZTdVFTWEpodDlpUVRYMUwzS3p1RmE3bm1iMTZXMzNZUVVFMG4zVkNvcXZjUFNQY2t2TW96ZFhnZUVwQTl1aGlrakhzRWdocFBWSS1zZjc2UUU3Ukt0R3ZtVUx4VkxOaHM2UllaTUdQTTRVYWt2RFhtSjlSaWd2MnZXNHF5QnhPUFpsRzdFQU1jcWdlaXgzVDVLUGxKalVzR1pOU3RVaWMyZVE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sinusitis",
+          "keyword": "sinusitis",
+          "related_drugs": [
+            {
+              "slug": "cilastatin",
+              "name": "Cilastatin",
+              "url": "/drugs/cilastatin/"
+            },
+            {
+              "slug": "colistin",
+              "name": "Colistin",
+              "url": "/drugs/colistin/"
+            },
+            {
+              "slug": "imipenem",
+              "name": "Imipenem",
+              "url": "/drugs/imipenem/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "10068610e27f",
+      "title": "Spinocerebellar Ataxia Market Gains Momentum in 2026 as",
+      "published": "2026-12-18T13:53:13+00:00",
+      "sources": [
+        {
+          "name": "openPR.com",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObUdDOWdvSndBa2hxaTZhQ2puckw4VWljM1BlRVlUZVZyVjFsdTZqVWd6U29YYlBrdWZIdXJOMnZhdjFnQUhRQ2R1QmtDNkxYcUJvMDdhWDZpSXZhQmN3clp2S1pYUmZfQm9IcmE1TUxiWS0yTXZ6UmxGa24xUWNlMHJzT0s5NkpVMlpfNEtHN0tXbDlWMUE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "autosomal dominant cerebellar ataxia",
+          "keyword": "spinocerebellar ataxia",
+          "related_drugs": [
+            {
+              "slug": "atomoxetine",
+              "name": "Atomoxetine",
+              "url": "/drugs/atomoxetine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "28690368a064",
+      "title": "When Do You Need a Z-Pak? What to Know About Azithromycin - Banner Health",
+      "published": "2026-12-18T13:32:04+00:00",
+      "sources": [
+        {
+          "name": "Banner Health",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPaS1vTFFvaG9NN0lFTVNFX2dvLXMyMkVGTzhDcGFlQjBtY0tHVGJXVUpQZDU2VzBKWW10U0ZCeWhIcjFZNTV3NFBlSy1IemZpSmdzelFKZXFFMTZsYWduU015SURDR2RJelI1aUtFVUUzY3Fhb0pFbUtfWWR0cUNqdlZjRFp6TnpWSGVJWA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "azithromycin",
+          "name": "Azithromycin",
+          "slug": "azithromycin",
+          "url": "/drugs/azithromycin/"
+        }
+      ]
+    },
+    {
+      "id": "2e00ae803783",
+      "title": "Emerging Nonsteroidal Options for Seborrheic Dermatitis - Dermatology Times",
+      "published": "2026-12-18T13:11:43+00:00",
+      "sources": [
+        {
+          "name": "Dermatology Times",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNcF9mNGZnSkZkTGR5U0xVNEhURTQxcUVKR05McnhCcldPajJKVE9IUWhCUXkwLXUzYjhWMVRBSW5yMC1MUjlnM1BZUGwwQkEyLTNSdWlfXy1iS1kwTEgtUmNwNGk4bmhMWEJWQ202clNtTmljV2hPcEZFS0pWQzF1N0NrcGpUcHBDeTVPYkpyRjNULWxEeGtRcQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "dermatitis",
+          "keyword": "dermatitis",
+          "related_drugs": [
+            {
+              "slug": "benralizumab",
+              "name": "Benralizumab",
+              "url": "/drugs/benralizumab/"
+            },
+            {
+              "slug": "hyaluronidase",
+              "name": "Hyaluronidase",
+              "url": "/drugs/hyaluronidase/"
+            },
+            {
+              "slug": "omalizumab",
+              "name": "Omalizumab",
+              "url": "/drugs/omalizumab/"
+            },
+            {
+              "slug": "risankizumab",
+              "name": "Risankizumab",
+              "url": "/drugs/risankizumab/"
+            },
+            {
+              "slug": "ustekinumab",
+              "name": "Ustekinumab",
+              "url": "/drugs/ustekinumab/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "seborrheic dermatitis",
+          "keyword": "seborrheic dermatitis",
+          "related_drugs": [
+            {
+              "slug": "difluprednate",
+              "name": "Difluprednate",
+              "url": "/drugs/difluprednate/"
+            },
+            {
+              "slug": "pimecrolimus",
+              "name": "Pimecrolimus",
+              "url": "/drugs/pimecrolimus/"
+            },
+            {
+              "slug": "tacrolimus",
+              "name": "Tacrolimus",
+              "url": "/drugs/tacrolimus/"
+            },
+            {
+              "slug": "tazarotene",
+              "name": "Tazarotene",
+              "url": "/drugs/tazarotene/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c55bf7b6e1c0",
+      "title": "Long-Term Control and Real-World Seborrheic Dermatitis Care - Dermatology Times",
+      "published": "2026-12-18T13:06:43+00:00",
+      "sources": [
+        {
+          "name": "Dermatology Times",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUVlKdnJUa3VaTjBrV3VMbjJMTy1JeThfTVpaOTIyTTlUQXl1Y1JrbUFzaU1vMmVnZzh1clNWWmdBUHZQeHZUYkhyM3pXVTBOdERudUx0QUJSUlpNTERNREpMRWpqd3dVSWhZTm1NTFk4aWFsZVdFTERsSXhhd2hsQ3lpcWc4LUp6Y0dNNy1LRUEyamVKbEVaYVZwYWpuUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "dermatitis",
+          "keyword": "dermatitis",
+          "related_drugs": [
+            {
+              "slug": "benralizumab",
+              "name": "Benralizumab",
+              "url": "/drugs/benralizumab/"
+            },
+            {
+              "slug": "hyaluronidase",
+              "name": "Hyaluronidase",
+              "url": "/drugs/hyaluronidase/"
+            },
+            {
+              "slug": "omalizumab",
+              "name": "Omalizumab",
+              "url": "/drugs/omalizumab/"
+            },
+            {
+              "slug": "risankizumab",
+              "name": "Risankizumab",
+              "url": "/drugs/risankizumab/"
+            },
+            {
+              "slug": "ustekinumab",
+              "name": "Ustekinumab",
+              "url": "/drugs/ustekinumab/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "seborrheic dermatitis",
+          "keyword": "seborrheic dermatitis",
+          "related_drugs": [
+            {
+              "slug": "difluprednate",
+              "name": "Difluprednate",
+              "url": "/drugs/difluprednate/"
+            },
+            {
+              "slug": "pimecrolimus",
+              "name": "Pimecrolimus",
+              "url": "/drugs/pimecrolimus/"
+            },
+            {
+              "slug": "tacrolimus",
+              "name": "Tacrolimus",
+              "url": "/drugs/tacrolimus/"
+            },
+            {
+              "slug": "tazarotene",
+              "name": "Tazarotene",
+              "url": "/drugs/tazarotene/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "714496ba9671",
+      "title": "Living With Eczema: Dermat Explains Why It Affects More Than Your Skin - ETV Bharat",
+      "published": "2026-12-18T12:36:01+00:00",
+      "sources": [
+        {
+          "name": "ETV Bharat",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNHN3VUpnV2xTZlp5NDBWTkxhUkNhLU9QNkFxTTc5bzd6U0E2Nkx1amJQUmFWV3dMQ3pGdmF4MHE3MHFUUzRVV0RGZ2VtYVA0OGJzYW5wUlNqTUpnRy1Na2Vja1BXWnlNR0dHR09MaHFWaHJHNGdtTVNGdjd0R1NwdGRENnR5a2Vu0gGOAUFVX3lxTE1TT2VQMUUyNnlCclJOcjVlRXdPYWJmWVNXcHZ6T0pGQ2Z3RzlWbnlLeDlGVEFyS1ZVNG9uSWo4STVWMmtYSGZhUmNEQlkwWW43eW1yRmJ2d3dJd1NIajFkWGZyWEN1VVB4UDN1ZjJDZUktUW52VkNobE9SVnZ0VEZ3R0V5V2I0TkFOdU5GRnc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "eczema",
+          "keyword": "eczema",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "5ee93264fa59",
+      "title": "New drug candidate targets staph toxin to treat severe pneumonia - Drug Target Review",
+      "published": "2026-12-18T10:42:48+00:00",
+      "sources": [
+        {
+          "name": "Drug Target Review",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcFh6RXpjaHhIeTZkMHRMbVl1ZWhQYUtFS2V3QWNZaUpOdGdoNmM1c2VOekJrQ2hQcHRCY3hUTnJadHpvYkpuQkhpQ2hwVDVmSk02b1NDbkcydV8zRDlzbkFJVWpnMmpodi0wTW0tR2JDSnFNczJjVTk4V0xnTFk2M0JnZnhYUmxSTzhlVEpWTmEwQmV6T2hRTmdBbGdpSFcyeV9LbzdEMExrN1ZQaHFIU3Izdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pneumonia",
+          "keyword": "pneumonia",
+          "related_drugs": [
+            {
+              "slug": "cefprozil",
+              "name": "Cefprozil",
+              "url": "/drugs/cefprozil/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e924963efd71",
+      "title": "Model estimates first-line ivonescimab plus chemo exceeds threshold for advanced squamous NSCLC",
+      "published": "2026-12-18T09:47:37+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWU82YWxhMDlHNUFrWHRldFJaQ0hVQ3o4bHBDdzc2cV9MTGNqT0lTcnZpdG9HWnlONHByWHVNSXJWdzVhU0xkY28telpnck5pQzBXb1V5SV9zcGloakpUNUcyMEhmYV9zcjU2ZHRVd2xXSUtFcDdlNHFvMFZuM1NfbTRKbzR4Y0J4UnN4dVgwSTVpT25uN1ZFa3drcTMzUkdQNExLbGRqX0JjdnVjdlVqUkJXZGZDck9nUFJJYw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "lung cancer",
+          "keyword": "NSCLC",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "e839456338d2",
+      "title": "First-Line Zongertinib and Sevabertinib Data in HER2-Mutant NSCLC",
+      "published": "2026-12-18T08:10:17+00:00",
+      "sources": [
+        {
+          "name": "OncLive",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTXVOQV9xMnR5TnI4UkRCVnNDZk93MmtXTDd3eExrblNoSU8tczI1UTFLTUNtOWdsSmxpN3FNQzlVQWVkelV3MHhJX0EwY3Z0akRxdTRuN3hpWDhHSmk2Yko2c1JVSjdfZmNockdncEEyYVVETlBOQnJZVENtUV9LZ1FBRUx0WG5TV0U2WlJBbDJjNW5CRVlObVVn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "lung cancer",
+          "keyword": "NSCLC",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "a087f3c6afb4",
+      "title": "Thinking it was just a sore throat from the cold weather, the man had to have the pus drained before he could open his mouth.",
+      "published": "2026-12-18T02:35:06+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQeWJDWjgtdXUyRlhLN3BhRHV3aXFJa3RUMVE5QmxhbW9ZYWJ3UkJOeWQ4UlFXMFhiYnB0WFQxekZxZjRGYUFjV1JVVXpiVjRjazZZN2xmcmJLdW1QUXFiM01yOFNReXBqbHRBN3Bqb0ZNVG5ZckFlNmZoWnBiLUdFSGZ4UlFpZW1oVGF3NmxBS3J2SWRwWFlISHhNUzFMSTg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pharyngitis",
+          "keyword": "sore throat",
+          "related_drugs": [
+            {
+              "slug": "acetylcysteine",
+              "name": "Acetylcysteine",
+              "url": "/drugs/acetylcysteine/"
+            },
+            {
+              "slug": "cysteine",
+              "name": "Cysteine",
+              "url": "/drugs/cysteine/"
+            },
+            {
+              "slug": "hydromorphone",
+              "name": "Hydromorphone",
+              "url": "/drugs/hydromorphone/"
+            },
+            {
+              "slug": "ipratropium",
+              "name": "Ipratropium",
+              "url": "/drugs/ipratropium/"
+            },
+            {
+              "slug": "isoprenaline",
+              "name": "Isoprenaline",
+              "url": "/drugs/isoprenaline/"
+            },
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            },
+            {
+              "slug": "theophylline",
+              "name": "Theophylline",
+              "url": "/drugs/theophylline/"
+            },
+            {
+              "slug": "triprolidine",
+              "name": "Triprolidine",
+              "url": "/drugs/triprolidine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "398cbcb180a2",
+      "title": "Kyverna Shares Jump 25% as FDA Grants Priority Review to First CAR T-Cell Candidate for Stiff Person Syndrome - BigGo Finance",
+      "published": "2026-12-18T00:26:00+00:00",
+      "sources": [
+        {
+          "name": "BigGo Finance",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE90cWZNblJoSFNtdmxxSGlmX1pMSGtnVi1uN0hCcE9XakxmaEdxLTktNENQZnlYMkd0Y3oyWXNKUmR5X09lNXBaS1otWVFVeklZWXFyR2xZQlRqc0JfaUk3Z3ZrRi1RaTBTMTJfQllOblRRYTVmeHc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "classic stiff person syndrome",
+          "keyword": "stiff person syndrome",
+          "related_drugs": [
+            {
+              "slug": "acarbose",
+              "name": "Acarbose",
+              "url": "/drugs/acarbose/"
+            },
+            {
+              "slug": "empagliflozin",
+              "name": "Empagliflozin",
+              "url": "/drugs/empagliflozin/"
+            },
+            {
+              "slug": "glimepiride",
+              "name": "Glimepiride",
+              "url": "/drugs/glimepiride/"
+            },
+            {
+              "slug": "metformin",
+              "name": "Metformin",
+              "url": "/drugs/metformin/"
+            },
+            {
+              "slug": "pioglitazone",
+              "name": "Pioglitazone",
+              "url": "/drugs/pioglitazone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "748e1b28f343",
+      "title": "Asthma drug linked to sleeplessness and nightmares in children - The Times",
+      "published": "2026-12-17T23:30:00+00:00",
+      "sources": [
+        {
+          "name": "The Times",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSmlEU2YxY1B0dk90eVRXVGtjLXMzZjF6LUJ2UVA1R0c0SUltbEttdlRSTHhyOTNLZlRSdnZISFBhZk1DZ28wa2x2OENiNHhCN3k4R0FQWGlIRkNndUNESVFkMDhWcS14MFJpd05BSHVXUzRfR2VoTURmQ29vbFh4OXdvb19Zam05cjUzcEZwTkstNmxFVHR6QUYyZ3loZTVocW1PWHF6d2steEZiQWc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "asthma",
+          "keyword": "asthma",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "sleep disorder, initiating and maintaining sleep",
+          "keyword": "sleeplessness",
+          "related_drugs": [
+            {
+              "slug": "chlordiazepoxide",
+              "name": "Chlordiazepoxide",
+              "url": "/drugs/chlordiazepoxide/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8f928dba7014",
+      "title": "Health Canada Approves Weight-Loss Drug For Sleep Apnea In Patients With Obesity",
+      "published": "2026-12-17T23:07:00+00:00",
+      "sources": [
+        {
+          "name": "Forbes",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxObnZlajdUVFFPdjFlUEF1ZjNQVmdDbjZYaHJpal9DVThTYUM1U3JhMm9WSXhDdEp3bW9Bc01aUVRYd0ZCMGtWWmtSdXVTNEVSNGNVTDVOOFZtUUY4ZWtFbmJDQzJpeUgweHBVeThPOWxmZUtIc2Q3UnI2MFhuZzJ4NkJQN1FOQlRESlFDS19PMl84UTRpSXJ6dGRrV250SUZyUGh3QUNRQU51TDU4eE9xcFc2Vll6akM3eFlwdjNjOA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obesity",
+          "keyword": "obesity",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "c59e703c7a98",
+      "title": "Know the Signs of Strep Not Every Sore Throat Calls for a Strep Test or Antibiotics - Phoebe Putney Health System",
+      "published": "2026-12-17T20:55:26+00:00",
+      "sources": [
+        {
+          "name": "Phoebe Putney Health System",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMFJMdVg5LURiYTV3WWlabURIUFM0NnRJSnJva0o2el82TjdyUDFjVzdoZmJjR1k5eUp6Q0M4YWhZcXpDZU5mZ19fNU5HdFk3bXg4RUt5Yk9tNVBTcXpKamVVLUhxazFkRXZtVzhvUm1PeFAwNWwtUzlfQkpFa0J1bVNTZ0E5czBTZEo1NWw1STc3UXAtejZ5UHpvcldCT1RzcE9oaDFJMzY3c0E3T3JBcEtSNXIyRWZQdVE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pharyngitis",
+          "keyword": "sore throat",
+          "related_drugs": [
+            {
+              "slug": "acetylcysteine",
+              "name": "Acetylcysteine",
+              "url": "/drugs/acetylcysteine/"
+            },
+            {
+              "slug": "cysteine",
+              "name": "Cysteine",
+              "url": "/drugs/cysteine/"
+            },
+            {
+              "slug": "hydromorphone",
+              "name": "Hydromorphone",
+              "url": "/drugs/hydromorphone/"
+            },
+            {
+              "slug": "ipratropium",
+              "name": "Ipratropium",
+              "url": "/drugs/ipratropium/"
+            },
+            {
+              "slug": "isoprenaline",
+              "name": "Isoprenaline",
+              "url": "/drugs/isoprenaline/"
+            },
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            },
+            {
+              "slug": "theophylline",
+              "name": "Theophylline",
+              "url": "/drugs/theophylline/"
+            },
+            {
+              "slug": "triprolidine",
+              "name": "Triprolidine",
+              "url": "/drugs/triprolidine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9934a65db853",
+      "title": "Person having severe allergic reaction in Burlington Township, Willingboro NJ - NewsBreak: Local News & Alerts",
+      "published": "2026-12-17T20:17:22+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPRHBwbVpMN0RfeGhRRnJsUXhZaXp1VEh3NVVfc29NUW1wRVFEcWphMklOUnNoTnU3bmJnb0VSbno5R19QaWVZWUpDRzcwdUtSYlFLMXBiRlRoVWExMHFTb0pndnhlR25LLXowdWZfNDhmVUhLSDEtQmt3bEJjUC1vZ2hMN0t5QTh6RTlBZWd5akQ4OGFxSW9PNHo5UGJ4T0N3Vlc4a2dvQTRqRTFCbzdzM0o4ZkZ2NkE1NkZIb0ZZaDlBSm5PMm5xRmJsZlpXdVJESHR5Zg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anaphylaxis",
+          "keyword": "severe allergic reaction",
+          "related_drugs": [
+            {
+              "slug": "indacaterol",
+              "name": "Indacaterol",
+              "url": "/drugs/indacaterol/"
+            },
+            {
+              "slug": "ipratropium",
+              "name": "Ipratropium",
+              "url": "/drugs/ipratropium/"
+            },
+            {
+              "slug": "methocarbamol",
+              "name": "Methocarbamol",
+              "url": "/drugs/methocarbamol/"
+            },
+            {
+              "slug": "methotrimeprazine",
+              "name": "Methotrimeprazine",
+              "url": "/drugs/methotrimeprazine/"
+            },
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cca4e5c46d03",
+      "title": "KYTX Stock On Track For Best Week In Over A Year After FDA Accepts Stiff Person Syndrome Therapy Application, Grants Priority Review",
+      "published": "2026-12-17T19:22:23+00:00",
+      "sources": [
+        {
+          "name": "Stocktwits",
+          "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNd0d1b0d6ZEtpX2J2aGx0c3R2Um9fS1RkSUxaenNlM2d0Q2x4Z3o5azdwQnFhWGkydzJiODBsOW94bjJ3V1I1SGZuenB2cWJ2cVZpTEdIbG9oQ2hIZXFVTlJNZnN2Y0JDUEgxcmRJWlFjcUt4eHM1Y0NLeE01ZG1rRGladlNnNk1tQi1nRlZSOG9QQjRhTFBaa2FCUmg4RXRXX0EybHRHV3FjLWJqd3FMQXBUdl9wdWc2Z0p0ejBRRU43SVlOcUwzaGNJbzV2ZFBXcHNaREU1RV9RVFlXQXkwR1g4WHcwR2J3UGxMckN6UktfMjVVNm01WjVkUGJGMXdFRURGQU0wNGFITEI5V0hGNVRUd0U3M1ZLdjFWR29CV0k?oc=5"
+        },
+        {
+          "name": "TradingView",
+          "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxONGdGRWltSS14eUhfeGFsaVNKVGRkZXNhaEwzMVRQYXloejdndEZrV2pxQ0lVLVJnMGRjMWdqMDZSZ0dCUE8zZUtHb1ljX0NhaTZ3dVZTWWV1eEMzdE1yZFNLWmpCcEJxS21sZ1FLMmpaRU95QmtyZ1dlRGwzdEFaZUZwSWJFaWV0TzFoaUtGVW1LT2I0d3NQN0FiRmd0ZmNDa3JhdTQ2OWRMNzg0WHRoZU41eUROTkdnSUVLSjhibEpMWDU4alJRal8zOGV6ay1XZmlJTDQ1N1FTcVQtZUZ3R1Z3dHVobFptTGRyNWhwVEZUQ0lUaEpQZUU1NEVfUTNha0NQY2JnNW1yOFk1cktBc2pZakEwc29oVjRaSg?oc=5"
+        },
+        {
+          "name": "Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSGxWdm4zTnBSWjd4WWdwcFF0cXhKa2htQXR2cXliWHR1U0oyS1RQdUxJLThvYks1dmtqVy1EdThIQ1ZLSU00a3VGYWFwZEtRT3FQLWt2eDRFc3JBNDVVOEJIdXdmS09JSTdwcUJVZEhCYldZdFE4RUFJdC0wQnUwQTB2ZUpQcnR4YnJyM2FOOUJyYzkydUE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "classic stiff person syndrome",
+          "keyword": "stiff person syndrome",
+          "related_drugs": [
+            {
+              "slug": "acarbose",
+              "name": "Acarbose",
+              "url": "/drugs/acarbose/"
+            },
+            {
+              "slug": "empagliflozin",
+              "name": "Empagliflozin",
+              "url": "/drugs/empagliflozin/"
+            },
+            {
+              "slug": "glimepiride",
+              "name": "Glimepiride",
+              "url": "/drugs/glimepiride/"
+            },
+            {
+              "slug": "metformin",
+              "name": "Metformin",
+              "url": "/drugs/metformin/"
+            },
+            {
+              "slug": "pioglitazone",
+              "name": "Pioglitazone",
+              "url": "/drugs/pioglitazone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "580abd85112e",
+      "title": "Patient perspectives on secondary risk reduction in breast cancer care in Ireland",
+      "published": "2026-12-17T15:52:44+00:00",
+      "sources": [
+        {
+          "name": "Nature",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBFM0loUk56TXBaa1RZcGo1eWQ1VGtEZHB1amR2bEpNN24yazJUODJ3OWI5TW5Pc0hIZDdjQ2MzR082SVVLeEVSNkNZcEJ6ZXNfRmxrenVOVnNPOFdfSzlZ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "breast cancer",
+          "keyword": "breast cancer",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "b248849c7af6",
+      "title": "US WorldMeds and Tanner Pharma Enter Exclusive License and Supply Agreement for IFINWIL® (eflornithine) in Australia, New Zealand and Switzerland",
+      "published": "2026-12-17T14:36:15+00:00",
+      "sources": [
+        {
+          "name": "BioSpace",
+          "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNbkZLVzB6VWVCTW1senJ5dFVicVplUEFwOHpNaEdZbVZRQi14ZlA5U29VWVZteGxXQWZYN015ZjM3Q0tyWVd4RWg3NWY4QXk3d3pnb1l5ZVNwN1NVT2FaSThkVk1mMzN0dW1DTGJwdEJZdmZkX3c1NWNtTnl0RnRrbkozX1lQbktvN0JNZjV4T2pLZFBJXzY1Vnlzc1g3bE94UXo3T1k2TlBwMFo2ZC1wREswUTdJbmtvSTBYN01PcUZlamVZRkk2TlhWNGdKZnZUMFFGNEphbFhRRnZqMmYyWTBUemtfM3VvbmtEYmZWdHpBeFFiVllBOThWTDFmZmw2UkdtNDFxRFZ6THE1Mmc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "eflornithine",
+          "name": "Eflornithine",
+          "slug": "eflornithine",
+          "url": "/drugs/eflornithine/"
+        }
+      ]
+    },
+    {
+      "id": "1a1875d43b5f",
+      "title": "Leg Abscess Due to Edwardsiella tarda After Freshwater Exposure, Progression Despite Doxycycline, and Operative Debridement: A Case Report",
+      "published": "2026-12-17T14:04:51+00:00",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxNUmdlbnpVVTRzQ0hEZkMxSkZVd1NWOFZxbTRid3FEZ0xRd3dELUlKWXJqb3FoZHdsTUFrendEVnBqaWIwOExsWkdLMGNIR3J0T1ZtcGlLcjFlbzRkRlkzZjZvSk5iTkpjcmRHbVNGQkFtempLbWU1R1BEUkNZNlhBTFhReTRDa2dmbmdDRFVuTk5DODB2Sk5PUTVvRGdYM082OWJfYlpHcHNmWm5GUGtrbjQ1LTNXbGZLODJYNUlUZWJ1NHZPZktiamxnQjRPYlVtOEZmQXRWWEswS19QWTVZVUJHZnpnaWpDNjRFUERTU2kwcUdzQ09KQzZfdklwVWlicURyZXE4blRTbXV2bUdTcTh4eGpqUnp6ZVpjQmJ3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "doxycycline",
+          "name": "Doxycycline",
+          "slug": "doxycycline",
+          "url": "/drugs/doxycycline/"
+        }
+      ]
+    },
+    {
+      "id": "06f4e73327b1",
+      "title": "Arginine reduces amyloid aggregation in animal models",
+      "published": "2026-12-17T00:28:16+00:00",
+      "sources": [
+        {
+          "name": "Denkstrom",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWEdSZXdXWldPbkd2a1FSRFZsODhkY2RxbGwyS1NIeUxOeFR1UnptQkNoZTIxMTFDcDdmX1J2YUxQakg1eHJ3YUJ5N05sc1ZrZHp6VjBkaTIzaHBVaXYwWFJSTEpPajNzS2g4Zktmc0Y2TTFlSmlKdGhuZDMtUG5HcHE2WGwzaFR2bU5rUmZUR0laZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "arginine",
+          "name": "Arginine",
+          "slug": "arginine",
+          "url": "/drugs/arginine/"
+        }
+      ]
+    },
+    {
+      "id": "4112a316abac",
+      "title": "Beyond Watch and Wait: Personalizing Treatment for Smoldering Myeloma - Inside Precision Medicine",
+      "published": "2026-12-16T19:21:22+00:00",
+      "sources": [
+        {
+          "name": "Inside Precision Medicine",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPR2pKNS01YlFOY09VUVM1WDJEZUdZVlU5MEZvSndoMVZEektTU2Y3U0RnaEVkeXZxRmdDRjFmLW5OSkFZaTViMnlnclIwckwwdFF5bC10MFZWSmtBVzZSbFhNdVU3NmlTNWVsYWRvRlhxeVRBcDFDZXd3YS1pdkNOdUtKMnR2bktreWtpN3J1OW50RGVMenotTlcySHFiVURFTF92bGtDaDFsc24ydmJkSmlFTk83eG41S0Z0LXRXc1FGMGs?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "plasma cell myeloma",
+          "keyword": "myeloma",
+          "related_drugs": [
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "indolent plasma cell myeloma",
+          "keyword": "smoldering myeloma",
+          "related_drugs": [
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4fdf92cbbd60",
+      "title": "Person refusing care after sleeplessness for four days, Panama City FL - NewsBreak: Local News & Alerts",
+      "published": "2026-12-16T16:45:27+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWTA2d2xXMEFGR29pQVdacWdWbHNzRXI1WnN5c0tQMHVQaXN4MmU5Vzl3LTJaU0JRZVhuVTAtOHRHWURIcU1XOVFHTkNKTm02QlE1UjkyMG9IUzhDa21ndHE3VWlLd2g1bjdsSlVJQy1rV2YyYVE2UU42Rkx1T0dGMGhSSTBoMW9JT0Q3N0hxX1JBRHZjMHlNVVhqU3pkZk9zZm55dEtTeFBYdmNHMVUtUzRqcF95SVhTSHlzd0ptUW41Si1VNEE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sleep disorder, initiating and maintaining sleep",
+          "keyword": "sleeplessness",
+          "related_drugs": [
+            {
+              "slug": "chlordiazepoxide",
+              "name": "Chlordiazepoxide",
+              "url": "/drugs/chlordiazepoxide/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ce6f3a7a3685",
+      "title": "People's Pharmacy: Reader recommends barnyard beauty aids - The Crescent",
+      "published": "2026-12-16T14:00:00+00:00",
+      "sources": [
+        {
+          "name": "The Crescent-News",
+          "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNQ0pza01UbUhMSFY0a2gwMHBWOVVYVE5JTlRhMVZ4QVZnSGxZOHJ4bGNxVGVsVFFOM2txeVVFRGxaVEFOa0h0R09qQXlnQ0xLZzZad0YwWDQycVhOdlBGaVdfTmFCdlV2YWxXQXRzS090emYxU2NXNUtzWEhINlhLTm5TUHU4T19VQ3dvbmJxMUFubFNHMDRkSEdfU2Y2b0JjeENFVGZRUGVHSWZNUWZDRkFKUTZvcFB5UVlSZE9VS2R5SVFzUm5zekE1VGxldHdVbGF2YU9sUmtSYVhnc0o0VjU3NXJxdnJBNHlXR3VRS2c3c1d0Qi1lU1BzM0Y?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "HIV infection",
+          "keyword": "AIDS",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "f98cc8450877",
+      "title": "Precision medicine reshapes early treatment strategies for smoldering multiple myeloma",
+      "published": "2026-12-16T02:28:00+00:00",
+      "sources": [
+        {
+          "name": "News-Medical",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPNU9xeXdJTDZHa25XUExEaTlReG9wdkFNRFQ3d2dZUGp3SmtOYmxocktPUUptTUNKOE5mZUtacnRDT3VJR2RtNENKOTVuU1pmTnZQdzhlLVJ3TkR3bDk0Z3l5LUFrNVAySWJYelppcll4cHUtYS1idGs0dlVYbDU4VWlaNENueDN4TnpiZXF5QXBqdFE4OTBYbWVON1FGLUpIRTgxVUlFVnNfRDJlcmlkUDZCRjBTd0NYcG9jdkFSeUhMejZkeHVZZFpueTAtOU0?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "plasma cell myeloma",
+          "keyword": "multiple myeloma",
+          "related_drugs": [
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "indolent plasma cell myeloma",
+          "keyword": "smoldering multiple myeloma",
+          "related_drugs": [
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "33cd09cdd62b",
+      "title": "Nearly half of ovarian cancer cases are diagnosed in ER, missing critical treatment window, study finds - ABC News - Breaking News, Latest News and Videos",
+      "published": "2026-12-16T01:07:02+00:00",
+      "sources": [
+        {
+          "name": "ABC News - Breaking News, Latest News and Videos",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSEpiQUFUQXR0V0VQMkhRREp4WlliV2xnOEJMSkJWWTY5R0ZITlUwcEFIcU1fTTk4RzY5TlFrQ0VFdW1VS3ZWbG55c256SmxyNnljbzVvWDQ0eEw3XzVvd1k0c3FiUmFxb09lekhRMXM0bDBydEtleGNnQTZYeUhFa1ZKazlGci04SWJOcy1lYjJBU00yYVVjUmpYUU15QWVnVnhjQXAyVGpwSzTSAbABQVVfeXFMTXRMVGRLVno1eDBocXBEaFVMU1NCZ0R0c1d0S1NQR0ROWkVuRHJvYmNTWmVqR2dTR214UjkwYlNkMEJjS0dvMHc4TTk2UF9oLUVCTGxYbVp6RmRLTjRTSzlDRlZac0JhN0FDWWpya1Z1NE1JdFk3NDJYZ3BGdmEybXpvb0hCVE8tOFhwdzhvV29TRDQwLWhnNHN5WDVMM0s5eDJmd1hjZVMzbGZ1bGVmMWQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "ovarian cancer",
+          "keyword": "ovarian cancer",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "60b57b721ca3",
+      "title": "EMBARGOED: Sylvester researchers chart new direction for smoldering myeloma treatment",
+      "published": "2026-12-15T18:53:22+00:00",
+      "sources": [
+        {
+          "name": "EurekAlert!",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9PdXljZDdXTEVYODczQkVZMVlZOEtOTFRvTjFsNnZoQjczSFl6UktQZ3pkbnhWMmlkNkVxT1RHNTFDWTkwdTNsV2wtbDd5bVhHLWhuZzJWRlVYTWE2?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "plasma cell myeloma",
+          "keyword": "myeloma",
+          "related_drugs": [
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "indolent plasma cell myeloma",
+          "keyword": "smoldering myeloma",
+          "related_drugs": [
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3e4e29e4d006",
+      "title": "When Seborrheic Keratoses Run Wild: A Florid Pseudo-Sign of Leser-Trélat With Pubic and Inguinal Involvement",
+      "published": "2026-12-15T16:32:09+00:00",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPWHdSRmFRLV8xSFBUdi1Kd1hOelV5YTRlOFhOZmZJeDdzdWJlTUo0ZmVZN1kySGpUQXlZWlQwUW1rWVp0Yk9SSVcxekZhRzFTc3UwbjNsNWJXeEt3SlUzVjctZmdIVV9acjRRT3NmX3dBZFF6SVNFSGNqSFMzSDI5LVJzQ3NkbHdFSWczRU1JbjZ5OTFZYU1xN0dPaXN4dXlXTkxxS1Y3TU85M0xSMl9nT1prUWRaRjB6NnB2LTZRaVIxWjl3TjVwcnZ0Qjk2b2x2MU1EMnBjZGota0RNOFE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "seborrheic keratosis",
+          "keyword": "seborrheic keratoses",
+          "related_drugs": [
+            {
+              "slug": "bromfenac",
+              "name": "Bromfenac",
+              "url": "/drugs/bromfenac/"
+            },
+            {
+              "slug": "busulfan",
+              "name": "Busulfan",
+              "url": "/drugs/busulfan/"
+            },
+            {
+              "slug": "calcipotriol",
+              "name": "Calcipotriol",
+              "url": "/drugs/calcipotriol/"
+            },
+            {
+              "slug": "difluprednate",
+              "name": "Difluprednate",
+              "url": "/drugs/difluprednate/"
+            },
+            {
+              "slug": "hydroquinone",
+              "name": "Hydroquinone",
+              "url": "/drugs/hydroquinone/"
+            },
+            {
+              "slug": "mesalazine",
+              "name": "Mesalazine",
+              "url": "/drugs/mesalazine/"
+            },
+            {
+              "slug": "nepafenac",
+              "name": "Nepafenac",
+              "url": "/drugs/nepafenac/"
+            },
+            {
+              "slug": "octreotide",
+              "name": "Octreotide",
+              "url": "/drugs/octreotide/"
+            },
+            {
+              "slug": "tazarotene",
+              "name": "Tazarotene",
+              "url": "/drugs/tazarotene/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6bce83597731",
+      "title": "Rethinking Smoldering Myeloma: What We Know, What Comes Next - University of Miami",
+      "published": "2026-12-15T14:37:17+00:00",
+      "sources": [
+        {
+          "name": "University of Miami",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5xMEducENVMnpzbnhmMHJaV0h6YkZVN0xvYmk5d1BPMWVfWE9LTXFsRFF4X1ZHV1hmWTdDM0VqbW45QlVMN1FQaEN1d1NkVk9tYWd0ZTNfNk43aDVlT25PdlpVVHFsRkxH?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "plasma cell myeloma",
+          "keyword": "myeloma",
+          "related_drugs": [
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "indolent plasma cell myeloma",
+          "keyword": "smoldering myeloma",
+          "related_drugs": [
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1cd69225bbdf",
+      "title": "Elderly man suffers severe anaphylactic shock after being stung by a bee.",
+      "published": "2026-12-15T13:31:11+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE05Y2JyVE5OYnZFRndZQTdYaXF4NTljVENLcXg0Smxpc29LRWZUX3BSZFFNTDlYOWFvLXJ3cTEyYllGUmZaUk5YM2Zndm9rS193MTRKODlvbDhKUndFRUhFbHFBaGhrM3lxSklFS0pVY3hfZmpzWC1z?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anaphylaxis",
+          "keyword": "anaphylactic shock",
+          "related_drugs": [
+            {
+              "slug": "indacaterol",
+              "name": "Indacaterol",
+              "url": "/drugs/indacaterol/"
+            },
+            {
+              "slug": "ipratropium",
+              "name": "Ipratropium",
+              "url": "/drugs/ipratropium/"
+            },
+            {
+              "slug": "methocarbamol",
+              "name": "Methocarbamol",
+              "url": "/drugs/methocarbamol/"
+            },
+            {
+              "slug": "methotrimeprazine",
+              "name": "Methotrimeprazine",
+              "url": "/drugs/methotrimeprazine/"
+            },
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "885215e3f6bd",
+      "title": "Washington Post. . Affectionately nicknamed the “Pink Man,” Harold Alford has dedicated more than 20 years to raising funds for improved cancer services across regional Queensland, Australia.\n\nDespite now facing his own diagnosis of lung cancer, Harold has no intention of giving up the fight.",
+      "published": "2026-12-15T13:30:05+00:00",
+      "sources": [
+        {
+          "name": "Facebook",
+          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNdnJWc196bmxPVHBhaTFyS1VueHJnc0YzUHBjWE81MnFGNW1lV0ZQQ2FmbjRMdkYwSERyWWZSOEVZNXJIaXQ3NTdqZ3lDV2tvWjNXNEQ0SXQ3Zk5OZ3VmdF9TaUl6dk93ZDE3RmY1XzAyRTNZaWpTMVYyLUJmY0d3bVM1X2ZJc0VFM2c0RkdyMDF1cFVJUWEweng4RUVHanRIalRGMUFuaUxvdHk3OFpScWVFa1hjbExoalpiOENPLVFlNWJhbHk1My11eFpkV3ZoY0lLalFaWGF0c016ZEE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "lung cancer",
+          "keyword": "lung cancer",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "341acb6808d0",
+      "title": "Daratumumab Improves Survival in High-Risk Smoldering Multiple Myeloma",
+      "published": "2026-12-15T09:11:08+00:00",
+      "sources": [
+        {
+          "name": "Medscape",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSUprRGZkV3ZMa2NBQThMNm1Qc3JrYjhHN0hNZV9sc0MzZWlERURySVBsbHgzbkt1OFkwTkZlSXpvcVhKRW8xM0dXcnZVdHVJSWJhc0NVWEJHb2U3OFNhLTM1cmYtQ05qalFhSWU1UTlvdXlSNjV6WkRaY2pJVzc5R0JwX0c2YjYwMlRRdkFGRVB0SnNJWmYtSXJ4S1lKR1BhaEVSVmJxZDFTa3JzTEE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "plasma cell myeloma",
+          "keyword": "multiple myeloma",
+          "related_drugs": [
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "indolent plasma cell myeloma",
+          "keyword": "smoldering multiple myeloma",
+          "related_drugs": [
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "34f30a21e130",
+      "title": "Telemetry linked a centenarian’s fainting to pauses after atrial fibrillation",
+      "published": "2026-12-15T08:18:52+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQcG1GSG1OcGc3azVWT3RVZTFSNEw3SUhMUENuNmY0TXlIWk5pWjI2TWxod3daeXJad09JSXJlUzctNGY1ZWhaNkx5RGNHRXJTN1MxZkxkU05pbU9qUTZOWHcybVJYa3NneHE1ZW5BWVRTa0JUM1dubW1hNzFMblNJRzZ1YmhjSDNXWWk0WEtucjU1dl96Q2pmSWpUWEZWTG0xUWxz?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "atrial fibrillation",
+          "keyword": "atrial fibrillation",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "5f575c6dadd8",
+      "title": "An Unusual Case of Salmonella Sternoclavicular Joint Infection Associated With Concurrent Gastroenteritis in an Immunocompromised Patient",
+      "published": "2026-12-15T02:31:28+00:00",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPZzFkb3VCQmhXMjJCcDFTd2xLZXZVZS13QVNtYjNib0FBandlZ1JZd1NjUWVfNUpIa0VWYldobWloMVZCZ0xHUFlxRFpyS3J1SFFZTEFBeFlkN2NUNW5zNEVpcFRSWWc1YmxmRjZ3QkpTd2dZeHY0eTM5Z3FxUWJRUEZSU1RVQ2VvX0tJclVPOGxVUjB6T0xRRWYwR3VTLVVDaHpYdGZFN0REUGFaRkFBSDBhVk84Nnp4NEFudkw4WFVSR0R3cGRfcFBNSnMzVTlfMFZ2Y3JRdnFNeGRZY3RWN2gxcHVMVzlfTDVXcmUxblp1THFTNmlBNWwtaW9JWTBLVlI4c2pIdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "salmonellosis",
+          "keyword": "salmonella",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "bcd7a3008fed",
+      "title": "Pregnant Lumberton Mom, 40, Dies After Severe Allergic Reaction, Baby Girl Survives: Family",
+      "published": "2026-12-14T23:37:46+00:00",
+      "sources": [
+        {
+          "name": "DailyVoice.com",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5EZmRFWkR3TUl5anhGMDAzWHNZVU1mOEtaLU1aOTFQdy1ZcHdEb09Ob1FMSTh5Sm8xUWROOUFxczRqQ21YSGRKdWNBeEtVU3pGQmNVX3BBLVpGV19PQ0ZlUlJwdnk1OUJueWk1WVhxYWlkVzVBbEpXRkFIelk?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anaphylaxis",
+          "keyword": "severe allergic reaction",
+          "related_drugs": [
+            {
+              "slug": "indacaterol",
+              "name": "Indacaterol",
+              "url": "/drugs/indacaterol/"
+            },
+            {
+              "slug": "ipratropium",
+              "name": "Ipratropium",
+              "url": "/drugs/ipratropium/"
+            },
+            {
+              "slug": "methocarbamol",
+              "name": "Methocarbamol",
+              "url": "/drugs/methocarbamol/"
+            },
+            {
+              "slug": "methotrimeprazine",
+              "name": "Methotrimeprazine",
+              "url": "/drugs/methotrimeprazine/"
+            },
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4d17951b4d36",
+      "title": "Fortis Mohali Performs Endoscopic Surgery for Allergic Fungal Sinusitis Extending Towards the Skull Base - :: India News Calling ::",
+      "published": "2026-12-14T19:57:17+00:00",
+      "sources": [
+        {
+          "name": ":: India News Calling ::",
+          "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQZ1Zzdm5NblJKak5vaEs1WHZRZ2pxRUVMQ0FxWVBfYnlBUHVJREZsQXREbzhjb2E2UHVSMlVLVVFCejNnSVkzU0tkWnFHc2pfejhrWHlnTzB4VElzU0N5ZDlNOF9xak9GenhsMjl6WThFc25MSDdqbmVQTG1xRnpVRTZPc2h1VVlyWkxGUE0xOUNYMjdjdDhmYjdHQ2FxMWNwRXdFVlJ5VVdoT19WZHpPQWk0ZG50ODlkNUlYY3Zjd2R1bHE0X2Z2eWRTNnIzVGlycV8xdVhyREVUNU5DR3EwaEYyN3pMMF9lekFRZlBqSFlhcFVVNmxHdDFn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sinusitis",
+          "keyword": "sinusitis",
+          "related_drugs": [
+            {
+              "slug": "cilastatin",
+              "name": "Cilastatin",
+              "url": "/drugs/cilastatin/"
+            },
+            {
+              "slug": "colistin",
+              "name": "Colistin",
+              "url": "/drugs/colistin/"
+            },
+            {
+              "slug": "imipenem",
+              "name": "Imipenem",
+              "url": "/drugs/imipenem/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b24f87f82444",
+      "title": "Vincent Rajkumar Presents AQUILA Trial Overall Survival Results in Smoldering Multiple Myeloma at ASH 2026",
+      "published": "2026-12-14T19:51:50+00:00",
+      "sources": [
+        {
+          "name": "Oncodaily",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1tRVJndFpPOGFQVlE0Wlh0V3dKUUd3V1lTMUF0d1MxdHBVR2M2LUMtQVpBWGd4dDM3SDBqR1lNTGN5ZVMzTGoxNUxuLWtWVXhTQWJ2Z05KNnZsam9wOHlURHVXUFNVa1BnQzRSQWlYREhqQlRhTDA2RTA3VGw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "plasma cell myeloma",
+          "keyword": "multiple myeloma",
+          "related_drugs": [
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "indolent plasma cell myeloma",
+          "keyword": "smoldering multiple myeloma",
+          "related_drugs": [
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4f4570371ac0",
+      "title": "REVIVE Trial Design and Safety Strategy in Smoldering Myeloma - The American Journal of Managed Care",
+      "published": "2026-12-13T23:21:43+00:00",
+      "sources": [
+        {
+          "name": "The American Journal of Managed Care",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTDMxWTYxYnBCY0s1bmtlb1UycVhBbDdldUxXUVdEMlFGSlVWYWhqSU1INnFXRmhMNWVTT0VIV3BCUEg0RURuVGFrRXh6dFVuM2N2YkNuaUl5M0xNQ3A2RURlTWFuZjNtU1lCOUR1VkhudHlWX1BlTUh5TW91cjBQTFh5NFc1TEl6b1pqazBXMEM?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "plasma cell myeloma",
+          "keyword": "myeloma",
+          "related_drugs": [
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "indolent plasma cell myeloma",
+          "keyword": "smoldering myeloma",
+          "related_drugs": [
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03d64ed283fe",
+      "title": "As the Guardian’s advice columnist I know words can heal – and harm. Why didn’t the doctor who told me I had breast cancer? - The Guardian",
+      "published": "2026-12-13T06:00:00+00:00",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNQmwzMkk1U3NsSEc2MVVua0IwTFJfb25yTE5JYzJ1djdiOHJYWWxHSE1oeFh3LU04bmRWOHVxdVB2WGJmOEFpOUpiM2w0Y3E1S1JDeGxNOWsyOHpqLV9mQWlTby1sUjBWTzJXc0FOcldMNUhiWmFaQXpNa1RhVmJTVFExNEo0cF9DTVMyZWdwZHJwc3h6RWdLUGFXWkJqYkh0ZW02bXY2eWFNaW5vOWV0OEFWQnR3UnNIS0E2aE11YUVSRWFSakZyTXVmM25WSlJKZEI0Vm5wWmk?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "breast cancer",
+          "keyword": "breast cancer",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "867f5a15afd0",
+      "title": "Daratumumab Improves OS in High-Risk Smoldering Myeloma in Final AQUILA Analysis",
+      "published": "2026-12-12T22:48:29+00:00",
+      "sources": [
+        {
+          "name": "OncLive",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUnc3bGNPcFBFUEZiWWxUY0NYRTREVzUzVjFCS2t1UXB1Wkpta1FZZ1FKeFowMzNWaHZZLS1zcDlES2stSC05dl8wUDJrLUphM0g3Wm9zM0J2aXFjb1h0TzQ1VV9EbTFlQngwclRUQzZETTFZal8wOVZZWklsOWxRYVNYRm9wRFFuQW1BbnRQVm1RQXdUdGkzMEJtRWRHczFVM09yNXV4bVM5Yy13ZGc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "plasma cell myeloma",
+          "keyword": "myeloma",
+          "related_drugs": [
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "indolent plasma cell myeloma",
+          "keyword": "smoldering myeloma",
+          "related_drugs": [
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0012dee7cb72",
+      "title": "AQUILA Final Analysis: Daratumumab Improves Overall Survival in High-Risk Smoldering Multiple Myeloma",
+      "published": "2026-12-12T17:11:47+00:00",
+      "sources": [
+        {
+          "name": "Oncodaily",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9jcGlJNWZfNVptd0VMNldjSmVsLTVJdElzN2NDVHo2QUg0NndqYzBwVkxDYXo0LXpSamJmeDNFX2V3WXlQaGpHMlV4dHJqaGdvX05Xb2xjakVkYk5LS1hMcURnT0xBcnZZZ00zUUVlUFI?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "plasma cell myeloma",
+          "keyword": "multiple myeloma",
+          "related_drugs": [
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "indolent plasma cell myeloma",
+          "keyword": "smoldering multiple myeloma",
+          "related_drugs": [
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d4a817c2eb84",
+      "title": "Respiratory disease - Asthma, COPD, Pneumonia",
+      "published": "2026-12-12T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Britannica",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRk9jYlBneG9MOGVZRW5XZ09ERndYdjJUTkxXbEhDcGx0S2RoajlNSDNLOC15MlBNeXV2eGVlSE9JU3JBM01kdmw3OTNheGtOUWgxOGY3ZGp6bnZUS20wc3VOdjNaVzRMWW16QVpGZlpaQmltWldwLTNKd0lWZUh1bWZvZjVHN1NKd1RtN01GNjBOLVFSWkRMTHc0VQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "chronic obstructive pulmonary disease",
+          "keyword": "COPD",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "asthma",
+          "keyword": "asthma",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "pneumonia",
+          "keyword": "pneumonia",
+          "related_drugs": [
+            {
+              "slug": "cefprozil",
+              "name": "Cefprozil",
+              "url": "/drugs/cefprozil/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "5c833e272765",
       "title": "What to Know About Breyanzi, a CAR T-Cell Therapy for Large B-Cell Lymphoma - Everyday Health",
@@ -3943,42 +5696,6 @@
       ]
     },
     {
-      "id": "748e1b28f343",
-      "title": "Asthma drug linked to sleeplessness and nightmares in children - The Times",
-      "published": "2026-12-17T23:30:00+00:00",
-      "sources": [
-        {
-          "name": "The Times",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSmlEU2YxY1B0dk90eVRXVGtjLXMzZjF6LUJ2UVA1R0c0SUltbEttdlRSTHhyOTNLZlRSdnZISFBhZk1DZ28wa2x2OENiNHhCN3k4R0FQWGlIRkNndUNESVFkMDhWcS14MFJpd05BSHVXUzRfR2VoTURmQ29vbFh4OXdvb19Zam05cjUzcEZwTkstNmxFVHR6QUYyZ3loZTVocW1PWHF6d2steEZiQWc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "asthma",
-          "keyword": "asthma",
-          "related_drugs": []
-        },
-        {
-          "type": "indication",
-          "name": "sleep disorder, initiating and maintaining sleep",
-          "keyword": "sleeplessness",
-          "related_drugs": [
-            {
-              "slug": "chlordiazepoxide",
-              "name": "Chlordiazepoxide",
-              "url": "/drugs/chlordiazepoxide/"
-            },
-            {
-              "slug": "diazepam",
-              "name": "Diazepam",
-              "url": "/drugs/diazepam/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "6907259b429b",
       "title": "S2026 | Why schizophrenia is often misunderstood",
       "published": "2026-12-17T21:52:00+00:00",
@@ -4171,51 +5888,6 @@
       ]
     },
     {
-      "id": "9934a65db853",
-      "title": "Person having severe allergic reaction in Burlington Township, Willingboro NJ - NewsBreak: Local News & Alerts",
-      "published": "2026-12-17T20:17:22+00:00",
-      "sources": [
-        {
-          "name": "NewsBreak: Local News & Alerts",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPRHBwbVpMN0RfeGhRRnJsUXhZaXp1VEh3NVVfc29NUW1wRVFEcWphMklOUnNoTnU3bmJnb0VSbno5R19QaWVZWUpDRzcwdUtSYlFLMXBiRlRoVWExMHFTb0pndnhlR25LLXowdWZfNDhmVUhLSDEtQmt3bEJjUC1vZ2hMN0t5QTh6RTlBZWd5akQ4OGFxSW9PNHo5UGJ4T0N3Vlc4a2dvQTRqRTFCbzdzM0o4ZkZ2NkE1NkZIb0ZZaDlBSm5PMm5xRmJsZlpXdVJESHR5Zg?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "anaphylaxis",
-          "keyword": "severe allergic reaction",
-          "related_drugs": [
-            {
-              "slug": "indacaterol",
-              "name": "Indacaterol",
-              "url": "/drugs/indacaterol/"
-            },
-            {
-              "slug": "ipratropium",
-              "name": "Ipratropium",
-              "url": "/drugs/ipratropium/"
-            },
-            {
-              "slug": "methocarbamol",
-              "name": "Methocarbamol",
-              "url": "/drugs/methocarbamol/"
-            },
-            {
-              "slug": "methotrimeprazine",
-              "name": "Methotrimeprazine",
-              "url": "/drugs/methotrimeprazine/"
-            },
-            {
-              "slug": "salbutamol",
-              "name": "Salbutamol",
-              "url": "/drugs/salbutamol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "bb9842743a16",
       "title": "CDC Declares Virginia Oyster Salmonella Outbreak Over at 39 Illnesses in 17 States",
       "published": "2026-12-17T19:12:28+00:00",
@@ -4363,25 +6035,6 @@
       ]
     },
     {
-      "id": "580abd85112e",
-      "title": "Patient perspectives on secondary risk reduction in breast cancer care in Ireland",
-      "published": "2026-12-17T15:52:44+00:00",
-      "sources": [
-        {
-          "name": "Nature",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBFM0loUk56TXBaa1RZcGo1eWQ1VGtEZHB1amR2bEpNN24yazJUODJ3OWI5TW5Pc0hIZDdjQ2MzR082SVVLeEVSNkNZcEJ6ZXNfRmxrenVOVnNPOFdfSzlZ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "breast cancer",
-          "keyword": "breast cancer",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
       "id": "def9e9eea366",
       "title": "DESTINY-Lung04 and First-Line Trial Comparisons in HER2-Mutant NSCLC",
       "published": "2026-12-17T15:34:36+00:00",
@@ -4389,25 +6042,6 @@
         {
           "name": "OncLive",
           "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQR0ZuWTBJT1FPc0VYelo5NXhiUm9feUZ6UWRmRmcxUUR3dVBjWGlQd20wVWpJMnVoNmdDYkZ4RXFsR0dVZEFZTW51SDBnYmNsT0MzVzhnN1A2SF9zaG1LQnp0M3A4c3hPWjJRd3NYRU53amJ3Q1F6NV9ZTzhnZ19QOVRxZy05bm9ZRjI2SGZ2eUpqSHpEYnhETWFiV3h1UQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "lung cancer",
-          "keyword": "NSCLC",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "e839456338d2",
-      "title": "First-Line Zongertinib and Sevabertinib Data in HER2-Mutant NSCLC",
-      "published": "2026-12-17T15:34:35+00:00",
-      "sources": [
-        {
-          "name": "OncLive",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTXVOQV9xMnR5TnI4UkRCVnNDZk93MmtXTDd3eExrblNoSU8tczI1UTFLTUNtOWdsSmxpN3FNQzlVQWVkelV3MHhJX0EwY3Z0akRxdTRuN3hpWDhHSmk2Yko2c1JVSjdfZmNockdncEEyYVVETlBOQnJZVENtUV9LZ1FBRUx0WG5TV0U2WlJBbDJjNW5CRVlObVVn?oc=5"
         }
       ],
       "keywords": [
@@ -4439,26 +6073,6 @@
       ]
     },
     {
-      "id": "b248849c7af6",
-      "title": "US WorldMeds and Tanner Pharma Enter Exclusive License and Supply Agreement for IFINWIL® (eflornithine) in Australia, New Zealand and Switzerland",
-      "published": "2026-12-17T14:36:15+00:00",
-      "sources": [
-        {
-          "name": "BioSpace",
-          "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNbkZLVzB6VWVCTW1senJ5dFVicVplUEFwOHpNaEdZbVZRQi14ZlA5U29VWVZteGxXQWZYN015ZjM3Q0tyWVd4RWg3NWY4QXk3d3pnb1l5ZVNwN1NVT2FaSThkVk1mMzN0dW1DTGJwdEJZdmZkX3c1NWNtTnl0RnRrbkozX1lQbktvN0JNZjV4T2pLZFBJXzY1Vnlzc1g3bE94UXo3T1k2TlBwMFo2ZC1wREswUTdJbmtvSTBYN01PcUZlamVZRkk2TlhWNGdKZnZUMFFGNEphbFhRRnZqMmYyWTBUemtfM3VvbmtEYmZWdHpBeFFiVllBOThWTDFmZmw2UkdtNDFxRFZ6THE1Mmc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "eflornithine",
-          "name": "Eflornithine",
-          "slug": "eflornithine",
-          "url": "/drugs/eflornithine/"
-        }
-      ]
-    },
-    {
       "id": "c019889c34a2",
       "title": "UF researchers pair heat testing with AI to study salmonella reduction in therapeutic foods - ABC7 WWSB",
       "published": "2026-12-17T14:08:00+00:00",
@@ -4474,26 +6088,6 @@
           "name": "salmonellosis",
           "keyword": "salmonella",
           "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "1a1875d43b5f",
-      "title": "Leg Abscess Due to Edwardsiella tarda After Freshwater Exposure, Progression Despite Doxycycline, and Operative Debridement: A Case Report",
-      "published": "2026-12-17T14:04:51+00:00",
-      "sources": [
-        {
-          "name": "Cureus",
-          "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxNUmdlbnpVVTRzQ0hEZkMxSkZVd1NWOFZxbTRid3FEZ0xRd3dELUlKWXJqb3FoZHdsTUFrendEVnBqaWIwOExsWkdLMGNIR3J0T1ZtcGlLcjFlbzRkRlkzZjZvSk5iTkpjcmRHbVNGQkFtempLbWU1R1BEUkNZNlhBTFhReTRDa2dmbmdDRFVuTk5DODB2Sk5PUTVvRGdYM082OWJfYlpHcHNmWm5GUGtrbjQ1LTNXbGZLODJYNUlUZWJ1NHZPZktiamxnQjRPYlVtOEZmQXRWWEswS19QWTVZVUJHZnpnaWpDNjRFUERTU2kwcUdzQ09KQzZfdklwVWlicURyZXE4blRTbXV2bUdTcTh4eGpqUnp6ZVpjQmJ3?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "doxycycline",
-          "name": "Doxycycline",
-          "slug": "doxycycline",
-          "url": "/drugs/doxycycline/"
         }
       ]
     },
@@ -4651,43 +6245,6 @@
       ]
     },
     {
-      "id": "4112a316abac",
-      "title": "Beyond Watch and Wait: Personalizing Treatment for Smoldering Myeloma - Inside Precision Medicine",
-      "published": "2026-12-16T19:21:22+00:00",
-      "sources": [
-        {
-          "name": "Inside Precision Medicine",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPR2pKNS01YlFOY09VUVM1WDJEZUdZVlU5MEZvSndoMVZEektTU2Y3U0RnaEVkeXZxRmdDRjFmLW5OSkFZaTViMnlnclIwckwwdFF5bC10MFZWSmtBVzZSbFhNdVU3NmlTNWVsYWRvRlhxeVRBcDFDZXd3YS1pdkNOdUtKMnR2bktreWtpN3J1OW50RGVMenotTlcySHFiVURFTF92bGtDaDFsc24ydmJkSmlFTk83eG41S0Z0LXRXc1FGMGs?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "plasma cell myeloma",
-          "keyword": "myeloma",
-          "related_drugs": [
-            {
-              "slug": "fludarabine",
-              "name": "Fludarabine",
-              "url": "/drugs/fludarabine/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "indolent plasma cell myeloma",
-          "keyword": "smoldering myeloma",
-          "related_drugs": [
-            {
-              "slug": "fludarabine",
-              "name": "Fludarabine",
-              "url": "/drugs/fludarabine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "3ed3eef3fdd1",
       "title": "Spruce Submits BLA for Tralesinidase Alfa in Sanfilippo Type B",
       "published": "2026-12-16T17:31:49+00:00",
@@ -4707,36 +6264,6 @@
               "slug": "laronidase",
               "name": "Laronidase",
               "url": "/drugs/laronidase/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "4fdf92cbbd60",
-      "title": "Person refusing care after sleeplessness for four days, Panama City FL - NewsBreak: Local News & Alerts",
-      "published": "2026-12-16T16:45:27+00:00",
-      "sources": [
-        {
-          "name": "NewsBreak: Local News & Alerts",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWTA2d2xXMEFGR29pQVdacWdWbHNzRXI1WnN5c0tQMHVQaXN4MmU5Vzl3LTJaU0JRZVhuVTAtOHRHWURIcU1XOVFHTkNKTm02QlE1UjkyMG9IUzhDa21ndHE3VWlLd2g1bjdsSlVJQy1rV2YyYVE2UU42Rkx1T0dGMGhSSTBoMW9JT0Q3N0hxX1JBRHZjMHlNVVhqU3pkZk9zZm55dEtTeFBYdmNHMVUtUzRqcF95SVhTSHlzd0ptUW41Si1VNEE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "sleep disorder, initiating and maintaining sleep",
-          "keyword": "sleeplessness",
-          "related_drugs": [
-            {
-              "slug": "chlordiazepoxide",
-              "name": "Chlordiazepoxide",
-              "url": "/drugs/chlordiazepoxide/"
-            },
-            {
-              "slug": "diazepam",
-              "name": "Diazepam",
-              "url": "/drugs/diazepam/"
             }
           ]
         }
@@ -4764,25 +6291,6 @@
               "url": "/drugs/laronidase/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "ce6f3a7a3685",
-      "title": "People's Pharmacy: Reader recommends barnyard beauty aids - The Crescent",
-      "published": "2026-12-16T14:00:00+00:00",
-      "sources": [
-        {
-          "name": "The Crescent-News",
-          "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNQ0pza01UbUhMSFY0a2gwMHBWOVVYVE5JTlRhMVZ4QVZnSGxZOHJ4bGNxVGVsVFFOM2txeVVFRGxaVEFOa0h0R09qQXlnQ0xLZzZad0YwWDQycVhOdlBGaVdfTmFCdlV2YWxXQXRzS090emYxU2NXNUtzWEhINlhLTm5TUHU4T19VQ3dvbmJxMUFubFNHMDRkSEdfU2Y2b0JjeENFVGZRUGVHSWZNUWZDRkFKUTZvcFB5UVlSZE9VS2R5SVFzUm5zekE1VGxldHdVbGF2YU9sUmtSYVhnc0o0VjU3NXJxdnJBNHlXR3VRS2c3c1d0Qi1lU1BzM0Y?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "HIV infection",
-          "keyword": "AIDS",
-          "related_drugs": []
         }
       ]
     },
@@ -4856,43 +6364,6 @@
               "slug": "natalizumab",
               "name": "Natalizumab",
               "url": "/drugs/natalizumab/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "f98cc8450877",
-      "title": "Precision medicine reshapes early treatment strategies for smoldering multiple myeloma",
-      "published": "2026-12-16T02:28:00+00:00",
-      "sources": [
-        {
-          "name": "News-Medical",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPNU9xeXdJTDZHa25XUExEaTlReG9wdkFNRFQ3d2dZUGp3SmtOYmxocktPUUptTUNKOE5mZUtacnRDT3VJR2RtNENKOTVuU1pmTnZQdzhlLVJ3TkR3bDk0Z3l5LUFrNVAySWJYelppcll4cHUtYS1idGs0dlVYbDU4VWlaNENueDN4TnpiZXF5QXBqdFE4OTBYbWVON1FGLUpIRTgxVUlFVnNfRDJlcmlkUDZCRjBTd0NYcG9jdkFSeUhMejZkeHVZZFpueTAtOU0?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "plasma cell myeloma",
-          "keyword": "multiple myeloma",
-          "related_drugs": [
-            {
-              "slug": "fludarabine",
-              "name": "Fludarabine",
-              "url": "/drugs/fludarabine/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "indolent plasma cell myeloma",
-          "keyword": "smoldering multiple myeloma",
-          "related_drugs": [
-            {
-              "slug": "fludarabine",
-              "name": "Fludarabine",
-              "url": "/drugs/fludarabine/"
             }
           ]
         }
@@ -5034,190 +6505,6 @@
       ]
     },
     {
-      "id": "60b57b721ca3",
-      "title": "EMBARGOED: Sylvester researchers chart new direction for smoldering myeloma treatment",
-      "published": "2026-12-15T18:53:22+00:00",
-      "sources": [
-        {
-          "name": "EurekAlert!",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9PdXljZDdXTEVYODczQkVZMVlZOEtOTFRvTjFsNnZoQjczSFl6UktQZ3pkbnhWMmlkNkVxT1RHNTFDWTkwdTNsV2wtbDd5bVhHLWhuZzJWRlVYTWE2?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "plasma cell myeloma",
-          "keyword": "myeloma",
-          "related_drugs": [
-            {
-              "slug": "fludarabine",
-              "name": "Fludarabine",
-              "url": "/drugs/fludarabine/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "indolent plasma cell myeloma",
-          "keyword": "smoldering myeloma",
-          "related_drugs": [
-            {
-              "slug": "fludarabine",
-              "name": "Fludarabine",
-              "url": "/drugs/fludarabine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "3e4e29e4d006",
-      "title": "When Seborrheic Keratoses Run Wild: A Florid Pseudo-Sign of Leser-Trélat With Pubic and Inguinal Involvement",
-      "published": "2026-12-15T16:32:09+00:00",
-      "sources": [
-        {
-          "name": "Cureus",
-          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPWHdSRmFRLV8xSFBUdi1Kd1hOelV5YTRlOFhOZmZJeDdzdWJlTUo0ZmVZN1kySGpUQXlZWlQwUW1rWVp0Yk9SSVcxekZhRzFTc3UwbjNsNWJXeEt3SlUzVjctZmdIVV9acjRRT3NmX3dBZFF6SVNFSGNqSFMzSDI5LVJzQ3NkbHdFSWczRU1JbjZ5OTFZYU1xN0dPaXN4dXlXTkxxS1Y3TU85M0xSMl9nT1prUWRaRjB6NnB2LTZRaVIxWjl3TjVwcnZ0Qjk2b2x2MU1EMnBjZGota0RNOFE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "seborrheic keratosis",
-          "keyword": "seborrheic keratoses",
-          "related_drugs": [
-            {
-              "slug": "bromfenac",
-              "name": "Bromfenac",
-              "url": "/drugs/bromfenac/"
-            },
-            {
-              "slug": "busulfan",
-              "name": "Busulfan",
-              "url": "/drugs/busulfan/"
-            },
-            {
-              "slug": "calcipotriol",
-              "name": "Calcipotriol",
-              "url": "/drugs/calcipotriol/"
-            },
-            {
-              "slug": "difluprednate",
-              "name": "Difluprednate",
-              "url": "/drugs/difluprednate/"
-            },
-            {
-              "slug": "hydroquinone",
-              "name": "Hydroquinone",
-              "url": "/drugs/hydroquinone/"
-            },
-            {
-              "slug": "mesalazine",
-              "name": "Mesalazine",
-              "url": "/drugs/mesalazine/"
-            },
-            {
-              "slug": "nepafenac",
-              "name": "Nepafenac",
-              "url": "/drugs/nepafenac/"
-            },
-            {
-              "slug": "octreotide",
-              "name": "Octreotide",
-              "url": "/drugs/octreotide/"
-            },
-            {
-              "slug": "tazarotene",
-              "name": "Tazarotene",
-              "url": "/drugs/tazarotene/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "6bce83597731",
-      "title": "Rethinking Smoldering Myeloma: What We Know, What Comes Next - University of Miami",
-      "published": "2026-12-15T14:37:17+00:00",
-      "sources": [
-        {
-          "name": "University of Miami",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5xMEducENVMnpzbnhmMHJaV0h6YkZVN0xvYmk5d1BPMWVfWE9LTXFsRFF4X1ZHV1hmWTdDM0VqbW45QlVMN1FQaEN1d1NkVk9tYWd0ZTNfNk43aDVlT25PdlpVVHFsRkxH?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "plasma cell myeloma",
-          "keyword": "myeloma",
-          "related_drugs": [
-            {
-              "slug": "fludarabine",
-              "name": "Fludarabine",
-              "url": "/drugs/fludarabine/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "indolent plasma cell myeloma",
-          "keyword": "smoldering myeloma",
-          "related_drugs": [
-            {
-              "slug": "fludarabine",
-              "name": "Fludarabine",
-              "url": "/drugs/fludarabine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "1cd69225bbdf",
-      "title": "Elderly man suffers severe anaphylactic shock after being stung by a bee.",
-      "published": "2026-12-15T13:31:11+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE05Y2JyVE5OYnZFRndZQTdYaXF4NTljVENLcXg0Smxpc29LRWZUX3BSZFFNTDlYOWFvLXJ3cTEyYllGUmZaUk5YM2Zndm9rS193MTRKODlvbDhKUndFRUhFbHFBaGhrM3lxSklFS0pVY3hfZmpzWC1z?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "anaphylaxis",
-          "keyword": "anaphylactic shock",
-          "related_drugs": [
-            {
-              "slug": "indacaterol",
-              "name": "Indacaterol",
-              "url": "/drugs/indacaterol/"
-            },
-            {
-              "slug": "ipratropium",
-              "name": "Ipratropium",
-              "url": "/drugs/ipratropium/"
-            },
-            {
-              "slug": "methocarbamol",
-              "name": "Methocarbamol",
-              "url": "/drugs/methocarbamol/"
-            },
-            {
-              "slug": "methotrimeprazine",
-              "name": "Methotrimeprazine",
-              "url": "/drugs/methotrimeprazine/"
-            },
-            {
-              "slug": "salbutamol",
-              "name": "Salbutamol",
-              "url": "/drugs/salbutamol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "5df3a4123145",
       "title": "Ziggy the hedgehog was left with hardly any prickles by ringworm",
       "published": "2026-12-15T11:55:45+00:00",
@@ -5237,43 +6524,6 @@
               "slug": "lidocaine",
               "name": "Lidocaine",
               "url": "/drugs/lidocaine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "341acb6808d0",
-      "title": "Daratumumab Improves Survival in High-Risk Smoldering Multiple Myeloma",
-      "published": "2026-12-15T09:11:08+00:00",
-      "sources": [
-        {
-          "name": "Medscape",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSUprRGZkV3ZMa2NBQThMNm1Qc3JrYjhHN0hNZV9sc0MzZWlERURySVBsbHgzbkt1OFkwTkZlSXpvcVhKRW8xM0dXcnZVdHVJSWJhc0NVWEJHb2U3OFNhLTM1cmYtQ05qalFhSWU1UTlvdXlSNjV6WkRaY2pJVzc5R0JwX0c2YjYwMlRRdkFGRVB0SnNJWmYtSXJ4S1lKR1BhaEVSVmJxZDFTa3JzTEE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "plasma cell myeloma",
-          "keyword": "multiple myeloma",
-          "related_drugs": [
-            {
-              "slug": "fludarabine",
-              "name": "Fludarabine",
-              "url": "/drugs/fludarabine/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "indolent plasma cell myeloma",
-          "keyword": "smoldering multiple myeloma",
-          "related_drugs": [
-            {
-              "slug": "fludarabine",
-              "name": "Fludarabine",
-              "url": "/drugs/fludarabine/"
             }
           ]
         }
@@ -5311,25 +6561,6 @@
               "url": "/drugs/imipenem/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "34f30a21e130",
-      "title": "Telemetry linked a centenarian’s fainting to pauses after atrial fibrillation",
-      "published": "2026-12-15T08:18:52+00:00",
-      "sources": [
-        {
-          "name": "Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQcG1GSG1OcGc3azVWT3RVZTFSNEw3SUhMUENuNmY0TXlIWk5pWjI2TWxod3daeXJad09JSXJlUzctNGY1ZWhaNkx5RGNHRXJTN1MxZkxkU05pbU9qUTZOWHcybVJYa3NneHE1ZW5BWVRTa0JUM1dubW1hNzFMblNJRzZ1YmhjSDNXWWk0WEtucjU1dl96Q2pmSWpUWEZWTG0xUWxz?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "atrial fibrillation",
-          "keyword": "atrial fibrillation",
-          "related_drugs": []
         }
       ]
     },
@@ -5486,123 +6717,6 @@
           "name": "salmonellosis",
           "keyword": "salmonella",
           "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "bcd7a3008fed",
-      "title": "Pregnant Lumberton Mom, 40, Dies After Severe Allergic Reaction, Baby Girl Survives: Family",
-      "published": "2026-12-14T23:37:46+00:00",
-      "sources": [
-        {
-          "name": "DailyVoice.com",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5EZmRFWkR3TUl5anhGMDAzWHNZVU1mOEtaLU1aOTFQdy1ZcHdEb09Ob1FMSTh5Sm8xUWROOUFxczRqQ21YSGRKdWNBeEtVU3pGQmNVX3BBLVpGV19PQ0ZlUlJwdnk1OUJueWk1WVhxYWlkVzVBbEpXRkFIelk?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "anaphylaxis",
-          "keyword": "severe allergic reaction",
-          "related_drugs": [
-            {
-              "slug": "indacaterol",
-              "name": "Indacaterol",
-              "url": "/drugs/indacaterol/"
-            },
-            {
-              "slug": "ipratropium",
-              "name": "Ipratropium",
-              "url": "/drugs/ipratropium/"
-            },
-            {
-              "slug": "methocarbamol",
-              "name": "Methocarbamol",
-              "url": "/drugs/methocarbamol/"
-            },
-            {
-              "slug": "methotrimeprazine",
-              "name": "Methotrimeprazine",
-              "url": "/drugs/methotrimeprazine/"
-            },
-            {
-              "slug": "salbutamol",
-              "name": "Salbutamol",
-              "url": "/drugs/salbutamol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "4d17951b4d36",
-      "title": "Fortis Mohali Performs Endoscopic Surgery for Allergic Fungal Sinusitis Extending Towards the Skull Base - :: India News Calling ::",
-      "published": "2026-12-14T19:57:17+00:00",
-      "sources": [
-        {
-          "name": ":: India News Calling ::",
-          "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQZ1Zzdm5NblJKak5vaEs1WHZRZ2pxRUVMQ0FxWVBfYnlBUHVJREZsQXREbzhjb2E2UHVSMlVLVVFCejNnSVkzU0tkWnFHc2pfejhrWHlnTzB4VElzU0N5ZDlNOF9xak9GenhsMjl6WThFc25MSDdqbmVQTG1xRnpVRTZPc2h1VVlyWkxGUE0xOUNYMjdjdDhmYjdHQ2FxMWNwRXdFVlJ5VVdoT19WZHpPQWk0ZG50ODlkNUlYY3Zjd2R1bHE0X2Z2eWRTNnIzVGlycV8xdVhyREVUNU5DR3EwaEYyN3pMMF9lekFRZlBqSFlhcFVVNmxHdDFn?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "sinusitis",
-          "keyword": "sinusitis",
-          "related_drugs": [
-            {
-              "slug": "cilastatin",
-              "name": "Cilastatin",
-              "url": "/drugs/cilastatin/"
-            },
-            {
-              "slug": "colistin",
-              "name": "Colistin",
-              "url": "/drugs/colistin/"
-            },
-            {
-              "slug": "imipenem",
-              "name": "Imipenem",
-              "url": "/drugs/imipenem/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "b24f87f82444",
-      "title": "Vincent Rajkumar Presents AQUILA Trial Overall Survival Results in Smoldering Multiple Myeloma at ASH 2026",
-      "published": "2026-12-14T19:51:50+00:00",
-      "sources": [
-        {
-          "name": "Oncodaily",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1tRVJndFpPOGFQVlE0Wlh0V3dKUUd3V1lTMUF0d1MxdHBVR2M2LUMtQVpBWGd4dDM3SDBqR1lNTGN5ZVMzTGoxNUxuLWtWVXhTQWJ2Z05KNnZsam9wOHlURHVXUFNVa1BnQzRSQWlYREhqQlRhTDA2RTA3VGw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "plasma cell myeloma",
-          "keyword": "multiple myeloma",
-          "related_drugs": [
-            {
-              "slug": "fludarabine",
-              "name": "Fludarabine",
-              "url": "/drugs/fludarabine/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "indolent plasma cell myeloma",
-          "keyword": "smoldering multiple myeloma",
-          "related_drugs": [
-            {
-              "slug": "fludarabine",
-              "name": "Fludarabine",
-              "url": "/drugs/fludarabine/"
-            }
-          ]
         }
       ]
     },
@@ -5868,99 +6982,6 @@
       ]
     },
     {
-      "id": "4f4570371ac0",
-      "title": "REVIVE Trial Design and Safety Strategy in Smoldering Myeloma - The American Journal of Managed Care",
-      "published": "2026-12-13T23:21:43+00:00",
-      "sources": [
-        {
-          "name": "The American Journal of Managed Care",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTDMxWTYxYnBCY0s1bmtlb1UycVhBbDdldUxXUVdEMlFGSlVWYWhqSU1INnFXRmhMNWVTT0VIV3BCUEg0RURuVGFrRXh6dFVuM2N2YkNuaUl5M0xNQ3A2RURlTWFuZjNtU1lCOUR1VkhudHlWX1BlTUh5TW91cjBQTFh5NFc1TEl6b1pqazBXMEM?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "plasma cell myeloma",
-          "keyword": "myeloma",
-          "related_drugs": [
-            {
-              "slug": "fludarabine",
-              "name": "Fludarabine",
-              "url": "/drugs/fludarabine/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "indolent plasma cell myeloma",
-          "keyword": "smoldering myeloma",
-          "related_drugs": [
-            {
-              "slug": "fludarabine",
-              "name": "Fludarabine",
-              "url": "/drugs/fludarabine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "03d64ed283fe",
-      "title": "As the Guardian’s advice columnist I know words can heal – and harm. Why didn’t the doctor who told me I had breast cancer? - The Guardian",
-      "published": "2026-12-13T06:00:00+00:00",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNQmwzMkk1U3NsSEc2MVVua0IwTFJfb25yTE5JYzJ1djdiOHJYWWxHSE1oeFh3LU04bmRWOHVxdVB2WGJmOEFpOUpiM2w0Y3E1S1JDeGxNOWsyOHpqLV9mQWlTby1sUjBWTzJXc0FOcldMNUhiWmFaQXpNa1RhVmJTVFExNEo0cF9DTVMyZWdwZHJwc3h6RWdLUGFXWkJqYkh0ZW02bXY2eWFNaW5vOWV0OEFWQnR3UnNIS0E2aE11YUVSRWFSakZyTXVmM25WSlJKZEI0Vm5wWmk?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "breast cancer",
-          "keyword": "breast cancer",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "867f5a15afd0",
-      "title": "Daratumumab Improves OS in High-Risk Smoldering Myeloma in Final AQUILA Analysis",
-      "published": "2026-12-12T22:48:29+00:00",
-      "sources": [
-        {
-          "name": "OncLive",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUnc3bGNPcFBFUEZiWWxUY0NYRTREVzUzVjFCS2t1UXB1Wkpta1FZZ1FKeFowMzNWaHZZLS1zcDlES2stSC05dl8wUDJrLUphM0g3Wm9zM0J2aXFjb1h0TzQ1VV9EbTFlQngwclRUQzZETTFZal8wOVZZWklsOWxRYVNYRm9wRFFuQW1BbnRQVm1RQXdUdGkzMEJtRWRHczFVM09yNXV4bVM5Yy13ZGc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "plasma cell myeloma",
-          "keyword": "myeloma",
-          "related_drugs": [
-            {
-              "slug": "fludarabine",
-              "name": "Fludarabine",
-              "url": "/drugs/fludarabine/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "indolent plasma cell myeloma",
-          "keyword": "smoldering myeloma",
-          "related_drugs": [
-            {
-              "slug": "fludarabine",
-              "name": "Fludarabine",
-              "url": "/drugs/fludarabine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "e73710df637e",
       "title": "Giredestrant Plus Everolimus Doubles Complete ctDNA Clearance in ESR1-Mutated Breast Cancer - Pharmacy Times",
       "published": "2026-12-12T19:23:37+00:00",
@@ -5983,43 +7004,6 @@
           "name": "breast cancer",
           "keyword": "breast cancer",
           "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "0012dee7cb72",
-      "title": "AQUILA Final Analysis: Daratumumab Improves Overall Survival in High-Risk Smoldering Multiple Myeloma",
-      "published": "2026-12-12T17:11:47+00:00",
-      "sources": [
-        {
-          "name": "Oncodaily",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9jcGlJNWZfNVptd0VMNldjSmVsLTVJdElzN2NDVHo2QUg0NndqYzBwVkxDYXo0LXpSamJmeDNFX2V3WXlQaGpHMlV4dHJqaGdvX05Xb2xjakVkYk5LS1hMcURnT0xBcnZZZ00zUUVlUFI?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "plasma cell myeloma",
-          "keyword": "multiple myeloma",
-          "related_drugs": [
-            {
-              "slug": "fludarabine",
-              "name": "Fludarabine",
-              "url": "/drugs/fludarabine/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "indolent plasma cell myeloma",
-          "keyword": "smoldering multiple myeloma",
-          "related_drugs": [
-            {
-              "slug": "fludarabine",
-              "name": "Fludarabine",
-              "url": "/drugs/fludarabine/"
-            }
-          ]
         }
       ]
     },
@@ -9464,25 +10448,6 @@
       ]
     },
     {
-      "id": "885215e3f6bd",
-      "title": "Washington Post. . Affectionately nicknamed the “Pink Man,” Harold Alford has dedicated more than 20 years to raising funds for improved cancer services across regional Queensland, Australia.\n\nDespite now facing his own diagnosis of lung cancer, Harold has no intention of giving up the fight.",
-      "published": "2026-12-15T13:30:05+00:00",
-      "sources": [
-        {
-          "name": "Facebook",
-          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNdnJWc196bmxPVHBhaTFyS1VueHJnc0YzUHBjWE81MnFGNW1lV0ZQQ2FmbjRMdkYwSERyWWZSOEVZNXJIaXQ3NTdqZ3lDV2tvWjNXNEQ0SXQ3Zk5OZ3VmdF9TaUl6dk93ZDE3RmY1XzAyRTNZaWpTMVYyLUJmY0d3bVM1X2ZJc0VFM2c0RkdyMDF1cFVJUWEweng4RUVHanRIalRGMUFuaUxvdHk3OFpScWVFa1hjbExoalpiOENPLVFlNWJhbHk1My11eFpkV3ZoY0lLalFaWGF0c016ZEE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "lung cancer",
-          "keyword": "lung cancer",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
       "id": "f4c933ff667b",
       "title": "Eric Omondi explains how Samuel’s rare skin condition started - K24 Digital",
       "published": "2026-12-15T12:44:15+00:00",
@@ -9557,43 +10522,6 @@
               "slug": "fidaxomicin",
               "name": "Fidaxomicin",
               "url": "/drugs/fidaxomicin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "d4a817c2eb84",
-      "title": "Respiratory disease - Asthma, COPD, Pneumonia",
-      "published": "2026-12-12T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "Britannica",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRk9jYlBneG9MOGVZRW5XZ09ERndYdjJUTkxXbEhDcGx0S2RoajlNSDNLOC15MlBNeXV2eGVlSE9JU3JBM01kdmw3OTNheGtOUWgxOGY3ZGp6bnZUS20wc3VOdjNaVzRMWW16QVpGZlpaQmltWldwLTNKd0lWZUh1bWZvZjVHN1NKd1RtN01GNjBOLVFSWkRMTHc0VQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "chronic obstructive pulmonary disease",
-          "keyword": "COPD",
-          "related_drugs": []
-        },
-        {
-          "type": "indication",
-          "name": "asthma",
-          "keyword": "asthma",
-          "related_drugs": []
-        },
-        {
-          "type": "indication",
-          "name": "pneumonia",
-          "keyword": "pneumonia",
-          "related_drugs": [
-            {
-              "slug": "cefprozil",
-              "name": "Cefprozil",
-              "url": "/drugs/cefprozil/"
             }
           ]
         }

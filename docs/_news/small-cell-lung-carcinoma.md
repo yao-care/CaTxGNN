@@ -3,9 +3,9 @@ layout: default
 title: "small cell lung cancer (small cell lung carcinoma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about small cell lung cancer (small cell lung carcinoma). 4 articles, 10 related drugs."
+description: "Health news about small cell lung cancer (small cell lung carcinoma). 7 articles, 10 related drugs."
 permalink: /news/small-cell-lung-carcinoma/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # small cell lung cancer (small cell lung carcinoma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about small cell lung cancer (small cell lung carcinoma)?">
-<strong>small cell lung cancer (small cell lung carcinoma)</strong> currently has <strong>4 news articles</strong> and 10 related drugs.
+<strong>small cell lung cancer (small cell lung carcinoma)</strong> currently has <strong>7 news articles</strong> and 10 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -46,7 +46,31 @@ This page brings together the latest health news about “small cell lung cancer
 </ul>
 </div>
 
-## Related News (4)
+## Related News (7)
+
+### [Immune‐related toxicity in non‐small cell lung cancer: a multinational analysis of clinical architecture, outcomes, and risk prediction](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5jbV9VMDNiZkFMZHVxTElKQWlDX01FME5iOWRJT25RQnV0MVh4VERiSER3Wld6ZjNPbm5LRWFSYV9SN3dIZHUyeDlRWThoTmVQOWxxTGp5MlN4Qndp?oc=5)
+
+2026-12-18
+
+Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5jbV9VMDNiZkFMZHVxTElKQWlDX01FME5iOWRJT25RQnV0MVh4VERiSER3Wld6ZjNPbm5LRWFSYV9SN3dIZHUyeDlRWThoTmVQOWxxTGp5MlN4Qndp?oc=5)
+
+---
+
+### [Oscar Arrieta: Timely Access to Diagnosis and Treatment Remains Crucial for Limited-Stage Small Cell Lung Cancer in LMICs](https://news.google.com/rss/articles/CBMib0FVX3lxTE1GdjkxMUhjakl4T1lOc0pOV0FDTDNEZTZrSE9DQ1pfeGFSZ0VMSU9JUUUwSkJZa001cmlJd3d2VFZJZU4tRmhoTlcwNmR1MF9nQVJ4YzdyUTgzZUEwMDVLZk9jRW9EVTBqdnAzLWxYVQ?oc=5)
+
+2026-12-18
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMib0FVX3lxTE1GdjkxMUhjakl4T1lOc0pOV0FDTDNEZTZrSE9DQ1pfeGFSZ0VMSU9JUUUwSkJZa001cmlJd3d2VFZJZU4tRmhoTlcwNmR1MF9nQVJ4YzdyUTgzZUEwMDVLZk9jRW9EVTBqdnAzLWxYVQ?oc=5)
+
+---
+
+### [Insights into the Small Cell Lung Cancer Therapeutics Market Emphasizing Key Segments and Regional Expansion](https://news.google.com/rss/articles/CBMinAFBVV95cUxQYXc3bWJxZnY3VzFGWnBBWmZPWkJtcVU3Z1JqdUpEMWpFQlF3R3Z1c29VcjhzbVFlUENNaFEybzNjTklxVXFpMngtRWprNzBWUHloenhuSzkwRHd1MGlkWUMyZ3JrV1FIOHEwdHliWUI3WVRnemNzeHNHYU13Y2NPUWlKV2gxQXJSS05EQmRZYW9fRldTcmVMSURDb1o?oc=5)
+
+2026-12-18
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMinAFBVV95cUxQYXc3bWJxZnY3VzFGWnBBWmZPWkJtcVU3Z1JqdUpEMWpFQlF3R3Z1c29VcjhzbVFlUENNaFEybzNjTklxVXFpMngtRWprNzBWUHloenhuSzkwRHd1MGlkWUMyZ3JrV1FIOHEwdHliWUI3WVRnemNzeHNHYU13Y2NPUWlKV2gxQXJSS05EQmRZYW9fRldTcmVMSURDb1o?oc=5)
+
+---
 
 ### [Immunohistochemical evaluation of p16 expression patterns in non-small cell lung carcinoma from a tertiary care center in South India](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9DazdJMDY3elFUWXhydFNCY3FYazdSSE9QVVZ1UTYycy1KamJGVXo5Yk05b1ZqQ1hFNjlxejJpRVZXTmcxUUl3ck1YN2kzcUVfQWpHclhTZDA3V05OYjlj?oc=5)
 

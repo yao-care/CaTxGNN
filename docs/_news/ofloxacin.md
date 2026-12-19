@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ofloxacin. 10 predicted indications."
 permalink: /news/ofloxacin/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Ofloxacin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Ofloxacin?">
-<strong>Ofloxacin</strong> currently has <strong>27 news articles</strong>, with 10 predicted indications.
+<strong>Ofloxacin</strong> currently has <strong>28 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Ofloxacin with the latest he
 <p><a href="{{ '/drugs/ofloxacin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (27)
+## Related News (28)
 
 ### [FDA steps up enforcement of import regs for pesticides, Salmonella, and sulfites](https://news.google.com/rss/articles/CBMiugFBVV95cUxPZEE3UWd2bGpQMnNSdDBKVExQSEkyZ1NVdklrTjhRel9RczFSTzNhUTJNQzZiMGZpTmVoVFNVTzQxMzM3eklFdTl4N29qeUE4dUtkY3J1dFZXa0lYTlhaN3VDTmpDc3N6YkRtOEx3R2dqaGswVTJxT1phZFVlR0pXem02aHBiV01hVkFZLWl2NTZrb294MG9zVVVoQy12QU1WVjBlUmxZbHZBQjU0X0VfVGhVZ0Qyc2c0cUE?oc=5)
 
@@ -181,6 +181,16 @@ Source: [www.biofarma.co.id](https://news.google.com/rss/articles/CBMixwFBVV95cU
 <span class="news-basis">Link: “typhoid fever” → original (approved) indication</span>
 
 Source: [The Spokesman-Review](https://news.google.com/rss/articles/CBMingFBVV95cUxNVlVfbXF6cmlTME1vLVZIQWFkdHMwSXNlUk9HcnJZLUYwSzI5U0tmQTdmMm9uYzc5ZGhEZWZuQy0tb2JBLS1IYVc5ZjI5RFhYcThad1ZvTnNIem5wc09ZcnIzTWhGdFhXVnJlZVFXM1VfYXYtUVZGZnFNSndzNkxFSGtyY0FCa1FsMXNhcjNEYmJIYW5FV1hoNmxlaDJQZw?oc=5)
+
+---
+
+### [An Unusual Case of Salmonella Sternoclavicular Joint Infection Associated With Concurrent Gastroenteritis in an Immunocompromised Patient](https://news.google.com/rss/articles/CBMihwJBVV95cUxPZzFkb3VCQmhXMjJCcDFTd2xLZXZVZS13QVNtYjNib0FBandlZ1JZd1NjUWVfNUpIa0VWYldobWloMVZCZ0xHUFlxRFpyS3J1SFFZTEFBeFlkN2NUNW5zNEVpcFRSWWc1YmxmRjZ3QkpTd2dZeHY0eTM5Z3FxUWJRUEZSU1RVQ2VvX0tJclVPOGxVUjB6T0xRRWYwR3VTLVVDaHpYdGZFN0REUGFaRkFBSDBhVk84Nnp4NEFudkw4WFVSR0R3cGRfcFBNSnMzVTlfMFZ2Y3JRdnFNeGRZY3RWN2gxcHVMVzlfTDVXcmUxblp1THFTNmlBNWwtaW9JWTBLVlI4c2pIdw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">salmonella</span>
+
+<span class="news-basis">Link: “salmonella” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMihwJBVV95cUxPZzFkb3VCQmhXMjJCcDFTd2xLZXZVZS13QVNtYjNib0FBandlZ1JZd1NjUWVfNUpIa0VWYldobWloMVZCZ0xHUFlxRFpyS3J1SFFZTEFBeFlkN2NUNW5zNEVpcFRSWWc1YmxmRjZ3QkpTd2dZeHY0eTM5Z3FxUWJRUEZSU1RVQ2VvX0tJclVPOGxVUjB6T0xRRWYwR3VTLVVDaHpYdGZFN0REUGFaRkFBSDBhVk84Nnp4NEFudkw4WFVSR0R3cGRfcFBNSnMzVTlfMFZ2Y3JRdnFNeGRZY3RWN2gxcHVMVzlfTDVXcmUxblp1THFTNmlBNWwtaW9JWTBLVlI4c2pIdw?oc=5)
 
 ---
 

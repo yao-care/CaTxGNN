@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cilastatin. 9 predicted indications."
 permalink: /news/cilastatin/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Cilastatin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Cilastatin?">
-<strong>Cilastatin</strong> currently has <strong>13 news articles</strong>, with 9 predicted indications.
+<strong>Cilastatin</strong> currently has <strong>16 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,37 @@ This page combines the AI-predicted indications for Cilastatin with the latest h
 <p><a href="{{ '/drugs/cilastatin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (13)
+## Related News (16)
+
+### [Umar Khalid to get electric kettle, plastic chair in jail after citing sinusitis and neck pain](https://news.google.com/rss/articles/CBMi4wFBVV95cUxORzQwX1c5U08xVEV3a2tvckozYXAzNkVQYmJMTUFUdTNRdXhSZzk0S1VZRExnUUwxVjRpcjNRbGRldVFqSFdkNC02MXFLeWRZWi1GRHBoWkVwV2V6REdfVllUd21CT296UEZwb0Q4T2ZIRUx1cS1OT3hEQmFMU09MOHZ2eEI0MnIzckFMZnJ3SFA1d184X3QxSjdfT3VyellBV2EwMU9iempud1F1MHhlVzVYbk9ycTV1bTc0OEJTNVVSX2N0LXh3dktVNHdDM3JWQXBUYlJoN0tRWjhwR0pUbklQd9IB6AFBVV95cUxNTTY1Rmxrc3JzRDM2S2hUNmN5bHc0WThSWHFHRC16bTV5a2laZlJ1X19GY2doYWhYcDRZSUJWUE9YWHBZMUczN0V2RUJFMEJESTlPdjRnMWszTmVXWmlHQXNhZ0lMaGRrVzZiNWVkM2w0LUhSbFFjVjNqU1FGenFKeWkwS2VsTVJWaGVrd091am9EeFJQbmdXNFZSdVc5dDVvejljaUx2Slo1U0xVX3hWT00yM3huWmVlWHdxa1F6SUh5cGU5dEJROHlRLW5CYlM2MVJtQ2JNbGh1U3BKaVZYYThGN3FfSF91?oc=5)
+
+2026-12-19 <span class="news-indication-tag">sinusitis</span>
+
+<span class="news-basis">Link: “sinusitis” → predicted indication “sinusitis” (L5)</span>
+
+Source: [Moneycontrol.com](https://news.google.com/rss/articles/CBMi4wFBVV95cUxORzQwX1c5U08xVEV3a2tvckozYXAzNkVQYmJMTUFUdTNRdXhSZzk0S1VZRExnUUwxVjRpcjNRbGRldVFqSFdkNC02MXFLeWRZWi1GRHBoWkVwV2V6REdfVllUd21CT296UEZwb0Q4T2ZIRUx1cS1OT3hEQmFMU09MOHZ2eEI0MnIzckFMZnJ3SFA1d184X3QxSjdfT3VyellBV2EwMU9iempud1F1MHhlVzVYbk9ycTV1bTc0OEJTNVVSX2N0LXh3dktVNHdDM3JWQXBUYlJoN0tRWjhwR0pUbklQd9IB6AFBVV95cUxNTTY1Rmxrc3JzRDM2S2hUNmN5bHc0WThSWHFHRC16bTV5a2laZlJ1X19GY2doYWhYcDRZSUJWUE9YWHBZMUczN0V2RUJFMEJESTlPdjRnMWszTmVXWmlHQXNhZ0lMaGRrVzZiNWVkM2w0LUhSbFFjVjNqU1FGenFKeWkwS2VsTVJWaGVrd091am9EeFJQbmdXNFZSdVc5dDVvejljaUx2Slo1U0xVX3hWT00yM3huWmVlWHdxa1F6SUh5cGU5dEJROHlRLW5CYlM2MVJtQ2JNbGh1U3BKaVZYYThGN3FfSF91?oc=5)
+
+---
+
+### [Dan Aykroyd Explains His Ankle Fusion Surgery Due to a Staph Infection](https://news.google.com/rss/articles/CBMipgFBVV95cUxPcEszZEpwSnJwSlc5SkVGSlJQdFUyM1BfNWlwVHNYY05RQl9lUHdvbjktWEVlMVJCdWJKcWxkdFhJWlB4Vnl2S0Utc01wS0t0Y2ZZX0hKTXNaYW80d3VrNTA2bmdDNHgtWjVyZlNUZHVVdEZyUUluclBQT3JNcENMd254SUljMFFHSm9xdElSb1duR0lVX2hQVTJhT2VqVVQyNFBlS2NR?oc=5)
+
+2026-12-18 <span class="news-indication-tag">staph infection</span>
+
+<span class="news-basis">Link: “staph infection” → predicted indication “staphylococcus aureus infection” (L3)</span>
+
+Source: [Yahoo](https://news.google.com/rss/articles/CBMipgFBVV95cUxPcEszZEpwSnJwSlc5SkVGSlJQdFUyM1BfNWlwVHNYY05RQl9lUHdvbjktWEVlMVJCdWJKcWxkdFhJWlB4Vnl2S0Utc01wS0t0Y2ZZX0hKTXNaYW80d3VrNTA2bmdDNHgtWjVyZlNUZHVVdEZyUUluclBQT3JNcENMd254SUljMFFHSm9xdElSb1duR0lVX2hQVTJhT2VqVVQyNFBlS2NR?oc=5)
+
+---
+
+### [Electric kettle for sinusitis, chair for neck pain: Delhi court grants Umar Khalid’s plea - Telegraph India](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNX1Q1U1UxdlA0OXQ0dnFkYUVLVGt6bDVfOWNTRkZkcjFCYUlJYVVCQTBGWkRjTjloek8zcXl4cV92SGF2NDlCanAxdllTejYzVlBvb2NCLWhNTW1VeXo4MTl0dU9VNnRPeURWcUl4NjMzWXNxRUMycFRJZEN5MFFIMkFyRnhsU2NmY0g4Q1VEZUtGYnNwVi1pUXcwUGFJaXRQNXdUQ3FWZWY2YUlva1J3aVJMT0dNSGs3aGFoTXFEZm1JUjcyVHFxbkJLRTljVzVq0gHWAUFVX3lxTE9TUHY3dnBHYWxUb1J2SmpPV3JqcTFpbm5IVThWcUIwQ1Jod2hnTGhobC1vSEZTdVFTWEpodDlpUVRYMUwzS3p1RmE3bm1iMTZXMzNZUVVFMG4zVkNvcXZjUFNQY2t2TW96ZFhnZUVwQTl1aGlrakhzRWdocFBWSS1zZjc2UUU3Ukt0R3ZtVUx4VkxOaHM2UllaTUdQTTRVYWt2RFhtSjlSaWd2MnZXNHF5QnhPUFpsRzdFQU1jcWdlaXgzVDVLUGxKalVzR1pOU3RVaWMyZVE?oc=5)
+
+2026-12-18 <span class="news-indication-tag">sinusitis</span>
+
+<span class="news-basis">Link: “sinusitis” → predicted indication “sinusitis” (L5)</span>
+
+Source: [Telegraph India](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNX1Q1U1UxdlA0OXQ0dnFkYUVLVGt6bDVfOWNTRkZkcjFCYUlJYVVCQTBGWkRjTjloek8zcXl4cV92SGF2NDlCanAxdllTejYzVlBvb2NCLWhNTW1VeXo4MTl0dU9VNnRPeURWcUl4NjMzWXNxRUMycFRJZEN5MFFIMkFyRnhsU2NmY0g4Q1VEZUtGYnNwVi1pUXcwUGFJaXRQNXdUQ3FWZWY2YUlva1J3aVJMT0dNSGs3aGFoTXFEZm1JUjcyVHFxbkJLRTljVzVq0gHWAUFVX3lxTE9TUHY3dnBHYWxUb1J2SmpPV3JqcTFpbm5IVThWcUIwQ1Jod2hnTGhobC1vSEZTdVFTWEpodDlpUVRYMUwzS3p1RmE3bm1iMTZXMzNZUVVFMG4zVkNvcXZjUFNQY2t2TW96ZFhnZUVwQTl1aGlrakhzRWdocFBWSS1zZjc2UUU3Ukt0R3ZtVUx4VkxOaHM2UllaTUdQTTRVYWt2RFhtSjlSaWd2MnZXNHF5QnhPUFpsRzdFQU1jcWdlaXgzVDVLUGxKalVzR1pOU3RVaWMyZVE?oc=5)
+
+---
 
 ### [Sinusitis Treatment Market Growth, Demand and Forecast - SNS Insider](https://news.google.com/rss/articles/CBMibkFVX3lxTE5paVQ5SkFWWW15NHdraU41MFBhRWx0Z0xiVU1TeWt2SVlTUVU3cDZsVHA2Y3kzNGp2V3FoQUhLejRHM0hGRDBQbW9rcUdRLXc5VjFIYVZwSHNKdVZBS1RlZ0tfUlk4UVVtSjZvWGd3?oc=5)
 

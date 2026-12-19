@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "lung carcinoma (lung cancer) News"
+title: "NSCLC (lung cancer) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about lung carcinoma (lung cancer). 22 articles, 4 related drugs."
+description: "Health news about NSCLC (lung cancer). 27 articles, 4 related drugs."
 permalink: /news/lung-cancer/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
-# lung carcinoma (lung cancer) News
+# NSCLC (lung cancer) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about lung carcinoma (lung cancer)?">
-<strong>lung carcinoma (lung cancer)</strong> currently has <strong>22 news articles</strong> and 4 related drugs.
+<p class="key-answer" data-question="What news is there about NSCLC (lung cancer)?">
+<strong>NSCLC (lung cancer)</strong> currently has <strong>27 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “lung carcinoma” and lists the drugs in the CaTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “NSCLC” and lists the drugs in the CaTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -33,7 +33,55 @@ This page brings together the latest health news about “lung carcinoma” and 
 </ul>
 </div>
 
-## Related News (22)
+## Related News (27)
+
+### [Immune‐related toxicity in non‐small cell lung cancer: a multinational analysis of clinical architecture, outcomes, and risk prediction](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5jbV9VMDNiZkFMZHVxTElKQWlDX01FME5iOWRJT25RQnV0MVh4VERiSER3Wld6ZjNPbm5LRWFSYV9SN3dIZHUyeDlRWThoTmVQOWxxTGp5MlN4Qndp?oc=5)
+
+2026-12-18
+
+Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5jbV9VMDNiZkFMZHVxTElKQWlDX01FME5iOWRJT25RQnV0MVh4VERiSER3Wld6ZjNPbm5LRWFSYV9SN3dIZHUyeDlRWThoTmVQOWxxTGp5MlN4Qndp?oc=5)
+
+---
+
+### [Oscar Arrieta: Timely Access to Diagnosis and Treatment Remains Crucial for Limited-Stage Small Cell Lung Cancer in LMICs](https://news.google.com/rss/articles/CBMib0FVX3lxTE1GdjkxMUhjakl4T1lOc0pOV0FDTDNEZTZrSE9DQ1pfeGFSZ0VMSU9JUUUwSkJZa001cmlJd3d2VFZJZU4tRmhoTlcwNmR1MF9nQVJ4YzdyUTgzZUEwMDVLZk9jRW9EVTBqdnAzLWxYVQ?oc=5)
+
+2026-12-18
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMib0FVX3lxTE1GdjkxMUhjakl4T1lOc0pOV0FDTDNEZTZrSE9DQ1pfeGFSZ0VMSU9JUUUwSkJZa001cmlJd3d2VFZJZU4tRmhoTlcwNmR1MF9nQVJ4YzdyUTgzZUEwMDVLZk9jRW9EVTBqdnAzLWxYVQ?oc=5)
+
+---
+
+### [Insights into the Small Cell Lung Cancer Therapeutics Market Emphasizing Key Segments and Regional Expansion](https://news.google.com/rss/articles/CBMinAFBVV95cUxQYXc3bWJxZnY3VzFGWnBBWmZPWkJtcVU3Z1JqdUpEMWpFQlF3R3Z1c29VcjhzbVFlUENNaFEybzNjTklxVXFpMngtRWprNzBWUHloenhuSzkwRHd1MGlkWUMyZ3JrV1FIOHEwdHliWUI3WVRnemNzeHNHYU13Y2NPUWlKV2gxQXJSS05EQmRZYW9fRldTcmVMSURDb1o?oc=5)
+
+2026-12-18
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMinAFBVV95cUxQYXc3bWJxZnY3VzFGWnBBWmZPWkJtcVU3Z1JqdUpEMWpFQlF3R3Z1c29VcjhzbVFlUENNaFEybzNjTklxVXFpMngtRWprNzBWUHloenhuSzkwRHd1MGlkWUMyZ3JrV1FIOHEwdHliWUI3WVRnemNzeHNHYU13Y2NPUWlKV2gxQXJSS05EQmRZYW9fRldTcmVMSURDb1o?oc=5)
+
+---
+
+### [HER2-Mutant NSCLC: Individualizing First-Line Treatment Selection](https://news.google.com/rss/articles/CBMimAFBVV95cUxQVkFCYlowNXNheTRmR3NnTkpub3kyMGJDZjVfcUFOSXJWVzdCRExtZXNoSHpLRWdvZkVlbWFUYnhqOEJUYmI5aV92STM0QXotS1RPUDVZRnc3V3Bja01QYlRrZm9fYjN4d0V2WFE0R0JUbFF5eS1ybVdpYnh0UEUtdzNPUzRUYTVKNVFCRXRpT2Q5TWt5RnY0WQ?oc=5)
+
+2026-12-18
+
+Source: [OncLive](https://news.google.com/rss/articles/CBMimAFBVV95cUxQVkFCYlowNXNheTRmR3NnTkpub3kyMGJDZjVfcUFOSXJWVzdCRExtZXNoSHpLRWdvZkVlbWFUYnhqOEJUYmI5aV92STM0QXotS1RPUDVZRnc3V3Bja01QYlRrZm9fYjN4d0V2WFE0R0JUbFF5eS1ybVdpYnh0UEUtdzNPUzRUYTVKNVFCRXRpT2Q5TWt5RnY0WQ?oc=5)
+
+---
+
+### [Model estimates first-line ivonescimab plus chemo exceeds threshold for advanced squamous NSCLC](https://news.google.com/rss/articles/CBMivAFBVV95cUxOWU82YWxhMDlHNUFrWHRldFJaQ0hVQ3o4bHBDdzc2cV9MTGNqT0lTcnZpdG9HWnlONHByWHVNSXJWdzVhU0xkY28telpnck5pQzBXb1V5SV9zcGloakpUNUcyMEhmYV9zcjU2ZHRVd2xXSUtFcDdlNHFvMFZuM1NfbTRKbzR4Y0J4UnN4dVgwSTVpT25uN1ZFa3drcTMzUkdQNExLbGRqX0JjdnVjdlVqUkJXZGZDck9nUFJJYw?oc=5)
+
+2026-12-18
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMivAFBVV95cUxOWU82YWxhMDlHNUFrWHRldFJaQ0hVQ3o4bHBDdzc2cV9MTGNqT0lTcnZpdG9HWnlONHByWHVNSXJWdzVhU0xkY28telpnck5pQzBXb1V5SV9zcGloakpUNUcyMEhmYV9zcjU2ZHRVd2xXSUtFcDdlNHFvMFZuM1NfbTRKbzR4Y0J4UnN4dVgwSTVpT25uN1ZFa3drcTMzUkdQNExLbGRqX0JjdnVjdlVqUkJXZGZDck9nUFJJYw?oc=5)
+
+---
+
+### [First-Line Zongertinib and Sevabertinib Data in HER2-Mutant NSCLC](https://news.google.com/rss/articles/CBMimgFBVV95cUxQTXVOQV9xMnR5TnI4UkRCVnNDZk93MmtXTDd3eExrblNoSU8tczI1UTFLTUNtOWdsSmxpN3FNQzlVQWVkelV3MHhJX0EwY3Z0akRxdTRuN3hpWDhHSmk2Yko2c1JVSjdfZmNockdncEEyYVVETlBOQnJZVENtUV9LZ1FBRUx0WG5TV0U2WlJBbDJjNW5CRVlObVVn?oc=5)
+
+2026-12-18
+
+Source: [OncLive](https://news.google.com/rss/articles/CBMimgFBVV95cUxQTXVOQV9xMnR5TnI4UkRCVnNDZk93MmtXTDd3eExrblNoSU8tczI1UTFLTUNtOWdsSmxpN3FNQzlVQWVkelV3MHhJX0EwY3Z0akRxdTRuN3hpWDhHSmk2Yko2c1JVSjdfZmNockdncEEyYVVETlBOQnJZVENtUV9LZ1FBRUx0WG5TV0U2WlJBbDJjNW5CRVlObVVn?oc=5)
+
+---
 
 ### [Gencurix Receives First MFDS Approval for Lung Cancer ‘MET Exon 14 Skipping’ Diagnostic Product](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9qOV9IRnVzWGhIN0RPWVYtcEZ6X3h5RWtHY0NBTlZTaVRHcG9CTkJsNTNKVmhGREt2MTdPa0YyUXo1dkRTNm9ILWE4Y1NyNjQ?oc=5)
 
@@ -72,14 +120,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMihgFBVV95cUxOO
 2026-12-17
 
 Source: [OncLive](https://news.google.com/rss/articles/CBMingFBVV95cUxQR0ZuWTBJT1FPc0VYelo5NXhiUm9feUZ6UWRmRmcxUUR3dVBjWGlQd20wVWpJMnVoNmdDYkZ4RXFsR0dVZEFZTW51SDBnYmNsT0MzVzhnN1A2SF9zaG1LQnp0M3A4c3hPWjJRd3NYRU53amJ3Q1F6NV9ZTzhnZ19QOVRxZy05bm9ZRjI2SGZ2eUpqSHpEYnhETWFiV3h1UQ?oc=5)
-
----
-
-### [First-Line Zongertinib and Sevabertinib Data in HER2-Mutant NSCLC](https://news.google.com/rss/articles/CBMimgFBVV95cUxQTXVOQV9xMnR5TnI4UkRCVnNDZk93MmtXTDd3eExrblNoSU8tczI1UTFLTUNtOWdsSmxpN3FNQzlVQWVkelV3MHhJX0EwY3Z0akRxdTRuN3hpWDhHSmk2Yko2c1JVSjdfZmNockdncEEyYVVETlBOQnJZVENtUV9LZ1FBRUx0WG5TV0U2WlJBbDJjNW5CRVlObVVn?oc=5)
-
-2026-12-17
-
-Source: [OncLive](https://news.google.com/rss/articles/CBMimgFBVV95cUxQTXVOQV9xMnR5TnI4UkRCVnNDZk93MmtXTDd3eExrblNoSU8tczI1UTFLTUNtOWdsSmxpN3FNQzlVQWVkelV3MHhJX0EwY3Z0akRxdTRuN3hpWDhHSmk2Yko2c1JVSjdfZmNockdncEEyYVVETlBOQnJZVENtUV9LZ1FBRUx0WG5TV0U2WlJBbDJjNW5CRVlObVVn?oc=5)
 
 ---
 

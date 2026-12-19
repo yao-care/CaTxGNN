@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ceritinib. 9 predicted indications."
 permalink: /news/ceritinib/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Ceritinib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Ceritinib?">
-<strong>Ceritinib</strong> currently has <strong>23 news articles</strong>, with 9 predicted indications.
+<strong>Ceritinib</strong> currently has <strong>28 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,67 @@ This page combines the AI-predicted indications for Ceritinib with the latest he
 <p><a href="{{ '/drugs/ceritinib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (23)
+## Related News (28)
+
+### [Immune‐related toxicity in non‐small cell lung cancer: a multinational analysis of clinical architecture, outcomes, and risk prediction](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5jbV9VMDNiZkFMZHVxTElKQWlDX01FME5iOWRJT25RQnV0MVh4VERiSER3Wld6ZjNPbm5LRWFSYV9SN3dIZHUyeDlRWThoTmVQOWxxTGp5MlN4Qndp?oc=5)
+
+2026-12-18 <span class="news-indication-tag">lung cancer</span> <span class="news-indication-tag">small cell lung cancer</span>
+
+<span class="news-basis">Link: “lung cancer” → original (approved) indication; “small cell lung cancer” → original (approved) indication</span>
+
+Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5jbV9VMDNiZkFMZHVxTElKQWlDX01FME5iOWRJT25RQnV0MVh4VERiSER3Wld6ZjNPbm5LRWFSYV9SN3dIZHUyeDlRWThoTmVQOWxxTGp5MlN4Qndp?oc=5)
+
+---
+
+### [Oscar Arrieta: Timely Access to Diagnosis and Treatment Remains Crucial for Limited-Stage Small Cell Lung Cancer in LMICs](https://news.google.com/rss/articles/CBMib0FVX3lxTE1GdjkxMUhjakl4T1lOc0pOV0FDTDNEZTZrSE9DQ1pfeGFSZ0VMSU9JUUUwSkJZa001cmlJd3d2VFZJZU4tRmhoTlcwNmR1MF9nQVJ4YzdyUTgzZUEwMDVLZk9jRW9EVTBqdnAzLWxYVQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">lung cancer</span> <span class="news-indication-tag">small cell lung cancer</span>
+
+<span class="news-basis">Link: “lung cancer” → original (approved) indication; “small cell lung cancer” → original (approved) indication</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMib0FVX3lxTE1GdjkxMUhjakl4T1lOc0pOV0FDTDNEZTZrSE9DQ1pfeGFSZ0VMSU9JUUUwSkJZa001cmlJd3d2VFZJZU4tRmhoTlcwNmR1MF9nQVJ4YzdyUTgzZUEwMDVLZk9jRW9EVTBqdnAzLWxYVQ?oc=5)
+
+---
+
+### [Insights into the Small Cell Lung Cancer Therapeutics Market Emphasizing Key Segments and Regional Expansion](https://news.google.com/rss/articles/CBMinAFBVV95cUxQYXc3bWJxZnY3VzFGWnBBWmZPWkJtcVU3Z1JqdUpEMWpFQlF3R3Z1c29VcjhzbVFlUENNaFEybzNjTklxVXFpMngtRWprNzBWUHloenhuSzkwRHd1MGlkWUMyZ3JrV1FIOHEwdHliWUI3WVRnemNzeHNHYU13Y2NPUWlKV2gxQXJSS05EQmRZYW9fRldTcmVMSURDb1o?oc=5)
+
+2026-12-18 <span class="news-indication-tag">lung cancer</span> <span class="news-indication-tag">small cell lung cancer</span>
+
+<span class="news-basis">Link: “lung cancer” → original (approved) indication; “small cell lung cancer” → original (approved) indication</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMinAFBVV95cUxQYXc3bWJxZnY3VzFGWnBBWmZPWkJtcVU3Z1JqdUpEMWpFQlF3R3Z1c29VcjhzbVFlUENNaFEybzNjTklxVXFpMngtRWprNzBWUHloenhuSzkwRHd1MGlkWUMyZ3JrV1FIOHEwdHliWUI3WVRnemNzeHNHYU13Y2NPUWlKV2gxQXJSS05EQmRZYW9fRldTcmVMSURDb1o?oc=5)
+
+---
+
+### [HER2-Mutant NSCLC: Individualizing First-Line Treatment Selection](https://news.google.com/rss/articles/CBMimAFBVV95cUxQVkFCYlowNXNheTRmR3NnTkpub3kyMGJDZjVfcUFOSXJWVzdCRExtZXNoSHpLRWdvZkVlbWFUYnhqOEJUYmI5aV92STM0QXotS1RPUDVZRnc3V3Bja01QYlRrZm9fYjN4d0V2WFE0R0JUbFF5eS1ybVdpYnh0UEUtdzNPUzRUYTVKNVFCRXRpT2Q5TWt5RnY0WQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">NSCLC</span>
+
+<span class="news-basis">Link: “NSCLC” → original (approved) indication</span>
+
+Source: [OncLive](https://news.google.com/rss/articles/CBMimAFBVV95cUxQVkFCYlowNXNheTRmR3NnTkpub3kyMGJDZjVfcUFOSXJWVzdCRExtZXNoSHpLRWdvZkVlbWFUYnhqOEJUYmI5aV92STM0QXotS1RPUDVZRnc3V3Bja01QYlRrZm9fYjN4d0V2WFE0R0JUbFF5eS1ybVdpYnh0UEUtdzNPUzRUYTVKNVFCRXRpT2Q5TWt5RnY0WQ?oc=5)
+
+---
+
+### [Model estimates first-line ivonescimab plus chemo exceeds threshold for advanced squamous NSCLC](https://news.google.com/rss/articles/CBMivAFBVV95cUxOWU82YWxhMDlHNUFrWHRldFJaQ0hVQ3o4bHBDdzc2cV9MTGNqT0lTcnZpdG9HWnlONHByWHVNSXJWdzVhU0xkY28telpnck5pQzBXb1V5SV9zcGloakpUNUcyMEhmYV9zcjU2ZHRVd2xXSUtFcDdlNHFvMFZuM1NfbTRKbzR4Y0J4UnN4dVgwSTVpT25uN1ZFa3drcTMzUkdQNExLbGRqX0JjdnVjdlVqUkJXZGZDck9nUFJJYw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">NSCLC</span>
+
+<span class="news-basis">Link: “NSCLC” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMivAFBVV95cUxOWU82YWxhMDlHNUFrWHRldFJaQ0hVQ3o4bHBDdzc2cV9MTGNqT0lTcnZpdG9HWnlONHByWHVNSXJWdzVhU0xkY28telpnck5pQzBXb1V5SV9zcGloakpUNUcyMEhmYV9zcjU2ZHRVd2xXSUtFcDdlNHFvMFZuM1NfbTRKbzR4Y0J4UnN4dVgwSTVpT25uN1ZFa3drcTMzUkdQNExLbGRqX0JjdnVjdlVqUkJXZGZDck9nUFJJYw?oc=5)
+
+---
+
+### [First-Line Zongertinib and Sevabertinib Data in HER2-Mutant NSCLC](https://news.google.com/rss/articles/CBMimgFBVV95cUxQTXVOQV9xMnR5TnI4UkRCVnNDZk93MmtXTDd3eExrblNoSU8tczI1UTFLTUNtOWdsSmxpN3FNQzlVQWVkelV3MHhJX0EwY3Z0akRxdTRuN3hpWDhHSmk2Yko2c1JVSjdfZmNockdncEEyYVVETlBOQnJZVENtUV9LZ1FBRUx0WG5TV0U2WlJBbDJjNW5CRVlObVVn?oc=5)
+
+2026-12-18 <span class="news-indication-tag">NSCLC</span>
+
+<span class="news-basis">Link: “NSCLC” → original (approved) indication</span>
+
+Source: [OncLive](https://news.google.com/rss/articles/CBMimgFBVV95cUxQTXVOQV9xMnR5TnI4UkRCVnNDZk93MmtXTDd3eExrblNoSU8tczI1UTFLTUNtOWdsSmxpN3FNQzlVQWVkelV3MHhJX0EwY3Z0akRxdTRuN3hpWDhHSmk2Yko2c1JVSjdfZmNockdncEEyYVVETlBOQnJZVENtUV9LZ1FBRUx0WG5TV0U2WlJBbDJjNW5CRVlObVVn?oc=5)
+
+---
 
 ### [Gencurix Receives First MFDS Approval for Lung Cancer ‘MET Exon 14 Skipping’ Diagnostic Product](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9qOV9IRnVzWGhIN0RPWVYtcEZ6X3h5RWtHY0NBTlZTaVRHcG9CTkJsNTNKVmhGREt2MTdPa0YyUXo1dkRTNm9ILWE4Y1NyNjQ?oc=5)
 
@@ -90,16 +150,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMihgFBVV95cUxOO
 <span class="news-basis">Link: “NSCLC” → original (approved) indication</span>
 
 Source: [OncLive](https://news.google.com/rss/articles/CBMingFBVV95cUxQR0ZuWTBJT1FPc0VYelo5NXhiUm9feUZ6UWRmRmcxUUR3dVBjWGlQd20wVWpJMnVoNmdDYkZ4RXFsR0dVZEFZTW51SDBnYmNsT0MzVzhnN1A2SF9zaG1LQnp0M3A4c3hPWjJRd3NYRU53amJ3Q1F6NV9ZTzhnZ19QOVRxZy05bm9ZRjI2SGZ2eUpqSHpEYnhETWFiV3h1UQ?oc=5)
-
----
-
-### [First-Line Zongertinib and Sevabertinib Data in HER2-Mutant NSCLC](https://news.google.com/rss/articles/CBMimgFBVV95cUxQTXVOQV9xMnR5TnI4UkRCVnNDZk93MmtXTDd3eExrblNoSU8tczI1UTFLTUNtOWdsSmxpN3FNQzlVQWVkelV3MHhJX0EwY3Z0akRxdTRuN3hpWDhHSmk2Yko2c1JVSjdfZmNockdncEEyYVVETlBOQnJZVENtUV9LZ1FBRUx0WG5TV0U2WlJBbDJjNW5CRVlObVVn?oc=5)
-
-2026-12-17 <span class="news-indication-tag">NSCLC</span>
-
-<span class="news-basis">Link: “NSCLC” → original (approved) indication</span>
-
-Source: [OncLive](https://news.google.com/rss/articles/CBMimgFBVV95cUxQTXVOQV9xMnR5TnI4UkRCVnNDZk93MmtXTDd3eExrblNoSU8tczI1UTFLTUNtOWdsSmxpN3FNQzlVQWVkelV3MHhJX0EwY3Z0akRxdTRuN3hpWDhHSmk2Yko2c1JVSjdfZmNockdncEEyYVVETlBOQnJZVENtUV9LZ1FBRUx0WG5TV0U2WlJBbDJjNW5CRVlObVVn?oc=5)
 
 ---
 

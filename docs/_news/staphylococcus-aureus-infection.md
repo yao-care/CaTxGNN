@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "MRSA (staphylococcus aureus infection) News"
+title: "staph infection (staphylococcus aureus infection) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about MRSA (staphylococcus aureus infection). 4 articles, 1 related drugs."
+description: "Health news about staph infection (staphylococcus aureus infection). 5 articles, 1 related drugs."
 permalink: /news/staphylococcus-aureus-infection/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-19
 ---
 
-# MRSA (staphylococcus aureus infection) News
+# staph infection (staphylococcus aureus infection) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about MRSA (staphylococcus aureus infection)?">
-<strong>MRSA (staphylococcus aureus infection)</strong> currently has <strong>4 news articles</strong> and 1 related drugs.
+<p class="key-answer" data-question="What news is there about staph infection (staphylococcus aureus infection)?">
+<strong>staph infection (staphylococcus aureus infection)</strong> currently has <strong>5 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “MRSA” and lists the drugs in the CaTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “staph infection” and lists the drugs in the CaTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “MRSA” and lists the 
 </ul>
 </div>
 
-## Related News (4)
+## Related News (5)
+
+### [Dan Aykroyd Explains His Ankle Fusion Surgery Due to a Staph Infection](https://news.google.com/rss/articles/CBMipgFBVV95cUxPcEszZEpwSnJwSlc5SkVGSlJQdFUyM1BfNWlwVHNYY05RQl9lUHdvbjktWEVlMVJCdWJKcWxkdFhJWlB4Vnl2S0Utc01wS0t0Y2ZZX0hKTXNaYW80d3VrNTA2bmdDNHgtWjVyZlNUZHVVdEZyUUluclBQT3JNcENMd254SUljMFFHSm9xdElSb1duR0lVX2hQVTJhT2VqVVQyNFBlS2NR?oc=5)
+
+2026-12-18
+
+Source: [Yahoo](https://news.google.com/rss/articles/CBMipgFBVV95cUxPcEszZEpwSnJwSlc5SkVGSlJQdFUyM1BfNWlwVHNYY05RQl9lUHdvbjktWEVlMVJCdWJKcWxkdFhJWlB4Vnl2S0Utc01wS0t0Y2ZZX0hKTXNaYW80d3VrNTA2bmdDNHgtWjVyZlNUZHVVdEZyUUluclBQT3JNcENMd254SUljMFFHSm9xdElSb1duR0lVX2hQVTJhT2VqVVQyNFBlS2NR?oc=5)
+
+---
 
 ### [Ray Nicholson: from MRSA infection to starring in The Mosquito Bowl](https://news.google.com/rss/articles/CBMisgFBVV95cUxNYk5xanl6a1MxaW0zM2p1aHJsTEZqTnZQckdzb1owbndxMVNkejFlcHZMMDFGTHRLLVpjU0RwUkVlRG1QTERsRWRZNHoyd1Faa1ByTjhDbWpfYkwwcGx5OEdmZTBWNmlqR1FBTlVHNTZ4SWhVRE1keTVpaGFNY2dka3BOTXN0ZkVNWW0zYjFTLWxTdHRiS1FUQkRHbTE4WEx0bWRDUDlWVVV1dmlPMkMzbUln?oc=5)
 

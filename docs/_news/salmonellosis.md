@@ -3,9 +3,9 @@ layout: default
 title: "salmonella (salmonellosis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about salmonella (salmonellosis). 13 articles, 6 related drugs."
+description: "Health news about salmonella (salmonellosis). 14 articles, 6 related drugs."
 permalink: /news/salmonellosis/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # salmonella (salmonellosis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about salmonella (salmonellosis)?">
-<strong>salmonella (salmonellosis)</strong> currently has <strong>13 news articles</strong> and 6 related drugs.
+<strong>salmonella (salmonellosis)</strong> currently has <strong>14 news articles</strong> and 6 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page brings together the latest health news about “salmonella” and list
 </ul>
 </div>
 
-## Related News (13)
+## Related News (14)
 
 ### [FDA steps up enforcement of import regs for pesticides, Salmonella, and sulfites](https://news.google.com/rss/articles/CBMiugFBVV95cUxPZEE3UWd2bGpQMnNSdDBKVExQSEkyZ1NVdklrTjhRel9RczFSTzNhUTJNQzZiMGZpTmVoVFNVTzQxMzM3eklFdTl4N29qeUE4dUtkY3J1dFZXa0lYTlhaN3VDTmpDc3N6YkRtOEx3R2dqaGswVTJxT1phZFVlR0pXem02aHBiV01hVkFZLWl2NTZrb294MG9zVVVoQy12QU1WVjBlUmxZbHZBQjU0X0VfVGhVZ0Qyc2c0cUE?oc=5)
 
@@ -120,6 +120,14 @@ Source: [Food Poisoning Bulletin](https://news.google.com/rss/articles/CBMiogFBV
 2026-12-17
 
 Source: [Food Manufacture](https://news.google.com/rss/articles/CBMirAFBVV95cUxNYlJhcDMwN1hwdzIxbmtBNjNQSVdUYmhDM29LWnViNHZ6MEowQUU3aUNKRHp2VkJiY3MteHZMTkM3cFZ1MFFsdHh6cDhfS0lMeDI4OHo3NnREVmF4UkdSWnBGY3l6Q3h0dVpySjN5U2FMdXpiZ2dxQXNQUXhUdE1nVXZjSmRRbHR2UktieEtTTWNRWW9tUXdsbUE2UTR0S2VwV1ZQZmV6b05BTHNn?oc=5)
+
+---
+
+### [An Unusual Case of Salmonella Sternoclavicular Joint Infection Associated With Concurrent Gastroenteritis in an Immunocompromised Patient](https://news.google.com/rss/articles/CBMihwJBVV95cUxPZzFkb3VCQmhXMjJCcDFTd2xLZXZVZS13QVNtYjNib0FBandlZ1JZd1NjUWVfNUpIa0VWYldobWloMVZCZ0xHUFlxRFpyS3J1SFFZTEFBeFlkN2NUNW5zNEVpcFRSWWc1YmxmRjZ3QkpTd2dZeHY0eTM5Z3FxUWJRUEZSU1RVQ2VvX0tJclVPOGxVUjB6T0xRRWYwR3VTLVVDaHpYdGZFN0REUGFaRkFBSDBhVk84Nnp4NEFudkw4WFVSR0R3cGRfcFBNSnMzVTlfMFZ2Y3JRdnFNeGRZY3RWN2gxcHVMVzlfTDVXcmUxblp1THFTNmlBNWwtaW9JWTBLVlI4c2pIdw?oc=5)
+
+2026-12-15
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMihwJBVV95cUxPZzFkb3VCQmhXMjJCcDFTd2xLZXZVZS13QVNtYjNib0FBandlZ1JZd1NjUWVfNUpIa0VWYldobWloMVZCZ0xHUFlxRFpyS3J1SFFZTEFBeFlkN2NUNW5zNEVpcFRSWWc1YmxmRjZ3QkpTd2dZeHY0eTM5Z3FxUWJRUEZSU1RVQ2VvX0tJclVPOGxVUjB6T0xRRWYwR3VTLVVDaHpYdGZFN0REUGFaRkFBSDBhVk84Nnp4NEFudkw4WFVSR0R3cGRfcFBNSnMzVTlfMFZ2Y3JRdnFNeGRZY3RWN2gxcHVMVzlfTDVXcmUxblp1THFTNmlBNWwtaW9JWTBLVlI4c2pIdw?oc=5)
 
 ---
 

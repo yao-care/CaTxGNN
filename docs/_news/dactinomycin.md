@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dactinomycin. 4 predicted indications."
 permalink: /news/dactinomycin/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-19
 ---
 
 # Dactinomycin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Dactinomycin?">
-<strong>Dactinomycin</strong> currently has <strong>1 news articles</strong>, with 4 predicted indications.
+<strong>Dactinomycin</strong> currently has <strong>2 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,23 @@ This page combines the AI-predicted indications for Dactinomycin with the latest
 <li class="indication-matched">relapsing-remitting multiple sclerosis<span class="indication-tag">📰 relapsing-remitting multiple sclerosis</span></li>
 <li>liver sarcoma</li>
 <li>upper aerodigestive tract neoplasm</li>
-<li>head and neck cancer</li>
+<li class="indication-matched">head and neck cancer<span class="indication-tag">📰 head and neck cancer</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/dactinomycin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Nanobiotix Shares Plunge 35% as J&J-Partnered Head and Neck Cancer Trial Slips to Late 2028 - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTFBVSWFicHU3RXpFRFRGSml1NFRJSXdNakZfWXh0eC1KTFN0dWpFOFNwcm9YY2pkcUxrdUZEenZtam1IYTVOX0U5N2M5Rk9MNGc2Q055REdBNjFOSFRNeVg4OGJZY3JIUVhHTVd6YW5qT01tdUFQUmc?oc=5)
+
+2026-12-18 <span class="news-indication-tag">head and neck cancer</span>
+
+<span class="news-basis">Link: “head and neck cancer” → predicted indication “head and neck cancer” (L5)</span>
+
+Source: [BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTFBVSWFicHU3RXpFRFRGSml1NFRJSXdNakZfWXh0eC1KTFN0dWpFOFNwcm9YY2pkcUxrdUZEenZtam1IYTVOX0U5N2M5Rk9MNGc2Q055REdBNjFOSFRNeVg4OGJZY3JIUVhHTVd6YW5qT01tdUFQUmc?oc=5)
+
+---
 
 ### [Sciatic nerve microstructural alterations in relapsing-remitting multiple sclerosis assessed using a unified-readout multi-parametric quantitative MRI protocol: A pilot study](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbVMzakctTjF4MklQbS1QZ3lSMWUtS3lYVWNkN0VkTklFOHdzRFdSbERNQldoaUlmWV9HMXA4QXVEYkpfeHpGemtBb3BxVnYwZ19kWFJZNW50NElmVERSYzJKQVczOTM0ZldWSGFCQlJjdjdpakozOFVaZldvNEU0UU02SE9NczJC?oc=5)
 
