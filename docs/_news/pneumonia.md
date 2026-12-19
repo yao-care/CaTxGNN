@@ -3,7 +3,7 @@ layout: default
 title: "pneumonia News"
 parent: Health News
 nav_exclude: true
-description: "Health news about pneumonia. 13 articles, 4 related drugs."
+description: "Health news about pneumonia. 14 articles, 4 related drugs."
 permalink: /news/pneumonia/
 last_modified_at: 2026-12-19
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about pneumonia?">
-<strong>pneumonia</strong> currently has <strong>13 news articles</strong> and 4 related drugs.
+<strong>pneumonia</strong> currently has <strong>14 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,15 @@ This page brings together the latest health news about “pneumonia” and lists
 </ul>
 </div>
 
-## Related News (13)
+## Related News (14)
+
+### [Digital Acrocyanosis, Reactive Arthritis, and Organizing Pneumonia With Fibrotic Progression Associated With Mycoplasma pneumoniae: A Case Report](https://news.google.com/rss/articles/CBMipwJBVV95cUxOTk90UGYwMzdKcDZLY3VqMlI5MERsZGhxUW5LVnB5ZVhIVmtJZ1JtTHJlTlF0WFFFdHlEQktfSXFPbVRfNGhfMFpvRV9nVHRWUTRQMEN0MlN4OHduRjJpUkVHNnpyaFhONW5jc2RNQUdYRTdFdlpGaUY2cjZNQmJsNmNwc2hyTFEwVm4tN21XVnNhQThQdThLa1VrWnBPUFFJajdyOHU2Z3NOYXlJZ0s1cVduSV91LUloUjhlZUVnX2VlRTlaSVFkQTB6bTlpNXVHSzNuR3pWZ2pLeTQ0bjBGT19mVUZsQ0VUa2p4NGFheGhnSXdNSGotOE1VUll5akpibXR6NGwyYm9SMVk0MVRoS0ZvRTI5ZjlwLWZFeWRFTlR3YkRoejNz?oc=5)
+
+2026-12-19
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMipwJBVV95cUxOTk90UGYwMzdKcDZLY3VqMlI5MERsZGhxUW5LVnB5ZVhIVmtJZ1JtTHJlTlF0WFFFdHlEQktfSXFPbVRfNGhfMFpvRV9nVHRWUTRQMEN0MlN4OHduRjJpUkVHNnpyaFhONW5jc2RNQUdYRTdFdlpGaUY2cjZNQmJsNmNwc2hyTFEwVm4tN21XVnNhQThQdThLa1VrWnBPUFFJajdyOHU2Z3NOYXlJZ0s1cVduSV91LUloUjhlZUVnX2VlRTlaSVFkQTB6bTlpNXVHSzNuR3pWZ2pLeTQ0bjBGT19mVUZsQ0VUa2p4NGFheGhnSXdNSGotOE1VUll5akpibXR6NGwyYm9SMVk0MVRoS0ZvRTI5ZjlwLWZFeWRFTlR3YkRoejNz?oc=5)
+
+---
 
 ### [New drug candidate targets staph toxin to treat severe pneumonia - Drug Target Review](https://news.google.com/rss/articles/CBMiswFBVV95cUxOcFh6RXpjaHhIeTZkMHRMbVl1ZWhQYUtFS2V3QWNZaUpOdGdoNmM1c2VOekJrQ2hQcHRCY3hUTnJadHpvYkpuQkhpQ2hwVDVmSk02b1NDbkcydV8zRDlzbkFJVWpnMmpodi0wTW0tR2JDSnFNczJjVTk4V0xnTFk2M0JnZnhYUmxSTzhlVEpWTmEwQmV6T2hRTmdBbGdpSFcyeV9LbzdEMExrN1ZQaHFIU3Izdw?oc=5)
 

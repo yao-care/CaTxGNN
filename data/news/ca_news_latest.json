@@ -1,23 +1,23 @@
 {
-  "fetched_at": "2026-12-19T05:33:26.746919",
+  "fetched_at": "2026-12-19T12:38:17.140498",
   "statistics": {
-    "total_fetched": 76,
-    "relevant": 25,
+    "total_fetched": 73,
+    "relevant": 23,
     "by_source": {
       "CBC": 9,
+      "CTV News": 5,
       "Thunder Bay News - TBNewsWatch.com": 1,
-      "CTV News": 6,
       "The Globe and Mail": 2,
       "The Conversation": 1,
       "Global News": 1,
+      "WestCentralOnline": 1,
       "RBC": 1,
       "Invest Alberta": 1,
       "Medicine Hat News": 1,
-      "My Creston Now": 1,
       "UBC Faculty of Medicine": 1,
-      "PressReader": 1,
       "News-Medical": 1,
       "The Macdonald-Laurier Institute": 1,
+      "CMAJ.ca": 1,
       "EverythingGP": 1,
       "Lexpert": 1,
       "Policy Alternatives": 1,
@@ -25,39 +25,36 @@
       "NAVLIN DAILY": 1,
       "Faculty of Health Sciences - McMaster University": 1,
       "Fasken": 1,
-      "Legal 500": 3,
-      "The Trillium": 1,
+      "Legal 500": 4,
+      "Canadian Medical Association | CMA": 2,
       "Forbes": 1,
       "Canadian Healthcare Network": 1,
       "TradingView": 1,
-      "BW Healthcare World": 1,
-      "Yahoo! Finance Canada": 2,
-      "www.hospitalnews.com": 3,
+      "Canadian HR Reporter": 1,
+      "www.hospitalnews.com": 2,
       "WSJ": 1,
       "Ottawa Citizen": 1,
-      "Narcity": 1,
+      "Yahoo! Finance Canada": 2,
       "Toronto Sun": 1,
+      "Narcity": 1,
       "arabcanadanews.ca": 1,
       "Radio-Canada": 2,
       "Canada.ca": 2,
       "Mental Health Commission of Canada": 1,
-      "Canadian Medical Association | CMA": 1,
       "Niagara Health": 1,
-      "TVA Nouvelles": 2,
       "Global Affairs Canada": 1,
       "Torys LLP": 1,
+      "Deloitte": 1,
+      "Journal de Québec": 2,
       "La Presse": 1,
-      "Journal de Québec": 1,
+      "TVA Nouvelles": 1,
       "24 heures": 1,
       "Le Journal de Montréal": 1,
       "Business of Cannabis": 1,
-      "PR Newswire Canada": 1,
       "C.D. Howe Institute": 1,
       "The Times of India": 1,
-      "Retail Insider": 1,
       "Canadian Lawyer": 1,
-      "Concordia University": 1,
-      "kalkine.ca": 1
+      "Concordia University": 1
     }
   },
   "articles": {
@@ -71,18 +68,7 @@
         "keywords": [
           "rheumatoid arthritis"
         ],
-        "fetched_at": "2026-12-19T05:33:23.650479"
-      },
-      {
-        "title": "Health Canada looking to curb consultations on pesticide residue allowed in food, record shows - Thunder Bay News - TBNewsWatch.com",
-        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOaGpCaGVuVWRFTkNwekcybVZoUzdXWktVSHR5ZUJUWXluQVc4VGxPNnhZaUViZ1NSbTZEWmk1SjhvaGtha0ZXYUVJelFfSHNmSmR3QUxUQzhtZ2NnSHBTY1pWTl9EdTBndHRRMnNkbEVFTS1TSkVGVXUtWUFGdVFvNDBPb1FzWHhydTlZeHktVV9XSnZXcXBKTDllY0ZoRVBDY2c3cW4zMVRkWWJ6Q01vMU9UZnpZX3pQZ2NIQTlFbVZLWklLbHI5SzZxR2g2MU96RlhUNjNhR2J6Mms?oc=5",
-        "source": "Thunder Bay News - TBNewsWatch.com",
-        "published_date": "Thu, 17 Dec 2026 20:41:00 GMT",
-        "summary": null,
-        "keywords": [
-          "tuberculosis"
-        ],
-        "fetched_at": "2026-12-19T05:33:23.650520"
+        "fetched_at": "2026-12-19T12:38:13.852230"
       },
       {
         "title": "Alberta woman files complaint to Health Canada over province’s new legislation - CTV News",
@@ -91,7 +77,18 @@
         "published_date": "Thu, 17 Dec 2026 04:46:00 GMT",
         "summary": null,
         "keywords": [],
-        "fetched_at": "2026-12-19T05:33:23.650551"
+        "fetched_at": "2026-12-19T12:38:13.852290"
+      },
+      {
+        "title": "Health Canada looking to curb consultations on pesticide residue allowed in food, record shows - Thunder Bay News - TBNewsWatch.com",
+        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOaGpCaGVuVWRFTkNwekcybVZoUzdXWktVSHR5ZUJUWXluQVc4VGxPNnhZaUViZ1NSbTZEWmk1SjhvaGtha0ZXYUVJelFfSHNmSmR3QUxUQzhtZ2NnSHBTY1pWTl9EdTBndHRRMnNkbEVFTS1TSkVGVXUtWUFGdVFvNDBPb1FzWHhydTlZeHktVV9XSnZXcXBKTDllY0ZoRVBDY2c3cW4zMVRkWWJ6Q01vMU9UZnpZX3pQZ2NIQTlFbVZLWklLbHI5SzZxR2g2MU96RlhUNjNhR2J6Mms?oc=5",
+        "source": "Thunder Bay News - TBNewsWatch.com",
+        "published_date": "Wed, 16 Dec 2026 20:37:22 GMT",
+        "summary": null,
+        "keywords": [
+          "tuberculosis"
+        ],
+        "fetched_at": "2026-12-19T12:38:13.852336"
       },
       {
         "title": "MAID deaths rose in 2025, but Health Canada says figures suggest annual number may be stabilizing - The Globe and Mail",
@@ -100,7 +97,7 @@
         "published_date": "Wed, 16 Dec 2026 02:00:46 GMT",
         "summary": null,
         "keywords": [],
-        "fetched_at": "2026-12-19T05:33:23.650577"
+        "fetched_at": "2026-12-19T12:38:13.852377"
       },
       {
         "title": "Carney says health care will be a primary focus for 2027 - CBC",
@@ -109,7 +106,7 @@
         "published_date": "Thu, 17 Dec 2026 02:12:25 GMT",
         "summary": null,
         "keywords": [],
-        "fetched_at": "2026-12-19T05:33:23.650596"
+        "fetched_at": "2026-12-19T12:38:13.852412"
       },
       {
         "title": "Canada's health-care system unprepared for major war, think-tank warns - CBC",
@@ -118,7 +115,7 @@
         "published_date": "Thu, 17 Dec 2026 00:30:12 GMT",
         "summary": null,
         "keywords": [],
-        "fetched_at": "2026-12-19T05:33:23.650621"
+        "fetched_at": "2026-12-19T12:38:13.852454"
       },
       {
         "title": "Woman files complaint to Health Canada over Alberta’s new health-care legislation - CTV News",
@@ -127,7 +124,7 @@
         "published_date": "Wed, 16 Dec 2026 22:59:37 GMT",
         "summary": null,
         "keywords": [],
-        "fetched_at": "2026-12-19T05:33:23.650651"
+        "fetched_at": "2026-12-19T12:38:13.852502"
       },
       {
         "title": "Improving health care a government priority in 2027, PM Carney says - CTV News",
@@ -136,7 +133,7 @@
         "published_date": "Wed, 16 Dec 2026 21:06:43 GMT",
         "summary": null,
         "keywords": [],
-        "fetched_at": "2026-12-19T05:33:23.650674"
+        "fetched_at": "2026-12-19T12:38:13.852541"
       },
       {
         "title": "Before the wait list: Why Indigenous Peoples are missing from Canada’s health data - The Conversation",
@@ -145,7 +142,7 @@
         "published_date": "Sun, 13 Dec 2026 14:14:13 GMT",
         "summary": null,
         "keywords": [],
-        "fetched_at": "2026-12-19T05:33:23.650706"
+        "fetched_at": "2026-12-19T12:38:13.852588"
       },
       {
         "title": "Health Canada approves new Eli Lilly GLP-1 pill for weight loss - Global News",
@@ -154,7 +151,7 @@
         "published_date": "Wed, 18 Nov 2026 08:00:00 GMT",
         "summary": null,
         "keywords": [],
-        "fetched_at": "2026-12-19T05:33:23.650728"
+        "fetched_at": "2026-12-19T12:38:13.852623"
       },
       {
         "title": "Medicine Hat-based drone company doubling in size with new defence partnership - CBC",
@@ -163,7 +160,18 @@
         "published_date": "Fri, 18 Dec 2026 00:17:40 GMT",
         "summary": null,
         "keywords": [],
-        "fetched_at": "2026-12-19T05:33:24.101642"
+        "fetched_at": "2026-12-19T12:38:14.312907"
+      },
+      {
+        "title": "Canadian Medical Association, Women’s College Hospital partner to evaluate AI in health care - WestCentralOnline",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxORUNyd2k0ODNuUFJQbDVoUnNqZzVueFFDTGhPTVlqd3lMeWFmTXVCd3VWWHB3dkhPYzd3VlJ6dTNWX2hUN0RnZUNCWXhsVy1uVkxyNVlYT3h1Qzh3Y2syWTJ5ZldZQW5PTnVIT0J3emNmM1dxQnFCSHJTUUpObU9UZXZycHgxZ1Z6XzVfLTJXTmEwZXBvV3NsX2c3NzFFeTIzTDN2YjA3NlpobHpGWktuWGN2c2xfQmZyeFB1azhpSU1lR2hmVnRZVQ?oc=5",
+        "source": "WestCentralOnline",
+        "published_date": "Sat, 19 Dec 2026 12:02:15 GMT",
+        "summary": null,
+        "keywords": [
+          "rheumatoid arthritis"
+        ],
+        "fetched_at": "2026-12-19T12:38:14.312957"
       },
       {
         "title": "Bank of Canada adds another dose of preventative medicine with 25 basis point rate hike - RBC",
@@ -174,7 +182,7 @@
         "keywords": [
           "rheumatoid arthritis"
         ],
-        "fetched_at": "2026-12-19T05:33:24.101678"
+        "fetched_at": "2026-12-19T12:38:14.312986"
       },
       {
         "title": "Landing Zones Canada Announces $15-Million Aerospace Expansion in Medicine Hat - Invest Alberta",
@@ -183,7 +191,7 @@
         "published_date": "Thu, 17 Dec 2026 15:26:01 GMT",
         "summary": null,
         "keywords": [],
-        "fetched_at": "2026-12-19T05:33:24.101703"
+        "fetched_at": "2026-12-19T12:38:14.313016"
       },
       {
         "title": "First Nations file Natural Resources Transfer Acts lawsuit against Alberta, Canada - Medicine Hat News",
@@ -194,16 +202,7 @@
         "keywords": [
           "rheumatoid arthritis"
         ],
-        "fetched_at": "2026-12-19T05:33:24.101727"
-      },
-      {
-        "title": "B.C. long-term care homes overusing antipsychotics, report says - My Creston Now",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRmpObXQxRS01TXNQTEhqNXUyYnV0eDBZd2lzUGhPcW82cndQMHFiSXQ1cEtLRk4xVFVvMUFZSTc4R2loRlV3MkNfR3NNa0d3N1lJMjM1ekhia3Z0Vk9FcC1NUWtmT01kNkROTVc3RExaLW9sS2xkUC1SX0lmb2VrZTlvYXg2SzJ3NU9iQVpYNmk1X3pUbFRhX0R6dDVERVZrZGFjd0x1YXdSeTduWkE?oc=5",
-        "source": "My Creston Now",
-        "published_date": "Fri, 18 Dec 2026 20:53:34 GMT",
-        "summary": null,
-        "keywords": [],
-        "fetched_at": "2026-12-19T05:33:24.101749"
+        "fetched_at": "2026-12-19T12:38:14.313045"
       },
       {
         "title": "Ten UBC Medicine researchers among new and renewed Canada Research Chairs - UBC Faculty of Medicine",
@@ -212,18 +211,7 @@
         "published_date": "Fri, 23 Oct 2026 07:00:00 GMT",
         "summary": null,
         "keywords": [],
-        "fetched_at": "2026-12-19T05:33:24.101773"
-      },
-      {
-        "title": "Singapore PM says Canada is the best partner in a ‘Game of Thrones’ geopolitic­al era - PressReader",
-        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSWwwcTM4WWVqVmZvNWhJZ1FDV2FUemdfTnZWdHNNTEd2akt1OEZlQWFna0hnS3pkRFYwbWluY0tBd2FMVVFQakhldWxhMGxlV1ZqYk1aNmJWZlJtZVN2cDNYTjQ1NGhRaURXUDlYdnZYWHAxckNESXVIT3lEaWgwaTVTdw?oc=5",
-        "source": "PressReader",
-        "published_date": "Fri, 18 Dec 2026 17:57:29 GMT",
-        "summary": null,
-        "keywords": [
-          "rheumatoid arthritis"
-        ],
-        "fetched_at": "2026-12-19T05:33:24.101809"
+        "fetched_at": "2026-12-19T12:38:14.313073"
       },
       {
         "title": "Study highlights a large and growing burden of neurological disease in Canada - News-Medical",
@@ -232,7 +220,7 @@
         "published_date": "Thu, 17 Dec 2026 03:01:00 GMT",
         "summary": null,
         "keywords": [],
-        "fetched_at": "2026-12-19T05:33:24.101832"
+        "fetched_at": "2026-12-19T12:38:14.313100"
       },
       {
         "title": "Canada after Cass: Weak evidence, international restrictions, and Canada’s unchanged approach to paediatric gender medicine - The Macdonald-Laurier Institute",
@@ -241,7 +229,16 @@
         "published_date": "Wed, 02 Dec 2026 08:00:00 GMT",
         "summary": null,
         "keywords": [],
-        "fetched_at": "2026-12-19T05:33:24.101875"
+        "fetched_at": "2026-12-19T12:38:14.313143"
+      },
+      {
+        "title": "Emergency physician burnout and attrition in Canada: a longitudinal study - CMAJ.ca",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA2MEdZeVdrallXYl9qa0RWQzZ1UWlrTVlGMmFDWGpJS2R5c01RODJ4THRmZ000SFJXR0l0YXVJYjYxcFd1dm5NWXBSNE9DeU1xc2c?oc=5",
+        "source": "CMAJ.ca",
+        "published_date": "Mon, 27 Jul 2026 07:00:00 GMT",
+        "summary": null,
+        "keywords": [],
+        "fetched_at": "2026-12-19T12:38:14.313169"
       },
       {
         "title": "Landing Zones Canada receives $820K in provincial funding; creates 40 jobs in Medicine Hat - EverythingGP",
@@ -250,7 +247,7 @@
         "published_date": "Wed, 16 Dec 2026 21:26:07 GMT",
         "summary": null,
         "keywords": [],
-        "fetched_at": "2026-12-19T05:33:24.101899"
+        "fetched_at": "2026-12-19T12:38:14.313196"
       },
       {
         "title": "‘Reduce red tape’: Health Canada order to expedite drug approvals - CTV News",
@@ -259,7 +256,7 @@
         "published_date": "Thu, 16 Jul 2026 07:00:00 GMT",
         "summary": null,
         "keywords": [],
-        "fetched_at": "2026-12-19T05:33:24.541612"
+        "fetched_at": "2026-12-19T12:38:14.833078"
       },
       {
         "title": "Bitter pills, long waits: how Health Canada drug approval works - Lexpert",
@@ -268,7 +265,7 @@
         "published_date": "Wed, 07 Oct 2026 07:00:00 GMT",
         "summary": null,
         "keywords": [],
-        "fetched_at": "2026-12-19T05:33:24.541645"
+        "fetched_at": "2026-12-19T12:38:14.833113"
       },
       {
         "title": "The pharmaceutical industry is trying to use Trump to raise drug prices in Canada - Policy Alternatives",
@@ -279,7 +276,7 @@
         "keywords": [
           "rheumatoid arthritis"
         ],
-        "fetched_at": "2026-12-19T05:33:24.541670"
+        "fetched_at": "2026-12-19T12:38:14.833142"
       },
       {
         "title": "Dormant drug status can trigger generic access to an alternate Canadian Reference Product | Canada | Global law firm - Norton Rose Fulbright",
@@ -288,7 +285,7 @@
         "published_date": "Sat, 21 Nov 2026 15:16:25 GMT",
         "summary": null,
         "keywords": [],
-        "fetched_at": "2026-12-19T05:33:24.541697"
+        "fetched_at": "2026-12-19T12:38:14.833175"
       },
       {
         "title": "Health Canada Looks to Accelerate Drug Approvals - NAVLIN DAILY",
@@ -299,7 +296,7 @@
         "keywords": [
           "rheumatoid arthritis"
         ],
-        "fetched_at": "2026-12-19T05:33:24.541717"
+        "fetched_at": "2026-12-19T12:38:14.833199"
       },
       {
         "title": "U.S. FDA approves first multi-cancer blood test - CBC",
@@ -308,7 +305,7 @@
         "published_date": "Tue, 15 Dec 2026 18:59:21 GMT",
         "summary": null,
         "keywords": [],
-        "fetched_at": "2026-12-19T05:33:24.541735"
+        "fetched_at": "2026-12-19T12:38:14.833223"
       },
       {
         "title": "Cholesterol-lowering medicine informed by McMaster research receives approval in Canada - Faculty of Health Sciences - McMaster University",
@@ -317,7 +314,7 @@
         "published_date": "Tue, 06 Oct 2026 07:00:00 GMT",
         "summary": null,
         "keywords": [],
-        "fetched_at": "2026-12-19T05:33:24.541763"
+        "fetched_at": "2026-12-19T12:38:14.833255"
       },
       {
         "title": "Health Canada’s New Draft Guidance on Foreign Regulatory Reliance for Certain Drugs - Fasken",
@@ -328,7 +325,7 @@
         "keywords": [
           "rheumatoid arthritis"
         ],
-        "fetched_at": "2026-12-19T05:33:24.541795"
+        "fetched_at": "2026-12-19T12:38:14.833290"
       },
       {
         "title": "Canada Institutes Certificates Of Supplementary Protection For Approved Drug Products - Legal 500",
@@ -337,16 +334,16 @@
         "published_date": "Thu, 17 Dec 2026 18:35:06 GMT",
         "summary": null,
         "keywords": [],
-        "fetched_at": "2026-12-19T05:33:24.541817"
+        "fetched_at": "2026-12-19T12:38:14.833317"
       },
       {
-        "title": "Ford defends government’s court fight against two cancer patients seeking funding for treatment abroad - The Trillium",
-        "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPY0g4RkNWVG55YnZGZ2Y2Ni1aZ05mSE1EUF9XUV9pZ0tLY2J5NE9CbERpQUZ5YXNlTzJHRXd2U1dfVGFHNEdzdnZhLUs1ZWZoNkVWeTlyWDRWWUQ1bWppZ0JkaVU1Vlh0ZXV4dTZfNzQyRDRVd2hvXzBNUmFSOU0ta0piX3N2VzhhZFhnZ3NyVU5QYTJHX2ZQUTNGTmlqM3pzeUttaG9BWXhvc0g4VEN2Yl9UbXZER05NZUpwYW0yZGo2NUNfZU1SNE84TDdYeXJtT0NmQV9odTRtekpHR1hucTZFeU9uVUNBRGJnZjl3?oc=5",
-        "source": "The Trillium",
-        "published_date": "Thu, 17 Dec 2026 21:39:00 GMT",
+        "title": "Can you get GLP‑1 drugs in Canada? | CMA - Canadian Medical Association | CMA",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5McE40YUNsTXlSdTdWRGw5YVdOdTVYRHpsT1hIUm1mTXV3STRHT21JNWJYeWdEQ1NzUm8yOXBoNDVWbEZiS0JzSWI1UTNoOFdyYzRYUldBRFVkNlpQWVd6bGkzY0lVVmNGYURFU1RZQVJTSXNuY2kzTw?oc=5",
+        "source": "Canadian Medical Association | CMA",
+        "published_date": "Mon, 21 Sep 2026 07:00:00 GMT",
         "summary": null,
         "keywords": [],
-        "fetched_at": "2026-12-19T05:33:24.541851"
+        "fetched_at": "2026-12-19T12:38:14.833348"
       },
       {
         "title": "Health Canada Approves Weight-Loss Drug For Sleep Apnea In Patients With Obesity - Forbes",
@@ -357,7 +354,7 @@
         "keywords": [
           "obesity"
         ],
-        "fetched_at": "2026-12-19T05:33:25.011626"
+        "fetched_at": "2026-12-19T12:38:15.259268"
       },
       {
         "title": "Health Canada Proposes To Exempt Certain Low-risk Non-prescription Drugs From “New Drug” Requirements - Legal 500",
@@ -366,7 +363,7 @@
         "published_date": "Wed, 16 Dec 2026 22:25:54 GMT",
         "summary": null,
         "keywords": [],
-        "fetched_at": "2026-12-19T05:33:25.011672"
+        "fetched_at": "2026-12-19T12:38:15.259317"
       },
       {
         "title": "NEW DRUG: Pimjetmi - Canadian Healthcare Network",
@@ -375,7 +372,7 @@
         "published_date": "Thu, 17 Dec 2026 20:03:27 GMT",
         "summary": null,
         "keywords": [],
-        "fetched_at": "2026-12-19T05:33:25.011692"
+        "fetched_at": "2026-12-19T12:38:15.259342"
       },
       {
         "title": "Formycon - Health Canada Accepts FYB206 New Drug Submission For Review - TradingView",
@@ -386,69 +383,38 @@
         "keywords": [
           "rheumatoid arthritis"
         ],
-        "fetched_at": "2026-12-19T05:33:25.011714"
+        "fetched_at": "2026-12-19T12:38:15.259369"
       },
       {
-        "title": "Zydus-Formycon’s FYB206 Enters Health Canada Review - BW Healthcare World",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMzFySnZUM0tzeHVVZEF2ckdWbFF4SEtpU3RYUm1MR3pEZkx3dDBxaDFVazA0NnlhVkFFWUctc1JaVU9qYWNtVTBWZXJ5eVhkeUFzaWp4bVBVeHpXU2wybkZQR3JsbmxiQzlTdzF6alVOM3R5VTZ5R1ljUVl0UWZnRVRiUlVQOW5aLU5BdVZyRU5WMmhtOG5pRm5PZENBUVBCTUE?oc=5",
-        "source": "BW Healthcare World",
-        "published_date": "Fri, 18 Dec 2026 14:47:08 GMT",
-        "summary": null,
-        "keywords": [],
-        "fetched_at": "2026-12-19T05:33:25.011742"
-      },
-      {
-        "title": "Veterans ordered to take malaria drug say they continue to suffer from its effects - The Globe and Mail",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZ1E1RnEwTk9aY09OcEowZV9KeWdpSkc5V2JYXzR0UGMtMm15Z0Jpd0pfU0tHX2pXRWNGYjZqMXAwTTJyeUxCUlFqZ2ZKTGdQeXFqcUYyYmRaMkpER3JNX0FYbG1zZW1ZeWVBOTBFUy03ZmFOUjJTajE3UkQ3bEUzZHA3TkJTZ3lwS0cwQ3YzV2Qta0pOQlpwdjhBVExqSWtGVm5nNW5SU2ZBR01GcUJwYjVtcVBFWHln?oc=5",
-        "source": "The Globe and Mail",
-        "published_date": "Fri, 18 Dec 2026 09:30:00 GMT",
-        "summary": null,
-        "keywords": [
-          "rheumatoid arthritis"
-        ],
-        "fetched_at": "2026-12-19T05:33:25.011765"
-      },
-      {
-        "title": "Health Canada warns rare vision loss tied to semaglutide GLP-1 drug - CBC",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ENW53YmRCUF9WZ3NWcDk5QVdwcUtyTGJXckZBQ1l3ZHBhaDJ4d3YzNmg3RU5hOHl6X2N5QkVHaHNqLUJ0Y2hTcEJUZWo3OTZuazVVMjRld0VFdw?oc=5",
+        "title": "Health Canada issues warning on rare risk of vision loss with semaglutide GLP-1 drugs - CBC",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRjBYeXNBRTlZaUp1UnM3OXZOMlpwNlFXamo2d1RacHVqdmxTM1I1Wk5YNTQ3Zm9VNXA0czgxaU5IMkRSRERSWVQ1YzNNbkdDNE8tT2lTLW92MGpObFlobmpBaTA2czlkUzZXWUUtZ0VWNktkcTR4NTIycnp6R1VySXJwdWE?oc=5",
         "source": "CBC",
-        "published_date": "Thu, 26 Nov 2026 08:00:00 GMT",
+        "published_date": "Wed, 25 Nov 2026 08:00:00 GMT",
         "summary": null,
         "keywords": [
           "rheumatoid arthritis"
         ],
-        "fetched_at": "2026-12-19T05:33:25.011808"
+        "fetched_at": "2026-12-19T12:38:15.259487"
       },
       {
-        "title": "Health Canada Accepts Henlius' New Drug Submission for Four Serplulimab Indications for Review - Yahoo! Finance Canada",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOeHpBdnBULUY5dElFMzJhRGxUUHZ5NGMxZ3NlMFFXTkMyN1B4OXlLSWdqN0VBSnEweFh3YVFpejVOZFNCb3QtZFROWmV5WWhfbWh6YTdnRlFlWllvc0JiR3ZwaEFYNFFOTlNNZU5ER0JHRXlvSzdnZFJkRVYwVkc3ZFBQeWJuMnR4UV8w?oc=5",
-        "source": "Yahoo! Finance Canada",
-        "published_date": "Fri, 11 Dec 2026 07:50:00 GMT",
-        "summary": null,
-        "keywords": [],
-        "fetched_at": "2026-12-19T05:33:25.011833"
-      },
-      {
-        "title": "Toxic drug harms spike in Algoma, public health warns - CTV News",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNjhNY2ZNVkR2YjY3M2pWdlFWUUx2VnNYel9XU09mOVdmMFFvdm9oY1lNNHhSNmFNeEpzRFFNSHZGV1JfdDBJUFZtS1NBU3E2X2JOOUlXTVN1dHVaMUFhdF9KS09SSFRjTkZvU3FqSEFPZE1OTVpCOXBJSEZ0OXRvN0JIRVUzV3ZHQnlQYVhmSjJTLTUzWXVuS1BFeUZ1aUFEdjlF?oc=5",
-        "source": "CTV News",
-        "published_date": "Wed, 16 Dec 2026 04:38:00 GMT",
+        "title": "Health Canada warns of rare risk of vision loss with Ozempic and other semaglutide drugs - Canadian HR Reporter",
+        "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOM2tHVE5JNzItaHpEVzc2NzVnRkpBMTBycE5aVzJTdWNwOHdudjdibDdNU1lZVURJV3NrN0F3Y1FSeTdNOFBIY01Cdl9pdTFPcHRma2xRYlJUaktVd1JJU0kweUF4cXZOMHVfa3BNTHZSU1ozUEtxMDc5Z01NdXlaRXA0ZVF0QUNhd0pxNDdRYlBZUVZmUFJqSzJKVVprQnBaVTFlNTN6N1hIV2ZhZ0p0R2VydFRlNi1WN1NfRW50LXdOaERyUG1YYVhEYVBFZ0JuLVJvRnFpMXdWVVRLQnduXzlrVDI0cVRJQm9xVEctaDlNdw?oc=5",
+        "source": "Canadian HR Reporter",
+        "published_date": "Wed, 25 Nov 2026 08:00:00 GMT",
         "summary": null,
         "keywords": [
-          "multiple sclerosis"
+          "rheumatoid arthritis"
         ],
-        "fetched_at": "2026-12-19T05:33:25.011851"
+        "fetched_at": "2026-12-19T12:38:15.259516"
       },
       {
-        "title": "This strange goop is usually medical waste. Now it helps up to 100 patients heal - CBC",
+        "title": "How a Canadian hospital turns discarded placentas into innovative way to heal wounds - CBC",
         "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5lTzBsS1dyRDhfU0ZaWnBjblZnWUxnakN1MU5aNk1tY05xdUliSDJMY1ZJcm9NS2JwdWFCdl9wVkx4ZUE2S3dtaEk0enVfYWFtYmp1OHFxZXBBSmlfOEoyVUJuY2ctdVhwMTZFR3NsWldzdzBT?oc=5",
         "source": "CBC",
-        "published_date": "Thu, 17 Dec 2026 09:03:45 GMT",
+        "published_date": "Thu, 17 Dec 2026 09:03:22 GMT",
         "summary": null,
-        "keywords": [
-          "rheumatoid arthritis"
-        ],
-        "fetched_at": "2026-12-19T05:33:25.537755"
+        "keywords": [],
+        "fetched_at": "2026-12-19T12:38:15.783415"
       },
       {
         "title": "More Canadians awaiting organ transplants as hospital costs rise - www.hospitalnews.com",
@@ -459,7 +425,7 @@
         "keywords": [
           "rheumatoid arthritis"
         ],
-        "fetched_at": "2026-12-19T05:33:25.537788"
+        "fetched_at": "2026-12-19T12:38:15.783493"
       },
       {
         "title": "Opinion | All Night in a Canadian Hospital - WSJ",
@@ -468,7 +434,7 @@
         "published_date": "Fri, 11 Dec 2026 20:54:04 GMT",
         "summary": null,
         "keywords": [],
-        "fetched_at": "2026-12-19T05:33:25.537808"
+        "fetched_at": "2026-12-19T12:38:15.783516"
       },
       {
         "title": "Why aren’t our hospitals buying more Canadian equipment? - Ottawa Citizen",
@@ -477,7 +443,7 @@
         "published_date": "Tue, 15 Dec 2026 22:40:42 GMT",
         "summary": null,
         "keywords": [],
-        "fetched_at": "2026-12-19T05:33:25.537841"
+        "fetched_at": "2026-12-19T12:38:15.783547"
       },
       {
         "title": "Canadian startup’s AI guardrail aims to oversee myriad hospital AI systems - Yahoo! Finance Canada",
@@ -486,19 +452,10 @@
         "published_date": "Wed, 16 Dec 2026 15:58:45 GMT",
         "summary": null,
         "keywords": [
-          "multiple sclerosis",
-          "rheumatoid arthritis"
+          "rheumatoid arthritis",
+          "multiple sclerosis"
         ],
-        "fetched_at": "2026-12-19T05:33:25.537874"
-      },
-      {
-        "title": "5 things that shocked me during my first Canadian emergency room visit, as a newcomer - Narcity",
-        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQaTR1U1NQdnZ4eWVHTGJrb3RxcGROUHROSkhwNU9yYWEwdFpPYkV3a0V3UVhENW5USm1KRDBCaFpsdXc0cEcyZl90NXE2aFRXS0hzcGpMYlhpX0ZNUi1UUmdiRUlvd1ZSN3licjZDUnpwdVgwX19PUVdCdzc4eWRpWFdB?oc=5",
-        "source": "Narcity",
-        "published_date": "Fri, 18 Dec 2026 12:00:01 GMT",
-        "summary": null,
-        "keywords": [],
-        "fetched_at": "2026-12-19T05:33:25.537899"
+        "fetched_at": "2026-12-19T12:38:15.783579"
       },
       {
         "title": "Ontario funding health data platform to connect hospitals across country - Toronto Sun",
@@ -507,7 +464,7 @@
         "published_date": "Thu, 17 Dec 2026 17:20:22 GMT",
         "summary": null,
         "keywords": [],
-        "fetched_at": "2026-12-19T05:33:25.537920"
+        "fetched_at": "2026-12-19T12:38:15.783605"
       },
       {
         "title": "Canadian hospital pioneers incision-free treatment for uterine fibroids - www.hospitalnews.com",
@@ -516,7 +473,16 @@
         "published_date": "Mon, 14 Dec 2026 23:31:46 GMT",
         "summary": null,
         "keywords": [],
-        "fetched_at": "2026-12-19T05:33:25.537944"
+        "fetched_at": "2026-12-19T12:38:15.783633"
+      },
+      {
+        "title": "5 things that shocked me during my first Canadian emergency room visit, as a newcomer - Narcity",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQaTR1U1NQdnZ4eWVHTGJrb3RxcGROUHROSkhwNU9yYWEwdFpPYkV3a0V3UVhENW5USm1KRDBCaFpsdXc0cEcyZl90NXE2aFRXS0hzcGpMYlhpX0ZNUi1UUmdiRUlvd1ZSN3licjZDUnpwdVgwX19PUVdCdzc4eWRpWFdB?oc=5",
+        "source": "Narcity",
+        "published_date": "Fri, 18 Dec 2026 12:00:01 GMT",
+        "summary": null,
+        "keywords": [],
+        "fetched_at": "2026-12-19T12:38:15.783661"
       },
       {
         "title": "Canadian hospital transforms donated placentas into innovative wound dressings - arabcanadanews.ca",
@@ -525,21 +491,10 @@
         "published_date": "Thu, 17 Dec 2026 14:46:36 GMT",
         "summary": null,
         "keywords": [
-          "multiple sclerosis",
-          "rheumatoid arthritis"
+          "rheumatoid arthritis",
+          "multiple sclerosis"
         ],
-        "fetched_at": "2026-12-19T05:33:25.537981"
-      },
-      {
-        "title": "Canadian researchers integrate AI into medical imaging at six institutions - www.hospitalnews.com",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSlpxMklpY2xCTzRsSzRCQVROWC1vT3VXWDNRZHQ4MU4xZ1ZNNVI2VlE3VmFLZkxtQloydnFWZmNwSG5tZ0w3RWVObE55R0hWa3ZwX0sxYk5ySWNScDlyVldpWm1pSVdOak5FTXZDaU9mOHVQYVJYc094bG9mUW5lbWZzSlIwNUxrZWkyQ0tMbTczQ0FrNzZjU3dnUFZ2cF94cmpTNGlTRQ?oc=5",
-        "source": "www.hospitalnews.com",
-        "published_date": "Wed, 16 Dec 2026 14:02:35 GMT",
-        "summary": null,
-        "keywords": [
-          "rheumatoid arthritis"
-        ],
-        "fetched_at": "2026-12-19T05:33:25.538008"
+        "fetched_at": "2026-12-19T12:38:15.783691"
       },
       {
         "title": "London : des réfugiés renoncent à des soins de santé - Radio-Canada",
@@ -550,7 +505,7 @@
         "keywords": [
           "rheumatoid arthritis"
         ],
-        "fetched_at": "2026-12-19T05:33:25.959069"
+        "fetched_at": "2026-12-19T12:38:16.313119"
       },
       {
         "title": "Santé Canada autorise un essai clinique pour un vaccin contre la maladie Ebola causée par le virus Bundibugyo - Canada.ca",
@@ -559,7 +514,7 @@
         "published_date": "Tue, 04 Aug 2026 07:00:00 GMT",
         "summary": null,
         "keywords": [],
-        "fetched_at": "2026-12-19T05:33:25.959110"
+        "fetched_at": "2026-12-19T12:38:16.313164"
       },
       {
         "title": "Where the River Bends - Mental Health Commission of Canada",
@@ -568,7 +523,7 @@
         "published_date": "Tue, 15 Dec 2026 06:10:50 GMT",
         "summary": null,
         "keywords": [],
-        "fetched_at": "2026-12-19T05:33:25.959131"
+        "fetched_at": "2026-12-19T12:38:16.313189"
       },
       {
         "title": "What is 2SLGBTQIA+ inclusive health care in Canada and how do I find it? - Canadian Medical Association | CMA",
@@ -577,7 +532,7 @@
         "published_date": "Mon, 07 Dec 2026 08:00:00 GMT",
         "summary": null,
         "keywords": [],
-        "fetched_at": "2026-12-19T05:33:25.959156"
+        "fetched_at": "2026-12-19T12:38:16.313219"
       },
       {
         "title": "A report claimed 29,000 Canadians died on waitlists last year. Here's why that's misleading - CBC",
@@ -586,7 +541,7 @@
         "published_date": "Sat, 12 Dec 2026 02:53:12 GMT",
         "summary": null,
         "keywords": [],
-        "fetched_at": "2026-12-19T05:33:25.959179"
+        "fetched_at": "2026-12-19T12:38:16.313246"
       },
       {
         "title": "Niagara Health helping shape national strategy to strengthen Canada's clinical research workforce - Niagara Health",
@@ -597,16 +552,7 @@
         "keywords": [
           "rheumatoid arthritis"
         ],
-        "fetched_at": "2026-12-19T05:33:25.959204"
-      },
-      {
-        "title": "Santé Canada approuve le médicament Mounjaro pour contrer les maladies cardiovasculaires chez les diabétiques - TVA Nouvelles",
-        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOUUZZUXFsc3lWd2M5UERKNzZVdUZjT2NGTDczeXNybWpKeWt1Y080eVd4VEJWdlNZd2dMd2dIaEFVdU1LVl9tZlpQY0hxMmRlWjVjaVY5YWl5X1lGbUlIaHRoNEloVGpqZEpxNmp4Vm9EOWdVMDhTOHlIcllpcUF4bmV4dGdjYUdmY2t1MUlUdnV4dHdpNjFNNmZBT2ZTcWFhTmlxX0JxQm9QZ3o1amc1Vm1oSTJKS2Rxa1lDdEkwQXJyZFRHcGlwU2lTV215aVVVa2lWeXdHU3dkNjczSFpIUA?oc=5",
-        "source": "TVA Nouvelles",
-        "published_date": "Thu, 19 Nov 2026 08:00:00 GMT",
-        "summary": null,
-        "keywords": [],
-        "fetched_at": "2026-12-19T05:33:25.959231"
+        "fetched_at": "2026-12-19T12:38:16.313276"
       },
       {
         "title": "Canada supports sexual and reproductive health and rights around the world - Global Affairs Canada",
@@ -615,7 +561,7 @@
         "published_date": "Thu, 08 Oct 2026 07:00:00 GMT",
         "summary": null,
         "keywords": [],
-        "fetched_at": "2026-12-19T05:33:25.959299"
+        "fetched_at": "2026-12-19T12:38:16.313348"
       },
       {
         "title": "Canada Life to acquire Santé Circle Health - Torys LLP",
@@ -624,7 +570,25 @@
         "published_date": "Mon, 18 May 2026 07:00:00 GMT",
         "summary": null,
         "keywords": [],
-        "fetched_at": "2026-12-19T05:33:25.959319"
+        "fetched_at": "2026-12-19T12:38:16.313370"
+      },
+      {
+        "title": "Poor health cost Canada more than $100 billion in economic output in 2025: Deloitte Canada - Deloitte",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNM1ltRGNNTEk3dEpHd2tFMkJLNXIzXzZDRmJOYnkyYmNSNXJ0VGRtTzRUZzFTRlJyczdmV0taSElOMW9oNEgxamRuVVFlOU43RW51R2VBaWU5NmRiUU5KRFAtSHlKNUVhNm9RRUNzYmZ5NkkxclZIM0pkeHVNZlpsWg?oc=5",
+        "source": "Deloitte",
+        "published_date": "Tue, 22 Sep 2026 07:00:00 GMT",
+        "summary": null,
+        "keywords": [],
+        "fetched_at": "2026-12-19T12:38:16.313399"
+      },
+      {
+        "title": "Santé Canada approuve le médicament Mounjaro pour contrer les maladies cardiovasculaires chez les diabétiques - Journal de Québec",
+        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxObnNIVmx6SnptMzN1OXlydFBWTzJFZTVfTTRDbjJZT1pmZlpZTklPTjRReG0wRDJjVUk5TlozUmpLSGV3bHF3N3hzNXZya1VRZWRDWm9iM2s5TmowTjdKcGR2bzhPbFI3aEhIVWdyRkloQi1ZTG0zdnhhVWFCdENReEJfaG5PTkprcHplVC1kNUFqV1BDUi1yWm56aFdVLXpTalBlNzdPVXd2T0xubE1GUmREVFhlcV9NSW9DU0xHZTFQS0FMdVV6Qk02T3Vsa0NjOUJZdUMyMkVPSWtOc3I0NGpHeUlTZw?oc=5",
+        "source": "Journal de Québec",
+        "published_date": "Thu, 19 Nov 2026 08:00:00 GMT",
+        "summary": null,
+        "keywords": [],
+        "fetched_at": "2026-12-19T12:38:16.648571"
       },
       {
         "title": "Nouveau centre de distribution de McKesson Canada | De nouveaux médicaments qui demandent plus de place - La Presse",
@@ -633,7 +597,16 @@
         "published_date": "Fri, 27 Nov 2026 08:00:00 GMT",
         "summary": null,
         "keywords": [],
-        "fetched_at": "2026-12-19T05:33:26.319858"
+        "fetched_at": "2026-12-19T12:38:16.648613"
+      },
+      {
+        "title": "Voici quelle catégorie d'aliments à éviter avec certains médicaments - TVA Nouvelles",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaWZRUTF3TU1pbHBrYnEweTZzUUFXV184VExQaFFOMTdfbS02cjljVGVja1VHNlJISjQ5NzcyRkF3U2NKcWtlbDFpcUoyRlRYWmFDbnRKc0JMYkN2VjhLV2t3WGdoVmpHLXluM0pURjRMMnhzODRyQjdyaGNJUzNjLWhEUUtDWXp3ZF9kR05MUmlxWkFqNnBRWC1uc0x1SWJKUzVfSEE3YWl1UQ?oc=5",
+        "source": "TVA Nouvelles",
+        "published_date": "Tue, 24 Nov 2026 08:00:00 GMT",
+        "summary": null,
+        "keywords": [],
+        "fetched_at": "2026-12-19T12:38:16.648643"
       },
       {
         "title": "La lutte contre la maladie d’Alzheimer progresse… lentement - Radio-Canada",
@@ -644,7 +617,54 @@
         "keywords": [
           "rheumatoid arthritis"
         ],
-        "fetched_at": "2026-12-19T05:33:26.319893"
+        "fetched_at": "2026-12-19T12:38:16.648678"
+      },
+      {
+        "title": "Santé Canada publie sa mise à jour trimestrielle et le CEPMB publie la 10e édition de son rapport Veille des médicaments mis en marché - Legal 500",
+        "url": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxNb0tDd0VXanFVWThTMldoM3ByZ1BFd2tDRGV4SkxTeTh3bV9GR2NRUFdzOVp6Z3k0akR2QVNjTGNqbXlYNjBHN0ZraTJrMFJJOU1TOUcyZ1dqeXhWY2Jmak5rWlNRUUpzNVNKNnR1NWd4cndRZk1lX0lPQkM0QVEta1Q5YkttdHA1RnVSbnQybE03OEM1R1ZPVWplWk9qSmctX2dDbHpKWVB3VFlBNzF2c29vWmg2WGczUm5aUXZNc1RjOUZQdlVieFZZN2N3SmpFdzMzWkRTVGtodEVuVHh3RWNPZGw0WmNKaXlGbXBqQkpUd2hzYkxYOWZMcVdmZmRHRDY3emI5WHFnQjNxS2xBbHlhQmdzZTQ5VGk1VjRWT0hqVnNHMktxMlZYVmU1aEk2Zk51ampEZHB2Ylk3YTBsQ3BsNi1COGVValpGTXlpdHVzLW5ZaFpIUVVLZTc?oc=5",
+        "source": "Legal 500",
+        "published_date": "Mon, 23 Nov 2026 08:00:00 GMT",
+        "summary": null,
+        "keywords": [
+          "rheumatoid arthritis"
+        ],
+        "fetched_at": "2026-12-19T12:38:16.648713"
+      },
+      {
+        "title": "Un «tsunami sur l'industrie agroalimentaire» causé par Ozempic, Wegovy et cie - 24 heures",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZjU4dnNqTE5SWFliR2Y0aFFJODNYNUlfdzlJZ01aWUhpNGNBcmlfeHF1X2wwSi1NS2dyd0xwTzhGaWtGZFFBdnc5ZVZseXE5bG1HdnZBaGw5amZ4clhUZXNBWHlUbHJVb0JYQlFCYlZWbVFNRjAxRDhqeGEwTklwMmVYemFqMElnNV9iU0Z6TkZOUm03Z01YWWJfSXRoWnBoQlk2MC1kSDFzcUtI?oc=5",
+        "source": "24 heures",
+        "published_date": "Sat, 21 Nov 2026 08:00:00 GMT",
+        "summary": null,
+        "keywords": [],
+        "fetched_at": "2026-12-19T12:38:16.648741"
+      },
+      {
+        "title": "«Ça a été l’enfer»: une patiente atteinte d’un cancer a dû se battre pour avoir un médicament dispendieux - Le Journal de Montréal",
+        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNUjJjcDNuWHh2bzhIbTVnT2VtUWhOSDYzTlY4d1ZkeTZna29kdG43dGJMR1BYNERpdXNUZzJNVDEyM1A5SUpFcWxpcThCQ1JIemlSSXBDYWlVS2l4NDVsajVaR3JadXJFVWQ3OEFxY0ZJd1JJRzdEaFVrZVBtX2Fkbkx5VFl1RnNseXNRcTg0dlFxako1UEV1OGZzODRrOWwyYWcxQ3pUaFlTblJ6N2ROTmh4bDludkNLWHhhXzB6aXdVa3lfT2ZUaDV6ZWZCSklJSXl6d2ZCRUJMQ2xDX3dSaA?oc=5",
+        "source": "Le Journal de Montréal",
+        "published_date": "Fri, 29 May 2026 07:00:00 GMT",
+        "summary": null,
+        "keywords": [],
+        "fetched_at": "2026-12-19T12:38:16.648779"
+      },
+      {
+        "title": "Germany Now Represents 62% of Canadian Cannabis Flower Exports as Portugal’s Share Collapses - Business of Cannabis",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZnEzb3JMbXhvUEZjSW5pSUZsZVV6UmxoMEkyLVdGV01xVTBqa2hwbUkyM2dCUHAyZUxtZ2RndndhNUpPMDVYZk4wQ3lWY1BES1lUOXJvVVhISWVDUTY0Szc5YlFKR1FsT3NCOVl1eGoyM1pZZXhWUmI0Sm5DNkoxdzNIQklsVGVYUDRzd2hBSGRrTko2UmdPWUUtT0w0QTljclNhOFhNb004eWg5b1l1UGF2SFNzdFp1YVFEcnZlMA?oc=5",
+        "source": "Business of Cannabis",
+        "published_date": "Mon, 13 Apr 2026 07:00:00 GMT",
+        "summary": null,
+        "keywords": [],
+        "fetched_at": "2026-12-19T12:38:16.648814"
+      },
+      {
+        "title": "Black people in Canada less likely to fill medication prescriptions due to cost, study says - CTV News",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSE1UdDJ4ZzNreGpQUTBhQWd2TExQcEpnS200TElaZFpaN2Y2QmQ5X3dVeWdKcHhIVEdoRWtSSDJCRjRzeWc4Q3IyNHA1cUh5SVlFNjFfaEYzR1lFaVl5X0ZnYndGWUFzTmFsNGM5N3JVVlRHYlRzYU1rMXMyb096T0VqcmFVN0hpU0VucWRBSzNvUmczaFp3cUhfS19COWk2b3haeWN5X0xKSGRuR0tQOF8tWTdZQ1hLSXJ1aVpDeGpkaFNjTXVoZQ?oc=5",
+        "source": "CTV News",
+        "published_date": "Mon, 23 Mar 2026 07:00:00 GMT",
+        "summary": null,
+        "keywords": [],
+        "fetched_at": "2026-12-19T12:38:16.648857"
       },
       {
         "title": "Médicaments de spécialité : bras de fer entre l’Ordre des pharmaciens et quatre de ses membres pour des millions de dollars de frais de livraison - Journal de Québec",
@@ -655,63 +675,7 @@
         "keywords": [
           "rheumatoid arthritis"
         ],
-        "fetched_at": "2026-12-19T05:33:26.319936"
-      },
-      {
-        "title": "Un «tsunami sur l'industrie agroalimentaire» causé par Ozempic, Wegovy et cie - 24 heures",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZjU4dnNqTE5SWFliR2Y0aFFJODNYNUlfdzlJZ01aWUhpNGNBcmlfeHF1X2wwSi1NS2dyd0xwTzhGaWtGZFFBdnc5ZVZseXE5bG1HdnZBaGw5amZ4clhUZXNBWHlUbHJVb0JYQlFCYlZWbVFNRjAxRDhqeGEwTklwMmVYemFqMElnNV9iU0Z6TkZOUm03Z01YWWJfSXRoWnBoQlk2MC1kSDFzcUtI?oc=5",
-        "source": "24 heures",
-        "published_date": "Sat, 21 Nov 2026 08:00:00 GMT",
-        "summary": null,
-        "keywords": [],
-        "fetched_at": "2026-12-19T05:33:26.319959"
-      },
-      {
-        "title": "«Ça a été l’enfer»: une patiente atteinte d’un cancer a dû se battre pour avoir un médicament dispendieux - Le Journal de Montréal",
-        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNUjJjcDNuWHh2bzhIbTVnT2VtUWhOSDYzTlY4d1ZkeTZna29kdG43dGJMR1BYNERpdXNUZzJNVDEyM1A5SUpFcWxpcThCQ1JIemlSSXBDYWlVS2l4NDVsajVaR3JadXJFVWQ3OEFxY0ZJd1JJRzdEaFVrZVBtX2Fkbkx5VFl1RnNseXNRcTg0dlFxako1UEV1OGZzODRrOWwyYWcxQ3pUaFlTblJ6N2ROTmh4bDludkNLWHhhXzB6aXdVa3lfT2ZUaDV6ZWZCSklJSXl6d2ZCRUJMQ2xDX3dSaA?oc=5",
-        "source": "Le Journal de Montréal",
-        "published_date": "Fri, 29 May 2026 07:00:00 GMT",
-        "summary": null,
-        "keywords": [],
-        "fetched_at": "2026-12-19T05:33:26.320015"
-      },
-      {
-        "title": "Germany Now Represents 62% of Canadian Cannabis Flower Exports as Portugal’s Share Collapses - Business of Cannabis",
-        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZnEzb3JMbXhvUEZjSW5pSUZsZVV6UmxoMEkyLVdGV01xVTBqa2hwbUkyM2dCUHAyZUxtZ2RndndhNUpPMDVYZk4wQ3lWY1BES1lUOXJvVVhISWVDUTY0Szc5YlFKR1FsT3NCOVl1eGoyM1pZZXhWUmI0Sm5DNkoxdzNIQklsVGVYUDRzd2hBSGRrTko2UmdPWUUtT0w0QTljclNhOFhNb004eWg5b1l1UGF2SFNzdFp1YVFEcnZlMA?oc=5",
-        "source": "Business of Cannabis",
-        "published_date": "Mon, 13 Apr 2026 07:00:00 GMT",
-        "summary": null,
-        "keywords": [],
-        "fetched_at": "2026-12-19T05:33:26.320049"
-      },
-      {
-        "title": "Voici quelle catégorie d'aliments à éviter avec certains médicaments - TVA Nouvelles",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaWZRUTF3TU1pbHBrYnEweTZzUUFXV184VExQaFFOMTdfbS02cjljVGVja1VHNlJISjQ5NzcyRkF3U2NKcWtlbDFpcUoyRlRYWmFDbnRKc0JMYkN2VjhLV2t3WGdoVmpHLXluM0pURjRMMnhzODRyQjdyaGNJUzNjLWhEUUtDWXp3ZF9kR05MUmlxWkFqNnBRWC1uc0x1SWJKUzVfSEE3YWl1UQ?oc=5",
-        "source": "TVA Nouvelles",
-        "published_date": "Tue, 24 Nov 2026 08:00:00 GMT",
-        "summary": null,
-        "keywords": [],
-        "fetched_at": "2026-12-19T05:33:26.320072"
-      },
-      {
-        "title": "Black people in Canada less likely to fill medication prescriptions due to cost, study says - CTV News",
-        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSE1UdDJ4ZzNreGpQUTBhQWd2TExQcEpnS200TElaZFpaN2Y2QmQ5X3dVeWdKcHhIVEdoRWtSSDJCRjRzeWc4Q3IyNHA1cUh5SVlFNjFfaEYzR1lFaVl5X0ZnYndGWUFzTmFsNGM5N3JVVlRHYlRzYU1rMXMyb096T0VqcmFVN0hpU0VucWRBSzNvUmczaFp3cUhfS19COWk2b3haeWN5X0xKSGRuR0tQOF8tWTdZQ1hLSXJ1aVpDeGpkaFNjTXVoZQ?oc=5",
-        "source": "CTV News",
-        "published_date": "Mon, 23 Mar 2026 07:00:00 GMT",
-        "summary": null,
-        "keywords": [],
-        "fetched_at": "2026-12-19T05:33:26.320096"
-      },
-      {
-        "title": "Biogen Canada Provides Update on CDA Draft Recommendation Supporting Expanded Public Reimbursement of SPINRAZA™ for Canadians with SMA - PR Newswire Canada",
-        "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPLS1lR2p5cE9QT0dRWk9PRDVZcEc0TGZYb0p5eXQyNGdnc2xIU0RNZ3d1VUtXdGY2QzVaNmUyM3pkdnhtd0tmNndMVHl0VjlLOFB2NmI0RUpTZDFJb1ozRVFVY3hoSGRBVzhqeDVkTkVwQzdUXzNJLUZwWk95YVNoUFp6ckFOUkRNX1ltRjUwelBUX2EzdV9xNV9CQUZaeVl4VUxmNF9yTHMtY21KcktQVW91QXp5akZ4QXJ6RnFsTXQyLVQ4WFF4eFEzM0NBWWZUQzhpTmR6QUpQX3NPVVhFRE5PNTBPTHBmb0p0b0I1NTFieHY4WXp0TVh2OXhHMlAxbGpmRlVBMU9Qc3lJZTFqaXU4Q0lJR1lv?oc=5",
-        "source": "PR Newswire Canada",
-        "published_date": "Mon, 26 Oct 2026 07:00:00 GMT",
-        "summary": null,
-        "keywords": [
-          "rheumatoid arthritis"
-        ],
-        "fetched_at": "2026-12-19T05:33:26.320137"
+        "fetched_at": "2026-12-19T12:38:16.648899"
       },
       {
         "title": "Canada is Gaining Ground in Europe’s Pharmaceutical Market - C.D. Howe Institute",
@@ -720,7 +684,7 @@
         "published_date": "Mon, 14 Dec 2026 11:17:20 GMT",
         "summary": null,
         "keywords": [],
-        "fetched_at": "2026-12-19T05:33:26.746598"
+        "fetched_at": "2026-12-19T12:38:17.140146"
       },
       {
         "title": "Canadian pharmacy execs charged for helping U.S. consumers access cheaper prescription drugs - CBC",
@@ -729,7 +693,7 @@
         "published_date": "Wed, 16 Dec 2026 09:01:08 GMT",
         "summary": null,
         "keywords": [],
-        "fetched_at": "2026-12-19T05:33:26.746637"
+        "fetched_at": "2026-12-19T12:38:17.140185"
       },
       {
         "title": "He moved to Canada from Italy and began working in a pharmaceutical laboratory; he later helped develop a - The Times of India",
@@ -740,16 +704,7 @@
         "keywords": [
           "rheumatoid arthritis"
         ],
-        "fetched_at": "2026-12-19T05:33:26.746668"
-      },
-      {
-        "title": "McKesson Canada Modernizes Pharmacy Distribution With $150M Montréal Facility - Retail Insider",
-        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQVTJ5QWdfLXRHNWR0ZThiT2YzaTNNOVVGUjk0MkxxZXlaVHlyMDl2SGFuRGUxMzVOM1gyOVVTNlJmbnZPZm9MT1dkWXlGY1FCOWlHVEN6Y1BsZEplZnBpdTRRUHpwa2M1ZmNGczg1RTRaM0pqb2s0VGhrRVJUU2p4LXVWVWtNaW9wd2lQYWVuY3gxTmMtX2h2WDhkS2gyTmdtTDN0RFhPLUlKYjRLUEJkRklYLWFBY0NOLWhIQkI5T3NtbTBhV2c?oc=5",
-        "source": "Retail Insider",
-        "published_date": "Fri, 18 Dec 2026 06:25:05 GMT",
-        "summary": null,
-        "keywords": [],
-        "fetched_at": "2026-12-19T05:33:26.746693"
+        "fetched_at": "2026-12-19T12:38:17.140217"
       },
       {
         "title": "Pharma In Brief - Canada: Federal Court Holds That ‘Methods Of Medical Treatment’ Are Not Patentable - Legal 500",
@@ -760,7 +715,7 @@
         "keywords": [
           "rheumatoid arthritis"
         ],
-        "fetched_at": "2026-12-19T05:33:26.746754"
+        "fetched_at": "2026-12-19T12:38:17.140281"
       },
       {
         "title": "Canada is eighth biggest national market for pharmaceutical sales worldwide: report - Canadian Lawyer",
@@ -769,7 +724,7 @@
         "published_date": "Fri, 27 Nov 2026 08:00:00 GMT",
         "summary": null,
         "keywords": [],
-        "fetched_at": "2026-12-19T05:33:26.746779"
+        "fetched_at": "2026-12-19T12:38:17.140309"
       },
       {
         "title": "Jagdeep Singh helps create a first-of-its-kind map of Canada’s pharmaceutical supply chain - Concordia University",
@@ -778,16 +733,7 @@
         "published_date": "Tue, 08 Dec 2026 15:17:24 GMT",
         "summary": null,
         "keywords": [],
-        "fetched_at": "2026-12-19T05:33:26.746815"
-      },
-      {
-        "title": "Vimy Pharmaceuticals (CN:VIMY): Canadian Small-Cap Watchlist Spotlight on What Could Drive the Next Move - kalkine.ca",
-        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOODRIajBHSldMUWFLQ0Z0Z2cwc2pOd28zV29NMXVmYWUtRlQwOXZuOTlPVklpYTNScGd1UjhQWkR5VTJVdlFscE02V3pYZnRqSWtfWGZjV1AxY1REb184dmx1TFNUd3kzTm5tMmJpT2tsX0xfMGtCLVg1MzVCaExKRnVrMTNrcDZydXR4VE52TDFzckxKTXBYMnV1NkM2Tk5zT01KU1BMMlp6TXZjeWJmanNEdmgxN3FPNHVINUZhWVRrUVhVZzdGSHROMWhkdUFL?oc=5",
-        "source": "kalkine.ca",
-        "published_date": "Fri, 18 Dec 2026 13:50:00 GMT",
-        "summary": null,
-        "keywords": [],
-        "fetched_at": "2026-12-19T05:33:26.746842"
+        "fetched_at": "2026-12-19T12:38:17.140345"
       },
       {
         "title": "Government of Canada announces additional investment to support the Canadian Critical Drug Initiative - Canada.ca",
@@ -796,7 +742,27 @@
         "published_date": "Fri, 10 Apr 2026 07:00:00 GMT",
         "summary": null,
         "keywords": [],
-        "fetched_at": "2026-12-19T05:33:26.746868"
+        "fetched_at": "2026-12-19T12:38:17.140376"
+      },
+      {
+        "title": "McKesson Canada Opens New Distribution Centre to Strengthen Québec's Pharmaceutical Supply Chain - Yahoo! Finance Canada",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdnhlV0hMY2diSmpweElfZFVPSFRkakhxak5wNjBaanppb1VGQTlIS2EtY19GWUZTRkF6TERiS1VDLUZSU2QwX1VtcmlvN2lhQmJITXEtLUNWSEdwbXJFTWJBZUpfWGJBemdjZ2F5STNnb3lMd2RJSEliRjFVclVGRmpuU1VfV0c1a0NXM0NYNXM0Q2VD?oc=5",
+        "source": "Yahoo! Finance Canada",
+        "published_date": "Fri, 27 Nov 2026 08:00:00 GMT",
+        "summary": null,
+        "keywords": [],
+        "fetched_at": "2026-12-19T12:38:17.140407"
+      },
+      {
+        "title": "Veterans fight for compensation, care over malaria drug’s reported effects - The Globe and Mail",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVExWbm9Sbk1tSk5LdTBsLTF5cTNsdFRRWW03X05yM3VkRGp1ekdRUUJLQU9UM08zOGlXTXlrS2JMYUY1SkRYVldFVWU4Rm1rdUxEUE80ZVFsQk1vVjJpcVBlX1RoSkFtY3o4Ri1fNGljV3RpNi12WDF6Mno2WnlEQmlVZERueU4tUXQtdmVlU05RdGFCRHFXWi1WNV94OXAwajc3UlRrN1JxcVFnbDlOSFhn?oc=5",
+        "source": "The Globe and Mail",
+        "published_date": "Tue, 15 Dec 2026 10:26:59 GMT",
+        "summary": null,
+        "keywords": [
+          "rheumatoid arthritis"
+        ],
+        "fetched_at": "2026-12-19T12:38:17.140441"
       }
     ],
     "relevant": [
@@ -809,18 +775,29 @@
         "keywords": [
           "rheumatoid arthritis"
         ],
-        "fetched_at": "2026-12-19T05:33:23.650479"
+        "fetched_at": "2026-12-19T12:38:13.852230"
       },
       {
         "title": "Health Canada looking to curb consultations on pesticide residue allowed in food, record shows - Thunder Bay News - TBNewsWatch.com",
         "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOaGpCaGVuVWRFTkNwekcybVZoUzdXWktVSHR5ZUJUWXluQVc4VGxPNnhZaUViZ1NSbTZEWmk1SjhvaGtha0ZXYUVJelFfSHNmSmR3QUxUQzhtZ2NnSHBTY1pWTl9EdTBndHRRMnNkbEVFTS1TSkVGVXUtWUFGdVFvNDBPb1FzWHhydTlZeHktVV9XSnZXcXBKTDllY0ZoRVBDY2c3cW4zMVRkWWJ6Q01vMU9UZnpZX3pQZ2NIQTlFbVZLWklLbHI5SzZxR2g2MU96RlhUNjNhR2J6Mms?oc=5",
         "source": "Thunder Bay News - TBNewsWatch.com",
-        "published_date": "Thu, 17 Dec 2026 20:41:00 GMT",
+        "published_date": "Wed, 16 Dec 2026 20:37:22 GMT",
         "summary": null,
         "keywords": [
           "tuberculosis"
         ],
-        "fetched_at": "2026-12-19T05:33:23.650520"
+        "fetched_at": "2026-12-19T12:38:13.852336"
+      },
+      {
+        "title": "Canadian Medical Association, Women’s College Hospital partner to evaluate AI in health care - WestCentralOnline",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxORUNyd2k0ODNuUFJQbDVoUnNqZzVueFFDTGhPTVlqd3lMeWFmTXVCd3VWWHB3dkhPYzd3VlJ6dTNWX2hUN0RnZUNCWXhsVy1uVkxyNVlYT3h1Qzh3Y2syWTJ5ZldZQW5PTnVIT0J3emNmM1dxQnFCSHJTUUpObU9UZXZycHgxZ1Z6XzVfLTJXTmEwZXBvV3NsX2c3NzFFeTIzTDN2YjA3NlpobHpGWktuWGN2c2xfQmZyeFB1azhpSU1lR2hmVnRZVQ?oc=5",
+        "source": "WestCentralOnline",
+        "published_date": "Sat, 19 Dec 2026 12:02:15 GMT",
+        "summary": null,
+        "keywords": [
+          "rheumatoid arthritis"
+        ],
+        "fetched_at": "2026-12-19T12:38:14.312957"
       },
       {
         "title": "Bank of Canada adds another dose of preventative medicine with 25 basis point rate hike - RBC",
@@ -831,7 +808,7 @@
         "keywords": [
           "rheumatoid arthritis"
         ],
-        "fetched_at": "2026-12-19T05:33:24.101678"
+        "fetched_at": "2026-12-19T12:38:14.312986"
       },
       {
         "title": "First Nations file Natural Resources Transfer Acts lawsuit against Alberta, Canada - Medicine Hat News",
@@ -842,18 +819,7 @@
         "keywords": [
           "rheumatoid arthritis"
         ],
-        "fetched_at": "2026-12-19T05:33:24.101727"
-      },
-      {
-        "title": "Singapore PM says Canada is the best partner in a ‘Game of Thrones’ geopolitic­al era - PressReader",
-        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSWwwcTM4WWVqVmZvNWhJZ1FDV2FUemdfTnZWdHNNTEd2akt1OEZlQWFna0hnS3pkRFYwbWluY0tBd2FMVVFQakhldWxhMGxlV1ZqYk1aNmJWZlJtZVN2cDNYTjQ1NGhRaURXUDlYdnZYWHAxckNESXVIT3lEaWgwaTVTdw?oc=5",
-        "source": "PressReader",
-        "published_date": "Fri, 18 Dec 2026 17:57:29 GMT",
-        "summary": null,
-        "keywords": [
-          "rheumatoid arthritis"
-        ],
-        "fetched_at": "2026-12-19T05:33:24.101809"
+        "fetched_at": "2026-12-19T12:38:14.313045"
       },
       {
         "title": "The pharmaceutical industry is trying to use Trump to raise drug prices in Canada - Policy Alternatives",
@@ -864,7 +830,7 @@
         "keywords": [
           "rheumatoid arthritis"
         ],
-        "fetched_at": "2026-12-19T05:33:24.541670"
+        "fetched_at": "2026-12-19T12:38:14.833142"
       },
       {
         "title": "Health Canada Looks to Accelerate Drug Approvals - NAVLIN DAILY",
@@ -875,7 +841,7 @@
         "keywords": [
           "rheumatoid arthritis"
         ],
-        "fetched_at": "2026-12-19T05:33:24.541717"
+        "fetched_at": "2026-12-19T12:38:14.833199"
       },
       {
         "title": "Health Canada’s New Draft Guidance on Foreign Regulatory Reliance for Certain Drugs - Fasken",
@@ -886,7 +852,7 @@
         "keywords": [
           "rheumatoid arthritis"
         ],
-        "fetched_at": "2026-12-19T05:33:24.541795"
+        "fetched_at": "2026-12-19T12:38:14.833290"
       },
       {
         "title": "Health Canada Approves Weight-Loss Drug For Sleep Apnea In Patients With Obesity - Forbes",
@@ -897,7 +863,7 @@
         "keywords": [
           "obesity"
         ],
-        "fetched_at": "2026-12-19T05:33:25.011626"
+        "fetched_at": "2026-12-19T12:38:15.259268"
       },
       {
         "title": "Formycon - Health Canada Accepts FYB206 New Drug Submission For Review - TradingView",
@@ -908,51 +874,29 @@
         "keywords": [
           "rheumatoid arthritis"
         ],
-        "fetched_at": "2026-12-19T05:33:25.011714"
+        "fetched_at": "2026-12-19T12:38:15.259369"
       },
       {
-        "title": "Veterans ordered to take malaria drug say they continue to suffer from its effects - The Globe and Mail",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZ1E1RnEwTk9aY09OcEowZV9KeWdpSkc5V2JYXzR0UGMtMm15Z0Jpd0pfU0tHX2pXRWNGYjZqMXAwTTJyeUxCUlFqZ2ZKTGdQeXFqcUYyYmRaMkpER3JNX0FYbG1zZW1ZeWVBOTBFUy03ZmFOUjJTajE3UkQ3bEUzZHA3TkJTZ3lwS0cwQ3YzV2Qta0pOQlpwdjhBVExqSWtGVm5nNW5SU2ZBR01GcUJwYjVtcVBFWHln?oc=5",
-        "source": "The Globe and Mail",
-        "published_date": "Fri, 18 Dec 2026 09:30:00 GMT",
-        "summary": null,
-        "keywords": [
-          "rheumatoid arthritis"
-        ],
-        "fetched_at": "2026-12-19T05:33:25.011765"
-      },
-      {
-        "title": "Health Canada warns rare vision loss tied to semaglutide GLP-1 drug - CBC",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ENW53YmRCUF9WZ3NWcDk5QVdwcUtyTGJXckZBQ1l3ZHBhaDJ4d3YzNmg3RU5hOHl6X2N5QkVHaHNqLUJ0Y2hTcEJUZWo3OTZuazVVMjRld0VFdw?oc=5",
+        "title": "Health Canada issues warning on rare risk of vision loss with semaglutide GLP-1 drugs - CBC",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRjBYeXNBRTlZaUp1UnM3OXZOMlpwNlFXamo2d1RacHVqdmxTM1I1Wk5YNTQ3Zm9VNXA0czgxaU5IMkRSRERSWVQ1YzNNbkdDNE8tT2lTLW92MGpObFlobmpBaTA2czlkUzZXWUUtZ0VWNktkcTR4NTIycnp6R1VySXJwdWE?oc=5",
         "source": "CBC",
-        "published_date": "Thu, 26 Nov 2026 08:00:00 GMT",
+        "published_date": "Wed, 25 Nov 2026 08:00:00 GMT",
         "summary": null,
         "keywords": [
           "rheumatoid arthritis"
         ],
-        "fetched_at": "2026-12-19T05:33:25.011808"
+        "fetched_at": "2026-12-19T12:38:15.259487"
       },
       {
-        "title": "Toxic drug harms spike in Algoma, public health warns - CTV News",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNjhNY2ZNVkR2YjY3M2pWdlFWUUx2VnNYel9XU09mOVdmMFFvdm9oY1lNNHhSNmFNeEpzRFFNSHZGV1JfdDBJUFZtS1NBU3E2X2JOOUlXTVN1dHVaMUFhdF9KS09SSFRjTkZvU3FqSEFPZE1OTVpCOXBJSEZ0OXRvN0JIRVUzV3ZHQnlQYVhmSjJTLTUzWXVuS1BFeUZ1aUFEdjlF?oc=5",
-        "source": "CTV News",
-        "published_date": "Wed, 16 Dec 2026 04:38:00 GMT",
-        "summary": null,
-        "keywords": [
-          "multiple sclerosis"
-        ],
-        "fetched_at": "2026-12-19T05:33:25.011851"
-      },
-      {
-        "title": "This strange goop is usually medical waste. Now it helps up to 100 patients heal - CBC",
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5lTzBsS1dyRDhfU0ZaWnBjblZnWUxnakN1MU5aNk1tY05xdUliSDJMY1ZJcm9NS2JwdWFCdl9wVkx4ZUE2S3dtaEk0enVfYWFtYmp1OHFxZXBBSmlfOEoyVUJuY2ctdVhwMTZFR3NsWldzdzBT?oc=5",
-        "source": "CBC",
-        "published_date": "Thu, 17 Dec 2026 09:03:45 GMT",
+        "title": "Health Canada warns of rare risk of vision loss with Ozempic and other semaglutide drugs - Canadian HR Reporter",
+        "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOM2tHVE5JNzItaHpEVzc2NzVnRkpBMTBycE5aVzJTdWNwOHdudjdibDdNU1lZVURJV3NrN0F3Y1FSeTdNOFBIY01Cdl9pdTFPcHRma2xRYlJUaktVd1JJU0kweUF4cXZOMHVfa3BNTHZSU1ozUEtxMDc5Z01NdXlaRXA0ZVF0QUNhd0pxNDdRYlBZUVZmUFJqSzJKVVprQnBaVTFlNTN6N1hIV2ZhZ0p0R2VydFRlNi1WN1NfRW50LXdOaERyUG1YYVhEYVBFZ0JuLVJvRnFpMXdWVVRLQnduXzlrVDI0cVRJQm9xVEctaDlNdw?oc=5",
+        "source": "Canadian HR Reporter",
+        "published_date": "Wed, 25 Nov 2026 08:00:00 GMT",
         "summary": null,
         "keywords": [
           "rheumatoid arthritis"
         ],
-        "fetched_at": "2026-12-19T05:33:25.537755"
+        "fetched_at": "2026-12-19T12:38:15.259516"
       },
       {
         "title": "More Canadians awaiting organ transplants as hospital costs rise - www.hospitalnews.com",
@@ -963,7 +907,7 @@
         "keywords": [
           "rheumatoid arthritis"
         ],
-        "fetched_at": "2026-12-19T05:33:25.537788"
+        "fetched_at": "2026-12-19T12:38:15.783493"
       },
       {
         "title": "Canadian startup’s AI guardrail aims to oversee myriad hospital AI systems - Yahoo! Finance Canada",
@@ -972,10 +916,10 @@
         "published_date": "Wed, 16 Dec 2026 15:58:45 GMT",
         "summary": null,
         "keywords": [
-          "multiple sclerosis",
-          "rheumatoid arthritis"
+          "rheumatoid arthritis",
+          "multiple sclerosis"
         ],
-        "fetched_at": "2026-12-19T05:33:25.537874"
+        "fetched_at": "2026-12-19T12:38:15.783579"
       },
       {
         "title": "Canadian hospital transforms donated placentas into innovative wound dressings - arabcanadanews.ca",
@@ -984,21 +928,10 @@
         "published_date": "Thu, 17 Dec 2026 14:46:36 GMT",
         "summary": null,
         "keywords": [
-          "multiple sclerosis",
-          "rheumatoid arthritis"
+          "rheumatoid arthritis",
+          "multiple sclerosis"
         ],
-        "fetched_at": "2026-12-19T05:33:25.537981"
-      },
-      {
-        "title": "Canadian researchers integrate AI into medical imaging at six institutions - www.hospitalnews.com",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSlpxMklpY2xCTzRsSzRCQVROWC1vT3VXWDNRZHQ4MU4xZ1ZNNVI2VlE3VmFLZkxtQloydnFWZmNwSG5tZ0w3RWVObE55R0hWa3ZwX0sxYk5ySWNScDlyVldpWm1pSVdOak5FTXZDaU9mOHVQYVJYc094bG9mUW5lbWZzSlIwNUxrZWkyQ0tMbTczQ0FrNzZjU3dnUFZ2cF94cmpTNGlTRQ?oc=5",
-        "source": "www.hospitalnews.com",
-        "published_date": "Wed, 16 Dec 2026 14:02:35 GMT",
-        "summary": null,
-        "keywords": [
-          "rheumatoid arthritis"
-        ],
-        "fetched_at": "2026-12-19T05:33:25.538008"
+        "fetched_at": "2026-12-19T12:38:15.783691"
       },
       {
         "title": "London : des réfugiés renoncent à des soins de santé - Radio-Canada",
@@ -1009,7 +942,7 @@
         "keywords": [
           "rheumatoid arthritis"
         ],
-        "fetched_at": "2026-12-19T05:33:25.959069"
+        "fetched_at": "2026-12-19T12:38:16.313119"
       },
       {
         "title": "Niagara Health helping shape national strategy to strengthen Canada's clinical research workforce - Niagara Health",
@@ -1020,7 +953,7 @@
         "keywords": [
           "rheumatoid arthritis"
         ],
-        "fetched_at": "2026-12-19T05:33:25.959204"
+        "fetched_at": "2026-12-19T12:38:16.313276"
       },
       {
         "title": "La lutte contre la maladie d’Alzheimer progresse… lentement - Radio-Canada",
@@ -1031,7 +964,18 @@
         "keywords": [
           "rheumatoid arthritis"
         ],
-        "fetched_at": "2026-12-19T05:33:26.319893"
+        "fetched_at": "2026-12-19T12:38:16.648678"
+      },
+      {
+        "title": "Santé Canada publie sa mise à jour trimestrielle et le CEPMB publie la 10e édition de son rapport Veille des médicaments mis en marché - Legal 500",
+        "url": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxNb0tDd0VXanFVWThTMldoM3ByZ1BFd2tDRGV4SkxTeTh3bV9GR2NRUFdzOVp6Z3k0akR2QVNjTGNqbXlYNjBHN0ZraTJrMFJJOU1TOUcyZ1dqeXhWY2Jmak5rWlNRUUpzNVNKNnR1NWd4cndRZk1lX0lPQkM0QVEta1Q5YkttdHA1RnVSbnQybE03OEM1R1ZPVWplWk9qSmctX2dDbHpKWVB3VFlBNzF2c29vWmg2WGczUm5aUXZNc1RjOUZQdlVieFZZN2N3SmpFdzMzWkRTVGtodEVuVHh3RWNPZGw0WmNKaXlGbXBqQkpUd2hzYkxYOWZMcVdmZmRHRDY3emI5WHFnQjNxS2xBbHlhQmdzZTQ5VGk1VjRWT0hqVnNHMktxMlZYVmU1aEk2Zk51ampEZHB2Ylk3YTBsQ3BsNi1COGVValpGTXlpdHVzLW5ZaFpIUVVLZTc?oc=5",
+        "source": "Legal 500",
+        "published_date": "Mon, 23 Nov 2026 08:00:00 GMT",
+        "summary": null,
+        "keywords": [
+          "rheumatoid arthritis"
+        ],
+        "fetched_at": "2026-12-19T12:38:16.648713"
       },
       {
         "title": "Médicaments de spécialité : bras de fer entre l’Ordre des pharmaciens et quatre de ses membres pour des millions de dollars de frais de livraison - Journal de Québec",
@@ -1042,18 +986,7 @@
         "keywords": [
           "rheumatoid arthritis"
         ],
-        "fetched_at": "2026-12-19T05:33:26.319936"
-      },
-      {
-        "title": "Biogen Canada Provides Update on CDA Draft Recommendation Supporting Expanded Public Reimbursement of SPINRAZA™ for Canadians with SMA - PR Newswire Canada",
-        "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPLS1lR2p5cE9QT0dRWk9PRDVZcEc0TGZYb0p5eXQyNGdnc2xIU0RNZ3d1VUtXdGY2QzVaNmUyM3pkdnhtd0tmNndMVHl0VjlLOFB2NmI0RUpTZDFJb1ozRVFVY3hoSGRBVzhqeDVkTkVwQzdUXzNJLUZwWk95YVNoUFp6ckFOUkRNX1ltRjUwelBUX2EzdV9xNV9CQUZaeVl4VUxmNF9yTHMtY21KcktQVW91QXp5akZ4QXJ6RnFsTXQyLVQ4WFF4eFEzM0NBWWZUQzhpTmR6QUpQX3NPVVhFRE5PNTBPTHBmb0p0b0I1NTFieHY4WXp0TVh2OXhHMlAxbGpmRlVBMU9Qc3lJZTFqaXU4Q0lJR1lv?oc=5",
-        "source": "PR Newswire Canada",
-        "published_date": "Mon, 26 Oct 2026 07:00:00 GMT",
-        "summary": null,
-        "keywords": [
-          "rheumatoid arthritis"
-        ],
-        "fetched_at": "2026-12-19T05:33:26.320137"
+        "fetched_at": "2026-12-19T12:38:16.648899"
       },
       {
         "title": "He moved to Canada from Italy and began working in a pharmaceutical laboratory; he later helped develop a - The Times of India",
@@ -1064,7 +997,7 @@
         "keywords": [
           "rheumatoid arthritis"
         ],
-        "fetched_at": "2026-12-19T05:33:26.746668"
+        "fetched_at": "2026-12-19T12:38:17.140217"
       },
       {
         "title": "Pharma In Brief - Canada: Federal Court Holds That ‘Methods Of Medical Treatment’ Are Not Patentable - Legal 500",
@@ -1075,7 +1008,18 @@
         "keywords": [
           "rheumatoid arthritis"
         ],
-        "fetched_at": "2026-12-19T05:33:26.746754"
+        "fetched_at": "2026-12-19T12:38:17.140281"
+      },
+      {
+        "title": "Veterans fight for compensation, care over malaria drug’s reported effects - The Globe and Mail",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVExWbm9Sbk1tSk5LdTBsLTF5cTNsdFRRWW03X05yM3VkRGp1ekdRUUJLQU9UM08zOGlXTXlrS2JMYUY1SkRYVldFVWU4Rm1rdUxEUE80ZVFsQk1vVjJpcVBlX1RoSkFtY3o4Ri1fNGljV3RpNi12WDF6Mno2WnlEQmlVZERueU4tUXQtdmVlU05RdGFCRHFXWi1WNV94OXAwajc3UlRrN1JxcVFnbDlOSFhn?oc=5",
+        "source": "The Globe and Mail",
+        "published_date": "Tue, 15 Dec 2026 10:26:59 GMT",
+        "summary": null,
+        "keywords": [
+          "rheumatoid arthritis"
+        ],
+        "fetched_at": "2026-12-19T12:38:17.140441"
       }
     ]
   }

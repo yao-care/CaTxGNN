@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Chlorpromazine. 9 predicted indications."
 permalink: /news/chlorpromazine/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Chlorpromazine News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Chlorpromazine with the late
 
 ## Related News (50)
 
+### [The Bipolar Express: DSA Star Chevalier’s Humiliating Debut - Fox News](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBiT3BpaEpNMHR0Ukpnd21CNll5dDJIRDRPR0NOeUJPZU5GSnVHS0dEcXR1MzRUaWdWUlBFUzV6eDhsZ2xDaVFNUHM1OHdsamZrMEJKaEpB?oc=5)
+
+2026-12-18 <span class="news-indication-tag">bipolar</span>
+
+<span class="news-basis">Link: “bipolar” → original (approved) indication</span>
+
+Source: [Fox News](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBiT3BpaEpNMHR0Ukpnd21CNll5dDJIRDRPR0NOeUJPZU5GSnVHS0dEcXR1MzRUaWdWUlBFUzV6eDhsZ2xDaVFNUHM1OHdsamZrMEJKaEpB?oc=5)
+
+---
+
 ### [Gene-expression patterns align with cortical differences in adult bipolar disorder](https://news.google.com/rss/articles/CBMiqwFBVV95cUxONDJCT19Lb2FCS1FZUDVIV0ZjNjJveHJQTHctX3ZaWlFGc1ZtVXFSNUhMeHJJMFJ2SUU2ZGdpUnRVdWZJSEY5cTNneGxYN0tLVkRoTDlEdFQ1V2I5THl0RWMyQWRSTmdhUmFkZjhFamY1WU9zcUVNWUROcHJydGlLbENnV1l4dEN6elVSbVdhZ2p4TnRjQmdhZTBYMDVGYlVsWlI3THhVN1hUdEk?oc=5)
 
 2026-12-18 <span class="news-indication-tag">bipolar disorder</span>
@@ -50,6 +60,16 @@ This page combines the AI-predicted indications for Chlorpromazine with the late
 <span class="news-basis">Link: “bipolar disorder” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxONDJCT19Lb2FCS1FZUDVIV0ZjNjJveHJQTHctX3ZaWlFGc1ZtVXFSNUhMeHJJMFJ2SUU2ZGdpUnRVdWZJSEY5cTNneGxYN0tLVkRoTDlEdFQ1V2I5THl0RWMyQWRSTmdhUmFkZjhFamY1WU9zcUVNWUROcHJydGlLbENnV1l4dEN6elVSbVdhZ2p4TnRjQmdhZTBYMDVGYlVsWlI3THhVN1hUdEk?oc=5)
+
+---
+
+### [Recent Release, "His Love," from Christian Faith Publishing Author Natalia Alvarado, Chronicles Three Decades Navigating Depression, Bipolar Disorder, and Faith](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBjbll6cmlBV1pzemxISVZBVkQxY1hnWlBreTgwUFVSRHNFdkVyYkI2MjJfVGlyQjJGZFBXRGs5R3dIQVAwOVdOMlBDV2d3ZTNv?oc=5)
+
+2026-12-18 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">bipolar disorder</span>
+
+<span class="news-basis">Link: “bipolar disorder” → original (approved) indication</span>
+
+Source: [PR.com](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBjbll6cmlBV1pzemxISVZBVkQxY1hnWlBreTgwUFVSRHNFdkVyYkI2MjJfVGlyQjJGZFBXRGs5R3dIQVAwOVdOMlBDV2d3ZTNv?oc=5)
 
 ---
 
@@ -520,26 +540,6 @@ Source: [Final Weapon](https://news.google.com/rss/articles/CBMirgFBVV95cUxOX0dz
 <span class="news-basis">Link: “psychosis” → original (approved) indication</span>
 
 Source: [Koreaboo](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOS2pXYkJxTDhDSEM0NXNXUVF6cDEycndDYW9VVXQ3SUk4anhhZ2kydmd4Qmw5eVBnM1JNS2tvNDdTdkhBYlFkZHhUaERkZ1pTNmQ5RlJDbllpakFkamxITnhZSVREbTcteGlwQ1BITWhNRUZPWmpqV1UwNHU3aTNOSVZjN19ma0RVUUNwVXhaeC1VdXhsd1p6OUFxVzlYYUQ4a196V05DbmI?oc=5)
-
----
-
-### [No doctors, no drugs: centre for people with psychosis cares through creativity - South China Morning Post](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMlhnNzg1Ql9OWmV1WGEtanFnTlhXOVBxeEg2cEl4Uk9xU181VjRNa3pESkxwSmNaX0ZvUEtfM2tfaEZWNk1DdnVrY1F3TmRDWmk0UWZ2UFNEZFZLRTJvM2RsZTA1bUgwa2VVMjNxM0hKNHNBMHlJU2pMNnE2c1o1VVdMeU43N2FXVE5WeHduc2RiTXVCamIteW9vZGRSbjlUZUJGeGhzNmlpNC0xX3llZVFGajU2ZGF2X0NzYno5VFpNQThGMUdNWjJ6SXBXOWlxelHSAdIBQVVfeXFMTV92bWpwRkN0US1fVHU4Y0ZwSFd0NzhacVpBbW1uaF9Hc2N0WnQ2S0ZqdUVsNWVDZDVDVVpzbGhqdUZzRTl2aU9BbWhMZngweXF1endvdTNoa0FwRDhUcHpwUjNNRjl6ZjhUMDM0ekIzeWRFWXFIZ29WNUluRU5NUFlLQXJxZzVsbnRIM2VIODA0X19PODVDVC1fRVVFUWktWU1XQlZ2dFNUZ2QwUUE0cDNNOXNRbEtETzR3TTBYTU8tdGtFRGpqUkQzSzExdThzVW93?oc=5)
-
-2026-12-04 <span class="news-indication-tag">psychosis</span>
-
-<span class="news-basis">Link: “psychosis” → original (approved) indication</span>
-
-Source: [South China Morning Post](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMlhnNzg1Ql9OWmV1WGEtanFnTlhXOVBxeEg2cEl4Uk9xU181VjRNa3pESkxwSmNaX0ZvUEtfM2tfaEZWNk1DdnVrY1F3TmRDWmk0UWZ2UFNEZFZLRTJvM2RsZTA1bUgwa2VVMjNxM0hKNHNBMHlJU2pMNnE2c1o1VVdMeU43N2FXVE5WeHduc2RiTXVCamIteW9vZGRSbjlUZUJGeGhzNmlpNC0xX3llZVFGajU2ZGF2X0NzYno5VFpNQThGMUdNWjJ6SXBXOWlxelHSAdIBQVVfeXFMTV92bWpwRkN0US1fVHU4Y0ZwSFd0NzhacVpBbW1uaF9Hc2N0WnQ2S0ZqdUVsNWVDZDVDVVpzbGhqdUZzRTl2aU9BbWhMZngweXF1endvdTNoa0FwRDhUcHpwUjNNRjl6ZjhUMDM0ekIzeWRFWXFIZ29WNUluRU5NUFlLQXJxZzVsbnRIM2VIODA0X19PODVDVC1fRVVFUWktWU1XQlZ2dFNUZ2QwUUE0cDNNOXNRbEtETzR3TTBYTU8tdGtFRGpqUkQzSzExdThzVW93?oc=5)
-
----
-
-### [Narcolepsy Mimicked Psychosis in Lisbon Patient Until Sleep Tests Exposed It, Case Report Says - Tech Times](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPbERodTZnNE9EMWhleDJqWWNneU16bUFVR1NUaWo3VV9VRDdSNnNaRE12NDVEV1pQZG1ILW9MYXVZb2g5NjdfUUZPQUh2TTI4Y2tJTkJ3WGRJdFRjM210N2tCUENMc0dBM1F1aGtYaHFqbDNOOWZaUWw2QTQ2bzhTNEdqZG5scUZ5b1RTcTQ2NG4wT3NlbU5nNUdXUUZjX0lLamotVjRlRlF0OFFqNlRBY3hCQnF6NUZ0blY2MmZZdDVpWFc3amZnQmJYaHFvNXVmdnlXbzRlSjVybzRZS3c?oc=5)
-
-2026-12-03 <span class="news-indication-tag">psychosis</span>
-
-<span class="news-basis">Link: “psychosis” → original (approved) indication</span>
-
-Source: [Tech Times](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPbERodTZnNE9EMWhleDJqWWNneU16bUFVR1NUaWo3VV9VRDdSNnNaRE12NDVEV1pQZG1ILW9MYXVZb2g5NjdfUUZPQUh2TTI4Y2tJTkJ3WGRJdFRjM210N2tCUENMc0dBM1F1aGtYaHFqbDNOOWZaUWw2QTQ2bzhTNEdqZG5scUZ5b1RTcTQ2NG4wT3NlbU5nNUdXUUZjX0lLamotVjRlRlF0OFFqNlRBY3hCQnF6NUZ0blY2MmZZdDVpWFc3amZnQmJYaHFvNXVmdnlXbzRlSjVybzRZS3c?oc=5)
 
 ---
 

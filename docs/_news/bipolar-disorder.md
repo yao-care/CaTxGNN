@@ -3,9 +3,9 @@ layout: default
 title: "bipolar (bipolar disorder) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about bipolar (bipolar disorder). 23 articles, 3 related drugs."
+description: "Health news about bipolar (bipolar disorder). 25 articles, 3 related drugs."
 permalink: /news/bipolar-disorder/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # bipolar (bipolar disorder) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about bipolar (bipolar disorder)?">
-<strong>bipolar (bipolar disorder)</strong> currently has <strong>23 news articles</strong> and 3 related drugs.
+<strong>bipolar (bipolar disorder)</strong> currently has <strong>25 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -39,13 +39,29 @@ This page brings together the latest health news about “bipolar” and lists t
 </ul>
 </div>
 
-## Related News (23)
+## Related News (25)
+
+### [The Bipolar Express: DSA Star Chevalier’s Humiliating Debut - Fox News](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBiT3BpaEpNMHR0Ukpnd21CNll5dDJIRDRPR0NOeUJPZU5GSnVHS0dEcXR1MzRUaWdWUlBFUzV6eDhsZ2xDaVFNUHM1OHdsamZrMEJKaEpB?oc=5)
+
+2026-12-18
+
+Source: [Fox News](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBiT3BpaEpNMHR0Ukpnd21CNll5dDJIRDRPR0NOeUJPZU5GSnVHS0dEcXR1MzRUaWdWUlBFUzV6eDhsZ2xDaVFNUHM1OHdsamZrMEJKaEpB?oc=5)
+
+---
 
 ### [Gene-expression patterns align with cortical differences in adult bipolar disorder](https://news.google.com/rss/articles/CBMiqwFBVV95cUxONDJCT19Lb2FCS1FZUDVIV0ZjNjJveHJQTHctX3ZaWlFGc1ZtVXFSNUhMeHJJMFJ2SUU2ZGdpUnRVdWZJSEY5cTNneGxYN0tLVkRoTDlEdFQ1V2I5THl0RWMyQWRSTmdhUmFkZjhFamY1WU9zcUVNWUROcHJydGlLbENnV1l4dEN6elVSbVdhZ2p4TnRjQmdhZTBYMDVGYlVsWlI3THhVN1hUdEk?oc=5)
 
 2026-12-18
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxONDJCT19Lb2FCS1FZUDVIV0ZjNjJveHJQTHctX3ZaWlFGc1ZtVXFSNUhMeHJJMFJ2SUU2ZGdpUnRVdWZJSEY5cTNneGxYN0tLVkRoTDlEdFQ1V2I5THl0RWMyQWRSTmdhUmFkZjhFamY1WU9zcUVNWUROcHJydGlLbENnV1l4dEN6elVSbVdhZ2p4TnRjQmdhZTBYMDVGYlVsWlI3THhVN1hUdEk?oc=5)
+
+---
+
+### [Recent Release, "His Love," from Christian Faith Publishing Author Natalia Alvarado, Chronicles Three Decades Navigating Depression, Bipolar Disorder, and Faith](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBjbll6cmlBV1pzemxISVZBVkQxY1hnWlBreTgwUFVSRHNFdkVyYkI2MjJfVGlyQjJGZFBXRGs5R3dIQVAwOVdOMlBDV2d3ZTNv?oc=5)
+
+2026-12-18
+
+Source: [PR.com](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBjbll6cmlBV1pzemxISVZBVkQxY1hnWlBreTgwUFVSRHNFdkVyYkI2MjJfVGlyQjJGZFBXRGs5R3dIQVAwOVdOMlBDV2d3ZTNv?oc=5)
 
 ---
 

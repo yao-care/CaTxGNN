@@ -3,9 +3,9 @@ layout: default
 title: "colitis (inflammatory bowel disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about colitis (inflammatory bowel disease). 3 articles, 3 related drugs."
+description: "Health news about colitis (inflammatory bowel disease). 4 articles, 3 related drugs."
 permalink: /news/inflammatory-bowel-disease/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-19
 ---
 
 # colitis (inflammatory bowel disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about colitis (inflammatory bowel disease)?">
-<strong>colitis (inflammatory bowel disease)</strong> currently has <strong>3 news articles</strong> and 3 related drugs.
+<strong>colitis (inflammatory bowel disease)</strong> currently has <strong>4 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ This page brings together the latest health news about “colitis” and lists t
 </ul>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Merck & Co. adds maintenance win to Phase III TL1A success in ulcerative colitis - FirstWord Pharma](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9XYmY3cGR3MlNpNFhKaVEyYjhjd09pNVFfZm95TEdVWExlSWx5djBUNHM4N0Z1eFAzdHB6djg1bDVGQXRoNDVUUFVGSGlLN0U0dHBz?oc=5)
+
+2026-12-15
+
+Source: [FirstWord Pharma](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9XYmY3cGR3MlNpNFhKaVEyYjhjd09pNVFfZm95TEdVWExlSWx5djBUNHM4N0Z1eFAzdHB6djg1bDVGQXRoNDVUUFVGSGlLN0U0dHBz?oc=5)
+
+---
 
 ### [As IBD Reaches 4.1 Million U.S. Adults, Allsup Shares Four Ways to Strengthen Crohn’s and Colitis SSDI Claims - Business Insider](https://news.google.com/rss/articles/CBMilgJBVV95cUxNVGlwcmxhR2pRdXI3aWxvWk9zbzcxM2RHTXkxdW9veVBjMXNtUzN3QlUxdFhfQ21VZlFTOVhxdHZ5QjBOZS0zOFJuQmpBSXR0a3hJXzRMbUg2bktDYW5IYUVKYXU0WndIRF91Ni1DY1p4aUpET1Bsd2lqaHRCY0JjUG5DVDNydF9EVDNScXQtNG5Pa3VKQ3dXT0RURkJPZGF2UDZ6dlhGOVR6bzU2TUJJaDU0eHlyTEQtUHhFOENXSWMySHVVY19TVWRMMTNTVUgtakFrNmh3MWFSaUlWSm9pdENaOU9MTlQzcUpsaHVCNDR1THhnN0tBdjVPdmVaRVhpNTVKcEtxT0Zaai1zcWdYLV9JRVBYdw?oc=5)
 
