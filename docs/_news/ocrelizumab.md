@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ocrelizumab. 5 predicted indications."
 permalink: /news/ocrelizumab/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-19
 ---
 
 # Ocrelizumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Ocrelizumab?">
-<strong>Ocrelizumab</strong> currently has <strong>13 news articles</strong>, with 5 predicted indications.
+<strong>Ocrelizumab</strong> currently has <strong>14 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ This page combines the AI-predicted indications for Ocrelizumab with the latest 
 <p><a href="{{ '/drugs/ocrelizumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (13)
+## Related News (14)
+
+### [Landmark study helps understand role of vitamin D and glandular fever in multiple sclerosis - ABC News & Headlines – Australian Broadcasting Corporation](https://news.google.com/rss/articles/CBMinAFBVV95cUxOOGxqSlMySnFyb25rT1hFeV9jdXVRMlR2WUFMZHdIVG9NNkE3aDJPazEwaXBxRGZnLTJENTZTVmZpZS1UWENaeGE4Q0ZEUzU0VURWWmUyMXY4cHJsa0pvSG9sTGRrenExRE5tZHluRzRjMVJMaG5nejJPRmxKRmswM2lud0VabVhQNXI0ZnVtNGVtXzROVUxKbFFubDI?oc=5)
+
+2026-12-13 <span class="news-indication-tag">multiple sclerosis</span> <span class="news-indication-tag">glandular fever</span>
+
+<span class="news-basis">Link: “multiple sclerosis” → original (approved) indication</span>
+
+Source: [ABC News & Headlines – Australian Broadcasting Corporation](https://news.google.com/rss/articles/CBMinAFBVV95cUxOOGxqSlMySnFyb25rT1hFeV9jdXVRMlR2WUFMZHdIVG9NNkE3aDJPazEwaXBxRGZnLTJENTZTVmZpZS1UWENaeGE4Q0ZEUzU0VURWWmUyMXY4cHJsa0pvSG9sTGRrenExRE5tZHluRzRjMVJMaG5nejJPRmxKRmswM2lud0VabVhQNXI0ZnVtNGVtXzROVUxKbFFubDI?oc=5)
+
+---
 
 ### [Indapta Therapeutics Announces Publication Showing Allogeneic g-NK Cells Selectively Eliminate CNS-Reactive Immune Cells in Multiple Sclerosis](https://news.google.com/rss/articles/CBMijwJBVV95cUxON09YTlNmWjMtczVPZU1jS3I5TzlBdU9LdHNRREZFSVVFYnBxYllLV3E3VzF2RmR4WVl4OTdGdWlINlZmOThYYk56eGNzSU4wTm80RkZ6dTJ5MFRNc0xtaktodi1rV2Rad21xMzY1bkdtZU1sOFVCR2dTRXItVVRUSDJfQjBJRVAxRFJSRDBkYnM5ZG5XRTVGcWFqb0lRSlRodmNfcTYxVGFGZTh4dzQ2TUJUdHgwUGlxdHVEaG5UdTZzSWc4OTBUNTlLTEFZdnNEc3dhSnE2eU9EQU5hblVyNzBxaU9NYlNhdklGSmgyQWxFa3JwVjNJanA4QXoxNFJDd29TTVltaXJScTJmTWlV?oc=5)
 

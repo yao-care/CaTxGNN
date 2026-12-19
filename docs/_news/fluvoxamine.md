@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Fluvoxamine. 9 predicted indications."
 permalink: /news/fluvoxamine/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Fluvoxamine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Fluvoxamine?">
-<strong>Fluvoxamine</strong> currently has <strong>30 news articles</strong>, with 9 predicted indications.
+<strong>Fluvoxamine</strong> currently has <strong>31 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Fluvoxamine with the latest 
 <p><a href="{{ '/drugs/fluvoxamine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (30)
+## Related News (31)
 
 ### [Mum given months to live after sore throat was dismissed as anxiety - Discover SWNS](https://news.google.com/rss/articles/CBMipAFBVV95cUxPM3NINGs4RVFMOV9jSjlKZmtTUV9aR1pmaFc3bEhkTEloRTljSDlGdFo4c3o0Z19KYVJTWkl3VTJDb2EzcUs4bWZfZTBiai1NZUlxY2thOUYzUlBiSnVadEhMWW9mc1h1YnByV04yR2gzc29JaHpmMnBmalF1NV9fODFlamJacXBlM3B1NWJKMS1KeDNqTzkyUURqS2FQcTdud2l5LQ?oc=5)
 
@@ -70,6 +70,16 @@ Source: [GreenevilleSun.com](https://news.google.com/rss/articles/CBMilAJBVV95cU
 <span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L5)</span>
 
 Source: [The Mirror](https://news.google.com/rss/articles/CBMikwFBVV95cUxQcmFiRTlxNENPbWlGU2t6aHJZc2VRM2FKNEJ0RzRBS05Kd04tQlBfQ19PQS1FWDdNWW9qbUY0UWZlTGtZV1MtTjQ3Nms4TGV3NUZ4cTVDcXpvNWVoaFFNQmtDOFBzQWZhd1hHSjVhMHRNTERZZ3h5a0NxYm9OS1NwR25WSUhOdDU5T09aRi04N0dvM00?oc=5)
+
+---
+
+### [Depression, anxiety during holidays sometimes leads to suicide - Yahoo Health](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNRy02Q3UzanREWHJmelpPMTBRWXlydmNjRnFlbmUydThxZW13b01QYW9aZmU1N0FMWTQxbjZySHZLUjhkUDhtYkxKaktvZlhVOFdSbk9hVWVuc2VydHJiOWh3VXM2YWtyVGN3Qml4eWZTekJXUC1IaUFldEdQOHRRcG80VjdoWS1JOUg0bVdaSTRiTnFmZUtFdVpKdEpFelptUS12cG9VenVfY3gtU1VuQ1NOcjRMVEUwb0EzS2ZJUGh0MEJHX3M0dw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L5)</span>
+
+Source: [Yahoo Health](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNRy02Q3UzanREWHJmelpPMTBRWXlydmNjRnFlbmUydThxZW13b01QYW9aZmU1N0FMWTQxbjZySHZLUjhkUDhtYkxKaktvZlhVOFdSbk9hVWVuc2VydHJiOWh3VXM2YWtyVGN3Qml4eWZTekJXUC1IaUFldEdQOHRRcG80VjdoWS1JOUg0bVdaSTRiTnFmZUtFdVpKdEpFelptUS12cG9VenVfY3gtU1VuQ1NOcjRMVEUwb0EzS2ZJUGh0MEJHX3M0dw?oc=5)
 
 ---
 

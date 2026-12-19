@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Pyrazinamide. 10 predicted indications."
 permalink: /news/pyrazinamide/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Pyrazinamide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Pyrazinamide?">
-<strong>Pyrazinamide</strong> currently has <strong>21 news articles</strong>, with 10 predicted indications.
+<strong>Pyrazinamide</strong> currently has <strong>22 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Pyrazinamide with the latest
 <p><a href="{{ '/drugs/pyrazinamide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (21)
+## Related News (22)
+
+### [Zoetis Announces USDA Conditional Approval of First and Only Lyme Disease Vaccine for Horses](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNLTYtM1RJNHJiUXBnU2tGbTNRUFRZY21PdzhsdjNZYnFNNVNnbUw3Q3F1clFYWDIyQ2x0R2pmNjRkNl9EVDlPMFhBN3B6RE5UT2lHZ2JIdXlyb05STjkxeno0TmpXSGxFTjhDZmpOVXN3VXRtVEd0aU5VR0ZqM3c0aUNxN1NxVjFqWmtxQ2Z3SlpNRVdSb3VHcW9lT01OSmFMWUFJZzVrbkIzWFFzazNIeW9BbnFwSzJOX2E2Vkt3N2VWWEE?oc=5)
+
+2026-12-18 <span class="news-indication-tag">lyme disease</span>
+
+<span class="news-basis">Link: “lyme disease” → predicted indication “Lyme disease” (L5)</span>
+
+Source: [EquiManagement](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNLTYtM1RJNHJiUXBnU2tGbTNRUFRZY21PdzhsdjNZYnFNNVNnbUw3Q3F1clFYWDIyQ2x0R2pmNjRkNl9EVDlPMFhBN3B6RE5UT2lHZ2JIdXlyb05STjkxeno0TmpXSGxFTjhDZmpOVXN3VXRtVEd0aU5VR0ZqM3c0aUNxN1NxVjFqWmtxQ2Z3SlpNRVdSb3VHcW9lT01OSmFMWUFJZzVrbkIzWFFzazNIeW9BbnFwSzJOX2E2Vkt3N2VWWEE?oc=5)
+
+---
 
 ### [Integrated sentinel surveillance for Lyme disease in Ontario: Results from a pilot initiative](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRkxRTFJoZzl1aFgyLVB4NXc1YmpVdEZ3UzAzLVZRanBpVTVoVnFESHo2X3lUVWxKcGNxaGhkc25IX1RLUnI2em9wNnJYV041bENLYXUyWkI3Vk1FWWd6YldYWDFkVm10d1BTOHUyTkZhQklka2oySWI3N0RLNmdnbDdVdXdJN19J?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "blood cancer (leukemia) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about blood cancer (leukemia). 26 articles, 10 related drugs."
+description: "Health news about blood cancer (leukemia). 27 articles, 10 related drugs."
 permalink: /news/leukemia/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # blood cancer (leukemia) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about blood cancer (leukemia)?">
-<strong>blood cancer (leukemia)</strong> currently has <strong>26 news articles</strong> and 10 related drugs.
+<strong>blood cancer (leukemia)</strong> currently has <strong>27 news articles</strong> and 10 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ This page brings together the latest health news about “blood cancer” and li
 </ul>
 </div>
 
-## Related News (26)
+## Related News (27)
 
 ### [Experts point out warning signs of leukemia that many people easily overlook.](https://news.google.com/rss/articles/CBMiowFBVV95cUxNUzllbWx0Z2tiNDNXR1VUeUdQTmVGakR1M1VzRVhTb3lpQ0NxQUVid3hJaDNTZ1NpaHpOcE80R2pQUGpWa0hDNHhqU0padzBLa3I0NnB6d0U0eU9nanlhbmZzR0x1dUFHR1ZZMC0yb1lTekJWS3A5OVRBbFF4TlNzWU05YW45czVvZGVBOWRNV3ZmWmhIOHpOT3dDSVZmdXJvQ0ww?oc=5)
 
@@ -62,6 +62,14 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxOY1NhaV
 2026-12-13
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxOSFFlZWlSQmZROGhabm5RWnpIRG9haGI4QmVuZW5OVS1CLTJWVTZ1NzB3NWpSd29xM2NlMDFjUlhEMHhZa18zSlRNeWxCQm5Qd1lIMU5XeG9QaTNXdm9tbkkwUUZBZnpMb05wMWU5RnBJbGZBVlQyeERaanFxNHNhY09DWVZmVzNFV2lPUFMxcW5OWmUxWEdTMzdTSHh3WlYxZ0NSaWd5bHdOa2V5dXZXNW5JdF9LNnZ3QUEtcG5XbE9LckVucmJkR2dn?oc=5)
+
+---
+
+### [Incyte's Blood Cancer Drug Shows Early Promise as Phase 3 Trial Nears - Yahoo Finance](https://news.google.com/rss/articles/CBMilwFBVV95cUxQNzBScEN4bnhiY0hERllQZ09MZHk5WEtCRXNSYmtUeUJNNFRTRE5zRWNRUFJWbjZYSHZlbUJkdWtibnhHOS1aellaQ0g2MUlfQlhsRVNnR3VjRU5WeUtHa1MydUxDOGZzV1FwZTdHNUpaYzBFU0NpSGJhWXBqUDRIZUFxWVozYXdtbXdzMXFKTmNMZUpCWjYw?oc=5)
+
+2026-12-13
+
+Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMilwFBVV95cUxQNzBScEN4bnhiY0hERllQZ09MZHk5WEtCRXNSYmtUeUJNNFRTRE5zRWNRUFJWbjZYSHZlbUJkdWtibnhHOS1aellaQ0g2MUlfQlhsRVNnR3VjRU5WeUtHa1MydUxDOGZzV1FwZTdHNUpaYzBFU0NpSGJhWXBqUDRIZUFxWVozYXdtbXdzMXFKTmNMZUpCWjYw?oc=5)
 
 ---
 

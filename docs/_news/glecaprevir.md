@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Glecaprevir. 10 predicted indications."
 permalink: /news/glecaprevir/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-19
 ---
 
 # Glecaprevir News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Glecaprevir?">
-<strong>Glecaprevir</strong> currently has <strong>35 news articles</strong>, with 10 predicted indications.
+<strong>Glecaprevir</strong> currently has <strong>37 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ This page combines the AI-predicted indications for Glecaprevir with the latest 
 <p><a href="{{ '/drugs/glecaprevir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (35)
+## Related News (37)
+
+### [Sagara Monkey Fever Response Targets Five Villages - Urban Acres](https://news.google.com/rss/articles/CBMiekFVX3lxTFBlWDFOdWZ0UER1NkZpSEZyY1ZvMVFzYS02akFXTHp2THlJLWlwSkdQNVZkMEh6QkpEMVZ4WHZDTlU2Mkd5Q0hwNlRBM2E1djVIMUxOR2U0djlySVRPUDAwVEVBeFp2UlpuVXJnOGtZd3Qxcnh6UmZGMGV3?oc=5)
+
+2026-12-17 <span class="news-indication-tag">monkey fever</span>
+
+<span class="news-basis">Link: “monkey fever” → predicted indication “Kyasanur forest disease” (L5)</span>
+
+Source: [Urban Acres](https://news.google.com/rss/articles/CBMiekFVX3lxTFBlWDFOdWZ0UER1NkZpSEZyY1ZvMVFzYS02akFXTHp2THlJLWlwSkdQNVZkMEh6QkpEMVZ4WHZDTlU2Mkd5Q0hwNlRBM2E1djVIMUxOR2U0djlySVRPUDAwVEVBeFp2UlpuVXJnOGtZd3Qxcnh6UmZGMGV3?oc=5)
+
+---
+
+### [Three cases of Kyasanur Forest Disease reported in Shivamogga, India - Atlas Global de Riesgo](https://news.google.com/rss/articles/CBMioAFBVV95cUxOUXJIckhPeXRXdUx4QmFPaURmVzVtTU80dUVMYVg1NjR4ZzJQa1BGNU03OW1mQUtBaU5aRU5NNFltWjBPeTJ2WWF6QTFxZW9LaHp5Q0dLcDdwYnZRX0ZwQUNKOXpnMTJtNVZVY0J5U3pYX3VDZklOVkV0aFpORGlmSnF2aEhwRWlfUXZ5OGEwVE5ValJrcWZZUTBKM0Q1d2JB?oc=5)
+
+2026-12-16 <span class="news-indication-tag">kyasanur forest disease</span>
+
+<span class="news-basis">Link: “kyasanur forest disease” → predicted indication “Kyasanur forest disease” (L5)</span>
+
+Source: [Atlas Global de Riesgo](https://news.google.com/rss/articles/CBMioAFBVV95cUxOUXJIckhPeXRXdUx4QmFPaURmVzVtTU80dUVMYVg1NjR4ZzJQa1BGNU03OW1mQUtBaU5aRU5NNFltWjBPeTJ2WWF6QTFxZW9LaHp5Q0dLcDdwYnZRX0ZwQUNKOXpnMTJtNVZVY0J5U3pYX3VDZklOVkV0aFpORGlmSnF2aEhwRWlfUXZ5OGEwVE5ValJrcWZZUTBKM0Q1d2JB?oc=5)
+
+---
 
 ### [Gilead Concludes Pan-Canadian Negotiations for HEPCLUDEX® (bulevirtide), Advancing Public Access for Canadians with Hepatitis Delta - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMilgFBVV95cUxNT043SnJaNVVUeU05MFhHTFNmMnZWRTFNZWY5eTJRM2ZQZmNHNlJRa2JYdVFrZTRYb2JXT3BXMlJMNExDWkVEZDEtVTlUcWJ4alVNVUFHNUhmcHczWTZqdXFMdlpRaXV0NjBuaW5mWElydXVMdWNLNTN6Y3FMeFpuMEdOUEI3ak5zb0NhUHVLbFA3dm83d2c?oc=5)
 

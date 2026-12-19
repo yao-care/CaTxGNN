@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Amikacin?">
-<strong>Amikacin</strong> currently has <strong>26 news articles</strong>, with 10 predicted indications.
+<strong>Amikacin</strong> currently has <strong>28 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Amikacin with the latest hea
 <p><a href="{{ '/drugs/amikacin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (26)
+## Related News (28)
 
 ### [Digital Acrocyanosis, Reactive Arthritis, and Organizing Pneumonia With Fibrotic Progression Associated With Mycoplasma pneumoniae: A Case Report](https://news.google.com/rss/articles/CBMipwJBVV95cUxOTk90UGYwMzdKcDZLY3VqMlI5MERsZGhxUW5LVnB5ZVhIVmtJZ1JtTHJlTlF0WFFFdHlEQktfSXFPbVRfNGhfMFpvRV9nVHRWUTRQMEN0MlN4OHduRjJpUkVHNnpyaFhONW5jc2RNQUdYRTdFdlpGaUY2cjZNQmJsNmNwc2hyTFEwVm4tN21XVnNhQThQdThLa1VrWnBPUFFJajdyOHU2Z3NOYXlJZ0s1cVduSV91LUloUjhlZUVnX2VlRTlaSVFkQTB6bTlpNXVHSzNuR3pWZ2pLeTQ0bjBGT19mVUZsQ0VUa2p4NGFheGhnSXdNSGotOE1VUll5akpibXR6NGwyYm9SMVk0MVRoS0ZvRTI5ZjlwLWZFeWRFTlR3YkRoejNz?oc=5)
 
@@ -51,6 +51,26 @@ This page combines the AI-predicted indications for Amikacin with the latest hea
 <span class="news-basis">Link: “pneumonia” → original (approved) indication</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMipwJBVV95cUxOTk90UGYwMzdKcDZLY3VqMlI5MERsZGhxUW5LVnB5ZVhIVmtJZ1JtTHJlTlF0WFFFdHlEQktfSXFPbVRfNGhfMFpvRV9nVHRWUTRQMEN0MlN4OHduRjJpUkVHNnpyaFhONW5jc2RNQUdYRTdFdlpGaUY2cjZNQmJsNmNwc2hyTFEwVm4tN21XVnNhQThQdThLa1VrWnBPUFFJajdyOHU2Z3NOYXlJZ0s1cVduSV91LUloUjhlZUVnX2VlRTlaSVFkQTB6bTlpNXVHSzNuR3pWZ2pLeTQ0bjBGT19mVUZsQ0VUa2p4NGFheGhnSXdNSGotOE1VUll5akpibXR6NGwyYm9SMVk0MVRoS0ZvRTI5ZjlwLWZFeWRFTlR3YkRoejNz?oc=5)
+
+---
+
+### [70-Something Hospitalized With Pneumonia Dies... China Reports MERS Cases in 11 Years](https://news.google.com/rss/articles/CBMibkFVX3lxTFA2M2t2cGtMUkI2bkZUendrNVJkLVFyWFhwSzZGZWtrVTJCRzJzaGRSSGpyUXlVNjdyQ2laaEFMMThUU2tZU3dEaUp2LXlvYWNlQkpyOW5YS2hKdmItVS1sd3FfN3hVdTlnWF9MaEJ3?oc=5)
+
+2026-12-19 <span class="news-indication-tag">pneumonia</span>
+
+<span class="news-basis">Link: “pneumonia” → original (approved) indication</span>
+
+Source: [news.sbs.co.kr](https://news.google.com/rss/articles/CBMibkFVX3lxTFA2M2t2cGtMUkI2bkZUendrNVJkLVFyWFhwSzZGZWtrVTJCRzJzaGRSSGpyUXlVNjdyQ2laaEFMMThUU2tZU3dEaUp2LXlvYWNlQkpyOW5YS2hKdmItVS1sd3FfN3hVdTlnWF9MaEJ3?oc=5)
+
+---
+
+### [China Confirms Three MERS Cases Initially Mistaken for Pneumonia: One Patient Dies](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5pQmFfN2RLMEozYmEtSkQwTkU4N1FMRDhvcDNCQm1VbTU1Z1RBeTQwcnZQcU5BQm90aEN5czhEMHVmQjdFMXRIdlBnc3R3SWJUamc?oc=5)
+
+2026-12-19 <span class="news-indication-tag">pneumonia</span>
+
+<span class="news-basis">Link: “pneumonia” → original (approved) indication</span>
+
+Source: [매일경제](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5pQmFfN2RLMEozYmEtSkQwTkU4N1FMRDhvcDNCQm1VbTU1Z1RBeTQwcnZQcU5BQm90aEN5czhEMHVmQjdFMXRIdlBnc3R3SWJUamc?oc=5)
 
 ---
 

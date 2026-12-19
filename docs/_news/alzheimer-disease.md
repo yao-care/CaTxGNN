@@ -3,9 +3,9 @@ layout: default
 title: "dementia (Alzheimer disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about dementia (Alzheimer disease). 24 articles, 2 related drugs."
+description: "Health news about dementia (Alzheimer disease). 25 articles, 2 related drugs."
 permalink: /news/alzheimer-disease/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # dementia (Alzheimer disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about dementia (Alzheimer disease)?">
-<strong>dementia (Alzheimer disease)</strong> currently has <strong>24 news articles</strong> and 2 related drugs.
+<strong>dementia (Alzheimer disease)</strong> currently has <strong>25 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,13 +31,21 @@ This page brings together the latest health news about “dementia” and lists 
 </ul>
 </div>
 
-## Related News (24)
+## Related News (25)
 
 ### [AI Speech Analysis Could Detect Early Signs of Dementia in Under a Minute](https://news.google.com/rss/articles/CBMiogFBVV95cUxONmJycDJfTjFaMmZMSXNWWS1YQnhadzhNZ1R6c2M0SFphY3lRTmwwbkJRTjNKV2Y1UzkyN3ppeWZrcXhfdnRmRTdCdHJzbk93Uk1fQ2lpZzdOV3o2RmJycERWOUZCRnN1Q3VfNkxJU0FKZ0R2UFQxYlllUkxIYmRheE9SbWZTOWpJTzFZaEt3Mlo4YXM3QmwwM3hrWVp3Y1lCenc?oc=5)
 
 2026-12-18
 
 Source: [SSBCrack](https://news.google.com/rss/articles/CBMiogFBVV95cUxONmJycDJfTjFaMmZMSXNWWS1YQnhadzhNZ1R6c2M0SFphY3lRTmwwbkJRTjNKV2Y1UzkyN3ppeWZrcXhfdnRmRTdCdHJzbk93Uk1fQ2lpZzdOV3o2RmJycERWOUZCRnN1Q3VfNkxJU0FKZ0R2UFQxYlllUkxIYmRheE9SbWZTOWpJTzFZaEt3Mlo4YXM3QmwwM3hrWVp3Y1lCenc?oc=5)
+
+---
+
+### [Acute Kidney Injury Risk Rises Years Before Dementia Diagnosis](https://news.google.com/rss/articles/CBMiqAFBVV95cUxObkFDNTFZd3doZ3l4ZnU3Q0NOM1dmZGwxdzl0cS1qeWxkYVMyazFDYXY2MS1QajVuZXdQTFBwR2lxRTRNa2o4Y0Z2Z216OHlyUVBIeHBlcXFtQ0c2bUV0c3E1OUw3QXBJNWMxd29EVFk0dkhrdHV0eGlXbHc4VThua2xmTHpTMjlzS0NOTThFYUZKeE9HbTBfWERCREI1LXM1QkF2b2pKOU4?oc=5)
+
+2026-12-18
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMiqAFBVV95cUxObkFDNTFZd3doZ3l4ZnU3Q0NOM1dmZGwxdzl0cS1qeWxkYVMyazFDYXY2MS1QajVuZXdQTFBwR2lxRTRNa2o4Y0Z2Z216OHlyUVBIeHBlcXFtQ0c2bUV0c3E1OUw3QXBJNWMxd29EVFk0dkhrdHV0eGlXbHc4VThua2xmTHpTMjlzS0NOTThFYUZKeE9HbTBfWERCREI1LXM1QkF2b2pKOU4?oc=5)
 
 ---
 

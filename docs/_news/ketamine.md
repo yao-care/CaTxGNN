@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ketamine. 1 predicted indications."
 permalink: /news/ketamine/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-19
 ---
 
 # Ketamine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="What news is there about Ketamine?">
-<strong>Ketamine</strong> currently has <strong>1 news articles</strong>, with 1 predicted indications.
+<strong>Ketamine</strong> currently has <strong>2 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ This page combines the AI-predicted indications for Ketamine with the latest hea
 <p><a href="{{ '/drugs/ketamine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Intramuscular ketamine for fatigue and cognitive symptoms in adults with Long COVID in an open-label single-arm pilot study](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1VazR5VHplVHg5SjlhOFRLR3laNVFVcjNON3ZRVU9zYW1waUZ2Z2gzY19QWDNvZ0t4azJGR1d1OVpTR0RwOG5NSWo3SXI5WllHaTlrM0g5Qnl5UFI0MUdV?oc=5)
+
+2026-12-18 <span class="news-drug-tag">Ketamine</span>
+
+<span class="news-basis">Link: “ketamine” → the news mentions this drug</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1VazR5VHplVHg5SjlhOFRLR3laNVFVcjNON3ZRVU9zYW1waUZ2Z2gzY19QWDNvZ0t4azJGR1d1OVpTR0RwOG5NSWo3SXI5WllHaTlrM0g5Qnl5UFI0MUdV?oc=5)
+
+---
 
 ### ['I was scared to go toilet' - Student, 32, reveals ketamine addiction horror that 'destroyed' bladder & caused psychosis - The Irish Sun](https://news.google.com/rss/articles/CBMijgFBVV95cUxQVFVJeTc4Q3N5SFVqRm1UbU44Zl9qM0FCMldpUkJwM0V0cW45bWtjbWQtQkxIR3ZlR01GZFE3c1BYa09PcFA3cXhkS0hqMnR5V2k3VTBqektBbXM5X2U0bk81MFJzYXdjcGIxWFd2WnZGbzdCNHFnZWg2VzhCWFAxMjBSNmlsQnFESWpHMk9R?oc=5)
 

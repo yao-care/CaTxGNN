@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Eribulin. 9 predicted indications."
 permalink: /news/eribulin/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Eribulin News
@@ -115,7 +115,7 @@ Source: [Corsicana Daily Sun](https://news.google.com/rss/articles/CBMipgJBVV95c
 
 ### [Lifileucel Shows 50% Response Rate in Refractory UPS and Liposarcoma - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMimAFBVV95cUxOaEctdTNTNzJFcGdDSE9VWVgtMXlEMzQ5SnBCMXhnbVBwUjZlRWtwY1pMV2Z6SElvMTNaWEc4SERkMUpZWE41SUZ5ajNwZUFDTlpjNVVxNUM4ck9Pem1rdXNHZGFhV3hFMV9IamUxMzlfSEhGM3h2cWJsbUl4V0VJQnM2TmNQLUhQWGVJcGR1cXU2TUpyVW9vMg?oc=5)
 
-2026-12-10 <span class="news-indication-tag">liposarcoma</span>
+2026-12-16 <span class="news-indication-tag">liposarcoma</span>
 
 <span class="news-basis">Link: “liposarcoma” → original (approved) indication</span>
 
