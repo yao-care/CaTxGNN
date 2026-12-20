@@ -5,7 +5,7 @@ parent: Moderate Evidence (L3-L4)
 nav_order: 314
 evidence_level: L4
 indication_count: 3
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-15
 description: "Efavirenz: predicted new indication Simian immunodeficiency virus infection (evidence level L4). Approved use: HIV infectious disease"
 monitor_inn: "EFAVIRENZ"
 predicted_indications: ["simian immunodeficiency virus infection", "feline acquired immunodeficiency syndrome", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter"]
@@ -52,8 +52,8 @@ This prediction mostly reflects an animal model of HIV-1 therapy rather than a t
 | Predicted New Indication | Simian immunodeficiency virus infection |
 | TxGNN Prediction Score | 0.9980 |
 | Evidence Level | L4 (preclinical and animal studies only; no clinical trials) |
-| Canada Market Status | Marketed (marketed DINs: 8 of 8) |
-| Number of DINs | 8 (marketed: 8) |
+| Canada Market Status | Marketed (marketed DINs: 7 of 8; cancelled: 1) |
+| Number of DINs | 8 (marketed: 7) |
 | Recommended Decision | Hold |
 
 ---
@@ -104,7 +104,7 @@ The table shows the most relevant publications. All are animal, in vitro, or mec
 | 02461412 | MYLAN-EFAVIRENZ/EMTRICITABINE/TENOFOVIR DISOPROXIL FUMARATE | EFAVIRENZ; EMTRICITABINE; TENOFOVIR DISOPROXIL FUMARATE | Marketed |
 | 02468247 | APO-EFAVIRENZ-EMTRICITABINE-TENOFOVIR | EFAVIRENZ; EMTRICITABINE; TENOFOVIR DISOPROXIL FUMARATE | Marketed |
 | 02478404 | AURO-EFAVIRENZ-EMTRICITABINE-TENOFOVIR | EFAVIRENZ; EMTRICITABINE; TENOFOVIR DISOPROXIL FUMARATE | Marketed |
-| 02519461 | JAMP EFAVIRENZ/EMTRICITABINE/TENOFOVIR DISOPROXIL FUMARATE | EFAVIRENZ; EMTRICITABINE; TENOFOVIR DISOPROXIL FUMARATE | Marketed |
+| 02519461 | JAMP EFAVIRENZ/EMTRICITABINE/TENOFOVIR DISOPROXIL FUMARATE | EFAVIRENZ; EMTRICITABINE; TENOFOVIR DISOPROXIL FUMARATE | Cancelled post market |
 
 Source: Health Canada Drug Product Database (DPD); product names, active ingredients and status as recorded in the DPD, sorted by status and then by DIN.
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Tacrolimus. 2 predicted indications."
 permalink: /news/tacrolimus/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-19
 ---
 
 # Tacrolimus News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="What news is there about Tacrolimus?">
-<strong>Tacrolimus</strong> currently has <strong>5 news articles</strong>, with 2 predicted indications.
+<strong>Tacrolimus</strong> currently has <strong>11 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -27,14 +27,74 @@ This page combines the AI-predicted indications for Tacrolimus with the latest h
 <ul>
 <li><strong>Evidence level</strong>: L2</li>
 <li><strong>Predicted indications (2)</strong>:<ul>
-<li>seborrheic dermatitis</li>
+<li class="indication-matched">seborrheic dermatitis<span class="indication-tag">📰 seborrheic dermatitis</span></li>
 <li>parapsoriasis</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/tacrolimus/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (11)
+
+### [Emerging Nonsteroidal Options for Seborrheic Dermatitis - Dermatology Times](https://news.google.com/rss/articles/CBMimAFBVV95cUxNcF9mNGZnSkZkTGR5U0xVNEhURTQxcUVKR05McnhCcldPajJKVE9IUWhCUXkwLXUzYjhWMVRBSW5yMC1MUjlnM1BZUGwwQkEyLTNSdWlfXy1iS1kwTEgtUmNwNGk4bmhMWEJWQ202clNtTmljV2hPcEZFS0pWQzF1N0NrcGpUcHBDeTVPYkpyRjNULWxEeGtRcQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">dermatitis</span> <span class="news-indication-tag">seborrheic dermatitis</span>
+
+<span class="news-basis">Link: “dermatitis” → original (approved) indication; “seborrheic dermatitis” → predicted indication “seborrheic dermatitis” (L2)</span>
+
+Source: [Dermatology Times](https://news.google.com/rss/articles/CBMimAFBVV95cUxNcF9mNGZnSkZkTGR5U0xVNEhURTQxcUVKR05McnhCcldPajJKVE9IUWhCUXkwLXUzYjhWMVRBSW5yMC1MUjlnM1BZUGwwQkEyLTNSdWlfXy1iS1kwTEgtUmNwNGk4bmhMWEJWQ202clNtTmljV2hPcEZFS0pWQzF1N0NrcGpUcHBDeTVPYkpyRjNULWxEeGtRcQ?oc=5)
+
+---
+
+### [Long-Term Control and Real-World Seborrheic Dermatitis Care - Dermatology Times](https://news.google.com/rss/articles/CBMingFBVV95cUxOUVlKdnJUa3VaTjBrV3VMbjJMTy1JeThfTVpaOTIyTTlUQXl1Y1JrbUFzaU1vMmVnZzh1clNWWmdBUHZQeHZUYkhyM3pXVTBOdERudUx0QUJSUlpNTERNREpMRWpqd3dVSWhZTm1NTFk4aWFsZVdFTERsSXhhd2hsQ3lpcWc4LUp6Y0dNNy1LRUEyamVKbEVaYVZwYWpuUQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">dermatitis</span> <span class="news-indication-tag">seborrheic dermatitis</span>
+
+<span class="news-basis">Link: “dermatitis” → original (approved) indication; “seborrheic dermatitis” → predicted indication “seborrheic dermatitis” (L2)</span>
+
+Source: [Dermatology Times](https://news.google.com/rss/articles/CBMingFBVV95cUxOUVlKdnJUa3VaTjBrV3VMbjJMTy1JeThfTVpaOTIyTTlUQXl1Y1JrbUFzaU1vMmVnZzh1clNWWmdBUHZQeHZUYkhyM3pXVTBOdERudUx0QUJSUlpNTERNREpMRWpqd3dVSWhZTm1NTFk4aWFsZVdFTERsSXhhd2hsQ3lpcWc4LUp6Y0dNNy1LRUEyamVKbEVaYVZwYWpuUQ?oc=5)
+
+---
+
+### [Living With Eczema: Dermat Explains Why It Affects More Than Your Skin - ETV Bharat](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNHN3VUpnV2xTZlp5NDBWTkxhUkNhLU9QNkFxTTc5bzd6U0E2Nkx1amJQUmFWV3dMQ3pGdmF4MHE3MHFUUzRVV0RGZ2VtYVA0OGJzYW5wUlNqTUpnRy1Na2Vja1BXWnlNR0dHR09MaHFWaHJHNGdtTVNGdjd0R1NwdGRENnR5a2Vu0gGOAUFVX3lxTE1TT2VQMUUyNnlCclJOcjVlRXdPYWJmWVNXcHZ6T0pGQ2Z3RzlWbnlLeDlGVEFyS1ZVNG9uSWo4STVWMmtYSGZhUmNEQlkwWW43eW1yRmJ2d3dJd1NIajFkWGZyWEN1VVB4UDN1ZjJDZUktUW52VkNobE9SVnZ0VEZ3R0V5V2I0TkFOdU5GRnc?oc=5)
+
+2026-12-18 <span class="news-indication-tag">eczema</span>
+
+<span class="news-basis">Link: “eczema” → original (approved) indication</span>
+
+Source: [ETV Bharat](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNHN3VUpnV2xTZlp5NDBWTkxhUkNhLU9QNkFxTTc5bzd6U0E2Nkx1amJQUmFWV3dMQ3pGdmF4MHE3MHFUUzRVV0RGZ2VtYVA0OGJzYW5wUlNqTUpnRy1Na2Vja1BXWnlNR0dHR09MaHFWaHJHNGdtTVNGdjd0R1NwdGRENnR5a2Vu0gGOAUFVX3lxTE1TT2VQMUUyNnlCclJOcjVlRXdPYWJmWVNXcHZ6T0pGQ2Z3RzlWbnlLeDlGVEFyS1ZVNG9uSWo4STVWMmtYSGZhUmNEQlkwWW43eW1yRmJ2d3dJd1NIajFkWGZyWEN1VVB4UDN1ZjJDZUktUW52VkNobE9SVnZ0VEZ3R0V5V2I0TkFOdU5GRnc?oc=5)
+
+---
+
+### [Topical PDE4 Inhibition Evidence in Seborrheic Dermatitis - Dermatology Times](https://news.google.com/rss/articles/CBMimwFBVV95cUxNZmwyeUxZbUIwWGg3MTBXLVlQRl9nUmthWXpNMXNvQnloZ1c0MTFwRkpoMjhxV0NnTmIxX3JUSFFqclhyVTh4LVdSMThsbnVPaHlkV2ZuS3VqM05IOXMwWHNUdnlBMWV0YXNPa1FqdTBvTGtGSkYybW4weWRPSGxaVDFTNWtwbTJRWXdrWm9mWkJDS0NaeHJjT2FrYw?oc=5)
+
+2026-12-11 <span class="news-indication-tag">dermatitis</span> <span class="news-indication-tag">seborrheic dermatitis</span>
+
+<span class="news-basis">Link: “dermatitis” → original (approved) indication; “seborrheic dermatitis” → predicted indication “seborrheic dermatitis” (L2)</span>
+
+Source: [Dermatology Times](https://news.google.com/rss/articles/CBMimwFBVV95cUxNZmwyeUxZbUIwWGg3MTBXLVlQRl9nUmthWXpNMXNvQnloZ1c0MTFwRkpoMjhxV0NnTmIxX3JUSFFqclhyVTh4LVdSMThsbnVPaHlkV2ZuS3VqM05IOXMwWHNUdnlBMWV0YXNPa1FqdTBvTGtGSkYybW4weWRPSGxaVDFTNWtwbTJRWXdrWm9mWkJDS0NaeHJjT2FrYw?oc=5)
+
+---
+
+### [Topical Corticosteroid Stewardship in Seborrheic Dermatitis - Dermatology Times](https://news.google.com/rss/articles/CBMingFBVV95cUxQRWdVNVU4TklnVUpGRlZIVEgwcms4bTNKU2luc2swdFF6bUNSVlA1QTBfSzQtRUI2N3ZJck5SVG5KUEhaRU5rMHprSU91Ykdhc2hLNXFSUzcwN3B5R21YTkNKRHJXU2FuMEhuWFBqYTA5WWVaODBLMjZxSmljQVdMUU1FdlNSa0JlbTUyUl8ydGVnenVLM05kcnJnVlJ4UQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">dermatitis</span> <span class="news-indication-tag">seborrheic dermatitis</span>
+
+<span class="news-basis">Link: “dermatitis” → original (approved) indication; “seborrheic dermatitis” → predicted indication “seborrheic dermatitis” (L2)</span>
+
+Source: [Dermatology Times](https://news.google.com/rss/articles/CBMingFBVV95cUxQRWdVNVU4TklnVUpGRlZIVEgwcms4bTNKU2luc2swdFF6bUNSVlA1QTBfSzQtRUI2N3ZJck5SVG5KUEhaRU5rMHprSU91Ykdhc2hLNXFSUzcwN3B5R21YTkNKRHJXU2FuMEhuWFBqYTA5WWVaODBLMjZxSmljQVdMUU1FdlNSa0JlbTUyUl8ydGVnenVLM05kcnJnVlJ4UQ?oc=5)
+
+---
+
+### [Scientists discover hidden skin structures causing recurring eczema flare-ups](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRHNNNVowVDNWV2wwb2dYLUZfTUpndXljMHNDdmpKVmxGLXVTUTJpZDlLYXc5dVV3TVNkdFdOUHNDTTY3LWtJQ2N6dEJFc0xRTWpWNWRFcnE1YzRCQm9WVXVlRWVzLU91Ri1iWHBNXzF0YTZXSUU1VzdGNElINkQ5bGtPLThuY0JMb3FqdWhBQm5qNG9vX2oySE96Y3JVanRkM0RkU010MzZWaUZYYk04emh0MlFyazVZdWc4LS13cjhIOVk?oc=5)
+
+2026-12-10 <span class="news-indication-tag">eczema</span>
+
+<span class="news-basis">Link: “eczema” → original (approved) indication</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRHNNNVowVDNWV2wwb2dYLUZfTUpndXljMHNDdmpKVmxGLXVTUTJpZDlLYXc5dVV3TVNkdFdOUHNDTTY3LWtJQ2N6dEJFc0xRTWpWNWRFcnE1YzRCQm9WVXVlRWVzLU91Ri1iWHBNXzF0YTZXSUU1VzdGNElINkQ5bGtPLThuY0JMb3FqdWhBQm5qNG9vX2oySE96Y3JVanRkM0RkU010MzZWaUZYYk04emh0MlFyazVZdWc4LS13cjhIOVk?oc=5)
+
+---
 
 ### [Large-scale study finds strong link between childhood eczema and allergic contact rashes - Medical Xpress](https://news.google.com/rss/articles/CBMigwFBVV95cUxPSjNOQVRVQklpam1yVjRaVUNCQXRseFh3NHpTdk5qWEVXeVdmSW9CaEtleENpYVdnZEVNUEFyb2pjOWZkU3RHQ19aRUtlaFRnVW5QMVFvVXd0RVBpMHV5dWl2c19oamZ3UnJPQVV6TFd0ZENZSzhLQmk2RFVxalJYbDZETQ?oc=5)
 

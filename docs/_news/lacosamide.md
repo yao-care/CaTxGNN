@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lacosamide. 10 predicted indications."
 permalink: /news/lacosamide/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-18
 ---
 
 # Lacosamide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about Lacosamide?">
-<strong>Lacosamide</strong> currently has <strong>16 news articles</strong>, with 10 predicted indications.
+<strong>Lacosamide</strong> currently has <strong>21 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,57 @@ This page combines the AI-predicted indications for Lacosamide with the latest h
 <p><a href="{{ '/drugs/lacosamide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (16)
+## Related News (21)
+
+### [Harmony Biosciences to pay up to $1.14 billion for epilepsy drugmaker Neurelis - 101 WIXX](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaE55cTA5a2ViMFhWc3VoYzdHLWdaU3BBRm92c01nSm1RZzhlS0lKakxsY18xZlNMTGJxamdqcnVRVzhiZjY2V29OU2dmNzFMZHphTEFITGFTTjZZM3lwWGtCRjJPLXZ4c0hBOFZ4eHlVM0sxR3dCeWl4MXFZTnpNQmRHNkV6NzNWeDR6VjZzcHBvX0czUEs5ZW5Ld3dzZkNzRFB3aUdGdlR1QQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">epilepsy</span>
+
+<span class="news-basis">Link: “epilepsy” → original (approved) indication</span>
+
+Source: [101 WIXX](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaE55cTA5a2ViMFhWc3VoYzdHLWdaU3BBRm92c01nSm1RZzhlS0lKakxsY18xZlNMTGJxamdqcnVRVzhiZjY2V29OU2dmNzFMZHphTEFITGFTTjZZM3lwWGtCRjJPLXZ4c0hBOFZ4eHlVM0sxR3dCeWl4MXFZTnpNQmRHNkV6NzNWeDR6VjZzcHBvX0czUEs5ZW5Ld3dzZkNzRFB3aUdGdlR1QQ?oc=5)
+
+---
+
+### [Manic episode with substance use in Minneapolis, Minneapolis MN - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMVhrOGl1dW5pY1U0SUZKbk90NGFkUXRDMkdieXdwQnlyeUR5REl4N0ZuNlM1V2Z0NVBjOEJuazF3U0FDNXdES1NyQVpNaDJKbDZtaEVWTVpVbC1aS1FFdVU4a1EySWVzYkxseGdueFdzYkpEV2N3S0pPMWpldFRZYlZ5TGgxMDI1eTFBWmF6QXpvZzQwSXItRzhfQ3VlaTNPTEZXemJrcGJZczFTSUQ3ZEhNaTNyalBRakRRbnY3RWFSZw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">manic episode</span>
+
+<span class="news-basis">Link: “manic episode” → predicted indication “manic bipolar affective disorder” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMVhrOGl1dW5pY1U0SUZKbk90NGFkUXRDMkdieXdwQnlyeUR5REl4N0ZuNlM1V2Z0NVBjOEJuazF3U0FDNXdES1NyQVpNaDJKbDZtaEVWTVpVbC1aS1FFdVU4a1EySWVzYkxseGdueFdzYkpEV2N3S0pPMWpldFRZYlZ5TGgxMDI1eTFBWmF6QXpvZzQwSXItRzhfQ3VlaTNPTEZXemJrcGJZczFTSUQ3ZEhNaTNyalBRakRRbnY3RWFSZw?oc=5)
+
+---
+
+### [EMA Widens Epilepsy Options in Dravet’s, CDKL5 Disorder](https://news.google.com/rss/articles/CBMiogFBVV95cUxNUW9nXzdzZ1lTVFRlbGJ2NzBVTDhxcHU5bW1IMFpGU0V2V05mUkRwYnNqdFFfajk5dTJCLU1Sc3NiRndNdGRZLTNhUDZhNUkzV3V3Ymk4WjJqb3E4T196LWJnemJnMUNpQVpuX3FIYkw0Q2RwN3JuNnQtdDkxRk13N1pXOEJxZ3p5X0M5UjdYckhHaWhkcGNqYjltUEE4blZHWWc?oc=5)
+
+2026-12-15 <span class="news-indication-tag">epilepsy</span>
+
+<span class="news-basis">Link: “epilepsy” → original (approved) indication</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMiogFBVV95cUxNUW9nXzdzZ1lTVFRlbGJ2NzBVTDhxcHU5bW1IMFpGU0V2V05mUkRwYnNqdFFfajk5dTJCLU1Sc3NiRndNdGRZLTNhUDZhNUkzV3V3Ymk4WjJqb3E4T196LWJnemJnMUNpQVpuX3FIYkw0Q2RwN3JuNnQtdDkxRk13N1pXOEJxZ3p5X0M5UjdYckhHaWhkcGNqYjltUEE4blZHWWc?oc=5)
+
+---
+
+### [Queensland tribunal permanently bars teacher over violent manic episode - The Educator](https://news.google.com/rss/articles/CBMivgFBVV95cUxOd2szaXVmWGFnQVYySDI4aDlGSHNZTWExTVVkcHVkWW9ITDNvaV91WkJhUmpFX2FqY2NyU094T04zbUpvY2RtQVlpM2Y1VDliM2dxdnlwbHBwWTItU1NFeTNuNGdsVU4xTFRkUVdoU21vVDR6VVppRWpCMTN6MXMyMG9BV0dPNm9KQkZ0YW9NU2FBd1dYWG14VE4za0d4eUJqWmpqMHRkRkxaTGVmaVk0dFM1U2JpVUFhYlNRUEN3?oc=5)
+
+2026-12-14 <span class="news-indication-tag">manic episode</span>
+
+<span class="news-basis">Link: “manic episode” → predicted indication “manic bipolar affective disorder” (L5)</span>
+
+Source: [The Educator](https://news.google.com/rss/articles/CBMivgFBVV95cUxOd2szaXVmWGFnQVYySDI4aDlGSHNZTWExTVVkcHVkWW9ITDNvaV91WkJhUmpFX2FqY2NyU094T04zbUpvY2RtQVlpM2Y1VDliM2dxdnlwbHBwWTItU1NFeTNuNGdsVU4xTFRkUVdoU21vVDR6VVppRWpCMTN6MXMyMG9BV0dPNm9KQkZ0YW9NU2FBd1dYWG14VE4za0d4eUJqWmpqMHRkRkxaTGVmaVk0dFM1U2JpVUFhYlNRUEN3?oc=5)
+
+---
+
+### [Woman having manic episode during welfare check, Houston TX - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitwFBVV95cUxPajRubTJjTUJwOFh5dldyX2lndTQ0dWdMU3hmZGdRdGxEakFWRUNOQlRvY00tME4zSG02dnY3Y3phMkxKZER4N2JZUFRwT0ZvakZnSWhNb25jSE1DUFdZM3JKYVhrZWpiRkl3UHBWZVFBZ1lhd3k0bzQ5NjBhcnQ1V3ZGX1BMTlNlb0JzOG9ySWZ4N2ZaZDQ2aHBxVUpGNEZOakFRZGZnbVgxWTcwcEItSkNVNmx2S2M?oc=5)
+
+2026-12-14 <span class="news-indication-tag">manic episode</span>
+
+<span class="news-basis">Link: “manic episode” → predicted indication “manic bipolar affective disorder” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitwFBVV95cUxPajRubTJjTUJwOFh5dldyX2lndTQ0dWdMU3hmZGdRdGxEakFWRUNOQlRvY00tME4zSG02dnY3Y3phMkxKZER4N2JZUFRwT0ZvakZnSWhNb25jSE1DUFdZM3JKYVhrZWpiRkl3UHBWZVFBZ1lhd3k0bzQ5NjBhcnQ1V3ZGX1BMTlNlb0JzOG9ySWZ4N2ZaZDQ2aHBxVUpGNEZOakFRZGZnbVgxWTcwcEItSkNVNmx2S2M?oc=5)
+
+---
 
 ### ['I feel so alone'- Bolton girl, 13, with Tourette's speaks out - The Bolton News](https://news.google.com/rss/articles/CBMinwFBVV95cUxNVkNLU1RQVUV3Q3FCVDhFSWIxSWZSZ01EdVZScU9QbjJiVUczYnlvV3prakNfTWYyd0RSVFJuR0FRT1hjOVlIVGNCbWgxNVM1d201eFpkNUlyb0dfREtoRUJEV0gxVGdJME1XUjY0NlJjNzk3SExKa3E5Vk9RaEhfcmlDMkM5WU16akhJekxJLWdQYlBkdmdZaGtNb044UEU?oc=5)
 

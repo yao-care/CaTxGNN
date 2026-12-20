@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cyclobenzaprine. 3 predicted indications."
 permalink: /news/cyclobenzaprine/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-16
 ---
 
 # Cyclobenzaprine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Cyclobenzaprine?">
-<strong>Cyclobenzaprine</strong> currently has <strong>2 news articles</strong>, with 3 predicted indications.
+<strong>Cyclobenzaprine</strong> currently has <strong>4 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,27 @@ This page combines the AI-predicted indications for Cyclobenzaprine with the lat
 <p><a href="{{ '/drugs/cyclobenzaprine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (4)
+
+### [After Shingles, Neuralgia Linked to Higher Dementia, Stroke and Mortality Hazards](https://news.google.com/rss/articles/CBMipwFBVV95cUxNOFZYWEVPbFFMTno2TXZUVUZNZGZOZG5WVWRGMDVDTkpTSFB4RTYyaTRCM3g2T2FRVnR1eTdhTUxoQUZTdmZwbWRyUHRxUUhBMkkwbzNXTXBfWW1zcndWckNrSk1lQTRnVUVQdHk4eC1OWnpzZUZHX2l3V3o2djF5QVJCVTJfTk50czBvUWhLY0h5eUF4NWpBZGxLdUZJeEwxbFl0MERsaw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">dementia</span> <span class="news-indication-tag">neuralgia</span>
+
+<span class="news-basis">Link: “neuralgia” → predicted indication “neuralgia” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipwFBVV95cUxNOFZYWEVPbFFMTno2TXZUVUZNZGZOZG5WVWRGMDVDTkpTSFB4RTYyaTRCM3g2T2FRVnR1eTdhTUxoQUZTdmZwbWRyUHRxUUhBMkkwbzNXTXBfWW1zcndWckNrSk1lQTRnVUVQdHk4eC1OWnpzZUZHX2l3V3o2djF5QVJCVTJfTk50czBvUWhLY0h5eUF4NWpBZGxLdUZJeEwxbFl0MERsaw?oc=5)
+
+---
+
+### [Shock Wave Therapy Shows Early Promise Against Nerve Pain, Review Finds](https://news.google.com/rss/articles/CBMimwFBVV95cUxPOEE5bE9nUUM2TUtoakFyNC1ldEdOT1FFck1lWGtLNlpCYU01Qm5lZGJUV2lxVFhyNk5NM3hJYlRlbVVRWlNuVlFzdjRWbU42YkVyLXlzNS1QaFBKT2s1cWFNMFg1aHpxZ1RWdEVldFMwTllJR2JXa2RwYXhzYzR2M09OaFh1QnhTUEZVVmE3aV9ZUVo0SS1xN0JJNA?oc=5)
+
+2026-12-10 <span class="news-indication-tag">nerve pain</span>
+
+<span class="news-basis">Link: “nerve pain” → predicted indication “neuralgia” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxPOEE5bE9nUUM2TUtoakFyNC1ldEdOT1FFck1lWGtLNlpCYU01Qm5lZGJUV2lxVFhyNk5NM3hJYlRlbVVRWlNuVlFzdjRWbU42YkVyLXlzNS1QaFBKT2s1cWFNMFg1aHpxZ1RWdEVldFMwTllJR2JXa2RwYXhzYzR2M09OaFh1QnhTUEZVVmE3aV9ZUVo0SS1xN0JJNA?oc=5)
+
+---
 
 ### [The Neuralgia Treatment Market Is Expected to Grow to $3.38 Billion by 2030](https://news.google.com/rss/articles/CBMimgFBVV95cUxPa0JsRjkteWNnbGJYUmUzWEZNeHZsNU5lUjRuRUNianM0VlVuT3NqdnVxZXpNZUdyTllJT3NSeXRGaHpPOWpGeU42Z2JaVU1zYlRWY010VUJ4dWJma2ZQNWtwQlJSajlrN0ZGNV9ZNTVzS1EwZnZOZkxKamgwb1VWNkdEenhCYndNaHhHNUpjb0o0dWZqOTNRZUF3?oc=5)
 

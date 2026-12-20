@@ -5,10 +5,10 @@ parent: Model Prediction Only (L5)
 nav_order: 904
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-15
 monitor_inn: "Tetryzoline"
 predicted_indications: ["nasal cavity disease"]
-description: "Tetryzoline: predicted new indication Nasal cavity disease (evidence level L5). In Canada: 10 DINs (10 marketed)"
+description: "Tetryzoline: predicted new indication Nasal cavity disease (evidence level L5). In Canada: 10 DINs (9 marketed)"
 ---
 
 # Tetryzoline
@@ -49,8 +49,8 @@ The TxGNN model predicts it may be effective for **nasal cavity disease**, with 
 | Predicted New Indication | Nasal cavity disease |
 | TxGNN Prediction Score | 0.9998 |
 | Evidence Level | L5 |
-| Canada Market Status | Marketed (marketed DINs: 10 of 10) |
-| Number of DINs | 10 (marketed: 10) |
+| Canada Market Status | Marketed (marketed DINs: 9 of 10; cancelled: 1) |
+| Number of DINs | 10 (marketed: 9) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?
@@ -84,7 +84,6 @@ The table below lists each DIN with its current status in the DPD. Dosage form a
 | DIN | Product Name | Active Ingredients (DPD) | Status |
 |------|------|------|------|
 | 01942425 | VISINE ORIGINAL | TETRAHYDROZOLINE HYDROCHLORIDE | Marketed |
-| 02144093 | VISINE FOR ALLERGY 3 SYMPTOM RELIEF | TETRAHYDROZOLINE HYDROCHLORIDE; ZINC SULFATE | Marketed |
 | 02273446 | ORIGINAL EYE DROPS | TETRAHYDROZOLINE HYDROCHLORIDE | Marketed |
 | 02290596 | ALLERGY EYE DROPS | TETRAHYDROZOLINE HYDROCHLORIDE; ZINC SULFATE | Marketed |
 | 02301687 | CLEAR EYES TRIPLE ACTION RELIEF | POLYVINYL ALCOHOL; POVIDONE; TETRAHYDROZOLINE HYDROCHLORIDE | Marketed |
@@ -93,6 +92,7 @@ The table below lists each DIN with its current status in the DPD. Dosage form a
 | 02448955 | 8-SYMPTOM RELIEF | TETRAHYDROZOLINE HYDROCHLORIDE; ZINC SULFATE | Marketed |
 | 02518201 | RED EYE TRIPLE ACTION | POLYETHYLENE GLYCOL 400; TETRAHYDROZOLINE HYDROCHLORIDE | Marketed |
 | 02518228 | RED EYE WORKPLACE | POLYETHYLENE GLYCOL 400; TETRAHYDROZOLINE HYDROCHLORIDE | Marketed |
+| 02144093 | VISINE FOR ALLERGY 3 SYMPTOM RELIEF | TETRAHYDROZOLINE HYDROCHLORIDE; ZINC SULFATE | Cancelled post market |
 
 Source: Health Canada Drug Product Database (DPD); product names, active ingredients and status as recorded in the DPD, sorted by status and then by DIN.
 

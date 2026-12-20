@@ -3,9 +3,9 @@ layout: default
 title: "dementia (Alzheimer disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about dementia (Alzheimer disease). 19 articles, 2 related drugs."
+description: "Health news about dementia (Alzheimer disease). 25 articles, 2 related drugs."
 permalink: /news/alzheimer-disease/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-19
 ---
 
 # dementia (Alzheimer disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about dementia (Alzheimer disease)?">
-<strong>dementia (Alzheimer disease)</strong> currently has <strong>19 news articles</strong> and 2 related drugs.
+<strong>dementia (Alzheimer disease)</strong> currently has <strong>25 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,55 @@ This page brings together the latest health news about “dementia” and lists 
 </ul>
 </div>
 
-## Related News (19)
+## Related News (25)
+
+### [AI Speech Analysis Could Detect Early Signs of Dementia in Under a Minute](https://news.google.com/rss/articles/CBMiogFBVV95cUxONmJycDJfTjFaMmZMSXNWWS1YQnhadzhNZ1R6c2M0SFphY3lRTmwwbkJRTjNKV2Y1UzkyN3ppeWZrcXhfdnRmRTdCdHJzbk93Uk1fQ2lpZzdOV3o2RmJycERWOUZCRnN1Q3VfNkxJU0FKZ0R2UFQxYlllUkxIYmRheE9SbWZTOWpJTzFZaEt3Mlo4YXM3QmwwM3hrWVp3Y1lCenc?oc=5)
+
+2026-12-18
+
+Source: [SSBCrack](https://news.google.com/rss/articles/CBMiogFBVV95cUxONmJycDJfTjFaMmZMSXNWWS1YQnhadzhNZ1R6c2M0SFphY3lRTmwwbkJRTjNKV2Y1UzkyN3ppeWZrcXhfdnRmRTdCdHJzbk93Uk1fQ2lpZzdOV3o2RmJycERWOUZCRnN1Q3VfNkxJU0FKZ0R2UFQxYlllUkxIYmRheE9SbWZTOWpJTzFZaEt3Mlo4YXM3QmwwM3hrWVp3Y1lCenc?oc=5)
+
+---
+
+### [Acute Kidney Injury Risk Rises Years Before Dementia Diagnosis](https://news.google.com/rss/articles/CBMiqAFBVV95cUxObkFDNTFZd3doZ3l4ZnU3Q0NOM1dmZGwxdzl0cS1qeWxkYVMyazFDYXY2MS1QajVuZXdQTFBwR2lxRTRNa2o4Y0Z2Z216OHlyUVBIeHBlcXFtQ0c2bUV0c3E1OUw3QXBJNWMxd29EVFk0dkhrdHV0eGlXbHc4VThua2xmTHpTMjlzS0NOTThFYUZKeE9HbTBfWERCREI1LXM1QkF2b2pKOU4?oc=5)
+
+2026-12-18
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMiqAFBVV95cUxObkFDNTFZd3doZ3l4ZnU3Q0NOM1dmZGwxdzl0cS1qeWxkYVMyazFDYXY2MS1QajVuZXdQTFBwR2lxRTRNa2o4Y0Z2Z216OHlyUVBIeHBlcXFtQ0c2bUV0c3E1OUw3QXBJNWMxd29EVFk0dkhrdHV0eGlXbHc4VThua2xmTHpTMjlzS0NOTThFYUZKeE9HbTBfWERCREI1LXM1QkF2b2pKOU4?oc=5)
+
+---
+
+### [Dementia Delusions: Families Should Validate Fear Instead of Arguing Over Facts](https://news.google.com/rss/articles/CBMiigFBVV95cUxQaV9ESGs3QXpCaWpTdGFYS3U2MXNfMERRczVJWXVrUjBUY1JkaHJWNTUzNlROS0dCSE1jRW1wOVkwdC1adFlYelNoWi1yeEY0bmZyQ1hZM1BvNG9wU2JQVVV0cVBuNnFVQ0V2OXVpVlRXQ2xfUzhSaWpIM2dMZlBlclN6TE1CWWw5T1E?oc=5)
+
+2026-12-16
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxQaV9ESGs3QXpCaWpTdGFYS3U2MXNfMERRczVJWXVrUjBUY1JkaHJWNTUzNlROS0dCSE1jRW1wOVkwdC1adFlYelNoWi1yeEY0bmZyQ1hZM1BvNG9wU2JQVVV0cVBuNnFVQ0V2OXVpVlRXQ2xfUzhSaWpIM2dMZlBlclN6TE1CWWw5T1E?oc=5)
+
+---
+
+### [Acute Kidney Injury Risk Rises Before and After Dementia Diagnosis, Study of 846,610 Records Finds](https://news.google.com/rss/articles/CBMiigFBVV95cUxPRDkxb0luRU95aTdkUzdoaElTa1NMdkVOdm5xaExZbkp3MnVvV3lkc3NtQVU0bTA1RW41QWRuWnVnLTJ5a1V2NkRjZ0MxZkxPSDFic2xsaUFUQXBoMmh6OHZfU0VSV0Z1Sm16UzR5QVkyZk1HZFRLTW5OXzNPREYwZXdzOXN6R0dZTlE?oc=5)
+
+2026-12-16
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxPRDkxb0luRU95aTdkUzdoaElTa1NMdkVOdm5xaExZbkp3MnVvV3lkc3NtQVU0bTA1RW41QWRuWnVnLTJ5a1V2NkRjZ0MxZkxPSDFic2xsaUFUQXBoMmh6OHZfU0VSV0Z1Sm16UzR5QVkyZk1HZFRLTW5OXzNPREYwZXdzOXN6R0dZTlE?oc=5)
+
+---
+
+### [After Shingles, Neuralgia Linked to Higher Dementia, Stroke and Mortality Hazards](https://news.google.com/rss/articles/CBMipwFBVV95cUxNOFZYWEVPbFFMTno2TXZUVUZNZGZOZG5WVWRGMDVDTkpTSFB4RTYyaTRCM3g2T2FRVnR1eTdhTUxoQUZTdmZwbWRyUHRxUUhBMkkwbzNXTXBfWW1zcndWckNrSk1lQTRnVUVQdHk4eC1OWnpzZUZHX2l3V3o2djF5QVJCVTJfTk50czBvUWhLY0h5eUF4NWpBZGxLdUZJeEwxbFl0MERsaw?oc=5)
+
+2026-12-15
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipwFBVV95cUxNOFZYWEVPbFFMTno2TXZUVUZNZGZOZG5WVWRGMDVDTkpTSFB4RTYyaTRCM3g2T2FRVnR1eTdhTUxoQUZTdmZwbWRyUHRxUUhBMkkwbzNXTXBfWW1zcndWckNrSk1lQTRnVUVQdHk4eC1OWnpzZUZHX2l3V3o2djF5QVJCVTJfTk50czBvUWhLY0h5eUF4NWpBZGxLdUZJeEwxbFl0MERsaw?oc=5)
+
+---
+
+### ['My daughter's struggle to learn her ABCs was a sign of childhood dementia' - The Mirror](https://news.google.com/rss/articles/CBMilAFBVV95cUxONnJQMG9CZ0tHY0NuVGtDU3g4LWFna0djUFZmTlF5a005SEpySmd6LUFtejZNRDRXZEFEOVgyTUt5RVFZUllETE1QZ1paWldmWXNCN3ZhbmdpYi1FdWJfUDB4RjNrUFl4V0YzcmZ0bXUzcE5ORW9KbTdEWW9jbk02NjN1WFlLWl9lUEtHQ1Nrd3RwZkQ3?oc=5)
+
+2026-12-14
+
+Source: [The Mirror](https://news.google.com/rss/articles/CBMilAFBVV95cUxONnJQMG9CZ0tHY0NuVGtDU3g4LWFna0djUFZmTlF5a005SEpySmd6LUFtejZNRDRXZEFEOVgyTUt5RVFZUllETE1QZ1paWldmWXNCN3ZhbmdpYi1FdWJfUDB4RjNrUFl4V0YzcmZ0bXUzcE5ORW9KbTdEWW9jbk02NjN1WFlLWl9lUEtHQ1Nrd3RwZkQ3?oc=5)
+
+---
 
 ### [Ondansetron Trial Recruits Volunteers for Parkinson's and Lewy Body Dementia Hallucinations](https://news.google.com/rss/articles/CBMimwFBVV95cUxNeUZhejdSUU1NenRQQmN0TlV5eFpia0ZDTjJOQU9PRmdEVzh3eWlnekpLcVNpbmY0RXptM29jWUtSZmZMS3VKbTk3NmVWSjF1WjZYNFozenNlTnpMSkZfR013OWxEUjBkZ19tWU1NMDRHQzhFUkU1azdBUlZtQjZqR1lleTVod2R1c0g4ancwSFJnbmhTcnBBeFdoNA?oc=5)
 

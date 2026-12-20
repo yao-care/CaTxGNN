@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Raloxifene. 4 predicted indications."
 permalink: /news/raloxifene/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-16
 ---
 
 # Raloxifene News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Raloxifene?">
-<strong>Raloxifene</strong> currently has <strong>2 news articles</strong>, with 4 predicted indications.
+<strong>Raloxifene</strong> currently has <strong>3 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ This page combines the AI-predicted indications for Raloxifene with the latest h
 <p><a href="{{ '/drugs/raloxifene/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [Growth of the Postmenopausal Osteoporosis Treatment Market](https://news.google.com/rss/articles/CBMimgFBVV95cUxPYjJzZk9aYnJGYkFSRGpkdmpJUElqd3VQcnE3bTM3anU2ZmlDV1hMZWU4djZmZExGWjBzOEtJYm9ocE5xal9JZVZDSEg0dDB2VlZ5NF9KUE5ITTZyVmpGbW9xT0o3QWViUmJpaUJZV0JzSUVGUlBDaWt4TTEyYWFoMGRhbV9Vd0xNTUVvYlpSSk16cHkweWtPZXVR?oc=5)
+
+2026-12-10 <span class="news-indication-tag">osteoporosis</span> <span class="news-indication-tag">postmenopausal osteoporosis</span>
+
+<span class="news-basis">Link: “osteoporosis” → original (approved) indication; “postmenopausal osteoporosis” → original (approved) indication</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimgFBVV95cUxPYjJzZk9aYnJGYkFSRGpkdmpJUElqd3VQcnE3bTM3anU2ZmlDV1hMZWU4djZmZExGWjBzOEtJYm9ocE5xal9JZVZDSEg0dDB2VlZ5NF9KUE5ITTZyVmpGbW9xT0o3QWViUmJpaUJZV0JzSUVGUlBDaWt4TTEyYWFoMGRhbV9Vd0xNTUVvYlpSSk16cHkweWtPZXVR?oc=5)
+
+---
 
 ### [Prolonged breastfeeding linked to higher osteoporosis odds in Iranian postmenopausal women](https://news.google.com/rss/articles/CBMitgFBVV95cUxNWmoxUndkaTlBZ2ltaEhvaE1WWVRKUVFLcUtZbV9pSUNkNEhnb3dHeHdoNUtFTlNTX2NTbkxnRjFoSUw0MnZ5VUlSNWN6MjVFM295SFRHd1RlYWJ5bzdIeGtHWjZ1aTRjUG9hSE5iTlJDaEZYVlBodDJENEpDYjVnbGR0OERieDBsdXlTYTFBR0QwUklLaXNzRTgySWVNVDRvSjUzMHNZUzVCMEVBdWhMdTdqYmlyZw?oc=5)
 

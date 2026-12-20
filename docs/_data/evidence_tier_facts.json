@@ -613,7 +613,7 @@
   },
   "with_current": 96,
   "none_current": 2,
-  "without_data": 14,
+  "without_data": 15,
   "with_reviews": 94,
   "rows": [
    {
@@ -1238,7 +1238,7 @@
     "l": "L4",
     "i": "simian immunodeficiency virus infection",
     "lt": 8,
-    "lv": 8,
+    "lv": 7,
     "r": 2,
     "rs": "Reworded: \"Eight valid single-entity authorizations are listed in total.\"",
     "x": 0
@@ -1380,8 +1380,8 @@
     "u": "/drugs/methadone/",
     "l": "L4",
     "i": "Tourette syndrome",
-    "lt": 19,
-    "lv": 19,
+    "lt": 0,
+    "lv": 20,
     "r": 1,
     "rs": "\"Detailed mechanism-of-action data are not available in the data compiled for this report\" replaced with a…",
     "x": 0
@@ -1403,7 +1403,7 @@
     "l": "L4",
     "i": "hypotrichosis simplex of the scalp",
     "lt": 10,
-    "lv": 9,
+    "lv": 10,
     "r": 2,
     "rs": "„Ten valid single-ingredient licences are on record in total; none are cancelled.“ → „The DINs in the table…",
     "x": 0
@@ -1956,17 +1956,6 @@
     "x": 0
    },
    {
-    "t": "Doxylamine",
-    "u": "/drugs/doxylamine/",
-    "l": "L5",
-    "i": "nasal cavity disease",
-    "lt": 0,
-    "lv": 20,
-    "r": 3,
-    "rs": "„Doxylamine is a first-generation antihistamine with 20 valid licences in Canada.“ → „Doxylamine is a…",
-    "x": 0
-   },
-   {
     "t": "Duloxetine",
     "u": "/drugs/duloxetine/",
     "l": "L5",
@@ -1975,17 +1964,6 @@
     "lv": 20,
     "r": 2,
     "rs": "„Duloxetine has 20 valid single-ingredient licences in Canada and none cancelled.“ → „The DINs in the table…",
-    "x": 0
-   },
-   {
-    "t": "Emtricitabine",
-    "u": "/drugs/emtricitabine/",
-    "l": "L5",
-    "i": "feline acquired immunodeficiency syndrome",
-    "lt": 0,
-    "lv": 20,
-    "r": 2,
-    "rs": "„All 20 licences are valid.“ → „The table above lists each DIN with its current status in the DPD.“",
     "x": 0
    },
    {
@@ -2429,14 +2407,14 @@
     "x": 0
    },
    {
-    "t": "Adalimumab",
-    "u": "/drugs/adalimumab/",
+    "t": "Anastrozole",
+    "u": "/drugs/anastrozole/",
     "l": "L5",
-    "i": "hypermobility of coccyx",
-    "lt": 0,
+    "i": "neuroblastoma",
+    "lt": 20,
     "lv": 19,
     "r": 1,
-    "rs": "\"Detailed mechanism-of-action data were not available in the data compiled for this report. The description…",
+    "rs": "\"Detailed mechanism-of-action data for anastrozole is not available in the data compiled for this report\"…",
     "x": 0
    },
    {
@@ -2495,17 +2473,6 @@
     "x": 0
    },
    {
-    "t": "Codeine",
-    "u": "/drugs/codeine/",
-    "l": "L5",
-    "i": "nasal cavity disease",
-    "lt": 0,
-    "lv": 19,
-    "r": 2,
-    "rs": "Removed: \"Twenty valid single-ingredient licences are on record\"",
-    "x": 0
-   },
-   {
     "t": "Diphenhydramine",
     "u": "/drugs/diphenhydramine/",
     "l": "L5",
@@ -2528,14 +2495,25 @@
     "x": 0
    },
    {
-    "t": "Esomeprazole",
-    "u": "/drugs/esomeprazole/",
+    "t": "Doxylamine",
+    "u": "/drugs/doxylamine/",
     "l": "L5",
-    "i": "duodenal obstruction",
+    "i": "nasal cavity disease",
+    "lt": 0,
+    "lv": 19,
+    "r": 3,
+    "rs": "„Doxylamine is a first-generation antihistamine with 20 valid licences in Canada.“ → „Doxylamine is a…",
+    "x": 0
+   },
+   {
+    "t": "Emtricitabine",
+    "u": "/drugs/emtricitabine/",
+    "l": "L5",
+    "i": "feline acquired immunodeficiency syndrome",
     "lt": 0,
     "lv": 19,
     "r": 2,
-    "rs": "„Esomeprazole has 20 valid single-ingredient authorizations in Canada and none are cancell…“ → „The DINs in…",
+    "rs": "„All 20 licences are valid.“ → „The table above lists each DIN with its current status in the DPD.“",
     "x": 0
    },
    {
@@ -2602,17 +2580,6 @@
     "lv": 19,
     "r": 1,
     "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
-    "x": 0
-   },
-   {
-    "t": "Mesalazine",
-    "u": "/drugs/mesalazine/",
-    "l": "L5",
-    "i": "congenital hypotrichosis with juvenile macular dystrophy",
-    "lt": 19,
-    "lv": 19,
-    "r": 2,
-    "rs": "Corrected: \"Mesalazine is marketed in Canada with 18 valid single-ingredient authorizations.\"",
     "x": 0
    },
    {
@@ -2693,14 +2660,14 @@
     "x": 0
    },
    {
-    "t": "Anastrozole",
-    "u": "/drugs/anastrozole/",
+    "t": "Adalimumab",
+    "u": "/drugs/adalimumab/",
     "l": "L5",
-    "i": "neuroblastoma",
-    "lt": 19,
+    "i": "hypermobility of coccyx",
+    "lt": 0,
     "lv": 18,
     "r": 1,
-    "rs": "\"Detailed mechanism-of-action data for anastrozole is not available in the data compiled for this report\"…",
+    "rs": "\"Detailed mechanism-of-action data were not available in the data compiled for this report. The description…",
     "x": 0
    },
    {
@@ -2748,6 +2715,17 @@
     "x": 0
    },
    {
+    "t": "Codeine",
+    "u": "/drugs/codeine/",
+    "l": "L5",
+    "i": "nasal cavity disease",
+    "lt": 0,
+    "lv": 18,
+    "r": 2,
+    "rs": "Removed: \"Twenty valid single-ingredient licences are on record\"",
+    "x": 0
+   },
+   {
     "t": "Diclofenac",
     "u": "/drugs/diclofenac/",
     "l": "L5",
@@ -2778,6 +2756,17 @@
     "lv": 18,
     "r": 4,
     "rs": "„and the drug is already marketed in Canada with 20 valid licences.“ → „and the drug is already listed in the…",
+    "x": 0
+   },
+   {
+    "t": "Esomeprazole",
+    "u": "/drugs/esomeprazole/",
+    "l": "L5",
+    "i": "duodenal obstruction",
+    "lt": 0,
+    "lv": 18,
+    "r": 2,
+    "rs": "„Esomeprazole has 20 valid single-ingredient authorizations in Canada and none are cancell…“ → „The DINs in…",
     "x": 0
    },
    {
@@ -2825,6 +2814,17 @@
     "x": 0
    },
    {
+    "t": "Mesalazine",
+    "u": "/drugs/mesalazine/",
+    "l": "L5",
+    "i": "congenital hypotrichosis with juvenile macular dystrophy",
+    "lt": 19,
+    "lv": 18,
+    "r": 2,
+    "rs": "Corrected: \"Mesalazine is marketed in Canada with 18 valid single-ingredient authorizations.\"",
+    "x": 0
+   },
+   {
     "t": "Metformin",
     "u": "/drugs/metformin/",
     "l": "L5",
@@ -2833,6 +2833,17 @@
     "lv": 18,
     "r": 2,
     "rs": "Removed: \"Health Canada lists 20 valid single-ingredient licences, with no cancelled ones\"",
+    "x": 0
+   },
+   {
+    "t": "Metronidazole",
+    "u": "/drugs/metronidazole/",
+    "l": "L5",
+    "i": "pneumocystosis",
+    "lt": 18,
+    "lv": 18,
+    "r": 2,
+    "rs": "Removed: \"single-ingredient\"; revised 2026-11-24 to remove the DIN count and the reference to the earlier…",
     "x": 0
    },
    {
@@ -3144,17 +3155,6 @@
     "x": 0
    },
    {
-    "t": "Metronidazole",
-    "u": "/drugs/metronidazole/",
-    "l": "L5",
-    "i": "pneumocystosis",
-    "lt": 15,
-    "lv": 15,
-    "r": 2,
-    "rs": "Removed: \"single-ingredient\"; revised 2026-11-24 to remove the DIN count and the reference to the earlier…",
-    "x": 0
-   },
-   {
     "t": "Oxymetazoline",
     "u": "/drugs/oxymetazoline/",
     "l": "L5",
@@ -3232,6 +3232,17 @@
     "x": 0
    },
    {
+    "t": "Glycerin",
+    "u": "/drugs/glycerin/",
+    "l": "L5",
+    "i": "cauda equina syndrome",
+    "lt": 15,
+    "lv": 14,
+    "r": 1,
+    "rs": "Removed: \"There are 13 valid single-ingredient licences in total\"",
+    "x": 0
+   },
+   {
     "t": "Heparin",
     "u": "/drugs/heparin/",
     "l": "L5",
@@ -3287,17 +3298,6 @@
     "x": 0
    },
    {
-    "t": "Zinc Sulfate",
-    "u": "/drugs/zinc-sulfate/",
-    "l": "L5",
-    "i": "pharyngitis",
-    "lt": 14,
-    "lv": 14,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data are not available for this drug\" replaced with a sourced…",
-    "x": 0
-   },
-   {
     "t": "Zolmitriptan",
     "u": "/drugs/zolmitriptan/",
     "l": "L5",
@@ -3306,6 +3306,17 @@
     "lv": 14,
     "r": 2,
     "rs": "Corrected: \"Zolmitriptan has 16 valid single-ingredient authorizations in Canada.\"",
+    "x": 0
+   },
+   {
+    "t": "Amiodarone",
+    "u": "/drugs/amiodarone/",
+    "l": "L5",
+    "i": "catecholaminergic polymorphic ventricular tachycardia",
+    "lt": 13,
+    "lv": 13,
+    "r": 2,
+    "rs": "„All 12 single-ingredient licences are valid.“ → „The DINs in the table above are single-ingredient products…",
     "x": 0
    },
    {
@@ -3375,17 +3386,6 @@
     "x": 0
    },
    {
-    "t": "Glycerin",
-    "u": "/drugs/glycerin/",
-    "l": "L5",
-    "i": "cauda equina syndrome",
-    "lt": 14,
-    "lv": 13,
-    "r": 1,
-    "rs": "Removed: \"There are 13 valid single-ingredient licences in total\"",
-    "x": 0
-   },
-   {
     "t": "Moxifloxacin",
     "u": "/drugs/moxifloxacin/",
     "l": "L5",
@@ -3405,6 +3405,17 @@
     "lv": 13,
     "r": 2,
     "rs": "Removed: \"These are 5 of the 14 valid single-ingredient authorizations. None are cancelled\"",
+    "x": 0
+   },
+   {
+    "t": "Pramocaine",
+    "u": "/drugs/pramocaine/",
+    "l": "L5",
+    "i": "papillary conjunctivitis",
+    "lt": 13,
+    "lv": 13,
+    "r": 2,
+    "rs": "Removed: \", so those columns are left blank\"",
     "x": 0
    },
    {
@@ -3441,6 +3452,17 @@
     "x": 0
    },
    {
+    "t": "Zinc Sulfate",
+    "u": "/drugs/zinc-sulfate/",
+    "l": "L5",
+    "i": "pharyngitis",
+    "lt": 14,
+    "lv": 13,
+    "r": 1,
+    "rs": "\"Detailed mechanism-of-action data are not available for this drug\" replaced with a sourced…",
+    "x": 0
+   },
+   {
     "t": "Aflibercept",
     "u": "/drugs/aflibercept/",
     "l": "L5",
@@ -3463,17 +3485,6 @@
     "x": 0
    },
    {
-    "t": "Amiodarone",
-    "u": "/drugs/amiodarone/",
-    "l": "L5",
-    "i": "catecholaminergic polymorphic ventricular tachycardia",
-    "lt": 12,
-    "lv": 12,
-    "r": 2,
-    "rs": "„All 12 single-ingredient licences are valid.“ → „The DINs in the table above are single-ingredient products…",
-    "x": 0
-   },
-   {
     "t": "Cyclophosphamide",
     "u": "/drugs/cyclophosphamide/",
     "l": "L5",
@@ -3482,6 +3493,17 @@
     "lv": 12,
     "r": 2,
     "rs": "„All 12 licences on record are valid single-ingredient products.“ → „The DINs in the table above are…",
+    "x": 0
+   },
+   {
+    "t": "Denosumab",
+    "u": "/drugs/denosumab/",
+    "l": "L5",
+    "i": "severe nonproliferative diabetic retinopathy",
+    "lt": 12,
+    "lv": 12,
+    "r": 3,
+    "rs": "„All 10 authorizations are single-ingredient products with valid status.“ → „The DINs in the table above are…",
     "x": 0
    },
    {
@@ -3584,17 +3606,6 @@
     "x": 0
    },
    {
-    "t": "Pramocaine",
-    "u": "/drugs/pramocaine/",
-    "l": "L5",
-    "i": "papillary conjunctivitis",
-    "lt": 12,
-    "lv": 12,
-    "r": 2,
-    "rs": "Removed: \", so those columns are left blank\"",
-    "x": 0
-   },
-   {
     "t": "Salmeterol",
     "u": "/drugs/salmeterol/",
     "l": "L5",
@@ -3680,17 +3691,6 @@
     "lv": 11,
     "r": 3,
     "rs": "Removed: \"The other three valid licences are AA-ATENIDONE (02248764) and EDARBYCLOR (02397749 and 02397765).\"",
-    "x": 0
-   },
-   {
-    "t": "Memantine",
-    "u": "/drugs/memantine/",
-    "l": "L5",
-    "i": "pulmonary hypertension",
-    "lt": 12,
-    "lv": 11,
-    "r": 2,
-    "rs": "Removed: \"Ten valid single-ingredient licenses are listed (none cancelled)\"; revised 2026-11-24 to remove the…",
     "x": 0
    },
    {
@@ -3815,17 +3815,6 @@
     "x": 0
    },
    {
-    "t": "Denosumab",
-    "u": "/drugs/denosumab/",
-    "l": "L5",
-    "i": "severe nonproliferative diabetic retinopathy",
-    "lt": 10,
-    "lv": 10,
-    "r": 3,
-    "rs": "„All 10 authorizations are single-ingredient products with valid status.“ → „The DINs in the table above are…",
-    "x": 0
-   },
-   {
     "t": "Desmopressin",
     "u": "/drugs/desmopressin/",
     "l": "L5",
@@ -3867,6 +3856,17 @@
     "lv": 10,
     "r": 2,
     "rs": "„All 10 licences are valid single-ingredient products.“ → „The DINs in the table above are single-ingredient…",
+    "x": 0
+   },
+   {
+    "t": "Memantine",
+    "u": "/drugs/memantine/",
+    "l": "L5",
+    "i": "pulmonary hypertension",
+    "lt": 12,
+    "lv": 10,
+    "r": 2,
+    "rs": "Removed: \"Ten valid single-ingredient licenses are listed (none cancelled)\"; revised 2026-11-24 to remove the…",
     "x": 0
    },
    {
@@ -3936,17 +3936,6 @@
     "x": 0
    },
    {
-    "t": "Tetryzoline",
-    "u": "/drugs/tetryzoline/",
-    "l": "L5",
-    "i": "nasal cavity disease",
-    "lt": 10,
-    "lv": 10,
-    "r": 1,
-    "rs": "Removed: \"single-ingredient\"; revised 2026-11-24 to remove the DIN count and the reference to the earlier…",
-    "x": 0
-   },
-   {
     "t": "Trimethoprim",
     "u": "/drugs/trimethoprim/",
     "l": "L5",
@@ -3955,17 +3944,6 @@
     "lv": 10,
     "r": 2,
     "rs": "Removed: \"single-ingredient\"; revised 2026-11-24 to remove the DIN count and the reference to the earlier…",
-    "x": 0
-   },
-   {
-    "t": "Captopril",
-    "u": "/drugs/captopril/",
-    "l": "L5",
-    "i": "malignant hypertensive renal disease",
-    "lt": 9,
-    "lv": 9,
-    "r": 3,
-    "rs": "„Nine single-ingredient licences are valid in total.“ → „The DINs in the table above are single-ingredient…",
     "x": 0
    },
    {
@@ -3988,6 +3966,17 @@
     "lv": 9,
     "r": 2,
     "rs": "„Nine valid single-ingredient licences are on record.“ → „The DINs in the table below are single-ingredient…",
+    "x": 0
+   },
+   {
+    "t": "Famciclovir",
+    "u": "/drugs/famciclovir/",
+    "l": "L5",
+    "i": "post-infectious neuralgia",
+    "lt": 9,
+    "lv": 9,
+    "r": 3,
+    "rs": "„Six valid single-ingredient authorizations are on the Canadian market.“ → „The DINs in the table below are…",
     "x": 0
    },
    {
@@ -4134,6 +4123,17 @@
     "x": 0
    },
    {
+    "t": "Tetryzoline",
+    "u": "/drugs/tetryzoline/",
+    "l": "L5",
+    "i": "nasal cavity disease",
+    "lt": 10,
+    "lv": 9,
+    "r": 1,
+    "rs": "Removed: \"single-ingredient\"; revised 2026-11-24 to remove the DIN count and the reference to the earlier…",
+    "x": 0
+   },
+   {
     "t": "Thiamine",
     "u": "/drugs/thiamine/",
     "l": "L5",
@@ -4156,17 +4156,6 @@
     "x": 0
    },
    {
-    "t": "Abacavir",
-    "u": "/drugs/abacavir/",
-    "l": "L5",
-    "i": "feline acquired immunodeficiency syndrome",
-    "lt": 9,
-    "lv": 8,
-    "r": 2,
-    "rs": "Removed: \"None is cancelled.\"",
-    "x": 0
-   },
-   {
     "t": "Bimatoprost",
     "u": "/drugs/bimatoprost/",
     "l": "L5",
@@ -4186,6 +4175,17 @@
     "lv": 8,
     "r": 2,
     "rs": "Removed: \"Eight single-ingredient licences are currently valid\"; revised 2026-11-24 to remove the DIN count…",
+    "x": 0
+   },
+   {
+    "t": "Captopril",
+    "u": "/drugs/captopril/",
+    "l": "L5",
+    "i": "malignant hypertensive renal disease",
+    "lt": 9,
+    "lv": 8,
+    "r": 3,
+    "rs": "„Nine single-ingredient licences are valid in total.“ → „The DINs in the table above are single-ingredient…",
     "x": 0
    },
    {
@@ -4274,6 +4274,17 @@
     "lv": 8,
     "r": 2,
     "rs": "„All 8 licences are valid single-ingredient products.“ → „The DINs in the table above are single-ingredient…",
+    "x": 0
+   },
+   {
+    "t": "Nilotinib",
+    "u": "/drugs/nilotinib/",
+    "l": "L5",
+    "i": "dermatofibrosarcoma protuberans",
+    "lt": 8,
+    "lv": 8,
+    "r": 2,
+    "rs": "„Six valid single-ingredient licences are listed in total.“ → „The DINs in the table above are…",
     "x": 0
    },
    {
@@ -4384,6 +4395,17 @@
     "lv": 8,
     "r": 2,
     "rs": "„Eight single-ingredient licences are currently valid, and none are cancelled.“ → „The DINs in the table…",
+    "x": 0
+   },
+   {
+    "t": "Abacavir",
+    "u": "/drugs/abacavir/",
+    "l": "L5",
+    "i": "feline acquired immunodeficiency syndrome",
+    "lt": 9,
+    "lv": 7,
+    "r": 2,
+    "rs": "Removed: \"None is cancelled.\"",
     "x": 0
    },
    {
@@ -4629,6 +4651,17 @@
     "x": 0
    },
    {
+    "t": "Ambrisentan",
+    "u": "/drugs/ambrisentan/",
+    "l": "L5",
+    "i": "pulmonary arteriovenous malformation (disease)",
+    "lt": 6,
+    "lv": 6,
+    "r": 2,
+    "rs": "„All four authorizations are single-ingredient products with valid status.“ → „The DINs in the table above…",
+    "x": 0
+   },
+   {
     "t": "Ceftazidime",
     "u": "/drugs/ceftazidime/",
     "l": "L5",
@@ -4706,17 +4739,6 @@
     "x": 0
    },
    {
-    "t": "Famciclovir",
-    "u": "/drugs/famciclovir/",
-    "l": "L5",
-    "i": "post-infectious neuralgia",
-    "lt": 6,
-    "lv": 6,
-    "r": 3,
-    "rs": "„Six valid single-ingredient authorizations are on the Canadian market.“ → „The DINs in the table below are…",
-    "x": 0
-   },
-   {
     "t": "Fluvoxamine",
     "u": "/drugs/fluvoxamine/",
     "l": "L5",
@@ -4739,14 +4761,14 @@
     "x": 0
    },
    {
-    "t": "Irinotecan",
-    "u": "/drugs/irinotecan/",
+    "t": "Guselkumab",
+    "u": "/drugs/guselkumab/",
     "l": "L5",
-    "i": "female breast carcinoma",
-    "lt": 9,
+    "i": "drug-induced osteoporosis",
+    "lt": 6,
     "lv": 6,
-    "r": 2,
-    "rs": "Removed: \"Nine valid single-ingredient DINs are listed in total\"; revised 2026-11-24 to remove the DIN count…",
+    "r": 1,
+    "rs": "„All five authorizations are valid single-ingredient products.“ → „The DINs in the table above are…",
     "x": 0
    },
    {
@@ -4780,17 +4802,6 @@
     "lv": 6,
     "r": 3,
     "rs": "„Six valid single-ingredient licences are held in total.“ → „The DINs in the table above are…",
-    "x": 0
-   },
-   {
-    "t": "Nilotinib",
-    "u": "/drugs/nilotinib/",
-    "l": "L5",
-    "i": "dermatofibrosarcoma protuberans",
-    "lt": 6,
-    "lv": 6,
-    "r": 2,
-    "rs": "„Six valid single-ingredient licences are listed in total.“ → „The DINs in the table above are…",
     "x": 0
    },
    {
@@ -5113,17 +5124,6 @@
     "x": 0
    },
    {
-    "t": "Guselkumab",
-    "u": "/drugs/guselkumab/",
-    "l": "L5",
-    "i": "drug-induced osteoporosis",
-    "lt": 5,
-    "lv": 5,
-    "r": 1,
-    "rs": "„All five authorizations are valid single-ingredient products.“ → „The DINs in the table above are…",
-    "x": 0
-   },
-   {
     "t": "Hyaluronidase",
     "u": "/drugs/hyaluronidase/",
     "l": "L5",
@@ -5154,6 +5154,17 @@
     "lv": 5,
     "r": 2,
     "rs": "„All five authorisations are currently valid, and none are cancelled.“ → „The table above lists each DIN with…",
+    "x": 0
+   },
+   {
+    "t": "Irinotecan",
+    "u": "/drugs/irinotecan/",
+    "l": "L5",
+    "i": "female breast carcinoma",
+    "lt": 9,
+    "lv": 5,
+    "r": 2,
+    "rs": "Removed: \"Nine valid single-ingredient DINs are listed in total\"; revised 2026-11-24 to remove the DIN count…",
     "x": 0
    },
    {
@@ -5289,6 +5300,17 @@
     "x": 0
    },
    {
+    "t": "Ranolazine",
+    "u": "/drugs/ranolazine/",
+    "l": "L5",
+    "i": "nephrogenic syndrome of inappropriate antidiuresis",
+    "lt": 5,
+    "lv": 5,
+    "r": 2,
+    "rs": "Corrected: \"dosage forms for the two CORZYNA licenses\"",
+    "x": 0
+   },
+   {
     "t": "Rufinamide",
     "u": "/drugs/rufinamide/",
     "l": "L5",
@@ -5385,17 +5407,6 @@
     "lv": 5,
     "r": 1,
     "rs": "\"Detailed mechanism of action data is not available in the compiled data\" replaced with a sourced…",
-    "x": 0
-   },
-   {
-    "t": "Ambrisentan",
-    "u": "/drugs/ambrisentan/",
-    "l": "L5",
-    "i": "pulmonary arteriovenous malformation (disease)",
-    "lt": 4,
-    "lv": 4,
-    "r": 2,
-    "rs": "„All four authorizations are single-ingredient products with valid status.“ → „The DINs in the table above…",
     "x": 0
    },
    {
@@ -5707,6 +5718,17 @@
     "x": 0
    },
    {
+    "t": "Miglustat",
+    "u": "/drugs/miglustat/",
+    "l": "L5",
+    "i": "autosomal ichthyosis syndrome with fatal disease course",
+    "lt": 4,
+    "lv": 4,
+    "r": 2,
+    "rs": "„All three licences are valid, and the drug is marketed in this country.“ → „The table above lists each DIN…",
+    "x": 0
+   },
+   {
     "t": "Perphenazine",
     "u": "/drugs/perphenazine/",
     "l": "L5",
@@ -5770,17 +5792,6 @@
     "lv": 4,
     "r": 2,
     "rs": "„All four are valid single-ingredient products.“ → „The DINs in the table above are single-ingredient…",
-    "x": 0
-   },
-   {
-    "t": "Ranibizumab",
-    "u": "/drugs/ranibizumab/",
-    "l": "L5",
-    "i": "immature cataract",
-    "lt": 4,
-    "lv": 4,
-    "r": 2,
-    "rs": "„and the drug is marketed in Canada under 4 DINs.“ → „and the drug is listed in the Health Canada Drug…",
     "x": 0
    },
    {
@@ -6026,6 +6037,17 @@
     "x": 0
    },
    {
+    "t": "Bleomycin",
+    "u": "/drugs/bleomycin/",
+    "l": "L5",
+    "i": "cauda equina neoplasm",
+    "lt": 3,
+    "lv": 3,
+    "r": 1,
+    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "x": 0
+   },
+   {
     "t": "Cabergoline",
     "u": "/drugs/cabergoline/",
     "l": "L5",
@@ -6207,6 +6229,17 @@
     "l": "L5",
     "i": "pulmonary hypertension",
     "lt": 3,
+    "lv": 3,
+    "r": 1,
+    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
+    "x": 0
+   },
+   {
+    "t": "Eribulin",
+    "u": "/drugs/eribulin/",
+    "l": "L5",
+    "i": "autosomal recessive familial Mediterranean fever",
+    "lt": 4,
     "lv": 3,
     "r": 1,
     "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
@@ -6510,17 +6543,6 @@
     "x": 0
    },
    {
-    "t": "Miglustat",
-    "u": "/drugs/miglustat/",
-    "l": "L5",
-    "i": "autosomal ichthyosis syndrome with fatal disease course",
-    "lt": 3,
-    "lv": 3,
-    "r": 2,
-    "rs": "„All three licences are valid, and the drug is marketed in this country.“ → „The table above lists each DIN…",
-    "x": 0
-   },
-   {
     "t": "Minocycline",
     "u": "/drugs/minocycline/",
     "l": "L5",
@@ -6675,14 +6697,14 @@
     "x": 0
    },
    {
-    "t": "Ranolazine",
-    "u": "/drugs/ranolazine/",
+    "t": "Ranibizumab",
+    "u": "/drugs/ranibizumab/",
     "l": "L5",
-    "i": "nephrogenic syndrome of inappropriate antidiuresis",
-    "lt": 3,
+    "i": "immature cataract",
+    "lt": 4,
     "lv": 3,
     "r": 2,
-    "rs": "Corrected: \"dosage forms for the two CORZYNA licenses\"",
+    "rs": "„and the drug is marketed in Canada under 4 DINs.“ → „and the drug is listed in the Health Canada Drug…",
     "x": 0
    },
    {
@@ -6925,17 +6947,6 @@
     "lv": 2,
     "r": 0,
     "rs": "",
-    "x": 0
-   },
-   {
-    "t": "Bleomycin",
-    "u": "/drugs/bleomycin/",
-    "l": "L5",
-    "i": "cauda equina neoplasm",
-    "lt": 2,
-    "lv": 2,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
     "x": 0
    },
    {
@@ -7211,17 +7222,6 @@
     "lv": 2,
     "r": 1,
     "rs": "\"Detailed mechanism of action data is not available for this drug\" replaced with a sourced…",
-    "x": 0
-   },
-   {
-    "t": "Eribulin",
-    "u": "/drugs/eribulin/",
-    "l": "L5",
-    "i": "autosomal recessive familial Mediterranean fever",
-    "lt": 3,
-    "lv": 2,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
     "x": 0
    },
    {

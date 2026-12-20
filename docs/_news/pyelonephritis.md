@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "pyelonephritis News"
+title: "kidney infection (pyelonephritis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about pyelonephritis. 2 articles, 2 related drugs."
+description: "Health news about kidney infection (pyelonephritis). 3 articles, 2 related drugs."
 permalink: /news/pyelonephritis/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-17
 ---
 
-# pyelonephritis News
+# kidney infection (pyelonephritis) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about pyelonephritis?">
-<strong>pyelonephritis</strong> currently has <strong>2 news articles</strong> and 2 related drugs.
+<p class="key-answer" data-question="What news is there about kidney infection (pyelonephritis)?">
+<strong>kidney infection (pyelonephritis)</strong> currently has <strong>3 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “pyelonephritis” and lists the drugs in the CaTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “kidney infection” and lists the drugs in the CaTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “pyelonephritis” and 
 </ul>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [When a UTI could be a kidney infection - Free Malaysia Today](https://news.google.com/rss/articles/CBMiogFBVV95cUxPSV9QRTNLSlFlTnhlYWVrZVd0ZlZRdlBXR2JITjhMcFBzZnpqaXIwVjJ1ejJYc1FmdTd2QnZiR3JjQnlpZlJrZFJRbUNzRzlMdDlVZEx6TlBkLUM4b2Ffcno5WlhQOHF1aE5ndXE1VldmNENTZDVRNG54cHhWbmtzelJhNktiaFNrUEhfNE5oUDRSUHIyWHlVcFdrcHFBWVVMNGc?oc=5)
+
+2026-12-17
+
+Source: [Free Malaysia Today](https://news.google.com/rss/articles/CBMiogFBVV95cUxPSV9QRTNLSlFlTnhlYWVrZVd0ZlZRdlBXR2JITjhMcFBzZnpqaXIwVjJ1ejJYc1FmdTd2QnZiR3JjQnlpZlJrZFJRbUNzRzlMdDlVZEx6TlBkLUM4b2Ffcno5WlhQOHF1aE5ndXE1VldmNENTZDVRNG54cHhWbmtzelJhNktiaFNrUEhfNE5oUDRSUHIyWHlVcFdrcHFBWVVMNGc?oc=5)
+
+---
 
 ### [Migratory Polyarthritis With Suspected Bilateral Pyelonephritis and Acute Kidney Injury in a Patient With Poorly Controlled Diabetes: A Diagnostic Challenge](https://news.google.com/rss/articles/CBMinwJBVV95cUxQRnk2dkpfS081aVB0Zm9UWmV4Q2hnbDk1OUNGU2FpR2hzcnRERzFVbmQ1bXdnZVJzUDItQ3VBSXR0bkxVX3NmbTQ4cXBjdm5WRUJlQ2dSb3JoV0VKYTRORWJoSG0tcWRCOC02NU5MWW56ZzllbHR2M0RXVE9BTkhmTUE2T0d1a3hXRFJWLWhSVnVTeHhmanNBS2NYQUo3N0h0S3o5eVkxUUo5MWNBWWdPMTlnRTJ5V01RcUYwelhZT3huMXFnOUhYcTVrQ1VXUFM3OVFVeURJZlZxNWl3dUJ4Tlp5ZDJKNEVLQWlMWG9YMUtPeThJZ2IwS3FRdXJHZXNsQVl4S0hKdFoxVEcwRTFuZDNMc3RibnlqQ1lORHpVSQ?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Doxycycline. 10 predicted indications."
 permalink: /news/doxycycline/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-20
 ---
 
 # Doxycycline News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about Doxycycline?">
-<strong>Doxycycline</strong> currently has <strong>12 news articles</strong>, with 10 predicted indications.
+<strong>Doxycycline</strong> currently has <strong>21 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -28,7 +28,7 @@ This page combines the AI-predicted indications for Doxycycline with the latest 
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (10)</strong>:<ul>
 <li>punctate epithelial keratoconjunctivitis</li>
-<li>otitis externa</li>
+<li class="indication-matched">otitis externa<span class="indication-tag">📰 swimmer's ear</span></li>
 <li>postinfectious vasculitis</li>
 <li>post-bacterial disorder</li>
 <li>post-infectious syndrome</li>
@@ -42,7 +42,87 @@ This page combines the AI-predicted indications for Doxycycline with the latest 
 <p><a href="{{ '/drugs/doxycycline/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (12)
+## Related News (21)
+
+### [Digital Acrocyanosis, Reactive Arthritis, and Organizing Pneumonia With Fibrotic Progression Associated With Mycoplasma pneumoniae: A Case Report](https://news.google.com/rss/articles/CBMipwJBVV95cUxOTk90UGYwMzdKcDZLY3VqMlI5MERsZGhxUW5LVnB5ZVhIVmtJZ1JtTHJlTlF0WFFFdHlEQktfSXFPbVRfNGhfMFpvRV9nVHRWUTRQMEN0MlN4OHduRjJpUkVHNnpyaFhONW5jc2RNQUdYRTdFdlpGaUY2cjZNQmJsNmNwc2hyTFEwVm4tN21XVnNhQThQdThLa1VrWnBPUFFJajdyOHU2Z3NOYXlJZ0s1cVduSV91LUloUjhlZUVnX2VlRTlaSVFkQTB6bTlpNXVHSzNuR3pWZ2pLeTQ0bjBGT19mVUZsQ0VUa2p4NGFheGhnSXdNSGotOE1VUll5akpibXR6NGwyYm9SMVk0MVRoS0ZvRTI5ZjlwLWZFeWRFTlR3YkRoejNz?oc=5)
+
+2026-12-19 <span class="news-indication-tag">pneumonia</span> <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “pneumonia” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMipwJBVV95cUxOTk90UGYwMzdKcDZLY3VqMlI5MERsZGhxUW5LVnB5ZVhIVmtJZ1JtTHJlTlF0WFFFdHlEQktfSXFPbVRfNGhfMFpvRV9nVHRWUTRQMEN0MlN4OHduRjJpUkVHNnpyaFhONW5jc2RNQUdYRTdFdlpGaUY2cjZNQmJsNmNwc2hyTFEwVm4tN21XVnNhQThQdThLa1VrWnBPUFFJajdyOHU2Z3NOYXlJZ0s1cVduSV91LUloUjhlZUVnX2VlRTlaSVFkQTB6bTlpNXVHSzNuR3pWZ2pLeTQ0bjBGT19mVUZsQ0VUa2p4NGFheGhnSXdNSGotOE1VUll5akpibXR6NGwyYm9SMVk0MVRoS0ZvRTI5ZjlwLWZFeWRFTlR3YkRoejNz?oc=5)
+
+---
+
+### [70-Something Hospitalized With Pneumonia Dies... China Reports MERS Cases in 11 Years](https://news.google.com/rss/articles/CBMibkFVX3lxTFA2M2t2cGtMUkI2bkZUendrNVJkLVFyWFhwSzZGZWtrVTJCRzJzaGRSSGpyUXlVNjdyQ2laaEFMMThUU2tZU3dEaUp2LXlvYWNlQkpyOW5YS2hKdmItVS1sd3FfN3hVdTlnWF9MaEJ3?oc=5)
+
+2026-12-19 <span class="news-indication-tag">pneumonia</span>
+
+<span class="news-basis">Link: “pneumonia” → original (approved) indication</span>
+
+Source: [news.sbs.co.kr](https://news.google.com/rss/articles/CBMibkFVX3lxTFA2M2t2cGtMUkI2bkZUendrNVJkLVFyWFhwSzZGZWtrVTJCRzJzaGRSSGpyUXlVNjdyQ2laaEFMMThUU2tZU3dEaUp2LXlvYWNlQkpyOW5YS2hKdmItVS1sd3FfN3hVdTlnWF9MaEJ3?oc=5)
+
+---
+
+### [China Confirms Three MERS Cases Initially Mistaken for Pneumonia: One Patient Dies](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5pQmFfN2RLMEozYmEtSkQwTkU4N1FMRDhvcDNCQm1VbTU1Z1RBeTQwcnZQcU5BQm90aEN5czhEMHVmQjdFMXRIdlBnc3R3SWJUamc?oc=5)
+
+2026-12-19 <span class="news-indication-tag">pneumonia</span>
+
+<span class="news-basis">Link: “pneumonia” → original (approved) indication</span>
+
+Source: [매일경제](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5pQmFfN2RLMEozYmEtSkQwTkU4N1FMRDhvcDNCQm1VbTU1Z1RBeTQwcnZQcU5BQm90aEN5czhEMHVmQjdFMXRIdlBnc3R3SWJUamc?oc=5)
+
+---
+
+### [New drug candidate targets staph toxin to treat severe pneumonia - Drug Target Review](https://news.google.com/rss/articles/CBMiswFBVV95cUxOcFh6RXpjaHhIeTZkMHRMbVl1ZWhQYUtFS2V3QWNZaUpOdGdoNmM1c2VOekJrQ2hQcHRCY3hUTnJadHpvYkpuQkhpQ2hwVDVmSk02b1NDbkcydV8zRDlzbkFJVWpnMmpodi0wTW0tR2JDSnFNczJjVTk4V0xnTFk2M0JnZnhYUmxSTzhlVEpWTmEwQmV6T2hRTmdBbGdpSFcyeV9LbzdEMExrN1ZQaHFIU3Izdw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">pneumonia</span>
+
+<span class="news-basis">Link: “pneumonia” → original (approved) indication</span>
+
+Source: [Drug Target Review](https://news.google.com/rss/articles/CBMiswFBVV95cUxOcFh6RXpjaHhIeTZkMHRMbVl1ZWhQYUtFS2V3QWNZaUpOdGdoNmM1c2VOekJrQ2hQcHRCY3hUTnJadHpvYkpuQkhpQ2hwVDVmSk02b1NDbkcydV8zRDlzbkFJVWpnMmpodi0wTW0tR2JDSnFNczJjVTk4V0xnTFk2M0JnZnhYUmxSTzhlVEpWTmEwQmV6T2hRTmdBbGdpSFcyeV9LbzdEMExrN1ZQaHFIU3Izdw?oc=5)
+
+---
+
+### [Doxycycline use for acne tied to 30-fold increase in antibiotic resistance genes in throat](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNaDZSOTczajA3bENoYW1TYzZwSDFRaEJnZEFqVEwxcUFqQWxVYl9XZ0xseUtHZHVMYUJscnZ6S3lKcHAyRWI0ZWpTMGNTWGdqOF9wM0x5OUVmc3VZQWN4bzRHUUp0SnpjMGtqeTFoS25ORnRFS1gyX0FwVWtFbUtRTFltMnVlamVDQ29tdUFBNGtYeENpeXo4aEdRTzQxQU5IYUt3cmQxN25TXzE3N1p3ZWw2RGVzV3M4ZXZLSjlQSHU?oc=5)
+
+2026-12-17 <span class="news-drug-tag">Doxycycline</span>
+
+<span class="news-basis">Link: “doxycycline” → the news mentions this drug</span>
+
+Source: [CIDRAP](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNaDZSOTczajA3bENoYW1TYzZwSDFRaEJnZEFqVEwxcUFqQWxVYl9XZ0xseUtHZHVMYUJscnZ6S3lKcHAyRWI0ZWpTMGNTWGdqOF9wM0x5OUVmc3VZQWN4bzRHUUp0SnpjMGtqeTFoS25ORnRFS1gyX0FwVWtFbUtRTFltMnVlamVDQ29tdUFBNGtYeENpeXo4aEdRTzQxQU5IYUt3cmQxN25TXzE3N1p3ZWw2RGVzV3M4ZXZLSjlQSHU?oc=5)
+
+---
+
+### [Leg Abscess Due to Edwardsiella tarda After Freshwater Exposure, Progression Despite Doxycycline, and Operative Debridement: A Case Report](https://news.google.com/rss/articles/CBMingJBVV95cUxNUmdlbnpVVTRzQ0hEZkMxSkZVd1NWOFZxbTRid3FEZ0xRd3dELUlKWXJqb3FoZHdsTUFrendEVnBqaWIwOExsWkdLMGNIR3J0T1ZtcGlLcjFlbzRkRlkzZjZvSk5iTkpjcmRHbVNGQkFtempLbWU1R1BEUkNZNlhBTFhReTRDa2dmbmdDRFVuTk5DODB2Sk5PUTVvRGdYM082OWJfYlpHcHNmWm5GUGtrbjQ1LTNXbGZLODJYNUlUZWJ1NHZPZktiamxnQjRPYlVtOEZmQXRWWEswS19QWTVZVUJHZnpnaWpDNjRFUERTU2kwcUdzQ09KQzZfdklwVWlicURyZXE4blRTbXV2bUdTcTh4eGpqUnp6ZVpjQmJ3?oc=5)
+
+2026-12-17 <span class="news-drug-tag">Doxycycline</span>
+
+<span class="news-basis">Link: “doxycycline” → the news mentions this drug</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMingJBVV95cUxNUmdlbnpVVTRzQ0hEZkMxSkZVd1NWOFZxbTRid3FEZ0xRd3dELUlKWXJqb3FoZHdsTUFrendEVnBqaWIwOExsWkdLMGNIR3J0T1ZtcGlLcjFlbzRkRlkzZjZvSk5iTkpjcmRHbVNGQkFtempLbWU1R1BEUkNZNlhBTFhReTRDa2dmbmdDRFVuTk5DODB2Sk5PUTVvRGdYM082OWJfYlpHcHNmWm5GUGtrbjQ1LTNXbGZLODJYNUlUZWJ1NHZPZktiamxnQjRPYlVtOEZmQXRWWEswS19QWTVZVUJHZnpnaWpDNjRFUERTU2kwcUdzQ09KQzZfdklwVWlicURyZXE4blRTbXV2bUdTcTh4eGpqUnp6ZVpjQmJ3?oc=5)
+
+---
+
+### [Summer swimming season may be over, but you can still get swimmer's ear – and you don't even need to go in the water](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdS1yM1BNc2l4QW1Hb2lHSHVhMVNqMFFZc0dETkgza3JqenNQYUg2QjZKWTg4Y0Rya210VlJkQWRhdGdNQmU4aFdwZDdnWjhxWXJYZ3N1eUh5T2RXNHVJQXVwanU3NUFhRERuLWU1a3lvazVVSzZfS1k4bm9hWHFiaDVLaTVFd0dyWWx2eW5RSXZwVTdiSW9HUGJjVzNfSDVWQmx6UVMzc19TbjZyclBJM0R4N2o1czR4SmVEOEdMWXg?oc=5)
+
+2026-12-16 <span class="news-indication-tag">swimmer's ear</span>
+
+<span class="news-basis">Link: “swimmer's ear” → predicted indication “otitis externa” (L5)</span>
+
+Source: [nwitimes.com](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdS1yM1BNc2l4QW1Hb2lHSHVhMVNqMFFZc0dETkgza3JqenNQYUg2QjZKWTg4Y0Rya210VlJkQWRhdGdNQmU4aFdwZDdnWjhxWXJYZ3N1eUh5T2RXNHVJQXVwanU3NUFhRERuLWU1a3lvazVVSzZfS1k4bm9hWHFiaDVLaTVFd0dyWWx2eW5RSXZwVTdiSW9HUGJjVzNfSDVWQmx6UVMzc19TbjZyclBJM0R4N2o1czR4SmVEOEdMWXg?oc=5)
+
+---
+
+### [Respiratory disease - Asthma, COPD, Pneumonia](https://news.google.com/rss/articles/CBMimwFBVV95cUxQRk9jYlBneG9MOGVZRW5XZ09ERndYdjJUTkxXbEhDcGx0S2RoajlNSDNLOC15MlBNeXV2eGVlSE9JU3JBM01kdmw3OTNheGtOUWgxOGY3ZGp6bnZUS20wc3VOdjNaVzRMWW16QVpGZlpaQmltWldwLTNKd0lWZUh1bWZvZjVHN1NKd1RtN01GNjBOLVFSWkRMTHc0VQ?oc=5)
+
+2026-12-12 <span class="news-indication-tag">COPD</span> <span class="news-indication-tag">asthma</span> <span class="news-indication-tag">pneumonia</span>
+
+<span class="news-basis">Link: “pneumonia” → original (approved) indication</span>
+
+Source: [Britannica](https://news.google.com/rss/articles/CBMimwFBVV95cUxQRk9jYlBneG9MOGVZRW5XZ09ERndYdjJUTkxXbEhDcGx0S2RoajlNSDNLOC15MlBNeXV2eGVlSE9JU3JBM01kdmw3OTNheGtOUWgxOGY3ZGp6bnZUS20wc3VOdjNaVzRMWW16QVpGZlpaQmltWldwLTNKd0lWZUh1bWZvZjVHN1NKd1RtN01GNjBOLVFSWkRMTHc0VQ?oc=5)
+
+---
 
 ### [Four Cases Show Diagnostic Challenges in Atypical Hemolytic Uremic Syndrome](https://news.google.com/rss/articles/CBMiogFBVV95cUxNaUp3Rnl0UVpSbmF5UnNpcVBHU0dXV2N1SDJJTUpNQm84R3dKcV9EQjdReXBPa3R5S0RkOWdSVUxEdkwwcFJfbF9Sd0gzQlRHcXU5ejc5d19Hb2hFSTVmZFlwZmh6LS15bWFPX0xDcEtVMkdCaWNwN1JaSjFFYXZqcmlYU2YzaW16Mmx2cGRhWS13SE4zUjZMalJTTHhTM3E1M0E?oc=5)
 
@@ -71,6 +151,16 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPeDQ4Xz
 <span class="news-basis">Link: “pneumonia” → original (approved) indication</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMizAJBVV95cUxOcUpWVXptNTBkM1lkMVl0RXppanRrbTYzMGxYLV9JT2diaTZkcGs5LVlOX2NGaDdib2VRSWRreEoyS0lpUzdxSEhaS0hLcnZOc0N1RS0xdTRLSF9TTm9HMF83b1J3WVJoNnJLR1hUUWNFRHB5T2J4TnQyUkY3VjNTbnlQUHhyeG5xNS1UZGhmQktnc2xWLS1jakFPc2p4bURTUUJqQVZ0SDhwV1hKbndXd2FBR0F1VU9HOVdLNDFIUkJsZWxxQXBsZkJGMnZVSS1sRGNqQXloUlNNQ2ZheXZBX3lDcUdTNlM3R0NHYlU3QVB4SVczOHFUQ2I1TmRlYlRjdE9NR0dTMXBVbzc1ZUxrMWNIVEZQbHZEaW9ab0J1d2t3SDJFRFNUZ1o5eWFDV2FxUmhqcjh4Wkk5YlZkS0RZeFlYNXF2TVFDc1Z2MA?oc=5)
+
+---
+
+### [Timeline for Pneumonia Recovery and How to Get Better Faster - Verywell Health](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ZVEt6N1lnV2swYTVneXlBNGJQeVVJNEdaQWhYRFAyalBIMUdlekFBQ3NITjcxcTZ3QVh0V09WZklqOFEwcW50NVFUdWQySXdrV1R2dEIzUUl6aGhxU0VmbEVsOGxVU1Nh?oc=5)
+
+2026-12-10 <span class="news-indication-tag">pneumonia</span>
+
+<span class="news-basis">Link: “pneumonia” → original (approved) indication</span>
+
+Source: [Verywell Health](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ZVEt6N1lnV2swYTVneXlBNGJQeVVJNEdaQWhYRFAyalBIMUdlekFBQ3NITjcxcTZ3QVh0V09WZklqOFEwcW50NVFUdWQySXdrV1R2dEIzUUl6aGhxU0VmbEVsOGxVU1Nh?oc=5)
 
 ---
 

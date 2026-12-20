@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Xylometazoline. 1 predicted indications."
 permalink: /news/xylometazoline/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-20
 ---
 
 # Xylometazoline News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about Xylometazoline?">
-<strong>Xylometazoline</strong> currently has <strong>7 news articles</strong>, with 1 predicted indications.
+<strong>Xylometazoline</strong> currently has <strong>15 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,87 @@ This page combines the AI-predicted indications for Xylometazoline with the late
 <p><a href="{{ '/drugs/xylometazoline/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (7)
+## Related News (15)
+
+### [Mum, 53, told she has six months to live after complaining of sore throat 💔](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQaWFqaWdOa0pENlZFT1pyZjVWTW5Fb2tQemdvNzhFZkZlTE9DUW13RVo5R1l4eVJoNG5Wd1dpYWpuSEVjNkxwUy1LT3BCd1pxcmpDNm9KWXVlV1NBZTVYVzBteVMwbnp1MVRod2dzUFhlTV9iTmdfOEZEYWhMTkg3aXU2OXowVE51My1Qa0VSWU50QUthQXc3OWhMTk9rcDRHREY0VGhadDFuQzA1Uy16R251VGUwTFVsZV9GMVVGamtOZzgzTDVhX0VnRGZQaUVYdlYzMWhVd01qQQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">sore throat</span>
+
+<span class="news-basis">Link: “sore throat” → original (approved) indication</span>
+
+Source: [Facebook](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQaWFqaWdOa0pENlZFT1pyZjVWTW5Fb2tQemdvNzhFZkZlTE9DUW13RVo5R1l4eVJoNG5Wd1dpYWpuSEVjNkxwUy1LT3BCd1pxcmpDNm9KWXVlV1NBZTVYVzBteVMwbnp1MVRod2dzUFhlTV9iTmdfOEZEYWhMTkg3aXU2OXowVE51My1Qa0VSWU50QUthQXc3OWhMTk9rcDRHREY0VGhadDFuQzA1Uy16R251VGUwTFVsZV9GMVVGamtOZzgzTDVhX0VnRGZQaUVYdlYzMWhVd01qQQ?oc=5)
+
+---
+
+### [Thinking it was just a sore throat from the cold weather, the man had to have the pus drained before he could open his mouth.](https://news.google.com/rss/articles/CBMinwFBVV95cUxQeWJDWjgtdXUyRlhLN3BhRHV3aXFJa3RUMVE5QmxhbW9ZYWJ3UkJOeWQ4UlFXMFhiYnB0WFQxekZxZjRGYUFjV1JVVXpiVjRjazZZN2xmcmJLdW1QUXFiM01yOFNReXBqbHRBN3Bqb0ZNVG5ZckFlNmZoWnBiLUdFSGZ4UlFpZW1oVGF3NmxBS3J2SWRwWFlISHhNUzFMSTg?oc=5)
+
+2026-12-18 <span class="news-indication-tag">sore throat</span>
+
+<span class="news-basis">Link: “sore throat” → original (approved) indication</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxQeWJDWjgtdXUyRlhLN3BhRHV3aXFJa3RUMVE5QmxhbW9ZYWJ3UkJOeWQ4UlFXMFhiYnB0WFQxekZxZjRGYUFjV1JVVXpiVjRjazZZN2xmcmJLdW1QUXFiM01yOFNReXBqbHRBN3Bqb0ZNVG5ZckFlNmZoWnBiLUdFSGZ4UlFpZW1oVGF3NmxBS3J2SWRwWFlISHhNUzFMSTg?oc=5)
+
+---
+
+### [Know the Signs of Strep Not Every Sore Throat Calls for a Strep Test or Antibiotics - Phoebe Putney Health System](https://news.google.com/rss/articles/CBMiugFBVV95cUxQMFJMdVg5LURiYTV3WWlabURIUFM0NnRJSnJva0o2el82TjdyUDFjVzdoZmJjR1k5eUp6Q0M4YWhZcXpDZU5mZ19fNU5HdFk3bXg4RUt5Yk9tNVBTcXpKamVVLUhxazFkRXZtVzhvUm1PeFAwNWwtUzlfQkpFa0J1bVNTZ0E5czBTZEo1NWw1STc3UXAtejZ5UHpvcldCT1RzcE9oaDFJMzY3c0E3T3JBcEtSNXIyRWZQdVE?oc=5)
+
+2026-12-17 <span class="news-indication-tag">sore throat</span>
+
+<span class="news-basis">Link: “sore throat” → original (approved) indication</span>
+
+Source: [Phoebe Putney Health System](https://news.google.com/rss/articles/CBMiugFBVV95cUxQMFJMdVg5LURiYTV3WWlabURIUFM0NnRJSnJva0o2el82TjdyUDFjVzdoZmJjR1k5eUp6Q0M4YWhZcXpDZU5mZ19fNU5HdFk3bXg4RUt5Yk9tNVBTcXpKamVVLUhxazFkRXZtVzhvUm1PeFAwNWwtUzlfQkpFa0J1bVNTZ0E5czBTZEo1NWw1STc3UXAtejZ5UHpvcldCT1RzcE9oaDFJMzY3c0E3T3JBcEtSNXIyRWZQdVE?oc=5)
+
+---
+
+### [Acharya Balkrishna shares simple sore throat remedy: Salt and turmeric gargle explained - The Statesman](https://news.google.com/rss/articles/CBMi4gFBVV95cUxPcGRaWU5PQTZTZ1ZxOXFJOFJaTzJyX292SG1sR3hRT1pvWVhUbXJGclBzT2w0VFh4YTE1dEtUZVZQSkN6bzJMa0xpSEQwV0h3NHVybkwzYmNzM1M3N3Z1bHdzZHJEcmtrRmVZX3JqTjlJbTg5Nzhibi1td0Fta29WdEJaVlhqSlA3bjJ0Z3Q5SnB1UDFYUHBTN1Z2T1oxVlppT2FfME00TVp3bjQyVWtiRnJPWHlEZEgzdG9ZX3E5dGhOUTBRUzIyeHh4dmFRNE81VURKVG9zWXlzSGxrR29fUzhn0gHnAUFVX3lxTFBxZDhNNEtaQTJBUjNiZW5WNWlPeXZhbm9xcW1uVjBRdzdRbEgxZVpFU1ZpMjE0ZEtPWS1jNXFTY01ueFhJWmxMbXlQbEs4cWsyMm4xQkJMRk4xMm9ndFEweWppNjJYdXF3UjNUbTlTSXRiU20tcnhyT0huSzZMQTJUaUlqcVZSZnZlVm5YeElOcmxXclcxdUdvY0lhUktCQzVMX0FzM1lZdUdibnROdVI3LTM3YUJoY2ljTjc4bkZJbE5CQ3pCWWc0WDRZeU9jcGU1TE1yQkFXWTR4NVQtTUtMYVctbkplYw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">sore throat</span>
+
+<span class="news-basis">Link: “sore throat” → original (approved) indication</span>
+
+Source: [The Statesman](https://news.google.com/rss/articles/CBMi4gFBVV95cUxPcGRaWU5PQTZTZ1ZxOXFJOFJaTzJyX292SG1sR3hRT1pvWVhUbXJGclBzT2w0VFh4YTE1dEtUZVZQSkN6bzJMa0xpSEQwV0h3NHVybkwzYmNzM1M3N3Z1bHdzZHJEcmtrRmVZX3JqTjlJbTg5Nzhibi1td0Fta29WdEJaVlhqSlA3bjJ0Z3Q5SnB1UDFYUHBTN1Z2T1oxVlppT2FfME00TVp3bjQyVWtiRnJPWHlEZEgzdG9ZX3E5dGhOUTBRUzIyeHh4dmFRNE81VURKVG9zWXlzSGxrR29fUzhn0gHnAUFVX3lxTFBxZDhNNEtaQTJBUjNiZW5WNWlPeXZhbm9xcW1uVjBRdzdRbEgxZVpFU1ZpMjE0ZEtPWS1jNXFTY01ueFhJWmxMbXlQbEs4cWsyMm4xQkJMRk4xMm9ndFEweWppNjJYdXF3UjNUbTlTSXRiU20tcnhyT0huSzZMQTJUaUlqcVZSZnZlVm5YeElOcmxXclcxdUdvY0lhUktCQzVMX0FzM1lZdUdibnROdVI3LTM3YUJoY2ljTjc4bkZJbE5CQ3pCWWc0WDRZeU9jcGU1TE1yQkFXWTR4NVQtTUtMYVctbkplYw?oc=5)
+
+---
+
+### [When a sore throat calls for a strep test](https://news.google.com/rss/articles/CBMiigFBVV95cUxNSU1tZVA4Njh2eGhOZGozQTlCa1JGaXhSNjZlYzZkdnFWUDI3c2JtUnZVblJpYkxDTlJsUWhFaE9TOWpLblQzM0pOdXlKTnk1YTB4Y0NsN2xxYVZlV3Q5WlhzeTdDdGVRUGFsYkhPYXpmWFJhcE9NX0lLb1JPbXFibXpKUlVUamxEc0E?oc=5)
+
+2026-12-16 <span class="news-indication-tag">sore throat</span>
+
+<span class="news-basis">Link: “sore throat” → original (approved) indication</span>
+
+Source: [Fingerlakes1.com](https://news.google.com/rss/articles/CBMiigFBVV95cUxNSU1tZVA4Njh2eGhOZGozQTlCa1JGaXhSNjZlYzZkdnFWUDI3c2JtUnZVblJpYkxDTlJsUWhFaE9TOWpLblQzM0pOdXlKTnk1YTB4Y0NsN2xxYVZlV3Q5WlhzeTdDdGVRUGFsYkhPYXpmWFJhcE9NX0lLb1JPbXFibXpKUlVUamxEc0E?oc=5)
+
+---
+
+### [NHS-backed drink soothes a sore throat and costs just 25p to make - Wales Online](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQT1dZSFZIQl9rREtPd1N0eW45ak5VTko5QWE0WXJqT001b2djNzZfRThGY2ZuMHJKaE00YVVlSGY2Sm9TXzI2dm9pbHZXdE1Ecy1XSXo3OE9BNG8tQTd6Z1M1V3ZmV0tzd3RZZG51ZFd2dEFBN29GWmRXYTVXdGQzZXNsbXllX3cw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">sore throat</span>
+
+<span class="news-basis">Link: “sore throat” → original (approved) indication</span>
+
+Source: [Wales Online](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQT1dZSFZIQl9rREtPd1N0eW45ak5VTko5QWE0WXJqT001b2djNzZfRThGY2ZuMHJKaE00YVVlSGY2Sm9TXzI2dm9pbHZXdE1Ecy1XSXo3OE9BNG8tQTd6Z1M1V3ZmV0tzd3RZZG51ZFd2dEFBN29GWmRXYTVXdGQzZXNsbXllX3cw?oc=5)
+
+---
+
+### [Mum given months to live after sore throat was dismissed as anxiety - Discover SWNS](https://news.google.com/rss/articles/CBMipAFBVV95cUxPM3NINGs4RVFMOV9jSjlKZmtTUV9aR1pmaFc3bEhkTEloRTljSDlGdFo4c3o0Z19KYVJTWkl3VTJDb2EzcUs4bWZfZTBiai1NZUlxY2thOUYzUlBiSnVadEhMWW9mc1h1YnByV04yR2gzc29JaHpmMnBmalF1NV9fODFlamJacXBlM3B1NWJKMS1KeDNqTzkyUURqS2FQcTdud2l5LQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">anxiety</span> <span class="news-indication-tag">sore throat</span>
+
+<span class="news-basis">Link: “sore throat” → original (approved) indication</span>
+
+Source: [Discover SWNS](https://news.google.com/rss/articles/CBMipAFBVV95cUxPM3NINGs4RVFMOV9jSjlKZmtTUV9aR1pmaFc3bEhkTEloRTljSDlGdFo4c3o0Z19KYVJTWkl3VTJDb2EzcUs4bWZfZTBiai1NZUlxY2thOUYzUlBiSnVadEhMWW9mc1h1YnByV04yR2gzc29JaHpmMnBmalF1NV9fODFlamJacXBlM3B1NWJKMS1KeDNqTzkyUURqS2FQcTdud2l5LQ?oc=5)
+
+---
+
+### [How Long Does a Common Cold Last?](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBXU1ByOVNOeDdLNkFyOUxZYWdNSmJ2WUk3MHN1aTNZMjlMQXNkbUM1cjYteE9uaHBSZC1zYm5fVTBfclFwYlJfMlZqdmhFckw0ZzlQZm02QjExSmdhWmJkZ2ZFQ2U?oc=5)
+
+2026-12-15 <span class="news-indication-tag">common cold</span>
+
+<span class="news-basis">Link: “common cold” → original (approved) indication</span>
+
+Source: [Health.com](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBXU1ByOVNOeDdLNkFyOUxZYWdNSmJ2WUk3MHN1aTNZMjlMQXNkbUM1cjYteE9uaHBSZC1zYm5fVTBfclFwYlJfMlZqdmhFckw0ZzlQZm02QjExSmdhWmJkZ2ZFQ2U?oc=5)
+
+---
 
 ### [How you can tell the difference between 'Perijove' Covid and common cold or flu as cases surge](https://news.google.com/rss/articles/CBMikgFBVV95cUxOZHhOeFBfR2xuQm9kc3RMdmtPdmpiUzh0a0ZrY3AyMzB1dV9nN3NXUVZnT08tOV96emRNYVUtTGRWNE4xV1RBUGx1OUhrc1ZPTWh6UnhmZ2trZHY1S0Y0S0Q0N2RtVFlsaV9yX1U2RmtRVndXXzNENVZ6eDlTUFI5b1J5V21qSjRnMTQ3UlpJbEFPQQ?oc=5)
 

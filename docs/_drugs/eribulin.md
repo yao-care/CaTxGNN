@@ -5,7 +5,7 @@ parent: Model Prediction Only (L5)
 nav_order: 344
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-15
 description: "Eribulin: predicted new indication Fibroblastic neoplasm (evidence level L5). Approved use: Liposarcoma"
 monitor_inn: "Eribulin"
 predicted_indications: ["autosomal recessive familial Mediterranean fever", "dermatofibrosarcoma protuberans", "pleural mesothelioma", "malignant peritoneal mesothelioma", "pleural adenomatoid tumor", "pleural biphasic mesothelioma", "fibroblastic neoplasm", "pleural epithelioid mesothelioma", "heart fibrosarcoma"]
@@ -51,8 +51,8 @@ The TxGNN model predicts it may be effective for **fibroblastic neoplasm** (the 
 | Predicted New Indication | Fibroblastic neoplasm (TxGNN rank 8 of 10; rank 1 is autosomal recessive familial Mediterranean fever, which has no supporting evidence) |
 | TxGNN Prediction Score | 0.9936 (rank 8 candidate) |
 | Evidence Level | L5 (one completed Phase 2 trial, small and without reported results) |
-| Canada Market Status | Marketed (marketed DINs: 2 of 3; dormant: 1) |
-| Number of DINs | 3 (marketed: 2) |
+| Canada Market Status | Marketed (marketed DINs: 3 of 4; dormant: 1) |
+| Number of DINs | 4 (marketed: 3) |
 | Recommended Decision | Hold (research question: further evidence needed) |
 
 ---
@@ -103,6 +103,7 @@ Other predictions in the top 10 are weaker. Several (pleural, peritoneal and oth
 |------|------|------|------|
 | 02377438 | HALAVEN | ERIBULIN MESYLATE | Marketed |
 | 02545950 | ERIBULIN MESYLATE INJECTION | ERIBULIN MESYLATE | Marketed |
+| 02564467 | ERIBULIN MESYLATE INJECTION | ERIBULIN MESYLATE | Marketed |
 | 02539136 | NAT-ERIBULIN | ERIBULIN MESYLATE | Dormant |
 
 Source: Health Canada Drug Product Database (DPD); product names, active ingredients and status as recorded in the DPD, sorted by status and then by DIN.

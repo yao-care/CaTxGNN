@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dronedarone. 9 predicted indications."
 permalink: /news/dronedarone/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-19
 ---
 
 # Dronedarone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Dronedarone?">
-<strong>Dronedarone</strong> currently has <strong>1 news articles</strong>, with 9 predicted indications.
+<strong>Dronedarone</strong> currently has <strong>4 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,37 @@ This page combines the AI-predicted indications for Dronedarone with the latest 
 <p><a href="{{ '/drugs/dronedarone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (4)
+
+### [One-Day Heart Monitoring Found Atrial Fibrillation in 1.4% After Stroke](https://news.google.com/rss/articles/CBMimwFBVV95cUxPNjVjMm9wN1VIeXdaLU9XekZfLW9EY3hDOHlPWFNFMGJZTHZueGgxWTViTXZfWWRwRnlIdW4yOW9TZVo0V0NBQnZXOFBOeGE0ZVRYTzY5enVkRFpCRjRIclVXbW1TSHlRTzRmVm5rMC1nWFRfRDREUjhOaHFnM2Z1SGwzNHBoc0tKdEpucVVlV0VIbDhlMHYzWS1vRQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">atrial fibrillation</span>
+
+<span class="news-basis">Link: “atrial fibrillation” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxPNjVjMm9wN1VIeXdaLU9XekZfLW9EY3hDOHlPWFNFMGJZTHZueGgxWTViTXZfWWRwRnlIdW4yOW9TZVo0V0NBQnZXOFBOeGE0ZVRYTzY5enVkRFpCRjRIclVXbW1TSHlRTzRmVm5rMC1nWFRfRDREUjhOaHFnM2Z1SGwzNHBoc0tKdEpucVVlV0VIbDhlMHYzWS1vRQ?oc=5)
+
+---
+
+### [Common Drugs for Allergies, Motion Sickness Linked to Irregular Heartbeat - Everyday Health](https://news.google.com/rss/articles/CBMixwFBVV95cUxOdHE1R0lOdlR5dGowT1E4RGxPM2I5QkJuUXQ0VHUyRDNwX012Y0JvZzB2NE1Xd1FpWjFVV2d6TmM4RDdPZXlHR1FFUk9ZdXVCeFFyeEJWcUF1NE40cHBvR1VOVHlCY2pyREwwOFN1SHRIRjlYVXNqSVdlcnVpWFliaU5iMTF1QTVvX3FVRlFyeHplWnFTYzFoX1B5Q3hiSndPOEhlNDFRb01LU3VEdThJWFNzNDk3aGJ4ZTNxcG5jWU1sNzdDWDJr?oc=5)
+
+2026-12-15 <span class="news-indication-tag">irregular heartbeat</span>
+
+<span class="news-basis">Link: “irregular heartbeat” → original (approved) indication</span>
+
+Source: [Everyday Health](https://news.google.com/rss/articles/CBMixwFBVV95cUxOdHE1R0lOdlR5dGowT1E4RGxPM2I5QkJuUXQ0VHUyRDNwX012Y0JvZzB2NE1Xd1FpWjFVV2d6TmM4RDdPZXlHR1FFUk9ZdXVCeFFyeEJWcUF1NE40cHBvR1VOVHlCY2pyREwwOFN1SHRIRjlYVXNqSVdlcnVpWFliaU5iMTF1QTVvX3FVRlFyeHplWnFTYzFoX1B5Q3hiSndPOEhlNDFRb01LU3VEdThJWFNzNDk3aGJ4ZTNxcG5jWU1sNzdDWDJr?oc=5)
+
+---
+
+### [Telemetry linked a centenarian’s fainting to pauses after atrial fibrillation](https://news.google.com/rss/articles/CBMiowFBVV95cUxQcG1GSG1OcGc3azVWT3RVZTFSNEw3SUhMUENuNmY0TXlIWk5pWjI2TWxod3daeXJad09JSXJlUzctNGY1ZWhaNkx5RGNHRXJTN1MxZkxkU05pbU9qUTZOWHcybVJYa3NneHE1ZW5BWVRTa0JUM1dubW1hNzFMblNJRzZ1YmhjSDNXWWk0WEtucjU1dl96Q2pmSWpUWEZWTG0xUWxz?oc=5)
+
+2026-12-15 <span class="news-indication-tag">atrial fibrillation</span>
+
+<span class="news-basis">Link: “atrial fibrillation” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiowFBVV95cUxQcG1GSG1OcGc3azVWT3RVZTFSNEw3SUhMUENuNmY0TXlIWk5pWjI2TWxod3daeXJad09JSXJlUzctNGY1ZWhaNkx5RGNHRXJTN1MxZkxkU05pbU9qUTZOWHcybVJYa3NneHE1ZW5BWVRTa0JUM1dubW1hNzFMblNJRzZ1YmhjSDNXWWk0WEtucjU1dl96Q2pmSWpUWEZWTG0xUWxz?oc=5)
+
+---
 
 ### [Parakinesia Brachialis Oscitans in a Plegic Arm Following Thrombolysis for Left Middle Cerebral Artery Occlusion With Striatocapsular Infarction: A Case Report](https://news.google.com/rss/articles/CBMiowJBVV95cUxPS1NVcGRsZG8yV09WWG5nQlRmbldXRVpuMVdjQngtYUc0REdKU3VjanA4UFZROHhXMkx1ek1teG95NTZMR3FSYUZZNUtMUG8zRXFGMUZmTDE3SlpUMlU5Ul95cG55MG9CX0tTUGVfUWdxcDhKR1RvQ05ISm12Y1pWSnVVODJVVVVGcmk1NU42d1dabHVlZ1BuRl9acGNsMkxoZWhfSkt4d1NLdFU4STFiQ05Salh0RVVOWVRFcFg1djdQTm54WDdvWV8tQ3pyTXA1X1E0MVdBd2dRSDZjQ0d1dlYwdTBFbFUxQS03T2hjOHktMEhhblFOUnFRRlJ1b0FUMExEWWZxMDdST1NlVWRKZm1Wb1V5QWxYVkFpdFVCdDdta1k?oc=5)
 

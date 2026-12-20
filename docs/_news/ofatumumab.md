@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ofatumumab. 4 predicted indications."
 permalink: /news/ofatumumab/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-18
 ---
 
 # Ofatumumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Ofatumumab?">
-<strong>Ofatumumab</strong> currently has <strong>1 news articles</strong>, with 4 predicted indications.
+<strong>Ofatumumab</strong> currently has <strong>3 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -28,7 +28,7 @@ This page combines the AI-predicted indications for Ofatumumab with the latest h
 <li><strong>Evidence level</strong>: L2</li>
 <li><strong>Predicted indications (4)</strong>:<ul>
 <li>follicular lymphoma</li>
-<li>metastatic neoplasm</li>
+<li class="indication-matched">metastatic neoplasm<span class="indication-tag">📰 metastatic cancer</span></li>
 <li>malignant spiradenoma</li>
 <li>Langerhans cell histiocytosis</li>
 </ul></li>
@@ -36,7 +36,27 @@ This page combines the AI-predicted indications for Ofatumumab with the latest h
 <p><a href="{{ '/drugs/ofatumumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (3)
+
+### [Metastatic Cancer Treatment Market - SNS Insider](https://news.google.com/rss/articles/CBMiigFBVV95cUxPbk5aZlNNNHYtZzJObk9IWTJwU3RQQ0JYRTFYSnI2cjhHRFNZVm9jbk8tb3dRTExQYzRaVXBHR0hKSm1IaEdWMWNLNmlHRWV1aE8yQ21oOTdxdWVvZFRCcmo2YkhQcW9kUXRvVVdDYUpjWlRhN1pTcXp4WDlXeWxRTGtrR2RCSnR6Qnc?oc=5)
+
+2026-12-18 <span class="news-indication-tag">metastatic cancer</span>
+
+<span class="news-basis">Link: “metastatic cancer” → predicted indication “metastatic neoplasm” (L5)</span>
+
+Source: [SNS Insider](https://news.google.com/rss/articles/CBMiigFBVV95cUxPbk5aZlNNNHYtZzJObk9IWTJwU3RQQ0JYRTFYSnI2cjhHRFNZVm9jbk8tb3dRTExQYzRaVXBHR0hKSm1IaEdWMWNLNmlHRWV1aE8yQ21oOTdxdWVvZFRCcmo2YkhQcW9kUXRvVVdDYUpjWlRhN1pTcXp4WDlXeWxRTGtrR2RCSnR6Qnc?oc=5)
+
+---
+
+### [Growth in the Metastatic Cancer Drugs Market Fueled by Rising Industry Adoption](https://news.google.com/rss/articles/CBMingFBVV95cUxNYy0wMjN0ZFpEMkhGRGxyT0c4OUY3OEplMzdsWGQxakhwT19NakRlX1BVR2hRQmc1TmZfSUJyYVdLUzRQZWNUY1FQYXdXWEhmbkFrN3oyeG9uRElnQktUeDJMNXpCVTF6dHFlN1lFYUhQZUJKek5UNTZJS0xrMjdSY1lxSlRzbmlrNktuU0dRQnR5QWR1SUMwZWswMC1JZw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">metastatic cancer</span>
+
+<span class="news-basis">Link: “metastatic cancer” → predicted indication “metastatic neoplasm” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMingFBVV95cUxNYy0wMjN0ZFpEMkhGRGxyT0c4OUY3OEplMzdsWGQxakhwT19NakRlX1BVR2hRQmc1TmZfSUJyYVdLUzRQZWNUY1FQYXdXWEhmbkFrN3oyeG9uRElnQktUeDJMNXpCVTF6dHFlN1lFYUhQZUJKek5UNTZJS0xrMjdSY1lxSlRzbmlrNktuU0dRQnR5QWR1SUMwZWswMC1JZw?oc=5)
+
+---
 
 ### [Review Maps Langerhans Cell Histiocytosis Drivers and Treatment Resistance](https://news.google.com/rss/articles/CBMioAFBVV95cUxNcTZaTzFnUGQzdG40SHlUSlYwZ2JFejNOU2ZZdjc5aWRVTXltMTFIanlOQU5ZaUlfUW1hLWZvak4tcTc3eEUzbllFWC1HTUJ6aG1ZWEU3VlRnTEloUUJsU2pDV3JQck9qUVlrMGEySzNuUWNYZWM5VXd0VzBBamVFYXV1R2twSnBLSzk2TVlVcWF0QjZnV09vZ19CeW94OXRp?oc=5)
 

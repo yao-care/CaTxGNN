@@ -5,7 +5,7 @@ parent: Model Prediction Only (L5)
 nav_order: 354
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-15
 monitor_inn: "ESOMEPRAZOLE"
 predicted_indications: ["duodenal obstruction"]
 description: "Esomeprazole: predicted new indication Duodenal obstruction (evidence level L5). In Canada: at least 20 DINs"
@@ -51,7 +51,7 @@ The TxGNN model predicts it may be useful for **duodenal obstruction**, but the 
 | Predicted New Indication | Duodenal obstruction |
 | TxGNN Prediction Score | 0.9945 |
 | Evidence Level | L5 |
-| Canada Market Status | Marketed (marketed DINs on record: at least 19; dormant: 1) |
+| Canada Market Status | Marketed (marketed DINs on record: at least 18; dormant: 1; cancelled: 1) |
 | Number of DINs | at least 20 |
 | Recommended Decision | Hold |
 
@@ -99,7 +99,6 @@ The DINs in the table below are single-ingredient products; the table shows the 
 | 02339099 | APO-ESOMEPRAZOLE | ESOMEPRAZOLE (ESOMEPRAZOLE MAGNESIUM) | Marketed |
 | 02339102 | APO-ESOMEPRAZOLE | ESOMEPRAZOLE (ESOMEPRAZOLE MAGNESIUM) | Marketed |
 | 02394847 | ESOMEPRAZOLE | ESOMEPRAZOLE (ESOMEPRAZOLE MAGNESIUM) | Marketed |
-| 02423855 | TEVA-ESOMEPRAZOLE | ESOMEPRAZOLE (ESOMEPRAZOLE MAGNESIUM DIHYDRATE) | Marketed |
 | 02423979 | TARO-ESOMEPRAZOLE | ESOMEPRAZOLE (ESOMEPRAZOLE MAGNESIUM) | Marketed |
 | 02423987 | TARO-ESOMEPRAZOLE | ESOMEPRAZOLE (ESOMEPRAZOLE MAGNESIUM) | Marketed |
 | 02442493 | ESOMEPRAZOLE | ESOMEPRAZOLE (ESOMEPRAZOLE MAGNESIUM) | Marketed |
@@ -113,6 +112,7 @@ The DINs in the table below are single-ingredient products; the table shows the 
 | 02528487 | PMSC-ESOMEPRAZOLE DR | ESOMEPRAZOLE (ESOMEPRAZOLE MAGNESIUM DIHYDRATE) | Marketed |
 | 02557673 | RIVA-ESOMEPRAZOLE | ESOMEPRAZOLE (ESOMEPRAZOLE MAGNESIUM) | Marketed |
 | 02431173 | ESOMEPRAZOLE | ESOMEPRAZOLE (ESOMEPRAZOLE MAGNESIUM DIHYDRATE) | Dormant |
+| 02423855 | TEVA-ESOMEPRAZOLE | ESOMEPRAZOLE (ESOMEPRAZOLE MAGNESIUM DIHYDRATE) | Cancelled post market |
 
 Source: Health Canada Drug Product Database (DPD); product names, active ingredients and status as recorded in the DPD, sorted by status and then by DIN.
 

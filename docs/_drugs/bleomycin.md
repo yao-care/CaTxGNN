@@ -7,8 +7,8 @@ evidence_level: L5
 indication_count: 5
 monitor_inn: "BLEOMYCIN"
 predicted_indications: ["cauda equina neoplasm", "adult astrocytic tumour", "primary pulmonary lymphoma", "pulmonary blastoma", "well-differentiated fetal adenocarcinoma of the lung"]
-last_modified_at: 2026-11-24
-description: "Bleomycin: predicted new indication cauda equina neoplasm (evidence level L5). In Canada: 2 DINs (2 marketed)"
+last_modified_at: 2026-12-15
+description: "Bleomycin: predicted new indication cauda equina neoplasm (evidence level L5). In Canada: 3 DINs (3 marketed)"
 ---
 
 # Bleomycin
@@ -52,8 +52,8 @@ However, **no clinical trials** and only **1 publication** (a study of radiation
 | Predicted New Indication | cauda equina neoplasm |
 | TxGNN Prediction Score | 0.9930 |
 | Evidence Level | L5 |
-| Canada Market Status | Marketed (marketed DINs: 2 of 2) |
-| Number of DINs | 2 (marketed: 2) |
+| Canada Market Status | Marketed (marketed DINs: 3 of 3) |
+| Number of DINs | 3 (marketed: 3) |
 | Recommended Decision | Hold |
 
 ---
@@ -90,6 +90,7 @@ Currently no related clinical trials registered.
 |------|------|------|------|
 | 02131692 | BLEOMYCIN FOR INJECTION USP | BLEOMYCIN (BLEOMYCIN SULFATE) | Marketed |
 | 02265982 | BLEOMYCIN FOR INJECTION | BLEOMYCIN (BLEOMYCIN SULFATE) | Marketed |
+| 02566346 | BLEOMYCIN FOR INJECTION | BLEOMYCIN (BLEOMYCIN SULFATE) | Marketed |
 
 Source: Health Canada Drug Product Database (DPD); product names, active ingredients and status as recorded in the DPD, sorted by status and then by DIN.
 

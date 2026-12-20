@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Iron. 5 predicted indications."
 permalink: /news/iron/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-16
 ---
 
 # Iron News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Iron?">
-<strong>Iron</strong> currently has <strong>3 news articles</strong>, with 5 predicted indications.
+<strong>Iron</strong> currently has <strong>4 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ This page combines the AI-predicted indications for Iron with the latest health 
 <p><a href="{{ '/drugs/iron/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Analysis of the Intravenous Iron Drugs Market Size Forecasts Growth to $6.34 Billion by 2030](https://news.google.com/rss/articles/CBMinAFBVV95cUxNa3lQUldmVlM5ZHZTU2o0OFVxTklZNXUwWkRLazNydnlHclpTUjNvbjZrNnlFMFdJZ2VDdEp5aUtyRHc4dlkwVzRxOE9VbmctNHhhdVJVRF9BUVVLaERpRU9RNEdfVVFod0l2ZmlVNmFMNTNiSnVwTlktbG1PQWtOSFVzOWtMNkpabEdVdFpwN1d0aHdCR1FGMklGOFE?oc=5)
+
+2026-12-16 <span class="news-drug-tag">Iron</span>
+
+<span class="news-basis">Link: “iron” → the news mentions this drug</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMinAFBVV95cUxNa3lQUldmVlM5ZHZTU2o0OFVxTklZNXUwWkRLazNydnlHclpTUjNvbjZrNnlFMFdJZ2VDdEp5aUtyRHc4dlkwVzRxOE9VbmctNHhhdVJVRF9BUVVLaERpRU9RNEdfVVFod0l2ZmlVNmFMNTNiSnVwTlktbG1PQWtOSFVzOWtMNkpabEdVdFpwN1d0aHdCR1FGMklGOFE?oc=5)
+
+---
 
 ### [Beyond Iron: Vitamin D Supplementation Enhances Anemia Recovery, Finds AIIMS New Delhi Study - Medical Dialogues](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOdW5RbloyVDdfYmtNbVVIazBiOGRPdllYNFBVV2pVUl95LWh2b0dISG5yMnFsM2NjVjZZU0lrVS04a2k5SmYtellERDBRcFI1d0E3WFpnOVVBUzV6ajBGYnlOajhIMk12VWU1a29TQUI1ZnJOUHQzOTBJQUZYNklZeUNkcTZBV09kVFB1aXY3UTlFNjNpUENudmlkYWJjRUdXQllSMGV0Z3Y0UnBGbEVFZUlJQWJ3M0hPbUFzbDd3YjdaSk1mcXJrX0pnc1NwZHYwSGhLTzFn0gHbAUFVX3lxTFBFVzE4QUdOcUJZNnVrbXZYNi1wUW1WYWRzazZDZFBLNGhlbnNQeFJELVhEczdvakxjMlV1dUdIdXdFdDRXaGNJRUhEYVl5TTBsWi1UYUI0OEdGNE1iMVJIeVZGWFdyNkFMM2tiZ1BwUHYwTmZBckRpd191MlpDaTZvXzVQakJXWkZkOWM3bms3RGZqVy1zYXBXMURXSWJJc1pJM3BialJ4YlhYa2FYeG9hd3ZyWC11OW9uMnRYNDZoTkdpSEVqQ241SVNBMlI3VlVLOFdTT0NtVkRCYw?oc=5)
 

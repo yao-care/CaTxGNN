@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dexrazoxane. 10 predicted indications."
 permalink: /news/dexrazoxane/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-18
 ---
 
 # Dexrazoxane News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Dexrazoxane?">
-<strong>Dexrazoxane</strong> currently has <strong>7 news articles</strong>, with 10 predicted indications.
+<strong>Dexrazoxane</strong> currently has <strong>15 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -27,7 +27,7 @@ This page combines the AI-predicted indications for Dexrazoxane with the latest 
 <ul>
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (10)</strong>:<ul>
-<li>sclerosing cholangitis</li>
+<li class="indication-matched">sclerosing cholangitis<span class="indication-tag">📰 sclerosing cholangitis</span></li>
 <li>bronchitis</li>
 <li>paratyphoid fever</li>
 <li>conjunctivitis</li>
@@ -42,7 +42,87 @@ This page combines the AI-predicted indications for Dexrazoxane with the latest 
 <p><a href="{{ '/drugs/dexrazoxane/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (7)
+## Related News (15)
+
+### [When a UTI could be a kidney infection - Free Malaysia Today](https://news.google.com/rss/articles/CBMiogFBVV95cUxPSV9QRTNLSlFlTnhlYWVrZVd0ZlZRdlBXR2JITjhMcFBzZnpqaXIwVjJ1ejJYc1FmdTd2QnZiR3JjQnlpZlJrZFJRbUNzRzlMdDlVZEx6TlBkLUM4b2Ffcno5WlhQOHF1aE5ndXE1VldmNENTZDVRNG54cHhWbmtzelJhNktiaFNrUEhfNE5oUDRSUHIyWHlVcFdrcHFBWVVMNGc?oc=5)
+
+2026-12-17 <span class="news-indication-tag">kidney infection</span>
+
+<span class="news-basis">Link: “kidney infection” → predicted indication “pyelonephritis” (L5)</span>
+
+Source: [Free Malaysia Today](https://news.google.com/rss/articles/CBMiogFBVV95cUxPSV9QRTNLSlFlTnhlYWVrZVd0ZlZRdlBXR2JITjhMcFBzZnpqaXIwVjJ1ejJYc1FmdTd2QnZiR3JjQnlpZlJrZFJRbUNzRzlMdDlVZEx6TlBkLUM4b2Ffcno5WlhQOHF1aE5ndXE1VldmNENTZDVRNG54cHhWbmtzelJhNktiaFNrUEhfNE5oUDRSUHIyWHlVcFdrcHFBWVVMNGc?oc=5)
+
+---
+
+### [Losing My Voice: How Laryngitis Mirrors Chronic Pain - Pain News Network](https://news.google.com/rss/articles/CBMipAFBVV95cUxPQjBWd1hCOUI4RlJwQUZ3aEFVXzB1cGpPUEt3SW1HdFhmYy16VVJLRXg3SzMyTGpGRWFPOGN5NjVFWUpNazJQMTVaRE03b3dBemFoVkxBcktjUW82MWlyaHBobGFFSHBabnZQd1B3aVA1ZldXUWdhUG93Y3FyYzNhUl9XMU43eEF1SUh6cnR3cXVuTXZhcHlvS2NiZ3V0NDBZRE1udg?oc=5)
+
+2026-12-16 <span class="news-indication-tag">laryngitis</span>
+
+<span class="news-basis">Link: “laryngitis” → predicted indication “laryngitis” (L5)</span>
+
+Source: [Pain News Network](https://news.google.com/rss/articles/CBMipAFBVV95cUxPQjBWd1hCOUI4RlJwQUZ3aEFVXzB1cGpPUEt3SW1HdFhmYy16VVJLRXg3SzMyTGpGRWFPOGN5NjVFWUpNazJQMTVaRE03b3dBemFoVkxBcktjUW82MWlyaHBobGFFSHBabnZQd1B3aVA1ZldXUWdhUG93Y3FyYzNhUl9XMU43eEF1SUh6cnR3cXVuTXZhcHlvS2NiZ3V0NDBZRE1udg?oc=5)
+
+---
+
+### [Patrice Roy Extends Leave Until January 11 After Laryngitis Damages Vocal Cords](https://news.google.com/rss/articles/CBMijAFBVV95cUxNRmYzQU9ZaS1HSjFiM1owVC10Umk4aUNyTlRGYkdUQUF1RnllS3JiRUtVdVA0bjFWd1RZbVhzaG5vbWhNSlVXZ0pkc3lkMlJpWGJLZ3VqOWplT19rMGM1NWpvRFBZaERmX29zaWR5cXo5YXhRSlVaV2dSV28zSUdtYkNVRlA4LTNSd3ZmQw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">laryngitis</span>
+
+<span class="news-basis">Link: “laryngitis” → predicted indication “laryngitis” (L5)</span>
+
+Source: [gadget.qoo10.co.id](https://news.google.com/rss/articles/CBMijAFBVV95cUxNRmYzQU9ZaS1HSjFiM1owVC10Umk4aUNyTlRGYkdUQUF1RnllS3JiRUtVdVA0bjFWd1RZbVhzaG5vbWhNSlVXZ0pkc3lkMlJpWGJLZ3VqOWplT19rMGM1NWpvRFBZaERmX29zaWR5cXo5YXhRSlVaV2dSV28zSUdtYkNVRlA4LTNSd3ZmQw?oc=5)
+
+---
+
+### [Patrice Roy Extends Medical Leave After Laryngitis Diagnosis](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4yMkVOOW9hQWN6bjJXSmh4VGM0YVV3WlZfajlfaGY2cEpzUUZyREJSRmdud3RqR3lHZVE0d1dGclhxR3JpNkpOWUlZMmxjQnlkdGhpZUpsblMxV3AtMm9FZkdxQWlGQzg?oc=5)
+
+2026-12-16 <span class="news-indication-tag">laryngitis</span>
+
+<span class="news-basis">Link: “laryngitis” → predicted indication “laryngitis” (L5)</span>
+
+Source: [cwibc.co.id](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4yMkVOOW9hQWN6bjJXSmh4VGM0YVV3WlZfajlfaGY2cEpzUUZyREJSRmdud3RqR3lHZVE0d1dGclhxR3JpNkpOWUlZMmxjQnlkdGhpZUpsblMxV3AtMm9FZkdxQWlGQzg?oc=5)
+
+---
+
+### [Growth of the Interstitial Cystitis Drugs Market Driven by Increasing Applications and Rising Demand](https://news.google.com/rss/articles/CBMilgFBVV95cUxPMHhWb0FyTTdkRlA4THB4VGw4b2pZbmViVUVyQVhrenlGa2RMYzIxRmZMdEpTUHNWM3djVDFsS0kzbnFMNmpsSzZpU2NCWTZwWk90YzVSMlBmejB1VUdzZmJic2M5UUdiZDhpcnVaQVhhMXNWc1MtS1RfZ1dZTXB0TU5rUXIyX1h6Y1RxeTlpN011NGxRSGc?oc=5)
+
+2026-12-16 <span class="news-indication-tag">cystitis</span>
+
+<span class="news-basis">Link: “cystitis” → predicted indication “cystitis” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMilgFBVV95cUxPMHhWb0FyTTdkRlA4THB4VGw4b2pZbmViVUVyQVhrenlGa2RMYzIxRmZMdEpTUHNWM3djVDFsS0kzbnFMNmpsSzZpU2NCWTZwWk90YzVSMlBmejB1VUdzZmJic2M5UUdiZDhpcnVaQVhhMXNWc1MtS1RfZ1dZTXB0TU5rUXIyX1h6Y1RxeTlpN011NGxRSGc?oc=5)
+
+---
+
+### [Interstitial Cystitis Market Forecast to 2030: Analysis of Market Size, Growth Rate, Trends, and Projections - EIN News](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOSWFtektpZ3oyQlZjMmJzLXg4RmUyTkIwZWtKSjFDZVcxeHhpOWYtODQ1dDBvU21mQzF4bEhpVDdhOF9yR1hhTWozc2ZnRXZCNUZSVlBvaXcxai1EREQ3R3oyeXhPWDYyUWdtN0FSWVVmTWJlSG5EQUdVNGZNTzZtc3RVc1RrRTluNlZVVE1xTnJRU1ZrWDJaMnI0M0lMeW4tWTIweVd0UlpRbWVrQXZLRDJrMktiNlJvaEgtY1ZlNVg1TzZiczJqMFNQU1VrNGduNXI3VEptR3NwWWI4U1lr?oc=5)
+
+2026-12-15 <span class="news-indication-tag">cystitis</span>
+
+<span class="news-basis">Link: “cystitis” → predicted indication “cystitis” (L5)</span>
+
+Source: [EIN News](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOSWFtektpZ3oyQlZjMmJzLXg4RmUyTkIwZWtKSjFDZVcxeHhpOWYtODQ1dDBvU21mQzF4bEhpVDdhOF9yR1hhTWozc2ZnRXZCNUZSVlBvaXcxai1EREQ3R3oyeXhPWDYyUWdtN0FSWVVmTWJlSG5EQUdVNGZNTzZtc3RVc1RrRTluNlZVVE1xTnJRU1ZrWDJaMnI0M0lMeW4tWTIweVd0UlpRbWVrQXZLRDJrMktiNlJvaEgtY1ZlNVg1TzZiczJqMFNQU1VrNGduNXI3VEptR3NwWWI4U1lr?oc=5)
+
+---
+
+### [CHMP recommends approval of Dr. Falk Pharma’s norucholic acid (Yorlivi®) in primary sclerosing cholangitis - Yahoo Finance UK](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQUxSSUdnNldoNEhLWTlQY2wtMUs2R0NLb1Btb00zaExmUG9vRWliSUtrOFFwQ3JCdU5XSDAtS0ZSaUh5dHhzNVNtWVFkb1kyRFg2aHJTYnpKYUt2TzFuNTdwWUVnTzFMU2IzMXdqN3ZfSVhFLTVvRGJtdHBDdWNabkdoLXNFVWQz?oc=5)
+
+2026-12-14 <span class="news-indication-tag">sclerosing cholangitis</span>
+
+<span class="news-basis">Link: “sclerosing cholangitis” → predicted indication “sclerosing cholangitis” (L5)</span>
+
+Source: [Yahoo Finance UK](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQUxSSUdnNldoNEhLWTlQY2wtMUs2R0NLb1Btb00zaExmUG9vRWliSUtrOFFwQ3JCdU5XSDAtS0ZSaUh5dHhzNVNtWVFkb1kyRFg2aHJTYnpKYUt2TzFuNTdwWUVnTzFMU2IzMXdqN3ZfSVhFLTVvRGJtdHBDdWNabkdoLXNFVWQz?oc=5)
+
+---
+
+### [EMA Recommends Conditional Approval of Yorlivi for Primary Sclerosing Cholangitis](https://news.google.com/rss/articles/CBMinAFBVV95cUxNRXZoN3RFZXd2X3BrMHMtLUVBUXRzQjdlZ1k4TC1KX2hFSG82bWwtRjZJclU1SFdTc3NZTmkwdFY3cTRaMXYtc0Y2Q0QtM0VyeE5XOWlrTS1YR1hQR3dpSjl3X2FfcHlEZzBoMTFJUTBwdV85TDZxWnE2cmI5S2VPZzc3eTJoSmk4MV9SMnNsTUQ4eVpDc001TjJFZ0k?oc=5)
+
+2026-12-11 <span class="news-indication-tag">sclerosing cholangitis</span>
+
+<span class="news-basis">Link: “sclerosing cholangitis” → predicted indication “sclerosing cholangitis” (L5)</span>
+
+Source: [CASRAI](https://news.google.com/rss/articles/CBMinAFBVV95cUxNRXZoN3RFZXd2X3BrMHMtLUVBUXRzQjdlZ1k4TC1KX2hFSG82bWwtRjZJclU1SFdTc3NZTmkwdFY3cTRaMXYtc0Y2Q0QtM0VyeE5XOWlrTS1YR1hQR3dpSjl3X2FfcHlEZzBoMTFJUTBwdV85TDZxWnE2cmI5S2VPZzc3eTJoSmk4MV9SMnNsTUQ4eVpDc001TjJFZ0k?oc=5)
+
+---
 
 ### [The Interstitial Cystitis Drugs Market is projected to grow to $1.82 billion by 2030, expanding at a CAGR of 4.8% - The National Law Review](https://news.google.com/rss/articles/CBMitwFBVV95cUxPLXBGMkRqc1pQb0NTVm9pNmdQNGhhTDNSem1BMWo4c3hGaE1RWk9JQ2tiM2VIdEVjbEJjZmVSQWdnRWVMVlVPcHBVR3NaZEQxMHJRRWpUamozNFJ3Ulp6TTR6SDVWR0tOb0czYUNVX0FHSElnejZXbE1aQ2ZQRVRjaHVCU3hXSU1BQWREeEk5TEFfSWN5NmltNmd0eGZEMFd1TVdyTENaRDVOZGlsLWxSUjNfQ1RwME0?oc=5)
 

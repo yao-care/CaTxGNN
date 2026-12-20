@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "urothelial cancer (transitional cell carcinoma) News"
+title: "urothelial carcinoma (transitional cell carcinoma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about urothelial cancer (transitional cell carcinoma). 2 articles, 3 related drugs."
+description: "Health news about urothelial carcinoma (transitional cell carcinoma). 10 articles, 3 related drugs."
 permalink: /news/transitional-cell-carcinoma/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-16
 ---
 
-# urothelial cancer (transitional cell carcinoma) News
+# urothelial carcinoma (transitional cell carcinoma) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about urothelial cancer (transitional cell carcinoma)?">
-<strong>urothelial cancer (transitional cell carcinoma)</strong> currently has <strong>2 news articles</strong> and 3 related drugs.
+<p class="key-answer" data-question="What news is there about urothelial carcinoma (transitional cell carcinoma)?">
+<strong>urothelial carcinoma (transitional cell carcinoma)</strong> currently has <strong>10 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “urothelial cancer” and lists the drugs in the CaTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “urothelial carcinoma” and lists the drugs in the CaTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -39,7 +39,71 @@ This page brings together the latest health news about “urothelial cancer” a
 </ul>
 </div>
 
-## Related News (2)
+## Related News (10)
+
+### [Urine test flagged urothelial carcinoma in high-risk dogs months before diagnosis](https://news.google.com/rss/articles/CBMirgFBVV95cUxPbVNNWXRlUzJDaGdVMmNjdC1LTEtPdjdyOWJrMlBCMHd2SUF2YjJnTF8wSE8xS25sLVFBSjhrYzFlZ2JNMi0tX2Rld1BJNUgyZ1JlX1hSeXVCVDVENktwS2lORlJJTTZNSWVPTlZSVGhtd2Z5THNVWHIycUZpNkF0M185bUwxckNqRXVQSWx5a2hOd01pZEZnTkVzWENGV2t5Rm10SVFfemg5NW9xWVE?oc=5)
+
+2026-12-15
+
+Source: [DVM360](https://news.google.com/rss/articles/CBMirgFBVV95cUxPbVNNWXRlUzJDaGdVMmNjdC1LTEtPdjdyOWJrMlBCMHd2SUF2YjJnTF8wSE8xS25sLVFBSjhrYzFlZ2JNMi0tX2Rld1BJNUgyZ1JlX1hSeXVCVDVENktwS2lORlJJTTZNSWVPTlZSVGhtd2Z5THNVWHIycUZpNkF0M185bUwxckNqRXVQSWx5a2hOd01pZEZnTkVzWENGV2t5Rm10SVFfemg5NW9xWVE?oc=5)
+
+---
+
+### [KEYMAKER-U04 Substudy 04C: Dual Antibody-Drug Conjugate Therapy in Advanced Urothelial Carcinoma](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5idVFYMk5rTXI4Nml3TzA4dlFGekd4QV9HZFBhWVo5OTJoakN3SmJ4WkVMWGRWbnljbEo5V3gxemFRa1ctTjRJRkx6bGdPUmg1V0ZPd3RCZEozOE4tUVktYUp6WmxvTVlZ?oc=5)
+
+2026-12-15
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5idVFYMk5rTXI4Nml3TzA4dlFGekd4QV9HZFBhWVo5OTJoakN3SmJ4WkVMWGRWbnljbEo5V3gxemFRa1ctTjRJRkx6bGdPUmg1V0ZPd3RCZEozOE4tUVktYUp6WmxvTVlZ?oc=5)
+
+---
+
+### [Sara Coca Membribes: Promising Advances and New Challenges in the EV/P Era of Urothelial Carcinoma](https://news.google.com/rss/articles/CBMiakFVX3lxTE1qOV8yT3ExY3dSd3VvNjhnSVdlbEZTOUVfeEc2WE1qcW9PQXBCRmhtS0trRDQyOWNzTGk1YW5EZXMyU1N1bmYtUWxiSkdoWml4aGNOUjltU2Z5ODF2UmpBeGplZUxiZUZaOFE?oc=5)
+
+2026-12-15
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiakFVX3lxTE1qOV8yT3ExY3dSd3VvNjhnSVdlbEZTOUVfeEc2WE1qcW9PQXBCRmhtS0trRDQyOWNzTGk1YW5EZXMyU1N1bmYtUWxiSkdoWml4aGNOUjltU2Z5ODF2UmpBeGplZUxiZUZaOFE?oc=5)
+
+---
+
+### [“Hard to Overstate”: Durable Survival Gains Defined 2026 in Advanced Urothelial Carcinoma - Oncology News Central](https://news.google.com/rss/articles/CBMi0wFBVV95cUxORGp3cjgzRjAyVmlicVdEQ0w0Ql9YVG9McXBTOTlrUFJwdEgxMFVnaEg5NXVyUU5fWG5qcTNYT1dFVm5BVGhMOUI5R3R6MURmNDRpRVJWMDdaM0FjbFJFTWZ5amw0a2FVNnkwLXFtQ2otTmxkVERSaTdYRUQ0aHYwVVRKbTQ0N0JKYlVKaHl4dWJweGR4Q0x5ZE5ZVk1QWGptTjVLNFVMY01zeWNjeEpjYzUzU05Vak1aV1J4X1NnWmMyRWVScFhRTEt3ak1FbE8zZExJ?oc=5)
+
+2026-12-15
+
+Source: [Oncology News Central](https://news.google.com/rss/articles/CBMi0wFBVV95cUxORGp3cjgzRjAyVmlicVdEQ0w0Ql9YVG9McXBTOTlrUFJwdEgxMFVnaEg5NXVyUU5fWG5qcTNYT1dFVm5BVGhMOUI5R3R6MURmNDRpRVJWMDdaM0FjbFJFTWZ5amw0a2FVNnkwLXFtQ2otTmxkVERSaTdYRUQ0aHYwVVRKbTQ0N0JKYlVKaHl4dWJweGR4Q0x5ZE5ZVk1QWGptTjVLNFVMY01zeWNjeEpjYzUzU05Vak1aV1J4X1NnWmMyRWVScFhRTEt3ak1FbE8zZExJ?oc=5)
+
+---
+
+### [Forecasts Predict a 16.8% CAGR for the Urothelial Carcinoma Treatment Market Through 2030](https://news.google.com/rss/articles/CBMimgFBVV95cUxOcmsxTFZhNWpVNjg5SE5wRlJIOE5XM0FsR2JqeVRlQXU1Mzd5X3BsbVpzUGItdEdMR2RoMEpiRnQ0UUNVSS1US3VteS1kQnN0MlA0cmFwQlRvQnY4T0pQM3ZIcXFvaDR1NF9sS0tpRFNVZU9NVGVuUHhWajJJQTR5Mmt1TzFMOHhFcUxDTTIyZlMxSUFFQThLNkVn?oc=5)
+
+2026-12-14
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimgFBVV95cUxOcmsxTFZhNWpVNjg5SE5wRlJIOE5XM0FsR2JqeVRlQXU1Mzd5X3BsbVpzUGItdEdMR2RoMEpiRnQ0UUNVSS1US3VteS1kQnN0MlA0cmFwQlRvQnY4T0pQM3ZIcXFvaDR1NF9sS0tpRFNVZU9NVGVuUHhWajJJQTR5Mmt1TzFMOHhFcUxDTTIyZlMxSUFFQThLNkVn?oc=5)
+
+---
+
+### [Urothelial Carcinoma Market Size, Epidemiology, Emerging Therapies, and Forecast Through 2036 - DelveInsight](https://news.google.com/rss/articles/CBMilAFBVV95cUxOd1Z1M2VhMnE1Nmd3dE9tUTlNaVUzX0NfSDJoakVENWtRNWVwQ3JfN0I5d2w1WmFaeDBzSmk5UlZEYWxvWnI4a1F6MGxiSTQ3WnhXbDdBRWRVd1ZrVTBFbUptcFVZaEd2U09EZ003eWlHRURBNUdyU1VUbUg0d3FTdHY5YW9XMV8yRHQ2elg2NkV5b0dz?oc=5)
+
+2026-12-14
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMilAFBVV95cUxOd1Z1M2VhMnE1Nmd3dE9tUTlNaVUzX0NfSDJoakVENWtRNWVwQ3JfN0I5d2w1WmFaeDBzSmk5UlZEYWxvWnI4a1F6MGxiSTQ3WnhXbDdBRWRVd1ZrVTBFbUptcFVZaEd2U09EZ003eWlHRURBNUdyU1VUbUg0d3FTdHY5YW9XMV8yRHQ2elg2NkV5b0dz?oc=5)
+
+---
+
+### [Umang Swami: Sac-TMT Plus EV Achieves 54% Response Rate in Pretreated Urothelial Cancer](https://news.google.com/rss/articles/CBMif0FVX3lxTE9ZS3hGUm1kd3cxaE5RblBobnZsYnlucFY2Wks4TFByUk1CTnR0dFMybmlqTktFemdOdTFNZXRMUGIwQ0FEd2lKUDJyR1pEM2pHT0JkU3hheHBweGFZRDc5OVFZeEY0Z3ZvSDhINHd5WEVlOHI0ZFdXem85cEllVGM?oc=5)
+
+2026-12-12
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMif0FVX3lxTE9ZS3hGUm1kd3cxaE5RblBobnZsYnlucFY2Wks4TFByUk1CTnR0dFMybmlqTktFemdOdTFNZXRMUGIwQ0FEd2lKUDJyR1pEM2pHT0JkU3hheHBweGFZRDc5OVFZeEY0Z3ZvSDhINHd5WEVlOHI0ZFdXem85cEllVGM?oc=5)
+
+---
+
+### [Metastasis timing linked to survival in two urothelial cancer treatment groups](https://news.google.com/rss/articles/CBMipgFBVV95cUxPYm50ZzR0TVJhUmRFWW4yR0h4d2NERjRrSkZEQWdIR01sTXQ4anhUYVd4dzI2cjBIRGZaQm9EN25kVzZYNkN2bHNRTmd6QmV4OFJwN2VlWm1lSEg2MEtYQUVCY2t3T0NsSlNfSzF4d29YTUh4Y2NZU1RLUVVqeER1d1VNSTJ5clY0T05TanYyclNsblU1VVYwTVQyUjBEN2RUdzFSNjlB?oc=5)
+
+2026-12-12
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipgFBVV95cUxPYm50ZzR0TVJhUmRFWW4yR0h4d2NERjRrSkZEQWdIR01sTXQ4anhUYVd4dzI2cjBIRGZaQm9EN25kVzZYNkN2bHNRTmd6QmV4OFJwN2VlWm1lSEg2MEtYQUVCY2t3T0NsSlNfSzF4d29YTUh4Y2NZU1RLUVVqeER1d1VNSTJ5clY0T05TanYyclNsblU1VVYwTVQyUjBEN2RUdzFSNjlB?oc=5)
+
+---
 
 ### [Radiographic, Pathologic Responses Vary After Systemic Therapy in Urothelial Cancer - MedPage Today](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9NR2cxOHU2RTlYMndvQjlOYUZxUnJuUjh5UmZMVWYybHY4NHF4blh6dlBtbkhneE0wVDVFSGVVUjY4U1dFdVBPQkNYbnBQMUFxUFFrTThlNnM3QmZTWEJjamZVZnJzZw?oc=5)
 

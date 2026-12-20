@@ -3,9 +3,9 @@ layout: default
 title: "multiple sclerosis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about multiple sclerosis. 13 articles, 2 related drugs."
+description: "Health news about multiple sclerosis. 14 articles, 2 related drugs."
 permalink: /news/multiple-sclerosis/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-19
 ---
 
 # multiple sclerosis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about multiple sclerosis?">
-<strong>multiple sclerosis</strong> currently has <strong>13 news articles</strong> and 2 related drugs.
+<strong>multiple sclerosis</strong> currently has <strong>14 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “multiple sclerosis” 
 </ul>
 </div>
 
-## Related News (13)
+## Related News (14)
+
+### [Landmark study helps understand role of vitamin D and glandular fever in multiple sclerosis - ABC News & Headlines – Australian Broadcasting Corporation](https://news.google.com/rss/articles/CBMinAFBVV95cUxOOGxqSlMySnFyb25rT1hFeV9jdXVRMlR2WUFMZHdIVG9NNkE3aDJPazEwaXBxRGZnLTJENTZTVmZpZS1UWENaeGE4Q0ZEUzU0VURWWmUyMXY4cHJsa0pvSG9sTGRrenExRE5tZHluRzRjMVJMaG5nejJPRmxKRmswM2lud0VabVhQNXI0ZnVtNGVtXzROVUxKbFFubDI?oc=5)
+
+2026-12-13
+
+Source: [ABC News & Headlines – Australian Broadcasting Corporation](https://news.google.com/rss/articles/CBMinAFBVV95cUxOOGxqSlMySnFyb25rT1hFeV9jdXVRMlR2WUFMZHdIVG9NNkE3aDJPazEwaXBxRGZnLTJENTZTVmZpZS1UWENaeGE4Q0ZEUzU0VURWWmUyMXY4cHJsa0pvSG9sTGRrenExRE5tZHluRzRjMVJMaG5nejJPRmxKRmswM2lud0VabVhQNXI0ZnVtNGVtXzROVUxKbFFubDI?oc=5)
+
+---
 
 ### [Indapta Therapeutics Announces Publication Showing Allogeneic g-NK Cells Selectively Eliminate CNS-Reactive Immune Cells in Multiple Sclerosis](https://news.google.com/rss/articles/CBMijwJBVV95cUxON09YTlNmWjMtczVPZU1jS3I5TzlBdU9LdHNRREZFSVVFYnBxYllLV3E3VzF2RmR4WVl4OTdGdWlINlZmOThYYk56eGNzSU4wTm80RkZ6dTJ5MFRNc0xtaktodi1rV2Rad21xMzY1bkdtZU1sOFVCR2dTRXItVVRUSDJfQjBJRVAxRFJSRDBkYnM5ZG5XRTVGcWFqb0lRSlRodmNfcTYxVGFGZTh4dzQ2TUJUdHgwUGlxdHVEaG5UdTZzSWc4OTBUNTlLTEFZdnNEc3dhSnE2eU9EQU5hblVyNzBxaU9NYlNhdklGSmgyQWxFa3JwVjNJanA4QXoxNFJDd29TTVltaXJScTJmTWlV?oc=5)
 

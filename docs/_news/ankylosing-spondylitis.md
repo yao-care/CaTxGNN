@@ -3,9 +3,9 @@ layout: default
 title: "axial spondyloarthritis (ankylosing spondylitis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about axial spondyloarthritis (ankylosing spondylitis). 1 articles, 3 related drugs."
+description: "Health news about axial spondyloarthritis (ankylosing spondylitis). 3 articles, 3 related drugs."
 permalink: /news/ankylosing-spondylitis/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-17
 ---
 
 # axial spondyloarthritis (ankylosing spondylitis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="What news is there about axial spondyloarthritis (ankylosing spondylitis)?">
-<strong>axial spondyloarthritis (ankylosing spondylitis)</strong> currently has <strong>1 news articles</strong> and 3 related drugs.
+<strong>axial spondyloarthritis (ankylosing spondylitis)</strong> currently has <strong>3 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,23 @@ This page brings together the latest health news about “axial spondyloarthriti
 </ul>
 </div>
 
-## Related News (1)
+## Related News (3)
+
+### [Axial Spondyloarthritis: Healthy Life Possible with Timely Diagnosis and Treatment - The Cliff News](https://news.google.com/rss/articles/CBMivAFBVV95cUxOb2YzUzh2VDV2SDRZTU01TXhpajVUZFFZQnZIeUlnYUd5OUFVcWhzZ3Q0VXBOOHd6V3g1M0FCbkdTSC1iTlA2ejJfdHU0ZmRKSWoxUnRQb3pOVC0zZllNSmNmSVN6NUJJNmhSdmN6WkFJMFpINmVwb2lISkowSDFEZFVTM3BuSGxxY1pSU25kTE05ZW9rMEZaYVp3a0QtRU9FWW9EZF83aW8tbmRDN19iTzRLQmp5T0t6ajRuUA?oc=5)
+
+2026-12-17
+
+Source: [The Cliff News](https://news.google.com/rss/articles/CBMivAFBVV95cUxOb2YzUzh2VDV2SDRZTU01TXhpajVUZFFZQnZIeUlnYUd5OUFVcWhzZ3Q0VXBOOHd6V3g1M0FCbkdTSC1iTlA2ejJfdHU0ZmRKSWoxUnRQb3pOVC0zZllNSmNmSVN6NUJJNmhSdmN6WkFJMFpINmVwb2lISkowSDFEZFVTM3BuSGxxY1pSU25kTE05ZW9rMEZaYVp3a0QtRU9FWW9EZF83aW8tbmRDN19iTzRLQmp5T0t6ajRuUA?oc=5)
+
+---
+
+### [Axial Spondyloarthritis Treatment Guidelines Updated With NSAIDs as First-Line Therapy](https://news.google.com/rss/articles/CBMiigFBVV95cUxQX2h6SUhkRm9LRDNuaWZtamcwYms0am1xaGpJUlFRMF9DMDN3dXh0cV9jYVBxVHE0NG8yVzN2RVkwanFlb0pWMVJkQlJSam5ZczlYWVB6dHFQSjF1cmVzX2puUmpxVWpSaWV1TVoxVkVKOGNFY0ZtV3pCWEp4QVhpY0FpUFYyVnlreUE?oc=5)
+
+2026-12-15
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxQX2h6SUhkRm9LRDNuaWZtamcwYms0am1xaGpJUlFRMF9DMDN3dXh0cV9jYVBxVHE0NG8yVzN2RVkwanFlb0pWMVJkQlJSam5ZczlYWVB6dHFQSjF1cmVzX2puUmpxVWpSaWV1TVoxVkVKOGNFY0ZtV3pCWEp4QVhpY0FpUFYyVnlreUE?oc=5)
+
+---
 
 ### [The Non-Radiographic Axial Spondyloarthritis Therapeutic Market is Projected to Grow at a 10.6% CAGR Until 2030](https://news.google.com/rss/articles/CBMilwFBVV95cUxQamZuRW90X3NZZUJ6YXR4MEh5aEwyTmU5ZzFhNnZfd0VpdE0wRkI3MnBNRGFnalFsXzlWYnRNU3dWaHJvMkIyVWUwYnJUTlpTRVlCVkRsSllXcjdkLUdzSjQ4d0VuRnp0Sm5HVk5vYmNmYXRqaDkzVTk1ZWRhWHZ6NEVqOTVHSXJ1YXdhLW82NVFzSV9JS3JB?oc=5)
 

@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "mononucleosis (infectious mononucleosis) News"
+title: "glandular fever (infectious mononucleosis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about mononucleosis (infectious mononucleosis). 3 articles, 1 related drugs."
+description: "Health news about glandular fever (infectious mononucleosis). 4 articles, 1 related drugs."
 permalink: /news/infectious-mononucleosis/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-19
 ---
 
-# mononucleosis (infectious mononucleosis) News
+# glandular fever (infectious mononucleosis) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about mononucleosis (infectious mononucleosis)?">
-<strong>mononucleosis (infectious mononucleosis)</strong> currently has <strong>3 news articles</strong> and 1 related drugs.
+<p class="key-answer" data-question="What news is there about glandular fever (infectious mononucleosis)?">
+<strong>glandular fever (infectious mononucleosis)</strong> currently has <strong>4 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “mononucleosis” and lists the drugs in the CaTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “glandular fever” and lists the drugs in the CaTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “mononucleosis” and l
 </ul>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Landmark study helps understand role of vitamin D and glandular fever in multiple sclerosis - ABC News & Headlines – Australian Broadcasting Corporation](https://news.google.com/rss/articles/CBMinAFBVV95cUxOOGxqSlMySnFyb25rT1hFeV9jdXVRMlR2WUFMZHdIVG9NNkE3aDJPazEwaXBxRGZnLTJENTZTVmZpZS1UWENaeGE4Q0ZEUzU0VURWWmUyMXY4cHJsa0pvSG9sTGRrenExRE5tZHluRzRjMVJMaG5nejJPRmxKRmswM2lud0VabVhQNXI0ZnVtNGVtXzROVUxKbFFubDI?oc=5)
+
+2026-12-13
+
+Source: [ABC News & Headlines – Australian Broadcasting Corporation](https://news.google.com/rss/articles/CBMinAFBVV95cUxOOGxqSlMySnFyb25rT1hFeV9jdXVRMlR2WUFMZHdIVG9NNkE3aDJPazEwaXBxRGZnLTJENTZTVmZpZS1UWENaeGE4Q0ZEUzU0VURWWmUyMXY4cHJsa0pvSG9sTGRrenExRE5tZHluRzRjMVJMaG5nejJPRmxKRmswM2lud0VabVhQNXI0ZnVtNGVtXzROVUxKbFFubDI?oc=5)
+
+---
 
 ### [Identifying Multiple Sclerosis Risk Factors Following Infectious Mononucleosis - Neurology Advisor](https://news.google.com/rss/articles/CBMikAFBVV95cUxPRDB6VkZLcUE5SFExcFVMb0dQai1vbFNZRWhvUDFvdVBROE9YSkFOZzZXVVBwUmVUVFFackNDTGc5TkNULS03cWFFMEpHakZMZTFPb1VEMnpCRU9sZzdHSkVGZ0N3V1lqVFFEejdxeEZ6VzM5eE4xLWtrMURZQjc0MnpkWkZJUE1ucDhnT1A1QWo?oc=5)
 

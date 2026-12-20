@@ -5,7 +5,7 @@ parent: Model Prediction Only (L5)
 nav_order: 155
 evidence_level: L5
 indication_count: 3
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-15
 description: "Captopril: predicted new indication Malignant hypertensive renal disease (evidence level L5). Approved use: Hypertension, hypertensive disorder, diabetic nephropathy"
 monitor_inn: "CAPTOPRIL"
 predicted_indications: ["malignant hypertensive renal disease", "pulmonary hypertension with unclear multifactorial mechanism", "pulmonary hypertension owing to lung disease and/or hypoxia"]
@@ -52,8 +52,8 @@ but there are **no registered clinical trials** and only **1 publication** (a di
 | Predicted New Indication | Malignant hypertensive renal disease |
 | TxGNN Prediction Score | 0.9928 |
 | Evidence Level | L5 |
-| Canada Market Status | Marketed (marketed DINs: 9 of 9) |
-| Number of DINs | 9 (marketed: 9) |
+| Canada Market Status | Marketed (marketed DINs: 8 of 9; dormant: 1) |
+| Number of DINs | 9 (marketed: 8) |
 | Recommended Decision | Hold |
 
 ---
@@ -91,7 +91,6 @@ Currently no related clinical trials registered.
 | DIN | Product Name | Active Ingredients (DPD) | Status |
 |------|------|------|------|
 | 00893595 | APO-CAPTO TAB 12.5MG | CAPTOPRIL | Marketed |
-| 00893617 | APO-CAPTO TAB 50MG | CAPTOPRIL | Marketed |
 | 00893625 | APO-CAPTO TAB 100MG | CAPTOPRIL | Marketed |
 | 01942964 | TEVA-CAPTOPRIL | CAPTOPRIL | Marketed |
 | 01942972 | TEVA-CAPTOPRIL | CAPTOPRIL | Marketed |
@@ -99,6 +98,7 @@ Currently no related clinical trials registered.
 | 01942999 | TEVA-CAPTOPRIL | CAPTOPRIL | Marketed |
 | 02543907 | NOYADA | CAPTOPRIL | Marketed |
 | 02543915 | NOYADA | CAPTOPRIL | Marketed |
+| 00893617 | APO-CAPTO TAB 50MG | CAPTOPRIL | Dormant |
 
 Source: Health Canada Drug Product Database (DPD); product names, active ingredients and status as recorded in the DPD, sorted by status and then by DIN.
 

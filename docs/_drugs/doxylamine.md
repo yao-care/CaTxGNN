@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 1
 monitor_inn: "Doxylamine"
 predicted_indications: ["nasal cavity disease"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-15
 description: "Doxylamine: predicted new indication nasal cavity disease (evidence level L5). In Canada: at least 20 DINs"
 ---
 
@@ -56,7 +56,7 @@ No clinical trials or publications were found for this prediction, so it rests o
 | Predicted New Indication | nasal cavity disease |
 | TxGNN Prediction Score | 0.9936 |
 | Evidence Level | L5 |
-| Canada Market Status | Marketed (marketed DINs on record: at least 20) |
+| Canada Market Status | Marketed (marketed DINs on record: at least 19; cancelled: 1) |
 | Number of DINs | at least 20 |
 | Recommended Decision | Hold |
 
@@ -81,7 +81,6 @@ In the Health Canada records compiled here, doxylamine DINs are combination prod
 | DIN | Product Name | Active Ingredients (DPD) | Status |
 |------|------|------|------|
 | 00609129 | DICLECTIN | DOXYLAMINE SUCCINATE; PYRIDOXINE HYDROCHLORIDE | Marketed |
-| 02047667 | MERSYNDOL WITH CODEINE | ACETAMINOPHEN; CODEINE PHOSPHATE; DOXYLAMINE SUCCINATE | Marketed |
 | 02245016 | SINUS MEDICATION | ACETAMINOPHEN; DOXYLAMINE SUCCINATE; PSEUDOEPHEDRINE HYDROCHLORIDE | Marketed |
 | 02258927 | NIGHTTIME COLD & FLU LIQUID CAPSULES | ACETAMINOPHEN; DEXTROMETHORPHAN HYDROBROMIDE; DOXYLAMINE SUCCINATE; PSEUDOEPHEDRINE HYDROCHLORIDE | Marketed |
 | 02272792 | NYQUIL COLD & FLU LIQUICAPS | ACETAMINOPHEN; DEXTROMETHORPHAN HYDROBROMIDE; DOXYLAMINE SUCCINATE | Marketed |
@@ -100,6 +99,7 @@ In the Health Canada records compiled here, doxylamine DINs are combination prod
 | 02520419 | NYQUIL KIDS | DEXTROMETHORPHAN HYDROBROMIDE; DOXYLAMINE SUCCINATE; PHENYLEPHRINE HYDROCHLORIDE | Marketed |
 | 02522969 | JACK & JILL BEDTIME HONEY COUGH & COLD | DEXTROMETHORPHAN HYDROBROMIDE; DOXYLAMINE SUCCINATE | Marketed |
 | 02552574 | ALOG-DOXYLAMINE/PYRIDOXINE | DOXYLAMINE SUCCINATE; PYRIDOXINE HYDROCHLORIDE | Marketed |
+| 02047667 | MERSYNDOL WITH CODEINE | ACETAMINOPHEN; CODEINE PHOSPHATE; DOXYLAMINE SUCCINATE | Cancelled post market |
 
 Source: Health Canada Drug Product Database (DPD); product names, active ingredients and status as recorded in the DPD, sorted by status and then by DIN.
 

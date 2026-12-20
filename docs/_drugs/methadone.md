@@ -5,10 +5,10 @@ parent: Moderate Evidence (L3-L4)
 nav_order: 596
 evidence_level: L4
 indication_count: 7
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-15
 monitor_inn: "Methadone"
 predicted_indications: ["Tourette syndrome", "nephrogenic syndrome of inappropriate antidiuresis", "trichotillomania", "headache disorder", "manic bipolar affective disorder", "trigeminal autonomic cephalalgia", "common cold"]
-description: "Methadone: predicted new indication Tourette syndrome (evidence level L4). In Canada: 19 DINs (19 marketed)"
+description: "Methadone: predicted new indication Tourette syndrome (evidence level L4). In Canada: at least 20 DINs"
 ---
 
 # Methadone
@@ -50,8 +50,8 @@ Support is limited: **no registered clinical trials** and a single small, dated 
 | Predicted New Indication | Tourette syndrome |
 | TxGNN Prediction Score | 0.9976 |
 | Evidence Level | L4 |
-| Canada Market Status | Marketed (marketed DINs: 19 of 19) |
-| Number of DINs | 19 (marketed: 19) |
+| Canada Market Status | Marketed (marketed DINs on record: at least 20) |
+| Number of DINs | at least 20 |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?
@@ -100,8 +100,11 @@ Currently no related clinical trials registered.
 | 02533677 | APO-METHADONE | METHADONE HYDROCHLORIDE | Marketed |
 | 02552728 | PMS-METHADONE HYDROCHLORIDE ORAL CONCENTRATE | METHADONE HYDROCHLORIDE | Marketed |
 | 02552736 | PMS-METHADONE HYDROCHLORIDE ORAL CONCENTRATE | METHADONE HYDROCHLORIDE | Marketed |
+| 02572060 | PMS-METHADONE TABLETS | METHADONE HYDROCHLORIDE | Marketed |
 
 Source: Health Canada Drug Product Database (DPD); product names, active ingredients and status as recorded in the DPD, sorted by status and then by DIN.
+
+The data contain only part of the DINs for this ingredient; the list may be incomplete.
 
 <!-- licenses:end -->
 

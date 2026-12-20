@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 3
 monitor_inn: "ADALIMUMAB"
 predicted_indications: ["hypermobility of coccyx", "Kummell disease", "vertebral disease"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-15
 description: "Adalimumab: predicted new indication hypermobility of coccyx (evidence level L5). In Canada: at least 20 DINs"
 ---
 
@@ -50,7 +50,7 @@ The TxGNN model predicts it may be relevant to **hypermobility of coccyx**, but 
 | Predicted New Indication | hypermobility of coccyx |
 | TxGNN Prediction Score | 0.9977 |
 | Evidence Level | L5 |
-| Canada Market Status | Marketed (marketed DINs on record: at least 19; cancelled: 1) |
+| Canada Market Status | Marketed (marketed DINs on record: at least 18; cancelled: 2) |
 | Number of DINs | at least 20 |
 | Recommended Decision | Hold |
 
@@ -76,7 +76,6 @@ Adalimumab is marketed in Canada under several brand names, including the refere
 
 | DIN | Product Name | Active Ingredients (DPD) | Status |
 |------|------|------|------|
-| 02258595 | HUMIRA | ADALIMUMAB | Marketed |
 | 02458349 | HUMIRA | ADALIMUMAB | Marketed |
 | 02459299 | AMGEVITA | ADALIMUMAB | Marketed |
 | 02459310 | AMGEVITA | ADALIMUMAB | Marketed |
@@ -95,6 +94,7 @@ Adalimumab is marketed in Canada under several brand names, including the refere
 | 02542331 | HYRIMOZ | ADALIMUMAB | Marketed |
 | 02542358 | HYRIMOZ | ADALIMUMAB | Marketed |
 | 02542366 | HYRIMOZ | ADALIMUMAB | Marketed |
+| 02258595 | HUMIRA | ADALIMUMAB | Cancelled post market |
 | 02473100 | HADLIMA PUSHTOUCH | ADALIMUMAB | Cancelled post market |
 
 Source: Health Canada Drug Product Database (DPD); product names, active ingredients and status as recorded in the DPD, sorted by status and then by DIN.

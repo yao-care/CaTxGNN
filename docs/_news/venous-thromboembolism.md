@@ -3,9 +3,9 @@ layout: default
 title: "pulmonary embolism (venous thromboembolism) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about pulmonary embolism (venous thromboembolism). 3 articles, 4 related drugs."
+description: "Health news about pulmonary embolism (venous thromboembolism). 7 articles, 4 related drugs."
 permalink: /news/venous-thromboembolism/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-18
 ---
 
 # pulmonary embolism (venous thromboembolism) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about pulmonary embolism (venous thromboembolism)?">
-<strong>pulmonary embolism (venous thromboembolism)</strong> currently has <strong>3 news articles</strong> and 4 related drugs.
+<strong>pulmonary embolism (venous thromboembolism)</strong> currently has <strong>7 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,39 @@ This page brings together the latest health news about “pulmonary embolism” 
 </ul>
 </div>
 
-## Related News (3)
+## Related News (7)
+
+### [Venous thromboembolism prevention through... : Nursing Made Incredibly Easy!](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNaXVQMkx5OGpjZm9VZFpjZ3FXWmJwZjZ5SmhMdGt1bW5ZMlNVb0dYaWFsaUkzUENXbGNHam9oQ1FzSDhiQTczX2lCZUN6UGxyNWsyWng3US1MYVpQUDQtQU9JWWpib1NDQ2k5azdyVHZNalUwb2Zad3dMQ2VLY3cxQmtZNkJRb2NlWkFIUzBycUpNVEEzQXVxSmJIR3ZhZ2VhTTFfbFhWWTBmT1ZvMmhsTEw1SXRlRFBpSldWY1VmTWFvVDFjUm4zZktseUJ6Q0xKbUd4VFZWcmZtS0tvaXpUNWN3?oc=5)
+
+2026-12-16
+
+Source: [Ovid](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNaXVQMkx5OGpjZm9VZFpjZ3FXWmJwZjZ5SmhMdGt1bW5ZMlNVb0dYaWFsaUkzUENXbGNHam9oQ1FzSDhiQTczX2lCZUN6UGxyNWsyWng3US1MYVpQUDQtQU9JWWpib1NDQ2k5azdyVHZNalUwb2Zad3dMQ2VLY3cxQmtZNkJRb2NlWkFIUzBycUpNVEEzQXVxSmJIR3ZhZ2VhTTFfbFhWWTBmT1ZvMmhsTEw1SXRlRFBpSldWY1VmTWFvVDFjUm4zZktseUJ6Q0xKbUd4VFZWcmZtS0tvaXpUNWN3?oc=5)
+
+---
+
+### [Venous Thromboembolism Market Overview Featuring Major Players, Trends, and Growth Prospects](https://news.google.com/rss/articles/CBMilAFBVV95cUxQc3hLRUFIdVMxWTJkWWxLNmxoeU9Ja2dEWFlpNDJEZlYtaFVubmdIaTFzcTVpNEU0R2lPTjZRV1F3Wm1MNFN2NjhvOFV1MThXUnhHbjBsVEtvWmpMNDVGR3BSNXZsODN0MUkzbTJqQ3A5V2RzMDVvX1c1Zmdna3VFVHNMSzhZdjBBSW1wbFJBeEp5QVRi?oc=5)
+
+2026-12-14
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMilAFBVV95cUxQc3hLRUFIdVMxWTJkWWxLNmxoeU9Ja2dEWFlpNDJEZlYtaFVubmdIaTFzcTVpNEU0R2lPTjZRV1F3Wm1MNFN2NjhvOFV1MThXUnhHbjBsVEtvWmpMNDVGR3BSNXZsODN0MUkzbTJqQ3A5V2RzMDVvX1c1Zmdna3VFVHNMSzhZdjBBSW1wbFJBeEp5QVRi?oc=5)
+
+---
+
+### [Venous Thromboembolism in a Patient With an Ovarian Malignancy: A Case Report](https://news.google.com/rss/articles/CBMitgFBVV95cUxOeGRVYjEzaTNfYUpidUFrWjU1dWYxOVhGWVlCN2hmTEtrOHBOaUdoaW02elRJY1pmLWhiSmVvUXk5S1p6cHBqcDVTckRkQW9Cdk5teERSbWRyQ0Z0N2U1eDR6U01FTkZNbW5NcFpNRTFaNEZRakg0N0hyeWxPTHhObEVCdmh2dE9mMVdxS2VUZ25LeGh5VksxQ3ZpanJrVC1pc0M5STY4MV9MYk56V1czQUZFUUpIZw?oc=5)
+
+2026-12-14
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMitgFBVV95cUxOeGRVYjEzaTNfYUpidUFrWjU1dWYxOVhGWVlCN2hmTEtrOHBOaUdoaW02elRJY1pmLWhiSmVvUXk5S1p6cHBqcDVTckRkQW9Cdk5teERSbWRyQ0Z0N2U1eDR6U01FTkZNbW5NcFpNRTFaNEZRakg0N0hyeWxPTHhObEVCdmh2dE9mMVdxS2VUZ25LeGh5VksxQ3ZpanJrVC1pc0M5STY4MV9MYk56V1czQUZFUUpIZw?oc=5)
+
+---
+
+### [Evaluating Initial ECG Abnormalities, Daniel Score and Documentation in Imaging-Confirmed Pulmonary Embolism: A Retrospective Single-Centre Study](https://news.google.com/rss/articles/CBMiqAJBVV95cUxNMlg4a1lIdFZjWkxyVDJUZWFzSkhlRVNtcUs3cG9HNjRZei1lUU8wc2NxUFdVYVVDWjZzS2dWQUVhRjRzSENYWmVEQ1JBOUNWVnFYNzAwMENjZE8xYmRrQnpVN1dzYXlqNkFYbHZ1UjVkWVdBVXdMMmdaNWlvVS1nOTczYVdxZmt6S0sxQU5Qd1ItNUJoVTBaOGVIaU5WZU1FRXo0R3R5aVQxTUFERkxjbUEtQmtUZ3p6RGVXUzZSUC1NUG5wY0tDWG9GbTZwc2NhVy1VbS1IbmsxZVJ2NlVMdS1KLTFGd2VEOHR3OHJFV2dKdS12VnhwTlRuTVNGeEw3bGNKMjRKSzRkLVJ1LTdsaXhldXZFSnBkMVJ3SzBFd2JCT0Zaai1vZQ?oc=5)
+
+2026-12-14
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMiqAJBVV95cUxNMlg4a1lIdFZjWkxyVDJUZWFzSkhlRVNtcUs3cG9HNjRZei1lUU8wc2NxUFdVYVVDWjZzS2dWQUVhRjRzSENYWmVEQ1JBOUNWVnFYNzAwMENjZE8xYmRrQnpVN1dzYXlqNkFYbHZ1UjVkWVdBVXdMMmdaNWlvVS1nOTczYVdxZmt6S0sxQU5Qd1ItNUJoVTBaOGVIaU5WZU1FRXo0R3R5aVQxTUFERkxjbUEtQmtUZ3p6RGVXUzZSUC1NUG5wY0tDWG9GbTZwc2NhVy1VbS1IbmsxZVJ2NlVMdS1KLTFGd2VEOHR3OHJFV2dKdS12VnhwTlRuTVNGeEw3bGNKMjRKSzRkLVJ1LTdsaXhldXZFSnBkMVJ3SzBFd2JCT0Zaai1vZQ?oc=5)
+
+---
 
 ### [Venous Thromboembolism in Multiple Myeloma Occurs Primarily After Diagnosis, ASH Research Shows - Physicians Weekly](https://news.google.com/rss/articles/CBMizAFBVV95cUxNN3dPMGZiTWpXVGtnOTRtN2w3MzJqTmdhdTAxaWpqekFfVXpHNlh6Zks0cGd6VXl6VmlLTloweHM5NUx3X01nbmFWS0t5STJTUFhIbl9CNlZNRDlVRTdmUkQ2YXNtdHBhdVV3VnZrQXF1MldYeUpEaHRmTzVjZGVueVBmZGFvTkxwQm5feS1UY3ZXQVVnTjlfZ0ttZ2dQSGZhQ0NVZjN6MlR6VEJpcFhPTWpmaEdNNllhQ09FOTE3S0Q2MlpFRlV3NkFqRzc?oc=5)
 
