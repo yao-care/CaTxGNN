@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Besifloxacin. 8 predicted indications."
 permalink: /news/besifloxacin/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-20
 ---
 
 # Besifloxacin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about Besifloxacin?">
-<strong>Besifloxacin</strong> currently has <strong>2 news articles</strong>, with 8 predicted indications.
+<strong>Besifloxacin</strong> currently has <strong>3 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,13 +34,23 @@ This page combines the AI-predicted indications for Besifloxacin with the latest
 <li>infective urethral stricture</li>
 <li>Chagas cardiomyopathy</li>
 <li class="indication-matched">infection-related hemolytic uremic syndrome<span class="indication-tag">📰 hemolytic uremic syndrome</span></li>
-<li>otitis externa</li>
+<li class="indication-matched">otitis externa<span class="indication-tag">📰 swimmer's ear</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/besifloxacin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [Summer swimming season may be over, but you can still get swimmer's ear – and you don't even need to go in the water](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdS1yM1BNc2l4QW1Hb2lHSHVhMVNqMFFZc0dETkgza3JqenNQYUg2QjZKWTg4Y0Rya210VlJkQWRhdGdNQmU4aFdwZDdnWjhxWXJYZ3N1eUh5T2RXNHVJQXVwanU3NUFhRERuLWU1a3lvazVVSzZfS1k4bm9hWHFiaDVLaTVFd0dyWWx2eW5RSXZwVTdiSW9HUGJjVzNfSDVWQmx6UVMzc19TbjZyclBJM0R4N2o1czR4SmVEOEdMWXg?oc=5)
+
+2026-12-16 <span class="news-indication-tag">swimmer's ear</span>
+
+<span class="news-basis">Link: “swimmer's ear” → predicted indication “otitis externa” (L5)</span>
+
+Source: [nwitimes.com](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdS1yM1BNc2l4QW1Hb2lHSHVhMVNqMFFZc0dETkgza3JqenNQYUg2QjZKWTg4Y0Rya210VlJkQWRhdGdNQmU4aFdwZDdnWjhxWXJYZ3N1eUh5T2RXNHVJQXVwanU3NUFhRERuLWU1a3lvazVVSzZfS1k4bm9hWHFiaDVLaTVFd0dyWWx2eW5RSXZwVTdiSW9HUGJjVzNfSDVWQmx6UVMzc19TbjZyclBJM0R4N2o1czR4SmVEOEdMWXg?oc=5)
+
+---
 
 ### [Four Cases Show Diagnostic Challenges in Atypical Hemolytic Uremic Syndrome](https://news.google.com/rss/articles/CBMiogFBVV95cUxNaUp3Rnl0UVpSbmF5UnNpcVBHU0dXV2N1SDJJTUpNQm84R3dKcV9EQjdReXBPa3R5S0RkOWdSVUxEdkwwcFJfbF9Sd0gzQlRHcXU5ejc5d19Hb2hFSTVmZFlwZmh6LS15bWFPX0xDcEtVMkdCaWNwN1JaSjFFYXZqcmlYU2YzaW16Mmx2cGRhWS13SE4zUjZMalJTTHhTM3E1M0E?oc=5)
 

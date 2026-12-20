@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ipratropium. 9 predicted indications."
 permalink: /news/ipratropium/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Ipratropium News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Ipratropium?">
-<strong>Ipratropium</strong> currently has <strong>13 news articles</strong>, with 9 predicted indications.
+<strong>Ipratropium</strong> currently has <strong>14 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Ipratropium with the latest 
 <p><a href="{{ '/drugs/ipratropium/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (13)
+## Related News (14)
+
+### [Mum, 53, told she has six months to live after complaining of sore throat 💔](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQaWFqaWdOa0pENlZFT1pyZjVWTW5Fb2tQemdvNzhFZkZlTE9DUW13RVo5R1l4eVJoNG5Wd1dpYWpuSEVjNkxwUy1LT3BCd1pxcmpDNm9KWXVlV1NBZTVYVzBteVMwbnp1MVRod2dzUFhlTV9iTmdfOEZEYWhMTkg3aXU2OXowVE51My1Qa0VSWU50QUthQXc3OWhMTk9rcDRHREY0VGhadDFuQzA1Uy16R251VGUwTFVsZV9GMVVGamtOZzgzTDVhX0VnRGZQaUVYdlYzMWhVd01qQQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">sore throat</span>
+
+<span class="news-basis">Link: “sore throat” → predicted indication “pharyngitis” (L5)</span>
+
+Source: [Facebook](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQaWFqaWdOa0pENlZFT1pyZjVWTW5Fb2tQemdvNzhFZkZlTE9DUW13RVo5R1l4eVJoNG5Wd1dpYWpuSEVjNkxwUy1LT3BCd1pxcmpDNm9KWXVlV1NBZTVYVzBteVMwbnp1MVRod2dzUFhlTV9iTmdfOEZEYWhMTkg3aXU2OXowVE51My1Qa0VSWU50QUthQXc3OWhMTk9rcDRHREY0VGhadDFuQzA1Uy16R251VGUwTFVsZV9GMVVGamtOZzgzTDVhX0VnRGZQaUVYdlYzMWhVd01qQQ?oc=5)
+
+---
 
 ### [Thinking it was just a sore throat from the cold weather, the man had to have the pus drained before he could open his mouth.](https://news.google.com/rss/articles/CBMinwFBVV95cUxQeWJDWjgtdXUyRlhLN3BhRHV3aXFJa3RUMVE5QmxhbW9ZYWJ3UkJOeWQ4UlFXMFhiYnB0WFQxekZxZjRGYUFjV1JVVXpiVjRjazZZN2xmcmJLdW1QUXFiM01yOFNReXBqbHRBN3Bqb0ZNVG5ZckFlNmZoWnBiLUdFSGZ4UlFpZW1oVGF3NmxBS3J2SWRwWFlISHhNUzFMSTg?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dalbavancin. 10 predicted indications."
 permalink: /news/dalbavancin/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Dalbavancin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Dalbavancin?">
-<strong>Dalbavancin</strong> currently has <strong>6 news articles</strong>, with 10 predicted indications.
+<strong>Dalbavancin</strong> currently has <strong>7 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Dalbavancin with the latest 
 <li>infective urethral stricture</li>
 <li>Chagas cardiomyopathy</li>
 <li class="indication-matched">infection-related hemolytic uremic syndrome<span class="indication-tag">📰 hemolytic uremic syndrome</span></li>
-<li>otitis externa</li>
+<li class="indication-matched">otitis externa<span class="indication-tag">📰 swimmer's ear</span></li>
 <li>ophthalmic herpes zoster</li>
 <li class="indication-matched">infectious mononucleosis<span class="indication-tag">📰 kissing disease</span></li>
 <li>orbital cellulitis</li>
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Dalbavancin with the latest 
 <p><a href="{{ '/drugs/dalbavancin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (7)
+
+### [Summer swimming season may be over, but you can still get swimmer's ear – and you don't even need to go in the water](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdS1yM1BNc2l4QW1Hb2lHSHVhMVNqMFFZc0dETkgza3JqenNQYUg2QjZKWTg4Y0Rya210VlJkQWRhdGdNQmU4aFdwZDdnWjhxWXJYZ3N1eUh5T2RXNHVJQXVwanU3NUFhRERuLWU1a3lvazVVSzZfS1k4bm9hWHFiaDVLaTVFd0dyWWx2eW5RSXZwVTdiSW9HUGJjVzNfSDVWQmx6UVMzc19TbjZyclBJM0R4N2o1czR4SmVEOEdMWXg?oc=5)
+
+2026-12-16 <span class="news-indication-tag">swimmer's ear</span>
+
+<span class="news-basis">Link: “swimmer's ear” → predicted indication “otitis externa” (L5)</span>
+
+Source: [nwitimes.com](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdS1yM1BNc2l4QW1Hb2lHSHVhMVNqMFFZc0dETkgza3JqenNQYUg2QjZKWTg4Y0Rya210VlJkQWRhdGdNQmU4aFdwZDdnWjhxWXJYZ3N1eUh5T2RXNHVJQXVwanU3NUFhRERuLWU1a3lvazVVSzZfS1k4bm9hWHFiaDVLaTVFd0dyWWx2eW5RSXZwVTdiSW9HUGJjVzNfSDVWQmx6UVMzc19TbjZyclBJM0R4N2o1czR4SmVEOEdMWXg?oc=5)
+
+---
 
 ### [Landmark study helps understand role of vitamin D and glandular fever in multiple sclerosis - ABC News & Headlines – Australian Broadcasting Corporation](https://news.google.com/rss/articles/CBMinAFBVV95cUxOOGxqSlMySnFyb25rT1hFeV9jdXVRMlR2WUFMZHdIVG9NNkE3aDJPazEwaXBxRGZnLTJENTZTVmZpZS1UWENaeGE4Q0ZEUzU0VURWWmUyMXY4cHJsa0pvSG9sTGRrenExRE5tZHluRzRjMVJMaG5nejJPRmxKRmswM2lud0VabVhQNXI0ZnVtNGVtXzROVUxKbFFubDI?oc=5)
 

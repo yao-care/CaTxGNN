@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Travoprost. 10 predicted indications."
 permalink: /news/travoprost/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Travoprost News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Travoprost?">
-<strong>Travoprost</strong> currently has <strong>44 news articles</strong>, with 10 predicted indications.
+<strong>Travoprost</strong> currently has <strong>45 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Travoprost with the latest h
 <p><a href="{{ '/drugs/travoprost/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (44)
+## Related News (45)
+
+### [Spontaneous Coronary Artery Dissection Can Mimic a Panic Attack in Women, Heart Attack Symptoms Explained](https://news.google.com/rss/articles/CBMiigFBVV95cUxPSFZiSFJIcDBvaFRYT3hNQXV0aFViWUkweHdIWjlheXhFQ1h3bktoMU9KZXIzdEJhc1cySEJQMk92eGdIVXNNcUhyQUVlY19VRlE4eDhOMFBkODNKVXRUTFM1QmR5ai1PVVNnR1BRNzlGUzdhbHczSWJLaTltRm5yRTlUS0RtbFlOREE?oc=5)
+
+2026-12-19 <span class="news-indication-tag">spontaneous coronary artery dissection</span>
+
+<span class="news-basis">Link: “spontaneous coronary artery dissection” → predicted indication “idiopathic spontaneous coronary artery dissection” (L5)</span>
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxPSFZiSFJIcDBvaFRYT3hNQXV0aFViWUkweHdIWjlheXhFQ1h3bktoMU9KZXIzdEJhc1cySEJQMk92eGdIVXNNcUhyQUVlY19VRlE4eDhOMFBkODNKVXRUTFM1QmR5ai1PVVNnR1BRNzlGUzdhbHczSWJLaTltRm5yRTlUS0RtbFlOREE?oc=5)
+
+---
 
 ### [78-year-old man with low blood pressure and dizziness, Oxford OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivgFBVV95cUxNQkVFbmtnWGZYQzVoSlV4UnFmbkdkcEwyU19WT3NkWmo0YWVQMVc3eGplSVlDWnpWNjZxMWxJMXpfRVlyQW1ra1lIaktnVXBZSDlIVW5UemphWkdKRENSZHBBY2FqeFZzeXdrWjNsNFZOX2FySDVvSGNGVmpxUEpuLWRRRWVzMFBxTUE3QklrOGNnaVJqMHc5SGp6WW9WM1NJM1lWM1hKREhhNHhzRFFPakJVTGdHaWVQenRGZ0JB?oc=5)
 

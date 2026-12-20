@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Salbutamol. 8 predicted indications."
 permalink: /news/salbutamol/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Salbutamol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Salbutamol?">
-<strong>Salbutamol</strong> currently has <strong>16 news articles</strong>, with 8 predicted indications.
+<strong>Salbutamol</strong> currently has <strong>18 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ This page combines the AI-predicted indications for Salbutamol with the latest h
 <p><a href="{{ '/drugs/salbutamol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (16)
+## Related News (18)
+
+### [Mum, 53, told she has six months to live after complaining of sore throat 💔](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQaWFqaWdOa0pENlZFT1pyZjVWTW5Fb2tQemdvNzhFZkZlTE9DUW13RVo5R1l4eVJoNG5Wd1dpYWpuSEVjNkxwUy1LT3BCd1pxcmpDNm9KWXVlV1NBZTVYVzBteVMwbnp1MVRod2dzUFhlTV9iTmdfOEZEYWhMTkg3aXU2OXowVE51My1Qa0VSWU50QUthQXc3OWhMTk9rcDRHREY0VGhadDFuQzA1Uy16R251VGUwTFVsZV9GMVVGamtOZzgzTDVhX0VnRGZQaUVYdlYzMWhVd01qQQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">sore throat</span>
+
+<span class="news-basis">Link: “sore throat” → predicted indication “pharyngitis” (L5)</span>
+
+Source: [Facebook](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQaWFqaWdOa0pENlZFT1pyZjVWTW5Fb2tQemdvNzhFZkZlTE9DUW13RVo5R1l4eVJoNG5Wd1dpYWpuSEVjNkxwUy1LT3BCd1pxcmpDNm9KWXVlV1NBZTVYVzBteVMwbnp1MVRod2dzUFhlTV9iTmdfOEZEYWhMTkg3aXU2OXowVE51My1Qa0VSWU50QUthQXc3OWhMTk9rcDRHREY0VGhadDFuQzA1Uy16R251VGUwTFVsZV9GMVVGamtOZzgzTDVhX0VnRGZQaUVYdlYzMWhVd01qQQ?oc=5)
+
+---
 
 ### [Thinking it was just a sore throat from the cold weather, the man had to have the pus drained before he could open his mouth.](https://news.google.com/rss/articles/CBMinwFBVV95cUxQeWJDWjgtdXUyRlhLN3BhRHV3aXFJa3RUMVE5QmxhbW9ZYWJ3UkJOeWQ4UlFXMFhiYnB0WFQxekZxZjRGYUFjV1JVVXpiVjRjazZZN2xmcmJLdW1QUXFiM01yOFNReXBqbHRBN3Bqb0ZNVG5ZckFlNmZoWnBiLUdFSGZ4UlFpZW1oVGF3NmxBS3J2SWRwWFlISHhNUzFMSTg?oc=5)
 
@@ -119,6 +129,16 @@ Source: [Discover SWNS](https://news.google.com/rss/articles/CBMipAFBVV95cUxPM3N
 <span class="news-basis">Link: “anaphylactic shock” → predicted indication “anaphylaxis” (L5)</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMid0FVX3lxTE05Y2JyVE5OYnZFRndZQTdYaXF4NTljVENLcXg0Smxpc29LRWZUX3BSZFFNTDlYOWFvLXJ3cTEyYllGUmZaUk5YM2Zndm9rS193MTRKODlvbDhKUndFRUhFbHFBaGhrM3lxSklFS0pVY3hfZmpzWC1z?oc=5)
+
+---
+
+### [How Long Does a Common Cold Last?](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBXU1ByOVNOeDdLNkFyOUxZYWdNSmJ2WUk3MHN1aTNZMjlMQXNkbUM1cjYteE9uaHBSZC1zYm5fVTBfclFwYlJfMlZqdmhFckw0ZzlQZm02QjExSmdhWmJkZ2ZFQ2U?oc=5)
+
+2026-12-15 <span class="news-indication-tag">common cold</span>
+
+<span class="news-basis">Link: “common cold” → predicted indication “common cold” (L5)</span>
+
+Source: [Health.com](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBXU1ByOVNOeDdLNkFyOUxZYWdNSmJ2WUk3MHN1aTNZMjlMQXNkbUM1cjYteE9uaHBSZC1zYm5fVTBfclFwYlJfMlZqdmhFckw0ZzlQZm02QjExSmdhWmJkZ2ZFQ2U?oc=5)
 
 ---
 

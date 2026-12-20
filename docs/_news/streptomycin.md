@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Streptomycin. 10 predicted indications."
 permalink: /news/streptomycin/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Streptomycin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Streptomycin?">
-<strong>Streptomycin</strong> currently has <strong>18 news articles</strong>, with 10 predicted indications.
+<strong>Streptomycin</strong> currently has <strong>19 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ This page combines the AI-predicted indications for Streptomycin with the latest
 <li>post-bacterial disorder</li>
 <li>post-infectious syndrome</li>
 <li>infective urethral stricture</li>
-<li>otitis externa</li>
+<li class="indication-matched">otitis externa<span class="indication-tag">📰 swimmer's ear</span></li>
 <li>Chagas cardiomyopathy</li>
 <li class="indication-matched">infection-related hemolytic uremic syndrome<span class="indication-tag">📰 hemolytic uremic syndrome</span></li>
 <li>Lyme disease</li>
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Streptomycin with the latest
 <p><a href="{{ '/drugs/streptomycin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (18)
+## Related News (19)
 
 ### [Zoetis Announces USDA Conditional Approval of First and Only Lyme Disease Vaccine for Horses](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNLTYtM1RJNHJiUXBnU2tGbTNRUFRZY21PdzhsdjNZYnFNNVNnbUw3Q3F1clFYWDIyQ2x0R2pmNjRkNl9EVDlPMFhBN3B6RE5UT2lHZ2JIdXlyb05STjkxeno0TmpXSGxFTjhDZmpOVXN3VXRtVEd0aU5VR0ZqM3c0aUNxN1NxVjFqWmtxQ2Z3SlpNRVdSb3VHcW9lT01OSmFMWUFJZzVrbkIzWFFzazNIeW9BbnFwSzJOX2E2Vkt3N2VWWEE?oc=5)
 
@@ -121,6 +121,16 @@ Source: [openPR.com](https://news.google.com/rss/articles/CBMinwFBVV95cUxQSnV0a2
 <span class="news-basis">Link: “lyme disease” → predicted indication “Lyme disease” (L5)</span>
 
 Source: [WGME](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZEhYd1g5VXFZcEZQZkliZTRGZ3pZZTk2VDNiakJpc2gzN1hNQ092TThfRUc5cjFmLVc0cFNDNkM1QVBhTVl3czFERHlLWG9IWHdlUVJfQkIteHNiMTFLcjJwLXBvdUppZnRzVV9yOTNPclRWYTBsRE5lbUV4aHVGcUlfaFh5VFdVTmVad1dvd1RYOGhHWnlXNms5dS1vcE1rdXFsTHZQbkFWblpZRXJLMEFzSFhYRUVnbklRNE8wS1pCNEFLZmVWOWQtRmh0Y29JX09uX1VB?oc=5)
+
+---
+
+### [Summer swimming season may be over, but you can still get swimmer's ear – and you don't even need to go in the water](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdS1yM1BNc2l4QW1Hb2lHSHVhMVNqMFFZc0dETkgza3JqenNQYUg2QjZKWTg4Y0Rya210VlJkQWRhdGdNQmU4aFdwZDdnWjhxWXJYZ3N1eUh5T2RXNHVJQXVwanU3NUFhRERuLWU1a3lvazVVSzZfS1k4bm9hWHFiaDVLaTVFd0dyWWx2eW5RSXZwVTdiSW9HUGJjVzNfSDVWQmx6UVMzc19TbjZyclBJM0R4N2o1czR4SmVEOEdMWXg?oc=5)
+
+2026-12-16 <span class="news-indication-tag">swimmer's ear</span>
+
+<span class="news-basis">Link: “swimmer's ear” → predicted indication “otitis externa” (L5)</span>
+
+Source: [nwitimes.com](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdS1yM1BNc2l4QW1Hb2lHSHVhMVNqMFFZc0dETkgza3JqenNQYUg2QjZKWTg4Y0Rya210VlJkQWRhdGdNQmU4aFdwZDdnWjhxWXJYZ3N1eUh5T2RXNHVJQXVwanU3NUFhRERuLWU1a3lvazVVSzZfS1k4bm9hWHFiaDVLaTVFd0dyWWx2eW5RSXZwVTdiSW9HUGJjVzNfSDVWQmx6UVMzc19TbjZyclBJM0R4N2o1czR4SmVEOEdMWXg?oc=5)
 
 ---
 

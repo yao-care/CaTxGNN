@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Temsirolimus. 3 predicted indications."
 permalink: /news/temsirolimus/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Temsirolimus News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Temsirolimus?">
-<strong>Temsirolimus</strong> currently has <strong>26 news articles</strong>, with 3 predicted indications.
+<strong>Temsirolimus</strong> currently has <strong>27 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ This page combines the AI-predicted indications for Temsirolimus with the latest
 <p><a href="{{ '/drugs/temsirolimus/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (26)
+## Related News (27)
 
 ### [What to Know About Breyanzi, a CAR T-Cell Therapy for Large B-Cell Lymphoma - Everyday Health](https://news.google.com/rss/articles/CBMilwFBVV95cUxPd0lGTDQ3VTNnOHh0a3B6N2UwY2daSklBd0hLZzFEdTQ0THR1MFRONGNBWDE4X1FPVFFGX0hZWmYwN0tYemJQSnpnR2dzcHJsd2h2dDkwRE9oWFFYQWsyVU1uT3NPY0JHcXhzR0pXVXUzX0YxV0drOEQ2VnFhbHN3Sk5BcVZoYTdTakxqWk1zUXBIR3JuNDBR?oc=5)
 
@@ -124,6 +124,16 @@ Source: [Inside Precision Medicine](https://news.google.com/rss/articles/CBMivgF
 <span class="news-basis">Link: “lymphoma” → original (approved) indication; “mantle cell lymphoma” → original (approved) indication</span>
 
 Source: [Oncodaily](https://news.google.com/rss/articles/CBMibEFVX3lxTFBLdXJWTHA0NTk5QVUtei1pNkplMGdJY25YT2lpNG8zaXczOHdzUXNrR3pnZTFicHpiZDdTR0dSVDZUTnluX1lOWFNrTy03UDh4STNySUpoM1JJTlE5cGNYVlZ3dEhDWmd1ZnNGUQ?oc=5)
+
+---
+
+### [CRISPR Therapeutics Presents Clinical Data for Zugocabtagene Geleucel (Zugo-cel) in Relapsed or Refractory Large B-Cell Lymphoma at the 68th American Society of Hematology (ASH) Annual Meeting and Exposition - The Manila Times](https://news.google.com/rss/articles/CBMijgNBVV95cUxQNXhTcU1Pb2FreVpFZFQ5TVd4d0NSaFVxSmRpOU0wbGozYk5XSS0ycC1MVFFrcFBlbW51ZzJ3WEtBd1pkeVdJYnFtZXVLa08yVlRXdmV1WjdBTHAxbzBqYzJQeDNUVmZfTEVjaHdKVDBpdF9sU2U3R3U4dHQ1VEg1Y2RiSkNIZ1pqX0d6TENLT3U4WDIzVnZfN21iMkhzczNOM08yTklDeUFEQk03bEpSVmNVMUtGc0ROdGVXRDVxNmlxWlF6enAwUmp3UDMzZEZpZ2trbkg5b2ZGVktZZHRnaWllVDdjSW50bmZPMm41LTNTSll4WkFtcXpDNlYtNnF1UHdHNUkyb2FMVm1UMzVFZ08wc1g3anBXWTRibjdGVkpPUEViSTF2a1dSajA5amR1elcwUVUwQ2p2andfQXB1S3c4SzcxZ0EwWGJwVFRTRnJ3R1RBVXFPeE5VczdfLWpwR005ZWVTeEd2R0ZtQ0VJc2M3WGx3VFBoYVkyd0dEenotSkoxY0Q0dzBYSFgyZ9IBkwNBVV95cUxPVk1xN3dPX3BING5JTWtpV2VNVlFuSlp2YVREa0tKWmhRU25PSEtfR3dKNXRNWkgyNnMwRnZtdWQ1ZU5hbDBNeEtwTEczMkJBZ1N6VHhYSTNVZEVSUzZ4cGUyVDlQNmVpN0RRajZXUDNNTEJuTjJRODRGRnQ2cHhoZzBjRWQwTW1ZTWhwclQybmlLQVBrS19RX3FVZFRmbWhFeHlJNHhpRlJCTnJoX0xrTmRIcm9IclNzVm10MklDQ05scWVPb0U3SExGMEtwZzNiUTltZmFpVi03dnNpQXM5MEowTVN5a1pFWFJXaVpJSUFkaXZFTWdhajh4ZHhQRWZpZUEzcXZ5V2NScUlDczJ3MERVTFZlMDJlYk8xYVdIcUlNVzRaRHdlZlFiNV9nY3FqMmMyUWd3eDUzQTVvTWZPYmlIM3huWUlOSkJXbk93cUI2dHVVN3FZS2t0Q0tfa2Iyb1hkM29YdVd5TE1PdXd3V0ZPTlViMzZCUFlsTUZKN1ZrRURleGN3cl9hT1JuS0JXQnF3?oc=5)
+
+2026-12-13 <span class="news-indication-tag">lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
+
+Source: [The Manila Times](https://news.google.com/rss/articles/CBMijgNBVV95cUxQNXhTcU1Pb2FreVpFZFQ5TVd4d0NSaFVxSmRpOU0wbGozYk5XSS0ycC1MVFFrcFBlbW51ZzJ3WEtBd1pkeVdJYnFtZXVLa08yVlRXdmV1WjdBTHAxbzBqYzJQeDNUVmZfTEVjaHdKVDBpdF9sU2U3R3U4dHQ1VEg1Y2RiSkNIZ1pqX0d6TENLT3U4WDIzVnZfN21iMkhzczNOM08yTklDeUFEQk03bEpSVmNVMUtGc0ROdGVXRDVxNmlxWlF6enAwUmp3UDMzZEZpZ2trbkg5b2ZGVktZZHRnaWllVDdjSW50bmZPMm41LTNTSll4WkFtcXpDNlYtNnF1UHdHNUkyb2FMVm1UMzVFZ08wc1g3anBXWTRibjdGVkpPUEViSTF2a1dSajA5amR1elcwUVUwQ2p2andfQXB1S3c4SzcxZ0EwWGJwVFRTRnJ3R1RBVXFPeE5VczdfLWpwR005ZWVTeEd2R0ZtQ0VJc2M3WGx3VFBoYVkyd0dEenotSkoxY0Q0dzBYSFgyZ9IBkwNBVV95cUxPVk1xN3dPX3BING5JTWtpV2VNVlFuSlp2YVREa0tKWmhRU25PSEtfR3dKNXRNWkgyNnMwRnZtdWQ1ZU5hbDBNeEtwTEczMkJBZ1N6VHhYSTNVZEVSUzZ4cGUyVDlQNmVpN0RRajZXUDNNTEJuTjJRODRGRnQ2cHhoZzBjRWQwTW1ZTWhwclQybmlLQVBrS19RX3FVZFRmbWhFeHlJNHhpRlJCTnJoX0xrTmRIcm9IclNzVm10MklDQ05scWVPb0U3SExGMEtwZzNiUTltZmFpVi03dnNpQXM5MEowTVN5a1pFWFJXaVpJSUFkaXZFTWdhajh4ZHhQRWZpZUEzcXZ5V2NScUlDczJ3MERVTFZlMDJlYk8xYVdIcUlNVzRaRHdlZlFiNV9nY3FqMmMyUWd3eDUzQTVvTWZPYmlIM3huWUlOSkJXbk93cUI2dHVVN3FZS2t0Q0tfa2Iyb1hkM29YdVd5TE1PdXd3V0ZPTlViMzZCUFlsTUZKN1ZrRURleGN3cl9hT1JuS0JXQnF3?oc=5)
 
 ---
 

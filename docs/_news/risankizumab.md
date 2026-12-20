@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Risankizumab. 10 predicted indications."
 permalink: /news/risankizumab/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Risankizumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Risankizumab?">
-<strong>Risankizumab</strong> currently has <strong>29 news articles</strong>, with 10 predicted indications.
+<strong>Risankizumab</strong> currently has <strong>30 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Risankizumab with the latest
 <p><a href="{{ '/drugs/risankizumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (29)
+## Related News (30)
+
+### [Lee Jung-jae says he was 'devastated' by severe skin condition, reveals past photos](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9aRmZnTlpyaExfbDdwdFBobXFrSnlkc0lmdldQYy1vV2pzNWxyZjBQSDQ0SzBrYVVNWk93eUtYOFR5Y0VIT3V2RXVfMXRJS0ZHbk5zeTZiMA?oc=5)
+
+2026-12-19 <span class="news-indication-tag">skin condition</span>
+
+<span class="news-basis">Link: “skin condition” → original (approved) indication</span>
+
+Source: [헤럴드경제](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9aRmZnTlpyaExfbDdwdFBobXFrSnlkc0lmdldQYy1vV2pzNWxyZjBQSDQ0SzBrYVVNWk93eUtYOFR5Y0VIT3V2RXVfMXRJS0ZHbk5zeTZiMA?oc=5)
+
+---
 
 ### [Lee Jung-jae's Skin Condition Sparks Sympathy After Split From Jung Woo-sung](https://news.google.com/rss/articles/CBMijgFBVV95cUxQSEtINk5oMFdjSVhyUzFXbWVLeWUwdVhycWJ0RHFtN1dBMU0yaWdfazQwcVc5VFg0V1dBb0ZwdWU1RURvVFNPUTdnNTFlN05hZVJmd1NyUUhJclFDWXJLQmlIeWFzQW00SXRsS19vd1E4TjF0SV9yVGNKOU9jU2o5VEVNTElxbFRzX0ttU0hB?oc=5)
 

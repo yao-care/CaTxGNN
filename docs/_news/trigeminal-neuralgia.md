@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "trigeminal neuralgia News"
+title: "suicide disease (trigeminal neuralgia) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about trigeminal neuralgia. 1 articles, 5 related drugs."
+description: "Health news about suicide disease (trigeminal neuralgia). 3 articles, 5 related drugs."
 permalink: /news/trigeminal-neuralgia/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-20
 ---
 
-# trigeminal neuralgia News
+# suicide disease (trigeminal neuralgia) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about trigeminal neuralgia?">
-<strong>trigeminal neuralgia</strong> currently has <strong>1 news articles</strong> and 5 related drugs.
+<p class="key-answer" data-question="What news is there about suicide disease (trigeminal neuralgia)?">
+<strong>suicide disease (trigeminal neuralgia)</strong> currently has <strong>3 news articles</strong> and 5 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “trigeminal neuralgia” and lists the drugs in the CaTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “suicide disease” and lists the drugs in the CaTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -33,7 +33,23 @@ This page brings together the latest health news about “trigeminal neuralgia�
 </ul>
 </div>
 
-## Related News (1)
+## Related News (3)
+
+### [Accepting the ‘Suicide Disease’ with love and hope - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxQdHdZUW5yY2sxaGg2UG9CMDdxbGxYQnNRVnM1TDFmVUZvcDVVMERqTUVsN3NLSkdqcXRKSVV2VGpnZFdNN0RtZ09XNmk0R0hPVF9UeExPWEJtUWxtUTB5SmkycmVhNDFFYWRHcHBSVnp4NXVjSVJzNzd3MDJyV3lOVEZjeVd3NlZYTjZqbXl2T1JxX09tY0RESnZwYkx5NVJLcFA1YjBTNHMxUm5tV3p4T25SNGo4eWktWjVpRE5sRjdtQk0yUTdmc0Zn?oc=5)
+
+2026-12-19
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxQdHdZUW5yY2sxaGg2UG9CMDdxbGxYQnNRVnM1TDFmVUZvcDVVMERqTUVsN3NLSkdqcXRKSVV2VGpnZFdNN0RtZ09XNmk0R0hPVF9UeExPWEJtUWxtUTB5SmkycmVhNDFFYWRHcHBSVnp4NXVjSVJzNzd3MDJyV3lOVEZjeVd3NlZYTjZqbXl2T1JxX09tY0RESnZwYkx5NVJLcFA1YjBTNHMxUm5tV3p4T25SNGo4eWktWjVpRE5sRjdtQk0yUTdmc0Zn?oc=5)
+
+---
+
+### [Valley woman finds relief from 'suicide disease' after years of debilitating facial pain - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQNkNxSVpWX0gxWENtclNhT0xuZzQ5NWJXeEhUYUFLZWJMaVVjTEEwRzJTdUhmMlpENmhiblkzTkZBZXRGaWxsT0lpOGNLRmlybkd2cmhHR0lCNmN3MjJOT2t1OTNjZFVCbGJwTVRIQlVoSDNrV2xUdTVFbENEZUNSb2o3UVFxejBfbGR5RXdKTWV4UlhELTI5UFVzT29xVmFEcklwYlJDcWk4UU9JTWoydE9wZm1LS0RsaTVvd09YNFNPdUZmdmg2QS1VOHllYmQ3OFo2SE81bEc?oc=5)
+
+2026-12-18
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQNkNxSVpWX0gxWENtclNhT0xuZzQ5NWJXeEhUYUFLZWJMaVVjTEEwRzJTdUhmMlpENmhiblkzTkZBZXRGaWxsT0lpOGNLRmlybkd2cmhHR0lCNmN3MjJOT2t1OTNjZFVCbGJwTVRIQlVoSDNrV2xUdTVFbENEZUNSb2o3UVFxejBfbGR5RXdKTWV4UlhELTI5UFVzT29xVmFEcklwYlJDcWk4UU9JTWoydE9wZm1LS0RsaTVvd09YNFNPdUZmdmg2QS1VOHllYmQ3OFo2SE81bEc?oc=5) · [12News](https://news.google.com/rss/articles/CBMi8gFBVV95cUxNbm5lYlFQWjJKY005blV3QVRUN3NHR3MzNXhLZzJwaXBIZEszMXlBZnFEZGwyRXVpTl94YURCY2ZjMkVRR2drNnRzZVFpZVh5SnlnRDYzN0JhaTBrdExCdzJCVUZMd0JPSEh5U3BKaG9nT0Fjb1hmc3Q1SGRzLW4zbVFsUlp3MkRhNFRSdExMb1JHdVZmZlhWaV81Nm9WbmRlWUdTa2ZMeExqb3pfRWNtU0R5TzJWdGE2S0JNdjdlVTFfaEpIU3RUZGctUnh3R3dWRVczaTF2N1NYNmkyQV9ISXVHTDZQVkc2NlRHVlJoYWNxZw?oc=5) · [12News](https://news.google.com/rss/articles/CBMi_gFBVV95cUxPZTdCVkc3WUc1VVdWOHJieUtEcU9xSTZiSlVSaG5FbE5sdXk0YndrVU13WDJrVDg0QjRRWWp4WF9MZVhSYVUwRlhoMGJfU2x5RTFuVUgyU29ZaFQ1SHB4dUJ5a2d2d2dBZU52Q0M5RTI3elFON25aazV0LWhfQkJnYndZZUFjZ2V5SDRlTGhUdTQtNjRsZlJoSlJGZVhORUNBSENHeHJGZFlQZjNxamt3TmxSQlFvVEoyYW9qdzBsQi0yNGxSVjFwUC1INUhmR0ZteUpWU19PTmtzeUZHYTRuT0toZVg1VW5ZWHdiZE9kemhyalNnYUZIelpQN3ROZw?oc=5)
+
+---
 
 ### [When Toothache Is Not Dental: What a New Trigeminal Neuralgia Study Shows - Gilmore Health News](https://news.google.com/rss/articles/CBMihgFBVV95cUxOM0QzUnRPM241WnM0bldVdTBicUVucklGZFk1NmxPSWFLbzdQR0FnRXE2VXlLSEozZ3FzODhPSUJuT2NWc0dscEhQZzlQMTBQb0hYNVBRaDdKekxjNWtxaDVDVmtTRVBDMU0zVVMyZ1RSY2tDRXdNYUFRNTFLVUdNVmxTOXNKZw?oc=5)
 

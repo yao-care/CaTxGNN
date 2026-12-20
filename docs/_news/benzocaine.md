@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Benzocaine. 1 predicted indications."
 permalink: /news/benzocaine/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Benzocaine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Benzocaine?">
-<strong>Benzocaine</strong> currently has <strong>16 news articles</strong>, with 1 predicted indications.
+<strong>Benzocaine</strong> currently has <strong>17 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ This page combines the AI-predicted indications for Benzocaine with the latest h
 <p><a href="{{ '/drugs/benzocaine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (16)
+## Related News (17)
+
+### [Mum, 53, told she has six months to live after complaining of sore throat 💔](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQaWFqaWdOa0pENlZFT1pyZjVWTW5Fb2tQemdvNzhFZkZlTE9DUW13RVo5R1l4eVJoNG5Wd1dpYWpuSEVjNkxwUy1LT3BCd1pxcmpDNm9KWXVlV1NBZTVYVzBteVMwbnp1MVRod2dzUFhlTV9iTmdfOEZEYWhMTkg3aXU2OXowVE51My1Qa0VSWU50QUthQXc3OWhMTk9rcDRHREY0VGhadDFuQzA1Uy16R251VGUwTFVsZV9GMVVGamtOZzgzTDVhX0VnRGZQaUVYdlYzMWhVd01qQQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">sore throat</span>
+
+<span class="news-basis">Link: “sore throat” → original (approved) indication</span>
+
+Source: [Facebook](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQaWFqaWdOa0pENlZFT1pyZjVWTW5Fb2tQemdvNzhFZkZlTE9DUW13RVo5R1l4eVJoNG5Wd1dpYWpuSEVjNkxwUy1LT3BCd1pxcmpDNm9KWXVlV1NBZTVYVzBteVMwbnp1MVRod2dzUFhlTV9iTmdfOEZEYWhMTkg3aXU2OXowVE51My1Qa0VSWU50QUthQXc3OWhMTk9rcDRHREY0VGhadDFuQzA1Uy16R251VGUwTFVsZV9GMVVGamtOZzgzTDVhX0VnRGZQaUVYdlYzMWhVd01qQQ?oc=5)
+
+---
 
 ### [Emerging Nonsteroidal Options for Seborrheic Dermatitis - Dermatology Times](https://news.google.com/rss/articles/CBMimAFBVV95cUxNcF9mNGZnSkZkTGR5U0xVNEhURTQxcUVKR05McnhCcldPajJKVE9IUWhCUXkwLXUzYjhWMVRBSW5yMC1MUjlnM1BZUGwwQkEyLTNSdWlfXy1iS1kwTEgtUmNwNGk4bmhMWEJWQ202clNtTmljV2hPcEZFS0pWQzF1N0NrcGpUcHBDeTVPYkpyRjNULWxEeGtRcQ?oc=5)
 

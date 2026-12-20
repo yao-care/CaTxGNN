@@ -3,9 +3,9 @@ layout: default
 title: "low platelet count (thrombocytopenia) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about low platelet count (thrombocytopenia). 2 articles, 4 related drugs."
+description: "Health news about low platelet count (thrombocytopenia). 6 articles, 4 related drugs."
 permalink: /news/thrombocytopenia/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-20
 ---
 
 # low platelet count (thrombocytopenia) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about low platelet count (thrombocytopenia)?">
-<strong>low platelet count (thrombocytopenia)</strong> currently has <strong>2 news articles</strong> and 4 related drugs.
+<strong>low platelet count (thrombocytopenia)</strong> currently has <strong>6 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,39 @@ This page brings together the latest health news about “low platelet count” 
 </ul>
 </div>
 
-## Related News (2)
+## Related News (6)
+
+### [Scientists identify additional risk factors for bleeding in dogs with thrombocytopenia - Ветеринария и жизнь](https://news.google.com/rss/articles/CBMivAFBVV95cUxOUTNFamdZVUFiVlVXRUd0Y3VBeGd5OHgwVEVsRnVVZVc5c0FWZXZCaGtiNW8xai1ZZXE5WVpHTTNScjNlU2ZqRUtWTzM5bTNyaGwtWW1ZOGJjek9qSTk5eWNBaTJKN3dkUnJ2cXBBRGtNZmZjOExXaGgxV29hS0RiMmRVZGRVbkxfcnNQTjVBc3d1NW1zMko0VHBFbHdFVDd4NFRlakY5cVFDVUhzcXE4S3FIQ2ZCeGJhaTlEWQ?oc=5)
+
+2026-12-18
+
+Source: [Ветеринария и жизнь](https://news.google.com/rss/articles/CBMivAFBVV95cUxOUTNFamdZVUFiVlVXRUd0Y3VBeGd5OHgwVEVsRnVVZVc5c0FWZXZCaGtiNW8xai1ZZXE5WVpHTTNScjNlU2ZqRUtWTzM5bTNyaGwtWW1ZOGJjek9qSTk5eWNBaTJKN3dkUnJ2cXBBRGtNZmZjOExXaGgxV29hS0RiMmRVZGRVbkxfcnNQTjVBc3d1NW1zMko0VHBFbHdFVDd4NFRlakY5cVFDVUhzcXE4S3FIQ2ZCeGJhaTlEWQ?oc=5)
+
+---
+
+### [Can Rafutrombopag Improve Chemotherapy-Induced Thrombocytopenia in Patients With Solid Tumors? - The ASCO Post](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNdjJ5U09FbGpRbFZVTFZyVGZqUXVwdTJRYTh0aThXOXZoRWtjbDluUk1fRnpEbFVMQjZmRGNZY3BIeUJKczJTMzA2RDBvRDVQbzRqRXRZbzhEbnhieXJfeHlKTzdxemZ6NF9zSV9iRVNPUVVmUGN2cGU2TVdpeFh0QWgwQUVzdU5QaEZNZDhXQkxxalBBQTZBc0xtdDg5cVdILWRVT3VlQTliSW5HaFZjdDlvdkRsYjNnS29PR1U3cXMxdjViY0Z4MThNMXlkTXF6UmFzMlNXZ1g?oc=5)
+
+2026-12-16
+
+Source: [The ASCO Post](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNdjJ5U09FbGpRbFZVTFZyVGZqUXVwdTJRYTh0aThXOXZoRWtjbDluUk1fRnpEbFVMQjZmRGNZY3BIeUJKczJTMzA2RDBvRDVQbzRqRXRZbzhEbnhieXJfeHlKTzdxemZ6NF9zSV9iRVNPUVVmUGN2cGU2TVdpeFh0QWgwQUVzdU5QaEZNZDhXQkxxalBBQTZBc0xtdDg5cVdILWRVT3VlQTliSW5HaFZjdDlvdkRsYjNnS29PR1U3cXMxdjViY0Z4MThNMXlkTXF6UmFzMlNXZ1g?oc=5)
+
+---
+
+### [Cancer Stratification Shrinks ADC Thrombocytopenia Reporting Signal](https://news.google.com/rss/articles/CBMilwFBVV95cUxQWS1ScWNPdGxoNlRIcFVFWUJKSDNPSHhkQ19xTG51a05wWXZ2dkNLQ0dxN18tT3JpQi1WSThxM2tQMzJ1QjFuOVBqbkg4NXowU3hzcXFzenlza1FXLXh6RVlVbVlRNEFQemJoc1FXTVRTUlFEZ3JkVTQ5bThvTFZBeE9KaE5TamkzLXNhbWxIR2RwN2tCS0ZZ?oc=5)
+
+2026-12-16
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxQWS1ScWNPdGxoNlRIcFVFWUJKSDNPSHhkQ19xTG51a05wWXZ2dkNLQ0dxN18tT3JpQi1WSThxM2tQMzJ1QjFuOVBqbkg4NXowU3hzcXFzenlza1FXLXh6RVlVbVlRNEFQemJoc1FXTVRTUlFEZ3JkVTQ5bThvTFZBeE9KaE5TamkzLXNhbWxIR2RwN2tCS0ZZ?oc=5)
+
+---
+
+### [Lakefront Biotherapeutics: 84% of responses to immune thrombocytopenia treatment are maintained - Idéal Investisseur](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNVXB0aENHdlJrUFUyUVA4dy1lbnZyQjFsZHhpMmZKNmVlTllKb2syUWxOQmVGbU5tTnBfajdMclhBc3hjZUozZWducXRJRFp3ek1HRnBTNFd0alp0VFoxQVVUS3VhSmxnT1VseVR2THJjZXhnSXpBNDc4cWVOaWlUN3FHN1l6bDliOWRMZUV0cmdKV3Rjd1JCWW8zdTI3U1RSLVlEV0VqT2F5SjlrNDNTZkV3c3hnUE9uZWh0MXhPUEZwdERDcVRfd1FFakRydWczbHRZbUZwXzVrZzQwWUJiS19YcGEwMDA?oc=5)
+
+2026-12-14
+
+Source: [Idéal Investisseur](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNVXB0aENHdlJrUFUyUVA4dy1lbnZyQjFsZHhpMmZKNmVlTllKb2syUWxOQmVGbU5tTnBfajdMclhBc3hjZUozZWducXRJRFp3ek1HRnBTNFd0alp0VFoxQVVUS3VhSmxnT1VseVR2THJjZXhnSXpBNDc4cWVOaWlUN3FHN1l6bDliOWRMZUV0cmdKV3Rjd1JCWW8zdTI3U1RSLVlEV0VqT2F5SjlrNDNTZkV3c3hnUE9uZWh0MXhPUEZwdERDcVRfd1FFakRydWczbHRZbUZwXzVrZzQwWUJiS19YcGEwMDA?oc=5)
+
+---
 
 ### [Probable Teicoplanin-Induced Thrombocytopenia Following Re-exposure in an Elderly Patient With Urosepsis and Osteomyelitis: A Case Report](https://news.google.com/rss/articles/CBMihgJBVV95cUxON1pUdVhVb0JJa0FnODdtUTJoenl1NGZSRU5CZG43WXpWb3RwMXZGREg1NFhOVkVQak84S2ZxUHpGd3FJLUhEdm5NQVp5Z3RsX1ZIUXREbFY3ZnlTUVRyLWZFSWVtY1RFampzLWxSZVpoMVJHVG03RGJGdVZBbFpvdmhzUEVhRlhLSzdLRFZwMVV4cFRoWWdwaEdYRDZhVVBIMy1vZ1lUWndrc2JndlBvSmwwMlpwTTdtc2lGaldOU3paSVNZUmVZckhpal9CNDhVNFhjcWhuN0g5bUxWcDF1U01wcUxJWWN1LVZTdzVNMVQ2ajNNQXgtOFNpeHhWVFY2eU1OTFF3?oc=5)
 

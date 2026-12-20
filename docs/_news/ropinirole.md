@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ropinirole. 10 predicted indications."
 permalink: /news/ropinirole/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Ropinirole News
@@ -191,6 +191,16 @@ Source: [ADDitude](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBqVl9uQjNh
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L3)</span>
 
 Source: [The Good Men Project](https://news.google.com/rss/articles/CBMirgFBVV95cUxPTmJVUUIwZDhpSWlJSW5VRU9KT0JpLUo1WmI4djNVWXh6MU03VlZtY0tRLUJuYm9EMTNIQ1B2TV9BQnZpMlZxMXlLX0ZINHhZS1BXY1ZRMC1RRWJfMzdUT1pKczlnX3RYbDRtamtVVnRGbnFhdW4zSVNBMWZYQXdnU1lpeGdtR3VVXzFfaVJHRUZkMmNWdkZBQ0s0N25oTTVGOGVsWDItZGNRVkVNbEE?oc=5)
+
+---
+
+### [FDA Approves Six-Week Paliperidone Palmitate Dosing for Schizophrenia and Schizoaffective Disorder - HMP Global Learning Network](https://news.google.com/rss/articles/CBMiygFBVV95cUxNN3ZDVFk4N0tXNXlfa2tqWTRtbWtBUFN0VXA0NnJ3elFubVJoQzNTSkxkOFEtNXhRX184XzZoTVJUVWR2dEJaanEyMEdGN1lCSHMtX09VUVJ1UmxXQ3RCWHpwcGNjMngwdVMwYi1IdWZvWmJveVpmaURjSlJMYkZ3UzVXb1U0azgyRkNHUE03SFoyUVlOeFpEU3pzb1NyNXQ3Q0RfZFpjY2dNNC0yUjd4SHAwcUFCbFBFcnhtTkpMYXpsaEtLVS1xc3Zn?oc=5)
+
+2026-12-16 <span class="news-drug-tag">Paliperidone</span> <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
+
+Source: [HMP Global Learning Network](https://news.google.com/rss/articles/CBMiygFBVV95cUxNN3ZDVFk4N0tXNXlfa2tqWTRtbWtBUFN0VXA0NnJ3elFubVJoQzNTSkxkOFEtNXhRX184XzZoTVJUVWR2dEJaanEyMEdGN1lCSHMtX09VUVJ1UmxXQ3RCWHpwcGNjMngwdVMwYi1IdWZvWmJveVpmaURjSlJMYkZ3UzVXb1U0azgyRkNHUE03SFoyUVlOeFpEU3pzb1NyNXQ3Q0RfZFpjY2dNNC0yUjd4SHAwcUFCbFBFcnhtTkpMYXpsaEtLVS1xc3Zn?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ Source: [The Irish Sun](https://news.google.com/rss/articles/CBMijgFBVV95cUxQVFV
 <span class="news-basis">Link: “psychosis” → predicted indication “schizophrenia” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiogFBVV95cUxNSGpTeTBBMFIzdEthdXRwOUU1MF9MY282UUpWYUVnRGtOZFVteUZlTHNZLU1Zd19DVkVZcFV0QktTWm5vUVVzT185ak84SWRxNkpRRWlSXzMtQjVyV0ZVX1lkcW5heDA0Uk4zYWpGaW1wdjBVNV9ZYVFvWjB5Z3Vrd2hOSFN1cDdUYkhhdUNacHlhbGFrVmh2djVOWVZ2VUJUd3c?oc=5)
-
----
-
-### [Multiple Sclerosis and Secondary Psychosis: Case Report and Literature Review - Cambridge University Press & Assessment](https://news.google.com/rss/articles/CBMi_wFBVV95cUxNMk5XaTk2M3U2TzFuQlB0dktEanFkWXU0Tk9EV2hSY0JFRUNBbFdaeDdfUXhySFlmT25nSWhDQml4eTZiZk93c0N2LTBIcFhFVjVYVUJ5ZjZLMjNaeFpzNzNQSUF2dEVNay01dTJmVng1a3owUmdPUGRjYndXRWw3MXZDOTg0UHVybmdIT0tJeXkxWmdST0FqQ2pTMF92THM0cElCckVET1o2dWwtQ1lpekxEbnBudGwzam9MT2ljZWtRLWtqbXprNHA2bDJMajFHa3FPbEtZVnlJYmdIMVZxX1QtTER1VzRidnE3dWJxR2szbGVhTUpMQ2dtODdyaUk?oc=5)
-
-2026-12-06 <span class="news-indication-tag">psychosis</span> <span class="news-indication-tag">multiple sclerosis</span>
-
-<span class="news-basis">Link: “psychosis” → predicted indication “schizophrenia” (L5)</span>
-
-Source: [Cambridge University Press & Assessment](https://news.google.com/rss/articles/CBMi_wFBVV95cUxNMk5XaTk2M3U2TzFuQlB0dktEanFkWXU0Tk9EV2hSY0JFRUNBbFdaeDdfUXhySFlmT25nSWhDQml4eTZiZk93c0N2LTBIcFhFVjVYVUJ5ZjZLMjNaeFpzNzNQSUF2dEVNay01dTJmVng1a3owUmdPUGRjYndXRWw3MXZDOTg0UHVybmdIT0tJeXkxWmdST0FqQ2pTMF92THM0cElCckVET1o2dWwtQ1lpekxEbnBudGwzam9MT2ljZWtRLWtqbXprNHA2bDJMajFHa3FPbEtZVnlJYmdIMVZxX1QtTER1VzRidnE3dWJxR2szbGVhTUpMQ2dtODdyaUk?oc=5)
 
 ---
 

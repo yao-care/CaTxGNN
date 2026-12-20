@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Doxycycline. 10 predicted indications."
 permalink: /news/doxycycline/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Doxycycline News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Doxycycline?">
-<strong>Doxycycline</strong> currently has <strong>20 news articles</strong>, with 10 predicted indications.
+<strong>Doxycycline</strong> currently has <strong>21 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -28,7 +28,7 @@ This page combines the AI-predicted indications for Doxycycline with the latest 
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (10)</strong>:<ul>
 <li>punctate epithelial keratoconjunctivitis</li>
-<li>otitis externa</li>
+<li class="indication-matched">otitis externa<span class="indication-tag">📰 swimmer's ear</span></li>
 <li>postinfectious vasculitis</li>
 <li>post-bacterial disorder</li>
 <li>post-infectious syndrome</li>
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Doxycycline with the latest 
 <p><a href="{{ '/drugs/doxycycline/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (20)
+## Related News (21)
 
 ### [Digital Acrocyanosis, Reactive Arthritis, and Organizing Pneumonia With Fibrotic Progression Associated With Mycoplasma pneumoniae: A Case Report](https://news.google.com/rss/articles/CBMipwJBVV95cUxOTk90UGYwMzdKcDZLY3VqMlI5MERsZGhxUW5LVnB5ZVhIVmtJZ1JtTHJlTlF0WFFFdHlEQktfSXFPbVRfNGhfMFpvRV9nVHRWUTRQMEN0MlN4OHduRjJpUkVHNnpyaFhONW5jc2RNQUdYRTdFdlpGaUY2cjZNQmJsNmNwc2hyTFEwVm4tN21XVnNhQThQdThLa1VrWnBPUFFJajdyOHU2Z3NOYXlJZ0s1cVduSV91LUloUjhlZUVnX2VlRTlaSVFkQTB6bTlpNXVHSzNuR3pWZ2pLeTQ0bjBGT19mVUZsQ0VUa2p4NGFheGhnSXdNSGotOE1VUll5akpibXR6NGwyYm9SMVk0MVRoS0ZvRTI5ZjlwLWZFeWRFTlR3YkRoejNz?oc=5)
 
@@ -101,6 +101,16 @@ Source: [CIDRAP](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNaDZSOTczaj
 <span class="news-basis">Link: “doxycycline” → the news mentions this drug</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMingJBVV95cUxNUmdlbnpVVTRzQ0hEZkMxSkZVd1NWOFZxbTRid3FEZ0xRd3dELUlKWXJqb3FoZHdsTUFrendEVnBqaWIwOExsWkdLMGNIR3J0T1ZtcGlLcjFlbzRkRlkzZjZvSk5iTkpjcmRHbVNGQkFtempLbWU1R1BEUkNZNlhBTFhReTRDa2dmbmdDRFVuTk5DODB2Sk5PUTVvRGdYM082OWJfYlpHcHNmWm5GUGtrbjQ1LTNXbGZLODJYNUlUZWJ1NHZPZktiamxnQjRPYlVtOEZmQXRWWEswS19QWTVZVUJHZnpnaWpDNjRFUERTU2kwcUdzQ09KQzZfdklwVWlicURyZXE4blRTbXV2bUdTcTh4eGpqUnp6ZVpjQmJ3?oc=5)
+
+---
+
+### [Summer swimming season may be over, but you can still get swimmer's ear – and you don't even need to go in the water](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdS1yM1BNc2l4QW1Hb2lHSHVhMVNqMFFZc0dETkgza3JqenNQYUg2QjZKWTg4Y0Rya210VlJkQWRhdGdNQmU4aFdwZDdnWjhxWXJYZ3N1eUh5T2RXNHVJQXVwanU3NUFhRERuLWU1a3lvazVVSzZfS1k4bm9hWHFiaDVLaTVFd0dyWWx2eW5RSXZwVTdiSW9HUGJjVzNfSDVWQmx6UVMzc19TbjZyclBJM0R4N2o1czR4SmVEOEdMWXg?oc=5)
+
+2026-12-16 <span class="news-indication-tag">swimmer's ear</span>
+
+<span class="news-basis">Link: “swimmer's ear” → predicted indication “otitis externa” (L5)</span>
+
+Source: [nwitimes.com](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdS1yM1BNc2l4QW1Hb2lHSHVhMVNqMFFZc0dETkgza3JqenNQYUg2QjZKWTg4Y0Rya210VlJkQWRhdGdNQmU4aFdwZDdnWjhxWXJYZ3N1eUh5T2RXNHVJQXVwanU3NUFhRERuLWU1a3lvazVVSzZfS1k4bm9hWHFiaDVLaTVFd0dyWWx2eW5RSXZwVTdiSW9HUGJjVzNfSDVWQmx6UVMzc19TbjZyclBJM0R4N2o1czR4SmVEOEdMWXg?oc=5)
 
 ---
 

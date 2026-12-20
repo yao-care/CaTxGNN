@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Chlorpromazine. 9 predicted indications."
 permalink: /news/chlorpromazine/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Chlorpromazine News
@@ -160,6 +160,16 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5rZDhkUVJfTV
 <span class="news-basis">Link: “bipolar disorder” → original (approved) indication</span>
 
 Source: [Healthcare Today](https://news.google.com/rss/articles/CBMioAFBVV95cUxOU1B5RFk3YVRqOFBoaUJabmpBMlI4NjVwakVIRmtPSTZwUFZzcjZlNWtudG9SUGlXVGgtRjZGdWZDSXVtNTgwQVE0YThMNGYyUDJnekd5ajdzLVNDcEZGV3F6V2VCd0ZGZEFKYXZOcFgyNzlsbEJYdUFEdEdWUjVhUVFFcDdGd0s1dG10eVZSTVVJZGg3b3JqNlBLSzZsaTk0?oc=5)
+
+---
+
+### [FDA Approves Six-Week Paliperidone Palmitate Dosing for Schizophrenia and Schizoaffective Disorder - HMP Global Learning Network](https://news.google.com/rss/articles/CBMiygFBVV95cUxNN3ZDVFk4N0tXNXlfa2tqWTRtbWtBUFN0VXA0NnJ3elFubVJoQzNTSkxkOFEtNXhRX184XzZoTVJUVWR2dEJaanEyMEdGN1lCSHMtX09VUVJ1UmxXQ3RCWHpwcGNjMngwdVMwYi1IdWZvWmJveVpmaURjSlJMYkZ3UzVXb1U0azgyRkNHUE03SFoyUVlOeFpEU3pzb1NyNXQ3Q0RfZFpjY2dNNC0yUjd4SHAwcUFCbFBFcnhtTkpMYXpsaEtLVS1xc3Zn?oc=5)
+
+2026-12-16 <span class="news-drug-tag">Paliperidone</span> <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → original (approved) indication</span>
+
+Source: [HMP Global Learning Network](https://news.google.com/rss/articles/CBMiygFBVV95cUxNN3ZDVFk4N0tXNXlfa2tqWTRtbWtBUFN0VXA0NnJ3elFubVJoQzNTSkxkOFEtNXhRX184XzZoTVJUVWR2dEJaanEyMEdGN1lCSHMtX09VUVJ1UmxXQ3RCWHpwcGNjMngwdVMwYi1IdWZvWmJveVpmaURjSlJMYkZ3UzVXb1U0azgyRkNHUE03SFoyUVlOeFpEU3pzb1NyNXQ3Q0RfZFpjY2dNNC0yUjd4SHAwcUFCbFBFcnhtTkpMYXpsaEtLVS1xc3Zn?oc=5)
 
 ---
 
@@ -530,16 +540,6 @@ Source: [People.com](https://news.google.com/rss/articles/CBMikwFBVV95cUxPS1ltMF
 <span class="news-basis">Link: “psychosis” → original (approved) indication</span>
 
 Source: [Final Weapon](https://news.google.com/rss/articles/CBMirgFBVV95cUxOX0dzMnpRYjQzalhaZ2FlRGRqV19Ra3JJcHhrZ0VRWjdDTnMtUmxUOUJncERoTkFxcXhZM2lHMUZrS0NkSHRtTFp0cVp3WU43OEFaLU12Z0wyM1RxdUp4QkV2UVNmTUd2RmRweVhSM2NlQXJPc2ZUb0NtVnJ1Z2RZY1lVSkQwMHlabmw5dUlKNk54STZWcjhRQUVfR1FoX2dWZnpNdk9ieFN1dGFpSWc?oc=5)
-
----
-
-### [What Is Religious Psychosis? K-Pop Idols’ Beliefs And Fan Perceptions Remain A Hot Topic](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOS2pXYkJxTDhDSEM0NXNXUVF6cDEycndDYW9VVXQ3SUk4anhhZ2kydmd4Qmw5eVBnM1JNS2tvNDdTdkhBYlFkZHhUaERkZ1pTNmQ5RlJDbllpakFkamxITnhZSVREbTcteGlwQ1BITWhNRUZPWmpqV1UwNHU3aTNOSVZjN19ma0RVUUNwVXhaeC1VdXhsd1p6OUFxVzlYYUQ4a196V05DbmI?oc=5)
-
-2026-12-04 <span class="news-indication-tag">psychosis</span>
-
-<span class="news-basis">Link: “psychosis” → original (approved) indication</span>
-
-Source: [Koreaboo](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOS2pXYkJxTDhDSEM0NXNXUVF6cDEycndDYW9VVXQ3SUk4anhhZ2kydmd4Qmw5eVBnM1JNS2tvNDdTdkhBYlFkZHhUaERkZ1pTNmQ5RlJDbllpakFkamxITnhZSVREbTcteGlwQ1BITWhNRUZPWmpqV1UwNHU3aTNOSVZjN19ma0RVUUNwVXhaeC1VdXhsd1p6OUFxVzlYYUQ4a196V05DbmI?oc=5)
 
 ---
 

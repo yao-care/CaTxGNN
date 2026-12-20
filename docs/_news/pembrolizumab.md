@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Pembrolizumab. 9 predicted indications."
 permalink: /news/pembrolizumab/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Pembrolizumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Pembrolizumab?">
-<strong>Pembrolizumab</strong> currently has <strong>28 news articles</strong>, with 9 predicted indications.
+<strong>Pembrolizumab</strong> currently has <strong>32 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,47 @@ This page combines the AI-predicted indications for Pembrolizumab with the lates
 <p><a href="{{ '/drugs/pembrolizumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (28)
+## Related News (32)
+
+### [Oral Drug Sevabertinib Shrank Tumors in 75% of Untreated Patients With HER2-Mutant Lung Cancer in Early Trial - Medical Daily](https://news.google.com/rss/articles/CBMijwFBVV95cUxOUjJGaFpPR3J3Z2RfUFE0aC1qd2djTS1yTURWVUZGOU1jZnlpYnZ0c2ZsbzQ5NnNSTlBTV0ZWSi1aa2p1ZGV4YnRqbF9DcUItT0NuUGlIeXdQbTFPd0hXZlkwc1RpS0xtZktZS3RVWE5nVV9seFJnM0ppNzAzMTAwNlYtSFdXNHJranN5enpnWQ?oc=5)
+
+2026-12-20 <span class="news-indication-tag">lung cancer</span>
+
+<span class="news-basis">Link: “lung cancer” → original (approved) indication</span>
+
+Source: [Medical Daily](https://news.google.com/rss/articles/CBMijwFBVV95cUxOUjJGaFpPR3J3Z2RfUFE0aC1qd2djTS1yTURWVUZGOU1jZnlpYnZ0c2ZsbzQ5NnNSTlBTV0ZWSi1aa2p1ZGV4YnRqbF9DcUItT0NuUGlIeXdQbTFPd0hXZlkwc1RpS0xtZktZS3RVWE5nVV9seFJnM0ppNzAzMTAwNlYtSFdXNHJranN5enpnWQ?oc=5)
+
+---
+
+### [Review Finds No Significant Differences for Bevacizumab Biosimilars in Lung Cancer](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVnBhSExvOHFKWXBob0JhWHZYNVctWUpHa2NzSnMtRm1sLWJYVVVaMVFKM01RVXpGVnZ3MVQ1Y2VteDN2VUt1dGRKQmJTN0hkUzA5N0loRjA5V2Z2UUZqejcxczBoeFRsNEZhUmg5TTNZeUdxVTFva2Uwd01IQzAtVnlfV3ZwUTctZzlSSWtCU04xRFhSRXhLNHJRdlpWOUh4OUVjVlNJTGZRNGM?oc=5)
+
+2026-12-19 <span class="news-drug-tag">Bevacizumab</span> <span class="news-indication-tag">lung cancer</span>
+
+<span class="news-basis">Link: “lung cancer” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVnBhSExvOHFKWXBob0JhWHZYNVctWUpHa2NzSnMtRm1sLWJYVVVaMVFKM01RVXpGVnZ3MVQ1Y2VteDN2VUt1dGRKQmJTN0hkUzA5N0loRjA5V2Z2UUZqejcxczBoeFRsNEZhUmg5TTNZeUdxVTFva2Uwd01IQzAtVnlfV3ZwUTctZzlSSWtCU04xRFhSRXhLNHJRdlpWOUh4OUVjVlNJTGZRNGM?oc=5)
+
+---
+
+### [Bruno Hochhegger: Only 1 in 6 Older Lung Cancer Patients Completes Recommended CT Follow-Up](https://news.google.com/rss/articles/CBMic0FVX3lxTE9VemhsbThLOXVycXB2MHctcTR2czlBcFJRUFk4OU5IdFlBNl81N0NsSnJVMjQwSjJqMXNhZHpLRFA1eGJJdEpIbm1rWWFIaWhBbkZoTW52RFE4SlZDbGxnd2lMNEp4LTZfN0xNZTBVYklIVE0?oc=5)
+
+2026-12-19 <span class="news-indication-tag">lung cancer</span>
+
+<span class="news-basis">Link: “lung cancer” → original (approved) indication</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMic0FVX3lxTE9VemhsbThLOXVycXB2MHctcTR2czlBcFJRUFk4OU5IdFlBNl81N0NsSnJVMjQwSjJqMXNhZHpLRFA1eGJJdEpIbm1rWWFIaWhBbkZoTW52RFE4SlZDbGxnd2lMNEp4LTZfN0xNZTBVYklIVE0?oc=5)
+
+---
+
+### [Gilberto Lopes: Fifteen Lung Cancer Trials to Follow in 2027](https://news.google.com/rss/articles/CBMicEFVX3lxTFBtMnNKRS1QNTB0VVpXSHFLdEtGVTdzdXkwYm9mOC12by03cU93TmNLNnd6M09CZ1pOZVMwb0dhQ0ZRYlR5LVBnWWlNM0g2WWxwaXhWWWVlQkR3UUdIQjBNNHdDdFRFUXh6dEdHSkJYa0g?oc=5)
+
+2026-12-19 <span class="news-indication-tag">lung cancer</span>
+
+<span class="news-basis">Link: “lung cancer” → original (approved) indication</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMicEFVX3lxTFBtMnNKRS1QNTB0VVpXSHFLdEtGVTdzdXkwYm9mOC12by03cU93TmNLNnd6M09CZ1pOZVMwb0dhQ0ZRYlR5LVBnWWlNM0g2WWxwaXhWWWVlQkR3UUdIQjBNNHdDdFRFUXh6dEdHSkJYa0g?oc=5)
+
+---
 
 ### [Immune‐related toxicity in non‐small cell lung cancer: a multinational analysis of clinical architecture, outcomes, and risk prediction](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5jbV9VMDNiZkFMZHVxTElKQWlDX01FME5iOWRJT25RQnV0MVh4VERiSER3Wld6ZjNPbm5LRWFSYV9SN3dIZHUyeDlRWThoTmVQOWxxTGp5MlN4Qndp?oc=5)
 

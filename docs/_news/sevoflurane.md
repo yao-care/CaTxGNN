@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Sevoflurane. 10 predicted indications."
 permalink: /news/sevoflurane/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-20
 ---
 
 # Sevoflurane News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about Sevoflurane?">
-<strong>Sevoflurane</strong> currently has <strong>12 news articles</strong>, with 10 predicted indications.
+<strong>Sevoflurane</strong> currently has <strong>15 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,37 @@ This page combines the AI-predicted indications for Sevoflurane with the latest 
 <p><a href="{{ '/drugs/sevoflurane/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (12)
+## Related News (15)
+
+### [Aaron Wiggins out for at least 10 games with Achilles tendinitis](https://news.google.com/rss/articles/CBMiggFBVV95cUxPejU1UnlnWG5BSUo1eW5xQ1EzYnJTOWsyYzlVZVdoZ2h6eUE5TG83QVdMRHFTSlU5Q0VuTWNIbUpWT2FyejNkb0hvTGNkNi02MkJtVGtLdzVaWTNXZGliS0J2UVpxanlZcldVYWJ5Wm90TzJZTlY0ZUVUem5tLWs4dm1R?oc=5)
+
+2026-12-19 <span class="news-indication-tag">tendinitis</span>
+
+<span class="news-basis">Link: “tendinitis” → predicted indication “tendinitis” (L5)</span>
+
+Source: [Yahoo](https://news.google.com/rss/articles/CBMiggFBVV95cUxPejU1UnlnWG5BSUo1eW5xQ1EzYnJTOWsyYzlVZVdoZ2h6eUE5TG83QVdMRHFTSlU5Q0VuTWNIbUpWT2FyejNkb0hvTGNkNi02MkJtVGtLdzVaWTNXZGliS0J2UVpxanlZcldVYWJ5Wm90TzJZTlY0ZUVUem5tLWs4dm1R?oc=5)
+
+---
+
+### [Aaron Wiggins Out At Least 10-14 Days With Achilles Tendinitis - Hoops Rumors](https://news.google.com/rss/articles/CBMipgFBVV95cUxOTHpnblFTbUNMZS0tYU9GNDlSejNaTDhWQldyLWRMVlV0cGFfOU9pLWpGSXBCMnlzUk95cm9KRWxoNmJZOWt1a1BjdjRfRFVReGlOQ3dfVmVTVHBndG9vYzI0MV83VzBpenJxZ3BFbno0cHRsTEJobWlweVczelhsaHZlVjFhSEZaOVI5MVVLeWRYdDBZOU9JMFp0WFZLOVA0ckYzWXV3?oc=5)
+
+2026-12-19 <span class="news-indication-tag">tendinitis</span>
+
+<span class="news-basis">Link: “tendinitis” → predicted indication “tendinitis” (L5)</span>
+
+Source: [Hoops Rumors](https://news.google.com/rss/articles/CBMipgFBVV95cUxOTHpnblFTbUNMZS0tYU9GNDlSejNaTDhWQldyLWRMVlV0cGFfOU9pLWpGSXBCMnlzUk95cm9KRWxoNmJZOWt1a1BjdjRfRFVReGlOQ3dfVmVTVHBndG9vYzI0MV83VzBpenJxZ3BFbno0cHRsTEJobWlweVczelhsaHZlVjFhSEZaOVI5MVVLeWRYdDBZOU9JMFp0WFZLOVA0ckYzWXV3?oc=5) · [RealGM](https://news.google.com/rss/articles/CBMisgFBVV95cUxPZ1BGR0dtNXBkeVBJTHZuMW01Z2xCdVVvMVZmMDhEY29HRVBQU1JIYnB5eS00cXYzMlBnaUVBc3RqblZ1NXQ5VmtlaVhwdFNTVTZnQjhORElFU3NIcTBMTllKOWxQR1FJaFY2cGY2RDJQV2RkLWwtdHZDSEFsUHY1QzhQLTR6VFhhLTlnQXJKQlhxNUtoM3prU3JDSTF1RlQ4QmpVYnZLcUlmNTlmWDdVSmNB?oc=5)
+
+---
+
+### [Mike Evans Has Achilles Tendinitis, No Tear](https://news.google.com/rss/articles/CBMijAFBVV95cUxQdzZ3QWFoNlNrNjhTMkZDLTQxbHBQWENtYmd6c0U5b3UyZms4aUVCVHVBVXAwWWc2dVYyb2lUWm5nREJibzRoVGVsbDBwMHdRMWZwQWNoZDlzejRFdFF4WGRXdDZ3dmJRNDItckRxWEdRLWxHZ3hGeUVhNWhmZU81TkJ3bnRPb3ZfZG1Qaw?oc=5)
+
+2026-12-19 <span class="news-indication-tag">tendinitis</span>
+
+<span class="news-basis">Link: “tendinitis” → predicted indication “tendinitis” (L5)</span>
+
+Source: [RealGM](https://news.google.com/rss/articles/CBMijAFBVV95cUxQdzZ3QWFoNlNrNjhTMkZDLTQxbHBQWENtYmd6c0U5b3UyZms4aUVCVHVBVXAwWWc2dVYyb2lUWm5nREJibzRoVGVsbDBwMHdRMWZwQWNoZDlzejRFdFF4WGRXdDZ3dmJRNDItckRxWEdRLWxHZ3hGeUVhNWhmZU81TkJ3bnRPb3ZfZG1Qaw?oc=5)
+
+---
 
 ### ['I feel so alone'- Bolton girl, 13, with Tourette's speaks out - The Bolton News](https://news.google.com/rss/articles/CBMinwFBVV95cUxNVkNLU1RQVUV3Q3FCVDhFSWIxSWZSZ01EdVZScU9QbjJiVUczYnlvV3prakNfTWYyd0RSVFJuR0FRT1hjOVlIVGNCbWgxNVM1d201eFpkNUlyb0dfREtoRUJEV0gxVGdJME1XUjY0NlJjNzk3SExKa3E5Vk9RaEhfcmlDMkM5WU16akhJekxJLWdQYlBkdmdZaGtNb044UEU?oc=5)
 

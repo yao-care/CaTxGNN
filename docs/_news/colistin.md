@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Colistin. 10 predicted indications."
 permalink: /news/colistin/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Colistin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Colistin?">
-<strong>Colistin</strong> currently has <strong>12 news articles</strong>, with 10 predicted indications.
+<strong>Colistin</strong> currently has <strong>13 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Colistin with the latest hea
 <p><a href="{{ '/drugs/colistin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (12)
+## Related News (13)
+
+### [Doctors warn of the risk of antibiotic abuse when treating sinusitis](https://news.google.com/rss/articles/CBMitwFBVV95cUxPUmhfVUN1MnZfWjBJVkh1OEdiSDE1UktoN2VkT3YwUllvN2NXZkg2UndOUllsOUpPRjBpc3Zfbjl5Vm9kWUstWGwtM2Y2YzdjdDZHWkFoUXMwUkFULWFlV1BHdzBqcjdIRDdVeTFYVHNtQW82UVo4bVR2Z3pUbHI1aEp1UUoxOHF6TlNaVGRvVndYUmRJR0dtUmlRYlZLR21nSEc3cUJrWHVySmxLWUdwdmZGNTdXMkU?oc=5)
+
+2026-12-19 <span class="news-indication-tag">sinusitis</span>
+
+<span class="news-basis">Link: “sinusitis” → predicted indication “sinusitis” (L5)</span>
+
+Source: [Laodong.vn](https://news.google.com/rss/articles/CBMitwFBVV95cUxPUmhfVUN1MnZfWjBJVkh1OEdiSDE1UktoN2VkT3YwUllvN2NXZkg2UndOUllsOUpPRjBpc3Zfbjl5Vm9kWUstWGwtM2Y2YzdjdDZHWkFoUXMwUkFULWFlV1BHdzBqcjdIRDdVeTFYVHNtQW82UVo4bVR2Z3pUbHI1aEp1UUoxOHF6TlNaVGRvVndYUmRJR0dtUmlRYlZLR21nSEc3cUJrWHVySmxLWUdwdmZGNTdXMkU?oc=5)
+
+---
 
 ### [Umar Khalid to get electric kettle, plastic chair in jail after citing sinusitis and neck pain](https://news.google.com/rss/articles/CBMi4wFBVV95cUxORzQwX1c5U08xVEV3a2tvckozYXAzNkVQYmJMTUFUdTNRdXhSZzk0S1VZRExnUUwxVjRpcjNRbGRldVFqSFdkNC02MXFLeWRZWi1GRHBoWkVwV2V6REdfVllUd21CT296UEZwb0Q4T2ZIRUx1cS1OT3hEQmFMU09MOHZ2eEI0MnIzckFMZnJ3SFA1d184X3QxSjdfT3VyellBV2EwMU9iempud1F1MHhlVzVYbk9ycTV1bTc0OEJTNVVSX2N0LXh3dktVNHdDM3JWQXBUYlJoN0tRWjhwR0pUbklQd9IB6AFBVV95cUxNTTY1Rmxrc3JzRDM2S2hUNmN5bHc0WThSWHFHRC16bTV5a2laZlJ1X19GY2doYWhYcDRZSUJWUE9YWHBZMUczN0V2RUJFMEJESTlPdjRnMWszTmVXWmlHQXNhZ0lMaGRrVzZiNWVkM2w0LUhSbFFjVjNqU1FGenFKeWkwS2VsTVJWaGVrd091am9EeFJQbmdXNFZSdVc5dDVvejljaUx2Slo1U0xVX3hWT00yM3huWmVlWHdxa1F6SUh5cGU5dEJROHlRLW5CYlM2MVJtQ2JNbGh1U3BKaVZYYThGN3FfSF91?oc=5)
 

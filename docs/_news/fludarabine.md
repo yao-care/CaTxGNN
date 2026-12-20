@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Fludarabine. 10 predicted indications."
 permalink: /news/fludarabine/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-20
 ---
 
 # Fludarabine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Fludarabine?">
-<strong>Fludarabine</strong> currently has <strong>28 news articles</strong>, with 10 predicted indications.
+<strong>Fludarabine</strong> currently has <strong>30 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ This page combines the AI-predicted indications for Fludarabine with the latest 
 <p><a href="{{ '/drugs/fludarabine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (28)
+## Related News (30)
+
+### [Alternative PET Tracers Show Promise in Myeloma, but Validation Lags](https://news.google.com/rss/articles/CBMilwFBVV95cUxONC1IWVNMRE5reVN4T0F5LUQ3QWYzTnY0anNhTXdtamhvU1BMRUpxeWlnWExnTmFwRnI2Nngwd192WGdWclNNUDk0Qno1YkZ4dFRsUlZsSTU2N08xSkdOSGp1R1pWSjlwVEpXZ09vNkVnSjctWmFTVHNQS0Q2d2szNXNkcVpkV3I5Q08wTVNNRG9lQ0tIaDJr?oc=5)
+
+2026-12-20 <span class="news-indication-tag">myeloma</span>
+
+<span class="news-basis">Link: “myeloma” → predicted indication “plasma cell myeloma” (L2)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxONC1IWVNMRE5reVN4T0F5LUQ3QWYzTnY0anNhTXdtamhvU1BMRUpxeWlnWExnTmFwRnI2Nngwd192WGdWclNNUDk0Qno1YkZ4dFRsUlZsSTU2N08xSkdOSGp1R1pWSjlwVEpXZ09vNkVnSjctWmFTVHNQS0Q2d2szNXNkcVpkV3I5Q08wTVNNRG9lQ0tIaDJr?oc=5)
+
+---
+
+### [C. Ola Landgren: Can Early Intervention Change the Course of Multiple Myeloma?](https://news.google.com/rss/articles/CBMid0FVX3lxTE5mR09rZjc3SWFqWDJocDFzbnl2eF9oWVVLel9ha3ZoblBJY3gzRWhvLVU0ZWJPNktBdXgtMlVoX3pTaVdEWHctSjhLMnZnUWxhbXR4bEo0R1hjSk9BYXlJZHJqX01nQjVIOFVBcndTRU1WTUl3NXNF?oc=5)
+
+2026-12-18 <span class="news-indication-tag">multiple myeloma</span>
+
+<span class="news-basis">Link: “multiple myeloma” → predicted indication “plasma cell myeloma” (L2)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMid0FVX3lxTE5mR09rZjc3SWFqWDJocDFzbnl2eF9oWVVLel9ha3ZoblBJY3gzRWhvLVU0ZWJPNktBdXgtMlVoX3pTaVdEWHctSjhLMnZnUWxhbXR4bEo0R1hjSk9BYXlJZHJqX01nQjVIOFVBcndTRU1WTUl3NXNF?oc=5)
+
+---
 
 ### [Beyond Watch and Wait: Personalizing Treatment for Smoldering Myeloma - Inside Precision Medicine](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPR2pKNS01YlFOY09VUVM1WDJEZUdZVlU5MEZvSndoMVZEektTU2Y3U0RnaEVkeXZxRmdDRjFmLW5OSkFZaTViMnlnclIwckwwdFF5bC10MFZWSmtBVzZSbFhNdVU3NmlTNWVsYWRvRlhxeVRBcDFDZXd3YS1pdkNOdUtKMnR2bktreWtpN3J1OW50RGVMenotTlcySHFiVURFTF92bGtDaDFsc24ydmJkSmlFTk83eG41S0Z0LXRXc1FGMGs?oc=5)
 

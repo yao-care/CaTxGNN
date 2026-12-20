@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Perphenazine. 9 predicted indications."
 permalink: /news/perphenazine/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Perphenazine News
@@ -90,6 +90,16 @@ Source: [Medscape](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMGZMT0xH
 <span class="news-basis">Link: “schizophrenia” → original (approved) indication</span>
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5rZDhkUVJfTVJ0Q0oyZlNRNGRnY3FicEpVRnVIckliQmJiOFZnLUsydWVpYUpyZXo3NHktNldvUFgtUVp6aFBOWHNBMFlhVzJiSm1WdTFPaUJPUnItLVZB?oc=5)
+
+---
+
+### [FDA Approves Six-Week Paliperidone Palmitate Dosing for Schizophrenia and Schizoaffective Disorder - HMP Global Learning Network](https://news.google.com/rss/articles/CBMiygFBVV95cUxNN3ZDVFk4N0tXNXlfa2tqWTRtbWtBUFN0VXA0NnJ3elFubVJoQzNTSkxkOFEtNXhRX184XzZoTVJUVWR2dEJaanEyMEdGN1lCSHMtX09VUVJ1UmxXQ3RCWHpwcGNjMngwdVMwYi1IdWZvWmJveVpmaURjSlJMYkZ3UzVXb1U0azgyRkNHUE03SFoyUVlOeFpEU3pzb1NyNXQ3Q0RfZFpjY2dNNC0yUjd4SHAwcUFCbFBFcnhtTkpMYXpsaEtLVS1xc3Zn?oc=5)
+
+2026-12-16 <span class="news-drug-tag">Paliperidone</span> <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → original (approved) indication</span>
+
+Source: [HMP Global Learning Network](https://news.google.com/rss/articles/CBMiygFBVV95cUxNN3ZDVFk4N0tXNXlfa2tqWTRtbWtBUFN0VXA0NnJ3elFubVJoQzNTSkxkOFEtNXhRX184XzZoTVJUVWR2dEJaanEyMEdGN1lCSHMtX09VUVJ1UmxXQ3RCWHpwcGNjMngwdVMwYi1IdWZvWmJveVpmaURjSlJMYkZ3UzVXb1U0azgyRkNHUE03SFoyUVlOeFpEU3pzb1NyNXQ3Q0RfZFpjY2dNNC0yUjd4SHAwcUFCbFBFcnhtTkpMYXpsaEtLVS1xc3Zn?oc=5)
 
 ---
 
@@ -530,16 +540,6 @@ Source: [Cambridge University Press & Assessment](https://news.google.com/rss/ar
 <span class="news-basis">Link: “psychosis” → original (approved) indication</span>
 
 Source: [Health and Me](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPUU1EOTJHbVFnU1p3SVFfbU1pSllid0pIRnE5V0RRdlBwenRyajVCWHR0am4zcjRnV00tNmdxeTJLUDlNZzV2SjBvMFotVTlGSXhLMGZMVHJWMnJJMF9uSHVZXzVfVW83UjVRdHNWUVJaSFN5c2wtdnZJSHQxYi1SRm1mVUk5aXI0WnlLUE9JWC1uMW01STdYZ2ZCektKbHVOSEoyQVQxRDl5YTBrT09FQ1NjSDJIdm5hb1g5V3FHLWc2dXlqN19jMU5rU1VqUU9nUzA2aW5n?oc=5)
-
----
-
-### [Mom who banned dinosaurs from home after son, 2, would 'roar' instead of talk called it 'Jurassic psychosis'](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMkFFRW11dFAzSEtwMWFNeVRESFQ4LXNiMFd2dk9DYllqU2hORU1WdGhWTmRiVGs2NndoLWEwRXo1bUF2UF9LeXpZQ3ZKNkNoaHFwb1lieGtKeHY2R2k3ZjhCRDRsdHRScFExYnVSR0M2WFBzVkhnTWpLNjhFeVphVGJKOGJPOTg4ZFQ4OU1XVkZPRTlpQm9sRG80cmw0cC03Q2Q0MUx3Sm5yNnFNMVFSVG8wVlJDS2duOTJv?oc=5)
-
-2026-12-05 <span class="news-indication-tag">psychosis</span>
-
-<span class="news-basis">Link: “psychosis” → original (approved) indication</span>
-
-Source: [UNILAD](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMkFFRW11dFAzSEtwMWFNeVRESFQ4LXNiMFd2dk9DYllqU2hORU1WdGhWTmRiVGs2NndoLWEwRXo1bUF2UF9LeXpZQ3ZKNkNoaHFwb1lieGtKeHY2R2k3ZjhCRDRsdHRScFExYnVSR0M2WFBzVkhnTWpLNjhFeVphVGJKOGJPOTg4ZFQ4OU1XVkZPRTlpQm9sRG80cmw0cC03Q2Q0MUx3Sm5yNnFNMVFSVG8wVlJDS2duOTJv?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Avatrombopag. 9 predicted indications."
 permalink: /news/avatrombopag/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-20
 ---
 
 # Avatrombopag News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Avatrombopag?">
-<strong>Avatrombopag</strong> currently has <strong>7 news articles</strong>, with 9 predicted indications.
+<strong>Avatrombopag</strong> currently has <strong>8 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Avatrombopag with the latest
 <p><a href="{{ '/drugs/avatrombopag/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (7)
+## Related News (8)
+
+### [Small Kuwaiti Cohort Reports Platelet Responses After Avatrombopag](https://news.google.com/rss/articles/CBMilgFBVV95cUxPRm92N2NUdjFvVVBjN3d5SGhSZG0yTWtDemdjZ3pGQ3RHVjlSd01HUXYwNUk3Q0ZGaXlTRl9naHVXVkpwRzQ1ZzZuUGFXaUFzTlFSMUMwYkprN2N6Vm1sQmpRZjBlc1p5OVBMQ3ZCbFAweGVuMnNzNmdmS0djMVdKbFJwWExYQll3UnVmcDhhQ3FDbElhTEE?oc=5)
+
+2026-12-18 <span class="news-drug-tag">Avatrombopag</span>
+
+<span class="news-basis">Link: “avatrombopag” → the news mentions this drug</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilgFBVV95cUxPRm92N2NUdjFvVVBjN3d5SGhSZG0yTWtDemdjZ3pGQ3RHVjlSd01HUXYwNUk3Q0ZGaXlTRl9naHVXVkpwRzQ1ZzZuUGFXaUFzTlFSMUMwYkprN2N6Vm1sQmpRZjBlc1p5OVBMQ3ZCbFAweGVuMnNzNmdmS0djMVdKbFJwWExYQll3UnVmcDhhQ3FDbElhTEE?oc=5)
+
+---
 
 ### [Granules India Arm Gets Tentative USFDA Approval for Avatrombopag in USD 550 Million Market - Dalal Street Investment Journal](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPOVpYUldqa1FWQnlPV3RraHBLWjMwdG1SVzBOdDZKaFViUVh4YkZvWjVmX216MDNXQktoZWotSlIyQmhpaGhoMjFfWnhxMGxuSGZvRzduR3ZsN3hCdGRsZFdDSDI2MVhIa18zcXZsTkI3UXF1U0lUcnB3MDFGUlFjRlU5Nkszc3dRM0k2dkZyZTdkaEtmbmozYm9PblE2U3IyTFdzTmF1SWF5QUdReFQ1VUI3dWlqUFpzRzBwUG1KWU41aHJSSFhuTFFtWGdQNGZTU1J1Q1E4QQ?oc=5)
 

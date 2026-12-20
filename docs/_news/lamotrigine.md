@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lamotrigine. 2 predicted indications."
 permalink: /news/lamotrigine/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-20
 ---
 
 # Lamotrigine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Lamotrigine?">
-<strong>Lamotrigine</strong> currently has <strong>8 news articles</strong>, with 2 predicted indications.
+<strong>Lamotrigine</strong> currently has <strong>10 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,27 @@ This page combines the AI-predicted indications for Lamotrigine with the latest 
 <p><a href="{{ '/drugs/lamotrigine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (8)
+## Related News (10)
+
+### [Accepting the ‘Suicide Disease’ with love and hope - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxQdHdZUW5yY2sxaGg2UG9CMDdxbGxYQnNRVnM1TDFmVUZvcDVVMERqTUVsN3NLSkdqcXRKSVV2VGpnZFdNN0RtZ09XNmk0R0hPVF9UeExPWEJtUWxtUTB5SmkycmVhNDFFYWRHcHBSVnp4NXVjSVJzNzd3MDJyV3lOVEZjeVd3NlZYTjZqbXl2T1JxX09tY0RESnZwYkx5NVJLcFA1YjBTNHMxUm5tV3p4T25SNGo4eWktWjVpRE5sRjdtQk0yUTdmc0Zn?oc=5)
+
+2026-12-19 <span class="news-indication-tag">suicide disease</span>
+
+<span class="news-basis">Link: “suicide disease” → predicted indication “trigeminal neuralgia” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxQdHdZUW5yY2sxaGg2UG9CMDdxbGxYQnNRVnM1TDFmVUZvcDVVMERqTUVsN3NLSkdqcXRKSVV2VGpnZFdNN0RtZ09XNmk0R0hPVF9UeExPWEJtUWxtUTB5SmkycmVhNDFFYWRHcHBSVnp4NXVjSVJzNzd3MDJyV3lOVEZjeVd3NlZYTjZqbXl2T1JxX09tY0RESnZwYkx5NVJLcFA1YjBTNHMxUm5tV3p4T25SNGo4eWktWjVpRE5sRjdtQk0yUTdmc0Zn?oc=5)
+
+---
+
+### [Valley woman finds relief from 'suicide disease' after years of debilitating facial pain - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQNkNxSVpWX0gxWENtclNhT0xuZzQ5NWJXeEhUYUFLZWJMaVVjTEEwRzJTdUhmMlpENmhiblkzTkZBZXRGaWxsT0lpOGNLRmlybkd2cmhHR0lCNmN3MjJOT2t1OTNjZFVCbGJwTVRIQlVoSDNrV2xUdTVFbENEZUNSb2o3UVFxejBfbGR5RXdKTWV4UlhELTI5UFVzT29xVmFEcklwYlJDcWk4UU9JTWoydE9wZm1LS0RsaTVvd09YNFNPdUZmdmg2QS1VOHllYmQ3OFo2SE81bEc?oc=5)
+
+2026-12-18 <span class="news-indication-tag">suicide disease</span>
+
+<span class="news-basis">Link: “suicide disease” → predicted indication “trigeminal neuralgia” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQNkNxSVpWX0gxWENtclNhT0xuZzQ5NWJXeEhUYUFLZWJMaVVjTEEwRzJTdUhmMlpENmhiblkzTkZBZXRGaWxsT0lpOGNLRmlybkd2cmhHR0lCNmN3MjJOT2t1OTNjZFVCbGJwTVRIQlVoSDNrV2xUdTVFbENEZUNSb2o3UVFxejBfbGR5RXdKTWV4UlhELTI5UFVzT29xVmFEcklwYlJDcWk4UU9JTWoydE9wZm1LS0RsaTVvd09YNFNPdUZmdmg2QS1VOHllYmQ3OFo2SE81bEc?oc=5) · [12News](https://news.google.com/rss/articles/CBMi8gFBVV95cUxNbm5lYlFQWjJKY005blV3QVRUN3NHR3MzNXhLZzJwaXBIZEszMXlBZnFEZGwyRXVpTl94YURCY2ZjMkVRR2drNnRzZVFpZVh5SnlnRDYzN0JhaTBrdExCdzJCVUZMd0JPSEh5U3BKaG9nT0Fjb1hmc3Q1SGRzLW4zbVFsUlp3MkRhNFRSdExMb1JHdVZmZlhWaV81Nm9WbmRlWUdTa2ZMeExqb3pfRWNtU0R5TzJWdGE2S0JNdjdlVTFfaEpIU3RUZGctUnh3R3dWRVczaTF2N1NYNmkyQV9ISXVHTDZQVkc2NlRHVlJoYWNxZw?oc=5) · [12News](https://news.google.com/rss/articles/CBMi_gFBVV95cUxPZTdCVkc3WUc1VVdWOHJieUtEcU9xSTZiSlVSaG5FbE5sdXk0YndrVU13WDJrVDg0QjRRWWp4WF9MZVhSYVUwRlhoMGJfU2x5RTFuVUgyU29ZaFQ1SHB4dUJ5a2d2d2dBZU52Q0M5RTI3elFON25aazV0LWhfQkJnYndZZUFjZ2V5SDRlTGhUdTQtNjRsZlJoSlJGZVhORUNBSENHeHJGZFlQZjNxamt3TmxSQlFvVEoyYW9qdzBsQi0yNGxSVjFwUC1INUhmR0ZteUpWU19PTmtzeUZHYTRuT0toZVg1VW5ZWHdiZE9kemhyalNnYUZIelpQN3ROZw?oc=5)
+
+---
 
 ### [Harmony Biosciences to pay up to $1.14 billion for epilepsy drugmaker Neurelis - 101 WIXX](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaE55cTA5a2ViMFhWc3VoYzdHLWdaU3BBRm92c01nSm1RZzhlS0lKakxsY18xZlNMTGJxamdqcnVRVzhiZjY2V29OU2dmNzFMZHphTEFITGFTTjZZM3lwWGtCRjJPLXZ4c0hBOFZ4eHlVM0sxR3dCeWl4MXFZTnpNQmRHNkV6NzNWeDR6VjZzcHBvX0czUEs5ZW5Ld3dzZkNzRFB3aUdGdlR1QQ?oc=5)
 

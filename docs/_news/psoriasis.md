@@ -3,9 +3,9 @@ layout: default
 title: "skin condition (psoriasis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about skin condition (psoriasis). 23 articles, 4 related drugs."
+description: "Health news about skin condition (psoriasis). 24 articles, 4 related drugs."
 permalink: /news/psoriasis/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # skin condition (psoriasis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about skin condition (psoriasis)?">
-<strong>skin condition (psoriasis)</strong> currently has <strong>23 news articles</strong> and 4 related drugs.
+<strong>skin condition (psoriasis)</strong> currently has <strong>24 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,15 @@ This page brings together the latest health news about “skin condition” and 
 </ul>
 </div>
 
-## Related News (23)
+## Related News (24)
+
+### [Lee Jung-jae says he was 'devastated' by severe skin condition, reveals past photos](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9aRmZnTlpyaExfbDdwdFBobXFrSnlkc0lmdldQYy1vV2pzNWxyZjBQSDQ0SzBrYVVNWk93eUtYOFR5Y0VIT3V2RXVfMXRJS0ZHbk5zeTZiMA?oc=5)
+
+2026-12-19
+
+Source: [헤럴드경제](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9aRmZnTlpyaExfbDdwdFBobXFrSnlkc0lmdldQYy1vV2pzNWxyZjBQSDQ0SzBrYVVNWk93eUtYOFR5Y0VIT3V2RXVfMXRJS0ZHbk5zeTZiMA?oc=5)
+
+---
 
 ### [Lee Jung-jae's Skin Condition Sparks Sympathy After Split From Jung Woo-sung](https://news.google.com/rss/articles/CBMijgFBVV95cUxQSEtINk5oMFdjSVhyUzFXbWVLeWUwdVhycWJ0RHFtN1dBMU0yaWdfazQwcVc5VFg0V1dBb0ZwdWU1RURvVFNPUTdnNTFlN05hZVJmd1NyUUhJclFDWXJLQmlIeWFzQW00SXRsS19vd1E4TjF0SV9yVGNKOU9jU2o5VEVNTElxbFRzX0ttU0hB?oc=5)
 
