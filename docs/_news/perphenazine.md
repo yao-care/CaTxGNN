@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Perphenazine with the latest
 
 ## Related News (50)
 
+### [Man with bipolar schizophrenia brought to APS, Minneapolis MN - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivwFBVV95cUxOMXgxUGJPa2lpYWVseWhqZ1ZNRU90dnBQeC1nZU5UbHQ0ZzJSNnBSZ2IzTXAzdDFDRFlEZkZGaEpZZ2NROTJDc2lqY0NwY1BiRklTcHFHeHJNQWpVbzhWSFpoNkJMcWZxQm5RQnlZQVB5SWJ1Q1E4MW1xelpxblhDVnhiNmZFMHZfVEdseDBlNDVFLXMzNjFXeDNyLWE2dFZzMTVIcGVtVm4xa1VxNENGMWxydDZXUm5mRXNvWXBfNA?oc=5)
+
+2026-12-19 <span class="news-indication-tag">schizophrenia</span> <span class="news-indication-tag">bipolar</span>
+
+<span class="news-basis">Link: “schizophrenia” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivwFBVV95cUxOMXgxUGJPa2lpYWVseWhqZ1ZNRU90dnBQeC1nZU5UbHQ0ZzJSNnBSZ2IzTXAzdDFDRFlEZkZGaEpZZ2NROTJDc2lqY0NwY1BiRklTcHFHeHJNQWpVbzhWSFpoNkJMcWZxQm5RQnlZQVB5SWJ1Q1E4MW1xelpxblhDVnhiNmZFMHZfVEdseDBlNDVFLXMzNjFXeDNyLWE2dFZzMTVIcGVtVm4xa1VxNENGMWxydDZXUm5mRXNvWXBfNA?oc=5)
+
+---
+
 ### [S2026 | Why schizophrenia is often misunderstood](https://news.google.com/rss/articles/CBMiakFVX3lxTE51QnlnTlR5dDdLZlhSbWt4cWxSenZuT3l0d3p6TkZYVm5NRGhTX1Q1M1JhU3BSWDBkNFIxc2tlck1KdWhKS0pNNmc2ck91YWdxMVlMMGxGV0hwNTBQTEd0QlFuWV9GMW94OXc?oc=5)
 
 2026-12-17 <span class="news-indication-tag">schizophrenia</span>
@@ -530,16 +540,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiogFBVV95cUxNS
 <span class="news-basis">Link: “psychosis” → original (approved) indication</span>
 
 Source: [Cambridge University Press & Assessment](https://news.google.com/rss/articles/CBMi_wFBVV95cUxNMk5XaTk2M3U2TzFuQlB0dktEanFkWXU0Tk9EV2hSY0JFRUNBbFdaeDdfUXhySFlmT25nSWhDQml4eTZiZk93c0N2LTBIcFhFVjVYVUJ5ZjZLMjNaeFpzNzNQSUF2dEVNay01dTJmVng1a3owUmdPUGRjYndXRWw3MXZDOTg0UHVybmdIT0tJeXkxWmdST0FqQ2pTMF92THM0cElCckVET1o2dWwtQ1lpekxEbnBudGwzam9MT2ljZWtRLWtqbXprNHA2bDJMajFHa3FPbEtZVnlJYmdIMVZxX1QtTER1VzRidnE3dWJxR2szbGVhTUpMQ2dtODdyaUk?oc=5)
-
----
-
-### [After Psychosis And Heart Disease, WHO Warns Cannabis Smoking May Cause Cancer - Health and Me](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPUU1EOTJHbVFnU1p3SVFfbU1pSllid0pIRnE5V0RRdlBwenRyajVCWHR0am4zcjRnV00tNmdxeTJLUDlNZzV2SjBvMFotVTlGSXhLMGZMVHJWMnJJMF9uSHVZXzVfVW83UjVRdHNWUVJaSFN5c2wtdnZJSHQxYi1SRm1mVUk5aXI0WnlLUE9JWC1uMW01STdYZ2ZCektKbHVOSEoyQVQxRDl5YTBrT09FQ1NjSDJIdm5hb1g5V3FHLWc2dXlqN19jMU5rU1VqUU9nUzA2aW5n?oc=5)
-
-2026-12-06 <span class="news-indication-tag">psychosis</span>
-
-<span class="news-basis">Link: “psychosis” → original (approved) indication</span>
-
-Source: [Health and Me](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPUU1EOTJHbVFnU1p3SVFfbU1pSllid0pIRnE5V0RRdlBwenRyajVCWHR0am4zcjRnV00tNmdxeTJLUDlNZzV2SjBvMFotVTlGSXhLMGZMVHJWMnJJMF9uSHVZXzVfVW83UjVRdHNWUVJaSFN5c2wtdnZJSHQxYi1SRm1mVUk5aXI0WnlLUE9JWC1uMW01STdYZ2ZCektKbHVOSEoyQVQxRDl5YTBrT09FQ1NjSDJIdm5hb1g5V3FHLWc2dXlqN19jMU5rU1VqUU9nUzA2aW5n?oc=5)
 
 ---
 

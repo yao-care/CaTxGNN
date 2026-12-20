@@ -3,9 +3,9 @@ layout: default
 title: "depression News"
 parent: Health News
 nav_exclude: true
-description: "Health news about depression. 12 articles, 2 related drugs."
+description: "Health news about depression. 13 articles, 2 related drugs."
 permalink: /news/depression/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # depression News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about depression?">
-<strong>depression</strong> currently has <strong>12 news articles</strong> and 2 related drugs.
+<strong>depression</strong> currently has <strong>13 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “depression” and list
 </ul>
 </div>
 
-## Related News (12)
+## Related News (13)
+
+### [Winter depression: Psychiatrist lists signs that set seasonal affective disorder apart from usual low mood](https://news.google.com/rss/articles/CBMiygFBVV95cUxNWlFrUEYzZmtDcXUyY2g4U1VuYjZtSmdoT19zNkVnaHVwZlkyXzUxWTdjamRSR0oxRDJRMzVfMVJwUjF3UUJCQVFmUDZWUjNTVHoxQmRiZ2dkdXlwYXQzbU14ODJPb19kQzNYWFprY3NCOEptOXgtd085RENNb2M2VlFsZi10STAyRWV3b2c0XzBoVHNkRFhEb2JJdTlOVWVnZV9UWDNSVmhYcXBPUXhNVldMMGViWjB0UXJ0NldOZzhvOE9sbFZkd1N30gHPAUFVX3lxTE1UYmthREVBQUhwUEpPMHZaTmlwV052S0NVQUJHcVEwUDU0TTl4UHI2cjBzUE1JcHVGSzE0YUhRdENpdmE4em80SWdxTk5LVTlNU09yT1dSbjNNZDhwY25CMl9jWlhjSnp6WGtleGRPTTJVZVNhUkNqbmlMYk5KZ2MzcHZ6SndGVjIzMVFqdmo0Q1pkajVGNFNGMHpWMkt2Z1U1MEhuU2RvYTBUeHNocVgyMFV1MHA1aHVYSy02NHlmUnFmamExOF9JZWNOMEtzQQ?oc=5)
+
+2026-12-20
+
+Source: [News9live](https://news.google.com/rss/articles/CBMiygFBVV95cUxNWlFrUEYzZmtDcXUyY2g4U1VuYjZtSmdoT19zNkVnaHVwZlkyXzUxWTdjamRSR0oxRDJRMzVfMVJwUjF3UUJCQVFmUDZWUjNTVHoxQmRiZ2dkdXlwYXQzbU14ODJPb19kQzNYWFprY3NCOEptOXgtd085RENNb2M2VlFsZi10STAyRWV3b2c0XzBoVHNkRFhEb2JJdTlOVWVnZV9UWDNSVmhYcXBPUXhNVldMMGViWjB0UXJ0NldOZzhvOE9sbFZkd1N30gHPAUFVX3lxTE1UYmthREVBQUhwUEpPMHZaTmlwV052S0NVQUJHcVEwUDU0TTl4UHI2cjBzUE1JcHVGSzE0YUhRdENpdmE4em80SWdxTk5LVTlNU09yT1dSbjNNZDhwY25CMl9jWlhjSnp6WGtleGRPTTJVZVNhUkNqbmlMYk5KZ2MzcHZ6SndGVjIzMVFqdmo0Q1pkajVGNFNGMHpWMkt2Z1U1MEhuU2RvYTBUeHNocVgyMFV1MHA1aHVYSy02NHlmUnFmamExOF9JZWNOMEtzQQ?oc=5)
+
+---
 
 ### [Recent Release, "His Love," from Christian Faith Publishing Author Natalia Alvarado, Chronicles Three Decades Navigating Depression, Bipolar Disorder, and Faith](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBjbll6cmlBV1pzemxISVZBVkQxY1hnWlBreTgwUFVSRHNFdkVyYkI2MjJfVGlyQjJGZFBXRGs5R3dIQVAwOVdOMlBDV2d3ZTNv?oc=5)
 

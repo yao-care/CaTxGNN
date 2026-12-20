@@ -3,7 +3,7 @@ layout: default
 title: "schizophrenic (schizophrenia) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about schizophrenic (schizophrenia). 30 articles, 10 related drugs."
+description: "Health news about schizophrenic (schizophrenia). 31 articles, 10 related drugs."
 permalink: /news/schizophrenia/
 last_modified_at: 2026-12-20
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about schizophrenic (schizophrenia)?">
-<strong>schizophrenic (schizophrenia)</strong> currently has <strong>30 news articles</strong> and 10 related drugs.
+<strong>schizophrenic (schizophrenia)</strong> currently has <strong>31 news articles</strong> and 10 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -46,7 +46,15 @@ This page brings together the latest health news about “schizophrenic” and l
 </ul>
 </div>
 
-## Related News (30)
+## Related News (31)
+
+### [Man with bipolar schizophrenia brought to APS, Minneapolis MN - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivwFBVV95cUxOMXgxUGJPa2lpYWVseWhqZ1ZNRU90dnBQeC1nZU5UbHQ0ZzJSNnBSZ2IzTXAzdDFDRFlEZkZGaEpZZ2NROTJDc2lqY0NwY1BiRklTcHFHeHJNQWpVbzhWSFpoNkJMcWZxQm5RQnlZQVB5SWJ1Q1E4MW1xelpxblhDVnhiNmZFMHZfVEdseDBlNDVFLXMzNjFXeDNyLWE2dFZzMTVIcGVtVm4xa1VxNENGMWxydDZXUm5mRXNvWXBfNA?oc=5)
+
+2026-12-19
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivwFBVV95cUxOMXgxUGJPa2lpYWVseWhqZ1ZNRU90dnBQeC1nZU5UbHQ0ZzJSNnBSZ2IzTXAzdDFDRFlEZkZGaEpZZ2NROTJDc2lqY0NwY1BiRklTcHFHeHJNQWpVbzhWSFpoNkJMcWZxQm5RQnlZQVB5SWJ1Q1E4MW1xelpxblhDVnhiNmZFMHZfVEdseDBlNDVFLXMzNjFXeDNyLWE2dFZzMTVIcGVtVm4xa1VxNENGMWxydDZXUm5mRXNvWXBfNA?oc=5)
+
+---
 
 ### [S2026 | Why schizophrenia is often misunderstood](https://news.google.com/rss/articles/CBMiakFVX3lxTE51QnlnTlR5dDdLZlhSbWt4cWxSenZuT3l0d3p6TkZYVm5NRGhTX1Q1M1JhU3BSWDBkNFIxc2tlck1KdWhKS0pNNmc2ck91YWdxMVlMMGxGV0hwNTBQTEd0QlFuWV9GMW94OXc?oc=5)
 
