@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "cardiomyopathy News"
+title: "enlarged heart (cardiomyopathy) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about cardiomyopathy. 10 articles, 1 related drugs."
+description: "Health news about enlarged heart (cardiomyopathy). 11 articles, 1 related drugs."
 permalink: /news/cardiomyopathy/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-21
 ---
 
-# cardiomyopathy News
+# enlarged heart (cardiomyopathy) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about cardiomyopathy?">
-<strong>cardiomyopathy</strong> currently has <strong>10 news articles</strong> and 1 related drugs.
+<p class="key-answer" data-question="What news is there about enlarged heart (cardiomyopathy)?">
+<strong>enlarged heart (cardiomyopathy)</strong> currently has <strong>11 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “cardiomyopathy” and lists the drugs in the CaTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “enlarged heart” and lists the drugs in the CaTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “cardiomyopathy” and 
 </ul>
 </div>
 
-## Related News (10)
+## Related News (11)
+
+### [Eddie Guerrero Cause of Death: The Hotel Morning at 38, His Enlarged Heart and the Damage Sobriety Could Not Undo - The Union Star](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNRkwxeGt5TURDMG9fczB2OC1HRTJEUG9FU3NLTDBJZURrRXVhZEV4cDkyR1cxNGtZdGgxR2hRdkNfTW5rUmZYR0JBN2VxdFEydUtnWEFlUlA4RHNLRTl1V1QyT3pJSzMzME5vazl0Nmd0bVRiOUpvTV96Yl9XdVFwbmtieVZKaERfOXZydzBYcWNLTzJ4dm5jdXRXTG1DZjR2ZXlsMUxnS0ZiOEdqbDJVZW4wdEpuWC1pY0NyS1ltYkJXcFRTQVEwYV9nM1hPcUtnWGN2dGd4SWg?oc=5)
+
+2026-12-18
+
+Source: [The Union Star](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNRkwxeGt5TURDMG9fczB2OC1HRTJEUG9FU3NLTDBJZURrRXVhZEV4cDkyR1cxNGtZdGgxR2hRdkNfTW5rUmZYR0JBN2VxdFEydUtnWEFlUlA4RHNLRTl1V1QyT3pJSzMzME5vazl0Nmd0bVRiOUpvTV96Yl9XdVFwbmtieVZKaERfOXZydzBYcWNLTzJ4dm5jdXRXTG1DZjR2ZXlsMUxnS0ZiOEdqbDJVZW4wdEpuWC1pY0NyS1ltYkJXcFRTQVEwYV9nM1hPcUtnWGN2dGd4SWg?oc=5)
+
+---
 
 ### [Cardiomyopathy can weaken the heart; early diagnosis helps prevent complications](https://news.google.com/rss/articles/CBMiakFVX3lxTE5EWVg2Ukh1RmdjOUM0ckwxOVdQR3kwOTN3Z0pTWFp5ZTk1a1dEVVFwNmk4czZSUVNHcEtGSnRmMFdqV3lnLTM0akl0eklqcjVUV2REZ3dCaWd4cE4zQWZaS2ZpSlZfMnNfbHc?oc=5)
 

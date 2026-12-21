@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "schizophrenic (schizophrenia) News"
+title: "psychosis (schizophrenia) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about schizophrenic (schizophrenia). 31 articles, 10 related drugs."
+description: "Health news about psychosis (schizophrenia). 32 articles, 10 related drugs."
 permalink: /news/schizophrenia/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
-# schizophrenic (schizophrenia) News
+# psychosis (schizophrenia) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about schizophrenic (schizophrenia)?">
-<strong>schizophrenic (schizophrenia)</strong> currently has <strong>31 news articles</strong> and 10 related drugs.
+<p class="key-answer" data-question="What news is there about psychosis (schizophrenia)?">
+<strong>psychosis (schizophrenia)</strong> currently has <strong>32 news articles</strong> and 10 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “schizophrenic” and lists the drugs in the CaTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “psychosis” and lists the drugs in the CaTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -46,7 +46,15 @@ This page brings together the latest health news about “schizophrenic” and l
 </ul>
 </div>
 
-## Related News (31)
+## Related News (32)
+
+### [Dementia Psychosis Profiles Show Different Links to Later Outcomes](https://news.google.com/rss/articles/CBMilgFBVV95cUxQbkdONDNfeUhCcEVrWmJrX0NFb0pjTFQ5bGZuM3FoNUpfVDd3OENXMFNOTWxUelBFTlpZSFJIaUFGRm9qUW5feWVqMlBvckpXd09YLTcwMmg3Mlhid0lSYlhwcjd4Zkdxc1V5a1B6eUJRLXJWYUd1WHZYSzhtWm5BODFwaXpfUWdQYm04ZFFaaVFaR2pRSWc?oc=5)
+
+2026-12-21
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilgFBVV95cUxQbkdONDNfeUhCcEVrWmJrX0NFb0pjTFQ5bGZuM3FoNUpfVDd3OENXMFNOTWxUelBFTlpZSFJIaUFGRm9qUW5feWVqMlBvckpXd09YLTcwMmg3Mlhid0lSYlhwcjd4Zkdxc1V5a1B6eUJRLXJWYUd1WHZYSzhtWm5BODFwaXpfUWdQYm04ZFFaaVFaR2pRSWc?oc=5)
+
+---
 
 ### [Man with bipolar schizophrenia brought to APS, Minneapolis MN - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivwFBVV95cUxOMXgxUGJPa2lpYWVseWhqZ1ZNRU90dnBQeC1nZU5UbHQ0ZzJSNnBSZ2IzTXAzdDFDRFlEZkZGaEpZZ2NROTJDc2lqY0NwY1BiRklTcHFHeHJNQWpVbzhWSFpoNkJMcWZxQm5RQnlZQVB5SWJ1Q1E4MW1xelpxblhDVnhiNmZFMHZfVEdseDBlNDVFLXMzNjFXeDNyLWE2dFZzMTVIcGVtVm4xa1VxNENGMWxydDZXUm5mRXNvWXBfNA?oc=5)
 

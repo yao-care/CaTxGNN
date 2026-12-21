@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="What news is there about Rivastigmine?">
-<strong>Rivastigmine</strong> currently has <strong>29 news articles</strong>, with 1 predicted indications.
+<strong>Rivastigmine</strong> currently has <strong>36 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,47 @@ This page combines the AI-predicted indications for Rivastigmine with the latest
 <p><a href="{{ '/drugs/rivastigmine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (29)
+## Related News (36)
+
+### [Losing muscle as you age could signal a 42% higher risk of dementia - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE1DVnVqZnduLTdPSWVoWHI0aW15dEpYYi1SWWtaV2FZVEQxajdnWXZCU3EwakVnNl9uNTJ0RHFOZmF6bmVhUTRFdmJPekJOUVY3SFJqdy1JRUM2OHZiRFlrZE5PM2xkNlhOMnFwWEwzdw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">dementia</span>
+
+<span class="news-basis">Link: “dementia” → original (approved) indication</span>
+
+Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE1DVnVqZnduLTdPSWVoWHI0aW15dEpYYi1SWWtaV2FZVEQxajdnWXZCU3EwakVnNl9uNTJ0RHFOZmF6bmVhUTRFdmJPekJOUVY3SFJqdy1JRUM2OHZiRFlrZE5PM2xkNlhOMnFwWEwzdw?oc=5)
+
+---
+
+### [Dementia Psychosis Profiles Show Different Links to Later Outcomes](https://news.google.com/rss/articles/CBMilgFBVV95cUxQbkdONDNfeUhCcEVrWmJrX0NFb0pjTFQ5bGZuM3FoNUpfVDd3OENXMFNOTWxUelBFTlpZSFJIaUFGRm9qUW5feWVqMlBvckpXd09YLTcwMmg3Mlhid0lSYlhwcjd4Zkdxc1V5a1B6eUJRLXJWYUd1WHZYSzhtWm5BODFwaXpfUWdQYm04ZFFaaVFaR2pRSWc?oc=5)
+
+2026-12-21 <span class="news-indication-tag">dementia</span> <span class="news-indication-tag">psychosis</span>
+
+<span class="news-basis">Link: “dementia” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilgFBVV95cUxQbkdONDNfeUhCcEVrWmJrX0NFb0pjTFQ5bGZuM3FoNUpfVDd3OENXMFNOTWxUelBFTlpZSFJIaUFGRm9qUW5feWVqMlBvckpXd09YLTcwMmg3Mlhid0lSYlhwcjd4Zkdxc1V5a1B6eUJRLXJWYUd1WHZYSzhtWm5BODFwaXpfUWdQYm04ZFFaaVFaR2pRSWc?oc=5)
+
+---
+
+### [Could menopause-related changes offer clues about future dementia risk? A new UCSF-led study will track women with brain scans, blood tests and cognitive assessments. - Medical Daily](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNb2MyRXZ5R0F5VkhPQjA2X3pQSHVSQlQzNm85MHJ0emQyWjgwOXA2Ym9HRW9LeExoWml4T3hiTGc4dV82eTZ3cHFtOGM0UnJZeUxfZmdBZ29Rd2ZlNlRPSWI4X0swMTdjMGxzdnp2VUNDbGdUU2VkUUtpS1BkM1pvZ1dHUmNZVEdnVFZZ?oc=5)
+
+2026-12-20 <span class="news-indication-tag">dementia</span>
+
+<span class="news-basis">Link: “dementia” → original (approved) indication</span>
+
+Source: [Medical Daily](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNb2MyRXZ5R0F5VkhPQjA2X3pQSHVSQlQzNm85MHJ0emQyWjgwOXA2Ym9HRW9LeExoWml4T3hiTGc4dV82eTZ3cHFtOGM0UnJZeUxfZmdBZ29Rd2ZlNlRPSWI4X0swMTdjMGxzdnp2VUNDbGdUU2VkUUtpS1BkM1pvZ1dHUmNZVEdnVFZZ?oc=5)
+
+---
+
+### [Menopause, MHT and dementia risk: key questions and complexities.](https://news.google.com/rss/articles/CBMijwFBVV95cUxQZTR1U2NwaVNDcV9RRk8yT0xjUXRMY0ZaYjBiSGstcmd5Skg2YlRqanNIdlhTNjdfcjhhY1g4d1U2ejVRMmhJdUloaVVfWUFJVVpKQWdrYlNOYnpBM00tcmZCTlIydkFYVktyM19RV28wek9xTW5QbUpCNUU3b2h2UVJkSDZTU1NIV25ZNUNZQQ?oc=5)
+
+2026-12-20 <span class="news-indication-tag">dementia</span>
+
+<span class="news-basis">Link: “dementia” → original (approved) indication</span>
+
+Source: [PLOS](https://news.google.com/rss/articles/CBMijwFBVV95cUxQZTR1U2NwaVNDcV9RRk8yT0xjUXRMY0ZaYjBiSGstcmd5Skg2YlRqanNIdlhTNjdfcjhhY1g4d1U2ejVRMmhJdUloaVVfWUFJVVpKQWdrYlNOYnpBM00tcmZCTlIydkFYVktyM19RV28wek9xTW5QbUpCNUU3b2h2UVJkSDZTU1NIV25ZNUNZQQ?oc=5)
+
+---
 
 ### [Preoperative Challenge: Uveitis With Glaucoma - American Academy of Ophthalmology](https://news.google.com/rss/articles/CBMikwFBVV95cUxOWkRKNjAtSG5QZ1R6a0dDVVAtM1ZtTzBWNE5YNU45NVdXeTBLNW5FaEpacGVHQ0Jid0R4blJTaEVjejJiT1N3V3p1MnFkb2FyTnQ5WnI5REtPYTJ5TGVMV1lKRzc0Qk5aYjV1MDF6MWtjLU1zOGRBODNNc05wTi1lVHMwZ1R6cVIwdUZTaWprVlQwZWM?oc=5)
 
@@ -65,6 +105,16 @@ Source: [EMJ](https://news.google.com/rss/articles/CBMiqAFBVV95cUxObkFDNTFZd3doZ
 
 ---
 
+### [Shouting and kicking during sleep may signal early dementia - samaa tv](https://news.google.com/rss/articles/CBMilgFBVV95cUxQVkRldEh5XzhrN3JXeVZjWld2Q1NDQU8zTXJZNEwyVFU2OTNYbVFRa29GYTgtblhtTkxJcFI5dEVWYjZ0VjlFMTlIVzQ5NG41UnFVck1jTGtacDFQd0JaMmI0MzRQaEZGdll2NENzODVHaUFWSE9xZEJaRkZ3XzQyU2JMNUdtNW1Oa0JlNE84aG5xZk5Ya0E?oc=5)
+
+2026-12-17 <span class="news-indication-tag">dementia</span>
+
+<span class="news-basis">Link: “dementia” → original (approved) indication</span>
+
+Source: [samaa tv](https://news.google.com/rss/articles/CBMilgFBVV95cUxQVkRldEh5XzhrN3JXeVZjWld2Q1NDQU8zTXJZNEwyVFU2OTNYbVFRa29GYTgtblhtTkxJcFI5dEVWYjZ0VjlFMTlIVzQ5NG41UnFVck1jTGtacDFQd0JaMmI0MzRQaEZGdll2NENzODVHaUFWSE9xZEJaRkZ3XzQyU2JMNUdtNW1Oa0JlNE84aG5xZk5Ya0E?oc=5)
+
+---
+
 ### [Dementia Delusions: Families Should Validate Fear Instead of Arguing Over Facts](https://news.google.com/rss/articles/CBMiigFBVV95cUxQaV9ESGs3QXpCaWpTdGFYS3U2MXNfMERRczVJWXVrUjBUY1JkaHJWNTUzNlROS0dCSE1jRW1wOVkwdC1adFlYelNoWi1yeEY0bmZyQ1hZM1BvNG9wU2JQVVV0cVBuNnFVQ0V2OXVpVlRXQ2xfUzhSaWpIM2dMZlBlclN6TE1CWWw5T1E?oc=5)
 
 2026-12-16 <span class="news-indication-tag">dementia</span>
@@ -85,6 +135,16 @@ Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxPRDkx
 
 ---
 
+### [Early sign of dementia that can appear during sleep, before memory loss - Gazeta Express](https://news.google.com/rss/articles/CBMipwFBVV95cUxNcGtpZmNDRy1kNjlhYjFvVHFkbzJ0eTNlS0lDZUhjd2dobkM5SDNxY0xMQ05KZEwxdVRqX0hBQkRPZ3NUNy13M0xKSGxOMHFuYmRHd0ZjaDNTaEo0cXljUFI1WmZtNzhWNW5vSWF2V2JiaU5iYW5fNDFBMHhQbHJ5WXlOODZCcWJsVUNmblVZZHJsVXU2Sno5WEtKbVlVS0RWNzBkX2xCaw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">dementia</span>
+
+<span class="news-basis">Link: “dementia” → original (approved) indication</span>
+
+Source: [Gazeta Express](https://news.google.com/rss/articles/CBMipwFBVV95cUxNcGtpZmNDRy1kNjlhYjFvVHFkbzJ0eTNlS0lDZUhjd2dobkM5SDNxY0xMQ05KZEwxdVRqX0hBQkRPZ3NUNy13M0xKSGxOMHFuYmRHd0ZjaDNTaEo0cXljUFI1WmZtNzhWNW5vSWF2V2JiaU5iYW5fNDFBMHhQbHJ5WXlOODZCcWJsVUNmblVZZHJsVXU2Sno5WEtKbVlVS0RWNzBkX2xCaw?oc=5)
+
+---
+
 ### [Zoster Vaccines Linked to Lower Dementia Risk, but Trials Are Pending](https://news.google.com/rss/articles/CBMimAFBVV95cUxNb24ybjRTZGNtSXpodTR6Z0Y2NTJOUHRxV3ZTbF9KX1RiZF91UzVhVTZ3TmN1NDZ3Q005YUZ0azhGeUQzZHNrYUt5SGpnbEt4bDh1NG5fOFdWNUlLaWdDWnBjSWR1eFlpdWxYOW84cmNlQjQ0bmZpYnVmUmdsWU5PUDMwSTkyWVhnWU5iNTVzajY5bXpoX3I3NQ?oc=5)
 
 2026-12-15 <span class="news-indication-tag">dementia</span>
@@ -92,6 +152,16 @@ Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxPRDkx
 <span class="news-basis">Link: “dementia” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimAFBVV95cUxNb24ybjRTZGNtSXpodTR6Z0Y2NTJOUHRxV3ZTbF9KX1RiZF91UzVhVTZ3TmN1NDZ3Q005YUZ0azhGeUQzZHNrYUt5SGpnbEt4bDh1NG5fOFdWNUlLaWdDWnBjSWR1eFlpdWxYOW84cmNlQjQ0bmZpYnVmUmdsWU5PUDMwSTkyWVhnWU5iNTVzajY5bXpoX3I3NQ?oc=5)
+
+---
+
+### [Niagen Bioscience joins research on Parkinson’s and dementia - Nutrition Insight](https://news.google.com/rss/articles/CBMipgFBVV95cUxPZXdTcWJHSDR5UlpDbTFETWc4QWZUYUZtQ29Bak14STNNaW1mc050NGFMUDUzeTdsdlFFYnhzNUJPdi1zZFh6blR3bjhHTkVrWDFSVnVDdm05eVkwNWw0VU5DZ3dQVVVQQnpDeEVEdHZDLWU3MjdER2VRN0lfaWZUX2VhVS1OZUZlV2cxdm5VVFVwcktibGREUU8wSklzQ1ZSbkk1V0xR?oc=5)
+
+2026-12-15 <span class="news-indication-tag">dementia</span>
+
+<span class="news-basis">Link: “dementia” → original (approved) indication</span>
+
+Source: [Nutrition Insight](https://news.google.com/rss/articles/CBMipgFBVV95cUxPZXdTcWJHSDR5UlpDbTFETWc4QWZUYUZtQ29Bak14STNNaW1mc050NGFMUDUzeTdsdlFFYnhzNUJPdi1zZFh6blR3bjhHTkVrWDFSVnVDdm05eVkwNWw0VU5DZ3dQVVVQQnpDeEVEdHZDLWU3MjdER2VRN0lfaWZUX2VhVS1OZUZlV2cxdm5VVFVwcktibGREUU8wSklzQ1ZSbkk1V0xR?oc=5)
 
 ---
 

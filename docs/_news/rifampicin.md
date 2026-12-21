@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Rifampicin. 10 predicted indications."
 permalink: /news/rifampicin/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-21
 ---
 
 # Rifampicin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Rifampicin?">
-<strong>Rifampicin</strong> currently has <strong>30 news articles</strong>, with 10 predicted indications.
+<strong>Rifampicin</strong> currently has <strong>31 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Rifampicin with the latest h
 <p><a href="{{ '/drugs/rifampicin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (30)
+## Related News (31)
 
 ### [Can yoga help arthritis? How to find relief without overdoing it - USA Today](https://news.google.com/rss/articles/CBMitAFBVV95cUxQb1RBOC1MXzZzZC03b3U5YkpaYk5UMTJjWUpaTkZsam4ycUh2X2lMWXRQS29fQnZtLXpjcXNBV2JFYkdBNmtta2FZbl9tckVzaHU4enFQcG5xbVZTSGozMkJtSVNnZ1JtTUIzb0tPeFNBSEEyMmdGWVRkLVNQUlNrTmJoTDcxOVNZcFNUVHVZVldKaE1XQjFCd1l1eDM1ZjY4dEZFc2YwVVNKUDEwaC1ER2RieWY?oc=5)
 
@@ -131,6 +131,16 @@ Source: [U.S. News & World Report](https://news.google.com/rss/articles/CBMi4AFB
 <span class="news-basis">Link: “arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
 
 Source: [EMJ](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWVFtV3VBOG9wMWp2NF9RdDRXS0VxWFowckV1TkRBeXZ6ZXJiVG5BcUxCbXFqMUNFeHpQbVIyb2kwSzZNWUlrUFBCZlR1X1RVNmd2UU9YZ2dwWkNxdzhkVzlwazR6Y3pxUlYzbFRZaE1HcWk3ZXQ5dTlobkJfWm1jMjlTcGVTUWFTRzhRdXktY0hWVXYxV0tCd3lHaV8xQ3VyQkRvNkJIbU5KOUtiRXo0TW9YS0YzM05J?oc=5)
+
+---
+
+### [Sustained Drug-Free Remission After Premature Discontinuation of Treatment for Multidrug-Resistant Pulmonary Tuberculosis Complicated by Hepatotoxicity: A Case Report](https://news.google.com/rss/articles/CBMirAJBVV95cUxNci00YmlSUjZfVnhMeDg2UERqWjZybFFITmF3aFVibHE3RzZOdHh5aDBpemhaX0xPN2pETTFhN2pRdEJqTlYxdzQzaGVoajN1cXk2QzEzOTJYNHpnOFJpdkxZUmZGQWYwTXdWWDBhczFHeFBZM1RLU3JIVXVMclRJc1JxQTczNmV2SG15eUlYVDRmdXV5cVZVTEFFSnNzVTZ2TS1WZmw1OHRMX0RVS25ScE5zQVZheHQxeC0yR3ZHWTVCYndoOUJ6LXFZeFdlcFBncldEZEFXTTdVOEtwMTltWE4ybEQ2NkhRazIyTEJRMlktMmFUUnJqMkJvc1p1Z0ZEd2pWbWExSlhkSHpHNDdHNWNxdmJCOWZPT3FhN2wzVHFqZS1LUDNRV251eXY?oc=5)
+
+2026-12-15 <span class="news-indication-tag">tuberculosis</span>
+
+<span class="news-basis">Link: “tuberculosis” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMirAJBVV95cUxNci00YmlSUjZfVnhMeDg2UERqWjZybFFITmF3aFVibHE3RzZOdHh5aDBpemhaX0xPN2pETTFhN2pRdEJqTlYxdzQzaGVoajN1cXk2QzEzOTJYNHpnOFJpdkxZUmZGQWYwTXdWWDBhczFHeFBZM1RLU3JIVXVMclRJc1JxQTczNmV2SG15eUlYVDRmdXV5cVZVTEFFSnNzVTZ2TS1WZmw1OHRMX0RVS25ScE5zQVZheHQxeC0yR3ZHWTVCYndoOUJ6LXFZeFdlcFBncldEZEFXTTdVOEtwMTltWE4ybEQ2NkhRazIyTEJRMlktMmFUUnJqMkJvc1p1Z0ZEd2pWbWExSlhkSHpHNDdHNWNxdmJCOWZPT3FhN2wzVHFqZS1LUDNRV251eXY?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Acetylcysteine. 10 predicted indications."
 permalink: /news/acetylcysteine/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Acetylcysteine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Acetylcysteine?">
-<strong>Acetylcysteine</strong> currently has <strong>13 news articles</strong>, with 10 predicted indications.
+<strong>Acetylcysteine</strong> currently has <strong>15 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Acetylcysteine with the late
 <p><a href="{{ '/drugs/acetylcysteine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (13)
+## Related News (15)
+
+### [Why dry eyes get worse in winter: How heaters, cold winds, screen time and smog affect your eyes](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPLXdENWVXeXhyS21kZkpFYmFLZHZtY1JkZFY4N1VGc0tudnF4S1BMYlVPb3ZlaUwzNlpEWWlTeDc0eS11bnBSQ3BTNWx1a1VRNFVGVV9qVGU3Wk1LSHM5Z3FSR3RZbElRaXNJOExkY1VYTWNYc3k0bmZPa0dGWnZkbnUweGRtWWY4N1htOVdvQmRHbng3V1VMZG9yNzRnYXpXYlNaMzhRcnR6NlYwYXN5RThscXVkOXBHbVN4VW9ZN3FXY0JwT0RjLUhmdUhGNTVsWG9hbzJHMGt3aUdwWFHSAeMBQVVfeXFMUDJlSVhwTFdtNG0xTWFJRXdEOTFLVUtYUzVGbGR4N3lTWFd1UWx1N3pKRVpUX2NkRWRFUkFWM0xteDJoMENnYURheHdhdGY3VF9HMm10ellyX2ZHUFNmM19sR0JjcTk5ZlhreWVoWFJ3OHFJbUplZWFuaVFiRWNELWFQTkNoaGt5Zi04TkFTN0pjZC1BdWVkcExZWVJFRXNqaHFQZHk5akRmbHotZW1haXU4UG9vdWpaTU5BLWU0NWJGUUQyZjVMUWp5ZVhnRU9UVk9PM0Q5MXpNOTJLSVE5Y013Wjg?oc=5)
+
+2026-12-21 <span class="news-indication-tag">dry eyes</span>
+
+<span class="news-basis">Link: “dry eyes” → predicted indication “dry eye syndrome” (L5)</span>
+
+Source: [Firstpost](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPLXdENWVXeXhyS21kZkpFYmFLZHZtY1JkZFY4N1VGc0tudnF4S1BMYlVPb3ZlaUwzNlpEWWlTeDc0eS11bnBSQ3BTNWx1a1VRNFVGVV9qVGU3Wk1LSHM5Z3FSR3RZbElRaXNJOExkY1VYTWNYc3k0bmZPa0dGWnZkbnUweGRtWWY4N1htOVdvQmRHbng3V1VMZG9yNzRnYXpXYlNaMzhRcnR6NlYwYXN5RThscXVkOXBHbVN4VW9ZN3FXY0JwT0RjLUhmdUhGNTVsWG9hbzJHMGt3aUdwWFHSAeMBQVVfeXFMUDJlSVhwTFdtNG0xTWFJRXdEOTFLVUtYUzVGbGR4N3lTWFd1UWx1N3pKRVpUX2NkRWRFUkFWM0xteDJoMENnYURheHdhdGY3VF9HMm10ellyX2ZHUFNmM19sR0JjcTk5ZlhreWVoWFJ3OHFJbUplZWFuaVFiRWNELWFQTkNoaGt5Zi04TkFTN0pjZC1BdWVkcExZWVJFRXNqaHFQZHk5akRmbHotZW1haXU4UG9vdWpaTU5BLWU0NWJGUUQyZjVMUWp5ZVhnRU9UVk9PM0Q5MXpNOTJLSVE5Y013Wjg?oc=5)
+
+---
 
 ### [Mum, 53, told she has six months to live after complaining of sore throat 💔](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQaWFqaWdOa0pENlZFT1pyZjVWTW5Fb2tQemdvNzhFZkZlTE9DUW13RVo5R1l4eVJoNG5Wd1dpYWpuSEVjNkxwUy1LT3BCd1pxcmpDNm9KWXVlV1NBZTVYVzBteVMwbnp1MVRod2dzUFhlTV9iTmdfOEZEYWhMTkg3aXU2OXowVE51My1Qa0VSWU50QUthQXc3OWhMTk9rcDRHREY0VGhadDFuQzA1Uy16R251VGUwTFVsZV9GMVVGamtOZzgzTDVhX0VnRGZQaUVYdlYzMWhVd01qQQ?oc=5)
 
@@ -81,6 +91,16 @@ Source: [Phoebe Putney Health System](https://news.google.com/rss/articles/CBMiu
 <span class="news-basis">Link: “sore throat” → predicted indication “pharyngitis” (L5)</span>
 
 Source: [The Statesman](https://news.google.com/rss/articles/CBMi4gFBVV95cUxPcGRaWU5PQTZTZ1ZxOXFJOFJaTzJyX292SG1sR3hRT1pvWVhUbXJGclBzT2w0VFh4YTE1dEtUZVZQSkN6bzJMa0xpSEQwV0h3NHVybkwzYmNzM1M3N3Z1bHdzZHJEcmtrRmVZX3JqTjlJbTg5Nzhibi1td0Fta29WdEJaVlhqSlA3bjJ0Z3Q5SnB1UDFYUHBTN1Z2T1oxVlppT2FfME00TVp3bjQyVWtiRnJPWHlEZEgzdG9ZX3E5dGhOUTBRUzIyeHh4dmFRNE81VURKVG9zWXlzSGxrR29fUzhn0gHnAUFVX3lxTFBxZDhNNEtaQTJBUjNiZW5WNWlPeXZhbm9xcW1uVjBRdzdRbEgxZVpFU1ZpMjE0ZEtPWS1jNXFTY01ueFhJWmxMbXlQbEs4cWsyMm4xQkJMRk4xMm9ndFEweWppNjJYdXF3UjNUbTlTSXRiU20tcnhyT0huSzZMQTJUaUlqcVZSZnZlVm5YeElOcmxXclcxdUdvY0lhUktCQzVMX0FzM1lZdUdibnROdVI3LTM3YUJoY2ljTjc4bkZJbE5CQ3pCWWc0WDRZeU9jcGU1TE1yQkFXWTR4NVQtTUtMYVctbkplYw?oc=5)
+
+---
+
+### [OTC Dry Eye Drops Market Analysis Report Examining Demand Patterns and Competitive Landscape - The National Law Review](https://news.google.com/rss/articles/CBMirwFBVV95cUxNbnd0a3NxdTE5aGFPajRXTDl4eUdDN1VQYXoxRW5KY19TLXpwdGNOd0NQRVVqUW1yci1iNlNZakcyR2J5VTdzOVJIYnZsNGVQYTMwaUVydkxuRDE4b3RUVlFQVGdUSTVFSHlLa01HdmVsUHl5cDFNZVdZVk9RZ1lqNG1OQUlIb3pzUGZscVBzSFlHeGFTZ3pVeGdMWEo2bXU5SEZpc1ZDSlhITlN5TFNJ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">dry eye</span>
+
+<span class="news-basis">Link: “dry eye” → predicted indication “dry eye syndrome” (L5)</span>
+
+Source: [The National Law Review](https://news.google.com/rss/articles/CBMirwFBVV95cUxNbnd0a3NxdTE5aGFPajRXTDl4eUdDN1VQYXoxRW5KY19TLXpwdGNOd0NQRVVqUW1yci1iNlNZakcyR2J5VTdzOVJIYnZsNGVQYTMwaUVydkxuRDE4b3RUVlFQVGdUSTVFSHlLa01HdmVsUHl5cDFNZVdZVk9RZ1lqNG1OQUlIb3pzUGZscVBzSFlHeGFTZ3pVeGdMWEo2bXU5SEZpc1ZDSlhITlN5TFNJ?oc=5)
 
 ---
 

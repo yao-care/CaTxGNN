@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Hydrocodone. 1 predicted indications."
 permalink: /news/hydrocodone/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Hydrocodone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Hydrocodone?">
-<strong>Hydrocodone</strong> currently has <strong>12 news articles</strong>, with 1 predicted indications.
+<strong>Hydrocodone</strong> currently has <strong>13 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ This page combines the AI-predicted indications for Hydrocodone with the latest 
 <p><a href="{{ '/drugs/hydrocodone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (12)
+## Related News (13)
+
+### [Children With Allergic Rhinitis Had Higher Atopic Dermatitis Prevalence](https://news.google.com/rss/articles/CBMinAFBVV95cUxOaURUWmVid3E5TEdjWk5oeUEzWF9KNmxhUGN2QURQaldwRzVGSFdSWEY1RW1IX2tualBXQXVUVUVTelNYOVUtU0k2QnZhaERMUldHZFB6Rnd6Q0FobkgxSHNzQ3VvaVpQQ043Q3NvQXpxYjBndjJ0VzEzQlFkZjFvQlRTa0cwWVBrODBpVGVwWUcyOC0tMkREbWJPbWc?oc=5)
+
+2026-12-21 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span> <span class="news-indication-tag">rhinitis</span>
+
+<span class="news-basis">Link: “rhinitis” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxOaURUWmVid3E5TEdjWk5oeUEzWF9KNmxhUGN2QURQaldwRzVGSFdSWEY1RW1IX2tualBXQXVUVUVTelNYOVUtU0k2QnZhaERMUldHZFB6Rnd6Q0FobkgxSHNzQ3VvaVpQQ043Q3NvQXpxYjBndjJ0VzEzQlFkZjFvQlRTa0cwWVBrODBpVGVwWUcyOC0tMkREbWJPbWc?oc=5)
+
+---
 
 ### [Mum, 53, told she has six months to live after complaining of sore throat 💔](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQaWFqaWdOa0pENlZFT1pyZjVWTW5Fb2tQemdvNzhFZkZlTE9DUW13RVo5R1l4eVJoNG5Wd1dpYWpuSEVjNkxwUy1LT3BCd1pxcmpDNm9KWXVlV1NBZTVYVzBteVMwbnp1MVRod2dzUFhlTV9iTmdfOEZEYWhMTkg3aXU2OXowVE51My1Qa0VSWU50QUthQXc3OWhMTk9rcDRHREY0VGhadDFuQzA1Uy16R251VGUwTFVsZV9GMVVGamtOZzgzTDVhX0VnRGZQaUVYdlYzMWhVd01qQQ?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dupilumab. 9 predicted indications."
 permalink: /news/dupilumab/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-21
 ---
 
 # Dupilumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Dupilumab?">
-<strong>Dupilumab</strong> currently has <strong>1 news articles</strong>, with 9 predicted indications.
+<strong>Dupilumab</strong> currently has <strong>2 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Dupilumab with the latest he
 <p><a href="{{ '/drugs/dupilumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [AI Skin Imaging Predicts Atopic Dermatitis Relapse After Dupilumab](https://news.google.com/rss/articles/CBMisAFBVV95cUxOcEd0T1oyRWJpZFJCSWs5WGRLSnZFMVhQMFVhZVg0aThtTjVRQUlYaEZRMW5fQXRlTVNMYW1QYnFhbU1zNHRDbFRLc0x0elJZTnVpTmxVXy0tZ0xUTk1TckNoVjdHQWtQa21WbzBfaTVtUTNqWXpkQ3JSLU83N1lkb2VVYmw0c2NYOHhFalFSd1lpTUxkeGdaUTFyTEdwWmh0c05FZlozUUVkc3ZFOF94UA?oc=5)
+
+2026-12-21 <span class="news-drug-tag">Dupilumab</span> <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “dupilumab” → the news mentions this drug</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMisAFBVV95cUxOcEd0T1oyRWJpZFJCSWs5WGRLSnZFMVhQMFVhZVg0aThtTjVRQUlYaEZRMW5fQXRlTVNMYW1QYnFhbU1zNHRDbFRLc0x0elJZTnVpTmxVXy0tZ0xUTk1TckNoVjdHQWtQa21WbzBfaTVtUTNqWXpkQ3JSLU83N1lkb2VVYmw0c2NYOHhFalFSd1lpTUxkeGdaUTFyTEdwWmh0c05FZlozUUVkc3ZFOF94UA?oc=5)
+
+---
 
 ### [New-Onset Vitiligo Associated With Dupilumab Therapy in a Patient With Chronic Rhinosinusitis With Nasal Polyps: A Case Report](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQUEJXWHVWYnZUal9wVnU0UzRPd3h4R05EcTZQaVVQckowcmtLT1dJOERuaWk2cG9xaXVWRlFjczN4VEJVVV9NNFBUQXlSWHZkSHZVVkg1dVkxWXVmVURaZml4WHRnNVl5a3Y1OXRRcEZ3anhPU3Bxb2lfWUY4NDg2ZU12cmZ1c1hRbm5iM0NWaFBMQ0lTUHFxcktqS280Q2dmY09MNnJWWkRYMk1WY0FMYTdiNHg5ZWZGME5BdUJDb3pNWnk1Y0M2M3VONXFuTGN4V3JDeXgtT2lnVE9HeGpBa1oxcW0wcTJ6cnJaalRadDZDbnlsTFlR?oc=5)
 

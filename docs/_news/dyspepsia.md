@@ -3,9 +3,9 @@ layout: default
 title: "indigestion (dyspepsia) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about indigestion (dyspepsia). 6 articles, 5 related drugs."
+description: "Health news about indigestion (dyspepsia). 7 articles, 5 related drugs."
 permalink: /news/dyspepsia/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-21
 ---
 
 # indigestion (dyspepsia) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about indigestion (dyspepsia)?">
-<strong>indigestion (dyspepsia)</strong> currently has <strong>6 news articles</strong> and 5 related drugs.
+<strong>indigestion (dyspepsia)</strong> currently has <strong>7 news articles</strong> and 5 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,15 @@ This page brings together the latest health news about “indigestion” and lis
 </ul>
 </div>
 
-## Related News (6)
+## Related News (7)
+
+### [Baiyunshan's Wanglaoji Pharmaceutical Wins China NMPA Approval for Pediatric Functional Dyspepsia Clinical Trial of Baoji Oral Liquid - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTFB1UWlZR2lieDdiZ2ZLQ2MydnItR2U3RTYxYWl3TDBOYjA5amI5X0VWUk54N25zVmR3X3k3eDh4aUVWNG05dThlM3VqZ2dDR3loNkFSZERjS292XzlVQVFUc3NLS1RpTF90cVBqQ1J4RWliWGRKMUE?oc=5)
+
+2026-12-21
+
+Source: [BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTFB1UWlZR2lieDdiZ2ZLQ2MydnItR2U3RTYxYWl3TDBOYjA5amI5X0VWUk54N25zVmR3X3k3eDh4aUVWNG05dThlM3VqZ2dDR3loNkFSZERjS292XzlVQVFUc3NLS1RpTF90cVBqQ1J4RWliWGRKMUE?oc=5)
+
+---
 
 ### [Indigestion or a Heart Attack? The Christmas Warning Signs Not to Sit Through - Sustain Health Magazine](https://news.google.com/rss/articles/CBMifkFVX3lxTE50Q1pqdEVlUlo3a0drc1FoZmZRZTdhaGpwMnlyRjVHTUkzbjM5X0s1SDhJZzN3NjlrQm1SUXpmUTBNWnlwQ3pSSVlSSU81VjdyRl9WdU1Wa0g2OWl2YXNqQ1FaTjhVa3F1ellKNzN0Zlp1MGFBSzJLUTVpcVFmUQ?oc=5)
 

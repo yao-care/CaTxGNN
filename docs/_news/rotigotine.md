@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Rotigotine. 10 predicted indications."
 permalink: /news/rotigotine/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Rotigotine News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Rotigotine with the latest h
 </div>
 
 ## Related News (50)
+
+### [Dementia Psychosis Profiles Show Different Links to Later Outcomes](https://news.google.com/rss/articles/CBMilgFBVV95cUxQbkdONDNfeUhCcEVrWmJrX0NFb0pjTFQ5bGZuM3FoNUpfVDd3OENXMFNOTWxUelBFTlpZSFJIaUFGRm9qUW5feWVqMlBvckpXd09YLTcwMmg3Mlhid0lSYlhwcjd4Zkdxc1V5a1B6eUJRLXJWYUd1WHZYSzhtWm5BODFwaXpfUWdQYm04ZFFaaVFaR2pRSWc?oc=5)
+
+2026-12-21 <span class="news-indication-tag">dementia</span> <span class="news-indication-tag">psychosis</span>
+
+<span class="news-basis">Link: “psychosis” → predicted indication “schizophrenia” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilgFBVV95cUxQbkdONDNfeUhCcEVrWmJrX0NFb0pjTFQ5bGZuM3FoNUpfVDd3OENXMFNOTWxUelBFTlpZSFJIaUFGRm9qUW5feWVqMlBvckpXd09YLTcwMmg3Mlhid0lSYlhwcjd4Zkdxc1V5a1B6eUJRLXJWYUd1WHZYSzhtWm5BODFwaXpfUWdQYm04ZFFaaVFaR2pRSWc?oc=5)
+
+---
 
 ### [Man with bipolar schizophrenia brought to APS, Minneapolis MN - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivwFBVV95cUxOMXgxUGJPa2lpYWVseWhqZ1ZNRU90dnBQeC1nZU5UbHQ0ZzJSNnBSZ2IzTXAzdDFDRFlEZkZGaEpZZ2NROTJDc2lqY0NwY1BiRklTcHFHeHJNQWpVbzhWSFpoNkJMcWZxQm5RQnlZQVB5SWJ1Q1E4MW1xelpxblhDVnhiNmZFMHZfVEdseDBlNDVFLXMzNjFXeDNyLWE2dFZzMTVIcGVtVm4xa1VxNENGMWxydDZXUm5mRXNvWXBfNA?oc=5)
 
@@ -531,16 +541,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiogFBVV95cUxNS
 <span class="news-basis">Link: “psychosis” → predicted indication “schizophrenia” (L5)</span>
 
 Source: [Cambridge University Press & Assessment](https://news.google.com/rss/articles/CBMi_wFBVV95cUxNMk5XaTk2M3U2TzFuQlB0dktEanFkWXU0Tk9EV2hSY0JFRUNBbFdaeDdfUXhySFlmT25nSWhDQml4eTZiZk93c0N2LTBIcFhFVjVYVUJ5ZjZLMjNaeFpzNzNQSUF2dEVNay01dTJmVng1a3owUmdPUGRjYndXRWw3MXZDOTg0UHVybmdIT0tJeXkxWmdST0FqQ2pTMF92THM0cElCckVET1o2dWwtQ1lpekxEbnBudGwzam9MT2ljZWtRLWtqbXprNHA2bDJMajFHa3FPbEtZVnlJYmdIMVZxX1QtTER1VzRidnE3dWJxR2szbGVhTUpMQ2dtODdyaUk?oc=5)
-
----
-
-### [After Psychosis And Heart Disease, WHO Warns Cannabis Smoking May Cause Cancer - Health and Me](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPUU1EOTJHbVFnU1p3SVFfbU1pSllid0pIRnE5V0RRdlBwenRyajVCWHR0am4zcjRnV00tNmdxeTJLUDlNZzV2SjBvMFotVTlGSXhLMGZMVHJWMnJJMF9uSHVZXzVfVW83UjVRdHNWUVJaSFN5c2wtdnZJSHQxYi1SRm1mVUk5aXI0WnlLUE9JWC1uMW01STdYZ2ZCektKbHVOSEoyQVQxRDl5YTBrT09FQ1NjSDJIdm5hb1g5V3FHLWc2dXlqN19jMU5rU1VqUU9nUzA2aW5n?oc=5)
-
-2026-12-06 <span class="news-indication-tag">psychosis</span>
-
-<span class="news-basis">Link: “psychosis” → predicted indication “schizophrenia” (L5)</span>
-
-Source: [Health and Me](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPUU1EOTJHbVFnU1p3SVFfbU1pSllid0pIRnE5V0RRdlBwenRyajVCWHR0am4zcjRnV00tNmdxeTJLUDlNZzV2SjBvMFotVTlGSXhLMGZMVHJWMnJJMF9uSHVZXzVfVW83UjVRdHNWUVJaSFN5c2wtdnZJSHQxYi1SRm1mVUk5aXI0WnlLUE9JWC1uMW01STdYZ2ZCektKbHVOSEoyQVQxRDl5YTBrT09FQ1NjSDJIdm5hb1g5V3FHLWc2dXlqN19jMU5rU1VqUU9nUzA2aW5n?oc=5)
 
 ---
 

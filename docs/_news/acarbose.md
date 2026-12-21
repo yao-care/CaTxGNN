@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Acarbose. 9 predicted indications."
 permalink: /news/acarbose/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Acarbose News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Acarbose?">
-<strong>Acarbose</strong> currently has <strong>15 news articles</strong>, with 9 predicted indications.
+<strong>Acarbose</strong> currently has <strong>18 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Acarbose with the latest hea
 <p><a href="{{ '/drugs/acarbose/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (15)
+## Related News (18)
 
 ### [Kyverna Shares Jump 25% as FDA Grants Priority Review to First CAR T-Cell Candidate for Stiff Person Syndrome - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE90cWZNblJoSFNtdmxxSGlmX1pMSGtnVi1uN0hCcE9XakxmaEdxLTktNENQZnlYMkd0Y3oyWXNKUmR5X09lNXBaS1otWVFVeklZWXFyR2xZQlRqc0JfaUk3Z3ZrRi1RaTBTMTJfQllOblRRYTVmeHc?oc=5)
 
@@ -73,6 +73,16 @@ Source: [The Hollywood Reporter](https://news.google.com/rss/articles/CBMiswFBVV
 
 ---
 
+### [Nearly Half of Baghdad’s Type 2 Diabetes Cohort Met Kidney Disease Criteria](https://news.google.com/rss/articles/CBMioAFBVV95cUxQWEtIWTdMVjZ0V1RGWkt1X1NOQTlrQ3ZqdFhkX1VNNXZteTJQYUZGX3ROY01mTDBfZUpQNkhpcVZ0aEQ5Zk5KbFZGdW5GbVUzUE9tZWhkOHZJQ3ExRGx1QmFBQ0I5dEpkRDdQWUx1RnN6VnZVMEszUXk3NWYya19fazRkV05CT2p0UHVwSjRxdlhkUkJoMWVMeE10YkdoNW9a?oc=5)
+
+2026-12-16 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxQWEtIWTdMVjZ0V1RGWkt1X1NOQTlrQ3ZqdFhkX1VNNXZteTJQYUZGX3ROY01mTDBfZUpQNkhpcVZ0aEQ5Zk5KbFZGdW5GbVUzUE9tZWhkOHZJQ3ExRGx1QmFBQ0I5dEpkRDdQWUx1RnN6VnZVMEszUXk3NWYya19fazRkV05CT2p0UHVwSjRxdlhkUkJoMWVMeE10YkdoNW9a?oc=5)
+
+---
+
 ### [New Céline Dion documentary follows on-stage comeback after stiff person syndrome diagnosis: 'Another chance' - Yahoo News Canada](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNcDNfUDluMUFvVFpMMTJCNndlWlFXeDdzaWNDejloakRpRGI5aWJtQ05xNUZjNmozTm96eUhRLTlvSEdpTmoxZVpmTDlFZWhpbHJrNlQ1bmVEMlZKTFNsdzVLZUpFSkhZN2MzVi1FV21kTnJRNlkxOGpHTTdjUGRteXJuUmlSRFJHLW9XV2NDX0tQRzQ5ODVoQTUtSlZJMWRxb0JHdjJZbG5CcW14anpRdHFlRjhDTXU1RFBrVm9oRm5TNmJfYjNDWC16OVNadDlGUXpseElzTk5XNGRMWll6Yg?oc=5)
 
 2026-12-16 <span class="news-indication-tag">stiff person syndrome</span>
@@ -80,6 +90,26 @@ Source: [The Hollywood Reporter](https://news.google.com/rss/articles/CBMiswFBVV
 <span class="news-basis">Link: “stiff person syndrome” → predicted indication “classic stiff person syndrome” (L5)</span>
 
 Source: [Yahoo News Canada](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNcDNfUDluMUFvVFpMMTJCNndlWlFXeDdzaWNDejloakRpRGI5aWJtQ05xNUZjNmozTm96eUhRLTlvSEdpTmoxZVpmTDlFZWhpbHJrNlQ1bmVEMlZKTFNsdzVLZUpFSkhZN2MzVi1FV21kTnJRNlkxOGpHTTdjUGRteXJuUmlSRFJHLW9XV2NDX0tQRzQ5ODVoQTUtSlZJMWRxb0JHdjJZbG5CcW14anpRdHFlRjhDTXU1RFBrVm9oRm5TNmJfYjNDWC16OVNadDlGUXpseElzTk5XNGRMWll6Yg?oc=5)
+
+---
+
+### [Changes in the retina may begin years before type 2 diabetes is diagnosed, UK Biobank study finds](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOaGM2RHZfVEMtU3VkWnd1dldiRlo1c19GYXIyV1lwV2VLY3JRS0VlQ01sTjUzcWZ1Z0tGUVVieFJCdWxsbkNkeTRVUGF0NDVoLTM2M1hSbHZtREdvTzMxb1pLUWZ4NjNXNmlsZWRmZzBOU0cwV1ZFdWtyMnBNRGNKVUZpejlEOG1DUU1Qd3RPRlpPTDhYZEZBSEwxTlcxbzZHaE9DclNWVURsbGt0V1lRVEV6NlAtbFl6WF9ESjIwR2lMNFZhNlhxeUM1eHRoVVgyUVJHbXlSNlB1dw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Diabetes.co.uk](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOaGM2RHZfVEMtU3VkWnd1dldiRlo1c19GYXIyV1lwV2VLY3JRS0VlQ01sTjUzcWZ1Z0tGUVVieFJCdWxsbkNkeTRVUGF0NDVoLTM2M1hSbHZtREdvTzMxb1pLUWZ4NjNXNmlsZWRmZzBOU0cwV1ZFdWtyMnBNRGNKVUZpejlEOG1DUU1Qd3RPRlpPTDhYZEZBSEwxTlcxbzZHaE9DclNWVURsbGt0V1lRVEV6NlAtbFl6WF9ESjIwR2lMNFZhNlhxeUM1eHRoVVgyUVJHbXlSNlB1dw?oc=5)
+
+---
+
+### [New global policy roadmap calls for earlier detection of kidney and liver disease - The Diabetes Times](https://news.google.com/rss/articles/CBMirwFBVV95cUxNVEFhdjRZMUJtbHlqMjFQSWpTVkYxVGIwTUVUVXJpTzlyQklfSFRoZ2NhM0NaNE9wQThaVmRmVlYzR2lIaDFmTU9lMnNTanI0c0wtM1gtbjdvVlBJSDhZVGE0V3NNQUR2eHJSYXZHcUtNNzJIYVl0SnkwSHZ4SnNsU3VSbG9hc3ZreDBMdjZ2N05ERmhWb083cmhmSzFvd0JKRjJXemhsRE9TVDV3ZWVj?oc=5)
+
+2026-12-15 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [The Diabetes Times](https://news.google.com/rss/articles/CBMirwFBVV95cUxNVEFhdjRZMUJtbHlqMjFQSWpTVkYxVGIwTUVUVXJpTzlyQklfSFRoZ2NhM0NaNE9wQThaVmRmVlYzR2lIaDFmTU9lMnNTanI0c0wtM1gtbjdvVlBJSDhZVGE0V3NNQUR2eHJSYXZHcUtNNzJIYVl0SnkwSHZ4SnNsU3VSbG9hc3ZreDBMdjZ2N05ERmhWb083cmhmSzFvd0JKRjJXemhsRE9TVDV3ZWVj?oc=5)
 
 ---
 

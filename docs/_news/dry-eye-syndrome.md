@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "dry eye (dry eye syndrome) News"
+title: "dry eyes (dry eye syndrome) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about dry eye (dry eye syndrome). 1 articles, 10 related drugs."
+description: "Health news about dry eyes (dry eye syndrome). 3 articles, 10 related drugs."
 permalink: /news/dry-eye-syndrome/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-21
 ---
 
-# dry eye (dry eye syndrome) News
+# dry eyes (dry eye syndrome) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about dry eye (dry eye syndrome)?">
-<strong>dry eye (dry eye syndrome)</strong> currently has <strong>1 news articles</strong> and 10 related drugs.
+<p class="key-answer" data-question="What news is there about dry eyes (dry eye syndrome)?">
+<strong>dry eyes (dry eye syndrome)</strong> currently has <strong>3 news articles</strong> and 10 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “dry eye” and lists the drugs in the CaTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “dry eyes” and lists the drugs in the CaTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -41,7 +41,23 @@ This page brings together the latest health news about “dry eye” and lists t
 </ul>
 </div>
 
-## Related News (1)
+## Related News (3)
+
+### [Why dry eyes get worse in winter: How heaters, cold winds, screen time and smog affect your eyes](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPLXdENWVXeXhyS21kZkpFYmFLZHZtY1JkZFY4N1VGc0tudnF4S1BMYlVPb3ZlaUwzNlpEWWlTeDc0eS11bnBSQ3BTNWx1a1VRNFVGVV9qVGU3Wk1LSHM5Z3FSR3RZbElRaXNJOExkY1VYTWNYc3k0bmZPa0dGWnZkbnUweGRtWWY4N1htOVdvQmRHbng3V1VMZG9yNzRnYXpXYlNaMzhRcnR6NlYwYXN5RThscXVkOXBHbVN4VW9ZN3FXY0JwT0RjLUhmdUhGNTVsWG9hbzJHMGt3aUdwWFHSAeMBQVVfeXFMUDJlSVhwTFdtNG0xTWFJRXdEOTFLVUtYUzVGbGR4N3lTWFd1UWx1N3pKRVpUX2NkRWRFUkFWM0xteDJoMENnYURheHdhdGY3VF9HMm10ellyX2ZHUFNmM19sR0JjcTk5ZlhreWVoWFJ3OHFJbUplZWFuaVFiRWNELWFQTkNoaGt5Zi04TkFTN0pjZC1BdWVkcExZWVJFRXNqaHFQZHk5akRmbHotZW1haXU4UG9vdWpaTU5BLWU0NWJGUUQyZjVMUWp5ZVhnRU9UVk9PM0Q5MXpNOTJLSVE5Y013Wjg?oc=5)
+
+2026-12-21
+
+Source: [Firstpost](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPLXdENWVXeXhyS21kZkpFYmFLZHZtY1JkZFY4N1VGc0tudnF4S1BMYlVPb3ZlaUwzNlpEWWlTeDc0eS11bnBSQ3BTNWx1a1VRNFVGVV9qVGU3Wk1LSHM5Z3FSR3RZbElRaXNJOExkY1VYTWNYc3k0bmZPa0dGWnZkbnUweGRtWWY4N1htOVdvQmRHbng3V1VMZG9yNzRnYXpXYlNaMzhRcnR6NlYwYXN5RThscXVkOXBHbVN4VW9ZN3FXY0JwT0RjLUhmdUhGNTVsWG9hbzJHMGt3aUdwWFHSAeMBQVVfeXFMUDJlSVhwTFdtNG0xTWFJRXdEOTFLVUtYUzVGbGR4N3lTWFd1UWx1N3pKRVpUX2NkRWRFUkFWM0xteDJoMENnYURheHdhdGY3VF9HMm10ellyX2ZHUFNmM19sR0JjcTk5ZlhreWVoWFJ3OHFJbUplZWFuaVFiRWNELWFQTkNoaGt5Zi04TkFTN0pjZC1BdWVkcExZWVJFRXNqaHFQZHk5akRmbHotZW1haXU4UG9vdWpaTU5BLWU0NWJGUUQyZjVMUWp5ZVhnRU9UVk9PM0Q5MXpNOTJLSVE5Y013Wjg?oc=5)
+
+---
+
+### [OTC Dry Eye Drops Market Analysis Report Examining Demand Patterns and Competitive Landscape - The National Law Review](https://news.google.com/rss/articles/CBMirwFBVV95cUxNbnd0a3NxdTE5aGFPajRXTDl4eUdDN1VQYXoxRW5KY19TLXpwdGNOd0NQRVVqUW1yci1iNlNZakcyR2J5VTdzOVJIYnZsNGVQYTMwaUVydkxuRDE4b3RUVlFQVGdUSTVFSHlLa01HdmVsUHl5cDFNZVdZVk9RZ1lqNG1OQUlIb3pzUGZscVBzSFlHeGFTZ3pVeGdMWEo2bXU5SEZpc1ZDSlhITlN5TFNJ?oc=5)
+
+2026-12-17
+
+Source: [The National Law Review](https://news.google.com/rss/articles/CBMirwFBVV95cUxNbnd0a3NxdTE5aGFPajRXTDl4eUdDN1VQYXoxRW5KY19TLXpwdGNOd0NQRVVqUW1yci1iNlNZakcyR2J5VTdzOVJIYnZsNGVQYTMwaUVydkxuRDE4b3RUVlFQVGdUSTVFSHlLa01HdmVsUHl5cDFNZVdZVk9RZ1lqNG1OQUlIb3pzUGZscVBzSFlHeGFTZ3pVeGdMWEo2bXU5SEZpc1ZDSlhITlN5TFNJ?oc=5)
+
+---
 
 ### [Dry Eye Disease Market Forecast to Grow at a 7% CAGR Through 2036, Fueled by Innovative Treatments and Emerging Pipeline Drugs | DelveInsight - PR Newswire](https://news.google.com/rss/articles/CBMinwJBVV95cUxPVzFSNk5Zc0xvWWJrYlFUYmFpUWxGVGNnMlFHOWg4bVU4TVg0WXdyS0o3VkxxV1o0dWRIRjI0NDNKMGFWYWNuYXhKZDBwcDdCaUl1TlFOaGZPcWk4bVgyZ3BtSnZFZlI0Ukk1dGhSRXUydHpZY0lBM1VIb2Nab2Q0elRLeW13dEtRZnJZZV9jYmhIWnBOVm8zang3REJkQXB5bGwzRU1PeWFaSWtVaDNGTTF2UjJNYWdnYWRKU3F1YzkxaTV4S3ZxaVFDSnBBMFJNTUY4Y0JSSGd6R21xWWdWWFB0NGQ0SjhqT1A2d054QllNV3FpTGp2eHhxTFdGN2V2Qi0wVnhUUkxueWFzMms4MF9ldWMyUVpoQm0yZFRRUQ?oc=5)
 

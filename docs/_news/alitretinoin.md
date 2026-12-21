@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Alitretinoin. 10 predicted indications."
 permalink: /news/alitretinoin/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-21
 ---
 
 # Alitretinoin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Alitretinoin?">
-<strong>Alitretinoin</strong> currently has <strong>6 news articles</strong>, with 10 predicted indications.
+<strong>Alitretinoin</strong> currently has <strong>11 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,47 @@ This page combines the AI-predicted indications for Alitretinoin with the latest
 <p><a href="{{ '/drugs/alitretinoin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (11)
+
+### [Skill Checkup: Severe Eczema and Lichenified Plaques in a 15-Year-Old Girl - Medscape Reference](https://news.google.com/rss/articles/CBMipAFBVV95cUxQdG9fbHFRVEQ5NEpIOHNhcnRwSkJLR1JJa1RjZVFJdXA2czJ4UmNLSFZobHBpbHFhQTBGS1dIMzlIaGc4N0FHcHB6dEl6a0lSU0N0TTh3eG00UHhTcVdTa0FHbFBERU50Q0ltWHdMTng2TUFPeDhzSVhoV3c5MWtLNjREU3JTdDhsZUtrRTc5UWtyUmc4WkNjN2xraXRkZ3QyR25KcA?oc=5)
+
+2026-12-21 <span class="news-indication-tag">eczema</span>
+
+<span class="news-basis">Link: “eczema” → original (approved) indication</span>
+
+Source: [Medscape Reference](https://news.google.com/rss/articles/CBMipAFBVV95cUxQdG9fbHFRVEQ5NEpIOHNhcnRwSkJLR1JJa1RjZVFJdXA2czJ4UmNLSFZobHBpbHFhQTBGS1dIMzlIaGc4N0FHcHB6dEl6a0lSU0N0TTh3eG00UHhTcVdTa0FHbFBERU50Q0ltWHdMTng2TUFPeDhzSVhoV3c5MWtLNjREU3JTdDhsZUtrRTc5UWtyUmc4WkNjN2xraXRkZ3QyR25KcA?oc=5)
+
+---
+
+### [JAK Inhibitor Acne in Atopic Dermatitis: Diego Ruiz Dasilva, MD](https://news.google.com/rss/articles/CBMilAFBVV95cUxNY3lsNzhjWGdiSVNjM2xnc0J1ZjByOGJlVG9iS2s1SlEzYWFBUDZ2SnZLTkdlZXpPNFU2d2Z4TjRIZGhRTjdWZHNnd1VsbG5iTzItNHJlZHFBd3BscFBodDR5V2tFdzhDalpzMWZrNmJlSU00MlU5ZVRQZERqUnBsSmp4QU9KeVhNT2xhTE5obW8zcXdU?oc=5)
+
+2026-12-21 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “atopic dermatitis” → original (approved) indication</span>
+
+Source: [HCPLive](https://news.google.com/rss/articles/CBMilAFBVV95cUxNY3lsNzhjWGdiSVNjM2xnc0J1ZjByOGJlVG9iS2s1SlEzYWFBUDZ2SnZLTkdlZXpPNFU2d2Z4TjRIZGhRTjdWZHNnd1VsbG5iTzItNHJlZHFBd3BscFBodDR5V2tFdzhDalpzMWZrNmJlSU00MlU5ZVRQZERqUnBsSmp4QU9KeVhNT2xhTE5obW8zcXdU?oc=5)
+
+---
+
+### [Children With Allergic Rhinitis Had Higher Atopic Dermatitis Prevalence](https://news.google.com/rss/articles/CBMinAFBVV95cUxOaURUWmVid3E5TEdjWk5oeUEzWF9KNmxhUGN2QURQaldwRzVGSFdSWEY1RW1IX2tualBXQXVUVUVTelNYOVUtU0k2QnZhaERMUldHZFB6Rnd6Q0FobkgxSHNzQ3VvaVpQQ043Q3NvQXpxYjBndjJ0VzEzQlFkZjFvQlRTa0cwWVBrODBpVGVwWUcyOC0tMkREbWJPbWc?oc=5)
+
+2026-12-21 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span> <span class="news-indication-tag">rhinitis</span>
+
+<span class="news-basis">Link: “atopic dermatitis” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxOaURUWmVid3E5TEdjWk5oeUEzWF9KNmxhUGN2QURQaldwRzVGSFdSWEY1RW1IX2tualBXQXVUVUVTelNYOVUtU0k2QnZhaERMUldHZFB6Rnd6Q0FobkgxSHNzQ3VvaVpQQ043Q3NvQXpxYjBndjJ0VzEzQlFkZjFvQlRTa0cwWVBrODBpVGVwWUcyOC0tMkREbWJPbWc?oc=5)
+
+---
+
+### [AI Skin Imaging Predicts Atopic Dermatitis Relapse After Dupilumab](https://news.google.com/rss/articles/CBMisAFBVV95cUxOcEd0T1oyRWJpZFJCSWs5WGRLSnZFMVhQMFVhZVg0aThtTjVRQUlYaEZRMW5fQXRlTVNMYW1QYnFhbU1zNHRDbFRLc0x0elJZTnVpTmxVXy0tZ0xUTk1TckNoVjdHQWtQa21WbzBfaTVtUTNqWXpkQ3JSLU83N1lkb2VVYmw0c2NYOHhFalFSd1lpTUxkeGdaUTFyTEdwWmh0c05FZlozUUVkc3ZFOF94UA?oc=5)
+
+2026-12-21 <span class="news-drug-tag">Dupilumab</span> <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “atopic dermatitis” → original (approved) indication</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMisAFBVV95cUxOcEd0T1oyRWJpZFJCSWs5WGRLSnZFMVhQMFVhZVg0aThtTjVRQUlYaEZRMW5fQXRlTVNMYW1QYnFhbU1zNHRDbFRLc0x0elJZTnVpTmxVXy0tZ0xUTk1TckNoVjdHQWtQa21WbzBfaTVtUTNqWXpkQ3JSLU83N1lkb2VVYmw0c2NYOHhFalFSd1lpTUxkeGdaUTFyTEdwWmh0c05FZlozUUVkc3ZFOF94UA?oc=5)
+
+---
 
 ### [Living With Eczema: Dermat Explains Why It Affects More Than Your Skin - ETV Bharat](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNHN3VUpnV2xTZlp5NDBWTkxhUkNhLU9QNkFxTTc5bzd6U0E2Nkx1amJQUmFWV3dMQ3pGdmF4MHE3MHFUUzRVV0RGZ2VtYVA0OGJzYW5wUlNqTUpnRy1Na2Vja1BXWnlNR0dHR09MaHFWaHJHNGdtTVNGdjd0R1NwdGRENnR5a2Vu0gGOAUFVX3lxTE1TT2VQMUUyNnlCclJOcjVlRXdPYWJmWVNXcHZ6T0pGQ2Z3RzlWbnlLeDlGVEFyS1ZVNG9uSWo4STVWMmtYSGZhUmNEQlkwWW43eW1yRmJ2d3dJd1NIajFkWGZyWEN1VVB4UDN1ZjJDZUktUW52VkNobE9SVnZ0VEZ3R0V5V2I0TkFOdU5GRnc?oc=5)
 
@@ -51,6 +91,16 @@ This page combines the AI-predicted indications for Alitretinoin with the latest
 <span class="news-basis">Link: “eczema” → original (approved) indication</span>
 
 Source: [ETV Bharat](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNHN3VUpnV2xTZlp5NDBWTkxhUkNhLU9QNkFxTTc5bzd6U0E2Nkx1amJQUmFWV3dMQ3pGdmF4MHE3MHFUUzRVV0RGZ2VtYVA0OGJzYW5wUlNqTUpnRy1Na2Vja1BXWnlNR0dHR09MaHFWaHJHNGdtTVNGdjd0R1NwdGRENnR5a2Vu0gGOAUFVX3lxTE1TT2VQMUUyNnlCclJOcjVlRXdPYWJmWVNXcHZ6T0pGQ2Z3RzlWbnlLeDlGVEFyS1ZVNG9uSWo4STVWMmtYSGZhUmNEQlkwWW43eW1yRmJ2d3dJd1NIajFkWGZyWEN1VVB4UDN1ZjJDZUktUW52VkNobE9SVnZ0VEZ3R0V5V2I0TkFOdU5GRnc?oc=5)
+
+---
+
+### [The association between total IgE and treatment efficacy in atopic dermatitis: a systematic review.](https://news.google.com/rss/articles/CBMi8wFBVV95cUxOU2V1VHQwelQxc1BmRnpTeXctMTVTLVRQYnItdkU0M3VnQkIwSkE5M1hwVzJWdkRhWU16T2QyeDdrSlVzYkY4aXc1OVNoaE9lQmZrWFlNTkRGOVNqQTA4Y1F1T2Vnc3lTZHRYb0tGQTZXR3IyOG9TdUVFRVYtVW1CRXU2RThPTUFRSW1XZVRTN3pfTkJPTGdnclR5WVo0Q2RiZjRnSWc1eGsxTkZEUHo2UndCQ04zS1RMS1o2SEFIM2FoTkR4bHI0TERBdDlKOFl1UmlOZHhWTloxdWplZHdxS3NNNHo2aUpySWlHTlNsUFd1bjg?oc=5)
+
+2026-12-16 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “atopic dermatitis” → original (approved) indication</span>
+
+Source: [Vademecum](https://news.google.com/rss/articles/CBMi8wFBVV95cUxOU2V1VHQwelQxc1BmRnpTeXctMTVTLVRQYnItdkU0M3VnQkIwSkE5M1hwVzJWdkRhWU16T2QyeDdrSlVzYkY4aXc1OVNoaE9lQmZrWFlNTkRGOVNqQTA4Y1F1T2Vnc3lTZHRYb0tGQTZXR3IyOG9TdUVFRVYtVW1CRXU2RThPTUFRSW1XZVRTN3pfTkJPTGdnclR5WVo0Q2RiZjRnSWc1eGsxTkZEUHo2UndCQ04zS1RMS1o2SEFIM2FoTkR4bHI0TERBdDlKOFl1UmlOZHhWTloxdWplZHdxS3NNNHo2aUpySWlHTlNsUFd1bjg?oc=5)
 
 ---
 

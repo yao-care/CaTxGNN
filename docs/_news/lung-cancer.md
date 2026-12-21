@@ -3,9 +3,9 @@ layout: default
 title: "NSCLC (lung cancer) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about NSCLC (lung cancer). 31 articles, 4 related drugs."
+description: "Health news about NSCLC (lung cancer). 32 articles, 4 related drugs."
 permalink: /news/lung-cancer/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # NSCLC (lung cancer) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about NSCLC (lung cancer)?">
-<strong>NSCLC (lung cancer)</strong> currently has <strong>31 news articles</strong> and 4 related drugs.
+<strong>NSCLC (lung cancer)</strong> currently has <strong>32 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page brings together the latest health news about “NSCLC” and lists the
 </ul>
 </div>
 
-## Related News (31)
+## Related News (32)
 
 ### [Oral Drug Sevabertinib Shrank Tumors in 75% of Untreated Patients With HER2-Mutant Lung Cancer in Early Trial - Medical Daily](https://news.google.com/rss/articles/CBMijwFBVV95cUxOUjJGaFpPR3J3Z2RfUFE0aC1qd2djTS1yTURWVUZGOU1jZnlpYnZ0c2ZsbzQ5NnNSTlBTV0ZWSi1aa2p1ZGV4YnRqbF9DcUItT0NuUGlIeXdQbTFPd0hXZlkwc1RpS0xtZktZS3RVWE5nVV9seFJnM0ppNzAzMTAwNlYtSFdXNHJranN5enpnWQ?oc=5)
 
@@ -210,6 +210,14 @@ Despite now facing his own diagnosis of lung cancer, Harold has no intention of 
 2026-12-15
 
 Source: [Facebook](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNdnJWc196bmxPVHBhaTFyS1VueHJnc0YzUHBjWE81MnFGNW1lV0ZQQ2FmbjRMdkYwSERyWWZSOEVZNXJIaXQ3NTdqZ3lDV2tvWjNXNEQ0SXQ3Zk5OZ3VmdF9TaUl6dk93ZDE3RmY1XzAyRTNZaWpTMVYyLUJmY0d3bVM1X2ZJc0VFM2c0RkdyMDF1cFVJUWEweng4RUVHanRIalRGMUFuaUxvdHk3OFpScWVFa1hjbExoalpiOENPLVFlNWJhbHk1My11eFpkV3ZoY0lLalFaWGF0c016ZEE?oc=5)
+
+---
+
+### [U.S. Food and Drug Administration Approves FoundationOne®CDx as the First Companion Diagnostic in the U.S. for Nuvation Bio’s IBTROZI® (taletrectinib) in ROS1-Positive Non-Small Cell Lung Cancer](https://news.google.com/rss/articles/CBMizAJBVV95cUxObnRkYnhycVFFdFdrd1piTWpTV1BmaVh4dFBZN0ZYX3NHUnFEN3RuYjNwY0hlZTFTdkt3d2E0d19OZ3g5Q3FqWGV2Z1ZoUHdhYVZBY2JyTlExWWs2UktGU1ctSF9HcHhwOXVBTnQ3MWd5M2J3cFhwclFGZmEySUhQU2dTOUxkY1czN3ZjLTZ5Y0dQY2FUUkhyUmZLalIteE5xLXFxM3lBSkF4ZU1FRnZQbF9MRExmZzcxc3cxOEVUN3QwRklnaWROVXlEVUNsamYtZHZITWNuaFBLWUNxcW5xWWpUT0V1VTFRdUxSVC12Qnh6SEUyLVJDeWIxSTBxMXdHUnUzSG52WWlkcEFfU2pKdVlrNEhNa3k5VmxWSDR4akVhSGV5bVFwTldWRUx5WUhLUUZ1cGxkWE00RUlTbTJKVVk4RkpJWXprSWRUMA?oc=5)
+
+2026-12-15
+
+Source: [BioSpace](https://news.google.com/rss/articles/CBMizAJBVV95cUxObnRkYnhycVFFdFdrd1piTWpTV1BmaVh4dFBZN0ZYX3NHUnFEN3RuYjNwY0hlZTFTdkt3d2E0d19OZ3g5Q3FqWGV2Z1ZoUHdhYVZBY2JyTlExWWs2UktGU1ctSF9HcHhwOXVBTnQ3MWd5M2J3cFhwclFGZmEySUhQU2dTOUxkY1czN3ZjLTZ5Y0dQY2FUUkhyUmZLalIteE5xLXFxM3lBSkF4ZU1FRnZQbF9MRExmZzcxc3cxOEVUN3QwRklnaWROVXlEVUNsamYtZHZITWNuaFBLWUNxcW5xWWpUT0V1VTFRdUxSVC12Qnh6SEUyLVJDeWIxSTBxMXdHUnUzSG52WWlkcEFfU2pKdVlrNEhNa3k5VmxWSDR4akVhSGV5bVFwTldWRUx5WUhLUUZ1cGxkWE00RUlTbTJKVVk4RkpJWXprSWRUMA?oc=5)
 
 ---
 
