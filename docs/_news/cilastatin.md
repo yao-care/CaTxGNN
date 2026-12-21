@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cilastatin. 9 predicted indications."
 permalink: /news/cilastatin/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Cilastatin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Cilastatin?">
-<strong>Cilastatin</strong> currently has <strong>18 news articles</strong>, with 9 predicted indications.
+<strong>Cilastatin</strong> currently has <strong>19 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ This page combines the AI-predicted indications for Cilastatin with the latest h
 <li>chronic ethmoidal sinusitis</li>
 <li class="indication-matched">sinusitis<span class="indication-tag">📰 sinusitis</span></li>
 <li>paranasal sinus neoplasm (disease)</li>
-<li>paratyphoid fever</li>
+<li class="indication-matched">paratyphoid fever<span class="indication-tag">📰 paratyphoid fever</span></li>
 <li>bronchitis</li>
 <li>diffuse scleroderma</li>
 <li>salmonellosis</li>
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Cilastatin with the latest h
 <p><a href="{{ '/drugs/cilastatin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (18)
+## Related News (19)
 
 ### [Doctors warn of the risk of antibiotic abuse when treating sinusitis](https://news.google.com/rss/articles/CBMitwFBVV95cUxPUmhfVUN1MnZfWjBJVkh1OEdiSDE1UktoN2VkT3YwUllvN2NXZkg2UndOUllsOUpPRjBpc3Zfbjl5Vm9kWUstWGwtM2Y2YzdjdDZHWkFoUXMwUkFULWFlV1BHdzBqcjdIRDdVeTFYVHNtQW82UVo4bVR2Z3pUbHI1aEp1UUoxOHF6TlNaVGRvVndYUmRJR0dtUmlRYlZLR21nSEc3cUJrWHVySmxLWUdwdmZGNTdXMkU?oc=5)
 
@@ -90,6 +90,16 @@ Source: [Yahoo](https://news.google.com/rss/articles/CBMipgFBVV95cUxPcEszZEpwSnJ
 <span class="news-basis">Link: “sinusitis” → predicted indication “sinusitis” (L5)</span>
 
 Source: [Telegraph India](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNX1Q1U1UxdlA0OXQ0dnFkYUVLVGt6bDVfOWNTRkZkcjFCYUlJYVVCQTBGWkRjTjloek8zcXl4cV92SGF2NDlCanAxdllTejYzVlBvb2NCLWhNTW1VeXo4MTl0dU9VNnRPeURWcUl4NjMzWXNxRUMycFRJZEN5MFFIMkFyRnhsU2NmY0g4Q1VEZUtGYnNwVi1pUXcwUGFJaXRQNXdUQ3FWZWY2YUlva1J3aVJMT0dNSGs3aGFoTXFEZm1JUjcyVHFxbkJLRTljVzVq0gHWAUFVX3lxTE9TUHY3dnBHYWxUb1J2SmpPV3JqcTFpbm5IVThWcUIwQ1Jod2hnTGhobC1vSEZTdVFTWEpodDlpUVRYMUwzS3p1RmE3bm1iMTZXMzNZUVVFMG4zVkNvcXZjUFNQY2t2TW96ZFhnZUVwQTl1aGlrakhzRWdocFBWSS1zZjc2UUU3Ukt0R3ZtVUx4VkxOaHM2UllaTUdQTTRVYWt2RFhtSjlSaWd2MnZXNHF5QnhPUFpsRzdFQU1jcWdlaXgzVDVLUGxKalVzR1pOU3RVaWMyZVE?oc=5)
+
+---
+
+### [Clinical Overview of Typhoid Fever and Paratyphoid Fever - Centers for Disease Control and Prevention | CDC (.gov)](https://news.google.com/rss/articles/CBMidEFVX3lxTE9BUWtvOTBld2Rkd2xqS3JzbHRFZVRkZGJRdlVhUkd4dEZFQmFqOXVGU053b1NHeERnTF9rVW5Ga3BKdkpPazBBVzh0eVBMWTZQU3EzMnFHbVdkbzNScmdlMVJsRWNSeFhGaGNRS2ctRU9sMEI3?oc=5)
+
+2026-12-16 <span class="news-indication-tag">paratyphoid fever</span> <span class="news-indication-tag">typhoid fever</span>
+
+<span class="news-basis">Link: “paratyphoid fever” → predicted indication “paratyphoid fever” (L5)</span>
+
+Source: [Centers for Disease Control and Prevention | CDC (.gov)](https://news.google.com/rss/articles/CBMidEFVX3lxTE9BUWtvOTBld2Rkd2xqS3JzbHRFZVRkZGJRdlVhUkd4dEZFQmFqOXVGU053b1NHeERnTF9rVW5Ga3BKdkpPazBBVzh0eVBMWTZQU3EzMnFHbVdkbzNScmdlMVJsRWNSeFhGaGNRS2ctRU9sMEI3?oc=5)
 
 ---
 

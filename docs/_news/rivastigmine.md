@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Rivastigmine. 1 predicted indications."
 permalink: /news/rivastigmine/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-21
 ---
 
 # Rivastigmine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Rivastigmine?">
-<strong>Rivastigmine</strong> currently has <strong>27 news articles</strong>, with 1 predicted indications.
+<strong>Rivastigmine</strong> currently has <strong>29 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ This page combines the AI-predicted indications for Rivastigmine with the latest
 <p><a href="{{ '/drugs/rivastigmine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (27)
+## Related News (29)
+
+### [Preoperative Challenge: Uveitis With Glaucoma - American Academy of Ophthalmology](https://news.google.com/rss/articles/CBMikwFBVV95cUxOWkRKNjAtSG5QZ1R6a0dDVVAtM1ZtTzBWNE5YNU45NVdXeTBLNW5FaEpacGVHQ0Jid0R4blJTaEVjejJiT1N3V3p1MnFkb2FyTnQ5WnI5REtPYTJ5TGVMV1lKRzc0Qk5aYjV1MDF6MWtjLU1zOGRBODNNc05wTi1lVHMwZ1R6cVIwdUZTaWprVlQwZWM?oc=5)
+
+2026-12-18 <span class="news-indication-tag">glaucoma</span> <span class="news-indication-tag">uveitis</span>
+
+<span class="news-basis">Link: “glaucoma” → predicted indication “glaucoma” (L5)</span>
+
+Source: [American Academy of Ophthalmology](https://news.google.com/rss/articles/CBMikwFBVV95cUxOWkRKNjAtSG5QZ1R6a0dDVVAtM1ZtTzBWNE5YNU45NVdXeTBLNW5FaEpacGVHQ0Jid0R4blJTaEVjejJiT1N3V3p1MnFkb2FyTnQ5WnI5REtPYTJ5TGVMV1lKRzc0Qk5aYjV1MDF6MWtjLU1zOGRBODNNc05wTi1lVHMwZ1R6cVIwdUZTaWprVlQwZWM?oc=5)
+
+---
 
 ### [AI Speech Analysis Could Detect Early Signs of Dementia in Under a Minute](https://news.google.com/rss/articles/CBMiogFBVV95cUxONmJycDJfTjFaMmZMSXNWWS1YQnhadzhNZ1R6c2M0SFphY3lRTmwwbkJRTjNKV2Y1UzkyN3ppeWZrcXhfdnRmRTdCdHJzbk93Uk1fQ2lpZzdOV3o2RmJycERWOUZCRnN1Q3VfNkxJU0FKZ0R2UFQxYlllUkxIYmRheE9SbWZTOWpJTzFZaEt3Mlo4YXM3QmwwM3hrWVp3Y1lCenc?oc=5)
 
@@ -72,6 +82,16 @@ Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxQaV9E
 <span class="news-basis">Link: “dementia” → original (approved) indication</span>
 
 Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxPRDkxb0luRU95aTdkUzdoaElTa1NMdkVOdm5xaExZbkp3MnVvV3lkc3NtQVU0bTA1RW41QWRuWnVnLTJ5a1V2NkRjZ0MxZkxPSDFic2xsaUFUQXBoMmh6OHZfU0VSV0Z1Sm16UzR5QVkyZk1HZFRLTW5OXzNPREYwZXdzOXN6R0dZTlE?oc=5)
+
+---
+
+### [Zoster Vaccines Linked to Lower Dementia Risk, but Trials Are Pending](https://news.google.com/rss/articles/CBMimAFBVV95cUxNb24ybjRTZGNtSXpodTR6Z0Y2NTJOUHRxV3ZTbF9KX1RiZF91UzVhVTZ3TmN1NDZ3Q005YUZ0azhGeUQzZHNrYUt5SGpnbEt4bDh1NG5fOFdWNUlLaWdDWnBjSWR1eFlpdWxYOW84cmNlQjQ0bmZpYnVmUmdsWU5PUDMwSTkyWVhnWU5iNTVzajY5bXpoX3I3NQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">dementia</span>
+
+<span class="news-basis">Link: “dementia” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimAFBVV95cUxNb24ybjRTZGNtSXpodTR6Z0Y2NTJOUHRxV3ZTbF9KX1RiZF91UzVhVTZ3TmN1NDZ3Q005YUZ0azhGeUQzZHNrYUt5SGpnbEt4bDh1NG5fOFdWNUlLaWdDWnBjSWR1eFlpdWxYOW84cmNlQjQ0bmZpYnVmUmdsWU5PUDMwSTkyWVhnWU5iNTVzajY5bXpoX3I3NQ?oc=5)
 
 ---
 

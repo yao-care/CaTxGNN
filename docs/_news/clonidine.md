@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Clonidine. 10 predicted indications."
 permalink: /news/clonidine/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Clonidine News
@@ -111,6 +111,16 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiywFBVV95cUxQQkRUYkxmNDJBeE5hVVZHOTBhS1NLZHA1M1lfa3FKUGhqLXhiTFYyNmc0WHM3LVZrWlU0blFmQlNIdkZmZkpzbGtQN25wNEM4MEhLbXJ3SU4wY3VrbUZUcjRnc01wVi1tWjZvQjhxYlRxaWw3T2VtWEF5T2N6TmdjaHNuQU54OUVsTnZqZHVfWTJJek5kMXB6SU1HN2tvbjI3c0wzTy1SaU41Z0xBNDYyYUhXWjJkQkRiRWNISEtEdXdEZFI0cjYwcHdycw?oc=5)
+
+---
+
+### [Preoperative Challenge: Uveitis With Glaucoma - American Academy of Ophthalmology](https://news.google.com/rss/articles/CBMikwFBVV95cUxOWkRKNjAtSG5QZ1R6a0dDVVAtM1ZtTzBWNE5YNU45NVdXeTBLNW5FaEpacGVHQ0Jid0R4blJTaEVjejJiT1N3V3p1MnFkb2FyTnQ5WnI5REtPYTJ5TGVMV1lKRzc0Qk5aYjV1MDF6MWtjLU1zOGRBODNNc05wTi1lVHMwZ1R6cVIwdUZTaWprVlQwZWM?oc=5)
+
+2026-12-18 <span class="news-indication-tag">glaucoma</span> <span class="news-indication-tag">uveitis</span>
+
+<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
+
+Source: [American Academy of Ophthalmology](https://news.google.com/rss/articles/CBMikwFBVV95cUxOWkRKNjAtSG5QZ1R6a0dDVVAtM1ZtTzBWNE5YNU45NVdXeTBLNW5FaEpacGVHQ0Jid0R4blJTaEVjejJiT1N3V3p1MnFkb2FyTnQ5WnI5REtPYTJ5TGVMV1lKRzc0Qk5aYjV1MDF6MWtjLU1zOGRBODNNc05wTi1lVHMwZ1R6cVIwdUZTaWprVlQwZWM?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ Source: [The Standard (HK)](https://news.google.com/rss/articles/CBMiywFBVV95cUx
 <span class="news-basis">Link: “tourette syndrome” → predicted indication “Tourette syndrome” (L5)</span>
 
 Source: [Nacionale](https://news.google.com/rss/articles/CBMirAFBVV95cUxNT2NkY2hrNWJ0SHNxWExkdDB1ekZPWEJFcjFnRnp0V3R5NjlrdGdTUm9iS0hCc0ZOenR3NXpEcXllTlRRMm9uYUF1a0lKS3d2bUV1ektEVEdyVldrM0dDeXRWSFRXNXRqSXhTTk9XalFpN2R5b05pZzA0ZmhzNm9nZW1kM3M3c2pNTENsWV9JUENkeHRCb3JHNTM0eU1QRlBuYjFhMFJnblljQzFS?oc=5)
-
----
-
-### [9 'Widespread' ADHD Misconceptions Experts Just Debunked - HuffPost UK](https://news.google.com/rss/articles/CBMijwFBVV95cUxQVFYwQ3dYUk0xeHNiTklQZE5pSnRwT0hTcDduS1FwUVhlSmh4Z0ZnWTJkREFPODNBOHZrc2drR19PYVNYVWM1OXBmYlpMNVVSNWFsbF9lU1dZTWJIYkxQcHl0Zzh5UUtaZEVlWUF1Rzg5ckNIel9UQkg2ajZxVGkwMTJ3bXJPVW1BdjQzYlhHVQ?oc=5)
-
-2026-12-10 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → original (approved) indication</span>
-
-Source: [HuffPost UK](https://news.google.com/rss/articles/CBMijwFBVV95cUxQVFYwQ3dYUk0xeHNiTklQZE5pSnRwT0hTcDduS1FwUVhlSmh4Z0ZnWTJkREFPODNBOHZrc2drR19PYVNYVWM1OXBmYlpMNVVSNWFsbF9lU1dZTWJIYkxQcHl0Zzh5UUtaZEVlWUF1Rzg5ckNIel9UQkg2ajZxVGkwMTJ3bXJPVW1BdjQzYlhHVQ?oc=5)
 
 ---
 

@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "urothelial carcinoma (transitional cell carcinoma) News"
+title: "urothelial cancer (transitional cell carcinoma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about urothelial carcinoma (transitional cell carcinoma). 10 articles, 3 related drugs."
+description: "Health news about urothelial cancer (transitional cell carcinoma). 14 articles, 3 related drugs."
 permalink: /news/transitional-cell-carcinoma/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-21
 ---
 
-# urothelial carcinoma (transitional cell carcinoma) News
+# urothelial cancer (transitional cell carcinoma) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about urothelial carcinoma (transitional cell carcinoma)?">
-<strong>urothelial carcinoma (transitional cell carcinoma)</strong> currently has <strong>10 news articles</strong> and 3 related drugs.
+<p class="key-answer" data-question="What news is there about urothelial cancer (transitional cell carcinoma)?">
+<strong>urothelial cancer (transitional cell carcinoma)</strong> currently has <strong>14 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “urothelial carcinoma” and lists the drugs in the CaTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “urothelial cancer” and lists the drugs in the CaTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -39,7 +39,39 @@ This page brings together the latest health news about “urothelial carcinoma�
 </ul>
 </div>
 
-## Related News (10)
+## Related News (14)
+
+### [Katy Beckermann: Why Lynch Syndrome Screening Matters in Upper Tract Urothelial Cancer](https://news.google.com/rss/articles/CBMiekFVX3lxTE41ZS1FNTByRVpNM1VkSDd0SHViR0FwNjZkZWpsbFU4S09Id1Q2Xy1mbS1NS2FDZGJHUG5WM0Vyc1FseElyRFBkQTNTWWllM2Nsa2ZTamVWeVdYbnRPSUktLUZGRTJyV3I2aEE0V2lWZHphank0SjdQWFVR?oc=5)
+
+2026-12-18
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiekFVX3lxTE41ZS1FNTByRVpNM1VkSDd0SHViR0FwNjZkZWpsbFU4S09Id1Q2Xy1mbS1NS2FDZGJHUG5WM0Vyc1FseElyRFBkQTNTWWllM2Nsa2ZTamVWeVdYbnRPSUktLUZGRTJyV3I2aEE0V2lWZHphank0SjdQWFVR?oc=5)
+
+---
+
+### [Intismeran Plus Pembrolizumab Meets Expansion Bar in Urothelial Cancer - Targeted Onc](https://news.google.com/rss/articles/CBMikwFBVV95cUxQYVF0RzFnMDJfOVYzaGl3dDJjU05QcW90TTdBb0pWejJJWWVNeVpqZVlTVnJPRzlCaUxSNlVEM05ubS1jY0lXTDVPdll2VF84UmVXRzVBelZoRHU5MFJlbWZfT3NNNUhPTDh2eWhaR2xGRkthZTlTUlVlT0pGSkgwVWY0U2VlckhDcmYwMVIyVEc1OW8?oc=5)
+
+2026-12-17
+
+Source: [Targeted Onc](https://news.google.com/rss/articles/CBMikwFBVV95cUxQYVF0RzFnMDJfOVYzaGl3dDJjU05QcW90TTdBb0pWejJJWWVNeVpqZVlTVnJPRzlCaUxSNlVEM05ubS1jY0lXTDVPdll2VF84UmVXRzVBelZoRHU5MFJlbWZfT3NNNUhPTDh2eWhaR2xGRkthZTlTUlVlT0pGSkgwVWY0U2VlckhDcmYwMVIyVEc1OW8?oc=5)
+
+---
+
+### [Intismeran plus pembrolizumab meets interim efficacy threshold in high-risk muscle-invasive urothelial cancer - Urology Times](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPVU9jTzVDWl9EMlNzdWNWVFVuNGd3anRja19Nb0lQT2Z3TzI4VjhTVWF3ckFYS0hvdXJ5YTlzS2Q0UjkyeWN3Q2J6cW1XOGJoaDBnQzRUVlRQYXNxS0wwWXJQaFA5SElFRmRGVGZrQ1lDTEFkM1hRTlpuOG9walpNblZoWUJoaGpyejNlT2JrVEZqUVh0WnVOZVY3dEVJODZsUVUtQ2F0TF9sc2xyN0VDeTg3Z2RTQWJMbEY0RjdjSjdJWmRkeXlWLWJyY3FGQVdsSnlGMURFcHIyRmc?oc=5)
+
+2026-12-17
+
+Source: [Urology Times](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPVU9jTzVDWl9EMlNzdWNWVFVuNGd3anRja19Nb0lQT2Z3TzI4VjhTVWF3ckFYS0hvdXJ5YTlzS2Q0UjkyeWN3Q2J6cW1XOGJoaDBnQzRUVlRQYXNxS0wwWXJQaFA5SElFRmRGVGZrQ1lDTEFkM1hRTlpuOG9walpNblZoWUJoaGpyejNlT2JrVEZqUVh0WnVOZVY3dEVJODZsUVUtQ2F0TF9sc2xyN0VDeTg3Z2RTQWJMbEY0RjdjSjdJWmRkeXlWLWJyY3FGQVdsSnlGMURFcHIyRmc?oc=5)
+
+---
+
+### [Merck and Moderna Announce Phase 2 INTerpath-005 Trial Evaluating Intismeran Autogene Plus KEYTRUDA® (pembrolizumab) in Patients With Radically Resected High-Risk Muscle-Invasive Urothelial Cancer Met Criteria to Support Clinical Program Expa - Business Wire](https://news.google.com/rss/articles/CBMirgNBVV95cUxQbEllT3p3UWxoTmk4TjhSY3NaOU5MMEZlNHU4aE92ZUo4SXBmZWhsUVFqbmZvdDhqYS1HS1BIUGxPSHdrUzhIaS1pX0lGOHlVZS1yaHQtNURoT0JZMHBVVUVqbVZubWJkTGJ6eTZUSkg2VGJsc1d4ODlabmJ4dkp4bTRIY1pYMlJxdUZTQ3VyMjBMbFdIbUxlM1phd1NOMkpVeVdSVXN3Z0lPMWJQdC1pVGlxaUo5OTVLRlVjNHNEYmNFbUZSUGJ1cEJ3d2RpUmxHTW1qdnFKbGpxWlBMZ1hSZVBJLVh0bGlsX1FjRWFMbm9aeDdRQVRDZElTU21lQjBQVy1xV1VGdVhuTGxKck95RjNCN2EzTzF0RkdQWV9zSGV4VDl3UGVMQXdmcmk3QjAtdkdMa0ZjZlE0al81WnIySS1HNFIxVU1lZk43TUJ3QTN2Y21ocmZKTlFsVU1hLU1sVG9nbW44SFRuVEo4VDdxemlUMTl3N25UN2hLaXpDVW1vTE5KeU9MT3o5Ymw0LXFjMFpFRVF5MmZHN3Nxa1ZaOXpQSlpUeXg2OUlqSzZn?oc=5)
+
+2026-12-17
+
+Source: [Business Wire](https://news.google.com/rss/articles/CBMirgNBVV95cUxQbEllT3p3UWxoTmk4TjhSY3NaOU5MMEZlNHU4aE92ZUo4SXBmZWhsUVFqbmZvdDhqYS1HS1BIUGxPSHdrUzhIaS1pX0lGOHlVZS1yaHQtNURoT0JZMHBVVUVqbVZubWJkTGJ6eTZUSkg2VGJsc1d4ODlabmJ4dkp4bTRIY1pYMlJxdUZTQ3VyMjBMbFdIbUxlM1phd1NOMkpVeVdSVXN3Z0lPMWJQdC1pVGlxaUo5OTVLRlVjNHNEYmNFbUZSUGJ1cEJ3d2RpUmxHTW1qdnFKbGpxWlBMZ1hSZVBJLVh0bGlsX1FjRWFMbm9aeDdRQVRDZElTU21lQjBQVy1xV1VGdVhuTGxKck95RjNCN2EzTzF0RkdQWV9zSGV4VDl3UGVMQXdmcmk3QjAtdkdMa0ZjZlE0al81WnIySS1HNFIxVU1lZk43TUJ3QTN2Y21ocmZKTlFsVU1hLU1sVG9nbW44SFRuVEo4VDdxemlUMTl3N25UN2hLaXpDVW1vTE5KeU9MT3o5Ymw0LXFjMFpFRVF5MmZHN3Nxa1ZaOXpQSlpUeXg2OUlqSzZn?oc=5)
+
+---
 
 ### [Urine test flagged urothelial carcinoma in high-risk dogs months before diagnosis](https://news.google.com/rss/articles/CBMirgFBVV95cUxPbVNNWXRlUzJDaGdVMmNjdC1LTEtPdjdyOWJrMlBCMHd2SUF2YjJnTF8wSE8xS25sLVFBSjhrYzFlZ2JNMi0tX2Rld1BJNUgyZ1JlX1hSeXVCVDVENktwS2lORlJJTTZNSWVPTlZSVGhtd2Z5THNVWHIycUZpNkF0M185bUwxckNqRXVQSWx5a2hOd01pZEZnTkVzWENGV2t5Rm10SVFfemg5NW9xWVE?oc=5)
 

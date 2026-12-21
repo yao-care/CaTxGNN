@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Pembrolizumab. 9 predicted indications."
 permalink: /news/pembrolizumab/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Pembrolizumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Pembrolizumab?">
-<strong>Pembrolizumab</strong> currently has <strong>32 news articles</strong>, with 9 predicted indications.
+<strong>Pembrolizumab</strong> currently has <strong>38 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Pembrolizumab with the lates
 <p><a href="{{ '/drugs/pembrolizumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (32)
+## Related News (38)
 
 ### [Oral Drug Sevabertinib Shrank Tumors in 75% of Untreated Patients With HER2-Mutant Lung Cancer in Early Trial - Medical Daily](https://news.google.com/rss/articles/CBMijwFBVV95cUxOUjJGaFpPR3J3Z2RfUFE0aC1qd2djTS1yTURWVUZGOU1jZnlpYnZ0c2ZsbzQ5NnNSTlBTV0ZWSi1aa2p1ZGV4YnRqbF9DcUItT0NuUGlIeXdQbTFPd0hXZlkwc1RpS0xtZktZS3RVWE5nVV9seFJnM0ppNzAzMTAwNlYtSFdXNHJranN5enpnWQ?oc=5)
 
@@ -123,6 +123,26 @@ Source: [OncLive](https://news.google.com/rss/articles/CBMimAFBVV95cUxQVkFCYlowN
 
 ---
 
+### [PADCEV™ (enfortumab vedotin) in Combination with Keytruda® (pembrolizumab) Approved in Japan as the First and Only Perioperative Treatment Option for Cisplatin-Ineligible Adults with Muscle-Invasive Bladder Cancer - PR Newswire UK](https://news.google.com/rss/articles/CBMi_gJBVV95cUxQZXhmM1F1c1c1aUQ2SmZVT0NCcVRFNk9DMUttRW8yMDFJcTBIVU9ucDRFeFhYMkNtZ0RERGVlZGtlSUk0S1k5UDVPd1hOdVg4QkpRTmNTWm90V1kzN096NkdGY2xvNmxURl9QQm9BU3NmWl9MeE80d3VSQUlRd2lfYTd2bW1wZTRNN1d5NUFsbl9aZTc4Um45clBJdXNUT0lveXNubWwwS3I0Zlg1WTJOeW90aUVHZHdaODhtVW5sSHlsVjFyQlYwLWRQdGNybUNCZzdhYWw2WTZnUG5HU0d3VWFSNEhrZXB4VXp3SlNxWnpMNHBaRUZFSHNwYkQ0ZnZfUFpMNHpnaDc5SUtSRWFuNGxUZHlKbGNzcG4zMVNGTVZneHBkX29TaTNrdzZZOTZQZ05OT2VUeVFka01lVktDdm82WkJaRDk3SFBISUczTWczMHdSX2cwV0YyaDBEaXpSdG9RWEMxZmNWbGZfM1NDWldTNE9yRDJVc3ZWdkRB?oc=5)
+
+2026-12-18 <span class="news-drug-tag">Enfortumab Vedotin</span> <span class="news-drug-tag">Pembrolizumab</span>
+
+<span class="news-basis">Link: “pembrolizumab” → the news mentions this drug</span>
+
+Source: [PR Newswire UK](https://news.google.com/rss/articles/CBMi_gJBVV95cUxQZXhmM1F1c1c1aUQ2SmZVT0NCcVRFNk9DMUttRW8yMDFJcTBIVU9ucDRFeFhYMkNtZ0RERGVlZGtlSUk0S1k5UDVPd1hOdVg4QkpRTmNTWm90V1kzN096NkdGY2xvNmxURl9QQm9BU3NmWl9MeE80d3VSQUlRd2lfYTd2bW1wZTRNN1d5NUFsbl9aZTc4Um45clBJdXNUT0lveXNubWwwS3I0Zlg1WTJOeW90aUVHZHdaODhtVW5sSHlsVjFyQlYwLWRQdGNybUNCZzdhYWw2WTZnUG5HU0d3VWFSNEhrZXB4VXp3SlNxWnpMNHBaRUZFSHNwYkQ0ZnZfUFpMNHpnaDc5SUtSRWFuNGxUZHlKbGNzcG4zMVNGTVZneHBkX29TaTNrdzZZOTZQZ05OT2VUeVFka01lVktDdm82WkJaRDk3SFBISUczTWczMHdSX2cwV0YyaDBEaXpSdG9RWEMxZmNWbGZfM1NDWldTNE9yRDJVc3ZWdkRB?oc=5)
+
+---
+
+### [Bladder cancer reports show pembrolizumab neuropathy and older-age ILD signals](https://news.google.com/rss/articles/CBMipgFBVV95cUxQT3RfWExNbFFBc3pjNkt3NnVaNmMzMm4zNnEwZ2lFM1NfbURXU2ZILTMtZkNreUxFb2d3V3RJZkVWMWpOTUcxeUt2VGVqSTFKRzFEWnZfSUQyV29uTkhDN19sUVVVeWhOYlF1TUJYeC1UbXZhUmtSbHRuZGJ0akxPWHNDaVg3S29NRVN6b3ZjcGJoNVRUNlU5QUhsWTZha3F3emFZNHdB?oc=5)
+
+2026-12-18 <span class="news-drug-tag">Pembrolizumab</span>
+
+<span class="news-basis">Link: “pembrolizumab” → the news mentions this drug</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipgFBVV95cUxQT3RfWExNbFFBc3pjNkt3NnVaNmMzMm4zNnEwZ2lFM1NfbURXU2ZILTMtZkNreUxFb2d3V3RJZkVWMWpOTUcxeUt2VGVqSTFKRzFEWnZfSUQyV29uTkhDN19sUVVVeWhOYlF1TUJYeC1UbXZhUmtSbHRuZGJ0akxPWHNDaVg3S29NRVN6b3ZjcGJoNVRUNlU5QUhsWTZha3F3emFZNHdB?oc=5)
+
+---
+
 ### [Model estimates first-line ivonescimab plus chemo exceeds threshold for advanced squamous NSCLC](https://news.google.com/rss/articles/CBMivAFBVV95cUxOWU82YWxhMDlHNUFrWHRldFJaQ0hVQ3o4bHBDdzc2cV9MTGNqT0lTcnZpdG9HWnlONHByWHVNSXJWdzVhU0xkY28telpnck5pQzBXb1V5SV9zcGloakpUNUcyMEhmYV9zcjU2ZHRVd2xXSUtFcDdlNHFvMFZuM1NfbTRKbzR4Y0J4UnN4dVgwSTVpT25uN1ZFa3drcTMzUkdQNExLbGRqX0JjdnVjdlVqUkJXZGZDck9nUFJJYw?oc=5)
 
 2026-12-18 <span class="news-indication-tag">NSCLC</span>
@@ -173,6 +193,16 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9DazdJMDY3el
 
 ---
 
+### [Intismeran Plus Pembrolizumab Meets Expansion Bar in Urothelial Cancer - Targeted Onc](https://news.google.com/rss/articles/CBMikwFBVV95cUxQYVF0RzFnMDJfOVYzaGl3dDJjU05QcW90TTdBb0pWejJJWWVNeVpqZVlTVnJPRzlCaUxSNlVEM05ubS1jY0lXTDVPdll2VF84UmVXRzVBelZoRHU5MFJlbWZfT3NNNUhPTDh2eWhaR2xGRkthZTlTUlVlT0pGSkgwVWY0U2VlckhDcmYwMVIyVEc1OW8?oc=5)
+
+2026-12-17 <span class="news-drug-tag">Pembrolizumab</span> <span class="news-indication-tag">urothelial cancer</span>
+
+<span class="news-basis">Link: “pembrolizumab” → the news mentions this drug</span>
+
+Source: [Targeted Onc](https://news.google.com/rss/articles/CBMikwFBVV95cUxQYVF0RzFnMDJfOVYzaGl3dDJjU05QcW90TTdBb0pWejJJWWVNeVpqZVlTVnJPRzlCaUxSNlVEM05ubS1jY0lXTDVPdll2VF84UmVXRzVBelZoRHU5MFJlbWZfT3NNNUhPTDh2eWhaR2xGRkthZTlTUlVlT0pGSkgwVWY0U2VlckhDcmYwMVIyVEc1OW8?oc=5)
+
+---
+
 ### [DLL3 Was Common in a U.S. Small-Cell Lung Cancer Cohort](https://news.google.com/rss/articles/CBMihgFBVV95cUxOOE92YVZyYW83TE5JTW5xejVVNm1tYnVMY0NsR2VfdGpsQ1YyUXlONF9HQzJONUxDY2dXeFhybVd1YlR1bUxMNmVONUVtNTZ2OHNzTnBxaDNlemlJajN6SmFZcmxMZF8xcFc3cENNcG93Z0VlQVdZNVJPRU0tZ2hMaWJsSnBvZw?oc=5)
 
 2026-12-17 <span class="news-indication-tag">lung cancer</span>
@@ -183,6 +213,26 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMihgFBVV95cUxOO
 
 ---
 
+### [Intismeran plus pembrolizumab meets interim efficacy threshold in high-risk muscle-invasive urothelial cancer - Urology Times](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPVU9jTzVDWl9EMlNzdWNWVFVuNGd3anRja19Nb0lQT2Z3TzI4VjhTVWF3ckFYS0hvdXJ5YTlzS2Q0UjkyeWN3Q2J6cW1XOGJoaDBnQzRUVlRQYXNxS0wwWXJQaFA5SElFRmRGVGZrQ1lDTEFkM1hRTlpuOG9walpNblZoWUJoaGpyejNlT2JrVEZqUVh0WnVOZVY3dEVJODZsUVUtQ2F0TF9sc2xyN0VDeTg3Z2RTQWJMbEY0RjdjSjdJWmRkeXlWLWJyY3FGQVdsSnlGMURFcHIyRmc?oc=5)
+
+2026-12-17 <span class="news-drug-tag">Pembrolizumab</span> <span class="news-indication-tag">urothelial cancer</span>
+
+<span class="news-basis">Link: “pembrolizumab” → the news mentions this drug</span>
+
+Source: [Urology Times](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPVU9jTzVDWl9EMlNzdWNWVFVuNGd3anRja19Nb0lQT2Z3TzI4VjhTVWF3ckFYS0hvdXJ5YTlzS2Q0UjkyeWN3Q2J6cW1XOGJoaDBnQzRUVlRQYXNxS0wwWXJQaFA5SElFRmRGVGZrQ1lDTEFkM1hRTlpuOG9walpNblZoWUJoaGpyejNlT2JrVEZqUVh0WnVOZVY3dEVJODZsUVUtQ2F0TF9sc2xyN0VDeTg3Z2RTQWJMbEY0RjdjSjdJWmRkeXlWLWJyY3FGQVdsSnlGMURFcHIyRmc?oc=5)
+
+---
+
+### [Intismeran, Pembrolizumab Clear Bladder Cancer Bar for Merck, Moderna - BioPharm International](https://news.google.com/rss/articles/CBMinAFBVV95cUxOT2doXzZOZnpPY20xZlpwSy0xWVJOMjlnREc4bExpTDVnVlBlSjE1c21oaTB1U2F2SVBfRkllM2Q5Y1FOMzh5TjM5VXdYb1FLQm1veGw0a0JnSzk2RFI3a010ZmtsVFlnbUFfODJIV05qVFMyU3g0MFBIVEkyQ2MxMlFzTDVWcU12bHlZd2NDLXpkVWdNemRneTc5anI?oc=5)
+
+2026-12-17 <span class="news-drug-tag">Pembrolizumab</span>
+
+<span class="news-basis">Link: “pembrolizumab” → the news mentions this drug</span>
+
+Source: [BioPharm International](https://news.google.com/rss/articles/CBMinAFBVV95cUxOT2doXzZOZnpPY20xZlpwSy0xWVJOMjlnREc4bExpTDVnVlBlSjE1c21oaTB1U2F2SVBfRkllM2Q5Y1FOMzh5TjM5VXdYb1FLQm1veGw0a0JnSzk2RFI3a010ZmtsVFlnbUFfODJIV05qVFMyU3g0MFBIVEkyQ2MxMlFzTDVWcU12bHlZd2NDLXpkVWdNemRneTc5anI?oc=5)
+
+---
+
 ### [DESTINY-Lung04 and First-Line Trial Comparisons in HER2-Mutant NSCLC](https://news.google.com/rss/articles/CBMingFBVV95cUxQR0ZuWTBJT1FPc0VYelo5NXhiUm9feUZ6UWRmRmcxUUR3dVBjWGlQd20wVWpJMnVoNmdDYkZ4RXFsR0dVZEFZTW51SDBnYmNsT0MzVzhnN1A2SF9zaG1LQnp0M3A4c3hPWjJRd3NYRU53amJ3Q1F6NV9ZTzhnZ19QOVRxZy05bm9ZRjI2SGZ2eUpqSHpEYnhETWFiV3h1UQ?oc=5)
 
 2026-12-17 <span class="news-indication-tag">NSCLC</span>
@@ -190,6 +240,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMihgFBVV95cUxOO
 <span class="news-basis">Link: “NSCLC” → original (approved) indication</span>
 
 Source: [OncLive](https://news.google.com/rss/articles/CBMingFBVV95cUxQR0ZuWTBJT1FPc0VYelo5NXhiUm9feUZ6UWRmRmcxUUR3dVBjWGlQd20wVWpJMnVoNmdDYkZ4RXFsR0dVZEFZTW51SDBnYmNsT0MzVzhnN1A2SF9zaG1LQnp0M3A4c3hPWjJRd3NYRU53amJ3Q1F6NV9ZTzhnZ19QOVRxZy05bm9ZRjI2SGZ2eUpqSHpEYnhETWFiV3h1UQ?oc=5)
+
+---
+
+### [Merck and Moderna Announce Phase 2 INTerpath-005 Trial Evaluating Intismeran Autogene Plus KEYTRUDA® (pembrolizumab) in Patients With Radically Resected High-Risk Muscle-Invasive Urothelial Cancer Met Criteria to Support Clinical Program Expa - Business Wire](https://news.google.com/rss/articles/CBMirgNBVV95cUxQbEllT3p3UWxoTmk4TjhSY3NaOU5MMEZlNHU4aE92ZUo4SXBmZWhsUVFqbmZvdDhqYS1HS1BIUGxPSHdrUzhIaS1pX0lGOHlVZS1yaHQtNURoT0JZMHBVVUVqbVZubWJkTGJ6eTZUSkg2VGJsc1d4ODlabmJ4dkp4bTRIY1pYMlJxdUZTQ3VyMjBMbFdIbUxlM1phd1NOMkpVeVdSVXN3Z0lPMWJQdC1pVGlxaUo5OTVLRlVjNHNEYmNFbUZSUGJ1cEJ3d2RpUmxHTW1qdnFKbGpxWlBMZ1hSZVBJLVh0bGlsX1FjRWFMbm9aeDdRQVRDZElTU21lQjBQVy1xV1VGdVhuTGxKck95RjNCN2EzTzF0RkdQWV9zSGV4VDl3UGVMQXdmcmk3QjAtdkdMa0ZjZlE0al81WnIySS1HNFIxVU1lZk43TUJ3QTN2Y21ocmZKTlFsVU1hLU1sVG9nbW44SFRuVEo4VDdxemlUMTl3N25UN2hLaXpDVW1vTE5KeU9MT3o5Ymw0LXFjMFpFRVF5MmZHN3Nxa1ZaOXpQSlpUeXg2OUlqSzZn?oc=5)
+
+2026-12-17 <span class="news-drug-tag">Pembrolizumab</span> <span class="news-indication-tag">urothelial cancer</span>
+
+<span class="news-basis">Link: “pembrolizumab” → the news mentions this drug</span>
+
+Source: [Business Wire](https://news.google.com/rss/articles/CBMirgNBVV95cUxQbEllT3p3UWxoTmk4TjhSY3NaOU5MMEZlNHU4aE92ZUo4SXBmZWhsUVFqbmZvdDhqYS1HS1BIUGxPSHdrUzhIaS1pX0lGOHlVZS1yaHQtNURoT0JZMHBVVUVqbVZubWJkTGJ6eTZUSkg2VGJsc1d4ODlabmJ4dkp4bTRIY1pYMlJxdUZTQ3VyMjBMbFdIbUxlM1phd1NOMkpVeVdSVXN3Z0lPMWJQdC1pVGlxaUo5OTVLRlVjNHNEYmNFbUZSUGJ1cEJ3d2RpUmxHTW1qdnFKbGpxWlBMZ1hSZVBJLVh0bGlsX1FjRWFMbm9aeDdRQVRDZElTU21lQjBQVy1xV1VGdVhuTGxKck95RjNCN2EzTzF0RkdQWV9zSGV4VDl3UGVMQXdmcmk3QjAtdkdMa0ZjZlE0al81WnIySS1HNFIxVU1lZk43TUJ3QTN2Y21ocmZKTlFsVU1hLU1sVG9nbW44SFRuVEo4VDdxemlUMTl3N25UN2hLaXpDVW1vTE5KeU9MT3o5Ymw0LXFjMFpFRVF5MmZHN3Nxa1ZaOXpQSlpUeXg2OUlqSzZn?oc=5)
 
 ---
 
