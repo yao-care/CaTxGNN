@@ -12,7 +12,9 @@
       "page": "fludrocortisone",
       "sources": [
         "AuTxGNN",
-        "HkTxGNN"
+        "CHTxGNN",
+        "HkTxGNN",
+        "NZTxGNN"
       ]
     },
     "db00790": {
@@ -24,6 +26,7 @@
         "ESTxGNN",
         "ITTxGNN",
         "NZTxGNN",
+        "UsTxGNN",
         "ZaTxGNN"
       ]
     },
@@ -31,7 +34,9 @@
       "page": "bepotastine",
       "sources": [
         "InTxGNN",
-        "JpTxGNN"
+        "JpTxGNN",
+        "KrTxGNN",
+        "UsTxGNN"
       ]
     },
     "db09462": {

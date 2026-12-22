@@ -1,0 +1,16 @@
+{
+  "_note": "證據包的 DL 預測對到別的藥或已有同 DrugBank ID 的公開頁，check_dl_coverage 不檢查（每筆附理由）",
+  "exclusions": {
+    "arginine_hydrochloride": "同一 DrugBank ID（DB00125）在本批已開 l-arginine 一頁（鹽類／劑型寫法），照 2026-11-19 重複頁規則不另開頁；2026-12-21",
+    "dexamethasone_sodium_phosphate": "同一 DrugBank ID（DB01234）在本批已開 dexamethasone_phosphate 一頁（鹽類／劑型寫法），照 2026-11-19 重複頁規則不另開頁；2026-12-21",
+    "diclofenac_diethylamine": "同一 DrugBank ID（DB00586）在本批已開 diclofenac_sodium 一頁（鹽類／劑型寫法），照 2026-11-19 重複頁規則不另開頁；2026-12-21",
+    "diclofenac_potassium": "同一 DrugBank ID（DB00586）在本批已開 diclofenac_sodium 一頁（鹽類／劑型寫法），照 2026-11-19 重複頁規則不另開頁；2026-12-21",
+    "l-phenylalanine_hydrochloride": "同一 DrugBank ID（DB00120）在本批已開 l-phenylalanine 一頁（鹽類／劑型寫法），照 2026-11-19 重複頁規則不另開頁；2026-12-21",
+    "morphine_hydrochloride": "同一 DrugBank ID（DB00295）在本批已開 morphine_sulfate 一頁（鹽類／劑型寫法），照 2026-11-19 重複頁規則不另開頁；2026-12-21",
+    "naphazoline_hydrochloride": "同一 DrugBank ID（DB06711）在本批已開 naphazoline_nitrate 一頁（鹽類／劑型寫法），照 2026-11-19 重複頁規則不另開頁；2026-12-21",
+    "pilocarpine_hydrochloride": "同一 DrugBank ID（DB01085）在本批已開 pilocarpine_nitrate 一頁（鹽類／劑型寫法），照 2026-11-19 重複頁規則不另開頁；2026-12-21",
+    "pseudoephedrine_hydrochloride": "同一 DrugBank ID（DB00852）在本批已開 pseudoephedrine_sulfate 一頁（鹽類／劑型寫法），照 2026-11-19 重複頁規則不另開頁；2026-12-21",
+    "sodium_acetate_trihydrate": "同一 DrugBank ID（DB09395）在本批已開 sodium_lactate 一頁（鹽類／劑型寫法），照 2026-11-19 重複頁規則不另開頁；2026-12-21",
+    "sodium_gluconate": "同一 DrugBank ID（DB09395）在本批已開 sodium_lactate 一頁（鹽類／劑型寫法），照 2026-11-19 重複頁規則不另開頁；2026-12-21"
+  }
+}

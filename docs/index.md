@@ -1,7 +1,7 @@
 ---
 layout: home
 title: CaTxGNN - Canada Drug Repurposing Predictions
-description: "TxGNN drug repurposing reports for 932 medicines in Health Canada's Drug Product Database, with evidence levels L1–L5 from clinical trials and literature."
+description: "TxGNN drug repurposing reports for 1,130 medicines in Health Canada's Drug Product Database, with evidence levels L1–L5 from clinical trials and literature."
 ---
 
 # CaTxGNN
