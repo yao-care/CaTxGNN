@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Maraviroc. 10 predicted indications."
 permalink: /news/maraviroc/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-22
 ---
 
 # Maraviroc News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about Maraviroc?">
-<strong>Maraviroc</strong> currently has <strong>8 news articles</strong>, with 10 predicted indications.
+<strong>Maraviroc</strong> currently has <strong>9 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Maraviroc with the latest he
 <p><a href="{{ '/drugs/maraviroc/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (8)
+## Related News (9)
+
+### [Why skipping this simple step after using a steroid inhaler can increase your risk of oral thrush - The Indian Express](https://news.google.com/rss/articles/CBMi7wFBVV95cUxPRG11bUlQQ2JFUzJtaW1TRlRsaDFDTGRRUmJ5eEZlTVJ0ZXJ4UUFqSGpFbkExeFFJWFR6RGdzdHpyNmdUQXY0QUlTS0lBenVCLU5jQjFPUHBrUERETzhGNVBDQXAwVlFIclBpcVVCSEdQYllPclFQWk94V1FiVTNOMkE1VWNuVkFNRFBMTVlJYUkyRU9BdldUaUZiU3ZCcHBfX3VMMUFGaXp3d2xaOW15dkZtbjhPNkN3ZTFVS0paQTFhMHJEcmk1Q1Z6dXFFWnZZakQ1YTBqT3BQTE81dzc0Ty03ZzNQSWQ4U2FzTFZkTdIB9gFBVV95cUxNTkphWW1NdWNUNGFsY2x6T05ZQjU0d21uclpDTjVwSkN4ZHZVRFlSM25ib0dDS01KN0lyakxfUlNmSEVCaTFNdjIzVlVvcTZrVG9ZSTdZa25fYl91NUdsWGh0MHg2S2ZiWV8wZFVPUlIwWGlsajZZR3FRcEVDUEF5cWkyRHpwMkRwbkFVYUw2dHhLcjdaTlhDcVA3azVwSVFHV3RFY01paXZKYzh6dmdJX0w0UUNZcy1hVjU2MDBpSmF2Y3BQWVdWR0toTW9QTmFlMHlkZzFoZ0JZbVRyaFVTQ3UtTFdfOXNvOFFJN0t2cWpaNWNPT1E?oc=5)
+
+2026-12-19 <span class="news-indication-tag">thrush</span> <span class="news-indication-tag">oral thrush</span>
+
+<span class="news-basis">Link: “thrush” → predicted indication “candidiasis” (L5)</span>
+
+Source: [The Indian Express](https://news.google.com/rss/articles/CBMi7wFBVV95cUxPRG11bUlQQ2JFUzJtaW1TRlRsaDFDTGRRUmJ5eEZlTVJ0ZXJ4UUFqSGpFbkExeFFJWFR6RGdzdHpyNmdUQXY0QUlTS0lBenVCLU5jQjFPUHBrUERETzhGNVBDQXAwVlFIclBpcVVCSEdQYllPclFQWk94V1FiVTNOMkE1VWNuVkFNRFBMTVlJYUkyRU9BdldUaUZiU3ZCcHBfX3VMMUFGaXp3d2xaOW15dkZtbjhPNkN3ZTFVS0paQTFhMHJEcmk1Q1Z6dXFFWnZZakQ1YTBqT3BQTE81dzc0Ty03ZzNQSWQ4U2FzTFZkTdIB9gFBVV95cUxNTkphWW1NdWNUNGFsY2x6T05ZQjU0d21uclpDTjVwSkN4ZHZVRFlSM25ib0dDS01KN0lyakxfUlNmSEVCaTFNdjIzVlVvcTZrVG9ZSTdZa25fYl91NUdsWGh0MHg2S2ZiWV8wZFVPUlIwWGlsajZZR3FRcEVDUEF5cWkyRHpwMkRwbkFVYUw2dHhLcjdaTlhDcVA3azVwSVFHV3RFY01paXZKYzh6dmdJX0w0UUNZcy1hVjU2MDBpSmF2Y3BQWVdWR0toTW9QTmFlMHlkZzFoZ0JZbVRyaFVTQ3UtTFdfOXNvOFFJN0t2cWpaNWNPT1E?oc=5)
+
+---
 
 ### [Ethiopian thrush on green grass in Bale](https://news.google.com/rss/articles/CBMiQ0FVX3lxTE4zYWMxeHUxUG1tOHloRFN0LU01bDNYZE9NRmM4NkM4REVNb29NSFF6MGNSUE5qODZ2UzNPMXA3dFR5U28?oc=5)
 

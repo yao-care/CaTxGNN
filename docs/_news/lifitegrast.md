@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lifitegrast. 6 predicted indications."
 permalink: /news/lifitegrast/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Lifitegrast News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="What news is there about Lifitegrast?">
-<strong>Lifitegrast</strong> currently has <strong>10 news articles</strong>, with 6 predicted indications.
+<strong>Lifitegrast</strong> currently has <strong>11 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ This page combines the AI-predicted indications for Lifitegrast with the latest 
 <p><a href="{{ '/drugs/lifitegrast/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (10)
+## Related News (11)
 
 ### [BMU holds seminar on prevention, treatment of diabetic retinopathy - The Business Standard](https://news.google.com/rss/articles/CBMirwFBVV95cUxNaklmQ3pYVUFvejh1dnZ6UVQ4eWwyaUNSbHlzblNvcWNaMV9xdUdHOE5VNEpJTWowRGR4M1hOd2FZLUhvc1FTbmxhbDVGVWhaSTg3azd2VWhmQXdKV3p6SW5FMTV1NGtmVUsyT2pOS0Y1RkRlS1FLZVBSRExNeEtPSVQyMUxDSWZUamhZRkxmdDgzSWh3UEpEYzhyZVJSM3FqRmk1VTFZTGRvMU9qMElV?oc=5)
 
@@ -97,6 +97,16 @@ Source: [The National Law Review](https://news.google.com/rss/articles/CBMirwFBV
 <span class="news-basis">Link: “Dupuytren's disease” → predicted indication “palmar fibromatosis” (L5)</span>
 
 Source: [The National Law Review](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZ191Uk9rMUd6dFNwVUhZZUlqcUh6VzB1MzQwVElVVnJMLUVhRjlCTFV2aUE0TVM5RXdXOFJlVzd4aHg4aHRhT0RNOVRtNVJmWEtvaC1xUEJOYWdCVFpfTnVpenNhWFAzTFUwUTAxVWJHZmZhTXFGWEpBd1NYa2VnZDhZOVFGWmI3M2lYVnZJSWRZZ3RERXlvX205c0Q5dDU5aDRnOXFYMHc?oc=5)
+
+---
+
+### [Dry Eye Diagnostic Insights from OSS 2026 - Review of Optometry](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVy1wMTQzWk15ODItTUI4UUFOSzlER2ZhcFNQOXZuUVk0T0dKZTRKbkRpNEVacU05aXBXS3RiU1RCZnZtZm5XbG1KQ0ZGNFNMQ1hZRm9wdnBPajJxZHcyTGJkSHU1bVBjTTVBM0J4bE1uZTBHTFRndWJSdk1TMG1GQTcxRWtMdkRCSnFR?oc=5)
+
+2026-12-15 <span class="news-indication-tag">dry eye</span>
+
+<span class="news-basis">Link: “dry eye” → original (approved) indication</span>
+
+Source: [Review of Optometry](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVy1wMTQzWk15ODItTUI4UUFOSzlER2ZhcFNQOXZuUVk0T0dKZTRKbkRpNEVacU05aXBXS3RiU1RCZnZtZm5XbG1KQ0ZGNFNMQ1hZRm9wdnBPajJxZHcyTGJkSHU1bVBjTTVBM0J4bE1uZTBHTFRndWJSdk1TMG1GQTcxRWtMdkRCSnFR?oc=5)
 
 ---
 

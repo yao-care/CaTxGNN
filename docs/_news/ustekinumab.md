@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ustekinumab. 10 predicted indications."
 permalink: /news/ustekinumab/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Ustekinumab News
@@ -43,6 +43,26 @@ This page combines the AI-predicted indications for Ustekinumab with the latest 
 </div>
 
 ## Related News (50)
+
+### [One Change in Your Daily Step Count May Be an Early Warning Sign of Knee Arthritis - Men's Journal](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPODNLZVdXcDR1cDJxQWhFLXZ5akFPemctVVpzZTJaczRpWjFTVXNiODY1R0pDQmN3b2RFUGRuQlVKenVGd25SV1pfWkI4WVVIdnpsSkhaV2hUell2amEtcTk3b25ZXzRxNmp4dWUtdjZadm1SZnJZa2Z6MVBBbW5OVzRnZ3FtZGhjU3VWMnhZRndTRkN0cHNucjZHX3JZVkY1dEYteHVJeHcycEVoYVBtM2REVlVQVzZ1?oc=5)
+
+2026-12-21 <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → original (approved) indication</span>
+
+Source: [Men's Journal](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPODNLZVdXcDR1cDJxQWhFLXZ5akFPemctVVpzZTJaczRpWjFTVXNiODY1R0pDQmN3b2RFUGRuQlVKenVGd25SV1pfWkI4WVVIdnpsSkhaV2hUell2amEtcTk3b25ZXzRxNmp4dWUtdjZadm1SZnJZa2Z6MVBBbW5OVzRnZ3FtZGhjU3VWMnhZRndTRkN0cHNucjZHX3JZVkY1dEYteHVJeHcycEVoYVBtM2REVlVQVzZ1?oc=5)
+
+---
+
+### [TV Chosun Examines Arthritis Risks and Joint Health](https://news.google.com/rss/articles/CBMijgFBVV95cUxPWERnOVpmZXQwdHdueTdoY2dyRFVPb1oyR2t0Rk91aF96dktZRllwSXdWbjRUVi1EUnVraVdSQkR4OTBpLUhpbnNTbU45NE9yVDZnaFFrVFNXLVh3bi1hRVpfeFc2dFhSTTYtOHBDc3BydzBjSVVSWDc2ek9ESm1mVjBLRU1oUkRrVU1KSlFn?oc=5)
+
+2026-12-21 <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → original (approved) indication</span>
+
+Source: [조선일보](https://news.google.com/rss/articles/CBMijgFBVV95cUxPWERnOVpmZXQwdHdueTdoY2dyRFVPb1oyR2t0Rk91aF96dktZRllwSXdWbjRUVi1EUnVraVdSQkR4OTBpLUhpbnNTbU45NE9yVDZnaFFrVFNXLVh3bi1hRVpfeFc2dFhSTTYtOHBDc3BydzBjSVVSWDc2ek9ESm1mVjBLRU1oUkRrVU1KSlFn?oc=5)
+
+---
 
 ### [Arcutis Submits Supplemental New Drug Application to the FDA for ZORYVE® (roflumilast) Foam 0.3% to Expand Indication for Treatment of Plaque Psoriasis of the Scalp and Body for Children Down to 2 Years of Age - The Manila Times](https://news.google.com/rss/articles/CBMijwNBVV95cUxNSl9JQ01JVXd0dG53YXZhbXpOR1ViV3lzZC1JZnpza2ZJNTdVWC1xekZDR1JWQ0ZVVUQtdHZGNDVoTlN0TFd1SzRNcnV6RWxJNHh0eVNheHJCbS05U2I2MFNnaG1pZE1XNEM2OENvMnhDUTByeGswa2sxM013aHhYWnVxWVF0dVdBTGJZRy0wSVliaFd1YmVTTnY2c2s2WTdJeGJiaFduNzhrZTVFcW5WUlZTRDdja2hYbnBna3RIMFZJZ3RCV1JvV3dUR3pncGtOUm5PSDRJTjMyaTBxU2N1cUZVQmNHRW1sMC1lbTgtQnl4RGprZXdKelk3OGNsWHRjX1ZId0NvRGlmSlpMb1l6UEVtQWtQN0xCUGNsYWZMZ0dXUmljNTdSSmF0TG4zSkVFS3RiRXp3Q2QwNVRWQWxTQzd4amlXYWFBVWMxWGFZdktCOXVfdF9IMTJaQjJhNm5PbjVhN192XzF0Vy1mcW05NVlIc3RoZE5BZTExV1ZtTXEzcF9tMk53VUlCclpBQVHSAZQDQVVfeXFMTjFiUmJDSWxVRW1oZzF5ZmNiWVU1VmxWdnRYUW8wdUFuOVJZQ3ZVQUFsOF8tMDBPY1F2U3hQeHRFSWhtNEVzV0I2NmR5ZTVLTllfdUVyLWFibDJxWWZZZDNndXp5Yjc1WDQ2N09KOXl2c0R2NlhIVFBFbjJqMTVxd3dacVNISGF6X2VRZzBLVGRtSEhUM2E0eGRSN1hBUTNWZmhTeWdQeVVpTjlWSWc5bjEzbnU4TFFCVlpwSXdNaEhwUXVsN2FILThDelpJMGt3U3FITmRfVWZ5dURjQUJJalZvZldENG1ieDAwazRob21BQVRNWG9nRTZMaF9tNlN1ZFEyOTZpM19FbmFSMmd5cUpIU2dON2diMjdxcWx3RzR3bUx3SXk4WDRIVHk5SGxjT2RYTTBtekhRQy1KVXphdGo1ZEZLMmlSVjVOVjlWU1FJOVN5S3Rob1BjWUJvMjhjYnBicV9PTWVLdVZta2RvN0RmZ1BCYXp1Y2c1Q0EtUkhhY2xpQXJhbmdDd004UndiMi1CQW4?oc=5)
 
@@ -521,26 +541,6 @@ Source: [Global News](https://news.google.com/rss/articles/CBMifkFVX3lxTE1NRDV0c
 <span class="news-basis">Link: “psoriasis” → original (approved) indication</span>
 
 Source: [PR Newswire Canada](https://news.google.com/rss/articles/CBMi8wFBVV95cUxPV05Ua19sQnl5cTNoZkJFYTJuSVVOLXBqSjZQUHpmMWpkTWJ1ZHJTWmhQbzFOUS1aczVSclYxUmprcDNDSk11azJwM29GOU1fSGNsLUxIRzZ0blc3RWVOOXZIRFVMNm9aNnk1RlAzZnFCQWtPeUxmSWxEOUtITXZjRWYxb2tfRENFbElkUVViZlotZXQ5RzA5aGNoM0RVMEhQYUg2cDE5bVM0M1ozdlJ5NW5wQm02bzdyOHl6Y0tPZ1I1MExpRk9UakxxRkduNkp2dFY0RnNkYjI0ZzYtcHJ0a1dYclVwS3dhdkJYUUtCQXkzTzQ?oc=5)
-
----
-
-### [Coultreon Biopharma Announces Dosing of First Participants in Phase 2 Clinical Trial of COL-5671 in Psoriasis - The Manila Times](https://news.google.com/rss/articles/CBMikAJBVV95cUxPaWpBbGx2Q3h1aEI3WUJvemo4VW56TXNEWWpiZm9EX0F4RmZpVVhwV0ExeE5RN29fVE5zQ3NYcGdIMVJUN0dNamcxR1Z0UXUydGVNODRnRTRRX3NuTV9fUVhSTUZyU18zNkFJYW5qbnNXUnZHaXVfX3lSeXBWRl9BMHVwbF9OX2RZSUxUNVl4dEVEQ0M1cDF3eWRaZm9kOGIwbjFrbHZMdGpVclFHNC1URk1fRWROTnNjN3JFemVhNXZsRy1KdU9UcW8xeXk0XzJZbTNoUDRNY1R1Nl9TSWFDU1NsVkZINmE4b052QS1NaVJJRkV6eWtqdnZKRk5wcVpSbWY4c09vc0VnTGdfWkpwa9IBlgJBVV95cUxOYTJlOXhzYmdLMi0zV3lBQ0pDSElncG1YUWR4RmRWTGJmQkl0bklHNTVKaHo1bkJ1SVFLdWRnLUV2bTFVQzBnRmFvMlJQZUZER1NwaHFtQmNsZFBXZEpFQTRoSXVMQ3o1M04yUzZNUjVsbU1PMEl1SWtjTG84TnZkb1dLSzVudmdpMUNZRThmelVJUFFxQV9wdnRLSU95dG9FUUJfU1U3Yl9jSXREcDAtT3ZzWkZ3VDVBbzB6Yk8xS2o4cmFjUERRdnhQSUxwNjF1WG95dXdlQjB3cXAwdHNLLV93dGVrVWZWMVFtNFk5OUNRZU5KRjF1YnlUX0Y0dUVEakdqQy1XX3RRUzJKTjZORXEwZ0hxQQ?oc=5)
-
-2026-12-07 <span class="news-indication-tag">psoriasis</span>
-
-<span class="news-basis">Link: “psoriasis” → original (approved) indication</span>
-
-Source: [The Manila Times](https://news.google.com/rss/articles/CBMikAJBVV95cUxPaWpBbGx2Q3h1aEI3WUJvemo4VW56TXNEWWpiZm9EX0F4RmZpVVhwV0ExeE5RN29fVE5zQ3NYcGdIMVJUN0dNamcxR1Z0UXUydGVNODRnRTRRX3NuTV9fUVhSTUZyU18zNkFJYW5qbnNXUnZHaXVfX3lSeXBWRl9BMHVwbF9OX2RZSUxUNVl4dEVEQ0M1cDF3eWRaZm9kOGIwbjFrbHZMdGpVclFHNC1URk1fRWROTnNjN3JFemVhNXZsRy1KdU9UcW8xeXk0XzJZbTNoUDRNY1R1Nl9TSWFDU1NsVkZINmE4b052QS1NaVJJRkV6eWtqdnZKRk5wcVpSbWY4c09vc0VnTGdfWkpwa9IBlgJBVV95cUxOYTJlOXhzYmdLMi0zV3lBQ0pDSElncG1YUWR4RmRWTGJmQkl0bklHNTVKaHo1bkJ1SVFLdWRnLUV2bTFVQzBnRmFvMlJQZUZER1NwaHFtQmNsZFBXZEpFQTRoSXVMQ3o1M04yUzZNUjVsbU1PMEl1SWtjTG84TnZkb1dLSzVudmdpMUNZRThmelVJUFFxQV9wdnRLSU95dG9FUUJfU1U3Yl9jSXREcDAtT3ZzWkZ3VDVBbzB6Yk8xS2o4cmFjUERRdnhQSUxwNjF1WG95dXdlQjB3cXAwdHNLLV93dGVrVWZWMVFtNFk5OUNRZU5KRjF1YnlUX0Y0dUVEakdqQy1XX3RRUzJKTjZORXEwZ0hxQQ?oc=5)
-
----
-
-### [Indirect Comparison Suggests Higher 52-Week Psoriasis Maintenance With Xeligekimab Versus Vunakizumab](https://news.google.com/rss/articles/CBMixAFBVV95cUxPdDJ0NDFpZGdXV1lVMXBBR3BzY3FSZzVBdGg1LS1abEN5REtMdGhVUGxfTklaRzF6RlZhbjE4dDRob2RWXzdqNktmM2twaGZ1VVBvYXBmR2dqNUp0RnU0UDdvQmprNlBYVE4tVUhqZnM2clRrclhvVEJ0cU9VbC00cFZCcEhwejJkMGhEckE3MWZpWG8weXpYX0pyLWJleEtKazZvYlNYdFBIdy1ZTzJiSWdiQkpuM0IzMlFGdlJJbHg1cWFt?oc=5)
-
-2026-12-07 <span class="news-indication-tag">psoriasis</span>
-
-<span class="news-basis">Link: “psoriasis” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMixAFBVV95cUxPdDJ0NDFpZGdXV1lVMXBBR3BzY3FSZzVBdGg1LS1abEN5REtMdGhVUGxfTklaRzF6RlZhbjE4dDRob2RWXzdqNktmM2twaGZ1VVBvYXBmR2dqNUp0RnU0UDdvQmprNlBYVE4tVUhqZnM2clRrclhvVEJ0cU9VbC00cFZCcEhwejJkMGhEckE3MWZpWG8weXpYX0pyLWJleEtKazZvYlNYdFBIdy1ZTzJiSWdiQkpuM0IzMlFGdlJJbHg1cWFt?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Nafarelin. 9 predicted indications."
 permalink: /news/nafarelin/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-22
 ---
 
 # Nafarelin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Nafarelin?">
-<strong>Nafarelin</strong> currently has <strong>2 news articles</strong>, with 9 predicted indications.
+<strong>Nafarelin</strong> currently has <strong>4 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ This page combines the AI-predicted indications for Nafarelin with the latest he
 <p><a href="{{ '/drugs/nafarelin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (4)
+
+### [Bladder, Uterus, and Rectum Can Sag With ‘Pelvic Organ Prolapse’... Women ‘Like This’ Should Be Especially Careful](https://news.google.com/rss/articles/CBMigAFBVV95cUxNU0Rodm5mLVYtYTN0SnhyMlg0NFZSNDJ2QlRWSi1hMUZIWmRyUlF5N2wzZ2ZIN0NkaGpYTE1mWV9LbDlzM1JmelV0S0h1WUdPUVNzbXptU0czUXA2SmlXZ2lXekJZMjBlSmtVdVFyZ1lxNXNrUy1tb0pNdHBkcFFQcw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">pelvic organ prolapse</span>
+
+<span class="news-basis">Link: “pelvic organ prolapse” → predicted indication “pelvic organ prolapse” (L5)</span>
+
+Source: [스포츠조선](https://news.google.com/rss/articles/CBMigAFBVV95cUxNU0Rodm5mLVYtYTN0SnhyMlg0NFZSNDJ2QlRWSi1hMUZIWmRyUlF5N2wzZ2ZIN0NkaGpYTE1mWV9LbDlzM1JmelV0S0h1WUdPUVNzbXptU0czUXA2SmlXZ2lXekJZMjBlSmtVdVFyZ1lxNXNrUy1tb0pNdHBkcFFQcw?oc=5)
+
+---
+
+### [Mastering laparoscopic surgical techniques for treating pelvic organ prolapse.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQeThNUlZTcWVjRGNoZk5fZlAzM3Zsd2lTM25vbFpwUEdqN0hoVVRpaDlQNFUwSkdOSk15aTJ1MkRxS1hpUXdMR1FFVkpwYlJmbTdPcEVIR2lCckFnMzY4MXFuTWUtcFBCd05mbU5maW13LVEtYVhkdDFaYjVyUjBLRFZkbXhlaExZT2s0?oc=5)
+
+2026-12-18 <span class="news-indication-tag">pelvic organ prolapse</span>
+
+<span class="news-basis">Link: “pelvic organ prolapse” → predicted indication “pelvic organ prolapse” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQeThNUlZTcWVjRGNoZk5fZlAzM3Zsd2lTM25vbFpwUEdqN0hoVVRpaDlQNFUwSkdOSk15aTJ1MkRxS1hpUXdMR1FFVkpwYlJmbTdPcEVIR2lCckFnMzY4MXFuTWUtcFBCd05mbU5maW13LVEtYVhkdDFaYjVyUjBLRFZkbXhlaExZT2s0?oc=5)
+
+---
 
 ### [Pelvic Organ Prolapse Fibroblast Signals Diverge Across Cohorts and Processing Contexts](https://news.google.com/rss/articles/CBMisgFBVV95cUxQMmtaR2U0VVJrdm00NU1aZHNsT3U3dmxiR3lmU0U5aF9lR09iaEN0ZmFSdERHc2x2c2xGYmNhM0xySHFLRjl1SXpEZzZlRURqZGt0VU9famFaRFRIeUdOeFc5YXdZZ21kUUZrQS1xMnV4REJKNzM1UjZFdHFWanpPajVjdEczWG16RkVIelA0RThSdXNvVnczN1lpR3dFbE8yMmtGbmpLS1lvRGdWNmttQlp3?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "depression News"
 parent: Health News
 nav_exclude: true
-description: "Health news about depression. 14 articles, 2 related drugs."
+description: "Health news about depression. 15 articles, 2 related drugs."
 permalink: /news/depression/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # depression News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="What news is there about depression?">
-<strong>depression</strong> currently has <strong>14 news articles</strong> and 2 related drugs.
+<strong>depression</strong> currently has <strong>15 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ This page brings together the latest health news about “depression” and list
 </ul>
 </div>
 
-## Related News (14)
+## Related News (15)
 
 ### [Winter depression: Psychiatrist lists signs that set seasonal affective disorder apart from usual low mood](https://news.google.com/rss/articles/CBMiygFBVV95cUxNWlFrUEYzZmtDcXUyY2g4U1VuYjZtSmdoT19zNkVnaHVwZlkyXzUxWTdjamRSR0oxRDJRMzVfMVJwUjF3UUJCQVFmUDZWUjNTVHoxQmRiZ2dkdXlwYXQzbU14ODJPb19kQzNYWFprY3NCOEptOXgtd085RENNb2M2VlFsZi10STAyRWV3b2c0XzBoVHNkRFhEb2JJdTlOVWVnZV9UWDNSVmhYcXBPUXhNVldMMGViWjB0UXJ0NldOZzhvOE9sbFZkd1N30gHPAUFVX3lxTE1UYmthREVBQUhwUEpPMHZaTmlwV052S0NVQUJHcVEwUDU0TTl4UHI2cjBzUE1JcHVGSzE0YUhRdENpdmE4em80SWdxTk5LVTlNU09yT1dSbjNNZDhwY25CMl9jWlhjSnp6WGtleGRPTTJVZVNhUkNqbmlMYk5KZ2MzcHZ6SndGVjIzMVFqdmo0Q1pkajVGNFNGMHpWMkt2Z1U1MEhuU2RvYTBUeHNocVgyMFV1MHA1aHVYSy02NHlmUnFmamExOF9JZWNOMEtzQQ?oc=5)
 
@@ -54,6 +54,14 @@ Source: [PR.com](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBjbll6cmlBV1
 2026-12-16
 
 Source: [grafa.com](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOR21hNzZlZlA1SExNaE1PamdWcl91SnpmWHIteDZQMlNSN21TczVINDhnNkNhWXVUQnNrSjZSNjVULXRPSGljQ01jMHVjdk9JaU1qTHJwcThWbkpjejlBbkpyMDdvVXJ6M0dsdVZmOHd5WkthekZteVo5aEkySWtmNFFYbk9ndjdHbmkzMWZ2SkxDVlVkQW5KaDFYanU0ZUtsSnpxdnlyQWM?oc=5)
+
+---
+
+### ["Same Bed, Different Dreams 2": J Black, Mari Open Up About Depression [Star Night TV]](https://news.google.com/rss/articles/CBMihAFBVV95cUxONHFUVlg1S0lBUXphSjNUUjlXaEYzNG91alhXOGcxbTlpQldnQUFHNVpKdEtNSWMzVnBfcWxzSDBYbHNNN1Njc01rNzdDbHU0WFNlRVZRNDdaam1xOUQ1Vk5jeEtoLTFZMW1rUmRXY3ZhWHhoTzgyaHBQYmloamhZRVpRNnE?oc=5)
+
+2026-12-15
+
+Source: [스타뉴스](https://news.google.com/rss/articles/CBMihAFBVV95cUxONHFUVlg1S0lBUXphSjNUUjlXaEYzNG91alhXOGcxbTlpQldnQUFHNVpKdEtNSWMzVnBfcWxzSDBYbHNNN1Njc01rNzdDbHU0WFNlRVZRNDdaam1xOUQ1Vk5jeEtoLTFZMW1rUmRXY3ZhWHhoTzgyaHBQYmloamhZRVpRNnE?oc=5)
 
 ---
 

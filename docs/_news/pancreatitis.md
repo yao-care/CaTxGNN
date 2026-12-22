@@ -3,9 +3,9 @@ layout: default
 title: "pancreatitis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about pancreatitis. 3 articles, 1 related drugs."
+description: "Health news about pancreatitis. 7 articles, 1 related drugs."
 permalink: /news/pancreatitis/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-22
 ---
 
 # pancreatitis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about pancreatitis?">
-<strong>pancreatitis</strong> currently has <strong>3 news articles</strong> and 1 related drugs.
+<strong>pancreatitis</strong> currently has <strong>7 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,39 @@ This page brings together the latest health news about “pancreatitis” and li
 </ul>
 </div>
 
-## Related News (3)
+## Related News (7)
+
+### [54-year-old man transported with pancreatitis pain, Minneapolis MN - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxNaEcwazVKWmVkMFN0ZFJ1bzdaTm1BWmdVS3pQRHllU0k5V05aYm9IMjgxWGZDUVJyZkhfSlMxY0VQQ0thTjg3T1g3WkpmN01CUHJXMUhvVFZCdm1VSk5wQ0NRV1lIRExFbENKOEdLcWh1SWtOTnAydVFnWnZaOVg1Si1rMGVEMjgzLWZ1aV9RaXNPZ3h5NU1Jb0RNNVVKMmp2TjhxRWVYWGw0WDJxSHJHaTQtRzcxcmQzdmFRSjIwNDMxMm9Fdnc?oc=5)
+
+2026-12-21
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxNaEcwazVKWmVkMFN0ZFJ1bzdaTm1BWmdVS3pQRHllU0k5V05aYm9IMjgxWGZDUVJyZkhfSlMxY0VQQ0thTjg3T1g3WkpmN01CUHJXMUhvVFZCdm1VSk5wQ0NRV1lIRExFbENKOEdLcWh1SWtOTnAydVFnWnZaOVg1Si1rMGVEMjgzLWZ1aV9RaXNPZ3h5NU1Jb0RNNVVKMmp2TjhxRWVYWGw0WDJxSHJHaTQtRzcxcmQzdmFRSjIwNDMxMm9Fdnc?oc=5)
+
+---
+
+### [MC Fullstop’s Son Andy Deh Reveals Battle With Acute Pancreatitis After Heavy Drinking](https://news.google.com/rss/articles/CBMisAFBVV95cUxNTG1yczlJellSYS1kV2xTMGMtUmhZUEpWd25Xd0w4eVR2TTR0UzJCR2hjNVpnZUlCOTVrS19jcE5BUVRyS0VCQ01jSWhzRWF1UmgwRUkzTnk0ZE1QRDgwb2ZTeXYzV0FXblQxUFFzdXBmY3VIUmZ1T19xUzNQRHZsbG96YjNWeFkwMURRd2R5UzBxOTRhUUw3X3FVZGtudW9HcXpZY3pncFBpMzZNcTMxNg?oc=5)
+
+2026-12-21
+
+Source: [Ghafla!](https://news.google.com/rss/articles/CBMisAFBVV95cUxNTG1yczlJellSYS1kV2xTMGMtUmhZUEpWd25Xd0w4eVR2TTR0UzJCR2hjNVpnZUlCOTVrS19jcE5BUVRyS0VCQ01jSWhzRWF1UmgwRUkzTnk0ZE1QRDgwb2ZTeXYzV0FXblQxUFFzdXBmY3VIUmZ1T19xUzNQRHZsbG96YjNWeFkwMURRd2R5UzBxOTRhUUw3X3FVZGtudW9HcXpZY3pncFBpMzZNcTMxNg?oc=5)
+
+---
+
+### ["I’m Dying Inside": Andy Deh Admits Heavy Alcohol Use Caused Him Acute Pancreatitis](https://news.google.com/rss/articles/CBMiswFBVV95cUxNRzZJT1E0aGNHcTRrbU9jcVpNZ2s5Y1ZuN21xRHJmVXNDZXlTWDhsUXZJdnllZENuNDh4LVY5cU55NkVzVHpKd1NZQTJSVWNmZmNxRTYxeXpRYXkxMHpmOTZYTl9uU0RLM0lDY0hjVk90eFVuUXV1V2tvYldCSE94QlhXR3d0MjFlNjFDM3I1c0NLdDQzb3FwVk16QnRVdDZxZGhTek91bC1oRE1iVmFmdjJyMA?oc=5)
+
+2026-12-20
+
+Source: [Mpasho](https://news.google.com/rss/articles/CBMiswFBVV95cUxNRzZJT1E0aGNHcTRrbU9jcVpNZ2s5Y1ZuN21xRHJmVXNDZXlTWDhsUXZJdnllZENuNDh4LVY5cU55NkVzVHpKd1NZQTJSVWNmZmNxRTYxeXpRYXkxMHpmOTZYTl9uU0RLM0lDY0hjVk90eFVuUXV1V2tvYldCSE94QlhXR3d0MjFlNjFDM3I1c0NLdDQzb3FwVk16QnRVdDZxZGhTek91bC1oRE1iVmFmdjJyMA?oc=5)
+
+---
+
+### [James Paget dietitian wins award for pancreatitis nutrition research - Great Yarmouth Mercury](https://news.google.com/rss/articles/CBMirwFBVV95cUxNYkNocXVhWERhcnEzMVlIUU8wczEyVG10cmJfOHlFRnRyS3BTM0NaY29sUWVRV2Y4MTQxQ0JJczlBb3ZDMHpnM1JJVWI1RUVKU3B6dEJQNWxOaHp6YThnOGdMX19DRkhtYVQ2S0pJNDVhTU1NbmFPc19BU3V1cDljZWlFZkttcGZkYVBOV1dGdkFqR0ZnU09VUGl6ajRNUkxEY2dKbjlqS3NjT1lkMlVz?oc=5)
+
+2026-12-19
+
+Source: [Great Yarmouth Mercury](https://news.google.com/rss/articles/CBMirwFBVV95cUxNYkNocXVhWERhcnEzMVlIUU8wczEyVG10cmJfOHlFRnRyS3BTM0NaY29sUWVRV2Y4MTQxQ0JJczlBb3ZDMHpnM1JJVWI1RUVKU3B6dEJQNWxOaHp6YThnOGdMX19DRkhtYVQ2S0pJNDVhTU1NbmFPc19BU3V1cDljZWlFZkttcGZkYVBOV1dGdkFqR0ZnU09VUGl6ajRNUkxEY2dKbjlqS3NjT1lkMlVz?oc=5)
+
+---
 
 ### [Study Combines Genetic and Protein Data to Refine Pancreatitis Risk](https://news.google.com/rss/articles/CBMilwFBVV95cUxPWExiWGJGbWdaTmFSdmVUYkVmMWI1NFNaLXJld1ZLOTZEUmRfNEJPMFdqc0RvTG1VTjNJdUtwU3lzOWY4bDFPU1VmbUtjZ2laR05XelhSazRCb0dickM0QzJCdDR1d3JMbHFPSzZEaFlnSUozLThqMm92V3lHSS1IeXNZd0tMWFZTWjVqNW9VYjFTbDloM0N3?oc=5)
 
