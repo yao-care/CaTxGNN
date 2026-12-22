@@ -2,20 +2,17 @@
 layout: default
 title: Phenylephrine Hydrochloride
 parent: Model Prediction Only (L5)
-nav_order: 868
+nav_order: 867
 evidence_level: L5
-indication_count: 2
-drugbank_id: DB00388
-monitor_inn: "Phenylephrine"
-predicted_indications: ["nasal cavity disease", "trigeminal autonomic cephalalgia"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Phenylephrine Hydrochloride: predicted new indication Nasal cavity disease (evidence level L5). In Canada: at least 20 DINs"
+description: "Phenylephrine Hydrochloride: predicted new indication nasal cavity disease (evidence level L5). Approved use: Not recorded"
 ---
 
 # Phenylephrine Hydrochloride
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **2** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **2**
 
 </div>
 
-## Phenylephrine Hydrochloride: Nasal cavity disease
+## Phenylephrine Hydrochloride: alpha-1 adrenergic agonist (vasoconstrictor) → nasal cavity disease
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -45,12 +42,11 @@ Phenylephrine hydrochloride is an alpha-1 adrenergic receptor agonist that const
 
 | Item | Content |
 |------|------|
-| Original Indication | Not recorded in the local data |
-| Predicted New Indication | Nasal cavity disease |
+| Original Indication | Not recorded |
+| Predicted New Indication | nasal cavity disease |
 | TxGNN Prediction Score | 0.9997 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs on record: at least 15; dormant: 1; cancelled: 4) |
-| Number of DINs | at least 20 |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?
@@ -77,7 +73,7 @@ Currently no related clinical trials registered.
 
 ## Canada Market Information
 
-At least 20 licences are on record, and this list may be partial. Indication text and dosage forms are not recorded in the local data. Single-ingredient products include:
+At least 20 licences are on record, and this list may be partial. Of those listed, 8 are valid single-ingredient products, 7 are valid combination products, 4 are cancelled, and 1 is not marketed. Indication text and dosage forms are not recorded in the local data. Single-ingredient products include:
 
 <!-- licenses:begin -->
 

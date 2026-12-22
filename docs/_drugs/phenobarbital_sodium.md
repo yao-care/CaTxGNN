@@ -2,20 +2,17 @@
 layout: default
 title: Phenobarbital Sodium
 parent: Model Prediction Only (L5)
-nav_order: 862
+nav_order: 861
 evidence_level: L5
-indication_count: 3
-drugbank_id: DB01174
-monitor_inn: "Phenobarbital"
-predicted_indications: ["trigeminal nerve neoplasm", "trigeminal neuralgia", "beta-ketothiolase deficiency"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Phenobarbital Sodium: predicted new indication Trigeminal nerve neoplasm (evidence level L5). In Canada: 11 DINs (11 marketed)"
+description: "Phenobarbital Sodium: predicted new indication trigeminal nerve neoplasm (evidence level L5). In Canada: 11 DINs (11 marketed)"
 ---
 
 # Phenobarbital Sodium
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **3** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **3**
 
 </div>
 
-## Phenobarbital Sodium: Trigeminal nerve neoplasm
+## Phenobarbital Sodium: GABA-A positive allosteric modulator (anticonvulsant) → trigeminal nerve neoplasm
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -50,11 +47,10 @@ but the data compiled for this report contain **no clinical trials** and **only 
 | Item | Content |
 |------|------|
 | Original Indication | Not recorded in the local data |
-| Predicted New Indication | Trigeminal nerve neoplasm |
+| Predicted New Indication | trigeminal nerve neoplasm |
 | TxGNN Prediction Score | 0.9996 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 11 of 11) |
-| Number of DINs | 11 (marketed: 11) |
 | Recommended Decision | Hold |
 
 ---

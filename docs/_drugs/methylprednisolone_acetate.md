@@ -2,12 +2,9 @@
 layout: default
 title: Methylprednisolone Acetate
 parent: Model Prediction Only (L5)
-nav_order: 719
+nav_order: 718
 evidence_level: L5
-indication_count: 8
-drugbank_id: DB00959
-monitor_inn: "Methylprednisolone"
-predicted_indications: ["alopecia mucinosa", "telogen effluvium", "Quinquaud's folliculitis decalvans", "alopecia antibody deficiency", "hereditary hypotrichosis with recurrent skin vesicles", "alopecia-intellectual disability-hypergonadotropic hypogonadism syndrome", "atrichia with papular lesions", "alopecia universalis onychodystrophy vitiligo"]
+indication_count: 0
 last_modified_at: 2026-12-22
 description: "Methylprednisolone Acetate: predicted new indication Alopecia mucinosa (evidence level L5). In Canada: 14 DINs (14 marketed)"
 ---
@@ -15,7 +12,7 @@ description: "Methylprednisolone Acetate: predicted new indication Alopecia muci
 # Methylprednisolone Acetate
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **8** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **8**
 
 </div>
 
-## Methylprednisolone Acetate: Alopecia mucinosa
+## Methylprednisolone Acetate: Corticosteroid → Alopecia Mucinosa (alopecia mucinosa)
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -50,7 +47,6 @@ Methylprednisolone acetate is a corticosteroid with anti-inflammatory and immuno
 | TxGNN Prediction Score | 0.9999 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 14 of 14) |
-| Number of DINs | 14 (marketed: 14) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

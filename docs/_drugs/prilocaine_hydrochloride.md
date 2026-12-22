@@ -2,20 +2,17 @@
 layout: default
 title: Prilocaine Hydrochloride
 parent: Model Prediction Only (L5)
-nav_order: 914
+nav_order: 913
 evidence_level: L5
-indication_count: 10
-drugbank_id: DB00750
-monitor_inn: "Prilocaine"
-predicted_indications: ["papillary conjunctivitis", "manic bipolar affective disorder", "bronchitis", "migraine disorder", "neuralgia", "migraine with brainstem aura", "atopic eczema", "allergic asthma", "rhinitis", "rosacea conjunctivitis"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Prilocaine Hydrochloride: predicted new indication Papillary conjunctivitis (evidence level L5). In Canada: 6 DINs (6 marketed)"
+description: "Prilocaine Hydrochloride: predicted new indication 乳頭狀結膜炎 (papillary conjunctivitis) (evidence level L5). Approved use: (filled by the program)"
 ---
 
 # Prilocaine Hydrochloride
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **10** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **10**
 
 </div>
 
-## Prilocaine Hydrochloride: Papillary conjunctivitis
+## Prilocaine Hydrochloride: local amide anesthetic (sodium channel blocker) → 乳頭狀結膜炎 (papillary conjunctivitis)
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -47,12 +44,11 @@ The TxGNN model predicts it may be useful for **papillary conjunctivitis**, with
 
 | Item | Content |
 |------|------|
-| Original Indication | Not recorded in the local data |
-| Predicted New Indication | Papillary conjunctivitis |
+| Original Indication | (filled by the program) |
+| Predicted New Indication | 乳頭狀結膜炎 (papillary conjunctivitis) |
 | TxGNN Prediction Score | 0.9978 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 6 of 6) |
-| Number of DINs | 6 (marketed: 6) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

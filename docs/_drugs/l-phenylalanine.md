@@ -2,20 +2,17 @@
 layout: default
 title: L-Phenylalanine
 parent: Model Prediction Only (L5)
-nav_order: 610
+nav_order: 609
 evidence_level: L5
-indication_count: 2
-drugbank_id: DB00120
-monitor_inn: "Phenylalanine"
-predicted_indications: ["sclerosing cholangitis", "congenital prothrombin deficiency"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "L-Phenylalanine: predicted new indication Sclerosing cholangitis (evidence level L5). In Canada: at least 20 DINs"
+description: "L-Phenylalanine: predicted new indication sclerosing cholangitis (evidence level L5). Approved use: (filled by program)"
 ---
 
 # L-Phenylalanine
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **2** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **2**
 
 </div>
 
-## L-Phenylalanine: Sclerosing cholangitis
+## L-Phenylalanine: Amino acid nutrient → sclerosing cholangitis
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -46,12 +43,11 @@ The TxGNN model predicts it may be relevant to **sclerosing cholangitis**, but t
 
 | Item | Content |
 |------|------|
-| Original Indication | Not recorded in the local data |
-| Predicted New Indication | Sclerosing cholangitis |
+| Original Indication | (filled by program) |
+| Predicted New Indication | sclerosing cholangitis |
 | TxGNN Prediction Score | 0.9943 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs on record: at least 20) |
-| Number of DINs | at least 20 |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

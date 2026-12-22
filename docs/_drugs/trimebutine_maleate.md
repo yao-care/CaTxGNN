@@ -2,20 +2,17 @@
 layout: default
 title: Trimebutine Maleate
 parent: High Evidence (L1-L2)
-nav_order: 1126
+nav_order: 1125
 evidence_level: L2
-indication_count: 2
-drugbank_id: DB09089
-monitor_inn: "Trimebutine"
-predicted_indications: ["migraine disorder", "migraine with brainstem aura"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Trimebutine Maleate: predicted new indication Migraine disorder (evidence level L2). In Canada: 4 DINs (4 marketed)"
+description: "Trimebutine Maleate: predicted new indication migraine disorder (evidence level L2). Approved use: Not recorded"
 ---
 
 # Trimebutine Maleate
 {: .fs-9 }
 
-Evidence Level: **L2** | Predicted Indications: **2** 
+Evidence Level: **L2** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L2** | Predicted Indications: **2**
 
 </div>
 
-## Trimebutine Maleate: Migraine disorder
+## Trimebutine Maleate: Peripheral opioid-receptor agonist and gastrointestinal motility modulator → Migraine Disorder
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -45,12 +42,11 @@ Trimebutine maleate is a gastrointestinal motility modulator that is marketed in
 
 | Item | Content |
 |------|------|
-| Original Indication | Not recorded in the local data |
-| Predicted New Indication | Migraine disorder |
+| Original Indication | Not recorded |
+| Predicted New Indication | migraine disorder |
 | TxGNN Prediction Score | 0.9964 |
 | Evidence Level | L2 |
 | Canada Market Status | Marketed (marketed DINs: 4 of 4) |
-| Number of DINs | 4 (marketed: 4) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

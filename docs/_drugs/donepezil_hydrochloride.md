@@ -2,20 +2,17 @@
 layout: default
 title: Donepezil Hydrochloride
 parent: Model Prediction Only (L5)
-nav_order: 352
+nav_order: 351
 evidence_level: L5
-indication_count: 8
-drugbank_id: DB00843
-monitor_inn: "Donepezil"
-predicted_indications: ["psychogenic movement disorders", "chronic tic disorder", "primary orthostatic tremor", "extrapyramidal and movement disease", "benign shuddering attacks", "tremor-nystagmus-duodenal ulcer syndrome", "benign paroxysmal tonic upgaze of childhood with ataxia", "lingual-facial-buccal dyskinesia"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Donepezil Hydrochloride: predicted new indication Psychogenic movement disorders (evidence level L5). In Canada: at least 20 DINs"
+description: "Donepezil Hydrochloride: predicted new indication psychogenic movement disorders (evidence level L5). Approved use: Not recorded"
 ---
 
 # Donepezil Hydrochloride
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **8** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **8**
 
 </div>
 
-## Donepezil Hydrochloride: Psychogenic movement disorders
+## Donepezil Hydrochloride: acetylcholinesterase inhibitor → psychogenic movement disorders
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -47,12 +44,11 @@ Donepezil hydrochloride is an acetylcholinesterase inhibitor that is currently m
 
 | Item | Content |
 |------|------|
-| Original Indication | Not recorded in the local data |
-| Predicted New Indication | Psychogenic movement disorders |
+| Original Indication | Not recorded |
+| Predicted New Indication | psychogenic movement disorders |
 | TxGNN Prediction Score | 0.9923 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs on record: at least 19; dormant: 1) |
-| Number of DINs | at least 20 |
 | Recommended Decision | Hold |
 
 ---

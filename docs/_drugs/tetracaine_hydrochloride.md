@@ -2,20 +2,17 @@
 layout: default
 title: Tetracaine Hydrochloride
 parent: Model Prediction Only (L5)
-nav_order: 1070
+nav_order: 1069
 evidence_level: L5
-indication_count: 9
-drugbank_id: DB09085
-monitor_inn: "Tetracaine"
-predicted_indications: ["acrodermatitis chronica atrophicans", "neonatal dermatomyositis", "bronchitis", "secondary interstitial lung disease specific to childhood associated with a connective tissue disease", "acne keloid", "hydroa vacciniforme, familial", "amyopathic dermatomyositis", "cauda equina syndrome", "irritable bowel syndrome"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Tetracaine Hydrochloride: predicted new indication Acrodermatitis chronica atrophicans (evidence level L5). In Canada: 7 DINs (7 marketed)"
+description: "Tetracaine Hydrochloride: predicted new indication acrodermatitis chronica atrophicans (evidence level L5). Approved use: Filled in from local licence records"
 ---
 
 # Tetracaine Hydrochloride
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **9** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **9**
 
 </div>
 
-## Tetracaine Hydrochloride: Acrodermatitis chronica atrophicans
+## Tetracaine Hydrochloride: Local ester anesthetic (sodium channel blocker) → acrodermatitis chronica atrophicans
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -47,12 +44,11 @@ Tetracaine hydrochloride is a local ester anesthetic that blocks voltage-gated s
 
 | Item | Content |
 |------|------|
-| Original Indication | Not recorded in the local data |
-| Predicted New Indication | Acrodermatitis chronica atrophicans |
+| Original Indication | Filled in from local licence records |
+| Predicted New Indication | acrodermatitis chronica atrophicans |
 | TxGNN Prediction Score | 0.9993 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 7 of 7) |
-| Number of DINs | 7 (marketed: 7) |
 | Recommended Decision | Hold |
 
 ---

@@ -2,20 +2,17 @@
 layout: default
 title: Epirubicin Hydrochloride
 parent: Model Prediction Only (L5)
-nav_order: 397
+nav_order: 396
 evidence_level: L5
-indication_count: 7
-drugbank_id: DB00445
-monitor_inn: "Epirubicin"
-predicted_indications: ["primary pulmonary lymphoma", "well-differentiated fetal adenocarcinoma of the lung", "small cell lung carcinoma", "pulmonary blastoma", "lung mixed small cell and squamous cell carcinoma", "myeloid leukemia", "upper aerodigestive tract neoplasm"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Epirubicin Hydrochloride: predicted new indication Primary pulmonary lymphoma (evidence level L5). In Canada: 1 DIN (1 marketed)"
+description: "Epirubicin Hydrochloride: predicted new indication primary pulmonary lymphoma (evidence level L5). Approved use: See local licence records"
 ---
 
 # Epirubicin Hydrochloride
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **7** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **7**
 
 </div>
 
-## Epirubicin Hydrochloride: Primary pulmonary lymphoma
+## Epirubicin Hydrochloride: anthracycline topoisomerase II inhibitor → primary pulmonary lymphoma
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -47,12 +44,11 @@ Epirubicin hydrochloride is an anthracycline cytotoxic chemotherapy agent that i
 
 | Item | Content |
 |------|------|
-| Original Indication | Not recorded in the local data |
-| Predicted New Indication | Primary pulmonary lymphoma |
+| Original Indication | See local licence records |
+| Predicted New Indication | primary pulmonary lymphoma |
 | TxGNN Prediction Score | 0.9971 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 1 of 1) |
-| Number of DINs | 1 (marketed: 1) |
 | Recommended Decision | Hold |
 
 ---

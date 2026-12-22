@@ -2,20 +2,17 @@
 layout: default
 title: Ursodiol
 parent: Model Prediction Only (L5)
-nav_order: 1141
+nav_order: 1140
 evidence_level: L5
-indication_count: 1
-drugbank_id: DB01586
-monitor_inn: "Ursodeoxycholic acid"
-predicted_indications: ["homozygous familial hypercholesterolemia"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Ursodiol: predicted new indication Homozygous familial hypercholesterolemia (evidence level L5). In Canada: 8 DINs (8 marketed)"
+description: "Ursodiol: predicted new indication homozygous familial hypercholesterolemia (evidence level L5). Approved use: See local licence records"
 ---
 
 # Ursodiol
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **1** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **1**
 
 </div>
 
-## Ursodiol: Homozygous familial hypercholesterolemia
+## Ursodiol: hydrophilic bile acid → homozygous familial hypercholesterolemia
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -49,12 +46,11 @@ The data compiled for this report contain **no clinical trials and no publicatio
 
 | Item | Content |
 |------|------|
-| Original Indication | Not recorded in the local data |
-| Predicted New Indication | Homozygous familial hypercholesterolemia |
+| Original Indication | See local licence records |
+| Predicted New Indication | homozygous familial hypercholesterolemia |
 | TxGNN Prediction Score | 0.9986 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 8 of 8) |
-| Number of DINs | 8 (marketed: 8) |
 | Recommended Decision | Hold |
 
 ---

@@ -2,20 +2,17 @@
 layout: default
 title: Terbutaline Sulfate
 parent: Model Prediction Only (L5)
-nav_order: 1064
+nav_order: 1063
 evidence_level: L5
-indication_count: 2
-drugbank_id: DB00871
-monitor_inn: "Terbutaline"
-predicted_indications: ["respiratory malformation", "Rienhoff syndrome"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Terbutaline Sulfate: predicted new indication Respiratory malformation (evidence level L5). In Canada: 1 DIN (1 marketed)"
+description: "Terbutaline Sulfate: predicted new indication respiratory malformation (evidence level L5). Approved use: Not recorded"
 ---
 
 # Terbutaline Sulfate
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **2** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **2**
 
 </div>
 
-## Terbutaline Sulfate: Respiratory malformation
+## Terbutaline Sulfate: Beta-2 adrenergic agonist → respiratory malformation
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -46,12 +43,11 @@ The TxGNN model predicts it may be relevant to **respiratory malformation**, but
 
 | Item | Content |
 |------|------|
-| Original Indication | Not recorded in the local data |
-| Predicted New Indication | Respiratory malformation |
+| Original Indication | Not recorded |
+| Predicted New Indication | respiratory malformation |
 | TxGNN Prediction Score | 0.9952 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 1 of 1) |
-| Number of DINs | 1 (marketed: 1) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

@@ -2,20 +2,17 @@
 layout: default
 title: Phenazopyridine Hydrochloride
 parent: Model Prediction Only (L5)
-nav_order: 858
+nav_order: 857
 evidence_level: L5
-indication_count: 1
-drugbank_id: DB01438
-monitor_inn: "Phenazopyridine"
-predicted_indications: ["bronchitis"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Phenazopyridine Hydrochloride: predicted new indication Bronchitis (evidence level L5). In Canada: 1 DIN (1 marketed)"
+description: "Phenazopyridine Hydrochloride: predicted new indication bronchitis (evidence level L5). Approved use: Not recorded"
 ---
 
 # Phenazopyridine Hydrochloride
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **1** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **1**
 
 </div>
 
-## Phenazopyridine Hydrochloride: Bronchitis
+## Phenazopyridine Hydrochloride: Urinary tract analgesic → bronchitis
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -48,12 +45,11 @@ The TxGNN model predicts it may be effective for **bronchitis**, but the data co
 
 | Item | Content |
 |------|------|
-| Original Indication | Not recorded in the local data |
-| Predicted New Indication | Bronchitis |
+| Original Indication | Not recorded |
+| Predicted New Indication | bronchitis |
 | TxGNN Prediction Score | 0.9923 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 1 of 1) |
-| Number of DINs | 1 (marketed: 1) |
 | Recommended Decision | Hold |
 
 ---

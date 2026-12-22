@@ -2,12 +2,9 @@
 layout: default
 title: Methadone Hydrochloride
 parent: Moderate Evidence (L3-L4)
-nav_order: 707
+nav_order: 706
 evidence_level: L4
-indication_count: 7
-drugbank_id: DB00333
-monitor_inn: "Methadone"
-predicted_indications: ["Tourette syndrome", "nephrogenic syndrome of inappropriate antidiuresis", "trichotillomania", "headache disorder", "manic bipolar affective disorder", "trigeminal autonomic cephalalgia", "common cold"]
+indication_count: 0
 last_modified_at: 2026-12-22
 description: "Methadone Hydrochloride: predicted new indication Tourette syndrome (evidence level L4). In Canada: at least 20 DINs"
 ---
@@ -15,7 +12,7 @@ description: "Methadone Hydrochloride: predicted new indication Tourette syndrom
 # Methadone Hydrochloride
 {: .fs-9 }
 
-Evidence Level: **L4** | Predicted Indications: **7** 
+Evidence Level: **L4** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L4** | Predicted Indications: **7**
 
 </div>
 
-## Methadone Hydrochloride: Tourette syndrome
+## Methadone Hydrochloride: opioid receptor agonist → Tourette syndrome
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -50,7 +47,6 @@ Methadone hydrochloride is a long-acting opioid medicine marketed in Canada. The
 | TxGNN Prediction Score | 0.9976 |
 | Evidence Level | L4 |
 | Canada Market Status | Marketed (marketed DINs on record: at least 20) |
-| Number of DINs | at least 20 |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

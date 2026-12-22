@@ -2,20 +2,17 @@
 layout: default
 title: Clidinium Bromide
 parent: Model Prediction Only (L5)
-nav_order: 229
+nav_order: 228
 evidence_level: L5
-indication_count: 9
-drugbank_id: DB00771
-monitor_inn: "Clidinium"
-predicted_indications: ["cauda equina syndrome", "obsolete neurogenic bladder (disease)", "gastroduodenitis", "myasthenia gravis with thymus hyperplasia", "myasthenia, limb-girdle, autoimmune", "neonatal myasthenia gravis", "autoimmune disease of peripheral nervous system", "disease of receptor activity", "large intestine disease"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Clidinium Bromide: predicted new indication Cauda equina syndrome (evidence level L5). In Canada: 1 DIN (1 marketed)"
+description: "Clidinium Bromide: predicted new indication Cauda equina syndrome (evidence level L5). Approved use: Not recorded"
 ---
 
 # Clidinium Bromide
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **9** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **9**
 
 </div>
 
-## Clidinium Bromide: Cauda equina syndrome
+## Clidinium Bromide: Quaternary antimuscarinic anticholinergic → Cauda equina syndrome
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -46,12 +43,11 @@ The TxGNN model predicts it may be relevant to **cauda equina syndrome**, but **
 
 | Item | Content |
 |------|------|
-| Original Indication | Not recorded in the local data |
+| Original Indication | Not recorded |
 | Predicted New Indication | Cauda equina syndrome |
 | TxGNN Prediction Score | 0.9993 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 1 of 1) |
-| Number of DINs | 1 (marketed: 1) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

@@ -2,20 +2,17 @@
 layout: default
 title: Diatrizoate Sodium
 parent: Model Prediction Only (L5)
-nav_order: 319
+nav_order: 318
 evidence_level: L5
-indication_count: 1
-drugbank_id: DB00271
-monitor_inn: "Diatrizoate"
-predicted_indications: ["rheumatoid arthritis"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Diatrizoate Sodium: predicted new indication Rheumatoid arthritis (evidence level L5). In Canada: 1 DIN (1 marketed)"
+description: "Diatrizoate Sodium: predicted new indication rheumatoid arthritis (evidence level L5). In Canada: 1 DIN (1 marketed)"
 ---
 
 # Diatrizoate Sodium
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **1** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **1**
 
 </div>
 
-## Diatrizoate Sodium: Rheumatoid arthritis
+## Diatrizoate Sodium: iodinated radiographic contrast agent → rheumatoid arthritis
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -46,11 +43,10 @@ Diatrizoate sodium is an iodinated radiographic contrast agent. The TxGNN model 
 | Item | Content |
 |------|------|
 | Original Indication | Not recorded in the local data |
-| Predicted New Indication | Rheumatoid arthritis |
+| Predicted New Indication | rheumatoid arthritis |
 | TxGNN Prediction Score | 0.9902 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 1 of 1) |
-| Number of DINs | 1 (marketed: 1) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

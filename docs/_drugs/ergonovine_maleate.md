@@ -2,20 +2,17 @@
 layout: default
 title: Ergonovine Maleate
 parent: Model Prediction Only (L5)
-nav_order: 404
+nav_order: 403
 evidence_level: L5
-indication_count: 10
-drugbank_id: DB01253
-monitor_inn: "Ergometrine"
-predicted_indications: ["hypertrichosis (disease)", "Ambras type hypertrichosis universalis congenita", "nephrogenic syndrome of inappropriate antidiuresis", "malformation syndrome with odontal and/or periodontal component", "syndrome with a Dandy-Walker malformation as major feature", "isolated genetic hair shaft abnormality", "migraine disorder", "migraine with brainstem aura", "leprosy", "pulmonary hypertension"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Ergonovine Maleate: predicted new indication Hypertrichosis (disease) (evidence level L5). In Canada: 1 DIN (1 marketed)"
+description: "Ergonovine Maleate: predicted new indication hypertrichosis (evidence level L5). Approved use: (filled by the program)"
 ---
 
 # Ergonovine Maleate
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **10** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **10**
 
 </div>
 
-## Ergonovine Maleate: Hypertrichosis (disease)
+## Ergonovine Maleate: uterotonic ergot alkaloid → hypertrichosis
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -45,12 +42,11 @@ Ergonovine maleate is a uterotonic ergot alkaloid that is currently marketed in 
 
 | Item | Content |
 |------|------|
-| Original Indication | Not recorded in the local data |
-| Predicted New Indication | Hypertrichosis (disease) |
+| Original Indication | (filled by the program) |
+| Predicted New Indication | hypertrichosis |
 | TxGNN Prediction Score | 0.9996 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 1 of 1) |
-| Number of DINs | 1 (marketed: 1) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

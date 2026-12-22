@@ -2,20 +2,17 @@
 layout: default
 title: Pitolisant Hydrochloride
 parent: Model Prediction Only (L5)
-nav_order: 884
+nav_order: 883
 evidence_level: L5
-indication_count: 3
-drugbank_id: DB11642
-monitor_inn: "Pitolisant"
-predicted_indications: ["insomnia (disease)", "attention deficit-hyperactivity disorder", "faciodigitogenital syndrome"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Pitolisant Hydrochloride: predicted new indication Insomnia (disease) (evidence level L5). In Canada: 2 DINs (2 marketed)"
+description: "Pitolisant Hydrochloride: predicted new indication insomnia (evidence level L5)."
 ---
 
 # Pitolisant Hydrochloride
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **3** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **3**
 
 </div>
 
-## Pitolisant Hydrochloride: Insomnia (disease)
+## Pitolisant Hydrochloride: histamine H3 receptor inverse agonist → insomnia
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -49,12 +46,11 @@ The prediction runs against the drug's known pharmacological direction, so it sh
 
 | Item | Content |
 |------|------|
-| Original Indication | Not recorded in the local data |
-| Predicted New Indication | Insomnia (disease) |
+| Original Indication | (filled in by the program from local licence records) |
+| Predicted New Indication | insomnia |
 | TxGNN Prediction Score | 0.9971 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 2 of 2) |
-| Number of DINs | 2 (marketed: 2) |
 | Recommended Decision | Hold |
 
 ---

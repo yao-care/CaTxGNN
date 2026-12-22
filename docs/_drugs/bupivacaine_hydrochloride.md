@@ -2,20 +2,17 @@
 layout: default
 title: Bupivacaine Hydrochloride
 parent: Model Prediction Only (L5)
-nav_order: 149
+nav_order: 148
 evidence_level: L5
-indication_count: 4
-drugbank_id: DB00297
-monitor_inn: "Bupivacaine"
-predicted_indications: ["acrodermatitis chronica atrophicans", "neonatal dermatomyositis", "secondary interstitial lung disease specific to childhood associated with a connective tissue disease", "amyopathic dermatomyositis"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Bupivacaine Hydrochloride: predicted new indication Acrodermatitis chronica atrophicans (evidence level L5). In Canada: 16 DINs (15 marketed, 1 dormant)"
+description: "Bupivacaine Hydrochloride: predicted new indication acrodermatitis chronica atrophicans (evidence level L5). In Canada: 16 DINs (15 marketed, 1 dormant)"
 ---
 
 # Bupivacaine Hydrochloride
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **4** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **4**
 
 </div>
 
-## Bupivacaine Hydrochloride: Acrodermatitis chronica atrophicans
+## Bupivacaine Hydrochloride: Amide local anesthetic (sodium channel blocker) → acrodermatitis chronica atrophicans
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -47,11 +44,10 @@ The TxGNN model predicts it may be relevant to **acrodermatitis chronica atrophi
 | Item | Content |
 |------|------|
 | Original Indication | Not recorded in the local data |
-| Predicted New Indication | Acrodermatitis chronica atrophicans |
+| Predicted New Indication | acrodermatitis chronica atrophicans |
 | TxGNN Prediction Score | 0.9923 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 15 of 16; dormant: 1) |
-| Number of DINs | 16 (marketed: 15) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?
@@ -72,7 +68,7 @@ Currently no related literature available.
 
 ## Canada Market Information
 
-The local records contain no dosage form, manufacturer or indication text. Examples of single-ingredient products:
+Health Canada records 16 licences for bupivacaine-containing products: 10 single-ingredient products with valid status, 5 combination products with valid status, and 1 combination product not marketed. The local records contain no dosage form, manufacturer or indication text. Examples of single-ingredient products:
 
 <!-- licenses:begin -->
 

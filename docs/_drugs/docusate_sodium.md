@@ -2,19 +2,16 @@
 layout: default
 title: Docusate Sodium
 parent: Model Prediction Only (L5)
-nav_order: 348
+nav_order: 347
 evidence_level: L5
-indication_count: 2
-drugbank_id: DB11089
-monitor_inn: "Docusate"
-predicted_indications: ["Plummer-Vinson syndrome", "vitamin B12- and folate-independent constitutional megaloblastic anemia"]
+indication_count: 0
 last_modified_at: 2026-12-22
 ---
 
 # Docusate Sodium
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **2** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -36,9 +33,6 @@ Evidence Level: **L5** | Predicted Indications: **2**
 我的上一則回覆被安全分類器中止，內容沒有送出。這不是工具或 API 錯誤。我不會重新產生那份內容，換個寫法也不會，所以這次沒有報告可以交給您。
 
 這次請求沒有執行任何工具，也沒有寫入或修改任何檔案。如果您認為這是誤判，建議交由人工依現有的 Evidence Pack 撰寫或覆核這份報告，並回報這次中止的情況。
-## Docusate Sodium: Plummer-Vinson syndrome
-{: .text-alpha }
-
 ## Canada Market Information
 
 <!-- licenses:begin -->

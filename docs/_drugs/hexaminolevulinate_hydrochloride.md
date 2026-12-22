@@ -2,20 +2,17 @@
 layout: default
 title: Hexaminolevulinate Hydrochloride
 parent: Model Prediction Only (L5)
-nav_order: 528
+nav_order: 527
 evidence_level: L5
-indication_count: 1
-drugbank_id: DB06261
-monitor_inn: "Hexaminolevulinate"
-predicted_indications: ["bronchitis"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Hexaminolevulinate Hydrochloride: predicted new indication Bronchitis (evidence level L5). In Canada: 1 DIN (1 marketed)"
+description: "Hexaminolevulinate Hydrochloride: predicted new indication 支氣管炎 (bronchitis) (evidence level L5). Approved use: Not recorded"
 ---
 
 # Hexaminolevulinate Hydrochloride
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **1** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **1**
 
 </div>
 
-## Hexaminolevulinate Hydrochloride: Bronchitis
+## Hexaminolevulinate Hydrochloride: photosensitizing imaging agent → 支氣管炎 (bronchitis)
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -47,12 +44,11 @@ No clinical trials or publications were found for this prediction, so it rests o
 
 | Item | Content |
 |------|------|
-| Original Indication | Not recorded in the local data |
-| Predicted New Indication | Bronchitis |
+| Original Indication | Not recorded |
+| Predicted New Indication | 支氣管炎 (bronchitis) |
 | TxGNN Prediction Score | 0.9906 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 1 of 1) |
-| Number of DINs | 1 (marketed: 1) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

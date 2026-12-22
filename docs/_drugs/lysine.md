@@ -2,20 +2,17 @@
 layout: default
 title: Lysine
 parent: Model Prediction Only (L5)
-nav_order: 677
+nav_order: 676
 evidence_level: L5
-indication_count: 3
-drugbank_id: DB00123
-monitor_inn: "L-Lysine"
-predicted_indications: ["gastroparesis (disease)", "congenital prothrombin deficiency", "obsolete vitamin D deficiency"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Lysine: predicted new indication Gastroparesis (disease) (evidence level L5). In Canada: at least 20 DINs"
+description: "Lysine: predicted new indication Gastroparesis (evidence level L5). Approved use: —"
 ---
 
 # Lysine
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **3** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **3**
 
 </div>
 
-## Lysine: Gastroparesis (disease)
+## Lysine: essential amino acid → Gastroparesis
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -46,12 +43,11 @@ No clinical trials are registered for this direction, and the single publication
 
 | Item | Content |
 |------|------|
-| Original Indication | Not recorded in the local data |
-| Predicted New Indication | Gastroparesis (disease) |
+| Original Indication | — |
+| Predicted New Indication | Gastroparesis |
 | TxGNN Prediction Score | 0.9977 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs on record: at least 20) |
-| Number of DINs | at least 20 |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

@@ -2,20 +2,17 @@
 layout: default
 title: Midodrine Hydrochloride
 parent: Model Prediction Only (L5)
-nav_order: 735
+nav_order: 734
 evidence_level: L5
-indication_count: 10
-drugbank_id: DB00211
-monitor_inn: "Midodrine"
-predicted_indications: ["variably protease-sensitive prionopathy", "faciodigitogenital syndrome", "attention deficit-hyperactivity disorder", "hypotensive disorder", "attention deficit hyperactivity disorder, inattentive type", "sinoatrial node disease", "monogenic obesity", "specific developmental disorder", "obsolete hypertelorism (disease)", "sinoatrial block"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Midodrine Hydrochloride: predicted new indication Variably protease-sensitive prionopathy (evidence level L5). In Canada: 10 DINs (10 marketed)"
+description: "Midodrine Hydrochloride: predicted new indication variably protease-sensitive prionopathy (evidence level L5). Approved use: Not recorded"
 ---
 
 # Midodrine Hydrochloride
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **10** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **10**
 
 </div>
 
-## Midodrine Hydrochloride: Variably protease-sensitive prionopathy
+## Midodrine Hydrochloride: alpha-1 adrenergic agonist → variably protease-sensitive prionopathy
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -47,12 +44,11 @@ No clinical trials and no publications in the data compiled for this report supp
 
 | Item | Content |
 |------|------|
-| Original Indication | Not recorded in the local data |
-| Predicted New Indication | Variably protease-sensitive prionopathy |
+| Original Indication | Not recorded |
+| Predicted New Indication | variably protease-sensitive prionopathy |
 | TxGNN Prediction Score | 0.9999 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 10 of 10) |
-| Number of DINs | 10 (marketed: 10) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

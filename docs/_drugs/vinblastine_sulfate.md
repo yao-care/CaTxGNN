@@ -2,20 +2,17 @@
 layout: default
 title: Vinblastine Sulfate
 parent: Moderate Evidence (L3-L4)
-nav_order: 1162
+nav_order: 1161
 evidence_level: L3
-indication_count: 10
-drugbank_id: DB00570
-monitor_inn: "Vinblastine"
-predicted_indications: ["rhabdomyosarcoma (disease)", "botryoid-type embryonal rhabdomyosarcoma of the vagina", "parameningeal embryonal rhabdomyosarcoma", "embryonal extrahepatic bile duct rhabdomyosarcoma", "prostate embryonal rhabdomyosarcoma", "extrahepatic bile duct rhabdomyosarcoma", "liver sarcoma", "monocytic leukemia", "neuroblastoma", "ganglioneuroblastoma (disease)"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Vinblastine Sulfate: predicted new indication Rhabdomyosarcoma (disease) (evidence level L3). In Canada: 2 DINs (2 marketed)"
+description: "Vinblastine Sulfate: predicted new indication Rhabdomyosarcoma (evidence level L3)."
 ---
 
 # Vinblastine Sulfate
 {: .fs-9 }
 
-Evidence Level: **L3** | Predicted Indications: **10** 
+Evidence Level: **L3** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L3** | Predicted Indications: **10**
 
 </div>
 
-## Vinblastine Sulfate: Rhabdomyosarcoma (disease)
+## Vinblastine Sulfate: vinca alkaloid antimitotic (tubulin-binding) agent → Rhabdomyosarcoma
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -49,12 +46,11 @@ There are **no registered clinical trials**, but the literature search returned 
 
 | Item | Content |
 |------|------|
-| Original Indication | Not recorded in the local data |
-| Predicted New Indication | Rhabdomyosarcoma (disease) |
+| Original Indication | (filled in by the site program from the local licence records) |
+| Predicted New Indication | Rhabdomyosarcoma |
 | TxGNN Prediction Score | 0.9986 |
 | Evidence Level | L3 |
 | Canada Market Status | Marketed (marketed DINs: 2 of 2) |
-| Number of DINs | 2 (marketed: 2) |
 | Recommended Decision | Hold |
 
 ---

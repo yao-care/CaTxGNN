@@ -2,20 +2,17 @@
 layout: default
 title: Cetirizine Hydrochloride
 parent: Model Prediction Only (L5)
-nav_order: 195
+nav_order: 194
 evidence_level: L5
-indication_count: 3
-drugbank_id: DB00341
-monitor_inn: "Cetirizine"
-predicted_indications: ["nasal cavity disease", "rosacea conjunctivitis", "recalcitrant atopic dermatitis"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Cetirizine Hydrochloride: predicted new indication Nasal cavity disease (evidence level L5). In Canada: at least 20 DINs"
+description: "Cetirizine Hydrochloride: predicted new indication nasal cavity disease (evidence level L5). In Canada: at least 20 DINs"
 ---
 
 # Cetirizine Hydrochloride
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **3** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **3**
 
 </div>
 
-## Cetirizine Hydrochloride: Nasal cavity disease
+## Cetirizine Hydrochloride: selective peripheral H1-receptor antagonist → nasal cavity disease
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -50,11 +47,10 @@ The data compiled for this report contain **0 clinical trials** and **5 publicat
 | Item | Content |
 |------|------|
 | Original Indication | Not recorded in the local data |
-| Predicted New Indication | Nasal cavity disease |
+| Predicted New Indication | nasal cavity disease |
 | TxGNN Prediction Score | 0.9977 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs on record: at least 18; dormant: 2) |
-| Number of DINs | at least 20 |
 | Recommended Decision | Hold |
 
 ---

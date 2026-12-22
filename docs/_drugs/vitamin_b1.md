@@ -2,20 +2,17 @@
 layout: default
 title: Vitamin B1
 parent: Model Prediction Only (L5)
-nav_order: 1168
+nav_order: 1167
 evidence_level: L5
-indication_count: 3
-drugbank_id: DB00152
-monitor_inn: "Thiamine"
-predicted_indications: ["resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta", "primary hereditary glaucoma", "open-angle glaucoma"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Vitamin B1: predicted new indication Resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta (evidence level L5). In Canada: 11 DINs (9 marketed, 2 dormant)"
+description: "Vitamin B1: predicted new indication resistance to thyroid hormone due to a mutation in thyroid hormone re… (evidence level L5). In Canada: 11 DINs (9 marketed, 2 dormant)"
 ---
 
 # Vitamin B1
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **3** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **3**
 
 </div>
 
-## Vitamin B1: Resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta
+## Vitamin B1: Vitamin / thiamine supplementation → resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -46,11 +43,10 @@ Vitamin B1 (thiamine) is a water-soluble vitamin that is marketed in Canada as s
 | Item | Content |
 |------|------|
 | Original Indication | Not recorded in the local data |
-| Predicted New Indication | Resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta |
+| Predicted New Indication | resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta |
 | TxGNN Prediction Score | 0.9943 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 9 of 11; dormant: 2) |
-| Number of DINs | 11 (marketed: 9) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?
@@ -89,7 +85,7 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
-Combination-product licences are not used here to describe the single-ingredient drug.
+Of the 11 licences, 2 are single-ingredient products (both valid) and 9 are combination products. Combination-product licences are not used here to describe the single-ingredient drug.
 
 ## Safety Considerations
 

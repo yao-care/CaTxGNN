@@ -2,20 +2,17 @@
 layout: default
 title: Eribulin Mesylate
 parent: Model Prediction Only (L5)
-nav_order: 406
+nav_order: 405
 evidence_level: L5
-indication_count: 9
-drugbank_id: DB08871
-monitor_inn: "Eribulin"
-predicted_indications: ["autosomal recessive familial Mediterranean fever", "dermatofibrosarcoma protuberans", "pleural mesothelioma", "malignant peritoneal mesothelioma", "pleural adenomatoid tumor", "pleural biphasic mesothelioma", "fibroblastic neoplasm", "pleural epithelioid mesothelioma", "heart fibrosarcoma"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Eribulin Mesylate: predicted new indication Autosomal recessive familial Mediterranean fever (evidence level L5). In Canada: 4 DINs (3 marketed, 1 dormant)"
+description: "Eribulin Mesylate: predicted new indication No prediction generated (predictedindications is empty) (evidence level L5). Approved use: Unable to extract — no approved indication text in the data"
 ---
 
 # Eribulin Mesylate
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **9** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **9**
 
 </div>
 
-## Eribulin Mesylate: Autosomal recessive familial Mediterranean fever
+## Eribulin Mesylate: Repurposing Evaluation — Prediction Pipeline Incomplete
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -49,9 +46,9 @@ No evidence evaluation can be performed until the pipeline is re-run with correc
 
 | Item | Content |
 |------|---------|
-| Original Indication | Not recorded in the local data |
-| Predicted New Indication | Autosomal recessive familial Mediterranean fever |
-| TxGNN Prediction Score | 0.9982 |
+| Original Indication | Unable to extract — no approved indication text in the data |
+| Predicted New Indication | No prediction generated (predicted_indications is empty) |
+| TxGNN Prediction Score | — |
 | Evidence Level | L5 (model prediction only) — pending pipeline completion |
 | Canada Market Status | Marketed (marketed DINs: 3 of 4; dormant: 1) |
 | Number of DINs | 4 (marketed: 3) |

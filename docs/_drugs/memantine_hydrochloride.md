@@ -2,20 +2,17 @@
 layout: default
 title: Memantine Hydrochloride
 parent: Model Prediction Only (L5)
-nav_order: 692
+nav_order: 691
 evidence_level: L5
-indication_count: 4
-drugbank_id: DB01043
-monitor_inn: "Memantine"
-predicted_indications: ["pulmonary hypertension", "migraine disorder", "kyphoscoliotic heart disease", "migraine with brainstem aura"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Memantine Hydrochloride: predicted new indication Pulmonary hypertension (evidence level L5). In Canada: 12 DINs (10 marketed)"
+description: "Memantine Hydrochloride: predicted new indication No predictions available (evidence level L5). Approved use: Not available in Evidence Pack"
 ---
 
 # Memantine Hydrochloride
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **4** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **4**
 
 </div>
 
-## Memantine Hydrochloride: Pulmonary hypertension
+## Memantine Hydrochloride: Evaluation Report — Insufficient Data for Repurposing Assessment
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -49,9 +46,9 @@ This report documents the identified gaps and outlines the remediation steps req
 
 | Item | Content |
 |------|---------|
-| Original Indication | Not recorded in the local data |
-| Predicted New Indication | Pulmonary hypertension |
-| TxGNN Prediction Score | 0.9954 |
+| Original Indication | Not available in Evidence Pack |
+| Predicted New Indication | No predictions available |
+| TxGNN Prediction Score | N/A |
 | Evidence Level | N/A — insufficient data to classify |
 | Canada Market Status | Marketed (marketed DINs: 10 of 12; cancelled: 2) |
 | Number of DINs | 12 (marketed: 10) |
@@ -76,7 +73,7 @@ Two blocking/high-severity gaps were flagged during Evidence Pack assembly and p
 
 Memantine hydrochloride is a low-to-moderate-affinity, uncompetitive NMDA (N-methyl-D-aspartate) receptor antagonist. By selectively blocking pathological tonic NMDA receptor activation — driven by excess glutamate in neurodegeneration — while preserving physiological synaptic transmission, it reduces excitotoxic neuronal damage. It is approved in the United States (Namenda®), Europe (Ebixa® / Axura®), and many other markets for **moderate-to-severe Alzheimer's disease**.
 
-This likely reflects a drug-name matching or data-loading error in the ingestion pipeline rather than a genuine absence from the Canadian market, and should be verified against the Health Canada Drug Product Database (DPD) before drawing any regulatory conclusions.
+The Evidence Pack records **0 Canadian DINs** with a market status of "not marketed." This likely reflects a drug-name matching or data-loading error in the ingestion pipeline rather than a genuine absence from the Canadian market, and should be verified against the Health Canada Drug Product Database (DPD) before drawing any regulatory conclusions.
 
 ---
 

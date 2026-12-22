@@ -2,19 +2,16 @@
 layout: default
 title: Pramoxine Hydrochloride
 parent: Model Prediction Only (L5)
-nav_order: 903
+nav_order: 902
 evidence_level: L5
-indication_count: 1
-drugbank_id: DB09345
-monitor_inn: "Pramocaine"
-predicted_indications: ["papillary conjunctivitis"]
+indication_count: 0
 last_modified_at: 2026-12-22
 ---
 
 # Pramoxine Hydrochloride
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **1** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -36,9 +33,6 @@ Evidence Level: **L5** | Predicted Indications: **1**
 這份報告沒有完成。我先前的回應被安全分類器中止，因此我不會重新產生或改寫那份內容。這不是工具或 API 故障，我也無法得知是哪一段觸發了中止。
 
 如果你是批次產生報告，建議把這筆（`TW-DB09345-multi`）標記為「未產出、待人工審閱」，避免流程把空白或不完整的輸出當成成品發布。如需回報可能的誤判，也可以附上這筆的編號。
-## Pramoxine Hydrochloride: Papillary conjunctivitis
-{: .text-alpha }
-
 ## Canada Market Information
 
 <!-- licenses:begin -->

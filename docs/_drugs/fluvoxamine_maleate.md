@@ -2,20 +2,17 @@
 layout: default
 title: Fluvoxamine Maleate
 parent: Model Prediction Only (L5)
-nav_order: 475
+nav_order: 474
 evidence_level: L5
-indication_count: 9
-drugbank_id: DB00176
-monitor_inn: "Fluvoxamine"
-predicted_indications: ["schizoid personality disorder", "schizotypal personality disorder", "histrionic personality disorder (disease)", "paranoid personality disorder", "anxiety disorder", "agoraphobia", "benign paroxysmal torticollis of infancy", "dependent personality disorder", "narcissistic personality disorder"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Fluvoxamine Maleate: predicted new indication Schizoid personality disorder (evidence level L5). In Canada: 6 DINs (6 marketed)"
+description: "Fluvoxamine Maleate: predicted new indication Schizoid personality disorder (evidence level L5). Approved use: —"
 ---
 
 # Fluvoxamine Maleate
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **9** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **9**
 
 </div>
 
-## Fluvoxamine Maleate: Schizoid personality disorder
+## Fluvoxamine: Selective Serotonin Reuptake Inhibitor → Schizoid Personality Disorder
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -47,12 +44,11 @@ but **no clinical trials** and only **1 publication**, which does not test treat
 
 | Item | Content |
 |------|------|
-| Original Indication | Not recorded in the local data |
+| Original Indication | — |
 | Predicted New Indication | Schizoid personality disorder |
 | TxGNN Prediction Score | 1.0000 |
 | Evidence Level | L5 (model prediction only) |
 | Canada Market Status | Marketed (marketed DINs: 6 of 6) |
-| Number of DINs | 6 (marketed: 6) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

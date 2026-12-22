@@ -2,20 +2,17 @@
 layout: default
 title: Dicyclomine Hydrochloride
 parent: Model Prediction Only (L5)
-nav_order: 327
+nav_order: 326
 evidence_level: L5
-indication_count: 2
-drugbank_id: DB00804
-monitor_inn: "Dicyclomine"
-predicted_indications: ["cauda equina syndrome", "obsolete neurogenic bladder (disease)"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Dicyclomine Hydrochloride: predicted new indication Cauda equina syndrome (evidence level L5). In Canada: 3 DINs (3 marketed)"
+description: "Dicyclomine Hydrochloride: predicted new indication cauda equina syndrome (evidence level L5). In Canada: 3 DINs (3 marketed)"
 ---
 
 # Dicyclomine Hydrochloride
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **2** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **2**
 
 </div>
 
-## Dicyclomine Hydrochloride: Cauda equina syndrome
+## Dicyclomine Hydrochloride: Antimuscarinic antispasmodic → cauda equina syndrome
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -48,11 +45,10 @@ Currently there are **no clinical trials** and **no publications** supporting th
 | Item | Content |
 |------|------|
 | Original Indication | Not recorded in the local data |
-| Predicted New Indication | Cauda equina syndrome |
+| Predicted New Indication | cauda equina syndrome |
 | TxGNN Prediction Score | 0.9966 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 3 of 3) |
-| Number of DINs | 3 (marketed: 3) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

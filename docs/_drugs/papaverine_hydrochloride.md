@@ -2,20 +2,17 @@
 layout: default
 title: Papaverine Hydrochloride
 parent: Moderate Evidence (L3-L4)
-nav_order: 836
+nav_order: 835
 evidence_level: L3
-indication_count: 10
-drugbank_id: DB01113
-monitor_inn: "Papaverine"
-predicted_indications: ["ischemic disease", "intracranial arteriosclerosis", "non-inflammatory vasculopathy", "vascular ectasia", "fibrocartilaginous embolism", "venous thromboembolism", "vascular insufficiency disorder", "angiodysplasia", "Raynaud disease", "Monckeberg arteriosclerosis"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Papaverine Hydrochloride: predicted new indication Ischemic disease (evidence level L3). In Canada: 1 DIN (1 marketed)"
+description: "Papaverine Hydrochloride: predicted new indication ischemic disease (evidence level L3). In Canada: 1 DIN (1 marketed)"
 ---
 
 # Papaverine Hydrochloride
 {: .fs-9 }
 
-Evidence Level: **L3** | Predicted Indications: **10** 
+Evidence Level: **L3** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L3** | Predicted Indications: **10**
 
 </div>
 
-## Papaverine Hydrochloride: Ischemic disease
+## Papaverine Hydrochloride: non-selective phosphodiesterase inhibitor (vasodilator) → ischemic disease
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -48,11 +45,10 @@ The data compiled for this report include **3 clinical trials** (none completed,
 | Item | Content |
 |------|------|
 | Original Indication | Not recorded in the local data |
-| Predicted New Indication | Ischemic disease |
+| Predicted New Indication | ischemic disease |
 | TxGNN Prediction Score | 0.9991 |
 | Evidence Level | L3 |
 | Canada Market Status | Marketed (marketed DINs: 1 of 1) |
-| Number of DINs | 1 (marketed: 1) |
 | Recommended Decision | Proceed with Guardrails |
 
 ## Why is This Prediction Reasonable?

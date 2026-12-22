@@ -2,20 +2,17 @@
 layout: default
 title: Selegiline Hydrochloride
 parent: Model Prediction Only (L5)
-nav_order: 998
+nav_order: 997
 evidence_level: L5
-indication_count: 4
-drugbank_id: DB01037
-monitor_inn: "Selegiline"
-predicted_indications: ["polymicrogyria, perisylvian, with cerebellar hypoplasia and arthrogryposis", "schizophrenia", "congenital disorder of glycosylation with defective fucosylation", "retinal dystrophy with or without extraocular anomalies"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Selegiline Hydrochloride: predicted new indication Polymicrogyria, perisylvian, with cerebellar hypoplasia and arthrogryposis (evidence level L5). In Canada: 1 DIN (1 marketed)"
+description: "Selegiline Hydrochloride: predicted new indication polymicrogyria, perisylvian… (evidence level L5). Approved use: Not recorded"
 ---
 
 # Selegiline Hydrochloride
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **4** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **4**
 
 </div>
 
-## Selegiline Hydrochloride: Polymicrogyria, perisylvian, with cerebellar hypoplasia and arthrogryposis
+## Selegiline Hydrochloride: MAO-B inhibitor → polymicrogyria, perisylvian, with cerebellar hypoplasia and arthrogryposis
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -49,12 +46,11 @@ The TxGNN model predicts it may be effective for **polymicrogyria, perisylvian, 
 
 | Item | Content |
 |------|------|
-| Original Indication | Not recorded in the local data |
-| Predicted New Indication | Polymicrogyria, perisylvian, with cerebellar hypoplasia and arthrogryposis |
+| Original Indication | Not recorded |
+| Predicted New Indication | polymicrogyria, perisylvian, with cerebellar hypoplasia and arthrogryposis |
 | TxGNN Prediction Score | 0.9915 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 1 of 1) |
-| Number of DINs | 1 (marketed: 1) |
 | Recommended Decision | Hold |
 
 ---

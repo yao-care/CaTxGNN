@@ -2,20 +2,17 @@
 layout: default
 title: Sodium Citrate Dihydrate
 parent: Model Prediction Only (L5)
-nav_order: 1016
+nav_order: 1015
 evidence_level: L5
-indication_count: 8
-drugbank_id: DB09154
-monitor_inn: "Sodium citrate"
-predicted_indications: ["papillary conjunctivitis", "nasal cavity disease", "stomach disease", "postgastrectomy syndrome", "gastroduodenitis", "familial visceral myopathy", "rosacea conjunctivitis", "allergic urticaria"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Sodium Citrate Dihydrate: predicted new indication Papillary conjunctivitis (evidence level L5). In Canada: 12 DINs (11 marketed, 1 dormant)"
+description: "Sodium Citrate Dihydrate: predicted new indication papillary conjunctivitis (evidence level L5). In Canada: 12 DINs (11 marketed, 1 dormant)"
 ---
 
 # Sodium Citrate Dihydrate
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **8** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **8**
 
 </div>
 
-## Sodium Citrate Dihydrate: Papillary conjunctivitis
+## Sodium Citrate Dihydrate: Buffering and anticoagulant agent → papillary conjunctivitis
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -47,11 +44,10 @@ The TxGNN model predicts it may be relevant to **papillary conjunctivitis**, but
 | Item | Content |
 |------|------|
 | Original Indication | Not recorded in the local data |
-| Predicted New Indication | Papillary conjunctivitis |
+| Predicted New Indication | papillary conjunctivitis |
 | TxGNN Prediction Score | 0.9995 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 11 of 12; dormant: 1) |
-| Number of DINs | 12 (marketed: 11) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

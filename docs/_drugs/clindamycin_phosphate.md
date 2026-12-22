@@ -2,19 +2,16 @@
 layout: default
 title: Clindamycin Phosphate
 parent: Model Prediction Only (L5)
-nav_order: 231
+nav_order: 230
 evidence_level: L5
-indication_count: 6
-drugbank_id: DB01190
-monitor_inn: "Clindamycin"
-predicted_indications: ["punctate epithelial keratoconjunctivitis", "exposure keratitis", "non-human animal disease", "neurotrophic keratopathy", "epidemic keratoconjunctivitis", "postmenopausal atrophic vaginitis"]
+indication_count: 0
 last_modified_at: 2026-12-22
 ---
 
 # Clindamycin Phosphate
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **6** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -36,9 +33,6 @@ Evidence Level: **L5** | Predicted Indications: **6**
 我上一則回覆被安全分類器中止了，其餘內容沒有送出。這不是工具或 API 錯誤。我不會重新產生或改寫那份內容，所以這次的報告並不完整，請不要把已顯示的部分當成定稿使用或發布。
 
 如果這是批次流程的一部分，建議把這筆案例標記為「未完成」，交由人工撰寫或審閱。其他藥物的 Evidence Pack 可以另外交給我處理。
-## Clindamycin Phosphate: Punctate epithelial keratoconjunctivitis
-{: .text-alpha }
-
 ## Canada Market Information
 
 <!-- licenses:begin -->

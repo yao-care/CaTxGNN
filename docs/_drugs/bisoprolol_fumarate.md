@@ -2,20 +2,17 @@
 layout: default
 title: Bisoprolol Fumarate
 parent: Model Prediction Only (L5)
-nav_order: 132
+nav_order: 131
 evidence_level: L5
-indication_count: 4
-drugbank_id: DB00612
-monitor_inn: "Bisoprolol"
-predicted_indications: ["malignant hypertensive renal disease", "pulmonary hypertension owing to lung disease and/or hypoxia", "pulmonary hypertension with unclear multifactorial mechanism", "Braddock syndrome"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Bisoprolol Fumarate: predicted new indication Malignant hypertensive renal disease (evidence level L5). In Canada: at least 20 DINs"
+description: "Bisoprolol Fumarate: predicted new indication malignant hypertensive renal disease (evidence level L5). Approved use: Not recorded in local data"
 ---
 
 # Bisoprolol Fumarate
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **4** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **4**
 
 </div>
 
-## Bisoprolol Fumarate: Malignant hypertensive renal disease
+## Bisoprolol Fumarate: Selective beta-1 adrenergic blocker → Malignant hypertensive renal disease (malignant hypertensive renal disease)
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -49,12 +46,11 @@ No clinical trials and no publications directly support this prediction, so it r
 
 | Item | Content |
 |------|------|
-| Original Indication | Not recorded in the local data |
-| Predicted New Indication | Malignant hypertensive renal disease |
+| Original Indication | Not recorded in local data |
+| Predicted New Indication | malignant hypertensive renal disease |
 | TxGNN Prediction Score | 0.9994 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs on record: at least 20) |
-| Number of DINs | at least 20 |
 | Recommended Decision | Hold |
 
 ---

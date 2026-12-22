@@ -2,20 +2,17 @@
 layout: default
 title: Naphazoline Nitrate
 parent: Model Prediction Only (L5)
-nav_order: 762
+nav_order: 761
 evidence_level: L5
-indication_count: 10
-drugbank_id: DB06711
-monitor_inn: "Naphazoline"
-predicted_indications: ["hypotrichosis simplex of the scalp", "congenital hypotrichosis milia", "diffuse alopecia areata", "alopecia", "primary hereditary glaucoma", "hypertrichosis (disease)", "Ambras type hypertrichosis universalis congenita", "open-angle glaucoma", "malformation syndrome with odontal and/or periodontal component", "syndrome with a Dandy-Walker malformation as major feature"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Naphazoline Nitrate: predicted new indication Hypotrichosis simplex of the scalp (evidence level L5). In Canada: 8 DINs (7 marketed)"
+description: "Naphazoline Nitrate: predicted new indication hypotrichosis simplex of the scalp (evidence level L5). Approved use: See local licence records"
 ---
 
 # Naphazoline Nitrate
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **10** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **10**
 
 </div>
 
-## Naphazoline Nitrate: Hypotrichosis simplex of the scalp
+## Naphazoline Nitrate: topical alpha-adrenergic vasoconstrictor → hypotrichosis simplex of the scalp
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -49,12 +46,11 @@ The TxGNN model predicts it may be relevant to **hypotrichosis simplex of the sc
 
 | Item | Content |
 |------|------|
-| Original Indication | Not recorded in the local data |
-| Predicted New Indication | Hypotrichosis simplex of the scalp |
+| Original Indication | See local licence records |
+| Predicted New Indication | hypotrichosis simplex of the scalp |
 | TxGNN Prediction Score | 0.9983 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 7 of 8; cancelled: 1) |
-| Number of DINs | 8 (marketed: 7) |
 | Recommended Decision | Hold |
 
 ---
@@ -65,7 +61,7 @@ ChEMBL (EMBL-EBI) records the mechanism of action of naphazoline nitrate as: Adr
 
 No clear mechanistic link to hypotrichosis simplex of the scalp was identified. This condition is a genetic hair loss disorder, and a vasoconstrictor is not expected to address its underlying cause. Vasoconstriction would, if anything, reduce rather than improve scalp blood flow. That runs counter to the rationale behind vasodilator-based hair growth agents such as minoxidil.
 
-It is not supported by any clinical or literature evidence, and it should not be read as a signal of efficacy.
+The high TxGNN score therefore appears to be a graph-based prediction only. It is not supported by any clinical or literature evidence, and it should not be read as a signal of efficacy.
 
 ---
 

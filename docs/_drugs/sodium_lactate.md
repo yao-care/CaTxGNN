@@ -2,20 +2,17 @@
 layout: default
 title: Sodium Lactate
 parent: Model Prediction Only (L5)
-nav_order: 1017
+nav_order: 1016
 evidence_level: L5
-indication_count: 10
-drugbank_id: DB09395
-monitor_inn: "Sodium acetate"
-predicted_indications: ["congenital prothrombin deficiency", "epiglottitis", "urinary tract infection (disease)", "sclerosing cholangitis", "gonococcal urethritis", "Ureaplasma urethritis", "dyspepsia", "uterine inflammatory disease", "gastroparesis (disease)", "xanthogranulomatous pyelonephritis"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Sodium Lactate: predicted new indication Congenital prothrombin deficiency (evidence level L5). In Canada: at least 20 DINs"
+description: "Sodium Lactate: predicted new indication congenital prothrombin deficiency (evidence level L5). In Canada: at least 20 DINs"
 ---
 
 # Sodium Lactate
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **10** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **10**
 
 </div>
 
-## Sodium Lactate: Congenital prothrombin deficiency
+## Sodium Lactate: alkalinizing agent and electrolyte/volume replenisher → congenital prothrombin deficiency
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -47,11 +44,10 @@ The TxGNN model predicts it may be useful for **congenital prothrombin deficienc
 | Item | Content |
 |------|------|
 | Original Indication | Not recorded in the local data |
-| Predicted New Indication | Congenital prothrombin deficiency |
+| Predicted New Indication | congenital prothrombin deficiency |
 | TxGNN Prediction Score | 0.9998 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs on record: at least 20) |
-| Number of DINs | at least 20 |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

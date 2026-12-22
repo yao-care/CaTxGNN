@@ -2,20 +2,17 @@
 layout: default
 title: Zuclopenthixol Acetate
 parent: Model Prediction Only (L5)
-nav_order: 1191
+nav_order: 1190
 evidence_level: L5
-indication_count: 9
-drugbank_id: DB01624
-monitor_inn: "Zuclopenthixol"
-predicted_indications: ["retinal dystrophy with or without extraocular anomalies", "hydranencephaly (disease)", "congenital disorder of glycosylation with defective fucosylation", "Charcot-Marie-Tooth disease, demyelinating, type 1G", "myopia X-linked", "polymicrogyria, perisylvian, with cerebellar hypoplasia and arthrogryposis", "syndromic myopia", "myopia 26, X-linked, female-limited", "atypical glycine encephalopathy"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Zuclopenthixol Acetate: predicted new indication Retinal dystrophy with or without extraocular anomalies (evidence level L5). In Canada: 3 DINs (3 marketed)"
+description: "Zuclopenthixol Acetate: predicted new indication retinal dystrophy with or without extraocular anomalies (evidence level L5). Approved use: See local licence records"
 ---
 
 # Zuclopenthixol Acetate
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **9** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **9**
 
 </div>
 
-## Zuclopenthixol Acetate: Retinal dystrophy with or without extraocular anomalies
+## Zuclopenthixol Acetate: Thioxanthene antipsychotic (dopamine D1/D2 and 5-HT2A antagonist) → retinal dystrophy with or without extraocular anomalies
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -47,12 +44,11 @@ However, there are **0 clinical trials** and **0 publications** supporting this 
 
 | Item | Content |
 |------|------|
-| Original Indication | Not recorded in the local data |
-| Predicted New Indication | Retinal dystrophy with or without extraocular anomalies |
+| Original Indication | See local licence records |
+| Predicted New Indication | retinal dystrophy with or without extraocular anomalies |
 | TxGNN Prediction Score | 0.9999 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 3 of 3) |
-| Number of DINs | 3 (marketed: 3) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

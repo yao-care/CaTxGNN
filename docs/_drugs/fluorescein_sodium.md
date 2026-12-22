@@ -2,20 +2,17 @@
 layout: default
 title: Fluorescein Sodium
 parent: Model Prediction Only (L5)
-nav_order: 461
+nav_order: 460
 evidence_level: L5
-indication_count: 10
-drugbank_id: DB00693
-monitor_inn: "Fluorescein"
-predicted_indications: ["Prinzmetal angina", "antithrombin deficiency type 2", "rheumatoid arthritis", "factor 5 excess with spontaneous thrombosis", "hemoglobinopathy", "heparin cofactor 2 deficiency", "thrombophilia", "hyperthyroidism", "partial deletion of the short arm of chromosome 16", "beta-thalassemia with other manifestations"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Fluorescein Sodium: predicted new indication Prinzmetal angina (evidence level L5). In Canada: 3 DINs (3 marketed)"
+description: "Fluorescein Sodium: predicted new indication Prinzmetal angina (evidence level L5). Approved use: —"
 ---
 
 # Fluorescein Sodium
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **10** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **10**
 
 </div>
 
-## Fluorescein Sodium: Prinzmetal angina
+## Fluorescein Sodium: diagnostic fluorescent dye → Prinzmetal angina
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -47,12 +44,11 @@ No clinical trials and no publications on this disease were found, so this is a 
 
 | Item | Content |
 |------|------|
-| Original Indication | Not recorded in the local data |
+| Original Indication | — |
 | Predicted New Indication | Prinzmetal angina |
 | TxGNN Prediction Score | 0.9981 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 3 of 3) |
-| Number of DINs | 3 (marketed: 3) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

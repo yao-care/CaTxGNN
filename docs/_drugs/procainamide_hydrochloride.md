@@ -2,12 +2,9 @@
 layout: default
 title: Procainamide Hydrochloride
 parent: Model Prediction Only (L5)
-nav_order: 919
+nav_order: 918
 evidence_level: L5
-indication_count: 10
-drugbank_id: DB01035
-monitor_inn: "Procainamide"
-predicted_indications: ["Tourette syndrome", "hyperthyroidism", "Prinzmetal angina", "methemoglobinemia, alpha type", "methemoglobinemia", "nephrogenic syndrome of inappropriate antidiuresis", "trichotillomania", "resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta", "methemoglobin reductase deficiency", "rheumatoid arthritis"]
+indication_count: 0
 last_modified_at: 2026-12-22
 description: "Procainamide Hydrochloride: predicted new indication Tourette syndrome (evidence level L5). In Canada: 1 DIN (1 marketed)"
 ---
@@ -15,7 +12,7 @@ description: "Procainamide Hydrochloride: predicted new indication Tourette synd
 # Procainamide Hydrochloride
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **10** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **10**
 
 </div>
 
-## Procainamide Hydrochloride: Tourette syndrome
+## Procainamide Hydrochloride: class IA sodium channel blocker (antiarrhythmic) → Tourette syndrome (Tourette syndrome)
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -51,7 +48,6 @@ The TxGNN model predicts it may be relevant to **Tourette syndrome**, but **no c
 | TxGNN Prediction Score | 0.9946 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 1 of 1) |
-| Number of DINs | 1 (marketed: 1) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

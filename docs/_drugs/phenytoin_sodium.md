@@ -2,20 +2,17 @@
 layout: default
 title: Phenytoin Sodium
 parent: Model Prediction Only (L5)
-nav_order: 870
+nav_order: 869
 evidence_level: L5
-indication_count: 3
-drugbank_id: DB00252
-monitor_inn: "Phenytoin"
-predicted_indications: ["trigeminal nerve neoplasm", "trigeminal neuralgia", "beta-ketothiolase deficiency"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Phenytoin Sodium: predicted new indication Trigeminal nerve neoplasm (evidence level L5). In Canada: 8 DINs (7 marketed, 1 dormant)"
+description: "Phenytoin Sodium: predicted new indication trigeminal nerve neoplasm (evidence level L5). In Canada: 8 DINs (7 marketed, 1 dormant)"
 ---
 
 # Phenytoin Sodium
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **3** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **3**
 
 </div>
 
-## Phenytoin Sodium: Trigeminal nerve neoplasm
+## Phenytoin Sodium: Sodium channel blocker → trigeminal nerve neoplasm
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -46,11 +43,10 @@ Phenytoin sodium is an anticonvulsant that blocks voltage-gated sodium channels.
 | Item | Content |
 |------|------|
 | Original Indication | Not recorded in the local data |
-| Predicted New Indication | Trigeminal nerve neoplasm |
+| Predicted New Indication | trigeminal nerve neoplasm |
 | TxGNN Prediction Score | 0.9999 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 7 of 8; dormant: 1) |
-| Number of DINs | 8 (marketed: 7) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

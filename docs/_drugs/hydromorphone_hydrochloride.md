@@ -2,20 +2,17 @@
 layout: default
 title: Hydromorphone Hydrochloride
 parent: Model Prediction Only (L5)
-nav_order: 536
+nav_order: 535
 evidence_level: L5
-indication_count: 6
-drugbank_id: DB00327
-monitor_inn: "Hydromorphone"
-predicted_indications: ["pharyngitis", "allergic urticaria", "nasal cavity disease", "acute laryngopharyngitis", "headache disorder", "trigeminal autonomic cephalalgia"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Hydromorphone Hydrochloride: predicted new indication Pharyngitis (evidence level L5). In Canada: at least 20 DINs"
+description: "Hydromorphone Hydrochloride: predicted new indication pharyngitis (evidence level L5). Approved use: Not recorded"
 ---
 
 # Hydromorphone Hydrochloride
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **6** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **6**
 
 </div>
 
-## Hydromorphone Hydrochloride: Pharyngitis
+## Hydromorphone Hydrochloride: Mu-opioid receptor agonist → pharyngitis
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -45,12 +42,11 @@ Hydromorphone hydrochloride is an opioid analgesic marketed in Canada in injecta
 
 | Item | Content |
 |------|------|
-| Original Indication | Not recorded in the local data |
-| Predicted New Indication | Pharyngitis |
+| Original Indication | Not recorded |
+| Predicted New Indication | pharyngitis |
 | TxGNN Prediction Score | 0.9981 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs on record: at least 19; dormant: 1) |
-| Number of DINs | at least 20 |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?
@@ -73,7 +69,7 @@ None of these trials studied pharyngitis. They are contextual evidence on opioid
 
 ## Canada Market Information
 
-Hydromorphone has at least 20 listed licences, and the list may be partial. Product names include the following:
+Hydromorphone has at least 20 listed licences, and the list may be partial. The data record 19 valid single-ingredient licences and 1 not marketed. Product names include the following:
 
 <!-- licenses:begin -->
 

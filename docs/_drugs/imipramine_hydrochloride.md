@@ -2,20 +2,17 @@
 layout: default
 title: Imipramine Hydrochloride
 parent: Model Prediction Only (L5)
-nav_order: 556
+nav_order: 555
 evidence_level: L5
-indication_count: 7
-drugbank_id: DB00458
-monitor_inn: "Imipramine"
-predicted_indications: ["attention deficit-hyperactivity disorder", "attention deficit hyperactivity disorder, inattentive type", "faciodigitogenital syndrome", "specific developmental disorder", "chondromyxoid fibroma", "benign paroxysmal torticollis of infancy", "obsessive-compulsive disorder"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Imipramine Hydrochloride: predicted new indication Attention deficit-hyperactivity disorder (evidence level L5). In Canada: 8 DINs (8 marketed)"
+description: "Imipramine Hydrochloride: predicted new indication attention deficit-hyperactivity disorder (evidence level L5). Approved use: (filled by the program)"
 ---
 
 # Imipramine Hydrochloride
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **7** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **7**
 
 </div>
 
-## Imipramine Hydrochloride: Attention deficit-hyperactivity disorder
+## Imipramine Hydrochloride: tricyclic monoamine reuptake inhibitor → attention deficit-hyperactivity disorder
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -45,12 +42,11 @@ Imipramine hydrochloride is a tricyclic antidepressant that blocks norepinephrin
 
 | Item | Content |
 |------|------|
-| Original Indication | Not recorded in the local data |
-| Predicted New Indication | Attention deficit-hyperactivity disorder |
+| Original Indication | (filled by the program) |
+| Predicted New Indication | attention deficit-hyperactivity disorder |
 | TxGNN Prediction Score | 0.9990 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 8 of 8) |
-| Number of DINs | 8 (marketed: 8) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

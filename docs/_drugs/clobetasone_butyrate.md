@@ -2,20 +2,17 @@
 layout: default
 title: Clobetasone Butyrate
 parent: Model Prediction Only (L5)
-nav_order: 236
+nav_order: 235
 evidence_level: L5
-indication_count: 10
-drugbank_id: DB13158
-monitor_inn: "Clobetasone"
-predicted_indications: ["primary cutaneous T-cell lymphoma", "Sezary syndrome", "primary cutaneous B-cell lymphoma", "granulomatous slack skin disease", "Crohn's colitis", "adrenocortical insufficiency", "primary cutaneous T-cell non-Hodgkin lymphoma", "nephrotic syndrome", "cystic teratoma", "spinal cord dermoid cyst"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Clobetasone Butyrate: predicted new indication Primary cutaneous T-cell lymphoma (evidence level L5). In Canada: 1 DIN (1 marketed)"
+description: "Clobetasone Butyrate: predicted new indication primary cutaneous T-cell lymphoma (evidence level L5). Approved use: Not recorded"
 ---
 
 # Clobetasone Butyrate
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **10** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **10**
 
 </div>
 
-## Clobetasone Butyrate: Primary cutaneous T-cell lymphoma
+## Clobetasone Butyrate: topical corticosteroid → primary cutaneous T-cell lymphoma
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -47,12 +44,11 @@ Clobetasone butyrate is a low-to-moderate potency topical corticosteroid. The Tx
 
 | Item | Content |
 |------|------|
-| Original Indication | Not recorded in the local data |
-| Predicted New Indication | Primary cutaneous T-cell lymphoma |
+| Original Indication | Not recorded |
+| Predicted New Indication | primary cutaneous T-cell lymphoma |
 | TxGNN Prediction Score | 0.9997 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 1 of 1) |
-| Number of DINs | 1 (marketed: 1) |
 | Recommended Decision | Hold |
 
 ---

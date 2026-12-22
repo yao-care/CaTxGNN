@@ -2,19 +2,16 @@
 layout: default
 title: Doxylamine Succinate
 parent: Model Prediction Only (L5)
-nav_order: 362
+nav_order: 361
 evidence_level: L5
-indication_count: 1
-drugbank_id: DB00366
-monitor_inn: "Doxylamine"
-predicted_indications: ["nasal cavity disease"]
+indication_count: 0
 last_modified_at: 2026-12-22
 ---
 
 # Doxylamine Succinate
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **1** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -36,9 +33,6 @@ Evidence Level: **L5** | Predicted Indications: **1**
 我先前的回覆被安全分類器中止，因此這次**沒有產出這份報告**，也不會改寫後重新輸出。這不是工具或 API 錯誤，我也無法得知觸發的具體原因。
 
 如果你認為這是誤判，建議回報給維護這條產報流程的人，並附上候選編號 `TW-DB00366-multi`，方便他們查看紀錄、改由人工處理。批次處理時，請把這一筆標記為「未產出」，以免被當成已完成。
-## Doxylamine Succinate: Nasal cavity disease
-{: .text-alpha }
-
 ## Canada Market Information
 
 <!-- licenses:begin -->

@@ -2,20 +2,17 @@
 layout: default
 title: Trazodone Hydrochloride
 parent: Moderate Evidence (L3-L4)
-nav_order: 1110
+nav_order: 1109
 evidence_level: L3
-indication_count: 9
-drugbank_id: DB00656
-monitor_inn: "Trazodone"
-predicted_indications: ["obsessive-compulsive disorder", "histrionic personality disorder (disease)", "paranoid personality disorder", "schizoid personality disorder", "schizotypal personality disorder", "benign paroxysmal torticollis of infancy", "agoraphobia", "phobic disorder", "Ohdo syndrome and variants"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Trazodone Hydrochloride: predicted new indication Obsessive-compulsive disorder (evidence level L3). In Canada: at least 20 DINs"
+description: "Trazodone Hydrochloride: predicted new indication obsessive-compulsive disorder (evidence level L3). In Canada: at least 20 DINs"
 ---
 
 # Trazodone Hydrochloride
 {: .fs-9 }
 
-Evidence Level: **L3** | Predicted Indications: **9** 
+Evidence Level: **L3** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L3** | Predicted Indications: **9**
 
 </div>
 
-## Trazodone Hydrochloride: Obsessive-compulsive disorder
+## Trazodone Hydrochloride: serotonin antagonist and reuptake inhibitor → obsessive-compulsive disorder
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -48,11 +45,10 @@ Trazodone is a serotonergic antidepressant. The TxGNN model predicts it may be u
 | Item | Content |
 |------|------|
 | Original Indication | Not recorded in the local data |
-| Predicted New Indication | Obsessive-compulsive disorder |
+| Predicted New Indication | obsessive-compulsive disorder |
 | TxGNN Prediction Score | 0.9995 |
 | Evidence Level | L3 |
 | Canada Market Status | Marketed (marketed DINs on record: at least 20) |
-| Number of DINs | at least 20 |
 | Recommended Decision | Hold |
 
 ---

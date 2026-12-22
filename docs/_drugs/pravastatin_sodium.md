@@ -2,20 +2,17 @@
 layout: default
 title: Pravastatin Sodium
 parent: Model Prediction Only (L5)
-nav_order: 907
+nav_order: 906
 evidence_level: L5
-indication_count: 6
-drugbank_id: DB00175
-monitor_inn: "Pravastatin"
-predicted_indications: ["HIV infectious disease", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter", "feline acquired immunodeficiency syndrome", "simian immunodeficiency virus infection", "hypoalphalipoproteinemia", "cholesterol-ester transfer protein deficiency"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Pravastatin Sodium: predicted new indication HIV infectious disease (evidence level L5). In Canada: at least 20 DINs"
+description: "Pravastatin Sodium: predicted new indication HIV infectious disease (evidence level L5). Approved use: —"
 ---
 
 # Pravastatin Sodium
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **6** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **6**
 
 </div>
 
-## Pravastatin Sodium: HIV infectious disease
+## Pravastatin Sodium: HMG-CoA reductase inhibitor (statin) → HIV infectious disease
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -49,12 +46,11 @@ The data compiled for this report include **13 clinical trials** and **20 public
 
 | Item | Content |
 |------|------|
-| Original Indication | Not recorded in the local data |
+| Original Indication | — |
 | Predicted New Indication | HIV infectious disease |
 | TxGNN Prediction Score | 0.9974 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs on record: at least 20) |
-| Number of DINs | at least 20 |
 | Recommended Decision | Hold |
 
 ---

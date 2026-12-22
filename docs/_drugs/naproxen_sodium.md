@@ -2,20 +2,17 @@
 layout: default
 title: Naproxen Sodium
 parent: Model Prediction Only (L5)
-nav_order: 764
+nav_order: 763
 evidence_level: L5
-indication_count: 4
-drugbank_id: DB00788
-monitor_inn: "Naproxen"
-predicted_indications: ["brachydactyly-syndactyly syndrome", "colobomatous microphthalmia-rhizomelic dysplasia syndrome", "acromesomelic dysplasia, Hunter-Thompson type", "brachyolmia-amelogenesis imperfecta syndrome"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Naproxen Sodium: predicted new indication Brachydactyly-syndactyly syndrome (evidence level L5). In Canada: at least 20 DINs"
+description: "Naproxen Sodium: predicted new indication brachydactyly-syndactyly syndrome (evidence level L5)."
 ---
 
 # Naproxen Sodium
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **4** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **4**
 
 </div>
 
-## Naproxen Sodium: Brachydactyly-syndactyly syndrome
+## Naproxen Sodium: Non-selective COX inhibitor (NSAID) → brachydactyly-syndactyly syndrome
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -47,12 +44,11 @@ There are currently **0 clinical trials** and **0 publications** supporting this
 
 | Item | Content |
 |------|------|
-| Original Indication | Not recorded in the local data |
-| Predicted New Indication | Brachydactyly-syndactyly syndrome |
+| Original Indication | (filled by the program from local licence records) |
+| Predicted New Indication | brachydactyly-syndactyly syndrome |
 | TxGNN Prediction Score | 0.9935 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs on record: at least 20) |
-| Number of DINs | at least 20 |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

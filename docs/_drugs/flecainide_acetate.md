@@ -2,20 +2,17 @@
 layout: default
 title: Flecainide Acetate
 parent: Model Prediction Only (L5)
-nav_order: 450
+nav_order: 449
 evidence_level: L5
-indication_count: 9
-drugbank_id: DB01195
-monitor_inn: "Flecainide"
-predicted_indications: ["stroke disorder", "sick sinus syndrome 2, autosomal dominant", "ABri amyloidosis", "sarcoglycanopathy", "Wildervanck syndrome", "macrocephaly, dysmorphic facies, and psychomotor retardation", "duodenal obstruction", "cerebrovascular disorder", "nephrogenic syndrome of inappropriate antidiuresis"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Flecainide Acetate: predicted new indication Stroke disorder (evidence level L5). In Canada: 10 DINs (10 marketed)"
+description: "Flecainide Acetate: predicted new indication stroke disorder (evidence level L5). Approved use: Not recorded in local data"
 ---
 
 # Flecainide Acetate
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **9** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **9**
 
 </div>
 
-## Flecainide Acetate: Stroke disorder
+## Flecainide Acetate: Class Ic sodium channel blocker → stroke disorder
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -47,12 +44,11 @@ Flecainide acetate is a sodium channel blocker marketed in Canada. The TxGNN mod
 
 | Item | Content |
 |------|------|
-| Original Indication | Not recorded in the local data |
-| Predicted New Indication | Stroke disorder |
+| Original Indication | Not recorded in local data |
+| Predicted New Indication | stroke disorder |
 | TxGNN Prediction Score | 0.9991 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 10 of 10) |
-| Number of DINs | 10 (marketed: 10) |
 | Recommended Decision | Hold |
 
 ---

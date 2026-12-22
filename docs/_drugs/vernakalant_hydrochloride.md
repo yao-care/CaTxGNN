@@ -2,20 +2,17 @@
 layout: default
 title: Vernakalant Hydrochloride
 parent: Model Prediction Only (L5)
-nav_order: 1156
+nav_order: 1155
 evidence_level: L5
-indication_count: 5
-drugbank_id: DB06217
-monitor_inn: "Vernakalant"
-predicted_indications: ["stroke disorder", "sick sinus syndrome 2, autosomal dominant", "sarcoglycanopathy", "Wildervanck syndrome", "ABri amyloidosis"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Vernakalant Hydrochloride: predicted new indication Stroke disorder (evidence level L5). In Canada: 1 DIN (1 marketed)"
+description: "Vernakalant Hydrochloride: predicted new indication stroke disorder (evidence level L5). Approved use: Not recorded"
 ---
 
 # Vernakalant Hydrochloride
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **5** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **5**
 
 </div>
 
-## Vernakalant Hydrochloride: Stroke disorder
+## Vernakalant: atrial-selective antiarrhythmic ion-channel blocker → stroke disorder
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -48,12 +45,11 @@ The TxGNN model predicts it may be relevant to **stroke disorder**, but **no cli
 
 | Item | Content |
 |------|------|
-| Original Indication | Not recorded in the local data |
-| Predicted New Indication | Stroke disorder |
+| Original Indication | Not recorded |
+| Predicted New Indication | stroke disorder |
 | TxGNN Prediction Score | 0.9983 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 1 of 1) |
-| Number of DINs | 1 (marketed: 1) |
 | Recommended Decision | Hold |
 
 ---

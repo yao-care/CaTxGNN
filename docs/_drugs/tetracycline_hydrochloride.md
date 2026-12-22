@@ -2,20 +2,17 @@
 layout: default
 title: Tetracycline Hydrochloride
 parent: Model Prediction Only (L5)
-nav_order: 1072
+nav_order: 1071
 evidence_level: L5
-indication_count: 4
-drugbank_id: DB00759
-monitor_inn: "Tetracycline"
-predicted_indications: ["punctate epithelial keratoconjunctivitis", "chronic ethmoidal sinusitis", "chronic rhinosinusitis", "paranasal sinus neoplasm (disease)"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Tetracycline Hydrochloride: predicted new indication Punctate epithelial keratoconjunctivitis (evidence level L5). In Canada: 2 DINs (2 marketed)"
+description: "Tetracycline Hydrochloride: predicted new indication punctate epithelial keratoconjunctivitis (evidence level L5). Approved use: (filled in by the program)"
 ---
 
 # Tetracycline Hydrochloride
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **4** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **4**
 
 </div>
 
-## Tetracycline Hydrochloride: Punctate epithelial keratoconjunctivitis
+## Tetracycline Hydrochloride: tetracycline-class antibiotic → punctate epithelial keratoconjunctivitis
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -49,12 +46,11 @@ Evidence is very limited: **no registered clinical trials** and **1 publication*
 
 | Item | Content |
 |------|------|
-| Original Indication | Not recorded in the local data |
-| Predicted New Indication | Punctate epithelial keratoconjunctivitis |
+| Original Indication | (filled in by the program) |
+| Predicted New Indication | punctate epithelial keratoconjunctivitis |
 | TxGNN Prediction Score | 0.9958 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 2 of 2) |
-| Number of DINs | 2 (marketed: 2) |
 | Recommended Decision | Hold |
 
 ---

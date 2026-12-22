@@ -2,20 +2,17 @@
 layout: default
 title: Labetalol Hydrochloride
 parent: Model Prediction Only (L5)
-nav_order: 615
+nav_order: 614
 evidence_level: L5
-indication_count: 3
-drugbank_id: DB00598
-monitor_inn: "Labetalol"
-predicted_indications: ["malignant hypertensive renal disease", "pulmonary hypertension owing to lung disease and/or hypoxia", "pulmonary hypertension with unclear multifactorial mechanism"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Labetalol Hydrochloride: predicted new indication Malignant hypertensive renal disease (evidence level L5). In Canada: 11 DINs (10 marketed)"
+description: "Labetalol Hydrochloride: predicted new indication malignant hypertensive renal disease (evidence level L5). Approved use: Not recorded"
 ---
 
 # Labetalol Hydrochloride
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **3** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **3**
 
 </div>
 
-## Labetalol Hydrochloride: Malignant hypertensive renal disease
+## Labetalol Hydrochloride: Combined alpha-1/beta-adrenergic blocker → malignant hypertensive renal disease (malignant hypertensive renal disease)
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -49,12 +46,11 @@ However, **no clinical trials and no publications** directly studying this disea
 
 | Item | Content |
 |------|------|
-| Original Indication | Not recorded in the local data |
-| Predicted New Indication | Malignant hypertensive renal disease |
+| Original Indication | Not recorded |
+| Predicted New Indication | malignant hypertensive renal disease |
 | TxGNN Prediction Score | 0.9908 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 10 of 11; cancelled: 1) |
-| Number of DINs | 11 (marketed: 10) |
 | Recommended Decision | Hold |
 
 ---

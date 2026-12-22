@@ -2,20 +2,17 @@
 layout: default
 title: Dl-Methionine
 parent: Model Prediction Only (L5)
-nav_order: 344
+nav_order: 343
 evidence_level: L5
-indication_count: 10
-drugbank_id: DB00134
-monitor_inn: "Methionine"
-predicted_indications: ["acne (disease)", "severe nonproliferative diabetic retinopathy", "diabetes mellitus type 2 associated cataract", "nuclear senile cataract", "craniostenosis cataract", "immature cataract", "cortical cataract", "mature cataract", "tetanic cataract", "diabetic cataract"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Dl-Methionine: predicted new indication Acne (disease) (evidence level L5). In Canada: at least 20 DINs"
+description: "Dl-Methionine: predicted new indication acne (evidence level L5). Approved use: —"
 ---
 
 # Dl-Methionine
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **10** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **10**
 
 </div>
 
-## Dl-Methionine: Acne (disease)
+## DL-Methionine: sulfur-containing amino acid → acne
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -47,12 +44,11 @@ DL-Methionine is a sulfur-containing amino acid. The TxGNN model predicts it may
 
 | Item | Content |
 |------|------|
-| Original Indication | Not recorded in the local data |
-| Predicted New Indication | Acne (disease) |
+| Original Indication | — |
+| Predicted New Indication | acne |
 | TxGNN Prediction Score | 1.0000 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs on record: at least 20) |
-| Number of DINs | at least 20 |
 | Recommended Decision | Hold |
 
 ---

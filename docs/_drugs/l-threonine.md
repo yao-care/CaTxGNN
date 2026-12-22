@@ -2,19 +2,16 @@
 layout: default
 title: L-Threonine
 parent: Model Prediction Only (L5)
-nav_order: 611
+nav_order: 610
 evidence_level: L5
-indication_count: 1
-drugbank_id: DB00156
-monitor_inn: "Threonine"
-predicted_indications: ["gastroparesis (disease)"]
+indication_count: 0
 last_modified_at: 2026-12-22
 ---
 
 # L-Threonine
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **1** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -36,9 +33,6 @@ Evidence Level: **L5** | Predicted Indications: **1**
 這份報告我沒有產出。我上一次的回覆被安全分類器中斷，內容已被扣留，因此我不會重新生成或換個方式改寫。我不知道是哪個部分觸發了分類器；這次中斷不是工具或 API 錯誤。
 
 如果您認為這是誤判，可以向平台回報，並附上這次請求，方便對方查核。這份報告若有時效需求，建議先交由人工撰寫或審閱。其他與此無關的工作，我可以繼續協助。
-## L-Threonine: Gastroparesis (disease)
-{: .text-alpha }
-
 ## Canada Market Information
 
 <!-- licenses:begin -->

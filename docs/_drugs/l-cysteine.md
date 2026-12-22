@@ -2,20 +2,17 @@
 layout: default
 title: L-Cysteine
 parent: Moderate Evidence (L3-L4)
-nav_order: 605
+nav_order: 604
 evidence_level: L4
-indication_count: 7
-drugbank_id: DB00151
-monitor_inn: "Cysteine"
-predicted_indications: ["dry eye syndrome", "closed-angle glaucoma", "nasal cavity disease", "acute laryngopharyngitis", "pharyngitis", "exercise-induced malignant hyperthermia", "angle-closure glaucoma"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "L-Cysteine: predicted new indication Dry eye syndrome (evidence level L4). In Canada: 1 DIN (1 marketed)"
+description: "L-Cysteine: predicted new indication dry eye syndrome (evidence level L4)."
 ---
 
 # L-Cysteine
 {: .fs-9 }
 
-Evidence Level: **L4** | Predicted Indications: **7** 
+Evidence Level: **L4** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L4** | Predicted Indications: **7**
 
 </div>
 
-## L-Cysteine: Dry eye syndrome
+## L-Cysteine: sulfur-containing amino acid → dry eye syndrome
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -48,12 +45,11 @@ The TxGNN model predicts it may be useful for **dry eye syndrome**, but the data
 
 | Item | Content |
 |------|------|
-| Original Indication | Not recorded in the local data |
-| Predicted New Indication | Dry eye syndrome |
+| Original Indication | (filled in by the program from local licence records) |
+| Predicted New Indication | dry eye syndrome |
 | TxGNN Prediction Score | 0.9998 |
 | Evidence Level | L4 |
 | Canada Market Status | Marketed (marketed DINs: 1 of 1) |
-| Number of DINs | 1 (marketed: 1) |
 | Recommended Decision | Hold |
 
 ---

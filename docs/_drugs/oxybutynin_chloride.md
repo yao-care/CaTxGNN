@@ -2,20 +2,17 @@
 layout: default
 title: Oxybutynin Chloride
 parent: Model Prediction Only (L5)
-nav_order: 823
+nav_order: 822
 evidence_level: L5
-indication_count: 3
-drugbank_id: DB01062
-monitor_inn: "Oxybutynin"
-predicted_indications: ["restless legs syndrome", "gastroduodenitis", "peptic ulcer disease"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Oxybutynin Chloride: predicted new indication Restless legs syndrome (evidence level L5). In Canada: 6 DINs (5 marketed, 1 dormant)"
+description: "Oxybutynin Chloride: predicted new indication restless legs syndrome (evidence level L5). Approved use: Not recorded in local data"
 ---
 
 # Oxybutynin Chloride
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **3** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **3**
 
 </div>
 
-## Oxybutynin Chloride: Restless legs syndrome
+## Oxybutynin Chloride: Muscarinic antagonist (antispasmodic) → restless legs syndrome
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -45,12 +42,11 @@ Oxybutynin chloride is an antimuscarinic, antispasmodic drug. The TxGNN model pr
 
 | Item | Content |
 |------|------|
-| Original Indication | Not recorded in the local data |
-| Predicted New Indication | Restless legs syndrome |
+| Original Indication | Not recorded in local data |
+| Predicted New Indication | restless legs syndrome |
 | TxGNN Prediction Score | 0.9974 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 5 of 6; dormant: 1) |
-| Number of DINs | 6 (marketed: 5) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?
@@ -86,7 +82,7 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
-Only five are shown above; the sixth (TEVA-OXYBUTYNIN, DIN 02230394) is also valid.
+Five of the six licences are valid single-ingredient products and one is not currently marketed. Only five are shown above; the sixth (TEVA-OXYBUTYNIN, DIN 02230394) is also valid.
 
 ## Safety Considerations
 

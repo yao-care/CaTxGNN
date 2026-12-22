@@ -2,20 +2,17 @@
 layout: default
 title: Losartan Potassium
 parent: Moderate Evidence (L3-L4)
-nav_order: 667
+nav_order: 666
 evidence_level: L4
-indication_count: 7
-drugbank_id: DB00678
-monitor_inn: "Losartan"
-predicted_indications: ["malignant hypertensive renal disease", "pulmonary hypertension owing to lung disease and/or hypoxia", "pulmonary hypertension with unclear multifactorial mechanism", "Braddock syndrome", "Prinzmetal angina", "autosomal dominant familial hematuria-retinal arteriolar tortuosity-contractures syndrome", "brain small vessel disease 1 with or without ocular anomalies"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Losartan Potassium: predicted new indication Malignant hypertensive renal disease (evidence level L4). In Canada: at least 20 DINs"
+description: "Losartan Potassium: predicted new indication malignant hypertensive renal disease (evidence level L4). In Canada: at least 20 DINs"
 ---
 
 # Losartan Potassium
 {: .fs-9 }
 
-Evidence Level: **L4** | Predicted Indications: **7** 
+Evidence Level: **L4** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L4** | Predicted Indications: **7**
 
 </div>
 
-## Losartan Potassium: Malignant hypertensive renal disease
+## Losartan Potassium: Angiotensin II type 1 receptor blocker → malignant hypertensive renal disease
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -49,11 +46,10 @@ The TxGNN model predicts it may be useful for **malignant hypertensive renal dis
 | Item | Content |
 |------|------|
 | Original Indication | Not recorded in the local data |
-| Predicted New Indication | Malignant hypertensive renal disease |
+| Predicted New Indication | malignant hypertensive renal disease |
 | TxGNN Prediction Score | 0.9973 |
 | Evidence Level | L4 |
 | Canada Market Status | Marketed (marketed DINs on record: at least 20) |
-| Number of DINs | at least 20 |
 | Recommended Decision | Hold |
 
 ---

@@ -1,21 +1,18 @@
 ---
 layout: default
 title: Pseudoephedrine Sulfate
-parent: Model Prediction Only (L5)
-nav_order: 934
-evidence_level: L5
-indication_count: 2
-drugbank_id: DB00852
-monitor_inn: "Pseudoephedrine"
-predicted_indications: ["nasal cavity disease", "allergic urticaria"]
+parent: Moderate Evidence (L3-L4)
+nav_order: 933
+evidence_level: L4
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Pseudoephedrine Sulfate: predicted new indication Nasal cavity disease (evidence level L5). In Canada: at least 20 DINs"
+description: "Pseudoephedrine Sulfate: predicted new indication nasal cavity disease (evidence level L4). Approved use: —"
 ---
 
 # Pseudoephedrine Sulfate
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **2** 
+Evidence Level: **L4** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **2**
 
 </div>
 
-## Pseudoephedrine Sulfate: Nasal cavity disease
+## Pseudoephedrine Sulfate: Alpha-adrenergic sympathomimetic decongestant → nasal cavity disease
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -47,12 +44,11 @@ The evidence is **0 clinical trials** and **7 publications**, which are mostly p
 
 | Item | Content |
 |------|------|
-| Original Indication | Not recorded in the local data |
-| Predicted New Indication | Nasal cavity disease |
+| Original Indication | — |
+| Predicted New Indication | nasal cavity disease |
 | TxGNN Prediction Score | 0.9975 |
-| Evidence Level | L5 |
+| Evidence Level | L4 |
 | Canada Market Status | Marketed (marketed DINs on record: at least 19; cancelled: 1) |
-| Number of DINs | at least 20 |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

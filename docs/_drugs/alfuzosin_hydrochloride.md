@@ -4,10 +4,7 @@ title: Alfuzosin Hydrochloride
 parent: Model Prediction Only (L5)
 nav_order: 33
 evidence_level: L5
-indication_count: 10
-drugbank_id: DB00346
-monitor_inn: "Alfuzosin"
-predicted_indications: ["Ambras type hypertrichosis universalis congenita", "hypertrichosis (disease)", "malformation syndrome with odontal and/or periodontal component", "syndrome with a Dandy-Walker malformation as major feature", "isolated genetic hair shaft abnormality", "familial isolated trichomegaly", "allergic urticaria", "persistent fetal circulation syndrome", "hypotrichosis simplex of the scalp", "congenital hypotrichosis milia"]
+indication_count: 0
 last_modified_at: 2026-12-22
 description: "Alfuzosin Hydrochloride: predicted new indication Ambras type hypertrichosis universalis congenita (evidence level L5). In Canada: 6 DINs (6 marketed)"
 ---
@@ -15,7 +12,7 @@ description: "Alfuzosin Hydrochloride: predicted new indication Ambras type hype
 # Alfuzosin Hydrochloride
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **10** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **10**
 
 </div>
 
-## Alfuzosin Hydrochloride: Ambras type hypertrichosis universalis congenita
+## Alfuzosin Hydrochloride: alpha-1 adrenergic antagonist → Ambras type hypertrichosis universalis congenita
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -48,10 +45,9 @@ The TxGNN model predicts it may be relevant to **Ambras type hypertrichosis univ
 |------|------|
 | Original Indication | Not recorded in the local data |
 | Predicted New Indication | Ambras type hypertrichosis universalis congenita |
-| TxGNN Prediction Score | 1.0000 |
+| TxGNN Prediction Score | 0.9999 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 6 of 6) |
-| Number of DINs | 6 (marketed: 6) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

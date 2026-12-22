@@ -2,20 +2,17 @@
 layout: default
 title: Neostigmine Methylsulfate
 parent: Model Prediction Only (L5)
-nav_order: 770
+nav_order: 769
 evidence_level: L5
-indication_count: 7
-drugbank_id: DB01400
-monitor_inn: "Neostigmine"
-predicted_indications: ["autoimmune disease of peripheral nervous system", "disease of receptor activity", "hypersplenism (disease)", "atypical hemolytic-uremic syndrome with B factor anomaly", "bronchitis", "fetal akinesia deformation sequence", "myasthenia, congenital, refractory to acetylcholinesterase inhibitors"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Neostigmine Methylsulfate: predicted new indication Autoimmune disease of peripheral nervous system (evidence level L5). In Canada: 6 DINs (6 marketed)"
+description: "Neostigmine Methylsulfate: predicted new indication autoimmune disease of peripheral nervous system (evidence level L5). Approved use: Not recorded"
 ---
 
 # Neostigmine Methylsulfate
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **7** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **7**
 
 </div>
 
-## Neostigmine Methylsulfate: Autoimmune disease of peripheral nervous system
+## Neostigmine Methylsulfate: Reversible acetylcholinesterase inhibitor → autoimmune disease of peripheral nervous system
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -46,12 +43,11 @@ The TxGNN model predicts it may be relevant to **autoimmune disease of periphera
 
 | Item | Content |
 |------|------|
-| Original Indication | Not recorded in the local data |
-| Predicted New Indication | Autoimmune disease of peripheral nervous system |
+| Original Indication | Not recorded |
+| Predicted New Indication | autoimmune disease of peripheral nervous system |
 | TxGNN Prediction Score | 0.9997 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 6 of 6) |
-| Number of DINs | 6 (marketed: 6) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

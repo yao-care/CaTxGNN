@@ -2,20 +2,17 @@
 layout: default
 title: Oxymetazoline Hydrochloride
 parent: Model Prediction Only (L5)
-nav_order: 825
+nav_order: 824
 evidence_level: L5
-indication_count: 2
-drugbank_id: DB00935
-monitor_inn: "Oxymetazoline"
-predicted_indications: ["nasal cavity disease", "headache disorder"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Oxymetazoline Hydrochloride: predicted new indication Nasal cavity disease (evidence level L5). In Canada: 15 DINs (15 marketed)"
+description: "Oxymetazoline Hydrochloride: predicted new indication nasal cavity disease (evidence level L5). Approved use: Not recorded"
 ---
 
 # Oxymetazoline Hydrochloride
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **2** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **2**
 
 </div>
 
-## Oxymetazoline Hydrochloride: Nasal cavity disease
+## Oxymetazoline Hydrochloride: Alpha-adrenergic agonist nasal decongestant → nasal cavity disease
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -48,12 +45,11 @@ The TxGNN model predicts it may be effective for **nasal cavity disease**, but t
 
 | Item | Content |
 |------|------|
-| Original Indication | Not recorded in the local data |
-| Predicted New Indication | Nasal cavity disease |
+| Original Indication | Not recorded |
+| Predicted New Indication | nasal cavity disease |
 | TxGNN Prediction Score | 0.9996 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 15 of 15) |
-| Number of DINs | 15 (marketed: 15) |
 | Recommended Decision | Hold |
 
 ---

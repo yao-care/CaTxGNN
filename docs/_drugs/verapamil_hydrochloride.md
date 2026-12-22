@@ -2,20 +2,17 @@
 layout: default
 title: Verapamil Hydrochloride
 parent: Model Prediction Only (L5)
-nav_order: 1154
+nav_order: 1153
 evidence_level: L5
-indication_count: 6
-drugbank_id: DB00661
-monitor_inn: "Verapamil"
-predicted_indications: ["obsolete bundle branch block", "malignant hypertensive renal disease", "pulmonary hypertension with unclear multifactorial mechanism", "pulmonary hypertension owing to lung disease and/or hypoxia", "Braddock syndrome", "periodic paralysis with transient compartment-like syndrome"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Verapamil Hydrochloride: predicted new indication Obsolete bundle branch block (evidence level L5). In Canada: 5 DINs (5 marketed)"
+description: "Verapamil Hydrochloride: predicted new indication obsolete bundle branch block (evidence level L5). In Canada: 5 DINs (5 marketed)"
 ---
 
 # Verapamil Hydrochloride
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **6** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **6**
 
 </div>
 
-## Verapamil Hydrochloride: Obsolete bundle branch block
+## Verapamil Hydrochloride: L-type calcium channel blocker → obsolete bundle branch block (obsolete bundle branch block)
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -48,11 +45,10 @@ However, **no clinical trials and no publications** directly support this predic
 | Item | Content |
 |------|------|
 | Original Indication | Not recorded in the local data |
-| Predicted New Indication | Obsolete bundle branch block |
+| Predicted New Indication | obsolete bundle branch block |
 | TxGNN Prediction Score | 0.9962 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 5 of 5) |
-| Number of DINs | 5 (marketed: 5) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

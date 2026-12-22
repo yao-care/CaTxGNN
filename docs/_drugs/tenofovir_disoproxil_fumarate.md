@@ -1,21 +1,18 @@
 ---
 layout: default
 title: Tenofovir Disoproxil Fumarate
-parent: Model Prediction Only (L5)
-nav_order: 1059
-evidence_level: L5
-indication_count: 4
-drugbank_id: DB00300
-monitor_inn: "Tenofovir disoproxil"
-predicted_indications: ["feline acquired immunodeficiency syndrome", "simian immunodeficiency virus infection", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter", "obsolete familial combined hyperlipidemia"]
+parent: Moderate Evidence (L3-L4)
+nav_order: 1058
+evidence_level: L4
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Tenofovir Disoproxil Fumarate: predicted new indication Feline acquired immunodeficiency syndrome (evidence level L5). In Canada: at least 20 DINs"
+description: "Tenofovir Disoproxil Fumarate: predicted new indication feline acquired immunodeficiency syndrome (evidence level L4). Approved use: (filled in by the site program)"
 ---
 
 # Tenofovir Disoproxil Fumarate
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **4** 
+Evidence Level: **L4** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **4**
 
 </div>
 
-## Tenofovir Disoproxil Fumarate: Feline acquired immunodeficiency syndrome
+## Tenofovir Disoproxil Fumarate: Nucleotide reverse transcriptase inhibitor → feline acquired immunodeficiency syndrome
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -45,12 +42,11 @@ Tenofovir disoproxil fumarate is an antiviral that acts as a reverse transcripta
 
 | Item | Content |
 |------|------|
-| Original Indication | Not recorded in the local data |
-| Predicted New Indication | Feline acquired immunodeficiency syndrome |
+| Original Indication | (filled in by the site program) |
+| Predicted New Indication | feline acquired immunodeficiency syndrome |
 | TxGNN Prediction Score | 0.9995 |
-| Evidence Level | L5 |
+| Evidence Level | L4 |
 | Canada Market Status | Marketed (marketed DINs on record: at least 20) |
-| Number of DINs | at least 20 |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

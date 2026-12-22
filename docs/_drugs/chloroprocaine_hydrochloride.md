@@ -2,12 +2,9 @@
 layout: default
 title: Chloroprocaine Hydrochloride
 parent: Model Prediction Only (L5)
-nav_order: 204
+nav_order: 203
 evidence_level: L5
-indication_count: 1
-drugbank_id: DB01161
-monitor_inn: "Chloroprocaine"
-predicted_indications: ["cauda equina syndrome"]
+indication_count: 0
 last_modified_at: 2026-12-22
 description: "Chloroprocaine Hydrochloride: predicted new indication Cauda equina syndrome (evidence level L5). In Canada: 1 DIN (1 marketed)"
 ---
@@ -15,7 +12,7 @@ description: "Chloroprocaine Hydrochloride: predicted new indication Cauda equin
 # Chloroprocaine Hydrochloride
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **1** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **1**
 
 </div>
 
-## Chloroprocaine Hydrochloride: Cauda equina syndrome
+## Chloroprocaine Hydrochloride: Short-acting ester local anesthetic (sodium channel blocker) → Cauda Equina Syndrome
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -50,7 +47,6 @@ Chloroprocaine hydrochloride is a short-acting local anesthetic. The TxGNN model
 | TxGNN Prediction Score | 0.9901 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 1 of 1) |
-| Number of DINs | 1 (marketed: 1) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

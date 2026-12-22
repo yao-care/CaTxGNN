@@ -2,20 +2,17 @@
 layout: default
 title: Eflornithine Hydrochloride
 parent: Model Prediction Only (L5)
-nav_order: 373
+nav_order: 372
 evidence_level: L5
-indication_count: 2
-drugbank_id: DB06243
-monitor_inn: "Eflornithine"
-predicted_indications: ["esotropia", "neurotrophic keratopathy"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Eflornithine Hydrochloride: predicted new indication Esotropia (evidence level L5). In Canada: 1 DIN (1 marketed)"
+description: "Eflornithine Hydrochloride: predicted new indication 內斜視 (esotropia) (evidence level L5). In Canada: 1 DIN (1 marketed)"
 ---
 
 # Eflornithine Hydrochloride
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **2** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **2**
 
 </div>
 
-## Eflornithine Hydrochloride: Esotropia
+## Eflornithine Hydrochloride: ornithine decarboxylase inhibitor → 內斜視 (esotropia)
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -48,11 +45,10 @@ There are currently **no clinical trials** and **no publications** supporting th
 | Item | Content |
 |------|------|
 | Original Indication | Not recorded in the local data |
-| Predicted New Indication | Esotropia |
+| Predicted New Indication | 內斜視 (esotropia) |
 | TxGNN Prediction Score | 0.9985 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 1 of 1) |
-| Number of DINs | 1 (marketed: 1) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

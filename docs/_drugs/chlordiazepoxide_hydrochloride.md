@@ -2,20 +2,17 @@
 layout: default
 title: Chlordiazepoxide Hydrochloride
 parent: Model Prediction Only (L5)
-nav_order: 201
+nav_order: 200
 evidence_level: L5
-indication_count: 10
-drugbank_id: DB00475
-monitor_inn: "Chlordiazepoxide"
-predicted_indications: ["insomnia (disease)", "cauda equina syndrome", "obsolete neurogenic bladder (disease)", "attention deficit hyperactivity disorder, inattentive type", "specific developmental disorder", "sleep disorder, initiating and maintaining sleep", "antidepressant type abuse", "barbiturate abuse", "hallucinogen abuse", "myofascial pain syndrome"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Chlordiazepoxide Hydrochloride: predicted new indication Insomnia (disease) (evidence level L5). In Canada: 2 DINs (2 marketed)"
+description: "Chlordiazepoxide Hydrochloride: predicted new indication insomnia (disease) (evidence level L5). In Canada: 2 DINs (2 marketed)"
 ---
 
 # Chlordiazepoxide Hydrochloride
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **10** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,12 +31,13 @@ Evidence Level: **L5** | Predicted Indications: **10**
 
 </div>
 
-## Chlordiazepoxide Hydrochloride: Insomnia (disease)
+## Chlordiazepoxide Hydrochloride: Benzodiazepine (GABA-A positive allosteric modulator) → insomnia (disease)
 {: .text-alpha }
 
 ## One-Sentence Summary
 
 Chlordiazepoxide hydrochloride is a benzodiazepine that enhances GABA-A receptor activity and has sedative and anxiolytic effects.
+The TxGNN model predicts it may be effective for **insomnia (disease)**, with a score of 0.9999.
 No clinical trials are registered for this prediction, and the supporting literature is limited to **5 publications**, mostly older reviews and anxiety studies rather than direct insomnia efficacy data.
 
 ## Quick Overview
@@ -47,11 +45,10 @@ No clinical trials are registered for this prediction, and the supporting litera
 | Item | Content |
 |------|------|
 | Original Indication | Not recorded in the local data |
-| Predicted New Indication | Insomnia (disease) |
-| TxGNN Prediction Score | 1.0000 |
+| Predicted New Indication | insomnia (disease) |
+| TxGNN Prediction Score | 0.9999 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 2 of 2) |
-| Number of DINs | 2 (marketed: 2) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

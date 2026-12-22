@@ -2,20 +2,17 @@
 layout: default
 title: Phentolamine Mesylate
 parent: Model Prediction Only (L5)
-nav_order: 865
+nav_order: 864
 evidence_level: L5
-indication_count: 9
-drugbank_id: DB00692
-monitor_inn: "Phentolamine"
-predicted_indications: ["visceral calciphylaxis", "venous thoracic outlet syndrome", "arterial thoracic outlet syndrome", "neurogenic thoracic outlet syndrome", "blue toe syndrome", "angiodysplasia of stomach", "hemangioendothelioma", "atheroembolism of kidney", "idiopathic spontaneous coronary artery dissection"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Phentolamine Mesylate: predicted new indication Visceral calciphylaxis (evidence level L5). In Canada: 2 DINs (2 marketed)"
+description: "Phentolamine Mesylate: predicted new indication visceral calciphylaxis (evidence level L5). In Canada: 2 DINs (2 marketed)"
 ---
 
 # Phentolamine Mesylate
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **9** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **9**
 
 </div>
 
-## Phentolamine Mesylate: Visceral calciphylaxis
+## Phentolamine Mesylate: Non-selective alpha-adrenergic antagonist → visceral calciphylaxis
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -46,11 +43,10 @@ Phentolamine mesylate is an alpha-adrenergic blocking agent that causes vasodila
 | Item | Content |
 |------|------|
 | Original Indication | Not recorded in the local data |
-| Predicted New Indication | Visceral calciphylaxis |
-| TxGNN Prediction Score | 1.0000 |
+| Predicted New Indication | visceral calciphylaxis |
+| TxGNN Prediction Score | 0.9999 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 2 of 2) |
-| Number of DINs | 2 (marketed: 2) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

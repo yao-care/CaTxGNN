@@ -1,5 +1,5 @@
 {
-  "_note": "FHIR MedicationKnowledge（DrugBank ID）→ 本站藥物頁的對照，只收本站沒有該 ID 的轉址頁或 front matter drugbank_id、靠其他站的 dbXXXXX 轉址頁／drugbank_id 指到同一網址 slug 才對到的資源（sources＝提供依據的站）。由母目錄 .claude/sync_fhir_levels.py 產生，scripts/check_seo_docs.py 用它檢查 FHIR 等級＝藥物頁頁首。",
+  "_note": "FHIR MedicationKnowledge（DrugBank ID）→ 本站藥物頁的對照，只收本站沒有該 ID 的轉址頁或 front matter drugbank_id、靠其他站的 dbXXXXX 轉址頁／drugbank_id 指到同一網址 slug 才對到的資源（sources＝提供依據的站），以及靠本站 front matter drugbank_id／去分隔符號同名／鹽類寫法才對到的資源（how＝對法）。由母目錄 .claude/sync_fhir_levels.py 產生，scripts/check_seo_docs.py 用它檢查 FHIR 等級＝藥物頁頁首。",
   "map": {
     "db00245": {
       "page": "benzatropine",
@@ -7,6 +7,10 @@
         "AuTxGNN",
         "NZTxGNN"
       ]
+    },
+    "db00325": {
+      "page": "nitroprusside",
+      "how": "drugbank_id"
     },
     "db00687": {
       "page": "fludrocortisone",
@@ -26,9 +30,14 @@
         "ESTxGNN",
         "ITTxGNN",
         "NZTxGNN",
+        "SgTxGNN",
         "UsTxGNN",
         "ZaTxGNN"
       ]
+    },
+    "db00956": {
+      "page": "hydrocodone",
+      "how": "drugbank_id"
     },
     "db04890": {
       "page": "bepotastine",

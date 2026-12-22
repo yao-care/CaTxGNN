@@ -2,20 +2,17 @@
 layout: default
 title: Formoterol Fumarate Dihydrate
 parent: Model Prediction Only (L5)
-nav_order: 479
+nav_order: 478
 evidence_level: L5
-indication_count: 2
-drugbank_id: DB00983
-monitor_inn: "Formoterol"
-predicted_indications: ["respiratory malformation", "Rienhoff syndrome"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Formoterol Fumarate Dihydrate: predicted new indication Respiratory malformation (evidence level L5). In Canada: 9 DINs (9 marketed)"
+description: "Formoterol Fumarate Dihydrate: predicted new indication respiratory malformation (evidence level L5). In Canada: 9 DINs (9 marketed)"
 ---
 
 # Formoterol Fumarate Dihydrate
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **2** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **2**
 
 </div>
 
-## Formoterol Fumarate Dihydrate: Respiratory malformation
+## Formoterol Fumarate Dihydrate: Long-acting beta-2 agonist bronchodilator → respiratory malformation
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -48,11 +45,10 @@ No clinical trials and no publications directly studying this condition were fou
 | Item | Content |
 |------|------|
 | Original Indication | Not recorded in the local data |
-| Predicted New Indication | Respiratory malformation |
+| Predicted New Indication | respiratory malformation |
 | TxGNN Prediction Score | 0.9992 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 9 of 9) |
-| Number of DINs | 9 (marketed: 9) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

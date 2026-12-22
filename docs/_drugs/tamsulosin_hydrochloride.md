@@ -2,20 +2,17 @@
 layout: default
 title: Tamsulosin Hydrochloride
 parent: Model Prediction Only (L5)
-nav_order: 1046
+nav_order: 1045
 evidence_level: L5
-indication_count: 10
-drugbank_id: DB00706
-monitor_inn: "Tamsulosin"
-predicted_indications: ["Ambras type hypertrichosis universalis congenita", "hypertrichosis (disease)", "malformation syndrome with odontal and/or periodontal component", "syndrome with a Dandy-Walker malformation as major feature", "isolated genetic hair shaft abnormality", "hypotrichosis simplex of the scalp", "congenital hypotrichosis milia", "diffuse alopecia areata", "alopecia", "migraine with brainstem aura"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Tamsulosin Hydrochloride: predicted new indication Ambras type hypertrichosis universalis congenita (evidence level L5). In Canada: 10 DINs (10 marketed)"
+description: "Tamsulosin Hydrochloride: predicted new indication Ambras type hypertrichosis universalis congenita (evidence level L5). Approved use: Not recorded"
 ---
 
 # Tamsulosin Hydrochloride
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **10** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **10**
 
 </div>
 
-## Tamsulosin Hydrochloride: Ambras type hypertrichosis universalis congenita
+## Tamsulosin Hydrochloride: alpha-1 adrenergic receptor antagonist → Ambras type hypertrichosis universalis congenita
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -47,12 +44,11 @@ There are **no clinical trials** and **no publications** that directly study thi
 
 | Item | Content |
 |------|------|
-| Original Indication | Not recorded in the local data |
+| Original Indication | Not recorded |
 | Predicted New Indication | Ambras type hypertrichosis universalis congenita |
-| TxGNN Prediction Score | 1.0000 |
+| TxGNN Prediction Score | 0.9999 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 10 of 10) |
-| Number of DINs | 10 (marketed: 10) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

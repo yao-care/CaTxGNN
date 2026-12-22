@@ -2,20 +2,17 @@
 layout: default
 title: L-Valine
 parent: Model Prediction Only (L5)
-nav_order: 613
+nav_order: 612
 evidence_level: L5
-indication_count: 10
-drugbank_id: DB00161
-monitor_inn: "Valine"
-predicted_indications: ["sclerosing cholangitis", "angle-closure glaucoma", "hyperthyroidism", "traumatic glaucoma", "aqueous misdirection", "neovascular glaucoma", "glaucomatous atrophy of optic disc", "resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta", "obsolete bundle branch block", "hyperthyroxinemia"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "L-Valine: predicted new indication Sclerosing cholangitis (evidence level L5). In Canada: at least 20 DINs"
+description: "L-Valine: predicted new indication sclerosing cholangitis (evidence level L5). Approved use: Not recorded in local data"
 ---
 
 # L-Valine
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **10** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **10**
 
 </div>
 
-## L-Valine: Sclerosing cholangitis
+## L-Valine: Branched-chain amino acid → sclerosing cholangitis
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -49,12 +46,11 @@ This is a research question, not a treatment recommendation.
 
 | Item | Content |
 |------|------|
-| Original Indication | Not recorded in the local data |
-| Predicted New Indication | Sclerosing cholangitis |
+| Original Indication | Not recorded in local data |
+| Predicted New Indication | sclerosing cholangitis |
 | TxGNN Prediction Score | 0.9942 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs on record: at least 20) |
-| Number of DINs | at least 20 |
 | Recommended Decision | Hold |
 
 ---

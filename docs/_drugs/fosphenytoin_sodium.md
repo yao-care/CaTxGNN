@@ -2,20 +2,17 @@
 layout: default
 title: Fosphenytoin Sodium
 parent: Model Prediction Only (L5)
-nav_order: 487
+nav_order: 486
 evidence_level: L5
-indication_count: 7
-drugbank_id: DB01320
-monitor_inn: "Fosphenytoin"
-predicted_indications: ["conjunctivitis", "nephrogenic syndrome of inappropriate antidiuresis", "Tourette syndrome", "manic bipolar affective disorder", "myositis fibrosa", "idiopathic granulomatous myositis", "fibromyalgia"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Fosphenytoin Sodium: predicted new indication Conjunctivitis (evidence level L5). In Canada: 1 DIN (1 marketed)"
+description: "Fosphenytoin Sodium: predicted new indication conjunctivitis (evidence level L5). In Canada: 1 DIN (1 marketed)"
 ---
 
 # Fosphenytoin Sodium
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **7** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **7**
 
 </div>
 
-## Fosphenytoin Sodium: Conjunctivitis
+## Fosphenytoin Sodium: Sodium channel-blocking phenytoin prodrug → conjunctivitis (conjunctivitis)
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -48,11 +45,10 @@ Fosphenytoin sodium is a prodrug of phenytoin, a sodium channel-blocking anticon
 | Item | Content |
 |------|------|
 | Original Indication | Not recorded in the local data |
-| Predicted New Indication | Conjunctivitis |
+| Predicted New Indication | conjunctivitis |
 | TxGNN Prediction Score | 0.9936 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 1 of 1) |
-| Number of DINs | 1 (marketed: 1) |
 | Recommended Decision | Hold |
 
 ---

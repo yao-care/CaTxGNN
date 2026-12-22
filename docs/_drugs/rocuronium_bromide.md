@@ -2,20 +2,17 @@
 layout: default
 title: Rocuronium Bromide
 parent: Model Prediction Only (L5)
-nav_order: 977
+nav_order: 976
 evidence_level: L5
-indication_count: 9
-drugbank_id: DB00728
-monitor_inn: "Rocuronium"
-predicted_indications: ["migraine disorder", "migraine with brainstem aura", "cauda equina syndrome", "atrophoderma vermiculata", "ulerythema ophryogenesis", "obsolete neurogenic bladder (disease)", "irritable bowel syndrome", "sciatic neuropathy", "headache disorder"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Rocuronium Bromide: predicted new indication Migraine disorder (evidence level L5). In Canada: 6 DINs (6 marketed)"
+description: "Rocuronium Bromide: predicted new indication 偏頭痛 (migraine disorder) (evidence level L5). In Canada: 6 DINs (6 marketed)"
 ---
 
 # Rocuronium Bromide
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **9** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **9**
 
 </div>
 
-## Rocuronium Bromide: Migraine disorder
+## Rocuronium Bromide: Non-depolarizing neuromuscular blocker (nicotinic receptor antagonist) → 偏頭痛 (migraine disorder)
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -47,11 +44,10 @@ The TxGNN model predicts it may be relevant for **偏頭痛 (migraine disorder)*
 | Item | Content |
 |------|------|
 | Original Indication | Not recorded in the local data |
-| Predicted New Indication | Migraine disorder |
+| Predicted New Indication | 偏頭痛 (migraine disorder) |
 | TxGNN Prediction Score | 0.9990 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 6 of 6) |
-| Number of DINs | 6 (marketed: 6) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

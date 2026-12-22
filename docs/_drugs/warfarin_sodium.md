@@ -1,21 +1,18 @@
 ---
 layout: default
 title: Warfarin Sodium
-parent: Model Prediction Only (L5)
-nav_order: 1174
-evidence_level: L5
-indication_count: 7
-drugbank_id: DB00682
-monitor_inn: "Warfarin"
-predicted_indications: ["heparin cofactor 2 deficiency", "factor 5 excess with spontaneous thrombosis", "antithrombin deficiency type 2", "thrombophilia", "rheumatoid arthritis", "breast fibrocystic disease", "benign mammary dysplasia"]
+parent: Moderate Evidence (L3-L4)
+nav_order: 1173
+evidence_level: L4
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Warfarin Sodium: predicted new indication Heparin cofactor 2 deficiency (evidence level L5). In Canada: 16 DINs (16 marketed)"
+description: "Warfarin Sodium: predicted new indication heparin cofactor 2 deficiency (evidence level L4). Approved use: (filled in by the program)"
 ---
 
 # Warfarin Sodium
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **7** 
+Evidence Level: **L4** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **7**
 
 </div>
 
-## Warfarin Sodium: Heparin cofactor 2 deficiency
+## Warfarin Sodium: vitamin K antagonist anticoagulant → heparin cofactor 2 deficiency
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -47,12 +44,11 @@ Support is limited to **3 case or family reports** and **no registered clinical 
 
 | Item | Content |
 |------|------|
-| Original Indication | Not recorded in the local data |
-| Predicted New Indication | Heparin cofactor 2 deficiency |
+| Original Indication | (filled in by the program) |
+| Predicted New Indication | heparin cofactor 2 deficiency |
 | TxGNN Prediction Score | 0.9987 |
-| Evidence Level | L5 |
+| Evidence Level | L4 |
 | Canada Market Status | Marketed (marketed DINs: 16 of 16) |
-| Number of DINs | 16 (marketed: 16) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

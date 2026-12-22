@@ -2,20 +2,17 @@
 layout: default
 title: Morphine Sulfate
 parent: Model Prediction Only (L5)
-nav_order: 752
+nav_order: 751
 evidence_level: L5
-indication_count: 10
-drugbank_id: DB00295
-monitor_inn: "Morphine"
-predicted_indications: ["myofascial pain syndrome", "manic bipolar affective disorder", "Tourette syndrome", "restless legs syndrome", "attention deficit hyperactivity disorder, inattentive type", "migraine disorder", "trichotillomania", "methemoglobinemia", "migraine with brainstem aura", "specific developmental disorder"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Morphine Sulfate: predicted new indication Myofascial pain syndrome (evidence level L5). In Canada: at least 20 DINs"
+description: "Morphine Sulfate: predicted new indication myofascial pain syndrome (evidence level L5). Approved use: Placeholder"
 ---
 
 # Morphine Sulfate
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **10** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **10**
 
 </div>
 
-## Morphine Sulfate: Myofascial pain syndrome
+## Morphine Sulfate: mu-opioid receptor agonist → myofascial pain syndrome
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -50,12 +47,11 @@ None of these publications directly tests systemic morphine in myofascial pain s
 
 | Item | Content |
 |------|------|
-| Original Indication | Not recorded in the local data |
-| Predicted New Indication | Myofascial pain syndrome |
+| Original Indication | Placeholder |
+| Predicted New Indication | myofascial pain syndrome |
 | TxGNN Prediction Score | 0.9975 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs on record: at least 20) |
-| Number of DINs | at least 20 |
 | Recommended Decision | Hold |
 
 ---

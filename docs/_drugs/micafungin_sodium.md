@@ -2,20 +2,17 @@
 layout: default
 title: Micafungin Sodium
 parent: Moderate Evidence (L3-L4)
-nav_order: 730
+nav_order: 729
 evidence_level: L3
-indication_count: 1
-drugbank_id: DB01141
-monitor_inn: "Micafungin"
-predicted_indications: ["urinary tract infection (disease)"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Micafungin Sodium: predicted new indication Urinary tract infection (disease) (evidence level L3). In Canada: 8 DINs (6 marketed)"
+description: "Micafungin Sodium: predicted new indication urinary tract infection (disease) (evidence level L3). In Canada: 8 DINs (6 marketed)"
 ---
 
 # Micafungin Sodium
 {: .fs-9 }
 
-Evidence Level: **L3** | Predicted Indications: **1** 
+Evidence Level: **L3** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L3** | Predicted Indications: **1**
 
 </div>
 
-## Micafungin Sodium: Urinary tract infection (disease)
+## Micafungin Sodium: Echinocandin Antifungal → urinary tract infection (disease)
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -48,11 +45,10 @@ These concern only *Candida* (fungal) urinary infections, so they do not support
 | Item | Content |
 |------|------|
 | Original Indication | Not recorded in the local data |
-| Predicted New Indication | Urinary tract infection (disease) |
+| Predicted New Indication | urinary tract infection (disease) |
 | TxGNN Prediction Score | 0.9903 |
 | Evidence Level | L3 (observational data, limited to *Candida* infection or candiduria) |
 | Canada Market Status | Marketed (marketed DINs: 6 of 8; cancelled: 2) |
-| Number of DINs | 8 (marketed: 6) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?
@@ -100,7 +96,7 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
-Micafungin is marketed in Canada. Approved indication text is not recorded in the local data.
+Micafungin is marketed in Canada. Single-ingredient products named Micafungin Sodium for Injection hold valid authorizations, while the authorizations for the Mycamine brand are cancelled. Approved indication text is not recorded in the local data.
 
 ## Safety Considerations
 

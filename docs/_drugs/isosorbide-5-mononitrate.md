@@ -2,20 +2,17 @@
 layout: default
 title: Isosorbide-5-Mononitrate
 parent: Model Prediction Only (L5)
-nav_order: 588
+nav_order: 587
 evidence_level: L5
-indication_count: 10
-drugbank_id: DB01020
-monitor_inn: "Isosorbide mononitrate"
-predicted_indications: ["hypertrichosis (disease)", "Ambras type hypertrichosis universalis congenita", "malformation syndrome with odontal and/or periodontal component", "syndrome with a Dandy-Walker malformation as major feature", "alopecia", "isolated genetic hair shaft abnormality", "hypotrichosis simplex of the scalp", "congenital hypotrichosis milia", "diffuse alopecia areata", "pulmonary arterial hypertension"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Isosorbide-5-Mononitrate: predicted new indication Hypertrichosis (disease) (evidence level L5). In Canada: 5 DINs (4 marketed, 1 dormant)"
+description: "Isosorbide-5-Mononitrate: predicted new indication 多毛症 (hypertrichosis) (evidence level L5). Approved use: Not recorded"
 ---
 
 # Isosorbide-5-Mononitrate
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **10** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **10**
 
 </div>
 
-## Isosorbide-5-Mononitrate: Hypertrichosis (disease)
+## Isosorbide-5-mononitrate: Nitric oxide donor vasodilator → 多毛症 (hypertrichosis)
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -47,12 +44,11 @@ The prediction rests on model output alone.
 
 | Item | Content |
 |------|------|
-| Original Indication | Not recorded in the local data |
-| Predicted New Indication | Hypertrichosis (disease) |
-| TxGNN Prediction Score | 1.0000 |
+| Original Indication | Not recorded |
+| Predicted New Indication | 多毛症 (hypertrichosis) |
+| TxGNN Prediction Score | 0.9999 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 4 of 5; dormant: 1) |
-| Number of DINs | 5 (marketed: 4) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?
@@ -86,6 +82,8 @@ Currently no related literature available.
 Source: Health Canada Drug Product Database (DPD); product names, active ingredients and status as recorded in the DPD, sorted by status and then by DIN.
 
 <!-- licenses:end -->
+
+Four of the five single-ingredient licences are valid, and one (IMDUR) is not marketed.
 
 ## Safety Considerations
 

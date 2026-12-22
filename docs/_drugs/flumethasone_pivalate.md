@@ -2,20 +2,17 @@
 layout: default
 title: Flumethasone Pivalate
 parent: Model Prediction Only (L5)
-nav_order: 456
+nav_order: 455
 evidence_level: L5
-indication_count: 10
-drugbank_id: DB00663
-monitor_inn: "Flumethasone"
-predicted_indications: ["alopecia areata", "alopecia mucinosa", "telogen effluvium", "hereditary hypotrichosis with recurrent skin vesicles", "Quinquaud's folliculitis decalvans", "alopecia antibody deficiency", "alopecia-intellectual disability-hypergonadotropic hypogonadism syndrome", "atrichia with papular lesions", "primary cutaneous B-cell lymphoma", "alopecia universalis onychodystrophy vitiligo"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Flumethasone Pivalate: predicted new indication Alopecia areata (evidence level L5). In Canada: 2 DINs (2 marketed)"
+description: "Flumethasone Pivalate: predicted new indication alopecia areata (evidence level L5). In Canada: 2 DINs (2 marketed)"
 ---
 
 # Flumethasone Pivalate
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **10** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **10**
 
 </div>
 
-## Flumethasone Pivalate: Alopecia areata
+## Flumethasone Pivalate: topical glucocorticoid → alopecia areata
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -46,11 +43,10 @@ Flumethasone pivalate is a topical glucocorticoid. The TxGNN model predicts it m
 | Item | Content |
 |------|------|
 | Original Indication | Not recorded in the local data |
-| Predicted New Indication | Alopecia areata |
+| Predicted New Indication | alopecia areata |
 | TxGNN Prediction Score | 0.9993 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 2 of 2) |
-| Number of DINs | 2 (marketed: 2) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

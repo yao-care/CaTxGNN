@@ -2,20 +2,17 @@
 layout: default
 title: Ropivacaine Hydrochloride
 parent: High Evidence (L1-L2)
-nav_order: 982
+nav_order: 981
 evidence_level: L2
-indication_count: 4
-drugbank_id: DB00296
-monitor_inn: "Ropivacaine"
-predicted_indications: ["migraine disorder", "migraine with brainstem aura", "nephrogenic syndrome of inappropriate antidiuresis", "dysthymic disorder"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Ropivacaine Hydrochloride: predicted new indication Migraine disorder (evidence level L2). In Canada: 6 DINs (6 marketed)"
+description: "Ropivacaine Hydrochloride: predicted new indication migraine disorder (evidence level L2). In Canada: 6 DINs (6 marketed)"
 ---
 
 # Ropivacaine Hydrochloride
 {: .fs-9 }
 
-Evidence Level: **L2** | Predicted Indications: **4** 
+Evidence Level: **L2** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L2** | Predicted Indications: **4**
 
 </div>
 
-## Ropivacaine Hydrochloride: Migraine disorder
+## Ropivacaine Hydrochloride: Amide local anesthetic (sodium channel blocker) → migraine disorder
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -48,11 +45,10 @@ with **2 clinical trials** and **3 publications** currently supporting this dire
 | Item | Content |
 |------|------|
 | Original Indication | Not recorded in the local data |
-| Predicted New Indication | Migraine disorder |
+| Predicted New Indication | migraine disorder |
 | TxGNN Prediction Score | 0.9965 |
 | Evidence Level | L2 |
 | Canada Market Status | Marketed (marketed DINs: 6 of 6) |
-| Number of DINs | 6 (marketed: 6) |
 | Recommended Decision | Proceed with Guardrails |
 
 ## Why is This Prediction Reasonable?

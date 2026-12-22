@@ -2,20 +2,17 @@
 layout: default
 title: Ipratropium Bromide
 parent: Model Prediction Only (L5)
-nav_order: 578
+nav_order: 577
 evidence_level: L5
-indication_count: 9
-drugbank_id: DB00332
-monitor_inn: "Ipratropium"
-predicted_indications: ["nasal cavity disease", "pharyngitis", "acute laryngopharyngitis", "respiratory malformation", "papillary conjunctivitis", "Rienhoff syndrome", "tracheal disease", "anaphylaxis", "food-dependent exercise-induced anaphylaxis"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Ipratropium Bromide: predicted new indication Nasal cavity disease (evidence level L5). In Canada: 12 DINs (12 marketed)"
+description: "Ipratropium Bromide: predicted new indication 鼻腔疾病 (nasal cavity disease) (evidence level L5). In Canada: 12 DINs (12 marketed)"
 ---
 
 # Ipratropium Bromide
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **9** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **9**
 
 </div>
 
-## Ipratropium Bromide: Nasal cavity disease
+## Ipratropium Bromide: Anticholinergic bronchodilator (muscarinic antagonist) → 鼻腔疾病 (nasal cavity disease)
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -50,11 +47,10 @@ The data compiled for this report contain **no clinical trials** and **2 publica
 | Item | Content |
 |------|------|
 | Original Indication | Not recorded in the local data |
-| Predicted New Indication | Nasal cavity disease |
+| Predicted New Indication | 鼻腔疾病 (nasal cavity disease) |
 | TxGNN Prediction Score | 0.9986 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 12 of 12) |
-| Number of DINs | 12 (marketed: 12) |
 | Recommended Decision | Hold |
 
 ---
@@ -107,7 +103,7 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
-Only the first five single-ingredient licences are listed here.
+Nine single-ingredient licences and three combination-product licences are valid. Only the first five single-ingredient licences are listed here.
 
 ---
 

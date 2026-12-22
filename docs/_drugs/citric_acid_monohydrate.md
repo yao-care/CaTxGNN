@@ -2,20 +2,17 @@
 layout: default
 title: Citric Acid Monohydrate
 parent: Model Prediction Only (L5)
-nav_order: 223
+nav_order: 222
 evidence_level: L5
-indication_count: 8
-drugbank_id: DB04272
-monitor_inn: "Citric acid"
-predicted_indications: ["stomach disease", "pharyngitis", "acute laryngopharyngitis", "postgastrectomy syndrome", "nasal cavity disease", "papillary conjunctivitis", "blepharoconjunctivitis", "rhinitis"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Citric Acid Monohydrate: predicted new indication Stomach disease (evidence level L5). In Canada: 10 DINs (10 marketed)"
+description: "Citric Acid Monohydrate: predicted new indication stomach disease (evidence level L5). In Canada: 10 DINs (10 marketed)"
 ---
 
 # Citric Acid Monohydrate
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **8** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **8**
 
 </div>
 
-## Citric Acid Monohydrate: Stomach disease
+## Citric Acid Monohydrate: citrate component of combination products → stomach disease
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -48,11 +45,10 @@ Citric acid monohydrate is currently marketed in Canada only as a component of c
 | Item | Content |
 |------|------|
 | Original Indication | Not recorded in the local data |
-| Predicted New Indication | Stomach disease |
+| Predicted New Indication | stomach disease |
 | TxGNN Prediction Score | 0.9974 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 10 of 10) |
-| Number of DINs | 10 (marketed: 10) |
 | Recommended Decision | Hold |
 
 ---

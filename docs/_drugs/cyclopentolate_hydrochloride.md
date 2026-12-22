@@ -2,20 +2,17 @@
 layout: default
 title: Cyclopentolate Hydrochloride
 parent: Model Prediction Only (L5)
-nav_order: 264
+nav_order: 263
 evidence_level: L5
-indication_count: 3
-drugbank_id: DB00979
-monitor_inn: "Cyclopentolate"
-predicted_indications: ["cauda equina syndrome", "obsolete neurogenic bladder (disease)", "irritable bowel syndrome"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Cyclopentolate Hydrochloride: predicted new indication Cauda equina syndrome (evidence level L5). In Canada: 3 DINs (3 marketed)"
+description: "Cyclopentolate Hydrochloride: predicted new indication 馬尾症候群 (cauda equina syndrome) (evidence level L5). Approved use: Not recorded"
 ---
 
 # Cyclopentolate Hydrochloride
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **3** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **3**
 
 </div>
 
-## Cyclopentolate Hydrochloride: Cauda equina syndrome
+## Cyclopentolate Hydrochloride: Muscarinic antagonist (anticholinergic) → 馬尾症候群 (cauda equina syndrome)
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -46,12 +43,11 @@ The TxGNN model predicts it may be effective for **cauda equina syndrome** (馬�
 
 | Item | Content |
 |------|------|
-| Original Indication | Not recorded in the local data |
-| Predicted New Indication | Cauda equina syndrome |
+| Original Indication | Not recorded |
+| Predicted New Indication | 馬尾症候群 (cauda equina syndrome) |
 | TxGNN Prediction Score | 0.9954 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 3 of 3) |
-| Number of DINs | 3 (marketed: 3) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

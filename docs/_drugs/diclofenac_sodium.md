@@ -2,20 +2,17 @@
 layout: default
 title: Diclofenac Sodium
 parent: Model Prediction Only (L5)
-nav_order: 325
+nav_order: 324
 evidence_level: L5
-indication_count: 10
-drugbank_id: DB00586
-monitor_inn: "Diclofenac"
-predicted_indications: ["hypotrichosis simplex of the scalp", "acromesomelic dysplasia, Hunter-Thompson type", "pseudoachondroplasia", "brachyolmia", "brachyolmia-amelogenesis imperfecta syndrome", "congenital hypotrichosis milia", "myosclerosis", "diffuse alopecia areata", "juvenile idiopathic arthritis", "WHIM syndrome"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Diclofenac Sodium: predicted new indication Hypotrichosis simplex of the scalp (evidence level L5). In Canada: at least 20 DINs"
+description: "Diclofenac Sodium: predicted new indication hypotrichosis simplex of the scalp (evidence level L5). In Canada: at least 20 DINs"
 ---
 
 # Diclofenac Sodium
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **10** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **10**
 
 </div>
 
-## Diclofenac Sodium: Hypotrichosis simplex of the scalp
+## Diclofenac Sodium: NSAID (COX inhibitor) → hypotrichosis simplex of the scalp
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -50,11 +47,10 @@ This is a model prediction only: the data compiled for this report contain **no 
 | Item | Content |
 |------|------|
 | Original Indication | Not recorded in the local data |
-| Predicted New Indication | Hypotrichosis simplex of the scalp |
+| Predicted New Indication | hypotrichosis simplex of the scalp |
 | TxGNN Prediction Score | 0.9969 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs on record: at least 18; cancelled: 2) |
-| Number of DINs | at least 20 |
 | Recommended Decision | Hold |
 
 ---

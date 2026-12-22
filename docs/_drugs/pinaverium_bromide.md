@@ -2,20 +2,17 @@
 layout: default
 title: Pinaverium Bromide
 parent: Model Prediction Only (L5)
-nav_order: 877
+nav_order: 876
 evidence_level: L5
-indication_count: 1
-drugbank_id: DB09090
-monitor_inn: "Pinaverium"
-predicted_indications: ["benign prostatic hyperplasia (disease)"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Pinaverium Bromide: predicted new indication Benign prostatic hyperplasia (disease) (evidence level L5). In Canada: 4 DINs (4 marketed)"
+description: "Pinaverium Bromide: predicted new indication Benign prostatic hyperplasia (evidence level L5). In Canada: 4 DINs (4 marketed)"
 ---
 
 # Pinaverium Bromide
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **1** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **1**
 
 </div>
 
-## Pinaverium Bromide: Benign prostatic hyperplasia (disease)
+## Pinaverium Bromide: Gastrointestinal-selective L-type calcium channel blocker → Benign prostatic hyperplasia
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -46,11 +43,10 @@ Pinaverium bromide is an antispasmodic that is currently marketed in Canada. The
 | Item | Content |
 |------|------|
 | Original Indication | Not recorded in the local data |
-| Predicted New Indication | Benign prostatic hyperplasia (disease) |
+| Predicted New Indication | Benign prostatic hyperplasia |
 | TxGNN Prediction Score | 0.9922 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 4 of 4) |
-| Number of DINs | 4 (marketed: 4) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?
@@ -84,7 +80,7 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
-Health Canada records show this drug as marketed. The records carry no dosage form or approved-indication text.
+Health Canada records show this drug as marketed. All licences found in the local data are valid, and none are cancelled or not marketed. The records carry no dosage form or approved-indication text.
 
 ## Safety Considerations
 

@@ -2,20 +2,17 @@
 layout: default
 title: Fosinopril Sodium
 parent: Model Prediction Only (L5)
-nav_order: 485
+nav_order: 484
 evidence_level: L5
-indication_count: 4
-drugbank_id: DB00492
-monitor_inn: "Fosinopril"
-predicted_indications: ["malignant hypertensive renal disease", "pulmonary hypertension owing to lung disease and/or hypoxia", "pulmonary hypertension with unclear multifactorial mechanism", "Braddock syndrome"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Fosinopril Sodium: predicted new indication Malignant hypertensive renal disease (evidence level L5). In Canada: 6 DINs (6 marketed)"
+description: "Fosinopril Sodium: predicted new indication malignant hypertensive renal disease (evidence level L5). In Canada: 6 DINs (6 marketed)"
 ---
 
 # Fosinopril Sodium
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **4** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **4**
 
 </div>
 
-## Fosinopril Sodium: Malignant hypertensive renal disease
+## Fosinopril Sodium: ACE inhibitor (angiotensin-converting enzyme inhibition) → malignant hypertensive renal disease
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -49,11 +46,10 @@ The TxGNN model predicts it may be effective for **malignant hypertensive renal 
 | Item | Content |
 |------|------|
 | Original Indication | Not recorded in the local data |
-| Predicted New Indication | Malignant hypertensive renal disease |
+| Predicted New Indication | malignant hypertensive renal disease |
 | TxGNN Prediction Score | 0.9987 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 6 of 6) |
-| Number of DINs | 6 (marketed: 6) |
 | Recommended Decision | Hold |
 
 ---

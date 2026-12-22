@@ -2,20 +2,17 @@
 layout: default
 title: Clofedanol Hydrochloride
 parent: Model Prediction Only (L5)
-nav_order: 239
+nav_order: 238
 evidence_level: L5
-indication_count: 6
-drugbank_id: DB04837
-monitor_inn: "Clofedanol"
-predicted_indications: ["nasal cavity disease", "allergic urticaria", "papillary conjunctivitis", "cold urticaria", "faucial diphtheria", "cervical disc degenerative disorder"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Clofedanol Hydrochloride: predicted new indication Nasal cavity disease (evidence level L5). In Canada: 1 DIN (1 marketed)"
+description: "Clofedanol Hydrochloride: predicted new indication 鼻腔疾病 (nasal cavity disease) (evidence level L5). Approved use: Not recorded"
 ---
 
 # Clofedanol Hydrochloride
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **6** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **6**
 
 </div>
 
-## Clofedanol Hydrochloride: Nasal cavity disease
+## Clofedanol Hydrochloride: centrally acting antitussive → 鼻腔疾病 (nasal cavity disease)
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -47,12 +44,11 @@ This is a model prediction only: the data compiled for this report contain **no 
 
 | Item | Content |
 |------|------|
-| Original Indication | Not recorded in the local data |
-| Predicted New Indication | Nasal cavity disease |
+| Original Indication | Not recorded |
+| Predicted New Indication | 鼻腔疾病 (nasal cavity disease) |
 | TxGNN Prediction Score | 0.9999 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 1 of 1) |
-| Number of DINs | 1 (marketed: 1) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

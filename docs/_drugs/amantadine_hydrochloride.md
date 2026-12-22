@@ -4,10 +4,7 @@ title: Amantadine Hydrochloride
 parent: Model Prediction Only (L5)
 nav_order: 46
 evidence_level: L5
-indication_count: 4
-drugbank_id: DB00915
-monitor_inn: "Amantadine"
-predicted_indications: ["Rasmussen subacute encephalitis", "transaldolase deficiency", "myelitis", "PLA2G6-associated neurodegeneration"]
+indication_count: 0
 last_modified_at: 2026-12-22
 description: "Amantadine Hydrochloride: predicted new indication Rasmussen subacute encephalitis (evidence level L5). In Canada: 3 DINs (3 marketed)"
 ---
@@ -15,7 +12,7 @@ description: "Amantadine Hydrochloride: predicted new indication Rasmussen subac
 # Amantadine Hydrochloride
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **4** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **4**
 
 </div>
 
-## Amantadine Hydrochloride: Rasmussen subacute encephalitis
+## Amantadine Hydrochloride: NMDA receptor antagonist / dopaminergic modulator → Rasmussen subacute encephalitis
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -52,7 +49,6 @@ Amantadine hydrochloride is marketed in Canada as single-ingredient syrup and ca
 | TxGNN Prediction Score | 0.9948 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 3 of 3) |
-| Number of DINs | 3 (marketed: 3) |
 | Recommended Decision | Hold |
 
 ---

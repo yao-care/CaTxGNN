@@ -2,20 +2,17 @@
 layout: default
 title: Metoclopramide Hydrochloride
 parent: Model Prediction Only (L5)
-nav_order: 721
+nav_order: 720
 evidence_level: L5
-indication_count: 2
-drugbank_id: DB01233
-monitor_inn: "Metoclopramide"
-predicted_indications: ["gastroduodenitis", "peptic ulcer perforation"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Metoclopramide Hydrochloride: predicted new indication Gastroduodenitis (evidence level L5). In Canada: 9 DINs (9 marketed)"
+description: "Metoclopramide Hydrochloride: predicted new indication 胃十二指腸炎 (gastroduodenitis) (evidence level L5). In Canada: 9 DINs (9 marketed)"
 ---
 
 # Metoclopramide Hydrochloride
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **2** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **2**
 
 </div>
 
-## Metoclopramide Hydrochloride: Gastroduodenitis
+## Metoclopramide Hydrochloride: Dopamine D2 antagonist / prokinetic agent → 胃十二指腸炎 (gastroduodenitis)
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -48,11 +45,10 @@ No clinical trials are registered for this prediction, and the 20 publications r
 | Item | Content |
 |------|------|
 | Original Indication | Not recorded in the local data |
-| Predicted New Indication | Gastroduodenitis |
+| Predicted New Indication | 胃十二指腸炎 (gastroduodenitis) |
 | TxGNN Prediction Score | 0.9990 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 9 of 9) |
-| Number of DINs | 9 (marketed: 9) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

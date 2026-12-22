@@ -2,20 +2,17 @@
 layout: default
 title: Trientine Hydrochloride
 parent: Model Prediction Only (L5)
-nav_order: 1119
+nav_order: 1118
 evidence_level: L5
-indication_count: 7
-drugbank_id: DB06824
-monitor_inn: "Triethylenetetramine"
-predicted_indications: ["thyroid gland undifferentiated (anaplastic) carcinoma", "hepatopulmonary syndrome", "early-onset familial noncirrhotic portal hypertension", "hepatoportal sclerosis", "primitive portal vein thrombosis", "idiopathic copper-associated cirrhosis", "hepatic porphyria"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Trientine Hydrochloride: predicted new indication Thyroid gland undifferentiated (anaplastic) carcinoma (evidence level L5). In Canada: 2 DINs (2 marketed)"
+description: "Trientine Hydrochloride: predicted new indication thyroid gland undifferentiated (anaplastic) carcinoma (evidence level L5). In Canada: 2 DINs (2 marketed)"
 ---
 
 # Trientine Hydrochloride
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **7** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **7**
 
 </div>
 
-## Trientine Hydrochloride: Thyroid gland undifferentiated (anaplastic) carcinoma
+## Trientine Hydrochloride: copper chelator → thyroid gland undifferentiated (anaplastic) carcinoma
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -50,11 +47,10 @@ The TxGNN model predicts it may be useful for **thyroid gland undifferentiated (
 | Item | Content |
 |------|------|
 | Original Indication | Not recorded in the local data |
-| Predicted New Indication | Thyroid gland undifferentiated (anaplastic) carcinoma |
+| Predicted New Indication | thyroid gland undifferentiated (anaplastic) carcinoma |
 | TxGNN Prediction Score | 0.9987 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 2 of 2) |
-| Number of DINs | 2 (marketed: 2) |
 | Recommended Decision | Hold |
 
 ---

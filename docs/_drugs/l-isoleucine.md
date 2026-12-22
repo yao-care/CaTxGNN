@@ -2,20 +2,17 @@
 layout: default
 title: L-Isoleucine
 parent: Model Prediction Only (L5)
-nav_order: 606
+nav_order: 605
 evidence_level: L5
-indication_count: 1
-drugbank_id: DB00167
-monitor_inn: "Isoleucine"
-predicted_indications: ["gastroparesis (disease)"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "L-Isoleucine: predicted new indication Gastroparesis (disease) (evidence level L5). In Canada: at least 20 DINs"
+description: "L-Isoleucine: predicted new indication gastroparesis (disease) (evidence level L5). In Canada: at least 20 DINs"
 ---
 
 # L-Isoleucine
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **1** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **1**
 
 </div>
 
-## L-Isoleucine: Gastroparesis (disease)
+## L-Isoleucine: Branched-chain amino acid → gastroparesis (disease)
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -48,11 +45,10 @@ L-Isoleucine is a branched-chain amino acid used as a component of parenteral nu
 | Item | Content |
 |------|------|
 | Original Indication | Not recorded in the local data |
-| Predicted New Indication | Gastroparesis (disease) |
+| Predicted New Indication | gastroparesis (disease) |
 | TxGNN Prediction Score | 0.9932 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs on record: at least 20) |
-| Number of DINs | at least 20 |
 | Recommended Decision | Hold |
 
 ---

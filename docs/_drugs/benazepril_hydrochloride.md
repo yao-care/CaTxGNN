@@ -4,18 +4,15 @@ title: Benazepril Hydrochloride
 parent: Model Prediction Only (L5)
 nav_order: 107
 evidence_level: L5
-indication_count: 4
-drugbank_id: DB00542
-monitor_inn: "Benazepril"
-predicted_indications: ["malignant hypertensive renal disease", "pulmonary hypertension with unclear multifactorial mechanism", "pulmonary hypertension owing to lung disease and/or hypoxia", "Braddock syndrome"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Benazepril Hydrochloride: predicted new indication Malignant hypertensive renal disease (evidence level L5). In Canada: 3 DINs (3 marketed)"
+description: "Benazepril Hydrochloride: predicted new indication malignant hypertensive renal disease (evidence level L5). Approved use: Not recorded"
 ---
 
 # Benazepril Hydrochloride
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **4** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **4**
 
 </div>
 
-## Benazepril Hydrochloride: Malignant hypertensive renal disease
+## Benazepril Hydrochloride: ACE inhibitor (renin-angiotensin system) → malignant hypertensive renal disease
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -47,12 +44,11 @@ but there are currently **0 clinical trials** and **0 publications** directly su
 
 | Item | Content |
 |------|------|
-| Original Indication | Not recorded in the local data |
-| Predicted New Indication | Malignant hypertensive renal disease |
+| Original Indication | Not recorded |
+| Predicted New Indication | malignant hypertensive renal disease |
 | TxGNN Prediction Score | 0.9965 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 3 of 3) |
-| Number of DINs | 3 (marketed: 3) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

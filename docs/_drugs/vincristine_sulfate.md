@@ -2,20 +2,17 @@
 layout: default
 title: Vincristine Sulfate
 parent: Model Prediction Only (L5)
-nav_order: 1164
+nav_order: 1163
 evidence_level: L5
-indication_count: 2
-drugbank_id: DB00541
-monitor_inn: "Vincristine"
-predicted_indications: ["vertebral anomalies and variable endocrine and T-cell dysfunction", "retroperitoneal neoplasm"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Vincristine Sulfate: predicted new indication Vertebral anomalies and variable endocrine and T-cell dysfunction (evidence level L5). In Canada: 2 DINs (2 marketed)"
+description: "Vincristine Sulfate: predicted new indication vertebral anomalies and variable endocrine and T-cell dysfunction (evidence level L5). In Canada: 2 DINs (2 marketed)"
 ---
 
 # Vincristine Sulfate
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **2** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **2**
 
 </div>
 
-## Vincristine Sulfate: Vertebral anomalies and variable endocrine and T-cell dysfunction
+## Vincristine Sulfate: Vinca alkaloid microtubule inhibitor → vertebral anomalies and variable endocrine and T-cell dysfunction
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -50,11 +47,10 @@ No clinical trials and no publications in the data compiled for this report supp
 | Item | Content |
 |------|------|
 | Original Indication | Not recorded in the local data |
-| Predicted New Indication | Vertebral anomalies and variable endocrine and T-cell dysfunction |
+| Predicted New Indication | vertebral anomalies and variable endocrine and T-cell dysfunction |
 | TxGNN Prediction Score | 0.9924 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 2 of 2) |
-| Number of DINs | 2 (marketed: 2) |
 | Recommended Decision | Hold |
 
 ---

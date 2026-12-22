@@ -2,20 +2,17 @@
 layout: default
 title: Fludarabine Phosphate
 parent: Moderate Evidence (L3-L4)
-nav_order: 453
+nav_order: 452
 evidence_level: L3
-indication_count: 10
-drugbank_id: DB01073
-monitor_inn: "Fludarabine"
-predicted_indications: ["plasma cell myeloma", "hyperthyroidism", "autosomal dominant familial hematuria-retinal arteriolar tortuosity-contractures syndrome", "indolent plasma cell myeloma", "resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta", "brain small vessel disease 1 with or without ocular anomalies", "myelodysplastic syndrome", "unclassified myelodysplastic syndrome", "partial deletion of the long arm of chromosome 5", "diabetic nephropathy"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Fludarabine Phosphate: predicted new indication Plasma cell myeloma (evidence level L3). In Canada: 3 DINs (3 marketed)"
+description: "Fludarabine Phosphate: predicted new indication plasma cell myeloma (evidence level L3). Approved use: (filled in by the program)"
 ---
 
 # Fludarabine Phosphate
 {: .fs-9 }
 
-Evidence Level: **L3** | Predicted Indications: **10** 
+Evidence Level: **L3** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L3** | Predicted Indications: **10**
 
 </div>
 
-## Fludarabine Phosphate: Plasma cell myeloma
+## Fludarabine Phosphate: purine nucleoside analog → plasma cell myeloma
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -47,12 +44,11 @@ Fludarabine phosphate is a purine nucleoside analog with strong lymphodepleting 
 
 | Item | Content |
 |------|------|
-| Original Indication | Not recorded in the local data |
-| Predicted New Indication | Plasma cell myeloma |
+| Original Indication | (filled in by the program) |
+| Predicted New Indication | plasma cell myeloma |
 | TxGNN Prediction Score | 0.9982 |
 | Evidence Level | L3 |
 | Canada Market Status | Marketed (marketed DINs: 3 of 3) |
-| Number of DINs | 3 (marketed: 3) |
 | Recommended Decision | Proceed with Guardrails |
 
 ---

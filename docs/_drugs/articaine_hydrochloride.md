@@ -4,18 +4,15 @@ title: Articaine Hydrochloride
 parent: Model Prediction Only (L5)
 nav_order: 78
 evidence_level: L5
-indication_count: 4
-drugbank_id: DB09009
-monitor_inn: "Articaine"
-predicted_indications: ["gout", "exostosis", "allergic asthma", "intrinsic asthma"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Articaine Hydrochloride: predicted new indication Gout (evidence level L5). In Canada: 14 DINs (14 marketed)"
+description: "Articaine Hydrochloride: predicted new indication gout (evidence level L5). Approved use: Not recorded"
 ---
 
 # Articaine Hydrochloride
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **4** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **4**
 
 </div>
 
-## Articaine Hydrochloride: Gout
+## Articaine Hydrochloride: local amide anesthetic (sodium channel blocker) → 痛風 (gout)
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -46,12 +43,11 @@ The TxGNN model predicts it may be effective for **gout**, but there are current
 
 | Item | Content |
 |------|------|
-| Original Indication | Not recorded in the local data |
-| Predicted New Indication | Gout |
+| Original Indication | Not recorded |
+| Predicted New Indication | gout |
 | TxGNN Prediction Score | 0.9958 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 14 of 14) |
-| Number of DINs | 14 (marketed: 14) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

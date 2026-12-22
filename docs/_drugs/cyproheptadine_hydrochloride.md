@@ -2,20 +2,17 @@
 layout: default
 title: Cyproheptadine Hydrochloride
 parent: Model Prediction Only (L5)
-nav_order: 268
+nav_order: 267
 evidence_level: L5
-indication_count: 1
-drugbank_id: DB00434
-monitor_inn: "Cyproheptadine"
-predicted_indications: ["nasal cavity disease"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Cyproheptadine Hydrochloride: predicted new indication Nasal cavity disease (evidence level L5). In Canada: 3 DINs (3 marketed)"
+description: "Cyproheptadine Hydrochloride: predicted new indication nasal cavity disease (evidence level L5). Approved use: —"
 ---
 
 # Cyproheptadine Hydrochloride
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **1** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **1**
 
 </div>
 
-## Cyproheptadine Hydrochloride: Nasal cavity disease
+## Cyproheptadine Hydrochloride: first-generation H1 antihistamine → nasal cavity disease
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -45,12 +42,11 @@ Cyproheptadine hydrochloride is a first-generation antihistamine that is current
 
 | Item | Content |
 |------|------|
-| Original Indication | Not recorded in the local data |
-| Predicted New Indication | Nasal cavity disease |
+| Original Indication | — |
+| Predicted New Indication | nasal cavity disease |
 | TxGNN Prediction Score | 0.9921 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 3 of 3) |
-| Number of DINs | 3 (marketed: 3) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

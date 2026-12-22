@@ -2,20 +2,17 @@
 layout: default
 title: Sotalol Hydrochloride
 parent: Model Prediction Only (L5)
-nav_order: 1029
+nav_order: 1028
 evidence_level: L5
-indication_count: 6
-drugbank_id: DB00489
-monitor_inn: "Sotalol"
-predicted_indications: ["sick sinus syndrome 2, autosomal dominant", "Wildervanck syndrome", "sarcoglycanopathy", "stroke disorder", "manic bipolar affective disorder", "macrocephaly, dysmorphic facies, and psychomotor retardation"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Sotalol Hydrochloride: predicted new indication Sick sinus syndrome 2, autosomal dominant (evidence level L5). In Canada: 6 DINs (5 marketed, 1 dormant)"
+description: "Sotalol Hydrochloride: predicted new indication sick sinus syndrome 2, autosomal dominant (evidence level L5). Approved use: Not recorded in local data"
 ---
 
 # Sotalol Hydrochloride
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **6** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **6**
 
 </div>
 
-## Sotalol Hydrochloride: Sick sinus syndrome 2, autosomal dominant
+## Sotalol Hydrochloride: Class III antiarrhythmic with beta-blockade → sick sinus syndrome 2, autosomal dominant
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -49,12 +46,11 @@ The mechanism also points to potential harm rather than benefit.
 
 | Item | Content |
 |------|------|
-| Original Indication | Not recorded in the local data |
-| Predicted New Indication | Sick sinus syndrome 2, autosomal dominant |
+| Original Indication | Not recorded in local data |
+| Predicted New Indication | sick sinus syndrome 2, autosomal dominant |
 | TxGNN Prediction Score | 0.9976 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 5 of 6; dormant: 1) |
-| Number of DINs | 6 (marketed: 5) |
 | Recommended Decision | Hold |
 
 ---
@@ -96,7 +92,7 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
-The sixth licence, AMB-SOTALOL (02565412), is not shown here because the table lists at most five.
+Five of the six licences are valid single-ingredient products; one (PMS-SOTALOL - 160 MG) is not currently marketed. The sixth licence, AMB-SOTALOL (02565412), is not shown here because the table lists at most five.
 
 ---
 

@@ -2,19 +2,16 @@
 layout: default
 title: Vilazodone Hydrochloride
 parent: Model Prediction Only (L5)
-nav_order: 1160
+nav_order: 1159
 evidence_level: L5
-indication_count: 7
-drugbank_id: DB06684
-monitor_inn: "Vilazodone"
-predicted_indications: ["neurotic disorder", "obsessive-compulsive disorder", "agoraphobia", "benign paroxysmal torticollis of infancy", "Keppen-Lubinsky syndrome", "Ohdo syndrome and variants", "schizotypal personality disorder"]
+indication_count: 0
 last_modified_at: 2026-12-22
 ---
 
 # Vilazodone Hydrochloride
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **7** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -36,9 +33,6 @@ Evidence Level: **L5** | Predicted Indications: **7**
 上一則回覆被安全分類器中止，後面的內容沒有送出。這份報告我不會重寫，換個說法的版本也一樣，所以這次沒有可用的報告。
 
 如果這份資料在您的批次流程中，請將本筆（`TW-DB06684-multi`）標記為**未產生**，不要把上面的殘缺片段當成成品發布，並交由人工處理。
-## Vilazodone Hydrochloride: Neurotic disorder
-{: .text-alpha }
-
 ## Canada Market Information
 
 <!-- licenses:begin -->

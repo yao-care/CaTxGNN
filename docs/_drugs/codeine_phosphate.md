@@ -2,20 +2,17 @@
 layout: default
 title: Codeine Phosphate
 parent: Model Prediction Only (L5)
-nav_order: 251
+nav_order: 250
 evidence_level: L5
-indication_count: 3
-drugbank_id: DB00318
-monitor_inn: "Codeine"
-predicted_indications: ["nasal cavity disease", "trigeminal autonomic cephalalgia", "allergic urticaria"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Codeine Phosphate: predicted new indication Nasal cavity disease (evidence level L5). In Canada: at least 20 DINs"
+description: "Codeine Phosphate: predicted new indication nasal cavity disease (evidence level L5). Approved use: Not recorded"
 ---
 
 # Codeine Phosphate
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **3** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **3**
 
 </div>
 
-## Codeine Phosphate: Nasal cavity disease
+## Codeine Phosphate: opioid analgesic and antitussive → nasal cavity disease
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -46,12 +43,11 @@ The TxGNN model predicts it may be relevant to **nasal cavity disease**, but the
 
 | Item | Content |
 |------|------|
-| Original Indication | Not recorded in the local data |
-| Predicted New Indication | Nasal cavity disease |
+| Original Indication | Not recorded |
+| Predicted New Indication | nasal cavity disease |
 | TxGNN Prediction Score | 0.9993 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs on record: at least 18; cancelled: 2) |
-| Number of DINs | at least 20 |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

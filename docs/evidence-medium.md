@@ -3,7 +3,7 @@ layout: default
 title: Moderate Evidence (L3-L4)
 nav_order: 22
 permalink: /evidence-medium/
-description: "113 medicines at evidence level L3–L4 on this site (Canada), e.g. Abatacept, Acitretin, Alprazolam, with the main predicted new indication, local DPD products (DINs) and review-log entries for each."
+description: "115 medicines at evidence level L3–L4 on this site (Canada), e.g. Abatacept, Acitretin, Alprazolam, with the main predicted new indication, local DPD products (DINs) and review-log entries for each."
 ---
 
 # Moderate Evidence (L3-L4)

@@ -2,20 +2,17 @@
 layout: default
 title: Propafenone Hydrochloride
 parent: Model Prediction Only (L5)
-nav_order: 924
+nav_order: 923
 evidence_level: L5
-indication_count: 6
-drugbank_id: DB01182
-monitor_inn: "Propafenone"
-predicted_indications: ["manic bipolar affective disorder", "periodic paralysis with transient compartment-like syndrome", "Prinzmetal angina", "arrhythmogenic right ventricular cardiomyopathy", "nephrogenic syndrome of inappropriate antidiuresis", "trichotillomania"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Propafenone Hydrochloride: predicted new indication Manic bipolar affective disorder (evidence level L5). In Canada: 6 DINs (6 marketed)"
+description: "Propafenone Hydrochloride: predicted new indication manic bipolar affective disorder (evidence level L5). In Canada: 6 DINs (6 marketed)"
 ---
 
 # Propafenone Hydrochloride
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **6** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **6**
 
 </div>
 
-## Propafenone Hydrochloride: Manic bipolar affective disorder
+## Propafenone Hydrochloride: class 1C sodium channel blocker antiarrhythmic → manic bipolar affective disorder
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -49,11 +46,10 @@ The TxGNN model predicts it for **manic bipolar affective disorder**, but **no c
 | Item | Content |
 |------|------|
 | Original Indication | Not recorded in the local data |
-| Predicted New Indication | Manic bipolar affective disorder |
+| Predicted New Indication | manic bipolar affective disorder |
 | TxGNN Prediction Score | 0.9980 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 6 of 6) |
-| Number of DINs | 6 (marketed: 6) |
 | Recommended Decision | Hold |
 
 ---

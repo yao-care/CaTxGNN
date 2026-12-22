@@ -2,20 +2,17 @@
 layout: default
 title: Cromolyn Sodium
 parent: Model Prediction Only (L5)
-nav_order: 259
+nav_order: 258
 evidence_level: L5
-indication_count: 10
-drugbank_id: DB01003
-monitor_inn: "Cromoglicic acid"
-predicted_indications: ["ulcerative proctosigmoiditis", "nocardiosis", "rosacea conjunctivitis", "cap polyposis", "cutaneous photosensitivity-lethal colitis syndrome", "undetermined colitis", "pneumocystosis", "osteoarthritis", "allergic urticaria", "neonatal inflammatory skin and bowel disease"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Cromolyn Sodium: predicted new indication Ulcerative proctosigmoiditis (evidence level L5). In Canada: 2 DINs (2 marketed)"
+description: "Cromolyn Sodium: predicted new indication ulcerative proctosigmoiditis (evidence level L5). Approved use: (filled by the program)"
 ---
 
 # Cromolyn Sodium
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **10** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **10**
 
 </div>
 
-## Cromolyn Sodium: Ulcerative proctosigmoiditis
+## Cromolyn Sodium: Mast cell stabilizer → ulcerative proctosigmoiditis
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -48,12 +45,11 @@ The TxGNN model predicts it may be useful for **ulcerative proctosigmoiditis**, 
 
 | Item | Content |
 |------|------|
-| Original Indication | Not recorded in the local data |
-| Predicted New Indication | Ulcerative proctosigmoiditis |
+| Original Indication | (filled by the program) |
+| Predicted New Indication | ulcerative proctosigmoiditis |
 | TxGNN Prediction Score | 0.9999 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 2 of 2) |
-| Number of DINs | 2 (marketed: 2) |
 | Recommended Decision | Hold |
 
 ---

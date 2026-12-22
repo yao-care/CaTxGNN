@@ -2,20 +2,17 @@
 layout: default
 title: Metoprolol Tartrate
 parent: Model Prediction Only (L5)
-nav_order: 724
+nav_order: 723
 evidence_level: L5
-indication_count: 6
-drugbank_id: DB00264
-monitor_inn: "Metoprolol"
-predicted_indications: ["malignant hypertensive renal disease", "pulmonary hypertension with unclear multifactorial mechanism", "pulmonary hypertension owing to lung disease and/or hypoxia", "Braddock syndrome", "chronic pulmonary heart disease", "trichotillomania"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Metoprolol Tartrate: predicted new indication Malignant hypertensive renal disease (evidence level L5). In Canada: at least 20 DINs"
+description: "Metoprolol Tartrate: predicted new indication malignant hypertensive renal disease (evidence level L5). Approved use: Not recorded"
 ---
 
 # Metoprolol Tartrate
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **6** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **6**
 
 </div>
 
-## Metoprolol Tartrate: Malignant hypertensive renal disease
+## Metoprolol Tartrate: Beta-1 selective adrenergic blocker → malignant hypertensive renal disease
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -47,12 +44,11 @@ Metoprolol tartrate is a beta-1 selective adrenergic blocker marketed in Canada 
 
 | Item | Content |
 |------|------|
-| Original Indication | Not recorded in the local data |
-| Predicted New Indication | Malignant hypertensive renal disease |
+| Original Indication | Not recorded |
+| Predicted New Indication | malignant hypertensive renal disease |
 | TxGNN Prediction Score | 0.9991 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs on record: at least 20) |
-| Number of DINs | at least 20 |
 | Recommended Decision | Hold |
 
 ---

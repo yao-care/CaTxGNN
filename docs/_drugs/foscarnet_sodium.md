@@ -2,20 +2,17 @@
 layout: default
 title: Foscarnet Sodium
 parent: Model Prediction Only (L5)
-nav_order: 482
+nav_order: 481
 evidence_level: L5
-indication_count: 4
-drugbank_id: DB00529
-monitor_inn: "Foscarnet"
-predicted_indications: ["autosomal dominant familial hematuria-retinal arteriolar tortuosity-contractures syndrome", "brain small vessel disease 1 with or without ocular anomalies", "rheumatoid arthritis", "diabetic nephropathy"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Foscarnet Sodium: predicted new indication Autosomal dominant familial hematuria-retinal arteriolar tortuosity-contractures syndrome (evidence level L5). In Canada: 1 DIN (1 marketed)"
+description: "Foscarnet Sodium: predicted new indication autosomal dominant familial hematuria-retinal arteriolar tortuosity-c… (evidence level L5). In Canada: 1 DIN (1 marketed)"
 ---
 
 # Foscarnet Sodium
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **4** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **4**
 
 </div>
 
-## Foscarnet Sodium: Autosomal dominant familial hematuria-retinal arteriolar tortuosity-contractures syndrome
+## Foscarnet Sodium: Pyrophosphate-analog antiviral (viral DNA polymerase inhibitor) → autosomal dominant familial hematuria-retinal arteriolar tortuosity-contractures syndrome
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -47,11 +44,10 @@ The TxGNN model predicts it may be relevant to **autosomal dominant familial hem
 | Item | Content |
 |------|------|
 | Original Indication | Not recorded in the local data |
-| Predicted New Indication | Autosomal dominant familial hematuria-retinal arteriolar tortuosity-contractures syndrome |
+| Predicted New Indication | autosomal dominant familial hematuria-retinal arteriolar tortuosity-contractures syndrome |
 | TxGNN Prediction Score | 0.9956 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 1 of 1) |
-| Number of DINs | 1 (marketed: 1) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

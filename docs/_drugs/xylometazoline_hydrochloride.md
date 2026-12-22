@@ -2,20 +2,17 @@
 layout: default
 title: Xylometazoline Hydrochloride
 parent: Model Prediction Only (L5)
-nav_order: 1176
+nav_order: 1175
 evidence_level: L5
-indication_count: 1
-drugbank_id: DB06694
-monitor_inn: "Xylometazoline"
-predicted_indications: ["nasal cavity disease"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Xylometazoline Hydrochloride: predicted new indication Nasal cavity disease (evidence level L5). In Canada: 5 DINs (5 marketed)"
+description: "Xylometazoline Hydrochloride: predicted new indication nasal cavity disease (evidence level L5). Approved use: Not recorded in local data"
 ---
 
 # Xylometazoline Hydrochloride
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **1** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **1**
 
 </div>
 
-## Xylometazoline Hydrochloride: Nasal cavity disease
+## Xylometazoline Hydrochloride: Imidazoline alpha-adrenergic agonist (nasal vasoconstrictor) → nasal cavity disease
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -49,12 +46,11 @@ Nasal cavity disease is a very broad category, so this is best treated as a rese
 
 | Item | Content |
 |------|------|
-| Original Indication | Not recorded in the local data |
-| Predicted New Indication | Nasal cavity disease |
+| Original Indication | Not recorded in local data |
+| Predicted New Indication | nasal cavity disease |
 | TxGNN Prediction Score | 0.9991 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 5 of 5) |
-| Number of DINs | 5 (marketed: 5) |
 | Recommended Decision | Hold |
 
 ---

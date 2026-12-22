@@ -2,20 +2,17 @@
 layout: default
 title: D-Pantothenic Acid
 parent: Model Prediction Only (L5)
-nav_order: 274
+nav_order: 273
 evidence_level: L5
-indication_count: 9
-drugbank_id: DB01783
-monitor_inn: "Pantothenic acid"
-predicted_indications: ["congenital prothrombin deficiency", "ochronosis disorder", "glycerol metabolism disease", "folic acid deficiency anemia", "uterine inflammatory disease", "xanthogranulomatous pyelonephritis", "urinary tract infection (disease)", "gonococcal urethritis", "Ureaplasma urethritis"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "D-Pantothenic Acid: predicted new indication Congenital prothrombin deficiency (evidence level L5). In Canada: 7 DINs (5 marketed, 2 dormant)"
+description: "D-Pantothenic Acid: predicted new indication congenital prothrombin deficiency (evidence level L5). Approved use: Not recorded"
 ---
 
 # D-Pantothenic Acid
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **9** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **9**
 
 </div>
 
-## D-Pantothenic Acid: Congenital prothrombin deficiency
+## D-Pantothenic Acid: Vitamin B5 (coenzyme A precursor) → Congenital Prothrombin Deficiency (congenital prothrombin deficiency)
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -48,12 +45,11 @@ The TxGNN model predicts it may be relevant to **congenital prothrombin deficien
 
 | Item | Content |
 |------|------|
-| Original Indication | Not recorded in the local data |
-| Predicted New Indication | Congenital prothrombin deficiency |
+| Original Indication | Not recorded |
+| Predicted New Indication | congenital prothrombin deficiency (congenital prothrombin deficiency) |
 | TxGNN Prediction Score | 0.9996 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 5 of 7; dormant: 2) |
-| Number of DINs | 7 (marketed: 5) |
 | Recommended Decision | Hold |
 
 ---
@@ -80,7 +76,7 @@ Currently no related literature available.
 
 ## Canada Market Information
 
-Seven Canadian licences list pantothenic acid, all as part of multi-ingredient products. These are combination products, so they do not describe how pantothenic acid alone is approved or marketed.
+Seven Canadian licences list pantothenic acid, all as part of multi-ingredient products. Five are currently valid and two are not marketed. These are combination products, so they do not describe how pantothenic acid alone is approved or marketed.
 
 <!-- licenses:begin -->
 

@@ -2,20 +2,17 @@
 layout: default
 title: Tetrahydrozoline Hydrochloride
 parent: Model Prediction Only (L5)
-nav_order: 1073
+nav_order: 1072
 evidence_level: L5
-indication_count: 1
-drugbank_id: DB06764
-monitor_inn: "Tetryzoline"
-predicted_indications: ["nasal cavity disease"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Tetrahydrozoline Hydrochloride: predicted new indication Nasal cavity disease (evidence level L5). In Canada: 10 DINs (9 marketed)"
+description: "Tetrahydrozoline Hydrochloride: predicted new indication nasal cavity disease (evidence level L5). In Canada: 10 DINs (9 marketed)"
 ---
 
 # Tetrahydrozoline Hydrochloride
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **1** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **1**
 
 </div>
 
-## Tetrahydrozoline Hydrochloride: Nasal cavity disease
+## Tetrahydrozoline Hydrochloride: imidazoline alpha-adrenergic agonist (vasoconstrictor) → nasal cavity disease
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -48,11 +45,10 @@ There are currently **no clinical trials** and **no publications** supporting th
 | Item | Content |
 |------|------|
 | Original Indication | Not recorded in the local data |
-| Predicted New Indication | Nasal cavity disease |
+| Predicted New Indication | nasal cavity disease |
 | TxGNN Prediction Score | 0.9998 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 9 of 10; cancelled: 1) |
-| Number of DINs | 10 (marketed: 9) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

@@ -2,20 +2,17 @@
 layout: default
 title: Fluphenazine Hydrochloride
 parent: Model Prediction Only (L5)
-nav_order: 467
+nav_order: 466
 evidence_level: L5
-indication_count: 10
-drugbank_id: DB00623
-monitor_inn: "Fluphenazine"
-predicted_indications: ["retinal dystrophy with or without extraocular anomalies", "syndromic myopia", "myopia X-linked", "hydranencephaly (disease)", "congenital disorder of glycosylation with defective fucosylation", "myopia 26, X-linked, female-limited", "Charcot-Marie-Tooth disease, demyelinating, type 1G", "polymicrogyria, perisylvian, with cerebellar hypoplasia and arthrogryposis", "atypical glycine encephalopathy", "manic bipolar affective disorder"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Fluphenazine Hydrochloride: predicted new indication Retinal dystrophy with or without extraocular anomalies (evidence level L5). In Canada: 3 DINs (3 marketed)"
+description: "Fluphenazine Hydrochloride: predicted new indication retinal dystrophy with or without extraocular anomalies (evidence level L5). In Canada: 3 DINs (3 marketed)"
 ---
 
 # Fluphenazine Hydrochloride
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **10** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **10**
 
 </div>
 
-## Fluphenazine Hydrochloride: Retinal dystrophy with or without extraocular anomalies
+## Fluphenazine Hydrochloride: Phenothiazine D2 dopamine receptor antagonist → retinal dystrophy with or without extraocular anomalies
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -48,11 +45,10 @@ The prediction is a computational output only, and there is a plausible safety s
 | Item | Content |
 |------|------|
 | Original Indication | Not recorded in the local data |
-| Predicted New Indication | Retinal dystrophy with or without extraocular anomalies |
+| Predicted New Indication | retinal dystrophy with or without extraocular anomalies |
 | TxGNN Prediction Score | 0.9999 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 3 of 3) |
-| Number of DINs | 3 (marketed: 3) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

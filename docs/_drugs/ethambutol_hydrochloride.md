@@ -2,20 +2,17 @@
 layout: default
 title: Ethambutol Hydrochloride
 parent: Model Prediction Only (L5)
-nav_order: 423
+nav_order: 422
 evidence_level: L5
-indication_count: 5
-drugbank_id: DB00330
-monitor_inn: "Ethambutol"
-predicted_indications: ["epiglottitis", "laryngitis", "meningococcal infection", "peritonitis", "infectious otitis media"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Ethambutol Hydrochloride: predicted new indication Epiglottitis (evidence level L5). In Canada: 2 DINs (2 marketed)"
+description: "Ethambutol Hydrochloride: predicted new indication No predictions available (evidence level L5). Approved use: Not populated in Evidence Pack"
 ---
 
 # Ethambutol Hydrochloride
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **5** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **5**
 
 </div>
 
-## Ethambutol Hydrochloride: Epiglottitis
+## Ethambutol Hydrochloride: Drug Repurposing Evaluation Report
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -47,9 +44,9 @@ Ethambutol Hydrochloride is a first-line antimycobacterial agent used in the tre
 
 | Item | Content |
 |------|---------|
-| Original Indication | Not recorded in the local data |
-| Predicted New Indication | Epiglottitis |
-| TxGNN Prediction Score | 0.9990 |
+| Original Indication | Not populated in Evidence Pack |
+| Predicted New Indication | No predictions available |
+| TxGNN Prediction Score | — |
 | Evidence Level | Not determinable |
 | Canada Market Status | Marketed (marketed DINs: 2 of 2) |
 | Number of DINs | 2 (marketed: 2) |
@@ -81,6 +78,7 @@ The Evidence Pack for Ethambutol Hydrochloride is currently in an incomplete sta
 
 - **Re-run TxGNN pipeline** for Ethambutol Hydrochloride to generate predicted indication candidates with scores
 - **Resolve DrugBank mapping** — the query log shows a successful DrugBank lookup (`result_count: 1`) but `drugbank_id` is null; investigate the mapping failure and re-populate `original_moa`, `original_indications`, and DrugBank categories
+- **Verify Canada market status** — Health Canada DIN records should be re-queried; Ethambutol HCl is a well-established antimycobacterial agent and the "Not marketed" status warrants confirmation
 - **Obtain package insert safety data** — retrieve Health Canada product monograph to populate `key_warnings` and `contraindications` (currently blocking the S1 safety screening step per DG001)
 - **Re-generate Evidence Pack** after above gaps are resolved before proceeding to full repurposing evaluation
 

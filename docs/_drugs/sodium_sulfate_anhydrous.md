@@ -2,20 +2,17 @@
 layout: default
 title: Sodium Sulfate Anhydrous
 parent: Model Prediction Only (L5)
-nav_order: 1020
+nav_order: 1019
 evidence_level: L5
-indication_count: 1
-drugbank_id: DB09472
-monitor_inn: "Sodium sulfate"
-predicted_indications: ["dyspepsia"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Sodium Sulfate Anhydrous: predicted new indication Dyspepsia (evidence level L5). In Canada: 7 DINs (7 marketed)"
+description: "Sodium Sulfate Anhydrous: predicted new indication dyspepsia (evidence level L5). In Canada: 7 DINs (7 marketed)"
 ---
 
 # Sodium Sulfate Anhydrous
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **1** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **1**
 
 </div>
 
-## Sodium Sulfate Anhydrous: Dyspepsia
+## Sodium Sulfate Anhydrous: osmotic saline agent → dyspepsia
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -50,11 +47,10 @@ The prediction is therefore supported by the model score alone.
 | Item | Content |
 |------|------|
 | Original Indication | Not recorded in the local data |
-| Predicted New Indication | Dyspepsia |
+| Predicted New Indication | dyspepsia |
 | TxGNN Prediction Score | 0.9909 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 7 of 7) |
-| Number of DINs | 7 (marketed: 7) |
 | Recommended Decision | Hold |
 
 ---

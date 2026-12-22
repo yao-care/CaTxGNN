@@ -4,18 +4,15 @@ title: Bendamustine Hydrochloride
 parent: High Evidence (L1-L2)
 nav_order: 109
 evidence_level: L1
-indication_count: 10
-drugbank_id: DB06769
-monitor_inn: "Bendamustine"
-predicted_indications: ["mantle cell lymphoma", "chronic myelogenous leukemia, BCR-ABL1 positive", "Hodgkins lymphoma", "small intestinal Burkitt lymphoma", "small intestinal mucosa-associated lymphoid tissue lymphoma", "thyroid gland mucosa-associated lymphoid tissue lymphoma", "breast mucosa-associated lymphoid tissue lymphoma", "tonsillar lymphoma", "MALT lymphoma", "relapsing-remitting multiple sclerosis"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Bendamustine Hydrochloride: predicted new indication Mantle cell lymphoma (evidence level L1). In Canada: 11 DINs (9 marketed, 2 dormant)"
+description: "Bendamustine Hydrochloride: predicted new indication mantle cell lymphoma (evidence level L1). Approved use: Not recorded in local data"
 ---
 
 # Bendamustine Hydrochloride
 {: .fs-9 }
 
-Evidence Level: **L1** | Predicted Indications: **10** 
+Evidence Level: **L1** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L1** | Predicted Indications: **10**
 
 </div>
 
-## Bendamustine Hydrochloride: Mantle cell lymphoma
+## Bendamustine Hydrochloride: Alkylating agent → mantle cell lymphoma
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -45,12 +42,11 @@ Bendamustine hydrochloride is a bifunctional alkylating chemotherapy agent. The 
 
 | Item | Content |
 |------|------|
-| Original Indication | Not recorded in the local data |
-| Predicted New Indication | Mantle cell lymphoma |
+| Original Indication | Not recorded in local data |
+| Predicted New Indication | mantle cell lymphoma |
 | TxGNN Prediction Score | 0.9963 |
 | Evidence Level | L1 |
 | Canada Market Status | Marketed (marketed DINs: 9 of 11; dormant: 2) |
-| Number of DINs | 11 (marketed: 9) |
 | Recommended Decision | Proceed with Guardrails |
 
 ## Why is This Prediction Reasonable?
@@ -93,7 +89,7 @@ Up to 10 of the most relevant trials are listed below.
 
 ## Canada Market Information
 
-The records compiled for this report carry no dosage form or approved-indication text. Main products:
+Health Canada records include 11 authorizations for single-ingredient bendamustine, of which 9 are valid and 2 are not marketed. The records compiled for this report carry no dosage form or approved-indication text. Main products:
 
 <!-- licenses:begin -->
 

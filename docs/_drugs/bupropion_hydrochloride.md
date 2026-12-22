@@ -2,20 +2,17 @@
 layout: default
 title: Bupropion Hydrochloride
 parent: High Evidence (L1-L2)
-nav_order: 152
+nav_order: 151
 evidence_level: L2
-indication_count: 10
-drugbank_id: DB01156
-monitor_inn: "Bupropion"
-predicted_indications: ["attention deficit-hyperactivity disorder", "attention deficit hyperactivity disorder, inattentive type", "faciodigitogenital syndrome", "specific developmental disorder", "chondromyxoid fibroma", "proximal 16p11.2 microdeletion syndrome", "hypervitaminosis", "benign paroxysmal torticollis of infancy", "trigeminal nerve neoplasm", "obsolete hypertelorism (disease)"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Bupropion Hydrochloride: predicted new indication Attention deficit-hyperactivity disorder (evidence level L2). In Canada: 12 DINs (12 marketed)"
+description: "Bupropion Hydrochloride: predicted new indication attention deficit-hyperactivity disorder (evidence level L2)."
 ---
 
 # Bupropion Hydrochloride
 {: .fs-9 }
 
-Evidence Level: **L2** | Predicted Indications: **10** 
+Evidence Level: **L2** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L2** | Predicted Indications: **10**
 
 </div>
 
-## Bupropion Hydrochloride: Attention deficit-hyperactivity disorder
+## Bupropion Hydrochloride: norepinephrine-dopamine reuptake inhibitor → attention deficit-hyperactivity disorder
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -45,12 +42,11 @@ Bupropion hydrochloride is an antidepressant-class drug that inhibits the reupta
 
 | Item | Content |
 |------|------|
-| Original Indication | Not recorded in the local data |
-| Predicted New Indication | Attention deficit-hyperactivity disorder |
+| Original Indication | (filled in by the program from local licence records) |
+| Predicted New Indication | attention deficit-hyperactivity disorder |
 | TxGNN Prediction Score | 0.9999 |
 | Evidence Level | L2 |
 | Canada Market Status | Marketed (marketed DINs: 12 of 12) |
-| Number of DINs | 12 (marketed: 12) |
 | Recommended Decision | Proceed with Guardrails |
 
 ## Why is This Prediction Reasonable?

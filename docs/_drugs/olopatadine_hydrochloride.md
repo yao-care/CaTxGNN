@@ -2,20 +2,17 @@
 layout: default
 title: Olopatadine Hydrochloride
 parent: Model Prediction Only (L5)
-nav_order: 808
+nav_order: 807
 evidence_level: L5
-indication_count: 1
-drugbank_id: DB00768
-monitor_inn: "Olopatadine"
-predicted_indications: ["rosacea conjunctivitis"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Olopatadine Hydrochloride: predicted new indication Rosacea conjunctivitis (evidence level L5). In Canada: 10 DINs (10 marketed)"
+description: "Olopatadine Hydrochloride: predicted new indication rosacea conjunctivitis (evidence level L5)."
 ---
 
 # Olopatadine Hydrochloride
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **1** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **1**
 
 </div>
 
-## Olopatadine Hydrochloride: Rosacea conjunctivitis
+## Olopatadine hydrochloride: selective histamine H1 receptor antagonist → rosacea conjunctivitis
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -48,12 +45,11 @@ The TxGNN model predicts it may be useful for **rosacea conjunctivitis**, but th
 
 | Item | Content |
 |------|------|
-| Original Indication | Not recorded in the local data |
-| Predicted New Indication | Rosacea conjunctivitis |
+| Original Indication | (filled in by the program from local licence records) |
+| Predicted New Indication | rosacea conjunctivitis |
 | TxGNN Prediction Score | 0.9941 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 10 of 10) |
-| Number of DINs | 10 (marketed: 10) |
 | Recommended Decision | Hold |
 
 ---

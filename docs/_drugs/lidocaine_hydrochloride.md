@@ -2,20 +2,17 @@
 layout: default
 title: Lidocaine Hydrochloride
 parent: Model Prediction Only (L5)
-nav_order: 652
+nav_order: 651
 evidence_level: L5
-indication_count: 10
-drugbank_id: DB00281
-monitor_inn: "Lidocaine"
-predicted_indications: ["punctate epithelial keratoconjunctivitis", "papillary conjunctivitis", "rosacea conjunctivitis", "exposure keratitis", "atopic conjunctivitis", "conjunctival disorder", "nephrotic syndrome", "non-human animal disease", "tinea corporis", "sporadic idiopathic steroid-resistant nephrotic syndrome"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Lidocaine Hydrochloride: predicted new indication Punctate epithelial keratoconjunctivitis (evidence level L5). In Canada: at least 20 DINs"
+description: "Lidocaine Hydrochloride: predicted new indication punctate epithelial keratoconjunctivitis (evidence level L5)."
 ---
 
 # Lidocaine Hydrochloride
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **10** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **10**
 
 </div>
 
-## Lidocaine Hydrochloride: Punctate epithelial keratoconjunctivitis
+## Lidocaine Hydrochloride: sodium channel blocker (local anesthetic) → punctate epithelial keratoconjunctivitis
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -49,12 +46,11 @@ No clinical trials or publications in the data compiled for this report directly
 
 | Item | Content |
 |------|------|
-| Original Indication | Not recorded in the local data |
-| Predicted New Indication | Punctate epithelial keratoconjunctivitis |
+| Original Indication | (filled in by the program from local licence records) |
+| Predicted New Indication | punctate epithelial keratoconjunctivitis |
 | TxGNN Prediction Score | 0.9999 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs on record: at least 19; cancelled: 1) |
-| Number of DINs | at least 20 |
 | Recommended Decision | Hold |
 
 ---

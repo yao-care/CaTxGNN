@@ -2,20 +2,17 @@
 layout: default
 title: Zinc Sulfate Monohydrate
 parent: Moderate Evidence (L3-L4)
-nav_order: 1184
+nav_order: 1183
 evidence_level: L3
-indication_count: 4
-drugbank_id: DB09322
-monitor_inn: "Zinc sulfate"
-predicted_indications: ["pharyngitis", "nasal cavity disease", "acute laryngopharyngitis", "congenital prothrombin deficiency"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Zinc Sulfate Monohydrate: predicted new indication Pharyngitis (evidence level L3). In Canada: 14 DINs (13 marketed)"
+description: "Zinc Sulfate Monohydrate: predicted new indication pharyngitis (evidence level L3). Approved use: —"
 ---
 
 # Zinc Sulfate Monohydrate
 {: .fs-9 }
 
-Evidence Level: **L3** | Predicted Indications: **4** 
+Evidence Level: **L3** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L3** | Predicted Indications: **4**
 
 </div>
 
-## Zinc Sulfate Monohydrate: Pharyngitis
+## Zinc Sulfate Monohydrate: zinc salt (essential trace-mineral supplement) → pharyngitis
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -49,12 +46,11 @@ The data compiled for this report include **1 clinical trial** (on postoperative
 
 | Item | Content |
 |------|------|
-| Original Indication | Not recorded in the local data |
-| Predicted New Indication | Pharyngitis |
+| Original Indication | — |
+| Predicted New Indication | pharyngitis |
 | TxGNN Prediction Score | 0.9985 |
 | Evidence Level | L3 |
 | Canada Market Status | Marketed (marketed DINs: 13 of 14; cancelled: 1) |
-| Number of DINs | 14 (marketed: 13) |
 | Recommended Decision | Hold |
 
 ---

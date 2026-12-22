@@ -2,20 +2,17 @@
 layout: default
 title: Irinotecan Hydrochloride
 parent: Model Prediction Only (L5)
-nav_order: 581
+nav_order: 580
 evidence_level: L5
-indication_count: 1
-drugbank_id: DB00762
-monitor_inn: "Irinotecan"
-predicted_indications: ["female breast carcinoma"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Irinotecan Hydrochloride: predicted new indication Female breast carcinoma (evidence level L5). In Canada: 9 DINs (5 marketed, 3 dormant)"
+description: "Irinotecan Hydrochloride: predicted new indication 女性乳癌 (female breast carcinoma) (evidence level L5). In Canada: 9 DINs (5 marketed, 3 dormant)"
 ---
 
 # Irinotecan Hydrochloride
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **1** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **1**
 
 </div>
 
-## Irinotecan Hydrochloride: Female breast carcinoma
+## Irinotecan Hydrochloride: topoisomerase I inhibitor → 女性乳癌 (female breast carcinoma)
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -48,11 +45,10 @@ The data compiled for this report include **9 clinical trials** and **20 publica
 | Item | Content |
 |------|------|
 | Original Indication | Not recorded in the local data |
-| Predicted New Indication | Female breast carcinoma |
+| Predicted New Indication | 女性乳癌 (female breast carcinoma) |
 | TxGNN Prediction Score | 0.9908 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 5 of 9; dormant: 3; cancelled: 1) |
-| Number of DINs | 9 (marketed: 5) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

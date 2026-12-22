@@ -2,20 +2,17 @@
 layout: default
 title: L-Arginine
 parent: Moderate Evidence (L3-L4)
-nav_order: 603
+nav_order: 602
 evidence_level: L4
-indication_count: 1
-drugbank_id: DB00125
-monitor_inn: "Arginine"
-predicted_indications: ["gastroparesis (disease)"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "L-Arginine: predicted new indication Gastroparesis (disease) (evidence level L4). In Canada: at least 20 DINs"
+description: "L-Arginine: predicted new indication gastroparesis (evidence level L4). Approved use: See local licence records"
 ---
 
 # L-Arginine
 {: .fs-9 }
 
-Evidence Level: **L4** | Predicted Indications: **1** 
+Evidence Level: **L4** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L4** | Predicted Indications: **1**
 
 </div>
 
-## L-Arginine: Gastroparesis (disease)
+## L-Arginine: nitric oxide precursor amino acid → gastroparesis
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -49,12 +46,11 @@ Evidence is early: **no registered clinical trials** were found, and the **9 pub
 
 | Item | Content |
 |------|------|
-| Original Indication | Not recorded in the local data |
-| Predicted New Indication | Gastroparesis (disease) |
+| Original Indication | See local licence records |
+| Predicted New Indication | gastroparesis |
 | TxGNN Prediction Score | 0.9942 |
 | Evidence Level | L4 |
 | Canada Market Status | Marketed (marketed DINs on record: at least 20) |
-| Number of DINs | at least 20 |
 | Recommended Decision | Hold |
 
 ---

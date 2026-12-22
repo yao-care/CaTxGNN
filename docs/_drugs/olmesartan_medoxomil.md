@@ -2,20 +2,17 @@
 layout: default
 title: Olmesartan Medoxomil
 parent: Model Prediction Only (L5)
-nav_order: 805
+nav_order: 804
 evidence_level: L5
-indication_count: 10
-drugbank_id: DB00275
-monitor_inn: "Olmesartan"
-predicted_indications: ["Prinzmetal angina", "hypotrichosis simplex of the scalp", "migraine disorder", "alopecia", "pulmonary hypertension", "congenital hypotrichosis milia", "diffuse alopecia areata", "migraine with brainstem aura", "kyphoscoliotic heart disease", "open-angle glaucoma"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Olmesartan Medoxomil: predicted new indication Prinzmetal angina (evidence level L5). In Canada: at least 20 DINs"
+description: "Olmesartan Medoxomil: predicted new indication Prinzmetal angina (evidence level L5). Approved use: Not recorded"
 ---
 
 # Olmesartan Medoxomil
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **10** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **10**
 
 </div>
 
-## Olmesartan Medoxomil: Prinzmetal angina
+## Olmesartan Medoxomil: angiotensin II receptor blocker → Prinzmetal angina (Prinzmetal angina)
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -48,12 +45,11 @@ The TxGNN model predicts it may be effective for **Prinzmetal angina**, but **no
 
 | Item | Content |
 |------|------|
-| Original Indication | Not recorded in the local data |
+| Original Indication | Not recorded |
 | Predicted New Indication | Prinzmetal angina |
 | TxGNN Prediction Score | 0.9984 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs on record: at least 20) |
-| Number of DINs | at least 20 |
 | Recommended Decision | Hold |
 
 ---

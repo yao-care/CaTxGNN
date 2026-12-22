@@ -2,20 +2,17 @@
 layout: default
 title: Raloxifene Hydrochloride
 parent: Model Prediction Only (L5)
-nav_order: 944
+nav_order: 943
 evidence_level: L5
-indication_count: 4
-drugbank_id: DB00481
-monitor_inn: "Raloxifene"
-predicted_indications: ["duodenal ulcer (disease)", "hypoalphalipoproteinemia", "duodenal obstruction", "duodenogastric reflux"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Raloxifene Hydrochloride: predicted new indication Duodenal ulcer (disease) (evidence level L5). In Canada: 3 DINs (3 marketed)"
+description: "Raloxifene Hydrochloride: predicted new indication duodenal ulcer (disease) (evidence level L5). Approved use: Not recorded"
 ---
 
 # Raloxifene Hydrochloride
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **4** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **4**
 
 </div>
 
-## Raloxifene Hydrochloride: Duodenal ulcer (disease)
+## Raloxifene Hydrochloride: Selective estrogen receptor modulator (SERM) → duodenal ulcer (duodenal ulcer (disease))
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -47,12 +44,11 @@ Currently there are **no clinical trials** and **no publications** in the compil
 
 | Item | Content |
 |------|------|
-| Original Indication | Not recorded in the local data |
-| Predicted New Indication | Duodenal ulcer (disease) |
+| Original Indication | Not recorded |
+| Predicted New Indication | duodenal ulcer (disease) |
 | TxGNN Prediction Score | 0.9972 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 3 of 3) |
-| Number of DINs | 3 (marketed: 3) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

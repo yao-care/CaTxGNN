@@ -2,20 +2,17 @@
 layout: default
 title: Diphenhydramine Hydrochloride
 parent: Model Prediction Only (L5)
-nav_order: 339
+nav_order: 338
 evidence_level: L5
-indication_count: 1
-drugbank_id: DB01075
-monitor_inn: "Diphenhydramine"
-predicted_indications: ["rosacea conjunctivitis"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Diphenhydramine Hydrochloride: predicted new indication Rosacea conjunctivitis (evidence level L5). In Canada: at least 20 DINs"
+description: "Diphenhydramine Hydrochloride: predicted new indication rosacea conjunctivitis (evidence level L5). In Canada: at least 20 DINs"
 ---
 
 # Diphenhydramine Hydrochloride
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **1** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **1**
 
 </div>
 
-## Diphenhydramine Hydrochloride: Rosacea conjunctivitis
+## Diphenhydramine Hydrochloride: Antihistamine (H1 receptor antagonist) → Rosacea Conjunctivitis
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -50,11 +47,10 @@ The TxGNN model predicts it may be useful for **rosacea conjunctivitis**.
 | Item | Content |
 |------|------|
 | Original Indication | Not recorded in the local data |
-| Predicted New Indication | Rosacea conjunctivitis |
+| Predicted New Indication | rosacea conjunctivitis |
 | TxGNN Prediction Score | 0.9920 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs on record: at least 19; dormant: 1) |
-| Number of DINs | at least 20 |
 | Recommended Decision | Hold |
 
 ---
@@ -81,7 +77,7 @@ Currently no related literature available.
 
 ## Canada Market Information
 
-At least 20 licences were found, and the list may be partial. Indication text and dosage form are not recorded for these licences. Examples of listed products:
+At least 20 licences were found, and the list may be partial. Of the 20 listed, 19 are valid single-ingredient products and 1 is not marketed. Indication text and dosage form are not recorded for these licences. Examples of listed products:
 
 <!-- licenses:begin -->
 

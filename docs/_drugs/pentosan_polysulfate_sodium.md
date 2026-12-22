@@ -2,20 +2,17 @@
 layout: default
 title: Pentosan Polysulfate Sodium
 parent: Model Prediction Only (L5)
-nav_order: 851
+nav_order: 850
 evidence_level: L5
-indication_count: 3
-drugbank_id: DB00686
-monitor_inn: "Pentosan polysulfate"
-predicted_indications: ["primary release disorder of platelets", "Glanzmann thrombasthenia", "pseudo-von Willebrand disease"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Pentosan Polysulfate Sodium: predicted new indication Primary release disorder of platelets (evidence level L5). In Canada: 1 DIN (1 marketed)"
+description: "Pentosan Polysulfate Sodium: predicted new indication primary release disorder of platelets (evidence level L5). In Canada: 1 DIN (1 marketed)"
 ---
 
 # Pentosan Polysulfate Sodium
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **3** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **3**
 
 </div>
 
-## Pentosan Polysulfate Sodium: Primary release disorder of platelets
+## PENTOSAN POLYSULFATE SODIUM: Sulfated polysaccharide with heparin-like activity → primary release disorder of platelets
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -48,11 +45,10 @@ Mechanistically the prediction looks implausible and may carry a bleeding-safety
 | Item | Content |
 |------|------|
 | Original Indication | Not recorded in the local data |
-| Predicted New Indication | Primary release disorder of platelets |
+| Predicted New Indication | primary release disorder of platelets |
 | TxGNN Prediction Score | 0.9971 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 1 of 1) |
-| Number of DINs | 1 (marketed: 1) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

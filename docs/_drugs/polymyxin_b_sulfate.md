@@ -2,20 +2,17 @@
 layout: default
 title: Polymyxin B Sulfate
 parent: Model Prediction Only (L5)
-nav_order: 891
+nav_order: 890
 evidence_level: L5
-indication_count: 2
-drugbank_id: DB00781
-monitor_inn: "Polymyxin B"
-predicted_indications: ["bronchitis", "laryngotracheitis"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Polymyxin B Sulfate: predicted new indication Bronchitis (evidence level L5). In Canada: at least 20 DINs"
+description: "Polymyxin B Sulfate: predicted new indication Bronchitis (evidence level L5). Approved use: Not recorded"
 ---
 
 # Polymyxin B Sulfate
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **2** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **2**
 
 </div>
 
-## Polymyxin B Sulfate: Bronchitis
+## Polymyxin B Sulfate: Polymyxin lipopeptide antibiotic → Bronchitis
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -49,12 +46,11 @@ For bronchitis in general, the evidence is weak.
 
 | Item | Content |
 |------|------|
-| Original Indication | Not recorded in the local data |
+| Original Indication | Not recorded |
 | Predicted New Indication | Bronchitis |
 | TxGNN Prediction Score | 0.9987 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs on record: at least 20) |
-| Number of DINs | at least 20 |
 | Recommended Decision | Hold |
 
 ---

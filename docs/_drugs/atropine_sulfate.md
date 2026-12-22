@@ -4,18 +4,15 @@ title: Atropine Sulfate
 parent: Model Prediction Only (L5)
 nav_order: 89
 evidence_level: L5
-indication_count: 2
-drugbank_id: DB00572
-monitor_inn: "Atropine"
-predicted_indications: ["migraine disorder", "migraine with brainstem aura"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Atropine Sulfate: predicted new indication Migraine disorder (evidence level L5). In Canada: 11 DINs (10 marketed)"
+description: "Atropine Sulfate: predicted new indication migraine disorder (evidence level L5). In Canada: 11 DINs (10 marketed)"
 ---
 
 # Atropine Sulfate
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **2** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **2**
 
 </div>
 
-## Atropine Sulfate: Migraine disorder
+## Atropine Sulfate: Muscarinic receptor antagonist → migraine disorder
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -46,11 +43,10 @@ Atropine sulfate is a drug with 11 Canadian licences on record. The TxGNN model 
 | Item | Content |
 |------|------|
 | Original Indication | Not recorded in the local data |
-| Predicted New Indication | Migraine disorder |
+| Predicted New Indication | migraine disorder |
 | TxGNN Prediction Score | 0.9956 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 10 of 11; cancelled: 1) |
-| Number of DINs | 11 (marketed: 10) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?
@@ -90,6 +86,8 @@ Currently no related literature available for migraine disorder.
 Source: Health Canada Drug Product Database (DPD); product names, active ingredients and status as recorded in the DPD, sorted by status and then by DIN.
 
 <!-- licenses:end -->
+
+Of 11 licences on record, 9 single-ingredient and 1 combination product are valid, and 1 is cancelled. Only the first five valid single-ingredient licences are listed above.
 
 ## Safety Considerations
 

@@ -2,20 +2,17 @@
 layout: default
 title: L-Alanine
 parent: Model Prediction Only (L5)
-nav_order: 602
+nav_order: 601
 evidence_level: L5
-indication_count: 1
-drugbank_id: DB00160
-monitor_inn: "Alanine"
-predicted_indications: ["gastroparesis (disease)"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "L-Alanine: predicted new indication Gastroparesis (disease) (evidence level L5). In Canada: at least 20 DINs"
+description: "L-Alanine: predicted new indication gastroparesis (evidence level L5). Approved use: (filled by the program)"
 ---
 
 # L-Alanine
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **1** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **1**
 
 </div>
 
-## L-Alanine: Gastroparesis (disease)
+## L-Alanine: non-essential amino acid → gastroparesis
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -47,12 +44,11 @@ L-Alanine is a non-essential amino acid that appears as an ingredient in parente
 
 | Item | Content |
 |------|------|
-| Original Indication | Not recorded in the local data |
-| Predicted New Indication | Gastroparesis (disease) |
+| Original Indication | (filled by the program) |
+| Predicted New Indication | gastroparesis |
 | TxGNN Prediction Score | 0.9937 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs on record: at least 20) |
-| Number of DINs | at least 20 |
 | Recommended Decision | Hold |
 
 ---

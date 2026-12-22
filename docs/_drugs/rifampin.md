@@ -2,20 +2,17 @@
 layout: default
 title: Rifampin
 parent: Moderate Evidence (L3-L4)
-nav_order: 962
+nav_order: 961
 evidence_level: L3
-indication_count: 10
-drugbank_id: DB01045
-monitor_inn: "Rifampicin"
-predicted_indications: ["conjunctivitis", "multiple endocrine neoplasia", "acne (disease)", "conjunctivitis (disease)", "HIV infectious disease", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter", "rheumatoid arthritis", "acute contagious conjunctivitis", "simian immunodeficiency virus infection", "feline acquired immunodeficiency syndrome"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Rifampin: predicted new indication Conjunctivitis (evidence level L3). In Canada: 2 DINs (2 marketed)"
+description: "Rifampin: predicted new indication conjunctivitis (evidence level L3). In Canada: 2 DINs (2 marketed)"
 ---
 
 # Rifampin
 {: .fs-9 }
 
-Evidence Level: **L3** | Predicted Indications: **10** 
+Evidence Level: **L3** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L3** | Predicted Indications: **10**
 
 </div>
 
-## Rifampin: Conjunctivitis
+## Rifampin: rifamycin antibacterial (bacterial RNA polymerase inhibitor) → conjunctivitis
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -49,11 +46,10 @@ The TxGNN model predicts it may be useful for **conjunctivitis**. The data compi
 | Item | Content |
 |------|------|
 | Original Indication | Not recorded in the local data |
-| Predicted New Indication | Conjunctivitis |
+| Predicted New Indication | conjunctivitis |
 | TxGNN Prediction Score | 0.9995 |
 | Evidence Level | L3 |
 | Canada Market Status | Marketed (marketed DINs: 2 of 2) |
-| Number of DINs | 2 (marketed: 2) |
 | Recommended Decision | Hold |
 
 ---

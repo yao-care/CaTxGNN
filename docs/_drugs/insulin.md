@@ -2,20 +2,17 @@
 layout: default
 title: Insulin
 parent: Model Prediction Only (L5)
-nav_order: 562
+nav_order: 561
 evidence_level: L5
-indication_count: 10
-drugbank_id: DB00030
-monitor_inn: "Insulin human"
-predicted_indications: ["autoimmune oophoritis", "focal stiff limb syndrome", "classic stiff person syndrome", "thiamine-responsive dysfunction syndrome", "opsismodysplasia", "drug-induced localized lipodystrophy", "centrifugal lipodystrophy", "pressure-induced localized lipoatrophy", "pancreatic agenesis", "idiopathic localized lipodystrophy"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Insulin: predicted new indication Autoimmune oophoritis (evidence level L5). In Canada: 2 DINs (2 marketed)"
+description: "Insulin: predicted new indication autoimmune oophoritis (evidence level L5). In Canada: 2 DINs (2 marketed)"
 ---
 
 # Insulin
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **10** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **10**
 
 </div>
 
-## Insulin: Autoimmune oophoritis
+## INSULIN: insulin replacement therapy → autoimmune oophoritis (autoimmune oophoritis)
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -48,11 +45,10 @@ Insulin is a hormone therapy that replaces or supplements the body's own insulin
 | Item | Content |
 |------|------|
 | Original Indication | Not recorded in the local data |
-| Predicted New Indication | Autoimmune oophoritis |
+| Predicted New Indication | autoimmune oophoritis |
 | TxGNN Prediction Score | 0.9984 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 2 of 2) |
-| Number of DINs | 2 (marketed: 2) |
 | Recommended Decision | Hold |
 
 ---

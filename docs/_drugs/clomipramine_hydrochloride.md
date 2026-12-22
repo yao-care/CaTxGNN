@@ -2,12 +2,9 @@
 layout: default
 title: Clomipramine Hydrochloride
 parent: Moderate Evidence (L3-L4)
-nav_order: 241
+nav_order: 240
 evidence_level: L3
-indication_count: 8
-drugbank_id: DB01242
-monitor_inn: "Clomipramine"
-predicted_indications: ["anxiety disorder", "benign paroxysmal torticollis of infancy", "histrionic personality disorder (disease)", "schizotypal personality disorder", "schizoid personality disorder", "paranoid personality disorder", "agoraphobia", "attention deficit-hyperactivity disorder"]
+indication_count: 0
 last_modified_at: 2026-12-22
 description: "Clomipramine Hydrochloride: predicted new indication Anxiety disorder (evidence level L3). In Canada: 5 DINs (5 marketed)"
 ---
@@ -15,7 +12,7 @@ description: "Clomipramine Hydrochloride: predicted new indication Anxiety disor
 # Clomipramine Hydrochloride
 {: .fs-9 }
 
-Evidence Level: **L3** | Predicted Indications: **8** 
+Evidence Level: **L3** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L3** | Predicted Indications: **8**
 
 </div>
 
-## Clomipramine Hydrochloride: Anxiety disorder
+## Clomipramine: Tricyclic Serotonin Reuptake Inhibitor → Anxiety Disorder
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -52,7 +49,6 @@ The data compiled for this report include **8 clinical trials** and **20 publica
 | TxGNN Prediction Score | 0.9993 |
 | Evidence Level | L3 (systematic reviews; no registered trial of clomipramine for anxiety disorder itself) |
 | Canada Market Status | Marketed (marketed DINs: 5 of 5) |
-| Number of DINs | 5 (marketed: 5) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

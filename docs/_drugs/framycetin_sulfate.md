@@ -2,20 +2,17 @@
 layout: default
 title: Framycetin Sulfate
 parent: Model Prediction Only (L5)
-nav_order: 490
+nav_order: 489
 evidence_level: L5
-indication_count: 7
-drugbank_id: DB00452
-monitor_inn: "Framycetin"
-predicted_indications: ["sclerosing cholangitis", "urinary tract infection (disease)", "congenital prothrombin deficiency", "Ureaplasma urethritis", "gonococcal urethritis", "uterine inflammatory disease", "xanthogranulomatous pyelonephritis"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Framycetin Sulfate: predicted new indication Sclerosing cholangitis (evidence level L5). In Canada: 5 DINs (5 marketed)"
+description: "Framycetin Sulfate: predicted new indication sclerosing cholangitis (evidence level L5). Approved use: Not recorded"
 ---
 
 # Framycetin Sulfate
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **7** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **7**
 
 </div>
 
-## Framycetin Sulfate: Sclerosing cholangitis
+## Framycetin Sulfate: Aminoglycoside antibiotic → sclerosing cholangitis
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -45,12 +42,11 @@ Framycetin sulfate is an aminoglycoside antibiotic that appears in Canada only w
 
 | Item | Content |
 |------|------|
-| Original Indication | Not recorded in the local data |
-| Predicted New Indication | Sclerosing cholangitis |
+| Original Indication | Not recorded |
+| Predicted New Indication | sclerosing cholangitis |
 | TxGNN Prediction Score | 0.9966 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 5 of 5) |
-| Number of DINs | 5 (marketed: 5) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

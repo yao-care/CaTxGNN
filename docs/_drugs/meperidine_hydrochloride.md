@@ -2,20 +2,17 @@
 layout: default
 title: Meperidine Hydrochloride
 parent: Model Prediction Only (L5)
-nav_order: 696
+nav_order: 695
 evidence_level: L5
-indication_count: 2
-drugbank_id: DB00454
-monitor_inn: "Meperidine"
-predicted_indications: ["Tourette syndrome", "trichotillomania"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Meperidine Hydrochloride: predicted new indication Tourette syndrome (evidence level L5). In Canada: 1 DIN (1 marketed)"
+description: "Meperidine Hydrochloride: predicted new indication — (No predictions generated) (evidence level L5). Approved use: Not available in Evidence Pack"
 ---
 
 # Meperidine Hydrochloride
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **2** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,13 +31,15 @@ Evidence Level: **L5** | Predicted Indications: **2**
 
 </div>
 
-## Meperidine Hydrochloride: Tourette syndrome
+## Meperidine Hydrochloride: Repurposing Evaluation — No TxGNN Predictions Available
 {: .text-alpha }
 
 ---
 
 ## One-Sentence Summary
 
+Meperidine hydrochloride (pethidine) is a synthetic opioid analgesic historically used for moderate-to-severe pain management and pre-anesthetic sedation.
+This Evidence Pack contains **no TxGNN repurposing predictions**, and the drug is **not marketed in Taiwan** with zero active licenses on record.
 A full repurposing evaluation cannot be completed until the identified data gaps are resolved.
 
 ---
@@ -49,10 +48,9 @@ A full repurposing evaluation cannot be completed until the identified data gaps
 
 | Item | Content |
 |------|---------|
-| Original Indication | Not recorded in the local data |
-| Canada Market Status | Marketed (marketed DINs: 1 of 1) |
-| Predicted New Indication | Tourette syndrome |
-| TxGNN Prediction Score | 0.9946 |
+| Original Indication | Not available in Evidence Pack |
+| Predicted New Indication | — (No predictions generated) |
+| TxGNN Prediction Score | — |
 | Evidence Level | — (No predictions; below L5) |
 | Taiwan Market Status | ✗ Not Marketed |
 | Number of Licenses | 1 (marketed: 1) |
@@ -83,6 +81,8 @@ Currently no related literature available in this Evidence Pack.
 ---
 
 ## Taiwan Market Information
+
+Meperidine hydrochloride is **not currently marketed in Taiwan**. No active drug licenses are on record (0 DINs).
 
 > Note: Meperidine is classified as a Schedule II controlled narcotic in most jurisdictions, including Taiwan. Any future regulatory pathway would require engagement with controlled substance approval processes, which are separate from standard drug licensing.
 

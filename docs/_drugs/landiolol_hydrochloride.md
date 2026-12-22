@@ -2,20 +2,17 @@
 layout: default
 title: Landiolol Hydrochloride
 parent: Model Prediction Only (L5)
-nav_order: 623
+nav_order: 622
 evidence_level: L5
-indication_count: 6
-drugbank_id: DB12212
-monitor_inn: "Landiolol"
-predicted_indications: ["lingual-facial-buccal dyskinesia", "chronic tic disorder", "psychogenic movement disorders", "extrapyramidal and movement disease", "benign shuddering attacks", "primary orthostatic tremor"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Landiolol Hydrochloride: predicted new indication Lingual-facial-buccal dyskinesia (evidence level L5). In Canada: 1 DIN (0 marketed, 1 dormant)"
+description: "Landiolol Hydrochloride: predicted new indication lingual-facial-buccal dyskinesia (evidence level L5). In Canada: 1 DIN (0 marketed, 1 dormant)"
 ---
 
 # Landiolol Hydrochloride
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **6** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **6**
 
 </div>
 
-## Landiolol Hydrochloride: Lingual-facial-buccal dyskinesia
+## Landiolol Hydrochloride: ultra-short-acting beta-1 selective blocker → lingual-facial-buccal dyskinesia
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -46,11 +43,10 @@ Landiolol hydrochloride is an ultra-short-acting, highly beta-1-selective adrene
 | Item | Content |
 |------|------|
 | Original Indication | Not recorded in the local data |
-| Predicted New Indication | Lingual-facial-buccal dyskinesia |
+| Predicted New Indication | lingual-facial-buccal dyskinesia |
 | TxGNN Prediction Score | 0.9911 |
 | Evidence Level | L5 |
 | Canada Market Status | Approved but not marketed (approvals on record: 1) |
-| Number of DINs | 1 (marketed: 0) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?
@@ -90,7 +86,7 @@ Please refer to the package insert for safety information. Warnings and contrain
 **Decision: Hold**
 
 **Rationale:**
-The prediction has no supporting clinical trials or publications (evidence level L5). The mechanistic link is speculative: landiolol is an intravenous, cardioselective, ultra-short-acting agent with little expected central nervous system activity.
+The prediction has no supporting clinical trials or publications (evidence level L5). The mechanistic link is speculative: landiolol is an intravenous, cardioselective, ultra-short-acting agent with little expected central nervous system activity. The product is also not currently marketed in Canada.
 
 **To proceed, the following is needed:**
 - Health Canada package insert warnings and contraindications, which are currently missing and block safety screening

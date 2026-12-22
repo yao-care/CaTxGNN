@@ -2,20 +2,17 @@
 layout: default
 title: Ephedrine Sulfate
 parent: Model Prediction Only (L5)
-nav_order: 394
+nav_order: 393
 evidence_level: L5
-indication_count: 2
-drugbank_id: DB01364
-monitor_inn: "Ephedrine"
-predicted_indications: ["nasal cavity disease", "trigeminal autonomic cephalalgia"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Ephedrine Sulfate: predicted new indication Nasal cavity disease (evidence level L5). In Canada: 1 DIN (1 marketed)"
+description: "Ephedrine Sulfate: predicted new indication nasal cavity disease (evidence level L5). In Canada: 1 DIN (1 marketed)"
 ---
 
 # Ephedrine Sulfate
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **2** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **2**
 
 </div>
 
-## Ephedrine Sulfate: Nasal cavity disease
+## Ephedrine Sulfate: mixed-acting sympathomimetic → nasal cavity disease
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -48,11 +45,10 @@ The supporting evidence is thin: **no registered clinical trials** and **2 publi
 | Item | Content |
 |------|------|
 | Original Indication | Not recorded in the local data |
-| Predicted New Indication | Nasal cavity disease |
+| Predicted New Indication | nasal cavity disease |
 | TxGNN Prediction Score | 0.9990 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 1 of 1) |
-| Number of DINs | 1 (marketed: 1) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

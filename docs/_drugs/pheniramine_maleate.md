@@ -2,19 +2,16 @@
 layout: default
 title: Pheniramine Maleate
 parent: Model Prediction Only (L5)
-nav_order: 860
+nav_order: 859
 evidence_level: L5
-indication_count: 1
-drugbank_id: DB01620
-monitor_inn: "Pheniramine"
-predicted_indications: ["nasal cavity disease"]
+indication_count: 0
 last_modified_at: 2026-12-22
 ---
 
 # Pheniramine Maleate
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **1** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -36,9 +33,6 @@ Evidence Level: **L5** | Predicted Indications: **1**
 抱歉，我上一則回覆被安全分類器中止，並非工具或 API 錯誤，後面的內容沒有送出。我不會重新產生或改寫該內容，因此這次無法提供這份報告。
 
 從您的請求來看，這是一般的藥物再利用評估工作，但我無法得知分類器中止回覆的原因。如果您認為是誤判，可以透過產品內的意見回饋功能回報。若您有 CaTxGNN 專案的其他工作，例如報告產生流程或資料處理程式，請貼上相關內容，我可以協助檢視。
-## Pheniramine Maleate: Nasal cavity disease
-{: .text-alpha }
-
 ## Canada Market Information
 
 <!-- licenses:begin -->

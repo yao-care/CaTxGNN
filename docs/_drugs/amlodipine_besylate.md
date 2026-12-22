@@ -4,18 +4,15 @@ title: Amlodipine Besylate
 parent: Model Prediction Only (L5)
 nav_order: 58
 evidence_level: L5
-indication_count: 9
-drugbank_id: DB00381
-monitor_inn: "Amlodipine"
-predicted_indications: ["brain stem infarction", "pulmonary hypertension owing to lung disease and/or hypoxia", "pulmonary hypertension with unclear multifactorial mechanism", "malignant hypertensive renal disease", "cerebral artery occlusion", "Braddock syndrome", "MRI defined brain infarct", "ABri amyloidosis", "intracerebral hemorrhage"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Amlodipine Besylate: predicted new indication Brain stem infarction (evidence level L5). In Canada: at least 20 DINs"
+description: "Amlodipine Besylate: predicted new indication brain stem infarction (evidence level L5). Approved use: See licence records"
 ---
 
 # Amlodipine Besylate
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **9** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **9**
 
 </div>
 
-## Amlodipine Besylate: Brain stem infarction
+## Amlodipine Besylate: dihydropyridine calcium channel blocker → brain stem infarction
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -49,12 +46,11 @@ The TxGNN model predicts it may be relevant to **brain stem infarction**, with a
 
 | Item | Content |
 |------|------|
-| Original Indication | Not recorded in the local data |
-| Predicted New Indication | Brain stem infarction |
+| Original Indication | See licence records |
+| Predicted New Indication | brain stem infarction |
 | TxGNN Prediction Score | 0.9994 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs on record: at least 20) |
-| Number of DINs | at least 20 |
 | Recommended Decision | Hold |
 
 ---

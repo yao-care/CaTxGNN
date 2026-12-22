@@ -2,20 +2,17 @@
 layout: default
 title: Desmopressin Acetate
 parent: Model Prediction Only (L5)
-nav_order: 303
+nav_order: 302
 evidence_level: L5
-indication_count: 6
-drugbank_id: DB00035
-monitor_inn: "Desmopressin"
-predicted_indications: ["congenital prothrombin deficiency", "inherited thrombophilia", "Glanzmann thrombasthenia", "primary release disorder of platelets", "Scott syndrome", "flood factor deficiency"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Desmopressin Acetate: predicted new indication Congenital prothrombin deficiency (evidence level L5). In Canada: 10 DINs (10 marketed)"
+description: "Desmopressin Acetate: predicted new indication congenital prothrombin deficiency (evidence level L5). In Canada: 10 DINs (10 marketed)"
 ---
 
 # Desmopressin Acetate
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **6** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **6**
 
 </div>
 
-## Desmopressin Acetate: Congenital prothrombin deficiency
+## Desmopressin Acetate: synthetic vasopressin analogue → congenital prothrombin deficiency
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -50,11 +47,10 @@ No clinical trials and no publications were found for this prediction, so it res
 | Item | Content |
 |------|------|
 | Original Indication | Not recorded in the local data |
-| Predicted New Indication | Congenital prothrombin deficiency |
+| Predicted New Indication | congenital prothrombin deficiency |
 | TxGNN Prediction Score | 0.9970 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 10 of 10) |
-| Number of DINs | 10 (marketed: 10) |
 | Recommended Decision | Hold |
 
 ---
@@ -65,7 +61,7 @@ According to the Mechanism of Action section of the US FDA-approved prescribing 
 
 That mechanism does not obviously reach this prediction. Congenital prothrombin deficiency is a lack of factor II (prothrombin), and desmopressin has no known way of raising prothrombin levels. The condition is usually managed with prothrombin complex concentrates, so the biological link is weak.
 
-It is a ranking signal, not evidence of efficacy, and it is not backed by any trial or publication in the data compiled for this report. Any benefit would be speculative until direct evidence appears.
+The score of 0.9970 comes from a graph-based model. It is a ranking signal, not evidence of efficacy, and it is not backed by any trial or publication in the data compiled for this report. Any benefit would be speculative until direct evidence appears.
 
 ---
 

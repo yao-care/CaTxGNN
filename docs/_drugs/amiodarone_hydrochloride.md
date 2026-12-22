@@ -4,18 +4,15 @@ title: Amiodarone Hydrochloride
 parent: Moderate Evidence (L3-L4)
 nav_order: 56
 evidence_level: L4
-indication_count: 9
-drugbank_id: DB01118
-monitor_inn: "Amiodarone"
-predicted_indications: ["catecholaminergic polymorphic ventricular tachycardia", "incessant infant ventricular tachycardia", "obsolete bundle branch block", "rheumatoid arthritis", "brachydactyly-syndactyly syndrome", "heparin cofactor 2 deficiency", "trichotillomania", "colobomatous microphthalmia-rhizomelic dysplasia syndrome", "gout"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Amiodarone Hydrochloride: predicted new indication Catecholaminergic polymorphic ventricular tachycardia (evidence level L4). In Canada: 13 DINs (13 marketed)"
+description: "Amiodarone Hydrochloride: predicted new indication catecholaminergic polymorphic ventricular tachycardia (evidence level L4). Approved use: (filled in by the program)"
 ---
 
 # Amiodarone Hydrochloride
 {: .fs-9 }
 
-Evidence Level: **L4** | Predicted Indications: **9** 
+Evidence Level: **L4** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L4** | Predicted Indications: **9**
 
 </div>
 
-## Amiodarone Hydrochloride: Catecholaminergic polymorphic ventricular tachycardia
+## Amiodarone Hydrochloride: multichannel antiarrhythmic (Class III with Class I, II and IV properties) → catecholaminergic polymorphic ventricular tachycardia
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -47,12 +44,11 @@ The data compiled for this report contain **no registered clinical trials** and 
 
 | Item | Content |
 |------|------|
-| Original Indication | Not recorded in the local data |
-| Predicted New Indication | Catecholaminergic polymorphic ventricular tachycardia |
+| Original Indication | (filled in by the program) |
+| Predicted New Indication | catecholaminergic polymorphic ventricular tachycardia |
 | TxGNN Prediction Score | 0.9978 |
 | Evidence Level | L4 |
 | Canada Market Status | Marketed (marketed DINs: 13 of 13) |
-| Number of DINs | 13 (marketed: 13) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

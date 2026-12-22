@@ -2,20 +2,17 @@
 layout: default
 title: Caffeine Citrate
 parent: Model Prediction Only (L5)
-nav_order: 162
+nav_order: 161
 evidence_level: L5
-indication_count: 8
-drugbank_id: DB00201
-monitor_inn: "Caffeine"
-predicted_indications: ["nasal cavity disease", "thrombotic disease", "papillary conjunctivitis", "neuralgia", "glossodynia", "coccygodynia", "trigeminal autonomic cephalalgia", "vein disease"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Caffeine Citrate: predicted new indication Nasal cavity disease (evidence level L5). In Canada: at least 20 DINs"
+description: "Caffeine Citrate: predicted new indication nasal cavity disease (evidence level L5). In Canada: at least 20 DINs"
 ---
 
 # Caffeine Citrate
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **8** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **8**
 
 </div>
 
-## Caffeine Citrate: Nasal cavity disease
+## Caffeine Citrate: Methylxanthine adenosine receptor antagonist → nasal cavity disease
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -48,11 +45,10 @@ There are **no clinical trials** and only **3 publications**, none of which stud
 | Item | Content |
 |------|------|
 | Original Indication | Not recorded in the local data |
-| Predicted New Indication | Nasal cavity disease |
+| Predicted New Indication | nasal cavity disease |
 | TxGNN Prediction Score | 0.9991 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs on record: at least 20) |
-| Number of DINs | at least 20 |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

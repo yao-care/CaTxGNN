@@ -2,20 +2,17 @@
 layout: default
 title: Zolpidem Tartrate
 parent: Model Prediction Only (L5)
-nav_order: 1189
+nav_order: 1188
 evidence_level: L5
-indication_count: 2
-drugbank_id: DB00425
-monitor_inn: "Zolpidem"
-predicted_indications: ["benign paroxysmal torticollis of infancy", "agoraphobia"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Zolpidem Tartrate: predicted new indication Benign paroxysmal torticollis of infancy (evidence level L5). In Canada: 12 DINs (12 marketed)"
+description: "Zolpidem Tartrate: predicted new indication benign paroxysmal torticollis of infancy (evidence level L5). Approved use: Not recorded"
 ---
 
 # Zolpidem Tartrate
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **2** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **2**
 
 </div>
 
-## Zolpidem Tartrate: Benign paroxysmal torticollis of infancy
+## Zolpidem Tartrate: GABA-A α1-selective sedative-hypnotic → benign paroxysmal torticollis of infancy
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -47,12 +44,11 @@ but **no clinical trials and no publications** were found in the data compiled f
 
 | Item | Content |
 |------|------|
-| Original Indication | Not recorded in the local data |
-| Predicted New Indication | Benign paroxysmal torticollis of infancy |
+| Original Indication | Not recorded |
+| Predicted New Indication | benign paroxysmal torticollis of infancy |
 | TxGNN Prediction Score | 0.9926 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 12 of 12) |
-| Number of DINs | 12 (marketed: 12) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

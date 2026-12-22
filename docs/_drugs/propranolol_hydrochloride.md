@@ -2,20 +2,17 @@
 layout: default
 title: Propranolol Hydrochloride
 parent: Model Prediction Only (L5)
-nav_order: 927
+nav_order: 926
 evidence_level: L5
-indication_count: 4
-drugbank_id: DB00571
-monitor_inn: "Propranolol"
-predicted_indications: ["distal myopathy, Tateyama type", "congenital myopathy with excess of thin filaments", "chondroma", "cirrhotic cardiomyopathy"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Propranolol Hydrochloride: predicted new indication Distal myopathy, Tateyama type (evidence level L5). In Canada: 17 DINs (17 marketed)"
+description: "Propranolol Hydrochloride: predicted new indication distal myopathy, Tateyama type (evidence level L5). In Canada: 17 DINs (17 marketed)"
 ---
 
 # Propranolol Hydrochloride
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **4** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **4**
 
 </div>
 
-## Propranolol Hydrochloride: Distal myopathy, Tateyama type
+## Propranolol Hydrochloride: Non-selective beta-adrenergic antagonist → distal myopathy, Tateyama type
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -46,11 +43,10 @@ Propranolol hydrochloride is a non-selective beta-adrenergic blocker. The TxGNN 
 | Item | Content |
 |------|------|
 | Original Indication | Not recorded in the local data |
-| Predicted New Indication | Distal myopathy, Tateyama type |
+| Predicted New Indication | distal myopathy, Tateyama type |
 | TxGNN Prediction Score | 0.9940 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 17 of 17) |
-| Number of DINs | 17 (marketed: 17) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

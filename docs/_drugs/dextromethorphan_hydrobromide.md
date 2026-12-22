@@ -2,20 +2,17 @@
 layout: default
 title: Dextromethorphan Hydrobromide
 parent: Model Prediction Only (L5)
-nav_order: 317
+nav_order: 316
 evidence_level: L5
-indication_count: 5
-drugbank_id: DB00514
-monitor_inn: "Dextromethorphan"
-predicted_indications: ["nasal cavity disease", "faucial diphtheria", "trigeminal autonomic cephalalgia", "cervical disc degenerative disorder", "allergic urticaria"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Dextromethorphan Hydrobromide: predicted new indication Nasal cavity disease (evidence level L5). In Canada: at least 20 DINs"
+description: "Dextromethorphan Hydrobromide: predicted new indication nasal cavity disease (evidence level L5). Approved use: Not recorded"
 ---
 
 # Dextromethorphan Hydrobromide
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **5** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **5**
 
 </div>
 
-## Dextromethorphan Hydrobromide: Nasal cavity disease
+## Dextromethorphan Hydrobromide: NMDA receptor antagonist and central cough suppressant → nasal cavity disease
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -48,12 +45,11 @@ The TxGNN model predicts it may be relevant to **nasal cavity disease**, but the
 
 | Item | Content |
 |------|------|
-| Original Indication | Not recorded in the local data |
-| Predicted New Indication | Nasal cavity disease |
+| Original Indication | Not recorded |
+| Predicted New Indication | nasal cavity disease |
 | TxGNN Prediction Score | 0.9998 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs on record: at least 20) |
-| Number of DINs | at least 20 |
 | Recommended Decision | Hold |
 
 ---

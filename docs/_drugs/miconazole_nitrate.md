@@ -2,20 +2,17 @@
 layout: default
 title: Miconazole Nitrate
 parent: Model Prediction Only (L5)
-nav_order: 732
+nav_order: 731
 evidence_level: L5
-indication_count: 1
-drugbank_id: DB01110
-monitor_inn: "Miconazole"
-predicted_indications: ["acne (disease)"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Miconazole Nitrate: predicted new indication Acne (disease) (evidence level L5). In Canada: 10 DINs (9 marketed)"
+description: "Miconazole Nitrate: predicted new indication acne (disease) (evidence level L5). In Canada: 10 DINs (9 marketed)"
 ---
 
 # Miconazole Nitrate
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **1** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **1**
 
 </div>
 
-## Miconazole Nitrate: Acne (disease)
+## Miconazole Nitrate: Azole antifungal → acne (disease)
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -47,11 +44,10 @@ The TxGNN model predicts it may be useful for **acne (disease)**, with **no regi
 | Item | Content |
 |------|------|
 | Original Indication | Not recorded in the local data |
-| Predicted New Indication | Acne (disease) |
+| Predicted New Indication | acne (disease) |
 | TxGNN Prediction Score | 0.9954 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 9 of 10; cancelled: 1) |
-| Number of DINs | 10 (marketed: 9) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

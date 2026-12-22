@@ -2,20 +2,17 @@
 layout: default
 title: Mepivacaine Hydrochloride
 parent: Model Prediction Only (L5)
-nav_order: 698
+nav_order: 697
 evidence_level: L5
-indication_count: 2
-drugbank_id: DB00961
-monitor_inn: "Mepivacaine"
-predicted_indications: ["gastroduodenitis", "peptic ulcer disease"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Mepivacaine Hydrochloride: predicted new indication Gastroduodenitis (evidence level L5). In Canada: 7 DINs (7 marketed)"
+description: "Mepivacaine Hydrochloride: predicted new indication gastroduodenitis (evidence level L5). In Canada: 7 DINs (7 marketed)"
 ---
 
 # Mepivacaine Hydrochloride
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **2** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **2**
 
 </div>
 
-## Mepivacaine Hydrochloride: Gastroduodenitis
+## Mepivacaine Hydrochloride: Amide-type local anesthetic → Gastroduodenitis
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -50,11 +47,10 @@ The TxGNN model predicts it may be relevant to **gastroduodenitis**.
 | Item | Content |
 |------|------|
 | Original Indication | Not recorded in the local data |
-| Predicted New Indication | Gastroduodenitis |
+| Predicted New Indication | gastroduodenitis |
 | TxGNN Prediction Score | 0.9949 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 7 of 7) |
-| Number of DINs | 7 (marketed: 7) |
 | Recommended Decision | Hold |
 
 ---

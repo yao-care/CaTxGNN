@@ -2,20 +2,17 @@
 layout: default
 title: Ketorolac Tromethamine
 parent: High Evidence (L1-L2)
-nav_order: 601
+nav_order: 600
 evidence_level: L2
-indication_count: 3
-drugbank_id: DB00465
-monitor_inn: "Ketorolac"
-predicted_indications: ["headache disorder", "rosacea conjunctivitis", "trigeminal autonomic cephalalgia"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Ketorolac Tromethamine: predicted new indication Headache disorder (evidence level L2). In Canada: 14 DINs (11 marketed, 1 dormant)"
+description: "Ketorolac Tromethamine: predicted new indication Headache disorder (evidence level L2). Approved use: Not recorded"
 ---
 
 # Ketorolac Tromethamine
 {: .fs-9 }
 
-Evidence Level: **L2** | Predicted Indications: **3** 
+Evidence Level: **L2** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L2** | Predicted Indications: **3**
 
 </div>
 
-## Ketorolac Tromethamine: Headache disorder
+## Ketorolac Tromethamine: NSAID → Headache disorder
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -47,12 +44,11 @@ This is closer to an established clinical practice than a new discovery, and saf
 
 | Item | Content |
 |------|------|
-| Original Indication | Not recorded in the local data |
+| Original Indication | Not recorded |
 | Predicted New Indication | Headache disorder |
 | TxGNN Prediction Score | 0.9943 |
 | Evidence Level | L2 |
 | Canada Market Status | Marketed (marketed DINs: 11 of 14; dormant: 1; cancelled: 2) |
-| Number of DINs | 14 (marketed: 11) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

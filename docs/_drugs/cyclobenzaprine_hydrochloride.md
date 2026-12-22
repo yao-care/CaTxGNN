@@ -2,20 +2,17 @@
 layout: default
 title: Cyclobenzaprine Hydrochloride
 parent: High Evidence (L1-L2)
-nav_order: 262
+nav_order: 261
 evidence_level: L2
-indication_count: 3
-drugbank_id: DB00924
-monitor_inn: "Cyclobenzaprine"
-predicted_indications: ["myofascial pain syndrome", "neuralgia", "papillary conjunctivitis"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Cyclobenzaprine Hydrochloride: predicted new indication Myofascial pain syndrome (evidence level L2). In Canada: 10 DINs (10 marketed)"
+description: "Cyclobenzaprine Hydrochloride: predicted new indication Myofascial pain syndrome (evidence level L2). Approved use: —"
 ---
 
 # Cyclobenzaprine Hydrochloride
 {: .fs-9 }
 
-Evidence Level: **L2** | Predicted Indications: **3** 
+Evidence Level: **L2** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L2** | Predicted Indications: **3**
 
 </div>
 
-## Cyclobenzaprine Hydrochloride: Myofascial pain syndrome
+## Cyclobenzaprine Hydrochloride: Centrally acting skeletal muscle relaxant (tricyclic-related) → Myofascial pain syndrome
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -49,12 +46,11 @@ The data compiled for this report include **10 clinical trials** and **5 publica
 
 | Item | Content |
 |------|------|
-| Original Indication | Not recorded in the local data |
+| Original Indication | — |
 | Predicted New Indication | Myofascial pain syndrome |
 | TxGNN Prediction Score | 0.9909 |
 | Evidence Level | L2 |
 | Canada Market Status | Marketed (marketed DINs: 10 of 10) |
-| Number of DINs | 10 (marketed: 10) |
 | Recommended Decision | Proceed with Guardrails |
 
 ---

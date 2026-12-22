@@ -2,20 +2,17 @@
 layout: default
 title: Diphenylpyraline Hydrochloride
 parent: Model Prediction Only (L5)
-nav_order: 341
+nav_order: 340
 evidence_level: L5
-indication_count: 1
-drugbank_id: DB01146
-monitor_inn: "Diphenylpyraline"
-predicted_indications: ["nasal cavity disease"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Diphenylpyraline Hydrochloride: predicted new indication Nasal cavity disease (evidence level L5). In Canada: 2 DINs (2 marketed)"
+description: "Diphenylpyraline Hydrochloride: predicted new indication nasal cavity disease (evidence level L5). Approved use: (filled in by the program)"
 ---
 
 # Diphenylpyraline Hydrochloride
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **1** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **1**
 
 </div>
 
-## Diphenylpyraline Hydrochloride: Nasal cavity disease
+## Diphenylpyraline Hydrochloride: first-generation H1 antihistamine → nasal cavity disease
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -49,12 +46,11 @@ Currently **no clinical trials** and **no publications** directly support this p
 
 | Item | Content |
 |------|------|
-| Original Indication | Not recorded in the local data |
-| Predicted New Indication | Nasal cavity disease |
+| Original Indication | (filled in by the program) |
+| Predicted New Indication | nasal cavity disease |
 | TxGNN Prediction Score | 0.9915 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 2 of 2) |
-| Number of DINs | 2 (marketed: 2) |
 | Recommended Decision | Hold |
 
 ---

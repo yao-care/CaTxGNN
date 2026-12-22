@@ -2,20 +2,17 @@
 layout: default
 title: Thyroid
 parent: Model Prediction Only (L5)
-nav_order: 1081
+nav_order: 1080
 evidence_level: L5
-indication_count: 6
-drugbank_id: DB09100
-monitor_inn: "Thyroid, porcine"
-predicted_indications: ["migraine disorder", "migraine with brainstem aura", "Raynaud disease", "atrophoderma vermiculata", "ulerythema ophryogenesis", "Prinzmetal angina"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Thyroid: predicted new indication Migraine disorder (evidence level L5). In Canada: 3 DINs (3 marketed)"
+description: "Thyroid: predicted new indication migraine disorder (evidence level L5). Approved use: Not recorded"
 ---
 
 # Thyroid
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **6** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **6**
 
 </div>
 
-## Thyroid: Migraine disorder
+## THYROID: Thyroid hormone preparation → migraine disorder
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -46,12 +43,11 @@ The TxGNN model predicts it may be relevant to **migraine disorder**, but the da
 
 | Item | Content |
 |------|------|
-| Original Indication | Not recorded in the local data |
-| Predicted New Indication | Migraine disorder |
+| Original Indication | Not recorded |
+| Predicted New Indication | migraine disorder |
 | TxGNN Prediction Score | 0.9991 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 3 of 3) |
-| Number of DINs | 3 (marketed: 3) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

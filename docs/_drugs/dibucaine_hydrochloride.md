@@ -2,20 +2,17 @@
 layout: default
 title: Dibucaine Hydrochloride
 parent: Model Prediction Only (L5)
-nav_order: 322
+nav_order: 321
 evidence_level: L5
-indication_count: 7
-drugbank_id: DB00527
-monitor_inn: "Cinchocaine"
-predicted_indications: ["bronchitis", "acrodermatitis chronica atrophicans", "neonatal dermatomyositis", "secondary interstitial lung disease specific to childhood associated with a connective tissue disease", "acne keloid", "hydroa vacciniforme, familial", "amyopathic dermatomyositis"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Dibucaine Hydrochloride: predicted new indication Bronchitis (evidence level L5). In Canada: 3 DINs (3 marketed)"
+description: "Dibucaine Hydrochloride: predicted new indication Bronchitis (evidence level L5). Approved use: Not recorded in local data"
 ---
 
 # Dibucaine Hydrochloride
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **7** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **7**
 
 </div>
 
-## Dibucaine Hydrochloride: Bronchitis
+## Dibucaine Hydrochloride: Amide-type local anesthetic (sodium channel blocker) → Bronchitis
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -45,12 +42,11 @@ Dibucaine hydrochloride is an amide-type local anesthetic that blocks voltage-ga
 
 | Item | Content |
 |------|------|
-| Original Indication | Not recorded in the local data |
+| Original Indication | Not recorded in local data |
 | Predicted New Indication | Bronchitis |
 | TxGNN Prediction Score | 0.9977 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 3 of 3) |
-| Number of DINs | 3 (marketed: 3) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

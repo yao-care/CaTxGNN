@@ -2,20 +2,17 @@
 layout: default
 title: Gramicidin
 parent: Model Prediction Only (L5)
-nav_order: 516
+nav_order: 515
 evidence_level: L5
-indication_count: 10
-drugbank_id: DB00027
-monitor_inn: "Gramicidin D"
-predicted_indications: ["postinfectious vasculitis", "post-bacterial disorder", "post-infectious syndrome", "infective urethral stricture", "Chagas cardiomyopathy", "infection-related hemolytic uremic syndrome", "otitis externa", "tinea corporis", "parasitic eyelid infestation", "ulcerative blepharitis"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Gramicidin: predicted new indication Postinfectious vasculitis (evidence level L5). In Canada: 19 DINs (19 marketed)"
+description: "Gramicidin: predicted new indication postinfectious vasculitis (evidence level L5). In Canada: 19 DINs (19 marketed)"
 ---
 
 # Gramicidin
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **10** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **10**
 
 </div>
 
-## Gramicidin: Postinfectious vasculitis
+## Gramicidin: channel-forming peptide antibiotic → postinfectious vasculitis
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -47,11 +44,10 @@ The TxGNN model predicts it may be effective for **postinfectious vasculitis**, 
 | Item | Content |
 |------|------|
 | Original Indication | Not recorded in the local data |
-| Predicted New Indication | Postinfectious vasculitis |
+| Predicted New Indication | postinfectious vasculitis |
 | TxGNN Prediction Score | 0.9982 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 19 of 19) |
-| Number of DINs | 19 (marketed: 19) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

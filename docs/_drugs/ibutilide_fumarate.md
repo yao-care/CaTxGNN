@@ -2,20 +2,17 @@
 layout: default
 title: Ibutilide Fumarate
 parent: Model Prediction Only (L5)
-nav_order: 545
+nav_order: 544
 evidence_level: L5
-indication_count: 2
-drugbank_id: DB00308
-monitor_inn: "Ibutilide"
-predicted_indications: ["rheumatoid arthritis", "nephrogenic syndrome of inappropriate antidiuresis"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Ibutilide Fumarate: predicted new indication Rheumatoid arthritis (evidence level L5). In Canada: 1 DIN (1 marketed)"
+description: "Ibutilide Fumarate: predicted new indication Rheumatoid arthritis (evidence level L5). Approved use: Not recorded"
 ---
 
 # Ibutilide Fumarate
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **2** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **2**
 
 </div>
 
-## Ibutilide Fumarate: Rheumatoid arthritis
+## Ibutilide Fumarate: class III antiarrhythmic (IKr blocker) → 類風濕性關節炎 (rheumatoid arthritis)
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -45,12 +42,11 @@ Ibutilide fumarate is an intravenous class III antiarrhythmic drug. The TxGNN mo
 
 | Item | Content |
 |------|------|
-| Original Indication | Not recorded in the local data |
+| Original Indication | Not recorded |
 | Predicted New Indication | Rheumatoid arthritis |
 | TxGNN Prediction Score | 0.9931 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 1 of 1) |
-| Number of DINs | 1 (marketed: 1) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

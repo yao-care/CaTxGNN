@@ -2,20 +2,17 @@
 layout: default
 title: L-Lactic Acid
 parent: Model Prediction Only (L5)
-nav_order: 607
+nav_order: 606
 evidence_level: L5
-indication_count: 5
-drugbank_id: DB04398
-monitor_inn: "Lactic acid"
-predicted_indications: ["atypical coarctation of aorta", "aortic malformation", "non-syndromic esophageal malformation", "amenorrhea (disease)", "dry eye syndrome"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "L-Lactic Acid: predicted new indication Atypical coarctation of aorta (evidence level L5). In Canada: 3 DINs (3 marketed)"
+description: "L-Lactic Acid: predicted new indication atypical coarctation of aorta (evidence level L5)."
 ---
 
 # L-Lactic Acid
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **5** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **5**
 
 </div>
 
-## L-Lactic Acid: Atypical coarctation of aorta
+## L-Lactic Acid: endogenous organic acid (metabolite) → atypical coarctation of aorta
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -47,12 +44,11 @@ L-lactic acid is a naturally occurring organic acid. In Canada it is present onl
 
 | Item | Content |
 |------|------|
-| Original Indication | Not recorded in the local data |
-| Predicted New Indication | Atypical coarctation of aorta |
+| Original Indication | (filled in by the program from local licence records) |
+| Predicted New Indication | atypical coarctation of aorta |
 | TxGNN Prediction Score | 0.9959 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 3 of 3) |
-| Number of DINs | 3 (marketed: 3) |
 | Recommended Decision | Hold |
 
 ---

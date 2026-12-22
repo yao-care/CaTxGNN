@@ -2,20 +2,17 @@
 layout: default
 title: Triamcinolone Acetonide
 parent: Moderate Evidence (L3-L4)
-nav_order: 1116
+nav_order: 1115
 evidence_level: L4
-indication_count: 8
-drugbank_id: DB00620
-monitor_inn: "Triamcinolone"
-predicted_indications: ["alopecia mucinosa", "telogen effluvium", "Quinquaud's folliculitis decalvans", "alopecia antibody deficiency", "hereditary hypotrichosis with recurrent skin vesicles", "alopecia-intellectual disability-hypergonadotropic hypogonadism syndrome", "atrichia with papular lesions", "alopecia universalis onychodystrophy vitiligo"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Triamcinolone Acetonide: predicted new indication Alopecia mucinosa (evidence level L4). In Canada: 16 DINs (16 marketed)"
+description: "Triamcinolone Acetonide: predicted new indication alopecia mucinosa (evidence level L4). Approved use: See local licence records"
 ---
 
 # Triamcinolone Acetonide
 {: .fs-9 }
 
-Evidence Level: **L4** | Predicted Indications: **8** 
+Evidence Level: **L4** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L4** | Predicted Indications: **8**
 
 </div>
 
-## Triamcinolone Acetonide: Alopecia mucinosa
+## Triamcinolone acetonide: synthetic glucocorticoid → alopecia mucinosa
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -49,12 +46,11 @@ Support is thin: **0 clinical trials** and **2 publications**, both case reports
 
 | Item | Content |
 |------|------|
-| Original Indication | Not recorded in the local data |
-| Predicted New Indication | Alopecia mucinosa |
+| Original Indication | See local licence records |
+| Predicted New Indication | alopecia mucinosa |
 | TxGNN Prediction Score | 0.9999 |
 | Evidence Level | L4 |
 | Canada Market Status | Marketed (marketed DINs: 16 of 16) |
-| Number of DINs | 16 (marketed: 16) |
 | Recommended Decision | Hold |
 
 ---

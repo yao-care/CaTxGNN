@@ -2,20 +2,17 @@
 layout: default
 title: Levothyroxine Sodium
 parent: Model Prediction Only (L5)
-nav_order: 650
+nav_order: 649
 evidence_level: L5
-indication_count: 4
-drugbank_id: DB00451
-monitor_inn: "Levothyroxine"
-predicted_indications: ["renal hypodysplasia/aplasia", "bilateral renal agenesis", "Potter sequence", "Carney complex"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Levothyroxine Sodium: predicted new indication Renal hypodysplasia/aplasia (evidence level L5). In Canada: at least 20 DINs"
+description: "Levothyroxine Sodium: predicted new indication renal hypodysplasia/aplasia (evidence level L5). In Canada: at least 20 DINs"
 ---
 
 # Levothyroxine Sodium
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **4** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **4**
 
 </div>
 
-## Levothyroxine Sodium: Renal hypodysplasia/aplasia
+## Levothyroxine Sodium: Thyroid hormone replacement → renal hypodysplasia/aplasia
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -50,11 +47,10 @@ but **no clinical trials and no publications** were found in the data compiled f
 | Item | Content |
 |------|------|
 | Original Indication | Not recorded in the local data |
-| Predicted New Indication | Renal hypodysplasia/aplasia |
+| Predicted New Indication | renal hypodysplasia/aplasia |
 | TxGNN Prediction Score | 0.9967 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs on record: at least 20) |
-| Number of DINs | at least 20 |
 | Recommended Decision | Hold |
 
 ---

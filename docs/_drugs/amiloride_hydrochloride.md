@@ -4,18 +4,15 @@ title: Amiloride Hydrochloride
 parent: Model Prediction Only (L5)
 nav_order: 53
 evidence_level: L5
-indication_count: 5
-drugbank_id: DB00594
-monitor_inn: "Amiloride"
-predicted_indications: ["malignant hypertensive renal disease", "pulmonary hypertension owing to lung disease and/or hypoxia", "pulmonary hypertension with unclear multifactorial mechanism", "Braddock syndrome", "chronic pulmonary heart disease"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Amiloride Hydrochloride: predicted new indication Malignant hypertensive renal disease (evidence level L5). In Canada: 2 DINs (2 marketed)"
+description: "Amiloride Hydrochloride: predicted new indication 惡性高血壓腎病 (malignant hypertensive renal disease) (evidence level L5). In Canada: 2 DINs (2 marketed)"
 ---
 
 # Amiloride Hydrochloride
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **5** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **5**
 
 </div>
 
-## Amiloride Hydrochloride: Malignant hypertensive renal disease
+## Amiloride Hydrochloride: potassium-sparing diuretic (ENaC blocker) → 惡性高血壓腎病 (malignant hypertensive renal disease)
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -47,11 +44,10 @@ The TxGNN model predicts it may be relevant to **malignant hypertensive renal di
 | Item | Content |
 |------|------|
 | Original Indication | Not recorded in the local data |
-| Predicted New Indication | Malignant hypertensive renal disease |
+| Predicted New Indication | 惡性高血壓腎病 (malignant hypertensive renal disease) |
 | TxGNN Prediction Score | 0.9982 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 2 of 2) |
-| Number of DINs | 2 (marketed: 2) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

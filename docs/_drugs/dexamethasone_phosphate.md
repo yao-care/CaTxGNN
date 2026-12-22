@@ -2,20 +2,17 @@
 layout: default
 title: Dexamethasone Phosphate
 parent: Model Prediction Only (L5)
-nav_order: 309
+nav_order: 308
 evidence_level: L5
-indication_count: 9
-drugbank_id: DB01234
-monitor_inn: "Dexamethasone"
-predicted_indications: ["alopecia mucinosa", "telogen effluvium", "Quinquaud's folliculitis decalvans", "alopecia antibody deficiency", "hereditary hypotrichosis with recurrent skin vesicles", "alopecia-intellectual disability-hypergonadotropic hypogonadism syndrome", "atrichia with papular lesions", "alopecia universalis onychodystrophy vitiligo", "prolapse of lacrimal gland"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Dexamethasone Phosphate: predicted new indication Alopecia mucinosa (evidence level L5). In Canada: at least 20 DINs"
+description: "Dexamethasone Phosphate: predicted new indication alopecia mucinosa (evidence level L5). Approved use: See local licence records"
 ---
 
 # Dexamethasone Phosphate
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **9** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **9**
 
 </div>
 
-## Dexamethasone Phosphate: Alopecia mucinosa
+## Dexamethasone Phosphate: glucocorticoid → alopecia mucinosa
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -48,12 +45,11 @@ The TxGNN model predicts it may be useful for **alopecia mucinosa**, but the dat
 
 | Item | Content |
 |------|------|
-| Original Indication | Not recorded in the local data |
-| Predicted New Indication | Alopecia mucinosa |
+| Original Indication | See local licence records |
+| Predicted New Indication | alopecia mucinosa |
 | TxGNN Prediction Score | 0.9999 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs on record: at least 20) |
-| Number of DINs | at least 20 |
 | Recommended Decision | Hold |
 
 ---

@@ -2,20 +2,17 @@
 layout: default
 title: Tramadol Hydrochloride
 parent: Model Prediction Only (L5)
-nav_order: 1100
+nav_order: 1099
 evidence_level: L5
-indication_count: 9
-drugbank_id: DB00193
-monitor_inn: "Tramadol"
-predicted_indications: ["acromesomelic dysplasia, Hunter-Thompson type", "brachyolmia-amelogenesis imperfecta syndrome", "myosclerosis", "brachyolmia", "pseudoachondroplasia", "juvenile idiopathic arthritis", "juvenile arthritis due to defect in LACC1", "rheumatoid nodulosis", "rheumatoid factor-positive polyarticular juvenile idiopathic arthritis"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Tramadol Hydrochloride: predicted new indication Acromesomelic dysplasia, Hunter-Thompson type (evidence level L5). In Canada: at least 20 DINs"
+description: "Tramadol Hydrochloride: predicted new indication 肢端中段發育不良 Hunter-Thompson 型 (acromesomelic dysplasia… (evidence level L5). In Canada: at least 20 DINs"
 ---
 
 # Tramadol Hydrochloride
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **9** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **9**
 
 </div>
 
-## Tramadol Hydrochloride: Acromesomelic dysplasia, Hunter-Thompson type
+## Tramadol Hydrochloride: Opioid analgesic and monoamine reuptake inhibitor → 肢端中段發育不良 Hunter-Thompson 型 (acromesomelic dysplasia, Hunter-Thompson type)
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -47,11 +44,10 @@ The TxGNN model predicts it may be relevant to **acromesomelic dysplasia, Hunter
 | Item | Content |
 |------|------|
 | Original Indication | Not recorded in the local data |
-| Predicted New Indication | Acromesomelic dysplasia, Hunter-Thompson type |
+| Predicted New Indication | 肢端中段發育不良 Hunter-Thompson 型 (acromesomelic dysplasia, Hunter-Thompson type) |
 | TxGNN Prediction Score | 0.9999 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs on record: at least 20) |
-| Number of DINs | at least 20 |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

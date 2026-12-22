@@ -2,20 +2,17 @@
 layout: default
 title: Dantrolene Sodium
 parent: Model Prediction Only (L5)
-nav_order: 285
+nav_order: 284
 evidence_level: L5
-indication_count: 7
-drugbank_id: DB01219
-monitor_inn: "Dantrolene"
-predicted_indications: ["moderate multiminicore disease with hand involvement", "King-Denborough syndrome", "congenital multicore myopathy with external ophthalmoplegia", "central core myopathy", "hypokalemic periodic paralysis", "thyrotoxic periodic paralysis", "myopathy, centronuclear"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Dantrolene Sodium: predicted new indication Moderate multiminicore disease with hand involvement (evidence level L5). In Canada: 3 DINs (3 marketed)"
+description: "Dantrolene Sodium: predicted new indication moderate multiminicore disease with hand involvement (evidence level L5)."
 ---
 
 # Dantrolene Sodium
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **7** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **7**
 
 </div>
 
-## Dantrolene Sodium: Moderate multiminicore disease with hand involvement
+## Dantrolene Sodium: Skeletal muscle ryanodine receptor (RyR1) antagonist → moderate multiminicore disease with hand involvement
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -49,12 +46,11 @@ However, **0 clinical trials** and **0 publications** were found for this diseas
 
 | Item | Content |
 |------|------|
-| Original Indication | Not recorded in the local data |
-| Predicted New Indication | Moderate multiminicore disease with hand involvement |
+| Original Indication | (filled in by the program from local licence records) |
+| Predicted New Indication | moderate multiminicore disease with hand involvement |
 | TxGNN Prediction Score | 0.9990 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 3 of 3) |
-| Number of DINs | 3 (marketed: 3) |
 | Recommended Decision | Hold |
 
 ---

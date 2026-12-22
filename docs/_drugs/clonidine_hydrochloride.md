@@ -2,20 +2,17 @@
 layout: default
 title: Clonidine Hydrochloride
 parent: Model Prediction Only (L5)
-nav_order: 244
+nav_order: 243
 evidence_level: L5
-indication_count: 10
-drugbank_id: DB00575
-monitor_inn: "Clonidine"
-predicted_indications: ["faciodigitogenital syndrome", "specific developmental disorder", "chondromyxoid fibroma", "trichotillomania", "Tourette syndrome", "obesity disorder", "hypervitaminosis", "proximal 16p11.2 microdeletion syndrome", "migraine disorder", "manic bipolar affective disorder"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Clonidine Hydrochloride: predicted new indication Faciodigitogenital syndrome (evidence level L5). In Canada: 14 DINs (14 marketed)"
+description: "Clonidine Hydrochloride: predicted new indication faciodigitogenital syndrome (evidence level L5)."
 ---
 
 # Clonidine Hydrochloride
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **10** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **10**
 
 </div>
 
-## Clonidine Hydrochloride: Faciodigitogenital syndrome
+## Clonidine Hydrochloride: alpha-2 adrenergic agonist → faciodigitogenital syndrome
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -49,12 +46,11 @@ The TxGNN model predicts it may be relevant to **faciodigitogenital syndrome**, 
 
 | Item | Content |
 |------|------|
-| Original Indication | Not recorded in the local data |
-| Predicted New Indication | Faciodigitogenital syndrome |
-| TxGNN Prediction Score | 1.0000 |
+| Original Indication | (filled in by the program from local licence records) |
+| Predicted New Indication | faciodigitogenital syndrome |
+| TxGNN Prediction Score | 1.0000 (rounded; unrounded value 0.9999932) |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 14 of 14) |
-| Number of DINs | 14 (marketed: 14) |
 | Recommended Decision | Hold |
 
 ---

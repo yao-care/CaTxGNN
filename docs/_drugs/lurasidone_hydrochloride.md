@@ -2,20 +2,17 @@
 layout: default
 title: Lurasidone Hydrochloride
 parent: Model Prediction Only (L5)
-nav_order: 673
+nav_order: 672
 evidence_level: L5
-indication_count: 9
-drugbank_id: DB08815
-monitor_inn: "Lurasidone"
-predicted_indications: ["retinal dystrophy with or without extraocular anomalies", "hydranencephaly (disease)", "congenital disorder of glycosylation with defective fucosylation", "polymicrogyria, perisylvian, with cerebellar hypoplasia and arthrogryposis", "myopia X-linked", "syndromic myopia", "Charcot-Marie-Tooth disease, demyelinating, type 1G", "myopia 26, X-linked, female-limited", "atypical glycine encephalopathy"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Lurasidone Hydrochloride: predicted new indication Retinal dystrophy with or without extraocular anomalies (evidence level L5). In Canada: at least 20 DINs"
+description: "Lurasidone Hydrochloride: predicted new indication retinal dystrophy with or without extraocular anomalies (evidence level L5). Approved use: (filled in by the program)"
 ---
 
 # Lurasidone Hydrochloride
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **9** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **9**
 
 </div>
 
-## Lurasidone Hydrochloride: Retinal dystrophy with or without extraocular anomalies
+## Lurasidone Hydrochloride: Atypical antipsychotic (D2/5-HT2A antagonist) → Retinal dystrophy with or without extraocular anomalies
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -47,12 +44,11 @@ Lurasidone hydrochloride is an atypical antipsychotic with licences recorded in 
 
 | Item | Content |
 |------|------|
-| Original Indication | Not recorded in the local data |
-| Predicted New Indication | Retinal dystrophy with or without extraocular anomalies |
+| Original Indication | (filled in by the program) |
+| Predicted New Indication | retinal dystrophy with or without extraocular anomalies |
 | TxGNN Prediction Score | 0.9995 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs on record: at least 17; cancelled: 3) |
-| Number of DINs | at least 20 |
 | Recommended Decision | Hold |
 
 ---
@@ -61,7 +57,7 @@ Lurasidone hydrochloride is an atypical antipsychotic with licences recorded in 
 
 According to the Mechanism of Action section of the US FDA-approved prescribing information for lurasidone hydrochloride: "The mechanism of action of lurasidone in the treatment of schizophrenia and bipolar depression is unclear. However, its efficacy in schizophrenia and bipolar depression could be mediated through a combination of central dopamine D 2 and serotonin Type 2 (5HT 2A ) receptor antagonism." ([DailyMed: Latuda (lurasidone hydrochloride) prescribing information, Sumitomo Pharma America, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=afad3051-9df2-4c54-9684-e8262a133af8), label version 2025-01-31; accessed 2026-12-21.) Lurasidone is generally known as an atypical antipsychotic that blocks dopamine D2 and serotonin 5-HT2A and 5-HT7 receptors and acts as a partial agonist at 5-HT1A receptors.
 
-No mechanistic link between this receptor activity and inherited retinal degeneration is supported by the available data. A symptomatic neuropsychiatric drug would not be expected to alter the course of a genetic retinal disease without specific supporting evidence, and none was found. The predicted link should therefore be treated as a hypothesis for screening, not as a finding.
+No mechanistic link between this receptor activity and inherited retinal degeneration is supported by the available data. The prediction comes only from a graph-based model score. A symptomatic neuropsychiatric drug would not be expected to alter the course of a genetic retinal disease without specific supporting evidence, and none was found. The predicted link should therefore be treated as a hypothesis for screening, not as a finding.
 
 ---
 

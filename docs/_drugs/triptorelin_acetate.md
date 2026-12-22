@@ -2,20 +2,17 @@
 layout: default
 title: Triptorelin Acetate
 parent: Model Prediction Only (L5)
-nav_order: 1132
+nav_order: 1131
 evidence_level: L5
-indication_count: 9
-drugbank_id: DB06825
-monitor_inn: "Triptorelin"
-predicted_indications: ["hypertrichosis (disease)", "Ambras type hypertrichosis universalis congenita", "malformation syndrome with odontal and/or periodontal component", "syndrome with a Dandy-Walker malformation as major feature", "isolated genetic hair shaft abnormality", "allergic urticaria", "familial male-limited precocious puberty", "familial isolated trichomegaly", "aromatase excess syndrome"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Triptorelin Acetate: predicted new indication Hypertrichosis (disease) (evidence level L5). In Canada: 4 DINs (4 marketed)"
+description: "Triptorelin Acetate: predicted new indication hypertrichosis (disease) (evidence level L5). Approved use: Not recorded"
 ---
 
 # Triptorelin Acetate
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **9** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **9**
 
 </div>
 
-## Triptorelin Acetate: Hypertrichosis (disease)
+## Triptorelin Acetate: GnRH agonist → hypertrichosis (hypertrichosis (disease))
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -47,12 +44,11 @@ Triptorelin acetate is a gonadotropin-releasing hormone (GnRH) agonist that supp
 
 | Item | Content |
 |------|------|
-| Original Indication | Not recorded in the local data |
-| Predicted New Indication | Hypertrichosis (disease) |
-| TxGNN Prediction Score | 1.0000 |
+| Original Indication | Not recorded |
+| Predicted New Indication | hypertrichosis (disease) |
+| TxGNN Prediction Score | 0.9999 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 4 of 4) |
-| Number of DINs | 4 (marketed: 4) |
 | Recommended Decision | Hold |
 
 ---

@@ -2,20 +2,17 @@
 layout: default
 title: Pyrilamine Maleate
 parent: Model Prediction Only (L5)
-nav_order: 938
+nav_order: 937
 evidence_level: L5
-indication_count: 1
-drugbank_id: DB06691
-monitor_inn: "Mepyramine"
-predicted_indications: ["nasal cavity disease"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Pyrilamine Maleate: predicted new indication Nasal cavity disease (evidence level L5). In Canada: 2 DINs (2 marketed)"
+description: "Pyrilamine Maleate: predicted new indication nasal cavity disease (evidence level L5). Approved use: Not recorded"
 ---
 
 # Pyrilamine Maleate
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **1** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **1**
 
 </div>
 
-## Pyrilamine Maleate: Nasal cavity disease
+## Pyrilamine Maleate: H1 receptor antagonist → nasal cavity disease
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -46,12 +43,11 @@ The TxGNN model predicts it may be effective for **nasal cavity disease**, but t
 
 | Item | Content |
 |------|------|
-| Original Indication | Not recorded in the local data |
-| Predicted New Indication | Nasal cavity disease |
+| Original Indication | Not recorded |
+| Predicted New Indication | nasal cavity disease |
 | TxGNN Prediction Score | 0.9974 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 2 of 2) |
-| Number of DINs | 2 (marketed: 2) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

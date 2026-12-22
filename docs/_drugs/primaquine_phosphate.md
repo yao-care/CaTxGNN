@@ -2,20 +2,17 @@
 layout: default
 title: Primaquine Phosphate
 parent: Model Prediction Only (L5)
-nav_order: 916
+nav_order: 915
 evidence_level: L5
-indication_count: 7
-drugbank_id: DB01087
-monitor_inn: "Primaquine"
-predicted_indications: ["myiasis", "furuncular myiasis", "wound myiasis", "creeping myiasis", "toxoplasmosis", "nocardiosis", "pneumocystosis"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Primaquine Phosphate: predicted new indication Myiasis (evidence level L5). In Canada: 1 DIN (1 marketed)"
+description: "Primaquine Phosphate: predicted new indication myiasis (evidence level L5). In Canada: 1 DIN (1 marketed)"
 ---
 
 # Primaquine Phosphate
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **7** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **7**
 
 </div>
 
-## Primaquine Phosphate: Myiasis
+## Primaquine Phosphate: 8-aminoquinoline class → myiasis
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -50,11 +47,10 @@ However, **no clinical trials and no publications** directly support this predic
 | Item | Content |
 |------|------|
 | Original Indication | Not recorded in the local data |
-| Predicted New Indication | Myiasis |
+| Predicted New Indication | myiasis |
 | TxGNN Prediction Score | 0.9976 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 1 of 1) |
-| Number of DINs | 1 (marketed: 1) |
 | Recommended Decision | Hold |
 
 ---

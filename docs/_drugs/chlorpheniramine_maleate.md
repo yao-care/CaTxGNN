@@ -2,20 +2,17 @@
 layout: default
 title: Chlorpheniramine Maleate
 parent: Model Prediction Only (L5)
-nav_order: 207
+nav_order: 206
 evidence_level: L5
-indication_count: 1
-drugbank_id: DB01114
-monitor_inn: "Chlorpheniramine"
-predicted_indications: ["nasal cavity disease"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Chlorpheniramine Maleate: predicted new indication Nasal cavity disease (evidence level L5). In Canada: at least 20 DINs"
+description: "Chlorpheniramine Maleate: predicted new indication nasal cavity disease (evidence level L5). Approved use: Not recorded in local data"
 ---
 
 # Chlorpheniramine Maleate
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **1** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **1**
 
 </div>
 
-## Chlorpheniramine Maleate: Nasal cavity disease
+## Chlorpheniramine Maleate: first-generation histamine H1 receptor antagonist → nasal cavity disease
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -48,12 +45,11 @@ The TxGNN model predicts it may be useful for **nasal cavity disease**, but ther
 
 | Item | Content |
 |------|------|
-| Original Indication | Not recorded in the local data |
-| Predicted New Indication | Nasal cavity disease |
+| Original Indication | Not recorded in local data |
+| Predicted New Indication | nasal cavity disease |
 | TxGNN Prediction Score | 0.9953 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs on record: at least 20) |
-| Number of DINs | at least 20 |
 | Recommended Decision | Hold |
 
 ---

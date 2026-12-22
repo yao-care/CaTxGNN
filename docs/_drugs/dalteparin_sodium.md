@@ -2,20 +2,17 @@
 layout: default
 title: Dalteparin Sodium
 parent: Model Prediction Only (L5)
-nav_order: 280
+nav_order: 279
 evidence_level: L5
-indication_count: 5
-drugbank_id: DB06779
-monitor_inn: "Dalteparin"
-predicted_indications: ["thrombophilia due to protein C deficiency, autosomal recessive", "primary release disorder of platelets", "pseudo-von Willebrand disease", "atypical hemolytic-uremic syndrome with thrombomodulin anomaly", "neuropathy, painful"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Dalteparin Sodium: predicted new indication Thrombophilia due to protein C deficiency, autosomal recessive (evidence level L5). In Canada: 10 DINs (10 marketed)"
+description: "Dalteparin Sodium: predicted new indication Thrombophilia due to protein C deficiency, autosomal recessive (evidence level L5). Approved use: Not recorded in local data"
 ---
 
 # Dalteparin Sodium
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **5** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **5**
 
 </div>
 
-## Dalteparin Sodium: Thrombophilia due to protein C deficiency, autosomal recessive
+## Dalteparin Sodium: Low-molecular-weight heparin (factor Xa inhibitor) → Thrombophilia due to autosomal recessive protein C deficiency (thrombophilia due to protein C deficiency, autosomal recessive)
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -45,12 +42,11 @@ Dalteparin sodium is a low-molecular-weight heparin anticoagulant. The TxGNN mod
 
 | Item | Content |
 |------|------|
-| Original Indication | Not recorded in the local data |
+| Original Indication | Not recorded in local data |
 | Predicted New Indication | Thrombophilia due to protein C deficiency, autosomal recessive |
 | TxGNN Prediction Score | 0.9988 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 10 of 10) |
-| Number of DINs | 10 (marketed: 10) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?
@@ -71,7 +67,7 @@ Currently no related literature available.
 
 ## Canada Market Information
 
-Indication text, dosage form and manufacturer are not recorded in the local data for these licences.
+Dalteparin sodium is marketed in Canada under the brand name FRAGMIN, with 10 valid single-ingredient licences and none cancelled or not marketed. Indication text, dosage form and manufacturer are not recorded in the local data for these licences.
 
 <!-- licenses:begin -->
 

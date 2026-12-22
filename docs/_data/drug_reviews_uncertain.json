@@ -2418,19 +2418,6 @@
    "resolution": "查核紀錄更正（2026-11-24 第二輪，用戶決定）：舊表筆數／張數拿掉，改指向概覽表與程式表；單方說法依證據包成分欄更正"
   },
   {
-   "file": "beta-carotene.md",
-   "drug": "beta-carotene",
-   "source": "mechanism of action",
-   "status": "open",
-   "added": "2026-12-21",
-   "issue": "Page says mechanism-of-action data is not available; no citable source found",
-   "searched": [
-    "openFDA drug label (US prescribing information)",
-    "ChEMBL drug mechanism"
-   ],
-   "reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'beta carotene' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL1293 has no mechanism entry"
-  },
-  {
    "file": "clobetasone_butyrate.md",
    "drug": "clobetasone_butyrate",
    "source": "mechanism of action",

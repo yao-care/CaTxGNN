@@ -2,12 +2,9 @@
 layout: default
 title: Dextroamphetamine Sulfate
 parent: Model Prediction Only (L5)
-nav_order: 315
+nav_order: 314
 evidence_level: L5
-indication_count: 7
-drugbank_id: DB01576
-monitor_inn: "Dextroamphetamine"
-predicted_indications: ["faciodigitogenital syndrome", "specific developmental disorder", "chondromyxoid fibroma", "multiple system atrophy", "variably protease-sensitive prionopathy", "postural orthostatic tachycardia syndrome", "trichotillomania"]
+indication_count: 0
 last_modified_at: 2026-12-22
 description: "Dextroamphetamine Sulfate: predicted new indication Faciodigitogenital syndrome (evidence level L5). In Canada: 7 DINs (7 marketed)"
 ---
@@ -15,7 +12,7 @@ description: "Dextroamphetamine Sulfate: predicted new indication Faciodigitogen
 # Dextroamphetamine Sulfate
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **7** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **7**
 
 </div>
 
-## Dextroamphetamine Sulfate: Faciodigitogenital syndrome
+## Dextroamphetamine Sulfate: CNS stimulant (catecholamine-releasing agent) → Faciodigitogenital syndrome
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -52,7 +49,6 @@ but **no clinical trials and no publications** currently support this prediction
 | TxGNN Prediction Score | 0.9999 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 7 of 7) |
-| Number of DINs | 7 (marketed: 7) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

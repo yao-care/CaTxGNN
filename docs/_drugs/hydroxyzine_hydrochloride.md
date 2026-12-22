@@ -2,20 +2,17 @@
 layout: default
 title: Hydroxyzine Hydrochloride
 parent: Model Prediction Only (L5)
-nav_order: 541
+nav_order: 540
 evidence_level: L5
-indication_count: 1
-drugbank_id: DB00557
-monitor_inn: "Hydroxyzine"
-predicted_indications: ["rosacea conjunctivitis"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Hydroxyzine Hydrochloride: predicted new indication Rosacea conjunctivitis (evidence level L5). In Canada: 5 DINs (5 marketed)"
+description: "Hydroxyzine Hydrochloride: predicted new indication rosacea conjunctivitis (evidence level L5). In Canada: 5 DINs (5 marketed)"
 ---
 
 # Hydroxyzine Hydrochloride
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **1** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **1**
 
 </div>
 
-## Hydroxyzine Hydrochloride: Rosacea conjunctivitis
+## Hydroxyzine Hydrochloride: Antihistamine (H1 receptor antagonist) → rosacea conjunctivitis
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -48,11 +45,10 @@ No clinical trials or publications were found in the data compiled for this repo
 | Item | Content |
 |------|------|
 | Original Indication | Not recorded in the local data |
-| Predicted New Indication | Rosacea conjunctivitis |
+| Predicted New Indication | rosacea conjunctivitis |
 | TxGNN Prediction Score | 0.9970 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 5 of 5) |
-| Number of DINs | 5 (marketed: 5) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

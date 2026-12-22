@@ -2,20 +2,17 @@
 layout: default
 title: Metformin Hydrochloride
 parent: Model Prediction Only (L5)
-nav_order: 705
+nav_order: 704
 evidence_level: L5
-indication_count: 5
-drugbank_id: DB00331
-monitor_inn: "Metformin"
-predicted_indications: ["focal stiff limb syndrome", "classic stiff person syndrome", "opsismodysplasia", "thiamine-responsive dysfunction syndrome", "drug-induced localized lipodystrophy"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Metformin Hydrochloride: predicted new indication Focal stiff limb syndrome (evidence level L5). In Canada: at least 20 DINs"
+description: "Metformin Hydrochloride: predicted new indication 局部僵硬肢體症候群 (focal stiff limb syndrome) (evidence level L5). In Canada: at least 20 DINs"
 ---
 
 # Metformin Hydrochloride
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **5** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **5**
 
 </div>
 
-## Metformin Hydrochloride: Focal stiff limb syndrome
+## Metformin Hydrochloride: Biguanide antidiabetic (AMPK activation) → 局部僵硬肢體症候群 (focal stiff limb syndrome)
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -48,11 +45,10 @@ Currently there are **no clinical trials** and **no publications** in the data c
 | Item | Content |
 |------|------|
 | Original Indication | Not recorded in the local data |
-| Predicted New Indication | Focal stiff limb syndrome |
+| Predicted New Indication | 局部僵硬肢體症候群 (focal stiff limb syndrome) |
 | TxGNN Prediction Score | 0.9945 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs on record: at least 18; dormant: 1; cancelled: 1) |
-| Number of DINs | at least 20 |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?
@@ -71,7 +67,7 @@ Currently no related literature available.
 
 ## Canada Market Information
 
-The licence records carry no dosage form or indication text. Up to 5 main authorisations are listed.
+The list below is partial: at least 20 licences exist, and 20 are shown here (18 valid, 1 cancelled, 1 not marketed). The licence records carry no dosage form or indication text. Up to 5 main authorisations are listed.
 
 <!-- licenses:begin -->
 

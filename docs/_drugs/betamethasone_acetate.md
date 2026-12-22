@@ -2,20 +2,17 @@
 layout: default
 title: Betamethasone Acetate
 parent: Model Prediction Only (L5)
-nav_order: 123
+nav_order: 122
 evidence_level: L5
-indication_count: 7
-drugbank_id: DB00443
-monitor_inn: "Betamethasone"
-predicted_indications: ["alopecia mucinosa", "telogen effluvium", "Quinquaud's folliculitis decalvans", "alopecia antibody deficiency", "hereditary hypotrichosis with recurrent skin vesicles", "alopecia-intellectual disability-hypergonadotropic hypogonadism syndrome", "atrichia with papular lesions"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Betamethasone Acetate: predicted new indication Alopecia mucinosa (evidence level L5). In Canada: at least 20 DINs"
+description: "Betamethasone Acetate: predicted new indication alopecia mucinosa (evidence level L5). Approved use: Not recorded in local data"
 ---
 
 # Betamethasone Acetate
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **7** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **7**
 
 </div>
 
-## Betamethasone Acetate: Alopecia mucinosa
+## Betamethasone Acetate: Corticosteroid → Alopecia Mucinosa (alopecia mucinosa)
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -46,12 +43,11 @@ The TxGNN model predicts it may be useful for **alopecia mucinosa (alopecia muci
 
 | Item | Content |
 |------|------|
-| Original Indication | Not recorded in the local data |
-| Predicted New Indication | Alopecia mucinosa |
+| Original Indication | Not recorded in local data |
+| Predicted New Indication | alopecia mucinosa |
 | TxGNN Prediction Score | 0.9997 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs on record: at least 19; cancelled: 1) |
-| Number of DINs | at least 20 |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

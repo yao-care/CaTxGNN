@@ -2,20 +2,17 @@
 layout: default
 title: Scopolamine Hydrobromide
 parent: Model Prediction Only (L5)
-nav_order: 995
+nav_order: 994
 evidence_level: L5
-indication_count: 6
-drugbank_id: DB00747
-monitor_inn: "Scopolamine"
-predicted_indications: ["cauda equina syndrome", "obsolete neurogenic bladder (disease)", "papillary conjunctivitis", "atopic conjunctivitis", "rosacea conjunctivitis", "vernal conjunctivitis"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Scopolamine Hydrobromide: predicted new indication Cauda equina syndrome (evidence level L5). In Canada: 2 DINs (2 marketed)"
+description: "Scopolamine Hydrobromide: predicted new indication Cauda equina syndrome (evidence level L5). Approved use: Not recorded"
 ---
 
 # Scopolamine Hydrobromide
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **6** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **6**
 
 </div>
 
-## Scopolamine Hydrobromide: Cauda equina syndrome
+## Scopolamine Hydrobromide: Non-selective muscarinic antagonist → Cauda equina syndrome
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -49,12 +46,11 @@ However, **no clinical trials and no publications** were found for this predicti
 
 | Item | Content |
 |------|------|
-| Original Indication | Not recorded in the local data |
+| Original Indication | Not recorded |
 | Predicted New Indication | Cauda equina syndrome |
 | TxGNN Prediction Score | 0.9999 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 2 of 2) |
-| Number of DINs | 2 (marketed: 2) |
 | Recommended Decision | Hold |
 
 ---

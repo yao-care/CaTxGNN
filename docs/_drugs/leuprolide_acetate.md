@@ -2,20 +2,17 @@
 layout: default
 title: Leuprolide Acetate
 parent: Model Prediction Only (L5)
-nav_order: 642
+nav_order: 641
 evidence_level: L5
-indication_count: 2
-drugbank_id: DB00007
-monitor_inn: "Leuprolide"
-predicted_indications: ["osteoarthritis", "pseudoachondroplasia"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Leuprolide Acetate: predicted new indication Osteoarthritis (evidence level L5). In Canada: 12 DINs (12 marketed)"
+description: "Leuprolide Acetate: predicted new indication osteoarthritis (evidence level L5). Approved use: Not recorded"
 ---
 
 # Leuprolide Acetate
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **2** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **2**
 
 </div>
 
-## Leuprolide Acetate: Osteoarthritis
+## Leuprolide Acetate: GnRH agonist → osteoarthritis
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -46,12 +43,11 @@ The TxGNN model predicts it may be relevant to **osteoarthritis**, but there are
 
 | Item | Content |
 |------|------|
-| Original Indication | Not recorded in the local data |
-| Predicted New Indication | Osteoarthritis |
+| Original Indication | Not recorded |
+| Predicted New Indication | osteoarthritis |
 | TxGNN Prediction Score | 0.9970 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 12 of 12) |
-| Number of DINs | 12 (marketed: 12) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

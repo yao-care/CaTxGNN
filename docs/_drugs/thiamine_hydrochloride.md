@@ -2,20 +2,17 @@
 layout: default
 title: Thiamine Hydrochloride
 parent: Model Prediction Only (L5)
-nav_order: 1079
+nav_order: 1078
 evidence_level: L5
-indication_count: 3
-drugbank_id: DB00152
-monitor_inn: "Thiamine"
-predicted_indications: ["resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta", "primary hereditary glaucoma", "open-angle glaucoma"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Thiamine Hydrochloride: predicted new indication Resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta (evidence level L5). In Canada: 11 DINs (9 marketed, 2 dormant)"
+description: "Thiamine Hydrochloride: predicted new indication resistance to thyroid hormone due to a mutation in thyroid hormone re… (evidence level L5). In Canada: 11 DINs (9 marketed, 2 dormant)"
 ---
 
 # Thiamine Hydrochloride
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **3** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **3**
 
 </div>
 
-## Thiamine Hydrochloride: Resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta
+## Thiamine Hydrochloride: Vitamin B1 (enzyme cofactor) → resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -50,11 +47,10 @@ There are currently **0 clinical trials** and **0 publications** on this disease
 | Item | Content |
 |------|------|
 | Original Indication | Not recorded in the local data |
-| Predicted New Indication | Resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta |
+| Predicted New Indication | resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta |
 | TxGNN Prediction Score | 0.9943 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 9 of 11; dormant: 2) |
-| Number of DINs | 11 (marketed: 9) |
 | Recommended Decision | Hold |
 
 ---
@@ -105,7 +101,7 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
-Both single-ingredient licences are valid. The local records list 11 thiamine-containing licences in total.
+Both single-ingredient licences are valid. The local records list 11 thiamine-containing licences in total. Nine are combination products: seven valid and two not marketed.
 
 ---
 

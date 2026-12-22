@@ -2,20 +2,17 @@
 layout: default
 title: Trimeprazine
 parent: Model Prediction Only (L5)
-nav_order: 1127
+nav_order: 1126
 evidence_level: L5
-indication_count: 3
-drugbank_id: DB01246
-monitor_inn: "Alimemazine"
-predicted_indications: ["IgE responsiveness, atopic", "nasal cavity disease", "recalcitrant atopic dermatitis"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Trimeprazine: predicted new indication IgE responsiveness, atopic (evidence level L5). In Canada: 2 DINs (0 marketed)"
+description: "Trimeprazine: predicted new indication IgE responsiveness, atopic (evidence level L5). Approved use: Not recorded"
 ---
 
 # Trimeprazine
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **3** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **3**
 
 </div>
 
-## Trimeprazine: IgE responsiveness, atopic
+## Trimeprazine: Phenothiazine-class H1 antihistamine → IgE responsiveness, atopic
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -47,12 +44,11 @@ Trimeprazine (alimemazine) is a first-generation phenothiazine-class H1 antihist
 
 | Item | Content |
 |------|------|
-| Original Indication | Not recorded in the local data |
+| Original Indication | Not recorded |
 | Predicted New Indication | IgE responsiveness, atopic |
 | TxGNN Prediction Score | 0.9960 |
 | Evidence Level | L5 |
 | Canada Market Status | Not marketed (licenses canceled: 2 of 2) |
-| Number of DINs | 2 (marketed: 0) |
 | Recommended Decision | Hold |
 
 ---
@@ -107,7 +103,7 @@ As a first-generation sedating antihistamine, the drug class is generally associ
 **Decision: Hold**
 
 **Rationale:**
-The prediction has a plausible class-level rationale (H1 antagonism for allergic symptoms). However, no trials or publications directly study this disease, so the evidence level is L5. The expected effect is symptomatic and would not modify IgE responsiveness itself.
+The prediction has a plausible class-level rationale (H1 antagonism for allergic symptoms). However, no trials or publications directly study this disease, so the evidence level is L5. The expected effect is symptomatic and would not modify IgE responsiveness itself. No valid licence currently exists in Canada.
 
 **To proceed, the following is needed:**
 - Mechanism of action data (for example from DrugBank) to support a mechanistic-link analysis

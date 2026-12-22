@@ -536,6 +536,22 @@
       "to": "L5",
       "original_description": "\"Zanubrutinib: predicted new indication Myeloid leukemia (evidence level L4). Approved use: Mantle cell lymphoma, B-cell neoplasm, lymphosarcoma\"",
       "tool": ".claude/sync_description_levels.py"
+    },
+    {
+      "page": "docs/_drugs/clomipramine_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "L5",
+      "to": "L3",
+      "original_description": "\"Clomipramine Hydrochloride: predicted new indication Anxiety disorder (evidence level L5). Approved use: Not recorded in the local data\"",
+      "tool": ".claude/sync_description_levels.py"
+    },
+    {
+      "page": "docs/_drugs/micafungin_sodium.md",
+      "date": "2026-12-22",
+      "from": "L5",
+      "to": "L3",
+      "original_description": "\"Micafungin Sodium: predicted new indication urinary tract infection (disease) (evidence level L5). Approved use: Not recorded in the local data\"",
+      "tool": ".claude/sync_description_levels.py"
     }
   ]
 }

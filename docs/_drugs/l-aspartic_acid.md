@@ -2,20 +2,17 @@
 layout: default
 title: L-Aspartic Acid
 parent: Model Prediction Only (L5)
-nav_order: 604
+nav_order: 603
 evidence_level: L5
-indication_count: 1
-drugbank_id: DB00128
-monitor_inn: "Aspartic acid"
-predicted_indications: ["renal tubular acidosis"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "L-Aspartic Acid: predicted new indication Renal tubular acidosis (evidence level L5). In Canada: 7 DINs (7 marketed)"
+description: "L-Aspartic Acid: predicted new indication renal tubular acidosis (evidence level L5). Approved use: (filled in by the site program)"
 ---
 
 # L-Aspartic Acid
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **1** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **1**
 
 </div>
 
-## L-Aspartic Acid: Renal tubular acidosis
+## L-Aspartic Acid: non-essential amino acid → renal tubular acidosis
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -49,12 +46,11 @@ The 4 publications retrieved study the disease itself, and none tests aspartate 
 
 | Item | Content |
 |------|------|
-| Original Indication | Not recorded in the local data |
-| Predicted New Indication | Renal tubular acidosis |
+| Original Indication | (filled in by the site program) |
+| Predicted New Indication | renal tubular acidosis |
 | TxGNN Prediction Score | 0.9947 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 7 of 7) |
-| Number of DINs | 7 (marketed: 7) |
 | Recommended Decision | Hold |
 
 ---

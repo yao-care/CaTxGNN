@@ -2,20 +2,17 @@
 layout: default
 title: L-Lysine Hydrochloride
 parent: Model Prediction Only (L5)
-nav_order: 609
+nav_order: 608
 evidence_level: L5
-indication_count: 3
-drugbank_id: DB00123
-monitor_inn: "L-Lysine"
-predicted_indications: ["gastroparesis (disease)", "congenital prothrombin deficiency", "obsolete vitamin D deficiency"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "L-Lysine Hydrochloride: predicted new indication Gastroparesis (disease) (evidence level L5). In Canada: at least 20 DINs"
+description: "L-Lysine Hydrochloride: predicted new indication gastroparesis (evidence level L5). Approved use: Not recorded"
 ---
 
 # L-Lysine Hydrochloride
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **3** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **3**
 
 </div>
 
-## L-Lysine Hydrochloride: Gastroparesis (disease)
+## L-Lysine Hydrochloride: Amino acid nutritional supplement → gastroparesis (gastroparesis)
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -46,12 +43,11 @@ The TxGNN model predicts it may be relevant to **gastroparesis (gastroparesis)**
 
 | Item | Content |
 |------|------|
-| Original Indication | Not recorded in the local data |
-| Predicted New Indication | Gastroparesis (disease) |
+| Original Indication | Not recorded |
+| Predicted New Indication | gastroparesis (gastroparesis) |
 | TxGNN Prediction Score | 0.9977 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs on record: at least 20) |
-| Number of DINs | at least 20 |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

@@ -2,20 +2,17 @@
 layout: default
 title: Desipramine Hydrochloride
 parent: Model Prediction Only (L5)
-nav_order: 300
+nav_order: 299
 evidence_level: L5
-indication_count: 8
-drugbank_id: DB01151
-monitor_inn: "Desipramine"
-predicted_indications: ["attention deficit hyperactivity disorder, inattentive type", "attention deficit-hyperactivity disorder", "specific developmental disorder", "chondromyxoid fibroma", "faciodigitogenital syndrome", "benign paroxysmal torticollis of infancy", "agoraphobia", "obsessive-compulsive disorder"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Desipramine Hydrochloride: predicted new indication Attention deficit hyperactivity disorder, inattentive type (evidence level L5). In Canada: 5 DINs (5 marketed)"
+description: "Desipramine Hydrochloride: predicted new indication attention deficit hyperactivity disorder, inattentive type (evidence level L5). Approved use: (filled in by the program)"
 ---
 
 # Desipramine Hydrochloride
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **8** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **8**
 
 </div>
 
-## Desipramine Hydrochloride: Attention deficit hyperactivity disorder, inattentive type
+## Desipramine Hydrochloride: tricyclic antidepressant → attention deficit hyperactivity disorder, inattentive type
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -49,12 +46,11 @@ The data compiled for this report contain **0 clinical trials** and **0 publicat
 
 | Item | Content |
 |------|------|
-| Original Indication | Not recorded in the local data |
-| Predicted New Indication | Attention deficit hyperactivity disorder, inattentive type |
+| Original Indication | (filled in by the program) |
+| Predicted New Indication | attention deficit hyperactivity disorder, inattentive type |
 | TxGNN Prediction Score | 0.9981 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 5 of 5) |
-| Number of DINs | 5 (marketed: 5) |
 | Recommended Decision | Hold |
 
 ---

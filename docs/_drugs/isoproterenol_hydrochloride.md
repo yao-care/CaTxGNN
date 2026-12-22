@@ -2,20 +2,17 @@
 layout: default
 title: Isoproterenol Hydrochloride
 parent: Model Prediction Only (L5)
-nav_order: 587
+nav_order: 586
 evidence_level: L5
-indication_count: 10
-drugbank_id: DB01064
-monitor_inn: "Isoprenaline"
-predicted_indications: ["nasal cavity disease", "headache disorder", "pharyngitis", "acute laryngopharyngitis", "trigeminal autonomic cephalalgia", "bronchial disease", "endobronchial leiomyoma", "allergic urticaria", "endobronchial lipoma", "bronchus adenoma"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Isoproterenol Hydrochloride: predicted new indication Nasal cavity disease (evidence level L5). In Canada: 3 DINs (3 marketed)"
+description: "Isoproterenol Hydrochloride: predicted new indication nasal cavity disease (evidence level L5). In Canada: 3 DINs (3 marketed)"
 ---
 
 # Isoproterenol Hydrochloride
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **10** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **10**
 
 </div>
 
-## Isoproterenol Hydrochloride: Nasal cavity disease
+## Isoproterenol Hydrochloride: non-selective beta-adrenergic agonist → nasal cavity disease
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -48,11 +45,10 @@ The prediction therefore rests almost entirely on the model score.
 | Item | Content |
 |------|------|
 | Original Indication | Not recorded in the local data |
-| Predicted New Indication | Nasal cavity disease |
+| Predicted New Indication | nasal cavity disease |
 | TxGNN Prediction Score | 0.9995 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 3 of 3) |
-| Number of DINs | 3 (marketed: 3) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

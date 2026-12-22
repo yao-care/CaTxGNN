@@ -2,20 +2,17 @@
 layout: default
 title: Doxorubicin Hydrochloride
 parent: High Evidence (L1-L2)
-nav_order: 359
+nav_order: 358
 evidence_level: L1
-indication_count: 8
-drugbank_id: DB00997
-monitor_inn: "Doxorubicin"
-predicted_indications: ["Ewing sarcoma", "well-differentiated fetal adenocarcinoma of the lung", "primary pulmonary lymphoma", "pulmonary blastoma", "monocytic leukemia", "botryoid-type embryonal rhabdomyosarcoma of the vagina", "parameningeal embryonal rhabdomyosarcoma", "rhabdomyosarcoma (disease)"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Doxorubicin Hydrochloride: predicted new indication Ewing sarcoma (evidence level L1). In Canada: 7 DINs (7 marketed)"
+description: "Doxorubicin Hydrochloride: predicted new indication Ewing sarcoma (evidence level L1). Approved use: [placeholder, filled by the program]"
 ---
 
 # Doxorubicin Hydrochloride
 {: .fs-9 }
 
-Evidence Level: **L1** | Predicted Indications: **8** 
+Evidence Level: **L1** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L1** | Predicted Indications: **8**
 
 </div>
 
-## Doxorubicin Hydrochloride: Ewing sarcoma
+## Doxorubicin Hydrochloride: anthracycline topoisomerase II-inhibiting cytotoxic → Ewing sarcoma
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -47,12 +44,11 @@ The data compiled for this report include **29 clinical trials** and **20 public
 
 | Item | Content |
 |------|------|
-| Original Indication | Not recorded in the local data |
+| Original Indication | [placeholder, filled by the program] |
 | Predicted New Indication | Ewing sarcoma |
 | TxGNN Prediction Score | 0.9990 |
 | Evidence Level | L1 |
 | Canada Market Status | Marketed (marketed DINs: 7 of 7) |
-| Number of DINs | 7 (marketed: 7) |
 | Recommended Decision | Proceed with Guardrails |
 
 ## Why is This Prediction Reasonable?

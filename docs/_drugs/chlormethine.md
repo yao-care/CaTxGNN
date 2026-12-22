@@ -2,20 +2,17 @@
 layout: default
 title: Chlormethine
 parent: Model Prediction Only (L5)
-nav_order: 202
+nav_order: 201
 evidence_level: L5
-indication_count: 2
-drugbank_id: DB00888
-monitor_inn: "Mechlorethamine"
-predicted_indications: ["relapsing-remitting multiple sclerosis", "follicular lymphoma"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Chlormethine: predicted new indication Relapsing-remitting multiple sclerosis (evidence level L5). In Canada: 1 DIN (1 marketed)"
+description: "Chlormethine: predicted new indication 復發緩解型多發性硬化 (relapsing-remitting multiple sclerosis) (evidence level L5). Approved use: Not recorded"
 ---
 
 # Chlormethine
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **2** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **2**
 
 </div>
 
-## Chlormethine: Relapsing-remitting multiple sclerosis
+## Chlormethine: Nitrogen mustard alkylating agent → 復發緩解型多發性硬化 (relapsing-remitting multiple sclerosis)
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -45,12 +42,11 @@ Chlormethine is a nitrogen mustard alkylating agent. The TxGNN model predicts it
 
 | Item | Content |
 |------|------|
-| Original Indication | Not recorded in the local data |
-| Predicted New Indication | Relapsing-remitting multiple sclerosis |
+| Original Indication | Not recorded |
+| Predicted New Indication | 復發緩解型多發性硬化 (relapsing-remitting multiple sclerosis) |
 | TxGNN Prediction Score | 0.9913 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 1 of 1) |
-| Number of DINs | 1 (marketed: 1) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

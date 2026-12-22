@@ -2,20 +2,17 @@
 layout: default
 title: Olsalazine Sodium
 parent: Model Prediction Only (L5)
-nav_order: 810
+nav_order: 809
 evidence_level: L5
-indication_count: 10
-drugbank_id: DB01250
-monitor_inn: "Olsalazine"
-predicted_indications: ["myelodysplastic syndrome", "hypotrichosis simplex of the scalp", "congenital hypotrichosis milia", "alopecia", "diffuse alopecia areata", "partial deletion of the long arm of chromosome 5", "unclassified myelodysplastic syndrome", "refractory cytopenia of childhood", "aregenerative anemia", "severe congenital hypochromic anemia with ringed sideroblasts"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Olsalazine Sodium: predicted new indication Myelodysplastic syndrome (evidence level L5). In Canada: 1 DIN (1 marketed)"
+description: "Olsalazine Sodium: predicted new indication myelodysplastic syndrome (evidence level L5). In Canada: 1 DIN (1 marketed)"
 ---
 
 # Olsalazine Sodium
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **10** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **10**
 
 </div>
 
-## Olsalazine Sodium: Myelodysplastic syndrome
+## Olsalazine Sodium: Aminosalicylate prodrug → myelodysplastic syndrome
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -46,11 +43,10 @@ Olsalazine sodium is an aminosalicylate prodrug that is marketed in Canada. The 
 | Item | Content |
 |------|------|
 | Original Indication | Not recorded in the local data |
-| Predicted New Indication | Myelodysplastic syndrome |
+| Predicted New Indication | myelodysplastic syndrome |
 | TxGNN Prediction Score | 0.9991 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 1 of 1) |
-| Number of DINs | 1 (marketed: 1) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

@@ -2,20 +2,17 @@
 layout: default
 title: Potassium Phosphate Monobasic
 parent: Model Prediction Only (L5)
-nav_order: 899
+nav_order: 898
 evidence_level: L5
-indication_count: 7
-drugbank_id: DB09413
-monitor_inn: "Monopotassium phosphate"
-predicted_indications: ["renal tubular acidosis", "acute urate nephropathy", "dyspepsia", "potassium deficiency disease", "nephrolithiasis", "calcium-alkali syndrome", "primary bone dysplasia with defective bone mineralization"]
+indication_count: 0
 last_modified_at: 2026-12-22
-description: "Potassium Phosphate Monobasic: predicted new indication Renal tubular acidosis (evidence level L5). In Canada: 5 DINs (5 marketed)"
+description: "Potassium Phosphate Monobasic: predicted new indication renal tubular acidosis (evidence level L5). Approved use: Not recorded"
 ---
 
 # Potassium Phosphate Monobasic
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **7** 
+Evidence Level: **L5** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -34,7 +31,7 @@ Evidence Level: **L5** | Predicted Indications: **7**
 
 </div>
 
-## Potassium Phosphate Monobasic: Renal tubular acidosis
+## Potassium Phosphate Monobasic: phosphate and potassium electrolyte replacement → renal tubular acidosis
 {: .text-alpha }
 
 ## One-Sentence Summary
@@ -47,12 +44,11 @@ The TxGNN model predicts it may be useful for **renal tubular acidosis**, with a
 
 | Item | Content |
 |------|------|
-| Original Indication | Not recorded in the local data |
-| Predicted New Indication | Renal tubular acidosis |
+| Original Indication | Not recorded |
+| Predicted New Indication | renal tubular acidosis |
 | TxGNN Prediction Score | 0.9995 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 5 of 5) |
-| Number of DINs | 5 (marketed: 5) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?
