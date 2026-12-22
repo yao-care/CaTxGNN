@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Irbesartan. 3 predicted indications."
 permalink: /news/irbesartan/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-21
 ---
 
 # Irbesartan News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Irbesartan?">
-<strong>Irbesartan</strong> currently has <strong>38 news articles</strong>, with 3 predicted indications.
+<strong>Irbesartan</strong> currently has <strong>46 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,47 @@ This page combines the AI-predicted indications for Irbesartan with the latest h
 <p><a href="{{ '/drugs/irbesartan/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (38)
+## Related News (46)
+
+### [Diabetic man with chest pain and low blood pressure, La Mesa CA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOblRqelhfQXYxYUJCejAtajVZWVQ4RENabmZpN0hJX1BiSksycXduRjVrM0ZvOWlQV2g0SG9ZS05IcUJ6cGJEdkFnRjN6ZHJUS0RKY2FuUkszOVByTzZOT0pxZE5XNFBiUWctNVg4MkoydG9YYmVIaVR1Z1Z0SWxJcjBmN3NJbWJhcm1sT2F6T0hUdUdBRWY5dmYyMWZDeEgyQXluQlNTcEVRTW1NOFNBWllUaldoRVE1UExPX3ZWaERyZw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">blood pressure</span> <span class="news-indication-tag">low blood pressure</span>
+
+<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOblRqelhfQXYxYUJCejAtajVZWVQ4RENabmZpN0hJX1BiSksycXduRjVrM0ZvOWlQV2g0SG9ZS05IcUJ6cGJEdkFnRjN6ZHJUS0RKY2FuUkszOVByTzZOT0pxZE5XNFBiUWctNVg4MkoydG9YYmVIaVR1Z1Z0SWxJcjBmN3NJbWJhcm1sT2F6T0hUdUdBRWY5dmYyMWZDeEgyQXluQlNTcEVRTW1NOFNBWllUaldoRVE1UExPX3ZWaERyZw?oc=5)
+
+---
+
+### [Man treated for low blood pressure in Belmont, Belmont MA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiugFBVV95cUxPTlU4OFIwc1A5b1V0SU53ZERub01TcmhMT21rSTJHSXJVbmJ1WEVHM0lxTmVLWFNkQmIwYnliNG1sWDJxY2VfZnU1cXhPTXdlcEJWRERPVkw0SEtJV0FDNmJHWTRQcWkwMUxoUVVheXlhU1hOb2ltdHRTaE4xOHRIc19WZHgyUFNkelZYNV90TjdJLXpRQ0JvX1IyYVRDRkd4bDBWV1ItXzJ5TTVmTXhqODYzc3QzWEdsUlE?oc=5)
+
+2026-12-20 <span class="news-indication-tag">blood pressure</span> <span class="news-indication-tag">low blood pressure</span>
+
+<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiugFBVV95cUxPTlU4OFIwc1A5b1V0SU53ZERub01TcmhMT21rSTJHSXJVbmJ1WEVHM0lxTmVLWFNkQmIwYnliNG1sWDJxY2VfZnU1cXhPTXdlcEJWRERPVkw0SEtJV0FDNmJHWTRQcWkwMUxoUVVheXlhU1hOb2ltdHRTaE4xOHRIc19WZHgyUFNkelZYNV90TjdJLXpRQ0JvX1IyYVRDRkd4bDBWV1ItXzJ5TTVmTXhqODYzc3QzWEdsUlE?oc=5)
+
+---
+
+### [Patient with low blood pressure at Jersey Shore Center, Eatontown NJ - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxQbndmM0ZOdjNJX1Vfa2FHTlIyUlRiTzFFN3ltQ054Y1hvV2w4ZXhwcEl6YWdqbWZQbHRZbDFKcG1iUFBZRnlqQTF0ZmtwZFNQQnlnQUJrQWZ1ZzVySjBJNWprZ082MElQQ1ZsaDc1aWtPWnBjT0NFdUsyYUJyTGEtc0ZxMnVqOGRMNGw3dnZpUUl4NGxvVDdXdlM3RHJpUmdYLVgtMXlIemRNTE0zcWVTaEVjX3NMdEtDcVBsdzI1Uk43T3R1MlZCOUlB?oc=5)
+
+2026-12-19 <span class="news-indication-tag">blood pressure</span> <span class="news-indication-tag">low blood pressure</span>
+
+<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxQbndmM0ZOdjNJX1Vfa2FHTlIyUlRiTzFFN3ltQ054Y1hvV2w4ZXhwcEl6YWdqbWZQbHRZbDFKcG1iUFBZRnlqQTF0ZmtwZFNQQnlnQUJrQWZ1ZzVySjBJNWprZ082MElQQ1ZsaDc1aWtPWnBjT0NFdUsyYUJyTGEtc0ZxMnVqOGRMNGw3dnZpUUl4NGxvVDdXdlM3RHJpUmdYLVgtMXlIemRNTE0zcWVTaEVjX3NMdEtDcVBsdzI1Uk43T3R1MlZCOUlB?oc=5)
+
+---
+
+### [Man passes out from low blood pressure near Homestead, Homestead FL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRzlvYmF1ekhCVnkwM2hOODBCRTI0amloNFRNVzVaN3Fta0FaeTJFYno3WHkyYTBCWkY3NlFyeWZxTFB4bnpRbU14eTZkSEdCbi1jVzdtd0g1SmZxeDVYeHhydnpQOUJmaENCYklaN2V4eVRjR1FITUpyRkNvcThqQS1ORThUQjc4YXZlS3VISkE3TFFQQ2hNMWhWdkI3dU5vZktEY0tiQnZzTnJVbXJkeWNYNzNUN0UwcTViQm9PakRYd2VBQlJNUw?oc=5)
+
+2026-12-19 <span class="news-indication-tag">blood pressure</span> <span class="news-indication-tag">low blood pressure</span>
+
+<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRzlvYmF1ekhCVnkwM2hOODBCRTI0amloNFRNVzVaN3Fta0FaeTJFYno3WHkyYTBCWkY3NlFyeWZxTFB4bnpRbU14eTZkSEdCbi1jVzdtd0g1SmZxeDVYeHhydnpQOUJmaENCYklaN2V4eVRjR1FITUpyRkNvcThqQS1ORThUQjc4YXZlS3VISkE3TFFQQ2hNMWhWdkI3dU5vZktEY0tiQnZzTnJVbXJkeWNYNzNUN0UwcTViQm9PakRYd2VBQlJNUw?oc=5)
+
+---
 
 ### [78-year-old man with low blood pressure and dizziness, Oxford OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivgFBVV95cUxNQkVFbmtnWGZYQzVoSlV4UnFmbkdkcEwyU19WT3NkWmo0YWVQMVc3eGplSVlDWnpWNjZxMWxJMXpfRVlyQW1ra1lIaktnVXBZSDlIVW5UemphWkdKRENSZHBBY2FqeFZzeXdrWjNsNFZOX2FySDVvSGNGVmpxUEpuLWRRRWVzMFBxTUE3QklrOGNnaVJqMHc5SGp6WW9WM1NJM1lWM1hKREhhNHhzRFFPakJVTGdHaWVQenRGZ0JB?oc=5)
 
@@ -77,6 +117,16 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 
 ---
 
+### [6 Supplements That May Raise Your Blood Pressure - Verywell Health](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTE12UmxlZFcydHQwZ0xoMFlmQ0FILU5hYXZ6VW8xWjAyV2tJbFNtRkY3ZXA4bzlmWFJRd0oyWk13S0NFLXk0dHdYS1NzM181SFRCZEJlWTFOQkYxc3Z1a0RIOFQ5cUdyUlRPV1JJR3FnX3pnOWpPYy1CWGFReGdHOE9udFJOUVJU?oc=5)
+
+2026-12-18 <span class="news-indication-tag">blood pressure</span>
+
+<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
+
+Source: [Verywell Health](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTE12UmxlZFcydHQwZ0xoMFlmQ0FILU5hYXZ6VW8xWjAyV2tJbFNtRkY3ZXA4bzlmWFJRd0oyWk13S0NFLXk0dHdYS1NzM181SFRCZEJlWTFOQkYxc3Z1a0RIOFQ5cUdyUlRPV1JJR3FnX3pnOWpPYy1CWGFReGdHOE9udFJOUVJU?oc=5)
+
+---
+
 ### [Person with low blood pressure at medical building, Milpitas CA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOT09XeFBVcVRaZlRCZ0J4cklhbGw2b2lNb09EdFpJeERmMmg0SzNrV0Fmc1JkV1lDY2hVTW9FbXpCbVVFR09UcmZWVGg1LTFRTDNDNW8tS0RmU3AxRVE0WXFWMVpRU0pQb3d6d0lEc001QnFuTDU2UW9MLXA1c3NOX3hsUVNmSTNlNG5xMWNIaWpjaWdLbnNhTk1FUjY5MUdGcmRaNjFsRkRUcHItNHNLcVEwcTVKS2ZJdm0yclNFY1FsRHVTMmd4Rkc0OXhEWkgxYU5Ucg?oc=5)
 
 2026-12-18 <span class="news-indication-tag">blood pressure</span> <span class="news-indication-tag">low blood pressure</span>
@@ -104,6 +154,16 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
 
 Source: [Woman's World](https://news.google.com/rss/articles/CBMirgFBVV95cUxPX2ZOeWRHS2szcTJiV3FfTnU2S2hyMDVCbFFXeTRRZms3UlhhMW1lNE1Eanc1cUVoalZQb0tiNEJaWGNVUElpSFlZZ0U0X19qSFkzeXg2dzgtYTZMVU5aYnFoM2U0aE04Y3plbG9yVlRUeng0RVlqN3VBVy10S0h4NXowNjJkNFVxUWlaeWsxSXlZYWZuakw0dnFWell6SnZ2eGtYMDJlVzNISG40LXc?oc=5)
+
+---
+
+### [Finerenone’s Strongest Cardiorenal Evidence Remains in Diabetic Kidney Disease](https://news.google.com/rss/articles/CBMipAFBVV95cUxNMkg2OUM1cnRJMFl3a0VGbmhqR3FEYUdKdEduS1F6Q0RYU1UzS3RIeUVoTXY4Q2ZQMTVPdFlhcW5vbkdORmpIR0lLU1drZHBrVUY4ODRyQjJCbXI2aExxd0Z3a0JxQjlfcEtzMlMtbWVIbEExQ2JxUEI0TTZzWG5sSElOaUtJa2lGXzgwajRra0hGd0hmNU5EUW5JQkVsY1dBSlFRZg?oc=5)
+
+2026-12-17 <span class="news-indication-tag">diabetic kidney disease</span>
+
+<span class="news-basis">Link: “diabetic kidney disease” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipAFBVV95cUxNMkg2OUM1cnRJMFl3a0VGbmhqR3FEYUdKdEduS1F6Q0RYU1UzS3RIeUVoTXY4Q2ZQMTVPdFlhcW5vbkdORmpIR0lLU1drZHBrVUY4ODRyQjJCbXI2aExxd0Z3a0JxQjlfcEtzMlMtbWVIbEExQ2JxUEI0TTZzWG5sSElOaUtJa2lGXzgwajRra0hGd0hmNU5EUW5JQkVsY1dBSlFRZg?oc=5)
 
 ---
 
@@ -157,6 +217,16 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 
 ---
 
+### [Impact of Coexisting Diabetic Kidney Disease on Non-diabetic Kidney Disease: Kidney Failure and Mortality Outcomes From Saudi Arabia](https://news.google.com/rss/articles/CBMimAJBVV95cUxNUkZkTEJmSHd0bGVmTDlHMGxzWXdRaHBEWlVSTHdxMGtqaGRlTHJjVlZaVDFOWWlJeVI4d3BhMmhiVmNzV2h4eEtOTmJPRlZ4TFpIaE5UNGZpcEdCMWpoUHhLYjlBZVhJZTR4eHRkRFJ4Qjl5MlozSUlJM00zOWtFTXFGcmZVZV9hYVEzS1ZXdEdhVENjVjZKNjhfU0VGZ29KLTZRY2dKYXZ2NVdoUENlcFFYRXlJMzk5T1hIQjF5NjlsU2NrU2pXYjhrRlF4eXdjWVQwYXBzMEJQUTljbnJRWmdIdWlQWFNHTDNWa19mNzlJaThIcU0tX1NiOXRQaHA4WXB5T01BekNRUG1QV0hnbVBNaU9HMkVN?oc=5)
+
+2026-12-17 <span class="news-indication-tag">diabetic kidney disease</span>
+
+<span class="news-basis">Link: “diabetic kidney disease” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMimAJBVV95cUxNUkZkTEJmSHd0bGVmTDlHMGxzWXdRaHBEWlVSTHdxMGtqaGRlTHJjVlZaVDFOWWlJeVI4d3BhMmhiVmNzV2h4eEtOTmJPRlZ4TFpIaE5UNGZpcEdCMWpoUHhLYjlBZVhJZTR4eHRkRFJ4Qjl5MlozSUlJM00zOWtFTXFGcmZVZV9hYVEzS1ZXdEdhVENjVjZKNjhfU0VGZ29KLTZRY2dKYXZ2NVdoUENlcFFYRXlJMzk5T1hIQjF5NjlsU2NrU2pXYjhrRlF4eXdjWVQwYXBzMEJQUTljbnJRWmdIdWlQWFNHTDNWa19mNzlJaThIcU0tX1NiOXRQaHA4WXB5T01BekNRUG1QV0hnbVBNaU9HMkVN?oc=5)
+
+---
+
 ### [Longer Fasting Linked to Low Blood Pressure in Surgical Children in Uganda](https://news.google.com/rss/articles/CBMioAFBVV95cUxNaTVvTkd5dG9vcS1EdTBBWlM1NnNXSjR2SXdzeTBlVmRDRnVpdThWSGlIZEw5eFlIbEVZajlfVkJfQ1ZIcGp5a21aOVh5eEFuOEpSWEtEbmNHM2RKZ2JCNFpELUVud2Y5S3FmQXRpR3IycE51REJtOW9vWW5QYVViNGpxX1pfSmpjX1lFOE85OE5BeldVREZDMmFMS2NtR2hR?oc=5)
 
 2026-12-17 <span class="news-indication-tag">blood pressure</span> <span class="news-indication-tag">low blood pressure</span>
@@ -174,6 +244,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxNa
 <span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
 
 Source: [ThePrint](https://news.google.com/rss/articles/CBMioAFBVV95cUxOY3ZPUGpDM0lKUEJZeEx1XzNUYVl6Tm4yZ0pNRDZjZG5iY29yMlBOblNQSzdiMHJGYWE0VUVZdDFuUTNUdjdXNUExeEtINDNSYW1yYy1qcmdkNzlZajJyX2NuVEItVGhNcjJfN2I5cmNZanVNbzZjV2t1Vmg0bWY3OWwxRUVib05ydWxLR1M0amxiZ3V1Vko1ZTNlalVzYmdw0gGmAUFVX3lxTE02SE9vOTZUYkxWb1RNeHVuTjg5Rk5uZTBUa21IZ1ZGZV9MU3RCc0x2YU8zOHlhRDFCU2k5MzJfbDF6bG9Eejg4amhORFZtdTZtTjEyX3cxajU5dG5SMXhqWnJCejg1bnA1QTJ4LXBEWlFpVkxlTGM4bkhNMlZabk1fc3lJX1F1ajFJQ3ZlMmt3VXJXOVBtdXZnc0k2dWNNd1FodUhNTVE?oc=5)
+
+---
+
+### [A Hypothesis Links Repeated Nutrient Exposure to Diabetic Kidney Disease](https://news.google.com/rss/articles/CBMingFBVV95cUxOazNFYW8wZDJneFBTMFVOVUwwaTc1UzRCVXBwempjRWtzZGJJM1h5WFJLV1lVbGJtZUpDcUtPTUhLdy1IbWo2a1ZleFFsVXJSNUZEWmFpUzVsNEQtS1JjeTEwSWwwOVFCbDd0bF9kVHBCN2o5cWRlNm1YcjUxUHpiUHVYMXMydmpFaDdDN3B5V3R0aFdVRVNlY3JzV0NKQQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">diabetic kidney disease</span>
+
+<span class="news-basis">Link: “diabetic kidney disease” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMingFBVV95cUxOazNFYW8wZDJneFBTMFVOVUwwaTc1UzRCVXBwempjRWtzZGJJM1h5WFJLV1lVbGJtZUpDcUtPTUhLdy1IbWo2a1ZleFFsVXJSNUZEWmFpUzVsNEQtS1JjeTEwSWwwOVFCbDd0bF9kVHBCN2o5cWRlNm1YcjUxUHpiUHVYMXMydmpFaDdDN3B5V3R0aFdVRVNlY3JzV0NKQQ?oc=5)
 
 ---
 

@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "schizophrenic (schizophrenia) News"
+title: "psychosis (schizophrenia) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about schizophrenic (schizophrenia). 30 articles, 10 related drugs."
+description: "Health news about psychosis (schizophrenia). 33 articles, 10 related drugs."
 permalink: /news/schizophrenia/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
-# schizophrenic (schizophrenia) News
+# psychosis (schizophrenia) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about schizophrenic (schizophrenia)?">
-<strong>schizophrenic (schizophrenia)</strong> currently has <strong>30 news articles</strong> and 10 related drugs.
+<p class="key-answer" data-question="What news is there about psychosis (schizophrenia)?">
+<strong>psychosis (schizophrenia)</strong> currently has <strong>33 news articles</strong> and 10 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “schizophrenic” and lists the drugs in the CaTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “psychosis” and lists the drugs in the CaTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -46,7 +46,31 @@ This page brings together the latest health news about “schizophrenic” and l
 </ul>
 </div>
 
-## Related News (30)
+## Related News (33)
+
+### [Dementia Psychosis Profiles Show Different Links to Later Outcomes](https://news.google.com/rss/articles/CBMilgFBVV95cUxQbkdONDNfeUhCcEVrWmJrX0NFb0pjTFQ5bGZuM3FoNUpfVDd3OENXMFNOTWxUelBFTlpZSFJIaUFGRm9qUW5feWVqMlBvckpXd09YLTcwMmg3Mlhid0lSYlhwcjd4Zkdxc1V5a1B6eUJRLXJWYUd1WHZYSzhtWm5BODFwaXpfUWdQYm04ZFFaaVFaR2pRSWc?oc=5)
+
+2026-12-21
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilgFBVV95cUxQbkdONDNfeUhCcEVrWmJrX0NFb0pjTFQ5bGZuM3FoNUpfVDd3OENXMFNOTWxUelBFTlpZSFJIaUFGRm9qUW5feWVqMlBvckpXd09YLTcwMmg3Mlhid0lSYlhwcjd4Zkdxc1V5a1B6eUJRLXJWYUd1WHZYSzhtWm5BODFwaXpfUWdQYm04ZFFaaVFaR2pRSWc?oc=5)
+
+---
+
+### [Bilateral Self-Enucleation in a Patient With Suspected Substance-Induced Psychosis: A Case Report](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQVkNWZzUwQjJHdGtfXzNkZHNIcTBib21Ec3NUYWRYU3dlMWJNcVExM1dSbDZjX29VNzlyQmtqTmFtTGNjQ1NOT1ROejVRcUVtMEZrVVNRenJqb3lDSFVaR3RlTHh0cmtaSzNZS1kzR1d0bjZsNHNSbTctMGE1aUxRa3FGckpkSUR4dHdBN0lMREM4U29HdERpWjBlWFYta0YwODBzRFlONWZFdlR3LXlfZjg2SVNuQzE4NTFGb1pQb3lLLUZER3FiY2RaSlJQdTlf?oc=5)
+
+2026-12-20
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQVkNWZzUwQjJHdGtfXzNkZHNIcTBib21Ec3NUYWRYU3dlMWJNcVExM1dSbDZjX29VNzlyQmtqTmFtTGNjQ1NOT1ROejVRcUVtMEZrVVNRenJqb3lDSFVaR3RlTHh0cmtaSzNZS1kzR1d0bjZsNHNSbTctMGE1aUxRa3FGckpkSUR4dHdBN0lMREM4U29HdERpWjBlWFYta0YwODBzRFlONWZFdlR3LXlfZjg2SVNuQzE4NTFGb1pQb3lLLUZER3FiY2RaSlJQdTlf?oc=5)
+
+---
+
+### [Man with bipolar schizophrenia brought to APS, Minneapolis MN - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivwFBVV95cUxOMXgxUGJPa2lpYWVseWhqZ1ZNRU90dnBQeC1nZU5UbHQ0ZzJSNnBSZ2IzTXAzdDFDRFlEZkZGaEpZZ2NROTJDc2lqY0NwY1BiRklTcHFHeHJNQWpVbzhWSFpoNkJMcWZxQm5RQnlZQVB5SWJ1Q1E4MW1xelpxblhDVnhiNmZFMHZfVEdseDBlNDVFLXMzNjFXeDNyLWE2dFZzMTVIcGVtVm4xa1VxNENGMWxydDZXUm5mRXNvWXBfNA?oc=5)
+
+2026-12-19
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivwFBVV95cUxOMXgxUGJPa2lpYWVseWhqZ1ZNRU90dnBQeC1nZU5UbHQ0ZzJSNnBSZ2IzTXAzdDFDRFlEZkZGaEpZZ2NROTJDc2lqY0NwY1BiRklTcHFHeHJNQWpVbzhWSFpoNkJMcWZxQm5RQnlZQVB5SWJ1Q1E4MW1xelpxblhDVnhiNmZFMHZfVEdseDBlNDVFLXMzNjFXeDNyLWE2dFZzMTVIcGVtVm4xa1VxNENGMWxydDZXUm5mRXNvWXBfNA?oc=5)
+
+---
 
 ### [S2026 | Why schizophrenia is often misunderstood](https://news.google.com/rss/articles/CBMiakFVX3lxTE51QnlnTlR5dDdLZlhSbWt4cWxSenZuT3l0d3p6TkZYVm5NRGhTX1Q1M1JhU3BSWDBkNFIxc2tlck1KdWhKS0pNNmc2ck91YWdxMVlMMGxGV0hwNTBQTEd0QlFuWV9GMW94OXc?oc=5)
 

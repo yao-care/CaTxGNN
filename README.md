@@ -19,7 +19,7 @@ Drug repurposing predictions for Canada Health Canada-approved drugs using the T
 
 | Item | Count |
 |------|------|
-| **Drug Reports** | 932 |
+| **Drug Reports** | 1,130 |
 | **Total Predictions** | 21,875,687 |
 | **Unique Drugs** | 1,264 |
 | **Unique Indications** | 17,081 |

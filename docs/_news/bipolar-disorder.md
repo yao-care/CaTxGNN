@@ -3,9 +3,9 @@ layout: default
 title: "bipolar (bipolar disorder) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about bipolar (bipolar disorder). 25 articles, 3 related drugs."
+description: "Health news about bipolar (bipolar disorder). 28 articles, 3 related drugs."
 permalink: /news/bipolar-disorder/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # bipolar (bipolar disorder) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about bipolar (bipolar disorder)?">
-<strong>bipolar (bipolar disorder)</strong> currently has <strong>25 news articles</strong> and 3 related drugs.
+<strong>bipolar (bipolar disorder)</strong> currently has <strong>28 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,31 @@ This page brings together the latest health news about “bipolar” and lists t
 </ul>
 </div>
 
-## Related News (25)
+## Related News (28)
+
+### [Bipolar Caregivers Describe Adaptation Alongside Persistent Distress](https://news.google.com/rss/articles/CBMimAFBVV95cUxPa1h4UmhheExMSi1uVlpQS3pFcjRTLWQxVXd6dUxoWXZDZ1QwR01FZ21YcVQ3Yll3MFpFalJvczZzbUVMQlRaTWtRRGZJRkpoM2VLOWk5Ry0wUXNXZVFBOEhJdm9TSTNtUjVBbURLdVl6V3BTTS1SRDdMZzhFSU9lQ1l3cFNNRnRHazYySElaSi1PdU9oZDlUYw?oc=5)
+
+2026-12-20
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimAFBVV95cUxPa1h4UmhheExMSi1uVlpQS3pFcjRTLWQxVXd6dUxoWXZDZ1QwR01FZ21YcVQ3Yll3MFpFalJvczZzbUVMQlRaTWtRRGZJRkpoM2VLOWk5Ry0wUXNXZVFBOEhJdm9TSTNtUjVBbURLdVl6V3BTTS1SRDdMZzhFSU9lQ1l3cFNNRnRHazYySElaSi1PdU9oZDlUYw?oc=5)
+
+---
+
+### [Well-being check for person with bipolar disorder at apartment, Groton CT - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQa2pzeGQ2NTFUVFNTUzhISTYxb29HdXZFcUQyb0RuQjdFRXdwRkRBVkw0dTBmaW1DU1RwRkNaandtZXd4eFRZMG1MS3hMMm5pV3ZwQXlSS3pGcDducHJyWmRVdC1nSHBDZlNrVEhLcVhqRUM5d2FqQUNoSGJYdGpFTkNVSFBhVkJpbm4tNWJMdHF5SjFoeXdIU0NzanI2U1p0RzZhQ2l2TVA3eEJCSnRpMXNfS1BKTDRaMVU2M1VkdlZuVlIybmlWTWkzeDJxYnlP?oc=5)
+
+2026-12-20
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQa2pzeGQ2NTFUVFNTUzhISTYxb29HdXZFcUQyb0RuQjdFRXdwRkRBVkw0dTBmaW1DU1RwRkNaandtZXd4eFRZMG1MS3hMMm5pV3ZwQXlSS3pGcDducHJyWmRVdC1nSHBDZlNrVEhLcVhqRUM5d2FqQUNoSGJYdGpFTkNVSFBhVkJpbm4tNWJMdHF5SjFoeXdIU0NzanI2U1p0RzZhQ2l2TVA3eEJCSnRpMXNfS1BKTDRaMVU2M1VkdlZuVlIybmlWTWkzeDJxYnlP?oc=5) · [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxNUFlHeTJQaWlMd3UzMHpQMnBaNld0X0k4Mnh6dWJfTncyZmwxQUlsNFB1bEN0OVBhSmQ4WFVxMmg5R0QyZTVYRjRYNHplcWlCRjdYWmsxQVROcVFxVUFSZ3FhcUpwZ2MyMEU0TzRKUE5hS2pTOXU4cnRld19SRHBIcWNZWVdBS0h6Nk11eUJTRF9YazE4N2ZQb1VPY3VqRGE0NjdHUldQNVAtYWRsWjdIbDYxVDBjV1U4Nk9yY2ZhZmlHSGNaQVE?oc=5)
+
+---
+
+### [Man with bipolar schizophrenia brought to APS, Minneapolis MN - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivwFBVV95cUxOMXgxUGJPa2lpYWVseWhqZ1ZNRU90dnBQeC1nZU5UbHQ0ZzJSNnBSZ2IzTXAzdDFDRFlEZkZGaEpZZ2NROTJDc2lqY0NwY1BiRklTcHFHeHJNQWpVbzhWSFpoNkJMcWZxQm5RQnlZQVB5SWJ1Q1E4MW1xelpxblhDVnhiNmZFMHZfVEdseDBlNDVFLXMzNjFXeDNyLWE2dFZzMTVIcGVtVm4xa1VxNENGMWxydDZXUm5mRXNvWXBfNA?oc=5)
+
+2026-12-19
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivwFBVV95cUxOMXgxUGJPa2lpYWVseWhqZ1ZNRU90dnBQeC1nZU5UbHQ0ZzJSNnBSZ2IzTXAzdDFDRFlEZkZGaEpZZ2NROTJDc2lqY0NwY1BiRklTcHFHeHJNQWpVbzhWSFpoNkJMcWZxQm5RQnlZQVB5SWJ1Q1E4MW1xelpxblhDVnhiNmZFMHZfVEdseDBlNDVFLXMzNjFXeDNyLWE2dFZzMTVIcGVtVm4xa1VxNENGMWxydDZXUm5mRXNvWXBfNA?oc=5)
+
+---
 
 ### [The Bipolar Express: DSA Star Chevalier’s Humiliating Debut - Fox News](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBiT3BpaEpNMHR0Ukpnd21CNll5dDJIRDRPR0NOeUJPZU5GSnVHS0dEcXR1MzRUaWdWUlBFUzV6eDhsZ2xDaVFNUHM1OHdsamZrMEJKaEpB?oc=5)
 

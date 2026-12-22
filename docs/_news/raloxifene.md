@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Raloxifene. 4 predicted indications."
 permalink: /news/raloxifene/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-21
 ---
 
 # Raloxifene News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Raloxifene?">
-<strong>Raloxifene</strong> currently has <strong>3 news articles</strong>, with 4 predicted indications.
+<strong>Raloxifene</strong> currently has <strong>4 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ This page combines the AI-predicted indications for Raloxifene with the latest h
 <p><a href="{{ '/drugs/raloxifene/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Could One Drug Target Both Bone Loss and Weight Gain After Menopause? Early Mouse Study Raises the Possibility - Medical Daily](https://news.google.com/rss/articles/CBMilAFBVV95cUxPOFZDZ1dUNlFDMWRROF9FWUlrcVBmeE1zVGJoLWNRMDRQWXZJdHE3enlFT0dBRl9WYXhXRGx6VzU3ODJzZ0tnYlQweFJ6VzI0cnpUQVJfdFdmWG0zU0xUMjhIaHNEeEg3WnBQSFJQUkFEckQ5VV85MmZHS1pMWV91ejE3MXZnaTQ2RGpfTXpoNC1uSEhE?oc=5)
+
+2026-12-18 <span class="news-indication-tag">bone loss</span>
+
+<span class="news-basis">Link: “bone loss” → original (approved) indication</span>
+
+Source: [Medical Daily](https://news.google.com/rss/articles/CBMilAFBVV95cUxPOFZDZ1dUNlFDMWRROF9FWUlrcVBmeE1zVGJoLWNRMDRQWXZJdHE3enlFT0dBRl9WYXhXRGx6VzU3ODJzZ0tnYlQweFJ6VzI0cnpUQVJfdFdmWG0zU0xUMjhIaHNEeEg3WnBQSFJQUkFEckQ5VV85MmZHS1pMWV91ejE3MXZnaTQ2RGpfTXpoNC1uSEhE?oc=5)
+
+---
 
 ### [Growth of the Postmenopausal Osteoporosis Treatment Market](https://news.google.com/rss/articles/CBMimgFBVV95cUxPYjJzZk9aYnJGYkFSRGpkdmpJUElqd3VQcnE3bTM3anU2ZmlDV1hMZWU4djZmZExGWjBzOEtJYm9ocE5xal9JZVZDSEg0dDB2VlZ5NF9KUE5ITTZyVmpGbW9xT0o3QWViUmJpaUJZV0JzSUVGUlBDaWt4TTEyYWFoMGRhbV9Vd0xNTUVvYlpSSk16cHkweWtPZXVR?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Losartan. 7 predicted indications."
 permalink: /news/losartan/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-22
 ---
 
 # Losartan News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Losartan?">
-<strong>Losartan</strong> currently has <strong>1 news articles</strong>, with 7 predicted indications.
+<strong>Losartan</strong> currently has <strong>3 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,27 @@ This page combines the AI-predicted indications for Losartan with the latest hea
 <p><a href="{{ '/drugs/losartan/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (3)
+
+### [Heart Strain Improved After Vasospastic Angina Treatment in Pilot Study](https://news.google.com/rss/articles/CBMinAFBVV95cUxObzQySGh0RjIyMVpFd1FXOTBnVFVwQk1LSWJnbl9TMlhwVUFieXh1X2tOUDdoRWYya3B5T05MRlNhWHR3aWZRSlVubUlLSWJrZDBtLW1rTW9LWldobVQxY1hNQWMtc2VqMjBFQ1RIa3A2dDVHek9FcjduNGlCc2hWT2VpV2IzMklRN3VhTEhVa0FKUHA2RmhOb1FVdDA?oc=5)
+
+2026-12-21 <span class="news-indication-tag">vasospastic angina</span>
+
+<span class="news-basis">Link: “vasospastic angina” → predicted indication “Prinzmetal angina” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxObzQySGh0RjIyMVpFd1FXOTBnVFVwQk1LSWJnbl9TMlhwVUFieXh1X2tOUDdoRWYya3B5T05MRlNhWHR3aWZRSlVubUlLSWJrZDBtLW1rTW9LWldobVQxY1hNQWMtc2VqMjBFQ1RIa3A2dDVHek9FcjduNGlCc2hWT2VpV2IzMklRN3VhTEhVa0FKUHA2RmhOb1FVdDA?oc=5)
+
+---
+
+### [Losartan Boosts Checkpoint Therapy in Schwannoma Mouse Models](https://news.google.com/rss/articles/CBMijwFBVV95cUxOMzVKQU1BR05uVWJUNDFfT3dic0JtZGd0LUpuenVDWjFFWXlLTUNjVU5MZm5JTjA3V0ZzWnFTTnY1bGF0Rk9LUEdGTll5Vnk3dTdNOWNkVlVNSXZQZFRMUG0wT3lpLXFlVDRGWGNxZlFWRXpDbGNlSnlxalF2ZzBMaTVLaWluenFIR2FsdmZxSQ?oc=5)
+
+2026-12-20 <span class="news-drug-tag">Losartan</span> <span class="news-indication-tag">schwannoma</span>
+
+<span class="news-basis">Link: “losartan” → the news mentions this drug</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijwFBVV95cUxOMzVKQU1BR05uVWJUNDFfT3dic0JtZGd0LUpuenVDWjFFWXlLTUNjVU5MZm5JTjA3V0ZzWnFTTnY1bGF0Rk9LUEdGTll5Vnk3dTdNOWNkVlVNSXZQZFRMUG0wT3lpLXFlVDRGWGNxZlFWRXpDbGNlSnlxalF2ZzBMaTVLaWluenFIR2FsdmZxSQ?oc=5)
+
+---
 
 ### [IRLA: Q1 2027 BOS data will guide pivotal planning, while PH-ILD development advances on PVR results](https://news.google.com/rss/articles/CBMikwJBVV95cUxPb1Z0dWxuY1EzcHF0dllFU3FnWmhzWm5fWTl5YXZVcmdSNTNVYi02TWRodXFqenN6eTNEVF9tSWM0NjVVNUk2MC1HTFFTVkYzN2pnYlVJN1V4bEpLM1hTQXhhRnVVM2pOb1ZhVzFkUTZnLXdtaWRZcTFudmZFNFdkUHNfaWY3ZmdLdEhWRW40ZVVXektvWVNzOHF5VktJcXlnQWxCX1I4LWU0NkNBSkRjYjB6U01uUVctUDlCYmdaYllxckNtSXpxZ1RFWExobU4tQWNmSkJ5bzlYSzVOeUttSmo2R3FySDhWaXhFTW1oVUREVDNKejBRM1Y3Zy1Id2VjdUFEQVcwSVBjelAyM1dydko3OA?oc=5)
 

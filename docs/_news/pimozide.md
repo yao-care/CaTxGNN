@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Pimozide. 10 predicted indications."
 permalink: /news/pimozide/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-22
 ---
 
 # Pimozide News
@@ -35,7 +35,7 @@ This page combines the AI-predicted indications for Pimozide with the latest hea
 <li>faciodigitogenital syndrome</li>
 <li>Malan overgrowth syndrome</li>
 <li>attention deficit hyperactivity disorder, inattentive type</li>
-<li>agoraphobia</li>
+<li class="indication-matched">agoraphobia<span class="indication-tag">📰 agoraphobia</span></li>
 <li>benign paroxysmal torticollis of infancy</li>
 </ul></li>
 </ul>
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Pimozide with the latest hea
 </div>
 
 ## Related News (50)
+
+### ['Severe agoraphobia left me unable to open my front door - now I run my own business’ - Glasgow Live](https://news.google.com/rss/articles/CBMilwFBVV95cUxNV21EVndVbHJmSU5xMEh6b0N4SjZGVmtLYTZuTUlrV2FFQk5GUmJFSVU0dm5jX1Y3SnluRkNYNHc0bTFFM1lJMzRjaWJjd3gtMDhYMXFLMVppcnpobG5LeHJiM3JiOEI2bmQ0TkNPZHdzbkM5Vk96dmpTa0k1S2pfTlg4TnVuaEV2cHFZcDhUZDQwNmtPcXZR0gGcAUFVX3lxTFBBRVQxVlBQQzhGdkRVMFhiYUlrZ3hHaVE3QWh1eVlMWHZ6LWg0dFc0QnpGUDgwa3dXTTdZLTRlRGE0UGRiVkxBSThQN0FSSF9JTExkc2UxMkpUMjR4TlFrMERBZzJ4dGpDalc1WjU1cjJxZjFQelR5RWhrdHVQY3VoUVFZeDdMWDhic25QTFBkLXo4TzBSUXd3enZYZQ?oc=5)
+
+2026-12-19 <span class="news-indication-tag">agoraphobia</span>
+
+<span class="news-basis">Link: “agoraphobia” → predicted indication “agoraphobia” (L5)</span>
+
+Source: [Glasgow Live](https://news.google.com/rss/articles/CBMilwFBVV95cUxNV21EVndVbHJmSU5xMEh6b0N4SjZGVmtLYTZuTUlrV2FFQk5GUmJFSVU0dm5jX1Y3SnluRkNYNHc0bTFFM1lJMzRjaWJjd3gtMDhYMXFLMVppcnpobG5LeHJiM3JiOEI2bmQ0TkNPZHdzbkM5Vk96dmpTa0k1S2pfTlg4TnVuaEV2cHFZcDhUZDQwNmtPcXZR0gGcAUFVX3lxTFBBRVQxVlBQQzhGdkRVMFhiYUlrZ3hHaVE3QWh1eVlMWHZ6LWg0dFc0QnpGUDgwa3dXTTdZLTRlRGE0UGRiVkxBSThQN0FSSF9JTExkc2UxMkpUMjR4TlFrMERBZzJ4dGpDalc1WjU1cjJxZjFQelR5RWhrdHVQY3VoUVFZeDdMWDhic25QTFBkLXo4TzBSUXd3enZYZQ?oc=5)
+
+---
 
 ### [First-in-Class ADHD Therapy Simtriyo Now Available in the US - Neurology Advisor](https://news.google.com/rss/articles/CBMilwFBVV95cUxQbWl1S21vVlFLTVRTRmZ0Y0llZy1lTGJfYmJRWEFwS3FzNGZmaG4xcm5LSDZReTI2QVBLUkdCR3ZfTGktTG9YX2o2ZDZzbWVHR3pqcDg1NVBqd1JaZjVieDhZZzhOM2gzdjlveU5WT24xUEVyVDJpYkgyWXVoakRKZWdxb2hnS3FjS21abWxCcDhoZGtwY0R3?oc=5)
 
@@ -531,16 +541,6 @@ Source: [The Bolton News](https://news.google.com/rss/articles/CBMinwFBVV95cUxQd
 <span class="news-basis">Link: “tourette syndrome” → original (approved) indication</span>
 
 Source: [CBC](https://news.google.com/rss/articles/CBMiigFBVV95cUxOZ2ZteWVTR0kxd1FwMnNHUWNyemtqUVAxMWtMbkV4SThJUV9fRV9VaXR1ZjVuX0dxQklfeDNiTUpEcDdfd3V0OGw5TC1hdzA5RDNRbmhYeDFvUjZ2QVJ4MndaX1dIcTBZNFFBNDMxYndUOVlGMmQtUHlHLUNITWxpSUxBelQzYVFvSVE?oc=5)
-
----
-
-### ['I just really wanted to stand up and be heard': Public hearing presenter with Tourette's syndrome speaks out - Calgary Herald](https://news.google.com/rss/articles/CBMipwFBVV95cUxNUFR4dzNuSXJRaWZzZ240S2NpUkI2QXllbklRVVRZY1NHX3Jzb0toYU50RkV1UlZPYlZvWk4xZ29FYzNNYmZYcno4Mkc2ZFB0eEdzTENHSGhSbkRUSzFKdmF2U0g1TkRUNElvSjlMWmROU0VVZGtMQXB4UDQ0ajBaUzZ0SU5JOG9QQUM1MDhyMVlicmJqSm40RzN1YmVjaGdsbmpNdHpRZw?oc=5)
-
-2026-11-30 <span class="news-indication-tag">Tourette's</span>
-
-<span class="news-basis">Link: “Tourette's” → original (approved) indication</span>
-
-Source: [Calgary Herald](https://news.google.com/rss/articles/CBMipwFBVV95cUxNUFR4dzNuSXJRaWZzZ240S2NpUkI2QXllbklRVVRZY1NHX3Jzb0toYU50RkV1UlZPYlZvWk4xZ29FYzNNYmZYcno4Mkc2ZFB0eEdzTENHSGhSbkRUSzFKdmF2U0g1TkRUNElvSjlMWmROU0VVZGtMQXB4UDQ0ajBaUzZ0SU5JOG9QQUM1MDhyMVlicmJqSm40RzN1YmVjaGdsbmpNdHpRZw?oc=5) · [Yahoo News Canada](https://news.google.com/rss/articles/CBMie0FVX3lxTE1DMHVWamMtYkN4emlZcnJyUmdwMXBLYXNZUlh2eFpNTjdFV1NiSW5EY09tVkNYcE05a3pNd2NBQ2M5Ml9iOFduRmdNNjh3Z1A5d05HamJZT0RVNEtkVHE3c1Z2c2psTXR5QUprNThmQ2hPeU9lLTB6ODduTQ?oc=5)
 
 ---
 

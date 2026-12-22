@@ -3,9 +3,9 @@ layout: default
 title: "botulism (toxin-mediated infectious botulism) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about botulism (toxin-mediated infectious botulism). 18 articles, 1 related drugs."
+description: "Health news about botulism (toxin-mediated infectious botulism). 23 articles, 1 related drugs."
 permalink: /news/toxin-mediated-infectious-botulism/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-20
 ---
 
 # botulism (toxin-mediated infectious botulism) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about botulism (toxin-mediated infectious botulism)?">
-<strong>botulism (toxin-mediated infectious botulism)</strong> currently has <strong>18 news articles</strong> and 1 related drugs.
+<strong>botulism (toxin-mediated infectious botulism)</strong> currently has <strong>23 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,47 @@ This page brings together the latest health news about “botulism” and lists 
 </ul>
 </div>
 
-## Related News (18)
+## Related News (23)
+
+### [A case of botulism was recorded in Gorenychy: a woman in serious condition was hospitalized in Boyarka](https://news.google.com/rss/articles/CBMitwFBVV95cUxPU0ExY3dKZjJLXzhfRGd0QmFJYUNEX1lLWWlnemc4N1FOQVBqWjFfLVhXazBISU5CMWIyU0J4N1ZETjhqWkh6YUQ2Yy1paUtrWVUzb3RSRkxpMEdSUEw3X3dTOW5abzdiZWtNSWh1YVdGR2wyVzNMcFJldmR2ZFFnR3hCdEpmOGoxSEZKdnplZDUtS2M0eFpRdEhpR1lia1lIVTBkNGRNa1ZIdnlEZS1fUk1zUEpyb2s?oc=5)
+
+2026-12-19
+
+Source: [Kyiv1](https://news.google.com/rss/articles/CBMitwFBVV95cUxPU0ExY3dKZjJLXzhfRGd0QmFJYUNEX1lLWWlnemc4N1FOQVBqWjFfLVhXazBISU5CMWIyU0J4N1ZETjhqWkh6YUQ2Yy1paUtrWVUzb3RSRkxpMEdSUEw3X3dTOW5abzdiZWtNSWh1YVdGR2wyVzNMcFJldmR2ZFFnR3hCdEpmOGoxSEZKdnplZDUtS2M0eFpRdEhpR1lia1lIVTBkNGRNa1ZIdnlEZS1fUk1zUEpyb2s?oc=5)
+
+---
+
+### [New court filings in botulism outbreak seek to expand lawsuit, name company founders](https://news.google.com/rss/articles/CBMizAJBVV95cUxNSjZxY3ZLbmhab2FBUFhrcU9fbWkxaS03dnFKWDNWaVBYM0FWcXFCYmJMYXQyc0NxbEN0YzY4aDVYYVU3ajFGUGhvcGpjVnpkV2Z1aWxqNDIxU09yc1FLZHBoeGtaTEl4Ui01X1ZMN1ZGTHRGTk43bV8zSkNZal9qTzBiMDdtTW8wc25qQkdIMU82WWtiRDRfdF9ldVZPSjBneVpMOXVKb1RLQURudkY3cGQ4TEpuX29nUFR2VGdmRThZTXpZaTB0bXZvQ0hab05ienVaNnIySXVkYjJWU25FSzl0dDFFYlBPRjBzbmZ1dklsbUZqa2lWZ3VDcFZiXy1ZZTEtay1iUVA3QmJhNEJseXRZWmhBa0VEOGVwcElVa25oOGhxaWdOQ1VNamNpdzd2MTV1dHJIQmt6UVpFOHM1NFNfUllvb1o0aVZCTA?oc=5)
+
+2026-12-19
+
+Source: [kmph.com](https://news.google.com/rss/articles/CBMizAJBVV95cUxNSjZxY3ZLbmhab2FBUFhrcU9fbWkxaS03dnFKWDNWaVBYM0FWcXFCYmJMYXQyc0NxbEN0YzY4aDVYYVU3ajFGUGhvcGpjVnpkV2Z1aWxqNDIxU09yc1FLZHBoeGtaTEl4Ui01X1ZMN1ZGTHRGTk43bV8zSkNZal9qTzBiMDdtTW8wc25qQkdIMU82WWtiRDRfdF9ldVZPSjBneVpMOXVKb1RLQURudkY3cGQ4TEpuX29nUFR2VGdmRThZTXpZaTB0bXZvQ0hab05ienVaNnIySXVkYjJWU25FSzl0dDFFYlBPRjBzbmZ1dklsbUZqa2lWZ3VDcFZiXy1ZZTEtay1iUVA3QmJhNEJseXRZWmhBa0VEOGVwcElVa25oOGhxaWdOQ1VNamNpdzd2MTV1dHJIQmt6UVpFOHM1NFNfUllvb1o0aVZCTA?oc=5) · [WJLA](https://news.google.com/rss/articles/CBMivwJBVV95cUxPMVEza195WVEwc2lrV3FlLWh2S2s2bGlpdlZROVh5OXBkYjdIX01tdHdZM3FUNXBpMjllc1F0OXh1SXBRU3NOWHp0aTFaeUVJUHVSZk5ZQXJuQmlsTlZMU0ZCc014X1ZMSm5PSHFCWVdKeGpwUzExSndaS2JJSDZmZWN0MjdCbU9FbVJVRDZiN3RqX3hKRTYxc21rM3lrZWJBWmZzVFc1dUFNYmlzRlJHcHNEc0pqWEk1anFHWi05ZFdhLWg0d1dxbXNSTDdyMHpscldWcy0tSUxvejBEZmNBb0RnUldEV25ENTlkenRuTzFYNE9FcW5EOVJSaVNMeDhZYVhFZFZuUHZ0WlMzdElfelZMaTZFbmpDdk9VRlBJVkhLYTRyc1lfQzJTX0NPazNLQVoxdXRtd2hJMXhGRmE0?oc=5)
+
+---
+
+### [Botulism Risk Prompts Nationwide Seafood Recall as Oregon Shoppers Urged to Check Purchases - Grants Pass Tribune](https://news.google.com/rss/articles/CBMixAFBVV95cUxPOEhJMFRXYVp0N1dzZmI2MXRrbVl6RnZ5SXlUaVBKSTZLSi1mZkszbkxZMVlOU2J5cl82MmZnVC0xNy1WRGJfLWhzaUQwX3VWenZiN1RCWHJQZkhxQWg5T2lyYTJubE55dVBiX1BuNzJPMjAwWXdReUpiaWgzS3liTXZoYy1tQTVDUEY1dVhyZkhtdGxHRG1lTmc0REh5bnFsamVJZlZmWHlXUlZRM0xjNlVLYzJMX2RGSUVJNFVXXzhWdXZ5?oc=5)
+
+2026-12-19
+
+Source: [Grants Pass Tribune](https://news.google.com/rss/articles/CBMixAFBVV95cUxPOEhJMFRXYVp0N1dzZmI2MXRrbVl6RnZ5SXlUaVBKSTZLSi1mZkszbkxZMVlOU2J5cl82MmZnVC0xNy1WRGJfLWhzaUQwX3VWenZiN1RCWHJQZkhxQWg5T2lyYTJubE55dVBiX1BuNzJPMjAwWXdReUpiaWgzS3liTXZoYy1tQTVDUEY1dVhyZkhtdGxHRG1lTmc0REh5bnFsamVJZlZmWHlXUlZRM0xjNlVLYzJMX2RGSUVJNFVXXzhWdXZ5?oc=5)
+
+---
+
+### [Federal Judge Denies Target’s Motion to Dismiss in Nara Organics Infant Formula Botulism Lawsuit - Marler Blog](https://news.google.com/rss/articles/CBMizgFBVV95cUxQTENxWjBORXdRSk03UkRmbkFMWXl3U255SnczeV9SaDA4aGg5Z2RGeTc0Z0J4S1dxdXJRYzNnNVJ4Z2p3c3RKNTkybmFxcXA4MHZEX1VyRzFsNWVsNlkzX2gwUjIwRERwTFpSd3VsRUd1TEtZcGMyN1F6MTdzX3FkX3BXMTdsd3R0Nk1xcThlWkk0QmtmTTRScW83SmRCNHl5UGtXdWhPZElPOXNTa1UzTUJBaHM4anI0ZDVSQXJPZDlwdlZwMC1Hc1M0QVFfZw?oc=5)
+
+2026-12-18
+
+Source: [Marler Blog](https://news.google.com/rss/articles/CBMizgFBVV95cUxQTENxWjBORXdRSk03UkRmbkFMWXl3U255SnczeV9SaDA4aGg5Z2RGeTc0Z0J4S1dxdXJRYzNnNVJ4Z2p3c3RKNTkybmFxcXA4MHZEX1VyRzFsNWVsNlkzX2gwUjIwRERwTFpSd3VsRUd1TEtZcGMyN1F6MTdzX3FkX3BXMTdsd3R0Nk1xcThlWkk0QmtmTTRScW83SmRCNHl5UGtXdWhPZElPOXNTa1UzTUJBaHM4anI0ZDVSQXJPZDlwdlZwMC1Hc1M0QVFfZw?oc=5)
+
+---
+
+### [Botulism Prevention - Centers for Disease Control and Prevention | CDC (.gov)](https://news.google.com/rss/articles/CBMiX0FVX3lxTE0xN0hUaFllYkpFOEpMTzBFeGxCdDNKUjUxYXpNUER3aHRnNzBsMTBOdHNxaWpyZlBaNmRaNmtCaUtzR1pWU1N1cVZ5bllqLTJONjEtYjd6UGh4eXNDclY4?oc=5)
+
+2026-12-18
+
+Source: [Centers for Disease Control and Prevention | CDC (.gov)](https://news.google.com/rss/articles/CBMiX0FVX3lxTE0xN0hUaFllYkpFOEpMTzBFeGxCdDNKUjUxYXpNUER3aHRnNzBsMTBOdHNxaWpyZlBaNmRaNmtCaUtzR1pWU1N1cVZ5bllqLTJONjEtYjd6UGh4eXNDclY4?oc=5)
+
+---
 
 ### [Ukraine disease report reveals three botulism deaths - Food Safety News](https://news.google.com/rss/articles/CBMilwFBVV95cUxOQnlTd3pVZF85Y3U5RkdFZVNMaC1zV1Z1cnRFNTBJWEJMcWlMU2dWQW0wNnBOQlVvcjl0czh6S1pjN205U1pEOXBaSTF5aUdBRFA0Umk1ZUtYOTRjWUM5WFdwRGRVS1ZuZThPOFlFRmFhaGNLMlFqZENXUzZ1dWxpUjdCcWdJdHhnQkVrN09ZNFlGQ0lUcGRv?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Chlorthalidone. 9 predicted indications."
 permalink: /news/chlorthalidone/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-21
 ---
 
 # Chlorthalidone News
@@ -31,7 +31,7 @@ This page combines the AI-predicted indications for Chlorthalidone with the late
 <li>open-angle glaucoma</li>
 <li>malignant hypertensive renal disease</li>
 <li>pulmonary hypertension with unclear multifactorial mechanism</li>
-<li class="indication-matched">pulmonary hypertension owing to lung disease and/or hypoxia<span class="indication-tag">📰 PH-ILD</span></li>
+<li>pulmonary hypertension owing to lung disease and/or hypoxia</li>
 <li>Braddock syndrome</li>
 <li>chronic pulmonary heart disease</li>
 <li>acute pulmonary heart disease</li>
@@ -42,6 +42,56 @@ This page combines the AI-predicted indications for Chlorthalidone with the late
 </div>
 
 ## Related News (50)
+
+### [Epidemiological Profile of Heart Failure at the Hassan II Regional Hospital Center in Agadir](https://news.google.com/rss/articles/CBMiywFBVV95cUxORG1zcXlsTUxBYnNlSmZJUVg1SE82eW5VQ0F3UHBWUUZYV2RKY0tmdmIwV0htNERqUG5JRmVjc3RXMXgyTXlTOV9oaEJwSmx6ODRSTmJtalF4SFFKeFlmUEdpUXcyMmhTdmtsS1AzOWF5RU4xWF9pQ1J4RDl1VFViMlFvaWF5UG1jUWJTSkFiZTBfSGdFcDNoNFNCWEJYRlNtT1BrbVdVWjdscEFDT1NBNWFOQU9QczlEZ0xycVkyVFktbzcwMHVoZWc4Zw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMiywFBVV95cUxORG1zcXlsTUxBYnNlSmZJUVg1SE82eW5VQ0F3UHBWUUZYV2RKY0tmdmIwV0htNERqUG5JRmVjc3RXMXgyTXlTOV9oaEJwSmx6ODRSTmJtalF4SFFKeFlmUEdpUXcyMmhTdmtsS1AzOWF5RU4xWF9pQ1J4RDl1VFViMlFvaWF5UG1jUWJTSkFiZTBfSGdFcDNoNFNCWEJYRlNtT1BrbVdVWjdscEFDT1NBNWFOQU9QczlEZ0xycVkyVFktbzcwMHVoZWc4Zw?oc=5)
+
+---
+
+### [Diabetic man with chest pain and low blood pressure, La Mesa CA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOblRqelhfQXYxYUJCejAtajVZWVQ4RENabmZpN0hJX1BiSksycXduRjVrM0ZvOWlQV2g0SG9ZS05IcUJ6cGJEdkFnRjN6ZHJUS0RKY2FuUkszOVByTzZOT0pxZE5XNFBiUWctNVg4MkoydG9YYmVIaVR1Z1Z0SWxJcjBmN3NJbWJhcm1sT2F6T0hUdUdBRWY5dmYyMWZDeEgyQXluQlNTcEVRTW1NOFNBWllUaldoRVE1UExPX3ZWaERyZw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">blood pressure</span> <span class="news-indication-tag">low blood pressure</span>
+
+<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOblRqelhfQXYxYUJCejAtajVZWVQ4RENabmZpN0hJX1BiSksycXduRjVrM0ZvOWlQV2g0SG9ZS05IcUJ6cGJEdkFnRjN6ZHJUS0RKY2FuUkszOVByTzZOT0pxZE5XNFBiUWctNVg4MkoydG9YYmVIaVR1Z1Z0SWxJcjBmN3NJbWJhcm1sT2F6T0hUdUdBRWY5dmYyMWZDeEgyQXluQlNTcEVRTW1NOFNBWllUaldoRVE1UExPX3ZWaERyZw?oc=5)
+
+---
+
+### [Man treated for low blood pressure in Belmont, Belmont MA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiugFBVV95cUxPTlU4OFIwc1A5b1V0SU53ZERub01TcmhMT21rSTJHSXJVbmJ1WEVHM0lxTmVLWFNkQmIwYnliNG1sWDJxY2VfZnU1cXhPTXdlcEJWRERPVkw0SEtJV0FDNmJHWTRQcWkwMUxoUVVheXlhU1hOb2ltdHRTaE4xOHRIc19WZHgyUFNkelZYNV90TjdJLXpRQ0JvX1IyYVRDRkd4bDBWV1ItXzJ5TTVmTXhqODYzc3QzWEdsUlE?oc=5)
+
+2026-12-20 <span class="news-indication-tag">blood pressure</span> <span class="news-indication-tag">low blood pressure</span>
+
+<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiugFBVV95cUxPTlU4OFIwc1A5b1V0SU53ZERub01TcmhMT21rSTJHSXJVbmJ1WEVHM0lxTmVLWFNkQmIwYnliNG1sWDJxY2VfZnU1cXhPTXdlcEJWRERPVkw0SEtJV0FDNmJHWTRQcWkwMUxoUVVheXlhU1hOb2ltdHRTaE4xOHRIc19WZHgyUFNkelZYNV90TjdJLXpRQ0JvX1IyYVRDRkd4bDBWV1ItXzJ5TTVmTXhqODYzc3QzWEdsUlE?oc=5)
+
+---
+
+### [Patient with low blood pressure at Jersey Shore Center, Eatontown NJ - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxQbndmM0ZOdjNJX1Vfa2FHTlIyUlRiTzFFN3ltQ054Y1hvV2w4ZXhwcEl6YWdqbWZQbHRZbDFKcG1iUFBZRnlqQTF0ZmtwZFNQQnlnQUJrQWZ1ZzVySjBJNWprZ082MElQQ1ZsaDc1aWtPWnBjT0NFdUsyYUJyTGEtc0ZxMnVqOGRMNGw3dnZpUUl4NGxvVDdXdlM3RHJpUmdYLVgtMXlIemRNTE0zcWVTaEVjX3NMdEtDcVBsdzI1Uk43T3R1MlZCOUlB?oc=5)
+
+2026-12-19 <span class="news-indication-tag">blood pressure</span> <span class="news-indication-tag">low blood pressure</span>
+
+<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxQbndmM0ZOdjNJX1Vfa2FHTlIyUlRiTzFFN3ltQ054Y1hvV2w4ZXhwcEl6YWdqbWZQbHRZbDFKcG1iUFBZRnlqQTF0ZmtwZFNQQnlnQUJrQWZ1ZzVySjBJNWprZ082MElQQ1ZsaDc1aWtPWnBjT0NFdUsyYUJyTGEtc0ZxMnVqOGRMNGw3dnZpUUl4NGxvVDdXdlM3RHJpUmdYLVgtMXlIemRNTE0zcWVTaEVjX3NMdEtDcVBsdzI1Uk43T3R1MlZCOUlB?oc=5)
+
+---
+
+### [Man passes out from low blood pressure near Homestead, Homestead FL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRzlvYmF1ekhCVnkwM2hOODBCRTI0amloNFRNVzVaN3Fta0FaeTJFYno3WHkyYTBCWkY3NlFyeWZxTFB4bnpRbU14eTZkSEdCbi1jVzdtd0g1SmZxeDVYeHhydnpQOUJmaENCYklaN2V4eVRjR1FITUpyRkNvcThqQS1ORThUQjc4YXZlS3VISkE3TFFQQ2hNMWhWdkI3dU5vZktEY0tiQnZzTnJVbXJkeWNYNzNUN0UwcTViQm9PakRYd2VBQlJNUw?oc=5)
+
+2026-12-19 <span class="news-indication-tag">blood pressure</span> <span class="news-indication-tag">low blood pressure</span>
+
+<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRzlvYmF1ekhCVnkwM2hOODBCRTI0amloNFRNVzVaN3Fta0FaeTJFYno3WHkyYTBCWkY3NlFyeWZxTFB4bnpRbU14eTZkSEdCbi1jVzdtd0g1SmZxeDVYeHhydnpQOUJmaENCYklaN2V4eVRjR1FITUpyRkNvcThqQS1ORThUQjc4YXZlS3VISkE3TFFQQ2hNMWhWdkI3dU5vZktEY0tiQnZzTnJVbXJkeWNYNzNUN0UwcTViQm9PakRYd2VBQlJNUw?oc=5)
+
+---
 
 ### [78-year-old man with low blood pressure and dizziness, Oxford OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivgFBVV95cUxNQkVFbmtnWGZYQzVoSlV4UnFmbkdkcEwyU19WT3NkWmo0YWVQMVc3eGplSVlDWnpWNjZxMWxJMXpfRVlyQW1ra1lIaktnVXBZSDlIVW5UemphWkdKRENSZHBBY2FqeFZzeXdrWjNsNFZOX2FySDVvSGNGVmpxUEpuLWRRRWVzMFBxTUE3QklrOGNnaVJqMHc5SGp6WW9WM1NJM1lWM1hKREhhNHhzRFFPakJVTGdHaWVQenRGZ0JB?oc=5)
 
@@ -80,6 +130,16 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiywFBVV95cUxQdm1VWE5MX0pFbEVUUm9sM0hSSkw2MTFsSnhrT0s1VHAxdGhiVVBkeW4yVXl6Wk9Hb2tqRlVGTk9DQlkwT1Jic3JkTldqaVpaX2FkOW0zU09hYUtpcVppXzdVTjJYd0prcUFkTXR4LUhybjFWV2FaSGxhbk56RlVXVlNoei1YMjZXNmdQMllXckg0NFJIS20xeDByeVBUOERvY0hkZGRmVTFKZVlaVmhQN3EweHRLYUxqMk9WMEJlUFBJQlFlaGhKeEtHcw?oc=5)
+
+---
+
+### [6 Supplements That May Raise Your Blood Pressure - Verywell Health](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTE12UmxlZFcydHQwZ0xoMFlmQ0FILU5hYXZ6VW8xWjAyV2tJbFNtRkY3ZXA4bzlmWFJRd0oyWk13S0NFLXk0dHdYS1NzM181SFRCZEJlWTFOQkYxc3Z1a0RIOFQ5cUdyUlRPV1JJR3FnX3pnOWpPYy1CWGFReGdHOE9udFJOUVJU?oc=5)
+
+2026-12-18 <span class="news-indication-tag">blood pressure</span>
+
+<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
+
+Source: [Verywell Health](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTE12UmxlZFcydHQwZ0xoMFlmQ0FILU5hYXZ6VW8xWjAyV2tJbFNtRkY3ZXA4bzlmWFJRd0oyWk13S0NFLXk0dHdYS1NzM181SFRCZEJlWTFOQkYxc3Z1a0RIOFQ5cUdyUlRPV1JJR3FnX3pnOWpPYy1CWGFReGdHOE9udFJOUVJU?oc=5)
 
 ---
 
@@ -180,6 +240,16 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxNaTVvTkd5dG9vcS1EdTBBWlM1NnNXSjR2SXdzeTBlVmRDRnVpdThWSGlIZEw5eFlIbEVZajlfVkJfQ1ZIcGp5a21aOVh5eEFuOEpSWEtEbmNHM2RKZ2JCNFpELUVud2Y5S3FmQXRpR3IycE51REJtOW9vWW5QYVViNGpxX1pfSmpjX1lFOE85OE5BeldVREZDMmFMS2NtR2hR?oc=5)
+
+---
+
+### [Congenital left-sided heart defects linked to increased risk of atrial fibrillation and heart failure - STT Info](https://news.google.com/rss/articles/CBMi_wFBVV95cUxOODFveGNLblFud3lqQlJId3BSZXpzQWJOdEdtcktKY19WR2pub3FlLUJrVi1IRGdJNTJDNS1YNmQ1X3BCLU9xRVJwY1F1WkcwRTdDSUZ0ejlHWWloQVdmdnQ2bm9qV243ZEU2dzlLbm9NZVJIZDl1T3RUV3UwZjBza2wyUmRNS1pFS3hNUnpIa2E3dkxIYktxc0YyNGNYVnFSaFFGY054WmhaQnRjLURBeGVraUVUaEtqeFdCQmpSaXEyUVpaRk1abFdBWmlGaVFaUXpkMUYwRWhTQnc0cHFabzlPLUZPVGV3NnAxVkdHWk5BQjJjZ0x1N0luWl9LRk0?oc=5)
+
+2026-12-17 <span class="news-indication-tag">heart failure</span> <span class="news-indication-tag">atrial fibrillation</span>
+
+<span class="news-basis">Link: “heart failure” → original (approved) indication</span>
+
+Source: [STT Info](https://news.google.com/rss/articles/CBMi_wFBVV95cUxOODFveGNLblFud3lqQlJId3BSZXpzQWJOdEdtcktKY19WR2pub3FlLUJrVi1IRGdJNTJDNS1YNmQ1X3BCLU9xRVJwY1F1WkcwRTdDSUZ0ejlHWWloQVdmdnQ2bm9qV243ZEU2dzlLbm9NZVJIZDl1T3RUV3UwZjBza2wyUmRNS1pFS3hNUnpIa2E3dkxIYktxc0YyNGNYVnFSaFFGY054WmhaQnRjLURBeGVraUVUaEtqeFdCQmpSaXEyUVpaRk1abFdBWmlGaVFaUXpkMUYwRWhTQnc0cHFabzlPLUZPVGV3NnAxVkdHWk5BQjJjZ0x1N0luWl9LRk0?oc=5)
 
 ---
 
@@ -470,76 +540,6 @@ Source: [MedPage Today](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1YaE5
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [The Pharmacist](https://news.google.com/rss/articles/CBMitAFBVV95cUxOclNMSjVqeWFzYjRDZVRDd19ET3czcUtoNkFDOTNhUTdUUE4xRGVuU05vbmQtNTJqbHIzaU91elcxdzRWRnZaQWx5TmxmNC1NRkFtSXFpWVRBeHZFNDBSMzBQVjFoZEJnc2dSNXl6RHMxYTFzdlZiY2x4aHVwUG5KRXE1VzM0QWhwWTI0MTNHajBuOXlDbDVvOTg2dk03MnJEdWxJczRZVjB6UHFaOG5ZMXNENXU?oc=5)
-
----
-
-### [Pregnancy High Blood Pressure Raises Long Term Heart Risks](https://news.google.com/rss/articles/CBMia0FVX3lxTE9DVENCdU9iVWNLMHRpeFZ0aDlyX3BueTdBRUVWanFhWDVUUGk5SnE3X3NyRW5vMFFXTXlXQXB2d05rSVkzMXpvNnBWSGdOVnlyNWV0OE1fMjVPdWQzdkM1Sm9uMjlxS3I0amk0?oc=5)
-
-2026-12-04 <span class="news-indication-tag">high blood pressure</span>
-
-<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
-
-Source: [SuaraGarut.ID](https://news.google.com/rss/articles/CBMia0FVX3lxTE9DVENCdU9iVWNLMHRpeFZ0aDlyX3BueTdBRUVWanFhWDVUUGk5SnE3X3NyRW5vMFFXTXlXQXB2d05rSVkzMXpvNnBWSGdOVnlyNWV0OE1fMjVPdWQzdkM1Sm9uMjlxS3I0amk0?oc=5)
-
----
-
-### [Better pre-pregnancy care needed for Black and Latina women with diabetes, hypertension - UC Berkeley School of Public Health](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRFlhNnk1ZnBJbmdCT2gzYTZ6QjJIcVlTTmhvMVgzQTk5aXhjWkJwUkhIc3RyaTVldllIMnJwQ2ppdEZlc3hBV0NXVjByTFFCZTN5cnNFNHRxVWlCZ0lGRE9PcG9fRWxkRENGNmdMaExNWW5veUlSRzN4Y0lyOTkwVFhSVlp1T1J1Y2gySW0yVmM1Mkc2aUF2YmlDZ1QwOHFneTR4VVJ1Mk8yamc?oc=5)
-
-2026-12-03 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [UC Berkeley School of Public Health](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRFlhNnk1ZnBJbmdCT2gzYTZ6QjJIcVlTTmhvMVgzQTk5aXhjWkJwUkhIc3RyaTVldllIMnJwQ2ppdEZlc3hBV0NXVjByTFFCZTN5cnNFNHRxVWlCZ0lGRE9PcG9fRWxkRENGNmdMaExNWW5veUlSRzN4Y0lyOTkwVFhSVlp1T1J1Y2gySW0yVmM1Mkc2aUF2YmlDZ1QwOHFneTR4VVJ1Mk8yamc?oc=5)
-
----
-
-### [THINK PH – From COPD to Pulmonary Hypertension - European Lung Foundation | ELF](https://news.google.com/rss/articles/CBMikAFBVV95cUxOeFhkR0EzQU9fVXNLaE45MWFFTHZXbEhiRzZtVmFSX2FEWTJqekxONU5NYVJla1EzRjBUVmFyWHptNXA3d0pVN2h4Ujk1dWtPYjR6cnVGdDBNdG5sTVg2dW81WGtJWmhhWDF4Z1NvaWZ3eXVvRXJTSHdzSm51bkt3ZmhaazIwT1J6Y1I2NXc2MjY?oc=5)
-
-2026-12-03 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">COPD</span> <span class="news-indication-tag">pulmonary hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [European Lung Foundation | ELF](https://news.google.com/rss/articles/CBMikAFBVV95cUxOeFhkR0EzQU9fVXNLaE45MWFFTHZXbEhiRzZtVmFSX2FEWTJqekxONU5NYVJla1EzRjBUVmFyWHptNXA3d0pVN2h4Ujk1dWtPYjR6cnVGdDBNdG5sTVg2dW81WGtJWmhhWDF4Z1NvaWZ3eXVvRXJTSHdzSm51bkt3ZmhaazIwT1J6Y1I2NXc2MjY?oc=5)
-
----
-
-### [CalciMedica (CALC) Clears FDA IND for Auxora in Pulmonary Hypertension Study](https://news.google.com/rss/articles/CBMiswFBVV95cUxQc1dLXzExMkxfVUQxdTZhUnBwcENnNUgyU1dMNzZ6NldzdVptZGptWkZFSF9qWVV4eG5kUVJnYW9QRVVhMmlMSGR1Snd6VGdjbFM4N1hGN1UyMHZldld2Tkhzcm5ObDFIZ0ctaXY5bmxjNGVZZU5CclRnSTRfd2ZfUUU5LWYzckdnN05tVTV4QmxIbGlqemF3QXZCT29kaVhMSFRicjlETG1GZk5aREU0NmxyOA?oc=5)
-
-2026-12-03 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [GuruFocus](https://news.google.com/rss/articles/CBMiswFBVV95cUxQc1dLXzExMkxfVUQxdTZhUnBwcENnNUgyU1dMNzZ6NldzdVptZGptWkZFSF9qWVV4eG5kUVJnYW9QRVVhMmlMSGR1Snd6VGdjbFM4N1hGN1UyMHZldld2Tkhzcm5ObDFIZ0ctaXY5bmxjNGVZZU5CclRnSTRfd2ZfUUU5LWYzckdnN05tVTV4QmxIbGlqemF3QXZCT29kaVhMSFRicjlETG1GZk5aREU0NmxyOA?oc=5)
-
----
-
-### [CalciMedica to Initiate a POC Phase 1b/2a Trial of Auxora™ in Patients with Group 4 Pulmonary Hypertension (CTEPH) - The Manila Times](https://news.google.com/rss/articles/CBMikgJBVV95cUxQTzFTeFhTRElLaFk5cWtBbVdFMzJLdV9BWkpLQTNpNzFLV01qNFJGZUhaTTZuSXBNY3dKaE85eHhwQllEWEIwOUNGTVBPS1k3RXotcUdvV0ZnU0NCS1JiVGRGNUVIT1ZWU1NqTjg2dGZIaEJ5RFpCdml3ZW83OWthQ1VzUld1LUhxY0d3Y3VObDRsTm1nVVpaeHlBWHBmb0t2RzNQaVNmM0ZOYlhCTDdpZkEzbVAtQWVyOXNhX2lsWGNLR25HQmczN1NGOW5hcXFXcHM1ZnFlSFlnQmJNeUhXcER6VkdpdUJHRTJia18wZU0wcVROSWZPWUIyWmY5Zi10TDJEN2hqSElqZktfWlV1akZR0gGXAkFVX3lxTE90dFFvTEs4X2VDWU1SdVNNZ19FdlE4YXpGaWNzNXRnZzJsYWpIX2g0dmdrZGhwUHlpMFRsM29LU2Rxc1pycGdtZ1hOSXpEd3R5aV9HZ0RWaGo5QWhSRU41M3RBMThSZlZFTnczQUNXOFY2LVdJMzRmZ1NBaGtFLXc0WXd2eGZHb0czTWd1ZVcyS28yMlJudGpHcTh2aVUzWmQzcXltMWc2dVNmVTZtNG9EdXd1YmF3aHB2TTFjYjV4akUydjFIWkczOTB5ek1QYVc1Z3JWR1ZDN1RGbDE3UkNFRXY1OEFUcTZsSnUzaHBLSUZ6c0RmSXU3NkVTcG5nUnN1X0h5cDAxZXFRMGN1WU5YT3Rvb0E0bw?oc=5)
-
-2026-12-03 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [The Manila Times](https://news.google.com/rss/articles/CBMikgJBVV95cUxQTzFTeFhTRElLaFk5cWtBbVdFMzJLdV9BWkpLQTNpNzFLV01qNFJGZUhaTTZuSXBNY3dKaE85eHhwQllEWEIwOUNGTVBPS1k3RXotcUdvV0ZnU0NCS1JiVGRGNUVIT1ZWU1NqTjg2dGZIaEJ5RFpCdml3ZW83OWthQ1VzUld1LUhxY0d3Y3VObDRsTm1nVVpaeHlBWHBmb0t2RzNQaVNmM0ZOYlhCTDdpZkEzbVAtQWVyOXNhX2lsWGNLR25HQmczN1NGOW5hcXFXcHM1ZnFlSFlnQmJNeUhXcER6VkdpdUJHRTJia18wZU0wcVROSWZPWUIyWmY5Zi10TDJEN2hqSElqZktfWlV1akZR0gGXAkFVX3lxTE90dFFvTEs4X2VDWU1SdVNNZ19FdlE4YXpGaWNzNXRnZzJsYWpIX2g0dmdrZGhwUHlpMFRsM29LU2Rxc1pycGdtZ1hOSXpEd3R5aV9HZ0RWaGo5QWhSRU41M3RBMThSZlZFTnczQUNXOFY2LVdJMzRmZ1NBaGtFLXc0WXd2eGZHb0czTWd1ZVcyS28yMlJudGpHcTh2aVUzWmQzcXltMWc2dVNmVTZtNG9EdXd1YmF3aHB2TTFjYjV4akUydjFIWkczOTB5ek1QYVc1Z3JWR1ZDN1RGbDE3UkNFRXY1OEFUcTZsSnUzaHBLSUZ6c0RmSXU3NkVTcG5nUnN1X0h5cDAxZXFRMGN1WU5YT3Rvb0E0bw?oc=5)
-
----
-
-### [Pregnancy High Blood Pressure Was Linked to Nearly Double the Risk of Major Heart Events in English Mothers](https://news.google.com/rss/articles/CBMizgFBVV95cUxNZE5NTGxjaURsMWNfZ1ZJOWtKOWQ2d01zUWZRU3A3RVdCZUNNa1lidzktRDNvb3RyN3lYSENpbm9ReVRxMkxKMkNpTG1EODA5MklaODY0bDU3eTZKcXdYMTY3RGlGclNEc3F1Q3JiV0s4dTdwRjFldUJTektKY2FzVVNjTkJoTkFtQU9jY21RcFd2RWJUQnBPRndDLU1CMGdNbXZ2ZGFONGRKc2pxMFFMV1BOcW5HTWdYMkxubXZsalhuODZrdXlMU0VzMndkUQ?oc=5)
-
-2026-12-03 <span class="news-indication-tag">high blood pressure</span>
-
-<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
-
-Source: [inkl](https://news.google.com/rss/articles/CBMizgFBVV95cUxNZE5NTGxjaURsMWNfZ1ZJOWtKOWQ2d01zUWZRU3A3RVdCZUNNa1lidzktRDNvb3RyN3lYSENpbm9ReVRxMkxKMkNpTG1EODA5MklaODY0bDU3eTZKcXdYMTY3RGlGclNEc3F1Q3JiV0s4dTdwRjFldUJTektKY2FzVVNjTkJoTkFtQU9jY21RcFd2RWJUQnBPRndDLU1CMGdNbXZ2ZGFONGRKc2pxMFFMV1BOcW5HTWdYMkxubXZsalhuODZrdXlMU0VzMndkUQ?oc=5)
-
----
-
-### [IRLA: Q1 2027 BOS data will guide pivotal planning, while PH-ILD development advances on PVR results](https://news.google.com/rss/articles/CBMikwJBVV95cUxPb1Z0dWxuY1EzcHF0dllFU3FnWmhzWm5fWTl5YXZVcmdSNTNVYi02TWRodXFqenN6eTNEVF9tSWM0NjVVNUk2MC1HTFFTVkYzN2pnYlVJN1V4bEpLM1hTQXhhRnVVM2pOb1ZhVzFkUTZnLXdtaWRZcTFudmZFNFdkUHNfaWY3ZmdLdEhWRW40ZVVXektvWVNzOHF5VktJcXlnQWxCX1I4LWU0NkNBSkRjYjB6U01uUVctUDlCYmdaYllxckNtSXpxZ1RFWExobU4tQWNmSkJ5bzlYSzVOeUttSmo2R3FySDhWaXhFTW1oVUREVDNKejBRM1Y3Zy1Id2VjdUFEQVcwSVBjelAyM1dydko3OA?oc=5)
-
-2026-11-30 <span class="news-indication-tag">PH-ILD</span>
-
-<span class="news-basis">Link: “PH-ILD” → predicted indication “pulmonary hypertension owing to lung disease and/or hypoxia” (L5)</span>
-
-Source: [TradingView](https://news.google.com/rss/articles/CBMikwJBVV95cUxPb1Z0dWxuY1EzcHF0dllFU3FnWmhzWm5fWTl5YXZVcmdSNTNVYi02TWRodXFqenN6eTNEVF9tSWM0NjVVNUk2MC1HTFFTVkYzN2pnYlVJN1V4bEpLM1hTQXhhRnVVM2pOb1ZhVzFkUTZnLXdtaWRZcTFudmZFNFdkUHNfaWY3ZmdLdEhWRW40ZVVXektvWVNzOHF5VktJcXlnQWxCX1I4LWU0NkNBSkRjYjB6U01uUVctUDlCYmdaYllxckNtSXpxZ1RFWExobU4tQWNmSkJ5bzlYSzVOeUttSmo2R3FySDhWaXhFTW1oVUREVDNKejBRM1Y3Zy1Id2VjdUFEQVcwSVBjelAyM1dydko3OA?oc=5)
 
 ---
 

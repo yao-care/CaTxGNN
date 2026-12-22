@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Chlorpromazine. 9 predicted indications."
 permalink: /news/chlorpromazine/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # Chlorpromazine News
@@ -42,6 +42,56 @@ This page combines the AI-predicted indications for Chlorpromazine with the late
 </div>
 
 ## Related News (50)
+
+### [Dementia Psychosis Profiles Show Different Links to Later Outcomes](https://news.google.com/rss/articles/CBMilgFBVV95cUxQbkdONDNfeUhCcEVrWmJrX0NFb0pjTFQ5bGZuM3FoNUpfVDd3OENXMFNOTWxUelBFTlpZSFJIaUFGRm9qUW5feWVqMlBvckpXd09YLTcwMmg3Mlhid0lSYlhwcjd4Zkdxc1V5a1B6eUJRLXJWYUd1WHZYSzhtWm5BODFwaXpfUWdQYm04ZFFaaVFaR2pRSWc?oc=5)
+
+2026-12-21 <span class="news-indication-tag">dementia</span> <span class="news-indication-tag">psychosis</span>
+
+<span class="news-basis">Link: “psychosis” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilgFBVV95cUxQbkdONDNfeUhCcEVrWmJrX0NFb0pjTFQ5bGZuM3FoNUpfVDd3OENXMFNOTWxUelBFTlpZSFJIaUFGRm9qUW5feWVqMlBvckpXd09YLTcwMmg3Mlhid0lSYlhwcjd4Zkdxc1V5a1B6eUJRLXJWYUd1WHZYSzhtWm5BODFwaXpfUWdQYm04ZFFaaVFaR2pRSWc?oc=5)
+
+---
+
+### [Bilateral Self-Enucleation in a Patient With Suspected Substance-Induced Psychosis: A Case Report](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQVkNWZzUwQjJHdGtfXzNkZHNIcTBib21Ec3NUYWRYU3dlMWJNcVExM1dSbDZjX29VNzlyQmtqTmFtTGNjQ1NOT1ROejVRcUVtMEZrVVNRenJqb3lDSFVaR3RlTHh0cmtaSzNZS1kzR1d0bjZsNHNSbTctMGE1aUxRa3FGckpkSUR4dHdBN0lMREM4U29HdERpWjBlWFYta0YwODBzRFlONWZFdlR3LXlfZjg2SVNuQzE4NTFGb1pQb3lLLUZER3FiY2RaSlJQdTlf?oc=5)
+
+2026-12-20 <span class="news-indication-tag">psychosis</span>
+
+<span class="news-basis">Link: “psychosis” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQVkNWZzUwQjJHdGtfXzNkZHNIcTBib21Ec3NUYWRYU3dlMWJNcVExM1dSbDZjX29VNzlyQmtqTmFtTGNjQ1NOT1ROejVRcUVtMEZrVVNRenJqb3lDSFVaR3RlTHh0cmtaSzNZS1kzR1d0bjZsNHNSbTctMGE1aUxRa3FGckpkSUR4dHdBN0lMREM4U29HdERpWjBlWFYta0YwODBzRFlONWZFdlR3LXlfZjg2SVNuQzE4NTFGb1pQb3lLLUZER3FiY2RaSlJQdTlf?oc=5)
+
+---
+
+### [Bipolar Caregivers Describe Adaptation Alongside Persistent Distress](https://news.google.com/rss/articles/CBMimAFBVV95cUxPa1h4UmhheExMSi1uVlpQS3pFcjRTLWQxVXd6dUxoWXZDZ1QwR01FZ21YcVQ3Yll3MFpFalJvczZzbUVMQlRaTWtRRGZJRkpoM2VLOWk5Ry0wUXNXZVFBOEhJdm9TSTNtUjVBbURLdVl6V3BTTS1SRDdMZzhFSU9lQ1l3cFNNRnRHazYySElaSi1PdU9oZDlUYw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">bipolar</span>
+
+<span class="news-basis">Link: “bipolar” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimAFBVV95cUxPa1h4UmhheExMSi1uVlpQS3pFcjRTLWQxVXd6dUxoWXZDZ1QwR01FZ21YcVQ3Yll3MFpFalJvczZzbUVMQlRaTWtRRGZJRkpoM2VLOWk5Ry0wUXNXZVFBOEhJdm9TSTNtUjVBbURLdVl6V3BTTS1SRDdMZzhFSU9lQ1l3cFNNRnRHazYySElaSi1PdU9oZDlUYw?oc=5)
+
+---
+
+### [Well-being check for person with bipolar disorder at apartment, Groton CT - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQa2pzeGQ2NTFUVFNTUzhISTYxb29HdXZFcUQyb0RuQjdFRXdwRkRBVkw0dTBmaW1DU1RwRkNaandtZXd4eFRZMG1MS3hMMm5pV3ZwQXlSS3pGcDducHJyWmRVdC1nSHBDZlNrVEhLcVhqRUM5d2FqQUNoSGJYdGpFTkNVSFBhVkJpbm4tNWJMdHF5SjFoeXdIU0NzanI2U1p0RzZhQ2l2TVA3eEJCSnRpMXNfS1BKTDRaMVU2M1VkdlZuVlIybmlWTWkzeDJxYnlP?oc=5)
+
+2026-12-20 <span class="news-indication-tag">bipolar disorder</span>
+
+<span class="news-basis">Link: “bipolar disorder” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQa2pzeGQ2NTFUVFNTUzhISTYxb29HdXZFcUQyb0RuQjdFRXdwRkRBVkw0dTBmaW1DU1RwRkNaandtZXd4eFRZMG1MS3hMMm5pV3ZwQXlSS3pGcDducHJyWmRVdC1nSHBDZlNrVEhLcVhqRUM5d2FqQUNoSGJYdGpFTkNVSFBhVkJpbm4tNWJMdHF5SjFoeXdIU0NzanI2U1p0RzZhQ2l2TVA3eEJCSnRpMXNfS1BKTDRaMVU2M1VkdlZuVlIybmlWTWkzeDJxYnlP?oc=5) · [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxNUFlHeTJQaWlMd3UzMHpQMnBaNld0X0k4Mnh6dWJfTncyZmwxQUlsNFB1bEN0OVBhSmQ4WFVxMmg5R0QyZTVYRjRYNHplcWlCRjdYWmsxQVROcVFxVUFSZ3FhcUpwZ2MyMEU0TzRKUE5hS2pTOXU4cnRld19SRHBIcWNZWVdBS0h6Nk11eUJTRF9YazE4N2ZQb1VPY3VqRGE0NjdHUldQNVAtYWRsWjdIbDYxVDBjV1U4Nk9yY2ZhZmlHSGNaQVE?oc=5)
+
+---
+
+### [Man with bipolar schizophrenia brought to APS, Minneapolis MN - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivwFBVV95cUxOMXgxUGJPa2lpYWVseWhqZ1ZNRU90dnBQeC1nZU5UbHQ0ZzJSNnBSZ2IzTXAzdDFDRFlEZkZGaEpZZ2NROTJDc2lqY0NwY1BiRklTcHFHeHJNQWpVbzhWSFpoNkJMcWZxQm5RQnlZQVB5SWJ1Q1E4MW1xelpxblhDVnhiNmZFMHZfVEdseDBlNDVFLXMzNjFXeDNyLWE2dFZzMTVIcGVtVm4xa1VxNENGMWxydDZXUm5mRXNvWXBfNA?oc=5)
+
+2026-12-19 <span class="news-indication-tag">schizophrenia</span> <span class="news-indication-tag">bipolar</span>
+
+<span class="news-basis">Link: “schizophrenia” → original (approved) indication; “bipolar” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivwFBVV95cUxOMXgxUGJPa2lpYWVseWhqZ1ZNRU90dnBQeC1nZU5UbHQ0ZzJSNnBSZ2IzTXAzdDFDRFlEZkZGaEpZZ2NROTJDc2lqY0NwY1BiRklTcHFHeHJNQWpVbzhWSFpoNkJMcWZxQm5RQnlZQVB5SWJ1Q1E4MW1xelpxblhDVnhiNmZFMHZfVEdseDBlNDVFLXMzNjFXeDNyLWE2dFZzMTVIcGVtVm4xa1VxNENGMWxydDZXUm5mRXNvWXBfNA?oc=5)
+
+---
 
 ### [The Bipolar Express: DSA Star Chevalier’s Humiliating Debut - Fox News](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBiT3BpaEpNMHR0Ukpnd21CNll5dDJIRDRPR0NOeUJPZU5GSnVHS0dEcXR1MzRUaWdWUlBFUzV6eDhsZ2xDaVFNUHM1OHdsamZrMEJKaEpB?oc=5)
 
@@ -490,56 +540,6 @@ Source: [Cambridge University Press & Assessment](https://news.google.com/rss/ar
 <span class="news-basis">Link: “psychosis” → original (approved) indication</span>
 
 Source: [Health and Me](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPUU1EOTJHbVFnU1p3SVFfbU1pSllid0pIRnE5V0RRdlBwenRyajVCWHR0am4zcjRnV00tNmdxeTJLUDlNZzV2SjBvMFotVTlGSXhLMGZMVHJWMnJJMF9uSHVZXzVfVW83UjVRdHNWUVJaSFN5c2wtdnZJSHQxYi1SRm1mVUk5aXI0WnlLUE9JWC1uMW01STdYZ2ZCektKbHVOSEoyQVQxRDl5YTBrT09FQ1NjSDJIdm5hb1g5V3FHLWc2dXlqN19jMU5rU1VqUU9nUzA2aW5n?oc=5)
-
----
-
-### [Mom who banned dinosaurs from home after son, 2, would 'roar' instead of talk called it 'Jurassic psychosis'](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMkFFRW11dFAzSEtwMWFNeVRESFQ4LXNiMFd2dk9DYllqU2hORU1WdGhWTmRiVGs2NndoLWEwRXo1bUF2UF9LeXpZQ3ZKNkNoaHFwb1lieGtKeHY2R2k3ZjhCRDRsdHRScFExYnVSR0M2WFBzVkhnTWpLNjhFeVphVGJKOGJPOTg4ZFQ4OU1XVkZPRTlpQm9sRG80cmw0cC03Q2Q0MUx3Sm5yNnFNMVFSVG8wVlJDS2duOTJv?oc=5)
-
-2026-12-05 <span class="news-indication-tag">psychosis</span>
-
-<span class="news-basis">Link: “psychosis” → original (approved) indication</span>
-
-Source: [UNILAD](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMkFFRW11dFAzSEtwMWFNeVRESFQ4LXNiMFd2dk9DYllqU2hORU1WdGhWTmRiVGs2NndoLWEwRXo1bUF2UF9LeXpZQ3ZKNkNoaHFwb1lieGtKeHY2R2k3ZjhCRDRsdHRScFExYnVSR0M2WFBzVkhnTWpLNjhFeVphVGJKOGJPOTg4ZFQ4OU1XVkZPRTlpQm9sRG80cmw0cC03Q2Q0MUx3Sm5yNnFNMVFSVG8wVlJDS2duOTJv?oc=5)
-
----
-
-### [From Betel Nuts to Xanomeline-Trospium: The Origin Story of Muscarinic Treatment for Schizophrenia - Psychiatric Times](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPRlctWHI0OGpNRkFmd3duSnEtSmlKNmVzSnhHOVBBelRGVmRHaS1xSzJnRllnQWs1SmRjaUZ4MXhDaTZ1eW1HN3JIVmstVXlVdjlXZlRDaVpEdDdyNExuWGJFTzR6dVdBZUhDQkx5MEVLY0FOM19kQV9SWGFjQUxldG0tS1BuMmtuT2NEMzFkUi1GeWFNTVcwY3BsUUFKVGVsUVZOS3dEQ0w0RGVmUFNlaGxKeFo4QUpjTXBUV0Y4dU5OUFVOX3FlVkVzbnpxSjJP?oc=5)
-
-2026-12-05 <span class="news-indication-tag">schizophrenia</span>
-
-<span class="news-basis">Link: “schizophrenia” → original (approved) indication</span>
-
-Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPRlctWHI0OGpNRkFmd3duSnEtSmlKNmVzSnhHOVBBelRGVmRHaS1xSzJnRllnQWs1SmRjaUZ4MXhDaTZ1eW1HN3JIVmstVXlVdjlXZlRDaVpEdDdyNExuWGJFTzR6dVdBZUhDQkx5MEVLY0FOM19kQV9SWGFjQUxldG0tS1BuMmtuT2NEMzFkUi1GeWFNTVcwY3BsUUFKVGVsUVZOS3dEQ0w0RGVmUFNlaGxKeFo4QUpjTXBUV0Y4dU5OUFVOX3FlVkVzbnpxSjJP?oc=5)
-
----
-
-### [Season to Share: Help young man emerging from psychotic disorder - Bradenton Herald](https://news.google.com/rss/articles/CBMidEFVX3lxTE1xS0FyaWlSMUVrVXl1cDU3MC0xVWlraDBJNjVEaEhVRExxcFNuUk9UTEJVTGZmU0lJNWdmSkFOVG5abHZRR24tUUk0THU0eWxPZ3Nza3dEODQ1V3c5Ull3dS14dTNYenVWVTZaYk9ZcU1OZWly?oc=5)
-
-2026-12-05 <span class="news-indication-tag">psychotic disorder</span>
-
-<span class="news-basis">Link: “psychotic disorder” → original (approved) indication</span>
-
-Source: [Bradenton Herald](https://news.google.com/rss/articles/CBMidEFVX3lxTE1xS0FyaWlSMUVrVXl1cDU3MC0xVWlraDBJNjVEaEhVRExxcFNuUk9UTEJVTGZmU0lJNWdmSkFOVG5abHZRR24tUUk0THU0eWxPZ3Nza3dEODQ1V3c5Ull3dS14dTNYenVWVTZaYk9ZcU1OZWly?oc=5)
-
----
-
-### [Couple ‘Bans’ Dinosaurs from Home After Son, 2, Started ‘Roaring’ Instead of Talking: ‘Jurassic Psychosis’ (Exclusive)](https://news.google.com/rss/articles/CBMikwFBVV95cUxPS1ltMFlPQ1hEQjVtU2d2MWNpbk00cmp1NnQ0SHBydDNjXzBRUEJqTy1HcjZPMmEzSDV6Z0k4VE1oRXZIY3EzQ1VwUVY5eU5ILWxheXRqNkhpVEQxZl9sMlFzSDdGWkR2Rm1keElWekhSM0hwRDJCdU9aV0k4UmNwWTRnQVA4RFVvdmxLZk9jMEFOM2s?oc=5)
-
-2026-12-05 <span class="news-indication-tag">psychosis</span>
-
-<span class="news-basis">Link: “psychosis” → original (approved) indication</span>
-
-Source: [People.com](https://news.google.com/rss/articles/CBMikwFBVV95cUxPS1ltMFlPQ1hEQjVtU2d2MWNpbk00cmp1NnQ0SHBydDNjXzBRUEJqTy1HcjZPMmEzSDV6Z0k4VE1oRXZIY3EzQ1VwUVY5eU5ILWxheXRqNkhpVEQxZl9sMlFzSDdGWkR2Rm1keElWekhSM0hwRDJCdU9aV0k4UmNwWTRnQVA4RFVvdmxLZk9jMEFOM2s?oc=5)
-
----
-
-### [Yunyun Syndrome!? Rhythm Psychosis Update Adds Drunken Goddess Reflux Theme Song 'DEMON'S SHOT' - Final Weapon](https://news.google.com/rss/articles/CBMirgFBVV95cUxOX0dzMnpRYjQzalhaZ2FlRGRqV19Ra3JJcHhrZ0VRWjdDTnMtUmxUOUJncERoTkFxcXhZM2lHMUZrS0NkSHRtTFp0cVp3WU43OEFaLU12Z0wyM1RxdUp4QkV2UVNmTUd2RmRweVhSM2NlQXJPc2ZUb0NtVnJ1Z2RZY1lVSkQwMHlabmw5dUlKNk54STZWcjhRQUVfR1FoX2dWZnpNdk9ieFN1dGFpSWc?oc=5)
-
-2026-12-05 <span class="news-indication-tag">psychosis</span>
-
-<span class="news-basis">Link: “psychosis” → original (approved) indication</span>
-
-Source: [Final Weapon](https://news.google.com/rss/articles/CBMirgFBVV95cUxOX0dzMnpRYjQzalhaZ2FlRGRqV19Ra3JJcHhrZ0VRWjdDTnMtUmxUOUJncERoTkFxcXhZM2lHMUZrS0NkSHRtTFp0cVp3WU43OEFaLU12Z0wyM1RxdUp4QkV2UVNmTUd2RmRweVhSM2NlQXJPc2ZUb0NtVnJ1Z2RZY1lVSkQwMHlabmw5dUlKNk54STZWcjhRQUVfR1FoX2dWZnpNdk9ieFN1dGFpSWc?oc=5)
 
 ---
 

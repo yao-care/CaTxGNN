@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dalteparin. 5 predicted indications."
 permalink: /news/dalteparin/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-22
 ---
 
 # Dalteparin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Dalteparin?">
-<strong>Dalteparin</strong> currently has <strong>7 news articles</strong>, with 5 predicted indications.
+<strong>Dalteparin</strong> currently has <strong>8 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -31,13 +31,23 @@ This page combines the AI-predicted indications for Dalteparin with the latest h
 <li>primary release disorder of platelets</li>
 <li>pseudo-von Willebrand disease</li>
 <li>atypical hemolytic-uremic syndrome with thrombomodulin anomaly</li>
-<li>neuropathy, painful</li>
+<li class="indication-matched">neuropathy, painful<span class="indication-tag">📰 painful neuropathy</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/dalteparin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (7)
+## Related News (8)
+
+### [Interviews Map Symptoms and Daily Burdens of Painful Neuropathy](https://news.google.com/rss/articles/CBMikgFBVV95cUxOM0NvVHR2bHZ4MHdpQXczYmRFR1U0c2xHenBzdFY1YUFwQVlxbnJkOTRiMXg5akVlaDFJXzk4MzRHLV9XY3NON1RONGVNN2tiT3ZrcjJiXzJuWDNuekZOQ1dwYjBVVi1NNXQ0X21kUDJyaklwV0djbGFSNzZ4Y3Q5dHBHMU9VaXR0cmF6Rjk5cVpidw?oc=5)
+
+2026-12-19 <span class="news-indication-tag">painful neuropathy</span>
+
+<span class="news-basis">Link: “painful neuropathy” → predicted indication “neuropathy, painful” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikgFBVV95cUxOM0NvVHR2bHZ4MHdpQXczYmRFR1U0c2xHenBzdFY1YUFwQVlxbnJkOTRiMXg5akVlaDFJXzk4MzRHLV9XY3NON1RONGVNN2tiT3ZrcjJiXzJuWDNuekZOQ1dwYjBVVi1NNXQ0X21kUDJyaklwV0djbGFSNzZ4Y3Q5dHBHMU9VaXR0cmF6Rjk5cVpidw?oc=5)
+
+---
 
 ### [Venous thromboembolism prevention through... : Nursing Made Incredibly Easy!](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNaXVQMkx5OGpjZm9VZFpjZ3FXWmJwZjZ5SmhMdGt1bW5ZMlNVb0dYaWFsaUkzUENXbGNHam9oQ1FzSDhiQTczX2lCZUN6UGxyNWsyWng3US1MYVpQUDQtQU9JWWpib1NDQ2k5azdyVHZNalUwb2Zad3dMQ2VLY3cxQmtZNkJRb2NlWkFIUzBycUpNVEEzQXVxSmJIR3ZhZ2VhTTFfbFhWWTBmT1ZvMmhsTEw1SXRlRFBpSldWY1VmTWFvVDFjUm4zZktseUJ6Q0xKbUd4VFZWcmZtS0tvaXpUNWN3?oc=5)
 

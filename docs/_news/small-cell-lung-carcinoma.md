@@ -3,9 +3,9 @@ layout: default
 title: "small cell lung cancer (small cell lung carcinoma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about small cell lung cancer (small cell lung carcinoma). 7 articles, 10 related drugs."
+description: "Health news about small cell lung cancer (small cell lung carcinoma). 8 articles, 10 related drugs."
 permalink: /news/small-cell-lung-carcinoma/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-21
 ---
 
 # small cell lung cancer (small cell lung carcinoma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about small cell lung cancer (small cell lung carcinoma)?">
-<strong>small cell lung cancer (small cell lung carcinoma)</strong> currently has <strong>7 news articles</strong> and 10 related drugs.
+<strong>small cell lung cancer (small cell lung carcinoma)</strong> currently has <strong>8 news articles</strong> and 10 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -46,7 +46,7 @@ This page brings together the latest health news about “small cell lung cancer
 </ul>
 </div>
 
-## Related News (7)
+## Related News (8)
 
 ### [Immune‐related toxicity in non‐small cell lung cancer: a multinational analysis of clinical architecture, outcomes, and risk prediction](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5jbV9VMDNiZkFMZHVxTElKQWlDX01FME5iOWRJT25RQnV0MVh4VERiSER3Wld6ZjNPbm5LRWFSYV9SN3dIZHUyeDlRWThoTmVQOWxxTGp5MlN4Qndp?oc=5)
 
@@ -85,6 +85,14 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9DazdJMDY3el
 2026-12-16
 
 Source: [JCN Newswire](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQTDJiWnVVNGRIejY1XzE1ZDlDV0VKZWZsT1JHbGxWV0g4VWRjTXAwaFQ4aXFFMWlHdEtQd2c0MWh1RW8zTmdiXzNPc29sOUdqQ3Q4LXBybDRXdk8yclk4ZE13eERfOVppR0J1Vzc2UDR5Yi1wMVNDVVhLY1luaE9vSHdFbGlpMVlBSnFER0NxX21tb2VyMTR2YnQ2Ukg0WVpoVmpLenF1MEJwcTREcEtYbWVmdmFGLVdfdHhiTHB3cTUyQ1hra2o4RVlRRGRublNsdWVpRDFEM2dxa0N3QkFncnhuc24?oc=5)
+
+---
+
+### [U.S. Food and Drug Administration Approves FoundationOne®CDx as the First Companion Diagnostic in the U.S. for Nuvation Bio’s IBTROZI® (taletrectinib) in ROS1-Positive Non-Small Cell Lung Cancer](https://news.google.com/rss/articles/CBMizAJBVV95cUxObnRkYnhycVFFdFdrd1piTWpTV1BmaVh4dFBZN0ZYX3NHUnFEN3RuYjNwY0hlZTFTdkt3d2E0d19OZ3g5Q3FqWGV2Z1ZoUHdhYVZBY2JyTlExWWs2UktGU1ctSF9HcHhwOXVBTnQ3MWd5M2J3cFhwclFGZmEySUhQU2dTOUxkY1czN3ZjLTZ5Y0dQY2FUUkhyUmZLalIteE5xLXFxM3lBSkF4ZU1FRnZQbF9MRExmZzcxc3cxOEVUN3QwRklnaWROVXlEVUNsamYtZHZITWNuaFBLWUNxcW5xWWpUT0V1VTFRdUxSVC12Qnh6SEUyLVJDeWIxSTBxMXdHUnUzSG52WWlkcEFfU2pKdVlrNEhNa3k5VmxWSDR4akVhSGV5bVFwTldWRUx5WUhLUUZ1cGxkWE00RUlTbTJKVVk4RkpJWXprSWRUMA?oc=5)
+
+2026-12-15
+
+Source: [BioSpace](https://news.google.com/rss/articles/CBMizAJBVV95cUxObnRkYnhycVFFdFdrd1piTWpTV1BmaVh4dFBZN0ZYX3NHUnFEN3RuYjNwY0hlZTFTdkt3d2E0d19OZ3g5Q3FqWGV2Z1ZoUHdhYVZBY2JyTlExWWs2UktGU1ctSF9HcHhwOXVBTnQ3MWd5M2J3cFhwclFGZmEySUhQU2dTOUxkY1czN3ZjLTZ5Y0dQY2FUUkhyUmZLalIteE5xLXFxM3lBSkF4ZU1FRnZQbF9MRExmZzcxc3cxOEVUN3QwRklnaWROVXlEVUNsamYtZHZITWNuaFBLWUNxcW5xWWpUT0V1VTFRdUxSVC12Qnh6SEUyLVJDeWIxSTBxMXdHUnUzSG52WWlkcEFfU2pKdVlrNEhNa3k5VmxWSDR4akVhSGV5bVFwTldWRUx5WUhLUUZ1cGxkWE00RUlTbTJKVVk4RkpJWXprSWRUMA?oc=5)
 
 ---
 

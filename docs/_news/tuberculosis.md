@@ -3,9 +3,9 @@ layout: default
 title: "tuberculosis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about tuberculosis. 5 articles, 3 related drugs."
+description: "Health news about tuberculosis. 6 articles, 3 related drugs."
 permalink: /news/tuberculosis/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-21
 ---
 
 # tuberculosis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about tuberculosis?">
-<strong>tuberculosis</strong> currently has <strong>5 news articles</strong> and 3 related drugs.
+<strong>tuberculosis</strong> currently has <strong>6 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ This page brings together the latest health news about “tuberculosis” and li
 </ul>
 </div>
 
-## Related News (5)
+## Related News (6)
+
+### [Sustained Drug-Free Remission After Premature Discontinuation of Treatment for Multidrug-Resistant Pulmonary Tuberculosis Complicated by Hepatotoxicity: A Case Report](https://news.google.com/rss/articles/CBMirAJBVV95cUxNci00YmlSUjZfVnhMeDg2UERqWjZybFFITmF3aFVibHE3RzZOdHh5aDBpemhaX0xPN2pETTFhN2pRdEJqTlYxdzQzaGVoajN1cXk2QzEzOTJYNHpnOFJpdkxZUmZGQWYwTXdWWDBhczFHeFBZM1RLU3JIVXVMclRJc1JxQTczNmV2SG15eUlYVDRmdXV5cVZVTEFFSnNzVTZ2TS1WZmw1OHRMX0RVS25ScE5zQVZheHQxeC0yR3ZHWTVCYndoOUJ6LXFZeFdlcFBncldEZEFXTTdVOEtwMTltWE4ybEQ2NkhRazIyTEJRMlktMmFUUnJqMkJvc1p1Z0ZEd2pWbWExSlhkSHpHNDdHNWNxdmJCOWZPT3FhN2wzVHFqZS1LUDNRV251eXY?oc=5)
+
+2026-12-15
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMirAJBVV95cUxNci00YmlSUjZfVnhMeDg2UERqWjZybFFITmF3aFVibHE3RzZOdHh5aDBpemhaX0xPN2pETTFhN2pRdEJqTlYxdzQzaGVoajN1cXk2QzEzOTJYNHpnOFJpdkxZUmZGQWYwTXdWWDBhczFHeFBZM1RLU3JIVXVMclRJc1JxQTczNmV2SG15eUlYVDRmdXV5cVZVTEFFSnNzVTZ2TS1WZmw1OHRMX0RVS25ScE5zQVZheHQxeC0yR3ZHWTVCYndoOUJ6LXFZeFdlcFBncldEZEFXTTdVOEtwMTltWE4ybEQ2NkhRazIyTEJRMlktMmFUUnJqMkJvc1p1Z0ZEd2pWbWExSlhkSHpHNDdHNWNxdmJCOWZPT3FhN2wzVHFqZS1LUDNRV251eXY?oc=5)
+
+---
 
 ### [Rectovesical and Rectourethral Fistula With Genitourinary Tuberculosis Secondary to Disseminated Tuberculosis in a Patient With Advanced HIV Infection](https://news.google.com/rss/articles/CBMimAJBVV95cUxPX1pIUm5vVXRkY0NqU0N1d3VFMjZrVEZORk9TaHYwNzRCSFlVcFNaTXA2R1JlNUg0X1kwZFNLS2w0WkNQbENEMmRSSFd3MHl5SlJrc3hfNnY3eldFLVloazA1eFR6UzNwQk04OGdlUHloUFNjaWlpOW95Vk43VTFmTFI2YVdUYWotczJtdjVYSVdLVEl4NUJsVHBaV1hQWVExSkk3QnRWS0gycnFLWkpRZ3VsYmVVT1NmWTZhU1BuLWV5RzUzdDMwc0ZsTEZ5SHd0aGRHRGROOFlMSlFfaVhjOTZodHRJaWxfeVU4SEJ5ZGp2YnVLVkd5RXNpMG95czBPSTkyaWpQZzdVNS1oRGRrWHhMblFab3RS?oc=5)
 

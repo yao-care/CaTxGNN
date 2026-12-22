@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Sotatercept. 10 predicted indications."
 permalink: /news/sotatercept/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-21
 ---
 
 # Sotatercept News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Sotatercept?">
-<strong>Sotatercept</strong> currently has <strong>11 news articles</strong>, with 10 predicted indications.
+<strong>Sotatercept</strong> currently has <strong>18 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,77 @@ This page combines the AI-predicted indications for Sotatercept with the latest 
 <p><a href="{{ '/drugs/sotatercept/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (11)
+## Related News (18)
+
+### [BMU holds seminar on prevention, treatment of diabetic retinopathy - The Business Standard](https://news.google.com/rss/articles/CBMirwFBVV95cUxNaklmQ3pYVUFvejh1dnZ6UVQ4eWwyaUNSbHlzblNvcWNaMV9xdUdHOE5VNEpJTWowRGR4M1hOd2FZLUhvc1FTbmxhbDVGVWhaSTg3azd2VWhmQXdKV3p6SW5FMTV1NGtmVUsyT2pOS0Y1RkRlS1FLZVBSRExNeEtPSVQyMUxDSWZUamhZRkxmdDgzSWh3UEpEYzhyZVJSM3FqRmk1VTFZTGRvMU9qMElV?oc=5)
+
+2026-12-21 <span class="news-indication-tag">diabetic retinopathy</span>
+
+<span class="news-basis">Link: “diabetic retinopathy” → predicted indication “diabetic retinopathy” (L5)</span>
+
+Source: [The Business Standard](https://news.google.com/rss/articles/CBMirwFBVV95cUxNaklmQ3pYVUFvejh1dnZ6UVQ4eWwyaUNSbHlzblNvcWNaMV9xdUdHOE5VNEpJTWowRGR4M1hOd2FZLUhvc1FTbmxhbDVGVWhaSTg3azd2VWhmQXdKV3p6SW5FMTV1NGtmVUsyT2pOS0Y1RkRlS1FLZVBSRExNeEtPSVQyMUxDSWZUamhZRkxmdDgzSWh3UEpEYzhyZVJSM3FqRmk1VTFZTGRvMU9qMElV?oc=5)
+
+---
+
+### [Autonomous Diabetic Retinopathy AI Screening Market Growth Mapping and Forecast Study 2026 to 2035](https://news.google.com/rss/articles/CBMimgFBVV95cUxPOVMxVnVYaUd2Z2s2R0M5a3cxbTlBSHI5bGdNOS1CN1NHZHFnR1pqMERMb0c1OFBVYy1Jc2hhdHFTYzdWdEdydjZtX0JYSXN2Ykk2dnRORU9qSEYxWEVWclBTakFUQl9BSHQwYkFIZ2NUTFRvLXZNSmRvcnItRFIyNnIwYjN1clVfcU1VNHhoaVFKNkZNcURmdW9B?oc=5)
+
+2026-12-21 <span class="news-indication-tag">diabetic retinopathy</span>
+
+<span class="news-basis">Link: “diabetic retinopathy” → predicted indication “diabetic retinopathy” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimgFBVV95cUxPOVMxVnVYaUd2Z2s2R0M5a3cxbTlBSHI5bGdNOS1CN1NHZHFnR1pqMERMb0c1OFBVYy1Jc2hhdHFTYzdWdEdydjZtX0JYSXN2Ykk2dnRORU9qSEYxWEVWclBTakFUQl9BSHQwYkFIZ2NUTFRvLXZNSmRvcnItRFIyNnIwYjN1clVfcU1VNHhoaVFKNkZNcURmdW9B?oc=5)
+
+---
+
+### [Katy Beckermann: Why Lynch Syndrome Screening Matters in Upper Tract Urothelial Cancer](https://news.google.com/rss/articles/CBMiekFVX3lxTE41ZS1FNTByRVpNM1VkSDd0SHViR0FwNjZkZWpsbFU4S09Id1Q2Xy1mbS1NS2FDZGJHUG5WM0Vyc1FseElyRFBkQTNTWWllM2Nsa2ZTamVWeVdYbnRPSUktLUZGRTJyV3I2aEE0V2lWZHphank0SjdQWFVR?oc=5)
+
+2026-12-18 <span class="news-indication-tag">urothelial cancer</span>
+
+<span class="news-basis">Link: “urothelial cancer” → predicted indication “transitional cell carcinoma” (L5)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiekFVX3lxTE41ZS1FNTByRVpNM1VkSDd0SHViR0FwNjZkZWpsbFU4S09Id1Q2Xy1mbS1NS2FDZGJHUG5WM0Vyc1FseElyRFBkQTNTWWllM2Nsa2ZTamVWeVdYbnRPSUktLUZGRTJyV3I2aEE0V2lWZHphank0SjdQWFVR?oc=5)
+
+---
+
+### [SGLT2 Inhibitors or GLP-1 Drugs: Which Is Safer for Diabetic Retinopathy in CKD? - Medical Dialogues](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQQ3RCWE9DdjR2ekRmSlhNTnctVlRHQ3p2VjZaQnd2UFBxV2FfbUwxQ29zNFBaZGdRZEJfN2l0RUw0bHcxOTJ1QzdRS09XdTZHMGowcnQtY2JSX2RBaUZpdzMzX3JtUDZ1aUlwWEw2SFJFR0JJeFZSaGVFeEpUU0Vienp6bFM3MHVreXdHeHpLdEhVM0VNQWVyVGtURlFESU1lUVZCOUFwM1g0UHVQbmVFa0FVamhiZ05ZanlENkNTbDR6RGlKYWZ1dtIBzgFBVV95cUxPOWhhZnlWRTdnc0kxaC1HVm04OEN2ZHdFM3ZsTW5KREVnS2ZaRGZLUnJoRW5EVThuUHJ3aWY2bmkwTS1BaWlYUktzcGx3VTBRd2t6a1lKNGVLLXgxeGozMzFQa0lLaHR2M1IxSzUxQ0h3TDRjVnpCSW0xdmt1M2duSUlxWmxzV0dsNzl3Z19ZdXlwVzhHS1NGOFFKanRhaEZPNUVrLWIwd2N3X2ZRQl9UYXlHOUtidVZDQ0JCVkxfWWMtZENrRWJrM1ViQXRTdw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">diabetic retinopathy</span>
+
+<span class="news-basis">Link: “diabetic retinopathy” → predicted indication “diabetic retinopathy” (L5)</span>
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQQ3RCWE9DdjR2ekRmSlhNTnctVlRHQ3p2VjZaQnd2UFBxV2FfbUwxQ29zNFBaZGdRZEJfN2l0RUw0bHcxOTJ1QzdRS09XdTZHMGowcnQtY2JSX2RBaUZpdzMzX3JtUDZ1aUlwWEw2SFJFR0JJeFZSaGVFeEpUU0Vienp6bFM3MHVreXdHeHpLdEhVM0VNQWVyVGtURlFESU1lUVZCOUFwM1g0UHVQbmVFa0FVamhiZ05ZanlENkNTbDR6RGlKYWZ1dtIBzgFBVV95cUxPOWhhZnlWRTdnc0kxaC1HVm04OEN2ZHdFM3ZsTW5KREVnS2ZaRGZLUnJoRW5EVThuUHJ3aWY2bmkwTS1BaWlYUktzcGx3VTBRd2t6a1lKNGVLLXgxeGozMzFQa0lLaHR2M1IxSzUxQ0h3TDRjVnpCSW0xdmt1M2duSUlxWmxzV0dsNzl3Z19ZdXlwVzhHS1NGOFFKanRhaEZPNUVrLWIwd2N3X2ZRQl9UYXlHOUtidVZDQ0JCVkxfWWMtZENrRWJrM1ViQXRTdw?oc=5)
+
+---
+
+### [Intismeran Plus Pembrolizumab Meets Expansion Bar in Urothelial Cancer - Targeted Onc](https://news.google.com/rss/articles/CBMikwFBVV95cUxQYVF0RzFnMDJfOVYzaGl3dDJjU05QcW90TTdBb0pWejJJWWVNeVpqZVlTVnJPRzlCaUxSNlVEM05ubS1jY0lXTDVPdll2VF84UmVXRzVBelZoRHU5MFJlbWZfT3NNNUhPTDh2eWhaR2xGRkthZTlTUlVlT0pGSkgwVWY0U2VlckhDcmYwMVIyVEc1OW8?oc=5)
+
+2026-12-17 <span class="news-drug-tag">Pembrolizumab</span> <span class="news-indication-tag">urothelial cancer</span>
+
+<span class="news-basis">Link: “urothelial cancer” → predicted indication “transitional cell carcinoma” (L5)</span>
+
+Source: [Targeted Onc](https://news.google.com/rss/articles/CBMikwFBVV95cUxQYVF0RzFnMDJfOVYzaGl3dDJjU05QcW90TTdBb0pWejJJWWVNeVpqZVlTVnJPRzlCaUxSNlVEM05ubS1jY0lXTDVPdll2VF84UmVXRzVBelZoRHU5MFJlbWZfT3NNNUhPTDh2eWhaR2xGRkthZTlTUlVlT0pGSkgwVWY0U2VlckhDcmYwMVIyVEc1OW8?oc=5)
+
+---
+
+### [Intismeran plus pembrolizumab meets interim efficacy threshold in high-risk muscle-invasive urothelial cancer - Urology Times](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPVU9jTzVDWl9EMlNzdWNWVFVuNGd3anRja19Nb0lQT2Z3TzI4VjhTVWF3ckFYS0hvdXJ5YTlzS2Q0UjkyeWN3Q2J6cW1XOGJoaDBnQzRUVlRQYXNxS0wwWXJQaFA5SElFRmRGVGZrQ1lDTEFkM1hRTlpuOG9walpNblZoWUJoaGpyejNlT2JrVEZqUVh0WnVOZVY3dEVJODZsUVUtQ2F0TF9sc2xyN0VDeTg3Z2RTQWJMbEY0RjdjSjdJWmRkeXlWLWJyY3FGQVdsSnlGMURFcHIyRmc?oc=5)
+
+2026-12-17 <span class="news-drug-tag">Pembrolizumab</span> <span class="news-indication-tag">urothelial cancer</span>
+
+<span class="news-basis">Link: “urothelial cancer” → predicted indication “transitional cell carcinoma” (L5)</span>
+
+Source: [Urology Times](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPVU9jTzVDWl9EMlNzdWNWVFVuNGd3anRja19Nb0lQT2Z3TzI4VjhTVWF3ckFYS0hvdXJ5YTlzS2Q0UjkyeWN3Q2J6cW1XOGJoaDBnQzRUVlRQYXNxS0wwWXJQaFA5SElFRmRGVGZrQ1lDTEFkM1hRTlpuOG9walpNblZoWUJoaGpyejNlT2JrVEZqUVh0WnVOZVY3dEVJODZsUVUtQ2F0TF9sc2xyN0VDeTg3Z2RTQWJMbEY0RjdjSjdJWmRkeXlWLWJyY3FGQVdsSnlGMURFcHIyRmc?oc=5)
+
+---
+
+### [Merck and Moderna Announce Phase 2 INTerpath-005 Trial Evaluating Intismeran Autogene Plus KEYTRUDA® (pembrolizumab) in Patients With Radically Resected High-Risk Muscle-Invasive Urothelial Cancer Met Criteria to Support Clinical Program Expa - Business Wire](https://news.google.com/rss/articles/CBMirgNBVV95cUxQbEllT3p3UWxoTmk4TjhSY3NaOU5MMEZlNHU4aE92ZUo4SXBmZWhsUVFqbmZvdDhqYS1HS1BIUGxPSHdrUzhIaS1pX0lGOHlVZS1yaHQtNURoT0JZMHBVVUVqbVZubWJkTGJ6eTZUSkg2VGJsc1d4ODlabmJ4dkp4bTRIY1pYMlJxdUZTQ3VyMjBMbFdIbUxlM1phd1NOMkpVeVdSVXN3Z0lPMWJQdC1pVGlxaUo5OTVLRlVjNHNEYmNFbUZSUGJ1cEJ3d2RpUmxHTW1qdnFKbGpxWlBMZ1hSZVBJLVh0bGlsX1FjRWFMbm9aeDdRQVRDZElTU21lQjBQVy1xV1VGdVhuTGxKck95RjNCN2EzTzF0RkdQWV9zSGV4VDl3UGVMQXdmcmk3QjAtdkdMa0ZjZlE0al81WnIySS1HNFIxVU1lZk43TUJ3QTN2Y21ocmZKTlFsVU1hLU1sVG9nbW44SFRuVEo4VDdxemlUMTl3N25UN2hLaXpDVW1vTE5KeU9MT3o5Ymw0LXFjMFpFRVF5MmZHN3Nxa1ZaOXpQSlpUeXg2OUlqSzZn?oc=5)
+
+2026-12-17 <span class="news-drug-tag">Pembrolizumab</span> <span class="news-indication-tag">urothelial cancer</span>
+
+<span class="news-basis">Link: “urothelial cancer” → predicted indication “transitional cell carcinoma” (L5)</span>
+
+Source: [Business Wire](https://news.google.com/rss/articles/CBMirgNBVV95cUxQbEllT3p3UWxoTmk4TjhSY3NaOU5MMEZlNHU4aE92ZUo4SXBmZWhsUVFqbmZvdDhqYS1HS1BIUGxPSHdrUzhIaS1pX0lGOHlVZS1yaHQtNURoT0JZMHBVVUVqbVZubWJkTGJ6eTZUSkg2VGJsc1d4ODlabmJ4dkp4bTRIY1pYMlJxdUZTQ3VyMjBMbFdIbUxlM1phd1NOMkpVeVdSVXN3Z0lPMWJQdC1pVGlxaUo5OTVLRlVjNHNEYmNFbUZSUGJ1cEJ3d2RpUmxHTW1qdnFKbGpxWlBMZ1hSZVBJLVh0bGlsX1FjRWFMbm9aeDdRQVRDZElTU21lQjBQVy1xV1VGdVhuTGxKck95RjNCN2EzTzF0RkdQWV9zSGV4VDl3UGVMQXdmcmk3QjAtdkdMa0ZjZlE0al81WnIySS1HNFIxVU1lZk43TUJ3QTN2Y21ocmZKTlFsVU1hLU1sVG9nbW44SFRuVEo4VDdxemlUMTl3N25UN2hLaXpDVW1vTE5KeU9MT3o5Ymw0LXFjMFpFRVF5MmZHN3Nxa1ZaOXpQSlpUeXg2OUlqSzZn?oc=5)
+
+---
 
 ### [Urine test flagged urothelial carcinoma in high-risk dogs months before diagnosis](https://news.google.com/rss/articles/CBMirgFBVV95cUxPbVNNWXRlUzJDaGdVMmNjdC1LTEtPdjdyOWJrMlBCMHd2SUF2YjJnTF8wSE8xS25sLVFBSjhrYzFlZ2JNMi0tX2Rld1BJNUgyZ1JlX1hSeXVCVDVENktwS2lORlJJTTZNSWVPTlZSVGhtd2Z5THNVWHIycUZpNkF0M185bUwxckNqRXVQSWx5a2hOd01pZEZnTkVzWENGV2t5Rm10SVFfemg5NW9xWVE?oc=5)
 

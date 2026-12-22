@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Daunorubicin. 10 predicted indications."
 permalink: /news/daunorubicin/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-21
 ---
 
 # Daunorubicin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Daunorubicin?">
-<strong>Daunorubicin</strong> currently has <strong>14 news articles</strong>, with 10 predicted indications.
+<strong>Daunorubicin</strong> currently has <strong>15 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Daunorubicin with the latest
 <p><a href="{{ '/drugs/daunorubicin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (14)
+## Related News (15)
 
 ### [Immune‐related toxicity in non‐small cell lung cancer: a multinational analysis of clinical architecture, outcomes, and risk prediction](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5jbV9VMDNiZkFMZHVxTElKQWlDX01FME5iOWRJT25RQnV0MVh4VERiSER3Wld6ZjNPbm5LRWFSYV9SN3dIZHUyeDlRWThoTmVQOWxxTGp5MlN4Qndp?oc=5)
 
@@ -91,6 +91,16 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9DazdJMDY3el
 <span class="news-basis">Link: “small cell lung cancer” → predicted indication “small cell lung carcinoma” (L5)</span>
 
 Source: [JCN Newswire](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQTDJiWnVVNGRIejY1XzE1ZDlDV0VKZWZsT1JHbGxWV0g4VWRjTXAwaFQ4aXFFMWlHdEtQd2c0MWh1RW8zTmdiXzNPc29sOUdqQ3Q4LXBybDRXdk8yclk4ZE13eERfOVppR0J1Vzc2UDR5Yi1wMVNDVVhLY1luaE9vSHdFbGlpMVlBSnFER0NxX21tb2VyMTR2YnQ2Ukg0WVpoVmpLenF1MEJwcTREcEtYbWVmdmFGLVdfdHhiTHB3cTUyQ1hra2o4RVlRRGRublNsdWVpRDFEM2dxa0N3QkFncnhuc24?oc=5)
+
+---
+
+### [U.S. Food and Drug Administration Approves FoundationOne®CDx as the First Companion Diagnostic in the U.S. for Nuvation Bio’s IBTROZI® (taletrectinib) in ROS1-Positive Non-Small Cell Lung Cancer](https://news.google.com/rss/articles/CBMizAJBVV95cUxObnRkYnhycVFFdFdrd1piTWpTV1BmaVh4dFBZN0ZYX3NHUnFEN3RuYjNwY0hlZTFTdkt3d2E0d19OZ3g5Q3FqWGV2Z1ZoUHdhYVZBY2JyTlExWWs2UktGU1ctSF9HcHhwOXVBTnQ3MWd5M2J3cFhwclFGZmEySUhQU2dTOUxkY1czN3ZjLTZ5Y0dQY2FUUkhyUmZLalIteE5xLXFxM3lBSkF4ZU1FRnZQbF9MRExmZzcxc3cxOEVUN3QwRklnaWROVXlEVUNsamYtZHZITWNuaFBLWUNxcW5xWWpUT0V1VTFRdUxSVC12Qnh6SEUyLVJDeWIxSTBxMXdHUnUzSG52WWlkcEFfU2pKdVlrNEhNa3k5VmxWSDR4akVhSGV5bVFwTldWRUx5WUhLUUZ1cGxkWE00RUlTbTJKVVk4RkpJWXprSWRUMA?oc=5)
+
+2026-12-15 <span class="news-indication-tag">lung cancer</span> <span class="news-indication-tag">small cell lung cancer</span>
+
+<span class="news-basis">Link: “small cell lung cancer” → predicted indication “small cell lung carcinoma” (L5)</span>
+
+Source: [BioSpace](https://news.google.com/rss/articles/CBMizAJBVV95cUxObnRkYnhycVFFdFdrd1piTWpTV1BmaVh4dFBZN0ZYX3NHUnFEN3RuYjNwY0hlZTFTdkt3d2E0d19OZ3g5Q3FqWGV2Z1ZoUHdhYVZBY2JyTlExWWs2UktGU1ctSF9HcHhwOXVBTnQ3MWd5M2J3cFhwclFGZmEySUhQU2dTOUxkY1czN3ZjLTZ5Y0dQY2FUUkhyUmZLalIteE5xLXFxM3lBSkF4ZU1FRnZQbF9MRExmZzcxc3cxOEVUN3QwRklnaWROVXlEVUNsamYtZHZITWNuaFBLWUNxcW5xWWpUT0V1VTFRdUxSVC12Qnh6SEUyLVJDeWIxSTBxMXdHUnUzSG52WWlkcEFfU2pKdVlrNEhNa3k5VmxWSDR4akVhSGV5bVFwTldWRUx5WUhLUUZ1cGxkWE00RUlTbTJKVVk4RkpJWXprSWRUMA?oc=5)
 
 ---
 

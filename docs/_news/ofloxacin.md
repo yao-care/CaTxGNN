@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ofloxacin. 10 predicted indications."
 permalink: /news/ofloxacin/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-21
 ---
 
 # Ofloxacin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Ofloxacin?">
-<strong>Ofloxacin</strong> currently has <strong>28 news articles</strong>, with 10 predicted indications.
+<strong>Ofloxacin</strong> currently has <strong>33 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,37 @@ This page combines the AI-predicted indications for Ofloxacin with the latest he
 <p><a href="{{ '/drugs/ofloxacin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (28)
+## Related News (33)
+
+### [Five crore children to get typhoid vaccine - New Age BD](https://news.google.com/rss/articles/CBMikgFBVV95cUxPVWpVRWFTS0o4Qm4zc3BHWm00Wng5NDhTZ0FLQ1pTaFNpUlRmTU50d1p5anVaOUNTdExaZ0NRVjJaR3ZuTUZtQkl2Smpvamk2dGhDTGxDYkJtdmVpTUVyaUQ5cF9ZdC1jSU9Yd0hXRnltWTR0Y2JQOE85aTJFYk1BbVFSOGotNU5fdFNJNTJzVkZTUQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">typhoid</span>
+
+<span class="news-basis">Link: “typhoid” → original (approved) indication</span>
+
+Source: [New Age BD](https://news.google.com/rss/articles/CBMikgFBVV95cUxPVWpVRWFTS0o4Qm4zc3BHWm00Wng5NDhTZ0FLQ1pTaFNpUlRmTU50d1p5anVaOUNTdExaZ0NRVjJaR3ZuTUZtQkl2Smpvamk2dGhDTGxDYkJtdmVpTUVyaUQ5cF9ZdC1jSU9Yd0hXRnltWTR0Y2JQOE85aTJFYk1BbVFSOGotNU5fdFNJNTJzVkZTUQ?oc=5)
+
+---
+
+### [97pc children vaccinated against typhoid in Bangladesh: UNICEF - New Age BD](https://news.google.com/rss/articles/CBMikwFBVV95cUxOWHNpWUl1clpVTXNRRF9MbmRRVXl0dURwNU1odTB3RUEtLXU0LWs2UWpDdTJGYi1LMDRHZGwwMlJ0OFhJWGJnVDAwQ3dOaXNpMnFFcnpCSkxlSnNUazFyaWR2UklxWDN1aDNVV0tqTlFJTURBTW8zSVRiOTI1TmZWQkd1S2RIV0ZXZ0pmN013cUhNeWc?oc=5)
+
+2026-12-18 <span class="news-indication-tag">typhoid</span>
+
+<span class="news-basis">Link: “typhoid” → original (approved) indication</span>
+
+Source: [New Age BD](https://news.google.com/rss/articles/CBMikwFBVV95cUxOWHNpWUl1clpVTXNRRF9MbmRRVXl0dURwNU1odTB3RUEtLXU0LWs2UWpDdTJGYi1LMDRHZGwwMlJ0OFhJWGJnVDAwQ3dOaXNpMnFFcnpCSkxlSnNUazFyaWR2UklxWDN1aDNVV0tqTlFJTURBTW8zSVRiOTI1TmZWQkd1S2RIV0ZXZ0pmN013cUhNeWc?oc=5)
+
+---
+
+### [Typhoid vaccination campaign begins across Bangladesh - New Age BD](https://news.google.com/rss/articles/CBMifEFVX3lxTFBvRURrejFneXpoNjYyRjgzMTVSMHpDdENLZ2RuSm9KZFlpWlZFNlpqeWdJenIteHMtY2djbGM3QUxmNmxFTFR4c2lMSVhaXzBXYU1nbU1NbVFOeDRseXRFNWdwRlhDWmpveU1aUEF5bnhUYmR5SWs1b1llcWc?oc=5)
+
+2026-12-18 <span class="news-indication-tag">typhoid</span>
+
+<span class="news-basis">Link: “typhoid” → original (approved) indication</span>
+
+Source: [New Age BD](https://news.google.com/rss/articles/CBMifEFVX3lxTFBvRURrejFneXpoNjYyRjgzMTVSMHpDdENLZ2RuSm9KZFlpWlZFNlpqeWdJenIteHMtY2djbGM3QUxmNmxFTFR4c2lMSVhaXzBXYU1nbU1NbVFOeDRseXRFNWdwRlhDWmpveU1aUEF5bnhUYmR5SWs1b1llcWc?oc=5)
+
+---
 
 ### [FDA steps up enforcement of import regs for pesticides, Salmonella, and sulfites](https://news.google.com/rss/articles/CBMiugFBVV95cUxPZEE3UWd2bGpQMnNSdDBKVExQSEkyZ1NVdklrTjhRel9RczFSTzNhUTJNQzZiMGZpTmVoVFNVTzQxMzM3eklFdTl4N29qeUE4dUtkY3J1dFZXa0lYTlhaN3VDTmpDc3N6YkRtOEx3R2dqaGswVTJxT1phZFVlR0pXem02aHBiV01hVkFZLWl2NTZrb294MG9zVVVoQy12QU1WVjBlUmxZbHZBQjU0X0VfVGhVZ0Qyc2c0cUE?oc=5)
 
@@ -104,6 +134,16 @@ Source: [Medical Daily](https://news.google.com/rss/articles/CBMikAFBVV95cUxPeW8
 
 ---
 
+### [Typhoid vaccine campaign - New Age BD](https://news.google.com/rss/articles/CBMidkFVX3lxTFAyZFJ6MWt4TGRwUWVDSmhERU9obGFwWUZoTTZPS2VKaGgyUVdBT3dleXdhRFhuT2YwMm9JWjBHVUFwQWwxd3FOUTJUMFJoTzdCcWs2MGRuOGxJTjBBTDV0ZW93SFlvZWxseEJQZ3RIX2JTT1Y4TkE?oc=5)
+
+2026-12-17 <span class="news-indication-tag">typhoid</span>
+
+<span class="news-basis">Link: “typhoid” → original (approved) indication</span>
+
+Source: [New Age BD](https://news.google.com/rss/articles/CBMidkFVX3lxTFAyZFJ6MWt4TGRwUWVDSmhERU9obGFwWUZoTTZPS2VKaGgyUVdBT3dleXdhRFhuT2YwMm9JWjBHVUFwQWwxd3FOUTJUMFJoTzdCcWs2MGRuOGxJTjBBTDV0ZW93SFlvZWxseEJQZ3RIX2JTT1Y4TkE?oc=5)
+
+---
+
 ### [Florida Researchers Use AI And Heat To Cut Salmonella By More Than 99.999% In Food For Malnourished Children - Tampa Free Press](https://news.google.com/rss/articles/CBMizAFBVV95cUxQcDFzZ3NBMjFBOHdodzVzYUlMTWtzdVdROEZjOTRYaWlET1NPRmZIeFJheUE5N1ZteUZmR1hxU1pkVXh3ZGx6N3NaUE0tMjJyd2tqU2YydE90TUYxSlFzblpqRkVNMTFLcTR0a2dpWnVfaHRXMlBwMG1PVGZkTnQ1dkY4S1otS25FT1ZsNzFGN3pKZ3NzNlNURk9XVFQzUW0zUDZjRjJhUzJoU2VJZkdOLVc5bGRvV3JCbTkxemx5UVdpeV9aS1JPSmFoTHY?oc=5)
 
 2026-12-17 <span class="news-indication-tag">salmonella</span>
@@ -141,6 +181,16 @@ Source: [Food Poisoning Bulletin](https://news.google.com/rss/articles/CBMiogFBV
 <span class="news-basis">Link: “salmonella” → original (approved) indication</span>
 
 Source: [Food Manufacture](https://news.google.com/rss/articles/CBMirAFBVV95cUxNYlJhcDMwN1hwdzIxbmtBNjNQSVdUYmhDM29LWnViNHZ6MEowQUU3aUNKRHp2VkJiY3MteHZMTkM3cFZ1MFFsdHh6cDhfS0lMeDI4OHo3NnREVmF4UkdSWnBGY3l6Q3h0dVpySjN5U2FMdXpiZ2dxQXNQUXhUdE1nVXZjSmRRbHR2UktieEtTTWNRWW9tUXdsbUE2UTR0S2VwV1ZQZmV6b05BTHNn?oc=5)
+
+---
+
+### [Clinical Overview of Typhoid Fever and Paratyphoid Fever - Centers for Disease Control and Prevention | CDC (.gov)](https://news.google.com/rss/articles/CBMidEFVX3lxTE9BUWtvOTBld2Rkd2xqS3JzbHRFZVRkZGJRdlVhUkd4dEZFQmFqOXVGU053b1NHeERnTF9rVW5Ga3BKdkpPazBBVzh0eVBMWTZQU3EzMnFHbVdkbzNScmdlMVJsRWNSeFhGaGNRS2ctRU9sMEI3?oc=5)
+
+2026-12-16 <span class="news-indication-tag">paratyphoid fever</span> <span class="news-indication-tag">typhoid fever</span>
+
+<span class="news-basis">Link: “typhoid fever” → original (approved) indication</span>
+
+Source: [Centers for Disease Control and Prevention | CDC (.gov)](https://news.google.com/rss/articles/CBMidEFVX3lxTE9BUWtvOTBld2Rkd2xqS3JzbHRFZVRkZGJRdlVhUkd4dEZFQmFqOXVGU053b1NHeERnTF9rVW5Ga3BKdkpPazBBVzh0eVBMWTZQU3EzMnFHbVdkbzNScmdlMVJsRWNSeFhGaGNRS2ctRU9sMEI3?oc=5)
 
 ---
 

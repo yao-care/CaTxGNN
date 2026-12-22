@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Raltitrexed. 10 predicted indications."
 permalink: /news/raltitrexed/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-22
 ---
 
 # Raltitrexed News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Raltitrexed?">
-<strong>Raltitrexed</strong> currently has <strong>21 news articles</strong>, with 10 predicted indications.
+<strong>Raltitrexed</strong> currently has <strong>22 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Raltitrexed with the latest 
 <p><a href="{{ '/drugs/raltitrexed/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (21)
+## Related News (22)
 
 ### [The Malignant Mesothelioma Market Is Projected to Grow to $3.53 Billion by 2030, Expanding at a 6.3% CAGR - The National Law Review](https://news.google.com/rss/articles/CBMitAFBVV95cUxPdk8yeTAyWnpxdjhsa3VBTnMtSkpDbUhPckg4OFNsNW83N0dXWGpEcmR4bEc2SmtIU2M0Y1ZqUUhfTVlkMUo5UFAwSko1M3BfanNxazdhSGJSZVRBZU5jbVp0V1JJRlBGc1dqaW5GVG1HZEtSV0VIbGFWTldhWkxGNVRSQ1pNS0c5eEFBYnBTZnFBMHFqUEVlckthai1iTjhWaTV1MVcxTW4ybmRSUVJRVUhKcmc?oc=5)
 
@@ -111,6 +111,16 @@ Source: [Corsicana Daily Sun](https://news.google.com/rss/articles/CBMi-AFBVV95c
 <span class="news-basis">Link: “mesothelioma” → original (approved) indication</span>
 
 Source: [Corsicana Daily Sun](https://news.google.com/rss/articles/CBMipgJBVV95cUxObTB2VHp6TDMyVFZnYUctOGZla3otSHZCTzU1bVhINllJNGlwOFFxc2E5cnFWZ29lX3FmdFNHZDBlV0NXR3d6dHVud1VmVVFvU3ljVmQzUUhDc21mMkRJOW9IM2plLUVDR3FycVVnNE5zNklmMVJtdmNSQ3BPUnhLZzBtTDBTeVQzaXJiaXpZZ3RuVnJ1SHIzSHpzYm5ZVU1hYWtrRlNiZW82UG42RE5Ma09QWUNZd0FWb0NWWllHMFIyLVd3NGR0Vy1oMG5RUWtqeUVPbkdLYTFSU1N2YzNNYjZ3enpxTmtZMmVTQnZBMnNBRGNvQ2U0aDlUMVpWSUx3M2x5eUFQdkwxVnJCdl9obEdZLVVoNTBBc1lIOWdEOU1UaFdiZFE?oc=5)
+
+---
+
+### [Harvard Oncologist Discusses Promising New Targeted Therapies for Mesothelioma in Mesothelioma Hope Interview - Yahoo Finance](https://news.google.com/rss/articles/CBMirAFBVV95cUxPUEQ0c0tXS3FiSG41aDVsOGJVWGVtYllsdWJaaEZEdGo1VTR1eUtFX0dzbUJrRWxuMWRUSl9jdG1xWmg3dTI5QzJCLVhYOHlPSEVCTmlUd3Qyd1FjcHpXWnpGU05fcVBHa3lFSlJuUXg2bl9QSm96WS0ta2psRlM3c1RIWDFFNG5COG1yLVJYMTdPUFRqWUc4NmtxUmVjLTJRYjdyZWt5NXpqdm1W?oc=5)
+
+2026-12-16 <span class="news-indication-tag">mesothelioma</span>
+
+<span class="news-basis">Link: “mesothelioma” → original (approved) indication</span>
+
+Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMirAFBVV95cUxPUEQ0c0tXS3FiSG41aDVsOGJVWGVtYllsdWJaaEZEdGo1VTR1eUtFX0dzbUJrRWxuMWRUSl9jdG1xWmg3dTI5QzJCLVhYOHlPSEVCTmlUd3Qyd1FjcHpXWnpGU05fcVBHa3lFSlJuUXg2bl9QSm96WS0ta2psRlM3c1RIWDFFNG5COG1yLVJYMTdPUFRqWUc4NmtxUmVjLTJRYjdyZWt5NXpqdm1W?oc=5)
 
 ---
 

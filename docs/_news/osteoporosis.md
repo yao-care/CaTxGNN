@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "osteoporosis News"
+title: "bone loss (osteoporosis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about osteoporosis. 3 articles, 2 related drugs."
+description: "Health news about bone loss (osteoporosis). 4 articles, 2 related drugs."
 permalink: /news/osteoporosis/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-21
 ---
 
-# osteoporosis News
+# bone loss (osteoporosis) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about osteoporosis?">
-<strong>osteoporosis</strong> currently has <strong>3 news articles</strong> and 2 related drugs.
+<p class="key-answer" data-question="What news is there about bone loss (osteoporosis)?">
+<strong>bone loss (osteoporosis)</strong> currently has <strong>4 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “osteoporosis” and lists the drugs in the CaTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “bone loss” and lists the drugs in the CaTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “osteoporosis” and li
 </ul>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Could One Drug Target Both Bone Loss and Weight Gain After Menopause? Early Mouse Study Raises the Possibility - Medical Daily](https://news.google.com/rss/articles/CBMilAFBVV95cUxPOFZDZ1dUNlFDMWRROF9FWUlrcVBmeE1zVGJoLWNRMDRQWXZJdHE3enlFT0dBRl9WYXhXRGx6VzU3ODJzZ0tnYlQweFJ6VzI0cnpUQVJfdFdmWG0zU0xUMjhIaHNEeEg3WnBQSFJQUkFEckQ5VV85MmZHS1pMWV91ejE3MXZnaTQ2RGpfTXpoNC1uSEhE?oc=5)
+
+2026-12-18
+
+Source: [Medical Daily](https://news.google.com/rss/articles/CBMilAFBVV95cUxPOFZDZ1dUNlFDMWRROF9FWUlrcVBmeE1zVGJoLWNRMDRQWXZJdHE3enlFT0dBRl9WYXhXRGx6VzU3ODJzZ0tnYlQweFJ6VzI0cnpUQVJfdFdmWG0zU0xUMjhIaHNEeEg3WnBQSFJQUkFEckQ5VV85MmZHS1pMWV91ejE3MXZnaTQ2RGpfTXpoNC1uSEhE?oc=5)
+
+---
 
 ### [Growth of the Postmenopausal Osteoporosis Treatment Market](https://news.google.com/rss/articles/CBMimgFBVV95cUxPYjJzZk9aYnJGYkFSRGpkdmpJUElqd3VQcnE3bTM3anU2ZmlDV1hMZWU4djZmZExGWjBzOEtJYm9ocE5xal9JZVZDSEg0dDB2VlZ5NF9KUE5ITTZyVmpGbW9xT0o3QWViUmJpaUJZV0JzSUVGUlBDaWt4TTEyYWFoMGRhbV9Vd0xNTUVvYlpSSk16cHkweWtPZXVR?oc=5)
 

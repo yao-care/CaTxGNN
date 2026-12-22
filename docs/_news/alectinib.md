@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Alectinib. 9 predicted indications."
 permalink: /news/alectinib/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Alectinib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Alectinib?">
-<strong>Alectinib</strong> currently has <strong>32 news articles</strong>, with 9 predicted indications.
+<strong>Alectinib</strong> currently has <strong>33 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Alectinib with the latest he
 <p><a href="{{ '/drugs/alectinib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (32)
+## Related News (33)
 
 ### [Oral Drug Sevabertinib Shrank Tumors in 75% of Untreated Patients With HER2-Mutant Lung Cancer in Early Trial - Medical Daily](https://news.google.com/rss/articles/CBMijwFBVV95cUxOUjJGaFpPR3J3Z2RfUFE0aC1qd2djTS1yTURWVUZGOU1jZnlpYnZ0c2ZsbzQ5NnNSTlBTV0ZWSi1aa2p1ZGV4YnRqbF9DcUItT0NuUGlIeXdQbTFPd0hXZlkwc1RpS0xtZktZS3RVWE5nVV9seFJnM0ppNzAzMTAwNlYtSFdXNHJranN5enpnWQ?oc=5)
 
@@ -272,6 +272,16 @@ Despite now facing his own diagnosis of lung cancer, Harold has no intention of 
 <span class="news-basis">Link: “lung cancer” → original (approved) indication</span>
 
 Source: [Facebook](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNdnJWc196bmxPVHBhaTFyS1VueHJnc0YzUHBjWE81MnFGNW1lV0ZQQ2FmbjRMdkYwSERyWWZSOEVZNXJIaXQ3NTdqZ3lDV2tvWjNXNEQ0SXQ3Zk5OZ3VmdF9TaUl6dk93ZDE3RmY1XzAyRTNZaWpTMVYyLUJmY0d3bVM1X2ZJc0VFM2c0RkdyMDF1cFVJUWEweng4RUVHanRIalRGMUFuaUxvdHk3OFpScWVFa1hjbExoalpiOENPLVFlNWJhbHk1My11eFpkV3ZoY0lLalFaWGF0c016ZEE?oc=5)
+
+---
+
+### [U.S. Food and Drug Administration Approves FoundationOne®CDx as the First Companion Diagnostic in the U.S. for Nuvation Bio’s IBTROZI® (taletrectinib) in ROS1-Positive Non-Small Cell Lung Cancer](https://news.google.com/rss/articles/CBMizAJBVV95cUxObnRkYnhycVFFdFdrd1piTWpTV1BmaVh4dFBZN0ZYX3NHUnFEN3RuYjNwY0hlZTFTdkt3d2E0d19OZ3g5Q3FqWGV2Z1ZoUHdhYVZBY2JyTlExWWs2UktGU1ctSF9HcHhwOXVBTnQ3MWd5M2J3cFhwclFGZmEySUhQU2dTOUxkY1czN3ZjLTZ5Y0dQY2FUUkhyUmZLalIteE5xLXFxM3lBSkF4ZU1FRnZQbF9MRExmZzcxc3cxOEVUN3QwRklnaWROVXlEVUNsamYtZHZITWNuaFBLWUNxcW5xWWpUT0V1VTFRdUxSVC12Qnh6SEUyLVJDeWIxSTBxMXdHUnUzSG52WWlkcEFfU2pKdVlrNEhNa3k5VmxWSDR4akVhSGV5bVFwTldWRUx5WUhLUUZ1cGxkWE00RUlTbTJKVVk4RkpJWXprSWRUMA?oc=5)
+
+2026-12-15 <span class="news-indication-tag">lung cancer</span> <span class="news-indication-tag">small cell lung cancer</span>
+
+<span class="news-basis">Link: “lung cancer” → original (approved) indication; “small cell lung cancer” → original (approved) indication</span>
+
+Source: [BioSpace](https://news.google.com/rss/articles/CBMizAJBVV95cUxObnRkYnhycVFFdFdrd1piTWpTV1BmaVh4dFBZN0ZYX3NHUnFEN3RuYjNwY0hlZTFTdkt3d2E0d19OZ3g5Q3FqWGV2Z1ZoUHdhYVZBY2JyTlExWWs2UktGU1ctSF9HcHhwOXVBTnQ3MWd5M2J3cFhwclFGZmEySUhQU2dTOUxkY1czN3ZjLTZ5Y0dQY2FUUkhyUmZLalIteE5xLXFxM3lBSkF4ZU1FRnZQbF9MRExmZzcxc3cxOEVUN3QwRklnaWROVXlEVUNsamYtZHZITWNuaFBLWUNxcW5xWWpUT0V1VTFRdUxSVC12Qnh6SEUyLVJDeWIxSTBxMXdHUnUzSG52WWlkcEFfU2pKdVlrNEhNa3k5VmxWSDR4akVhSGV5bVFwTldWRUx5WUhLUUZ1cGxkWE00RUlTbTJKVVk4RkpJWXprSWRUMA?oc=5)
 
 ---
 
