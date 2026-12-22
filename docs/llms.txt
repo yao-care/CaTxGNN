@@ -13,7 +13,7 @@
 ## Site data
 
 - Drug dataset: Health Canada Drug Product Database (DPD) data extracts: marketed, inactive, dormant and approved products — https://www.canada.ca/content/dam/hc-sc/documents/services/drug-product-database/allfiles.zip (and allfiles_ia.zip, allfiles_dr.zip, allfiles_ap.zip)
-- Evidence levels of the 1129 drug reports: L1 14 · L2 46 · L3 44 · L4 71 · L5 902 · N/A 52 (N/A = Known Uses Only (No New Predictions))
+- Evidence levels of the 1110 drug reports: L1 14 · L2 46 · L3 43 · L4 71 · L5 884 · N/A 52 (N/A = Known Uses Only (No New Predictions))
 <!-- site-data:end -->
 
 ## Key pages
