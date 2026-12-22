@@ -1,18 +1,20 @@
 ---
 layout: default
 title: Orphenadrine Citrate
-parent: Model Prediction Only (L5)
+parent: Known Uses Only (No New Predictions)
 nav_order: 814
-evidence_level: L5
+noindex: true
+sitemap: false
+last_modified_at: 2026-12-23
+predicted_indications: []
 indication_count: 0
-last_modified_at: 2026-12-22
-description: "Orphenadrine Citrate: predicted new indication retinal dystrophy with or without extraocular anomalies (evidence level L5). Approved use: Not recorded"
+evidence_level: N/A
 ---
 
 # Orphenadrine Citrate
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **0** 
+Evidence Level: **N/A** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -31,49 +33,16 @@ Evidence Level: **L5** | Predicted Indications: **0**
 
 </div>
 
-## Orphenadrine Citrate: Anticholinergic skeletal muscle relaxant → retinal dystrophy with or without extraocular anomalies
+## Orphenadrine Citrate
 {: .text-alpha }
-
-## One-Sentence Summary
-
-Orphenadrine citrate is a centrally acting skeletal muscle relaxant with anticholinergic, antihistamine and NMDA-blocking properties.
-The TxGNN model predicts it may be relevant to **retinal dystrophy with or without extraocular anomalies**, but **no clinical trials and no publications** were found for this disease, so the prediction rests on the model alone.
-
----
 
 ## Quick Overview
 
 | Item | Content |
 |------|------|
-| Original Indication | Not recorded |
-| Predicted New Indication | retinal dystrophy with or without extraocular anomalies |
-| TxGNN Prediction Score | 0.9929 |
-| Evidence Level | L5 |
+| Original Indication | Not recorded in the local data |
 | Canada Market Status | Marketed (marketed DINs: 1 of 1) |
 | Number of DINs | 1 (marketed: 1) |
-| Recommended Decision | Hold |
-
----
-
-## Why is This Prediction Reasonable?
-
-According to the Clinical Pharmacology section of the US FDA-approved prescribing information for orphenadrine citrate: "The mode of action has not been clearly identified but may be related to analgesic properties. Orphenadrine citrate possesses anticholinergic actions." ([DailyMed: orphenadrine citrate prescribing information, Actavis Pharma, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=aec8ad3a-f717-4e74-b7b9-19debdaad79a), label version 2016-07-20; accessed 2026-12-21.) From its known pharmacology, orphenadrine acts as an anticholinergic, an H1-antihistamine and an NMDA receptor antagonist, and is used as a skeletal muscle relaxant.
-
-No mechanistic link to inherited retinal degeneration can be identified. None of these pharmacological actions has a known connection to the genetic causes of retinal dystrophy or to the maintenance of photoreceptors. The high TxGNN score is a computational, graph-based prediction and is not backed by clinical or literature evidence. It should be read as a hypothesis for screening only, not as a sign that benefit is likely.
-
----
-
-## Clinical Trial Evidence
-
-Currently no related clinical trials registered.
-
----
-
-## Literature Evidence
-
-Currently no related literature available for this disease.
-
----
 
 ## Canada Market Information
 
@@ -87,26 +56,9 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
----
-
 ## Safety Considerations
 
-Please refer to the package insert for safety information. No drug interaction records were found in the data compiled for this report.
-
----
-
-## Conclusion and Next Steps
-
-**Decision: Hold**
-
-**Rationale:**
-The prediction has no supporting trials or publications and no plausible mechanistic link, so it remains at evidence level L5. There is no basis to move it forward at this stage.
-
-**To proceed, the following is needed:**
-- Any preclinical or clinical evidence that links orphenadrine's pharmacology to retinal degeneration
-- Mechanism of action data confirmed from a drug reference source
-- Package insert warnings and contraindications from Health Canada, for the safety screen
-- Approved indication and dosage form details for the Canadian product
+Please refer to the package insert for safety information.
 
 <!-- review:begin log -->
 

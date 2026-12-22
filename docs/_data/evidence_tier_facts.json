@@ -683,15 +683,15 @@
   }
  },
  "medium": {
-  "count": 115,
+  "count": 114,
   "by_level": {
-   "L3": 44,
+   "L3": 43,
    "L4": 71
   },
-  "with_current": 113,
+  "with_current": 112,
   "none_current": 2,
   "without_data": 21,
-  "with_reviews": 110,
+  "with_reviews": 109,
   "rows": [
    {
     "t": "Abatacept",
@@ -956,17 +956,6 @@
     "r": 2,
     "rs": "Removed: \"Eight valid single-ingredient licences are on record in total; the first five are listed here\"",
     "x": 0
-   },
-   {
-    "t": "Micafungin Sodium",
-    "u": "/drugs/micafungin-sodium/",
-    "l": "L3",
-    "i": "",
-    "lt": 8,
-    "lv": 6,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data were not available for this report\" replaced with a sourced…",
-    "x": null
    },
    {
     "t": "Nitroglycerin",
@@ -1979,14 +1968,14 @@
   }
  },
  "low": {
-  "count": 894,
+  "count": 884,
   "by_level": {
-   "L5": 894
+   "L5": 884
   },
-  "with_current": 881,
-  "none_current": 13,
-  "without_data": 136,
-  "with_reviews": 833,
+  "with_current": 873,
+  "none_current": 11,
+  "without_data": 135,
+  "with_reviews": 827,
   "rows": [
    {
     "t": "Acetic Acid",
@@ -3617,17 +3606,6 @@
     "x": 0
    },
    {
-    "t": "Lurasidone Hydrochloride",
-    "u": "/drugs/lurasidone-hydrochloride/",
-    "l": "L5",
-    "i": "",
-    "lt": 0,
-    "lv": 17,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
-    "x": null
-   },
-   {
     "t": "Propranolol",
     "u": "/drugs/propranolol/",
     "l": "L5",
@@ -4321,17 +4299,6 @@
     "x": 0
    },
    {
-    "t": "Ipratropium Bromide",
-    "u": "/drugs/ipratropium-bromide/",
-    "l": "L5",
-    "i": "",
-    "lt": 12,
-    "lv": 12,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
-    "x": null
-   },
-   {
     "t": "Iron",
     "u": "/drugs/iron/",
     "l": "L5",
@@ -4684,17 +4651,6 @@
     "x": 0
    },
    {
-    "t": "Desmopressin Acetate",
-    "u": "/drugs/desmopressin-acetate/",
-    "l": "L5",
-    "i": "",
-    "lt": 10,
-    "lv": 10,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data for desmopressin is not available in the data compiled for this report\"…",
-    "x": null
-   },
-   {
     "t": "Fenofibrate",
     "u": "/drugs/fenofibrate/",
     "l": "L5",
@@ -4759,17 +4715,6 @@
     "r": 2,
     "rs": "Removed: \"Ten valid single-ingredient licenses are listed (none cancelled)\"; revised 2026-11-24 to remove the…",
     "x": 0
-   },
-   {
-    "t": "Memantine Hydrochloride",
-    "u": "/drugs/memantine-hydrochloride/",
-    "l": "L5",
-    "i": "",
-    "lt": 12,
-    "lv": 10,
-    "r": 0,
-    "rs": "",
-    "x": null
    },
    {
     "t": "Midodrine",
@@ -5606,17 +5551,6 @@
     "r": 3,
     "rs": "Removed: \"Three more valid licences are held: SOOTHE ALLERGY (00750794), NAPHCON A (00481408) and CLEAR EYES…",
     "x": 0
-   },
-   {
-    "t": "Naphazoline Nitrate",
-    "u": "/drugs/naphazoline-nitrate/",
-    "l": "L5",
-    "i": "",
-    "lt": 8,
-    "lv": 7,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data is not available in the data compiled for this report\" replaced with a…",
-    "x": null
    },
    {
     "t": "Pheniramine",
@@ -8864,17 +8798,6 @@
     "x": 0
    },
    {
-    "t": "Ethambutol Hydrochloride",
-    "u": "/drugs/ethambutol-hydrochloride/",
-    "l": "L5",
-    "i": "",
-    "lt": 2,
-    "lv": 2,
-    "r": 0,
-    "rs": "",
-    "x": null
-   },
-   {
     "t": "Etravirine",
     "u": "/drugs/etravirine/",
     "l": "L5",
@@ -10833,17 +10756,6 @@
     "x": 0
    },
    {
-    "t": "Meperidine Hydrochloride",
-    "u": "/drugs/meperidine-hydrochloride/",
-    "l": "L5",
-    "i": "",
-    "lt": 1,
-    "lv": 1,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in this Evidence Pack\" replaced with a sourced…",
-    "x": null
-   },
-   {
     "t": "Methazolamide",
     "u": "/drugs/methazolamide/",
     "l": "L5",
@@ -11062,17 +10974,6 @@
     "r": 1,
     "rs": "\"Detailed mechanism of action data is not currently available\" replaced with a sourced mechanism-of-action…",
     "x": 0
-   },
-   {
-    "t": "Orphenadrine Citrate",
-    "u": "/drugs/orphenadrine-citrate/",
-    "l": "L5",
-    "i": "",
-    "lt": 1,
-    "lv": 1,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data are not available in the data compiled for this report\" replaced with a…",
-    "x": null
    },
    {
     "t": "Oxtriphylline",
@@ -11724,17 +11625,6 @@
     "x": 0
    },
    {
-    "t": "Etafedrine Hydrochloride",
-    "u": "/drugs/etafedrine-hydrochloride/",
-    "l": "L5",
-    "i": "",
-    "lt": 1,
-    "lv": 0,
-    "r": 0,
-    "rs": "",
-    "x": null
-   },
-   {
     "t": "Insulin Detemir",
     "u": "/drugs/insulin-detemir/",
     "l": "L5",
@@ -11801,17 +11691,6 @@
     "x": 0
    },
    {
-    "t": "Trimeprazine",
-    "u": "/drugs/trimeprazine/",
-    "l": "L5",
-    "i": "",
-    "lt": 2,
-    "lv": 0,
-    "r": 0,
-    "rs": "",
-    "x": null
-   },
-   {
     "t": "Turoctocog Alfa",
     "u": "/drugs/turoctocog-alfa/",
     "l": "L5",
@@ -11841,10 +11720,6 @@
     "u": "/drugs/disopyramide/"
    },
    {
-    "t": "Etafedrine Hydrochloride",
-    "u": "/drugs/etafedrine-hydrochloride/"
-   },
-   {
     "t": "Insulin Detemir",
     "u": "/drugs/insulin-detemir/"
    },
@@ -11867,10 +11742,6 @@
    {
     "t": "Palivizumab",
     "u": "/drugs/palivizumab/"
-   },
-   {
-    "t": "Trimeprazine",
-    "u": "/drugs/trimeprazine/"
    },
    {
     "t": "Turoctocog Alfa",

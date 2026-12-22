@@ -9,21 +9,21 @@
   "L5": 902
  },
  "level_na": 52,
- "public_pages": 1121,
+ "public_pages": 1110,
  "licence_snapshot": "ca_licenses.json.gz",
  "licence": {
-  "drugs_with_data": 953,
-  "drugs_with_current": 936,
-  "drugs_none_current": 17,
-  "drugs_without_data": 168,
+  "drugs_with_data": 943,
+  "drugs_with_current": 928,
+  "drugs_none_current": 15,
+  "drugs_without_data": 167,
   "drugs_partial": 0,
-  "items_total": 4946,
-  "items_current": 4741
+  "items_total": 4889,
+  "items_current": 4692
  },
  "reviews": {
   "records": 1604,
   "pages": 1017,
-  "public_pages_with_records": 1002,
+  "public_pages_with_records": 995,
   "by_action": {
    "correct": 670,
    "mechanism": 934
@@ -163,15 +163,6 @@
    "i": "bronchitis"
   },
   {
-   "t": "Etafedrine Hydrochloride",
-   "u": "/drugs/etafedrine-hydrochloride/",
-   "l": "L5",
-   "lt": 1,
-   "lv": 0,
-   "r": 0,
-   "i": ""
-  },
-  {
    "t": "Insulin Detemir",
    "u": "/drugs/insulin-detemir/",
    "l": "L5",
@@ -215,9 +206,18 @@
    "lv": 0,
    "r": 2,
    "i": "multiple endocrine neoplasia"
+  },
+  {
+   "t": "Palivizumab",
+   "u": "/drugs/palivizumab/",
+   "l": "L5",
+   "lt": 2,
+   "lv": 0,
+   "r": 1,
+   "i": "benign neoplasm of tongue"
   }
  ],
- "no_current_more": 5,
+ "no_current_more": 3,
  "most_reviewed": [
   {
    "t": "Turoctocog Alfa",
@@ -493,16 +493,16 @@
    "current": 46
   },
   "L3": {
-   "n": 44,
-   "current": 43
+   "n": 43,
+   "current": 42
   },
   "L4": {
    "n": 71,
    "current": 70
   },
   "L5": {
-   "n": 894,
-   "current": 881
+   "n": 884,
+   "current": 873
   }
  },
  "cross": {
