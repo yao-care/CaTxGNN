@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Mesalazine?">
-<strong>Mesalazine</strong> currently has <strong>45 news articles</strong>, with 6 predicted indications.
+<strong>Mesalazine</strong> currently has <strong>50 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,67 @@ This page combines the AI-predicted indications for Mesalazine with the latest h
 <p><a href="{{ '/drugs/mesalazine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (45)
+## Related News (50)
+
+### [Arch contouring foot orthoses do not provide greater relief compared to flat inserts for midfoot osteoarthritis - 2 Minute Medicine](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPUTh5X1NJTWV5d0VzTzdLUkp3WkVqbTUwYzlsbHpHNTJuQXRLY29aZm1xLWtCTVhOeWFMQlZpWVR6T0diZUI0MUoxWFI0WEVLUnhsQzZqT2x3cEg0YXY3QkROMVlTMGhRZ1FIVnJmeEI3Uk9Bb3lBaC04Z2J2ZHBUXzJqbEFZNC00MzJYcElyZXBsNHRkbGU0YkV6UV9CdUJ0ZU8wd0JBSmJxbFpYTVpVczhZSDl3Ylc4cXBtQklIeHhGbXZ5Vks2VkxXYVZxZGkxNnB4bmQyc2pXQTI0?oc=5)
+
+2026-12-22 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [2 Minute Medicine](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPUTh5X1NJTWV5d0VzTzdLUkp3WkVqbTUwYzlsbHpHNTJuQXRLY29aZm1xLWtCTVhOeWFMQlZpWVR6T0diZUI0MUoxWFI0WEVLUnhsQzZqT2x3cEg0YXY3QkROMVlTMGhRZ1FIVnJmeEI3Uk9Bb3lBaC04Z2J2ZHBUXzJqbEFZNC00MzJYcElyZXBsNHRkbGU0YkV6UV9CdUJ0ZU8wd0JBSmJxbFpYTVpVczhZSDl3Ylc4cXBtQklIeHhGbXZ5Vks2VkxXYVZxZGkxNnB4bmQyc2pXQTI0?oc=5)
+
+---
+
+### [Swedish Osteoarthritis Questionnaire Identifies First-Line Treatment Gaps](https://news.google.com/rss/articles/CBMinwFBVV95cUxQWWs4X25ubVoyYmFvRVBOQXNqdVRPYjd5QjlUUVlhRVNrZUdQUWtEbDdNazFFamlERW5fVXZLazR3S3Vta0NoMmdnTE1KOHp2Ym9LaDdhcWZzNkszeVU4VmtmcXFPbHJ3TWFuQU9kc01JeE9uaVBWRVU0Rl9WTEZZd192M0thelY1al9DMnlscG5rVmZMSTNSN3ZWRlFvSEk?oc=5)
+
+2026-12-22 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxQWWs4X25ubVoyYmFvRVBOQXNqdVRPYjd5QjlUUVlhRVNrZUdQUWtEbDdNazFFamlERW5fVXZLazR3S3Vta0NoMmdnTE1KOHp2Ym9LaDdhcWZzNkszeVU4VmtmcXFPbHJ3TWFuQU9kc01JeE9uaVBWRVU0Rl9WTEZZd192M0thelY1al9DMnlscG5rVmZMSTNSN3ZWRlFvSEk?oc=5)
+
+---
+
+### [Knee Pain? This Affordable Drugstore Find Eases Arthritis Aches Fast - Woman's World](https://news.google.com/rss/articles/CBMirgFBVV95cUxNVHJqU0J5UmlreWltZ01DTHFvWThkY0JmMXRhZ2NkRFJkOGxhMjdQcXYtVXBaMGFDeFR3SjJvZDR0Q2g1c0Q0Sjlha2NlS3NWeUpKRGc2Vml5Yl9zWGh1LWFPdUZ2RGtOZ3J0aVhmYm1xaVMtSDV1eHJsSVdhMnFTN1dJamI5TzRybm54V1FjQndZbk5iNG8zaklxVEplc3gya0NWZkwwcUVOWC1ZSWc?oc=5)
+
+2026-12-22 <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [Woman's World](https://news.google.com/rss/articles/CBMirgFBVV95cUxNVHJqU0J5UmlreWltZ01DTHFvWThkY0JmMXRhZ2NkRFJkOGxhMjdQcXYtVXBaMGFDeFR3SjJvZDR0Q2g1c0Q0Sjlha2NlS3NWeUpKRGc2Vml5Yl9zWGh1LWFPdUZ2RGtOZ3J0aVhmYm1xaVMtSDV1eHJsSVdhMnFTN1dJamI5TzRybm54V1FjQndZbk5iNG8zaklxVEplc3gya0NWZkwwcUVOWC1ZSWc?oc=5)
+
+---
+
+### [Colorado Researchers Reverse Osteoarthritis With Single Injection](https://news.google.com/rss/articles/CBMie0FVX3lxTE5sNUdRZWQ0RTRETXlzTHlvY2F1eVZhUzRlcl9TZnBEMVFlUTBReVRLckd0RmpPRzZaN2NtOTNzdkNxMjNRcnotTDJ3anlsb3VPa0s2eUtaWHlqcGFKaEdMWUF0ZnROSmNJZTlMQUxfSVZHSmRTQ3lSNEVQMA?oc=5)
+
+2026-12-22 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [Demokratis.co.id](https://news.google.com/rss/articles/CBMie0FVX3lxTE5sNUdRZWQ0RTRETXlzTHlvY2F1eVZhUzRlcl9TZnBEMVFlUTBReVRLckd0RmpPRzZaN2NtOTNzdkNxMjNRcnotTDJ3anlsb3VPa0s2eUtaWHlqcGFKaEdMWUF0ZnROSmNJZTlMQUxfSVZHSmRTQ3lSNEVQMA?oc=5)
+
+---
+
+### [Colorado Researchers Reverse Osteoarthritis in Animal Tests](https://news.google.com/rss/articles/CBMickFVX3lxTE54Ty10eUYzZjBjR0xCcG1TcEJtVXlHRFNwWDBGYl93THBicVhkX1ZZcG5YZlB2VVp1d2RHSGhBSHZJYWx3SEdrNGFzcEl6QmVoeS0yakZNUzl3VGp5SHBWMy1hNm5PUENIY0dhZmY3blBHQQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [bsinews.id](https://news.google.com/rss/articles/CBMickFVX3lxTE54Ty10eUYzZjBjR0xCcG1TcEJtVXlHRFNwWDBGYl93THBicVhkX1ZZcG5YZlB2VVp1d2RHSGhBSHZJYWx3SEdrNGFzcEl6QmVoeS0yakZNUzl3VGp5SHBWMy1hNm5PUENIY0dhZmY3blBHQQ?oc=5)
+
+---
+
+### [Treatment Outcomes in Sjögren’s Disease, Knee Osteoarthritis, and Psoriatic Arthritis at the ACR Convergence 2026](https://news.google.com/rss/articles/CBMi-wFBVV95cUxQeEtSWjhpcHNWMGltY2c4ajF4azkyNkZwUTUyQ3VQUUVXQ2xBZzdIaTVPcThEOFM5c1p4OXkxMnRubDhjdUVndDl4bWZ2VFptdm9hSmFlS0VsSmpubGhWSG9hcDNENnpHYXFzR19jRy14NGFtWDRYX1lkUjBuMFBDREhtdkRaUzNoNnlmZkxWM0tNamN5YURPek1nMjNDMVdjVkZvQW11dnRCN0NEVTYtY0tIdmZYQ1FKZlpyWmJSVW43MUhxOXBDaXozblowVGk3aWIxWldyMlNwYzBpRGIyTXlybElmdmY0R3pZcW8xOWJobVFKUlZaV25Dbw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “arthritis” → predicted indication “rheumatoid arthritis” (L5); “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMi-wFBVV95cUxQeEtSWjhpcHNWMGltY2c4ajF4azkyNkZwUTUyQ3VQUUVXQ2xBZzdIaTVPcThEOFM5c1p4OXkxMnRubDhjdUVndDl4bWZ2VFptdm9hSmFlS0VsSmpubGhWSG9hcDNENnpHYXFzR19jRy14NGFtWDRYX1lkUjBuMFBDREhtdkRaUzNoNnlmZkxWM0tNamN5YURPek1nMjNDMVdjVkZvQW11dnRCN0NEVTYtY0tIdmZYQ1FKZlpyWmJSVW43MUhxOXBDaXozblowVGk3aWIxWldyMlNwYzBpRGIyTXlybElmdmY0R3pZcW8xOWJobVFKUlZaV25Dbw?oc=5)
+
+---
 
 ### [One Change in Your Daily Step Count May Be an Early Warning Sign of Knee Arthritis - Men's Journal](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPODNLZVdXcDR1cDJxQWhFLXZ5akFPemctVVpzZTJaczRpWjFTVXNiODY1R0pDQmN3b2RFUGRuQlVKenVGd25SV1pfWkI4WVVIdnpsSkhaV2hUell2amEtcTk3b25ZXzRxNmp4dWUtdjZadm1SZnJZa2Z6MVBBbW5OVzRnZ3FtZGhjU3VWMnhZRndTRkN0cHNucjZHX3JZVkY1dEYteHVJeHcycEVoYVBtM2REVlVQVzZ1?oc=5)
 
@@ -477,16 +537,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirAFBVV95cUxOa
 <span class="news-basis">Link: “arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
 
 Source: [Wisevoter](https://news.google.com/rss/articles/CBMijAFBVV95cUxQVEVQYWxnaVpKNkZvbHFQc3ZNNkZTRHhOZnBiRlBHT1NBOTRjODFxUjFmeWhSLXA5MFJTdExWa29ZRS03XzNSWURfU0FxaktiRzNabVpyQ3FYSzU5NUNDZ3VjVG9zUnNQZTUyVXk1RDJ0M3Y4RWdBWENhU3NVZk03djk3M3VxQ0dkVWR2NQ?oc=5)
-
----
-
-### [A single shot could help stop arthritis from wrecking your joints and ease pain: study - New York Post](https://news.google.com/rss/articles/CBMingFBVV95cUxPR1VOY1o4N2hhYklNc0lScFAtQnBRdnFvLW5qaW9Pd05kcUU3TVltdWVHeGpkRkgyNW0yOWl2clJUYU41cXhQUENkeG92UmZZYThteUFtaGE2MHgxbER2OXRkSFZYNGo0NWQ1bzVtZjZkcHZFX3RiS3BxZHlsMlQ0QkZMX0RzUjlKMGtlOEJwR0FHN3plekk2ejhOb0xaZw?oc=5)
-
-2026-11-30 <span class="news-indication-tag">arthritis</span>
-
-<span class="news-basis">Link: “arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
-
-Source: [New York Post](https://news.google.com/rss/articles/CBMingFBVV95cUxPR1VOY1o4N2hhYklNc0lScFAtQnBRdnFvLW5qaW9Pd05kcUU3TVltdWVHeGpkRkgyNW0yOWl2clJUYU41cXhQUENkeG92UmZZYThteUFtaGE2MHgxbER2OXRkSFZYNGo0NWQ1bzVtZjZkcHZFX3RiS3BxZHlsMlQ0QkZMX0RzUjlKMGtlOEJwR0FHN3plekk2ejhOb0xaZw?oc=5)
 
 ---
 

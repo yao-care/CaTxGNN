@@ -3,7 +3,7 @@ layout: default
 title: "HIV infection (hiv infectious disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about HIV infection (hiv infectious disease). 1 articles, 49 related drugs."
+description: "Health news about HIV infection (hiv infectious disease). 1 articles, 48 related drugs."
 permalink: /news/hiv-infectious-disease/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about HIV infection (hiv infectious disease)?">
-<strong>HIV infection (hiv infectious disease)</strong> currently has <strong>1 news articles</strong> and 49 related drugs.
+<strong>HIV infection (hiv infectious disease)</strong> currently has <strong>1 news articles</strong> and 48 related drugs.
 </p>
 
 <div class="key-takeaway">

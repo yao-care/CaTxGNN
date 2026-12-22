@@ -42,6 +42,26 @@ This page combines the AI-predicted indications for Bosentan with the latest hea
 
 ## Related News (50)
 
+### [Knee Pain? This Affordable Drugstore Find Eases Arthritis Aches Fast - Woman's World](https://news.google.com/rss/articles/CBMirgFBVV95cUxNVHJqU0J5UmlreWltZ01DTHFvWThkY0JmMXRhZ2NkRFJkOGxhMjdQcXYtVXBaMGFDeFR3SjJvZDR0Q2g1c0Q0Sjlha2NlS3NWeUpKRGc2Vml5Yl9zWGh1LWFPdUZ2RGtOZ3J0aVhmYm1xaVMtSDV1eHJsSVdhMnFTN1dJamI5TzRybm54V1FjQndZbk5iNG8zaklxVEplc3gya0NWZkwwcUVOWC1ZSWc?oc=5)
+
+2026-12-22 <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → predicted indication “rheumatoid arthritis” (L4)</span>
+
+Source: [Woman's World](https://news.google.com/rss/articles/CBMirgFBVV95cUxNVHJqU0J5UmlreWltZ01DTHFvWThkY0JmMXRhZ2NkRFJkOGxhMjdQcXYtVXBaMGFDeFR3SjJvZDR0Q2g1c0Q0Sjlha2NlS3NWeUpKRGc2Vml5Yl9zWGh1LWFPdUZ2RGtOZ3J0aVhmYm1xaVMtSDV1eHJsSVdhMnFTN1dJamI5TzRybm54V1FjQndZbk5iNG8zaklxVEplc3gya0NWZkwwcUVOWC1ZSWc?oc=5)
+
+---
+
+### [Treatment Outcomes in Sjögren’s Disease, Knee Osteoarthritis, and Psoriatic Arthritis at the ACR Convergence 2026](https://news.google.com/rss/articles/CBMi-wFBVV95cUxQeEtSWjhpcHNWMGltY2c4ajF4azkyNkZwUTUyQ3VQUUVXQ2xBZzdIaTVPcThEOFM5c1p4OXkxMnRubDhjdUVndDl4bWZ2VFptdm9hSmFlS0VsSmpubGhWSG9hcDNENnpHYXFzR19jRy14NGFtWDRYX1lkUjBuMFBDREhtdkRaUzNoNnlmZkxWM0tNamN5YURPek1nMjNDMVdjVkZvQW11dnRCN0NEVTYtY0tIdmZYQ1FKZlpyWmJSVW43MUhxOXBDaXozblowVGk3aWIxWldyMlNwYzBpRGIyTXlybElmdmY0R3pZcW8xOWJobVFKUlZaV25Dbw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “arthritis” → predicted indication “rheumatoid arthritis” (L4)</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMi-wFBVV95cUxQeEtSWjhpcHNWMGltY2c4ajF4azkyNkZwUTUyQ3VQUUVXQ2xBZzdIaTVPcThEOFM5c1p4OXkxMnRubDhjdUVndDl4bWZ2VFptdm9hSmFlS0VsSmpubGhWSG9hcDNENnpHYXFzR19jRy14NGFtWDRYX1lkUjBuMFBDREhtdkRaUzNoNnlmZkxWM0tNamN5YURPek1nMjNDMVdjVkZvQW11dnRCN0NEVTYtY0tIdmZYQ1FKZlpyWmJSVW43MUhxOXBDaXozblowVGk3aWIxWldyMlNwYzBpRGIyTXlybElmdmY0R3pZcW8xOWJobVFKUlZaV25Dbw?oc=5)
+
+---
+
 ### [One Change in Your Daily Step Count May Be an Early Warning Sign of Knee Arthritis - Men's Journal](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPODNLZVdXcDR1cDJxQWhFLXZ5akFPemctVVpzZTJaczRpWjFTVXNiODY1R0pDQmN3b2RFUGRuQlVKenVGd25SV1pfWkI4WVVIdnpsSkhaV2hUell2amEtcTk3b25ZXzRxNmp4dWUtdjZadm1SZnJZa2Z6MVBBbW5OVzRnZ3FtZGhjU3VWMnhZRndTRkN0cHNucjZHX3JZVkY1dEYteHVJeHcycEVoYVBtM2REVlVQVzZ1?oc=5)
 
 2026-12-21 <span class="news-indication-tag">arthritis</span>
@@ -519,26 +539,6 @@ Source: [Via Medica Journals](https://news.google.com/rss/articles/CBMiekFVX3lxT
 <span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
 
 Source: [Medical Xpress](https://news.google.com/rss/articles/CBMiiAFBVV95cUxObFNHajI4cTNUaVE1aGc1bTU4TFFITlJ6d3g4QXR0TDFmdWVSRE9nVk5TcjdjRE5uQWluZURabV9iT25aVGNvUUNUZ1ZpRkpIMVFtU1YxdnFYOGV0YTdfdnJuVGJ1M2ZYYXdJbHl4ZUNJZWVwWTVVM21maDBIWVdDUTlLX25zcFl1?oc=5)
-
----
-
-### [Potassium supplements lowered blood pressure and muscle sodium in trial](https://news.google.com/rss/articles/CBMinAFBVV95cUxOSzNyRWxfWHVmNUVnMDZwN0lzZHhKbTlYakdkSEhINjBWVXU3OGFRWEVQenIyeTh5UjhyMkFkUWxxS0gyZGd2VENPc2xPRXV2ZzdZTndMeGVQd1BiYWI1emtRaThtQlFWVGc3bzRkNUFiLVZRZl83OW9EZXlSQW9SVUsxUnF5WHpiN2Y5ak1jelRtTkRIclV0bng5TDA?oc=5)
-
-2026-12-07 <span class="news-indication-tag">blood pressure</span>
-
-<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxOSzNyRWxfWHVmNUVnMDZwN0lzZHhKbTlYakdkSEhINjBWVXU3OGFRWEVQenIyeTh5UjhyMkFkUWxxS0gyZGd2VENPc2xPRXV2ZzdZTndMeGVQd1BiYWI1emtRaThtQlFWVGc3bzRkNUFiLVZRZl83OW9EZXlSQW9SVUsxUnF5WHpiN2Y5ak1jelRtTkRIclV0bng5TDA?oc=5)
-
----
-
-### [Singapore study highlights role of potassium in managing hypertension](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZFd3VC1EYzMxRjVwa0FRbTY2X3hpSnZfbV81MUZyN1NfMVZqSUVxUGg3OVdoQmEtYlUtbkgyd1NHQnRJMmxBaWh0MnJvYkVVNS1abllmVWQ4RUxKY0lRYzBHbEtsYlNObDg2ZWttNXI4d0FxRVpjWUxycEVIajM5NEoxUmRPRXpWVjJwSVFnaU9pZk9lSnl2eW9VdlBEQmFwNmxiM1g1WGZwMl9qTjBDdlNxUE5yRzFa?oc=5)
-
-2026-12-07 <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [News-Medical](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZFd3VC1EYzMxRjVwa0FRbTY2X3hpSnZfbV81MUZyN1NfMVZqSUVxUGg3OVdoQmEtYlUtbkgyd1NHQnRJMmxBaWh0MnJvYkVVNS1abllmVWQ4RUxKY0lRYzBHbEtsYlNObDg2ZWttNXI4d0FxRVpjWUxycEVIajM5NEoxUmRPRXpWVjJwSVFnaU9pZk9lSnl2eW9VdlBEQmFwNmxiM1g1WGZwMl9qTjBDdlNxUE5yRzFa?oc=5)
 
 ---
 

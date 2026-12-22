@@ -32,7 +32,7 @@ This page combines the AI-predicted indications for Iopromide with the latest he
 <li>brachyolmia</li>
 <li>acromesomelic dysplasia, Hunter-Thompson type</li>
 <li>brachyolmia-amelogenesis imperfecta syndrome</li>
-<li class="indication-matched">alopecia<span class="indication-tag">📰 baldness</span></li>
+<li class="indication-matched">alopecia<span class="indication-tag">📰 hair loss</span></li>
 <li>myosclerosis</li>
 <li>hemoglobinopathy</li>
 <li>pseudoachondroplasia</li>
@@ -42,6 +42,66 @@ This page combines the AI-predicted indications for Iopromide with the latest he
 </div>
 
 ## Related News (50)
+
+### [Arch contouring foot orthoses do not provide greater relief compared to flat inserts for midfoot osteoarthritis - 2 Minute Medicine](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPUTh5X1NJTWV5d0VzTzdLUkp3WkVqbTUwYzlsbHpHNTJuQXRLY29aZm1xLWtCTVhOeWFMQlZpWVR6T0diZUI0MUoxWFI0WEVLUnhsQzZqT2x3cEg0YXY3QkROMVlTMGhRZ1FIVnJmeEI3Uk9Bb3lBaC04Z2J2ZHBUXzJqbEFZNC00MzJYcElyZXBsNHRkbGU0YkV6UV9CdUJ0ZU8wd0JBSmJxbFpYTVpVczhZSDl3Ylc4cXBtQklIeHhGbXZ5Vks2VkxXYVZxZGkxNnB4bmQyc2pXQTI0?oc=5)
+
+2026-12-22 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [2 Minute Medicine](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPUTh5X1NJTWV5d0VzTzdLUkp3WkVqbTUwYzlsbHpHNTJuQXRLY29aZm1xLWtCTVhOeWFMQlZpWVR6T0diZUI0MUoxWFI0WEVLUnhsQzZqT2x3cEg0YXY3QkROMVlTMGhRZ1FIVnJmeEI3Uk9Bb3lBaC04Z2J2ZHBUXzJqbEFZNC00MzJYcElyZXBsNHRkbGU0YkV6UV9CdUJ0ZU8wd0JBSmJxbFpYTVpVczhZSDl3Ylc4cXBtQklIeHhGbXZ5Vks2VkxXYVZxZGkxNnB4bmQyc2pXQTI0?oc=5)
+
+---
+
+### [Swedish Osteoarthritis Questionnaire Identifies First-Line Treatment Gaps](https://news.google.com/rss/articles/CBMinwFBVV95cUxQWWs4X25ubVoyYmFvRVBOQXNqdVRPYjd5QjlUUVlhRVNrZUdQUWtEbDdNazFFamlERW5fVXZLazR3S3Vta0NoMmdnTE1KOHp2Ym9LaDdhcWZzNkszeVU4VmtmcXFPbHJ3TWFuQU9kc01JeE9uaVBWRVU0Rl9WTEZZd192M0thelY1al9DMnlscG5rVmZMSTNSN3ZWRlFvSEk?oc=5)
+
+2026-12-22 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxQWWs4X25ubVoyYmFvRVBOQXNqdVRPYjd5QjlUUVlhRVNrZUdQUWtEbDdNazFFamlERW5fVXZLazR3S3Vta0NoMmdnTE1KOHp2Ym9LaDdhcWZzNkszeVU4VmtmcXFPbHJ3TWFuQU9kc01JeE9uaVBWRVU0Rl9WTEZZd192M0thelY1al9DMnlscG5rVmZMSTNSN3ZWRlFvSEk?oc=5)
+
+---
+
+### [Knee Pain? This Affordable Drugstore Find Eases Arthritis Aches Fast - Woman's World](https://news.google.com/rss/articles/CBMirgFBVV95cUxNVHJqU0J5UmlreWltZ01DTHFvWThkY0JmMXRhZ2NkRFJkOGxhMjdQcXYtVXBaMGFDeFR3SjJvZDR0Q2g1c0Q0Sjlha2NlS3NWeUpKRGc2Vml5Yl9zWGh1LWFPdUZ2RGtOZ3J0aVhmYm1xaVMtSDV1eHJsSVdhMnFTN1dJamI5TzRybm54V1FjQndZbk5iNG8zaklxVEplc3gya0NWZkwwcUVOWC1ZSWc?oc=5)
+
+2026-12-22 <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [Woman's World](https://news.google.com/rss/articles/CBMirgFBVV95cUxNVHJqU0J5UmlreWltZ01DTHFvWThkY0JmMXRhZ2NkRFJkOGxhMjdQcXYtVXBaMGFDeFR3SjJvZDR0Q2g1c0Q0Sjlha2NlS3NWeUpKRGc2Vml5Yl9zWGh1LWFPdUZ2RGtOZ3J0aVhmYm1xaVMtSDV1eHJsSVdhMnFTN1dJamI5TzRybm54V1FjQndZbk5iNG8zaklxVEplc3gya0NWZkwwcUVOWC1ZSWc?oc=5)
+
+---
+
+### [Colorado Researchers Reverse Osteoarthritis With Single Injection](https://news.google.com/rss/articles/CBMie0FVX3lxTE5sNUdRZWQ0RTRETXlzTHlvY2F1eVZhUzRlcl9TZnBEMVFlUTBReVRLckd0RmpPRzZaN2NtOTNzdkNxMjNRcnotTDJ3anlsb3VPa0s2eUtaWHlqcGFKaEdMWUF0ZnROSmNJZTlMQUxfSVZHSmRTQ3lSNEVQMA?oc=5)
+
+2026-12-22 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [Demokratis.co.id](https://news.google.com/rss/articles/CBMie0FVX3lxTE5sNUdRZWQ0RTRETXlzTHlvY2F1eVZhUzRlcl9TZnBEMVFlUTBReVRLckd0RmpPRzZaN2NtOTNzdkNxMjNRcnotTDJ3anlsb3VPa0s2eUtaWHlqcGFKaEdMWUF0ZnROSmNJZTlMQUxfSVZHSmRTQ3lSNEVQMA?oc=5)
+
+---
+
+### [Colorado Researchers Reverse Osteoarthritis in Animal Tests](https://news.google.com/rss/articles/CBMickFVX3lxTE54Ty10eUYzZjBjR0xCcG1TcEJtVXlHRFNwWDBGYl93THBicVhkX1ZZcG5YZlB2VVp1d2RHSGhBSHZJYWx3SEdrNGFzcEl6QmVoeS0yakZNUzl3VGp5SHBWMy1hNm5PUENIY0dhZmY3blBHQQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [bsinews.id](https://news.google.com/rss/articles/CBMickFVX3lxTE54Ty10eUYzZjBjR0xCcG1TcEJtVXlHRFNwWDBGYl93THBicVhkX1ZZcG5YZlB2VVp1d2RHSGhBSHZJYWx3SEdrNGFzcEl6QmVoeS0yakZNUzl3VGp5SHBWMy1hNm5PUENIY0dhZmY3blBHQQ?oc=5)
+
+---
+
+### [Treatment Outcomes in Sjögren’s Disease, Knee Osteoarthritis, and Psoriatic Arthritis at the ACR Convergence 2026](https://news.google.com/rss/articles/CBMi-wFBVV95cUxQeEtSWjhpcHNWMGltY2c4ajF4azkyNkZwUTUyQ3VQUUVXQ2xBZzdIaTVPcThEOFM5c1p4OXkxMnRubDhjdUVndDl4bWZ2VFptdm9hSmFlS0VsSmpubGhWSG9hcDNENnpHYXFzR19jRy14NGFtWDRYX1lkUjBuMFBDREhtdkRaUzNoNnlmZkxWM0tNamN5YURPek1nMjNDMVdjVkZvQW11dnRCN0NEVTYtY0tIdmZYQ1FKZlpyWmJSVW43MUhxOXBDaXozblowVGk3aWIxWldyMlNwYzBpRGIyTXlybElmdmY0R3pZcW8xOWJobVFKUlZaV25Dbw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “arthritis” → predicted indication “rheumatoid arthritis” (L5); “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMi-wFBVV95cUxQeEtSWjhpcHNWMGltY2c4ajF4azkyNkZwUTUyQ3VQUUVXQ2xBZzdIaTVPcThEOFM5c1p4OXkxMnRubDhjdUVndDl4bWZ2VFptdm9hSmFlS0VsSmpubGhWSG9hcDNENnpHYXFzR19jRy14NGFtWDRYX1lkUjBuMFBDREhtdkRaUzNoNnlmZkxWM0tNamN5YURPek1nMjNDMVdjVkZvQW11dnRCN0NEVTYtY0tIdmZYQ1FKZlpyWmJSVW43MUhxOXBDaXozblowVGk3aWIxWldyMlNwYzBpRGIyTXlybElmdmY0R3pZcW8xOWJobVFKUlZaV25Dbw?oc=5)
+
+---
 
 ### [One Change in Your Daily Step Count May Be an Early Warning Sign of Knee Arthritis - Men's Journal](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPODNLZVdXcDR1cDJxQWhFLXZ5akFPemctVVpzZTJaczRpWjFTVXNiODY1R0pDQmN3b2RFUGRuQlVKenVGd25SV1pfWkI4WVVIdnpsSkhaV2hUell2amEtcTk3b25ZXzRxNmp4dWUtdjZadm1SZnJZa2Z6MVBBbW5OVzRnZ3FtZGhjU3VWMnhZRndTRkN0cHNucjZHX3JZVkY1dEYteHVJeHcycEVoYVBtM2REVlVQVzZ1?oc=5)
 
@@ -480,66 +540,6 @@ Source: [themercury.com](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQbk
 <span class="news-basis">Link: “arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
 
 Source: [GlobeNewswire](https://news.google.com/rss/articles/CBMiyAJBVV95cUxQSHR4WVI1bUEwQkNnQWtaVS1OZFFWSklCZmpfbXRua1F5Y2xzN0N3cjlZT3RIYW16MWgxWVJaMUp5VW1Fci10XzF5TUJ0SXhnU1gtNHE1aTlHQlh3QllVWmpzQUQ3OHIwYkNtSVdBZDEwWlE0SWNReGZwY3dXSkJqRFN3N1hTYWdacncycXlIa3RvWmhBanJVUmRFNkdNaXRSSDl0NFdHeDM0NXM1M0xnTVU3TWdycUhsUWZnemxZTW5aMzUxUFl0VnBQaXR2cDJ5NU00RHB4WUNtVWxJOHhUQU1JQ0FKa2hPQ3RuWmZFLXRnM2l4dWdCUkVUQjJIc2thWTlpLVhfN1dFWlVIU2VOQ01NV1FNLW1qaS1aVDVYSEEzcmJBRTVqSG5EUk1ab0V2RC1HSHRUQlNwNkxYc09vci1vLTdzU1RO?oc=5)
-
----
-
-### [Top 10 Hair Transplant Clinics in Turkey 2027 for Advanced Hair Loss - The State](https://news.google.com/rss/articles/CBMiekFVX3lxTE1Cel9qc0I0T3N2QXBJRHFTbVpvYngtNlRsLTExVmlfWjRmVG1FeUE1ekpXQ1h4RWM2QUtldDVzYWU4bFI5d2txc1V6c0cwQjBkb2g4WmRCakR5UmU3SW9oLVE0NEpUYVpvSUo2YWJTc09MOGYwZTdfbmdn?oc=5)
-
-2026-12-10 <span class="news-indication-tag">hair loss</span>
-
-<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
-
-Source: [The State](https://news.google.com/rss/articles/CBMiekFVX3lxTE1Cel9qc0I0T3N2QXBJRHFTbVpvYngtNlRsLTExVmlfWjRmVG1FeUE1ekpXQ1h4RWM2QUtldDVzYWU4bFI5d2txc1V6c0cwQjBkb2g4WmRCakR5UmU3SW9oLVE0NEpUYVpvSUo2YWJTc09MOGYwZTdfbmdn?oc=5)
-
----
-
-### [Dermatologist explains hair loss in men can be early sign of hormonal imbalance and nutritional deficiency | Health - Hindustan Times](https://news.google.com/rss/articles/CBMihgJBVV95cUxOUk5ZZm8wRE1hS0N6S2o1Z2g1T055MURKQ1BVSjBBR2JvM3hUUkVvd2lHNmZuTnk4aTRlYUlIV3d0bWFrdDNWaU9tVU54VmE0R1FBZG9tSXZrU3h0UUJZd2dqTHQzV0x1S1V5ZTNKVVBsMzZVNjFVYWhlRU16a1J4cnRoNUF0dG44ZXpxUE9XWlZDVUpIWmYxek1qTjJodXJFYUJYbnVqTUJZQ2NLRXZkNHVRcnFoNDZWZ2Z6RVQ5b3lQSXpEZzNNdnRDdmtGQmF0NHFWcEo1alFUWFNWSXdGZmFjaERtLVExNVF1dm1VSEJsdDVwUDBlbUFFbjJwOFNzdEUwelFR0gGLAkFVX3lxTE9JckJlaFM2SDJfQVdoOUxDckhacDNsN0VmMGE1ZDhnQU9VVXVDN182RjY3UmxFUDZMV1ljSmEyUmhtZ1psYWpxczFyaEQyRlVzRGJzanM4dmVLdnllTHI2WUg5c29oV29hcHRVUGpYNTh2cE5IZ0ZRWDJkc2p6d21UNTZwWWFaS2dGZml4Tms5QVhqNXA4QnZVZ0VTUzYzcmZwSVNmZGxURGJWMndEMV9QRXNtVnlvS0ZHbmhBbFhKMEMyaTIxLUk5MWVzV1hsdVUwaWpreTNyVmFvbVgwbmsxVjd4dU5hQzBOb2N3UEd6M1VpT0dZY3RPYm9WUkxOdTM2dlVSelpzemVGOA?oc=5)
-
-2026-12-10 <span class="news-indication-tag">hair loss</span>
-
-<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
-
-Source: [Hindustan Times](https://news.google.com/rss/articles/CBMihgJBVV95cUxOUk5ZZm8wRE1hS0N6S2o1Z2g1T055MURKQ1BVSjBBR2JvM3hUUkVvd2lHNmZuTnk4aTRlYUlIV3d0bWFrdDNWaU9tVU54VmE0R1FBZG9tSXZrU3h0UUJZd2dqTHQzV0x1S1V5ZTNKVVBsMzZVNjFVYWhlRU16a1J4cnRoNUF0dG44ZXpxUE9XWlZDVUpIWmYxek1qTjJodXJFYUJYbnVqTUJZQ2NLRXZkNHVRcnFoNDZWZ2Z6RVQ5b3lQSXpEZzNNdnRDdmtGQmF0NHFWcEo1alFUWFNWSXdGZmFjaERtLVExNVF1dm1VSEJsdDVwUDBlbUFFbjJwOFNzdEUwelFR0gGLAkFVX3lxTE9JckJlaFM2SDJfQVdoOUxDckhacDNsN0VmMGE1ZDhnQU9VVXVDN182RjY3UmxFUDZMV1ljSmEyUmhtZ1psYWpxczFyaEQyRlVzRGJzanM4dmVLdnllTHI2WUg5c29oV29hcHRVUGpYNTh2cE5IZ0ZRWDJkc2p6d21UNTZwWWFaS2dGZml4Tms5QVhqNXA4QnZVZ0VTUzYzcmZwSVNmZGxURGJWMndEMV9QRXNtVnlvS0ZHbmhBbFhKMEMyaTIxLUk5MWVzV1hsdVUwaWpreTNyVmFvbVgwbmsxVjd4dU5hQzBOb2N3UEd6M1VpT0dZY3RPYm9WUkxOdTM2dlVSelpzemVGOA?oc=5)
-
----
-
-### [UP: Bride Calls Off Wedding After Learning Groom Has Epilepsy And Wears Hair Patch To Hide Baldness - Asianet Newsable](https://news.google.com/rss/articles/CBMiywFBVV95cUxOYmFQZERoS0thTEpoVWlDclRWY214cHA0TDllWUFnYlJOT2dqWTBQeDd0cklXZEZjdkZTXzBXdUVTdGxWR2FESDJnUkloQ1JYcWt2cVA4MzdOa0VhTnpJLVNLNzdXaE80eWtPX0lrNHd5WE9hUDNQanBsR0IyUF94b3ZkWnZ2UnlnbmQ2QmQxWXFIYVVid2ZISlNITGp3YmNqTjJKNjRjZVJYRmVpakRQZml4TFNEX0MwY0U2SzFVNTRhSFEwb0VIbDVMVdIB0AFBVV95cUxQaFlIWVBHWUU2YURiamM4SVVCLUl5eG8yOFgtb056UkkzY01ZNFppNTByTXNJWnZzc09CamUwZlJBRFg5alI4bmxWWmR1R3ZzSGhNbDNtcTJOUm5ISGJzSWRVOWI1dDZhdlk1dTA2Y0lYdDVkMk9rMjBQNHYxWGlLenNPQm5ONGNZZ1BaVUxudG5ZNXhQcmR1T3pfVDZxVm04UjJXbXpUTzExeVREeHltNW9Gc1F3V1ZYRDFFWFlLaHo2N1Njc3FBY1RLVlp6UmMz?oc=5)
-
-2026-12-09 <span class="news-indication-tag">epilepsy</span> <span class="news-indication-tag">baldness</span>
-
-<span class="news-basis">Link: “baldness” → predicted indication “alopecia” (L5)</span>
-
-Source: [Asianet Newsable](https://news.google.com/rss/articles/CBMiywFBVV95cUxOYmFQZERoS0thTEpoVWlDclRWY214cHA0TDllWUFnYlJOT2dqWTBQeDd0cklXZEZjdkZTXzBXdUVTdGxWR2FESDJnUkloQ1JYcWt2cVA4MzdOa0VhTnpJLVNLNzdXaE80eWtPX0lrNHd5WE9hUDNQanBsR0IyUF94b3ZkWnZ2UnlnbmQ2QmQxWXFIYVVid2ZISlNITGp3YmNqTjJKNjRjZVJYRmVpakRQZml4TFNEX0MwY0U2SzFVNTRhSFEwb0VIbDVMVdIB0AFBVV95cUxQaFlIWVBHWUU2YURiamM4SVVCLUl5eG8yOFgtb056UkkzY01ZNFppNTByTXNJWnZzc09CamUwZlJBRFg5alI4bmxWWmR1R3ZzSGhNbDNtcTJOUm5ISGJzSWRVOWI1dDZhdlk1dTA2Y0lYdDVkMk9rMjBQNHYxWGlLenNPQm5ONGNZZ1BaVUxudG5ZNXhQcmR1T3pfVDZxVm04UjJXbXpUTzExeVREeHltNW9Gc1F3V1ZYRDFFWFlLaHo2N1Njc3FBY1RLVlp6UmMz?oc=5)
-
----
-
-### [The inspiring teenager helping young arthritis patients through a tough winter](https://news.google.com/rss/articles/CBMiswFBVV95cUxNU1Q3WEp2Nl9HU2lvbFZvVE5tdUJGSVBwd1lLVlU3Y3otRDg0OWJmejdnU3FQMlVFM09KbzFaTVU5VGQ0SklucTVBdjZJYTkyX05oNDBkVHRkSW0yb3o2NUVKeER3SWZxLVhXSnpRdlZoQkhING1kNXNKT3FjVVktVGJQM24zT0ZtZlNnbnNqX0txM0huYXNDX0lHNHBlV3FjOXdITlUyeWRzeWZ6a3k4cUE2OA?oc=5)
-
-2026-12-08 <span class="news-indication-tag">arthritis</span>
-
-<span class="news-basis">Link: “arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
-
-Source: [InYourArea](https://news.google.com/rss/articles/CBMiswFBVV95cUxNU1Q3WEp2Nl9HU2lvbFZvVE5tdUJGSVBwd1lLVlU3Y3otRDg0OWJmejdnU3FQMlVFM09KbzFaTVU5VGQ0SklucTVBdjZJYTkyX05oNDBkVHRkSW0yb3o2NUVKeER3SWZxLVhXSnpRdlZoQkhING1kNXNKT3FjVVktVGJQM24zT0ZtZlNnbnNqX0txM0huYXNDX0lHNHBlV3FjOXdITlUyeWRzeWZ6a3k4cUE2OA?oc=5)
-
----
-
-### [Baldness Creates Canvas For Second Face At Art Exhibition - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitwFBVV95cUxQTXVCNl9scWRITjNUUVdCZDVOeThETTVMN013TnZ4VGxRaVI0dC12azJkRDkzUkFpTHd0SVVwbGxTTlZjWmk5aWh3VDJBZzN0bzJ1XzIxZ0FyeUNhODdTWXQ0dWUtaWxIQUt2dzBjSUVvQmVZNDNodzFrWnJmX2JFZWZBUWFROTQ5OXZ4OVdzMFk2dHlEbjl2UVNISE5mQzZyMGlTdkdvdjZ5bEJfaV8zNFhTX2sybDg?oc=5)
-
-2026-12-07 <span class="news-indication-tag">baldness</span>
-
-<span class="news-basis">Link: “baldness” → predicted indication “alopecia” (L5)</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitwFBVV95cUxQTXVCNl9scWRITjNUUVdCZDVOeThETTVMN013TnZ4VGxRaVI0dC12azJkRDkzUkFpTHd0SVVwbGxTTlZjWmk5aWh3VDJBZzN0bzJ1XzIxZ0FyeUNhODdTWXQ0dWUtaWxIQUt2dzBjSUVvQmVZNDNodzFrWnJmX2JFZWZBUWFROTQ5OXZ4OVdzMFk2dHlEbjl2UVNISE5mQzZyMGlTdkdvdjZ5bEJfaV8zNFhTX2sybDg?oc=5)
-
----
-
-### [South Africa makes global top 35 for male pattern baldness - Briefly News](https://news.google.com/rss/articles/CBMirAFBVV95cUxPd3FabENlcV9FZzhjSDFLTlhwSEIxREt0aUt5X0QyOE1LWHB1YjByYlhkN3ZqRGlyeUZZaFVtOHpKOFR3Tnd5bmsyQ3JjM1NuUkVMQU1TZ0UteVFvRkZ0U09hV0xKcVkwc0xITHZQS1ZGdGlNWmpLQVJ3VnhyVjFsQzhmT0NDMmpzSUZySkVXVVliVlRVT0pIRzhZdXF1eVhCcUdScmxiSVVzVHF2?oc=5)
-
-2026-12-07 <span class="news-indication-tag">baldness</span> <span class="news-indication-tag">male pattern baldness</span>
-
-<span class="news-basis">Link: “baldness” → predicted indication “alopecia” (L5)</span>
-
-Source: [Briefly News](https://news.google.com/rss/articles/CBMirAFBVV95cUxPd3FabENlcV9FZzhjSDFLTlhwSEIxREt0aUt5X0QyOE1LWHB1YjByYlhkN3ZqRGlyeUZZaFVtOHpKOFR3Tnd5bmsyQ3JjM1NuUkVMQU1TZ0UteVFvRkZ0U09hV0xKcVkwc0xITHZQS1ZGdGlNWmpLQVJ3VnhyVjFsQzhmT0NDMmpzSUZySkVXVVliVlRVT0pIRzhZdXF1eVhCcUdScmxiSVVzVHF2?oc=5)
 
 ---
 

@@ -3,7 +3,7 @@ layout: default
 title: "Raynaud's (raynaud disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about Raynaud's (raynaud disease). 3 articles, 9 related drugs."
+description: "Health news about Raynaud's (raynaud disease). 3 articles, 8 related drugs."
 permalink: /news/raynaud-disease/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Raynaud's (raynaud disease)?">
-<strong>Raynaud's (raynaud disease)</strong> currently has <strong>3 news articles</strong> and 9 related drugs.
+<strong>Raynaud's (raynaud disease)</strong> currently has <strong>3 news articles</strong> and 8 related drugs.
 </p>
 
 <div class="key-takeaway">

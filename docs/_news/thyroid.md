@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Thyroid?">
-<strong>Thyroid</strong> currently has <strong>1 news articles</strong>, with 6 predicted indications.
+<strong>Thyroid</strong> currently has <strong>2 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ This page combines the AI-predicted indications for Thyroid with the latest heal
 <p><a href="{{ '/drugs/thyroid/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [A 10-centimeter neck cyst looked like thyroid disease—but it was producing excess parathyroid hormone - Medical Daily](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWU1LUDZydHJRUm5UV1RWdXBOZXFMUDVZSXMydHhQRm95bkhkWGpHaUk1U0pub3J4eDdtemRZU0hnZDJiUVJUUm85QmxGNkFFLWVKNzlsODZxZ0dsUTJYWnVzTkJqaEpnR1BfODdyWXd0eGdoaVpsNXlhN0NWZ1JscDAydkRiSDN6VkdB?oc=5)
+
+2026-12-22 <span class="news-drug-tag">Thyroid</span>
+
+<span class="news-basis">Link: “thyroid” → the news mentions this drug</span>
+
+Source: [Medical Daily](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWU1LUDZydHJRUm5UV1RWdXBOZXFMUDVZSXMydHhQRm95bkhkWGpHaUk1U0pub3J4eDdtemRZU0hnZDJiUVJUUm85QmxGNkFFLWVKNzlsODZxZ0dsUTJYWnVzTkJqaEpnR1BfODdyWXd0eGdoaVpsNXlhN0NWZ1JscDAydkRiSDN6VkdB?oc=5)
+
+---
 
 ### [Heart Strain Improved After Vasospastic Angina Treatment in Pilot Study](https://news.google.com/rss/articles/CBMinAFBVV95cUxObzQySGh0RjIyMVpFd1FXOTBnVFVwQk1LSWJnbl9TMlhwVUFieXh1X2tOUDdoRWYya3B5T05MRlNhWHR3aWZRSlVubUlLSWJrZDBtLW1rTW9LWldobVQxY1hNQWMtc2VqMjBFQ1RIa3A2dDVHek9FcjduNGlCc2hWT2VpV2IzMklRN3VhTEhVa0FKUHA2RmhOb1FVdDA?oc=5)
 

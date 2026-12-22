@@ -3,7 +3,7 @@ layout: default
 title: "psychosis (schizophrenia) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about psychosis (schizophrenia). 33 articles, 12 related drugs."
+description: "Health news about psychosis (schizophrenia). 33 articles, 11 related drugs."
 permalink: /news/schizophrenia/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about psychosis (schizophrenia)?">
-<strong>psychosis (schizophrenia)</strong> currently has <strong>33 news articles</strong> and 12 related drugs.
+<strong>psychosis (schizophrenia)</strong> currently has <strong>33 news articles</strong> and 11 related drugs.
 </p>
 
 <div class="key-takeaway">

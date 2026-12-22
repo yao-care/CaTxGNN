@@ -3,7 +3,7 @@ layout: default
 title: "arthritis (rheumatoid arthritis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about arthritis (rheumatoid arthritis). 26 articles, 54 related drugs."
+description: "Health news about arthritis (rheumatoid arthritis). 28 articles, 47 related drugs."
 permalink: /news/rheumatoid-arthritis/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about arthritis (rheumatoid arthritis)?">
-<strong>arthritis (rheumatoid arthritis)</strong> currently has <strong>26 news articles</strong> and 54 related drugs.
+<strong>arthritis (rheumatoid arthritis)</strong> currently has <strong>28 news articles</strong> and 47 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -79,7 +79,23 @@ This page brings together the latest health news about “arthritis” and lists
 </ul>
 </div>
 
-## Related News (26)
+## Related News (28)
+
+### [Knee Pain? This Affordable Drugstore Find Eases Arthritis Aches Fast - Woman's World](https://news.google.com/rss/articles/CBMirgFBVV95cUxNVHJqU0J5UmlreWltZ01DTHFvWThkY0JmMXRhZ2NkRFJkOGxhMjdQcXYtVXBaMGFDeFR3SjJvZDR0Q2g1c0Q0Sjlha2NlS3NWeUpKRGc2Vml5Yl9zWGh1LWFPdUZ2RGtOZ3J0aVhmYm1xaVMtSDV1eHJsSVdhMnFTN1dJamI5TzRybm54V1FjQndZbk5iNG8zaklxVEplc3gya0NWZkwwcUVOWC1ZSWc?oc=5)
+
+2026-12-22
+
+Source: [Woman's World](https://news.google.com/rss/articles/CBMirgFBVV95cUxNVHJqU0J5UmlreWltZ01DTHFvWThkY0JmMXRhZ2NkRFJkOGxhMjdQcXYtVXBaMGFDeFR3SjJvZDR0Q2g1c0Q0Sjlha2NlS3NWeUpKRGc2Vml5Yl9zWGh1LWFPdUZ2RGtOZ3J0aVhmYm1xaVMtSDV1eHJsSVdhMnFTN1dJamI5TzRybm54V1FjQndZbk5iNG8zaklxVEplc3gya0NWZkwwcUVOWC1ZSWc?oc=5)
+
+---
+
+### [Treatment Outcomes in Sjögren’s Disease, Knee Osteoarthritis, and Psoriatic Arthritis at the ACR Convergence 2026](https://news.google.com/rss/articles/CBMi-wFBVV95cUxQeEtSWjhpcHNWMGltY2c4ajF4azkyNkZwUTUyQ3VQUUVXQ2xBZzdIaTVPcThEOFM5c1p4OXkxMnRubDhjdUVndDl4bWZ2VFptdm9hSmFlS0VsSmpubGhWSG9hcDNENnpHYXFzR19jRy14NGFtWDRYX1lkUjBuMFBDREhtdkRaUzNoNnlmZkxWM0tNamN5YURPek1nMjNDMVdjVkZvQW11dnRCN0NEVTYtY0tIdmZYQ1FKZlpyWmJSVW43MUhxOXBDaXozblowVGk3aWIxWldyMlNwYzBpRGIyTXlybElmdmY0R3pZcW8xOWJobVFKUlZaV25Dbw?oc=5)
+
+2026-12-22
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMi-wFBVV95cUxQeEtSWjhpcHNWMGltY2c4ajF4azkyNkZwUTUyQ3VQUUVXQ2xBZzdIaTVPcThEOFM5c1p4OXkxMnRubDhjdUVndDl4bWZ2VFptdm9hSmFlS0VsSmpubGhWSG9hcDNENnpHYXFzR19jRy14NGFtWDRYX1lkUjBuMFBDREhtdkRaUzNoNnlmZkxWM0tNamN5YURPek1nMjNDMVdjVkZvQW11dnRCN0NEVTYtY0tIdmZYQ1FKZlpyWmJSVW43MUhxOXBDaXozblowVGk3aWIxWldyMlNwYzBpRGIyTXlybElmdmY0R3pZcW8xOWJobVFKUlZaV25Dbw?oc=5)
+
+---
 
 ### [One Change in Your Daily Step Count May Be an Early Warning Sign of Knee Arthritis - Men's Journal](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPODNLZVdXcDR1cDJxQWhFLXZ5akFPemctVVpzZTJaczRpWjFTVXNiODY1R0pDQmN3b2RFUGRuQlVKenVGd25SV1pfWkI4WVVIdnpsSkhaV2hUell2amEtcTk3b25ZXzRxNmp4dWUtdjZadm1SZnJZa2Z6MVBBbW5OVzRnZ3FtZGhjU3VWMnhZRndTRkN0cHNucjZHX3JZVkY1dEYteHVJeHcycEVoYVBtM2REVlVQVzZ1?oc=5)
 

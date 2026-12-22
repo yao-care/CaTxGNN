@@ -3,7 +3,7 @@ layout: default
 title: "rhinitis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about rhinitis. 2 articles, 15 related drugs."
+description: "Health news about rhinitis. 2 articles, 13 related drugs."
 permalink: /news/rhinitis/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about rhinitis?">
-<strong>rhinitis</strong> currently has <strong>2 news articles</strong> and 15 related drugs.
+<strong>rhinitis</strong> currently has <strong>2 news articles</strong> and 13 related drugs.
 </p>
 
 <div class="key-takeaway">

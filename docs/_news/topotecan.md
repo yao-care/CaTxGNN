@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Topotecan?">
-<strong>Topotecan</strong> currently has <strong>11 news articles</strong>, with 2 predicted indications.
+<strong>Topotecan</strong> currently has <strong>15 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,47 @@ This page combines the AI-predicted indications for Topotecan with the latest he
 <p><a href="{{ '/drugs/topotecan/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (11)
+## Related News (15)
+
+### [Probiotics With Chemotherapy for Ovarian Cancer: A Clinical Trials Success Story - Health US News](https://news.google.com/rss/articles/CBMiygFBVV95cUxNM0tSWTVSUnZ1cFZ4UG9fTnNMOUVWbVV6TUQ4NGZKcDVaeERVOW5pak1Pd2R6azcwaG1scC1tdWtQUkVBRUc0SHR4RC1JdGtIY1dfbERpUUJfYm5BTmxFSk9GX0xzaXVlZ0ttanlmUDhvdEwxVUJJdm9wRG53VjlsRmxqUDRXek1zOW5nd3dCNGg0RmVFSWJiX1NSYnFqWG56U2ZCT2pCYnBiOTVkUnJSdnduX09fR3U4Q3RQallXWWFLMzJ6V1V0LWJn?oc=5)
+
+2026-12-22 <span class="news-indication-tag">ovarian cancer</span>
+
+<span class="news-basis">Link: “ovarian cancer” → original (approved) indication</span>
+
+Source: [Health US News](https://news.google.com/rss/articles/CBMiygFBVV95cUxNM0tSWTVSUnZ1cFZ4UG9fTnNMOUVWbVV6TUQ4NGZKcDVaeERVOW5pak1Pd2R6azcwaG1scC1tdWtQUkVBRUc0SHR4RC1JdGtIY1dfbERpUUJfYm5BTmxFSk9GX0xzaXVlZ0ttanlmUDhvdEwxVUJJdm9wRG53VjlsRmxqUDRXek1zOW5nd3dCNGg0RmVFSWJiX1NSYnFqWG56U2ZCT2pCYnBiOTVkUnJSdnduX09fR3U4Q3RQallXWWFLMzJ6V1V0LWJn?oc=5)
+
+---
+
+### [Ultrasound AI Pipeline Shows Promise in Small Ovarian Cancer Study](https://news.google.com/rss/articles/CBMilgFBVV95cUxOMzl6ZDVENmZha3R0M3F5cTZ1UTZjWnpySXE0c3VNOEc2LUZwYXAzY3cxU1pndHB0TXo2WWM3dDBZM2hPRXliS3puWVZPazBycjdoSk9mR21seDVoWHRJN3hFUTk4M1lTNkF5UFI4aWRUY0V0TWRNUG4wVEhQTURlZkRxV29OX0E2RWVpU1B4dWZYdzdNTVE?oc=5)
+
+2026-12-22 <span class="news-indication-tag">ovarian cancer</span>
+
+<span class="news-basis">Link: “ovarian cancer” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilgFBVV95cUxOMzl6ZDVENmZha3R0M3F5cTZ1UTZjWnpySXE0c3VNOEc2LUZwYXAzY3cxU1pndHB0TXo2WWM3dDBZM2hPRXliS3puWVZPazBycjdoSk9mR21seDVoWHRJN3hFUTk4M1lTNkF5UFI4aWRUY0V0TWRNUG4wVEhQTURlZkRxV29OX0E2RWVpU1B4dWZYdzdNTVE?oc=5)
+
+---
+
+### [Outcomes of cytoreductive surgery for octogenarian patients with high-grade serous ovarian cancer: A Single-center experience - Baishideng Publishing Group](https://news.google.com/rss/articles/CBMia0FVX3lxTE9nTndneHdXWXFkX3MwQXlFODU4Tm5OY0hhbmtWc2YxWkNBVV9TeUYxaFQ4UzJEWFliR2hKUkpvZWdGRzdiT1hkdmdVbmRCaHlvWnlEdDhENTBxRDhvQzNFS01hMVRmTnJrNGFB?oc=5)
+
+2026-12-22 <span class="news-indication-tag">ovarian cancer</span>
+
+<span class="news-basis">Link: “ovarian cancer” → original (approved) indication</span>
+
+Source: [Baishideng Publishing Group](https://news.google.com/rss/articles/CBMia0FVX3lxTE9nTndneHdXWXFkX3MwQXlFODU4Tm5OY0hhbmtWc2YxWkNBVV9TeUYxaFQ4UzJEWFliR2hKUkpvZWdGRzdiT1hkdmdVbmRCaHlvWnlEdDhENTBxRDhvQzNFS01hMVRmTnJrNGFB?oc=5)
+
+---
+
+### [Ernexa files IND for ERNA-101 for ovarian cancer - BioWorld News](https://news.google.com/rss/articles/CBMikwFBVV95cUxOWERyUU9qTWpoN2R5MmFGek5Xci1DZWd0cFZJVGl3LWVkaXh0NTlQTks4Q0JfQWw3Qlk1QlBhSGlTa0hMYVdNNjFNZGN1UzZFUEl0eEFWTzRJNDBvSzQ0VVdSVE8yY0ZQX08yUEJacmc3Z1lBUkI3cU81ZndtUjNkM2FPdXFvTVlEa3JTZVhjSW9RZ2s?oc=5)
+
+2026-12-22 <span class="news-indication-tag">ovarian cancer</span>
+
+<span class="news-basis">Link: “ovarian cancer” → original (approved) indication</span>
+
+Source: [BioWorld News](https://news.google.com/rss/articles/CBMikwFBVV95cUxOWERyUU9qTWpoN2R5MmFGek5Xci1DZWd0cFZJVGl3LWVkaXh0NTlQTks4Q0JfQWw3Qlk1QlBhSGlTa0hMYVdNNjFNZGN1UzZFUEl0eEFWTzRJNDBvSzQ0VVdSVE8yY0ZQX08yUEJacmc3Z1lBUkI3cU81ZndtUjNkM2FPdXFvTVlEa3JTZVhjSW9RZ2s?oc=5)
+
+---
 
 ### [Acclaimed Actress & Ovarian Cancer Survivor Cobie Smulders to Headline Hearing the Ovarian Cancer Whisper’s 25th Time Is of The Essence Luncheon - Social Life Magazine](https://news.google.com/rss/articles/CBMijAJBVV95cUxONFplZWV3U0VKYTd1M2tpNE8xUklGT0ZEZW9Ld1ZucHFJcFNkQmYxTjNJS1pFQ0ppQlRIZGxvbE1oYmYtbTNXS0k5c1NCazgyTDVaT1cybDM1RElqSEcxTlBUcnpPUzlWUWItbnFEWnpQeGwyNzVxX1czUWlfNHlkNEQteUFTT2JWZ3FYQ0U5VlM4YVhNRzVrNERJSzNHLTBHeURFcGlpemp4NVY5ejB5TTFPUDdlcVhEalRQWVBGWk9Tc1B4VTRfUVY4UDFFNk1MZWJOQWVFaFZNdlQ5RDV1eFBBcXp2OVFGYTNkRlh5OTU3d3EtQWRlVlVxTUdBczhsblkzRXBYSl81aUdm?oc=5)
 

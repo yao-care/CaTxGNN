@@ -3,7 +3,7 @@ layout: default
 title: "gout News"
 parent: Health News
 nav_exclude: true
-description: "Health news about gout. 4 articles, 12 related drugs."
+description: "Health news about gout. 4 articles, 10 related drugs."
 permalink: /news/gout/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about gout?">
-<strong>gout</strong> currently has <strong>4 news articles</strong> and 12 related drugs.
+<strong>gout</strong> currently has <strong>4 news articles</strong> and 10 related drugs.
 </p>
 
 <div class="key-takeaway">

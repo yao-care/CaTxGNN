@@ -3,7 +3,7 @@ layout: default
 title: "hair loss (alopecia) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about hair loss (alopecia). 24 articles, 23 related drugs."
+description: "Health news about hair loss (alopecia). 24 articles, 21 related drugs."
 permalink: /news/alopecia/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about hair loss (alopecia)?">
-<strong>hair loss (alopecia)</strong> currently has <strong>24 news articles</strong> and 23 related drugs.
+<strong>hair loss (alopecia)</strong> currently has <strong>24 news articles</strong> and 21 related drugs.
 </p>
 
 <div class="key-takeaway">

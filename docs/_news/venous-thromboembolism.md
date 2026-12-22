@@ -3,7 +3,7 @@ layout: default
 title: "deep vein thrombosis (venous thromboembolism) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about deep vein thrombosis (venous thromboembolism). 8 articles, 5 related drugs."
+description: "Health news about deep vein thrombosis (venous thromboembolism). 8 articles, 4 related drugs."
 permalink: /news/venous-thromboembolism/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about deep vein thrombosis (venous thromboembolism)?">
-<strong>deep vein thrombosis (venous thromboembolism)</strong> currently has <strong>8 news articles</strong> and 5 related drugs.
+<strong>deep vein thrombosis (venous thromboembolism)</strong> currently has <strong>8 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">

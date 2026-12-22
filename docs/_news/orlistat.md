@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Orlistat?">
-<strong>Orlistat</strong> currently has <strong>10 news articles</strong>, with 1 predicted indications.
+<strong>Orlistat</strong> currently has <strong>18 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,87 @@ This page combines the AI-predicted indications for Orlistat with the latest hea
 <p><a href="{{ '/drugs/orlistat/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (10)
+## Related News (18)
+
+### [Orforglipron Reduces Sleep Apnea Severity in Adults With Obesity - Pharmacy Times](https://news.google.com/rss/articles/CBMioAFBVV95cUxQamUtOFV2OE02YnRhY19xc3M3Znk1SmlqYmFyS1dTNFZvM0E0RHVzQmwxckZVc2QtM0trUm9KbXVwZWVLamdQc0dKVFNTWi1KMEVhVlloTmplRHctVTBVbWtWcWFXUWtZTDVTTFI1X015RFU0RWw2Y0gybU1QZk9nV2NOOVk3RDdMaDBXWlNzcVhZcWl1ZFZ4S2p4bDE5TDZm?oc=5)
+
+2026-12-22 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [Pharmacy Times](https://news.google.com/rss/articles/CBMioAFBVV95cUxQamUtOFV2OE02YnRhY19xc3M3Znk1SmlqYmFyS1dTNFZvM0E0RHVzQmwxckZVc2QtM0trUm9KbXVwZWVLamdQc0dKVFNTWi1KMEVhVlloTmplRHctVTBVbWtWcWFXUWtZTDVTTFI1X015RFU0RWw2Y0gybU1QZk9nV2NOOVk3RDdMaDBXWlNzcVhZcWl1ZFZ4S2p4bDE5TDZm?oc=5)
+
+---
+
+### [Abbvie bets $2.2B on Chinese obesity drug as biweekly race heats up - BioWorld News](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOT3h5UHFYZTZGazdWOEFSOTFYOExWRUIxNUJMVEluMS1COWtNQzVaVWlfVEQ4MXVpMTlPYlNzNktKUXA2QXB2c1NRUTlLVU5RTG8wU2JJdEdSQk1ZSEhQNlo4WW5SQzQ0TFJteVU0cU9QbHlsamtfb3hfRFplbkcwdEJQczdVVEEyaURoOWF2SFZMWTJzSzh0ZWZ6UHF2TmQ1UjJabEc3dEoydw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [BioWorld News](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOT3h5UHFYZTZGazdWOEFSOTFYOExWRUIxNUJMVEluMS1COWtNQzVaVWlfVEQ4MXVpMTlPYlNzNktKUXA2QXB2c1NRUTlLVU5RTG8wU2JJdEdSQk1ZSEhQNlo4WW5SQzQ0TFJteVU0cU9QbHlsamtfb3hfRFplbkcwdEJQczdVVEEyaURoOWF2SFZMWTJzSzh0ZWZ6UHF2TmQ1UjJabEc3dEoydw?oc=5)
+
+---
+
+### [Why Viking Therapeutics Doesn’t Need AbbVie to Succeed in Obesity Drug Market](https://news.google.com/rss/articles/CBMikgFBVV95cUxQSmgzYnU4YTFKZl9kQzFGblpWZnI0ZGhGdTlQTkg5WktSM0xmTlpFbFM3VHpVM2hvYUo1ajZQWWZNUHRGN2VGN2JNdzRlTXhLeUo0SDViRFIwdlBaOUVNck0yWUtQRzBSVUREOUNFdUxIZ1VHbXQ5S2Z4LW4tWTN3VzVFU2tVRUdtZkdOV1NtVDY3dw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [Barron's](https://news.google.com/rss/articles/CBMikgFBVV95cUxQSmgzYnU4YTFKZl9kQzFGblpWZnI0ZGhGdTlQTkg5WktSM0xmTlpFbFM3VHpVM2hvYUo1ajZQWWZNUHRGN2VGN2JNdzRlTXhLeUo0SDViRFIwdlBaOUVNck0yWUtQRzBSVUREOUNFdUxIZ1VHbXQ5S2Z4LW4tWTN3VzVFU2tVRUdtZkdOV1NtVDY3dw?oc=5)
+
+---
+
+### [AbbVie to Strengthen Obesity Pipeline With Raynovent Deal](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZVhybk5LYjJXTndfQjZ1cUFtOGdveDd5SUY2VTV4MG5WRHd3OFNDV3oxWnkwOWNXSHZTOWlhUGZ3QTVZS0JyVndLN1hXeFUtZlVSYmpRRUpYSTI1MXdvT0JMLXhEZ3l6WHF1OWludlpVc05xVVNqZmpFamZ4cGNteDV1MWdqdHhX?oc=5)
+
+2026-12-22 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [Nasdaq](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZVhybk5LYjJXTndfQjZ1cUFtOGdveDd5SUY2VTV4MG5WRHd3OFNDV3oxWnkwOWNXSHZTOWlhUGZ3QTVZS0JyVndLN1hXeFUtZlVSYmpRRUpYSTI1MXdvT0JMLXhEZ3l6WHF1OWludlpVc05xVVNqZmpFamZ4cGNteDV1MWdqdHhX?oc=5)
+
+---
+
+### [Which Obesity Drug Stock Feels the Most Pressure From the AbbVie Deal: Viking Therapeutics (NASDAQ:VKTX), Novo Nordisk (NYSE:NVO) or Altimmune (NASDAQ:ALT)?](https://news.google.com/rss/articles/CBMiiwJBVV95cUxNUzRQTW5TTUh4ZExvdXlTWVRrS3lsQ0lxbzdRNkxXd19qa1RBY1QwRERuVmktWXdncGlXQUdUcEk1X3R6NUN3cUhtcmRKXy12Sm9ZalhGQkZvdk1Xb25vNzF5OEZ6dmxmWWx2Uk1Za1ZLcnZUSHNzUl9YcVpacUtZMzFrenJ1RUQ4RG8zd0xLSl8zLWJmcDJOX0ZBc1doc1U5RUxJU3VHVjg0aWluYU9mN1lNU3Z1c2h0MkxCMXdnWk5SX2xNQUg2dHp0WmlOeG5oN205QTdHV01WWUd4Ul9FeE1UMEpaQnZMRVNfVG1MWkx4V0o0Sk5FSDZaQVNudHNMZWRrWjMyX2NJd0E?oc=5)
+
+2026-12-22 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [kalkine.ca](https://news.google.com/rss/articles/CBMiiwJBVV95cUxNUzRQTW5TTUh4ZExvdXlTWVRrS3lsQ0lxbzdRNkxXd19qa1RBY1QwRERuVmktWXdncGlXQUdUcEk1X3R6NUN3cUhtcmRKXy12Sm9ZalhGQkZvdk1Xb25vNzF5OEZ6dmxmWWx2Uk1Za1ZLcnZUSHNzUl9YcVpacUtZMzFrenJ1RUQ4RG8zd0xLSl8zLWJmcDJOX0ZBc1doc1U5RUxJU3VHVjg0aWluYU9mN1lNU3Z1c2h0MkxCMXdnWk5SX2xNQUg2dHp0WmlOeG5oN205QTdHV01WWUd4Ul9FeE1UMEpaQnZMRVNfVG1MWkx4V0o0Sk5FSDZaQVNudHNMZWRrWjMyX2NJd0E?oc=5)
+
+---
+
+### [Could AbbVie's Obesity Licence Reshape the Outlook for Viking Therapeutics (NASDAQ:VKTX)?](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQWZCV3QyNk5Iem53TXNDVjNtRkxuemZJMGdlVWJWcWUyRmI0dFE4R1hsWmtpaGxPUG1ZT2VPNjBEUzF0aVVOLVJSVHhYa2tqd2V6WUpGcV9QY2tkeGVVdnNmVnZiMFBISEFycXEwSlVnWEZJclpjQmI5ckdCYjM3TmdhNHRES2ZFLVlld2J3N0tKd2ZEOXlDY0FRMm5aY3pJdUJHbHdWaGxPT2cyOXZTQmtlZEFyb2JHNnJV?oc=5)
+
+2026-12-22 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [kalkine.ca](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQWZCV3QyNk5Iem53TXNDVjNtRkxuemZJMGdlVWJWcWUyRmI0dFE4R1hsWmtpaGxPUG1ZT2VPNjBEUzF0aVVOLVJSVHhYa2tqd2V6WUpGcV9QY2tkeGVVdnNmVnZiMFBISEFycXEwSlVnWEZJclpjQmI5ckdCYjM3TmdhNHRES2ZFLVlld2J3N0tKd2ZEOXlDY0FRMm5aY3pJdUJHbHdWaGxPT2cyOXZTQmtlZEFyb2JHNnJV?oc=5)
+
+---
+
+### [Guggenheim raises MBX Biosciences stock price target to $175 on obesity drug data - Investing.com Canada](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNVDdYdUZIaWlrOUlxeU0wa1NsQlNndkxmdXhBQ3ZCZkxuQkpWcmxCU3NvSGs5aXllVElWMVI0ZUIzYnVZNF9uN1ppdmJjUm5zelhrVldhUHNPbGhMSzJJMnRiYWtHS2ZqRUhKV2xkSkJnLW9hSlBDc3B5aWtnY3FrdXNYanVGNlBqSTYwbmpxcE15blFrX1prUjV3YWY1NTgyTXFZWWplcGNEOHdaUERsUkdXaWsyMFg0OGVFblR5d3pnNDdzd2xGREJuTlZLR2Q4RnJGclhkNXU?oc=5)
+
+2026-12-22 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [Investing.com Canada](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNVDdYdUZIaWlrOUlxeU0wa1NsQlNndkxmdXhBQ3ZCZkxuQkpWcmxCU3NvSGs5aXllVElWMVI0ZUIzYnVZNF9uN1ppdmJjUm5zelhrVldhUHNPbGhMSzJJMnRiYWtHS2ZqRUhKV2xkSkJnLW9hSlBDc3B5aWtnY3FrdXNYanVGNlBqSTYwbmpxcE15blFrX1prUjV3YWY1NTgyTXFZWWplcGNEOHdaUERsUkdXaWsyMFg0OGVFblR5d3pnNDdzd2xGREJuTlZLR2Q4RnJGclhkNXU?oc=5)
+
+---
+
+### [Celltrion to seek FDA clearance for obesity drug trial in January - Korea JoongAng Daily](https://news.google.com/rss/articles/CBMiugFBVV95cUxNSzlNejU3LXhZbWtqU3V5Z1YxVHhvSTRKNjlFLWRlenlkR09vSTllM1c3OXdMVjVzTjJJYUZGMFVWdmxwVUc5ZmJ5cm9pUWtVTnJSV2hRVE5tdW1xZXVMR3AzanQ5M2tNYUhaRmU0YnNLaEVJTC1TZDl6MnlYT1ZLbjhvZ0V0RktEQXRENE54LWlMWngzNUNMS01tNk5VT2FGV3l6dWp4V0FQVUpjN0JCUk9Vd3JnTE9SX2c?oc=5)
+
+2026-12-22 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [Korea JoongAng Daily](https://news.google.com/rss/articles/CBMiugFBVV95cUxNSzlNejU3LXhZbWtqU3V5Z1YxVHhvSTRKNjlFLWRlenlkR09vSTllM1c3OXdMVjVzTjJJYUZGMFVWdmxwVUc5ZmJ5cm9pUWtVTnJSV2hRVE5tdW1xZXVMR3AzanQ5M2tNYUhaRmU0YnNLaEVJTC1TZDl6MnlYT1ZLbjhvZ0V0RktEQXRENE54LWlMWngzNUNMS01tNk5VT2FGV3l6dWp4V0FQVUpjN0JCUk9Vd3JnTE9SX2c?oc=5)
+
+---
 
 ### [Health Canada Approves Weight-Loss Drug For Sleep Apnea In Patients With Obesity](https://news.google.com/rss/articles/CBMivwFBVV95cUxObnZlajdUVFFPdjFlUEF1ZjNQVmdDbjZYaHJpal9DVThTYUM1U3JhMm9WSXhDdEp3bW9Bc01aUVRYd0ZCMGtWWmtSdXVTNEVSNGNVTDVOOFZtUUY4ZWtFbmJDQzJpeUgweHBVeThPOWxmZUtIc2Q3UnI2MFhuZzJ4NkJQN1FOQlRESlFDS19PMl84UTRpSXJ6dGRrV250SUZyUGh3QUNRQU51TDU4eE9xcFc2Vll6akM3eFlwdjNjOA?oc=5)
 
