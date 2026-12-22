@@ -3,7 +3,7 @@ layout: default
 title: Model Prediction Only (L5)
 nav_order: 23
 permalink: /evidence-low/
-description: "884 medicines at evidence level L5 on this site (Canada), e.g. Acetic Acid, Acetylsalicylic Acid, Acyclovir, with the main predicted new indication, local DPD products (DINs) and review-log entries for each."
+description: "779 medicines at evidence level L5 on this site (Canada), e.g. Acetic Acid, Acetylsalicylic Acid, Acyclovir, with the main predicted new indication, local DPD products (DINs) and review-log entries for each."
 ---
 
 # Model Prediction Only (L5)

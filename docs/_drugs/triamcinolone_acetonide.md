@@ -1,18 +1,21 @@
 ---
 layout: default
 title: Triamcinolone Acetonide
-parent: Moderate Evidence (L3-L4)
+parent: Model Prediction Only (L5)
 nav_order: 1115
-evidence_level: L4
-indication_count: 0
-last_modified_at: 2026-12-22
-description: "Triamcinolone Acetonide: predicted new indication alopecia mucinosa (evidence level L4). Approved use: See local licence records"
+evidence_level: L5
+indication_count: 8
+drugbank_id: DB00620
+monitor_inn: "Triamcinolone"
+predicted_indications: ["alopecia mucinosa", "telogen effluvium", "Quinquaud's folliculitis decalvans", "alopecia antibody deficiency", "hereditary hypotrichosis with recurrent skin vesicles", "alopecia-intellectual disability-hypergonadotropic hypogonadism syndrome", "atrichia with papular lesions", "alopecia universalis onychodystrophy vitiligo"]
+last_modified_at: 2026-12-23
+description: "Triamcinolone Acetonide: predicted new indication Alopecia mucinosa (evidence level L5). In Canada: 16 DINs (16 marketed)"
 ---
 
 # Triamcinolone Acetonide
 {: .fs-9 }
 
-Evidence Level: **L4** | Predicted Indications: **0** 
+Evidence Level: **L5** | Predicted Indications: **8** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -31,14 +34,14 @@ Evidence Level: **L4** | Predicted Indications: **0**
 
 </div>
 
-## Triamcinolone acetonide: synthetic glucocorticoid → alopecia mucinosa
+## Triamcinolone Acetonide: Alopecia mucinosa
 {: .text-alpha }
 
 ## One-Sentence Summary
 
-Triamcinolone acetonide is a synthetic glucocorticoid with anti-inflammatory and immunosuppressive activity, and it is marketed in Canada in several injectable, topical, nasal and oral products.
-The TxGNN model predicts it may be useful for **alopecia mucinosa** (follicular mucinosis).
-Support is thin: **0 clinical trials** and **2 publications**, both case reports, and neither tests triamcinolone.
+Triamcinolone acetonide is a potent corticosteroid with anti-inflammatory and immunosuppressive activity, marketed in Canada in several forms.
+The TxGNN model predicts it may be useful for **alopecia mucinosa** (also called follicular mucinosis), with a score of 0.9999.
+Support is thin: **no clinical trials** are registered, and the **2 publications** found do not test triamcinolone in this disease.
 
 ---
 
@@ -46,10 +49,10 @@ Support is thin: **0 clinical trials** and **2 publications**, both case reports
 
 | Item | Content |
 |------|------|
-| Original Indication | See local licence records |
-| Predicted New Indication | alopecia mucinosa |
+| Original Indication | Not recorded in the local data |
+| Predicted New Indication | Alopecia mucinosa |
 | TxGNN Prediction Score | 0.9999 |
-| Evidence Level | L4 |
+| Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 16 of 16) |
 | Number of DINs | 16 (marketed: 16) |
 | Recommended Decision | Hold |
@@ -58,11 +61,11 @@ Support is thin: **0 clinical trials** and **2 publications**, both case reports
 
 ## Why is This Prediction Reasonable?
 
-According to the Clinical Pharmacology section of the US FDA-approved prescribing information for triamcinolone acetonide: "Studies indicate that following a single intramuscular dose of 60 mg to 100 mg of triamcinolone acetonide, adrenal suppression occurs within 24 to 48 hours and then gradually returns to normal, usually in 30 to 40 days. This finding correlates closely with the extended duration of therapeutic action achieved with the drug." ([DailyMed: Kenalog-40 (triamcinolone acetonide) prescribing information, A-S Medication Solutions](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4ce116aa-b330-4da9-9cdd-ba8e6be0c4ad), label version 2026-01-05; accessed 2026-12-21.) Triamcinolone acetonide is a potent glucocorticoid, and drugs of this class suppress inflammatory cell activity and cytokine signalling.
+According to the Clinical Pharmacology section of the US FDA-approved prescribing information for triamcinolone acetonide: "Studies indicate that following a single intramuscular dose of 60 mg to 100 mg of triamcinolone acetonide, adrenal suppression occurs within 24 to 48 hours and then gradually returns to normal, usually in 30 to 40 days. This finding correlates closely with the extended duration of therapeutic action achieved with the drug." ([DailyMed: Kenalog-40 (triamcinolone acetonide) prescribing information, A-S Medication Solutions](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4ce116aa-b330-4da9-9cdd-ba8e6be0c4ad), label version 2026-01-05; accessed 2026-12-22.) Triamcinolone acetonide is a potent corticosteroid, and its anti-inflammatory and immunosuppressive activity is well known.
 
-Alopecia mucinosa (follicular mucinosis) is characterised by mucin deposition in hair follicles with a perifollicular lymphocytic infiltrate. Anti-inflammatory corticosteroids, including intralesional triamcinolone, are a plausible treatment for an inflammatory follicular process like this. This is a mechanistic inference only.
+Alopecia mucinosa involves inflammatory cells around the hair follicle and mucin deposition within it. Topical or intralesional corticosteroids are therefore biologically plausible and are used in clinical practice for inflammatory skin conditions. This is the main reason the prediction is reasonable.
 
-The two publications compiled for this report are case reports on follicular mucinosis. Neither evaluates triamcinolone. The very high TxGNN score is a computational prediction, not clinical evidence.
+This is only a plausibility argument. The retrieved literature does not document triamcinolone being used in alopecia mucinosa. The model score is therefore the main support, and it is not clinical evidence.
 
 ---
 
@@ -76,14 +79,14 @@ Currently no related clinical trials registered.
 
 | PMID | Year | Type | Journal | Key Findings |
 |------|-----|------|------|---------|
-| [23968145](https://pubmed.ncbi.nlm.nih.gov/23968145/) | 2014 | Case report | International Journal of Dermatology | First reported case of persistent idiopathic follicular mucinosis, with no association with cutaneous T-cell lymphoma, successfully treated with topical bexarotene 1% gel. The report notes that no uniformly effective therapy exists for follicular mucinosis. |
-| [14170262](https://pubmed.ncbi.nlm.nih.gov/14170262/) | 1964 | Case report | Hifuka Kiyo. Acta Dermatologica | Japanese-language report of a case of alopecia mucinosa (Pinkus), also called mucinosis follicularis (Jablonska). No abstract is available. |
+| [23968145](https://pubmed.ncbi.nlm.nih.gov/23968145/) | 2014 | Case report | International Journal of Dermatology | Topical bexarotene 1% gel was reported to successfully treat persistent idiopathic follicular mucinosis not linked to cutaneous T-cell lymphoma. The report says no uniformly effective therapy exists. It does not involve triamcinolone. |
+| [14170262](https://pubmed.ncbi.nlm.nih.gov/14170262/) | 1964 | Case report | Hifuka Kiyo. Acta Dermatologica | Early description of a case of alopecia mucinosa (Pinkus type). No abstract is available, and there is no triamcinolone evidence. |
+
+Both papers concern the disease, but neither tests triamcinolone acetonide.
 
 ---
 
 ## Canada Market Information
-
-Single-ingredient products with valid licences (up to 5 shown; the full list is maintained separately):
 
 <!-- licenses:begin -->
 
@@ -110,6 +113,8 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+Triamcinolone acetonide is currently marketed in Canada under multiple valid licences. These include single-ingredient products (for example injectable, nasal and topical products) and several combination products. The licences listed do not carry approved-indication text in the local data. Combination-product licences should not be used to describe how triamcinolone alone is approved.
+
 ---
 
 ## Safety Considerations
@@ -123,13 +128,14 @@ Please refer to the package insert for safety information.
 **Decision: Hold**
 
 **Rationale:**
-The only supporting studies are two case reports on the disease, and neither involves triamcinolone. The prediction rests mainly on a computational score and a plausible anti-inflammatory rationale, so there is no direct clinical support for triamcinolone in this condition.
+The prediction is mechanistically plausible but has no direct supporting evidence. No clinical trials exist, and neither retrieved paper tests triamcinolone in alopecia mucinosa. With no study of this drug in this disease, the evidence level is L5. The package insert safety data have also not yet been reviewed.
 
 **To proceed, the following is needed:**
-- Clinical reports or studies of triamcinolone (intralesional or topical) in follicular mucinosis, including outcomes and relapse data
+- A targeted literature search for triamcinolone (topical or intralesional) in follicular mucinosis, including case series
+- Package insert warnings and contraindications from Health Canada
 - Detailed mechanism-of-action data
-- Safety information from the Canadian package inserts, such as warnings and contraindications
-- Confirmation of a suitable route and formulation for scalp or follicular lesions
+- Assessment of route and formulation fit (topical or intralesional) for the predicted use
+- Expert dermatology review of whether a small exploratory study is justified
 
 <!-- review:begin log -->
 
@@ -139,7 +145,7 @@ Below is the review log for this page. A statement that mechanism-of-action data
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
-| 2026-12-21 | "Detailed mechanism-of-action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Kenalog-40 (triamcinolone acetonide) prescribing information, A-S Medication Solutions](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4ce116aa-b330-4da9-9cdd-ba8e6be0c4ad) |
+| 2026-12-21 | "Detailed mechanism-of-action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | No longer present after the report was regenerated (2026-12-22: 報告 2026-12-22 重產，原句已不在頁面（checker 已確認新文字與事實層一致）; was: Statement that mechanism-of-action data were not available replaced with a sourced excerpt) | [DailyMed: Kenalog-40 (triamcinolone acetonide) prescribing information, A-S Medication Solutions](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4ce116aa-b330-4da9-9cdd-ba8e6be0c4ad) |
 
 <!-- review:end log -->
 

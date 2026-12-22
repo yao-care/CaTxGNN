@@ -2,13 +2,14 @@
 layout: default
 title: Threonine
 parent: Model Prediction Only (L5)
-nav_order: 909
+nav_order: 1079
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
-description: "Threonine: predicted new indication Gastroparesis (evidence level L5). Approved use: Not stated in the licence records compiled for this report (products…"
+drugbank_id: DB00156
 monitor_inn: "THREONINE"
 predicted_indications: ["gastroparesis (disease)"]
+last_modified_at: 2026-12-23
+description: "Threonine: predicted new indication Gastroparesis (disease) (evidence level L5). In Canada: at least 20 DINs"
 ---
 
 # Threonine
@@ -33,14 +34,14 @@ Evidence Level: **L5** | Predicted Indications: **1**
 
 </div>
 
-## Threonine: From Parenteral Nutrition Amino Acid Supplementation to Gastroparesis
+## Threonine: Gastroparesis (disease)
 {: .text-alpha }
 
 ## One-Sentence Summary
 
-Threonine is an essential amino acid used as a component of parenteral nutrition (intravenous feeding) products in Canada.
-The TxGNN model predicts it may be effective for **gastroparesis**,
-but currently there are **0 clinical trials** and **0 publications** supporting this direction, so it is a computational prediction only.
+Threonine is an essential amino acid. In the Canadian data compiled for this report it appears only as an ingredient of multi-component products.
+The TxGNN model predicts it may be relevant to **gastroparesis** (score 0.9932), but **no clinical trials and no publications** were found for this disease.
+The prediction therefore rests on the model output alone.
 
 ---
 
@@ -48,8 +49,8 @@ but currently there are **0 clinical trials** and **0 publications** supporting 
 
 | Item | Content |
 |------|------|
-| Original Indication | Not stated in the licence records compiled for this report (products are amino acid parenteral nutrition formulations) |
-| Predicted New Indication | Gastroparesis |
+| Original Indication | Not recorded in the local data |
+| Predicted New Indication | Gastroparesis (disease) |
 | TxGNN Prediction Score | 0.9932 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs on record: at least 20) |
@@ -60,9 +61,11 @@ but currently there are **0 clinical trials** and **0 publications** supporting 
 
 ## Why is This Prediction Reasonable?
 
-Currently, detailed mechanism of action data is not available. Based on known information, threonine is an essential amino acid that the body cannot make itself. It is used in protein synthesis and in the production of mucins, the main components of the protective intestinal mucus layer. It is supplied in Canada as a component of multi-amino-acid parenteral nutrition products (for example CLINIMIX, TRAVASOL, PRIMENE, OLIMEL and SMOFKABIVEN).
+Currently, detailed mechanism of action data is not available for threonine. No established mechanism links it to gastroparesis.
 
-The link between this nutritional role and gastroparesis (delayed stomach emptying) is not established by the data compiled for this report. Gastroparesis is generally driven by problems such as loss of pacemaker cells in the stomach, damage to enteric nerves, or vagal and diabetic autonomic dysfunction. Any role for threonine in these processes would be speculative. The only support at present is the high TxGNN score of 0.9932, which comes from the TxGNN model (deep learning) and may reflect similarities the model learned between related diseases, not biological evidence.
+As general background, not drawn from the compiled data, threonine is an essential amino acid and a major building block of gastrointestinal mucins. A role in mucosal maintenance is therefore conceivable. Gastroparesis, however, is mainly a disorder of impaired gastric motility and delayed emptying. It arises from dysfunction of nerves, interstitial cells of Cajal, or smooth muscle, and mucosal support would not address these features.
+
+The link is speculative. The TxGNN score of 0.9932 is a model output, not clinical evidence, and it should not be read as proof that threonine would work in gastroparesis.
 
 ---
 
@@ -80,13 +83,7 @@ Currently no related literature available.
 
 ## Canada Market Information
 
-Threonine is marketed in Canada in combination amino acid and parenteral nutrition products. Dosage form, manufacturer and approved indication text were not available in the licence records.
-
-<!-- review:begin ca-lic-20261124b-threonine-2 -->
-
-> **Review correction (2026-11-24)**: Originally stated: "Threonine is marketed in Canada with 20 valid single-ingredient authorisations." Corrected: in the Health Canada DPD data, the DINs for this drug on this page are combination products (or include combination products), so describing them as single-ingredient products did not match. The Quick Overview and the table under Canada Market Information show the current number and status of DINs. Source: [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html).
-
-<!-- review:end ca-lic-20261124b-threonine-2 -->
+At least 20 licences are recorded for products containing threonine, and the list may be partial. All of them are combination products, so none describes a single-ingredient threonine product. Five examples:
 
 <!-- licenses:begin -->
 
@@ -119,22 +116,11 @@ The data contain only part of the DINs for this ingredient; the list may be inco
 
 <!-- licenses:end -->
 
-The authorisations also include further CLINIMIX and CLINIMIX E strengths, 20% PROSOL, ESSEPNA, OLIMEL 5.7%, and SMOFKABIVEN (electrolyte free and extra nitrogen electrolyte free).
-
-<!-- review:begin ca-lic-20261124b-threonine-1 -->
-
-> **Review correction (2026-11-24)**: Originally stated: "The remaining 15 authorisations include further" Reworded without the reference to the earlier licence table, which showed only some of the DINs (and without its counts); the products named are unchanged. The table under Canada Market Information is now generated from the Health Canada DPD data and lists every DIN in the data with its current status. Source: [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html).
-
-<!-- review:end ca-lic-20261124b-threonine-1 -->
-
 ---
 
 ## Safety Considerations
 
-- **Disease-related contraindication signals (knowledge graph, not label text)**: The TxGNN knowledge graph links threonine to contraindication for **phenylketonuria** and **disorders of phenylalanine metabolism**. These signals come from computational data and should be checked against the official product labelling.
-- **Drug Interactions**: No interactions were found in the queried data.
-
-Please refer to the package insert for full warnings and contraindications, as label-based safety data was not available for this report.
+Please refer to the package insert for safety information. No drug interactions were found in the data compiled for this report.
 
 ---
 
@@ -143,14 +129,13 @@ Please refer to the package insert for full warnings and contraindications, as l
 **Decision: Hold**
 
 **Rationale:**
-The prediction rests only on a high model score (Evidence Level L5). There are no clinical trials, no publications, and no established mechanistic link between threonine and gastroparesis. Label safety information is also missing, so safety screening cannot proceed.
+The prediction has no supporting clinical trials or publications (Evidence Level L5). No plausible mechanism links threonine to the motility problems that define gastroparesis. The data compiled for this report also lack the safety information needed to move forward.
 
 **To proceed, the following is needed:**
-- Health Canada package insert warnings and contraindications (download and review the product monographs)
-- Mechanism of action data (for example from DrugBank)
-- A literature and trial search for threonine and gastric motility or gastroparesis, including preclinical studies
-- Assessment of route compatibility: the Canadian products are parenteral nutrition formulations, and whether a route suitable for gastroparesis exists is undetermined
-- Approved indication text and dosage forms for the Canadian authorisations, to define the original indication clearly
+- Mechanism of action data for threonine, and a plausible biological rationale for gastric motility or emptying
+- Preclinical or early clinical studies that directly examine threonine in gastroparesis
+- Package insert warnings and contraindications from Health Canada for safety screening
+- Confirmation of whether a route and formulation suitable for gastroparesis exist, since all listed licences are combination products
 
 <!-- review:begin log -->
 
@@ -160,8 +145,8 @@ Below is the review log for this page: statements checked against official Healt
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
-| 2026-11-24 | Reworded: "The remaining 15 authorisations include further" | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
-| 2026-11-24 | Reworded: "Threonine is marketed in Canada with 20 valid single-ingredient authorisations." | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-11-24 | Reworded: "The remaining 15 authorisations include further" | No longer present after the report was regenerated (2026-12-22: 報告 2026-12-22 重產，原句已不在頁面（checker 已確認新文字與事實層一致）; was: Corrected) | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-11-24 | Reworded: "Threonine is marketed in Canada with 20 valid single-ingredient authorisations." | No longer present after the report was regenerated (2026-12-22: 報告 2026-12-22 重產，原句已不在頁面（checker 已確認新文字與事實層一致）; was: Corrected) | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 
 <!-- review:end log -->
 

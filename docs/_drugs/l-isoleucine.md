@@ -4,15 +4,18 @@ title: L-Isoleucine
 parent: Model Prediction Only (L5)
 nav_order: 605
 evidence_level: L5
-indication_count: 0
-last_modified_at: 2026-12-22
-description: "L-Isoleucine: predicted new indication gastroparesis (disease) (evidence level L5). In Canada: at least 20 DINs"
+indication_count: 1
+drugbank_id: DB00167
+monitor_inn: "Isoleucine"
+predicted_indications: ["gastroparesis (disease)"]
+last_modified_at: 2026-12-23
+description: "L-Isoleucine: predicted new indication Gastroparesis (disease) (evidence level L5). In Canada: at least 20 DINs"
 ---
 
 # L-Isoleucine
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **0** 
+Evidence Level: **L5** | Predicted Indications: **1** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -31,12 +34,14 @@ Evidence Level: **L5** | Predicted Indications: **0**
 
 </div>
 
-## L-Isoleucine: Branched-chain amino acid → gastroparesis (disease)
+## L-Isoleucine: Gastroparesis (disease)
 {: .text-alpha }
 
 ## One-Sentence Summary
 
-L-Isoleucine is a branched-chain amino acid used as a component of parenteral nutrition (amino acid infusion) products. The TxGNN model predicts it may be relevant to **gastroparesis (disease)**, but **no clinical trials and no publications** were found to support this direction, so the prediction rests on the model score alone.
+L-Isoleucine is an essential branched-chain amino acid that appears as an ingredient in several combination products marketed in Canada.
+The TxGNN model predicts it may be relevant to **gastroparesis** (score 0.9932).
+Currently **0 clinical trials** and **0 publications** support this direction, so the prediction is a hypothesis only.
 
 ---
 
@@ -45,7 +50,7 @@ L-Isoleucine is a branched-chain amino acid used as a component of parenteral nu
 | Item | Content |
 |------|------|
 | Original Indication | Not recorded in the local data |
-| Predicted New Indication | gastroparesis (disease) |
+| Predicted New Indication | Gastroparesis (disease) |
 | TxGNN Prediction Score | 0.9932 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs on record: at least 20) |
@@ -56,9 +61,14 @@ L-Isoleucine is a branched-chain amino acid used as a component of parenteral nu
 
 ## Why is This Prediction Reasonable?
 
-Detailed mechanism-of-action data is not available for this drug. L-Isoleucine is a branched-chain amino acid (BCAA) involved in protein synthesis, energy metabolism and glucose uptake. The only support for the prediction is the very high TxGNN score (0.9932); no mechanism is documented in the data compiled for this report.
+Detailed mechanism of action data is not currently available. L-Isoleucine is known as an essential branched-chain amino acid. It takes part in protein synthesis, glucose uptake, insulin sensitivity and mTOR signaling. No mechanism linking it to gastroparesis can be verified from the data compiled for this report.
 
-A plausible but unverified link would be nutritional support or an influence on gastric emptying and glycaemic control, but this is speculation. Isoleucine has no established prokinetic or neuromodulatory action on interstitial cells of Cajal, enteric neurons or gastric smooth muscle. Moreover, amino acids and nutrient load can slow gastric emptying, which could worsen gastroparesis symptoms rather than relieve them. The prediction should therefore be treated as a hypothesis only.
+Two speculative links are possible:
+
+- **Glycemic regulation:** Diabetic gastroparesis is the most common subtype, and branched-chain amino acids influence glucose handling.
+- **Nutritional support:** Patients with gastroparesis are often malnourished, so amino acid supply could play a supporting role.
+
+The effect could also be neutral or unfavorable. Dietary amino acids and protein stimulate gut hormone signals such as CCK and GLP-1, which slow gastric emptying. The score should therefore be treated only as a hypothesis-generating signal, not as proof of benefit.
 
 ---
 
@@ -107,13 +117,13 @@ The data contain only part of the DINs for this ingredient; the list may be inco
 
 <!-- licenses:end -->
 
-At least 20 licences are recorded in Canada, and the list may be partial. All of the licences listed are valid and all are for combination products (amino acid or parenteral nutrition formulations such as CLINIMIX, TRAVASOL, PRIMENE, OLIMEL and SMOFKABIVEN) rather than single-ingredient L-isoleucine. Dosage form and indication text are not recorded for these licences, so they say nothing about how single-ingredient L-isoleucine is approved.
+Health Canada records show the market status as **Marketed**. At least 20 valid licences were found, and the list may be partial. All of them are combination products, mainly parenteral nutrition and amino acid solutions. They contain L-isoleucine together with other ingredients, and none is a single-ingredient licence. These combination licences therefore cannot be used to describe how L-isoleucine alone is approved or marketed. They also provide no support for use in gastroparesis.
 
 ---
 
 ## Safety Considerations
 
-Please refer to the package insert for safety information. No drug interaction records were found in the data compiled for this report.
+Please refer to the package insert for safety information.
 
 ---
 
@@ -122,13 +132,13 @@ Please refer to the package insert for safety information. No drug interaction r
 **Decision: Hold**
 
 **Rationale:**
-The prediction rests only on a high model score. There are no clinical trials or publications on gastroparesis, no documented mechanism, and nutrient load may in fact slow gastric emptying. Evidence level is L5.
+The only support is a high model prediction score (0.9932). No clinical trials or publications address gastroparesis, and the mechanism cannot be verified. The possible effect of amino acids on gastric emptying signals is a plausible concern.
 
 **To proceed, the following is needed:**
-- Mechanism-of-action data and a plausible biological link between isoleucine and gastric motility
-- Preclinical or clinical studies directly examining isoleucine in gastroparesis
-- Package insert warnings and contraindications from Health Canada
-- Assessment of route and formulation compatibility (none specified yet)
+- Mechanism of action data (for example from DrugBank) and a clearer mechanistic rationale for gastroparesis
+- A literature search for studies of isoleucine or branched-chain amino acids in gastroparesis or delayed gastric emptying
+- Package insert warnings and contraindications from Health Canada, which are currently missing and block safety screening
+- Preclinical or small exploratory studies on gastric emptying before any clinical development
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

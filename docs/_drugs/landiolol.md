@@ -3,6 +3,7 @@ layout: default
 title: Landiolol
 parent: Model Prediction Only (L5)
 nav_order: 522
+drugbank_id: DB12212
 evidence_level: L5
 indication_count: 6
 last_modified_at: 2026-11-24

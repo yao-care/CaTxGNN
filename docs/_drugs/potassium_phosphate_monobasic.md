@@ -4,15 +4,18 @@ title: Potassium Phosphate Monobasic
 parent: Model Prediction Only (L5)
 nav_order: 898
 evidence_level: L5
-indication_count: 0
-last_modified_at: 2026-12-22
-description: "Potassium Phosphate Monobasic: predicted new indication renal tubular acidosis (evidence level L5). Approved use: Not recorded"
+indication_count: 7
+drugbank_id: DB09413
+monitor_inn: "Monopotassium phosphate"
+predicted_indications: ["renal tubular acidosis", "acute urate nephropathy", "dyspepsia", "potassium deficiency disease", "nephrolithiasis", "calcium-alkali syndrome", "primary bone dysplasia with defective bone mineralization"]
+last_modified_at: 2026-12-23
+description: "Potassium Phosphate Monobasic: predicted new indication Renal tubular acidosis (evidence level L5). In Canada: 5 DINs (5 marketed)"
 ---
 
 # Potassium Phosphate Monobasic
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **0** 
+Evidence Level: **L5** | Predicted Indications: **7** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -31,21 +34,20 @@ Evidence Level: **L5** | Predicted Indications: **0**
 
 </div>
 
-## Potassium Phosphate Monobasic: phosphate and potassium electrolyte replacement → renal tubular acidosis
+## Potassium Phosphate Monobasic: Renal tubular acidosis
 {: .text-alpha }
 
 ## One-Sentence Summary
 
-Potassium phosphate monobasic is an electrolyte salt that supplies potassium and phosphate.
-The TxGNN model predicts it may be useful for **renal tubular acidosis**, with a score of 0.9995.
-**No clinical trials and no publications** on this disease were found in the data compiled for this report, so the prediction rests on the model alone.
+Potassium phosphate monobasic is a phosphate and potassium salt used as an electrolyte source.
+The TxGNN model predicts it may be useful for **renal tubular acidosis**, but **no clinical trials and no publications** currently support this direction, so the prediction rests on the model score alone.
 
 ## Quick Overview
 
 | Item | Content |
 |------|------|
-| Original Indication | Not recorded |
-| Predicted New Indication | renal tubular acidosis |
+| Original Indication | Not recorded in the local data |
+| Predicted New Indication | Renal tubular acidosis |
 | TxGNN Prediction Score | 0.9995 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 5 of 5) |
@@ -54,9 +56,9 @@ The TxGNN model predicts it may be useful for **renal tubular acidosis**, with a
 
 ## Why is This Prediction Reasonable?
 
-Detailed mechanism of action data is not available for this drug. Based on its composition, it supplies potassium and phosphate ions. Phosphate salts act as buffering agents and are sometimes used when tubular handling of phosphate or other electrolytes is disturbed.
+Detailed mechanism of action data is not currently available. Based on general pharmacology, phosphate salts act as buffering agents and are sometimes used to alkalinise urine or to replace phosphate in tubular disorders with phosphate wasting. This gives a plausible physiological link to renal tubular acidosis.
 
-The biological link to renal tubular acidosis is doubtful. Potassium phosphate monobasic is an acidifying salt rather than an alkalinizing one, so a direct benefit in a condition marked by metabolic acidosis is not mechanistically expected. The high score is a computational output and nothing in the compiled data supports it clinically. The prediction should be treated as a hypothesis only.
+This link is only a general rationale. No trial or publication in the data compiled for this report studies the drug in renal tubular acidosis. The score of 0.9995 is a computational output and does not show that the drug works in this disease. Because the monobasic salt is acidifying, its suitability for a condition defined by acid-base disturbance would need careful expert review.
 
 ## Clinical Trial Evidence
 
@@ -82,26 +84,26 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
-Of these five licences, one is for the single-ingredient product and four are for combination products. All five are valid.
+The other four licences are combination products. They are not used here to describe how the single-ingredient drug is approved or marketed.
 
 ## Safety Considerations
 
 Please refer to the package insert for safety information.
 
-Points to note from this evaluation: phosphate loading can cause calcium-phosphate precipitation in kidney tissue, and an acidifying phosphate salt could be counterproductive in renal tubular acidosis. Both are cautions drawn from general pharmacology, not from label text.
+Drug interaction queries returned no records. Phosphate loading in kidney disease carries a theoretical risk of calcium-phosphate precipitation and hyperkalaemia, so renal function and electrolytes would need close monitoring in any future study.
 
 ## Conclusion and Next Steps
 
 **Decision: Hold**
 
 **Rationale:**
-The prediction has the highest model score but no supporting trials or publications, and the mechanism (an acidifying salt in an acidotic condition) argues against benefit. Evidence is at level L5.
+The only support is a model score, with no trials or publications on renal tubular acidosis. Mechanism of action and label safety data are also missing, so the evidence level is L5.
 
 **To proceed, the following is needed:**
-- Mechanism of action data for the drug
-- Health Canada package insert warnings and contraindications (a blocking gap for safety screening)
-- Any clinical or mechanistic studies that directly address renal tubular acidosis
-- Confirmation of the dosage forms and routes of the licensed products, to check route compatibility
+- Health Canada package insert warnings and contraindications
+- Mechanism of action data
+- A literature and trial search specific to renal tubular acidosis
+- An expert review of whether the acidifying monobasic salt is appropriate for this condition
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

@@ -3,6 +3,7 @@ layout: default
 title: Desipramine
 parent: Model Prediction Only (L5)
 nav_order: 261
+drugbank_id: DB01151
 evidence_level: L5
 indication_count: 8
 monitor_inn: "Desipramine"

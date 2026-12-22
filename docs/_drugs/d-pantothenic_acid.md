@@ -4,15 +4,18 @@ title: D-Pantothenic Acid
 parent: Model Prediction Only (L5)
 nav_order: 273
 evidence_level: L5
-indication_count: 0
-last_modified_at: 2026-12-22
-description: "D-Pantothenic Acid: predicted new indication congenital prothrombin deficiency (evidence level L5). Approved use: Not recorded"
+indication_count: 9
+drugbank_id: DB01783
+monitor_inn: "Pantothenic acid"
+predicted_indications: ["congenital prothrombin deficiency", "ochronosis disorder", "glycerol metabolism disease", "folic acid deficiency anemia", "uterine inflammatory disease", "xanthogranulomatous pyelonephritis", "urinary tract infection (disease)", "gonococcal urethritis", "Ureaplasma urethritis"]
+last_modified_at: 2026-12-23
+description: "D-Pantothenic Acid: predicted new indication Congenital prothrombin deficiency (evidence level L5). In Canada: 7 DINs (5 marketed, 2 dormant)"
 ---
 
 # D-Pantothenic Acid
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **0** 
+Evidence Level: **L5** | Predicted Indications: **9** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -31,13 +34,14 @@ Evidence Level: **L5** | Predicted Indications: **0**
 
 </div>
 
-## D-Pantothenic Acid: Vitamin B5 (coenzyme A precursor) → Congenital Prothrombin Deficiency (congenital prothrombin deficiency)
+## D-Pantothenic Acid: Congenital prothrombin deficiency
 {: .text-alpha }
 
 ## One-Sentence Summary
 
-D-Pantothenic acid is vitamin B5, a precursor of coenzyme A, and it appears in Canada mainly within multivitamin combination products.
-The TxGNN model predicts it may be relevant to **congenital prothrombin deficiency (congenital prothrombin deficiency)**, but **no clinical trials and no publications** support this prediction, so it rests on the model score alone.
+D-Pantothenic acid is vitamin B5, a precursor of coenzyme A, and in Canada it is marketed only as an ingredient of multi-vitamin combination products.
+The TxGNN model ranks **congenital prothrombin deficiency** as its top predicted new indication, with a score of **0.9996**.
+The data compiled for this report contain **no clinical trials and no publications** for this disease, so the prediction rests on the model alone.
 
 ---
 
@@ -45,8 +49,8 @@ The TxGNN model predicts it may be relevant to **congenital prothrombin deficien
 
 | Item | Content |
 |------|------|
-| Original Indication | Not recorded |
-| Predicted New Indication | congenital prothrombin deficiency (congenital prothrombin deficiency) |
+| Original Indication | Not recorded in the local data |
+| Predicted New Indication | Congenital prothrombin deficiency |
 | TxGNN Prediction Score | 0.9996 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 5 of 7; dormant: 2) |
@@ -57,9 +61,11 @@ The TxGNN model predicts it may be relevant to **congenital prothrombin deficien
 
 ## Why is This Prediction Reasonable?
 
-Currently, detailed mechanism of action data is not available. Based on known information, pantothenic acid is a vitamin that the body converts into coenzyme A, which is needed in many energy and lipid metabolic reactions.
+Currently, detailed mechanism of action data is not available. Based on known information, pantothenic acid is a vitamin that the body converts into coenzyme A, which is needed for fatty acid and energy metabolism.
 
-Congenital prothrombin deficiency, however, is an inherited coagulation factor disorder caused by variants in the F2 gene. No plausible mechanistic link to pantothenic acid has been identified, and a supplement of a metabolic vitamin is not expected to correct a genetic deficiency of a clotting protein. The very high score is a model output only and should be treated as a hypothesis, not as evidence of benefit.
+No mechanistic link to congenital prothrombin deficiency has been established. Pantothenic acid has no recognized role in prothrombin synthesis or in the vitamin K-dependent coagulation pathway. Congenital prothrombin deficiency is an inherited defect in the gene for prothrombin (*F2*). A vitamin supplement is not expected to correct a genetic defect of this kind.
+
+The score of 0.9996 is a computational output only. No trial or publication supports it, so it should not be read as evidence of benefit.
 
 ---
 
@@ -77,8 +83,6 @@ Currently no related literature available.
 
 ## Canada Market Information
 
-Seven Canadian licences list pantothenic acid, all as part of multi-ingredient products. Five are currently valid and two are not marketed. These are combination products, so they do not describe how pantothenic acid alone is approved or marketed.
-
 <!-- licenses:begin -->
 
 | DIN | Product Name | Active Ingredients (DPD) | Status |
@@ -95,6 +99,8 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+Seven Canadian licences list this ingredient, and all of them are multi-ingredient products (prenatal and multi-vitamin formulations). Five of them are currently valid. No single-ingredient pantothenic acid licence was found. These combination licences say nothing about how pantothenic acid alone is approved or marketed.
+
 ---
 
 ## Safety Considerations
@@ -108,12 +114,12 @@ Please refer to the package insert for safety information.
 **Decision: Hold**
 
 **Rationale:**
-The prediction has no supporting trials or literature, no plausible mechanism, and the evidence level is L5. The high TxGNN score alone is not sufficient to justify further investment.
+The prediction has no supporting clinical trials or publications and no plausible biological mechanism, so the evidence level is L5. A vitamin supplement is not expected to correct a genetic prothrombin defect, so the high model score alone does not justify further investment.
 
 **To proceed, the following is needed:**
-- Package insert warnings and contraindications from Health Canada (currently missing and blocking safety screening)
-- Mechanism of action data for pantothenic acid
-- Any published or experimental evidence linking pantothenic acid to prothrombin deficiency or coagulation factor function
+- Mechanism of action data for pantothenic acid, and any credible link to prothrombin synthesis or the coagulation pathway
+- Any preclinical or clinical study that directly examines congenital prothrombin deficiency
+- Safety information from the Health Canada package inserts, which was not available for this report
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

@@ -4,15 +4,18 @@ title: Dl-Methionine
 parent: Model Prediction Only (L5)
 nav_order: 343
 evidence_level: L5
-indication_count: 0
-last_modified_at: 2026-12-22
-description: "Dl-Methionine: predicted new indication acne (evidence level L5). Approved use: —"
+indication_count: 10
+drugbank_id: DB00134
+monitor_inn: "Methionine"
+predicted_indications: ["acne (disease)", "severe nonproliferative diabetic retinopathy", "diabetes mellitus type 2 associated cataract", "nuclear senile cataract", "craniostenosis cataract", "immature cataract", "cortical cataract", "mature cataract", "tetanic cataract", "diabetic cataract"]
+last_modified_at: 2026-12-23
+description: "Dl-Methionine: predicted new indication Acne (disease) (evidence level L5). In Canada: at least 20 DINs"
 ---
 
 # Dl-Methionine
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **0** 
+Evidence Level: **L5** | Predicted Indications: **10** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -31,12 +34,14 @@ Evidence Level: **L5** | Predicted Indications: **0**
 
 </div>
 
-## DL-Methionine: sulfur-containing amino acid → acne
+## Dl-Methionine: Acne (disease)
 {: .text-alpha }
 
 ## One-Sentence Summary
 
-DL-Methionine is a sulfur-containing amino acid. The TxGNN model predicts it may be relevant to **acne**. The data compiled for this report show **no registered clinical trials** and **only 2 loosely related publications**, neither of which tests methionine as an acne treatment. This is a model-based prediction with very limited direct supporting evidence.
+DL-Methionine is an essential sulfur-containing amino acid that is currently marketed in Canada only as a component of combination parenteral nutrition products.
+The TxGNN model predicts it may be useful for **acne (disease)**, but **no clinical trials** and only **2 publications**, neither of which tests the drug in acne, are available.
+This is a model-based prediction with very limited supporting evidence.
 
 ---
 
@@ -44,8 +49,8 @@ DL-Methionine is a sulfur-containing amino acid. The TxGNN model predicts it may
 
 | Item | Content |
 |------|------|
-| Original Indication | — |
-| Predicted New Indication | acne |
+| Original Indication | Not recorded in the local data |
+| Predicted New Indication | Acne (disease) |
 | TxGNN Prediction Score | 1.0000 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs on record: at least 20) |
@@ -56,11 +61,9 @@ DL-Methionine is a sulfur-containing amino acid. The TxGNN model predicts it may
 
 ## Why is This Prediction Reasonable?
 
-Detailed mechanism-of-action data for DL-methionine is not available in the data compiled for this report. DL-Methionine is an amino acid. In general biochemistry, methionine feeds methylation reactions and is converted to homocysteine, which is then either remethylated to methionine or converted to cysteine. This pathway depends on folate, vitamin B6 and vitamin B12.
+Currently, detailed mechanism of action data is not available. Based on general knowledge, methionine is a sulfur-containing amino acid that feeds into homocysteine, cysteine and glutathione metabolism and takes part in methylation reactions. These pathways could in principle link it to skin biology, but this link has not been demonstrated in the data compiled for this report.
 
-The only acne-related link in the compiled literature is indirect. One study reported elevated plasma homocysteine in patients receiving isotretinoin for cystic acne. A case report described a neonate with a folate-pathway (MTHFR) mutation who also had neonatal acne, among other findings. Both papers concern homocysteine or methionine metabolism in people with acne. Neither shows that giving methionine treats acne.
-
-The TxGNN score reflects a computational prediction only. It is not clinical evidence of benefit, and no mechanistic rationale specific to acne has been established for this drug.
+The two publications retrieved for acne are indirect. One reports elevated plasma homocysteine in patients taking isotretinoin for cystic acne, which concerns a side effect of another drug rather than a benefit of methionine. The other is a case report of a rare MTHFR gene mutation in a neonate with encephalopathy, in whom neonatal acne was one of several skin findings. Neither study evaluates DL-methionine as a treatment for acne, so the mechanistic rationale remains speculative.
 
 ---
 
@@ -74,14 +77,14 @@ Currently no related clinical trials registered.
 
 | PMID | Year | Type | Journal | Key Findings |
 |------|-----|------|------|---------|
-| [11277950](https://pubmed.ncbi.nlm.nih.gov/11277950/) | 2001 | Clinical study (design not stated in abstract) | International Journal of Dermatology | Reports elevated plasma homocysteine in patients on isotretinoin for cystic acne. Homocysteine metabolism depends on folate, vitamin B6 and vitamin B12. It does not test methionine as a treatment. |
-| [39357918](https://pubmed.ncbi.nlm.nih.gov/39357918/) | 2024 | Case report | BMJ Case Reports | A neonate with a novel MTHFR mutation presented with encephalopathy, hair loss and marfanoid features. Skin findings included neonatal acne. It does not evaluate methionine for acne. |
-
-Neither publication evaluates DL-methionine as a treatment for acne.
+| [11277950](https://pubmed.ncbi.nlm.nih.gov/11277950/) | 2001 | Clinical observation | Int J Dermatol | Elevated plasma homocysteine in patients receiving isotretinoin for cystic acne; does not test methionine as a treatment |
+| [39357918](https://pubmed.ncbi.nlm.nih.gov/39357918/) | 2024 | Case report | BMJ Case Reports | Novel MTHFR mutation in a neonate with encephalopathy, hair loss, marfanoid features and neonatal acne; not a methionine intervention |
 
 ---
 
 ## Canada Market Information
+
+The list below may be partial (at least 20 authorizations were found). All are combination products, so they do not describe how single-ingredient DL-methionine is approved. No indication text is recorded for these licences.
 
 <!-- licenses:begin -->
 
@@ -114,6 +117,8 @@ The data contain only part of the DINs for this ingredient; the list may be inco
 
 <!-- licenses:end -->
 
+---
+
 ## Safety Considerations
 
 Please refer to the package insert for safety information.
@@ -125,13 +130,13 @@ Please refer to the package insert for safety information.
 **Decision: Hold**
 
 **Rationale:**
-The prediction rests on the model score alone. There are no registered trials, and the two publications are only loosely related to the drug and the disease. The evidence level is therefore L5, and the data compiled for this report do not support moving forward yet.
+The prediction rests on a very high model score alone. No clinical trial and no publication directly tests DL-methionine in acne, so the evidence level is L5. Package insert safety data and mechanism data are also missing.
 
 **To proceed, the following is needed:**
-- Direct clinical or well-designed preclinical studies of methionine, or its metabolic pathway, in acne
-- Mechanism-of-action data and a specific mechanistic rationale linking methionine to acne
-- Safety information from the Health Canada package insert, including warnings and contraindications
-- A review of whether any single-ingredient product and route of administration would suit a dermatological use
+- Package insert warnings and contraindications from Health Canada
+- Mechanism of action data (for example from DrugBank)
+- Preclinical or clinical studies that directly evaluate methionine in acne
+- Safety assessment for any proposed dose and route outside parenteral nutrition
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

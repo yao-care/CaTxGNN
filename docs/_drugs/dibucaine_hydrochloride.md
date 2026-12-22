@@ -4,15 +4,18 @@ title: Dibucaine Hydrochloride
 parent: Model Prediction Only (L5)
 nav_order: 321
 evidence_level: L5
-indication_count: 0
-last_modified_at: 2026-12-22
-description: "Dibucaine Hydrochloride: predicted new indication Bronchitis (evidence level L5). Approved use: Not recorded in local data"
+indication_count: 7
+drugbank_id: DB00527
+monitor_inn: "Cinchocaine"
+predicted_indications: ["bronchitis", "acrodermatitis chronica atrophicans", "neonatal dermatomyositis", "secondary interstitial lung disease specific to childhood associated with a connective tissue disease", "acne keloid", "hydroa vacciniforme, familial", "amyopathic dermatomyositis"]
+last_modified_at: 2026-12-23
+description: "Dibucaine Hydrochloride: predicted new indication Bronchitis (evidence level L5). In Canada: 3 DINs (3 marketed)"
 ---
 
 # Dibucaine Hydrochloride
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **0** 
+Evidence Level: **L5** | Predicted Indications: **7** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -31,18 +34,20 @@ Evidence Level: **L5** | Predicted Indications: **0**
 
 </div>
 
-## Dibucaine Hydrochloride: Amide-type local anesthetic (sodium channel blocker) → Bronchitis
+## Dibucaine Hydrochloride: Bronchitis
 {: .text-alpha }
 
 ## One-Sentence Summary
 
-Dibucaine hydrochloride is an amide-type local anesthetic that blocks voltage-gated sodium channels. The TxGNN model predicts it may be relevant to **bronchitis**, but this is a model prediction only: **0 clinical trials** and **0 publications** were found in the data compiled for this report.
+Dibucaine hydrochloride is an amide-type local anesthetic that blocks voltage-gated sodium channels.
+The TxGNN model predicts it may be relevant to **bronchitis**, with a score of 0.9977.
+There are currently **no clinical trials and no publications** supporting this prediction, so it rests on the model output alone.
 
 ## Quick Overview
 
 | Item | Content |
 |------|------|
-| Original Indication | Not recorded in local data |
+| Original Indication | Not recorded in the local data |
 | Predicted New Indication | Bronchitis |
 | TxGNN Prediction Score | 0.9977 |
 | Evidence Level | L5 |
@@ -52,9 +57,11 @@ Dibucaine hydrochloride is an amide-type local anesthetic that blocks voltage-ga
 
 ## Why is This Prediction Reasonable?
 
-Detailed mechanism of action data is not available in the data compiled for this report. Dibucaine is generally classed as an amide-type local anesthetic that blocks voltage-gated sodium channels, which dampens nerve signal conduction.
+Detailed mechanism of action data is not available in the data compiled for this report. Dibucaine is generally known as an amide-type local anesthetic, which acts by blocking voltage-gated sodium channels in nerve membranes.
 
-A theoretical link to bronchitis would be suppression of airway sensory nerve activity, such as the cough reflex. Topical or inhaled local anesthetics have been explored for cough in general, but no data compiled for this report support dibucaine for this use. The link is speculative, and the high score reflects a model prediction only. The route of administration needed for an airway use has also not been assessed, since the available Canadian products are rectal or topical.
+A theoretical link to bronchitis could involve dampening of airway sensory nerve (C-fiber) activity and the cough reflex, as has been discussed for other topical or inhaled local anesthetics. This is a hypothesis only. No trial or publication supports it, and the high score reflects a model prediction, not pharmacological proof.
+
+Safety is a further concern. Systemic or airway use of dibucaine is limited by toxicity, and the Canadian products are topical or rectal combination products, which cannot be used to infer an inhaled or systemic route.
 
 ## Clinical Trial Evidence
 
@@ -65,8 +72,6 @@ Currently no related clinical trials registered.
 Currently no related literature available.
 
 ## Canada Market Information
-
-All three licences listed are valid combination products containing dibucaine; no single-ingredient licence is recorded. No indication text, dosage form or manufacturer is recorded for them in the local data.
 
 <!-- licenses:begin -->
 
@@ -80,24 +85,25 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+All three listings are combination products, so they do not describe how dibucaine alone is approved or marketed.
+
 ## Safety Considerations
 
-Please refer to the package insert for safety information. No drug interactions were found in the data compiled for this report.
-
-Because the package insert warnings and contraindications have not been obtained, safety screening cannot proceed. For neonatal or paediatric use in particular, systemic absorption of amide local anesthetics and the risk of methaemoglobinaemia would need to be assessed.
+Please refer to the package insert for safety information.
 
 ## Conclusion and Next Steps
 
 **Decision: Hold**
 
 **Rationale:**
-The prediction for bronchitis rests on the model score alone. No clinical trials or publications address this disease, the mechanistic link is speculative, and safety labelling data are missing. The evidence level is L5.
+The prediction for bronchitis has no supporting clinical trials or publications, and the mechanistic link is speculative. The evidence level is L5 (model prediction only).
 
 **To proceed, the following is needed:**
-- Health Canada package insert warnings and contraindications (blocking gap for safety screening)
-- Detailed mechanism of action data, for example from DrugBank
-- A literature and trial search for local anesthetics in cough or bronchitis
-- An assessment of whether a suitable route of administration exists for airway use, since current Canadian products are combination products for rectal or topical use
+- Mechanism of action data for dibucaine
+- Package insert warnings and contraindications from Health Canada
+- A literature and trial search that directly addresses dibucaine in bronchitis
+- A route-of-administration assessment, since the marketed products are topical or rectal combinations and bronchitis would need a different route
+- Safety assessment for any airway or systemic exposure
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

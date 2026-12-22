@@ -4,15 +4,18 @@ title: Ergonovine Maleate
 parent: Model Prediction Only (L5)
 nav_order: 403
 evidence_level: L5
-indication_count: 0
-last_modified_at: 2026-12-22
-description: "Ergonovine Maleate: predicted new indication hypertrichosis (evidence level L5). Approved use: (filled by the program)"
+indication_count: 10
+drugbank_id: DB01253
+monitor_inn: "Ergometrine"
+predicted_indications: ["hypertrichosis (disease)", "Ambras type hypertrichosis universalis congenita", "nephrogenic syndrome of inappropriate antidiuresis", "malformation syndrome with odontal and/or periodontal component", "syndrome with a Dandy-Walker malformation as major feature", "isolated genetic hair shaft abnormality", "migraine disorder", "migraine with brainstem aura", "leprosy", "pulmonary hypertension"]
+last_modified_at: 2026-12-23
+description: "Ergonovine Maleate: predicted new indication Hypertrichosis (disease) (evidence level L5). In Canada: 1 DIN (1 marketed)"
 ---
 
 # Ergonovine Maleate
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **0** 
+Evidence Level: **L5** | Predicted Indications: **10** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -31,19 +34,21 @@ Evidence Level: **L5** | Predicted Indications: **0**
 
 </div>
 
-## Ergonovine Maleate: uterotonic ergot alkaloid → hypertrichosis
+## Ergonovine Maleate: Hypertrichosis (disease)
 {: .text-alpha }
 
 ## One-Sentence Summary
 
-Ergonovine maleate is a uterotonic ergot alkaloid that is currently marketed in Canada as an injection. The TxGNN model predicts it may be relevant to **hypertrichosis**, but the data compiled for this report contain **0 clinical trials** and **0 publications** on this disease. The prediction rests on the model score alone.
+Ergonovine maleate is an ergot alkaloid with mainly uterotonic activity, and it is currently marketed in Canada as an injection.
+The TxGNN model predicts it may be relevant to **hypertrichosis (disease)**, with a score of 0.9996.
+There are **no clinical trials** and **no publications** supporting this prediction, so it rests on model output alone.
 
 ## Quick Overview
 
 | Item | Content |
 |------|------|
-| Original Indication | (filled by the program) |
-| Predicted New Indication | hypertrichosis |
+| Original Indication | Not recorded in the local data |
+| Predicted New Indication | Hypertrichosis (disease) |
 | TxGNN Prediction Score | 0.9996 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 1 of 1) |
@@ -52,9 +57,11 @@ Ergonovine maleate is a uterotonic ergot alkaloid that is currently marketed in 
 
 ## Why is This Prediction Reasonable?
 
-Detailed mechanism-of-action data are not available for this drug. Ergonovine is generally described as an ergot alkaloid that acts on serotonergic, dopaminergic and alpha-adrenergic receptors, and these actions underlie its uterotonic effect.
+Currently, detailed mechanism of action data is not available in the compiled data. From general pharmacology, ergonovine is an ergot alkaloid that acts on serotonergic, dopaminergic and alpha-adrenergic receptors, and its main effect is on uterine muscle.
 
-No plausible mechanism links these pathways to hair-growth regulation, and none of them is established in that process. The high TxGNN score reflects a computational pattern only. It is not backed by clinical, literature or mechanistic evidence, so the prediction should be treated as a hypothesis with no current support.
+No clear mechanistic link to hair growth regulation is evident. Hypertrichosis involves excessive hair growth, and no known pathway connects ergonovine's receptor activity to hair follicle regulation. No trial or publication supports it, so the prediction is best treated as a hypothesis with very low plausibility.
+
+Other predictions in the data for this drug (for example, migraine disorder and pulmonary hypertension) are not the main prediction of this report and are not evaluated here.
 
 ## Clinical Trial Evidence
 
@@ -80,20 +87,18 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 Please refer to the package insert for safety information.
 
-The package insert warnings and contraindications could not be retrieved for this report. This is a blocking gap for any safety screening.
-
 ## Conclusion and Next Steps
 
 **Decision: Hold**
 
 **Rationale:**
-The prediction for hypertrichosis has no supporting trials or publications and no plausible mechanistic link. Evidence is at level L5 (model prediction only). Safety data are also missing, and ergonovine is a vasoconstrictor, so any new use would need a careful safety review.
+The prediction for hypertrichosis has no supporting trials or publications and no plausible mechanism, so the evidence level is L5. The score alone does not justify moving forward.
 
 **To proceed, the following is needed:**
-- Package insert warnings and contraindications from Health Canada, to allow safety screening
-- Mechanism-of-action data from DrugBank, to assess any biological link to hair-growth regulation
-- Any direct preclinical or clinical study of ergonovine in hypertrichosis; none was found in the data compiled for this report
-- Route and formulation compatibility assessment, which is still pending
+- Package insert warnings and contraindications from Health Canada
+- Detailed mechanism of action data
+- Any preclinical or clinical evidence that directly studies ergonovine in hypertrichosis or hair growth regulation
+- A plausible pharmacological rationale linking ergonovine to hair follicle biology
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

@@ -4,15 +4,18 @@ title: Neostigmine Methylsulfate
 parent: Model Prediction Only (L5)
 nav_order: 769
 evidence_level: L5
-indication_count: 0
-last_modified_at: 2026-12-22
-description: "Neostigmine Methylsulfate: predicted new indication autoimmune disease of peripheral nervous system (evidence level L5). Approved use: Not recorded"
+indication_count: 7
+drugbank_id: DB01400
+monitor_inn: "Neostigmine"
+predicted_indications: ["autoimmune disease of peripheral nervous system", "disease of receptor activity", "hypersplenism (disease)", "atypical hemolytic-uremic syndrome with B factor anomaly", "bronchitis", "fetal akinesia deformation sequence", "myasthenia, congenital, refractory to acetylcholinesterase inhibitors"]
+last_modified_at: 2026-12-23
+description: "Neostigmine Methylsulfate: predicted new indication Autoimmune disease of peripheral nervous system (evidence level L5). In Canada: 6 DINs (6 marketed)"
 ---
 
 # Neostigmine Methylsulfate
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **0** 
+Evidence Level: **L5** | Predicted Indications: **7** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -31,52 +34,63 @@ Evidence Level: **L5** | Predicted Indications: **0**
 
 </div>
 
-## Neostigmine Methylsulfate: Reversible acetylcholinesterase inhibitor → autoimmune disease of peripheral nervous system
+## Neostigmine Methylsulfate: Autoimmune disease of peripheral nervous system
 {: .text-alpha }
 
 ## One-Sentence Summary
 
-Neostigmine methylsulfate is a reversible acetylcholinesterase inhibitor that raises acetylcholine levels at the neuromuscular junction.
-The TxGNN model predicts it may be relevant to **autoimmune disease of peripheral nervous system**, but the data compiled for this report contain **no clinical trials** and **19 publications**, mostly older, mechanistic or animal studies.
+Neostigmine methylsulfate is an acetylcholinesterase inhibitor that raises acetylcholine levels at the neuromuscular junction.
+The TxGNN model predicts it may be useful for **autoimmune disease of peripheral nervous system**, with a score of 0.9997.
+No clinical trials are registered for this prediction, and the **18 publications** compiled are mostly mechanistic, animal, or small human physiology studies.
+
+---
 
 ## Quick Overview
 
 | Item | Content |
 |------|------|
-| Original Indication | Not recorded |
-| Predicted New Indication | autoimmune disease of peripheral nervous system |
+| Original Indication | Not recorded in the local data |
+| Predicted New Indication | Autoimmune disease of peripheral nervous system |
 | TxGNN Prediction Score | 0.9997 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 6 of 6) |
 | Number of DINs | 6 (marketed: 6) |
 | Recommended Decision | Hold |
 
+---
+
 ## Why is This Prediction Reasonable?
 
-According to the Mechanism of Action section of the US FDA-approved prescribing information for neostigmine methylsulfate: "Neostigmine methylsulfate is a competitive cholinesterase inhibitor. By reducing the breakdown of acetylcholine, neostigmine methylsulfate induces an increase in acetylcholine in the synaptic cleft which competes for the same binding site as nondepolarizing neuromuscular blocking agents, and reverses the neuromuscular blockade." ([DailyMed: neostigmine prescribing information, Medical Purchasing Solutions, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=95fb1b3d-be9a-fdb4-e053-2a95a90a5e90), label version 2023-05-15; accessed 2026-12-21.) Based on general pharmacology, neostigmine inhibits acetylcholinesterase, so acetylcholine is broken down more slowly and stays active longer at the neuromuscular junction.
+According to the Mechanism of Action section of the US FDA-approved prescribing information for neostigmine methylsulfate: "Neostigmine methylsulfate is a competitive cholinesterase inhibitor. By reducing the breakdown of acetylcholine, neostigmine methylsulfate induces an increase in acetylcholine in the synaptic cleft which competes for the same binding site as nondepolarizing neuromuscular blocking agents, and reverses the neuromuscular blockade." ([DailyMed: neostigmine prescribing information, Medical Purchasing Solutions, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=95fb1b3d-be9a-fdb4-e053-2a95a90a5e90), label version 2023-05-15; accessed 2026-12-22.) From general pharmacology, neostigmine reversibly inhibits acetylcholinesterase, so acetylcholine persists longer in the synapse and acts on the neuromuscular junction for longer.
 
-Most of the retrieved literature concerns myasthenia gravis, an autoimmune disorder in which antibodies reduce functional acetylcholine receptors. In that setting, more available acetylcholine can improve neuromuscular transmission, which is why cholinesterase inhibitors are a classic symptomatic approach. The predicted disease label is broad, so any supporting evidence applies mainly to the myasthenia gravis subset and not to autoimmune peripheral nerve disease as a whole.
+The predicted category covers autoimmune neuromuscular disorders of the peripheral nervous system, chiefly myasthenia gravis. In that disease, autoantibodies reduce functional acetylcholine receptors. Raising acetylcholine can partly compensate for this loss, which makes the mechanistic link plausible. The benefit would be symptomatic only. It would not change the course of the autoimmune process.
 
-The high score fits the known pharmacology, but it is a model output and not independent clinical confirmation. None of the cited studies directly evaluates the predicted disease category as a whole, so the evidence level is capped at L5.
+The prediction is a broad disease category rather than a specific diagnosis. Most of the supporting papers concern myasthenia gravis, myasthenic animal models, or anesthesia in myasthenic patients. No cited study evaluates neostigmine in the predicted category as defined, so the evidence level is capped at L5 even though the data compiled for this report include human physiology studies in myasthenia gravis.
+
+---
 
 ## Clinical Trial Evidence
 
 Currently no related clinical trials registered.
 
+---
+
 ## Literature Evidence
 
 | PMID | Year | Type | Journal | Key Findings |
 |------|-----|------|------|---------|
-| [22768972](https://pubmed.ncbi.nlm.nih.gov/22768972/) | 2012 | Review | Expert Opin Ther Pat | Patent review of acetylcholinesterase inhibitors, including drugs used in myasthenia gravis |
-| [22676958](https://pubmed.ncbi.nlm.nih.gov/22676958/) | 2013 | Prospective cohort | Clin Neurol Neurosurg | Abnormal sympathetic hyper-reactivity in myasthenia gravis patients |
-| [6093617](https://pubmed.ncbi.nlm.nih.gov/6093617/) | 1984 | Clinical study | Anaesthesia | Atracurium in five myasthenic patients; residual block reversed satisfactorily at the end of surgery |
-| [183586](https://pubmed.ncbi.nlm.nih.gov/183586/) | 1976 | Mechanistic | Ann N Y Acad Sci | Characteristics of neuromuscular block in myasthenia gravis; reversal by anticholinesterase compounds |
-| [7113748](https://pubmed.ncbi.nlm.nih.gov/7113748/) | 1982 | In vitro | Acta Med Okayama | Inhibition of human motor endplate cholinesterase by anticholinesterase compounds |
-| [2829056](https://pubmed.ncbi.nlm.nih.gov/2829056/) | 1988 | Clinical physiology | Neurology | Loss of neostigmine-induced responsiveness at motor nerve endings in mild myasthenia |
-| [8155454](https://pubmed.ncbi.nlm.nih.gov/8155454/) | 1994 | Case report | Br J Anaesth | Mivacurium in a myasthenic patient; residual block antagonized with neostigmine |
-| [35501818](https://pubmed.ncbi.nlm.nih.gov/35501818/) | 2022 | Case report | BMC Neurol | Myasthenia gravis coexisting with HINT1-related motor axonal neuropathy |
-| [23460475](https://pubmed.ncbi.nlm.nih.gov/23460475/) | 2013 | Animal | Muscle Nerve | Crotamine compared with neostigmine in myasthenic rats |
-| [1179220](https://pubmed.ncbi.nlm.nih.gov/1179220/) | 1975 | Animal | Science | Passive transfer of myasthenia from patients to mice; decremental responses reversed by neostigmine |
+| [183586](https://pubmed.ncbi.nlm.nih.gov/183586/) | 1976 | Human clinical physiology | Ann N Y Acad Sci | Neuromuscular block in myasthenia gravis is competitive in character and is reversed by acetylcholine or anticholinesterase compounds |
+| [7113748](https://pubmed.ncbi.nlm.nih.gov/7113748/) | 1982 | In vitro human tissue | Acta Med Okayama | Compared inhibition of human motor endplate cholinesterase by several anticholinesterases, including neostigmine |
+| [22676958](https://pubmed.ncbi.nlm.nih.gov/22676958/) | 2013 | Prospective cohort | Clin Neurol Neurosurg | Examined sympathetic hyper-reactivity in patients with myasthenia gravis |
+| [6093617](https://pubmed.ncbi.nlm.nih.gov/6093617/) | 1984 | Clinical study | Anaesthesia | Reduced-dose atracurium gave satisfactory conditions in five myasthenic patients; residual block was reversed |
+| [8155454](https://pubmed.ncbi.nlm.nih.gov/8155454/) | 1994 | Case report | Br J Anaesth | Mivacurium used in a myasthenic patient; residual block reversed with neostigmine |
+| [2829056](https://pubmed.ncbi.nlm.nih.gov/2829056/) | 1988 | Human physiology | Neurology | Mild myasthenic patients lost the normal neostigmine-induced postactivation response at motor nerve endings |
+| [22768972](https://pubmed.ncbi.nlm.nih.gov/22768972/) | 2012 | Review | Expert Opin Ther Pat | Patent review of acetylcholinesterase inhibitors, including those used in myasthenia gravis |
+| [4248323](https://pubmed.ncbi.nlm.nih.gov/4248323/) | 1970 | Animal study | J Neurol Neurosurg Psychiatry | Dogs with myasthenia gravis recovered after rest or neostigmine |
+| [1179220](https://pubmed.ncbi.nlm.nih.gov/1179220/) | 1975 | Animal study | Science | Passive transfer of patient immunoglobulin to mice caused myasthenic changes, reversed by neostigmine |
+| [23460475](https://pubmed.ncbi.nlm.nih.gov/23460475/) | 2013 | Animal study | Muscle Nerve | Compared crotamine and neostigmine on neuromuscular transmission in myasthenic rats |
+
+---
 
 ## Canada Market Information
 
@@ -95,21 +109,33 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+---
+
 ## Safety Considerations
 
 Please refer to the package insert for safety information.
+
+The mechanism suggests the following points for careful review. They are not drawn from label text:
+- Overdosing can cause cholinergic crisis.
+- Bradycardia, bronchospasm, and increased secretions need monitoring.
+- Co-administration of atropine or glycopyrrolate should be considered.
+- Some congenital myasthenic subtypes can worsen with acetylcholinesterase inhibitors.
+
+---
 
 ## Conclusion and Next Steps
 
 **Decision: Hold**
 
 **Rationale:**
-The prediction rests on a high model score and on known pharmacology in myasthenia gravis. No clinical trials exist, and the literature is mostly old, mechanistic or animal work that does not directly study the broad predicted disease category.
+The mechanistic link to autoimmune neuromuscular disease is plausible, but the predicted category is broad. No registered trials or randomized evidence exist, and no cited study evaluates this exact category. Local licence records carry no indication text, so any established symptomatic use cannot be confirmed from this data.
 
 **To proceed, the following is needed:**
-- Narrow the prediction to a specific disease (for example, autoimmune myasthenia gravis) and review controlled clinical evidence for it
-- Mechanism of action data and Health Canada package insert warnings and contraindications
-- A safety review before any new-use assessment
+- Package insert warnings, contraindications, and approved indications from Health Canada
+- Mechanism of action data from DrugBank
+- A specific target disease (for example, a defined autoimmune neuromuscular disorder) and a check of current label and guideline status
+- Human clinical or randomized evidence in that specific disease
+- A monitoring plan for cholinergic crisis and cardiorespiratory effects
 
 <!-- review:begin log -->
 
@@ -119,7 +145,7 @@ Below is the review log for this page. A statement that mechanism-of-action data
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
-| 2026-12-21 | "Detailed mechanism-of-action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: neostigmine prescribing information, Medical Purchasing Solutions, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=95fb1b3d-be9a-fdb4-e053-2a95a90a5e90) |
+| 2026-12-21 | "Detailed mechanism-of-action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | No longer present after the report was regenerated (2026-12-22: 報告 2026-12-22 重產，原句已不在頁面（checker 已確認新文字與事實層一致）; was: Statement that mechanism-of-action data were not available replaced with a sourced excerpt) | [DailyMed: neostigmine prescribing information, Medical Purchasing Solutions, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=95fb1b3d-be9a-fdb4-e053-2a95a90a5e90) |
 
 <!-- review:end log -->
 

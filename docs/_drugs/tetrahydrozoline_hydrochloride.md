@@ -4,15 +4,18 @@ title: Tetrahydrozoline Hydrochloride
 parent: Model Prediction Only (L5)
 nav_order: 1072
 evidence_level: L5
-indication_count: 0
-last_modified_at: 2026-12-22
-description: "Tetrahydrozoline Hydrochloride: predicted new indication nasal cavity disease (evidence level L5). In Canada: 10 DINs (9 marketed)"
+indication_count: 1
+drugbank_id: DB06764
+monitor_inn: "Tetryzoline"
+predicted_indications: ["nasal cavity disease"]
+last_modified_at: 2026-12-23
+description: "Tetrahydrozoline Hydrochloride: predicted new indication Nasal cavity disease (evidence level L5). In Canada: 10 DINs (9 marketed)"
 ---
 
 # Tetrahydrozoline Hydrochloride
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **0** 
+Evidence Level: **L5** | Predicted Indications: **1** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -31,46 +34,54 @@ Evidence Level: **L5** | Predicted Indications: **0**
 
 </div>
 
-## Tetrahydrozoline Hydrochloride: imidazoline alpha-adrenergic agonist (vasoconstrictor) → nasal cavity disease
+## Tetrahydrozoline Hydrochloride: Nasal cavity disease
 {: .text-alpha }
 
 ## One-Sentence Summary
 
-Tetrahydrozoline hydrochloride is an imidazoline alpha-adrenergic agonist, marketed in Canada mainly as eye drops.
-The TxGNN model predicts it may be relevant to **nasal cavity disease**, with a prediction score of **0.9998**.
-There are currently **no clinical trials** and **no publications** supporting this direction, so the prediction rests on the model output alone.
+Tetrahydrozoline hydrochloride is an imidazoline-class alpha-adrenergic agonist that is marketed in Canada.
+The TxGNN model predicts it may be useful for **nasal cavity disease**, with a score of 0.9998.
+No clinical trials or publications in the data compiled for this report directly support this prediction, so it remains a research question.
+
+---
 
 ## Quick Overview
 
 | Item | Content |
 |------|------|
 | Original Indication | Not recorded in the local data |
-| Predicted New Indication | nasal cavity disease |
+| Predicted New Indication | Nasal cavity disease |
 | TxGNN Prediction Score | 0.9998 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 9 of 10; cancelled: 1) |
 | Number of DINs | 10 (marketed: 9) |
 | Recommended Decision | Hold |
 
+---
+
 ## Why is This Prediction Reasonable?
 
-Detailed mechanism of action data is not available in the data compiled for this report. Based on general pharmacological knowledge, tetrahydrozoline is an imidazoline alpha-adrenergic agonist. It constricts blood vessels in the mucosa, which reduces swelling and congestion.
+Detailed mechanism of action data is not available for this report. The following comes from general pharmacological knowledge, not from the compiled data. Tetrahydrozoline is an imidazoline alpha-adrenergic agonist. Applied topically, it constricts blood vessels in the mucosa, which reduces swelling and congestion. This makes it plausible for **symptomatic relief of nasal congestion**.
 
-This supports a plausible link to symptomatic relief of nasal congestion. The same vasoconstrictor action that reduces redness and swelling in the eye could, in principle, reduce swelling of the nasal lining.
+The prediction is much broader than that. "Nasal cavity disease" covers many conditions, including tumours, septal disorders, polyps and infections. A vasoconstrictor would not treat the underlying cause of any of these. The mechanistic link is therefore reasonable only for congestion-type symptoms. Similarity to the original use and route compatibility have not been assessed.
 
-However, "nasal cavity disease" is a very broad category. It also covers structural, infectious and neoplastic conditions, and a vasoconstrictor would not be expected to treat those. The mechanistic link therefore supports only symptomatic congestion relief, not the whole category. The similarity to the original use and the route compatibility have not yet been assessed. The products listed below are not recorded as nasal formulations in the local data.
+---
 
 ## Clinical Trial Evidence
 
 Currently no related clinical trials registered.
 
+---
+
 ## Literature Evidence
 
 Currently no related literature available.
 
+---
+
 ## Canada Market Information
 
-Ten licences are recorded: 2 valid single-ingredient products, 7 valid combination products and 1 cancelled combination product. Dosage form and approved indication text are not recorded for these licences.
+Of the 10 licences, 9 are valid (2 single-ingredient and 7 combination products) and 1 combination licence is cancelled. The records carry no dosage form or approved-indication text. The two valid single-ingredient licences are:
 
 <!-- licenses:begin -->
 
@@ -91,23 +102,29 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+The product names suggest these are eye-drop products. Whether a nasal formulation exists in Canada is not recorded in the data.
+
+---
+
 ## Safety Considerations
 
-Please refer to the package insert for safety information. No warning, contraindication or drug-interaction data were available in the data compiled for this report.
+Please refer to the package insert for safety information.
+
+---
 
 ## Conclusion and Next Steps
 
 **Decision: Hold**
 
 **Rationale:**
-The prediction score is very high (0.9998), but no clinical trial or publication directly studies this drug in nasal cavity disease, so the evidence level is L5. The target category is also too broad for the drug's mechanism, which would at most support relief of nasal congestion.
+The only support is the model prediction (evidence level L5). No trial or publication directly studies tetrahydrozoline for nasal cavity disease. The plausible mechanism covers only symptomatic congestion, not the broad disease category predicted.
 
 **To proceed, the following is needed:**
-- Narrow the target to a specific indication, such as symptomatic nasal congestion
-- Mechanism of action data from DrugBank
-- Package insert warnings and contraindications from Health Canada (currently blocking safety screening)
-- Route and formulation compatibility assessment, since the listed products are not recorded as nasal formulations
-- A search for clinical studies of tetrahydrozoline in nasal conditions
+- Define a specific, narrower target indication (e.g. symptomatic nasal congestion) rather than the broad "nasal cavity disease"
+- Search for and review clinical studies of tetrahydrozoline in that specific nasal condition
+- Obtain mechanism of action data from a drug database
+- Obtain and review the package insert warnings and contraindications for each licensed product
+- Confirm route and formulation compatibility, since the licensed products appear to be ophthalmic
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

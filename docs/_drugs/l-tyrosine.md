@@ -4,15 +4,18 @@ title: L-Tyrosine
 parent: Model Prediction Only (L5)
 nav_order: 611
 evidence_level: L5
-indication_count: 0
-last_modified_at: 2026-12-22
-description: "L-Tyrosine: predicted new indication cauda equina syndrome (evidence level L5). In Canada: at least 20 DINs"
+indication_count: 10
+drugbank_id: DB00135
+monitor_inn: "Tyrosine"
+predicted_indications: ["cauda equina syndrome", "obsolete neurogenic bladder (disease)", "angle-closure glaucoma", "hyperthyroidism", "postural orthostatic tachycardia syndrome", "hyperthyroxinemia", "resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta", "traumatic glaucoma", "aqueous misdirection", "neovascular glaucoma"]
+last_modified_at: 2026-12-23
+description: "L-Tyrosine: predicted new indication Cauda equina syndrome (evidence level L5). In Canada: at least 20 DINs"
 ---
 
 # L-Tyrosine
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **0** 
+Evidence Level: **L5** | Predicted Indications: **10** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -31,20 +34,20 @@ Evidence Level: **L5** | Predicted Indications: **0**
 
 </div>
 
-## L-Tyrosine: Amino acid precursor → Cauda equina syndrome
+## L-Tyrosine: Cauda equina syndrome
 {: .text-alpha }
 
 ## One-Sentence Summary
 
-L-Tyrosine is an amino acid that serves as a building block for catecholamines and thyroid hormones.
-The TxGNN model predicts it may be effective for **cauda equina syndrome**, but this is a computational prediction only, with **no clinical trials** and **no publications** currently supporting this direction.
+L-Tyrosine is an amino acid that serves as a building block for catecholamines (such as norepinephrine) and thyroid hormones.
+The TxGNN model predicts it may be relevant to **cauda equina syndrome**, but **no clinical trials and no publications** directly study this disease, so the prediction rests on the model alone.
 
 ## Quick Overview
 
 | Item | Content |
 |------|------|
 | Original Indication | Not recorded in the local data |
-| Predicted New Indication | cauda equina syndrome |
+| Predicted New Indication | Cauda equina syndrome |
 | TxGNN Prediction Score | 0.9977 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs on record: at least 20) |
@@ -53,17 +56,17 @@ The TxGNN model predicts it may be effective for **cauda equina syndrome**, but 
 
 ## Why is This Prediction Reasonable?
 
-Currently, detailed mechanism of action data is not available. L-Tyrosine is known as a precursor of dopamine, norepinephrine and thyroid hormones, but the data compiled for this report do not identify a mechanism linking it to cauda equina syndrome.
+Detailed mechanism-of-action data is not available for L-tyrosine in the data compiled for this report. What is generally known is that L-tyrosine is a precursor of catecholamines and thyroid hormones.
 
-Cauda equina syndrome is a compressive injury of the lumbosacral nerve roots. No plausible biological route from a nutrient amino acid to the treatment of this condition is evident. The high TxGNN score is a model output only and should not be read as evidence of benefit.
+No mechanistic link between L-tyrosine and cauda equina syndrome, a compressive injury of the lumbosacral nerve roots, is supported by the data. The high score is a computational output only and is not backed by any study, so it should be treated as a hypothesis for investigation, not as a finding.
 
 ## Clinical Trial Evidence
 
-Currently no related clinical trials registered.
+Currently no related clinical trials registered for cauda equina syndrome.
 
 ## Literature Evidence
 
-Currently no related literature available.
+Currently no related literature available for cauda equina syndrome.
 
 ## Canada Market Information
 
@@ -98,24 +101,24 @@ The data contain only part of the DINs for this ingredient; the list may be inco
 
 <!-- licenses:end -->
 
-At least 20 licences were found, and this list may be partial. All of the listed licences are for combination products (for example parenteral nutrition amino acid solutions), so they do not describe how L-tyrosine alone is approved or marketed.
+The data compiled for this report list at least 20 valid licences, and the list may be partial. All listed products are combination products (for example, parenteral nutrition products such as CLINIMIX, TRAVASOL, PRIMENE, OLIMEL and SMOFKABIVEN) that contain L-tyrosine alongside other ingredients; none is a single-ingredient L-tyrosine product. The licence records carry no dosage form or indication text. Because these are combination licences, they do not describe how single-ingredient L-tyrosine is approved or marketed.
 
 ## Safety Considerations
 
-Please refer to the package insert for safety information. No drug interactions were found in the data compiled for this report.
+Please refer to the package insert for safety information. No drug interaction records were found in the data compiled for this report.
 
 ## Conclusion and Next Steps
 
 **Decision: Hold**
 
 **Rationale:**
-The prediction rests on a model score alone. No trials or publications address cauda equina syndrome, and no mechanistic rationale is apparent, so the evidence level is L5.
+The prediction for cauda equina syndrome has no supporting trials or publications, and no plausible mechanism is evident. The evidence level is L5 (model prediction only).
 
 **To proceed, the following is needed:**
-- Mechanism of action data for L-tyrosine and a plausible biological link to cauda equina syndrome
-- Preclinical or clinical studies that directly address cauda equina syndrome
-- Package insert warnings and contraindications from Health Canada
-- Single-ingredient product licence and indication information, if any exists
+- Mechanism-of-action data for L-tyrosine
+- Any preclinical or clinical study that directly examines L-tyrosine in cauda equina syndrome or related nerve-root injury
+- Package insert warnings and contraindications from Health Canada for safety screening
+- Confirmation of a single-ingredient L-tyrosine product and its route of administration, if one is to be developed
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

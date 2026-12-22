@@ -4,15 +4,18 @@ title: Chlormethine
 parent: Model Prediction Only (L5)
 nav_order: 201
 evidence_level: L5
-indication_count: 0
-last_modified_at: 2026-12-22
-description: "Chlormethine: predicted new indication 復發緩解型多發性硬化 (relapsing-remitting multiple sclerosis) (evidence level L5). Approved use: Not recorded"
+indication_count: 2
+drugbank_id: DB00888
+monitor_inn: "Mechlorethamine"
+predicted_indications: ["relapsing-remitting multiple sclerosis", "follicular lymphoma"]
+last_modified_at: 2026-12-23
+description: "Chlormethine: predicted new indication Relapsing-remitting multiple sclerosis (evidence level L5). In Canada: 1 DIN (1 marketed)"
 ---
 
 # Chlormethine
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **0** 
+Evidence Level: **L5** | Predicted Indications: **2** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -31,40 +34,52 @@ Evidence Level: **L5** | Predicted Indications: **0**
 
 </div>
 
-## Chlormethine: Nitrogen mustard alkylating agent → 復發緩解型多發性硬化 (relapsing-remitting multiple sclerosis)
+## Chlormethine: Relapsing-remitting multiple sclerosis
 {: .text-alpha }
 
 ## One-Sentence Summary
 
-Chlormethine is a nitrogen mustard alkylating agent. The TxGNN model predicts it may be effective for **復發緩解型多發性硬化 (relapsing-remitting multiple sclerosis)**, with a score of 0.9913. However, **no clinical trials and no publications** directly support this prediction, so it rests on the model prediction alone.
+Chlormethine is a nitrogen mustard alkylating agent that is currently marketed in Canada.
+The TxGNN model predicts it may be effective for **relapsing-remitting multiple sclerosis**, with a score of 0.9913.
+However, there are **no registered clinical trials** and **no publications** on chlormethine in this disease, so the prediction rests on the model alone.
+
+---
 
 ## Quick Overview
 
 | Item | Content |
 |------|------|
-| Original Indication | Not recorded |
-| Predicted New Indication | 復發緩解型多發性硬化 (relapsing-remitting multiple sclerosis) |
+| Original Indication | Not recorded in the local data |
+| Predicted New Indication | Relapsing-remitting multiple sclerosis |
 | TxGNN Prediction Score | 0.9913 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 1 of 1) |
 | Number of DINs | 1 (marketed: 1) |
 | Recommended Decision | Hold |
 
+---
+
 ## Why is This Prediction Reasonable?
 
-According to the Mechanism of Action section of the US FDA-approved prescribing information for chlormethine: "Mechlorethamine, also known as nitrogen mustard, is an alkylating agent which inhibits rapidly proliferating cells." ([DailyMed: Valchlor (mechlorethamine hydrochloride) prescribing information, Helsinn Therapeutics (U.S.), Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6a52e4c2-6a9f-4ebb-bc77-046b4f8bcd57), label version 2024-11-20; accessed 2026-12-22.) Chlormethine is known as a bifunctional alkylating agent of the nitrogen mustard class. Such agents cross-link DNA and are cytotoxic to rapidly dividing cells, including lymphocytes, and have immunosuppressive effects.
+According to the Mechanism of Action section of the US FDA-approved prescribing information for chlormethine: "Mechlorethamine, also known as nitrogen mustard, is an alkylating agent which inhibits rapidly proliferating cells." ([DailyMed: Valchlor (mechlorethamine hydrochloride) prescribing information, Helsinn Therapeutics (U.S.), Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6a52e4c2-6a9f-4ebb-bc77-046b4f8bcd57), label version 2024-11-20; accessed 2026-12-22.) Chlormethine belongs to the nitrogen mustard class of DNA-alkylating agents. These agents damage DNA and deplete rapidly dividing cells, including lymphocytes. Because relapsing-remitting multiple sclerosis is driven by immune cells, a lymphocyte-depleting agent is a plausible fit for the disease.
 
-Multiple sclerosis is an immune-mediated disease in which autoreactive lymphocytes are thought to drive damage to the nervous system. A hypothetical link is therefore that an agent which depletes lymphocytes might dampen this process. This remains a theoretical argument only.
+Related cytotoxic agents such as cyclophosphamide and mitoxantrone have been used in aggressive forms of multiple sclerosis. This is an inference from drug class only. It is not evidence for chlormethine itself, and no study in the data compiled for this report tests chlormethine in this disease.
 
-There are important barriers. The toxicity profile of this drug class (bone marrow suppression, tissue-damaging vesicant activity, gonadal toxicity, risk of secondary malignancy) is a serious concern in a chronic, non-malignant disease. Several better-tolerated, approved disease-modifying therapies already exist for this condition. The data compiled for this report contain no study that tests chlormethine in this disease.
+There are also major concerns about fit. Systemic exposure to chlormethine is associated with myelosuppression, tissue-damaging (vesicant) effects, secondary malignancy and infertility. These risks are poorly suited to a chronic, non-malignant disease that already has many approved disease-modifying therapies. The score is a computational prediction and needs independent validation before any further consideration.
+
+---
 
 ## Clinical Trial Evidence
 
 Currently no related clinical trials registered.
 
+---
+
 ## Literature Evidence
 
 Currently no related literature available.
+
+---
 
 ## Canada Market Information
 
@@ -78,32 +93,38 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+---
+
 ## Cytotoxicity
 
 | Item | Content |
 |------|------|
 | Cytotoxicity Classification | Conventional cytotoxic (nitrogen mustard alkylating agent) |
-| Myelosuppression Risk | Please refer to the package insert warnings and precautions (myelosuppression is a recognised concern for this class) |
+| Myelosuppression Risk | Please refer to the package insert warnings and precautions |
 | Emetogenicity Classification | Please refer to the package insert warnings and precautions |
-| Monitoring Items | Please refer to the package insert warnings and precautions; complete blood count and liver and renal function are generally considered for alkylating agents |
-| Handling Protection | Follow cytotoxic drug handling regulations; please refer to the package insert |
+| Monitoring Items | Haematological parameters (CBC with differential), liver and renal function; please confirm against the package insert |
+| Handling Protection | Follow cytotoxic drug handling regulations |
+
+---
 
 ## Safety Considerations
 
 Please refer to the package insert for safety information.
+
+---
 
 ## Conclusion and Next Steps
 
 **Decision: Hold**
 
 **Rationale:**
-The prediction has a high model score (0.9913) but no clinical trials or publications that study chlormethine in relapsing-remitting multiple sclerosis, so the evidence level is L5. The expected toxicity of an alkylating agent in a chronic non-malignant disease, together with existing approved therapies, makes progression unjustified at this time.
+The high TxGNN score (0.9913) is not backed by any clinical trial or publication on chlormethine in relapsing-remitting multiple sclerosis, so the evidence level is L5. The toxicity profile of a cytotoxic alkylating agent is also a poor match for a chronic, non-malignant disease with many approved therapies.
 
 **To proceed, the following is needed:**
-- Any preclinical or clinical study directly testing chlormethine in relapsing-remitting multiple sclerosis
-- Mechanism of action data for chlormethine
-- Package insert warnings and contraindications from Health Canada
-- A benefit-risk comparison against currently approved multiple sclerosis therapies
+- Independent validation of the prediction, such as preclinical or mechanistic studies in multiple sclerosis models
+- Detailed mechanism of action data for chlormethine
+- Health Canada package insert warnings and contraindications, to complete safety screening
+- A risk-benefit assessment against approved disease-modifying therapies, including a plan for managing cytotoxic toxicity
 
 <!-- review:begin log -->
 

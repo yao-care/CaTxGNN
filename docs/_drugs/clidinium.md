@@ -3,6 +3,7 @@ layout: default
 title: Clidinium
 parent: Model Prediction Only (L5)
 nav_order: 205
+drugbank_id: DB00771
 evidence_level: L5
 indication_count: 9
 monitor_inn: "Clidinium"

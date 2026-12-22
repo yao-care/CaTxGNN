@@ -3,6 +3,7 @@ layout: default
 title: Glatiramer
 parent: Model Prediction Only (L5)
 nav_order: 432
+drugbank_id: DB05259
 evidence_level: L5
 indication_count: 1
 last_modified_at: 2026-11-24

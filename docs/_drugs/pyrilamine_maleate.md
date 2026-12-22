@@ -4,15 +4,18 @@ title: Pyrilamine Maleate
 parent: Model Prediction Only (L5)
 nav_order: 937
 evidence_level: L5
-indication_count: 0
-last_modified_at: 2026-12-22
-description: "Pyrilamine Maleate: predicted new indication nasal cavity disease (evidence level L5). Approved use: Not recorded"
+indication_count: 1
+drugbank_id: DB06691
+monitor_inn: "Mepyramine"
+predicted_indications: ["nasal cavity disease"]
+last_modified_at: 2026-12-23
+description: "Pyrilamine Maleate: predicted new indication Nasal cavity disease (evidence level L5). In Canada: 2 DINs (2 marketed)"
 ---
 
 # Pyrilamine Maleate
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **0** 
+Evidence Level: **L5** | Predicted Indications: **1** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -31,43 +34,54 @@ Evidence Level: **L5** | Predicted Indications: **0**
 
 </div>
 
-## Pyrilamine Maleate: H1 receptor antagonist → nasal cavity disease
+## Pyrilamine Maleate: Nasal cavity disease
 {: .text-alpha }
 
 ## One-Sentence Summary
 
-Pyrilamine maleate is a first-generation histamine H1 receptor antagonist (antihistamine).
-The TxGNN model predicts it may be effective for **nasal cavity disease**, but the data compiled for this report contain **no clinical trials** and only **3 preclinical animal publications**, none of which tests pyrilamine itself.
+Pyrilamine maleate (mepyramine) is a first-generation histamine H1 receptor antagonist. The TxGNN model predicts it may be useful for **nasal cavity disease**, with a prediction score of **0.9974**. The data compiled for this report contain **no clinical trials** and **3 publications**. All three are guinea pig studies of allergic rhinitis, and none of them tests pyrilamine.
+
+---
 
 ## Quick Overview
 
 | Item | Content |
 |------|------|
-| Original Indication | Not recorded |
-| Predicted New Indication | nasal cavity disease |
+| Original Indication | Not recorded in the local data |
+| Predicted New Indication | Nasal cavity disease |
 | TxGNN Prediction Score | 0.9974 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 2 of 2) |
 | Number of DINs | 2 (marketed: 2) |
 | Recommended Decision | Hold |
 
+---
+
 ## Why is This Prediction Reasonable?
 
-Detailed mechanism of action data is not available in the data compiled for this report. Pyrilamine (mepyramine) is, however, known as a first-generation H1 receptor antagonist. Histamine drives many nasal symptoms of allergic rhinitis, including sneezing, rhinorrhea, congestion and nasal hyperresponsiveness, so H1 blockade is a plausible mechanism for nasal disease.
+Detailed mechanism-of-action data are not available for this drug. Based on its pharmacological class, pyrilamine blocks histamine H1 receptors. In rhinitis, histamine acting on these receptors drives sneezing, rhinorrhea, nasal itching, increased vascular permeability and nasal hyperresponsiveness. Blocking this pathway fits nasal cavity disease, particularly allergic rhinitis.
 
-The three retrieved papers are guinea pig models of antigen-induced rhinitis and histamine-induced nasal hyperresponsiveness. They support the histamine pathway as a target. None of them directly studies pyrilamine in nasal cavity disease: one tests fexofenadine, another H1-class pharmacology. The link is therefore indirect and unconfirmed in humans. Because no cited study directly addresses pyrilamine for this disease, the evidence level is capped at L5 (model prediction only), even though the score is high.
+The score of 0.9974 is consistent with this class-level biology. It is a model output, not clinical evidence, and should not be read as a probability of efficacy. Because the data on the drug's mechanism and original use are incomplete, the score may simply reflect an antihistamine use that is already known. It may not point to a new repurposing opportunity. Product labelling should be checked before this is treated as novel.
+
+---
 
 ## Clinical Trial Evidence
 
 Currently no related clinical trials registered.
 
+---
+
 ## Literature Evidence
 
 | PMID | Year | Type | Journal | Key Findings |
 |------|-----|------|------|---------|
-| [16037679](https://pubmed.ncbi.nlm.nih.gov/16037679/) | 2005 | Preclinical animal study | Pharmacology | Guinea pig model of antigen-induced rhinitis; tests fexofenadine, another H1 antagonist, to examine its effect on nasal congestion. Not pyrilamine. |
-| [14737014](https://pubmed.ncbi.nlm.nih.gov/14737014/) | 2003 | Preclinical animal study | Journal of Pharmacological Sciences | Acquired nasal hyperresponsiveness aggravates antigen-induced nasal blockage and sneezing in guinea pigs. |
-| [10624769](https://pubmed.ncbi.nlm.nih.gov/10624769/) | 1999 | Preclinical animal study | The European Respiratory Journal | Repeated cedar pollen exposure produces nasal hyperresponsiveness to histamine in guinea pigs. |
+| [16037679](https://pubmed.ncbi.nlm.nih.gov/16037679/) | 2005 | Animal study | Pharmacology | Fexofenadine (an H1 antagonist, not pyrilamine) was tested in a guinea pig model of antigen-induced rhinitis, with a focus on how it relieves nasal congestion. |
+| [14737014](https://pubmed.ncbi.nlm.nih.gov/14737014/) | 2003 | Animal study | Journal of Pharmacological Sciences | In guinea pigs, acquired nasal hyperresponsiveness aggravated antigen-induced nasal blockage and sneezing. |
+| [10624769](https://pubmed.ncbi.nlm.nih.gov/10624769/) | 1999 | Animal study | The European Respiratory Journal | In guinea pigs, repeated cedar pollen exposure produced nasal hyperresponsiveness to histamine, a feature of allergic rhinitis. |
+
+These studies support the biological role of histamine in nasal disease. None of them tests pyrilamine, and none is a human study. They therefore cannot be counted as direct evidence for this prediction.
+
+---
 
 ## Canada Market Information
 
@@ -82,24 +96,29 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
-Both licences are for combination products, so they do not describe how pyrilamine alone is approved or marketed.
+Health Canada records show the drug on the market only as an ingredient in combination products. These combination licences therefore do not describe how pyrilamine alone is approved or marketed in Canada.
+
+---
 
 ## Safety Considerations
 
 Please refer to the package insert for safety information.
+
+---
 
 ## Conclusion and Next Steps
 
 **Decision: Hold**
 
 **Rationale:**
-The prediction score is high and the H1 blockade mechanism is plausible, but no clinical trial exists and no cited study tests pyrilamine in nasal cavity disease. The supporting papers are animal models, and safety data have not been retrieved.
+The prediction score is very high, and the histamine H1 mechanism plausibly fits nasal disease. However, the supporting literature consists only of animal studies of a related condition, and none of them involves pyrilamine. There are no registered clinical trials, so the evidence level is L5 (model prediction only). Safety data and mechanism data are also missing.
 
 **To proceed, the following is needed:**
-- Health Canada package insert warnings and contraindications
-- Mechanism of action data (for example from DrugBank)
-- Studies that directly test pyrilamine in nasal conditions (preclinical or clinical)
-- Clarification of the single-ingredient regulatory status, since only combination products are licensed in the data compiled
+- The Health Canada package insert warnings and contraindications (a blocking gap for safety screening)
+- Detailed mechanism of action data (for example from DrugBank)
+- Confirmation from product labelling of whether this use is already established, so that it is not mistaken for a new opportunity
+- Studies or clinical data that test pyrilamine itself in nasal disease
+- An assessment of route and dosage-form compatibility, since only combination products are currently listed
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

@@ -12,6 +12,10 @@
     "pseudoephedrine_hydrochloride": "同一 DrugBank ID（DB00852）在本批已開 pseudoephedrine_sulfate 一頁（鹽類／劑型寫法），照 2026-11-19 重複頁規則不另開頁；2026-12-21",
     "sodium_acetate_trihydrate": "同一 DrugBank ID（DB09395）在本批已開 sodium_lactate 一頁（鹽類／劑型寫法），照 2026-11-19 重複頁規則不另開頁；2026-12-21",
     "sodium_gluconate": "同一 DrugBank ID（DB09395）在本批已開 sodium_lactate 一頁（鹽類／劑型寫法），照 2026-11-19 重複頁規則不另開頁；2026-12-21",
-    "beta-carotene": "站上已有同一個藥的公開頁 beta_carotene（只差分隔符號），照 2026-11-19 重複頁規則不另開頁；2026-12-22"
+    "beta-carotene": "站上已有同一個藥的公開頁 beta_carotene（只差分隔符號），照 2026-11-19 重複頁規則不另開頁；2026-12-22",
+    "l-threonine": {
+      "reason": "重複頁：本藥的公開頁是 threonine（DB00156），l-threonine 是同一成分的另一種寫法、已 noindex 不對外發布",
+      "checked": "2026-12-22"
+    }
   }
 }

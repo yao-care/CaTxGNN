@@ -3,6 +3,7 @@ layout: default
 title: Losartan
 parent: Model Prediction Only (L5)
 nav_order: 561
+drugbank_id: DB00678
 evidence_level: L5
 indication_count: 7
 last_modified_at: 2026-11-24

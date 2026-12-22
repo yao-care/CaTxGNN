@@ -4,15 +4,18 @@ title: Lysine
 parent: Model Prediction Only (L5)
 nav_order: 676
 evidence_level: L5
-indication_count: 0
-last_modified_at: 2026-12-22
-description: "Lysine: predicted new indication Gastroparesis (evidence level L5). Approved use: —"
+indication_count: 3
+drugbank_id: DB00123
+monitor_inn: "L-Lysine"
+predicted_indications: ["gastroparesis (disease)", "congenital prothrombin deficiency", "obsolete vitamin D deficiency"]
+last_modified_at: 2026-12-23
+description: "Lysine: predicted new indication Gastroparesis (disease) (evidence level L5). In Canada: at least 20 DINs"
 ---
 
 # Lysine
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **0** 
+Evidence Level: **L5** | Predicted Indications: **3** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -31,43 +34,56 @@ Evidence Level: **L5** | Predicted Indications: **0**
 
 </div>
 
-## Lysine: essential amino acid → Gastroparesis
+## Lysine: Gastroparesis (disease)
 {: .text-alpha }
 
 ## One-Sentence Summary
 
-Lysine is an essential amino acid, used mainly as a nutritional component, and the TxGNN model predicts it may be relevant to **Gastroparesis**.
-No clinical trials are registered for this direction, and the single publication found is a stem-cell delivery study that does not test lysine.
+Lysine is an essential amino acid. The TxGNN model predicts it may be useful for **gastroparesis**, with a score of 0.9977. The data compiled for this report contain **no clinical trials** and **1 publication**, a preclinical stem-cell delivery study in which lysine is not the studied agent. The prediction therefore rests on the model alone.
+
+---
 
 ## Quick Overview
 
 | Item | Content |
 |------|------|
-| Original Indication | — |
-| Predicted New Indication | Gastroparesis |
+| Original Indication | Not recorded in the local data |
+| Predicted New Indication | Gastroparesis (disease) |
 | TxGNN Prediction Score | 0.9977 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs on record: at least 20) |
 | Number of DINs | at least 20 |
 | Recommended Decision | Hold |
 
+---
+
 ## Why is This Prediction Reasonable?
 
-Currently, detailed mechanism of action data is not available. Lysine is an essential amino acid with no documented prokinetic or gastric-motility-modulating activity.
+Detailed mechanism of action data for lysine are not currently available, so no mechanistic rationale can be drawn from the source data.
 
-The high TxGNN score is a model output only. Nothing in the data compiled for this report links lysine to the biology of gastroparesis, which involves depletion of interstitial cells of Cajal and enteric neurons, pyloric dysfunction and delayed gastric emptying. The only associated publication concerns delivering mesenchymal stem cells from hydrogels to the stomach lumen. It says nothing about lysine as a drug.
+Lysine has no documented prokinetic or gastric-motility activity. Gastroparesis involves loss of interstitial cells of Cajal and enteric neurons, leading to delayed gastric emptying, nausea and vomiting. No established pathway connects lysine supplementation to restoring these structures.
+
+The only publication retrieved concerns delivery of mesenchymal stem cells from gelatin-alginate hydrogels to the stomach lumen. Lysine is not the therapeutic agent in that work, so any link is likely incidental, for example through amino acid-containing biomaterials. The high score is a computational output only. It is not supported by clinical or mechanistic data and should not be read as evidence of efficacy.
+
+---
 
 ## Clinical Trial Evidence
 
 Currently no related clinical trials registered.
 
+---
+
 ## Literature Evidence
 
 | PMID | Year | Type | Journal | Key Findings |
 |------|-----|------|------|---------|
-| [29414870](https://pubmed.ncbi.nlm.nih.gov/29414870/) | 2018 | Preclinical / biomaterials study | Bioengineering (Basel) | Gelatin-alginate hydrogels were explored as a way to deliver mesenchymal stem cells to the stomach lumen for gastroparesis. The study does not involve lysine. |
+| [29414870](https://pubmed.ncbi.nlm.nih.gov/29414870/) | 2018 | Preclinical / biomaterial delivery study | Bioengineering (Basel) | Explores gelatin-alginate hydrogels to deliver mesenchymal stem cells to the stomach lumen as a possible regenerative approach for gastroparesis. Lysine is not the tested therapy. |
+
+---
 
 ## Canada Market Information
+
+The licences listed below are all combination products. They do not describe how single-ingredient lysine is approved or marketed. The list is partial (at least 20 licences), and no indication text or dosage form is recorded in the local data.
 
 <!-- licenses:begin -->
 
@@ -100,24 +116,26 @@ The data contain only part of the DINs for this ingredient; the list may be inco
 
 <!-- licenses:end -->
 
-All Canadian licences found for lysine in the data compiled for this report are multi-ingredient products (for example parenteral nutrition formulations). The list may be partial, with at least 20 licences identified. These combination licences say nothing about single-ingredient lysine being approved or marketed for gastroparesis.
+---
 
 ## Safety Considerations
 
-Please refer to the package insert for safety information.
+Please refer to the package insert for safety information. No warnings, contraindications or drug interaction data were available for this report.
+
+---
 
 ## Conclusion and Next Steps
 
 **Decision: Hold**
 
 **Rationale:**
-The prediction rests on the model score alone. There are no clinical trials, and the one publication does not study lysine. No credible mechanistic link to gastroparesis has been identified, so the evidence level is L5.
+The prediction has no supporting clinical trials and no literature that studies lysine in gastroparesis. No credible mechanistic link is established, so the evidence level is L5. The safety data needed to proceed to safety screening are also missing.
 
 **To proceed, the following is needed:**
-- Mechanism of action data for lysine and a plausible rationale for effects on gastric motility or emptying
-- Preclinical or clinical studies that directly test lysine in gastroparesis
-- Package insert warnings, contraindications and interaction data
-- Assessment of whether any available lysine formulation and route could suit the proposed use
+- Package insert warnings and contraindications from Health Canada (currently blocking safety screening)
+- Mechanism of action data for lysine, for example from DrugBank
+- Preclinical or clinical studies that test lysine directly in gastroparesis or gastric-motility models
+- A documented mechanistic hypothesis explaining how lysine could affect gastric emptying
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

@@ -4,15 +4,18 @@ title: Ketorolac Tromethamine
 parent: High Evidence (L1-L2)
 nav_order: 600
 evidence_level: L2
-indication_count: 0
-last_modified_at: 2026-12-22
-description: "Ketorolac Tromethamine: predicted new indication Headache disorder (evidence level L2). Approved use: Not recorded"
+indication_count: 3
+drugbank_id: DB00465
+monitor_inn: "Ketorolac"
+predicted_indications: ["headache disorder", "rosacea conjunctivitis", "trigeminal autonomic cephalalgia"]
+last_modified_at: 2026-12-23
+description: "Ketorolac Tromethamine: predicted new indication Headache disorder (evidence level L2). In Canada: 14 DINs (11 marketed, 1 dormant)"
 ---
 
 # Ketorolac Tromethamine
 {: .fs-9 }
 
-Evidence Level: **L2** | Predicted Indications: **0** 
+Evidence Level: **L2** | Predicted Indications: **3** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -31,20 +34,18 @@ Evidence Level: **L2** | Predicted Indications: **0**
 
 </div>
 
-## Ketorolac Tromethamine: NSAID → Headache disorder
+## Ketorolac Tromethamine: Headache disorder
 {: .text-alpha }
 
 ## One-Sentence Summary
 
-Ketorolac tromethamine is a non-steroidal anti-inflammatory drug (NSAID) used for pain relief.
-The TxGNN model predicts it may be effective for **Headache disorder**, and the data compiled for this report include clinical trials and publications, mostly on acute migraine, that study this direction.
-This is closer to an established clinical practice than a new discovery, and safety information still needs to be reviewed.
+Ketorolac tromethamine is a non-steroidal anti-inflammatory drug (NSAID) that the TxGNN model predicts may be effective for **headache disorder**. Clinical trials, mostly in migraine and tension-type headache, have studied this use, but the data compiled for this report include no trial results and no publications for this indication.
 
 ## Quick Overview
 
 | Item | Content |
 |------|------|
-| Original Indication | Not recorded |
+| Original Indication | Not recorded in the local data |
 | Predicted New Indication | Headache disorder |
 | TxGNN Prediction Score | 0.9943 |
 | Evidence Level | L2 |
@@ -54,42 +55,32 @@ This is closer to an established clinical practice than a new discovery, and saf
 
 ## Why is This Prediction Reasonable?
 
-According to the Clinical Pharmacology section of the US FDA-approved prescribing information for ketorolac tromethamine: "Ketorolac tromethamine is a nonsteroidal anti-inflammatory drug (NSAID) that exhibits analgesic activity in animal models. The mechanism of action of ketorolac, like that of other NSAIDs, is not completely understood but may be related to prostaglandin synthetase inhibition." ([DailyMed: Toronova Ii Suik (ketorolac tromethamine) prescribing information, Advanced Rx of Tennessee, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=49dd153c-10e8-505b-e063-6394a90a595f), label version 2026-11-13; accessed 2026-12-21.) Based on general pharmacology, ketorolac is an NSAID that blocks cyclooxygenase (COX) enzymes and so reduces the production of prostaglandins.
+According to the Clinical Pharmacology section of the US FDA-approved prescribing information for ketorolac tromethamine: "Ketorolac tromethamine is a nonsteroidal anti-inflammatory drug (NSAID) that exhibits analgesic activity in animal models. The mechanism of action of ketorolac, like that of other NSAIDs, is not completely understood but may be related to prostaglandin synthetase inhibition." ([DailyMed: Toronova Ii Suik (ketorolac tromethamine) prescribing information, Advanced Rx of Tennessee, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=49dd153c-10e8-505b-e063-6394a90a595f), label version 2026-11-13; accessed 2026-12-22.) From general pharmacology, ketorolac is an NSAID that blocks cyclooxygenase (COX) enzymes and so reduces the production of prostaglandins.
 
-Prostaglandins contribute to inflammation and to the sensitisation of pain pathways, including those thought to be involved in migraine. Reducing them is a plausible way to relieve acute headache pain.
+Prostaglandins contribute to pain signalling and inflammation, including the processes thought to drive migraine pain. This gives a plausible reason why ketorolac could relieve acute headache.
 
-The research record is consistent with this. Ketorolac has been studied by intravenous, intramuscular and intranasal routes for migraine and tension-type headache, mainly in emergency departments. The evidence concerns treatment of acute attacks. It does not support long-term or preventive use, and "headache disorder" is a much broader category than the conditions actually studied.
+The trials listed below support the idea that researchers and emergency departments consider ketorolac a relevant headache treatment. They mainly concern **acute** attacks. They do not support long-term or preventive use across all headache disorders. Because the approved indication is not recorded in the local data, it is also unclear how far this prediction represents a truly new use.
 
 ## Clinical Trial Evidence
 
-The data compiled for this report describe the trial designs but do not include their results.
+The records describe study designs and aims only, so the last column does not report outcomes.
 
-| Trial Number | Phase | Status | Enrollment | Key Findings |
+| Trial Number | Phase | Status | Enrollment | Study Focus |
 |---------|------|------|------|---------|
 | [NCT02358681](https://clinicaltrials.gov/study/NCT02358681) | Phase 3 | Completed | 59 | Intranasal vs intravenous ketorolac for migraine in children (non-inferiority) |
 | [NCT00483717](https://clinicaltrials.gov/study/NCT00483717) | Phase 2 | Completed | 173 | Intranasal ketorolac vs placebo for acute migraine |
-| [NCT01267864](https://clinicaltrials.gov/study/NCT01267864) | Phase 4 | Completed | 330 | IV valproate vs metoclopramide vs ketorolac for acute migraine |
-| [NCT01011673](https://clinicaltrials.gov/study/NCT01011673) | Phase 4 | Completed | 123 | Metoclopramide/diphenhydramine vs ketorolac for tension-type headache |
-| [NCT01807234](https://clinicaltrials.gov/study/NCT01807234) | Phase 4 | Completed | 72 | Ketorolac nasal spray vs sumatriptan nasal spray vs placebo for migraine |
-| [NCT01596166](https://clinicaltrials.gov/study/NCT01596166) | Phase 4 | Completed | 56 | IV ketorolac plus metoclopramide for paediatric migraine |
-| [NCT06083571](https://clinicaltrials.gov/study/NCT06083571) | Phase 2 | Terminated | 41 | Intranasal vs IV ketorolac, each with oral adjuncts, for paediatric migraine |
-| [NCT03221569](https://clinicaltrials.gov/study/NCT03221569) | Phase 4 | Unknown | 60 | Ketamine vs ketorolac for tension-type headache |
-| [NCT06729047](https://clinicaltrials.gov/study/NCT06729047) | Phase 1/2 | Not yet recruiting (as registered) | 330 | Neostigmine plus atropine vs ketorolac, given preventively, for post-dural puncture headache |
+| [NCT01807234](https://clinicaltrials.gov/study/NCT01807234) | Phase 4 | Completed | 72 | Ketorolac nasal spray vs sumatriptan nasal spray vs placebo for acute migraine |
+| [NCT01267864](https://clinicaltrials.gov/study/NCT01267864) | Phase 4 | Completed | 330 | Intravenous valproate vs metoclopramide vs ketorolac for acute migraine |
+| [NCT01011673](https://clinicaltrials.gov/study/NCT01011673) | Phase 4 | Completed | 123 | Metoclopramide/diphenhydramine vs ketorolac for tension-type headache in the emergency department |
+| [NCT01596166](https://clinicaltrials.gov/study/NCT01596166) | Phase 4 | Completed | 56 | Intravenous ketorolac plus metoclopramide for migraine in children |
+| [NCT06083571](https://clinicaltrials.gov/study/NCT06083571) | Phase 2 | Terminated | 41 | Intranasal vs intravenous ketorolac, each with oral adjuncts, for migraine in children |
+| [NCT03221569](https://clinicaltrials.gov/study/NCT03221569) | Phase 4 | Unknown | 60 | Intravenous low-dose ketamine vs ketorolac for acute tension-type headache |
+| [NCT06729047](https://clinicaltrials.gov/study/NCT06729047) | Phase 1/2 | Not yet recruiting | 330 | Neostigmine plus atropine vs ketorolac to prevent headache after dural puncture |
+| [NCT04353505](https://clinicaltrials.gov/study/NCT04353505) | Phase 1 | Withdrawn | 0 | Intra-arterial dexamethasone and ketorolac for refractory headache |
 
 ## Literature Evidence
 
-| PMID | Year | Type | Journal | Key Findings |
-|------|-----|------|------|---------|
-| [31833000](https://pubmed.ncbi.nlm.nih.gov/31833000/) | 2020 | RCT | Neurol Sci | Compared IM ketorolac with oral diclofenac potassium solution for severe migraine |
-| [41321235](https://pubmed.ncbi.nlm.nih.gov/41321235/) | 2026 | Guideline | Headache | American Headache Society update on parenteral drugs for migraine in adults in the emergency department |
-| [23298250](https://pubmed.ncbi.nlm.nih.gov/23298250/) | 2013 | Systematic review | Headache | Reviewed parenteral ketorolac in acute migraine; noted that earlier evidence was conflicting |
-| [32464520](https://pubmed.ncbi.nlm.nih.gov/32464520/) | 2020 | Network meta-analysis | Clin Neurol Neurosurg | Ranked drugs for acute paediatric migraine |
-| [26790849](https://pubmed.ncbi.nlm.nih.gov/26790849/) | 2016 | Systematic review | Headache | Treatments for paediatric migraine and benign primary headache in the emergency department |
-| [25600718](https://pubmed.ncbi.nlm.nih.gov/25600718/) | 2015 | Evidence assessment | Headache | American Headache Society assessment of drugs for acute migraine in adults |
-| [24433525](https://pubmed.ncbi.nlm.nih.gov/24433525/) | 2014 | Systematic review | Headache | Parenteral treatment of episodic tension-type headache |
-| [22404708](https://pubmed.ncbi.nlm.nih.gov/22404708/) | 2012 | Review | Headache | Rescue therapy for acute migraine, including NSAIDs |
-| [33493999](https://pubmed.ncbi.nlm.nih.gov/33493999/) | 2021 | Clinical study | Pediatr Neurol | Evaluated a combination regimen including IV ketorolac for paediatric migraine |
-| [32162976](https://pubmed.ncbi.nlm.nih.gov/32162976/) | 2020 | Observational | Cephalalgia | Documented effectiveness of common treatments for status migrainosus |
+Currently no related literature available.
 
 ## Canada Market Information
 
@@ -116,7 +107,7 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
-Ketorolac tromethamine is marketed in Canada. Products with valid authorizations include Toradol, Toradol IM, Acular, Acuvail and several generic versions. The data compiled for this report do not include their dosage forms or approved indication text.
+Ketorolac tromethamine is marketed in Canada and has valid single-ingredient licences, including injectable products. Dosage forms are not recorded in the local data. Several trials used an intranasal form, and the availability of such a product in Canada cannot be confirmed from these data.
 
 ## Safety Considerations
 
@@ -127,22 +118,16 @@ Please refer to the package insert for safety information.
 **Decision: Hold**
 
 **Rationale:**
-- The evidence for acute headache, especially migraine, is reasonably good (L2). One completed Phase 3 and one completed Phase 2 randomized trial study ketorolac in migraine, alongside several Phase 4 trials and systematic reviews.
-- Package insert warnings and contraindications have not been reviewed, so safety screening cannot be completed. This is what holds the decision back, not a lack of interest in the efficacy signal.
+- Several completed randomized trials address acute headache, including one Phase 3 comparison of two ketorolac routes and placebo-controlled studies of intranasal ketorolac. Their results have not been reviewed here.
+- Package insert warnings and contraindications are missing, so safety screening cannot be completed.
 
 **To proceed, the following is needed:**
-- Canadian product monographs, to review warnings, contraindications and limits on treatment duration, and to check whether headache use is already covered by current labelling
-- Trial results and full-text publications, to confirm the size of benefit compared with placebo and other treatments
-- A narrower target, such as acute migraine or tension-type headache, with a defined route and population
-- Detailed mechanism of action data
-- A drug interaction review, including lithium: one case report describes lithium toxicity after ketorolac was added ([7928331](https://pubmed.ncbi.nlm.nih.gov/7928331/))
-
-**Other predictions:**
-
-| Predicted Indication | TxGNN Score | Evidence Level | Comment |
-|------|------|------|------|
-| Rosacea conjunctivitis | 0.9940 | L5 | No trials or publications found |
-| Trigeminal autonomic cephalalgia | 0.9939 | L5 | No efficacy results for ketorolac; the one [trial](https://clinicaltrials.gov/study/NCT04353505) was withdrawn with no participants |
+- Download and review the Health Canada product monograph for warnings, contraindications and approved indications. The review should cover gastrointestinal bleeding, kidney injury, cardiovascular and bleeding risks, and limits on treatment duration.
+- Retrieve the results and publications of the completed trials, and run a dedicated literature search for ketorolac in headache.
+- Define the target condition more narrowly, for example acute migraine or acute tension-type headache.
+- Obtain detailed mechanism of action data.
+- Confirm which routes and dosage forms are available in Canada.
+- Assess the risk of medication-overuse headache with repeated use.
 
 <!-- review:begin log -->
 
@@ -152,7 +137,7 @@ Below is the review log for this page. A statement that mechanism-of-action data
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
-| 2026-12-21 | "Detailed mechanism of action data were not available for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Toronova Ii Suik (ketorolac tromethamine) prescribing information, Advanced Rx of Tennessee, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=49dd153c-10e8-505b-e063-6394a90a595f) |
+| 2026-12-21 | "Detailed mechanism of action data were not available for this report" replaced with a sourced mechanism-of-action statement | No longer present after the report was regenerated (2026-12-22: 報告 2026-12-22 重產，原句已不在頁面（checker 已確認新文字與事實層一致）; was: Statement that mechanism-of-action data were not available replaced with a sourced excerpt) | [DailyMed: Toronova Ii Suik (ketorolac tromethamine) prescribing information, Advanced Rx of Tennessee, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=49dd153c-10e8-505b-e063-6394a90a595f) |
 
 <!-- review:end log -->
 

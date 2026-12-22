@@ -3,6 +3,7 @@ layout: default
 title: Cyclobenzaprine
 parent: Moderate Evidence (L3-L4)
 nav_order: 230
+drugbank_id: DB00924
 evidence_level: L3
 indication_count: 3
 last_modified_at: 2026-11-24

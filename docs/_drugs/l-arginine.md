@@ -4,15 +4,18 @@ title: L-Arginine
 parent: Moderate Evidence (L3-L4)
 nav_order: 602
 evidence_level: L4
-indication_count: 0
-last_modified_at: 2026-12-22
-description: "L-Arginine: predicted new indication gastroparesis (evidence level L4). Approved use: See local licence records"
+indication_count: 1
+drugbank_id: DB00125
+monitor_inn: "Arginine"
+predicted_indications: ["gastroparesis (disease)"]
+last_modified_at: 2026-12-23
+description: "L-Arginine: predicted new indication Gastroparesis (disease) (evidence level L4). In Canada: at least 20 DINs"
 ---
 
 # L-Arginine
 {: .fs-9 }
 
-Evidence Level: **L4** | Predicted Indications: **0** 
+Evidence Level: **L4** | Predicted Indications: **1** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -31,14 +34,14 @@ Evidence Level: **L4** | Predicted Indications: **0**
 
 </div>
 
-## L-Arginine: nitric oxide precursor amino acid → gastroparesis
+## L-Arginine: Gastroparesis (disease)
 {: .text-alpha }
 
 ## One-Sentence Summary
 
-L-Arginine is an amino acid that serves as the substrate for nitric oxide synthase.
-The TxGNN model predicts it may be useful for **gastroparesis**.
-Evidence is early: **no registered clinical trials** were found, and the **9 publications** retrieved are preclinical studies or a case report, with no human efficacy data.
+L-arginine is an amino acid and the substrate for nitric oxide synthase, and it is marketed in Canada, including as a single-ingredient injection.
+The TxGNN model predicts it may be useful for **Gastroparesis**, but the support is **entirely preclinical**: **0 clinical trials** and **9 publications** (mostly animal studies) are currently on record.
+Only one study directly links L-arginine to gastroparesis, a mouse study.
 
 ---
 
@@ -46,8 +49,8 @@ Evidence is early: **no registered clinical trials** were found, and the **9 pub
 
 | Item | Content |
 |------|------|
-| Original Indication | See local licence records |
-| Predicted New Indication | gastroparesis |
+| Original Indication | Not recorded in the local data |
+| Predicted New Indication | Gastroparesis (disease) |
 | TxGNN Prediction Score | 0.9942 |
 | Evidence Level | L4 |
 | Canada Market Status | Marketed (marketed DINs on record: at least 20) |
@@ -58,16 +61,16 @@ Evidence is early: **no registered clinical trials** were found, and the **9 pub
 
 ## Why is This Prediction Reasonable?
 
-According to the Clinical Pharmacology section of the US FDA-approved prescribing information for l-arginine: "Intravenous infusion of R-Gene ® 10 often induces a pronounced rise in the plasma level of human growth hormone (HGH) in subjects with intact pituitary function. This rise is usually diminished or absent in patients with impairment of this function." ([DailyMed: R-Gene (arginine hydrochloride) prescribing information, Pharmacia & Upjohn Company LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6accf33f-9841-4327-8923-93c42020ef12), label version 2024-04-02; accessed 2026-12-21.) The mechanistic link below comes from the pharmacological rationale and the retrieved preclinical literature.
+According to the Clinical Pharmacology section of the US FDA-approved prescribing information for l-arginine: "Intravenous infusion of R-Gene ® 10 often induces a pronounced rise in the plasma level of human growth hormone (HGH) in subjects with intact pituitary function. This rise is usually diminished or absent in patients with impairment of this function." ([DailyMed: R-Gene (arginine hydrochloride) prescribing information, Pharmacia & Upjohn Company LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6accf33f-9841-4327-8923-93c42020ef12), label version 2024-04-02; accessed 2026-12-22.) Based on known biochemistry, L-arginine is the substrate of nitric oxide synthase (NOS), which produces nitric oxide (NO). NO is a key mediator of nitrergic inhibitory neurotransmission and smooth-muscle relaxation in the stomach, including gastric accommodation and pyloric relaxation.
 
-L-Arginine is the substrate of nitric oxide synthase (NOS), which produces nitric oxide (NO). NO is the main inhibitory neurotransmitter of nitrergic neurons in the gut. It supports gastric fundic accommodation, pyloric relaxation and antral motility. Loss of nNOS-expressing myenteric neurons and reduced NO signalling are well-described features of diabetic and idiopathic gastroparesis, so supplying more substrate is a plausible way to support nitrergic function.
+Loss of nNOS-expressing myenteric neurons and impaired nitrergic relaxation are well described in diabetic and other forms of gastroparesis. Animal studies support this: impaired nitrergic relaxation of the pyloric sphincter in a Parkinson's disease rat model (PMID 35380456) and myenteric neuropathy with reduced nNOS in diabetic BB-rats (PMID 18312542).
 
-Preclinical findings point the same way:
-- Glucocorticoid-induced gastroparesis in mice was linked to depletion of L-arginine (PMID 25057793).
-- Impaired nitrergic relaxation of the pyloric sphincter was shown in a Parkinson's disease rat model with delayed gastric emptying (PMID 35380456).
-- Myenteric neuropathy with reduced nNOS expression was characterised in diabetic BB-rats (PMID 18312542).
+The most direct finding is a mouse study in which glucocorticoid-induced gastroparesis was linked to depletion of L-arginine (PMID 25057793). It gives a plausible substrate-replacement rationale.
 
-There are important caveats. If nNOS-expressing neurons are already lost, supplying more substrate may not restore function. Systemic arginine may also have off-target vascular effects. The TxGNN score is a computational prediction only, and several retrieved papers study gastroparesis models or gastric stimulation without arginine as the intervention, so they are contextual only.
+There are important caveats:
+- All the evidence is preclinical and mechanistic.
+- Where nitrergic neurons are actually lost, as in diabetic myenteric neuropathy, supplying more substrate may not restore function because the NOS-expressing cells are depleted.
+- The high TxGNN score (0.9942) is a computational output, not clinical evidence.
 
 ---
 
@@ -81,16 +84,15 @@ Currently no related clinical trials registered.
 
 | PMID | Year | Type | Journal | Key Findings |
 |------|-----|------|------|---------|
-| [25057793](https://pubmed.ncbi.nlm.nih.gov/25057793/) | 2014 | Preclinical (mouse) | Endocrinology | Oral dexamethasone caused stomach enlargement and gastroparesis in mice, and the effect was linked to depletion of L-arginine; it was absent in mice with a mutated glucocorticoid receptor |
-| [35380456](https://pubmed.ncbi.nlm.nih.gov/35380456/) | 2022 | Preclinical (rat) | Am J Physiol Gastrointest Liver Physiol | In a Parkinson's disease rat model with delayed gastric emptying, nitrergic relaxation of the pyloric sphincter was impaired |
-| [18312542](https://pubmed.ncbi.nlm.nih.gov/18312542/) | 2008 | Preclinical (rat) | Neurogastroenterol Motil | Studied jejunal motor control and nNOS expression in type 1 diabetic BB-rats, testing whether reduced nNOS in diabetic gastroparesis is secondary to vagal neuropathy |
-| [19023028](https://pubmed.ncbi.nlm.nih.gov/19023028/) | 2009 | Preclinical (device study) | Am J Physiol Gastrointest Liver Physiol | Synchronized gastric electrical stimulation improved vagotomy-induced impairment of gastric accommodation via the nitrergic pathway; arginine was not the intervention |
-| [31984783](https://pubmed.ncbi.nlm.nih.gov/31984783/) | 2020 | Preclinical (rat, device study) | Am J Physiol Gastrointest Liver Physiol | Sacral nerve stimulation increased gastric accommodation in rats via spinal afferent and vagal efferent pathways; arginine was not the intervention |
-| [21193530](https://pubmed.ncbi.nlm.nih.gov/21193530/) | 2011 | Preclinical (rat) | Am J Physiol Gastrointest Liver Physiol | Inhibition of gastric motility by hyperglycaemia was mediated by nodose ganglia KATP channels |
-| [18322959](https://pubmed.ncbi.nlm.nih.gov/18322959/) | 2008 | Preclinical (mouse) | World J Gastroenterol | Examined gastric motor effects of ghrelin and GHRP-6 in diabetic mice with gastroparesis; arginine was not the intervention |
-| [8194696](https://pubmed.ncbi.nlm.nih.gov/8194696/) | 1994 | Preclinical (rat) | Gastroenterology | Food-protein anaphylaxis in sensitised rats delayed gastric emptying; the study asked whether the cause was gastroparesis or prolonged trituration |
-
-All of these are animal studies, and only the first directly links L-arginine to gastroparesis. None provides human efficacy data. One further retrieved publication, a case report on serum lactate normalisation in a mitochondrial disease carrier (PMID 33867519), is not relevant to this prediction.
+| [25057793](https://pubmed.ncbi.nlm.nih.gov/25057793/) | 2014 | Animal study (mouse) | Endocrinology | Dexamethasone induced gastroparesis in mice through depletion of L-arginine. The most directly relevant study. |
+| [35380456](https://pubmed.ncbi.nlm.nih.gov/35380456/) | 2022 | Animal study (rat) | Am J Physiol Gastrointest Liver Physiol | Impaired nitrergic relaxation in the pyloric sphincter of a Parkinson's disease rat model with delayed gastric emptying. |
+| [18312542](https://pubmed.ncbi.nlm.nih.gov/18312542/) | 2008 | Animal study (rat) | Neurogastroenterol Motil | Myenteric neuropathy and nNOS changes in the jejunum of diabetic BB-rats, relevant to the proposed nitrergic mechanism of diabetic gastroparesis. |
+| [19023028](https://pubmed.ncbi.nlm.nih.gov/19023028/) | 2009 | Animal study (dog) | Am J Physiol Gastrointest Liver Physiol | Synchronized gastric electrical stimulation improved vagotomy-induced impairment of gastric accommodation via the nitrergic pathway. Not specific to L-arginine. |
+| [31984783](https://pubmed.ncbi.nlm.nih.gov/31984783/) | 2020 | Animal study (rat) | Am J Physiol Gastrointest Liver Physiol | Sacral nerve stimulation increased gastric accommodation via spinal afferent and vagal efferent pathways. Not specific to L-arginine. |
+| [21193530](https://pubmed.ncbi.nlm.nih.gov/21193530/) | 2011 | Animal study | Am J Physiol Gastrointest Liver Physiol | Hyperglycemia inhibited gastric motility via nodose ganglia KATP channels. Indirect relevance. |
+| [18322959](https://pubmed.ncbi.nlm.nih.gov/18322959/) | 2008 | Animal study (mouse) | World J Gastroenterol | Gastric motor effects of ghrelin and GHRP-6 in diabetic mice with gastroparesis. Not specific to L-arginine. |
+| [8194696](https://pubmed.ncbi.nlm.nih.gov/8194696/) | 1994 | Animal study (rat) | Gastroenterology | Food-protein-induced anaphylaxis delayed gastric emptying in rats. Indirect relevance. |
+| [33867519](https://pubmed.ncbi.nlm.nih.gov/33867519/) | 2021 | Case report | Am J Case Rep | Lifestyle changes normalized serum lactate in an m.3243A>G mitochondrial variant carrier. Indirect relevance. |
 
 ---
 
@@ -127,6 +129,10 @@ The data contain only part of the DINs for this ingredient; the list may be inco
 
 <!-- licenses:end -->
 
+L-arginine is currently marketed in Canada. Among the licences in the data compiled for this report, one is a valid single-ingredient licence (an L-arginine hydrochloride injection). The rest are valid combination products, mainly parenteral nutrition amino acid solutions. The licence list may be partial. Combination product licences say nothing about how the single-ingredient drug is approved.
+
+---
+
 ## Safety Considerations
 
 Please refer to the package insert for safety information.
@@ -138,13 +144,14 @@ Please refer to the package insert for safety information.
 **Decision: Hold**
 
 **Rationale:**
-The mechanistic hypothesis (NO signalling in gastric motility) is plausible and supported by a few animal studies. However, there are no clinical trials and no human data for L-arginine in gastroparesis. Package-insert safety data and mechanism-of-action data are also missing, which blocks safety screening.
+The prediction rests only on animal and mechanistic studies, and no clinical trials in gastroparesis patients are registered. The one directly relevant study is in mice, and substrate supplementation may not help where nitrergic neurons are lost. The high model score alone does not justify moving forward.
 
 **To proceed, the following is needed:**
-- Health Canada package insert warnings and contraindications, which is the blocking gap for safety screening
-- Detailed mechanism-of-action data
-- Preclinical studies that test L-arginine supplementation directly in gastroparesis models, including models with nNOS neuron loss
-- Early-phase human studies, with attention to systemic vascular effects, and a check of whether available routes of administration suit the intended use
+- Review of the Health Canada package insert for warnings and contraindications, which are not currently available
+- Mechanism-of-action data from an authoritative source such as DrugBank
+- Replication of the L-arginine depletion and supplementation findings, and tests in diabetic and other gastroparesis models
+- Early-phase clinical studies in gastroparesis patients with gastric emptying endpoints
+- Assessment of dosing and route of administration for this use, since route compatibility has not yet been evaluated
 
 <!-- review:begin log -->
 
@@ -154,7 +161,7 @@ Below is the review log for this page. A statement that mechanism-of-action data
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
-| 2026-12-21 | "Detailed mechanism-of-action data for L-arginine was not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: R-Gene (arginine hydrochloride) prescribing information, Pharmacia & Upjohn Company LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6accf33f-9841-4327-8923-93c42020ef12) |
+| 2026-12-21 | "Detailed mechanism-of-action data for L-arginine was not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | No longer present after the report was regenerated (2026-12-22: 報告 2026-12-22 重產，原句已不在頁面（checker 已確認新文字與事實層一致）; was: Statement that mechanism-of-action data were not available replaced with a sourced excerpt) | [DailyMed: R-Gene (arginine hydrochloride) prescribing information, Pharmacia & Upjohn Company LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6accf33f-9841-4327-8923-93c42020ef12) |
 
 <!-- review:end log -->
 

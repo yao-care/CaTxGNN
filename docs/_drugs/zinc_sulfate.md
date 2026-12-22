@@ -3,6 +3,7 @@ layout: default
 title: Zinc Sulfate
 parent: Model Prediction Only (L5)
 nav_order: 993
+drugbank_id: DB09322
 evidence_level: L5
 indication_count: 4
 last_modified_at: 2026-12-15

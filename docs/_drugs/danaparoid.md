@@ -3,6 +3,7 @@ layout: default
 title: Danaparoid
 parent: Model Prediction Only (L5)
 nav_order: 245
+drugbank_id: DB06754
 evidence_level: L5
 indication_count: 6
 last_modified_at: 2026-11-24

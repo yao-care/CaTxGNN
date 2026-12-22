@@ -1,6 +1,6 @@
 {
   "generated": "2026-12-22",
-  "total_count": 1110,
+  "total_count": 993,
   "source": "CaTxGNN",
   "drugs": [
     {
@@ -214,16 +214,6 @@
       "url": "/drugs/alfuzosin/"
     },
     {
-      "slug": "alfuzosin-hydrochloride",
-      "name": "Alfuzosin Hydrochloride",
-      "evidence_level": "L5",
-      "indication_count": 0,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/alfuzosin-hydrochloride/"
-    },
-    {
       "slug": "alglucosidase-alfa",
       "name": "Alglucosidase Alfa",
       "evidence_level": "L5",
@@ -344,16 +334,6 @@
       "url": "/drugs/amantadine/"
     },
     {
-      "slug": "amantadine-hydrochloride",
-      "name": "Amantadine Hydrochloride",
-      "evidence_level": "L5",
-      "indication_count": 0,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/amantadine-hydrochloride/"
-    },
-    {
       "slug": "ambrisentan",
       "name": "Ambrisentan",
       "evidence_level": "L5",
@@ -404,16 +384,6 @@
       "url": "/drugs/amiloride/"
     },
     {
-      "slug": "amiloride-hydrochloride",
-      "name": "Amiloride Hydrochloride",
-      "evidence_level": "L5",
-      "indication_count": 0,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/amiloride-hydrochloride/"
-    },
-    {
       "slug": "aminophylline",
       "name": "Aminophylline",
       "evidence_level": "L4",
@@ -434,16 +404,6 @@
       "url": "/drugs/amiodarone/"
     },
     {
-      "slug": "amiodarone-hydrochloride",
-      "name": "Amiodarone Hydrochloride",
-      "evidence_level": "L4",
-      "indication_count": 0,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/amiodarone-hydrochloride/"
-    },
-    {
       "slug": "amlodipine",
       "name": "Amlodipine",
       "evidence_level": "L5",
@@ -452,16 +412,6 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/amlodipine/"
-    },
-    {
-      "slug": "amlodipine-besylate",
-      "name": "Amlodipine Besylate",
-      "evidence_level": "L5",
-      "indication_count": 0,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/amlodipine-besylate/"
     },
     {
       "slug": "ammonium-chloride",
@@ -654,16 +604,6 @@
       "url": "/drugs/articaine/"
     },
     {
-      "slug": "articaine-hydrochloride",
-      "name": "Articaine Hydrochloride",
-      "evidence_level": "L5",
-      "indication_count": 0,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/articaine-hydrochloride/"
-    },
-    {
       "slug": "ascorbic-acid",
       "name": "Ascorbic Acid",
       "evidence_level": "L5",
@@ -762,16 +702,6 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/atropine/"
-    },
-    {
-      "slug": "atropine-sulfate",
-      "name": "Atropine Sulfate",
-      "evidence_level": "L5",
-      "indication_count": 0,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/atropine-sulfate/"
     },
     {
       "slug": "auranofin",
@@ -934,16 +864,6 @@
       "url": "/drugs/benazepril/"
     },
     {
-      "slug": "benazepril-hydrochloride",
-      "name": "Benazepril Hydrochloride",
-      "evidence_level": "L5",
-      "indication_count": 0,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/benazepril-hydrochloride/"
-    },
-    {
       "slug": "bendamustine",
       "name": "Bendamustine",
       "evidence_level": "L1",
@@ -952,16 +872,6 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/bendamustine/"
-    },
-    {
-      "slug": "bendamustine-hydrochloride",
-      "name": "Bendamustine Hydrochloride",
-      "evidence_level": "L1",
-      "indication_count": 0,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/bendamustine-hydrochloride/"
     },
     {
       "slug": "benralizumab",
@@ -1014,16 +924,6 @@
       "url": "/drugs/benzydamine/"
     },
     {
-      "slug": "benzydamine-hydrochloride",
-      "name": "Benzydamine Hydrochloride",
-      "evidence_level": "L5",
-      "indication_count": 0,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/benzydamine-hydrochloride/"
-    },
-    {
       "slug": "benzyl-alcohol",
       "name": "Benzyl Alcohol",
       "evidence_level": "L5",
@@ -1072,16 +972,6 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/betamethasone/"
-    },
-    {
-      "slug": "betamethasone-acetate",
-      "name": "Betamethasone Acetate",
-      "evidence_level": "L5",
-      "indication_count": 0,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/betamethasone-acetate/"
     },
     {
       "slug": "bevacizumab",
@@ -1152,16 +1042,6 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/bisoprolol/"
-    },
-    {
-      "slug": "bisoprolol-fumarate",
-      "name": "Bisoprolol Fumarate",
-      "evidence_level": "L5",
-      "indication_count": 0,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/bisoprolol-fumarate/"
     },
     {
       "slug": "bleomycin",
@@ -1286,7 +1166,7 @@
     {
       "slug": "brompheniramine-maleate",
       "name": "Brompheniramine Maleate",
-      "evidence_level": "L5",
+      "evidence_level": "N/A",
       "indication_count": 0,
       "original_indication": "",
       "predicted_indication": "",
@@ -1324,16 +1204,6 @@
       "url": "/drugs/bupivacaine/"
     },
     {
-      "slug": "bupivacaine-hydrochloride",
-      "name": "Bupivacaine Hydrochloride",
-      "evidence_level": "L5",
-      "indication_count": 0,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/bupivacaine-hydrochloride/"
-    },
-    {
       "slug": "buprenorphine",
       "name": "Buprenorphine",
       "evidence_level": "L4",
@@ -1352,16 +1222,6 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/bupropion/"
-    },
-    {
-      "slug": "bupropion-hydrochloride",
-      "name": "Bupropion Hydrochloride",
-      "evidence_level": "L2",
-      "indication_count": 0,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/bupropion-hydrochloride/"
     },
     {
       "slug": "buserelin",
@@ -1452,16 +1312,6 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/caffeine/"
-    },
-    {
-      "slug": "caffeine-citrate",
-      "name": "Caffeine Citrate",
-      "evidence_level": "L5",
-      "indication_count": 0,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/caffeine-citrate/"
     },
     {
       "slug": "calaspargase-pegol",
@@ -1774,16 +1624,6 @@
       "url": "/drugs/cetirizine/"
     },
     {
-      "slug": "cetirizine-hydrochloride",
-      "name": "Cetirizine Hydrochloride",
-      "evidence_level": "L5",
-      "indication_count": 0,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/cetirizine-hydrochloride/"
-    },
-    {
       "slug": "cetrorelix",
       "name": "Cetrorelix",
       "evidence_level": "L5",
@@ -1834,20 +1674,10 @@
       "url": "/drugs/chlordiazepoxide/"
     },
     {
-      "slug": "chlordiazepoxide-hydrochloride",
-      "name": "Chlordiazepoxide Hydrochloride",
-      "evidence_level": "L5",
-      "indication_count": 0,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/chlordiazepoxide-hydrochloride/"
-    },
-    {
       "slug": "chlormethine",
       "name": "Chlormethine",
       "evidence_level": "L5",
-      "indication_count": 0,
+      "indication_count": 2,
       "original_indication": "",
       "predicted_indication": "",
       "txgnn_score": "",
@@ -1862,16 +1692,6 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/chloroprocaine/"
-    },
-    {
-      "slug": "chloroprocaine-hydrochloride",
-      "name": "Chloroprocaine Hydrochloride",
-      "evidence_level": "L5",
-      "indication_count": 0,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/chloroprocaine-hydrochloride/"
     },
     {
       "slug": "chloroxylenol",
@@ -1892,16 +1712,6 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/chlorpheniramine/"
-    },
-    {
-      "slug": "chlorpheniramine-maleate",
-      "name": "Chlorpheniramine Maleate",
-      "evidence_level": "L5",
-      "indication_count": 0,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/chlorpheniramine-maleate/"
     },
     {
       "slug": "chlorpromazine",
@@ -2044,16 +1854,6 @@
       "url": "/drugs/citric-acid/"
     },
     {
-      "slug": "citric-acid-monohydrate",
-      "name": "Citric Acid Monohydrate",
-      "evidence_level": "L5",
-      "indication_count": 0,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/citric-acid-monohydrate/"
-    },
-    {
       "slug": "cladribine",
       "name": "Cladribine",
       "evidence_level": "L5",
@@ -2094,16 +1894,6 @@
       "url": "/drugs/clidinium/"
     },
     {
-      "slug": "clidinium-bromide",
-      "name": "Clidinium Bromide",
-      "evidence_level": "L5",
-      "indication_count": 0,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/clidinium-bromide/"
-    },
-    {
       "slug": "clindamycin",
       "name": "Clindamycin",
       "evidence_level": "L5",
@@ -2112,6 +1902,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/clindamycin/"
+    },
+    {
+      "slug": "clindamycin-phosphate",
+      "name": "Clindamycin Phosphate",
+      "evidence_level": "L5",
+      "indication_count": 6,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/clindamycin-phosphate/"
     },
     {
       "slug": "clioquinol",
@@ -2157,7 +1957,7 @@
       "slug": "clobetasone-butyrate",
       "name": "Clobetasone Butyrate",
       "evidence_level": "L5",
-      "indication_count": 0,
+      "indication_count": 10,
       "original_indication": "",
       "predicted_indication": "",
       "txgnn_score": "",
@@ -2184,16 +1984,6 @@
       "url": "/drugs/clofedanol/"
     },
     {
-      "slug": "clofedanol-hydrochloride",
-      "name": "Clofedanol Hydrochloride",
-      "evidence_level": "L5",
-      "indication_count": 0,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/clofedanol-hydrochloride/"
-    },
-    {
       "slug": "clomipramine",
       "name": "Clomipramine",
       "evidence_level": "L1",
@@ -2202,16 +1992,6 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/clomipramine/"
-    },
-    {
-      "slug": "clomipramine-hydrochloride",
-      "name": "Clomipramine Hydrochloride",
-      "evidence_level": "L3",
-      "indication_count": 0,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/clomipramine-hydrochloride/"
     },
     {
       "slug": "clonazepam",
@@ -2232,16 +2012,6 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/clonidine/"
-    },
-    {
-      "slug": "clonidine-hydrochloride",
-      "name": "Clonidine Hydrochloride",
-      "evidence_level": "L5",
-      "indication_count": 0,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/clonidine-hydrochloride/"
     },
     {
       "slug": "clopidogrel",
@@ -2302,16 +2072,6 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/codeine/"
-    },
-    {
-      "slug": "codeine-phosphate",
-      "name": "Codeine Phosphate",
-      "evidence_level": "L5",
-      "indication_count": 0,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/codeine-phosphate/"
     },
     {
       "slug": "colchicine",
@@ -2377,7 +2137,7 @@
       "slug": "cromolyn-sodium",
       "name": "Cromolyn Sodium",
       "evidence_level": "L5",
-      "indication_count": 0,
+      "indication_count": 10,
       "original_indication": "",
       "predicted_indication": "",
       "txgnn_score": "",
@@ -2404,16 +2164,6 @@
       "url": "/drugs/cyclobenzaprine/"
     },
     {
-      "slug": "cyclobenzaprine-hydrochloride",
-      "name": "Cyclobenzaprine Hydrochloride",
-      "evidence_level": "L2",
-      "indication_count": 0,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/cyclobenzaprine-hydrochloride/"
-    },
-    {
       "slug": "cyclopentolate",
       "name": "Cyclopentolate",
       "evidence_level": "L5",
@@ -2422,16 +2172,6 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/cyclopentolate/"
-    },
-    {
-      "slug": "cyclopentolate-hydrochloride",
-      "name": "Cyclopentolate Hydrochloride",
-      "evidence_level": "L5",
-      "indication_count": 0,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/cyclopentolate-hydrochloride/"
     },
     {
       "slug": "cyclophosphamide",
@@ -2462,16 +2202,6 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/cyproheptadine/"
-    },
-    {
-      "slug": "cyproheptadine-hydrochloride",
-      "name": "Cyproheptadine Hydrochloride",
-      "evidence_level": "L5",
-      "indication_count": 0,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/cyproheptadine-hydrochloride/"
     },
     {
       "slug": "cyproterone-acetate",
@@ -2517,7 +2247,7 @@
       "slug": "d-pantothenic-acid",
       "name": "D-Pantothenic Acid",
       "evidence_level": "L5",
-      "indication_count": 0,
+      "indication_count": 9,
       "original_indication": "",
       "predicted_indication": "",
       "txgnn_score": "",
@@ -2574,16 +2304,6 @@
       "url": "/drugs/dalteparin/"
     },
     {
-      "slug": "dalteparin-sodium",
-      "name": "Dalteparin Sodium",
-      "evidence_level": "L5",
-      "indication_count": 0,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/dalteparin-sodium/"
-    },
-    {
       "slug": "danaparoid",
       "name": "Danaparoid",
       "evidence_level": "L5",
@@ -2592,16 +2312,6 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/danaparoid/"
-    },
-    {
-      "slug": "danaparoid-sodium",
-      "name": "Danaparoid Sodium",
-      "evidence_level": "L5",
-      "indication_count": 0,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/danaparoid-sodium/"
     },
     {
       "slug": "danazol",
@@ -2622,16 +2332,6 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/dantrolene/"
-    },
-    {
-      "slug": "dantrolene-sodium",
-      "name": "Dantrolene Sodium",
-      "evidence_level": "L5",
-      "indication_count": 0,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/dantrolene-sodium/"
     },
     {
       "slug": "dapsone",
@@ -2774,16 +2474,6 @@
       "url": "/drugs/desipramine/"
     },
     {
-      "slug": "desipramine-hydrochloride",
-      "name": "Desipramine Hydrochloride",
-      "evidence_level": "L5",
-      "indication_count": 0,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/desipramine-hydrochloride/"
-    },
-    {
       "slug": "desloratadine",
       "name": "Desloratadine",
       "evidence_level": "L5",
@@ -2802,6 +2492,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/desmopressin/"
+    },
+    {
+      "slug": "desmopressin-acetate",
+      "name": "Desmopressin Acetate",
+      "evidence_level": "L5",
+      "indication_count": 6,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/desmopressin-acetate/"
     },
     {
       "slug": "desogestrel",
@@ -2854,16 +2554,6 @@
       "url": "/drugs/dexamethasone/"
     },
     {
-      "slug": "dexamethasone-phosphate",
-      "name": "Dexamethasone Phosphate",
-      "evidence_level": "L5",
-      "indication_count": 0,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/dexamethasone-phosphate/"
-    },
-    {
       "slug": "dexlansoprazole",
       "name": "Dexlansoprazole",
       "evidence_level": "L5",
@@ -2914,16 +2604,6 @@
       "url": "/drugs/dextroamphetamine/"
     },
     {
-      "slug": "dextroamphetamine-sulfate",
-      "name": "Dextroamphetamine Sulfate",
-      "evidence_level": "L5",
-      "indication_count": 0,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/dextroamphetamine-sulfate/"
-    },
-    {
       "slug": "dextromethorphan",
       "name": "Dextromethorphan",
       "evidence_level": "L5",
@@ -2934,16 +2614,6 @@
       "url": "/drugs/dextromethorphan/"
     },
     {
-      "slug": "dextromethorphan-hydrobromide",
-      "name": "Dextromethorphan Hydrobromide",
-      "evidence_level": "L5",
-      "indication_count": 0,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/dextromethorphan-hydrobromide/"
-    },
-    {
       "slug": "diatrizoate",
       "name": "Diatrizoate",
       "evidence_level": "L5",
@@ -2952,16 +2622,6 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/diatrizoate/"
-    },
-    {
-      "slug": "diatrizoate-sodium",
-      "name": "Diatrizoate Sodium",
-      "evidence_level": "L5",
-      "indication_count": 0,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/diatrizoate-sodium/"
     },
     {
       "slug": "diazepam",
@@ -2987,7 +2647,7 @@
       "slug": "dibucaine-hydrochloride",
       "name": "Dibucaine Hydrochloride",
       "evidence_level": "L5",
-      "indication_count": 0,
+      "indication_count": 7,
       "original_indication": "",
       "predicted_indication": "",
       "txgnn_score": "",
@@ -3014,16 +2674,6 @@
       "url": "/drugs/diclofenac/"
     },
     {
-      "slug": "diclofenac-sodium",
-      "name": "Diclofenac Sodium",
-      "evidence_level": "L5",
-      "indication_count": 0,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/diclofenac-sodium/"
-    },
-    {
       "slug": "dicyclomine",
       "name": "Dicyclomine",
       "evidence_level": "L5",
@@ -3032,16 +2682,6 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/dicyclomine/"
-    },
-    {
-      "slug": "dicyclomine-hydrochloride",
-      "name": "Dicyclomine Hydrochloride",
-      "evidence_level": "L5",
-      "indication_count": 0,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/dicyclomine-hydrochloride/"
     },
     {
       "slug": "dienogest",
@@ -3086,7 +2726,7 @@
     {
       "slug": "dihydroergotamine-mesylate",
       "name": "Dihydroergotamine Mesylate",
-      "evidence_level": "L5",
+      "evidence_level": "N/A",
       "indication_count": 0,
       "original_indication": "",
       "predicted_indication": "",
@@ -3106,7 +2746,7 @@
     {
       "slug": "diltiazem-hydrochloride",
       "name": "Diltiazem Hydrochloride",
-      "evidence_level": "L5",
+      "evidence_level": "N/A",
       "indication_count": 0,
       "original_indication": "",
       "predicted_indication": "",
@@ -3144,16 +2784,6 @@
       "url": "/drugs/diphenhydramine/"
     },
     {
-      "slug": "diphenhydramine-hydrochloride",
-      "name": "Diphenhydramine Hydrochloride",
-      "evidence_level": "L5",
-      "indication_count": 0,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/diphenhydramine-hydrochloride/"
-    },
-    {
       "slug": "diphenylpyraline",
       "name": "Diphenylpyraline",
       "evidence_level": "L5",
@@ -3162,16 +2792,6 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/diphenylpyraline/"
-    },
-    {
-      "slug": "diphenylpyraline-hydrochloride",
-      "name": "Diphenylpyraline Hydrochloride",
-      "evidence_level": "L5",
-      "indication_count": 0,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/diphenylpyraline-hydrochloride/"
     },
     {
       "slug": "dipyridamole",
@@ -3197,7 +2817,7 @@
       "slug": "dl-methionine",
       "name": "Dl-Methionine",
       "evidence_level": "L5",
-      "indication_count": 0,
+      "indication_count": 10,
       "original_indication": "",
       "predicted_indication": "",
       "txgnn_score": "",
@@ -3234,6 +2854,16 @@
       "url": "/drugs/docusate/"
     },
     {
+      "slug": "docusate-sodium",
+      "name": "Docusate Sodium",
+      "evidence_level": "L5",
+      "indication_count": 2,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/docusate-sodium/"
+    },
+    {
       "slug": "dolutegravir",
       "name": "Dolutegravir",
       "evidence_level": "L5",
@@ -3262,16 +2892,6 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/donepezil/"
-    },
-    {
-      "slug": "donepezil-hydrochloride",
-      "name": "Donepezil Hydrochloride",
-      "evidence_level": "L5",
-      "indication_count": 0,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/donepezil-hydrochloride/"
     },
     {
       "slug": "doravirine",
@@ -3324,16 +2944,6 @@
       "url": "/drugs/doxorubicin/"
     },
     {
-      "slug": "doxorubicin-hydrochloride",
-      "name": "Doxorubicin Hydrochloride",
-      "evidence_level": "L1",
-      "indication_count": 0,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/doxorubicin-hydrochloride/"
-    },
-    {
       "slug": "doxycycline",
       "name": "Doxycycline",
       "evidence_level": "L5",
@@ -3352,6 +2962,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/doxylamine/"
+    },
+    {
+      "slug": "doxylamine-succinate",
+      "name": "Doxylamine Succinate",
+      "evidence_level": "L5",
+      "indication_count": 1,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/doxylamine-succinate/"
     },
     {
       "slug": "dronedarone",
@@ -3452,16 +3072,6 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/eflornithine/"
-    },
-    {
-      "slug": "eflornithine-hydrochloride",
-      "name": "Eflornithine Hydrochloride",
-      "evidence_level": "L5",
-      "indication_count": 0,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/eflornithine-hydrochloride/"
     },
     {
       "slug": "elafibranor",
@@ -3594,16 +3204,6 @@
       "url": "/drugs/enoxaparin/"
     },
     {
-      "slug": "enoxaparin-sodium",
-      "name": "Enoxaparin Sodium",
-      "evidence_level": "L5",
-      "indication_count": 0,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/enoxaparin-sodium/"
-    },
-    {
       "slug": "entacapone",
       "name": "Entacapone",
       "evidence_level": "L5",
@@ -3654,16 +3254,6 @@
       "url": "/drugs/ephedrine/"
     },
     {
-      "slug": "ephedrine-sulfate",
-      "name": "Ephedrine Sulfate",
-      "evidence_level": "L5",
-      "indication_count": 0,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/ephedrine-sulfate/"
-    },
-    {
       "slug": "epinephrine",
       "name": "Epinephrine",
       "evidence_level": "L5",
@@ -3682,16 +3272,6 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/epirubicin/"
-    },
-    {
-      "slug": "epirubicin-hydrochloride",
-      "name": "Epirubicin Hydrochloride",
-      "evidence_level": "L5",
-      "indication_count": 0,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/epirubicin-hydrochloride/"
     },
     {
       "slug": "eplerenone",
@@ -3757,7 +3337,7 @@
       "slug": "ergonovine-maleate",
       "name": "Ergonovine Maleate",
       "evidence_level": "L5",
-      "indication_count": 0,
+      "indication_count": 10,
       "original_indication": "",
       "predicted_indication": "",
       "txgnn_score": "",
@@ -3777,7 +3357,7 @@
       "slug": "eribulin-mesylate",
       "name": "Eribulin Mesylate",
       "evidence_level": "L5",
-      "indication_count": 0,
+      "indication_count": 9,
       "original_indication": "",
       "predicted_indication": "",
       "txgnn_score": "",
@@ -3854,6 +3434,16 @@
       "url": "/drugs/etafedrine/"
     },
     {
+      "slug": "etafedrine-hydrochloride",
+      "name": "Etafedrine Hydrochloride",
+      "evidence_level": "L4",
+      "indication_count": 1,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/etafedrine-hydrochloride/"
+    },
+    {
       "slug": "etanercept",
       "name": "Etanercept",
       "evidence_level": "L5",
@@ -3872,6 +3462,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/ethambutol/"
+    },
+    {
+      "slug": "ethambutol-hydrochloride",
+      "name": "Ethambutol Hydrochloride",
+      "evidence_level": "L5",
+      "indication_count": 5,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/ethambutol-hydrochloride/"
     },
     {
       "slug": "ethanol",
@@ -4054,16 +3654,6 @@
       "url": "/drugs/fexofenadine/"
     },
     {
-      "slug": "fexofenadine-hydrochloride",
-      "name": "Fexofenadine Hydrochloride",
-      "evidence_level": "L5",
-      "indication_count": 0,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/fexofenadine-hydrochloride/"
-    },
-    {
       "slug": "fidaxomicin",
       "name": "Fidaxomicin",
       "evidence_level": "L5",
@@ -4104,16 +3694,6 @@
       "url": "/drugs/flecainide/"
     },
     {
-      "slug": "flecainide-acetate",
-      "name": "Flecainide Acetate",
-      "evidence_level": "L5",
-      "indication_count": 0,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/flecainide-acetate/"
-    },
-    {
       "slug": "fluconazole",
       "name": "Fluconazole",
       "evidence_level": "L5",
@@ -4132,16 +3712,6 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/fludarabine/"
-    },
-    {
-      "slug": "fludarabine-phosphate",
-      "name": "Fludarabine Phosphate",
-      "evidence_level": "L3",
-      "indication_count": 0,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/fludarabine-phosphate/"
     },
     {
       "slug": "fludrocortisone",
@@ -4167,7 +3737,7 @@
       "slug": "flumethasone-pivalate",
       "name": "Flumethasone Pivalate",
       "evidence_level": "L5",
-      "indication_count": 0,
+      "indication_count": 10,
       "original_indication": "",
       "predicted_indication": "",
       "txgnn_score": "",
@@ -4212,16 +3782,6 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/fluorescein/"
-    },
-    {
-      "slug": "fluorescein-sodium",
-      "name": "Fluorescein Sodium",
-      "evidence_level": "L5",
-      "indication_count": 0,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/fluorescein-sodium/"
     },
     {
       "slug": "fluorometholone",
@@ -4274,16 +3834,6 @@
       "url": "/drugs/fluphenazine/"
     },
     {
-      "slug": "fluphenazine-hydrochloride",
-      "name": "Fluphenazine Hydrochloride",
-      "evidence_level": "L5",
-      "indication_count": 0,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/fluphenazine-hydrochloride/"
-    },
-    {
       "slug": "flurazepam",
       "name": "Flurazepam",
       "evidence_level": "N/A",
@@ -4296,7 +3846,7 @@
     {
       "slug": "flurazepam-hydrochloride",
       "name": "Flurazepam Hydrochloride",
-      "evidence_level": "L5",
+      "evidence_level": "N/A",
       "indication_count": 0,
       "original_indication": "",
       "predicted_indication": "",
@@ -4354,16 +3904,6 @@
       "url": "/drugs/fluvoxamine/"
     },
     {
-      "slug": "fluvoxamine-maleate",
-      "name": "Fluvoxamine Maleate",
-      "evidence_level": "L5",
-      "indication_count": 0,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/fluvoxamine-maleate/"
-    },
-    {
       "slug": "folic-acid",
       "name": "Folic Acid",
       "evidence_level": "L5",
@@ -4397,7 +3937,7 @@
       "slug": "formoterol-fumarate-dihydrate",
       "name": "Formoterol Fumarate Dihydrate",
       "evidence_level": "L5",
-      "indication_count": 0,
+      "indication_count": 2,
       "original_indication": "",
       "predicted_indication": "",
       "txgnn_score": "",
@@ -4424,16 +3964,6 @@
       "url": "/drugs/foscarnet/"
     },
     {
-      "slug": "foscarnet-sodium",
-      "name": "Foscarnet Sodium",
-      "evidence_level": "L5",
-      "indication_count": 0,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/foscarnet-sodium/"
-    },
-    {
       "slug": "fosfomycin",
       "name": "Fosfomycin",
       "evidence_level": "L5",
@@ -4454,16 +3984,6 @@
       "url": "/drugs/fosinopril/"
     },
     {
-      "slug": "fosinopril-sodium",
-      "name": "Fosinopril Sodium",
-      "evidence_level": "L5",
-      "indication_count": 0,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/fosinopril-sodium/"
-    },
-    {
       "slug": "fosphenytoin",
       "name": "Fosphenytoin",
       "evidence_level": "L5",
@@ -4472,16 +3992,6 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/fosphenytoin/"
-    },
-    {
-      "slug": "fosphenytoin-sodium",
-      "name": "Fosphenytoin Sodium",
-      "evidence_level": "L5",
-      "indication_count": 0,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/fosphenytoin-sodium/"
     },
     {
       "slug": "fostamatinib",
@@ -4502,16 +4012,6 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/framycetin/"
-    },
-    {
-      "slug": "framycetin-sulfate",
-      "name": "Framycetin Sulfate",
-      "evidence_level": "L5",
-      "indication_count": 0,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/framycetin-sulfate/"
     },
     {
       "slug": "fremanezumab",
@@ -4542,16 +4042,6 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/fulvestrant/"
-    },
-    {
-      "slug": "fusidate-sodium",
-      "name": "Fusidate Sodium",
-      "evidence_level": "L5",
-      "indication_count": 0,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/fusidate-sodium/"
     },
     {
       "slug": "fusidic-acid",
@@ -4674,16 +4164,6 @@
       "url": "/drugs/glatiramer/"
     },
     {
-      "slug": "glatiramer-acetate",
-      "name": "Glatiramer Acetate",
-      "evidence_level": "L5",
-      "indication_count": 0,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/glatiramer-acetate/"
-    },
-    {
       "slug": "glecaprevir",
       "name": "Glecaprevir",
       "evidence_level": "L5",
@@ -4767,7 +4247,7 @@
       "slug": "gramicidin",
       "name": "Gramicidin",
       "evidence_level": "L5",
-      "indication_count": 0,
+      "indication_count": 10,
       "original_indication": "",
       "predicted_indication": "",
       "txgnn_score": "",
@@ -4864,16 +4344,6 @@
       "url": "/drugs/heparin/"
     },
     {
-      "slug": "heparin-sodium",
-      "name": "Heparin Sodium",
-      "evidence_level": "L5",
-      "indication_count": 0,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/heparin-sodium/"
-    },
-    {
       "slug": "hexaminolevulinate",
       "name": "Hexaminolevulinate",
       "evidence_level": "L5",
@@ -4882,16 +4352,6 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/hexaminolevulinate/"
-    },
-    {
-      "slug": "hexaminolevulinate-hydrochloride",
-      "name": "Hexaminolevulinate Hydrochloride",
-      "evidence_level": "L5",
-      "indication_count": 0,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/hexaminolevulinate-hydrochloride/"
     },
     {
       "slug": "histidine",
@@ -4964,16 +4424,6 @@
       "url": "/drugs/hydromorphone/"
     },
     {
-      "slug": "hydromorphone-hydrochloride",
-      "name": "Hydromorphone Hydrochloride",
-      "evidence_level": "L5",
-      "indication_count": 0,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/hydromorphone-hydrochloride/"
-    },
-    {
       "slug": "hydroquinone",
       "name": "Hydroquinone",
       "evidence_level": "L5",
@@ -5014,16 +4464,6 @@
       "url": "/drugs/hydroxyzine/"
     },
     {
-      "slug": "hydroxyzine-hydrochloride",
-      "name": "Hydroxyzine Hydrochloride",
-      "evidence_level": "L5",
-      "indication_count": 0,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/hydroxyzine-hydrochloride/"
-    },
-    {
       "slug": "ibuprofen",
       "name": "Ibuprofen",
       "evidence_level": "L5",
@@ -5042,16 +4482,6 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/ibutilide/"
-    },
-    {
-      "slug": "ibutilide-fumarate",
-      "name": "Ibutilide Fumarate",
-      "evidence_level": "L5",
-      "indication_count": 0,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/ibutilide-fumarate/"
     },
     {
       "slug": "icatibant",
@@ -5144,16 +4574,6 @@
       "url": "/drugs/imipramine/"
     },
     {
-      "slug": "imipramine-hydrochloride",
-      "name": "Imipramine Hydrochloride",
-      "evidence_level": "L5",
-      "indication_count": 0,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/imipramine-hydrochloride/"
-    },
-    {
       "slug": "imiquimod",
       "name": "Imiquimod",
       "evidence_level": "L5",
@@ -5207,7 +4627,7 @@
       "slug": "insulin",
       "name": "Insulin",
       "evidence_level": "L5",
-      "indication_count": 0,
+      "indication_count": 10,
       "original_indication": "",
       "predicted_indication": "",
       "txgnn_score": "",
@@ -5364,6 +4784,16 @@
       "url": "/drugs/ipratropium/"
     },
     {
+      "slug": "ipratropium-bromide",
+      "name": "Ipratropium Bromide",
+      "evidence_level": "L5",
+      "indication_count": 9,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/ipratropium-bromide/"
+    },
+    {
       "slug": "irbesartan",
       "name": "Irbesartan",
       "evidence_level": "L5",
@@ -5382,16 +4812,6 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/irinotecan/"
-    },
-    {
-      "slug": "irinotecan-hydrochloride",
-      "name": "Irinotecan Hydrochloride",
-      "evidence_level": "L5",
-      "indication_count": 0,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/irinotecan-hydrochloride/"
     },
     {
       "slug": "iron",
@@ -5447,7 +4867,7 @@
       "slug": "isoproterenol-hydrochloride",
       "name": "Isoproterenol Hydrochloride",
       "evidence_level": "L5",
-      "indication_count": 0,
+      "indication_count": 10,
       "original_indication": "",
       "predicted_indication": "",
       "txgnn_score": "",
@@ -5457,7 +4877,7 @@
       "slug": "isosorbide-5-mononitrate",
       "name": "Isosorbide-5-Mononitrate",
       "evidence_level": "L5",
-      "indication_count": 0,
+      "indication_count": 10,
       "original_indication": "",
       "predicted_indication": "",
       "txgnn_score": "",
@@ -5577,7 +4997,7 @@
       "slug": "ketorolac-tromethamine",
       "name": "Ketorolac Tromethamine",
       "evidence_level": "L2",
-      "indication_count": 0,
+      "indication_count": 3,
       "original_indication": "",
       "predicted_indication": "",
       "txgnn_score": "",
@@ -5587,7 +5007,7 @@
       "slug": "l-alanine",
       "name": "L-Alanine",
       "evidence_level": "L5",
-      "indication_count": 0,
+      "indication_count": 1,
       "original_indication": "",
       "predicted_indication": "",
       "txgnn_score": "",
@@ -5597,7 +5017,7 @@
       "slug": "l-arginine",
       "name": "L-Arginine",
       "evidence_level": "L4",
-      "indication_count": 0,
+      "indication_count": 1,
       "original_indication": "",
       "predicted_indication": "",
       "txgnn_score": "",
@@ -5607,7 +5027,7 @@
       "slug": "l-aspartic-acid",
       "name": "L-Aspartic Acid",
       "evidence_level": "L5",
-      "indication_count": 0,
+      "indication_count": 1,
       "original_indication": "",
       "predicted_indication": "",
       "txgnn_score": "",
@@ -5616,8 +5036,8 @@
     {
       "slug": "l-cysteine",
       "name": "L-Cysteine",
-      "evidence_level": "L4",
-      "indication_count": 0,
+      "evidence_level": "L5",
+      "indication_count": 7,
       "original_indication": "",
       "predicted_indication": "",
       "txgnn_score": "",
@@ -5627,7 +5047,7 @@
       "slug": "l-isoleucine",
       "name": "L-Isoleucine",
       "evidence_level": "L5",
-      "indication_count": 0,
+      "indication_count": 1,
       "original_indication": "",
       "predicted_indication": "",
       "txgnn_score": "",
@@ -5637,7 +5057,7 @@
       "slug": "l-lactic-acid",
       "name": "L-Lactic Acid",
       "evidence_level": "L5",
-      "indication_count": 0,
+      "indication_count": 5,
       "original_indication": "",
       "predicted_indication": "",
       "txgnn_score": "",
@@ -5654,20 +5074,10 @@
       "url": "/drugs/l-lysine/"
     },
     {
-      "slug": "l-lysine-hydrochloride",
-      "name": "L-Lysine Hydrochloride",
-      "evidence_level": "L5",
-      "indication_count": 0,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/l-lysine-hydrochloride/"
-    },
-    {
       "slug": "l-phenylalanine",
       "name": "L-Phenylalanine",
       "evidence_level": "L5",
-      "indication_count": 0,
+      "indication_count": 2,
       "original_indication": "",
       "predicted_indication": "",
       "txgnn_score": "",
@@ -5677,7 +5087,7 @@
       "slug": "l-tyrosine",
       "name": "L-Tyrosine",
       "evidence_level": "L5",
-      "indication_count": 0,
+      "indication_count": 10,
       "original_indication": "",
       "predicted_indication": "",
       "txgnn_score": "",
@@ -5686,8 +5096,8 @@
     {
       "slug": "l-valine",
       "name": "L-Valine",
-      "evidence_level": "L5",
-      "indication_count": 0,
+      "evidence_level": "L4",
+      "indication_count": 10,
       "original_indication": "",
       "predicted_indication": "",
       "txgnn_score": "",
@@ -5702,16 +5112,6 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/labetalol/"
-    },
-    {
-      "slug": "labetalol-hydrochloride",
-      "name": "Labetalol Hydrochloride",
-      "evidence_level": "L5",
-      "indication_count": 0,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/labetalol-hydrochloride/"
     },
     {
       "slug": "lacosamide",
@@ -5782,16 +5182,6 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/landiolol/"
-    },
-    {
-      "slug": "landiolol-hydrochloride",
-      "name": "Landiolol Hydrochloride",
-      "evidence_level": "L5",
-      "indication_count": 0,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/landiolol-hydrochloride/"
     },
     {
       "slug": "lanreotide",
@@ -5954,16 +5344,6 @@
       "url": "/drugs/leuprolide/"
     },
     {
-      "slug": "leuprolide-acetate",
-      "name": "Leuprolide Acetate",
-      "evidence_level": "L5",
-      "indication_count": 0,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/leuprolide-acetate/"
-    },
-    {
       "slug": "levetiracetam",
       "name": "Levetiracetam",
       "evidence_level": "L5",
@@ -6034,16 +5414,6 @@
       "url": "/drugs/levothyroxine/"
     },
     {
-      "slug": "levothyroxine-sodium",
-      "name": "Levothyroxine Sodium",
-      "evidence_level": "L5",
-      "indication_count": 0,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/levothyroxine-sodium/"
-    },
-    {
       "slug": "lidocaine",
       "name": "Lidocaine",
       "evidence_level": "L5",
@@ -6052,16 +5422,6 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/lidocaine/"
-    },
-    {
-      "slug": "lidocaine-hydrochloride",
-      "name": "Lidocaine Hydrochloride",
-      "evidence_level": "L5",
-      "indication_count": 0,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/lidocaine-hydrochloride/"
     },
     {
       "slug": "lifitegrast",
@@ -6154,16 +5514,6 @@
       "url": "/drugs/loperamide/"
     },
     {
-      "slug": "loperamide-hydrochloride",
-      "name": "Loperamide Hydrochloride",
-      "evidence_level": "L5",
-      "indication_count": 0,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/loperamide-hydrochloride/"
-    },
-    {
       "slug": "lopinavir",
       "name": "Lopinavir",
       "evidence_level": "L4",
@@ -6202,16 +5552,6 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/losartan/"
-    },
-    {
-      "slug": "losartan-potassium",
-      "name": "Losartan Potassium",
-      "evidence_level": "L4",
-      "indication_count": 0,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/losartan-potassium/"
     },
     {
       "slug": "loteprednol-etabonate",
@@ -6264,6 +5604,16 @@
       "url": "/drugs/lurasidone/"
     },
     {
+      "slug": "lurasidone-hydrochloride",
+      "name": "Lurasidone Hydrochloride",
+      "evidence_level": "L5",
+      "indication_count": 9,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/lurasidone-hydrochloride/"
+    },
+    {
       "slug": "lurbinectedin",
       "name": "Lurbinectedin",
       "evidence_level": "L5",
@@ -6277,7 +5627,7 @@
       "slug": "lysine",
       "name": "Lysine",
       "evidence_level": "L5",
-      "indication_count": 0,
+      "indication_count": 3,
       "original_indication": "",
       "predicted_indication": "",
       "txgnn_score": "",
@@ -6414,6 +5764,16 @@
       "url": "/drugs/memantine/"
     },
     {
+      "slug": "memantine-hydrochloride",
+      "name": "Memantine Hydrochloride",
+      "evidence_level": "L5",
+      "indication_count": 4,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/memantine-hydrochloride/"
+    },
+    {
       "slug": "meperidine",
       "name": "Meperidine",
       "evidence_level": "L5",
@@ -6424,6 +5784,16 @@
       "url": "/drugs/meperidine/"
     },
     {
+      "slug": "meperidine-hydrochloride",
+      "name": "Meperidine Hydrochloride",
+      "evidence_level": "L5",
+      "indication_count": 2,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/meperidine-hydrochloride/"
+    },
+    {
       "slug": "mepivacaine",
       "name": "Mepivacaine",
       "evidence_level": "L5",
@@ -6432,16 +5802,6 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/mepivacaine/"
-    },
-    {
-      "slug": "mepivacaine-hydrochloride",
-      "name": "Mepivacaine Hydrochloride",
-      "evidence_level": "L5",
-      "indication_count": 0,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/mepivacaine-hydrochloride/"
     },
     {
       "slug": "mepolizumab",
@@ -6504,16 +5864,6 @@
       "url": "/drugs/metformin/"
     },
     {
-      "slug": "metformin-hydrochloride",
-      "name": "Metformin Hydrochloride",
-      "evidence_level": "L5",
-      "indication_count": 0,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/metformin-hydrochloride/"
-    },
-    {
       "slug": "methadone",
       "name": "Methadone",
       "evidence_level": "L4",
@@ -6522,16 +5872,6 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/methadone/"
-    },
-    {
-      "slug": "methadone-hydrochloride",
-      "name": "Methadone Hydrochloride",
-      "evidence_level": "L4",
-      "indication_count": 0,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/methadone-hydrochloride/"
     },
     {
       "slug": "methazolamide",
@@ -6624,16 +5964,6 @@
       "url": "/drugs/methylphenidate/"
     },
     {
-      "slug": "methylphenidate-hydrochloride",
-      "name": "Methylphenidate Hydrochloride",
-      "evidence_level": "L5",
-      "indication_count": 0,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/methylphenidate-hydrochloride/"
-    },
-    {
       "slug": "methylprednisolone",
       "name": "Methylprednisolone",
       "evidence_level": "L5",
@@ -6644,16 +5974,6 @@
       "url": "/drugs/methylprednisolone/"
     },
     {
-      "slug": "methylprednisolone-acetate",
-      "name": "Methylprednisolone Acetate",
-      "evidence_level": "L5",
-      "indication_count": 0,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/methylprednisolone-acetate/"
-    },
-    {
       "slug": "metoclopramide",
       "name": "Metoclopramide",
       "evidence_level": "L5",
@@ -6662,16 +5982,6 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/metoclopramide/"
-    },
-    {
-      "slug": "metoclopramide-hydrochloride",
-      "name": "Metoclopramide Hydrochloride",
-      "evidence_level": "L5",
-      "indication_count": 0,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/metoclopramide-hydrochloride/"
     },
     {
       "slug": "metolazone",
@@ -6692,16 +6002,6 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/metoprolol/"
-    },
-    {
-      "slug": "metoprolol-tartrate",
-      "name": "Metoprolol Tartrate",
-      "evidence_level": "L5",
-      "indication_count": 0,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/metoprolol-tartrate/"
     },
     {
       "slug": "metreleptin",
@@ -6734,16 +6034,6 @@
       "url": "/drugs/mexiletine/"
     },
     {
-      "slug": "mexiletine-hydrochloride",
-      "name": "Mexiletine Hydrochloride",
-      "evidence_level": "L5",
-      "indication_count": 0,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/mexiletine-hydrochloride/"
-    },
-    {
       "slug": "micafungin",
       "name": "Micafungin",
       "evidence_level": "L3",
@@ -6754,6 +6044,16 @@
       "url": "/drugs/micafungin/"
     },
     {
+      "slug": "micafungin-sodium",
+      "name": "Micafungin Sodium",
+      "evidence_level": "L5",
+      "indication_count": 1,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/micafungin-sodium/"
+    },
+    {
       "slug": "miconazole",
       "name": "Miconazole",
       "evidence_level": "L4",
@@ -6762,16 +6062,6 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/miconazole/"
-    },
-    {
-      "slug": "miconazole-nitrate",
-      "name": "Miconazole Nitrate",
-      "evidence_level": "L5",
-      "indication_count": 0,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/miconazole-nitrate/"
     },
     {
       "slug": "midazolam",
@@ -6792,16 +6082,6 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/midodrine/"
-    },
-    {
-      "slug": "midodrine-hydrochloride",
-      "name": "Midodrine Hydrochloride",
-      "evidence_level": "L5",
-      "indication_count": 0,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/midodrine-hydrochloride/"
     },
     {
       "slug": "miglustat",
@@ -6964,16 +6244,6 @@
       "url": "/drugs/morphine/"
     },
     {
-      "slug": "morphine-sulfate",
-      "name": "Morphine Sulfate",
-      "evidence_level": "L5",
-      "indication_count": 0,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/morphine-sulfate/"
-    },
-    {
       "slug": "moxifloxacin",
       "name": "Moxifloxacin",
       "evidence_level": "L5",
@@ -7064,6 +6334,16 @@
       "url": "/drugs/naphazoline/"
     },
     {
+      "slug": "naphazoline-nitrate",
+      "name": "Naphazoline Nitrate",
+      "evidence_level": "L5",
+      "indication_count": 10,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/naphazoline-nitrate/"
+    },
+    {
       "slug": "naproxen",
       "name": "Naproxen",
       "evidence_level": "L5",
@@ -7072,16 +6352,6 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/naproxen/"
-    },
-    {
-      "slug": "naproxen-sodium",
-      "name": "Naproxen Sodium",
-      "evidence_level": "L5",
-      "indication_count": 0,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/naproxen-sodium/"
     },
     {
       "slug": "naratriptan",
@@ -7137,7 +6407,7 @@
       "slug": "neostigmine-methylsulfate",
       "name": "Neostigmine Methylsulfate",
       "evidence_level": "L5",
-      "indication_count": 0,
+      "indication_count": 7,
       "original_indication": "",
       "predicted_indication": "",
       "txgnn_score": "",
@@ -7477,7 +6747,7 @@
       "slug": "olmesartan-medoxomil",
       "name": "Olmesartan Medoxomil",
       "evidence_level": "L5",
-      "indication_count": 0,
+      "indication_count": 10,
       "original_indication": "",
       "predicted_indication": "",
       "txgnn_score": "",
@@ -7504,16 +6774,6 @@
       "url": "/drugs/olopatadine/"
     },
     {
-      "slug": "olopatadine-hydrochloride",
-      "name": "Olopatadine Hydrochloride",
-      "evidence_level": "L5",
-      "indication_count": 0,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/olopatadine-hydrochloride/"
-    },
-    {
       "slug": "olsalazine",
       "name": "Olsalazine",
       "evidence_level": "L5",
@@ -7522,16 +6782,6 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/olsalazine/"
-    },
-    {
-      "slug": "olsalazine-sodium",
-      "name": "Olsalazine Sodium",
-      "evidence_level": "L5",
-      "indication_count": 0,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/olsalazine-sodium/"
     },
     {
       "slug": "omalizumab",
@@ -7572,6 +6822,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/orphenadrine/"
+    },
+    {
+      "slug": "orphenadrine-citrate",
+      "name": "Orphenadrine Citrate",
+      "evidence_level": "L5",
+      "indication_count": 7,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/orphenadrine-citrate/"
     },
     {
       "slug": "oxaliplatin",
@@ -7624,16 +6884,6 @@
       "url": "/drugs/oxybutynin/"
     },
     {
-      "slug": "oxybutynin-chloride",
-      "name": "Oxybutynin Chloride",
-      "evidence_level": "L5",
-      "indication_count": 0,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/oxybutynin-chloride/"
-    },
-    {
       "slug": "oxymetazoline",
       "name": "Oxymetazoline",
       "evidence_level": "L5",
@@ -7642,16 +6892,6 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/oxymetazoline/"
-    },
-    {
-      "slug": "oxymetazoline-hydrochloride",
-      "name": "Oxymetazoline Hydrochloride",
-      "evidence_level": "L5",
-      "indication_count": 0,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/oxymetazoline-hydrochloride/"
     },
     {
       "slug": "ozanimod",
@@ -7752,16 +6992,6 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/papaverine/"
-    },
-    {
-      "slug": "papaverine-hydrochloride",
-      "name": "Papaverine Hydrochloride",
-      "evidence_level": "L3",
-      "indication_count": 0,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/papaverine-hydrochloride/"
     },
     {
       "slug": "paromomycin",
@@ -7874,16 +7104,6 @@
       "url": "/drugs/pentosan-polysulfate/"
     },
     {
-      "slug": "pentosan-polysulfate-sodium",
-      "name": "Pentosan Polysulfate Sodium",
-      "evidence_level": "L5",
-      "indication_count": 0,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/pentosan-polysulfate-sodium/"
-    },
-    {
       "slug": "perampanel",
       "name": "Perampanel",
       "evidence_level": "L5",
@@ -7944,16 +7164,6 @@
       "url": "/drugs/phenazopyridine/"
     },
     {
-      "slug": "phenazopyridine-hydrochloride",
-      "name": "Phenazopyridine Hydrochloride",
-      "evidence_level": "L5",
-      "indication_count": 0,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/phenazopyridine-hydrochloride/"
-    },
-    {
       "slug": "pheniramine",
       "name": "Pheniramine",
       "evidence_level": "L5",
@@ -7964,6 +7174,16 @@
       "url": "/drugs/pheniramine/"
     },
     {
+      "slug": "pheniramine-maleate",
+      "name": "Pheniramine Maleate",
+      "evidence_level": "L5",
+      "indication_count": 1,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/pheniramine-maleate/"
+    },
+    {
       "slug": "phenobarbital",
       "name": "Phenobarbital",
       "evidence_level": "L5",
@@ -7972,16 +7192,6 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/phenobarbital/"
-    },
-    {
-      "slug": "phenobarbital-sodium",
-      "name": "Phenobarbital Sodium",
-      "evidence_level": "L5",
-      "indication_count": 0,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/phenobarbital-sodium/"
     },
     {
       "slug": "phenol",
@@ -8004,16 +7214,6 @@
       "url": "/drugs/phentolamine/"
     },
     {
-      "slug": "phentolamine-mesylate",
-      "name": "Phentolamine Mesylate",
-      "evidence_level": "L5",
-      "indication_count": 0,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/phentolamine-mesylate/"
-    },
-    {
       "slug": "phenylalanine",
       "name": "Phenylalanine",
       "evidence_level": "L4",
@@ -8034,16 +7234,6 @@
       "url": "/drugs/phenylephrine/"
     },
     {
-      "slug": "phenylephrine-hydrochloride",
-      "name": "Phenylephrine Hydrochloride",
-      "evidence_level": "L5",
-      "indication_count": 0,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/phenylephrine-hydrochloride/"
-    },
-    {
       "slug": "phenytoin",
       "name": "Phenytoin",
       "evidence_level": "L5",
@@ -8052,16 +7242,6 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/phenytoin/"
-    },
-    {
-      "slug": "phenytoin-sodium",
-      "name": "Phenytoin Sodium",
-      "evidence_level": "L5",
-      "indication_count": 0,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/phenytoin-sodium/"
     },
     {
       "slug": "pibrentasvir",
@@ -8086,7 +7266,7 @@
     {
       "slug": "pilocarpine-nitrate",
       "name": "Pilocarpine Nitrate",
-      "evidence_level": "L5",
+      "evidence_level": "N/A",
       "indication_count": 0,
       "original_indication": "",
       "predicted_indication": "",
@@ -8122,16 +7302,6 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/pinaverium/"
-    },
-    {
-      "slug": "pinaverium-bromide",
-      "name": "Pinaverium Bromide",
-      "evidence_level": "L5",
-      "indication_count": 0,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/pinaverium-bromide/"
     },
     {
       "slug": "pioglitazone",
@@ -8194,16 +7364,6 @@
       "url": "/drugs/pitolisant/"
     },
     {
-      "slug": "pitolisant-hydrochloride",
-      "name": "Pitolisant Hydrochloride",
-      "evidence_level": "L5",
-      "indication_count": 0,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/pitolisant-hydrochloride/"
-    },
-    {
       "slug": "plecanatide",
       "name": "Plecanatide",
       "evidence_level": "L5",
@@ -8262,16 +7422,6 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/polymyxin-b/"
-    },
-    {
-      "slug": "polymyxin-b-sulfate",
-      "name": "Polymyxin B Sulfate",
-      "evidence_level": "L5",
-      "indication_count": 0,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/polymyxin-b-sulfate/"
     },
     {
       "slug": "polysorbate-80",
@@ -8347,7 +7497,7 @@
       "slug": "potassium-phosphate-monobasic",
       "name": "Potassium Phosphate Monobasic",
       "evidence_level": "L5",
-      "indication_count": 0,
+      "indication_count": 7,
       "original_indication": "",
       "predicted_indication": "",
       "txgnn_score": "",
@@ -8384,6 +7534,16 @@
       "url": "/drugs/pramocaine/"
     },
     {
+      "slug": "pramoxine-hydrochloride",
+      "name": "Pramoxine Hydrochloride",
+      "evidence_level": "L5",
+      "indication_count": 1,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/pramoxine-hydrochloride/"
+    },
+    {
       "slug": "prasterone",
       "name": "Prasterone",
       "evidence_level": "L5",
@@ -8412,16 +7572,6 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/pravastatin/"
-    },
-    {
-      "slug": "pravastatin-sodium",
-      "name": "Pravastatin Sodium",
-      "evidence_level": "L5",
-      "indication_count": 0,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/pravastatin-sodium/"
     },
     {
       "slug": "prednicarbate",
@@ -8484,16 +7634,6 @@
       "url": "/drugs/prilocaine/"
     },
     {
-      "slug": "prilocaine-hydrochloride",
-      "name": "Prilocaine Hydrochloride",
-      "evidence_level": "L5",
-      "indication_count": 0,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/prilocaine-hydrochloride/"
-    },
-    {
       "slug": "primaquine",
       "name": "Primaquine",
       "evidence_level": "L5",
@@ -8502,16 +7642,6 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/primaquine/"
-    },
-    {
-      "slug": "primaquine-phosphate",
-      "name": "Primaquine Phosphate",
-      "evidence_level": "L5",
-      "indication_count": 0,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/primaquine-phosphate/"
     },
     {
       "slug": "primidone",
@@ -8532,16 +7662,6 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/procainamide/"
-    },
-    {
-      "slug": "procainamide-hydrochloride",
-      "name": "Procainamide Hydrochloride",
-      "evidence_level": "L5",
-      "indication_count": 0,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/procainamide-hydrochloride/"
     },
     {
       "slug": "procarbazine",
@@ -8584,16 +7704,6 @@
       "url": "/drugs/propafenone/"
     },
     {
-      "slug": "propafenone-hydrochloride",
-      "name": "Propafenone Hydrochloride",
-      "evidence_level": "L5",
-      "indication_count": 0,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/propafenone-hydrochloride/"
-    },
-    {
       "slug": "propofol",
       "name": "Propofol",
       "evidence_level": "L2",
@@ -8612,16 +7722,6 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/propranolol/"
-    },
-    {
-      "slug": "propranolol-hydrochloride",
-      "name": "Propranolol Hydrochloride",
-      "evidence_level": "L5",
-      "indication_count": 0,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/propranolol-hydrochloride/"
     },
     {
       "slug": "propylene-glycol",
@@ -8664,16 +7764,6 @@
       "url": "/drugs/pseudoephedrine/"
     },
     {
-      "slug": "pseudoephedrine-sulfate",
-      "name": "Pseudoephedrine Sulfate",
-      "evidence_level": "L4",
-      "indication_count": 0,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/pseudoephedrine-sulfate/"
-    },
-    {
       "slug": "pyrazinamide",
       "name": "Pyrazinamide",
       "evidence_level": "L5",
@@ -8694,20 +7784,10 @@
       "url": "/drugs/pyridostigmine/"
     },
     {
-      "slug": "pyridostigmine-bromide",
-      "name": "Pyridostigmine Bromide",
-      "evidence_level": "L5",
-      "indication_count": 0,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/pyridostigmine-bromide/"
-    },
-    {
       "slug": "pyrilamine-maleate",
       "name": "Pyrilamine Maleate",
       "evidence_level": "L5",
-      "indication_count": 0,
+      "indication_count": 1,
       "original_indication": "",
       "predicted_indication": "",
       "txgnn_score": "",
@@ -8746,7 +7826,7 @@
     {
       "slug": "rabeprazole-sodium",
       "name": "Rabeprazole Sodium",
-      "evidence_level": "L5",
+      "evidence_level": "N/A",
       "indication_count": 0,
       "original_indication": "",
       "predicted_indication": "",
@@ -8762,16 +7842,6 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/raloxifene/"
-    },
-    {
-      "slug": "raloxifene-hydrochloride",
-      "name": "Raloxifene Hydrochloride",
-      "evidence_level": "L5",
-      "indication_count": 0,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/raloxifene-hydrochloride/"
     },
     {
       "slug": "raltegravir",
@@ -8947,7 +8017,7 @@
       "slug": "rifampin",
       "name": "Rifampin",
       "evidence_level": "L3",
-      "indication_count": 0,
+      "indication_count": 10,
       "original_indication": "",
       "predicted_indication": "",
       "txgnn_score": "",
@@ -9094,16 +8164,6 @@
       "url": "/drugs/rocuronium/"
     },
     {
-      "slug": "rocuronium-bromide",
-      "name": "Rocuronium Bromide",
-      "evidence_level": "L5",
-      "indication_count": 0,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/rocuronium-bromide/"
-    },
-    {
       "slug": "romidepsin",
       "name": "Romidepsin",
       "evidence_level": "L5",
@@ -9142,16 +8202,6 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/ropivacaine/"
-    },
-    {
-      "slug": "ropivacaine-hydrochloride",
-      "name": "Ropivacaine Hydrochloride",
-      "evidence_level": "L2",
-      "indication_count": 0,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/ropivacaine-hydrochloride/"
     },
     {
       "slug": "rosuvastatin",
@@ -9264,16 +8314,6 @@
       "url": "/drugs/scopolamine/"
     },
     {
-      "slug": "scopolamine-hydrobromide",
-      "name": "Scopolamine Hydrobromide",
-      "evidence_level": "L5",
-      "indication_count": 0,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/scopolamine-hydrobromide/"
-    },
-    {
       "slug": "sebelipase-alfa",
       "name": "Sebelipase Alfa",
       "evidence_level": "L5",
@@ -9292,16 +8332,6 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/selegiline/"
-    },
-    {
-      "slug": "selegiline-hydrochloride",
-      "name": "Selegiline Hydrochloride",
-      "evidence_level": "L5",
-      "indication_count": 0,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/selegiline-hydrochloride/"
     },
     {
       "slug": "selenium",
@@ -9474,20 +8504,10 @@
       "url": "/drugs/sodium-citrate/"
     },
     {
-      "slug": "sodium-citrate-dihydrate",
-      "name": "Sodium Citrate Dihydrate",
-      "evidence_level": "L5",
-      "indication_count": 0,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/sodium-citrate-dihydrate/"
-    },
-    {
       "slug": "sodium-lactate",
       "name": "Sodium Lactate",
       "evidence_level": "L5",
-      "indication_count": 0,
+      "indication_count": 10,
       "original_indication": "",
       "predicted_indication": "",
       "txgnn_score": "",
@@ -9512,16 +8532,6 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/sodium-sulfate/"
-    },
-    {
-      "slug": "sodium-sulfate-anhydrous",
-      "name": "Sodium Sulfate Anhydrous",
-      "evidence_level": "L5",
-      "indication_count": 0,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/sodium-sulfate-anhydrous/"
     },
     {
       "slug": "sodium-tetradecyl-sulfate",
@@ -9592,16 +8602,6 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/sotalol/"
-    },
-    {
-      "slug": "sotalol-hydrochloride",
-      "name": "Sotalol Hydrochloride",
-      "evidence_level": "L5",
-      "indication_count": 0,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/sotalol-hydrochloride/"
     },
     {
       "slug": "sotatercept",
@@ -9754,16 +8754,6 @@
       "url": "/drugs/tamsulosin/"
     },
     {
-      "slug": "tamsulosin-hydrochloride",
-      "name": "Tamsulosin Hydrochloride",
-      "evidence_level": "L5",
-      "indication_count": 0,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/tamsulosin-hydrochloride/"
-    },
-    {
       "slug": "tapentadol",
       "name": "Tapentadol",
       "evidence_level": "L5",
@@ -9874,16 +8864,6 @@
       "url": "/drugs/tenofovir-disoproxil/"
     },
     {
-      "slug": "tenofovir-disoproxil-fumarate",
-      "name": "Tenofovir Disoproxil Fumarate",
-      "evidence_level": "L4",
-      "indication_count": 0,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/tenofovir-disoproxil-fumarate/"
-    },
-    {
       "slug": "teprotumumab",
       "name": "Teprotumumab",
       "evidence_level": "L5",
@@ -9912,16 +8892,6 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/terbutaline/"
-    },
-    {
-      "slug": "terbutaline-sulfate",
-      "name": "Terbutaline Sulfate",
-      "evidence_level": "L5",
-      "indication_count": 0,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/terbutaline-sulfate/"
     },
     {
       "slug": "terconazole",
@@ -9974,16 +8944,6 @@
       "url": "/drugs/tetracaine/"
     },
     {
-      "slug": "tetracaine-hydrochloride",
-      "name": "Tetracaine Hydrochloride",
-      "evidence_level": "L5",
-      "indication_count": 0,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/tetracaine-hydrochloride/"
-    },
-    {
       "slug": "tetracycline",
       "name": "Tetracycline",
       "evidence_level": "L5",
@@ -9994,20 +8954,10 @@
       "url": "/drugs/tetracycline/"
     },
     {
-      "slug": "tetracycline-hydrochloride",
-      "name": "Tetracycline Hydrochloride",
-      "evidence_level": "L5",
-      "indication_count": 0,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/tetracycline-hydrochloride/"
-    },
-    {
       "slug": "tetrahydrozoline-hydrochloride",
       "name": "Tetrahydrozoline Hydrochloride",
       "evidence_level": "L5",
-      "indication_count": 0,
+      "indication_count": 1,
       "original_indication": "",
       "predicted_indication": "",
       "txgnn_score": "",
@@ -10054,16 +9004,6 @@
       "url": "/drugs/thiamine/"
     },
     {
-      "slug": "thiamine-hydrochloride",
-      "name": "Thiamine Hydrochloride",
-      "evidence_level": "L5",
-      "indication_count": 0,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/thiamine-hydrochloride/"
-    },
-    {
       "slug": "threonine",
       "name": "Threonine",
       "evidence_level": "L5",
@@ -10077,7 +9017,7 @@
       "slug": "thyroid",
       "name": "Thyroid",
       "evidence_level": "L5",
-      "indication_count": 0,
+      "indication_count": 6,
       "original_indication": "",
       "predicted_indication": "",
       "txgnn_score": "",
@@ -10244,16 +9184,6 @@
       "url": "/drugs/tramadol/"
     },
     {
-      "slug": "tramadol-hydrochloride",
-      "name": "Tramadol Hydrochloride",
-      "evidence_level": "L5",
-      "indication_count": 0,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/tramadol-hydrochloride/"
-    },
-    {
       "slug": "trametinib",
       "name": "Trametinib",
       "evidence_level": "L5",
@@ -10344,16 +9274,6 @@
       "url": "/drugs/trazodone/"
     },
     {
-      "slug": "trazodone-hydrochloride",
-      "name": "Trazodone Hydrochloride",
-      "evidence_level": "L3",
-      "indication_count": 0,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/trazodone-hydrochloride/"
-    },
-    {
       "slug": "treosulfan",
       "name": "Treosulfan",
       "evidence_level": "L5",
@@ -10396,8 +9316,8 @@
     {
       "slug": "triamcinolone-acetonide",
       "name": "Triamcinolone Acetonide",
-      "evidence_level": "L4",
-      "indication_count": 0,
+      "evidence_level": "L5",
+      "indication_count": 8,
       "original_indication": "",
       "predicted_indication": "",
       "txgnn_score": "",
@@ -10427,7 +9347,7 @@
       "slug": "trientine-hydrochloride",
       "name": "Trientine Hydrochloride",
       "evidence_level": "L5",
-      "indication_count": 0,
+      "indication_count": 7,
       "original_indication": "",
       "predicted_indication": "",
       "txgnn_score": "",
@@ -10474,16 +9394,6 @@
       "url": "/drugs/trihexyphenidyl/"
     },
     {
-      "slug": "trihexyphenidyl-hydrochloride",
-      "name": "Trihexyphenidyl Hydrochloride",
-      "evidence_level": "L5",
-      "indication_count": 0,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/trihexyphenidyl-hydrochloride/"
-    },
-    {
       "slug": "trimebutine",
       "name": "Trimebutine",
       "evidence_level": "L3",
@@ -10494,14 +9404,14 @@
       "url": "/drugs/trimebutine/"
     },
     {
-      "slug": "trimebutine-maleate",
-      "name": "Trimebutine Maleate",
-      "evidence_level": "L2",
-      "indication_count": 0,
+      "slug": "trimeprazine",
+      "name": "Trimeprazine",
+      "evidence_level": "L5",
+      "indication_count": 3,
       "original_indication": "",
       "predicted_indication": "",
       "txgnn_score": "",
-      "url": "/drugs/trimebutine-maleate/"
+      "url": "/drugs/trimeprazine/"
     },
     {
       "slug": "trimethoprim",
@@ -10524,6 +9434,16 @@
       "url": "/drugs/triprolidine/"
     },
     {
+      "slug": "triprolidine-hydrochloride",
+      "name": "Triprolidine Hydrochloride",
+      "evidence_level": "L5",
+      "indication_count": 5,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/triprolidine-hydrochloride/"
+    },
+    {
       "slug": "triptorelin",
       "name": "Triptorelin",
       "evidence_level": "L5",
@@ -10532,16 +9452,6 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/triptorelin/"
-    },
-    {
-      "slug": "triptorelin-acetate",
-      "name": "Triptorelin Acetate",
-      "evidence_level": "L5",
-      "indication_count": 0,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/triptorelin-acetate/"
     },
     {
       "slug": "trolamine-salicylate",
@@ -10627,7 +9537,7 @@
       "slug": "ursodiol",
       "name": "Ursodiol",
       "evidence_level": "L5",
-      "indication_count": 0,
+      "indication_count": 1,
       "original_indication": "",
       "predicted_indication": "",
       "txgnn_score": "",
@@ -10744,16 +9654,6 @@
       "url": "/drugs/verapamil/"
     },
     {
-      "slug": "verapamil-hydrochloride",
-      "name": "Verapamil Hydrochloride",
-      "evidence_level": "L5",
-      "indication_count": 0,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/verapamil-hydrochloride/"
-    },
-    {
       "slug": "vernakalant",
       "name": "Vernakalant",
       "evidence_level": "L5",
@@ -10762,16 +9662,6 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/vernakalant/"
-    },
-    {
-      "slug": "vernakalant-hydrochloride",
-      "name": "Vernakalant Hydrochloride",
-      "evidence_level": "L5",
-      "indication_count": 0,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/vernakalant-hydrochloride/"
     },
     {
       "slug": "verteporfin",
@@ -10804,6 +9694,16 @@
       "url": "/drugs/vilazodone/"
     },
     {
+      "slug": "vilazodone-hydrochloride",
+      "name": "Vilazodone Hydrochloride",
+      "evidence_level": "L5",
+      "indication_count": 7,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/vilazodone-hydrochloride/"
+    },
+    {
       "slug": "vinblastine",
       "name": "Vinblastine",
       "evidence_level": "L4",
@@ -10814,16 +9714,6 @@
       "url": "/drugs/vinblastine/"
     },
     {
-      "slug": "vinblastine-sulfate",
-      "name": "Vinblastine Sulfate",
-      "evidence_level": "L3",
-      "indication_count": 0,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/vinblastine-sulfate/"
-    },
-    {
       "slug": "vincristine",
       "name": "Vincristine",
       "evidence_level": "L5",
@@ -10832,16 +9722,6 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/vincristine/"
-    },
-    {
-      "slug": "vincristine-sulfate",
-      "name": "Vincristine Sulfate",
-      "evidence_level": "L5",
-      "indication_count": 0,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/vincristine-sulfate/"
     },
     {
       "slug": "vinorelbine",
@@ -10877,7 +9757,7 @@
       "slug": "vitamin-b1",
       "name": "Vitamin B1",
       "evidence_level": "L5",
-      "indication_count": 0,
+      "indication_count": 3,
       "original_indication": "",
       "predicted_indication": "",
       "txgnn_score": "",
@@ -10934,16 +9814,6 @@
       "url": "/drugs/warfarin/"
     },
     {
-      "slug": "warfarin-sodium",
-      "name": "Warfarin Sodium",
-      "evidence_level": "L4",
-      "indication_count": 0,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/warfarin-sodium/"
-    },
-    {
       "slug": "xylometazoline",
       "name": "Xylometazoline",
       "evidence_level": "L3",
@@ -10952,16 +9822,6 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/xylometazoline/"
-    },
-    {
-      "slug": "xylometazoline-hydrochloride",
-      "name": "Xylometazoline Hydrochloride",
-      "evidence_level": "L5",
-      "indication_count": 0,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/xylometazoline-hydrochloride/"
     },
     {
       "slug": "yellow-fever-vaccine",
@@ -11034,16 +9894,6 @@
       "url": "/drugs/zinc-sulfate/"
     },
     {
-      "slug": "zinc-sulfate-monohydrate",
-      "name": "Zinc Sulfate Monohydrate",
-      "evidence_level": "L3",
-      "indication_count": 0,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/zinc-sulfate-monohydrate/"
-    },
-    {
       "slug": "ziprasidone",
       "name": "Ziprasidone",
       "evidence_level": "L5",
@@ -11074,16 +9924,6 @@
       "url": "/drugs/zolpidem/"
     },
     {
-      "slug": "zolpidem-tartrate",
-      "name": "Zolpidem Tartrate",
-      "evidence_level": "L5",
-      "indication_count": 0,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/zolpidem-tartrate/"
-    },
-    {
       "slug": "zuclopenthixol",
       "name": "Zuclopenthixol",
       "evidence_level": "L5",
@@ -11092,16 +9932,6 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/zuclopenthixol/"
-    },
-    {
-      "slug": "zuclopenthixol-acetate",
-      "name": "Zuclopenthixol Acetate",
-      "evidence_level": "L5",
-      "indication_count": 0,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/zuclopenthixol-acetate/"
     }
   ]
 }

@@ -4,15 +4,18 @@ title: Vitamin B1
 parent: Model Prediction Only (L5)
 nav_order: 1167
 evidence_level: L5
-indication_count: 0
-last_modified_at: 2026-12-22
-description: "Vitamin B1: predicted new indication resistance to thyroid hormone due to a mutation in thyroid hormone re… (evidence level L5). In Canada: 11 DINs (9 marketed, 2 dormant)"
+indication_count: 3
+drugbank_id: DB00152
+monitor_inn: "Thiamine"
+predicted_indications: ["resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta", "primary hereditary glaucoma", "open-angle glaucoma"]
+last_modified_at: 2026-12-23
+description: "Vitamin B1: predicted new indication Resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta (evidence level L5). In Canada: 11 DINs (9 marketed, 2 dormant)"
 ---
 
 # Vitamin B1
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **0** 
+Evidence Level: **L5** | Predicted Indications: **3** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -31,19 +34,21 @@ Evidence Level: **L5** | Predicted Indications: **0**
 
 </div>
 
-## Vitamin B1: Vitamin / thiamine supplementation → resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta
+## Vitamin B1: Resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta
 {: .text-alpha }
 
 ## One-Sentence Summary
 
-Vitamin B1 (thiamine) is a water-soluble vitamin that is marketed in Canada as single-ingredient and combination products. The TxGNN model predicts it may be relevant to **resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta**, but this is a model prediction only, with **0 clinical trials** and **0 publications** supporting this specific disease.
+Vitamin B1 (thiamine) is an essential vitamin that works as a coenzyme in energy metabolism.
+The TxGNN model predicts it may be relevant to **resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta**.
+This is a model prediction only: **0 clinical trials** and **0 publications** were found for this disease.
 
 ## Quick Overview
 
 | Item | Content |
 |------|------|
 | Original Indication | Not recorded in the local data |
-| Predicted New Indication | resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta |
+| Predicted New Indication | Resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta |
 | TxGNN Prediction Score | 0.9943 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 9 of 11; dormant: 2) |
@@ -52,9 +57,11 @@ Vitamin B1 (thiamine) is a water-soluble vitamin that is marketed in Canada as s
 
 ## Why is This Prediction Reasonable?
 
-Currently, detailed mechanism of action data is not available for this drug. Thiamine is known in general as a cofactor in energy metabolism, but the data compiled for this report do not describe a pathway linking it to thyroid hormone signaling.
+Currently, detailed mechanism of action data is not available for this report. Thiamine is known to be a cofactor for enzymes of carbohydrate metabolism, namely transketolase, pyruvate dehydrogenase and alpha-ketoglutarate dehydrogenase.
 
-Resistance to thyroid hormone due to a THRB mutation is a monogenic receptor disorder. No established role for thiamine in thyroid hormone receptor beta signaling was identified in the data compiled for this report, so the high score (0.9943) reflects a model output only and should not be read as evidence of benefit. Any mechanistic rationale would be speculative and untested.
+The predicted condition is a rare inherited disorder caused by a mutation in the thyroid hormone receptor beta gene. Thiamine has no established interaction with thyroid hormone receptor beta signalling. A nutrient-cofactor mechanism is therefore hard to justify for a receptor-level genetic defect without further evidence.
+
+The score of 0.9943 is a computational output only. No study in the compiled data tests thiamine in this condition, so the biological rationale remains unsupported.
 
 ## Clinical Trial Evidence
 
@@ -86,8 +93,6 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
-Of the 11 licences, 2 are single-ingredient products (both valid) and 9 are combination products. Combination-product licences are not used here to describe the single-ingredient drug.
-
 ## Safety Considerations
 
 Please refer to the package insert for safety information.
@@ -97,12 +102,13 @@ Please refer to the package insert for safety information.
 **Decision: Hold**
 
 **Rationale:**
-The prediction rests on a model score alone. No clinical trials or publications address this disease, no mechanistic link is supported, and the mechanism-of-action and label safety data are missing.
+The prediction rests only on a model score. There are no clinical trials or publications for this disease and no plausible mechanistic link, so the evidence level is L5.
 
 **To proceed, the following is needed:**
-- Mechanism of action data for thiamine (e.g., from DrugBank)
-- Package insert warnings and contraindications from Health Canada
-- Any preclinical or clinical evidence linking thiamine to thyroid hormone receptor beta signaling or to this disorder
+- Mechanism of action data for thiamine, and a documented link to thyroid hormone receptor beta signalling
+- Preclinical or clinical studies that directly address this condition
+- Package insert warnings and contraindications from Health Canada, to allow safety screening
+- Confirmation of dosage forms and routes of administration, to check route compatibility with any proposed use
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

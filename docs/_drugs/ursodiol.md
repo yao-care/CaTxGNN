@@ -4,15 +4,18 @@ title: Ursodiol
 parent: Model Prediction Only (L5)
 nav_order: 1140
 evidence_level: L5
-indication_count: 0
-last_modified_at: 2026-12-22
-description: "Ursodiol: predicted new indication homozygous familial hypercholesterolemia (evidence level L5). Approved use: See local licence records"
+indication_count: 1
+drugbank_id: DB01586
+monitor_inn: "Ursodeoxycholic acid"
+predicted_indications: ["homozygous familial hypercholesterolemia"]
+last_modified_at: 2026-12-23
+description: "Ursodiol: predicted new indication Homozygous familial hypercholesterolemia (evidence level L5). In Canada: 8 DINs (8 marketed)"
 ---
 
 # Ursodiol
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **0** 
+Evidence Level: **L5** | Predicted Indications: **1** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -31,14 +34,14 @@ Evidence Level: **L5** | Predicted Indications: **0**
 
 </div>
 
-## Ursodiol: hydrophilic bile acid → homozygous familial hypercholesterolemia
+## Ursodiol: Homozygous familial hypercholesterolemia
 {: .text-alpha }
 
 ## One-Sentence Summary
 
-Ursodiol is a hydrophilic bile acid that is marketed in Canada as a single-ingredient product.
-The TxGNN model predicts it may be relevant to **homozygous familial hypercholesterolemia** (prediction score 0.9986).
-The data compiled for this report contain **no clinical trials and no publications** on this disease, so the prediction rests on the model alone.
+Ursodiol is a hydrophilic bile acid (ursodeoxycholic acid) that is currently marketed in Canada.
+The TxGNN model predicts it may be useful for **homozygous familial hypercholesterolemia**, with a score of **0.9986**.
+The data compiled for this report contain **no clinical trials and no publications** on this disease, so the prediction rests on model output alone.
 
 ---
 
@@ -46,8 +49,8 @@ The data compiled for this report contain **no clinical trials and no publicatio
 
 | Item | Content |
 |------|------|
-| Original Indication | See local licence records |
-| Predicted New Indication | homozygous familial hypercholesterolemia |
+| Original Indication | Not recorded in the local data |
+| Predicted New Indication | Homozygous familial hypercholesterolemia |
 | TxGNN Prediction Score | 0.9986 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 8 of 8) |
@@ -58,11 +61,11 @@ The data compiled for this report contain **no clinical trials and no publicatio
 
 ## Why is This Prediction Reasonable?
 
-According to the Mechanism of Action section of the US FDA-approved prescribing information for ursodiol: "Ursodiol, a naturally occurring hydrophilic bile acid, derived from cholesterol, is present as a minor fraction of the total human bile acid pool. Oral administration of ursodiol increases this fraction in a dose related manner, to become the major biliary acid, replacing/displacing toxic concentrations of endogenous hydrophobic bile acids that tend to accumulate in cholestatic liver disease." ([DailyMed: ursodiol prescribing information, Cardinal Health 107, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=61dcaec8-3acb-4ef0-afde-65a66e99afa7), label version 2026-10-30; accessed 2026-12-22.) The assessment below therefore relies on general pharmacology knowledge and should be read as weak and speculative.
+According to the Mechanism of Action section of the US FDA-approved prescribing information for ursodiol: "Ursodiol, a naturally occurring hydrophilic bile acid, derived from cholesterol, is present as a minor fraction of the total human bile acid pool. Oral administration of ursodiol increases this fraction in a dose related manner, to become the major biliary acid, replacing/displacing toxic concentrations of endogenous hydrophobic bile acids that tend to accumulate in cholestatic liver disease." ([DailyMed: ursodiol prescribing information, Cardinal Health 107, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=61dcaec8-3acb-4ef0-afde-65a66e99afa7), label version 2026-10-30; accessed 2026-12-22.) The assessment below therefore rests on general pharmacological knowledge and should be read as speculative.
 
-Ursodiol (ursodeoxycholic acid) is a hydrophilic bile acid. It reduces intestinal cholesterol absorption and biliary cholesterol secretion. Modest LDL cholesterol lowering has been reported with bile acid therapy in cholestatic liver disease, mainly primary biliary cholangitis. This gives a loose biological reason to look at a cholesterol-related condition.
+Ursodiol is a hydrophilic bile acid. It is known to reduce intestinal cholesterol absorption and biliary cholesterol secretion, which gives a plausible route to lower circulating cholesterol. LDL cholesterol reductions have mainly been reported in cholestatic liver disease, and those findings do not show an effect in familial hypercholesterolemia.
 
-That finding cannot be extrapolated to homozygous familial hypercholesterolemia (HoFH). HoFH is driven by absent or severely impaired LDL receptor function. Any benefit that depends on upregulating hepatic LDL receptors is expected to be limited, particularly in receptor-negative patients. The TxGNN score is a model output and does not count as clinical evidence.
+Homozygous familial hypercholesterolemia is driven by severely deficient or absent LDL receptor function. Any benefit that depends on upregulating hepatic LDL receptors is therefore expected to be limited, and no direct mechanism addressing the underlying defect is apparent. The very high model score should not be read as mechanistic support. The mechanistic link is weak.
 
 ---
 
@@ -97,7 +100,7 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
-Health Canada records show ursodiol as marketed, with all of its licences valid and single-ingredient (no combination products). The licence table is generated separately by the site program. The local licence records carry no approved-indication text, dosage-form or manufacturer details, so these are not recorded in the local data.
+Ursodiol is marketed in Canada, and the local records list valid single-ingredient licences only (no combination products). The records do not include dosage form or approved indication text, so no product-level table is shown here.
 
 ---
 
@@ -112,13 +115,15 @@ Please refer to the package insert for safety information.
 **Decision: Hold**
 
 **Rationale:**
-No clinical trial or publication in the data compiled for this report studies ursodiol in homozygous familial hypercholesterolemia, so the evidence level is L5. The mechanistic link is weak, because HoFH depends on defective LDL receptor function, and the high model score alone does not justify moving forward.
+- The prediction has a high model score (0.9986), but no clinical trial or publication in the compiled data studies this disease, so the evidence level is L5.
+- The mechanistic link is weak, because the disease is driven by absent or severely deficient LDL receptor function.
 
 **To proceed, the following is needed:**
-- Mechanism-of-action data for ursodiol, to allow a proper mechanistic-link analysis
-- Warnings and contraindications from the Health Canada package insert, which are needed for safety screening
-- Any preclinical or clinical studies of ursodiol in HoFH or severe LDL receptor deficiency, including lipid-lowering data in receptor-negative models or patients
-- Assessment of route and dosage-form compatibility for the proposed use
+- Retrieval and review of the Health Canada package insert warnings and contraindications.
+- Detailed mechanism of action data.
+- A targeted literature and trial search on ursodiol's effects on LDL cholesterol in homozygous familial hypercholesterolemia, including preclinical or mechanistic studies.
+- Assessment of whether any plausible mechanism works independently of LDL receptor function.
+- Review of the existing dosage forms against the route and dose that would be needed.
 
 <!-- review:begin log -->
 

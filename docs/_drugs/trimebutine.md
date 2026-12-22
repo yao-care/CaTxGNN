@@ -3,6 +3,7 @@ layout: default
 title: Trimebutine
 parent: Moderate Evidence (L3-L4)
 nav_order: 948
+drugbank_id: DB09089
 evidence_level: L3
 indication_count: 2
 last_modified_at: 2026-11-24

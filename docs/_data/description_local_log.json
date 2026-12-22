@@ -531,6 +531,11 @@
       "original": "Approved use: Not recorded in the local data",
       "date": "2026-11-19"
     },
+    "clindamycin_phosphate": {
+      "tail": "In Canada: at least 20 DINs",
+      "original": "Approved use: Not recorded in the local data",
+      "date": "2026-12-22"
+    },
     "clobazam": {
       "tail": "In Canada: 2 DINs (2 marketed)",
       "original": "Approved use: Not recorded in the local data",
@@ -846,6 +851,11 @@
       "original": "Approved use: Not recorded in the local data",
       "date": "2026-11-19"
     },
+    "docusate_sodium": {
+      "tail": "In Canada: at least 20 DINs",
+      "original": "Approved use: Not recorded in the local data",
+      "date": "2026-12-22"
+    },
     "donepezil": {
       "tail": "In Canada: at least 20 DINs",
       "original": "Approved use: Not recorded in the local data",
@@ -880,6 +890,11 @@
       "tail": "In Canada: at least 20 DINs",
       "original": "Approved use: Not recorded in the local data",
       "date": "2026-11-19"
+    },
+    "doxylamine_succinate": {
+      "tail": "In Canada: at least 20 DINs",
+      "original": "Approved use: Not recorded in the local data",
+      "date": "2026-12-22"
     },
     "duloxetine": {
       "tail": "In Canada: at least 20 DINs",
@@ -2211,6 +2226,11 @@
       "original": "Approved use: Not recorded in the local data",
       "date": "2026-11-19"
     },
+    "pheniramine_maleate": {
+      "tail": "In Canada: 9 DINs (7 marketed)",
+      "original": "Approved use: Not recorded in the local data",
+      "date": "2026-12-22"
+    },
     "phenobarbital_sodium": {
       "tail": "In Canada: 11 DINs (11 marketed)",
       "original": "Approved use: Not recorded in the local data",
@@ -2310,6 +2330,11 @@
       "tail": "In Canada: 1 DIN (1 marketed)",
       "original": "Approved use: Not recorded in the local data",
       "date": "2026-11-19"
+    },
+    "pramoxine_hydrochloride": {
+      "tail": "In Canada: 13 DINs (13 marketed)",
+      "original": "Approved use: Not recorded in the local data",
+      "date": "2026-12-22"
     },
     "prasterone": {
       "tail": "In Canada: 1 DIN (1 marketed)",
@@ -2801,6 +2826,11 @@
       "original": "Approved use: Not recorded in the local data",
       "date": "2026-12-22"
     },
+    "threonine": {
+      "tail": "In Canada: at least 20 DINs",
+      "original": "Approved use: Not recorded in the local data",
+      "date": "2026-12-22"
+    },
     "thyroid": {
       "tail": "In Canada: 3 DINs (3 marketed)",
       "original": "Approved use: Not recorded in the local data",
@@ -2956,6 +2986,11 @@
       "original": "Approved use: Not recorded in the local data",
       "date": "2026-11-19"
     },
+    "triprolidine_hydrochloride": {
+      "tail": "In Canada: 2 DINs (2 marketed)",
+      "original": "Approved use: Not recorded in the local data",
+      "date": "2026-12-22"
+    },
     "triptorelin": {
       "tail": "In Canada: 4 DINs (4 marketed)",
       "original": "Approved use: Not recorded in the local data",
@@ -3030,6 +3065,11 @@
       "tail": "In Canada: 6 DINs (6 marketed)",
       "original": "Approved use: Not recorded in the local data",
       "date": "2026-11-19"
+    },
+    "vilazodone_hydrochloride": {
+      "tail": "In Canada: 6 DINs (6 marketed)",
+      "original": "Approved use: Not recorded in the local data",
+      "date": "2026-12-22"
     },
     "vinblastine": {
       "tail": "In Canada: 2 DINs (2 marketed)",
@@ -10770,6 +10810,1315 @@
       "date": "2026-12-22",
       "from": "\"Vitamin B1: predicted new indication resistance to thyroid hormone due to a mutation in thyroid hormone re… (evidence level L5). Approved use: Not recorded in the local data\"",
       "to": "\"Vitamin B1: predicted new indication resistance to thyroid hormone due to a mutation in thyroid hormone re… (evidence level L5). In Canada: 11 DINs (9 marketed, 2 dormant)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/alfuzosin_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Alfuzosin Hydrochloride: predicted new indication Ambras type hypertrichosis universalis congenita (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Alfuzosin Hydrochloride: predicted new indication Ambras type hypertrichosis universalis congenita (evidence level L5). In Canada: 6 DINs (6 marketed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/amantadine_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Amantadine Hydrochloride: predicted new indication Rasmussen subacute encephalitis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Amantadine Hydrochloride: predicted new indication Rasmussen subacute encephalitis (evidence level L5). In Canada: 3 DINs (3 marketed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/amiloride_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Amiloride Hydrochloride: predicted new indication Malignant hypertensive renal disease (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Amiloride Hydrochloride: predicted new indication Malignant hypertensive renal disease (evidence level L5). In Canada: 2 DINs (2 marketed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/amiodarone_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Amiodarone Hydrochloride: predicted new indication Catecholaminergic polymorphic ventricular tachycardia (evidence level L4). Approved use: Not recorded in the local data\"",
+      "to": "\"Amiodarone Hydrochloride: predicted new indication Catecholaminergic polymorphic ventricular tachycardia (evidence level L4). In Canada: 13 DINs (13 marketed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/amlodipine_besylate.md",
+      "date": "2026-12-22",
+      "from": "\"Amlodipine Besylate: predicted new indication Brain stem infarction (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Amlodipine Besylate: predicted new indication Brain stem infarction (evidence level L5). In Canada: at least 20 DINs\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/articaine_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Articaine Hydrochloride: predicted new indication Gout (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Articaine Hydrochloride: predicted new indication Gout (evidence level L5). In Canada: 14 DINs (14 marketed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/atropine_sulfate.md",
+      "date": "2026-12-22",
+      "from": "\"Atropine Sulfate: predicted new indication Migraine disorder (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Atropine Sulfate: predicted new indication Migraine disorder (evidence level L5). In Canada: 11 DINs (10 marketed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/benazepril_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Benazepril Hydrochloride: predicted new indication Malignant hypertensive renal disease (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Benazepril Hydrochloride: predicted new indication Malignant hypertensive renal disease (evidence level L5). In Canada: 3 DINs (3 marketed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/bendamustine_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Bendamustine Hydrochloride: predicted new indication Mantle cell lymphoma (evidence level L1). Approved use: Not recorded in the local data\"",
+      "to": "\"Bendamustine Hydrochloride: predicted new indication Mantle cell lymphoma (evidence level L1). In Canada: 11 DINs (9 marketed, 2 dormant)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/benzydamine_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Benzydamine Hydrochloride: predicted new indication Benign prostatic hyperplasia (disease) (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Benzydamine Hydrochloride: predicted new indication Benign prostatic hyperplasia (disease) (evidence level L5). In Canada: 4 DINs (4 marketed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/betamethasone_acetate.md",
+      "date": "2026-12-22",
+      "from": "\"Betamethasone Acetate: predicted new indication Alopecia mucinosa (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Betamethasone Acetate: predicted new indication Alopecia mucinosa (evidence level L5). In Canada: at least 20 DINs\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/bisoprolol_fumarate.md",
+      "date": "2026-12-22",
+      "from": "\"Bisoprolol Fumarate: predicted new indication Malignant hypertensive renal disease (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Bisoprolol Fumarate: predicted new indication Malignant hypertensive renal disease (evidence level L5). In Canada: at least 20 DINs\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/bupivacaine_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Bupivacaine Hydrochloride: predicted new indication Acrodermatitis chronica atrophicans (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Bupivacaine Hydrochloride: predicted new indication Acrodermatitis chronica atrophicans (evidence level L5). In Canada: 16 DINs (15 marketed, 1 dormant)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/bupropion_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Bupropion Hydrochloride: predicted new indication Attention deficit-hyperactivity disorder (evidence level L2). Approved use: Not recorded in the local data\"",
+      "to": "\"Bupropion Hydrochloride: predicted new indication Attention deficit-hyperactivity disorder (evidence level L2). In Canada: 12 DINs (12 marketed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/caffeine_citrate.md",
+      "date": "2026-12-22",
+      "from": "\"Caffeine Citrate: predicted new indication Nasal cavity disease (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Caffeine Citrate: predicted new indication Nasal cavity disease (evidence level L5). In Canada: at least 20 DINs\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/cetirizine_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Cetirizine Hydrochloride: predicted new indication Nasal cavity disease (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Cetirizine Hydrochloride: predicted new indication Nasal cavity disease (evidence level L5). In Canada: at least 20 DINs\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/chlordiazepoxide_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Chlordiazepoxide Hydrochloride: predicted new indication Insomnia (disease) (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Chlordiazepoxide Hydrochloride: predicted new indication Insomnia (disease) (evidence level L5). In Canada: 2 DINs (2 marketed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/chlormethine.md",
+      "date": "2026-12-22",
+      "from": "\"Chlormethine: predicted new indication Relapsing-remitting multiple sclerosis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Chlormethine: predicted new indication Relapsing-remitting multiple sclerosis (evidence level L5). In Canada: 1 DIN (1 marketed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/chloroprocaine_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Chloroprocaine Hydrochloride: predicted new indication Cauda equina syndrome (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Chloroprocaine Hydrochloride: predicted new indication Cauda equina syndrome (evidence level L5). In Canada: 1 DIN (1 marketed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/chlorpheniramine_maleate.md",
+      "date": "2026-12-22",
+      "from": "\"Chlorpheniramine Maleate: predicted new indication Nasal cavity disease (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Chlorpheniramine Maleate: predicted new indication Nasal cavity disease (evidence level L5). In Canada: at least 20 DINs\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/citric_acid_monohydrate.md",
+      "date": "2026-12-22",
+      "from": "\"Citric Acid Monohydrate: predicted new indication Stomach disease (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Citric Acid Monohydrate: predicted new indication Stomach disease (evidence level L5). In Canada: 10 DINs (10 marketed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/clidinium_bromide.md",
+      "date": "2026-12-22",
+      "from": "\"Clidinium Bromide: predicted new indication Cauda equina syndrome (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Clidinium Bromide: predicted new indication Cauda equina syndrome (evidence level L5). In Canada: 1 DIN (1 marketed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/clobetasone_butyrate.md",
+      "date": "2026-12-22",
+      "from": "\"Clobetasone Butyrate: predicted new indication Primary cutaneous T-cell lymphoma (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Clobetasone Butyrate: predicted new indication Primary cutaneous T-cell lymphoma (evidence level L5). In Canada: 1 DIN (1 marketed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/clofedanol_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Clofedanol Hydrochloride: predicted new indication Nasal cavity disease (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Clofedanol Hydrochloride: predicted new indication Nasal cavity disease (evidence level L5). In Canada: 1 DIN (1 marketed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/clomipramine_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Clomipramine Hydrochloride: predicted new indication Anxiety disorder (evidence level L3). Approved use: Not recorded in the local data\"",
+      "to": "\"Clomipramine Hydrochloride: predicted new indication Anxiety disorder (evidence level L3). In Canada: 5 DINs (5 marketed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/clonidine_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Clonidine Hydrochloride: predicted new indication Faciodigitogenital syndrome (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Clonidine Hydrochloride: predicted new indication Faciodigitogenital syndrome (evidence level L5). In Canada: 14 DINs (14 marketed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/codeine_phosphate.md",
+      "date": "2026-12-22",
+      "from": "\"Codeine Phosphate: predicted new indication Nasal cavity disease (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Codeine Phosphate: predicted new indication Nasal cavity disease (evidence level L5). In Canada: at least 20 DINs\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/cromolyn_sodium.md",
+      "date": "2026-12-22",
+      "from": "\"Cromolyn Sodium: predicted new indication Ulcerative proctosigmoiditis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Cromolyn Sodium: predicted new indication Ulcerative proctosigmoiditis (evidence level L5). In Canada: 2 DINs (2 marketed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/cyclobenzaprine_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Cyclobenzaprine Hydrochloride: predicted new indication Myofascial pain syndrome (evidence level L3). Approved use: Not recorded in the local data\"",
+      "to": "\"Cyclobenzaprine Hydrochloride: predicted new indication Myofascial pain syndrome (evidence level L3). In Canada: 10 DINs (10 marketed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/cyclopentolate_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Cyclopentolate Hydrochloride: predicted new indication Cauda equina syndrome (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Cyclopentolate Hydrochloride: predicted new indication Cauda equina syndrome (evidence level L5). In Canada: 3 DINs (3 marketed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/cyproheptadine_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Cyproheptadine Hydrochloride: predicted new indication Nasal cavity disease (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Cyproheptadine Hydrochloride: predicted new indication Nasal cavity disease (evidence level L5). In Canada: 3 DINs (3 marketed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/d-pantothenic_acid.md",
+      "date": "2026-12-22",
+      "from": "\"D-Pantothenic Acid: predicted new indication Congenital prothrombin deficiency (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"D-Pantothenic Acid: predicted new indication Congenital prothrombin deficiency (evidence level L5). In Canada: 7 DINs (5 marketed, 2 dormant)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/dalteparin_sodium.md",
+      "date": "2026-12-22",
+      "from": "\"Dalteparin Sodium: predicted new indication Thrombophilia due to protein C deficiency, autosomal recessive (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Dalteparin Sodium: predicted new indication Thrombophilia due to protein C deficiency, autosomal recessive (evidence level L5). In Canada: 10 DINs (10 marketed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/danaparoid_sodium.md",
+      "date": "2026-12-22",
+      "from": "\"Danaparoid Sodium: predicted new indication Glanzmann thrombasthenia (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Danaparoid Sodium: predicted new indication Glanzmann thrombasthenia (evidence level L5). In Canada: 1 DIN (1 marketed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/dantrolene_sodium.md",
+      "date": "2026-12-22",
+      "from": "\"Dantrolene Sodium: predicted new indication Moderate multiminicore disease with hand involvement (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Dantrolene Sodium: predicted new indication Moderate multiminicore disease with hand involvement (evidence level L5). In Canada: 3 DINs (3 marketed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/desipramine_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Desipramine Hydrochloride: predicted new indication Attention deficit hyperactivity disorder, inattentive type (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Desipramine Hydrochloride: predicted new indication Attention deficit hyperactivity disorder, inattentive type (evidence level L5). In Canada: 5 DINs (5 marketed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/dexamethasone_phosphate.md",
+      "date": "2026-12-22",
+      "from": "\"Dexamethasone Phosphate: predicted new indication Alopecia mucinosa (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Dexamethasone Phosphate: predicted new indication Alopecia mucinosa (evidence level L5). In Canada: at least 20 DINs\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/dextroamphetamine_sulfate.md",
+      "date": "2026-12-22",
+      "from": "\"Dextroamphetamine Sulfate: predicted new indication Faciodigitogenital syndrome (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Dextroamphetamine Sulfate: predicted new indication Faciodigitogenital syndrome (evidence level L5). In Canada: 7 DINs (7 marketed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/dextromethorphan_hydrobromide.md",
+      "date": "2026-12-22",
+      "from": "\"Dextromethorphan Hydrobromide: predicted new indication Nasal cavity disease (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Dextromethorphan Hydrobromide: predicted new indication Nasal cavity disease (evidence level L5). In Canada: at least 20 DINs\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/dibucaine_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Dibucaine Hydrochloride: predicted new indication Bronchitis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Dibucaine Hydrochloride: predicted new indication Bronchitis (evidence level L5). In Canada: 3 DINs (3 marketed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/diclofenac_sodium.md",
+      "date": "2026-12-22",
+      "from": "\"Diclofenac Sodium: predicted new indication Hypotrichosis simplex of the scalp (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Diclofenac Sodium: predicted new indication Hypotrichosis simplex of the scalp (evidence level L5). In Canada: at least 20 DINs\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/dicyclomine_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Dicyclomine Hydrochloride: predicted new indication Cauda equina syndrome (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Dicyclomine Hydrochloride: predicted new indication Cauda equina syndrome (evidence level L5). In Canada: 3 DINs (3 marketed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/diphenhydramine_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Diphenhydramine Hydrochloride: predicted new indication Rosacea conjunctivitis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Diphenhydramine Hydrochloride: predicted new indication Rosacea conjunctivitis (evidence level L5). In Canada: at least 20 DINs\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/dl-methionine.md",
+      "date": "2026-12-22",
+      "from": "\"Dl-Methionine: predicted new indication Acne (disease) (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Dl-Methionine: predicted new indication Acne (disease) (evidence level L5). In Canada: at least 20 DINs\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/donepezil_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Donepezil Hydrochloride: predicted new indication Psychogenic movement disorders (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Donepezil Hydrochloride: predicted new indication Psychogenic movement disorders (evidence level L5). In Canada: at least 20 DINs\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/doxorubicin_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Doxorubicin Hydrochloride: predicted new indication Ewing sarcoma (evidence level L1). Approved use: Not recorded in the local data\"",
+      "to": "\"Doxorubicin Hydrochloride: predicted new indication Ewing sarcoma (evidence level L1). In Canada: 7 DINs (7 marketed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/eflornithine_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Eflornithine Hydrochloride: predicted new indication Esotropia (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Eflornithine Hydrochloride: predicted new indication Esotropia (evidence level L5). In Canada: 1 DIN (1 marketed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/enoxaparin_sodium.md",
+      "date": "2026-12-22",
+      "from": "\"Enoxaparin Sodium: predicted new indication Thrombophilia due to protein C deficiency, autosomal recessive (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Enoxaparin Sodium: predicted new indication Thrombophilia due to protein C deficiency, autosomal recessive (evidence level L5). In Canada: at least 20 DINs\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/ephedrine_sulfate.md",
+      "date": "2026-12-22",
+      "from": "\"Ephedrine Sulfate: predicted new indication Nasal cavity disease (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Ephedrine Sulfate: predicted new indication Nasal cavity disease (evidence level L5). In Canada: 1 DIN (1 marketed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/epirubicin_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Epirubicin Hydrochloride: predicted new indication Primary pulmonary lymphoma (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Epirubicin Hydrochloride: predicted new indication Primary pulmonary lymphoma (evidence level L5). In Canada: 1 DIN (1 marketed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/ergonovine_maleate.md",
+      "date": "2026-12-22",
+      "from": "\"Ergonovine Maleate: predicted new indication Hypertrichosis (disease) (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Ergonovine Maleate: predicted new indication Hypertrichosis (disease) (evidence level L5). In Canada: 1 DIN (1 marketed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/fexofenadine_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Fexofenadine Hydrochloride: predicted new indication Rosacea conjunctivitis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Fexofenadine Hydrochloride: predicted new indication Rosacea conjunctivitis (evidence level L5). In Canada: 4 DINs (4 marketed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/flecainide_acetate.md",
+      "date": "2026-12-22",
+      "from": "\"Flecainide Acetate: predicted new indication Stroke disorder (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Flecainide Acetate: predicted new indication Stroke disorder (evidence level L5). In Canada: 10 DINs (10 marketed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/fludarabine_phosphate.md",
+      "date": "2026-12-22",
+      "from": "\"Fludarabine Phosphate: predicted new indication Plasma cell myeloma (evidence level L3). Approved use: Not recorded in the local data\"",
+      "to": "\"Fludarabine Phosphate: predicted new indication Plasma cell myeloma (evidence level L3). In Canada: 3 DINs (3 marketed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/flumethasone_pivalate.md",
+      "date": "2026-12-22",
+      "from": "\"Flumethasone Pivalate: predicted new indication Alopecia areata (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Flumethasone Pivalate: predicted new indication Alopecia areata (evidence level L5). In Canada: 2 DINs (2 marketed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/fluorescein_sodium.md",
+      "date": "2026-12-22",
+      "from": "\"Fluorescein Sodium: predicted new indication Prinzmetal angina (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Fluorescein Sodium: predicted new indication Prinzmetal angina (evidence level L5). In Canada: 3 DINs (3 marketed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/fluphenazine_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Fluphenazine Hydrochloride: predicted new indication Retinal dystrophy with or without extraocular anomalies (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Fluphenazine Hydrochloride: predicted new indication Retinal dystrophy with or without extraocular anomalies (evidence level L5). In Canada: 3 DINs (3 marketed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/fluvoxamine_maleate.md",
+      "date": "2026-12-22",
+      "from": "\"Fluvoxamine Maleate: predicted new indication Schizoid personality disorder (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Fluvoxamine Maleate: predicted new indication Schizoid personality disorder (evidence level L5). In Canada: 6 DINs (6 marketed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/formoterol_fumarate_dihydrate.md",
+      "date": "2026-12-22",
+      "from": "\"Formoterol Fumarate Dihydrate: predicted new indication Respiratory malformation (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Formoterol Fumarate Dihydrate: predicted new indication Respiratory malformation (evidence level L5). In Canada: 9 DINs (9 marketed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/foscarnet_sodium.md",
+      "date": "2026-12-22",
+      "from": "\"Foscarnet Sodium: predicted new indication Autosomal dominant familial hematuria-retinal arteriolar tortuosity-contractures syndrome (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Foscarnet Sodium: predicted new indication Autosomal dominant familial hematuria-retinal arteriolar tortuosity-contractures syndrome (evidence level L5). In Canada: 1 DIN (1 marketed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/fosinopril_sodium.md",
+      "date": "2026-12-22",
+      "from": "\"Fosinopril Sodium: predicted new indication Malignant hypertensive renal disease (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Fosinopril Sodium: predicted new indication Malignant hypertensive renal disease (evidence level L5). In Canada: 6 DINs (6 marketed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/fosphenytoin_sodium.md",
+      "date": "2026-12-22",
+      "from": "\"Fosphenytoin Sodium: predicted new indication Conjunctivitis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Fosphenytoin Sodium: predicted new indication Conjunctivitis (evidence level L5). In Canada: 1 DIN (1 marketed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/framycetin_sulfate.md",
+      "date": "2026-12-22",
+      "from": "\"Framycetin Sulfate: predicted new indication Sclerosing cholangitis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Framycetin Sulfate: predicted new indication Sclerosing cholangitis (evidence level L5). In Canada: 5 DINs (5 marketed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/glatiramer_acetate.md",
+      "date": "2026-12-22",
+      "from": "\"Glatiramer Acetate: predicted new indication Hemoglobinopathy (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Glatiramer Acetate: predicted new indication Hemoglobinopathy (evidence level L5). In Canada: 4 DINs (4 marketed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/gramicidin.md",
+      "date": "2026-12-22",
+      "from": "\"Gramicidin: predicted new indication Postinfectious vasculitis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Gramicidin: predicted new indication Postinfectious vasculitis (evidence level L5). In Canada: 19 DINs (19 marketed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/heparin_sodium.md",
+      "date": "2026-12-22",
+      "from": "\"Heparin Sodium: predicted new indication Thrombophilia due to protein C deficiency, autosomal recessive (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Heparin Sodium: predicted new indication Thrombophilia due to protein C deficiency, autosomal recessive (evidence level L5). In Canada: 14 DINs (14 marketed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/hexaminolevulinate_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Hexaminolevulinate Hydrochloride: predicted new indication Bronchitis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Hexaminolevulinate Hydrochloride: predicted new indication Bronchitis (evidence level L5). In Canada: 1 DIN (1 marketed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/hydromorphone_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Hydromorphone Hydrochloride: predicted new indication Pharyngitis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Hydromorphone Hydrochloride: predicted new indication Pharyngitis (evidence level L5). In Canada: at least 20 DINs\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/hydroxyzine_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Hydroxyzine Hydrochloride: predicted new indication Rosacea conjunctivitis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Hydroxyzine Hydrochloride: predicted new indication Rosacea conjunctivitis (evidence level L5). In Canada: 5 DINs (5 marketed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/ibutilide_fumarate.md",
+      "date": "2026-12-22",
+      "from": "\"Ibutilide Fumarate: predicted new indication Rheumatoid arthritis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Ibutilide Fumarate: predicted new indication Rheumatoid arthritis (evidence level L5). In Canada: 1 DIN (1 marketed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/imipramine_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Imipramine Hydrochloride: predicted new indication Attention deficit-hyperactivity disorder (evidence level L4). Approved use: Not recorded in the local data\"",
+      "to": "\"Imipramine Hydrochloride: predicted new indication Attention deficit-hyperactivity disorder (evidence level L4). In Canada: 8 DINs (8 marketed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/insulin.md",
+      "date": "2026-12-22",
+      "from": "\"Insulin: predicted new indication Autoimmune oophoritis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Insulin: predicted new indication Autoimmune oophoritis (evidence level L5). In Canada: 2 DINs (2 marketed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/irinotecan_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Irinotecan Hydrochloride: predicted new indication Female breast carcinoma (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Irinotecan Hydrochloride: predicted new indication Female breast carcinoma (evidence level L5). In Canada: 9 DINs (5 marketed, 3 dormant)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/isoproterenol_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Isoproterenol Hydrochloride: predicted new indication Nasal cavity disease (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Isoproterenol Hydrochloride: predicted new indication Nasal cavity disease (evidence level L5). In Canada: 3 DINs (3 marketed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/isosorbide-5-mononitrate.md",
+      "date": "2026-12-22",
+      "from": "\"Isosorbide-5-Mononitrate: predicted new indication Hypertrichosis (disease) (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Isosorbide-5-Mononitrate: predicted new indication Hypertrichosis (disease) (evidence level L5). In Canada: 5 DINs (4 marketed, 1 dormant)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-alanine.md",
+      "date": "2026-12-22",
+      "from": "\"L-Alanine: predicted new indication Gastroparesis (disease) (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"L-Alanine: predicted new indication Gastroparesis (disease) (evidence level L5). In Canada: at least 20 DINs\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-arginine.md",
+      "date": "2026-12-22",
+      "from": "\"L-Arginine: predicted new indication Gastroparesis (disease) (evidence level L4). Approved use: Not recorded in the local data\"",
+      "to": "\"L-Arginine: predicted new indication Gastroparesis (disease) (evidence level L4). In Canada: at least 20 DINs\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-aspartic_acid.md",
+      "date": "2026-12-22",
+      "from": "\"L-Aspartic Acid: predicted new indication Renal tubular acidosis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"L-Aspartic Acid: predicted new indication Renal tubular acidosis (evidence level L5). In Canada: 7 DINs (7 marketed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-cysteine.md",
+      "date": "2026-12-22",
+      "from": "\"L-Cysteine: predicted new indication Dry eye syndrome (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"L-Cysteine: predicted new indication Dry eye syndrome (evidence level L5). In Canada: 1 DIN (1 marketed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-isoleucine.md",
+      "date": "2026-12-22",
+      "from": "\"L-Isoleucine: predicted new indication Gastroparesis (disease) (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"L-Isoleucine: predicted new indication Gastroparesis (disease) (evidence level L5). In Canada: at least 20 DINs\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-lactic_acid.md",
+      "date": "2026-12-22",
+      "from": "\"L-Lactic Acid: predicted new indication Atypical coarctation of aorta (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"L-Lactic Acid: predicted new indication Atypical coarctation of aorta (evidence level L5). In Canada: 3 DINs (3 marketed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-lysine_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"L-Lysine Hydrochloride: predicted new indication Gastroparesis (disease) (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"L-Lysine Hydrochloride: predicted new indication Gastroparesis (disease) (evidence level L5). In Canada: at least 20 DINs\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-phenylalanine.md",
+      "date": "2026-12-22",
+      "from": "\"L-Phenylalanine: predicted new indication Sclerosing cholangitis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"L-Phenylalanine: predicted new indication Sclerosing cholangitis (evidence level L5). In Canada: at least 20 DINs\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-tyrosine.md",
+      "date": "2026-12-22",
+      "from": "\"L-Tyrosine: predicted new indication Cauda equina syndrome (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"L-Tyrosine: predicted new indication Cauda equina syndrome (evidence level L5). In Canada: at least 20 DINs\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-valine.md",
+      "date": "2026-12-22",
+      "from": "\"L-Valine: predicted new indication Sclerosing cholangitis (evidence level L4). Approved use: Not recorded in the local data\"",
+      "to": "\"L-Valine: predicted new indication Sclerosing cholangitis (evidence level L4). In Canada: at least 20 DINs\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/labetalol_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Labetalol Hydrochloride: predicted new indication Malignant hypertensive renal disease (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Labetalol Hydrochloride: predicted new indication Malignant hypertensive renal disease (evidence level L5). In Canada: 11 DINs (10 marketed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/landiolol_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Landiolol Hydrochloride: predicted new indication Lingual-facial-buccal dyskinesia (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Landiolol Hydrochloride: predicted new indication Lingual-facial-buccal dyskinesia (evidence level L5). In Canada: 1 DIN (0 marketed, 1 dormant)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/leuprolide_acetate.md",
+      "date": "2026-12-22",
+      "from": "\"Leuprolide Acetate: predicted new indication Osteoarthritis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Leuprolide Acetate: predicted new indication Osteoarthritis (evidence level L5). In Canada: 12 DINs (12 marketed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/levothyroxine_sodium.md",
+      "date": "2026-12-22",
+      "from": "\"Levothyroxine Sodium: predicted new indication Renal hypodysplasia/aplasia (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Levothyroxine Sodium: predicted new indication Renal hypodysplasia/aplasia (evidence level L5). In Canada: at least 20 DINs\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/lidocaine_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Lidocaine Hydrochloride: predicted new indication Punctate epithelial keratoconjunctivitis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Lidocaine Hydrochloride: predicted new indication Punctate epithelial keratoconjunctivitis (evidence level L5). In Canada: at least 20 DINs\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/loperamide_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Loperamide Hydrochloride: predicted new indication Acute contagious conjunctivitis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Loperamide Hydrochloride: predicted new indication Acute contagious conjunctivitis (evidence level L5). In Canada: 15 DINs (15 marketed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/losartan_potassium.md",
+      "date": "2026-12-22",
+      "from": "\"Losartan Potassium: predicted new indication Malignant hypertensive renal disease (evidence level L4). Approved use: Not recorded in the local data\"",
+      "to": "\"Losartan Potassium: predicted new indication Malignant hypertensive renal disease (evidence level L4). In Canada: at least 20 DINs\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/lysine.md",
+      "date": "2026-12-22",
+      "from": "\"Lysine: predicted new indication Gastroparesis (disease) (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Lysine: predicted new indication Gastroparesis (disease) (evidence level L5). In Canada: at least 20 DINs\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/mepivacaine_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Mepivacaine Hydrochloride: predicted new indication Gastroduodenitis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Mepivacaine Hydrochloride: predicted new indication Gastroduodenitis (evidence level L5). In Canada: 7 DINs (7 marketed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/metformin_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Metformin Hydrochloride: predicted new indication Focal stiff limb syndrome (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Metformin Hydrochloride: predicted new indication Focal stiff limb syndrome (evidence level L5). In Canada: at least 20 DINs\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/methadone_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Methadone Hydrochloride: predicted new indication Tourette syndrome (evidence level L3). Approved use: Not recorded in the local data\"",
+      "to": "\"Methadone Hydrochloride: predicted new indication Tourette syndrome (evidence level L3). In Canada: at least 20 DINs\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/methylphenidate_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Methylphenidate Hydrochloride: predicted new indication Faciodigitogenital syndrome (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Methylphenidate Hydrochloride: predicted new indication Faciodigitogenital syndrome (evidence level L5). In Canada: at least 20 DINs\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/methylprednisolone_acetate.md",
+      "date": "2026-12-22",
+      "from": "\"Methylprednisolone Acetate: predicted new indication Alopecia mucinosa (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Methylprednisolone Acetate: predicted new indication Alopecia mucinosa (evidence level L5). In Canada: 14 DINs (14 marketed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/metoclopramide_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Metoclopramide Hydrochloride: predicted new indication Gastroduodenitis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Metoclopramide Hydrochloride: predicted new indication Gastroduodenitis (evidence level L5). In Canada: 9 DINs (9 marketed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/metoprolol_tartrate.md",
+      "date": "2026-12-22",
+      "from": "\"Metoprolol Tartrate: predicted new indication Malignant hypertensive renal disease (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Metoprolol Tartrate: predicted new indication Malignant hypertensive renal disease (evidence level L5). In Canada: at least 20 DINs\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/mexiletine_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Mexiletine Hydrochloride: predicted new indication Hypertrichosis (disease) (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Mexiletine Hydrochloride: predicted new indication Hypertrichosis (disease) (evidence level L5). In Canada: 4 DINs (4 marketed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/miconazole_nitrate.md",
+      "date": "2026-12-22",
+      "from": "\"Miconazole Nitrate: predicted new indication Acne (disease) (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Miconazole Nitrate: predicted new indication Acne (disease) (evidence level L5). In Canada: 10 DINs (9 marketed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/midodrine_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Midodrine Hydrochloride: predicted new indication Variably protease-sensitive prionopathy (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Midodrine Hydrochloride: predicted new indication Variably protease-sensitive prionopathy (evidence level L5). In Canada: 10 DINs (10 marketed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/morphine_sulfate.md",
+      "date": "2026-12-22",
+      "from": "\"Morphine Sulfate: predicted new indication Myofascial pain syndrome (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Morphine Sulfate: predicted new indication Myofascial pain syndrome (evidence level L5). In Canada: at least 20 DINs\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/naproxen_sodium.md",
+      "date": "2026-12-22",
+      "from": "\"Naproxen Sodium: predicted new indication Brachydactyly-syndactyly syndrome (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Naproxen Sodium: predicted new indication Brachydactyly-syndactyly syndrome (evidence level L5). In Canada: at least 20 DINs\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/neostigmine_methylsulfate.md",
+      "date": "2026-12-22",
+      "from": "\"Neostigmine Methylsulfate: predicted new indication Autoimmune disease of peripheral nervous system (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Neostigmine Methylsulfate: predicted new indication Autoimmune disease of peripheral nervous system (evidence level L5). In Canada: 6 DINs (6 marketed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/olmesartan_medoxomil.md",
+      "date": "2026-12-22",
+      "from": "\"Olmesartan Medoxomil: predicted new indication Prinzmetal angina (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Olmesartan Medoxomil: predicted new indication Prinzmetal angina (evidence level L5). In Canada: at least 20 DINs\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/olopatadine_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Olopatadine Hydrochloride: predicted new indication Rosacea conjunctivitis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Olopatadine Hydrochloride: predicted new indication Rosacea conjunctivitis (evidence level L5). In Canada: 10 DINs (10 marketed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/olsalazine_sodium.md",
+      "date": "2026-12-22",
+      "from": "\"Olsalazine Sodium: predicted new indication Myelodysplastic syndrome (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Olsalazine Sodium: predicted new indication Myelodysplastic syndrome (evidence level L5). In Canada: 1 DIN (1 marketed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/oxybutynin_chloride.md",
+      "date": "2026-12-22",
+      "from": "\"Oxybutynin Chloride: predicted new indication Restless legs syndrome (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Oxybutynin Chloride: predicted new indication Restless legs syndrome (evidence level L5). In Canada: 6 DINs (5 marketed, 1 dormant)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/oxymetazoline_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Oxymetazoline Hydrochloride: predicted new indication Nasal cavity disease (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Oxymetazoline Hydrochloride: predicted new indication Nasal cavity disease (evidence level L5). In Canada: 15 DINs (15 marketed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/papaverine_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Papaverine Hydrochloride: predicted new indication Ischemic disease (evidence level L3). Approved use: Not recorded in the local data\"",
+      "to": "\"Papaverine Hydrochloride: predicted new indication Ischemic disease (evidence level L3). In Canada: 1 DIN (1 marketed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/pentosan_polysulfate_sodium.md",
+      "date": "2026-12-22",
+      "from": "\"Pentosan Polysulfate Sodium: predicted new indication Primary release disorder of platelets (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Pentosan Polysulfate Sodium: predicted new indication Primary release disorder of platelets (evidence level L5). In Canada: 1 DIN (1 marketed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/phenazopyridine_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Phenazopyridine Hydrochloride: predicted new indication Bronchitis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Phenazopyridine Hydrochloride: predicted new indication Bronchitis (evidence level L5). In Canada: 1 DIN (1 marketed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/phenobarbital_sodium.md",
+      "date": "2026-12-22",
+      "from": "\"Phenobarbital Sodium: predicted new indication Trigeminal nerve neoplasm (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Phenobarbital Sodium: predicted new indication Trigeminal nerve neoplasm (evidence level L5). In Canada: 11 DINs (11 marketed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/phentolamine_mesylate.md",
+      "date": "2026-12-22",
+      "from": "\"Phentolamine Mesylate: predicted new indication Visceral calciphylaxis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Phentolamine Mesylate: predicted new indication Visceral calciphylaxis (evidence level L5). In Canada: 2 DINs (2 marketed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/phenylephrine_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Phenylephrine Hydrochloride: predicted new indication Nasal cavity disease (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Phenylephrine Hydrochloride: predicted new indication Nasal cavity disease (evidence level L5). In Canada: at least 20 DINs\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/phenytoin_sodium.md",
+      "date": "2026-12-22",
+      "from": "\"Phenytoin Sodium: predicted new indication Trigeminal nerve neoplasm (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Phenytoin Sodium: predicted new indication Trigeminal nerve neoplasm (evidence level L5). In Canada: 8 DINs (7 marketed, 1 dormant)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/pinaverium_bromide.md",
+      "date": "2026-12-22",
+      "from": "\"Pinaverium Bromide: predicted new indication Benign prostatic hyperplasia (disease) (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Pinaverium Bromide: predicted new indication Benign prostatic hyperplasia (disease) (evidence level L5). In Canada: 4 DINs (4 marketed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/pitolisant_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Pitolisant Hydrochloride: predicted new indication Insomnia (disease) (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Pitolisant Hydrochloride: predicted new indication Insomnia (disease) (evidence level L5). In Canada: 2 DINs (2 marketed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/polymyxin_b_sulfate.md",
+      "date": "2026-12-22",
+      "from": "\"Polymyxin B Sulfate: predicted new indication Bronchitis (evidence level L4). Approved use: Not recorded in the local data\"",
+      "to": "\"Polymyxin B Sulfate: predicted new indication Bronchitis (evidence level L4). In Canada: at least 20 DINs\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/potassium_phosphate_monobasic.md",
+      "date": "2026-12-22",
+      "from": "\"Potassium Phosphate Monobasic: predicted new indication Renal tubular acidosis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Potassium Phosphate Monobasic: predicted new indication Renal tubular acidosis (evidence level L5). In Canada: 5 DINs (5 marketed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/pravastatin_sodium.md",
+      "date": "2026-12-22",
+      "from": "\"Pravastatin Sodium: predicted new indication HIV infectious disease (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Pravastatin Sodium: predicted new indication HIV infectious disease (evidence level L5). In Canada: at least 20 DINs\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/prilocaine_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Prilocaine Hydrochloride: predicted new indication Papillary conjunctivitis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Prilocaine Hydrochloride: predicted new indication Papillary conjunctivitis (evidence level L5). In Canada: 6 DINs (6 marketed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/primaquine_phosphate.md",
+      "date": "2026-12-22",
+      "from": "\"Primaquine Phosphate: predicted new indication Myiasis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Primaquine Phosphate: predicted new indication Myiasis (evidence level L5). In Canada: 1 DIN (1 marketed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/procainamide_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Procainamide Hydrochloride: predicted new indication Tourette syndrome (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Procainamide Hydrochloride: predicted new indication Tourette syndrome (evidence level L5). In Canada: 1 DIN (1 marketed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/propafenone_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Propafenone Hydrochloride: predicted new indication Manic bipolar affective disorder (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Propafenone Hydrochloride: predicted new indication Manic bipolar affective disorder (evidence level L5). In Canada: 6 DINs (6 marketed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/propranolol_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Propranolol Hydrochloride: predicted new indication Distal myopathy, Tateyama type (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Propranolol Hydrochloride: predicted new indication Distal myopathy, Tateyama type (evidence level L5). In Canada: 17 DINs (17 marketed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/pseudoephedrine_sulfate.md",
+      "date": "2026-12-22",
+      "from": "\"Pseudoephedrine Sulfate: predicted new indication Nasal cavity disease (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Pseudoephedrine Sulfate: predicted new indication Nasal cavity disease (evidence level L5). In Canada: at least 20 DINs\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/pyridostigmine_bromide.md",
+      "date": "2026-12-22",
+      "from": "\"Pyridostigmine Bromide: predicted new indication Autoimmune disease of peripheral nervous system (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Pyridostigmine Bromide: predicted new indication Autoimmune disease of peripheral nervous system (evidence level L5). In Canada: 4 DINs (4 marketed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/pyrilamine_maleate.md",
+      "date": "2026-12-22",
+      "from": "\"Pyrilamine Maleate: predicted new indication Nasal cavity disease (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Pyrilamine Maleate: predicted new indication Nasal cavity disease (evidence level L5). In Canada: 2 DINs (2 marketed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/raloxifene_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Raloxifene Hydrochloride: predicted new indication Duodenal ulcer (disease) (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Raloxifene Hydrochloride: predicted new indication Duodenal ulcer (disease) (evidence level L5). In Canada: 3 DINs (3 marketed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/rifampin.md",
+      "date": "2026-12-22",
+      "from": "\"Rifampin: predicted new indication Conjunctivitis (evidence level L3). Approved use: Not recorded in the local data\"",
+      "to": "\"Rifampin: predicted new indication Conjunctivitis (evidence level L3). In Canada: 2 DINs (2 marketed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/rocuronium_bromide.md",
+      "date": "2026-12-22",
+      "from": "\"Rocuronium Bromide: predicted new indication Migraine disorder (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Rocuronium Bromide: predicted new indication Migraine disorder (evidence level L5). In Canada: 6 DINs (6 marketed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/ropivacaine_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Ropivacaine Hydrochloride: predicted new indication Migraine disorder (evidence level L3). Approved use: Not recorded in the local data\"",
+      "to": "\"Ropivacaine Hydrochloride: predicted new indication Migraine disorder (evidence level L3). In Canada: 6 DINs (6 marketed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/scopolamine_hydrobromide.md",
+      "date": "2026-12-22",
+      "from": "\"Scopolamine Hydrobromide: predicted new indication Cauda equina syndrome (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Scopolamine Hydrobromide: predicted new indication Cauda equina syndrome (evidence level L5). In Canada: 2 DINs (2 marketed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/selegiline_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Selegiline Hydrochloride: predicted new indication Polymicrogyria, perisylvian, with cerebellar hypoplasia and arthrogryposis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Selegiline Hydrochloride: predicted new indication Polymicrogyria, perisylvian, with cerebellar hypoplasia and arthrogryposis (evidence level L5). In Canada: 1 DIN (1 marketed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/sodium_citrate_dihydrate.md",
+      "date": "2026-12-22",
+      "from": "\"Sodium Citrate Dihydrate: predicted new indication Papillary conjunctivitis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Sodium Citrate Dihydrate: predicted new indication Papillary conjunctivitis (evidence level L5). In Canada: 12 DINs (11 marketed, 1 dormant)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/sodium_lactate.md",
+      "date": "2026-12-22",
+      "from": "\"Sodium Lactate: predicted new indication Congenital prothrombin deficiency (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Sodium Lactate: predicted new indication Congenital prothrombin deficiency (evidence level L5). In Canada: at least 20 DINs\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/sotalol_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Sotalol Hydrochloride: predicted new indication Sick sinus syndrome 2, autosomal dominant (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Sotalol Hydrochloride: predicted new indication Sick sinus syndrome 2, autosomal dominant (evidence level L5). In Canada: 6 DINs (5 marketed, 1 dormant)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/tamsulosin_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Tamsulosin Hydrochloride: predicted new indication Ambras type hypertrichosis universalis congenita (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Tamsulosin Hydrochloride: predicted new indication Ambras type hypertrichosis universalis congenita (evidence level L5). In Canada: 10 DINs (10 marketed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/tenofovir_disoproxil_fumarate.md",
+      "date": "2026-12-22",
+      "from": "\"Tenofovir Disoproxil Fumarate: predicted new indication Feline acquired immunodeficiency syndrome (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Tenofovir Disoproxil Fumarate: predicted new indication Feline acquired immunodeficiency syndrome (evidence level L5). In Canada: at least 20 DINs\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/terbutaline_sulfate.md",
+      "date": "2026-12-22",
+      "from": "\"Terbutaline Sulfate: predicted new indication Respiratory malformation (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Terbutaline Sulfate: predicted new indication Respiratory malformation (evidence level L5). In Canada: 1 DIN (1 marketed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/tetracaine_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Tetracaine Hydrochloride: predicted new indication Acrodermatitis chronica atrophicans (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Tetracaine Hydrochloride: predicted new indication Acrodermatitis chronica atrophicans (evidence level L5). In Canada: 7 DINs (7 marketed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/tetracycline_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Tetracycline Hydrochloride: predicted new indication Punctate epithelial keratoconjunctivitis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Tetracycline Hydrochloride: predicted new indication Punctate epithelial keratoconjunctivitis (evidence level L5). In Canada: 2 DINs (2 marketed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/tetrahydrozoline_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Tetrahydrozoline Hydrochloride: predicted new indication Nasal cavity disease (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Tetrahydrozoline Hydrochloride: predicted new indication Nasal cavity disease (evidence level L5). In Canada: 10 DINs (9 marketed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/thiamine_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Thiamine Hydrochloride: predicted new indication Resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Thiamine Hydrochloride: predicted new indication Resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta (evidence level L5). In Canada: 11 DINs (9 marketed, 2 dormant)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/thyroid.md",
+      "date": "2026-12-22",
+      "from": "\"Thyroid: predicted new indication Migraine disorder (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Thyroid: predicted new indication Migraine disorder (evidence level L5). In Canada: 3 DINs (3 marketed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/tramadol_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Tramadol Hydrochloride: predicted new indication Acromesomelic dysplasia, Hunter-Thompson type (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Tramadol Hydrochloride: predicted new indication Acromesomelic dysplasia, Hunter-Thompson type (evidence level L5). In Canada: at least 20 DINs\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/trazodone_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Trazodone Hydrochloride: predicted new indication Obsessive-compulsive disorder (evidence level L2). Approved use: Not recorded in the local data\"",
+      "to": "\"Trazodone Hydrochloride: predicted new indication Obsessive-compulsive disorder (evidence level L2). In Canada: at least 20 DINs\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/triamcinolone_acetonide.md",
+      "date": "2026-12-22",
+      "from": "\"Triamcinolone Acetonide: predicted new indication Alopecia mucinosa (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Triamcinolone Acetonide: predicted new indication Alopecia mucinosa (evidence level L5). In Canada: 16 DINs (16 marketed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/trientine_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Trientine Hydrochloride: predicted new indication Thyroid gland undifferentiated (anaplastic) carcinoma (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Trientine Hydrochloride: predicted new indication Thyroid gland undifferentiated (anaplastic) carcinoma (evidence level L5). In Canada: 2 DINs (2 marketed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/trihexyphenidyl_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Trihexyphenidyl Hydrochloride: predicted new indication Attention deficit-hyperactivity disorder (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Trihexyphenidyl Hydrochloride: predicted new indication Attention deficit-hyperactivity disorder (evidence level L5). In Canada: 2 DINs (2 marketed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/trimebutine_maleate.md",
+      "date": "2026-12-22",
+      "from": "\"Trimebutine Maleate: predicted new indication Migraine disorder (evidence level L2). Approved use: Not recorded in the local data\"",
+      "to": "\"Trimebutine Maleate: predicted new indication Migraine disorder (evidence level L2). In Canada: 4 DINs (4 marketed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/triptorelin_acetate.md",
+      "date": "2026-12-22",
+      "from": "\"Triptorelin Acetate: predicted new indication Hypertrichosis (disease) (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Triptorelin Acetate: predicted new indication Hypertrichosis (disease) (evidence level L5). In Canada: 4 DINs (4 marketed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/ursodiol.md",
+      "date": "2026-12-22",
+      "from": "\"Ursodiol: predicted new indication Homozygous familial hypercholesterolemia (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Ursodiol: predicted new indication Homozygous familial hypercholesterolemia (evidence level L5). In Canada: 8 DINs (8 marketed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/verapamil_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Verapamil Hydrochloride: predicted new indication Obsolete bundle branch block (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Verapamil Hydrochloride: predicted new indication Obsolete bundle branch block (evidence level L5). In Canada: 5 DINs (5 marketed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/vernakalant_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Vernakalant Hydrochloride: predicted new indication Stroke disorder (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Vernakalant Hydrochloride: predicted new indication Stroke disorder (evidence level L5). In Canada: 1 DIN (1 marketed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/vinblastine_sulfate.md",
+      "date": "2026-12-22",
+      "from": "\"Vinblastine Sulfate: predicted new indication Rhabdomyosarcoma (disease) (evidence level L4). Approved use: Not recorded in the local data\"",
+      "to": "\"Vinblastine Sulfate: predicted new indication Rhabdomyosarcoma (disease) (evidence level L4). In Canada: 2 DINs (2 marketed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/vincristine_sulfate.md",
+      "date": "2026-12-22",
+      "from": "\"Vincristine Sulfate: predicted new indication Vertebral anomalies and variable endocrine and T-cell dysfunction (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Vincristine Sulfate: predicted new indication Vertebral anomalies and variable endocrine and T-cell dysfunction (evidence level L5). In Canada: 2 DINs (2 marketed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/vitamin_b1.md",
+      "date": "2026-12-22",
+      "from": "\"Vitamin B1: predicted new indication Resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Vitamin B1: predicted new indication Resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta (evidence level L5). In Canada: 11 DINs (9 marketed, 2 dormant)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/warfarin_sodium.md",
+      "date": "2026-12-22",
+      "from": "\"Warfarin Sodium: predicted new indication Heparin cofactor 2 deficiency (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Warfarin Sodium: predicted new indication Heparin cofactor 2 deficiency (evidence level L5). In Canada: 16 DINs (16 marketed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/xylometazoline_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Xylometazoline Hydrochloride: predicted new indication Nasal cavity disease (evidence level L4). Approved use: Not recorded in the local data\"",
+      "to": "\"Xylometazoline Hydrochloride: predicted new indication Nasal cavity disease (evidence level L4). In Canada: 5 DINs (5 marketed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/zinc_sulfate_monohydrate.md",
+      "date": "2026-12-22",
+      "from": "\"Zinc Sulfate Monohydrate: predicted new indication Pharyngitis (evidence level L3). Approved use: Not recorded in the local data\"",
+      "to": "\"Zinc Sulfate Monohydrate: predicted new indication Pharyngitis (evidence level L3). In Canada: 14 DINs (13 marketed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/zolpidem_tartrate.md",
+      "date": "2026-12-22",
+      "from": "\"Zolpidem Tartrate: predicted new indication Benign paroxysmal torticollis of infancy (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Zolpidem Tartrate: predicted new indication Benign paroxysmal torticollis of infancy (evidence level L5). In Canada: 12 DINs (12 marketed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/zuclopenthixol_acetate.md",
+      "date": "2026-12-22",
+      "from": "\"Zuclopenthixol Acetate: predicted new indication Retinal dystrophy with or without extraocular anomalies (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Zuclopenthixol Acetate: predicted new indication Retinal dystrophy with or without extraocular anomalies (evidence level L5). In Canada: 3 DINs (3 marketed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/desmopressin_acetate.md",
+      "date": "2026-12-22",
+      "from": "\"Desmopressin Acetate: predicted new indication Congenital prothrombin deficiency (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Desmopressin Acetate: predicted new indication Congenital prothrombin deficiency (evidence level L5). In Canada: 10 DINs (10 marketed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/doxylamine_succinate.md",
+      "date": "2026-12-22",
+      "from": "\"Doxylamine Succinate: predicted new indication Nasal cavity disease (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Doxylamine Succinate: predicted new indication Nasal cavity disease (evidence level L5). In Canada: at least 20 DINs\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/eribulin_mesylate.md",
+      "date": "2026-12-22",
+      "from": "\"Eribulin Mesylate: predicted new indication Autosomal recessive familial Mediterranean fever (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Eribulin Mesylate: predicted new indication Autosomal recessive familial Mediterranean fever (evidence level L5). In Canada: 4 DINs (3 marketed, 1 dormant)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/etafedrine_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Etafedrine Hydrochloride: predicted new indication Bronchitis (evidence level L4). Approved use: Not recorded in the local data\"",
+      "to": "\"Etafedrine Hydrochloride: predicted new indication Bronchitis (evidence level L4). In Canada: 1 DIN (0 marketed, 1 dormant)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/ipratropium_bromide.md",
+      "date": "2026-12-22",
+      "from": "\"Ipratropium Bromide: predicted new indication Nasal cavity disease (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Ipratropium Bromide: predicted new indication Nasal cavity disease (evidence level L5). In Canada: 12 DINs (12 marketed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/lurasidone_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Lurasidone Hydrochloride: predicted new indication Retinal dystrophy with or without extraocular anomalies (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Lurasidone Hydrochloride: predicted new indication Retinal dystrophy with or without extraocular anomalies (evidence level L5). In Canada: at least 20 DINs\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/memantine_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Memantine Hydrochloride: predicted new indication Pulmonary hypertension (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Memantine Hydrochloride: predicted new indication Pulmonary hypertension (evidence level L5). In Canada: 12 DINs (10 marketed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/meperidine_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Meperidine Hydrochloride: predicted new indication Tourette syndrome (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Meperidine Hydrochloride: predicted new indication Tourette syndrome (evidence level L5). In Canada: 1 DIN (1 marketed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/micafungin_sodium.md",
+      "date": "2026-12-22",
+      "from": "\"Micafungin Sodium: predicted new indication Urinary tract infection (disease) (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Micafungin Sodium: predicted new indication Urinary tract infection (disease) (evidence level L5). In Canada: 8 DINs (6 marketed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/naphazoline_nitrate.md",
+      "date": "2026-12-22",
+      "from": "\"Naphazoline Nitrate: predicted new indication Hypotrichosis simplex of the scalp (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Naphazoline Nitrate: predicted new indication Hypotrichosis simplex of the scalp (evidence level L5). In Canada: 8 DINs (7 marketed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/orphenadrine_citrate.md",
+      "date": "2026-12-22",
+      "from": "\"Orphenadrine Citrate: predicted new indication Retinal dystrophy with or without extraocular anomalies (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Orphenadrine Citrate: predicted new indication Retinal dystrophy with or without extraocular anomalies (evidence level L5). In Canada: 1 DIN (1 marketed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/pheniramine_maleate.md",
+      "date": "2026-12-22",
+      "from": "\"Pheniramine Maleate: predicted new indication Nasal cavity disease (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Pheniramine Maleate: predicted new indication Nasal cavity disease (evidence level L5). In Canada: 9 DINs (7 marketed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/pramoxine_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Pramoxine Hydrochloride: predicted new indication Papillary conjunctivitis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Pramoxine Hydrochloride: predicted new indication Papillary conjunctivitis (evidence level L5). In Canada: 13 DINs (13 marketed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/threonine.md",
+      "date": "2026-12-22",
+      "from": "\"Threonine: predicted new indication Gastroparesis (disease) (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Threonine: predicted new indication Gastroparesis (disease) (evidence level L5). In Canada: at least 20 DINs\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/trimeprazine.md",
+      "date": "2026-12-22",
+      "from": "\"Trimeprazine: predicted new indication IgE responsiveness, atopic (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Trimeprazine: predicted new indication IgE responsiveness, atopic (evidence level L5). In Canada: 2 DINs (0 marketed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/vilazodone_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Vilazodone Hydrochloride: predicted new indication Neurotic disorder (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Vilazodone Hydrochloride: predicted new indication Neurotic disorder (evidence level L5). In Canada: 6 DINs (6 marketed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/clindamycin_phosphate.md",
+      "date": "2026-12-22",
+      "from": "\"Clindamycin Phosphate: predicted new indication Punctate epithelial keratoconjunctivitis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Clindamycin Phosphate: predicted new indication Punctate epithelial keratoconjunctivitis (evidence level L5). In Canada: at least 20 DINs\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/docusate_sodium.md",
+      "date": "2026-12-22",
+      "from": "\"Docusate Sodium: predicted new indication Plummer-Vinson syndrome (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Docusate Sodium: predicted new indication Plummer-Vinson syndrome (evidence level L5). In Canada: at least 20 DINs\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/ethambutol_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Ethambutol Hydrochloride: predicted new indication Epiglottitis (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Ethambutol Hydrochloride: predicted new indication Epiglottitis (evidence level L5). In Canada: 2 DINs (2 marketed)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/ketorolac_tromethamine.md",
+      "date": "2026-12-22",
+      "from": "\"Ketorolac Tromethamine: predicted new indication Headache disorder (evidence level L2). Approved use: Not recorded in the local data\"",
+      "to": "\"Ketorolac Tromethamine: predicted new indication Headache disorder (evidence level L2). In Canada: 14 DINs (11 marketed, 1 dormant)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/triprolidine_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Triprolidine Hydrochloride: predicted new indication Nasal cavity disease (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Triprolidine Hydrochloride: predicted new indication Nasal cavity disease (evidence level L5). In Canada: 2 DINs (2 marketed)\"",
       "tool": ".claude/drug_meta_description.py --apply"
     }
   ]

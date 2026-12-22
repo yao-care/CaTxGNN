@@ -1,18 +1,21 @@
 ---
 layout: default
 title: L-Cysteine
-parent: Moderate Evidence (L3-L4)
+parent: Model Prediction Only (L5)
 nav_order: 604
-evidence_level: L4
-indication_count: 0
-last_modified_at: 2026-12-22
-description: "L-Cysteine: predicted new indication dry eye syndrome (evidence level L4)."
+evidence_level: L5
+indication_count: 7
+drugbank_id: DB00151
+monitor_inn: "Cysteine"
+predicted_indications: ["dry eye syndrome", "closed-angle glaucoma", "nasal cavity disease", "acute laryngopharyngitis", "pharyngitis", "exercise-induced malignant hyperthermia", "angle-closure glaucoma"]
+last_modified_at: 2026-12-23
+description: "L-Cysteine: predicted new indication Dry eye syndrome (evidence level L5). In Canada: 1 DIN (1 marketed)"
 ---
 
 # L-Cysteine
 {: .fs-9 }
 
-Evidence Level: **L4** | Predicted Indications: **0** 
+Evidence Level: **L5** | Predicted Indications: **7** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -31,13 +34,12 @@ Evidence Level: **L4** | Predicted Indications: **0**
 
 </div>
 
-## L-Cysteine: sulfur-containing amino acid → dry eye syndrome
+## L-Cysteine: Dry eye syndrome
 {: .text-alpha }
 
 ## One-Sentence Summary
 
-L-Cysteine is a sulfur-containing amino acid that is currently marketed in Canada only as part of a combination product.
-The TxGNN model predicts it may be useful for **dry eye syndrome**, but the data compiled for this report contain **no registered clinical trials** and only **preclinical and mechanistic publications** on dry eye. Those publications concern cysteine-modified delivery materials and redox chemistry, not L-cysteine used as a treatment.
+L-Cysteine is a sulfur-containing amino acid that the body uses to make glutathione, an antioxidant. The TxGNN model predicts it may be useful for **dry eye syndrome**. However, the data compiled for this report contain **no clinical trials and no publications** that study this use, so the prediction rests on the model alone.
 
 ---
 
@@ -45,10 +47,10 @@ The TxGNN model predicts it may be useful for **dry eye syndrome**, but the data
 
 | Item | Content |
 |------|------|
-| Original Indication | (filled in by the program from local licence records) |
-| Predicted New Indication | dry eye syndrome |
+| Original Indication | Not recorded in the local data |
+| Predicted New Indication | Dry eye syndrome |
 | TxGNN Prediction Score | 0.9998 |
-| Evidence Level | L4 |
+| Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 1 of 1) |
 | Number of DINs | 1 (marketed: 1) |
 | Recommended Decision | Hold |
@@ -57,14 +59,9 @@ The TxGNN model predicts it may be useful for **dry eye syndrome**, but the data
 
 ## Why is This Prediction Reasonable?
 
-According to the Mechanism of Action section of the US FDA-approved prescribing information for l-cysteine: "Endogenous cysteine is synthesized from methionine by the enzyme, cystathionase, via the trans-sulfuration pathway, and serves as a precursor substrate for both glutathione and taurine. ELCYS ® provides cysteine to the systemic circulation of patients who require PN and cannot synthesize adequate quantities of cysteine due to insufficient or deficient cystathionase activity." ([DailyMed: Elcys (cysteine hydrochloride) prescribing information, Exela Pharma Sciences, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=52317b38-b2e6-4a1c-b5b0-43cada0d205e), label version 2026-04-09; accessed 2026-12-21.) L-cysteine is an amino acid that provides a free thiol (sulfhydryl) group. Thiols take part in redox buffering and form disulfide bonds with cysteine-rich mucus proteins.
+According to the Mechanism of Action section of the US FDA-approved prescribing information for l-cysteine: "Endogenous cysteine is synthesized from methionine by the enzyme, cystathionase, via the trans-sulfuration pathway, and serves as a precursor substrate for both glutathione and taurine. ELCYS ® provides cysteine to the systemic circulation of patients who require PN and cannot synthesize adequate quantities of cysteine due to insufficient or deficient cystathionase activity." ([DailyMed: Elcys (cysteine hydrochloride) prescribing information, Exela Pharma Sciences, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=52317b38-b2e6-4a1c-b5b0-43cada0d205e), label version 2026-04-09; accessed 2026-12-22.) Based on general knowledge, L-cysteine is a building block for glutathione, one of the cell's main antioxidant defences. A plausible, but untested, idea is that this antioxidant capacity could help protect the ocular surface, where oxidative stress and inflammation are thought to contribute to dry eye.
 
-Dry eye disease is closely linked to excess reactive oxygen species (ROS) and inflammation on the ocular surface. Recent preclinical work shows that thiol-bearing materials may help here:
-- A catalase eye drop assembled with cysteine-modified chitosan was designed to remove ROS in dry eye.
-- A chondroitin sulfate–L-cysteine conjugate improved retention and permeation of a drug-loaded carrier on the cornea.
-- Thiolated polymers are well known for mucoadhesion, which is attractive for eye-drop design.
-
-These findings support the plausibility of the prediction only indirectly. In the studies provided, cysteine acts as a chemical building block of a delivery system, not as the active therapy. The high TxGNN score is therefore not corroborated by any clinical data on L-cysteine itself.
+This link is a hypothesis only. No study in the compiled data tests L-cysteine in dry eye, and no data address whether a suitable ocular formulation or delivery route exists. The high model score shows that the prediction deserves a closer look. It is not evidence that L-cysteine works for this condition.
 
 ---
 
@@ -76,18 +73,7 @@ Currently no related clinical trials registered.
 
 ## Literature Evidence
 
-| PMID | Year | Type | Journal | Key Findings |
-|------|-----|------|------|---------|
-| [40123221](https://pubmed.ncbi.nlm.nih.gov/40123221/) | 2025 | Preclinical formulation study | Advanced Materials | Catalase self-assembled with cysteine-modified chitosan as an eye-drop nanoformulation that targets ROS in dry eye disease |
-| [41485487](https://pubmed.ncbi.nlm.nih.gov/41485487/) | 2026 | Preclinical | J Control Release | Superoxide-responsive persulfide prodrug designed to eliminate ROS in dry eye disease |
-| [36581034](https://pubmed.ncbi.nlm.nih.gov/36581034/) | 2023 | Preclinical formulation study | Int J Biol Macromol | Chondroitin sulfate–L-cysteine conjugate on lipid carriers improved corneal retention and permeation for dry eye treatment |
-| [36626177](https://pubmed.ncbi.nlm.nih.gov/36626177/) | 2023 | Preclinical mechanistic study | Invest Ophthalmol Vis Sci | Aquaporin5 deficiency worsens ROS/NLRP3-driven pyroptosis in lacrimal glands |
-| [33187980](https://pubmed.ncbi.nlm.nih.gov/33187980/) | 2021 | Preclinical mechanistic study | J Biol Chem | Lacritin proteoforms prevent tear film collapse and maintain epithelial homeostasis |
-| [31028759](https://pubmed.ncbi.nlm.nih.gov/31028759/) | 2019 | Review | Adv Drug Deliv Rev | Thiolated polymers (thiomers) and their mucoadhesive disulfide chemistry |
-| [24993428](https://pubmed.ncbi.nlm.nih.gov/24993428/) | 2014 | Review | J Control Release | Thiomers from bench to market, including improved mucoadhesion |
-| [31996771](https://pubmed.ncbi.nlm.nih.gov/31996771/) | 2020 | Preclinical (mouse) | Sci Rep | Cathepsin S (a cysteine protease) activity raises fractalkine in tears in a Sjögren's syndrome mouse model |
-
-None of these studies tested L-cysteine itself as a treatment for dry eye.
+Currently no related literature available.
 
 ---
 
@@ -109,7 +95,7 @@ This is the only licence on record, and it covers a combination product. It does
 
 ## Safety Considerations
 
-Please refer to the package insert for safety information.
+Please refer to the package insert for safety information. No warnings, contraindications or drug interaction records were available in the data compiled for this report.
 
 ---
 
@@ -118,14 +104,13 @@ Please refer to the package insert for safety information.
 **Decision: Hold**
 
 **Rationale:**
-The prediction score is very high, but there are no clinical trials. The supporting literature is preclinical, and it involves cysteine-modified carriers or general dry eye biology, not L-cysteine as a therapy. Safety and mechanism-of-action data are also missing.
+The prediction has a high model score but no supporting trials or publications on dry eye. The mechanism-of-action data are missing, and the safety information is incomplete. Evidence is therefore at the lowest level (L5), which is not enough to justify further investment.
 
 **To proceed, the following is needed:**
-- Package insert warnings and contraindications from Health Canada, which are currently a blocking gap
-- Mechanism-of-action data from DrugBank
-- Preclinical evidence that L-cysteine itself, in an ophthalmic form, improves dry eye outcomes
-- An assessment of route and formulation feasibility, since the only Canadian licence is a combination product with no recorded dosage form
-- A safety and tolerability review for ocular administration
+- Preclinical or clinical studies that directly test L-cysteine (or a suitable derivative) in dry eye
+- Mechanism-of-action data for L-cysteine, to test the antioxidant hypothesis
+- Package insert warnings and contraindications from Health Canada
+- Assessment of whether an ophthalmic formulation and route of administration are feasible, since the only licence on record is for a combination product
 
 <!-- review:begin log -->
 
@@ -135,7 +120,7 @@ Below is the review log for this page. A statement that mechanism-of-action data
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
-| 2026-12-21 | "Detailed mechanism-of-action data for L-cysteine are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Elcys (cysteine hydrochloride) prescribing information, Exela Pharma Sciences, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=52317b38-b2e6-4a1c-b5b0-43cada0d205e) |
+| 2026-12-21 | "Detailed mechanism-of-action data for L-cysteine are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | No longer present after the report was regenerated (2026-12-22: 報告 2026-12-22 重產，原句已不在頁面（checker 已確認新文字與事實層一致）; was: Statement that mechanism-of-action data were not available replaced with a sourced excerpt) | [DailyMed: Elcys (cysteine hydrochloride) prescribing information, Exela Pharma Sciences, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=52317b38-b2e6-4a1c-b5b0-43cada0d205e) |
 
 <!-- review:end log -->
 

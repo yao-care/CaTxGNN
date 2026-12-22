@@ -4,15 +4,18 @@ title: Cromolyn Sodium
 parent: Model Prediction Only (L5)
 nav_order: 258
 evidence_level: L5
-indication_count: 0
-last_modified_at: 2026-12-22
-description: "Cromolyn Sodium: predicted new indication ulcerative proctosigmoiditis (evidence level L5). Approved use: (filled by the program)"
+indication_count: 10
+drugbank_id: DB01003
+monitor_inn: "Cromoglicic acid"
+predicted_indications: ["ulcerative proctosigmoiditis", "nocardiosis", "rosacea conjunctivitis", "cap polyposis", "cutaneous photosensitivity-lethal colitis syndrome", "undetermined colitis", "pneumocystosis", "osteoarthritis", "allergic urticaria", "neonatal inflammatory skin and bowel disease"]
+last_modified_at: 2026-12-23
+description: "Cromolyn Sodium: predicted new indication Ulcerative proctosigmoiditis (evidence level L5). In Canada: 2 DINs (2 marketed)"
 ---
 
 # Cromolyn Sodium
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **0** 
+Evidence Level: **L5** | Predicted Indications: **10** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -31,49 +34,39 @@ Evidence Level: **L5** | Predicted Indications: **0**
 
 </div>
 
-## Cromolyn Sodium: Mast cell stabilizer → ulcerative proctosigmoiditis
+## Cromolyn Sodium: Ulcerative proctosigmoiditis
 {: .text-alpha }
 
 ## One-Sentence Summary
 
-Cromolyn sodium is a mast cell stabilizer that is currently marketed in Canada as an eye drop and as an oral product.
-The TxGNN model predicts it may be useful for **ulcerative proctosigmoiditis**, but **no clinical trials and no relevant publications** were found to support this direction, so it remains a computational prediction only.
-
----
+Cromolyn sodium is a mast cell stabilizer with two valid single-ingredient licences in Canada.
+The TxGNN model predicts it may be effective for **ulcerative proctosigmoiditis**, but the data compiled for this report contain **no clinical trials and no publications** for this disease, so the support is the model prediction alone.
 
 ## Quick Overview
 
 | Item | Content |
 |------|------|
-| Original Indication | (filled by the program) |
-| Predicted New Indication | ulcerative proctosigmoiditis |
+| Original Indication | Not recorded in the local data |
+| Predicted New Indication | Ulcerative proctosigmoiditis |
 | TxGNN Prediction Score | 0.9999 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 2 of 2) |
 | Number of DINs | 2 (marketed: 2) |
 | Recommended Decision | Hold |
 
----
-
 ## Why is This Prediction Reasonable?
 
-According to the Clinical Pharmacology section of the US FDA-approved prescribing information for cromolyn sodium: "In vitro and in vivo animal studies have shown that cromolyn sodium inhibits the release of mediators from sensitized mast cells. Cromolyn sodium acts by inhibiting the release of histamine and leukotrienes (SRS-A) from the mast cell." ([DailyMed: Gastrocrom (cromolyn sodium) prescribing information, Viatris Specialty LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=00623958-a8fe-47d1-a0d2-0aa4e2f7966e), label version 2024-06-26; accessed 2026-12-22.) Based on general pharmacological knowledge, cromolyn is a mast cell stabilizer: it limits the release of inflammatory mediators from mast cells.
+According to the Clinical Pharmacology section of the US FDA-approved prescribing information for cromolyn sodium: "In vitro and in vivo animal studies have shown that cromolyn sodium inhibits the release of mediators from sensitized mast cells. Cromolyn sodium acts by inhibiting the release of histamine and leukotrienes (SRS-A) from the mast cell." ([DailyMed: Gastrocrom (cromolyn sodium) prescribing information, Viatris Specialty LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=00623958-a8fe-47d1-a0d2-0aa4e2f7966e), label version 2024-06-26; accessed 2026-12-22.) Cromolyn is generally described as a mast cell stabilizer, meaning it limits the release of inflammatory mediators from mast cells.
 
-Mast cell activation has been discussed in inflammation of the colon in the ulcerative colitis spectrum. This gives a plausible link between a mast cell stabilizer and ulcerative proctosigmoiditis, which affects the rectum and sigmoid colon. Oral cromolyn is poorly absorbed into the bloodstream, which could in theory suit an effect limited to the gut. However, this link is unverified. No clinical trial or publication compiled for this report studies the drug in this disease, so the high score reflects model similarity only and should not be read as proof of benefit.
-
----
+Mast cell degranulation has been proposed to contribute to mucosal inflammation in ulcerative colitis, so a link to ulcerative proctosigmoiditis (inflammation of the rectum and sigmoid colon) is plausible. However, this link is unverified. No trials or publications were supplied for this disease, and wider literature that may exist cannot be credited here. The model score is the only support.
 
 ## Clinical Trial Evidence
 
 Currently no related clinical trials registered.
 
----
-
 ## Literature Evidence
 
 Currently no related literature available.
-
----
 
 ## Canada Market Information
 
@@ -88,27 +81,22 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
----
-
 ## Safety Considerations
 
-Please refer to the package insert for safety information.
-
----
+Please refer to the package insert for safety information. No drug interaction records were found in the data compiled for this report.
 
 ## Conclusion and Next Steps
 
 **Decision: Hold**
 
 **Rationale:**
-The prediction has a very high model score, but there are no clinical trials or publications on this disease. Evidence is at the model-prediction level (L5), and the mechanistic link is plausible but unproven.
+The prediction score is very high (0.9999), but there are no clinical trials or publications on ulcerative proctosigmoiditis, so the evidence level is L5. The mechanistic link through mast cells is plausible but unverified.
 
 **To proceed, the following is needed:**
-- A targeted literature search for mast cell stabilizers in ulcerative colitis and proctitis
-- Mechanism of action data for cromolyn from a drug database
-- The Health Canada package insert, to review warnings, contraindications and approved indications
-- Assessment of whether an oral or rectal route and formulation are suitable for colonic disease
-- If the above is supportive, design of an early-phase clinical study
+- A targeted literature and trial search on cromolyn (oral or rectal) in ulcerative colitis and proctosigmoiditis
+- Mechanism of action data (MOA)
+- Package insert warnings and contraindications from Health Canada
+- Route and formulation compatibility assessment, since the current Canadian products may not suit colorectal delivery
 
 <!-- review:begin log -->
 

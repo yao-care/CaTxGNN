@@ -3,6 +3,7 @@ layout: default
 title: Terbutaline
 parent: Model Prediction Only (L5)
 nav_order: 897
+drugbank_id: DB00871
 evidence_level: L5
 indication_count: 2
 last_modified_at: 2026-11-24

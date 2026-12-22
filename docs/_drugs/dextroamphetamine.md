@@ -3,6 +3,7 @@ layout: default
 title: Dextroamphetamine
 parent: Model Prediction Only (L5)
 nav_order: 273
+drugbank_id: DB01576
 evidence_level: L5
 indication_count: 7
 monitor_inn: "Dextroamphetamine"

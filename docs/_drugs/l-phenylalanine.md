@@ -4,15 +4,18 @@ title: L-Phenylalanine
 parent: Model Prediction Only (L5)
 nav_order: 609
 evidence_level: L5
-indication_count: 0
-last_modified_at: 2026-12-22
-description: "L-Phenylalanine: predicted new indication sclerosing cholangitis (evidence level L5). Approved use: (filled by program)"
+indication_count: 2
+drugbank_id: DB00120
+monitor_inn: "Phenylalanine"
+predicted_indications: ["sclerosing cholangitis", "congenital prothrombin deficiency"]
+last_modified_at: 2026-12-23
+description: "L-Phenylalanine: predicted new indication Sclerosing cholangitis (evidence level L5). In Canada: at least 20 DINs"
 ---
 
 # L-Phenylalanine
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **0** 
+Evidence Level: **L5** | Predicted Indications: **2** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -31,20 +34,20 @@ Evidence Level: **L5** | Predicted Indications: **0**
 
 </div>
 
-## L-Phenylalanine: Amino acid nutrient → sclerosing cholangitis
+## L-Phenylalanine: Sclerosing cholangitis
 {: .text-alpha }
 
 ## One-Sentence Summary
 
-L-Phenylalanine is an essential amino acid used as a component of parenteral nutrition (amino acid infusion) products.
-The TxGNN model predicts it may be relevant to **sclerosing cholangitis**, but the data compiled for this report contain **0 clinical trials** and only **3 indirectly related publications**, none of which studies L-phenylalanine as a treatment for this disease.
+L-Phenylalanine is an essential aromatic amino acid, found in parenteral nutrition products on the Canadian market.
+The TxGNN model predicts it may be relevant to **sclerosing cholangitis**, but there are **no clinical trials** and only **3 tangential publications**, none of which tests phenylalanine as a treatment.
 
 ## Quick Overview
 
 | Item | Content |
 |------|------|
-| Original Indication | (filled by program) |
-| Predicted New Indication | sclerosing cholangitis |
+| Original Indication | Not recorded in the local data |
+| Predicted New Indication | Sclerosing cholangitis |
 | TxGNN Prediction Score | 0.9943 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs on record: at least 20) |
@@ -53,11 +56,11 @@ The TxGNN model predicts it may be relevant to **sclerosing cholangitis**, but t
 
 ## Why is This Prediction Reasonable?
 
-Currently, detailed mechanism of action data is not available. L-Phenylalanine is an essential amino acid and the metabolic precursor of tyrosine. In the Canadian market it appears only as one ingredient within multi-component parenteral nutrition products.
+Currently, detailed mechanism of action data is not available. L-Phenylalanine is an essential amino acid used as a nutrient component, mainly in multi-ingredient parenteral nutrition solutions. No established mechanism links phenylalanine supplementation to sclerosing cholangitis.
 
-The publications found are indirect. One cohort study examined plasma tyrosine concentration and fatigue in primary biliary cirrhosis and primary sclerosing cholangitis. Phenylalanine is the precursor of tyrosine, so this gives a loose biological connection, but it describes an amino acid pattern, not a treatment effect. Other publications concern serum metabolic profiling in cholangiocarcinoma (a different biliary disease) and an old assay of a phenylalanine-containing bacterial peptide. None shows that L-phenylalanine supplementation changes the course of sclerosing cholangitis.
+The compiled literature is only tangential. One study describes altered serum metabolic profiles in biliary disease. Another reports on plasma tyrosine, a phenylalanine metabolite, and fatigue in primary biliary cirrhosis and primary sclerosing cholangitis. These suggest altered amino acid metabolism in cholestatic liver disease, but they are observational and do not show any therapeutic effect of phenylalanine.
 
-The high score is therefore a computational signal without independent biological or clinical support, and should be treated cautiously.
+The high score of 0.9943 is a computational, network-based output only. It should be treated as a hypothesis-generating signal, not as evidence of efficacy.
 
 ## Clinical Trial Evidence
 
@@ -67,13 +70,13 @@ Currently no related clinical trials registered.
 
 | PMID | Year | Type | Journal | Key Findings |
 |------|-----|------|------|---------|
-| [15790420](https://pubmed.ncbi.nlm.nih.gov/15790420/) | 2005 | Cohort | BMC Gastroenterology | Examined amino acid abnormalities and their relation to fatigue in primary biliary cirrhosis and primary sclerosing cholangitis; focused on plasma tyrosine, with no treatment tested |
-| [32025163](https://pubmed.ncbi.nlm.nih.gov/32025163/) | 2020 | Cohort | Journal of Clinical and Experimental Hepatology | Serum metabolic profiling in cholangiocarcinoma versus benign hepatobiliary disease to look for biomarkers; a different disease |
-| [2103382](https://pubmed.ncbi.nlm.nih.gov/2103382/) | 1990 | Laboratory assay | Journal of Gastroenterology and Hepatology | Radio-immunoassay showing enterohepatic circulation of bacterial chemotactic peptides in humans; not about L-phenylalanine therapy |
+| [15790420](https://pubmed.ncbi.nlm.nih.gov/15790420/) | 2005 | Cohort | BMC Gastroenterology | Examined plasma tyrosine and amino acid patterns in relation to fatigue in primary biliary cirrhosis and primary sclerosing cholangitis; a correlation study, not a treatment study |
+| [32025163](https://pubmed.ncbi.nlm.nih.gov/32025163/) | 2020 | Cohort | Journal of Clinical and Experimental Hepatology | Serum metabolic profiling in cholangiocarcinoma versus benign hepatobiliary disease, aimed at pathogenesis insight and biomarkers |
+| [2103382](https://pubmed.ncbi.nlm.nih.gov/2103382/) | 1990 | Preclinical / assay methodology | Journal of Gastroenterology and Hepatology | Radioimmunoassay showing enterohepatic circulation of a formylated bacterial peptide; not about phenylalanine therapy |
 
 ## Canada Market Information
 
-At least 20 licences are recorded, and this list may be partial. All listed licences are valid and are for multi-ingredient products; none is a single-ingredient L-phenylalanine product, so they do not describe how L-phenylalanine alone is approved. Indication text and dosage forms are not recorded in the local data.
+At least 20 authorizations were found, and the list may be partial. All listed authorizations are combination products, so they do not describe how single-ingredient L-phenylalanine is approved or marketed. Indication text is not recorded for these entries.
 
 <!-- licenses:begin -->
 
@@ -115,13 +118,13 @@ Please refer to the package insert for safety information.
 **Decision: Hold**
 
 **Rationale:**
-The prediction score is very high, but no clinical trial or publication directly studies L-phenylalanine in sclerosing cholangitis, so the evidence is model prediction only (L5). Mechanistic data are also missing.
+No study in the compiled data tests L-phenylalanine in sclerosing cholangitis, and no mechanism links the two. The prediction rests only on the model score, so the evidence level is L5.
 
 **To proceed, the following is needed:**
-- Mechanism of action data and a plausible biological link between phenylalanine/tyrosine metabolism and cholestatic liver disease
-- Direct preclinical or clinical studies of L-phenylalanine in sclerosing cholangitis
-- Package insert warnings and contraindications, particularly for patients with liver disease
-- Assessment of whether a single-ingredient, appropriately dosed route of administration exists, since only combination parenteral nutrition products are currently licensed
+- Package insert warnings and contraindications from Health Canada
+- Mechanism of action data
+- Mechanistic or preclinical evidence directly linking phenylalanine to sclerosing cholangitis
+- Any clinical study in sclerosing cholangitis before further evaluation
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

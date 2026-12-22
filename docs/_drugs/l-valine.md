@@ -1,18 +1,21 @@
 ---
 layout: default
 title: L-Valine
-parent: Model Prediction Only (L5)
+parent: Moderate Evidence (L3-L4)
 nav_order: 612
-evidence_level: L5
-indication_count: 0
-last_modified_at: 2026-12-22
-description: "L-Valine: predicted new indication sclerosing cholangitis (evidence level L5). Approved use: Not recorded in local data"
+evidence_level: L4
+indication_count: 10
+drugbank_id: DB00161
+monitor_inn: "Valine"
+predicted_indications: ["sclerosing cholangitis", "angle-closure glaucoma", "hyperthyroidism", "traumatic glaucoma", "aqueous misdirection", "neovascular glaucoma", "glaucomatous atrophy of optic disc", "resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta", "obsolete bundle branch block", "hyperthyroxinemia"]
+last_modified_at: 2026-12-23
+description: "L-Valine: predicted new indication Sclerosing cholangitis (evidence level L4). In Canada: at least 20 DINs"
 ---
 
 # L-Valine
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **0** 
+Evidence Level: **L4** | Predicted Indications: **10** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -31,14 +34,13 @@ Evidence Level: **L5** | Predicted Indications: **0**
 
 </div>
 
-## L-Valine: Branched-chain amino acid → sclerosing cholangitis
+## L-Valine: Sclerosing cholangitis
 {: .text-alpha }
 
 ## One-Sentence Summary
 
-L-Valine is an essential branched-chain amino acid, and in Canada it appears only as an ingredient in combination parenteral nutrition products.
-The TxGNN model predicts it may be relevant to **sclerosing cholangitis**, but **no clinical trials** and only **2 loosely related publications** (a Mendelian randomization study and a small cohort study) are available.
-This is a research question, not a treatment recommendation.
+L-Valine is an essential branched-chain amino acid (BCAA) that Canada currently markets only as a component of multi-ingredient products.
+The TxGNN model predicts it may be relevant to **sclerosing cholangitis**, but there are **no registered clinical trials** and only **2 publications**. Both are observational and neither tests L-valine as a treatment.
 
 ---
 
@@ -46,10 +48,10 @@ This is a research question, not a treatment recommendation.
 
 | Item | Content |
 |------|------|
-| Original Indication | Not recorded in local data |
-| Predicted New Indication | sclerosing cholangitis |
+| Original Indication | Not recorded in the local data |
+| Predicted New Indication | Sclerosing cholangitis |
 | TxGNN Prediction Score | 0.9942 |
-| Evidence Level | L5 |
+| Evidence Level | L4 |
 | Canada Market Status | Marketed (marketed DINs on record: at least 20) |
 | Number of DINs | at least 20 |
 | Recommended Decision | Hold |
@@ -58,11 +60,17 @@ This is a research question, not a treatment recommendation.
 
 ## Why is This Prediction Reasonable?
 
-Detailed mechanism-of-action data for L-valine are not available in the data compiled for this report. Valine is a branched-chain amino acid (BCAA), a building block for protein synthesis and an energy substrate for muscle and liver.
+Currently, detailed mechanism of action data is not available. L-valine is a BCAA used by the body for protein synthesis and energy metabolism. Whether it could act on sclerosing cholangitis through a defined pathway is not established.
 
-The link to sclerosing cholangitis is indirect. Cholestatic liver disease is known to alter BCAA and aromatic amino acid metabolism, and a Mendelian randomization study examined causal links between blood metabolites and cholestatic liver diseases, including primary sclerosing cholangitis. A cohort study also looked at amino acid patterns (plasma tyrosine) and fatigue in primary biliary cirrhosis and primary sclerosing cholangitis.
+The only rationale comes from two observational studies. A Mendelian randomization study examined blood metabolites and metabolic pathways in cholestatic liver diseases, including primary sclerosing cholangitis (PSC). A 2005 cohort study found abnormal amino acid patterns in PBC and PSC, and linked plasma tyrosine to fatigue. Altered amino acid metabolism in chronic liver disease is therefore a plausible but unproven reason to look at valine.
 
-These are metabolic associations only. No evidence shows that giving valine improves outcomes in sclerosing cholangitis. The very high TxGNN score is a model prediction and should not be read as clinical support.
+Neither study shows that giving L-valine helps patients, and the direction of any effect is unknown. The high TxGNN score is a model prediction, not clinical proof.
+
+---
+
+## Clinical Trial Evidence
+
+Currently no related clinical trials registered.
 
 ---
 
@@ -70,14 +78,12 @@ These are metabolic associations only. No evidence shows that giving valine impr
 
 | PMID | Year | Type | Journal | Key Findings |
 |------|-----|------|------|---------|
-| [39015781](https://pubmed.ncbi.nlm.nih.gov/39015781/) | 2024 | Mendelian randomization | Frontiers in Medicine | Investigated causal relationships between blood metabolites and the risk of primary biliary cholangitis and primary sclerosing cholangitis; it does not test valine as a treatment |
-| [15790420](https://pubmed.ncbi.nlm.nih.gov/15790420/) | 2005 | Cohort | BMC Gastroenterology | Examined amino acid abnormalities and their relation to fatigue in primary biliary cirrhosis and primary sclerosing cholangitis; the abstract highlights plasma tyrosine, not valine supplementation |
+| [39015781](https://pubmed.ncbi.nlm.nih.gov/39015781/) | 2024 | Mendelian randomization | Frontiers in Medicine | Examined causal links between blood metabolites and metabolic pathways and the risk of two cholestatic liver diseases, PBC and PSC. It does not test L-valine as a therapy. |
+| [15790420](https://pubmed.ncbi.nlm.nih.gov/15790420/) | 2005 | Cohort | BMC Gastroenterology | Looked for amino acid abnormalities in PBC and PSC and their relation to fatigue. It reported a link between plasma tyrosine and fatigue, not a treatment effect of valine. |
 
 ---
 
 ## Canada Market Information
-
-Health Canada licences in the data compiled for this report belong to combination products only, mostly parenteral nutrition solutions containing L-valine among other amino acids. At least 20 licences were found, and this list may be partial. All of the listed licences are currently valid. No indication text is recorded in the local data, and no single-ingredient L-valine licence was identified.
 
 <!-- licenses:begin -->
 
@@ -110,11 +116,13 @@ The data contain only part of the DINs for this ingredient; the list may be inco
 
 <!-- licenses:end -->
 
+Health Canada records show the drug as marketed. All valid licences found (at least 20, so the list may be partial) are for multi-ingredient products, mainly parenteral nutrition formulations. No single-ingredient L-valine licence appears in the local data. These combination licences do not show how L-valine alone would be approved or marketed.
+
 ---
 
 ## Safety Considerations
 
-Please refer to the package insert for safety information. No drug interaction records were found for this drug in the data compiled for this report.
+Please refer to the package insert for safety information.
 
 ---
 
@@ -123,12 +131,13 @@ Please refer to the package insert for safety information. No drug interaction r
 **Decision: Hold**
 
 **Rationale:**
-No clinical trial studies valine in sclerosing cholangitis, and the two publications describe only metabolic associations, not a therapeutic effect. Because no cited study directly tests this use, the evidence level is L5 (model prediction only).
+The only support is two observational studies on amino acid and metabolite patterns in cholestatic disease. There are no clinical trials and no evidence that L-valine treats sclerosing cholangitis. The mechanism and safety data are also missing.
 
 **To proceed, the following is needed:**
-- Mechanistic data on how valine or BCAA metabolism could influence cholestatic liver injury
-- Preclinical or small exploratory studies of BCAA supplementation in sclerosing cholangitis
-- Package insert warnings and contraindications, and a check of safety in patients with liver impairment, since the available combination products are not designed for this use
+- Mechanism of action data for L-valine, and a testable hypothesis linking BCAA metabolism to sclerosing cholangitis
+- Preclinical or early clinical studies showing the direction and size of any effect
+- Package insert warnings and contraindications from Health Canada, plus a safety review in patients with chronic liver disease
+- A single-ingredient product or dosing route suitable for the proposed use
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

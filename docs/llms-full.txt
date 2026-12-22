@@ -14,17 +14,17 @@ Evidence levels range from L1 (stronger clinical evidence) to L5 (model predicti
 ## Site data
 
 - Drug dataset: Health Canada Drug Product Database (DPD) data extracts: marketed, inactive, dormant and approved products — https://www.canada.ca/content/dam/hc-sc/documents/services/drug-product-database/allfiles.zip (and allfiles_ia.zip, allfiles_dr.zip, allfiles_ap.zip)
-- Evidence levels of the 1110 drug reports: L1 14 · L2 46 · L3 43 · L4 71 · L5 884 · N/A 52 (N/A = Known Uses Only (No New Predictions))
+- Evidence levels of the 993 drug reports: L1 12 · L2 42 · L3 37 · L4 65 · L5 779 · N/A 58 (N/A = Known Uses Only (No New Predictions))
 <!-- site-data:end -->
 
 ## Main content
 
 - `/` CaTxGNN - Canada Drug Repurposing Predictions
 - `/drugs/` All Drugs — All drug validation reports and evidence level statistics in CaTxGNN.
-- `/evidence-high/` High Evidence (L1-L2) — 60 medicines at evidence level L1–L2 on this site (Canada), e.g. Acetylcysteine, Bendamustine, Bendamustine Hydrochloride, with the main predicted new indication, local DPD products (DINs) and review-log entries for each.
+- `/evidence-high/` High Evidence (L1-L2) — 54 medicines at evidence level L1–L2 on this site (Canada), e.g. Acetylcysteine, Bendamustine, Bromfenac, with the main predicted new indication, local DPD products (DINs) and review-log entries for each.
 - `/clinical-trial-evidence/` Canadian Drugs with Trial Evidence for a New Indication — Canadian medicines (Health Canada DPD) whose TxGNN-predicted new indication has clinical-trial evidence (L1-L2): indication, level, registered trials.
-- `/evidence-medium/` Moderate Evidence (L3-L4) — 114 medicines at evidence level L3–L4 on this site (Canada), e.g. Abatacept, Acitretin, Alprazolam, with the main predicted new indication, local DPD products (DINs) and review-log entries for each.
-- `/evidence-low/` Model Prediction Only (L5) — 884 medicines at evidence level L5 on this site (Canada), e.g. Acetic Acid, Acetylsalicylic Acid, Acyclovir, with the main predicted new indication, local DPD products (DINs) and review-log entries for each.
+- `/evidence-medium/` Moderate Evidence (L3-L4) — 102 medicines at evidence level L3–L4 on this site (Canada), e.g. Abatacept, Acitretin, Alprazolam, with the main predicted new indication, local DPD products (DINs) and review-log entries for each.
+- `/evidence-low/` Model Prediction Only (L5) — 779 medicines at evidence level L5 on this site (Canada), e.g. Acetic Acid, Acetylsalicylic Acid, Acyclovir, with the main predicted new indication, local DPD products (DINs) and review-log entries for each.
 - `/methodology/` Methodology — How CaTxGNN produces and validates predictions: TxGNN deep learning prediction, evidence collection, L1-L5 grading, and decision recommendations.
 - `/guide/` User Guide — CaTxGNN user guide: how to look up drugs, read evidence levels and interpret recommendations.
 - `/sources/` Data Sources — Data sources behind CaTxGNN: Health Canada registration data, TxGNN, ClinicalTrials.gov, PubMed and DrugBank.

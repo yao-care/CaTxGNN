@@ -1,20 +1,21 @@
 ---
 layout: default
 title: Desmopressin Acetate
-parent: Known Uses Only (No New Predictions)
+parent: Model Prediction Only (L5)
 nav_order: 302
-noindex: true
-sitemap: false
+evidence_level: L5
+indication_count: 6
+drugbank_id: DB00035
+monitor_inn: "Desmopressin"
+predicted_indications: ["congenital prothrombin deficiency", "inherited thrombophilia", "Glanzmann thrombasthenia", "primary release disorder of platelets", "Scott syndrome", "flood factor deficiency"]
 last_modified_at: 2026-12-23
-predicted_indications: []
-indication_count: 0
-evidence_level: N/A
+description: "Desmopressin Acetate: predicted new indication Congenital prothrombin deficiency (evidence level L5). In Canada: 10 DINs (10 marketed)"
 ---
 
 # Desmopressin Acetate
 {: .fs-9 }
 
-Evidence Level: **N/A** | Predicted Indications: **0** 
+Evidence Level: **L5** | Predicted Indications: **6** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -33,16 +34,80 @@ Evidence Level: **N/A** | Predicted Indications: **0**
 
 </div>
 
-## Desmopressin Acetate
+## Desmopressin Acetate: Congenital prothrombin deficiency
 {: .text-alpha }
+
+## One-Sentence Summary
+
+Desmopressin acetate is a synthetic vasopressin analogue that raises plasma factor VIII and von Willebrand factor.
+The TxGNN model predicts it may be relevant for **congenital prothrombin deficiency** with a score of **0.9970**,
+but **no clinical trials and no publications** in the data compiled for this report directly study this disease.
 
 ## Quick Overview
 
 | Item | Content |
 |------|------|
 | Original Indication | Not recorded in the local data |
+| Predicted New Indication | Congenital prothrombin deficiency |
+| TxGNN Prediction Score | 0.9970 |
+| Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 10 of 10) |
 | Number of DINs | 10 (marketed: 10) |
+| Recommended Decision | Hold |
+
+## Why is This Prediction Reasonable?
+
+According to the Mechanism of Action section of the US FDA-approved prescribing information for desmopressin acetate: "Desmopressin acetate increases plasma levels of factor VIII activity in patients with hemophilia and von Willebrand's disease Type I. The antidiuretic effects of desmopressin acetate are mediated by stimulation of vasopressin 2 (V2) receptors, thereby increasing water re-absorption in the kidney, and hence reducing urine production. Desmopressin acetate is a replacement hormone for antidiuretic hormone in the treatment of central diabetes insipidus." ([DailyMed: Ddavp (desmopressin acetate) prescribing information, Ferring Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=651f6fee-a2c7-431b-8d5d-58b156c72244), label version 2022-09-28; accessed 2026-12-22.) From general pharmacology, desmopressin stimulates V2 receptors and promotes release of factor VIII and von Willebrand factor from endothelial stores. This is the basis of its hemostatic use.
+
+Prothrombin (factor II) is not known to be stored or released through this pathway, so there is no clear mechanistic link between desmopressin and congenital prothrombin deficiency. The high score is a computational output only. No trial or publication supports it, and the prediction should be treated as a hypothesis, not as evidence of benefit.
+
+## Clinical Trial Evidence
+
+Currently no related clinical trials registered.
+
+## Literature Evidence
+
+Currently no related literature available.
+
+## Canada Market Information
+
+<!-- licenses:begin -->
+
+| DIN | Product Name | Active Ingredients (DPD) | Status |
+|------|------|------|------|
+| 00873993 | DDAVP INJ 4MCG/ML | DESMOPRESSIN ACETATE | Marketed |
+| 02024179 | OCTOSTIM LIQ INJ. 15MCG/ML | DESMOPRESSIN ACETATE | Marketed |
+| 02242465 | DESMOPRESSIN SPRAY | DESMOPRESSIN ACETATE | Marketed |
+| 02284030 | APO-DESMOPRESSIN | DESMOPRESSIN ACETATE | Marketed |
+| 02284049 | APO-DESMOPRESSIN | DESMOPRESSIN ACETATE | Marketed |
+| 02284995 | DDAVP MELT | DESMOPRESSIN (DESMOPRESSIN ACETATE) | Marketed |
+| 02285002 | DDAVP MELT | DESMOPRESSIN (DESMOPRESSIN ACETATE) | Marketed |
+| 02304368 | PMS-DESMOPRESSIN | DESMOPRESSIN ACETATE (DESMOPRESSIN ACETATE TRIHYDRATE) | Marketed |
+| 02304376 | PMS-DESMOPRESSIN | DESMOPRESSIN ACETATE (DESMOPRESSIN ACETATE TRIHYDRATE) | Marketed |
+| 02513579 | BIPAZEN | DESMOPRESSIN ACETATE | Marketed |
+
+Source: Health Canada Drug Product Database (DPD); product names, active ingredients and status as recorded in the DPD, sorted by status and then by DIN.
+
+<!-- licenses:end -->
+
+The list shows 5 of the 10 single-ingredient licences, all currently valid.
+
+## Safety Considerations
+
+Please refer to the package insert for safety information.
+
+## Conclusion and Next Steps
+
+**Decision: Hold**
+
+**Rationale:**
+The prediction rests only on a model score. There are no trials or publications on this disease, and the known mechanism of desmopressin (release of factor VIII and von Willebrand factor) does not clearly apply to prothrombin deficiency. The evidence level is L5.
+
+**To proceed, the following is needed:**
+- Health Canada package insert warnings and contraindications (currently a blocking gap for safety screening)
+- Mechanism of action data, for example from DrugBank
+- Any preclinical or clinical data showing a plausible effect of desmopressin on prothrombin levels or bleeding in this deficiency
+- Pharmacological review of whether the high score reflects a real relationship or a model artifact
 
 <!-- review:begin log -->
 

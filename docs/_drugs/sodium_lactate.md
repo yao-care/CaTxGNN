@@ -4,15 +4,18 @@ title: Sodium Lactate
 parent: Model Prediction Only (L5)
 nav_order: 1016
 evidence_level: L5
-indication_count: 0
-last_modified_at: 2026-12-22
-description: "Sodium Lactate: predicted new indication congenital prothrombin deficiency (evidence level L5). In Canada: at least 20 DINs"
+indication_count: 10
+drugbank_id: DB09395
+monitor_inn: "Sodium acetate"
+predicted_indications: ["congenital prothrombin deficiency", "epiglottitis", "urinary tract infection (disease)", "sclerosing cholangitis", "gonococcal urethritis", "Ureaplasma urethritis", "dyspepsia", "uterine inflammatory disease", "gastroparesis (disease)", "xanthogranulomatous pyelonephritis"]
+last_modified_at: 2026-12-23
+description: "Sodium Lactate: predicted new indication Congenital prothrombin deficiency (evidence level L5). In Canada: at least 20 DINs"
 ---
 
 # Sodium Lactate
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **0** 
+Evidence Level: **L5** | Predicted Indications: **10** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -31,39 +34,52 @@ Evidence Level: **L5** | Predicted Indications: **0**
 
 </div>
 
-## Sodium Lactate: alkalinizing agent and electrolyte/volume replenisher → congenital prothrombin deficiency
+## Sodium Lactate: Congenital prothrombin deficiency
 {: .text-alpha }
 
 ## One-Sentence Summary
 
-Sodium lactate is an alkalinizing agent and electrolyte/volume replenisher.
-The TxGNN model predicts it may be useful for **congenital prothrombin deficiency**, but **0 clinical trials** and **0 publications** in the data compiled for this report address this disease, so the prediction is not supported by direct evidence.
+Sodium lactate is an electrolyte ingredient found in intravenous fluids, irrigation solutions and peritoneal dialysis solutions in Canada.
+The TxGNN model predicts it may be effective for **congenital prothrombin deficiency**, with a score of 0.9998.
+**No clinical trials and no publications** were found for this disease, so the prediction rests on the model alone.
+
+---
 
 ## Quick Overview
 
 | Item | Content |
 |------|------|
 | Original Indication | Not recorded in the local data |
-| Predicted New Indication | congenital prothrombin deficiency |
+| Predicted New Indication | Congenital prothrombin deficiency |
 | TxGNN Prediction Score | 0.9998 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs on record: at least 20) |
 | Number of DINs | at least 20 |
 | Recommended Decision | Hold |
 
+---
+
 ## Why is This Prediction Reasonable?
 
-According to the Mechanism of Action section of the US FDA-approved prescribing information for dextrose monohydrate, sodium chloride, sodium lactate, potassium chloride, calcium chloride (a combination product containing sodium lactate): "In the ionized form, calcium is essential for the functional mechanism of the clotting of blood, normal cardiac function, and regulation of neuromuscular irritability. • Sodium lactate provides sodium and lactate ions." ([DailyMed: Potassium Chloride In Lactated Ringers And Dextrose (dextrose monohydrate, sodium chloride, sodium lactate, potassium chloride, calcium chloride) prescribing information, Baxter Healthcare Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=05f326e6-10e4-4ceb-8a23-f53c592f00b8), label version 2025-10-29; accessed 2026-12-21.) Sodium lactate is used as an alkalinizing agent and as an electrolyte and fluid replenisher. It is metabolized to bicarbonate, and it has no known role in the synthesis or function of coagulation factor II (prothrombin).
+According to the Mechanism of Action section of the US FDA-approved prescribing information for dextrose monohydrate, sodium chloride, sodium lactate, potassium chloride, calcium chloride (a combination product containing sodium lactate): "In the ionized form, calcium is essential for the functional mechanism of the clotting of blood, normal cardiac function, and regulation of neuromuscular irritability. • Sodium lactate provides sodium and lactate ions." ([DailyMed: Potassium Chloride In Lactated Ringers And Dextrose (dextrose monohydrate, sodium chloride, sodium lactate, potassium chloride, calcium chloride) prescribing information, Baxter Healthcare Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=05f326e6-10e4-4ceb-8a23-f53c592f00b8), label version 2025-10-29; accessed 2026-12-22.) Sodium lactate is generally understood as an alkalinizing electrolyte and a source of fluid and volume. It is a component of balanced crystalloid and dialysis solutions.
 
-Congenital prothrombin deficiency is a rare genetic coagulation disorder. It is managed by replacing the missing clotting factor. A metabolic or fluid-replacement agent is unlikely to correct that defect. No plausible mechanistic link was identified, and the high score is a computational output only. It has no clinical or literature backing in the data compiled.
+Congenital prothrombin deficiency is an inherited shortage of coagulation factor II. It is a disorder of blood clotting. We found no plausible pathway by which an alkalinizing electrolyte could raise or replace prothrombin activity, or otherwise correct this defect.
+
+The high score is therefore best read as a statistical pattern in the model, not as biological or clinical support. Without direct evidence, this prediction should be treated as a hypothesis only. Other predictions for this drug (such as infections or gastrointestinal conditions) are likewise not backed by trials in the data compiled for this report.
+
+---
 
 ## Clinical Trial Evidence
 
 Currently no related clinical trials registered.
 
+---
+
 ## Literature Evidence
 
 Currently no related literature available.
+
+---
 
 ## Canada Market Information
 
@@ -98,22 +114,28 @@ The data contain only part of the DINs for this ingredient; the list may be inco
 
 <!-- licenses:end -->
 
+Health Canada records show the drug as marketed. All licences found for products containing sodium lactate are combination products, such as lactated Ringer's and peritoneal dialysis solutions. The list may be partial. No single-ingredient licence is recorded, so these licences say nothing about how sodium lactate alone is approved or marketed.
+
+---
+
 ## Safety Considerations
 
 Please refer to the package insert for safety information.
+
+---
 
 ## Conclusion and Next Steps
 
 **Decision: Hold**
 
 **Rationale:**
-The only support is a model score. No trial or publication studies sodium lactate in congenital prothrombin deficiency, and no mechanistic link is apparent. Evidence is therefore at level L5.
+The prediction has no clinical trials or publications for congenital prothrombin deficiency, and no plausible mechanism links sodium lactate to this disease. The evidence level is L5, so the model score alone cannot justify further investment.
 
 **To proceed, the following is needed:**
-- Any clinical or preclinical study that directly evaluates sodium lactate in congenital prothrombin deficiency
-- Mechanism of action data and a credible biological rationale linking the drug to the coagulation pathway
-- Package insert warnings and contraindications from Health Canada, for the safety screening step
-- Confirmation of a single-ingredient licence, since the data compiled lists only combination products
+- A plausible mechanistic rationale, supported by mechanism of action data for sodium lactate
+- Preclinical or clinical studies that directly address congenital prothrombin deficiency
+- Package insert warnings and contraindications from Health Canada for safety screening
+- Comparison against current standard treatment (coagulation factor replacement) to show any possible added value
 
 <!-- review:begin log -->
 
@@ -123,7 +145,7 @@ Below is the review log for this page. A statement that mechanism-of-action data
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
-| 2026-12-21 | "Detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Potassium Chloride In Lactated Ringers And Dextrose (dextrose monohydrate, sodium chloride, sodium lactate, potassium chloride, calcium chloride) prescribing information, Baxter Healthcare Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=05f326e6-10e4-4ceb-8a23-f53c592f00b8) |
+| 2026-12-21 | "Detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | No longer present after the report was regenerated (2026-12-22: 報告 2026-12-22 重產，原句已不在頁面（checker 已確認新文字與事實層一致）; was: Statement that mechanism-of-action data were not available replaced with a sourced excerpt) | [DailyMed: Potassium Chloride In Lactated Ringers And Dextrose (dextrose monohydrate, sodium chloride, sodium lactate, potassium chloride, calcium chloride) prescribing information, Baxter Healthcare Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=05f326e6-10e4-4ceb-8a23-f53c592f00b8) |
 
 <!-- review:end log -->
 

@@ -1,29 +1,29 @@
 {
  "_about": "本檔由 scripts/local_facts.py 產生（母目錄 .claude/local_facts_lib.py），勿手改；cross 欄位由母目錄 .claude/gen_local_pages_20261119.py 更新",
- "drugs_total": 1110,
+ "drugs_total": 993,
  "level_counts": {
-  "L1": 14,
-  "L2": 46,
-  "L3": 43,
-  "L4": 71,
-  "L5": 884
+  "L1": 12,
+  "L2": 42,
+  "L3": 37,
+  "L4": 65,
+  "L5": 779
  },
- "level_na": 52,
- "public_pages": 1110,
+ "level_na": 58,
+ "public_pages": 993,
  "licence_snapshot": "ca_licenses.json.gz",
  "licence": {
-  "drugs_with_data": 943,
-  "drugs_with_current": 928,
-  "drugs_none_current": 15,
-  "drugs_without_data": 167,
+  "drugs_with_data": 853,
+  "drugs_with_current": 837,
+  "drugs_none_current": 16,
+  "drugs_without_data": 140,
   "drugs_partial": 0,
-  "items_total": 4889,
-  "items_current": 4692
+  "items_total": 4364,
+  "items_current": 4175
  },
  "reviews": {
   "records": 1604,
   "pages": 1017,
-  "public_pages_with_records": 995,
+  "public_pages_with_records": 878,
   "by_action": {
    "correct": 670,
    "mechanism": 934
@@ -138,7 +138,7 @@
   {
    "t": "Brompheniramine Maleate",
    "u": "/drugs/brompheniramine-maleate/",
-   "l": "L5",
+   "l": "N/A",
    "lt": 1,
    "lv": 0,
    "r": 1,
@@ -157,6 +157,15 @@
    "t": "Etafedrine",
    "u": "/drugs/etafedrine/",
    "l": "L3",
+   "lt": 1,
+   "lv": 0,
+   "r": 0,
+   "i": "bronchitis"
+  },
+  {
+   "t": "Etafedrine Hydrochloride",
+   "u": "/drugs/etafedrine-hydrochloride/",
+   "l": "L4",
    "lt": 1,
    "lv": 0,
    "r": 0,
@@ -190,15 +199,6 @@
    "i": "lingual-facial-buccal dyskinesia"
   },
   {
-   "t": "Landiolol Hydrochloride",
-   "u": "/drugs/landiolol-hydrochloride/",
-   "l": "L5",
-   "lt": 1,
-   "lv": 0,
-   "r": 1,
-   "i": ""
-  },
-  {
    "t": "Lurbinectedin",
    "u": "/drugs/lurbinectedin/",
    "l": "L5",
@@ -217,7 +217,7 @@
    "i": "benign neoplasm of tongue"
   }
  ],
- "no_current_more": 3,
+ "no_current_more": 4,
  "most_reviewed": [
   {
    "t": "Turoctocog Alfa",
@@ -480,29 +480,29 @@
   }
  ],
  "files": {
-  "search_index": 1110,
-  "drugs_json": 1110
+  "search_index": 993,
+  "drugs_json": 993
  },
  "by_level": {
   "L1": {
-   "n": 14,
-   "current": 14
+   "n": 12,
+   "current": 12
   },
   "L2": {
-   "n": 46,
-   "current": 46
-  },
-  "L3": {
-   "n": 43,
+   "n": 42,
    "current": 42
   },
+  "L3": {
+   "n": 37,
+   "current": 36
+  },
   "L4": {
-   "n": 71,
-   "current": 70
+   "n": 65,
+   "current": 63
   },
   "L5": {
-   "n": 884,
-   "current": 873
+   "n": 779,
+   "current": 769
   }
  },
  "cross": {
