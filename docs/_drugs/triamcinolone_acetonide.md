@@ -51,6 +51,7 @@ Support is thin: **0 clinical trials** and **2 publications**, both case reports
 | TxGNN Prediction Score | 0.9999 |
 | Evidence Level | L4 |
 | Canada Market Status | Marketed (marketed DINs: 16 of 16) |
+| Number of DINs | 16 (marketed: 16) |
 | Recommended Decision | Hold |
 
 ---

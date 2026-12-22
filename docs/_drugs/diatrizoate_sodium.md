@@ -47,6 +47,7 @@ Diatrizoate sodium is an iodinated radiographic contrast agent. The TxGNN model 
 | TxGNN Prediction Score | 0.9902 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 1 of 1) |
+| Number of DINs | 1 (marketed: 1) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

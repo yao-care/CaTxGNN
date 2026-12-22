@@ -51,6 +51,7 @@ Evidence is very limited: **no registered clinical trials** and **1 publication*
 | TxGNN Prediction Score | 0.9958 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 2 of 2) |
+| Number of DINs | 2 (marketed: 2) |
 | Recommended Decision | Hold |
 
 ---

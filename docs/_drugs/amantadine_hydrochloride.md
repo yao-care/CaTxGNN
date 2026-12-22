@@ -49,6 +49,7 @@ Amantadine hydrochloride is marketed in Canada as single-ingredient syrup and ca
 | TxGNN Prediction Score | 0.9948 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 3 of 3) |
+| Number of DINs | 3 (marketed: 3) |
 | Recommended Decision | Hold |
 
 ---

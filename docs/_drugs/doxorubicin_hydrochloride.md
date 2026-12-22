@@ -49,6 +49,7 @@ The data compiled for this report include **29 clinical trials** and **20 public
 | TxGNN Prediction Score | 0.9990 |
 | Evidence Level | L1 |
 | Canada Market Status | Marketed (marketed DINs: 7 of 7) |
+| Number of DINs | 7 (marketed: 7) |
 | Recommended Decision | Proceed with Guardrails |
 
 ## Why is This Prediction Reasonable?

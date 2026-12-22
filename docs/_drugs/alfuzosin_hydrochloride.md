@@ -48,6 +48,7 @@ The TxGNN model predicts it may be relevant to **Ambras type hypertrichosis univ
 | TxGNN Prediction Score | 0.9999 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 6 of 6) |
+| Number of DINs | 6 (marketed: 6) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

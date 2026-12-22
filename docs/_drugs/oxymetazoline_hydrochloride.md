@@ -50,6 +50,7 @@ The TxGNN model predicts it may be effective for **nasal cavity disease**, but t
 | TxGNN Prediction Score | 0.9996 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 15 of 15) |
+| Number of DINs | 15 (marketed: 15) |
 | Recommended Decision | Hold |
 
 ---

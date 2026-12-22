@@ -48,6 +48,7 @@ The TxGNN model predicts it may be useful for **acne (disease)**, with **no regi
 | TxGNN Prediction Score | 0.9954 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 9 of 10; cancelled: 1) |
+| Number of DINs | 10 (marketed: 9) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

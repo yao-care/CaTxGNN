@@ -49,6 +49,7 @@ The evidence is **0 clinical trials** and **7 publications**, which are mostly p
 | TxGNN Prediction Score | 0.9975 |
 | Evidence Level | L4 |
 | Canada Market Status | Marketed (marketed DINs on record: at least 19; cancelled: 1) |
+| Number of DINs | at least 20 |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

@@ -49,6 +49,7 @@ Triptorelin acetate is a gonadotropin-releasing hormone (GnRH) agonist that supp
 | TxGNN Prediction Score | 0.9999 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 4 of 4) |
+| Number of DINs | 4 (marketed: 4) |
 | Recommended Decision | Hold |
 
 ---

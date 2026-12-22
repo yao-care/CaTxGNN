@@ -51,6 +51,7 @@ The TxGNN model predicts it may be relevant to **hypotrichosis simplex of the sc
 | TxGNN Prediction Score | 0.9983 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 7 of 8; cancelled: 1) |
+| Number of DINs | 8 (marketed: 7) |
 | Recommended Decision | Hold |
 
 ---

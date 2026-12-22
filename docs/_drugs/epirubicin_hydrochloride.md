@@ -49,6 +49,7 @@ Epirubicin hydrochloride is an anthracycline cytotoxic chemotherapy agent that i
 | TxGNN Prediction Score | 0.9971 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 1 of 1) |
+| Number of DINs | 1 (marketed: 1) |
 | Recommended Decision | Hold |
 
 ---

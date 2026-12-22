@@ -51,6 +51,7 @@ The prediction runs against the drug's known pharmacological direction, so it sh
 | TxGNN Prediction Score | 0.9971 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 2 of 2) |
+| Number of DINs | 2 (marketed: 2) |
 | Recommended Decision | Hold |
 
 ---

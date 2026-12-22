@@ -47,6 +47,7 @@ Landiolol hydrochloride is an ultra-short-acting, highly beta-1-selective adrene
 | TxGNN Prediction Score | 0.9911 |
 | Evidence Level | L5 |
 | Canada Market Status | Approved but not marketed (approvals on record: 1) |
+| Number of DINs | 1 (marketed: 0) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

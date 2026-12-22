@@ -49,6 +49,7 @@ This is closer to an established clinical practice than a new discovery, and saf
 | TxGNN Prediction Score | 0.9943 |
 | Evidence Level | L2 |
 | Canada Market Status | Marketed (marketed DINs: 11 of 14; dormant: 1; cancelled: 2) |
+| Number of DINs | 14 (marketed: 11) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

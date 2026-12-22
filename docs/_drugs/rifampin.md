@@ -50,6 +50,7 @@ The TxGNN model predicts it may be useful for **conjunctivitis**. The data compi
 | TxGNN Prediction Score | 0.9995 |
 | Evidence Level | L3 |
 | Canada Market Status | Marketed (marketed DINs: 2 of 2) |
+| Number of DINs | 2 (marketed: 2) |
 | Recommended Decision | Hold |
 
 ---

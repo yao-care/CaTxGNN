@@ -49,6 +49,7 @@ Citric acid monohydrate is currently marketed in Canada only as a component of c
 | TxGNN Prediction Score | 0.9974 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 10 of 10) |
+| Number of DINs | 10 (marketed: 10) |
 | Recommended Decision | Hold |
 
 ---

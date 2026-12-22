@@ -51,6 +51,7 @@ The data compiled for this report include **1 clinical trial** (on postoperative
 | TxGNN Prediction Score | 0.9985 |
 | Evidence Level | L3 |
 | Canada Market Status | Marketed (marketed DINs: 13 of 14; cancelled: 1) |
+| Number of DINs | 14 (marketed: 13) |
 | Recommended Decision | Hold |
 
 ---

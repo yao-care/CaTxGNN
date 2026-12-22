@@ -47,6 +47,7 @@ Bendamustine hydrochloride is a bifunctional alkylating chemotherapy agent. The 
 | TxGNN Prediction Score | 0.9963 |
 | Evidence Level | L1 |
 | Canada Market Status | Marketed (marketed DINs: 9 of 11; dormant: 2) |
+| Number of DINs | 11 (marketed: 9) |
 | Recommended Decision | Proceed with Guardrails |
 
 ## Why is This Prediction Reasonable?

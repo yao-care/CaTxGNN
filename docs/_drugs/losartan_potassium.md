@@ -50,6 +50,7 @@ The TxGNN model predicts it may be useful for **malignant hypertensive renal dis
 | TxGNN Prediction Score | 0.9973 |
 | Evidence Level | L4 |
 | Canada Market Status | Marketed (marketed DINs on record: at least 20) |
+| Number of DINs | at least 20 |
 | Recommended Decision | Hold |
 
 ---

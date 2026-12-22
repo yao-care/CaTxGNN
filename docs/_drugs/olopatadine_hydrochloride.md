@@ -50,6 +50,7 @@ The TxGNN model predicts it may be useful for **rosacea conjunctivitis**, but th
 | TxGNN Prediction Score | 0.9941 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 10 of 10) |
+| Number of DINs | 10 (marketed: 10) |
 | Recommended Decision | Hold |
 
 ---

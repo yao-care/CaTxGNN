@@ -49,6 +49,7 @@ There are currently **0 clinical trials** and **0 publications** supporting this
 | TxGNN Prediction Score | 0.9935 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs on record: at least 20) |
+| Number of DINs | at least 20 |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

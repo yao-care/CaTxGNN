@@ -49,6 +49,7 @@ The supporting evidence is thin: **no registered clinical trials** and **2 publi
 | TxGNN Prediction Score | 0.9990 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 1 of 1) |
+| Number of DINs | 1 (marketed: 1) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

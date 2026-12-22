@@ -49,6 +49,7 @@ Fludarabine phosphate is a purine nucleoside analog with strong lymphodepleting 
 | TxGNN Prediction Score | 0.9982 |
 | Evidence Level | L3 |
 | Canada Market Status | Marketed (marketed DINs: 3 of 3) |
+| Number of DINs | 3 (marketed: 3) |
 | Recommended Decision | Proceed with Guardrails |
 
 ---

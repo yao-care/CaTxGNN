@@ -46,6 +46,7 @@ There is therefore no repurposing candidate to evaluate, and no evidence level o
 | Original Indication | — |
 | Predicted New Indication | None available |
 | Canada Market Status | Marketed (marketed DINs: 2 of 2) |
+| Number of DINs | 2 (marketed: 2) |
 | Recommended Decision | Hold |
 
 ## Why is There No Prediction to Assess?

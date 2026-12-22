@@ -50,6 +50,7 @@ The TxGNN model predicts it may be relevant to **congenital prothrombin deficien
 | TxGNN Prediction Score | 0.9996 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 5 of 7; dormant: 2) |
+| Number of DINs | 7 (marketed: 5) |
 | Recommended Decision | Hold |
 
 ---

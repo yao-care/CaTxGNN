@@ -51,6 +51,7 @@ The 4 publications retrieved study the disease itself, and none tests aspartate 
 | TxGNN Prediction Score | 0.9947 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 7 of 7) |
+| Number of DINs | 7 (marketed: 7) |
 | Recommended Decision | Hold |
 
 ---

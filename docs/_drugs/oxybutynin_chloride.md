@@ -47,6 +47,7 @@ Oxybutynin chloride is an antimuscarinic, antispasmodic drug. The TxGNN model pr
 | TxGNN Prediction Score | 0.9974 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 5 of 6; dormant: 1) |
+| Number of DINs | 6 (marketed: 5) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

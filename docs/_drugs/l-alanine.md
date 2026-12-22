@@ -49,6 +49,7 @@ L-Alanine is a non-essential amino acid that appears as an ingredient in parente
 | TxGNN Prediction Score | 0.9937 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs on record: at least 20) |
+| Number of DINs | at least 20 |
 | Recommended Decision | Hold |
 
 ---

@@ -49,6 +49,7 @@ Metoprolol tartrate is a beta-1 selective adrenergic blocker marketed in Canada 
 | TxGNN Prediction Score | 0.9991 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs on record: at least 20) |
+| Number of DINs | at least 20 |
 | Recommended Decision | Hold |
 
 ---

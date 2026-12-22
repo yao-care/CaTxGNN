@@ -47,6 +47,7 @@ Enoxaparin sodium is a low-molecular-weight heparin anticoagulant. The TxGNN mod
 | TxGNN Prediction Score | 0.9958 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs on record: at least 20) |
+| Number of DINs | at least 20 |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

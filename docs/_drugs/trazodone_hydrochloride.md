@@ -49,6 +49,7 @@ Trazodone is a serotonergic antidepressant. The TxGNN model predicts it may be u
 | TxGNN Prediction Score | 0.9995 |
 | Evidence Level | L3 |
 | Canada Market Status | Marketed (marketed DINs on record: at least 20) |
+| Number of DINs | at least 20 |
 | Recommended Decision | Hold |
 
 ---

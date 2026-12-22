@@ -47,6 +47,7 @@ Dalteparin sodium is a low-molecular-weight heparin anticoagulant. The TxGNN mod
 | TxGNN Prediction Score | 0.9988 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 10 of 10) |
+| Number of DINs | 10 (marketed: 10) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

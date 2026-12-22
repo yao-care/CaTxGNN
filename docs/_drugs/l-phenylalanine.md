@@ -48,6 +48,7 @@ The TxGNN model predicts it may be relevant to **sclerosing cholangitis**, but t
 | TxGNN Prediction Score | 0.9943 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs on record: at least 20) |
+| Number of DINs | at least 20 |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

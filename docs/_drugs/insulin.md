@@ -49,6 +49,7 @@ Insulin is a hormone therapy that replaces or supplements the body's own insulin
 | TxGNN Prediction Score | 0.9984 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 2 of 2) |
+| Number of DINs | 2 (marketed: 2) |
 | Recommended Decision | Hold |
 
 ---

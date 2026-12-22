@@ -49,6 +49,7 @@ Lurasidone hydrochloride is an atypical antipsychotic with licences recorded in 
 | TxGNN Prediction Score | 0.9995 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs on record: at least 17; cancelled: 3) |
+| Number of DINs | at least 20 |
 | Recommended Decision | Hold |
 
 ---

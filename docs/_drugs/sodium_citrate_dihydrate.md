@@ -48,6 +48,7 @@ The TxGNN model predicts it may be relevant to **papillary conjunctivitis**, but
 | TxGNN Prediction Score | 0.9995 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 11 of 12; dormant: 1) |
+| Number of DINs | 12 (marketed: 11) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

@@ -51,6 +51,7 @@ This is a computational prediction only: the data compiled for this report conta
 | TxGNN Prediction Score | 0.9985 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 4 of 4) |
+| Number of DINs | 4 (marketed: 4) |
 | Recommended Decision | Hold |
 
 ---

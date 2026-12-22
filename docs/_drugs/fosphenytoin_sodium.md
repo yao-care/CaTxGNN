@@ -49,6 +49,7 @@ Fosphenytoin sodium is a prodrug of phenytoin, a sodium channel-blocking anticon
 | TxGNN Prediction Score | 0.9936 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 1 of 1) |
+| Number of DINs | 1 (marketed: 1) |
 | Recommended Decision | Hold |
 
 ---

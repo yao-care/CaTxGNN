@@ -51,6 +51,7 @@ There are currently **0 clinical trials** and **0 publications** on this disease
 | TxGNN Prediction Score | 0.9943 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 9 of 11; dormant: 2) |
+| Number of DINs | 11 (marketed: 9) |
 | Recommended Decision | Hold |
 
 ---

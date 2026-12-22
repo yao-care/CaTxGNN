@@ -49,6 +49,7 @@ DL-Methionine is a sulfur-containing amino acid. The TxGNN model predicts it may
 | TxGNN Prediction Score | 1.0000 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs on record: at least 20) |
+| Number of DINs | at least 20 |
 | Recommended Decision | Hold |
 
 ---

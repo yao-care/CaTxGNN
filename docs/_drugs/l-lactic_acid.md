@@ -49,6 +49,7 @@ L-lactic acid is a naturally occurring organic acid. In Canada it is present onl
 | TxGNN Prediction Score | 0.9959 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 3 of 3) |
+| Number of DINs | 3 (marketed: 3) |
 | Recommended Decision | Hold |
 
 ---

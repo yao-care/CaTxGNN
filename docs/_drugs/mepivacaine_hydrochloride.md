@@ -51,6 +51,7 @@ The TxGNN model predicts it may be relevant to **gastroduodenitis**.
 | TxGNN Prediction Score | 0.9949 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 7 of 7) |
+| Number of DINs | 7 (marketed: 7) |
 | Recommended Decision | Hold |
 
 ---

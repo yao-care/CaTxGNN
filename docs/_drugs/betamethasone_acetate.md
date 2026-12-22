@@ -48,6 +48,7 @@ The TxGNN model predicts it may be useful for **alopecia mucinosa (alopecia muci
 | TxGNN Prediction Score | 0.9997 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs on record: at least 19; cancelled: 1) |
+| Number of DINs | at least 20 |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

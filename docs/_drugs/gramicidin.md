@@ -48,6 +48,7 @@ The TxGNN model predicts it may be effective for **postinfectious vasculitis**, 
 | TxGNN Prediction Score | 0.9982 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 19 of 19) |
+| Number of DINs | 19 (marketed: 19) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

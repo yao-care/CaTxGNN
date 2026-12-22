@@ -47,6 +47,7 @@ Cyproheptadine hydrochloride is a first-generation antihistamine that is current
 | TxGNN Prediction Score | 0.9921 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 3 of 3) |
+| Number of DINs | 3 (marketed: 3) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

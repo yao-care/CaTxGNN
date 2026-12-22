@@ -45,6 +45,7 @@ The data compiled for this report contains no TxGNN-predicted new indication for
 | Original Indication | Not recorded in the local data |
 | Predicted New Indication | None available |
 | Canada Market Status | Marketed (marketed DINs: 8 of 8) |
+| Number of DINs | 8 (marketed: 8) |
 | Recommended Decision | Hold |
 
 ## Canada Market Information

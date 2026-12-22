@@ -49,6 +49,7 @@ Clobetasone butyrate is a low-to-moderate potency topical corticosteroid. The Tx
 | TxGNN Prediction Score | 0.9997 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 1 of 1) |
+| Number of DINs | 1 (marketed: 1) |
 | Recommended Decision | Hold |
 
 ---

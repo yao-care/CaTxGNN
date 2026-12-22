@@ -47,6 +47,7 @@ Atropine sulfate is a drug with 11 Canadian licences on record. The TxGNN model 
 | TxGNN Prediction Score | 0.9956 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 10 of 11; cancelled: 1) |
+| Number of DINs | 11 (marketed: 10) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

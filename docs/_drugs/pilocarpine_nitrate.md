@@ -46,6 +46,7 @@ No assessment of clinical trial or literature support has been made, and the rec
 | Original Indication | Not recorded in the local data |
 | Predicted New Indication | None available |
 | Canada Market Status | Marketed (marketed DINs: 5 of 5) |
+| Number of DINs | 5 (marketed: 5) |
 | Recommended Decision | Hold |
 
 ## Canada Market Information

@@ -49,6 +49,7 @@ Support is limited to **3 case or family reports** and **no registered clinical 
 | TxGNN Prediction Score | 0.9987 |
 | Evidence Level | L4 |
 | Canada Market Status | Marketed (marketed DINs: 16 of 16) |
+| Number of DINs | 16 (marketed: 16) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

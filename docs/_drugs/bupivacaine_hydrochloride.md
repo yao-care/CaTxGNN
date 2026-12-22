@@ -48,6 +48,7 @@ The TxGNN model predicts it may be relevant to **acrodermatitis chronica atrophi
 | TxGNN Prediction Score | 0.9923 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 15 of 16; dormant: 1) |
+| Number of DINs | 16 (marketed: 15) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

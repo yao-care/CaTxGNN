@@ -51,6 +51,7 @@ The TxGNN model predicts it may be relevant to **brain stem infarction**, with a
 | TxGNN Prediction Score | 0.9994 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs on record: at least 20) |
+| Number of DINs | at least 20 |
 | Recommended Decision | Hold |
 
 ---

@@ -47,6 +47,7 @@ Danaparoid sodium is a heparinoid anticoagulant. The TxGNN model predicts it may
 | TxGNN Prediction Score | 0.9988 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 1 of 1) |
+| Number of DINs | 1 (marketed: 1) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

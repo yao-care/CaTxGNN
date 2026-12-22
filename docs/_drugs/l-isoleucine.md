@@ -49,6 +49,7 @@ L-Isoleucine is a branched-chain amino acid used as a component of parenteral nu
 | TxGNN Prediction Score | 0.9932 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs on record: at least 20) |
+| Number of DINs | at least 20 |
 | Recommended Decision | Hold |
 
 ---

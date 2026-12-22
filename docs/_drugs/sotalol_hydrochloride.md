@@ -51,6 +51,7 @@ The mechanism also points to potential harm rather than benefit.
 | TxGNN Prediction Score | 0.9976 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 5 of 6; dormant: 1) |
+| Number of DINs | 6 (marketed: 5) |
 | Recommended Decision | Hold |
 
 ---

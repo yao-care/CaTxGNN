@@ -46,6 +46,7 @@ This does not show that the drug has no repurposing potential.
 | Original Indication | Not recorded in the local data |
 | Predicted New Indication | None available |
 | Canada Market Status | Marketed (marketed DINs on record: at least 18; dormant: 2) |
+| Number of DINs | at least 20 |
 | Recommended Decision | Hold |
 
 ## Canada Market Information

@@ -47,6 +47,7 @@ Methadone hydrochloride is a long-acting opioid medicine marketed in Canada. The
 | TxGNN Prediction Score | 0.9976 |
 | Evidence Level | L4 |
 | Canada Market Status | Marketed (marketed DINs on record: at least 20) |
+| Number of DINs | at least 20 |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

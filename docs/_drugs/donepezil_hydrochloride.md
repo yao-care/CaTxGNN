@@ -49,6 +49,7 @@ Donepezil hydrochloride is an acetylcholinesterase inhibitor that is currently m
 | TxGNN Prediction Score | 0.9923 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs on record: at least 19; dormant: 1) |
+| Number of DINs | at least 20 |
 | Recommended Decision | Hold |
 
 ---

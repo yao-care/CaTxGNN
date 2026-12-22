@@ -47,6 +47,7 @@ Phenylephrine hydrochloride is an alpha-1 adrenergic receptor agonist that const
 | TxGNN Prediction Score | 0.9997 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs on record: at least 15; dormant: 1; cancelled: 4) |
+| Number of DINs | at least 20 |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

@@ -51,6 +51,7 @@ However, **no clinical trials and no publications** directly studying this disea
 | TxGNN Prediction Score | 0.9908 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 10 of 11; cancelled: 1) |
+| Number of DINs | 11 (marketed: 10) |
 | Recommended Decision | Hold |
 
 ---

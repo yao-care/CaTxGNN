@@ -49,6 +49,7 @@ Trimeprazine (alimemazine) is a first-generation phenothiazine-class H1 antihist
 | TxGNN Prediction Score | 0.9960 |
 | Evidence Level | L5 |
 | Canada Market Status | Not marketed (licenses canceled: 2 of 2) |
+| Number of DINs | 2 (marketed: 0) |
 | Recommended Decision | Hold |
 
 ---

@@ -47,6 +47,7 @@ Framycetin sulfate is an aminoglycoside antibiotic that appears in Canada only w
 | TxGNN Prediction Score | 0.9966 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 5 of 5) |
+| Number of DINs | 5 (marketed: 5) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

@@ -51,6 +51,7 @@ The prediction is therefore supported by the model score alone.
 | TxGNN Prediction Score | 0.9909 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 7 of 7) |
+| Number of DINs | 7 (marketed: 7) |
 | Recommended Decision | Hold |
 
 ---

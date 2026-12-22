@@ -49,6 +49,7 @@ These concern only *Candida* (fungal) urinary infections, so they do not support
 | TxGNN Prediction Score | 0.9903 |
 | Evidence Level | L3 (observational data, limited to *Candida* infection or candiduria) |
 | Canada Market Status | Marketed (marketed DINs: 6 of 8; cancelled: 2) |
+| Number of DINs | 8 (marketed: 6) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

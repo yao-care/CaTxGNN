@@ -51,6 +51,7 @@ Evidence is early: **no registered clinical trials** were found, and the **9 pub
 | TxGNN Prediction Score | 0.9942 |
 | Evidence Level | L4 |
 | Canada Market Status | Marketed (marketed DINs on record: at least 20) |
+| Number of DINs | at least 20 |
 | Recommended Decision | Hold |
 
 ---

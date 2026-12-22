@@ -48,6 +48,7 @@ The TxGNN model predicts it may be relevant to **osteoarthritis**, but there are
 | TxGNN Prediction Score | 0.9970 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 12 of 12) |
+| Number of DINs | 12 (marketed: 12) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

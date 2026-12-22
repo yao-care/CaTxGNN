@@ -47,6 +47,7 @@ Phenytoin sodium is an anticonvulsant that blocks voltage-gated sodium channels.
 | TxGNN Prediction Score | 0.9999 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 7 of 8; dormant: 1) |
+| Number of DINs | 8 (marketed: 7) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

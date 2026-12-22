@@ -47,6 +47,7 @@ Bupropion hydrochloride is an antidepressant-class drug that inhibits the reupta
 | TxGNN Prediction Score | 0.9999 |
 | Evidence Level | L2 |
 | Canada Market Status | Marketed (marketed DINs: 12 of 12) |
+| Number of DINs | 12 (marketed: 12) |
 | Recommended Decision | Proceed with Guardrails |
 
 ## Why is This Prediction Reasonable?

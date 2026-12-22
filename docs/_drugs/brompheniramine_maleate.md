@@ -45,6 +45,7 @@ The data compiled for this report contains **no predicted new indication** for b
 | Original Indication | Not recorded |
 | Predicted New Indication | None available |
 | Canada Market Status | Not marketed (licenses canceled: 1 of 1) |
+| Number of DINs | 1 (marketed: 0) |
 | Recommended Decision | Hold |
 
 ## Mechanism of Action

@@ -49,6 +49,7 @@ The data compiled for this report include **8 clinical trials** and **20 publica
 | TxGNN Prediction Score | 0.9993 |
 | Evidence Level | L3 (systematic reviews; no registered trial of clomipramine for anxiety disorder itself) |
 | Canada Market Status | Marketed (marketed DINs: 5 of 5) |
+| Number of DINs | 5 (marketed: 5) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

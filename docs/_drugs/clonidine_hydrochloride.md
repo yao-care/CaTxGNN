@@ -51,6 +51,7 @@ The TxGNN model predicts it may be relevant to **faciodigitogenital syndrome**, 
 | TxGNN Prediction Score | 1.0000 (rounded; unrounded value 0.9999932) |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 14 of 14) |
+| Number of DINs | 14 (marketed: 14) |
 | Recommended Decision | Hold |
 
 ---

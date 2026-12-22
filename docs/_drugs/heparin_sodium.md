@@ -48,6 +48,7 @@ The TxGNN model predicts it may be relevant to **thrombophilia due to protein C 
 | TxGNN Prediction Score | 0.9929 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 14 of 14) |
+| Number of DINs | 14 (marketed: 14) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

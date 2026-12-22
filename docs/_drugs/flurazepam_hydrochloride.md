@@ -46,6 +46,7 @@ A repurposing evaluation therefore cannot be carried out, and no clinical trials
 | Original Indication | Not recorded in the local data |
 | Predicted New Indication | None available |
 | Canada Market Status | Marketed (marketed DINs: 2 of 2) |
+| Number of DINs | 2 (marketed: 2) |
 | Recommended Decision | Hold |
 
 ## Why Is There No Evaluation?

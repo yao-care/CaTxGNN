@@ -47,6 +47,7 @@ Propranolol hydrochloride is a non-selective beta-adrenergic blocker. The TxGNN 
 | TxGNN Prediction Score | 0.9940 |
 | Evidence Level | L5 |
 | Canada Market Status | Marketed (marketed DINs: 17 of 17) |
+| Number of DINs | 17 (marketed: 17) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?
