@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Rivastigmine. 1 predicted indications."
 permalink: /news/rivastigmine/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Rivastigmine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="What news is there about Rivastigmine?">
-<strong>Rivastigmine</strong> currently has <strong>36 news articles</strong>, with 1 predicted indications.
+<strong>Rivastigmine</strong> currently has <strong>37 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Rivastigmine with the latest
 <p><a href="{{ '/drugs/rivastigmine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (36)
+## Related News (37)
 
 ### [Losing muscle as you age could signal a 42% higher risk of dementia - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE1DVnVqZnduLTdPSWVoWHI0aW15dEpYYi1SWWtaV2FZVEQxajdnWXZCU3EwakVnNl9uNTJ0RHFOZmF6bmVhUTRFdmJPekJOUVY3SFJqdy1JRUM2OHZiRFlrZE5PM2xkNlhOMnFwWEwzdw?oc=5)
 
@@ -82,6 +82,16 @@ Source: [PLOS](https://news.google.com/rss/articles/CBMijwFBVV95cUxQZTR1U2NwaVND
 <span class="news-basis">Link: “glaucoma” → predicted indication “glaucoma” (L5)</span>
 
 Source: [American Academy of Ophthalmology](https://news.google.com/rss/articles/CBMikwFBVV95cUxOWkRKNjAtSG5QZ1R6a0dDVVAtM1ZtTzBWNE5YNU45NVdXeTBLNW5FaEpacGVHQ0Jid0R4blJTaEVjejJiT1N3V3p1MnFkb2FyTnQ5WnI5REtPYTJ5TGVMV1lKRzc0Qk5aYjV1MDF6MWtjLU1zOGRBODNNc05wTi1lVHMwZ1R6cVIwdUZTaWprVlQwZWM?oc=5)
+
+---
+
+### [Why Early Signs of Dementia Are Often Missed - Psychiatric Times](https://news.google.com/rss/articles/CBMijAFBVV95cUxPQlhuN2xGaHdVSE9nbFg4dHhRaE1ITEsxVDBVOHRFUFZFSklDVUNZemhDQW5od2g1ei14UHcwMVpLUjNRM0F0V1JLMGtXMmRISDF6cTZ3ejNTcmFrNTBFWTBuQ2VtYXZwYWtSaEhLT3FOeHI2QXZWMm1NRUFhNi0zVFNwMGJjT0ZxZ1dMcw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">dementia</span>
+
+<span class="news-basis">Link: “dementia” → original (approved) indication</span>
+
+Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMijAFBVV95cUxPQlhuN2xGaHdVSE9nbFg4dHhRaE1ITEsxVDBVOHRFUFZFSklDVUNZemhDQW5od2g1ei14UHcwMVpLUjNRM0F0V1JLMGtXMmRISDF6cTZ3ejNTcmFrNTBFWTBuQ2VtYXZwYWtSaEhLT3FOeHI2QXZWMm1NRUFhNi0zVFNwMGJjT0ZxZ1dMcw?oc=5)
 
 ---
 

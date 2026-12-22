@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Levocarnitine?">
-<strong>Levocarnitine</strong> currently has <strong>35 news articles</strong>, with 10 predicted indications.
+<strong>Levocarnitine</strong> currently has <strong>41 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,14 +35,44 @@ This page combines the AI-predicted indications for Levocarnitine with the lates
 <li class="indication-matched">gout<span class="indication-tag">📰 gout</span></li>
 <li>brachydactyly-syndactyly syndrome</li>
 <li>colobomatous microphthalmia-rhizomelic dysplasia syndrome</li>
-<li>congestive heart failure</li>
+<li class="indication-matched">congestive heart failure<span class="indication-tag">📰 congestive heart failure</span></li>
 <li>hypoalphalipoproteinemia</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/levocarnitine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (35)
+## Related News (41)
+
+### [The Global Congestive Heart Failure Treatment Devices Market](https://news.google.com/rss/articles/CBMinAFBVV95cUxNWVN0SzZpWHQ1MFZfTWlKbXg1MWhEcmIxUV83cl9wREZMSFdYNURkTzJKRU5VREpTS0JTM2FkeWRmMHgtNTJMMm56ZlVZVTloR0JaVHROeFdZMmNyUEQxaDlqX08yNW9sTnpaVWVXWnBtU2xsNUw2d2ZKWkRFOXF1WDZQTWZ4eXc1cTZFSGczNzBETDEyTzV6RXd1QUQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">heart failure</span> <span class="news-indication-tag">congestive heart failure</span>
+
+<span class="news-basis">Link: “congestive heart failure” → predicted indication “congestive heart failure” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMinAFBVV95cUxNWVN0SzZpWHQ1MFZfTWlKbXg1MWhEcmIxUV83cl9wREZMSFdYNURkTzJKRU5VREpTS0JTM2FkeWRmMHgtNTJMMm56ZlVZVTloR0JaVHROeFdZMmNyUEQxaDlqX08yNW9sTnpaVWVXWnBtU2xsNUw2d2ZKWkRFOXF1WDZQTWZ4eXc1cTZFSGczNzBETDEyTzV6RXd1QUQ?oc=5)
+
+---
+
+### [Diabetic Kidney Disease Is Not One Disease: South Korean Team Proposes Four-Step Precision Model](https://news.google.com/rss/articles/CBMigAFBVV95cUxNWFk4dkxjTkRFb2hPTE1hMnoyXzJ0d3AzNzZlMHRGWF96dU9KZGNPeXBkMlhHMkltU0xIUkVIWjBPTEJIa2FyX2hOV1I4OURxUWhHb0FJQzVnNmZTay1Xb2hwTWxJVzhfNjlHOHNxbkVRdlVQajdmZnRfcVdsekNLbg?oc=5)
+
+2026-12-22 <span class="news-indication-tag">diabetic kidney disease</span>
+
+<span class="news-basis">Link: “diabetic kidney disease” → predicted indication “diabetic nephropathy” (L5)</span>
+
+Source: [스포츠조선](https://news.google.com/rss/articles/CBMigAFBVV95cUxNWFk4dkxjTkRFb2hPTE1hMnoyXzJ0d3AzNzZlMHRGWF96dU9KZGNPeXBkMlhHMkltU0xIUkVIWjBPTEJIa2FyX2hOV1I4OURxUWhHb0FJQzVnNmZTay1Xb2hwTWxJVzhfNjlHOHNxbkVRdlVQajdmZnRfcVdsekNLbg?oc=5)
+
+---
+
+### [SNUH researchers propose precision medicine approach to diabetic kidney disease - Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX3lxTE15cVY4LU51dnhoN2Nsci1xclJmRG9Gb2dCOFEzc1k5ZGtpclVlX05HM19feEd1WnNSSngtSjk1RTJGelBEejVXbHhUUkEyVGJBMUZCRW53WFpFSXRNWk1HcUtZd0ZaT0tzbW5qaFFB0gFyQVVfeXFMTklVZ280WFNNbnhGVWZCcE1IMlcwNUkwNGVhQmkwMTR2YWxmNFYxWnl0NjB0SEhUdVJVN0k2Vl9PWEs2ZmtQRFNxNlM0MktyTXg5MUVDTTA4YkdiWlpGUkRuaUo4OUhEU09wcTU2OC1Yd0tR?oc=5)
+
+2026-12-22 <span class="news-indication-tag">diabetic kidney disease</span>
+
+<span class="news-basis">Link: “diabetic kidney disease” → predicted indication “diabetic nephropathy” (L5)</span>
+
+Source: [Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX3lxTE15cVY4LU51dnhoN2Nsci1xclJmRG9Gb2dCOFEzc1k5ZGtpclVlX05HM19feEd1WnNSSngtSjk1RTJGelBEejVXbHhUUkEyVGJBMUZCRW53WFpFSXRNWk1HcUtZd0ZaT0tzbW5qaFFB0gFyQVVfeXFMTklVZ280WFNNbnhGVWZCcE1IMlcwNUkwNGVhQmkwMTR2YWxmNFYxWnl0NjB0SEhUdVJVN0k2Vl9PWEs2ZmtQRFNxNlM0MktyTXg5MUVDTTA4YkdiWlpGUkRuaUo4OUhEU09wcTU2OC1Yd0tR?oc=5)
+
+---
 
 ### [One Change in Your Daily Step Count May Be an Early Warning Sign of Knee Arthritis - Men's Journal](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPODNLZVdXcDR1cDJxQWhFLXZ5akFPemctVVpzZTJaczRpWjFTVXNiODY1R0pDQmN3b2RFUGRuQlVKenVGd25SV1pfWkI4WVVIdnpsSkhaV2hUell2amEtcTk3b25ZXzRxNmp4dWUtdjZadm1SZnJZa2Z6MVBBbW5OVzRnZ3FtZGhjU3VWMnhZRndTRkN0cHNucjZHX3JZVkY1dEYteHVJeHcycEVoYVBtM2REVlVQVzZ1?oc=5)
 
@@ -51,6 +81,16 @@ This page combines the AI-predicted indications for Levocarnitine with the lates
 <span class="news-basis">Link: “arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
 
 Source: [Men's Journal](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPODNLZVdXcDR1cDJxQWhFLXZ5akFPemctVVpzZTJaczRpWjFTVXNiODY1R0pDQmN3b2RFUGRuQlVKenVGd25SV1pfWkI4WVVIdnpsSkhaV2hUell2amEtcTk3b25ZXzRxNmp4dWUtdjZadm1SZnJZa2Z6MVBBbW5OVzRnZ3FtZGhjU3VWMnhZRndTRkN0cHNucjZHX3JZVkY1dEYteHVJeHcycEVoYVBtM2REVlVQVzZ1?oc=5)
+
+---
+
+### [Diabetic Kidney Disease Pipeline Analysis 2026: Phase III](https://news.google.com/rss/articles/CBMilwFBVV95cUxPM0xHU3YtTGdwNTJCSVhmRWhlMXEyVFZvXzJ1S05ybjBod2V5WWo2c2J6TzZYcE43QUloLUtucHRyZExIZHY5ak1WVnpEUFlzQVZTdk9EQ1FTZE1KVFJzNmhFNXB0TjMzYkx3cEhHWGE5MzJiTXR6c3dhaFQtTWpIQkhRUmhwOTVfV25hZldLNkg5X3FlUTFJ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">diabetic kidney disease</span>
+
+<span class="news-basis">Link: “diabetic kidney disease” → predicted indication “diabetic nephropathy” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMilwFBVV95cUxPM0xHU3YtTGdwNTJCSVhmRWhlMXEyVFZvXzJ1S05ybjBod2V5WWo2c2J6TzZYcE43QUloLUtucHRyZExIZHY5ak1WVnpEUFlzQVZTdk9EQ1FTZE1KVFJzNmhFNXB0TjMzYkx3cEhHWGE5MzJiTXR6c3dhaFQtTWpIQkhRUmhwOTVfV25hZldLNkg5X3FlUTFJ?oc=5)
 
 ---
 
@@ -134,6 +174,16 @@ Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMixwFBVV95cUx
 
 ---
 
+### [Person with congestive heart failure and chest pain, Mashpee MA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNEdEUUN5Q3JmbEtXXzJIMTF0X3pIS3FidlRJZ1BJZVpKVTZ1RVE5RmxQeXlwMHdYU2owZUtncm1XMjF3eDhtWV9ua3lpLUc0TVZIWGlBemQxcGNtamtUSXdEcmF2REJoS0VXRkg4T1FxcVA3Z0ZDR252YTh2elU3MVpad2F1VDVFTkR3eFE1TFl1TUVMS2RiLXJRWUQ0U0s5eGNjTDhUTTZac0hycXNGang2SkZHSldTLVAwM0U2ck9TQQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">heart failure</span> <span class="news-indication-tag">congestive heart failure</span>
+
+<span class="news-basis">Link: “congestive heart failure” → predicted indication “congestive heart failure” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNEdEUUN5Q3JmbEtXXzJIMTF0X3pIS3FidlRJZ1BJZVpKVTZ1RVE5RmxQeXlwMHdYU2owZUtncm1XMjF3eDhtWV9ua3lpLUc0TVZIWGlBemQxcGNtamtUSXdEcmF2REJoS0VXRkg4T1FxcVA3Z0ZDR252YTh2elU3MVpad2F1VDVFTkR3eFE1TFl1TUVMS2RiLXJRWUQ0U0s5eGNjTDhUTTZac0hycXNGang2SkZHSldTLVAwM0U2ck9TQQ?oc=5)
+
+---
+
 ### [Finerenone’s Strongest Cardiorenal Evidence Remains in Diabetic Kidney Disease](https://news.google.com/rss/articles/CBMipAFBVV95cUxNMkg2OUM1cnRJMFl3a0VGbmhqR3FEYUdKdEduS1F6Q0RYU1UzS3RIeUVoTXY4Q2ZQMTVPdFlhcW5vbkdORmpIR0lLU1drZHBrVUY4ODRyQjJCbXI2aExxd0Z3a0JxQjlfcEtzMlMtbWVIbEExQ2JxUEI0TTZzWG5sSElOaUtJa2lGXzgwajRra0hGd0hmNU5EUW5JQkVsY1dBSlFRZg?oc=5)
 
 2026-12-17 <span class="news-indication-tag">diabetic kidney disease</span>
@@ -171,6 +221,16 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMimAJBVV95cUxNUkZkTEJmSH
 <span class="news-basis">Link: “diabetic kidney disease” → predicted indication “diabetic nephropathy” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMingFBVV95cUxOazNFYW8wZDJneFBTMFVOVUwwaTc1UzRCVXBwempjRWtzZGJJM1h5WFJLV1lVbGJtZUpDcUtPTUhLdy1IbWo2a1ZleFFsVXJSNUZEWmFpUzVsNEQtS1JjeTEwSWwwOVFCbDd0bF9kVHBCN2o5cWRlNm1YcjUxUHpiUHVYMXMydmpFaDdDN3B5V3R0aFdVRVNlY3JzV0NKQQ?oc=5)
+
+---
+
+### [Cow-Calf Corner Mark Johnson: Bovine Congestive Heart Failure in Feedlot Cattle - Oklahoma Farm Report](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNkQ5VUlWV2xZaXhSZzVoQmpGQmdlSDZ3NTA5ZmR0RmRGWVlBRU1yUS1rX2Z1UGtGVFY5T0J3aW83bmRqOEdpRDBZbWpkN2F0TC1aOHpXeDNiQ2gwT0tzME9QanJlLUpJZjBXbG9fVTlKS1dPdWRFekpsamswLTAyQnM5R0VGNzZPZVRLR0d4cHI3VHlzZTZSZGxES1ZTY055ZFR2V2N1cnc5MEh5SXhOZnZnTEpSSDlXUnJ2a0lDcUpkeFJRWVRzNQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">heart failure</span> <span class="news-indication-tag">congestive heart failure</span>
+
+<span class="news-basis">Link: “congestive heart failure” → predicted indication “congestive heart failure” (L5)</span>
+
+Source: [Oklahoma Farm Report](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNkQ5VUlWV2xZaXhSZzVoQmpGQmdlSDZ3NTA5ZmR0RmRGWVlBRU1yUS1rX2Z1UGtGVFY5T0J3aW83bmRqOEdpRDBZbWpkN2F0TC1aOHpXeDNiQ2gwT0tzME9QanJlLUpJZjBXbG9fVTlKS1dPdWRFekpsamswLTAyQnM5R0VGNzZPZVRLR0d4cHI3VHlzZTZSZGxES1ZTY055ZFR2V2N1cnc5MEh5SXhOZnZnTEpSSDlXUnJ2a0lDcUpkeFJRWVRzNQ?oc=5)
 
 ---
 

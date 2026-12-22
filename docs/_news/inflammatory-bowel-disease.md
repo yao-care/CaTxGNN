@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "colitis (inflammatory bowel disease) News"
+title: "Crohn's (inflammatory bowel disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about colitis (inflammatory bowel disease). 4 articles, 3 related drugs."
+description: "Health news about Crohn's (inflammatory bowel disease). 6 articles, 3 related drugs."
 permalink: /news/inflammatory-bowel-disease/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-22
 ---
 
-# colitis (inflammatory bowel disease) News
+# Crohn's (inflammatory bowel disease) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about colitis (inflammatory bowel disease)?">
-<strong>colitis (inflammatory bowel disease)</strong> currently has <strong>4 news articles</strong> and 3 related drugs.
+<p class="key-answer" data-question="What news is there about Crohn's (inflammatory bowel disease)?">
+<strong>Crohn's (inflammatory bowel disease)</strong> currently has <strong>6 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “colitis” and lists the drugs in the CaTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “Crohn's” and lists the drugs in the CaTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -32,7 +32,23 @@ This page brings together the latest health news about “colitis” and lists t
 </ul>
 </div>
 
-## Related News (4)
+## Related News (6)
+
+### [Bowel wall thickness measured by intestinal ultrasound as a marker of endoscopic disease activity in patients with Crohn's disease](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQcTgyRkY4aEdEeWpoLVdzTHpnbHl2QzJkQkVwNUFiajF4OTJ4MnBHVVcteVpSMVpudWJuaGVXXzVBM3MwdVA0YnI4dXlqOXRMRVA4YnBzOVR0U1o1a1pqUFh0aFVoTjE1X09sZkczUkZrNzcyTUV3X25BUE5zaHFYa0RBS1BXanBubFFfWHI0LUZkaUxud0VoblU4LUYxQWlSM3U3dEFjSG8tMkx3dGRjemVZYWFndmhWbkljM3cwVktvWUpaamlPSmR5TmxOOFl4amprVnpVN2NraGlRRkE?oc=5)
+
+2026-12-21
+
+Source: [www.elsevier.com](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQcTgyRkY4aEdEeWpoLVdzTHpnbHl2QzJkQkVwNUFiajF4OTJ4MnBHVVcteVpSMVpudWJuaGVXXzVBM3MwdVA0YnI4dXlqOXRMRVA4YnBzOVR0U1o1a1pqUFh0aFVoTjE1X09sZkczUkZrNzcyTUV3X25BUE5zaHFYa0RBS1BXanBubFFfWHI0LUZkaUxud0VoblU4LUYxQWlSM3U3dEFjSG8tMkx3dGRjemVZYWFndmhWbkljM3cwVktvWUpaamlPSmR5TmxOOFl4amprVnpVN2NraGlRRkE?oc=5)
+
+---
+
+### [‘Diet Stacking’ for Inflammatory Bowel Disease (IBD): Can It Help? - Everyday Health](https://news.google.com/rss/articles/CBMigwFBVV95cUxOeWZieVVVeHVrQnViZmwtY2dQdWdwYjZkMzFBZ1N2QWtZcnRNT1VfS1ZrNnRSc1dGbFlSSEs4Z09EaW1FbGxJS3d4ajl0QWNDSi1KMWp6ZW1ibXBvcHpvSkJNNVF1RXU5U1FyR2dZQlpMdHFmNXc3aEZNc2RLRHUxNk1Xaw?oc=5)
+
+2026-12-18
+
+Source: [Everyday Health](https://news.google.com/rss/articles/CBMigwFBVV95cUxOeWZieVVVeHVrQnViZmwtY2dQdWdwYjZkMzFBZ1N2QWtZcnRNT1VfS1ZrNnRSc1dGbFlSSEs4Z09EaW1FbGxJS3d4ajl0QWNDSi1KMWp6ZW1ibXBvcHpvSkJNNVF1RXU5U1FyR2dZQlpMdHFmNXc3aEZNc2RLRHUxNk1Xaw?oc=5)
+
+---
 
 ### [Merck & Co. adds maintenance win to Phase III TL1A success in ulcerative colitis - FirstWord Pharma](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9XYmY3cGR3MlNpNFhKaVEyYjhjd09pNVFfZm95TEdVWExlSWx5djBUNHM4N0Z1eFAzdHB6djg1bDVGQXRoNDVUUFVGSGlLN0U0dHBz?oc=5)
 

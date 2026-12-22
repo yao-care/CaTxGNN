@@ -3,9 +3,9 @@ layout: default
 title: "neuroblastoma News"
 parent: Health News
 nav_exclude: true
-description: "Health news about neuroblastoma. 4 articles, 9 related drugs."
+description: "Health news about neuroblastoma. 4 articles, 10 related drugs."
 permalink: /news/neuroblastoma/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-22
 ---
 
 # neuroblastoma News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about neuroblastoma?">
-<strong>neuroblastoma</strong> currently has <strong>4 news articles</strong> and 9 related drugs.
+<strong>neuroblastoma</strong> currently has <strong>4 news articles</strong> and 10 related drugs.
 </p>
 
 <div class="key-takeaway">

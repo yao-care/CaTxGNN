@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Papaverine. 10 predicted indications."
 permalink: /news/papaverine/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Papaverine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="What news is there about Papaverine?">
-<strong>Papaverine</strong> currently has <strong>11 news articles</strong>, with 10 predicted indications.
+<strong>Papaverine</strong> currently has <strong>12 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Papaverine with the latest h
 <p><a href="{{ '/drugs/papaverine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (11)
+## Related News (12)
+
+### [Adult with deep vein thrombosis moved to intensive care unit, Rocky Mount NC - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPVkRwb2lISWQtbnVoQzM0VC1VUFVjdVFLT3ZrdE9IcWx0LUVVSlBPbC01dDdLcGJncW9HaTVNRTVLY3d1TWtEbmdxSzczQ3NqNHpMdGRTUVBVYnVJenp1MDZqYmVCa3NNdkUwZVNtZHpLa2RjY2FQUGh0MV9qclpfWTBOR0taT25Dbk1hRWpWd0xkUk43VEVLS2Z1UmU4SDlEQXhSYTRtY1hXTmlTMjlyZ20tc1JheDNNaDRWNEg0bjlyTUNmOXFoV0laNFlmYW5YX05KNw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">deep vein thrombosis</span>
+
+<span class="news-basis">Link: “deep vein thrombosis” → predicted indication “venous thromboembolism” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPVkRwb2lISWQtbnVoQzM0VC1VUFVjdVFLT3ZrdE9IcWx0LUVVSlBPbC01dDdLcGJncW9HaTVNRTVLY3d1TWtEbmdxSzczQ3NqNHpMdGRTUVBVYnVJenp1MDZqYmVCa3NNdkUwZVNtZHpLa2RjY2FQUGh0MV9qclpfWTBOR0taT25Dbk1hRWpWd0xkUk43VEVLS2Z1UmU4SDlEQXhSYTRtY1hXTmlTMjlyZ20tc1JheDNNaDRWNEg0bjlyTUNmOXFoV0laNFlmYW5YX05KNw?oc=5)
+
+---
 
 ### [Clinical and neurocognitive outcomes in patients with supra-arch vascular disease following transcatheter aortic valve replacement](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBnR1I4NWVZM3dtWkswSi1fdWFJT0MxTFZrSTJsc1FzZmEwN0cyUm1BNnEySEpkYnZaNmNrbXY0aEotREpua0tjR1dkNjBYWVdqMUZZY0pUc25CbXFnSG1V?oc=5)
 

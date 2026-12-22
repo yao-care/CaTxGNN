@@ -3,9 +3,9 @@ layout: default
 title: "small cell lung cancer (small cell lung carcinoma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about small cell lung cancer (small cell lung carcinoma). 8 articles, 10 related drugs."
+description: "Health news about small cell lung cancer (small cell lung carcinoma). 8 articles, 11 related drugs."
 permalink: /news/small-cell-lung-carcinoma/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # small cell lung cancer (small cell lung carcinoma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="What news is there about small cell lung cancer (small cell lung carcinoma)?">
-<strong>small cell lung cancer (small cell lung carcinoma)</strong> currently has <strong>8 news articles</strong> and 10 related drugs.
+<strong>small cell lung cancer (small cell lung carcinoma)</strong> currently has <strong>8 news articles</strong> and 11 related drugs.
 </p>
 
 <div class="key-takeaway">

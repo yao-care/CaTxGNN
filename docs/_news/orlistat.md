@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Orlistat. 1 predicted indications."
 permalink: /news/orlistat/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-22
 ---
 
 # Orlistat News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Orlistat?">
-<strong>Orlistat</strong> currently has <strong>9 news articles</strong>, with 1 predicted indications.
+<strong>Orlistat</strong> currently has <strong>10 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Orlistat with the latest hea
 <p><a href="{{ '/drugs/orlistat/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (9)
+## Related News (10)
 
 ### [Health Canada Approves Weight-Loss Drug For Sleep Apnea In Patients With Obesity](https://news.google.com/rss/articles/CBMivwFBVV95cUxObnZlajdUVFFPdjFlUEF1ZjNQVmdDbjZYaHJpal9DVThTYUM1U3JhMm9WSXhDdEp3bW9Bc01aUVRYd0ZCMGtWWmtSdXVTNEVSNGNVTDVOOFZtUUY4ZWtFbmJDQzJpeUgweHBVeThPOWxmZUtIc2Q3UnI2MFhuZzJ4NkJQN1FOQlRESlFDS19PMl84UTRpSXJ6dGRrV250SUZyUGh3QUNRQU51TDU4eE9xcFc2Vll6akM3eFlwdjNjOA?oc=5)
 
@@ -42,6 +42,16 @@ This page combines the AI-predicted indications for Orlistat with the latest hea
 <span class="news-basis">Link: “obesity” → original (approved) indication</span>
 
 Source: [Forbes](https://news.google.com/rss/articles/CBMivwFBVV95cUxObnZlajdUVFFPdjFlUEF1ZjNQVmdDbjZYaHJpal9DVThTYUM1U3JhMm9WSXhDdEp3bW9Bc01aUVRYd0ZCMGtWWmtSdXVTNEVSNGNVTDVOOFZtUUY4ZWtFbmJDQzJpeUgweHBVeThPOWxmZUtIc2Q3UnI2MFhuZzJ4NkJQN1FOQlRESlFDS19PMl84UTRpSXJ6dGRrV250SUZyUGh3QUNRQU51TDU4eE9xcFc2Vll6akM3eFlwdjNjOA?oc=5)
+
+---
+
+### [Zealand halts an obesity trial; Tenaya stops gene therapies; antimicrobial data and deals - Endpoints News](https://news.google.com/rss/articles/CBMipAFBVV95cUxQVDFZSGw5S2JUZG1TbE5mN1l1TzRjR05uN3lQUzNVOV9VQ2dmZ2pXX2NMUDdDS3VKRy1mSXBVR0FRbXJ0c2Z0cnBZbl85VFVjX3VZb0tkR2xmRUgzUnMtekt6MmJNNm01X21LZkk2ckRwRFp5dHkwekQzVXpuV0llRlN3SkF6ZU5tOTlCYVpYaUw4Y2Zka19VZGxoQWtXRUNYMEpXUw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [Endpoints News](https://news.google.com/rss/articles/CBMipAFBVV95cUxQVDFZSGw5S2JUZG1TbE5mN1l1TzRjR05uN3lQUzNVOV9VQ2dmZ2pXX2NMUDdDS3VKRy1mSXBVR0FRbXJ0c2Z0cnBZbl85VFVjX3VZb0tkR2xmRUgzUnMtekt6MmJNNm01X21LZkk2ckRwRFp5dHkwekQzVXpuV0llRlN3SkF6ZU5tOTlCYVpYaUw4Y2Zka19VZGxoQWtXRUNYMEpXUw?oc=5)
 
 ---
 

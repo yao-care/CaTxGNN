@@ -3,9 +3,9 @@ layout: default
 title: "dementia (Alzheimer disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about dementia (Alzheimer disease). 33 articles, 2 related drugs."
+description: "Health news about dementia (Alzheimer disease). 34 articles, 2 related drugs."
 permalink: /news/alzheimer-disease/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # dementia (Alzheimer disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="What news is there about dementia (Alzheimer disease)?">
-<strong>dementia (Alzheimer disease)</strong> currently has <strong>33 news articles</strong> and 2 related drugs.
+<strong>dementia (Alzheimer disease)</strong> currently has <strong>34 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ This page brings together the latest health news about “dementia” and lists 
 </ul>
 </div>
 
-## Related News (33)
+## Related News (34)
 
 ### [Losing muscle as you age could signal a 42% higher risk of dementia - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE1DVnVqZnduLTdPSWVoWHI0aW15dEpYYi1SWWtaV2FZVEQxajdnWXZCU3EwakVnNl9uNTJ0RHFOZmF6bmVhUTRFdmJPekJOUVY3SFJqdy1JRUM2OHZiRFlrZE5PM2xkNlhOMnFwWEwzdw?oc=5)
 
@@ -62,6 +62,14 @@ Source: [Medical Daily](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNb2M
 2026-12-20
 
 Source: [PLOS](https://news.google.com/rss/articles/CBMijwFBVV95cUxQZTR1U2NwaVNDcV9RRk8yT0xjUXRMY0ZaYjBiSGstcmd5Skg2YlRqanNIdlhTNjdfcjhhY1g4d1U2ejVRMmhJdUloaVVfWUFJVVpKQWdrYlNOYnpBM00tcmZCTlIydkFYVktyM19RV28wek9xTW5QbUpCNUU3b2h2UVJkSDZTU1NIV25ZNUNZQQ?oc=5)
+
+---
+
+### [Why Early Signs of Dementia Are Often Missed - Psychiatric Times](https://news.google.com/rss/articles/CBMijAFBVV95cUxPQlhuN2xGaHdVSE9nbFg4dHhRaE1ITEsxVDBVOHRFUFZFSklDVUNZemhDQW5od2g1ei14UHcwMVpLUjNRM0F0V1JLMGtXMmRISDF6cTZ3ejNTcmFrNTBFWTBuQ2VtYXZwYWtSaEhLT3FOeHI2QXZWMm1NRUFhNi0zVFNwMGJjT0ZxZ1dMcw?oc=5)
+
+2026-12-18
+
+Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMijAFBVV95cUxPQlhuN2xGaHdVSE9nbFg4dHhRaE1ITEsxVDBVOHRFUFZFSklDVUNZemhDQW5od2g1ei14UHcwMVpLUjNRM0F0V1JLMGtXMmRISDF6cTZ3ejNTcmFrNTBFWTBuQ2VtYXZwYWtSaEhLT3FOeHI2QXZWMm1NRUFhNi0zVFNwMGJjT0ZxZ1dMcw?oc=5)
 
 ---
 

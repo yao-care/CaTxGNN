@@ -3,9 +3,9 @@ layout: default
 title: "ear infection (infectious otitis media) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about ear infection (infectious otitis media). 2 articles, 6 related drugs."
+description: "Health news about ear infection (infectious otitis media). 2 articles, 7 related drugs."
 permalink: /news/infectious-otitis-media/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # ear infection (infectious otitis media) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="What news is there about ear infection (infectious otitis media)?">
-<strong>ear infection (infectious otitis media)</strong> currently has <strong>2 news articles</strong> and 6 related drugs.
+<strong>ear infection (infectious otitis media)</strong> currently has <strong>2 news articles</strong> and 7 related drugs.
 </p>
 
 <div class="key-takeaway">

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Lifitegrast?">
-<strong>Lifitegrast</strong> currently has <strong>11 news articles</strong>, with 6 predicted indications.
+<strong>Lifitegrast</strong> currently has <strong>12 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ This page combines the AI-predicted indications for Lifitegrast with the latest 
 <p><a href="{{ '/drugs/lifitegrast/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (11)
+## Related News (12)
+
+### [BMU holds seminar on diabetic retinopathy - New Age BD](https://news.google.com/rss/articles/CBMikwFBVV95cUxQVEppMFROdHpkdkZ1eEpCYmRFN1YtRmVMVnhURkFTZmVGdzhac2dlb3pCYWpZbm8xRXB5WWdBWW1Ka2NOQ3FEaUpCN0Q0aHh3aFloQVBKLUdLNnpCNWZsWjIwa05QVlRXWm5wakg1Y2NILWQ1aC1JbEFOb1JjYV9kWUw4VmljV3cwczNVZ1ZZMUNiV0k?oc=5)
+
+2026-12-22 <span class="news-indication-tag">diabetic retinopathy</span>
+
+<span class="news-basis">Link: “diabetic retinopathy” → predicted indication “diabetic retinopathy” (L5)</span>
+
+Source: [New Age BD](https://news.google.com/rss/articles/CBMikwFBVV95cUxQVEppMFROdHpkdkZ1eEpCYmRFN1YtRmVMVnhURkFTZmVGdzhac2dlb3pCYWpZbm8xRXB5WWdBWW1Ka2NOQ3FEaUpCN0Q0aHh3aFloQVBKLUdLNnpCNWZsWjIwa05QVlRXWm5wakg1Y2NILWQ1aC1JbEFOb1JjYV9kWUw4VmljV3cwczNVZ1ZZMUNiV0k?oc=5)
+
+---
 
 ### [BMU holds seminar on prevention, treatment of diabetic retinopathy - The Business Standard](https://news.google.com/rss/articles/CBMirwFBVV95cUxNaklmQ3pYVUFvejh1dnZ6UVQ4eWwyaUNSbHlzblNvcWNaMV9xdUdHOE5VNEpJTWowRGR4M1hOd2FZLUhvc1FTbmxhbDVGVWhaSTg3azd2VWhmQXdKV3p6SW5FMTV1NGtmVUsyT2pOS0Y1RkRlS1FLZVBSRExNeEtPSVQyMUxDSWZUamhZRkxmdDgzSWh3UEpEYzhyZVJSM3FqRmk1VTFZTGRvMU9qMElV?oc=5)
 

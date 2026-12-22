@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Upadacitinib?">
-<strong>Upadacitinib</strong> currently has <strong>28 news articles</strong>, with 2 predicted indications.
+<strong>Upadacitinib</strong> currently has <strong>29 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ This page combines the AI-predicted indications for Upadacitinib with the latest
 <p><a href="{{ '/drugs/upadacitinib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (28)
+## Related News (29)
 
 ### [One Change in Your Daily Step Count May Be an Early Warning Sign of Knee Arthritis - Men's Journal](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPODNLZVdXcDR1cDJxQWhFLXZ5akFPemctVVpzZTJaczRpWjFTVXNiODY1R0pDQmN3b2RFUGRuQlVKenVGd25SV1pfWkI4WVVIdnpsSkhaV2hUell2amEtcTk3b25ZXzRxNmp4dWUtdjZadm1SZnJZa2Z6MVBBbW5OVzRnZ3FtZGhjU3VWMnhZRndTRkN0cHNucjZHX3JZVkY1dEYteHVJeHcycEVoYVBtM2REVlVQVzZ1?oc=5)
 
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Upadacitinib with the latest
 <span class="news-basis">Link: “arthritis” → original (approved) indication</span>
 
 Source: [Men's Journal](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPODNLZVdXcDR1cDJxQWhFLXZ5akFPemctVVpzZTJaczRpWjFTVXNiODY1R0pDQmN3b2RFUGRuQlVKenVGd25SV1pfWkI4WVVIdnpsSkhaV2hUell2amEtcTk3b25ZXzRxNmp4dWUtdjZadm1SZnJZa2Z6MVBBbW5OVzRnZ3FtZGhjU3VWMnhZRndTRkN0cHNucjZHX3JZVkY1dEYteHVJeHcycEVoYVBtM2REVlVQVzZ1?oc=5)
+
+---
+
+### [Upadacitinib vs Abrocitinib Acne Findings: Diego Ruiz Dasilva, MD - HCP Live](https://news.google.com/rss/articles/CBMilwFBVV95cUxNdTVMcExQQWVld1E5RWtCczExRVNjYzZ6UHNfUUFEUmROSERCaFliV2MzWDM0WHBzUWtDSDZkQUxyVFhmbHZrNEFmdkZKOGpJVlZoSGRFOWNEcV9SaW5mdmJHU0VlUm9EMzVnamNTakw2dlFJSUxBRnVRcHFiUlFyYWZuZ0x4Xzd6Vjdzdk1hT3UyRGxzTFZ3?oc=5)
+
+2026-12-21 <span class="news-drug-tag">Upadacitinib</span>
+
+<span class="news-basis">Link: “upadacitinib” → the news mentions this drug</span>
+
+Source: [HCP Live](https://news.google.com/rss/articles/CBMilwFBVV95cUxNdTVMcExQQWVld1E5RWtCczExRVNjYzZ6UHNfUUFEUmROSERCaFliV2MzWDM0WHBzUWtDSDZkQUxyVFhmbHZrNEFmdkZKOGpJVlZoSGRFOWNEcV9SaW5mdmJHU0VlUm9EMzVnamNTakw2dlFJSUxBRnVRcHFiUlFyYWZuZ0x4Xzd6Vjdzdk1hT3UyRGxzTFZ3?oc=5)
 
 ---
 

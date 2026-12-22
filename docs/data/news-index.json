@@ -1,7 +1,1937 @@
 {
-  "generated": "2026-12-22T01:00:05.418882+00:00",
-  "count": 1357,
+  "generated": "2026-12-22T14:32:56.199475+00:00",
+  "count": 1396,
   "news": [
+    {
+      "id": "2b2996c4829c",
+      "title": "Integrated Clinic Finds Hidden Heart Disease in Selected COPD Patients",
+      "published": "2026-12-22T14:21:37+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdXpGa1ltaTR5TWpMSjRWa3QxbmtTOFNNQUVMSGhIT2MxYmZEZ3hPRERwbHYtT2pjVkVXNXJJUTJJSF84czRaMkRTWHhzQ1ZxamFFbFdQdHpuVlBLZ2dMeG5mQWE5S3FPZlAxSnZJYjN2Um9yZTk0S3lxdk4zZENKTDRFc3JMU0dGYS1rY2ZuTDVid29sMjJGSEFBZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "chronic obstructive pulmonary disease",
+          "keyword": "COPD",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "7ffc5e4f7fd7",
+      "title": "Topical Treatments Shift Inflammatory Markers in Mouse Dermatitis Study",
+      "published": "2026-12-22T12:11:04+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSjNfekhIRUpkTTJlbHFXNmFsVUNENFFxLUotWUpVajRya2ROR3ZNYUtjZmxTdDlTUTZ0ajNvMDVPMVFGaW9mcVVmeHhYV2ZiNjRHV1hfRE5FSHRRSTl1YURuOW5HU04wVzBWOHlWMHJnNnRaTUt1eU5QOXR5UFc0VnotNU5qSTRrR1VHeW9WU24zSW9VbXM0UjRjYVo?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "dermatitis",
+          "keyword": "dermatitis",
+          "related_drugs": [
+            {
+              "slug": "benralizumab",
+              "name": "Benralizumab",
+              "url": "/drugs/benralizumab/"
+            },
+            {
+              "slug": "hyaluronidase",
+              "name": "Hyaluronidase",
+              "url": "/drugs/hyaluronidase/"
+            },
+            {
+              "slug": "omalizumab",
+              "name": "Omalizumab",
+              "url": "/drugs/omalizumab/"
+            },
+            {
+              "slug": "risankizumab",
+              "name": "Risankizumab",
+              "url": "/drugs/risankizumab/"
+            },
+            {
+              "slug": "ustekinumab",
+              "name": "Ustekinumab",
+              "url": "/drugs/ustekinumab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1816be92cab6",
+      "title": "Rachel treated cystitis with over-the-counter remedies but nearly died - Daily Mail",
+      "published": "2026-12-22T12:00:02+00:00",
+      "sources": [
+        {
+          "name": "Daily Mail",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPYVFyclFuWjRHTHpvUXY0U1dwci1TS3V6dVlhUkp3bDQ0N2k5MGNFVjgtWGJQdm14WWc3eFdFdDJXOUItN1pvZWF3VHF1NUczbG9XcG4xTTRsakp1T0daTXJXUkl5eDJIYmNNR2QtNDhQUE9keklrb0t4Nnp1QnQtTTN2VXh0TUU0QU03VGFwV0xiMUMtdFNYTUVabG42MGEwWUdaeDFR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cystitis",
+          "keyword": "cystitis",
+          "related_drugs": [
+            {
+              "slug": "dexrazoxane",
+              "name": "Dexrazoxane",
+              "url": "/drugs/dexrazoxane/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "114351715d05",
+      "title": "BMU holds seminar on diabetic retinopathy - New Age BD",
+      "published": "2026-12-22T11:20:00+00:00",
+      "sources": [
+        {
+          "name": "New Age BD",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVEppMFROdHpkdkZ1eEpCYmRFN1YtRmVMVnhURkFTZmVGdzhac2dlb3pCYWpZbm8xRXB5WWdBWW1Ka2NOQ3FEaUpCN0Q0aHh3aFloQVBKLUdLNnpCNWZsWjIwa05QVlRXWm5wakg1Y2NILWQ1aC1JbEFOb1JjYV9kWUw4VmljV3cwczNVZ1ZZMUNiV0k?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetic retinopathy",
+          "keyword": "diabetic retinopathy",
+          "related_drugs": [
+            {
+              "slug": "beta_carotene",
+              "name": "Beta Carotene",
+              "url": "/drugs/beta_carotene/"
+            },
+            {
+              "slug": "butamben",
+              "name": "Butamben",
+              "url": "/drugs/butamben/"
+            },
+            {
+              "slug": "denosumab",
+              "name": "Denosumab",
+              "url": "/drugs/denosumab/"
+            },
+            {
+              "slug": "guselkumab",
+              "name": "Guselkumab",
+              "url": "/drugs/guselkumab/"
+            },
+            {
+              "slug": "hyaluronidase",
+              "name": "Hyaluronidase",
+              "url": "/drugs/hyaluronidase/"
+            },
+            {
+              "slug": "lifitegrast",
+              "name": "Lifitegrast",
+              "url": "/drugs/lifitegrast/"
+            },
+            {
+              "slug": "pegfilgrastim",
+              "name": "Pegfilgrastim",
+              "url": "/drugs/pegfilgrastim/"
+            },
+            {
+              "slug": "pegvaliase",
+              "name": "Pegvaliase",
+              "url": "/drugs/pegvaliase/"
+            },
+            {
+              "slug": "sotatercept",
+              "name": "Sotatercept",
+              "url": "/drugs/sotatercept/"
+            },
+            {
+              "slug": "tildrakizumab",
+              "name": "Tildrakizumab",
+              "url": "/drugs/tildrakizumab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bf96127693ee",
+      "title": "The Global Congestive Heart Failure Treatment Devices Market",
+      "published": "2026-12-22T11:15:25+00:00",
+      "sources": [
+        {
+          "name": "openPR.com",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNWVN0SzZpWHQ1MFZfTWlKbXg1MWhEcmIxUV83cl9wREZMSFdYNURkTzJKRU5VREpTS0JTM2FkeWRmMHgtNTJMMm56ZlVZVTloR0JaVHROeFdZMmNyUEQxaDlqX08yNW9sTnpaVWVXWnBtU2xsNUw2d2ZKWkRFOXF1WDZQTWZ4eXc1cTZFSGczNzBETDEyTzV6RXd1QUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "heart failure",
+          "keyword": "heart failure",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "congestive heart failure",
+          "keyword": "congestive heart failure",
+          "related_drugs": [
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            },
+            {
+              "slug": "levocarnitine",
+              "name": "Levocarnitine",
+              "url": "/drugs/levocarnitine/"
+            },
+            {
+              "slug": "methazolamide",
+              "name": "Methazolamide",
+              "url": "/drugs/methazolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "23e8ecd10c13",
+      "title": "Dear Doctor: Heart failure can slow your bowels, and the medications may make things worse",
+      "published": "2026-12-22T11:02:00+00:00",
+      "sources": [
+        {
+          "name": "Syracuse.com",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPUFFjeExKSld2YTFtWmJXenZrZXBYelBkelVyLXR1cVIwR1VDa3JFcllpbkE2RzhMT0tEQ2ozbEI2OHlGdGlxT3JpOEpBQnhyQ2xzWTYxcEdmSkpmdTE4UWZRX0t4MkZ1T0lza1E4dXdNSktxbWozWnZhZDJoWGFoc0xhUGhrVDNMNEtTVlFmTnVTelRrbTN3eXBESmxBdnpBVTNNel9UWnNrWXhINWxuQUJTNW9JZ3FxMGZpSW0xTmFEQUY0S2ZqRmFXYTVYUdIB4gFBVV95cUxNRWNfUmw3YWlnRUhDelltcGU2TUY4OENZMUY4RHJVNHJhc3J2X3AyQWl6Ym95MTVYQVhmSTN5REM3S0NRcVdQOEZ6SjNwOUtRUHk3Q2lFVHg1NW93bVBjY0paVGNrWXV3WkJwUVBvVW9RalRJM08wUjFzNE95MER6Y1RTRjE2eS02TWc2b09HcGs5c2EtUlB1QWtqLUJDOHhPSEVobnN2UGlCeWx6VjFGcDBtdVhKMlo4elhhdjZqR3pwT3FJdEJwVVpDOVMteFlqaFlYUDFWb0VKX29OTmhRazRR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "heart failure",
+          "keyword": "heart failure",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "dc500a7f794b",
+      "title": "Active-Ingredient Emollient Improved Local Atopic Dermatitis Scores",
+      "published": "2026-12-22T09:06:35+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVkZvSHVRbWdtaWFQY01KZW9Mdk02ZG4ySmZ0UGI5dGVNRUhObGlpR05sdkFmSHdvZWpzQnRpaEE2elp6cW5yVlJKd0EwVGFYVnkzMDhfZlhjTzlNRVBUdWhEQWNsZmZ4OWVBMFZsWlQ1WUpNWFFyM005V1FIck5pWlRNTFJJcnhsODNLWkxFYWQzRlpfMmFB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "eczema",
+          "keyword": "atopic dermatitis",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "dermatitis",
+          "keyword": "dermatitis",
+          "related_drugs": [
+            {
+              "slug": "benralizumab",
+              "name": "Benralizumab",
+              "url": "/drugs/benralizumab/"
+            },
+            {
+              "slug": "hyaluronidase",
+              "name": "Hyaluronidase",
+              "url": "/drugs/hyaluronidase/"
+            },
+            {
+              "slug": "omalizumab",
+              "name": "Omalizumab",
+              "url": "/drugs/omalizumab/"
+            },
+            {
+              "slug": "risankizumab",
+              "name": "Risankizumab",
+              "url": "/drugs/risankizumab/"
+            },
+            {
+              "slug": "ustekinumab",
+              "name": "Ustekinumab",
+              "url": "/drugs/ustekinumab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03e62386ea85",
+      "title": "Diabetic Kidney Disease Is Not One Disease: South Korean Team Proposes Four-Step Precision Model",
+      "published": "2026-12-22T08:25:29+00:00",
+      "sources": [
+        {
+          "name": "스포츠조선",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNWFk4dkxjTkRFb2hPTE1hMnoyXzJ0d3AzNzZlMHRGWF96dU9KZGNPeXBkMlhHMkltU0xIUkVIWjBPTEJIa2FyX2hOV1I4OURxUWhHb0FJQzVnNmZTay1Xb2hwTWxJVzhfNjlHOHNxbkVRdlVQajdmZnRfcVdsekNLbg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetic nephropathy",
+          "keyword": "diabetic kidney disease",
+          "related_drugs": [
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            },
+            {
+              "slug": "foscarnet",
+              "name": "Foscarnet",
+              "url": "/drugs/foscarnet/"
+            },
+            {
+              "slug": "levocarnitine",
+              "name": "Levocarnitine",
+              "url": "/drugs/levocarnitine/"
+            },
+            {
+              "slug": "nitrofurantoin",
+              "name": "Nitrofurantoin",
+              "url": "/drugs/nitrofurantoin/"
+            },
+            {
+              "slug": "piperacillin",
+              "name": "Piperacillin",
+              "url": "/drugs/piperacillin/"
+            },
+            {
+              "slug": "sacubitril",
+              "name": "Sacubitril",
+              "url": "/drugs/sacubitril/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ce70046e7ebf",
+      "title": "SNUH researchers propose precision medicine approach to diabetic kidney disease - Korea Biomedical Review",
+      "published": "2026-12-22T07:48:03+00:00",
+      "sources": [
+        {
+          "name": "Korea Biomedical Review",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE15cVY4LU51dnhoN2Nsci1xclJmRG9Gb2dCOFEzc1k5ZGtpclVlX05HM19feEd1WnNSSngtSjk1RTJGelBEejVXbHhUUkEyVGJBMUZCRW53WFpFSXRNWk1HcUtZd0ZaT0tzbW5qaFFB0gFyQVVfeXFMTklVZ280WFNNbnhGVWZCcE1IMlcwNUkwNGVhQmkwMTR2YWxmNFYxWnl0NjB0SEhUdVJVN0k2Vl9PWEs2ZmtQRFNxNlM0MktyTXg5MUVDTTA4YkdiWlpGUkRuaUo4OUhEU09wcTU2OC1Yd0tR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetic nephropathy",
+          "keyword": "diabetic kidney disease",
+          "related_drugs": [
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            },
+            {
+              "slug": "foscarnet",
+              "name": "Foscarnet",
+              "url": "/drugs/foscarnet/"
+            },
+            {
+              "slug": "levocarnitine",
+              "name": "Levocarnitine",
+              "url": "/drugs/levocarnitine/"
+            },
+            {
+              "slug": "nitrofurantoin",
+              "name": "Nitrofurantoin",
+              "url": "/drugs/nitrofurantoin/"
+            },
+            {
+              "slug": "piperacillin",
+              "name": "Piperacillin",
+              "url": "/drugs/piperacillin/"
+            },
+            {
+              "slug": "sacubitril",
+              "name": "Sacubitril",
+              "url": "/drugs/sacubitril/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a1e4a47a5952",
+      "title": "Why Is the Stem Cell Therapy for Diabetes and Related Conditions",
+      "published": "2026-12-22T06:49:58+00:00",
+      "sources": [
+        {
+          "name": "openPR.com",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQc1J6d2pfNnEyZnVnYzZGTUhfNnROZnNlQkVwaVdYZTk2UWxTZmpfZWdLb0NHOTcxTUp2T1Z2WTF1bVhYVVJxdHJwZHc0YWw2WlV5aVNhQnBkd0ZrdVY3RVF2MzAweEhXWVZVZ2F2NTN0bWFyTEtDcWFtdFVWUVpISmNvSDEyaVIxQkFldVlKcC13Y2lGTHBWbUpLUXhYdkpfVmc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "2ba0b3591eeb",
+      "title": "Kidney Cancer Gene Overlap Tracks Loss of Normal Tubular Cells",
+      "published": "2026-12-22T06:46:33+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWVN0cVZ4NURZamZPcDV1cFdtNGpmSGxwUU5tUDdiOUlXWWFsZlVDNHlqSWhLUTJkSUMyNEZrWmxleWJyY1k0ZWloWGJPa3N0VlhYaWhjZXBDUlZ5c0hTNXgzRWR3Y1pzNXBEaHRzeFdGZmwtdWJUNUtocDlORWY3M0VZRjVKcFFNRTRMX3JjMnI?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "renal carcinoma",
+          "keyword": "kidney cancer",
+          "related_drugs": [
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ef3942e40143",
+      "title": "'Diabetes causes kidney failure — but only half the time': Seoul researchers call for precision medicine approach",
+      "published": "2026-12-22T02:29:17+00:00",
+      "sources": [
+        {
+          "name": "헤럴드경제",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1CYzQxeEszUk1UakE4bzk5SWhlRnRrSXpXS1dmR3dtN3ZOMVFucENfWnJJSjAyRnVnQTU4TENYdWEzTFJqQTdLajNxS3BCZUtLemRIOUFnMA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "f0691975c96f",
+      "title": "Cross-Sectional Study Finds Thicker Central Macula in Diabetes",
+      "published": "2026-12-21T23:56:25+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQeUhudTJzMm45MUJoR2dOVG9iWWptVDFhZ2hGOV9JX0JPemt1WFhBdFExanhSTmMxVENRM3I3S1BaOHI2STR2RHZqNndOdFlUSmRObEYzS2pZdGZCVDRwbjFuUklJT3BzX3EzdU9ZekJSYjdNdUpYMlRwOUhoNFUwS1Vtd1pXb3FpMy11QzdHX3Y?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "0f669b37d3dd",
+      "title": "How to Protect Your Vision From Atopic Dermatitis Eye Complications - Yahoo News Singapore",
+      "published": "2026-12-21T22:10:24+00:00",
+      "sources": [
+        {
+          "name": "Yahoo News Singapore",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPTUYyY3o1cmYwTFlkLThmampqV2pDOEZiSlhva2w3UVZTLVhmWGtuUWpjdldQcENBM0Q0ZVdTSVIwdWZ4TlFaa1VSX3BwVTJNYzAwVTA5Mkh4enh0M1lKS3hoV24yakhjNnl5bV9ldlhVWlczanQ2akJ4V1o3OGFRNDhFbw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "eczema",
+          "keyword": "atopic dermatitis",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "dermatitis",
+          "keyword": "dermatitis",
+          "related_drugs": [
+            {
+              "slug": "benralizumab",
+              "name": "Benralizumab",
+              "url": "/drugs/benralizumab/"
+            },
+            {
+              "slug": "hyaluronidase",
+              "name": "Hyaluronidase",
+              "url": "/drugs/hyaluronidase/"
+            },
+            {
+              "slug": "omalizumab",
+              "name": "Omalizumab",
+              "url": "/drugs/omalizumab/"
+            },
+            {
+              "slug": "risankizumab",
+              "name": "Risankizumab",
+              "url": "/drugs/risankizumab/"
+            },
+            {
+              "slug": "ustekinumab",
+              "name": "Ustekinumab",
+              "url": "/drugs/ustekinumab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "45251aa1f518",
+      "title": "Diabetic Kidney Disease Pipeline Analysis 2026: Phase III",
+      "published": "2026-12-21T20:09:29+00:00",
+      "sources": [
+        {
+          "name": "openPR.com",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPM0xHU3YtTGdwNTJCSVhmRWhlMXEyVFZvXzJ1S05ybjBod2V5WWo2c2J6TzZYcE43QUloLUtucHRyZExIZHY5ak1WVnpEUFlzQVZTdk9EQ1FTZE1KVFJzNmhFNXB0TjMzYkx3cEhHWGE5MzJiTXR6c3dhaFQtTWpIQkhRUmhwOTVfV25hZldLNkg5X3FlUTFJ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetic nephropathy",
+          "keyword": "diabetic kidney disease",
+          "related_drugs": [
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            },
+            {
+              "slug": "foscarnet",
+              "name": "Foscarnet",
+              "url": "/drugs/foscarnet/"
+            },
+            {
+              "slug": "levocarnitine",
+              "name": "Levocarnitine",
+              "url": "/drugs/levocarnitine/"
+            },
+            {
+              "slug": "nitrofurantoin",
+              "name": "Nitrofurantoin",
+              "url": "/drugs/nitrofurantoin/"
+            },
+            {
+              "slug": "piperacillin",
+              "name": "Piperacillin",
+              "url": "/drugs/piperacillin/"
+            },
+            {
+              "slug": "sacubitril",
+              "name": "Sacubitril",
+              "url": "/drugs/sacubitril/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "da315948238f",
+      "title": "Anxiety-Related Complaints in Adolescents With Atopic Dermatitis During the COVID-19 Pandemic: A Descriptive Cross-Sectional Report",
+      "published": "2026-12-21T17:26:22+00:00",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNeXh3anUzckMxRjcwNTBYSE9DOVZEMTBxNVhxNkF5WFhrTDhzOXRBN05weUVIUXBLS0lUemc2MDlScEt4Qmk5MTczVzlzUk5Hb1pLZWVCbWxSYWJfSE0xTTVEMUN3R2FVR0tKZXdJemQ4UUtKcHdJb1dlcmFSdDZoZkhCQTdCelFlNTFNX1ROYUNrdTlNR1d4S3JLVWtvT0tnWVRMaVgzX2d6RjBVcnhPUHU0NWQwREFLS19qSHF5MFp1Qy1JYVQzRzk2cEJ3VTgzaFhWSGNHZTYyelhVQi1YM2lxM0pDbXlUcUFOODNVbHJHMkU2U0ZOeUFGSk9IUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "anxiety",
+          "related_drugs": [
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "fluvoxamine",
+              "name": "Fluvoxamine",
+              "url": "/drugs/fluvoxamine/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "eczema",
+          "keyword": "atopic dermatitis",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "dermatitis",
+          "keyword": "dermatitis",
+          "related_drugs": [
+            {
+              "slug": "benralizumab",
+              "name": "Benralizumab",
+              "url": "/drugs/benralizumab/"
+            },
+            {
+              "slug": "hyaluronidase",
+              "name": "Hyaluronidase",
+              "url": "/drugs/hyaluronidase/"
+            },
+            {
+              "slug": "omalizumab",
+              "name": "Omalizumab",
+              "url": "/drugs/omalizumab/"
+            },
+            {
+              "slug": "risankizumab",
+              "name": "Risankizumab",
+              "url": "/drugs/risankizumab/"
+            },
+            {
+              "slug": "ustekinumab",
+              "name": "Ustekinumab",
+              "url": "/drugs/ustekinumab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "222e75e174bd",
+      "title": "Individualizing Atopic Dermatitis Treatment Across Age Groups - Dermatology Times",
+      "published": "2026-12-21T17:19:43+00:00",
+      "sources": [
+        {
+          "name": "Dermatology Times",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPcktSRFVzLUR1RmZEbWIzSUdwOTh6Yk9OWkQ4TmJFNEpyVDlONEcxM2tNNDdBcUJFQTJKaG5SeGR5SHN5SWJWUHphbHNEVHpJMVZJeGZnS0lxbklJVUZpZXRuajE1NnZDVnFPSzViWVI3UHktU3JZeXY5MzZfdWxoQWFac2lxV3locU1FY3lvWE9vTXhJdDFIaDBlYkFYSGJ0?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "eczema",
+          "keyword": "atopic dermatitis",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "dermatitis",
+          "keyword": "dermatitis",
+          "related_drugs": [
+            {
+              "slug": "benralizumab",
+              "name": "Benralizumab",
+              "url": "/drugs/benralizumab/"
+            },
+            {
+              "slug": "hyaluronidase",
+              "name": "Hyaluronidase",
+              "url": "/drugs/hyaluronidase/"
+            },
+            {
+              "slug": "omalizumab",
+              "name": "Omalizumab",
+              "url": "/drugs/omalizumab/"
+            },
+            {
+              "slug": "risankizumab",
+              "name": "Risankizumab",
+              "url": "/drugs/risankizumab/"
+            },
+            {
+              "slug": "ustekinumab",
+              "name": "Ustekinumab",
+              "url": "/drugs/ustekinumab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ad9b51343e67",
+      "title": "Upadacitinib vs Abrocitinib Acne Findings: Diego Ruiz Dasilva, MD - HCP Live",
+      "published": "2026-12-21T17:09:21+00:00",
+      "sources": [
+        {
+          "name": "HCP Live",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdTVMcExQQWVld1E5RWtCczExRVNjYzZ6UHNfUUFEUmROSERCaFliV2MzWDM0WHBzUWtDSDZkQUxyVFhmbHZrNEFmdkZKOGpJVlZoSGRFOWNEcV9SaW5mdmJHU0VlUm9EMzVnamNTakw2dlFJSUxBRnVRcHFiUlFyYWZuZ0x4Xzd6Vjdzdk1hT3UyRGxzTFZ3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "upadacitinib",
+          "name": "Upadacitinib",
+          "slug": "upadacitinib",
+          "url": "/drugs/upadacitinib/"
+        }
+      ]
+    },
+    {
+      "id": "f305096e8311",
+      "title": "Physicians stress regular eye check-ups to prevent diabetes-related blindness - Bangladesh Sangbad Sangstha (BSS)",
+      "published": "2026-12-21T17:06:42+00:00",
+      "sources": [
+        {
+          "name": "Bangladesh Sangbad Sangstha (BSS)",
+          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1mNmVfRWh5WVlEZWVYNjF1aldHUzdDUUVmRlNyOFRmbE9BSjRhNWlmRU5WRW5EeDd1Si1yUEF6SGJ4cVlZbmVPTzBMRnFYQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "de81549c94f6",
+      "title": "PTCy-Based Prophylaxis Reduces Acute and Chronic GVHD After Matched Related Donor Transplant in Acute Leukemia",
+      "published": "2026-12-21T15:06:32+00:00",
+      "sources": [
+        {
+          "name": "OncLive",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNXowSlFIQ0sxeUFqTTdzZ3BiU0lLdDhON1hUSVVJeTRwV0NxNWdGcFdyb05yOE16bUpiZmZLNkJlUVViT2tCRzd4NDRiNXZGQXdkSnBwd1R6WldWbmh4SVFLSnQ3LVVqRUxtOE96OWlyTmhsZFk3WU42R0RhWTFJQnRicUxRemxGTXVUak40dWJUU29NcDdHdUdVS1Jsb2VZZWZGeS1IR2hkRWZVdExDOEtuLWJXb3AwV2lfdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "leukemia",
+          "keyword": "leukemia",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "589ff9453864",
+      "title": "Skill Checkup: Eczema and Plaques in a 15-Year-Old Girl - Medscape Reference",
+      "published": "2026-12-21T14:51:17+00:00",
+      "sources": [
+        {
+          "name": "Medscape Reference",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdG9fbHFRVEQ5NEpIOHNhcnRwSkJLR1JJa1RjZVFJdXA2czJ4UmNLSFZobHBpbHFhQTBGS1dIMzlIaGc4N0FHcHB6dEl6a0lSU0N0TTh3eG00UHhTcVdTa0FHbFBERU50Q0ltWHdMTng2TUFPeDhzSVhoV3c5MWtLNjREU3JTdDhsZUtrRTc5UWtyUmc4WkNjN2xraXRkZ3QyR25KcA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "eczema",
+          "keyword": "eczema",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "403c244fb47d",
+      "title": "BMU holds seminar on prevention, treatment of diabetic retinopathy - The Business Standard",
+      "published": "2026-12-21T13:22:09+00:00",
+      "sources": [
+        {
+          "name": "The Business Standard",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNaklmQ3pYVUFvejh1dnZ6UVQ4eWwyaUNSbHlzblNvcWNaMV9xdUdHOE5VNEpJTWowRGR4M1hOd2FZLUhvc1FTbmxhbDVGVWhaSTg3azd2VWhmQXdKV3p6SW5FMTV1NGtmVUsyT2pOS0Y1RkRlS1FLZVBSRExNeEtPSVQyMUxDSWZUamhZRkxmdDgzSWh3UEpEYzhyZVJSM3FqRmk1VTFZTGRvMU9qMElV?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetic retinopathy",
+          "keyword": "diabetic retinopathy",
+          "related_drugs": [
+            {
+              "slug": "beta_carotene",
+              "name": "Beta Carotene",
+              "url": "/drugs/beta_carotene/"
+            },
+            {
+              "slug": "butamben",
+              "name": "Butamben",
+              "url": "/drugs/butamben/"
+            },
+            {
+              "slug": "denosumab",
+              "name": "Denosumab",
+              "url": "/drugs/denosumab/"
+            },
+            {
+              "slug": "guselkumab",
+              "name": "Guselkumab",
+              "url": "/drugs/guselkumab/"
+            },
+            {
+              "slug": "hyaluronidase",
+              "name": "Hyaluronidase",
+              "url": "/drugs/hyaluronidase/"
+            },
+            {
+              "slug": "lifitegrast",
+              "name": "Lifitegrast",
+              "url": "/drugs/lifitegrast/"
+            },
+            {
+              "slug": "pegfilgrastim",
+              "name": "Pegfilgrastim",
+              "url": "/drugs/pegfilgrastim/"
+            },
+            {
+              "slug": "pegvaliase",
+              "name": "Pegvaliase",
+              "url": "/drugs/pegvaliase/"
+            },
+            {
+              "slug": "sotatercept",
+              "name": "Sotatercept",
+              "url": "/drugs/sotatercept/"
+            },
+            {
+              "slug": "tildrakizumab",
+              "name": "Tildrakizumab",
+              "url": "/drugs/tildrakizumab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4ec26e4b3e7d",
+      "title": "Defenox Review 2026 Does This Urinary Health Supplement Really Help With Cystitis.png - The Arab Tribune",
+      "published": "2026-12-21T13:06:20+00:00",
+      "sources": [
+        {
+          "name": "The Arab Tribune",
+          "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPOEpNbTdmME1yY04ydVhjcVdjdWNQVzc5NTd0R1JDMXc5d05Gc25lT0NiMFRPcFNKNGd6QkpnaUVSV2xOaHppRElJaGVFbE9Ec0d3Yk1VYVB1RzdNU0EtUy0ycDBqOENvdzhXOHZrUlVRNkFXYlF1cVpHSWk2RjFvb0hteEVPYTlONkpFLTcxdUlTQkF4VU1kWFRKdkhERXBtSEp1Zjg0bENZbG5KS0tnbnlKUVNGWjZRMGxOYWh6a3FYYUYtaTZnb2NuMWFBOXFmX3FnNzVsOUVmLUEyOHVyVmJTWmY1NGJMaUl3Wnk5ZVJLRlVUb1hJ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cystitis",
+          "keyword": "cystitis",
+          "related_drugs": [
+            {
+              "slug": "dexrazoxane",
+              "name": "Dexrazoxane",
+              "url": "/drugs/dexrazoxane/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "abcbc0cbe1e4",
+      "title": "Losing muscle as you age could signal a 42% higher risk of dementia - Science Daily",
+      "published": "2026-12-21T12:23:55+00:00",
+      "sources": [
+        {
+          "name": "Science Daily",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1DVnVqZnduLTdPSWVoWHI0aW15dEpYYi1SWWtaV2FZVEQxajdnWXZCU3EwakVnNl9uNTJ0RHFOZmF6bmVhUTRFdmJPekJOUVY3SFJqdy1JRUM2OHZiRFlrZE5PM2xkNlhOMnFwWEwzdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "Alzheimer disease",
+          "keyword": "dementia",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "795207ea11e2",
+      "title": "Adult with deep vein thrombosis moved to intensive care unit, Rocky Mount NC - NewsBreak: Local News & Alerts",
+      "published": "2026-12-21T12:11:41+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPVkRwb2lISWQtbnVoQzM0VC1VUFVjdVFLT3ZrdE9IcWx0LUVVSlBPbC01dDdLcGJncW9HaTVNRTVLY3d1TWtEbmdxSzczQ3NqNHpMdGRTUVBVYnVJenp1MDZqYmVCa3NNdkUwZVNtZHpLa2RjY2FQUGh0MV9qclpfWTBOR0taT25Dbk1hRWpWd0xkUk43VEVLS2Z1UmU4SDlEQXhSYTRtY1hXTmlTMjlyZ20tc1JheDNNaDRWNEg0bjlyTUNmOXFoV0laNFlmYW5YX05KNw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "venous thromboembolism",
+          "keyword": "deep vein thrombosis",
+          "related_drugs": [
+            {
+              "slug": "papaverine",
+              "name": "Papaverine",
+              "url": "/drugs/papaverine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "72dc3bfd178e",
+      "title": "Diabetes complications and metabolic target achievement in a Turkish primary care centre: a cross-sectional study",
+      "published": "2026-12-21T11:58:48+00:00",
+      "sources": [
+        {
+          "name": "Nature",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1mYURzOTdYelVVYTBmUlVIbC1ZbW40aTg2cnhWSEU4TXNmWm1SYWhEd0ZXa0h2RjJUaVZJMUR4NTlMbjl5dDVWYWxvN0RyNGw0Zmt5YWREWWoyT1NpTmM0?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "575cb9f47974",
+      "title": "Autonomous Diabetic Retinopathy AI Screening Market Growth Mapping and Forecast Study 2026 to 2035",
+      "published": "2026-12-21T10:40:08+00:00",
+      "sources": [
+        {
+          "name": "openPR.com",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPOVMxVnVYaUd2Z2s2R0M5a3cxbTlBSHI5bGdNOS1CN1NHZHFnR1pqMERMb0c1OFBVYy1Jc2hhdHFTYzdWdEdydjZtX0JYSXN2Ykk2dnRORU9qSEYxWEVWclBTakFUQl9BSHQwYkFIZ2NUTFRvLXZNSmRvcnItRFIyNnIwYjN1clVfcU1VNHhoaVFKNkZNcURmdW9B?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetic retinopathy",
+          "keyword": "diabetic retinopathy",
+          "related_drugs": [
+            {
+              "slug": "beta_carotene",
+              "name": "Beta Carotene",
+              "url": "/drugs/beta_carotene/"
+            },
+            {
+              "slug": "butamben",
+              "name": "Butamben",
+              "url": "/drugs/butamben/"
+            },
+            {
+              "slug": "denosumab",
+              "name": "Denosumab",
+              "url": "/drugs/denosumab/"
+            },
+            {
+              "slug": "guselkumab",
+              "name": "Guselkumab",
+              "url": "/drugs/guselkumab/"
+            },
+            {
+              "slug": "hyaluronidase",
+              "name": "Hyaluronidase",
+              "url": "/drugs/hyaluronidase/"
+            },
+            {
+              "slug": "lifitegrast",
+              "name": "Lifitegrast",
+              "url": "/drugs/lifitegrast/"
+            },
+            {
+              "slug": "pegfilgrastim",
+              "name": "Pegfilgrastim",
+              "url": "/drugs/pegfilgrastim/"
+            },
+            {
+              "slug": "pegvaliase",
+              "name": "Pegvaliase",
+              "url": "/drugs/pegvaliase/"
+            },
+            {
+              "slug": "sotatercept",
+              "name": "Sotatercept",
+              "url": "/drugs/sotatercept/"
+            },
+            {
+              "slug": "tildrakizumab",
+              "name": "Tildrakizumab",
+              "url": "/drugs/tildrakizumab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9284b38d41c1",
+      "title": "Children With Allergic Rhinitis Had Higher Atopic Dermatitis Prevalence",
+      "published": "2026-12-21T09:04:37+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOaURUWmVid3E5TEdjWk5oeUEzWF9KNmxhUGN2QURQaldwRzVGSFdSWEY1RW1IX2tualBXQXVUVUVTelNYOVUtU0k2QnZhaERMUldHZFB6Rnd6Q0FobkgxSHNzQ3VvaVpQQ043Q3NvQXpxYjBndjJ0VzEzQlFkZjFvQlRTa0cwWVBrODBpVGVwWUcyOC0tMkREbWJPbWc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "eczema",
+          "keyword": "atopic dermatitis",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "dermatitis",
+          "keyword": "dermatitis",
+          "related_drugs": [
+            {
+              "slug": "benralizumab",
+              "name": "Benralizumab",
+              "url": "/drugs/benralizumab/"
+            },
+            {
+              "slug": "hyaluronidase",
+              "name": "Hyaluronidase",
+              "url": "/drugs/hyaluronidase/"
+            },
+            {
+              "slug": "omalizumab",
+              "name": "Omalizumab",
+              "url": "/drugs/omalizumab/"
+            },
+            {
+              "slug": "risankizumab",
+              "name": "Risankizumab",
+              "url": "/drugs/risankizumab/"
+            },
+            {
+              "slug": "ustekinumab",
+              "name": "Ustekinumab",
+              "url": "/drugs/ustekinumab/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "rhinitis",
+          "keyword": "rhinitis",
+          "related_drugs": [
+            {
+              "slug": "prilocaine",
+              "name": "Prilocaine",
+              "url": "/drugs/prilocaine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4c3cb1dd9367",
+      "title": "Dementia Psychosis Profiles Show Different Links to Later Outcomes",
+      "published": "2026-12-21T08:34:05+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbkdONDNfeUhCcEVrWmJrX0NFb0pjTFQ5bGZuM3FoNUpfVDd3OENXMFNOTWxUelBFTlpZSFJIaUFGRm9qUW5feWVqMlBvckpXd09YLTcwMmg3Mlhid0lSYlhwcjd4Zkdxc1V5a1B6eUJRLXJWYUd1WHZYSzhtWm5BODFwaXpfUWdQYm04ZFFaaVFaR2pRSWc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "Alzheimer disease",
+          "keyword": "dementia",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "psychosis",
+          "related_drugs": [
+            {
+              "slug": "bromocriptine",
+              "name": "Bromocriptine",
+              "url": "/drugs/bromocriptine/"
+            },
+            {
+              "slug": "orphenadrine",
+              "name": "Orphenadrine",
+              "url": "/drugs/orphenadrine/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "selegiline",
+              "name": "Selegiline",
+              "url": "/drugs/selegiline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cba531e5ff7f",
+      "title": "Bowel wall thickness measured by intestinal ultrasound as a marker of endoscopic disease activity in patients with Crohn's disease",
+      "published": "2026-12-21T06:25:57+00:00",
+      "sources": [
+        {
+          "name": "www.elsevier.com",
+          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQcTgyRkY4aEdEeWpoLVdzTHpnbHl2QzJkQkVwNUFiajF4OTJ4MnBHVVcteVpSMVpudWJuaGVXXzVBM3MwdVA0YnI4dXlqOXRMRVA4YnBzOVR0U1o1a1pqUFh0aFVoTjE1X09sZkczUkZrNzcyTUV3X25BUE5zaHFYa0RBS1BXanBubFFfWHI0LUZkaUxud0VoblU4LUYxQWlSM3U3dEFjSG8tMkx3dGRjemVZYWFndmhWbkljM3cwVktvWUpaamlPSmR5TmxOOFl4amprVnpVN2NraGlRRkE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "inflammatory bowel disease",
+          "keyword": "Crohn's",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "adbcb42c59eb",
+      "title": "Why dry eyes get worse in winter: How heaters, cold winds, screen time and smog affect your eyes",
+      "published": "2026-12-21T04:10:07+00:00",
+      "sources": [
+        {
+          "name": "Firstpost",
+          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPLXdENWVXeXhyS21kZkpFYmFLZHZtY1JkZFY4N1VGc0tudnF4S1BMYlVPb3ZlaUwzNlpEWWlTeDc0eS11bnBSQ3BTNWx1a1VRNFVGVV9qVGU3Wk1LSHM5Z3FSR3RZbElRaXNJOExkY1VYTWNYc3k0bmZPa0dGWnZkbnUweGRtWWY4N1htOVdvQmRHbng3V1VMZG9yNzRnYXpXYlNaMzhRcnR6NlYwYXN5RThscXVkOXBHbVN4VW9ZN3FXY0JwT0RjLUhmdUhGNTVsWG9hbzJHMGt3aUdwWFHSAeMBQVVfeXFMUDJlSVhwTFdtNG0xTWFJRXdEOTFLVUtYUzVGbGR4N3lTWFd1UWx1N3pKRVpUX2NkRWRFUkFWM0xteDJoMENnYURheHdhdGY3VF9HMm10ellyX2ZHUFNmM19sR0JjcTk5ZlhreWVoWFJ3OHFJbUplZWFuaVFiRWNELWFQTkNoaGt5Zi04TkFTN0pjZC1BdWVkcExZWVJFRXNqaHFQZHk5akRmbHotZW1haXU4UG9vdWpaTU5BLWU0NWJGUUQyZjVMUWp5ZVhnRU9UVk9PM0Q5MXpNOTJLSVE5Y013Wjg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "dry eye syndrome",
+          "keyword": "dry eyes",
+          "related_drugs": [
+            {
+              "slug": "acetylcysteine",
+              "name": "Acetylcysteine",
+              "url": "/drugs/acetylcysteine/"
+            },
+            {
+              "slug": "cysteine",
+              "name": "Cysteine",
+              "url": "/drugs/cysteine/"
+            },
+            {
+              "slug": "l-cysteine",
+              "name": "L-Cysteine",
+              "url": "/drugs/l-cysteine/"
+            },
+            {
+              "slug": "phenol",
+              "name": "Phenol",
+              "url": "/drugs/phenol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "555770004df0",
+      "title": "Heart Strain Improved After Vasospastic Angina Treatment in Pilot Study",
+      "published": "2026-12-21T01:11:36+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxObzQySGh0RjIyMVpFd1FXOTBnVFVwQk1LSWJnbl9TMlhwVUFieXh1X2tOUDdoRWYya3B5T05MRlNhWHR3aWZRSlVubUlLSWJrZDBtLW1rTW9LWldobVQxY1hNQWMtc2VqMjBFQ1RIa3A2dDVHek9FcjduNGlCc2hWT2VpV2IzMklRN3VhTEhVa0FKUHA2RmhOb1FVdDA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "prinzmetal angina",
+          "keyword": "vasospastic angina",
+          "related_drugs": [
+            {
+              "slug": "aminophylline",
+              "name": "Aminophylline",
+              "url": "/drugs/aminophylline/"
+            },
+            {
+              "slug": "digoxin",
+              "name": "Digoxin",
+              "url": "/drugs/digoxin/"
+            },
+            {
+              "slug": "fluorescein",
+              "name": "Fluorescein",
+              "url": "/drugs/fluorescein/"
+            },
+            {
+              "slug": "isoflurane",
+              "name": "Isoflurane",
+              "url": "/drugs/isoflurane/"
+            },
+            {
+              "slug": "losartan",
+              "name": "Losartan",
+              "url": "/drugs/losartan/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "procainamide",
+              "name": "Procainamide",
+              "url": "/drugs/procainamide/"
+            },
+            {
+              "slug": "propafenone",
+              "name": "Propafenone",
+              "url": "/drugs/propafenone/"
+            },
+            {
+              "slug": "propofol",
+              "name": "Propofol",
+              "url": "/drugs/propofol/"
+            },
+            {
+              "slug": "ramipril",
+              "name": "Ramipril",
+              "url": "/drugs/ramipril/"
+            },
+            {
+              "slug": "sevoflurane",
+              "name": "Sevoflurane",
+              "url": "/drugs/sevoflurane/"
+            },
+            {
+              "slug": "sincalide",
+              "name": "Sincalide",
+              "url": "/drugs/sincalide/"
+            },
+            {
+              "slug": "siponimod",
+              "name": "Siponimod",
+              "url": "/drugs/siponimod/"
+            },
+            {
+              "slug": "telmisartan",
+              "name": "Telmisartan",
+              "url": "/drugs/telmisartan/"
+            },
+            {
+              "slug": "thyroid",
+              "name": "Thyroid",
+              "url": "/drugs/thyroid/"
+            },
+            {
+              "slug": "valsartan",
+              "name": "Valsartan",
+              "url": "/drugs/valsartan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b3919ddc365f",
+      "title": "Neonatal-Onset Erythrodermic Psoriasis: A Case Report",
+      "published": "2026-12-20T21:41:13+00:00",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOYTZPaWdHQzBEczIzM0dEU1FqVl9QQlRwNExRMTJwSnFoTkFwT0xVMmhCU0d1QUdUQ0Y1YlRkelBoWjB0M2F6c3I5a3JNZ1dXNW1FcDBNQTNrTUwwSTBCSFh1M0ZXSEl4cXAzd0FnUEtjZFJVRVphX05Md2g1NV9DNWZ5UzZyRTRFeHpGTXE5UlJ1TFhQTXc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "psoriasis",
+          "keyword": "psoriasis",
+          "related_drugs": [
+            {
+              "slug": "natalizumab",
+              "name": "Natalizumab",
+              "url": "/drugs/natalizumab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2703cbadfe51",
+      "title": "Male with heart failure needs aid at Milpitas apartment, Milpitas CA - NewsBreak: Local News & Alerts",
+      "published": "2026-12-20T21:38:02+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQckVqSml6WVduUzNMbDBseGtVNDZQend1WUV5cWJXSWdqbm5VcjRpU1E2VDNETFg0dTFZQ0xTZE0yMzNtUTQxdGJ3eUxjNXJfUnlTaldCeWNLb012bzBnUjRjNFFadmU4VXlsbndFRC1IS3JNNHlFeFFTbDV2YWh2YlhBRWxOVmlsVzdvRkdUWUpzT3BIT1BYaFlJYXZIZEc3di10WHNDZ0g1cnFQTldjV1RFLTVHZE1teUczbUktTkR2dTg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "heart failure",
+          "keyword": "heart failure",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "d7e3ec372bfb",
+      "title": "CSF Chloride Linked to Outcomes in Cryptococcal Meningitis Study",
+      "published": "2026-12-19T02:58:22+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPR0hhWVBwQld1ZWU2YlR5d1VHaGF0TU5lMk42NWhCVTZDc2lSanB2UzdVb0RUVkVqVWpmbnVidUFwZFV6QmRCa1ZfSVV3bjdGVXNOeV9CTXk0WkJ1UFJ0ZmVLRnFFT0hadDRucnpOdV8wNkl0V2pGd2l5X1BpZHp5NFVzTkM0NjBHeUdobk5iSjNmUGM?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cryptococcal meningitis",
+          "keyword": "cryptococcal meningitis",
+          "related_drugs": [
+            {
+              "slug": "fosaprepitant",
+              "name": "Fosaprepitant",
+              "url": "/drugs/fosaprepitant/"
+            },
+            {
+              "slug": "metronidazole",
+              "name": "Metronidazole",
+              "url": "/drugs/metronidazole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ba89869faa6d",
+      "title": "‘Diet Stacking’ for Inflammatory Bowel Disease (IBD): Can It Help? - Everyday Health",
+      "published": "2026-12-18T21:59:19+00:00",
+      "sources": [
+        {
+          "name": "Everyday Health",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOeWZieVVVeHVrQnViZmwtY2dQdWdwYjZkMzFBZ1N2QWtZcnRNT1VfS1ZrNnRSc1dGbFlSSEs4Z09EaW1FbGxJS3d4ajl0QWNDSi1KMWp6ZW1ibXBvcHpvSkJNNVF1RXU5U1FyR2dZQlpMdHFmNXc3aEZNc2RLRHUxNk1Xaw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "inflammatory bowel disease",
+          "keyword": "inflammatory bowel disease",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "581e07a38429",
+      "title": "The FDA is fast-tracking an Italian drug for a rare eye condition - Il Sole 24 ORE",
+      "published": "2026-12-18T17:25:18+00:00",
+      "sources": [
+        {
+          "name": "Il Sole 24 ORE",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNalJ5MVNlN3Z0WVBaR3Bza09ZT2s0eVZuNUpFR0tXdndtYlpGZDhOblNyckEySTQ3eXcxaEs3czhzS2tGbFdLLUJvVVdkMzVGeFZJMURTZE9IcHVXQWJTTml5N0RxcWI0UXE2RXlWZXdUQ3NCdG80VUNHaUhkTWNUZlhObXpKYWhObU5ZYnBPMEFCbU1VME5sNVhXRUtNOTlFWGc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "eye disease",
+          "keyword": "eye condition",
+          "related_drugs": [
+            {
+              "slug": "brodalumab",
+              "name": "Brodalumab",
+              "url": "/drugs/brodalumab/"
+            },
+            {
+              "slug": "bromfenac",
+              "name": "Bromfenac",
+              "url": "/drugs/bromfenac/"
+            },
+            {
+              "slug": "fludrocortisone",
+              "name": "Fludrocortisone",
+              "url": "/drugs/fludrocortisone/"
+            },
+            {
+              "slug": "nepafenac",
+              "name": "Nepafenac",
+              "url": "/drugs/nepafenac/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aea84dd2d736",
+      "title": "Why Early Signs of Dementia Are Often Missed - Psychiatric Times",
+      "published": "2026-12-18T16:00:00+00:00",
+      "sources": [
+        {
+          "name": "Psychiatric Times",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQlhuN2xGaHdVSE9nbFg4dHhRaE1ITEsxVDBVOHRFUFZFSklDVUNZemhDQW5od2g1ei14UHcwMVpLUjNRM0F0V1JLMGtXMmRISDF6cTZ3ejNTcmFrNTBFWTBuQ2VtYXZwYWtSaEhLT3FOeHI2QXZWMm1NRUFhNi0zVFNwMGJjT0ZxZ1dMcw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "Alzheimer disease",
+          "keyword": "dementia",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "c4d9391bae62",
+      "title": "SGLT2 Inhibitors or GLP-1 Drugs: Which Is Safer for Diabetic Retinopathy in CKD? - Medical Dialogues",
+      "published": "2026-12-18T14:30:45+00:00",
+      "sources": [
+        {
+          "name": "Medical Dialogues",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQQ3RCWE9DdjR2ekRmSlhNTnctVlRHQ3p2VjZaQnd2UFBxV2FfbUwxQ29zNFBaZGdRZEJfN2l0RUw0bHcxOTJ1QzdRS09XdTZHMGowcnQtY2JSX2RBaUZpdzMzX3JtUDZ1aUlwWEw2SFJFR0JJeFZSaGVFeEpUU0Vienp6bFM3MHVreXdHeHpLdEhVM0VNQWVyVGtURlFESU1lUVZCOUFwM1g0UHVQbmVFa0FVamhiZ05ZanlENkNTbDR6RGlKYWZ1dtIBzgFBVV95cUxPOWhhZnlWRTdnc0kxaC1HVm04OEN2ZHdFM3ZsTW5KREVnS2ZaRGZLUnJoRW5EVThuUHJ3aWY2bmkwTS1BaWlYUktzcGx3VTBRd2t6a1lKNGVLLXgxeGozMzFQa0lLaHR2M1IxSzUxQ0h3TDRjVnpCSW0xdmt1M2duSUlxWmxzV0dsNzl3Z19ZdXlwVzhHS1NGOFFKanRhaEZPNUVrLWIwd2N3X2ZRQl9UYXlHOUtidVZDQ0JCVkxfWWMtZENrRWJrM1ViQXRTdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetic retinopathy",
+          "keyword": "diabetic retinopathy",
+          "related_drugs": [
+            {
+              "slug": "beta_carotene",
+              "name": "Beta Carotene",
+              "url": "/drugs/beta_carotene/"
+            },
+            {
+              "slug": "butamben",
+              "name": "Butamben",
+              "url": "/drugs/butamben/"
+            },
+            {
+              "slug": "denosumab",
+              "name": "Denosumab",
+              "url": "/drugs/denosumab/"
+            },
+            {
+              "slug": "guselkumab",
+              "name": "Guselkumab",
+              "url": "/drugs/guselkumab/"
+            },
+            {
+              "slug": "hyaluronidase",
+              "name": "Hyaluronidase",
+              "url": "/drugs/hyaluronidase/"
+            },
+            {
+              "slug": "lifitegrast",
+              "name": "Lifitegrast",
+              "url": "/drugs/lifitegrast/"
+            },
+            {
+              "slug": "pegfilgrastim",
+              "name": "Pegfilgrastim",
+              "url": "/drugs/pegfilgrastim/"
+            },
+            {
+              "slug": "pegvaliase",
+              "name": "Pegvaliase",
+              "url": "/drugs/pegvaliase/"
+            },
+            {
+              "slug": "sotatercept",
+              "name": "Sotatercept",
+              "url": "/drugs/sotatercept/"
+            },
+            {
+              "slug": "tildrakizumab",
+              "name": "Tildrakizumab",
+              "url": "/drugs/tildrakizumab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b0f12e760cbc",
+      "title": "Person with congestive heart failure and chest pain, Mashpee MA - NewsBreak: Local News & Alerts",
+      "published": "2026-12-18T12:22:47+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNEdEUUN5Q3JmbEtXXzJIMTF0X3pIS3FidlRJZ1BJZVpKVTZ1RVE5RmxQeXlwMHdYU2owZUtncm1XMjF3eDhtWV9ua3lpLUc0TVZIWGlBemQxcGNtamtUSXdEcmF2REJoS0VXRkg4T1FxcVA3Z0ZDR252YTh2elU3MVpad2F1VDVFTkR3eFE1TFl1TUVMS2RiLXJRWUQ0U0s5eGNjTDhUTTZac0hycXNGang2SkZHSldTLVAwM0U2ck9TQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "heart failure",
+          "keyword": "heart failure",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "congestive heart failure",
+          "keyword": "congestive heart failure",
+          "related_drugs": [
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            },
+            {
+              "slug": "levocarnitine",
+              "name": "Levocarnitine",
+              "url": "/drugs/levocarnitine/"
+            },
+            {
+              "slug": "methazolamide",
+              "name": "Methazolamide",
+              "url": "/drugs/methazolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "346994ad8932",
+      "title": "Gold Allergy Common in Dermatitis Patients, but Not Linked to Autoimmune Disease: Study - Medical Dialogues",
+      "published": "2026-12-18T00:30:13+00:00",
+      "sources": [
+        {
+          "name": "Medical Dialogues",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNlVVclV5YkdsOTJEV21wVnduVUpCRllPeTgtMktoYVFHc2tuVWFyOUpHM2E1OWY2Tnd6bDRMd3BTMF9WQWJ2MlhVV0Nyd1J6M3NVS2NYZ0VrS0h5VFJtMXdHUE1RSDR4RkxMVDVaOWswUXZRUXJxQ251X045T2tVRmZyVE9JWWg3WjBTZDdnZGRRSUE0R2Nrbk9BZWxnc01DOVdSS3h0QnBRWklXSU5QMUlCOU96SDFUcE5oR1h5VjVtVG5sOEpFa19Cd2dJRk1nYnlj0gHYAUFVX3lxTE5OeENIWk1UU3ZmYWNXdFNfTlNvYjFEb1dUTUtkallwQ0hmMzRzMjExXzZxa3RNb2JTbGVPT29Scm1EQ2lKS3ZzUS04dlBHSjdpVGVmRFB1a3FhWjE0Z2tnZDhkdXNVVnJEVGJJb0ctd1JvRXBXejhEVmZPeVFwbjl4djRzRjJtV2ZqSldxcUZhYjNhcmxuallEOF9nQlJ1YmJJeW5uZ2VBbjk3bUxfTDVjU0wzMWYxZVVfSlBPck56amlWb0lpRTVDTmJQV0ZtaHpXWGZzQW9CRg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "dermatitis",
+          "keyword": "dermatitis",
+          "related_drugs": [
+            {
+              "slug": "benralizumab",
+              "name": "Benralizumab",
+              "url": "/drugs/benralizumab/"
+            },
+            {
+              "slug": "hyaluronidase",
+              "name": "Hyaluronidase",
+              "url": "/drugs/hyaluronidase/"
+            },
+            {
+              "slug": "omalizumab",
+              "name": "Omalizumab",
+              "url": "/drugs/omalizumab/"
+            },
+            {
+              "slug": "risankizumab",
+              "name": "Risankizumab",
+              "url": "/drugs/risankizumab/"
+            },
+            {
+              "slug": "ustekinumab",
+              "name": "Ustekinumab",
+              "url": "/drugs/ustekinumab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8f928dba7014",
+      "title": "Health Canada Approves Weight-Loss Drug For Sleep Apnea In Patients With Obesity",
+      "published": "2026-12-17T23:07:00+00:00",
+      "sources": [
+        {
+          "name": "Forbes",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxObnZlajdUVFFPdjFlUEF1ZjNQVmdDbjZYaHJpal9DVThTYUM1U3JhMm9WSXhDdEp3bW9Bc01aUVRYd0ZCMGtWWmtSdXVTNEVSNGNVTDVOOFZtUUY4ZWtFbmJDQzJpeUgweHBVeThPOWxmZUtIc2Q3UnI2MFhuZzJ4NkJQN1FOQlRESlFDS19PMl84UTRpSXJ6dGRrV250SUZyUGh3QUNRQU51TDU4eE9xcFc2Vll6akM3eFlwdjNjOA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obesity",
+          "keyword": "obesity",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "e23eaf2a8030",
+      "title": "Miracell’s SMART M-CELL System Demonstrates Clinical Efficacy in Treating End-Stage Knee Osteoarthritis - The Detroit News",
+      "published": "2026-12-17T17:07:25+00:00",
+      "sources": [
+        {
+          "name": "The Detroit News",
+          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOaGY4WU5qMmowa29ERVVsYWtPMGxNNEF5TVRpbEJ6NU0wdWRjNURHSldteEFFaGtKcWl2U1lZdDVWdFVYT0dfUy1hRmVsTDZtY2J6RThadHhkZXJ5NjRyVzhjNXZOX1c2RjRwSUhfNGpJT2stZkhPU0pBMGJFai00TlczUWlUQlRFYjFZSm9qYlZmOUF1b3lrZ0ZrZHB0Q2JNRjQwQVFFbzQtdnZEcXJKVTVDWkFLX1RSQ3hjTWVmT1NwWWgtaGw4aW44R25TOVBBVGM0RDY0ektCU0tmWHdPNXNmdzNXZWYzdzliSlQ2dw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "osteoarthritis",
+          "keyword": "osteoarthritis",
+          "related_drugs": [
+            {
+              "slug": "azathioprine",
+              "name": "Azathioprine",
+              "url": "/drugs/azathioprine/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "daptomycin",
+              "name": "Daptomycin",
+              "url": "/drugs/daptomycin/"
+            },
+            {
+              "slug": "iodixanol",
+              "name": "Iodixanol",
+              "url": "/drugs/iodixanol/"
+            },
+            {
+              "slug": "iopromide",
+              "name": "Iopromide",
+              "url": "/drugs/iopromide/"
+            },
+            {
+              "slug": "ioversol",
+              "name": "Ioversol",
+              "url": "/drugs/ioversol/"
+            },
+            {
+              "slug": "leuprolide",
+              "name": "Leuprolide",
+              "url": "/drugs/leuprolide/"
+            },
+            {
+              "slug": "mesalazine",
+              "name": "Mesalazine",
+              "url": "/drugs/mesalazine/"
+            },
+            {
+              "slug": "sulfasalazine",
+              "name": "Sulfasalazine",
+              "url": "/drugs/sulfasalazine/"
+            },
+            {
+              "slug": "tretinoin",
+              "name": "Tretinoin",
+              "url": "/drugs/tretinoin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e903024c9bb0",
+      "title": "Zealand halts an obesity trial; Tenaya stops gene therapies; antimicrobial data and deals - Endpoints News",
+      "published": "2026-12-17T15:21:00+00:00",
+      "sources": [
+        {
+          "name": "Endpoints News",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVDFZSGw5S2JUZG1TbE5mN1l1TzRjR05uN3lQUzNVOV9VQ2dmZ2pXX2NMUDdDS3VKRy1mSXBVR0FRbXJ0c2Z0cnBZbl85VFVjX3VZb0tkR2xmRUgzUnMtekt6MmJNNm01X21LZkk2ckRwRFp5dHkwekQzVXpuV0llRlN3SkF6ZU5tOTlCYVpYaUw4Y2Zka19VZGxoQWtXRUNYMEpXUw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obesity",
+          "keyword": "obesity",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "8228bf9235f1",
+      "title": "65-year-old female with COPD and heart failure breathes hard, Streator IL - NewsBreak: Local News & Alerts",
+      "published": "2026-12-17T13:06:27+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNUVBSNDVPVkZwaG5fb2hiSUI3YW9lclozeEU4UGxIbnlPbDFocVAxa3FZNHozX3FLUXU5MW5pSVV3U3ptSFRFSmNqMUdjSE43ZVd3SmtjU0NKbEo2R1BYTnJlVGJXVjlaMTh5X241V1d4SWlWQWppemh2YURCTi05a2lMZTRrclF0TzBmTHBrN1FKWXJ3R3UtM3RVSlE0WmlJbllHOUlPWm9rVHFUaDBYS2xQOWtvVFYzck96SjZmMWE3M0J1ZlVCOG13?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "heart failure",
+          "keyword": "heart failure",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "chronic obstructive pulmonary disease",
+          "keyword": "COPD",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "e72e94b71912",
+      "title": "Elion Therapeutics Reports Positive Phase 2b Results in HIV-associated Cryptococcal Meningitis and Completes Enrollment in Phase 2 Early Antifungal Therapy Clinical Trial - Yahoo Finance",
+      "published": "2026-12-17T12:00:00+00:00",
+      "sources": [
+        {
+          "name": "Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeXRSa2NEaTNXNVZwc1VKbjNkbG9aalA3aTN4TURFTTJ2Zm4zRWJjaUF4QzhjVWdoaGVYVU5sU1N2aHhNaW5kNkQtUHFrRXVkaXFPSzlZZE5vTXRHNVhsZk1ZdHh2Rms1Q2YxYURXLWthdWJWNnllQWNfZVh2Znh1RUszX0g5X3JsMFB0N3ptQjM2SXVmMDQxaThMUHZ0SFpaQ1U1Zg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cryptococcal meningitis",
+          "keyword": "cryptococcal meningitis",
+          "related_drugs": [
+            {
+              "slug": "fosaprepitant",
+              "name": "Fosaprepitant",
+              "url": "/drugs/fosaprepitant/"
+            },
+            {
+              "slug": "metronidazole",
+              "name": "Metronidazole",
+              "url": "/drugs/metronidazole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c4be06d512e4",
+      "title": "63-year-old woman with heart failure at Williamstown home, Williamstown NY - NewsBreak: Local News & Alerts",
+      "published": "2026-12-16T21:29:38+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNMFpnRVcxYWkwRmNKa2Z3YmdUcHgyNVB1N25faG01aGVFUkg4eEQ0OGVITTZRbnZfb2FTbHdnOGNtX1B2cnNYcGJJUHg3SFliVF9VVEU0ZlVTa0J6Y2VjaWFyOVJxbXhlQkNoV0FOcURvdlFudGg2elVvQXU1S2pZQXl5aFlHdTdLOV84M3E2cGZ5NzNtV2JrWmVubXlwMFJpeVhMMzlOZjkwRzFwVDY4VTVXTzFQSEdEZHFaa2t4SjRPSFdFNEpBUXM5eWVwelh6WE0wRkczYy1GcC1rYzdqX2ExNlc2OFE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "heart failure",
+          "keyword": "heart failure",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "488c3e7118e2",
+      "title": "The association between total IgE and treatment efficacy in atopic dermatitis: a systematic review.",
+      "published": "2026-12-16T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Vademecum",
+          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOU2V1VHQwelQxc1BmRnpTeXctMTVTLVRQYnItdkU0M3VnQkIwSkE5M1hwVzJWdkRhWU16T2QyeDdrSlVzYkY4aXc1OVNoaE9lQmZrWFlNTkRGOVNqQTA4Y1F1T2Vnc3lTZHRYb0tGQTZXR3IyOG9TdUVFRVYtVW1CRXU2RThPTUFRSW1XZVRTN3pfTkJPTGdnclR5WVo0Q2RiZjRnSWc1eGsxTkZEUHo2UndCQ04zS1RMS1o2SEFIM2FoTkR4bHI0TERBdDlKOFl1UmlOZHhWTloxdWplZHdxS3NNNHo2aUpySWlHTlNsUFd1bjg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "eczema",
+          "keyword": "atopic dermatitis",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "dermatitis",
+          "keyword": "dermatitis",
+          "related_drugs": [
+            {
+              "slug": "benralizumab",
+              "name": "Benralizumab",
+              "url": "/drugs/benralizumab/"
+            },
+            {
+              "slug": "hyaluronidase",
+              "name": "Hyaluronidase",
+              "url": "/drugs/hyaluronidase/"
+            },
+            {
+              "slug": "omalizumab",
+              "name": "Omalizumab",
+              "url": "/drugs/omalizumab/"
+            },
+            {
+              "slug": "risankizumab",
+              "name": "Risankizumab",
+              "url": "/drugs/risankizumab/"
+            },
+            {
+              "slug": "ustekinumab",
+              "name": "Ustekinumab",
+              "url": "/drugs/ustekinumab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fab8315e4f55",
+      "title": "Cow-Calf Corner Mark Johnson: Bovine Congestive Heart Failure in Feedlot Cattle - Oklahoma Farm Report",
+      "published": "2026-12-16T04:47:15+00:00",
+      "sources": [
+        {
+          "name": "Oklahoma Farm Report",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNkQ5VUlWV2xZaXhSZzVoQmpGQmdlSDZ3NTA5ZmR0RmRGWVlBRU1yUS1rX2Z1UGtGVFY5T0J3aW83bmRqOEdpRDBZbWpkN2F0TC1aOHpXeDNiQ2gwT0tzME9QanJlLUpJZjBXbG9fVTlKS1dPdWRFekpsamswLTAyQnM5R0VGNzZPZVRLR0d4cHI3VHlzZTZSZGxES1ZTY055ZFR2V2N1cnc5MEh5SXhOZnZnTEpSSDlXUnJ2a0lDcUpkeFJRWVRzNQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "heart failure",
+          "keyword": "heart failure",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "congestive heart failure",
+          "keyword": "congestive heart failure",
+          "related_drugs": [
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            },
+            {
+              "slug": "levocarnitine",
+              "name": "Levocarnitine",
+              "url": "/drugs/levocarnitine/"
+            },
+            {
+              "slug": "methazolamide",
+              "name": "Methazolamide",
+              "url": "/drugs/methazolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "97ae58a93c2f",
+      "title": "Changes in the retina may begin years before type 2 diabetes is diagnosed, UK Biobank study finds",
+      "published": "2026-12-16T03:32:36+00:00",
+      "sources": [
+        {
+          "name": "Diabetes.co.uk",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOaGM2RHZfVEMtU3VkWnd1dldiRlo1c19GYXIyV1lwV2VLY3JRS0VlQ01sTjUzcWZ1Z0tGUVVieFJCdWxsbkNkeTRVUGF0NDVoLTM2M1hSbHZtREdvTzMxb1pLUWZ4NjNXNmlsZWRmZzBOU0cwV1ZFdWtyMnBNRGNKVUZpejlEOG1DUU1Qd3RPRlpPTDhYZEZBSEwxTlcxbzZHaE9DclNWVURsbGt0V1lRVEV6NlAtbFl6WF9ESjIwR2lMNFZhNlhxeUM1eHRoVVgyUVJHbXlSNlB1dw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "a8759c95b838",
+      "title": "Severe COVID may awaken dormant viruses, leading to autoimmune disease, long COVID",
+      "published": "2026-12-15T22:14:28+00:00",
+      "sources": [
+        {
+          "name": "CIDRAP",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPc3Bya3lfNEtQMC1BVUtYZW5NVGVLWHN0N0JWME9MVy00S0p2aERzdm9pS21RUGxNaHJvZlhLRDNiVVdFLWhKRW9PVE9BRWFKR1VVYUk2enRza1FHcUJObG1Sak1SaEotOGN5RDNBaUFsRHVlMWI3UThLN1A0Z2VCbnZLem1kQUhlbDFmS0l3dU4wejk2YVdmNmVFR0JaOFc1R3p6NXFkdk40MmFvemp1aU5Ydw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sequela of covid-19",
+          "keyword": "long COVID",
+          "related_drugs": [
+            {
+              "slug": "acyclovir",
+              "name": "Acyclovir",
+              "url": "/drugs/acyclovir/"
+            },
+            {
+              "slug": "famciclovir",
+              "name": "Famciclovir",
+              "url": "/drugs/famciclovir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "77856f3a49ed",
+      "title": "Improving Treatment Regimens for Cryptococcal Meningitis in Africa - NEJM Clinician",
+      "published": "2026-12-15T19:37:38+00:00",
+      "sources": [
+        {
+          "name": "NEJM Clinician",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRHg5SjNwaHdIOU1WU0NDakI3Vm45TnhHTnBwVlZnTU5GWENjYlVYUTdqaThhRnBWeDJaSElzWjhaZUJYMGJpM1NHU21PMk02X3BhNkxUZGd1NkZ3cWxwX0RTU2RsU3lON25kVHduZ2dXWjIzT2tDMU9YWThJV3BiOQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cryptococcal meningitis",
+          "keyword": "cryptococcal meningitis",
+          "related_drugs": [
+            {
+              "slug": "fosaprepitant",
+              "name": "Fosaprepitant",
+              "url": "/drugs/fosaprepitant/"
+            },
+            {
+              "slug": "metronidazole",
+              "name": "Metronidazole",
+              "url": "/drugs/metronidazole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4a594a5fa889",
+      "title": "How Early Trauma Predicts Treatment-Resistant Depression - Psychiatric Times",
+      "published": "2026-12-15T19:06:58+00:00",
+      "sources": [
+        {
+          "name": "Psychiatric Times",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcHBRcDZCcG9JUjZmZGpHZ1hfeVdkdU8wVnREYS1IOFVybG5rNU4yYUtYdjhkNXdRaGt4SkY1eFdCYUhMak1xVm9nTFIweWZFQ19rczM4Zl9WNVJtc0FQZHlQX2dSdllBWFFfT1F5ZmkwNWdYMzRkcWtYVko2S3RTV0lLbzgySy1wMTNMQjRITF9Sc3VRZWdJZmFBZGI?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "depression",
+          "keyword": "depression",
+          "related_drugs": []
+        }
+      ]
+    },
     {
       "id": "1aac5e33a180",
       "title": "One Change in Your Daily Step Count May Be an Early Warning Sign of Knee Arthritis - Men's Journal",
@@ -162,6 +2092,11 @@
               "slug": "rifampicin",
               "name": "Rifampicin",
               "url": "/drugs/rifampicin/"
+            },
+            {
+              "slug": "rifampin",
+              "name": "Rifampin",
+              "url": "/drugs/rifampin/"
             },
             {
               "slug": "rivaroxaban",
@@ -557,6 +2492,11 @@
               "slug": "rifampicin",
               "name": "Rifampicin",
               "url": "/drugs/rifampicin/"
+            },
+            {
+              "slug": "rifampin",
+              "name": "Rifampin",
+              "url": "/drugs/rifampin/"
             },
             {
               "slug": "rivaroxaban",
@@ -1450,25 +3390,6 @@
       ]
     },
     {
-      "id": "8f928dba7014",
-      "title": "Health Canada Approves Weight-Loss Drug For Sleep Apnea In Patients With Obesity",
-      "published": "2026-12-17T23:07:00+00:00",
-      "sources": [
-        {
-          "name": "Forbes",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxObnZlajdUVFFPdjFlUEF1ZjNQVmdDbjZYaHJpal9DVThTYUM1U3JhMm9WSXhDdEp3bW9Bc01aUVRYd0ZCMGtWWmtSdXVTNEVSNGNVTDVOOFZtUUY4ZWtFbmJDQzJpeUgweHBVeThPOWxmZUtIc2Q3UnI2MFhuZzJ4NkJQN1FOQlRESlFDS19PMl84UTRpSXJ6dGRrV250SUZyUGh3QUNRQU51TDU4eE9xcFc2Vll6akM3eFlwdjNjOA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "obesity",
-          "keyword": "obesity",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
       "id": "ef00f8e84133",
       "title": "When Nerve Pain Won't Go Away: A Look at Advanced Treatments - Cache Valley Daily",
       "published": "2026-12-16T16:50:47+00:00",
@@ -1636,6 +3557,11 @@
               "url": "/drugs/fluorometholone/"
             },
             {
+              "slug": "gramicidin",
+              "name": "Gramicidin",
+              "url": "/drugs/gramicidin/"
+            },
+            {
               "slug": "streptomycin",
               "name": "Streptomycin",
               "url": "/drugs/streptomycin/"
@@ -1772,93 +3698,14 @@
               "url": "/drugs/cysteine/"
             },
             {
+              "slug": "l-cysteine",
+              "name": "L-Cysteine",
+              "url": "/drugs/l-cysteine/"
+            },
+            {
               "slug": "phenol",
               "name": "Phenol",
               "url": "/drugs/phenol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "2d4ba7ebdd96",
-      "title": "Skill Checkup: Severe Eczema and Lichenified Plaques in a 15-Year-Old Girl - Medscape Reference",
-      "published": "2026-12-21T14:51:17+00:00",
-      "sources": [
-        {
-          "name": "Medscape Reference",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdG9fbHFRVEQ5NEpIOHNhcnRwSkJLR1JJa1RjZVFJdXA2czJ4UmNLSFZobHBpbHFhQTBGS1dIMzlIaGc4N0FHcHB6dEl6a0lSU0N0TTh3eG00UHhTcVdTa0FHbFBERU50Q0ltWHdMTng2TUFPeDhzSVhoV3c5MWtLNjREU3JTdDhsZUtrRTc5UWtyUmc4WkNjN2xraXRkZ3QyR25KcA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "eczema",
-          "keyword": "eczema",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "403c244fb47d",
-      "title": "BMU holds seminar on prevention, treatment of diabetic retinopathy - The Business Standard",
-      "published": "2026-12-21T13:22:09+00:00",
-      "sources": [
-        {
-          "name": "The Business Standard",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNaklmQ3pYVUFvejh1dnZ6UVQ4eWwyaUNSbHlzblNvcWNaMV9xdUdHOE5VNEpJTWowRGR4M1hOd2FZLUhvc1FTbmxhbDVGVWhaSTg3azd2VWhmQXdKV3p6SW5FMTV1NGtmVUsyT2pOS0Y1RkRlS1FLZVBSRExNeEtPSVQyMUxDSWZUamhZRkxmdDgzSWh3UEpEYzhyZVJSM3FqRmk1VTFZTGRvMU9qMElV?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "diabetic retinopathy",
-          "keyword": "diabetic retinopathy",
-          "related_drugs": [
-            {
-              "slug": "butamben",
-              "name": "Butamben",
-              "url": "/drugs/butamben/"
-            },
-            {
-              "slug": "denosumab",
-              "name": "Denosumab",
-              "url": "/drugs/denosumab/"
-            },
-            {
-              "slug": "guselkumab",
-              "name": "Guselkumab",
-              "url": "/drugs/guselkumab/"
-            },
-            {
-              "slug": "hyaluronidase",
-              "name": "Hyaluronidase",
-              "url": "/drugs/hyaluronidase/"
-            },
-            {
-              "slug": "lifitegrast",
-              "name": "Lifitegrast",
-              "url": "/drugs/lifitegrast/"
-            },
-            {
-              "slug": "pegfilgrastim",
-              "name": "Pegfilgrastim",
-              "url": "/drugs/pegfilgrastim/"
-            },
-            {
-              "slug": "pegvaliase",
-              "name": "Pegvaliase",
-              "url": "/drugs/pegvaliase/"
-            },
-            {
-              "slug": "sotatercept",
-              "name": "Sotatercept",
-              "url": "/drugs/sotatercept/"
-            },
-            {
-              "slug": "tildrakizumab",
-              "name": "Tildrakizumab",
-              "url": "/drugs/tildrakizumab/"
             }
           ]
         }
@@ -1941,25 +3788,6 @@
       ]
     },
     {
-      "id": "abcbc0cbe1e4",
-      "title": "Losing muscle as you age could signal a 42% higher risk of dementia - Science Daily",
-      "published": "2026-12-21T12:23:55+00:00",
-      "sources": [
-        {
-          "name": "Science Daily",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1DVnVqZnduLTdPSWVoWHI0aW15dEpYYi1SWWtaV2FZVEQxajdnWXZCU3EwakVnNl9uNTJ0RHFOZmF6bmVhUTRFdmJPekJOUVY3SFJqdy1JRUM2OHZiRFlrZE5PM2xkNlhOMnFwWEwzdw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "Alzheimer disease",
-          "keyword": "dementia",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
       "id": "4cc526520f04",
       "title": "Baiyunshan's Wanglaoji Pharmaceutical Wins China NMPA Approval for Pediatric Functional Dyspepsia Clinical Trial of Baoji Oral Liquid - BigGo Finance",
       "published": "2026-12-21T11:35:00+00:00",
@@ -1979,185 +3807,6 @@
               "slug": "biotin",
               "name": "Biotin",
               "url": "/drugs/biotin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "575cb9f47974",
-      "title": "Autonomous Diabetic Retinopathy AI Screening Market Growth Mapping and Forecast Study 2026 to 2035",
-      "published": "2026-12-21T10:40:08+00:00",
-      "sources": [
-        {
-          "name": "openPR.com",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPOVMxVnVYaUd2Z2s2R0M5a3cxbTlBSHI5bGdNOS1CN1NHZHFnR1pqMERMb0c1OFBVYy1Jc2hhdHFTYzdWdEdydjZtX0JYSXN2Ykk2dnRORU9qSEYxWEVWclBTakFUQl9BSHQwYkFIZ2NUTFRvLXZNSmRvcnItRFIyNnIwYjN1clVfcU1VNHhoaVFKNkZNcURmdW9B?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "diabetic retinopathy",
-          "keyword": "diabetic retinopathy",
-          "related_drugs": [
-            {
-              "slug": "butamben",
-              "name": "Butamben",
-              "url": "/drugs/butamben/"
-            },
-            {
-              "slug": "denosumab",
-              "name": "Denosumab",
-              "url": "/drugs/denosumab/"
-            },
-            {
-              "slug": "guselkumab",
-              "name": "Guselkumab",
-              "url": "/drugs/guselkumab/"
-            },
-            {
-              "slug": "hyaluronidase",
-              "name": "Hyaluronidase",
-              "url": "/drugs/hyaluronidase/"
-            },
-            {
-              "slug": "lifitegrast",
-              "name": "Lifitegrast",
-              "url": "/drugs/lifitegrast/"
-            },
-            {
-              "slug": "pegfilgrastim",
-              "name": "Pegfilgrastim",
-              "url": "/drugs/pegfilgrastim/"
-            },
-            {
-              "slug": "pegvaliase",
-              "name": "Pegvaliase",
-              "url": "/drugs/pegvaliase/"
-            },
-            {
-              "slug": "sotatercept",
-              "name": "Sotatercept",
-              "url": "/drugs/sotatercept/"
-            },
-            {
-              "slug": "tildrakizumab",
-              "name": "Tildrakizumab",
-              "url": "/drugs/tildrakizumab/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "9284b38d41c1",
-      "title": "Children With Allergic Rhinitis Had Higher Atopic Dermatitis Prevalence",
-      "published": "2026-12-21T09:04:37+00:00",
-      "sources": [
-        {
-          "name": "Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOaURUWmVid3E5TEdjWk5oeUEzWF9KNmxhUGN2QURQaldwRzVGSFdSWEY1RW1IX2tualBXQXVUVUVTelNYOVUtU0k2QnZhaERMUldHZFB6Rnd6Q0FobkgxSHNzQ3VvaVpQQ043Q3NvQXpxYjBndjJ0VzEzQlFkZjFvQlRTa0cwWVBrODBpVGVwWUcyOC0tMkREbWJPbWc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "eczema",
-          "keyword": "atopic dermatitis",
-          "related_drugs": []
-        },
-        {
-          "type": "indication",
-          "name": "dermatitis",
-          "keyword": "dermatitis",
-          "related_drugs": [
-            {
-              "slug": "benralizumab",
-              "name": "Benralizumab",
-              "url": "/drugs/benralizumab/"
-            },
-            {
-              "slug": "hyaluronidase",
-              "name": "Hyaluronidase",
-              "url": "/drugs/hyaluronidase/"
-            },
-            {
-              "slug": "omalizumab",
-              "name": "Omalizumab",
-              "url": "/drugs/omalizumab/"
-            },
-            {
-              "slug": "risankizumab",
-              "name": "Risankizumab",
-              "url": "/drugs/risankizumab/"
-            },
-            {
-              "slug": "ustekinumab",
-              "name": "Ustekinumab",
-              "url": "/drugs/ustekinumab/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "rhinitis",
-          "keyword": "rhinitis",
-          "related_drugs": [
-            {
-              "slug": "prilocaine",
-              "name": "Prilocaine",
-              "url": "/drugs/prilocaine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "4c3cb1dd9367",
-      "title": "Dementia Psychosis Profiles Show Different Links to Later Outcomes",
-      "published": "2026-12-21T08:34:05+00:00",
-      "sources": [
-        {
-          "name": "Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbkdONDNfeUhCcEVrWmJrX0NFb0pjTFQ5bGZuM3FoNUpfVDd3OENXMFNOTWxUelBFTlpZSFJIaUFGRm9qUW5feWVqMlBvckpXd09YLTcwMmg3Mlhid0lSYlhwcjd4Zkdxc1V5a1B6eUJRLXJWYUd1WHZYSzhtWm5BODFwaXpfUWdQYm04ZFFaaVFaR2pRSWc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "Alzheimer disease",
-          "keyword": "dementia",
-          "related_drugs": []
-        },
-        {
-          "type": "indication",
-          "name": "schizophrenia",
-          "keyword": "psychosis",
-          "related_drugs": [
-            {
-              "slug": "bromocriptine",
-              "name": "Bromocriptine",
-              "url": "/drugs/bromocriptine/"
-            },
-            {
-              "slug": "orphenadrine",
-              "name": "Orphenadrine",
-              "url": "/drugs/orphenadrine/"
-            },
-            {
-              "slug": "ropinirole",
-              "name": "Ropinirole",
-              "url": "/drugs/ropinirole/"
-            },
-            {
-              "slug": "rotigotine",
-              "name": "Rotigotine",
-              "url": "/drugs/rotigotine/"
-            },
-            {
-              "slug": "selegiline",
-              "name": "Selegiline",
-              "url": "/drugs/selegiline/"
             }
           ]
         }
@@ -2216,41 +3865,6 @@
               "slug": "ustekinumab",
               "name": "Ustekinumab",
               "url": "/drugs/ustekinumab/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "adbcb42c59eb",
-      "title": "Why dry eyes get worse in winter: How heaters, cold winds, screen time and smog affect your eyes",
-      "published": "2026-12-21T04:10:07+00:00",
-      "sources": [
-        {
-          "name": "Firstpost",
-          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPLXdENWVXeXhyS21kZkpFYmFLZHZtY1JkZFY4N1VGc0tudnF4S1BMYlVPb3ZlaUwzNlpEWWlTeDc0eS11bnBSQ3BTNWx1a1VRNFVGVV9qVGU3Wk1LSHM5Z3FSR3RZbElRaXNJOExkY1VYTWNYc3k0bmZPa0dGWnZkbnUweGRtWWY4N1htOVdvQmRHbng3V1VMZG9yNzRnYXpXYlNaMzhRcnR6NlYwYXN5RThscXVkOXBHbVN4VW9ZN3FXY0JwT0RjLUhmdUhGNTVsWG9hbzJHMGt3aUdwWFHSAeMBQVVfeXFMUDJlSVhwTFdtNG0xTWFJRXdEOTFLVUtYUzVGbGR4N3lTWFd1UWx1N3pKRVpUX2NkRWRFUkFWM0xteDJoMENnYURheHdhdGY3VF9HMm10ellyX2ZHUFNmM19sR0JjcTk5ZlhreWVoWFJ3OHFJbUplZWFuaVFiRWNELWFQTkNoaGt5Zi04TkFTN0pjZC1BdWVkcExZWVJFRXNqaHFQZHk5akRmbHotZW1haXU4UG9vdWpaTU5BLWU0NWJGUUQyZjVMUWp5ZVhnRU9UVk9PM0Q5MXpNOTJLSVE5Y013Wjg?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "dry eye syndrome",
-          "keyword": "dry eyes",
-          "related_drugs": [
-            {
-              "slug": "acetylcysteine",
-              "name": "Acetylcysteine",
-              "url": "/drugs/acetylcysteine/"
-            },
-            {
-              "slug": "cysteine",
-              "name": "Cysteine",
-              "url": "/drugs/cysteine/"
-            },
-            {
-              "slug": "phenol",
-              "name": "Phenol",
-              "url": "/drugs/phenol/"
             }
           ]
         }
@@ -2413,71 +4027,6 @@
               "slug": "acetazolamide",
               "name": "Acetazolamide",
               "url": "/drugs/acetazolamide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "c4d9391bae62",
-      "title": "SGLT2 Inhibitors or GLP-1 Drugs: Which Is Safer for Diabetic Retinopathy in CKD? - Medical Dialogues",
-      "published": "2026-12-18T14:30:45+00:00",
-      "sources": [
-        {
-          "name": "Medical Dialogues",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQQ3RCWE9DdjR2ekRmSlhNTnctVlRHQ3p2VjZaQnd2UFBxV2FfbUwxQ29zNFBaZGdRZEJfN2l0RUw0bHcxOTJ1QzdRS09XdTZHMGowcnQtY2JSX2RBaUZpdzMzX3JtUDZ1aUlwWEw2SFJFR0JJeFZSaGVFeEpUU0Vienp6bFM3MHVreXdHeHpLdEhVM0VNQWVyVGtURlFESU1lUVZCOUFwM1g0UHVQbmVFa0FVamhiZ05ZanlENkNTbDR6RGlKYWZ1dtIBzgFBVV95cUxPOWhhZnlWRTdnc0kxaC1HVm04OEN2ZHdFM3ZsTW5KREVnS2ZaRGZLUnJoRW5EVThuUHJ3aWY2bmkwTS1BaWlYUktzcGx3VTBRd2t6a1lKNGVLLXgxeGozMzFQa0lLaHR2M1IxSzUxQ0h3TDRjVnpCSW0xdmt1M2duSUlxWmxzV0dsNzl3Z19ZdXlwVzhHS1NGOFFKanRhaEZPNUVrLWIwd2N3X2ZRQl9UYXlHOUtidVZDQ0JCVkxfWWMtZENrRWJrM1ViQXRTdw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "diabetic retinopathy",
-          "keyword": "diabetic retinopathy",
-          "related_drugs": [
-            {
-              "slug": "butamben",
-              "name": "Butamben",
-              "url": "/drugs/butamben/"
-            },
-            {
-              "slug": "denosumab",
-              "name": "Denosumab",
-              "url": "/drugs/denosumab/"
-            },
-            {
-              "slug": "guselkumab",
-              "name": "Guselkumab",
-              "url": "/drugs/guselkumab/"
-            },
-            {
-              "slug": "hyaluronidase",
-              "name": "Hyaluronidase",
-              "url": "/drugs/hyaluronidase/"
-            },
-            {
-              "slug": "lifitegrast",
-              "name": "Lifitegrast",
-              "url": "/drugs/lifitegrast/"
-            },
-            {
-              "slug": "pegfilgrastim",
-              "name": "Pegfilgrastim",
-              "url": "/drugs/pegfilgrastim/"
-            },
-            {
-              "slug": "pegvaliase",
-              "name": "Pegvaliase",
-              "url": "/drugs/pegvaliase/"
-            },
-            {
-              "slug": "sotatercept",
-              "name": "Sotatercept",
-              "url": "/drugs/sotatercept/"
-            },
-            {
-              "slug": "tildrakizumab",
-              "name": "Tildrakizumab",
-              "url": "/drugs/tildrakizumab/"
             }
           ]
         }
@@ -2678,6 +4227,11 @@
               "url": "/drugs/cysteine/"
             },
             {
+              "slug": "l-cysteine",
+              "name": "L-Cysteine",
+              "url": "/drugs/l-cysteine/"
+            },
+            {
               "slug": "phenol",
               "name": "Phenol",
               "url": "/drugs/phenol/"
@@ -2811,57 +4365,6 @@
       ]
     },
     {
-      "id": "488c3e7118e2",
-      "title": "The association between total IgE and treatment efficacy in atopic dermatitis: a systematic review.",
-      "published": "2026-12-16T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "Vademecum",
-          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOU2V1VHQwelQxc1BmRnpTeXctMTVTLVRQYnItdkU0M3VnQkIwSkE5M1hwVzJWdkRhWU16T2QyeDdrSlVzYkY4aXc1OVNoaE9lQmZrWFlNTkRGOVNqQTA4Y1F1T2Vnc3lTZHRYb0tGQTZXR3IyOG9TdUVFRVYtVW1CRXU2RThPTUFRSW1XZVRTN3pfTkJPTGdnclR5WVo0Q2RiZjRnSWc1eGsxTkZEUHo2UndCQ04zS1RMS1o2SEFIM2FoTkR4bHI0TERBdDlKOFl1UmlOZHhWTloxdWplZHdxS3NNNHo2aUpySWlHTlNsUFd1bjg?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "eczema",
-          "keyword": "atopic dermatitis",
-          "related_drugs": []
-        },
-        {
-          "type": "indication",
-          "name": "dermatitis",
-          "keyword": "dermatitis",
-          "related_drugs": [
-            {
-              "slug": "benralizumab",
-              "name": "Benralizumab",
-              "url": "/drugs/benralizumab/"
-            },
-            {
-              "slug": "hyaluronidase",
-              "name": "Hyaluronidase",
-              "url": "/drugs/hyaluronidase/"
-            },
-            {
-              "slug": "omalizumab",
-              "name": "Omalizumab",
-              "url": "/drugs/omalizumab/"
-            },
-            {
-              "slug": "risankizumab",
-              "name": "Risankizumab",
-              "url": "/drugs/risankizumab/"
-            },
-            {
-              "slug": "ustekinumab",
-              "name": "Ustekinumab",
-              "url": "/drugs/ustekinumab/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "5324b683249c",
       "title": "Case Report Details Rare Mitral Chordal Myxoma in a 14-Year-Old",
       "published": "2026-12-16T07:51:22+00:00",
@@ -2883,44 +4386,6 @@
               "url": "/drugs/liothyronine/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "97ae58a93c2f",
-      "title": "Changes in the retina may begin years before type 2 diabetes is diagnosed, UK Biobank study finds",
-      "published": "2026-12-16T03:32:36+00:00",
-      "sources": [
-        {
-          "name": "Diabetes.co.uk",
-          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOaGM2RHZfVEMtU3VkWnd1dldiRlo1c19GYXIyV1lwV2VLY3JRS0VlQ01sTjUzcWZ1Z0tGUVVieFJCdWxsbkNkeTRVUGF0NDVoLTM2M1hSbHZtREdvTzMxb1pLUWZ4NjNXNmlsZWRmZzBOU0cwV1ZFdWtyMnBNRGNKVUZpejlEOG1DUU1Qd3RPRlpPTDhYZEZBSEwxTlcxbzZHaE9DclNWVURsbGt0V1lRVEV6NlAtbFl6WF9ESjIwR2lMNFZhNlhxeUM1eHRoVVgyUVJHbXlSNlB1dw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "diabetes",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "4a594a5fa889",
-      "title": "How Early Trauma Predicts Treatment-Resistant Depression - Psychiatric Times",
-      "published": "2026-12-15T19:06:58+00:00",
-      "sources": [
-        {
-          "name": "Psychiatric Times",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcHBRcDZCcG9JUjZmZGpHZ1hfeVdkdU8wVnREYS1IOFVybG5rNU4yYUtYdjhkNXdRaGt4SkY1eFdCYUhMak1xVm9nTFIweWZFQ19rczM4Zl9WNVJtc0FQZHlQX2dSdllBWFFfT1F5ZmkwNWdYMzRkcWtYVko2S3RTV0lLbzgySy1wMTNMQjRITF9Sc3VRZWdJZmFBZGI?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "depression",
-          "keyword": "depression",
-          "related_drugs": []
         }
       ]
     },
@@ -3144,101 +4609,6 @@
               "slug": "travoprost",
               "name": "Travoprost",
               "url": "/drugs/travoprost/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "555770004df0",
-      "title": "Heart Strain Improved After Vasospastic Angina Treatment in Pilot Study",
-      "published": "2026-12-21T01:11:36+00:00",
-      "sources": [
-        {
-          "name": "Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxObzQySGh0RjIyMVpFd1FXOTBnVFVwQk1LSWJnbl9TMlhwVUFieXh1X2tOUDdoRWYya3B5T05MRlNhWHR3aWZRSlVubUlLSWJrZDBtLW1rTW9LWldobVQxY1hNQWMtc2VqMjBFQ1RIa3A2dDVHek9FcjduNGlCc2hWT2VpV2IzMklRN3VhTEhVa0FKUHA2RmhOb1FVdDA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "prinzmetal angina",
-          "keyword": "vasospastic angina",
-          "related_drugs": [
-            {
-              "slug": "aminophylline",
-              "name": "Aminophylline",
-              "url": "/drugs/aminophylline/"
-            },
-            {
-              "slug": "digoxin",
-              "name": "Digoxin",
-              "url": "/drugs/digoxin/"
-            },
-            {
-              "slug": "fluorescein",
-              "name": "Fluorescein",
-              "url": "/drugs/fluorescein/"
-            },
-            {
-              "slug": "isoflurane",
-              "name": "Isoflurane",
-              "url": "/drugs/isoflurane/"
-            },
-            {
-              "slug": "losartan",
-              "name": "Losartan",
-              "url": "/drugs/losartan/"
-            },
-            {
-              "slug": "olmesartan",
-              "name": "Olmesartan",
-              "url": "/drugs/olmesartan/"
-            },
-            {
-              "slug": "procainamide",
-              "name": "Procainamide",
-              "url": "/drugs/procainamide/"
-            },
-            {
-              "slug": "propafenone",
-              "name": "Propafenone",
-              "url": "/drugs/propafenone/"
-            },
-            {
-              "slug": "propofol",
-              "name": "Propofol",
-              "url": "/drugs/propofol/"
-            },
-            {
-              "slug": "ramipril",
-              "name": "Ramipril",
-              "url": "/drugs/ramipril/"
-            },
-            {
-              "slug": "sevoflurane",
-              "name": "Sevoflurane",
-              "url": "/drugs/sevoflurane/"
-            },
-            {
-              "slug": "sincalide",
-              "name": "Sincalide",
-              "url": "/drugs/sincalide/"
-            },
-            {
-              "slug": "siponimod",
-              "name": "Siponimod",
-              "url": "/drugs/siponimod/"
-            },
-            {
-              "slug": "telmisartan",
-              "name": "Telmisartan",
-              "url": "/drugs/telmisartan/"
-            },
-            {
-              "slug": "valsartan",
-              "name": "Valsartan",
-              "url": "/drugs/valsartan/"
             }
           ]
         }
@@ -5147,6 +6517,11 @@
               "url": "/drugs/ioversol/"
             },
             {
+              "slug": "isosorbide-5-mononitrate",
+              "name": "Isosorbide-5-Mononitrate",
+              "url": "/drugs/isosorbide-5-mononitrate/"
+            },
+            {
               "slug": "milrinone",
               "name": "Milrinone",
               "url": "/drugs/milrinone/"
@@ -5421,6 +6796,11 @@
               "slug": "ioversol",
               "name": "Ioversol",
               "url": "/drugs/ioversol/"
+            },
+            {
+              "slug": "isosorbide-5-mononitrate",
+              "name": "Isosorbide-5-Mononitrate",
+              "url": "/drugs/isosorbide-5-mononitrate/"
             },
             {
               "slug": "milrinone",
@@ -7464,6 +8844,11 @@
               "url": "/drugs/isoprenaline/"
             },
             {
+              "slug": "l-cysteine",
+              "name": "L-Cysteine",
+              "url": "/drugs/l-cysteine/"
+            },
+            {
               "slug": "salbutamol",
               "name": "Salbutamol",
               "url": "/drugs/salbutamol/"
@@ -7789,6 +9174,11 @@
               "url": "/drugs/isoprenaline/"
             },
             {
+              "slug": "l-cysteine",
+              "name": "L-Cysteine",
+              "url": "/drugs/l-cysteine/"
+            },
+            {
               "slug": "salbutamol",
               "name": "Salbutamol",
               "url": "/drugs/salbutamol/"
@@ -7837,6 +9227,11 @@
               "slug": "glimepiride",
               "name": "Glimepiride",
               "url": "/drugs/glimepiride/"
+            },
+            {
+              "slug": "insulin",
+              "name": "Insulin",
+              "url": "/drugs/insulin/"
             },
             {
               "slug": "metformin",
@@ -7930,6 +9325,11 @@
               "url": "/drugs/isoprenaline/"
             },
             {
+              "slug": "l-cysteine",
+              "name": "L-Cysteine",
+              "url": "/drugs/l-cysteine/"
+            },
+            {
               "slug": "salbutamol",
               "name": "Salbutamol",
               "url": "/drugs/salbutamol/"
@@ -7982,6 +9382,11 @@
               "slug": "glimepiride",
               "name": "Glimepiride",
               "url": "/drugs/glimepiride/"
+            },
+            {
+              "slug": "insulin",
+              "name": "Insulin",
+              "url": "/drugs/insulin/"
             },
             {
               "slug": "metformin",
@@ -8440,6 +9845,11 @@
               "slug": "ioversol",
               "name": "Ioversol",
               "url": "/drugs/ioversol/"
+            },
+            {
+              "slug": "isosorbide-5-mononitrate",
+              "name": "Isosorbide-5-Mononitrate",
+              "url": "/drugs/isosorbide-5-mononitrate/"
             },
             {
               "slug": "milrinone",
@@ -9976,6 +11386,11 @@
               "url": "/drugs/rifampicin/"
             },
             {
+              "slug": "rifampin",
+              "name": "Rifampin",
+              "url": "/drugs/rifampin/"
+            },
+            {
               "slug": "rivaroxaban",
               "name": "Rivaroxaban",
               "url": "/drugs/rivaroxaban/"
@@ -10173,6 +11588,11 @@
               "url": "/drugs/rifampicin/"
             },
             {
+              "slug": "rifampin",
+              "name": "Rifampin",
+              "url": "/drugs/rifampin/"
+            },
+            {
               "slug": "rivaroxaban",
               "name": "Rivaroxaban",
               "url": "/drugs/rivaroxaban/"
@@ -10356,6 +11776,11 @@
               "slug": "rifampicin",
               "name": "Rifampicin",
               "url": "/drugs/rifampicin/"
+            },
+            {
+              "slug": "rifampin",
+              "name": "Rifampin",
+              "url": "/drugs/rifampin/"
             },
             {
               "slug": "rivaroxaban",
@@ -10543,6 +11968,11 @@
               "url": "/drugs/rifampicin/"
             },
             {
+              "slug": "rifampin",
+              "name": "Rifampin",
+              "url": "/drugs/rifampin/"
+            },
+            {
               "slug": "rivaroxaban",
               "name": "Rivaroxaban",
               "url": "/drugs/rivaroxaban/"
@@ -10726,6 +12156,11 @@
               "slug": "rifampicin",
               "name": "Rifampicin",
               "url": "/drugs/rifampicin/"
+            },
+            {
+              "slug": "rifampin",
+              "name": "Rifampin",
+              "url": "/drugs/rifampin/"
             },
             {
               "slug": "rivaroxaban",
@@ -10917,6 +12352,11 @@
               "url": "/drugs/rifampicin/"
             },
             {
+              "slug": "rifampin",
+              "name": "Rifampin",
+              "url": "/drugs/rifampin/"
+            },
+            {
               "slug": "rivaroxaban",
               "name": "Rivaroxaban",
               "url": "/drugs/rivaroxaban/"
@@ -11100,6 +12540,11 @@
               "slug": "rifampicin",
               "name": "Rifampicin",
               "url": "/drugs/rifampicin/"
+            },
+            {
+              "slug": "rifampin",
+              "name": "Rifampin",
+              "url": "/drugs/rifampin/"
             },
             {
               "slug": "rivaroxaban",
@@ -11605,6 +13050,11 @@
               "url": "/drugs/ioversol/"
             },
             {
+              "slug": "isosorbide-5-mononitrate",
+              "name": "Isosorbide-5-Mononitrate",
+              "url": "/drugs/isosorbide-5-mononitrate/"
+            },
+            {
               "slug": "milrinone",
               "name": "Milrinone",
               "url": "/drugs/milrinone/"
@@ -11810,6 +13260,11 @@
               "url": "/drugs/ioversol/"
             },
             {
+              "slug": "isosorbide-5-mononitrate",
+              "name": "Isosorbide-5-Mononitrate",
+              "url": "/drugs/isosorbide-5-mononitrate/"
+            },
+            {
               "slug": "milrinone",
               "name": "Milrinone",
               "url": "/drugs/milrinone/"
@@ -11908,6 +13363,11 @@
               "slug": "ioversol",
               "name": "Ioversol",
               "url": "/drugs/ioversol/"
+            },
+            {
+              "slug": "isosorbide-5-mononitrate",
+              "name": "Isosorbide-5-Mononitrate",
+              "url": "/drugs/isosorbide-5-mononitrate/"
             },
             {
               "slug": "milrinone",
@@ -12729,6 +14189,11 @@
               "slug": "rifampicin",
               "name": "Rifampicin",
               "url": "/drugs/rifampicin/"
+            },
+            {
+              "slug": "rifampin",
+              "name": "Rifampin",
+              "url": "/drugs/rifampin/"
             },
             {
               "slug": "rivaroxaban",
@@ -16128,6 +17593,16 @@
               "url": "/drugs/histidine/"
             },
             {
+              "slug": "l-phenylalanine",
+              "name": "L-Phenylalanine",
+              "url": "/drugs/l-phenylalanine/"
+            },
+            {
+              "slug": "l-valine",
+              "name": "L-Valine",
+              "url": "/drugs/l-valine/"
+            },
+            {
               "slug": "levocarnitine",
               "name": "Levocarnitine",
               "url": "/drugs/levocarnitine/"
@@ -17058,6 +18533,11 @@
           "keyword": "ringworm",
           "related_drugs": [
             {
+              "slug": "gramicidin",
+              "name": "Gramicidin",
+              "url": "/drugs/gramicidin/"
+            },
+            {
               "slug": "lidocaine",
               "name": "Lidocaine",
               "url": "/drugs/lidocaine/"
@@ -17151,6 +18631,11 @@
               "slug": "ioversol",
               "name": "Ioversol",
               "url": "/drugs/ioversol/"
+            },
+            {
+              "slug": "isosorbide-5-mononitrate",
+              "name": "Isosorbide-5-Mononitrate",
+              "url": "/drugs/isosorbide-5-mononitrate/"
             },
             {
               "slug": "milrinone",
@@ -17383,6 +18868,16 @@
               "slug": "histidine",
               "name": "Histidine",
               "url": "/drugs/histidine/"
+            },
+            {
+              "slug": "l-phenylalanine",
+              "name": "L-Phenylalanine",
+              "url": "/drugs/l-phenylalanine/"
+            },
+            {
+              "slug": "l-valine",
+              "name": "L-Valine",
+              "url": "/drugs/l-valine/"
             },
             {
               "slug": "levocarnitine",
@@ -18197,6 +19692,11 @@
               "url": "/drugs/rifampicin/"
             },
             {
+              "slug": "rifampin",
+              "name": "Rifampin",
+              "url": "/drugs/rifampin/"
+            },
+            {
               "slug": "rivaroxaban",
               "name": "Rivaroxaban",
               "url": "/drugs/rivaroxaban/"
@@ -18826,36 +20326,6 @@
       ]
     },
     {
-      "id": "a8759c95b838",
-      "title": "Severe COVID may awaken dormant viruses, leading to autoimmune disease, long COVID",
-      "published": "2026-12-15T22:14:28+00:00",
-      "sources": [
-        {
-          "name": "CIDRAP",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPc3Bya3lfNEtQMC1BVUtYZW5NVGVLWHN0N0JWME9MVy00S0p2aERzdm9pS21RUGxNaHJvZlhLRDNiVVdFLWhKRW9PVE9BRWFKR1VVYUk2enRza1FHcUJObG1Sak1SaEotOGN5RDNBaUFsRHVlMWI3UThLN1A0Z2VCbnZLem1kQUhlbDFmS0l3dU4wejk2YVdmNmVFR0JaOFc1R3p6NXFkdk40MmFvemp1aU5Ydw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "sequela of covid-19",
-          "keyword": "long COVID",
-          "related_drugs": [
-            {
-              "slug": "acyclovir",
-              "name": "Acyclovir",
-              "url": "/drugs/acyclovir/"
-            },
-            {
-              "slug": "famciclovir",
-              "name": "Famciclovir",
-              "url": "/drugs/famciclovir/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "7edd958c6cf5",
       "title": "Granules India Arm Gets Tentative USFDA Approval for Avatrombopag in USD 550 Million Market - Dalal Street Investment Journal",
       "published": "2026-12-11T08:00:00+00:00",
@@ -19327,6 +20797,11 @@
               "url": "/drugs/ioversol/"
             },
             {
+              "slug": "isosorbide-5-mononitrate",
+              "name": "Isosorbide-5-Mononitrate",
+              "url": "/drugs/isosorbide-5-mononitrate/"
+            },
+            {
               "slug": "milrinone",
               "name": "Milrinone",
               "url": "/drugs/milrinone/"
@@ -19425,6 +20900,11 @@
               "slug": "ioversol",
               "name": "Ioversol",
               "url": "/drugs/ioversol/"
+            },
+            {
+              "slug": "isosorbide-5-mononitrate",
+              "name": "Isosorbide-5-Mononitrate",
+              "url": "/drugs/isosorbide-5-mononitrate/"
             },
             {
               "slug": "milrinone",
@@ -19844,6 +21324,11 @@
               "url": "/drugs/isoprenaline/"
             },
             {
+              "slug": "l-cysteine",
+              "name": "L-Cysteine",
+              "url": "/drugs/l-cysteine/"
+            },
+            {
               "slug": "salbutamol",
               "name": "Salbutamol",
               "url": "/drugs/salbutamol/"
@@ -19930,6 +21415,11 @@
               "slug": "glimepiride",
               "name": "Glimepiride",
               "url": "/drugs/glimepiride/"
+            },
+            {
+              "slug": "insulin",
+              "name": "Insulin",
+              "url": "/drugs/insulin/"
             },
             {
               "slug": "metformin",
@@ -20033,6 +21523,11 @@
               "url": "/drugs/glimepiride/"
             },
             {
+              "slug": "insulin",
+              "name": "Insulin",
+              "url": "/drugs/insulin/"
+            },
+            {
               "slug": "metformin",
               "name": "Metformin",
               "url": "/drugs/metformin/"
@@ -20124,6 +21619,11 @@
               "slug": "isoprenaline",
               "name": "Isoprenaline",
               "url": "/drugs/isoprenaline/"
+            },
+            {
+              "slug": "l-cysteine",
+              "name": "L-Cysteine",
+              "url": "/drugs/l-cysteine/"
             },
             {
               "slug": "salbutamol",
@@ -20245,6 +21745,11 @@
               "url": "/drugs/isoprenaline/"
             },
             {
+              "slug": "l-cysteine",
+              "name": "L-Cysteine",
+              "url": "/drugs/l-cysteine/"
+            },
+            {
               "slug": "salbutamol",
               "name": "Salbutamol",
               "url": "/drugs/salbutamol/"
@@ -20320,6 +21825,11 @@
               "slug": "isoprenaline",
               "name": "Isoprenaline",
               "url": "/drugs/isoprenaline/"
+            },
+            {
+              "slug": "l-cysteine",
+              "name": "L-Cysteine",
+              "url": "/drugs/l-cysteine/"
             },
             {
               "slug": "salbutamol",
@@ -21338,6 +22848,11 @@
               "slug": "rifampicin",
               "name": "Rifampicin",
               "url": "/drugs/rifampicin/"
+            },
+            {
+              "slug": "rifampin",
+              "name": "Rifampin",
+              "url": "/drugs/rifampin/"
             },
             {
               "slug": "rivaroxaban",
@@ -23889,6 +25404,11 @@
               "url": "/drugs/rifampicin/"
             },
             {
+              "slug": "rifampin",
+              "name": "Rifampin",
+              "url": "/drugs/rifampin/"
+            },
+            {
               "slug": "rivaroxaban",
               "name": "Rivaroxaban",
               "url": "/drugs/rivaroxaban/"
@@ -24074,6 +25594,11 @@
               "url": "/drugs/rifampicin/"
             },
             {
+              "slug": "rifampin",
+              "name": "Rifampin",
+              "url": "/drugs/rifampin/"
+            },
+            {
               "slug": "rivaroxaban",
               "name": "Rivaroxaban",
               "url": "/drugs/rivaroxaban/"
@@ -24257,6 +25782,11 @@
               "slug": "rifampicin",
               "name": "Rifampicin",
               "url": "/drugs/rifampicin/"
+            },
+            {
+              "slug": "rifampin",
+              "name": "Rifampin",
+              "url": "/drugs/rifampin/"
             },
             {
               "slug": "rivaroxaban",
@@ -24544,6 +26074,11 @@
               "slug": "rifampicin",
               "name": "Rifampicin",
               "url": "/drugs/rifampicin/"
+            },
+            {
+              "slug": "rifampin",
+              "name": "Rifampin",
+              "url": "/drugs/rifampin/"
             },
             {
               "slug": "rivaroxaban",
@@ -27092,6 +28627,11 @@
               "url": "/drugs/dextroamphetamine/"
             },
             {
+              "slug": "l-tyrosine",
+              "name": "L-Tyrosine",
+              "url": "/drugs/l-tyrosine/"
+            },
+            {
               "slug": "solriamfetol",
               "name": "Solriamfetol",
               "url": "/drugs/solriamfetol/"
@@ -27155,6 +28695,11 @@
               "slug": "fluorometholone",
               "name": "Fluorometholone",
               "url": "/drugs/fluorometholone/"
+            },
+            {
+              "slug": "gramicidin",
+              "name": "Gramicidin",
+              "url": "/drugs/gramicidin/"
             },
             {
               "slug": "streptomycin",
@@ -27452,6 +28997,11 @@
               "slug": "ioversol",
               "name": "Ioversol",
               "url": "/drugs/ioversol/"
+            },
+            {
+              "slug": "isosorbide-5-mononitrate",
+              "name": "Isosorbide-5-Mononitrate",
+              "url": "/drugs/isosorbide-5-mononitrate/"
             },
             {
               "slug": "milrinone",
@@ -28044,6 +29594,11 @@
               "slug": "ioversol",
               "name": "Ioversol",
               "url": "/drugs/ioversol/"
+            },
+            {
+              "slug": "isosorbide-5-mononitrate",
+              "name": "Isosorbide-5-Mononitrate",
+              "url": "/drugs/isosorbide-5-mononitrate/"
             },
             {
               "slug": "milrinone",
@@ -29081,6 +30636,11 @@
               "url": "/drugs/ioversol/"
             },
             {
+              "slug": "isosorbide-5-mononitrate",
+              "name": "Isosorbide-5-Mononitrate",
+              "url": "/drugs/isosorbide-5-mononitrate/"
+            },
+            {
               "slug": "milrinone",
               "name": "Milrinone",
               "url": "/drugs/milrinone/"
@@ -30047,6 +31607,11 @@
               "url": "/drugs/isoprenaline/"
             },
             {
+              "slug": "l-cysteine",
+              "name": "L-Cysteine",
+              "url": "/drugs/l-cysteine/"
+            },
+            {
               "slug": "salbutamol",
               "name": "Salbutamol",
               "url": "/drugs/salbutamol/"
@@ -30130,6 +31695,11 @@
               "slug": "isoprenaline",
               "name": "Isoprenaline",
               "url": "/drugs/isoprenaline/"
+            },
+            {
+              "slug": "l-cysteine",
+              "name": "L-Cysteine",
+              "url": "/drugs/l-cysteine/"
             },
             {
               "slug": "salbutamol",
@@ -31040,6 +32610,11 @@
               "url": "/drugs/rifampicin/"
             },
             {
+              "slug": "rifampin",
+              "name": "Rifampin",
+              "url": "/drugs/rifampin/"
+            },
+            {
               "slug": "rivaroxaban",
               "name": "Rivaroxaban",
               "url": "/drugs/rivaroxaban/"
@@ -31309,6 +32884,11 @@
               "url": "/drugs/ioversol/"
             },
             {
+              "slug": "isosorbide-5-mononitrate",
+              "name": "Isosorbide-5-Mononitrate",
+              "url": "/drugs/isosorbide-5-mononitrate/"
+            },
+            {
               "slug": "milrinone",
               "name": "Milrinone",
               "url": "/drugs/milrinone/"
@@ -31517,6 +33097,11 @@
               "slug": "rifampicin",
               "name": "Rifampicin",
               "url": "/drugs/rifampicin/"
+            },
+            {
+              "slug": "rifampin",
+              "name": "Rifampin",
+              "url": "/drugs/rifampin/"
             },
             {
               "slug": "rivaroxaban",
@@ -31751,6 +33336,11 @@
               "slug": "rifampicin",
               "name": "Rifampicin",
               "url": "/drugs/rifampicin/"
+            },
+            {
+              "slug": "rifampin",
+              "name": "Rifampin",
+              "url": "/drugs/rifampin/"
             },
             {
               "slug": "rivaroxaban",
@@ -32085,6 +33675,11 @@
               "url": "/drugs/rifampicin/"
             },
             {
+              "slug": "rifampin",
+              "name": "Rifampin",
+              "url": "/drugs/rifampin/"
+            },
+            {
               "slug": "rivaroxaban",
               "name": "Rivaroxaban",
               "url": "/drugs/rivaroxaban/"
@@ -32268,6 +33863,11 @@
               "slug": "rifampicin",
               "name": "Rifampicin",
               "url": "/drugs/rifampicin/"
+            },
+            {
+              "slug": "rifampin",
+              "name": "Rifampin",
+              "url": "/drugs/rifampin/"
             },
             {
               "slug": "rivaroxaban",
@@ -32709,6 +34309,11 @@
               "url": "/drugs/rifampicin/"
             },
             {
+              "slug": "rifampin",
+              "name": "Rifampin",
+              "url": "/drugs/rifampin/"
+            },
+            {
               "slug": "rivaroxaban",
               "name": "Rivaroxaban",
               "url": "/drugs/rivaroxaban/"
@@ -32923,6 +34528,11 @@
               "slug": "rifampicin",
               "name": "Rifampicin",
               "url": "/drugs/rifampicin/"
+            },
+            {
+              "slug": "rifampin",
+              "name": "Rifampin",
+              "url": "/drugs/rifampin/"
             },
             {
               "slug": "rivaroxaban",
@@ -33763,6 +35373,11 @@
               "url": "/drugs/ioversol/"
             },
             {
+              "slug": "isosorbide-5-mononitrate",
+              "name": "Isosorbide-5-Mononitrate",
+              "url": "/drugs/isosorbide-5-mononitrate/"
+            },
+            {
               "slug": "milrinone",
               "name": "Milrinone",
               "url": "/drugs/milrinone/"
@@ -34123,6 +35738,11 @@
               "url": "/drugs/ioversol/"
             },
             {
+              "slug": "isosorbide-5-mononitrate",
+              "name": "Isosorbide-5-Mononitrate",
+              "url": "/drugs/isosorbide-5-mononitrate/"
+            },
+            {
               "slug": "milrinone",
               "name": "Milrinone",
               "url": "/drugs/milrinone/"
@@ -34360,6 +35980,11 @@
               "slug": "ioversol",
               "name": "Ioversol",
               "url": "/drugs/ioversol/"
+            },
+            {
+              "slug": "isosorbide-5-mononitrate",
+              "name": "Isosorbide-5-Mononitrate",
+              "url": "/drugs/isosorbide-5-mononitrate/"
             },
             {
               "slug": "milrinone",
@@ -34840,6 +36465,11 @@
               "slug": "sincalide",
               "name": "Sincalide",
               "url": "/drugs/sincalide/"
+            },
+            {
+              "slug": "ursodiol",
+              "name": "Ursodiol",
+              "url": "/drugs/ursodiol/"
             }
           ]
         }
@@ -37154,6 +38784,11 @@
               "slug": "l-lysine",
               "name": "L-Lysine",
               "url": "/drugs/l-lysine/"
+            },
+            {
+              "slug": "lysine",
+              "name": "Lysine",
+              "url": "/drugs/lysine/"
             }
           ]
         }
@@ -37461,6 +39096,11 @@
               "url": "/drugs/rifampicin/"
             },
             {
+              "slug": "rifampin",
+              "name": "Rifampin",
+              "url": "/drugs/rifampin/"
+            },
+            {
               "slug": "rivaroxaban",
               "name": "Rivaroxaban",
               "url": "/drugs/rivaroxaban/"
@@ -37631,6 +39271,11 @@
           "name": "diabetic retinopathy",
           "keyword": "diabetic retinopathy",
           "related_drugs": [
+            {
+              "slug": "beta_carotene",
+              "name": "Beta Carotene",
+              "url": "/drugs/beta_carotene/"
+            },
             {
               "slug": "butamben",
               "name": "Butamben",
@@ -38245,6 +39890,11 @@
               "url": "/drugs/cysteine/"
             },
             {
+              "slug": "l-cysteine",
+              "name": "L-Cysteine",
+              "url": "/drugs/l-cysteine/"
+            },
+            {
               "slug": "phenol",
               "name": "Phenol",
               "url": "/drugs/phenol/"
@@ -38732,6 +40382,11 @@
               "slug": "fluorometholone",
               "name": "Fluorometholone",
               "url": "/drugs/fluorometholone/"
+            },
+            {
+              "slug": "gramicidin",
+              "name": "Gramicidin",
+              "url": "/drugs/gramicidin/"
             },
             {
               "slug": "streptomycin",
@@ -40656,6 +42311,11 @@
               "url": "/drugs/ioversol/"
             },
             {
+              "slug": "isosorbide-5-mononitrate",
+              "name": "Isosorbide-5-Mononitrate",
+              "url": "/drugs/isosorbide-5-mononitrate/"
+            },
+            {
               "slug": "milrinone",
               "name": "Milrinone",
               "url": "/drugs/milrinone/"
@@ -40835,6 +42495,11 @@
               "url": "/drugs/ioversol/"
             },
             {
+              "slug": "isosorbide-5-mononitrate",
+              "name": "Isosorbide-5-Mononitrate",
+              "url": "/drugs/isosorbide-5-mononitrate/"
+            },
+            {
               "slug": "milrinone",
               "name": "Milrinone",
               "url": "/drugs/milrinone/"
@@ -40992,6 +42657,11 @@
               "url": "/drugs/ioversol/"
             },
             {
+              "slug": "isosorbide-5-mononitrate",
+              "name": "Isosorbide-5-Mononitrate",
+              "url": "/drugs/isosorbide-5-mononitrate/"
+            },
+            {
               "slug": "milrinone",
               "name": "Milrinone",
               "url": "/drugs/milrinone/"
@@ -41090,6 +42760,11 @@
               "slug": "ioversol",
               "name": "Ioversol",
               "url": "/drugs/ioversol/"
+            },
+            {
+              "slug": "isosorbide-5-mononitrate",
+              "name": "Isosorbide-5-Mononitrate",
+              "url": "/drugs/isosorbide-5-mononitrate/"
             },
             {
               "slug": "milrinone",
@@ -42743,6 +44418,11 @@
               "url": "/drugs/isoprenaline/"
             },
             {
+              "slug": "l-cysteine",
+              "name": "L-Cysteine",
+              "url": "/drugs/l-cysteine/"
+            },
+            {
               "slug": "salbutamol",
               "name": "Salbutamol",
               "url": "/drugs/salbutamol/"
@@ -42946,6 +44626,11 @@
               "slug": "isoprenaline",
               "name": "Isoprenaline",
               "url": "/drugs/isoprenaline/"
+            },
+            {
+              "slug": "l-cysteine",
+              "name": "L-Cysteine",
+              "url": "/drugs/l-cysteine/"
             },
             {
               "slug": "salbutamol",
@@ -43613,6 +45298,11 @@
               "url": "/drugs/rifampicin/"
             },
             {
+              "slug": "rifampin",
+              "name": "Rifampin",
+              "url": "/drugs/rifampin/"
+            },
+            {
               "slug": "rivaroxaban",
               "name": "Rivaroxaban",
               "url": "/drugs/rivaroxaban/"
@@ -43796,6 +45486,11 @@
               "slug": "rifampicin",
               "name": "Rifampicin",
               "url": "/drugs/rifampicin/"
+            },
+            {
+              "slug": "rifampin",
+              "name": "Rifampin",
+              "url": "/drugs/rifampin/"
             },
             {
               "slug": "rivaroxaban",
@@ -44802,6 +46497,11 @@
               "url": "/drugs/ioversol/"
             },
             {
+              "slug": "isosorbide-5-mononitrate",
+              "name": "Isosorbide-5-Mononitrate",
+              "url": "/drugs/isosorbide-5-mononitrate/"
+            },
+            {
               "slug": "milrinone",
               "name": "Milrinone",
               "url": "/drugs/milrinone/"
@@ -44921,6 +46621,11 @@
               "url": "/drugs/ioversol/"
             },
             {
+              "slug": "isosorbide-5-mononitrate",
+              "name": "Isosorbide-5-Mononitrate",
+              "url": "/drugs/isosorbide-5-mononitrate/"
+            },
+            {
               "slug": "milrinone",
               "name": "Milrinone",
               "url": "/drugs/milrinone/"
@@ -45019,6 +46724,11 @@
               "slug": "ioversol",
               "name": "Ioversol",
               "url": "/drugs/ioversol/"
+            },
+            {
+              "slug": "isosorbide-5-mononitrate",
+              "name": "Isosorbide-5-Mononitrate",
+              "url": "/drugs/isosorbide-5-mononitrate/"
             },
             {
               "slug": "milrinone",
@@ -46164,6 +47874,11 @@
               "url": "/drugs/ioversol/"
             },
             {
+              "slug": "isosorbide-5-mononitrate",
+              "name": "Isosorbide-5-Mononitrate",
+              "url": "/drugs/isosorbide-5-mononitrate/"
+            },
+            {
               "slug": "milrinone",
               "name": "Milrinone",
               "url": "/drugs/milrinone/"
@@ -46333,6 +48048,11 @@
               "slug": "rifampicin",
               "name": "Rifampicin",
               "url": "/drugs/rifampicin/"
+            },
+            {
+              "slug": "rifampin",
+              "name": "Rifampin",
+              "url": "/drugs/rifampin/"
             },
             {
               "slug": "rivaroxaban",
@@ -46598,6 +48318,11 @@
               "url": "/drugs/dextroamphetamine/"
             },
             {
+              "slug": "l-tyrosine",
+              "name": "L-Tyrosine",
+              "url": "/drugs/l-tyrosine/"
+            },
+            {
               "slug": "solriamfetol",
               "name": "Solriamfetol",
               "url": "/drugs/solriamfetol/"
@@ -46656,6 +48381,11 @@
               "slug": "dextroamphetamine",
               "name": "Dextroamphetamine",
               "url": "/drugs/dextroamphetamine/"
+            },
+            {
+              "slug": "l-tyrosine",
+              "name": "L-Tyrosine",
+              "url": "/drugs/l-tyrosine/"
             },
             {
               "slug": "solriamfetol",
@@ -46818,6 +48548,11 @@
               "url": "/drugs/dextroamphetamine/"
             },
             {
+              "slug": "l-tyrosine",
+              "name": "L-Tyrosine",
+              "url": "/drugs/l-tyrosine/"
+            },
+            {
               "slug": "solriamfetol",
               "name": "Solriamfetol",
               "url": "/drugs/solriamfetol/"
@@ -46851,6 +48586,11 @@
               "slug": "dextroamphetamine",
               "name": "Dextroamphetamine",
               "url": "/drugs/dextroamphetamine/"
+            },
+            {
+              "slug": "l-tyrosine",
+              "name": "L-Tyrosine",
+              "url": "/drugs/l-tyrosine/"
             },
             {
               "slug": "solriamfetol",
@@ -46951,6 +48691,11 @@
               "url": "/drugs/dextroamphetamine/"
             },
             {
+              "slug": "l-tyrosine",
+              "name": "L-Tyrosine",
+              "url": "/drugs/l-tyrosine/"
+            },
+            {
               "slug": "solriamfetol",
               "name": "Solriamfetol",
               "url": "/drugs/solriamfetol/"
@@ -46990,6 +48735,11 @@
               "url": "/drugs/dextroamphetamine/"
             },
             {
+              "slug": "l-tyrosine",
+              "name": "L-Tyrosine",
+              "url": "/drugs/l-tyrosine/"
+            },
+            {
               "slug": "solriamfetol",
               "name": "Solriamfetol",
               "url": "/drugs/solriamfetol/"
@@ -47025,6 +48775,11 @@
               "url": "/drugs/dextroamphetamine/"
             },
             {
+              "slug": "l-tyrosine",
+              "name": "L-Tyrosine",
+              "url": "/drugs/l-tyrosine/"
+            },
+            {
               "slug": "solriamfetol",
               "name": "Solriamfetol",
               "url": "/drugs/solriamfetol/"
@@ -47058,6 +48813,11 @@
               "slug": "dextroamphetamine",
               "name": "Dextroamphetamine",
               "url": "/drugs/dextroamphetamine/"
+            },
+            {
+              "slug": "l-tyrosine",
+              "name": "L-Tyrosine",
+              "url": "/drugs/l-tyrosine/"
             },
             {
               "slug": "solriamfetol",
@@ -47384,6 +49144,11 @@
               "slug": "bendamustine",
               "name": "Bendamustine",
               "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "chlormethine",
+              "name": "Chlormethine",
+              "url": "/drugs/chlormethine/"
             },
             {
               "slug": "dactinomycin",
@@ -49146,6 +50911,11 @@
               "url": "/drugs/dextroamphetamine/"
             },
             {
+              "slug": "l-tyrosine",
+              "name": "L-Tyrosine",
+              "url": "/drugs/l-tyrosine/"
+            },
+            {
               "slug": "solriamfetol",
               "name": "Solriamfetol",
               "url": "/drugs/solriamfetol/"
@@ -49204,6 +50974,11 @@
               "slug": "dextroamphetamine",
               "name": "Dextroamphetamine",
               "url": "/drugs/dextroamphetamine/"
+            },
+            {
+              "slug": "l-tyrosine",
+              "name": "L-Tyrosine",
+              "url": "/drugs/l-tyrosine/"
             },
             {
               "slug": "solriamfetol",
@@ -49295,6 +51070,11 @@
               "url": "/drugs/dextroamphetamine/"
             },
             {
+              "slug": "l-tyrosine",
+              "name": "L-Tyrosine",
+              "url": "/drugs/l-tyrosine/"
+            },
+            {
               "slug": "solriamfetol",
               "name": "Solriamfetol",
               "url": "/drugs/solriamfetol/"
@@ -49355,6 +51135,11 @@
               "url": "/drugs/dextroamphetamine/"
             },
             {
+              "slug": "l-tyrosine",
+              "name": "L-Tyrosine",
+              "url": "/drugs/l-tyrosine/"
+            },
+            {
               "slug": "solriamfetol",
               "name": "Solriamfetol",
               "url": "/drugs/solriamfetol/"
@@ -49388,6 +51173,11 @@
               "slug": "dextroamphetamine",
               "name": "Dextroamphetamine",
               "url": "/drugs/dextroamphetamine/"
+            },
+            {
+              "slug": "l-tyrosine",
+              "name": "L-Tyrosine",
+              "url": "/drugs/l-tyrosine/"
             },
             {
               "slug": "solriamfetol",
@@ -49425,6 +51215,11 @@
               "url": "/drugs/dextroamphetamine/"
             },
             {
+              "slug": "l-tyrosine",
+              "name": "L-Tyrosine",
+              "url": "/drugs/l-tyrosine/"
+            },
+            {
               "slug": "solriamfetol",
               "name": "Solriamfetol",
               "url": "/drugs/solriamfetol/"
@@ -49458,6 +51253,11 @@
               "slug": "dextroamphetamine",
               "name": "Dextroamphetamine",
               "url": "/drugs/dextroamphetamine/"
+            },
+            {
+              "slug": "l-tyrosine",
+              "name": "L-Tyrosine",
+              "url": "/drugs/l-tyrosine/"
             },
             {
               "slug": "solriamfetol",
@@ -49512,6 +51312,11 @@
               "slug": "dextroamphetamine",
               "name": "Dextroamphetamine",
               "url": "/drugs/dextroamphetamine/"
+            },
+            {
+              "slug": "l-tyrosine",
+              "name": "L-Tyrosine",
+              "url": "/drugs/l-tyrosine/"
             },
             {
               "slug": "solriamfetol",
@@ -52132,6 +53937,11 @@
               "slug": "indacaterol",
               "name": "Indacaterol",
               "url": "/drugs/indacaterol/"
+            },
+            {
+              "slug": "isosorbide-5-mononitrate",
+              "name": "Isosorbide-5-Mononitrate",
+              "url": "/drugs/isosorbide-5-mononitrate/"
             },
             {
               "slug": "ivabradine",

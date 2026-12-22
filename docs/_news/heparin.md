@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Heparin. 2 predicted indications."
 permalink: /news/heparin/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-22
 ---
 
 # Heparin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Heparin?">
-<strong>Heparin</strong> currently has <strong>7 news articles</strong>, with 2 predicted indications.
+<strong>Heparin</strong> currently has <strong>8 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ This page combines the AI-predicted indications for Heparin with the latest heal
 <p><a href="{{ '/drugs/heparin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (7)
+## Related News (8)
+
+### [Adult with deep vein thrombosis moved to intensive care unit, Rocky Mount NC - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPVkRwb2lISWQtbnVoQzM0VC1VUFVjdVFLT3ZrdE9IcWx0LUVVSlBPbC01dDdLcGJncW9HaTVNRTVLY3d1TWtEbmdxSzczQ3NqNHpMdGRTUVBVYnVJenp1MDZqYmVCa3NNdkUwZVNtZHpLa2RjY2FQUGh0MV9qclpfWTBOR0taT25Dbk1hRWpWd0xkUk43VEVLS2Z1UmU4SDlEQXhSYTRtY1hXTmlTMjlyZ20tc1JheDNNaDRWNEg0bjlyTUNmOXFoV0laNFlmYW5YX05KNw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">deep vein thrombosis</span>
+
+<span class="news-basis">Link: “deep vein thrombosis” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPVkRwb2lISWQtbnVoQzM0VC1VUFVjdVFLT3ZrdE9IcWx0LUVVSlBPbC01dDdLcGJncW9HaTVNRTVLY3d1TWtEbmdxSzczQ3NqNHpMdGRTUVBVYnVJenp1MDZqYmVCa3NNdkUwZVNtZHpLa2RjY2FQUGh0MV9qclpfWTBOR0taT25Dbk1hRWpWd0xkUk43VEVLS2Z1UmU4SDlEQXhSYTRtY1hXTmlTMjlyZ20tc1JheDNNaDRWNEg0bjlyTUNmOXFoV0laNFlmYW5YX05KNw?oc=5)
+
+---
 
 ### [Venous thromboembolism prevention through... : Nursing Made Incredibly Easy!](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNaXVQMkx5OGpjZm9VZFpjZ3FXWmJwZjZ5SmhMdGt1bW5ZMlNVb0dYaWFsaUkzUENXbGNHam9oQ1FzSDhiQTczX2lCZUN6UGxyNWsyWng3US1MYVpQUDQtQU9JWWpib1NDQ2k5azdyVHZNalUwb2Zad3dMQ2VLY3cxQmtZNkJRb2NlWkFIUzBycUpNVEEzQXVxSmJIR3ZhZ2VhTTFfbFhWWTBmT1ZvMmhsTEw1SXRlRFBpSldWY1VmTWFvVDFjUm4zZktseUJ6Q0xKbUd4VFZWcmZtS0tvaXpUNWN3?oc=5)
 

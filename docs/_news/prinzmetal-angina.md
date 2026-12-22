@@ -3,9 +3,9 @@ layout: default
 title: "vasospastic angina (prinzmetal angina) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about vasospastic angina (prinzmetal angina). 1 articles, 18 related drugs."
+description: "Health news about vasospastic angina (prinzmetal angina). 1 articles, 24 related drugs."
 permalink: /news/prinzmetal-angina/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # vasospastic angina (prinzmetal angina) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="What news is there about vasospastic angina (prinzmetal angina)?">
-<strong>vasospastic angina (prinzmetal angina)</strong> currently has <strong>1 news articles</strong> and 18 related drugs.
+<strong>vasospastic angina (prinzmetal angina)</strong> currently has <strong>1 news articles</strong> and 24 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -40,6 +40,7 @@ This page brings together the latest health news about “vasospastic angina” 
 <li><a href="{{ '/drugs/sincalide/' | relative_url }}">Sincalide</a></li>
 <li><a href="{{ '/drugs/siponimod/' | relative_url }}">Siponimod</a></li>
 <li><a href="{{ '/drugs/telmisartan/' | relative_url }}">Telmisartan</a></li>
+<li><a href="{{ '/drugs/thyroid/' | relative_url }}">Thyroid</a></li>
 <li><a href="{{ '/drugs/valsartan/' | relative_url }}">Valsartan</a></li>
 </ul>
 </div>

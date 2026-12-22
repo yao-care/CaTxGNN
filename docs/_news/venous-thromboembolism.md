@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "pulmonary embolism (venous thromboembolism) News"
+title: "deep vein thrombosis (venous thromboembolism) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about pulmonary embolism (venous thromboembolism). 7 articles, 4 related drugs."
+description: "Health news about deep vein thrombosis (venous thromboembolism). 8 articles, 5 related drugs."
 permalink: /news/venous-thromboembolism/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-22
 ---
 
-# pulmonary embolism (venous thromboembolism) News
+# deep vein thrombosis (venous thromboembolism) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about pulmonary embolism (venous thromboembolism)?">
-<strong>pulmonary embolism (venous thromboembolism)</strong> currently has <strong>7 news articles</strong> and 4 related drugs.
+<p class="key-answer" data-question="What news is there about deep vein thrombosis (venous thromboembolism)?">
+<strong>deep vein thrombosis (venous thromboembolism)</strong> currently has <strong>8 news articles</strong> and 5 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “pulmonary embolism” and lists the drugs in the CaTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “deep vein thrombosis” and lists the drugs in the CaTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -40,7 +40,15 @@ This page brings together the latest health news about “pulmonary embolism” 
 </ul>
 </div>
 
-## Related News (7)
+## Related News (8)
+
+### [Adult with deep vein thrombosis moved to intensive care unit, Rocky Mount NC - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPVkRwb2lISWQtbnVoQzM0VC1VUFVjdVFLT3ZrdE9IcWx0LUVVSlBPbC01dDdLcGJncW9HaTVNRTVLY3d1TWtEbmdxSzczQ3NqNHpMdGRTUVBVYnVJenp1MDZqYmVCa3NNdkUwZVNtZHpLa2RjY2FQUGh0MV9qclpfWTBOR0taT25Dbk1hRWpWd0xkUk43VEVLS2Z1UmU4SDlEQXhSYTRtY1hXTmlTMjlyZ20tc1JheDNNaDRWNEg0bjlyTUNmOXFoV0laNFlmYW5YX05KNw?oc=5)
+
+2026-12-21
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPVkRwb2lISWQtbnVoQzM0VC1VUFVjdVFLT3ZrdE9IcWx0LUVVSlBPbC01dDdLcGJncW9HaTVNRTVLY3d1TWtEbmdxSzczQ3NqNHpMdGRTUVBVYnVJenp1MDZqYmVCa3NNdkUwZVNtZHpLa2RjY2FQUGh0MV9qclpfWTBOR0taT25Dbk1hRWpWd0xkUk43VEVLS2Z1UmU4SDlEQXhSYTRtY1hXTmlTMjlyZ20tc1JheDNNaDRWNEg0bjlyTUNmOXFoV0laNFlmYW5YX05KNw?oc=5)
+
+---
 
 ### [Venous thromboembolism prevention through... : Nursing Made Incredibly Easy!](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNaXVQMkx5OGpjZm9VZFpjZ3FXWmJwZjZ5SmhMdGt1bW5ZMlNVb0dYaWFsaUkzUENXbGNHam9oQ1FzSDhiQTczX2lCZUN6UGxyNWsyWng3US1MYVpQUDQtQU9JWWpib1NDQ2k5azdyVHZNalUwb2Zad3dMQ2VLY3cxQmtZNkJRb2NlWkFIUzBycUpNVEEzQXVxSmJIR3ZhZ2VhTTFfbFhWWTBmT1ZvMmhsTEw1SXRlRFBpSldWY1VmTWFvVDFjUm4zZktseUJ6Q0xKbUd4VFZWcmZtS0tvaXpUNWN3?oc=5)
 

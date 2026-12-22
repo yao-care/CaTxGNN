@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Vancomycin. 10 predicted indications."
 permalink: /news/vancomycin/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Vancomycin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="What news is there about Vancomycin?">
-<strong>Vancomycin</strong> currently has <strong>22 news articles</strong>, with 10 predicted indications.
+<strong>Vancomycin</strong> currently has <strong>24 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ This page combines the AI-predicted indications for Vancomycin with the latest h
 <p><a href="{{ '/drugs/vancomycin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (22)
+## Related News (24)
+
+### [Bowel wall thickness measured by intestinal ultrasound as a marker of endoscopic disease activity in patients with Crohn's disease](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQcTgyRkY4aEdEeWpoLVdzTHpnbHl2QzJkQkVwNUFiajF4OTJ4MnBHVVcteVpSMVpudWJuaGVXXzVBM3MwdVA0YnI4dXlqOXRMRVA4YnBzOVR0U1o1a1pqUFh0aFVoTjE1X09sZkczUkZrNzcyTUV3X25BUE5zaHFYa0RBS1BXanBubFFfWHI0LUZkaUxud0VoblU4LUYxQWlSM3U3dEFjSG8tMkx3dGRjemVZYWFndmhWbkljM3cwVktvWUpaamlPSmR5TmxOOFl4amprVnpVN2NraGlRRkE?oc=5)
+
+2026-12-21 <span class="news-indication-tag">Crohn's</span>
+
+<span class="news-basis">Link: “Crohn's” → original (approved) indication</span>
+
+Source: [www.elsevier.com](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQcTgyRkY4aEdEeWpoLVdzTHpnbHl2QzJkQkVwNUFiajF4OTJ4MnBHVVcteVpSMVpudWJuaGVXXzVBM3MwdVA0YnI4dXlqOXRMRVA4YnBzOVR0U1o1a1pqUFh0aFVoTjE1X09sZkczUkZrNzcyTUV3X25BUE5zaHFYa0RBS1BXanBubFFfWHI0LUZkaUxud0VoblU4LUYxQWlSM3U3dEFjSG8tMkx3dGRjemVZYWFndmhWbkljM3cwVktvWUpaamlPSmR5TmxOOFl4amprVnpVN2NraGlRRkE?oc=5)
+
+---
+
+### [‘Diet Stacking’ for Inflammatory Bowel Disease (IBD): Can It Help? - Everyday Health](https://news.google.com/rss/articles/CBMigwFBVV95cUxOeWZieVVVeHVrQnViZmwtY2dQdWdwYjZkMzFBZ1N2QWtZcnRNT1VfS1ZrNnRSc1dGbFlSSEs4Z09EaW1FbGxJS3d4ajl0QWNDSi1KMWp6ZW1ibXBvcHpvSkJNNVF1RXU5U1FyR2dZQlpMdHFmNXc3aEZNc2RLRHUxNk1Xaw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">inflammatory bowel disease</span>
+
+<span class="news-basis">Link: “inflammatory bowel disease” → original (approved) indication</span>
+
+Source: [Everyday Health](https://news.google.com/rss/articles/CBMigwFBVV95cUxOeWZieVVVeHVrQnViZmwtY2dQdWdwYjZkMzFBZ1N2QWtZcnRNT1VfS1ZrNnRSc1dGbFlSSEs4Z09EaW1FbGxJS3d4ajl0QWNDSi1KMWp6ZW1ibXBvcHpvSkJNNVF1RXU5U1FyR2dZQlpMdHFmNXc3aEZNc2RLRHUxNk1Xaw?oc=5)
+
+---
 
 ### [Five crore children to get typhoid vaccine - New Age BD](https://news.google.com/rss/articles/CBMikgFBVV95cUxPVWpVRWFTS0o4Qm4zc3BHWm00Wng5NDhTZ0FLQ1pTaFNpUlRmTU50d1p5anVaOUNTdExaZ0NRVjJaR3ZuTUZtQkl2Smpvamk2dGhDTGxDYkJtdmVpTUVyaUQ5cF9ZdC1jSU9Yd0hXRnltWTR0Y2JQOE85aTJFYk1BbVFSOGotNU5fdFNJNTJzVkZTUQ?oc=5)
 

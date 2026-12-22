@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Dalteparin?">
-<strong>Dalteparin</strong> currently has <strong>8 news articles</strong>, with 5 predicted indications.
+<strong>Dalteparin</strong> currently has <strong>9 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ This page combines the AI-predicted indications for Dalteparin with the latest h
 <p><a href="{{ '/drugs/dalteparin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (8)
+## Related News (9)
+
+### [Adult with deep vein thrombosis moved to intensive care unit, Rocky Mount NC - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPVkRwb2lISWQtbnVoQzM0VC1VUFVjdVFLT3ZrdE9IcWx0LUVVSlBPbC01dDdLcGJncW9HaTVNRTVLY3d1TWtEbmdxSzczQ3NqNHpMdGRTUVBVYnVJenp1MDZqYmVCa3NNdkUwZVNtZHpLa2RjY2FQUGh0MV9qclpfWTBOR0taT25Dbk1hRWpWd0xkUk43VEVLS2Z1UmU4SDlEQXhSYTRtY1hXTmlTMjlyZ20tc1JheDNNaDRWNEg0bjlyTUNmOXFoV0laNFlmYW5YX05KNw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">deep vein thrombosis</span>
+
+<span class="news-basis">Link: “deep vein thrombosis” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPVkRwb2lISWQtbnVoQzM0VC1VUFVjdVFLT3ZrdE9IcWx0LUVVSlBPbC01dDdLcGJncW9HaTVNRTVLY3d1TWtEbmdxSzczQ3NqNHpMdGRTUVBVYnVJenp1MDZqYmVCa3NNdkUwZVNtZHpLa2RjY2FQUGh0MV9qclpfWTBOR0taT25Dbk1hRWpWd0xkUk43VEVLS2Z1UmU4SDlEQXhSYTRtY1hXTmlTMjlyZ20tc1JheDNNaDRWNEg0bjlyTUNmOXFoV0laNFlmYW5YX05KNw?oc=5)
+
+---
 
 ### [Interviews Map Symptoms and Daily Burdens of Painful Neuropathy](https://news.google.com/rss/articles/CBMikgFBVV95cUxOM0NvVHR2bHZ4MHdpQXczYmRFR1U0c2xHenBzdFY1YUFwQVlxbnJkOTRiMXg5akVlaDFJXzk4MzRHLV9XY3NON1RONGVNN2tiT3ZrcjJiXzJuWDNuekZOQ1dwYjBVVi1NNXQ0X21kUDJyaklwV0djbGFSNzZ4Y3Q5dHBHMU9VaXR0cmF6Rjk5cVpidw?oc=5)
 

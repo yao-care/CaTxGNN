@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Tretinoin?">
-<strong>Tretinoin</strong> currently has <strong>41 news articles</strong>, with 9 predicted indications.
+<strong>Tretinoin</strong> currently has <strong>43 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Tretinoin with the latest he
 <p><a href="{{ '/drugs/tretinoin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (41)
+## Related News (43)
 
 ### [Small steps to relieve osteoarthritis pain](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPam9QakNlZUJoSU9aNmRYOXpmd0hXYTJNYUZxVmxZYU50ZEhYWEw1bS1leHYwY1I3cDVISWlJRTF2M2ppZjM4RnF3cTVsMnpPYldCNWI0b196NFRySGp4OG14RG5vaWlnUjRiWGxnaTJ2dDh3VFlvQTRpTkpzTW9Xd3A5SGFyWXhveE1VampXOHByMXBNOEpJWkN0djA2TlRZcld4eDREaGU?oc=5)
 
@@ -70,6 +70,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNc
 <span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
 
 Source: [SSBCrack](https://news.google.com/rss/articles/CBMiowFBVV95cUxOT3RqTzNPTUt4OGw4dnlHU3h1UUpYcHpSWDhxWS1RaU40bUdBSXV3MG9pSHdKcDZHQmJnSVFxWUU5V3M2NkEwaVRsdTRZZHQzeDFOTWdwdGVTMEs3MGZWWGZwTFZWMGp1TnpxZi0wZzFYSGFhOE9NUkQxVXRJWlRXeElFRVJqU21DdGp1SzJ0aUJlVjNFRm1XUy0tMktuZHBLcEFv?oc=5)
+
+---
+
+### [PTCy-Based Prophylaxis Reduces Acute and Chronic GVHD After Matched Related Donor Transplant in Acute Leukemia](https://news.google.com/rss/articles/CBMivAFBVV95cUxQNXowSlFIQ0sxeUFqTTdzZ3BiU0lLdDhON1hUSVVJeTRwV0NxNWdGcFdyb05yOE16bUpiZmZLNkJlUVViT2tCRzd4NDRiNXZGQXdkSnBwd1R6WldWbmh4SVFLSnQ3LVVqRUxtOE96OWlyTmhsZFk3WU42R0RhWTFJQnRicUxRemxGTXVUak40dWJUU29NcDdHdUdVS1Jsb2VZZWZGeS1IR2hkRWZVdExDOEtuLWJXb3AwV2lfdw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">leukemia</span>
+
+<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
+
+Source: [OncLive](https://news.google.com/rss/articles/CBMivAFBVV95cUxQNXowSlFIQ0sxeUFqTTdzZ3BiU0lLdDhON1hUSVVJeTRwV0NxNWdGcFdyb05yOE16bUpiZmZLNkJlUVViT2tCRzd4NDRiNXZGQXdkSnBwd1R6WldWbmh4SVFLSnQ3LVVqRUxtOE96OWlyTmhsZFk3WU42R0RhWTFJQnRicUxRemxGTXVUak40dWJUU29NcDdHdUdVS1Jsb2VZZWZGeS1IR2hkRWZVdExDOEtuLWJXb3AwV2lfdw?oc=5)
 
 ---
 
@@ -120,6 +130,16 @@ Source: [MedCity News](https://news.google.com/rss/articles/CBMimgFBVV95cUxOWmcz
 <span class="news-basis">Link: “leukemia” → original (approved) indication</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiowFBVV95cUxNUzllbWx0Z2tiNDNXR1VUeUdQTmVGakR1M1VzRVhTb3lpQ0NxQUVid3hJaDNTZ1NpaHpOcE80R2pQUGpWa0hDNHhqU0padzBLa3I0NnB6d0U0eU9nanlhbmZzR0x1dUFHR1ZZMC0yb1lTekJWS3A5OVRBbFF4TlNzWU05YW45czVvZGVBOWRNV3ZmWmhIOHpOT3dDSVZmdXJvQ0ww?oc=5)
+
+---
+
+### [Miracell’s SMART M-CELL System Demonstrates Clinical Efficacy in Treating End-Stage Knee Osteoarthritis - The Detroit News](https://news.google.com/rss/articles/CBMi7wFBVV95cUxOaGY4WU5qMmowa29ERVVsYWtPMGxNNEF5TVRpbEJ6NU0wdWRjNURHSldteEFFaGtKcWl2U1lZdDVWdFVYT0dfUy1hRmVsTDZtY2J6RThadHhkZXJ5NjRyVzhjNXZOX1c2RjRwSUhfNGpJT2stZkhPU0pBMGJFai00TlczUWlUQlRFYjFZSm9qYlZmOUF1b3lrZ0ZrZHB0Q2JNRjQwQVFFbzQtdnZEcXJKVTVDWkFLX1RSQ3hjTWVmT1NwWWgtaGw4aW44R25TOVBBVGM0RDY0ektCU0tmWHdPNXNmdzNXZWYzdzliSlQ2dw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [The Detroit News](https://news.google.com/rss/articles/CBMi7wFBVV95cUxOaGY4WU5qMmowa29ERVVsYWtPMGxNNEF5TVRpbEJ6NU0wdWRjNURHSldteEFFaGtKcWl2U1lZdDVWdFVYT0dfUy1hRmVsTDZtY2J6RThadHhkZXJ5NjRyVzhjNXZOX1c2RjRwSUhfNGpJT2stZkhPU0pBMGJFai00TlczUWlUQlRFYjFZSm9qYlZmOUF1b3lrZ0ZrZHB0Q2JNRjQwQVFFbzQtdnZEcXJKVTVDWkFLX1RSQ3hjTWVmT1NwWWgtaGw4aW44R25TOVBBVGM0RDY0ektCU0tmWHdPNXNmdzNXZWYzdzliSlQ2dw?oc=5)
 
 ---
 

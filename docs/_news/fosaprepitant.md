@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Fosaprepitant. 10 predicted indications."
 permalink: /news/fosaprepitant/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-22
 ---
 
 # Fosaprepitant News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Fosaprepitant?">
-<strong>Fosaprepitant</strong> currently has <strong>22 news articles</strong>, with 10 predicted indications.
+<strong>Fosaprepitant</strong> currently has <strong>25 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Fosaprepitant with the lates
 <p><a href="{{ '/drugs/fosaprepitant/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (22)
+## Related News (25)
 
 ### [From Seaside Lab to Leprosy Hospital: The Wild History of Penikese Island - 1420 WBSM](https://news.google.com/rss/articles/CBMic0FVX3lxTFBpclJHLVExY2hXX3NFV1g1U190X1lOdFUwa0hZdkJZUV8yY3V2bFNlR1U4OFhKOWNNbVQ4VWVhTjNVeWZMb2FoeE1kNnR0OEhIcVJGNGFwRVljT2hKSkZicjRSb0tJc1Y2ejh4ODRDQ2U3a00?oc=5)
 
@@ -71,6 +71,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMingFBVV95cUxQc
 <span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L5)</span>
 
 Source: [Graphic Online](https://news.google.com/rss/articles/CBMisAFBVV95cUxNUHJDOVBUV2xJWFlabVBTWHdxemktTjZ3LW5Da19vQi0tYWlkVWhEWWVYeGplcjAtcHFtRkZ1R2F6ZmFibHBZckFPZGpNeF9OYTNnOGtvR2V5QjZ3T29JU2s2QTZvM3EwdVBSeEc1TzU5X3I4d0sxYTEtcURQY3ZVbE9yemZ3UktUOUFfQXVTX2dDcDVsN0w4N0NyMXZHeHpVVnlQMzg2SGxnS2N2UHAzOQ?oc=5)
+
+---
+
+### [CSF Chloride Linked to Outcomes in Cryptococcal Meningitis Study](https://news.google.com/rss/articles/CBMikwFBVV95cUxPR0hhWVBwQld1ZWU2YlR5d1VHaGF0TU5lMk42NWhCVTZDc2lSanB2UzdVb0RUVkVqVWpmbnVidUFwZFV6QmRCa1ZfSVV3bjdGVXNOeV9CTXk0WkJ1UFJ0ZmVLRnFFT0hadDRucnpOdV8wNkl0V2pGd2l5X1BpZHp5NFVzTkM0NjBHeUdobk5iSjNmUGM?oc=5)
+
+2026-12-19 <span class="news-indication-tag">cryptococcal meningitis</span>
+
+<span class="news-basis">Link: “cryptococcal meningitis” → predicted indication “Cryptococcal meningitis” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikwFBVV95cUxPR0hhWVBwQld1ZWU2YlR5d1VHaGF0TU5lMk42NWhCVTZDc2lSanB2UzdVb0RUVkVqVWpmbnVidUFwZFV6QmRCa1ZfSVV3bjdGVXNOeV9CTXk0WkJ1UFJ0ZmVLRnFFT0hadDRucnpOdV8wNkl0V2pGd2l5X1BpZHp5NFVzTkM0NjBHeUdobk5iSjNmUGM?oc=5)
 
 ---
 
@@ -111,6 +121,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxQW
 <span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxNVktRSDBfdE9yVlQ3YnBDWjZYbTlzaUY5b3FDWV9rSzRRWGxwMzVyckZDNWVycTJSS0JHZnBqMWtrZ2VhWXFwZUlZZnhyZFJXSHVZSUl4eUtQMEhtaWNscTFnWFVFNTRFY0poZVczcnE5M0pWN3dxcHdQbm15OThwclBJWjJzdDZBTFE5Wko2WXVWdWZiSU9R?oc=5)
+
+---
+
+### [Elion Therapeutics Reports Positive Phase 2b Results in HIV-associated Cryptococcal Meningitis and Completes Enrollment in Phase 2 Early Antifungal Therapy Clinical Trial - Yahoo Finance](https://news.google.com/rss/articles/CBMipAFBVV95cUxPeXRSa2NEaTNXNVZwc1VKbjNkbG9aalA3aTN4TURFTTJ2Zm4zRWJjaUF4QzhjVWdoaGVYVU5sU1N2aHhNaW5kNkQtUHFrRXVkaXFPSzlZZE5vTXRHNVhsZk1ZdHh2Rms1Q2YxYURXLWthdWJWNnllQWNfZVh2Znh1RUszX0g5X3JsMFB0N3ptQjM2SXVmMDQxaThMUHZ0SFpaQ1U1Zg?oc=5)
+
+2026-12-17 <span class="news-indication-tag">cryptococcal meningitis</span>
+
+<span class="news-basis">Link: “cryptococcal meningitis” → predicted indication “Cryptococcal meningitis” (L5)</span>
+
+Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMipAFBVV95cUxPeXRSa2NEaTNXNVZwc1VKbjNkbG9aalA3aTN4TURFTTJ2Zm4zRWJjaUF4QzhjVWdoaGVYVU5sU1N2aHhNaW5kNkQtUHFrRXVkaXFPSzlZZE5vTXRHNVhsZk1ZdHh2Rms1Q2YxYURXLWthdWJWNnllQWNfZVh2Znh1RUszX0g5X3JsMFB0N3ptQjM2SXVmMDQxaThMUHZ0SFpaQ1U1Zg?oc=5)
 
 ---
 
@@ -161,6 +181,16 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L5)</span>
 
 Source: [DD News](https://news.google.com/rss/articles/CBMivwFBVV95cUxQczh2a192cUVTNFp3R29wYVpJSDFSM0w1SHlKd29IM2dJME94WmNPTV9WdmxiM0oteEVDaVBrVUJsbGxSQTJVQ0xTaXp4MzZhcFQyR1hJdElsQlBuQ21VOFJyRjU5SzYzZHU1dXE4TXA4c1BJQm44RmJ2bFJzeG55SmJ0NFdRRjVSNFFSeDhaUWw5RWdmRzZkeGlNZ0xWRlNSOE96ZTdoX3pQTlRpdHlSRFNyUGJrNk94NWxuODhCZw?oc=5)
+
+---
+
+### [Improving Treatment Regimens for Cryptococcal Meningitis in Africa - NEJM Clinician](https://news.google.com/rss/articles/CBMigAFBVV95cUxQRHg5SjNwaHdIOU1WU0NDakI3Vm45TnhHTnBwVlZnTU5GWENjYlVYUTdqaThhRnBWeDJaSElzWjhaZUJYMGJpM1NHU21PMk02X3BhNkxUZGd1NkZ3cWxwX0RTU2RsU3lON25kVHduZ2dXWjIzT2tDMU9YWThJV3BiOQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">cryptococcal meningitis</span>
+
+<span class="news-basis">Link: “cryptococcal meningitis” → predicted indication “Cryptococcal meningitis” (L5)</span>
+
+Source: [NEJM Clinician](https://news.google.com/rss/articles/CBMigAFBVV95cUxQRHg5SjNwaHdIOU1WU0NDakI3Vm45TnhHTnBwVlZnTU5GWENjYlVYUTdqaThhRnBWeDJaSElzWjhaZUJYMGJpM1NHU21PMk02X3BhNkxUZGd1NkZ3cWxwX0RTU2RsU3lON25kVHduZ2dXWjIzT2tDMU9YWThJV3BiOQ?oc=5)
 
 ---
 

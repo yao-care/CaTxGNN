@@ -3,9 +3,9 @@ layout: default
 title: "hair loss (alopecia) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about hair loss (alopecia). 24 articles, 18 related drugs."
+description: "Health news about hair loss (alopecia). 24 articles, 23 related drugs."
 permalink: /news/alopecia/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # hair loss (alopecia) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about hair loss (alopecia)?">
-<strong>hair loss (alopecia)</strong> currently has <strong>24 news articles</strong> and 18 related drugs.
+<strong>hair loss (alopecia)</strong> currently has <strong>24 news articles</strong> and 23 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -33,6 +33,7 @@ This page brings together the latest health news about “hair loss” and lists
 <li><a href="{{ '/drugs/glycerin/' | relative_url }}">Glycerin</a></li>
 <li><a href="{{ '/drugs/iopromide/' | relative_url }}">Iopromide</a></li>
 <li><a href="{{ '/drugs/ioversol/' | relative_url }}">Ioversol</a></li>
+<li><a href="{{ '/drugs/isosorbide-5-mononitrate/' | relative_url }}">Isosorbide-5-Mononitrate</a></li>
 <li><a href="{{ '/drugs/milrinone/' | relative_url }}">Milrinone</a></li>
 <li><a href="{{ '/drugs/naphazoline/' | relative_url }}">Naphazoline</a></li>
 <li><a href="{{ '/drugs/nitroprusside/' | relative_url }}">Nitroprusside</a></li>

@@ -3,9 +3,9 @@ layout: default
 title: "hemangioendothelioma News"
 parent: Health News
 nav_exclude: true
-description: "Health news about hemangioendothelioma. 1 articles, 3 related drugs."
+description: "Health news about hemangioendothelioma. 1 articles, 4 related drugs."
 permalink: /news/hemangioendothelioma/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-22
 ---
 
 # hemangioendothelioma News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about hemangioendothelioma?">
-<strong>hemangioendothelioma</strong> currently has <strong>1 news articles</strong> and 3 related drugs.
+<strong>hemangioendothelioma</strong> currently has <strong>1 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">

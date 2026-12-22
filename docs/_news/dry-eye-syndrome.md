@@ -3,7 +3,7 @@ layout: default
 title: "dry eyes (dry eye syndrome) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about dry eyes (dry eye syndrome). 4 articles, 10 related drugs."
+description: "Health news about dry eyes (dry eye syndrome). 4 articles, 12 related drugs."
 permalink: /news/dry-eye-syndrome/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about dry eyes (dry eye syndrome)?">
-<strong>dry eyes (dry eye syndrome)</strong> currently has <strong>4 news articles</strong> and 10 related drugs.
+<strong>dry eyes (dry eye syndrome)</strong> currently has <strong>4 news articles</strong> and 12 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -28,6 +28,7 @@ This page brings together the latest health news about “dry eyes” and lists 
 <ul>
 <li><a href="{{ '/drugs/acetylcysteine/' | relative_url }}">Acetylcysteine</a></li>
 <li><a href="{{ '/drugs/cysteine/' | relative_url }}">Cysteine</a></li>
+<li><a href="{{ '/drugs/l-cysteine/' | relative_url }}">L-Cysteine</a></li>
 <li><a href="{{ '/drugs/phenol/' | relative_url }}">Phenol</a></li>
 </ul>
 </div>

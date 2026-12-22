@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Budesonide. 10 predicted indications."
 permalink: /news/budesonide/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-22
 ---
 
 # Budesonide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Budesonide?">
-<strong>Budesonide</strong> currently has <strong>5 news articles</strong>, with 10 predicted indications.
+<strong>Budesonide</strong> currently has <strong>7 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ This page combines the AI-predicted indications for Budesonide with the latest h
 <p><a href="{{ '/drugs/budesonide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (7)
+
+### [Bowel wall thickness measured by intestinal ultrasound as a marker of endoscopic disease activity in patients with Crohn's disease](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQcTgyRkY4aEdEeWpoLVdzTHpnbHl2QzJkQkVwNUFiajF4OTJ4MnBHVVcteVpSMVpudWJuaGVXXzVBM3MwdVA0YnI4dXlqOXRMRVA4YnBzOVR0U1o1a1pqUFh0aFVoTjE1X09sZkczUkZrNzcyTUV3X25BUE5zaHFYa0RBS1BXanBubFFfWHI0LUZkaUxud0VoblU4LUYxQWlSM3U3dEFjSG8tMkx3dGRjemVZYWFndmhWbkljM3cwVktvWUpaamlPSmR5TmxOOFl4amprVnpVN2NraGlRRkE?oc=5)
+
+2026-12-21 <span class="news-indication-tag">Crohn's</span>
+
+<span class="news-basis">Link: “Crohn's” → original (approved) indication</span>
+
+Source: [www.elsevier.com](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQcTgyRkY4aEdEeWpoLVdzTHpnbHl2QzJkQkVwNUFiajF4OTJ4MnBHVVcteVpSMVpudWJuaGVXXzVBM3MwdVA0YnI4dXlqOXRMRVA4YnBzOVR0U1o1a1pqUFh0aFVoTjE1X09sZkczUkZrNzcyTUV3X25BUE5zaHFYa0RBS1BXanBubFFfWHI0LUZkaUxud0VoblU4LUYxQWlSM3U3dEFjSG8tMkx3dGRjemVZYWFndmhWbkljM3cwVktvWUpaamlPSmR5TmxOOFl4amprVnpVN2NraGlRRkE?oc=5)
+
+---
+
+### [‘Diet Stacking’ for Inflammatory Bowel Disease (IBD): Can It Help? - Everyday Health](https://news.google.com/rss/articles/CBMigwFBVV95cUxOeWZieVVVeHVrQnViZmwtY2dQdWdwYjZkMzFBZ1N2QWtZcnRNT1VfS1ZrNnRSc1dGbFlSSEs4Z09EaW1FbGxJS3d4ajl0QWNDSi1KMWp6ZW1ibXBvcHpvSkJNNVF1RXU5U1FyR2dZQlpMdHFmNXc3aEZNc2RLRHUxNk1Xaw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">inflammatory bowel disease</span>
+
+<span class="news-basis">Link: “inflammatory bowel disease” → original (approved) indication</span>
+
+Source: [Everyday Health](https://news.google.com/rss/articles/CBMigwFBVV95cUxOeWZieVVVeHVrQnViZmwtY2dQdWdwYjZkMzFBZ1N2QWtZcnRNT1VfS1ZrNnRSc1dGbFlSSEs4Z09EaW1FbGxJS3d4ajl0QWNDSi1KMWp6ZW1ibXBvcHpvSkJNNVF1RXU5U1FyR2dZQlpMdHFmNXc3aEZNc2RLRHUxNk1Xaw?oc=5)
+
+---
 
 ### [Merck & Co. adds maintenance win to Phase III TL1A success in ulcerative colitis - FirstWord Pharma](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9XYmY3cGR3MlNpNFhKaVEyYjhjd09pNVFfZm95TEdVWExlSWx5djBUNHM4N0Z1eFAzdHB6djg1bDVGQXRoNDVUUFVGSGlLN0U0dHBz?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Chlorthalidone. 9 predicted indications."
 permalink: /news/chlorthalidone/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Chlorthalidone News
@@ -43,6 +43,26 @@ This page combines the AI-predicted indications for Chlorthalidone with the late
 
 ## Related News (50)
 
+### [The Global Congestive Heart Failure Treatment Devices Market](https://news.google.com/rss/articles/CBMinAFBVV95cUxNWVN0SzZpWHQ1MFZfTWlKbXg1MWhEcmIxUV83cl9wREZMSFdYNURkTzJKRU5VREpTS0JTM2FkeWRmMHgtNTJMMm56ZlVZVTloR0JaVHROeFdZMmNyUEQxaDlqX08yNW9sTnpaVWVXWnBtU2xsNUw2d2ZKWkRFOXF1WDZQTWZ4eXc1cTZFSGczNzBETDEyTzV6RXd1QUQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">heart failure</span> <span class="news-indication-tag">congestive heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → original (approved) indication; “congestive heart failure” → original (approved) indication</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMinAFBVV95cUxNWVN0SzZpWHQ1MFZfTWlKbXg1MWhEcmIxUV83cl9wREZMSFdYNURkTzJKRU5VREpTS0JTM2FkeWRmMHgtNTJMMm56ZlVZVTloR0JaVHROeFdZMmNyUEQxaDlqX08yNW9sTnpaVWVXWnBtU2xsNUw2d2ZKWkRFOXF1WDZQTWZ4eXc1cTZFSGczNzBETDEyTzV6RXd1QUQ?oc=5)
+
+---
+
+### [Dear Doctor: Heart failure can slow your bowels, and the medications may make things worse](https://news.google.com/rss/articles/CBMizgFBVV95cUxPUFFjeExKSld2YTFtWmJXenZrZXBYelBkelVyLXR1cVIwR1VDa3JFcllpbkE2RzhMT0tEQ2ozbEI2OHlGdGlxT3JpOEpBQnhyQ2xzWTYxcEdmSkpmdTE4UWZRX0t4MkZ1T0lza1E4dXdNSktxbWozWnZhZDJoWGFoc0xhUGhrVDNMNEtTVlFmTnVTelRrbTN3eXBESmxBdnpBVTNNel9UWnNrWXhINWxuQUJTNW9JZ3FxMGZpSW0xTmFEQUY0S2ZqRmFXYTVYUdIB4gFBVV95cUxNRWNfUmw3YWlnRUhDelltcGU2TUY4OENZMUY4RHJVNHJhc3J2X3AyQWl6Ym95MTVYQVhmSTN5REM3S0NRcVdQOEZ6SjNwOUtRUHk3Q2lFVHg1NW93bVBjY0paVGNrWXV3WkJwUVBvVW9RalRJM08wUjFzNE95MER6Y1RTRjE2eS02TWc2b09HcGs5c2EtUlB1QWtqLUJDOHhPSEVobnN2UGlCeWx6VjFGcDBtdVhKMlo4elhhdjZqR3pwT3FJdEJwVVpDOVMteFlqaFlYUDFWb0VKX29OTmhRazRR?oc=5)
+
+2026-12-22 <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → original (approved) indication</span>
+
+Source: [Syracuse.com](https://news.google.com/rss/articles/CBMizgFBVV95cUxPUFFjeExKSld2YTFtWmJXenZrZXBYelBkelVyLXR1cVIwR1VDa3JFcllpbkE2RzhMT0tEQ2ozbEI2OHlGdGlxT3JpOEpBQnhyQ2xzWTYxcEdmSkpmdTE4UWZRX0t4MkZ1T0lza1E4dXdNSktxbWozWnZhZDJoWGFoc0xhUGhrVDNMNEtTVlFmTnVTelRrbTN3eXBESmxBdnpBVTNNel9UWnNrWXhINWxuQUJTNW9JZ3FxMGZpSW0xTmFEQUY0S2ZqRmFXYTVYUdIB4gFBVV95cUxNRWNfUmw3YWlnRUhDelltcGU2TUY4OENZMUY4RHJVNHJhc3J2X3AyQWl6Ym95MTVYQVhmSTN5REM3S0NRcVdQOEZ6SjNwOUtRUHk3Q2lFVHg1NW93bVBjY0paVGNrWXV3WkJwUVBvVW9RalRJM08wUjFzNE95MER6Y1RTRjE2eS02TWc2b09HcGs5c2EtUlB1QWtqLUJDOHhPSEVobnN2UGlCeWx6VjFGcDBtdVhKMlo4elhhdjZqR3pwT3FJdEJwVVpDOVMteFlqaFlYUDFWb0VKX29OTmhRazRR?oc=5)
+
+---
+
 ### [Epidemiological Profile of Heart Failure at the Hassan II Regional Hospital Center in Agadir](https://news.google.com/rss/articles/CBMiywFBVV95cUxORG1zcXlsTUxBYnNlSmZJUVg1SE82eW5VQ0F3UHBWUUZYV2RKY0tmdmIwV0htNERqUG5JRmVjc3RXMXgyTXlTOV9oaEJwSmx6ODRSTmJtalF4SFFKeFlmUEdpUXcyMmhTdmtsS1AzOWF5RU4xWF9pQ1J4RDl1VFViMlFvaWF5UG1jUWJTSkFiZTBfSGdFcDNoNFNCWEJYRlNtT1BrbVdVWjdscEFDT1NBNWFOQU9QczlEZ0xycVkyVFktbzcwMHVoZWc4Zw?oc=5)
 
 2026-12-21 <span class="news-indication-tag">heart failure</span>
@@ -50,6 +70,16 @@ This page combines the AI-predicted indications for Chlorthalidone with the late
 <span class="news-basis">Link: “heart failure” → original (approved) indication</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMiywFBVV95cUxORG1zcXlsTUxBYnNlSmZJUVg1SE82eW5VQ0F3UHBWUUZYV2RKY0tmdmIwV0htNERqUG5JRmVjc3RXMXgyTXlTOV9oaEJwSmx6ODRSTmJtalF4SFFKeFlmUEdpUXcyMmhTdmtsS1AzOWF5RU4xWF9pQ1J4RDl1VFViMlFvaWF5UG1jUWJTSkFiZTBfSGdFcDNoNFNCWEJYRlNtT1BrbVdVWjdscEFDT1NBNWFOQU9QczlEZ0xycVkyVFktbzcwMHVoZWc4Zw?oc=5)
+
+---
+
+### [Male with heart failure needs aid at Milpitas apartment, Milpitas CA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQckVqSml6WVduUzNMbDBseGtVNDZQend1WUV5cWJXSWdqbm5VcjRpU1E2VDNETFg0dTFZQ0xTZE0yMzNtUTQxdGJ3eUxjNXJfUnlTaldCeWNLb012bzBnUjRjNFFadmU4VXlsbndFRC1IS3JNNHlFeFFTbDV2YWh2YlhBRWxOVmlsVzdvRkdUWUpzT3BIT1BYaFlJYXZIZEc3di10WHNDZ0g1cnFQTldjV1RFLTVHZE1teUczbUktTkR2dTg?oc=5)
+
+2026-12-20 <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQckVqSml6WVduUzNMbDBseGtVNDZQend1WUV5cWJXSWdqbm5VcjRpU1E2VDNETFg0dTFZQ0xTZE0yMzNtUTQxdGJ3eUxjNXJfUnlTaldCeWNLb012bzBnUjRjNFFadmU4VXlsbndFRC1IS3JNNHlFeFFTbDV2YWh2YlhBRWxOVmlsVzdvRkdUWUpzT3BIT1BYaFlJYXZIZEc3di10WHNDZ0g1cnFQTldjV1RFLTVHZE1teUczbUktTkR2dTg?oc=5)
 
 ---
 
@@ -130,6 +160,16 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiywFBVV95cUxQdm1VWE5MX0pFbEVUUm9sM0hSSkw2MTFsSnhrT0s1VHAxdGhiVVBkeW4yVXl6Wk9Hb2tqRlVGTk9DQlkwT1Jic3JkTldqaVpaX2FkOW0zU09hYUtpcVppXzdVTjJYd0prcUFkTXR4LUhybjFWV2FaSGxhbk56RlVXVlNoei1YMjZXNmdQMllXckg0NFJIS20xeDByeVBUOERvY0hkZGRmVTFKZVlaVmhQN3EweHRLYUxqMk9WMEJlUFBJQlFlaGhKeEtHcw?oc=5)
+
+---
+
+### [Person with congestive heart failure and chest pain, Mashpee MA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNEdEUUN5Q3JmbEtXXzJIMTF0X3pIS3FidlRJZ1BJZVpKVTZ1RVE5RmxQeXlwMHdYU2owZUtncm1XMjF3eDhtWV9ua3lpLUc0TVZIWGlBemQxcGNtamtUSXdEcmF2REJoS0VXRkg4T1FxcVA3Z0ZDR252YTh2elU3MVpad2F1VDVFTkR3eFE1TFl1TUVMS2RiLXJRWUQ0U0s5eGNjTDhUTTZac0hycXNGang2SkZHSldTLVAwM0U2ck9TQQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">heart failure</span> <span class="news-indication-tag">congestive heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → original (approved) indication; “congestive heart failure” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNEdEUUN5Q3JmbEtXXzJIMTF0X3pIS3FidlRJZ1BJZVpKVTZ1RVE5RmxQeXlwMHdYU2owZUtncm1XMjF3eDhtWV9ua3lpLUc0TVZIWGlBemQxcGNtamtUSXdEcmF2REJoS0VXRkg4T1FxcVA3Z0ZDR252YTh2elU3MVpad2F1VDVFTkR3eFE1TFl1TUVMS2RiLXJRWUQ0U0s5eGNjTDhUTTZac0hycXNGang2SkZHSldTLVAwM0U2ck9TQQ?oc=5)
 
 ---
 
@@ -223,6 +263,16 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 
 ---
 
+### [65-year-old female with COPD and heart failure breathes hard, Streator IL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxNUVBSNDVPVkZwaG5fb2hiSUI3YW9lclozeEU4UGxIbnlPbDFocVAxa3FZNHozX3FLUXU5MW5pSVV3U3ptSFRFSmNqMUdjSE43ZVd3SmtjU0NKbEo2R1BYTnJlVGJXVjlaMTh5X241V1d4SWlWQWppemh2YURCTi05a2lMZTRrclF0TzBmTHBrN1FKWXJ3R3UtM3RVSlE0WmlJbllHOUlPWm9rVHFUaDBYS2xQOWtvVFYzck96SjZmMWE3M0J1ZlVCOG13?oc=5)
+
+2026-12-17 <span class="news-indication-tag">heart failure</span> <span class="news-indication-tag">COPD</span>
+
+<span class="news-basis">Link: “heart failure” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxNUVBSNDVPVkZwaG5fb2hiSUI3YW9lclozeEU4UGxIbnlPbDFocVAxa3FZNHozX3FLUXU5MW5pSVV3U3ptSFRFSmNqMUdjSE43ZVd3SmtjU0NKbEo2R1BYTnJlVGJXVjlaMTh5X241V1d4SWlWQWppemh2YURCTi05a2lMZTRrclF0TzBmTHBrN1FKWXJ3R3UtM3RVSlE0WmlJbllHOUlPWm9rVHFUaDBYS2xQOWtvVFYzck96SjZmMWE3M0J1ZlVCOG13?oc=5)
+
+---
+
 ### [Man with extremely low blood pressure at care home, Conyers GA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPV3BhOTJ2dmxEem1sM0QtaFdoYmlUM2lCOWJfb0ZYMER6dFhiMHZUZnpNUTFZbzc5ZkJ3SDBLRTdsclFjVF9CTVhueUFXeVJHUmJWT2JXLUQycnZHVHNQWk5Kb3djU29pS0N4SGc0UFBVeGYyRjFnR1ZEdTZhcWk5QXFVRXcxQ2JHclFjaGQtaWVGdzZNS1AzTVpmd1JCdU11Uy1FVjFsWUFlMWxfT1JyTmJHbmdTYS0xSDBN?oc=5)
 
 2026-12-17 <span class="news-indication-tag">blood pressure</span> <span class="news-indication-tag">low blood pressure</span>
@@ -253,6 +303,16 @@ Source: [STT Info](https://news.google.com/rss/articles/CBMi_wFBVV95cUxOODFveGNL
 
 ---
 
+### [63-year-old woman with heart failure at Williamstown home, Williamstown NY - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNMFpnRVcxYWkwRmNKa2Z3YmdUcHgyNVB1N25faG01aGVFUkg4eEQ0OGVITTZRbnZfb2FTbHdnOGNtX1B2cnNYcGJJUHg3SFliVF9VVEU0ZlVTa0J6Y2VjaWFyOVJxbXhlQkNoV0FOcURvdlFudGg2elVvQXU1S2pZQXl5aFlHdTdLOV84M3E2cGZ5NzNtV2JrWmVubXlwMFJpeVhMMzlOZjkwRzFwVDY4VTVXTzFQSEdEZHFaa2t4SjRPSFdFNEpBUXM5eWVwelh6WE0wRkczYy1GcC1rYzdqX2ExNlc2OFE?oc=5)
+
+2026-12-16 <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNMFpnRVcxYWkwRmNKa2Z3YmdUcHgyNVB1N25faG01aGVFUkg4eEQ0OGVITTZRbnZfb2FTbHdnOGNtX1B2cnNYcGJJUHg3SFliVF9VVEU0ZlVTa0J6Y2VjaWFyOVJxbXhlQkNoV0FOcURvdlFudGg2elVvQXU1S2pZQXl5aFlHdTdLOV84M3E2cGZ5NzNtV2JrWmVubXlwMFJpeVhMMzlOZjkwRzFwVDY4VTVXTzFQSEdEZHFaa2t4SjRPSFdFNEpBUXM5eWVwelh6WE0wRkczYy1GcC1rYzdqX2ExNlc2OFE?oc=5)
+
+---
+
 ### [Haryana minister Anil Vij hospitalised due to low blood pressure](https://news.google.com/rss/articles/CBMioAFBVV95cUxOY3ZPUGpDM0lKUEJZeEx1XzNUYVl6Tm4yZ0pNRDZjZG5iY29yMlBOblNQSzdiMHJGYWE0VUVZdDFuUTNUdjdXNUExeEtINDNSYW1yYy1qcmdkNzlZajJyX2NuVEItVGhNcjJfN2I5cmNZanVNbzZjV2t1Vmg0bWY3OWwxRUVib05ydWxLR1M0amxiZ3V1Vko1ZTNlalVzYmdw0gGmAUFVX3lxTE02SE9vOTZUYkxWb1RNeHVuTjg5Rk5uZTBUa21IZ1ZGZV9MU3RCc0x2YU8zOHlhRDFCU2k5MzJfbDF6bG9Eejg4amhORFZtdTZtTjEyX3cxajU5dG5SMXhqWnJCejg1bnA1QTJ4LXBEWlFpVkxlTGM4bkhNMlZabk1fc3lJX1F1ajFJQ3ZlMmt3VXJXOVBtdXZnc0k2dWNNd1FodUhNTVE?oc=5)
 
 2026-12-16 <span class="news-indication-tag">blood pressure</span> <span class="news-indication-tag">low blood pressure</span>
@@ -270,6 +330,16 @@ Source: [ThePrint](https://news.google.com/rss/articles/CBMioAFBVV95cUxOY3ZPUGpD
 <span class="news-basis">Link: “heart failure” → original (approved) indication</span>
 
 Source: [News9live](https://news.google.com/rss/articles/CBMiowFBVV95cUxPTHRlQ3dVZGhHQ0l5eXk5eTFVbTlEa05PVEs0d3VIM2FoMnBOeVNxRDEyS0c1Y3BzdU9CU19hZFkwbUxEVEdtQUFTa2NCUDktdW1nMGk0UnF5STdna0JfTXdyX0Myc3FiYmVFaWRzRC1HR0pacEk4RjJKMXdfdDVpeW82aVBEQmVUcGk2dXVsVWE5MUl4a0dUU1pPdWN2WFBNTm9B0gGoAUFVX3lxTE9fV1ZJUGF6MHAzUkxWSVZWR2ZGQmQxZmpSN0xZejFSZ0oxQm1NbFVtMlh6Q1RyM0dMLW13Q0lkZGVUOFdmaC1xdEJMeWg5SlI2dWlTNERRNGJXWkRhU3UtUlRGMXpvNFEzQmpsaGg3eENkc1c3TjVfNy1JYmwxX3kxNmVWeC1jdDlyWURlaXF3cjluWjByVGlFNG0zWVgzOGc4ZjMwd09iTg?oc=5)
+
+---
+
+### [Cow-Calf Corner Mark Johnson: Bovine Congestive Heart Failure in Feedlot Cattle - Oklahoma Farm Report](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNkQ5VUlWV2xZaXhSZzVoQmpGQmdlSDZ3NTA5ZmR0RmRGWVlBRU1yUS1rX2Z1UGtGVFY5T0J3aW83bmRqOEdpRDBZbWpkN2F0TC1aOHpXeDNiQ2gwT0tzME9QanJlLUpJZjBXbG9fVTlKS1dPdWRFekpsamswLTAyQnM5R0VGNzZPZVRLR0d4cHI3VHlzZTZSZGxES1ZTY055ZFR2V2N1cnc5MEh5SXhOZnZnTEpSSDlXUnJ2a0lDcUpkeFJRWVRzNQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">heart failure</span> <span class="news-indication-tag">congestive heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → original (approved) indication; “congestive heart failure” → original (approved) indication</span>
+
+Source: [Oklahoma Farm Report](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNkQ5VUlWV2xZaXhSZzVoQmpGQmdlSDZ3NTA5ZmR0RmRGWVlBRU1yUS1rX2Z1UGtGVFY5T0J3aW83bmRqOEdpRDBZbWpkN2F0TC1aOHpXeDNiQ2gwT0tzME9QanJlLUpJZjBXbG9fVTlKS1dPdWRFekpsamswLTAyQnM5R0VGNzZPZVRLR0d4cHI3VHlzZTZSZGxES1ZTY055ZFR2V2N1cnc5MEh5SXhOZnZnTEpSSDlXUnJ2a0lDcUpkeFJRWVRzNQ?oc=5)
 
 ---
 
@@ -470,76 +540,6 @@ Source: [ИФЗ РАН](https://news.google.com/rss/articles/CBMigwFBVV95cUxOSHk
 <span class="news-basis">Link: “heart failure” → original (approved) indication</span>
 
 Source: [HCPLive](https://news.google.com/rss/articles/CBMinAFBVV95cUxPVkxjZWNNd1NSdFJ0Smcwb2xFUUlPVHBuNGFQSVU3ZWp3ekNDeDN3WEVHTmxfZDRRb0FpMThIalk1V3hYd1d3TXljM3lobDFwVlNBZXdwNTdhdDdJTW1XaWRuOTkwWlBnenVGT3BHaTRRMU5CU2hTNjVDbUZxRjVXbEh5RVRCUUFOUDVnZGlYM1dDYU41Qk5TT2dYOEk?oc=5)
-
----
-
-### [Albumin K588 Lactylation Promotes Cardiomyocyte Apoptosis in Rat Right Heart Failure](https://news.google.com/rss/articles/CBMirgFBVV95cUxPazNvSFZHQmZORXBzVjVjUkdRVnIyaTN4WFVjclZTMktXeVFqTndMbVFuclBUTlFteWwtejFXTkx4WEUxSlNYNUZSYm0xaEJESzJMTHl2OFJHcXN0US1XWElUUzBKaHF6ZFdnQ1Awa1VkYzFkZmt5VUpEMEIwWnhCRHlpOElGSEc2SWpidjJ2QlMxN1lvSjVLVHdYQU85SnJ3c0NfVkRPQzRsMDg5eGc?oc=5)
-
-2026-12-04 <span class="news-indication-tag">heart failure</span>
-
-<span class="news-basis">Link: “heart failure” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirgFBVV95cUxPazNvSFZHQmZORXBzVjVjUkdRVnIyaTN4WFVjclZTMktXeVFqTndMbVFuclBUTlFteWwtejFXTkx4WEUxSlNYNUZSYm0xaEJESzJMTHl2OFJHcXN0US1XWElUUzBKaHF6ZFdnQ1Awa1VkYzFkZmt5VUpEMEIwWnhCRHlpOElGSEc2SWpidjJ2QlMxN1lvSjVLVHdYQU85SnJ3c0NfVkRPQzRsMDg5eGc?oc=5)
-
----
-
-### [A study of nearly 3.7 million women found that high blood pressure during pregnancy nearly doubles the ri - The Times of India](https://news.google.com/rss/articles/CBMikgNBVV95cUxOb3JFQnY5UFRVMVl5TE9jZ05iWVNGd2ZySzhrWEdNLV81b3l2VURucE5VYXZQOFF4a0V6aWItdFB4YzFvcDg2Nk5CS1FIT1p1S1RtNGlzYkNpdnZEUnBYdEdNQ3RHYUt5YzFidDlBdXdsN0Fzd3NKUDBfV2xuaU5wcFdudHE2UFczZnhqN1VldWVKZnpPYmlwYlJ3OVliLTdweHpuQTRGaTFORlhpaWNGZldBRUxISHpyQUJDLTN3YzdmWnc2U2gtd0dtWnFWOERYb28wS2liUFFhR2FaSmVmVUZVUHZ3a0RoZkQ4VEV1X3FxSkhhcmF6N25DaW1Rci10MmhHbk5FNGdYSlBaZWZQZUxSYmdGbTZVME9YSTdkQk1HSF9lVkhMNGItSFk5aDd2Y01JcHdjU0c5TzZaNjQ5TGRIdkVpdzB0YmxmWDBjTS1iTF83RTFiQWJqZThQQ3I2ZnNpWV9LeWc0LXVSZlBvMmtMYm5WSFhONVBnVE9FTjZLUjF1akxOYTRhUW8yMlNEU3fSAZcDQVVfeXFMUFUtWjJfX1RzdzUtWUwweTJ6TDhZMVZ5MllmSVJPU0JpTjN5ekVzLURWNkRyLTdhbTJxNlg5cmd5ejNyay1vRG94QVNzWjZfUFBvelozX1VQbGVzVzZ6eG4tNmV6cDRNRTh6OVBxMEhUbXB2WklqUVEwUC1MRzhIU1J0TTlwVTZtMlRNZDd2RGstdXNKdmxRd2w4dzgwRWg3N29fUDhvMzFDSl9GNTdBSG9OaUVwRGFvZ3p6dllRcFpvMXQ2QV9wX1AtVy1CTnpvbjJ1Tm9FeldnRktOcElwVGdaUlJJRTYtYUtTaWt0c2xXTVYyT1NWSUd6VnYwcWxPWGR5MjYzRXEzMjNiMzVCUnBWenJHTjVYOHlySER0R2s5VkhvaHE5SnBKQTZPU1RRUm50a1hWb3JUQTdyNzVPeUdBU182dkxqdmMySTR2NWY1LXVlUUV1SUhqODdOZG9ST2tGTm9OVHZzMW91SkxrVF90U1lJUzJqOHpxdU9SOHZPMnJEUHZSd2JuRGpxZlpuSFdzZ2c2bTA?oc=5)
-
-2026-12-04 <span class="news-indication-tag">high blood pressure</span>
-
-<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
-
-Source: [The Times of India](https://news.google.com/rss/articles/CBMikgNBVV95cUxOb3JFQnY5UFRVMVl5TE9jZ05iWVNGd2ZySzhrWEdNLV81b3l2VURucE5VYXZQOFF4a0V6aWItdFB4YzFvcDg2Nk5CS1FIT1p1S1RtNGlzYkNpdnZEUnBYdEdNQ3RHYUt5YzFidDlBdXdsN0Fzd3NKUDBfV2xuaU5wcFdudHE2UFczZnhqN1VldWVKZnpPYmlwYlJ3OVliLTdweHpuQTRGaTFORlhpaWNGZldBRUxISHpyQUJDLTN3YzdmWnc2U2gtd0dtWnFWOERYb28wS2liUFFhR2FaSmVmVUZVUHZ3a0RoZkQ4VEV1X3FxSkhhcmF6N25DaW1Rci10MmhHbk5FNGdYSlBaZWZQZUxSYmdGbTZVME9YSTdkQk1HSF9lVkhMNGItSFk5aDd2Y01JcHdjU0c5TzZaNjQ5TGRIdkVpdzB0YmxmWDBjTS1iTF83RTFiQWJqZThQQ3I2ZnNpWV9LeWc0LXVSZlBvMmtMYm5WSFhONVBnVE9FTjZLUjF1akxOYTRhUW8yMlNEU3fSAZcDQVVfeXFMUFUtWjJfX1RzdzUtWUwweTJ6TDhZMVZ5MllmSVJPU0JpTjN5ekVzLURWNkRyLTdhbTJxNlg5cmd5ejNyay1vRG94QVNzWjZfUFBvelozX1VQbGVzVzZ6eG4tNmV6cDRNRTh6OVBxMEhUbXB2WklqUVEwUC1MRzhIU1J0TTlwVTZtMlRNZDd2RGstdXNKdmxRd2w4dzgwRWg3N29fUDhvMzFDSl9GNTdBSG9OaUVwRGFvZ3p6dllRcFpvMXQ2QV9wX1AtVy1CTnpvbjJ1Tm9FeldnRktOcElwVGdaUlJJRTYtYUtTaWt0c2xXTVYyT1NWSUd6VnYwcWxPWGR5MjYzRXEzMjNiMzVCUnBWenJHTjVYOHlySER0R2s5VkhvaHE5SnBKQTZPU1RRUm50a1hWb3JUQTdyNzVPeUdBU182dkxqdmMySTR2NWY1LXVlUUV1SUhqODdOZG9ST2tGTm9OVHZzMW91SkxrVF90U1lJUzJqOHpxdU9SOHZPMnJEUHZSd2JuRGpxZlpuSFdzZ2c2bTA?oc=5)
-
----
-
-### [FDA accepts application for potential new inhaled treatment for PAH - Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMipwFBVV95cUxQV2hUTjg4QjliN29WMXljd3hZdU9OTXhXdXU2MW5IQUhkY1JWQWdXQmJxMVZzSndObExFWTVOd2p3QXo0WVNKVEZSek1xRTdJWS0zcVRBTDVIX3FkZzFrdkFwalRneVBqRHhuU0J0dllNc1ZyN3l1QWt0ekt3MXpxci01RXRGVTJFaDM2WkVYb1lSQ2xfa1M0YVNhN1BnSE9ZMGt4M3Qydw?oc=5)
-
-2026-12-04 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMipwFBVV95cUxQV2hUTjg4QjliN29WMXljd3hZdU9OTXhXdXU2MW5IQUhkY1JWQWdXQmJxMVZzSndObExFWTVOd2p3QXo0WVNKVEZSek1xRTdJWS0zcVRBTDVIX3FkZzFrdkFwalRneVBqRHhuU0J0dllNc1ZyN3l1QWt0ekt3MXpxci01RXRGVTJFaDM2WkVYb1lSQ2xfa1M0YVNhN1BnSE9ZMGt4M3Qydw?oc=5)
-
----
-
-### [Shenfu Decoction Parallels KIT Restoration and SCD Reduction in Heart Failure Rats](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcmRXX3RwVi01bWxFZmpwckxWb2l3SER2M2VzY3RDZ2ZXbkdnVmZEeUtLU0o1aUI5ZEJta25xeHdoRjUyRm1WazY1MnVYc2dFbG5kaGFOVTRPb1h6OEthRmJabHRjdEJBYjU4WXBKd2tqeVZ5cTVEOVltZVc2VW1PcFYtUGtmVG1NTmNrdkR3T0tMR1Rtd0NSTWlkVWpBUjBaVmNUZlRqQ2hXbGs?oc=5)
-
-2026-12-04 <span class="news-indication-tag">heart failure</span>
-
-<span class="news-basis">Link: “heart failure” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcmRXX3RwVi01bWxFZmpwckxWb2l3SER2M2VzY3RDZ2ZXbkdnVmZEeUtLU0o1aUI5ZEJta25xeHdoRjUyRm1WazY1MnVYc2dFbG5kaGFOVTRPb1h6OEthRmJabHRjdEJBYjU4WXBKd2tqeVZ5cTVEOVltZVc2VW1PcFYtUGtmVG1NTmNrdkR3T0tMR1Rtd0NSTWlkVWpBUjBaVmNUZlRqQ2hXbGs?oc=5)
-
----
-
-### [High Blood Pressure in Pregnancy Doubles Heart Attack, Stroke Risk](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdWNzV1F6RHVBeE9Gb3VNVnFUdUs3T3pISzk4aGZXSlRUdVdTTmxMX3BvaTdRaFlmSm1rRFNUWEN4SXBCVHY5clRZdERjRkVPMnpzSjlzd2QxMUxFbTlLWnM2MDlNOE9ibHRxaEpYSDZUa3JDbkRINFNiQlphZlY5NFN5YklERDBCWXJ1OVNyVWFtRHNsOWd4dWZuUk1KNlBabHlGOFJTNC12SEtTbmJ1Q1ZRRVBsalVsa3AtRHZ1TU94VlBmay1xUnZPZjhUWlBL?oc=5)
-
-2026-12-04 <span class="news-indication-tag">high blood pressure</span>
-
-<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
-
-Source: [Labroots](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdWNzV1F6RHVBeE9Gb3VNVnFUdUs3T3pISzk4aGZXSlRUdVdTTmxMX3BvaTdRaFlmSm1rRFNUWEN4SXBCVHY5clRZdERjRkVPMnpzSjlzd2QxMUxFbTlLWnM2MDlNOE9ibHRxaEpYSDZUa3JDbkRINFNiQlphZlY5NFN5YklERDBCWXJ1OVNyVWFtRHNsOWd4dWZuUk1KNlBabHlGOFJTNC12SEtTbmJ1Q1ZRRVBsalVsa3AtRHZ1TU94VlBmay1xUnZPZjhUWlBL?oc=5)
-
----
-
-### [Heart Attack, Stroke Risk Seen After High Blood Pressure in Pregnancy - MedPage Today](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1YaE55dy1SWW1CZlp3NjhCTGRBeUN2cUZ2bng0ZnhXWF9EZHBWbk8tR21pbXhBXzJyN29jUlJWR0JDdmp4MWhPYXh2cEowT0lpckpSRjBKV3Q4RkhvSXRLYw?oc=5)
-
-2026-12-04 <span class="news-indication-tag">high blood pressure</span>
-
-<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
-
-Source: [MedPage Today](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1YaE55dy1SWW1CZlp3NjhCTGRBeUN2cUZ2bng0ZnhXWF9EZHBWbk8tR21pbXhBXzJyN29jUlJWR0JDdmp4MWhPYXh2cEowT0lpckpSRjBKV3Q4RkhvSXRLYw?oc=5)
-
----
-
-### [Pregnancy hypertension study reveals ethnic disparities in heart risk - The Pharmacist](https://news.google.com/rss/articles/CBMitAFBVV95cUxOclNMSjVqeWFzYjRDZVRDd19ET3czcUtoNkFDOTNhUTdUUE4xRGVuU05vbmQtNTJqbHIzaU91elcxdzRWRnZaQWx5TmxmNC1NRkFtSXFpWVRBeHZFNDBSMzBQVjFoZEJnc2dSNXl6RHMxYTFzdlZiY2x4aHVwUG5KRXE1VzM0QWhwWTI0MTNHajBuOXlDbDVvOTg2dk03MnJEdWxJczRZVjB6UHFaOG5ZMXNENXU?oc=5)
-
-2026-12-04 <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [The Pharmacist](https://news.google.com/rss/articles/CBMitAFBVV95cUxOclNMSjVqeWFzYjRDZVRDd19ET3czcUtoNkFDOTNhUTdUUE4xRGVuU05vbmQtNTJqbHIzaU91elcxdzRWRnZaQWx5TmxmNC1NRkFtSXFpWVRBeHZFNDBSMzBQVjFoZEJnc2dSNXl6RHMxYTFzdlZiY2x4aHVwUG5KRXE1VzM0QWhwWTI0MTNHajBuOXlDbDVvOTg2dk03MnJEdWxJczRZVjB6UHFaOG5ZMXNENXU?oc=5)
 
 ---
 

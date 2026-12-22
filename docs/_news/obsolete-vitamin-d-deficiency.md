@@ -3,9 +3,9 @@ layout: default
 title: "vitamin D deficiency (obsolete vitamin d deficiency) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about vitamin D deficiency (obsolete vitamin d deficiency). 1 articles, 2 related drugs."
+description: "Health news about vitamin D deficiency (obsolete vitamin d deficiency). 1 articles, 4 related drugs."
 permalink: /news/obsolete-vitamin-d-deficiency/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-22
 ---
 
 # vitamin D deficiency (obsolete vitamin d deficiency) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about vitamin D deficiency (obsolete vitamin d deficiency)?">
-<strong>vitamin D deficiency (obsolete vitamin d deficiency)</strong> currently has <strong>1 news articles</strong> and 2 related drugs.
+<strong>vitamin D deficiency (obsolete vitamin d deficiency)</strong> currently has <strong>1 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -28,6 +28,7 @@ This page brings together the latest health news about â€œvitamin D deficiencyâ€
 <ul>
 <li><a href="{{ '/drugs/calcitriol/' | relative_url }}">Calcitriol</a></li>
 <li><a href="{{ '/drugs/l-lysine/' | relative_url }}">L-Lysine</a></li>
+<li><a href="{{ '/drugs/lysine/' | relative_url }}">Lysine</a></li>
 </ul>
 </div>
 

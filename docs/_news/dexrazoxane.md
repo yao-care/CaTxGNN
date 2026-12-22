@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dexrazoxane. 10 predicted indications."
 permalink: /news/dexrazoxane/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Dexrazoxane News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="What news is there about Dexrazoxane?">
-<strong>Dexrazoxane</strong> currently has <strong>16 news articles</strong>, with 10 predicted indications.
+<strong>Dexrazoxane</strong> currently has <strong>18 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ This page combines the AI-predicted indications for Dexrazoxane with the latest 
 <p><a href="{{ '/drugs/dexrazoxane/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (16)
+## Related News (18)
+
+### [Rachel treated cystitis with over-the-counter remedies but nearly died - Daily Mail](https://news.google.com/rss/articles/CBMipgFBVV95cUxPYVFyclFuWjRHTHpvUXY0U1dwci1TS3V6dVlhUkp3bDQ0N2k5MGNFVjgtWGJQdm14WWc3eFdFdDJXOUItN1pvZWF3VHF1NUczbG9XcG4xTTRsakp1T0daTXJXUkl5eDJIYmNNR2QtNDhQUE9keklrb0t4Nnp1QnQtTTN2VXh0TUU0QU03VGFwV0xiMUMtdFNYTUVabG42MGEwWUdaeDFR?oc=5)
+
+2026-12-22 <span class="news-indication-tag">cystitis</span>
+
+<span class="news-basis">Link: “cystitis” → predicted indication “cystitis” (L5)</span>
+
+Source: [Daily Mail](https://news.google.com/rss/articles/CBMipgFBVV95cUxPYVFyclFuWjRHTHpvUXY0U1dwci1TS3V6dVlhUkp3bDQ0N2k5MGNFVjgtWGJQdm14WWc3eFdFdDJXOUItN1pvZWF3VHF1NUczbG9XcG4xTTRsakp1T0daTXJXUkl5eDJIYmNNR2QtNDhQUE9keklrb0t4Nnp1QnQtTTN2VXh0TUU0QU03VGFwV0xiMUMtdFNYTUVabG42MGEwWUdaeDFR?oc=5)
+
+---
+
+### [Defenox Review 2026 Does This Urinary Health Supplement Really Help With Cystitis.png - The Arab Tribune](https://news.google.com/rss/articles/CBMi9wFBVV95cUxPOEpNbTdmME1yY04ydVhjcVdjdWNQVzc5NTd0R1JDMXc5d05Gc25lT0NiMFRPcFNKNGd6QkpnaUVSV2xOaHppRElJaGVFbE9Ec0d3Yk1VYVB1RzdNU0EtUy0ycDBqOENvdzhXOHZrUlVRNkFXYlF1cVpHSWk2RjFvb0hteEVPYTlONkpFLTcxdUlTQkF4VU1kWFRKdkhERXBtSEp1Zjg0bENZbG5KS0tnbnlKUVNGWjZRMGxOYWh6a3FYYUYtaTZnb2NuMWFBOXFmX3FnNzVsOUVmLUEyOHVyVmJTWmY1NGJMaUl3Wnk5ZVJLRlVUb1hJ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">cystitis</span>
+
+<span class="news-basis">Link: “cystitis” → predicted indication “cystitis” (L5)</span>
+
+Source: [The Arab Tribune](https://news.google.com/rss/articles/CBMi9wFBVV95cUxPOEpNbTdmME1yY04ydVhjcVdjdWNQVzc5NTd0R1JDMXc5d05Gc25lT0NiMFRPcFNKNGd6QkpnaUVSV2xOaHppRElJaGVFbE9Ec0d3Yk1VYVB1RzdNU0EtUy0ycDBqOENvdzhXOHZrUlVRNkFXYlF1cVpHSWk2RjFvb0hteEVPYTlONkpFLTcxdUlTQkF4VU1kWFRKdkhERXBtSEp1Zjg0bENZbG5KS0tnbnlKUVNGWjZRMGxOYWh6a3FYYUYtaTZnb2NuMWFBOXFmX3FnNzVsOUVmLUEyOHVyVmJTWmY1NGJMaUl3Wnk5ZVJLRlVUb1hJ?oc=5)
+
+---
 
 ### [When a UTI could be a kidney infection - Free Malaysia Today](https://news.google.com/rss/articles/CBMiogFBVV95cUxPSV9QRTNLSlFlTnhlYWVrZVd0ZlZRdlBXR2JITjhMcFBzZnpqaXIwVjJ1ejJYc1FmdTd2QnZiR3JjQnlpZlJrZFJRbUNzRzlMdDlVZEx6TlBkLUM4b2Ffcno5WlhQOHF1aE5ndXE1VldmNENTZDVRNG54cHhWbmtzelJhNktiaFNrUEhfNE5oUDRSUHIyWHlVcFdrcHFBWVVMNGc?oc=5)
 

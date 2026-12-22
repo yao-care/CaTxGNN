@@ -3,9 +3,9 @@ layout: default
 title: "nephrotic syndrome News"
 parent: Health News
 nav_exclude: true
-description: "Health news about nephrotic syndrome. 2 articles, 3 related drugs."
+description: "Health news about nephrotic syndrome. 2 articles, 5 related drugs."
 permalink: /news/nephrotic-syndrome/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-22
 ---
 
 # nephrotic syndrome News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about nephrotic syndrome?">
-<strong>nephrotic syndrome</strong> currently has <strong>2 news articles</strong> and 3 related drugs.
+<strong>nephrotic syndrome</strong> currently has <strong>2 news articles</strong> and 5 related drugs.
 </p>
 
 <div class="key-takeaway">

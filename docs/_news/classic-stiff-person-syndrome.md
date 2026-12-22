@@ -3,9 +3,9 @@ layout: default
 title: "stiff person syndrome (classic stiff person syndrome) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about stiff person syndrome (classic stiff person syndrome). 4 articles, 12 related drugs."
+description: "Health news about stiff person syndrome (classic stiff person syndrome). 4 articles, 14 related drugs."
 permalink: /news/classic-stiff-person-syndrome/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # stiff person syndrome (classic stiff person syndrome) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about stiff person syndrome (classic stiff person syndrome)?">
-<strong>stiff person syndrome (classic stiff person syndrome)</strong> currently has <strong>4 news articles</strong> and 12 related drugs.
+<strong>stiff person syndrome (classic stiff person syndrome)</strong> currently has <strong>4 news articles</strong> and 14 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -29,6 +29,7 @@ This page brings together the latest health news about â€œstiff person syndromeâ
 <li><a href="{{ '/drugs/acarbose/' | relative_url }}">Acarbose</a></li>
 <li><a href="{{ '/drugs/empagliflozin/' | relative_url }}">Empagliflozin</a></li>
 <li><a href="{{ '/drugs/glimepiride/' | relative_url }}">Glimepiride</a></li>
+<li><a href="{{ '/drugs/insulin/' | relative_url }}">Insulin</a></li>
 <li><a href="{{ '/drugs/metformin/' | relative_url }}">Metformin</a></li>
 <li><a href="{{ '/drugs/pioglitazone/' | relative_url }}">Pioglitazone</a></li>
 </ul>

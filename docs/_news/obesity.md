@@ -3,9 +3,9 @@ layout: default
 title: "obesity News"
 parent: Health News
 nav_exclude: true
-description: "Health news about obesity. 9 articles, 1 related drugs."
+description: "Health news about obesity. 10 articles, 1 related drugs."
 permalink: /news/obesity/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-22
 ---
 
 # obesity News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about obesity?">
-<strong>obesity</strong> currently has <strong>9 news articles</strong> and 1 related drugs.
+<strong>obesity</strong> currently has <strong>10 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,21 @@ This page brings together the latest health news about “obesity” and lists t
 </ul>
 </div>
 
-## Related News (9)
+## Related News (10)
 
 ### [Health Canada Approves Weight-Loss Drug For Sleep Apnea In Patients With Obesity](https://news.google.com/rss/articles/CBMivwFBVV95cUxObnZlajdUVFFPdjFlUEF1ZjNQVmdDbjZYaHJpal9DVThTYUM1U3JhMm9WSXhDdEp3bW9Bc01aUVRYd0ZCMGtWWmtSdXVTNEVSNGNVTDVOOFZtUUY4ZWtFbmJDQzJpeUgweHBVeThPOWxmZUtIc2Q3UnI2MFhuZzJ4NkJQN1FOQlRESlFDS19PMl84UTRpSXJ6dGRrV250SUZyUGh3QUNRQU51TDU4eE9xcFc2Vll6akM3eFlwdjNjOA?oc=5)
 
 2026-12-17
 
 Source: [Forbes](https://news.google.com/rss/articles/CBMivwFBVV95cUxObnZlajdUVFFPdjFlUEF1ZjNQVmdDbjZYaHJpal9DVThTYUM1U3JhMm9WSXhDdEp3bW9Bc01aUVRYd0ZCMGtWWmtSdXVTNEVSNGNVTDVOOFZtUUY4ZWtFbmJDQzJpeUgweHBVeThPOWxmZUtIc2Q3UnI2MFhuZzJ4NkJQN1FOQlRESlFDS19PMl84UTRpSXJ6dGRrV250SUZyUGh3QUNRQU51TDU4eE9xcFc2Vll6akM3eFlwdjNjOA?oc=5)
+
+---
+
+### [Zealand halts an obesity trial; Tenaya stops gene therapies; antimicrobial data and deals - Endpoints News](https://news.google.com/rss/articles/CBMipAFBVV95cUxQVDFZSGw5S2JUZG1TbE5mN1l1TzRjR05uN3lQUzNVOV9VQ2dmZ2pXX2NMUDdDS3VKRy1mSXBVR0FRbXJ0c2Z0cnBZbl85VFVjX3VZb0tkR2xmRUgzUnMtekt6MmJNNm01X21LZkk2ckRwRFp5dHkwekQzVXpuV0llRlN3SkF6ZU5tOTlCYVpYaUw4Y2Zka19VZGxoQWtXRUNYMEpXUw?oc=5)
+
+2026-12-17
+
+Source: [Endpoints News](https://news.google.com/rss/articles/CBMipAFBVV95cUxQVDFZSGw5S2JUZG1TbE5mN1l1TzRjR05uN3lQUzNVOV9VQ2dmZ2pXX2NMUDdDS3VKRy1mSXBVR0FRbXJ0c2Z0cnBZbl85VFVjX3VZb0tkR2xmRUgzUnMtekt6MmJNNm01X21LZkk2ckRwRFp5dHkwekQzVXpuV0llRlN3SkF6ZU5tOTlCYVpYaUw4Y2Zka19VZGxoQWtXRUNYMEpXUw?oc=5)
 
 ---
 

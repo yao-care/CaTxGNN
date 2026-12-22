@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Gilteritinib. 1 predicted indications."
 permalink: /news/gilteritinib/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # Gilteritinib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Gilteritinib?">
-<strong>Gilteritinib</strong> currently has <strong>28 news articles</strong>, with 1 predicted indications.
+<strong>Gilteritinib</strong> currently has <strong>29 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ This page combines the AI-predicted indications for Gilteritinib with the latest
 <p><a href="{{ '/drugs/gilteritinib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (28)
+## Related News (29)
+
+### [PTCy-Based Prophylaxis Reduces Acute and Chronic GVHD After Matched Related Donor Transplant in Acute Leukemia](https://news.google.com/rss/articles/CBMivAFBVV95cUxQNXowSlFIQ0sxeUFqTTdzZ3BiU0lLdDhON1hUSVVJeTRwV0NxNWdGcFdyb05yOE16bUpiZmZLNkJlUVViT2tCRzd4NDRiNXZGQXdkSnBwd1R6WldWbmh4SVFLSnQ3LVVqRUxtOE96OWlyTmhsZFk3WU42R0RhWTFJQnRicUxRemxGTXVUak40dWJUU29NcDdHdUdVS1Jsb2VZZWZGeS1IR2hkRWZVdExDOEtuLWJXb3AwV2lfdw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">leukemia</span>
+
+<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
+
+Source: [OncLive](https://news.google.com/rss/articles/CBMivAFBVV95cUxQNXowSlFIQ0sxeUFqTTdzZ3BiU0lLdDhON1hUSVVJeTRwV0NxNWdGcFdyb05yOE16bUpiZmZLNkJlUVViT2tCRzd4NDRiNXZGQXdkSnBwd1R6WldWbmh4SVFLSnQ3LVVqRUxtOE96OWlyTmhsZFk3WU42R0RhWTFJQnRicUxRemxGTXVUak40dWJUU29NcDdHdUdVS1Jsb2VZZWZGeS1IR2hkRWZVdExDOEtuLWJXb3AwV2lfdw?oc=5)
+
+---
 
 ### [After ASH Data Reveal, BeOne Looks to Change Standard of Care in Rare Blood Cancer - MedCity News](https://news.google.com/rss/articles/CBMimgFBVV95cUxOWmczMDczcTFCdFBVZGl6TGxpTExMb3VMQ0dHbGlYYk1HQzM0M1R6SU9BaDBBWGxUYi1lRjRhYTdtNUJrTWNDWllTZWkzRzd2QmJ1eGg0cG5kU05VUTl1d3Rad3VJTW51NklGVXRlVVYwdXF2dUFxX0oyMTRLUUQtdmJ4YXE3VjBYMnpJQktWdE8zcVhJZzZzUWtR?oc=5)
 

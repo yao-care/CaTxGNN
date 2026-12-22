@@ -3,9 +3,9 @@ layout: default
 title: "sore throat (pharyngitis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about sore throat (pharyngitis). 11 articles, 19 related drugs."
+description: "Health news about sore throat (pharyngitis). 11 articles, 26 related drugs."
 permalink: /news/pharyngitis/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # sore throat (pharyngitis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about sore throat (pharyngitis)?">
-<strong>sore throat (pharyngitis)</strong> currently has <strong>11 news articles</strong> and 19 related drugs.
+<strong>sore throat (pharyngitis)</strong> currently has <strong>11 news articles</strong> and 26 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,6 +31,7 @@ This page brings together the latest health news about “sore throat” and lis
 <li><a href="{{ '/drugs/hydromorphone/' | relative_url }}">Hydromorphone</a></li>
 <li><a href="{{ '/drugs/ipratropium/' | relative_url }}">Ipratropium</a></li>
 <li><a href="{{ '/drugs/isoprenaline/' | relative_url }}">Isoprenaline</a></li>
+<li><a href="{{ '/drugs/l-cysteine/' | relative_url }}">L-Cysteine</a></li>
 <li><a href="{{ '/drugs/salbutamol/' | relative_url }}">Salbutamol</a></li>
 <li><a href="{{ '/drugs/theophylline/' | relative_url }}">Theophylline</a></li>
 <li><a href="{{ '/drugs/triprolidine/' | relative_url }}">Triprolidine</a></li>

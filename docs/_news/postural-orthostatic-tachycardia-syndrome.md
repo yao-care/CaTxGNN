@@ -3,9 +3,9 @@ layout: default
 title: "POTS (postural orthostatic tachycardia syndrome) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about POTS (postural orthostatic tachycardia syndrome). 17 articles, 4 related drugs."
+description: "Health news about POTS (postural orthostatic tachycardia syndrome). 17 articles, 6 related drugs."
 permalink: /news/postural-orthostatic-tachycardia-syndrome/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-22
 ---
 
 # POTS (postural orthostatic tachycardia syndrome) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about POTS (postural orthostatic tachycardia syndrome)?">
-<strong>POTS (postural orthostatic tachycardia syndrome)</strong> currently has <strong>17 news articles</strong> and 4 related drugs.
+<strong>POTS (postural orthostatic tachycardia syndrome)</strong> currently has <strong>17 news articles</strong> and 6 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -27,6 +27,7 @@ This page brings together the latest health news about “POTS” and lists the 
 <p>The AI-predicted indications of the following drugs include this disease. Predictions have not been clinically validated:</p>
 <ul>
 <li><a href="{{ '/drugs/dextroamphetamine/' | relative_url }}">Dextroamphetamine</a></li>
+<li><a href="{{ '/drugs/l-tyrosine/' | relative_url }}">L-Tyrosine</a></li>
 <li><a href="{{ '/drugs/solriamfetol/' | relative_url }}">Solriamfetol</a></li>
 <li><a href="{{ '/drugs/tyrosine/' | relative_url }}">Tyrosine</a></li>
 </ul>

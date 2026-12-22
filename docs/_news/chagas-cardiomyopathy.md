@@ -3,9 +3,9 @@ layout: default
 title: "Chagas disease (chagas cardiomyopathy) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about Chagas disease (chagas cardiomyopathy). 1 articles, 12 related drugs."
+description: "Health news about Chagas disease (chagas cardiomyopathy). 1 articles, 14 related drugs."
 permalink: /news/chagas-cardiomyopathy/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-22
 ---
 
 # Chagas disease (chagas cardiomyopathy) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Chagas disease (chagas cardiomyopathy)?">
-<strong>Chagas disease (chagas cardiomyopathy)</strong> currently has <strong>1 news articles</strong> and 12 related drugs.
+<strong>Chagas disease (chagas cardiomyopathy)</strong> currently has <strong>1 news articles</strong> and 14 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -33,6 +33,7 @@ This page brings together the latest health news about “Chagas disease” and 
 <li><a href="{{ '/drugs/dalbavancin/' | relative_url }}">Dalbavancin</a></li>
 <li><a href="{{ '/drugs/doxycycline/' | relative_url }}">Doxycycline</a></li>
 <li><a href="{{ '/drugs/fluorometholone/' | relative_url }}">Fluorometholone</a></li>
+<li><a href="{{ '/drugs/gramicidin/' | relative_url }}">Gramicidin</a></li>
 <li><a href="{{ '/drugs/streptomycin/' | relative_url }}">Streptomycin</a></li>
 <li><a href="{{ '/drugs/tobramycin/' | relative_url }}">Tobramycin</a></li>
 </ul>

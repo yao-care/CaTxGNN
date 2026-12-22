@@ -3,7 +3,7 @@ layout: default
 title: "arthritis (rheumatoid arthritis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about arthritis (rheumatoid arthritis). 26 articles, 46 related drugs."
+description: "Health news about arthritis (rheumatoid arthritis). 26 articles, 54 related drugs."
 permalink: /news/rheumatoid-arthritis/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about arthritis (rheumatoid arthritis)?">
-<strong>arthritis (rheumatoid arthritis)</strong> currently has <strong>26 news articles</strong> and 46 related drugs.
+<strong>arthritis (rheumatoid arthritis)</strong> currently has <strong>26 news articles</strong> and 54 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -55,6 +55,7 @@ This page brings together the latest health news about “arthritis” and lists
 <li><a href="{{ '/drugs/prasugrel/' | relative_url }}">Prasugrel</a></li>
 <li><a href="{{ '/drugs/procainamide/' | relative_url }}">Procainamide</a></li>
 <li><a href="{{ '/drugs/rifampicin/' | relative_url }}">Rifampicin</a></li>
+<li><a href="{{ '/drugs/rifampin/' | relative_url }}">Rifampin</a></li>
 <li><a href="{{ '/drugs/rivaroxaban/' | relative_url }}">Rivaroxaban</a></li>
 <li><a href="{{ '/drugs/sacubitril/' | relative_url }}">Sacubitril</a></li>
 <li><a href="{{ '/drugs/siponimod/' | relative_url }}">Siponimod</a></li>

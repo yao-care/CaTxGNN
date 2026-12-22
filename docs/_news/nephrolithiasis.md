@@ -3,9 +3,9 @@ layout: default
 title: "kidney stones (nephrolithiasis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about kidney stones (nephrolithiasis). 7 articles, 2 related drugs."
+description: "Health news about kidney stones (nephrolithiasis). 7 articles, 3 related drugs."
 permalink: /news/nephrolithiasis/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-22
 ---
 
 # kidney stones (nephrolithiasis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about kidney stones (nephrolithiasis)?">
-<strong>kidney stones (nephrolithiasis)</strong> currently has <strong>7 news articles</strong> and 2 related drugs.
+<strong>kidney stones (nephrolithiasis)</strong> currently has <strong>7 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">

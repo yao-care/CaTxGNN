@@ -3,9 +3,9 @@ layout: default
 title: "heart failure News"
 parent: Health News
 nav_exclude: true
-description: "Health news about heart failure. 15 articles, 1 related drugs."
+description: "Health news about heart failure. 22 articles, 1 related drugs."
 permalink: /news/heart-failure/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # heart failure News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="What news is there about heart failure?">
-<strong>heart failure</strong> currently has <strong>15 news articles</strong> and 1 related drugs.
+<strong>heart failure</strong> currently has <strong>22 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,45 @@ This page brings together the latest health news about “heart failure” and l
 </ul>
 </div>
 
-## Related News (15)
+## Related News (22)
+
+### [The Global Congestive Heart Failure Treatment Devices Market](https://news.google.com/rss/articles/CBMinAFBVV95cUxNWVN0SzZpWHQ1MFZfTWlKbXg1MWhEcmIxUV83cl9wREZMSFdYNURkTzJKRU5VREpTS0JTM2FkeWRmMHgtNTJMMm56ZlVZVTloR0JaVHROeFdZMmNyUEQxaDlqX08yNW9sTnpaVWVXWnBtU2xsNUw2d2ZKWkRFOXF1WDZQTWZ4eXc1cTZFSGczNzBETDEyTzV6RXd1QUQ?oc=5)
+
+2026-12-22
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMinAFBVV95cUxNWVN0SzZpWHQ1MFZfTWlKbXg1MWhEcmIxUV83cl9wREZMSFdYNURkTzJKRU5VREpTS0JTM2FkeWRmMHgtNTJMMm56ZlVZVTloR0JaVHROeFdZMmNyUEQxaDlqX08yNW9sTnpaVWVXWnBtU2xsNUw2d2ZKWkRFOXF1WDZQTWZ4eXc1cTZFSGczNzBETDEyTzV6RXd1QUQ?oc=5)
+
+---
+
+### [Dear Doctor: Heart failure can slow your bowels, and the medications may make things worse](https://news.google.com/rss/articles/CBMizgFBVV95cUxPUFFjeExKSld2YTFtWmJXenZrZXBYelBkelVyLXR1cVIwR1VDa3JFcllpbkE2RzhMT0tEQ2ozbEI2OHlGdGlxT3JpOEpBQnhyQ2xzWTYxcEdmSkpmdTE4UWZRX0t4MkZ1T0lza1E4dXdNSktxbWozWnZhZDJoWGFoc0xhUGhrVDNMNEtTVlFmTnVTelRrbTN3eXBESmxBdnpBVTNNel9UWnNrWXhINWxuQUJTNW9JZ3FxMGZpSW0xTmFEQUY0S2ZqRmFXYTVYUdIB4gFBVV95cUxNRWNfUmw3YWlnRUhDelltcGU2TUY4OENZMUY4RHJVNHJhc3J2X3AyQWl6Ym95MTVYQVhmSTN5REM3S0NRcVdQOEZ6SjNwOUtRUHk3Q2lFVHg1NW93bVBjY0paVGNrWXV3WkJwUVBvVW9RalRJM08wUjFzNE95MER6Y1RTRjE2eS02TWc2b09HcGs5c2EtUlB1QWtqLUJDOHhPSEVobnN2UGlCeWx6VjFGcDBtdVhKMlo4elhhdjZqR3pwT3FJdEJwVVpDOVMteFlqaFlYUDFWb0VKX29OTmhRazRR?oc=5)
+
+2026-12-22
+
+Source: [Syracuse.com](https://news.google.com/rss/articles/CBMizgFBVV95cUxPUFFjeExKSld2YTFtWmJXenZrZXBYelBkelVyLXR1cVIwR1VDa3JFcllpbkE2RzhMT0tEQ2ozbEI2OHlGdGlxT3JpOEpBQnhyQ2xzWTYxcEdmSkpmdTE4UWZRX0t4MkZ1T0lza1E4dXdNSktxbWozWnZhZDJoWGFoc0xhUGhrVDNMNEtTVlFmTnVTelRrbTN3eXBESmxBdnpBVTNNel9UWnNrWXhINWxuQUJTNW9JZ3FxMGZpSW0xTmFEQUY0S2ZqRmFXYTVYUdIB4gFBVV95cUxNRWNfUmw3YWlnRUhDelltcGU2TUY4OENZMUY4RHJVNHJhc3J2X3AyQWl6Ym95MTVYQVhmSTN5REM3S0NRcVdQOEZ6SjNwOUtRUHk3Q2lFVHg1NW93bVBjY0paVGNrWXV3WkJwUVBvVW9RalRJM08wUjFzNE95MER6Y1RTRjE2eS02TWc2b09HcGs5c2EtUlB1QWtqLUJDOHhPSEVobnN2UGlCeWx6VjFGcDBtdVhKMlo4elhhdjZqR3pwT3FJdEJwVVpDOVMteFlqaFlYUDFWb0VKX29OTmhRazRR?oc=5)
+
+---
 
 ### [Epidemiological Profile of Heart Failure at the Hassan II Regional Hospital Center in Agadir](https://news.google.com/rss/articles/CBMiywFBVV95cUxORG1zcXlsTUxBYnNlSmZJUVg1SE82eW5VQ0F3UHBWUUZYV2RKY0tmdmIwV0htNERqUG5JRmVjc3RXMXgyTXlTOV9oaEJwSmx6ODRSTmJtalF4SFFKeFlmUEdpUXcyMmhTdmtsS1AzOWF5RU4xWF9pQ1J4RDl1VFViMlFvaWF5UG1jUWJTSkFiZTBfSGdFcDNoNFNCWEJYRlNtT1BrbVdVWjdscEFDT1NBNWFOQU9QczlEZ0xycVkyVFktbzcwMHVoZWc4Zw?oc=5)
 
 2026-12-21
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMiywFBVV95cUxORG1zcXlsTUxBYnNlSmZJUVg1SE82eW5VQ0F3UHBWUUZYV2RKY0tmdmIwV0htNERqUG5JRmVjc3RXMXgyTXlTOV9oaEJwSmx6ODRSTmJtalF4SFFKeFlmUEdpUXcyMmhTdmtsS1AzOWF5RU4xWF9pQ1J4RDl1VFViMlFvaWF5UG1jUWJTSkFiZTBfSGdFcDNoNFNCWEJYRlNtT1BrbVdVWjdscEFDT1NBNWFOQU9QczlEZ0xycVkyVFktbzcwMHVoZWc4Zw?oc=5)
+
+---
+
+### [Male with heart failure needs aid at Milpitas apartment, Milpitas CA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQckVqSml6WVduUzNMbDBseGtVNDZQend1WUV5cWJXSWdqbm5VcjRpU1E2VDNETFg0dTFZQ0xTZE0yMzNtUTQxdGJ3eUxjNXJfUnlTaldCeWNLb012bzBnUjRjNFFadmU4VXlsbndFRC1IS3JNNHlFeFFTbDV2YWh2YlhBRWxOVmlsVzdvRkdUWUpzT3BIT1BYaFlJYXZIZEc3di10WHNDZ0g1cnFQTldjV1RFLTVHZE1teUczbUktTkR2dTg?oc=5)
+
+2026-12-20
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQckVqSml6WVduUzNMbDBseGtVNDZQend1WUV5cWJXSWdqbm5VcjRpU1E2VDNETFg0dTFZQ0xTZE0yMzNtUTQxdGJ3eUxjNXJfUnlTaldCeWNLb012bzBnUjRjNFFadmU4VXlsbndFRC1IS3JNNHlFeFFTbDV2YWh2YlhBRWxOVmlsVzdvRkdUWUpzT3BIT1BYaFlJYXZIZEc3di10WHNDZ0g1cnFQTldjV1RFLTVHZE1teUczbUktTkR2dTg?oc=5)
+
+---
+
+### [Person with congestive heart failure and chest pain, Mashpee MA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNEdEUUN5Q3JmbEtXXzJIMTF0X3pIS3FidlRJZ1BJZVpKVTZ1RVE5RmxQeXlwMHdYU2owZUtncm1XMjF3eDhtWV9ua3lpLUc0TVZIWGlBemQxcGNtamtUSXdEcmF2REJoS0VXRkg4T1FxcVA3Z0ZDR252YTh2elU3MVpad2F1VDVFTkR3eFE1TFl1TUVMS2RiLXJRWUQ0U0s5eGNjTDhUTTZac0hycXNGang2SkZHSldTLVAwM0U2ck9TQQ?oc=5)
+
+2026-12-18
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNEdEUUN5Q3JmbEtXXzJIMTF0X3pIS3FidlRJZ1BJZVpKVTZ1RVE5RmxQeXlwMHdYU2owZUtncm1XMjF3eDhtWV9ua3lpLUc0TVZIWGlBemQxcGNtamtUSXdEcmF2REJoS0VXRkg4T1FxcVA3Z0ZDR252YTh2elU3MVpad2F1VDVFTkR3eFE1TFl1TUVMS2RiLXJRWUQ0U0s5eGNjTDhUTTZac0hycXNGang2SkZHSldTLVAwM0U2ck9TQQ?oc=5)
 
 ---
 
@@ -48,6 +80,14 @@ Source: [Vanderbilt Health News](https://news.google.com/rss/articles/CBMipgFBVV
 
 ---
 
+### [65-year-old female with COPD and heart failure breathes hard, Streator IL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxNUVBSNDVPVkZwaG5fb2hiSUI3YW9lclozeEU4UGxIbnlPbDFocVAxa3FZNHozX3FLUXU5MW5pSVV3U3ptSFRFSmNqMUdjSE43ZVd3SmtjU0NKbEo2R1BYTnJlVGJXVjlaMTh5X241V1d4SWlWQWppemh2YURCTi05a2lMZTRrclF0TzBmTHBrN1FKWXJ3R3UtM3RVSlE0WmlJbllHOUlPWm9rVHFUaDBYS2xQOWtvVFYzck96SjZmMWE3M0J1ZlVCOG13?oc=5)
+
+2026-12-17
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxNUVBSNDVPVkZwaG5fb2hiSUI3YW9lclozeEU4UGxIbnlPbDFocVAxa3FZNHozX3FLUXU5MW5pSVV3U3ptSFRFSmNqMUdjSE43ZVd3SmtjU0NKbEo2R1BYTnJlVGJXVjlaMTh5X241V1d4SWlWQWppemh2YURCTi05a2lMZTRrclF0TzBmTHBrN1FKWXJ3R3UtM3RVSlE0WmlJbllHOUlPWm9rVHFUaDBYS2xQOWtvVFYzck96SjZmMWE3M0J1ZlVCOG13?oc=5)
+
+---
+
 ### [Congenital left-sided heart defects linked to increased risk of atrial fibrillation and heart failure - STT Info](https://news.google.com/rss/articles/CBMi_wFBVV95cUxOODFveGNLblFud3lqQlJId3BSZXpzQWJOdEdtcktKY19WR2pub3FlLUJrVi1IRGdJNTJDNS1YNmQ1X3BCLU9xRVJwY1F1WkcwRTdDSUZ0ejlHWWloQVdmdnQ2bm9qV243ZEU2dzlLbm9NZVJIZDl1T3RUV3UwZjBza2wyUmRNS1pFS3hNUnpIa2E3dkxIYktxc0YyNGNYVnFSaFFGY054WmhaQnRjLURBeGVraUVUaEtqeFdCQmpSaXEyUVpaRk1abFdBWmlGaVFaUXpkMUYwRWhTQnc0cHFabzlPLUZPVGV3NnAxVkdHWk5BQjJjZ0x1N0luWl9LRk0?oc=5)
 
 2026-12-17
@@ -56,11 +96,27 @@ Source: [STT Info](https://news.google.com/rss/articles/CBMi_wFBVV95cUxOODFveGNL
 
 ---
 
+### [63-year-old woman with heart failure at Williamstown home, Williamstown NY - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNMFpnRVcxYWkwRmNKa2Z3YmdUcHgyNVB1N25faG01aGVFUkg4eEQ0OGVITTZRbnZfb2FTbHdnOGNtX1B2cnNYcGJJUHg3SFliVF9VVEU0ZlVTa0J6Y2VjaWFyOVJxbXhlQkNoV0FOcURvdlFudGg2elVvQXU1S2pZQXl5aFlHdTdLOV84M3E2cGZ5NzNtV2JrWmVubXlwMFJpeVhMMzlOZjkwRzFwVDY4VTVXTzFQSEdEZHFaa2t4SjRPSFdFNEpBUXM5eWVwelh6WE0wRkczYy1GcC1rYzdqX2ExNlc2OFE?oc=5)
+
+2026-12-16
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNMFpnRVcxYWkwRmNKa2Z3YmdUcHgyNVB1N25faG01aGVFUkg4eEQ0OGVITTZRbnZfb2FTbHdnOGNtX1B2cnNYcGJJUHg3SFliVF9VVEU0ZlVTa0J6Y2VjaWFyOVJxbXhlQkNoV0FOcURvdlFudGg2elVvQXU1S2pZQXl5aFlHdTdLOV84M3E2cGZ5NzNtV2JrWmVubXlwMFJpeVhMMzlOZjkwRzFwVDY4VTVXTzFQSEdEZHFaa2t4SjRPSFdFNEpBUXM5eWVwelh6WE0wRkczYy1GcC1rYzdqX2ExNlc2OFE?oc=5)
+
+---
+
 ### [Long-term melatonin use linked to 90% higher heart failure risk: What a neurologist says](https://news.google.com/rss/articles/CBMiowFBVV95cUxPTHRlQ3dVZGhHQ0l5eXk5eTFVbTlEa05PVEs0d3VIM2FoMnBOeVNxRDEyS0c1Y3BzdU9CU19hZFkwbUxEVEdtQUFTa2NCUDktdW1nMGk0UnF5STdna0JfTXdyX0Myc3FiYmVFaWRzRC1HR0pacEk4RjJKMXdfdDVpeW82aVBEQmVUcGk2dXVsVWE5MUl4a0dUU1pPdWN2WFBNTm9B0gGoAUFVX3lxTE9fV1ZJUGF6MHAzUkxWSVZWR2ZGQmQxZmpSN0xZejFSZ0oxQm1NbFVtMlh6Q1RyM0dMLW13Q0lkZGVUOFdmaC1xdEJMeWg5SlI2dWlTNERRNGJXWkRhU3UtUlRGMXpvNFEzQmpsaGg3eENkc1c3TjVfNy1JYmwxX3kxNmVWeC1jdDlyWURlaXF3cjluWjByVGlFNG0zWVgzOGc4ZjMwd09iTg?oc=5)
 
 2026-12-16
 
 Source: [News9live](https://news.google.com/rss/articles/CBMiowFBVV95cUxPTHRlQ3dVZGhHQ0l5eXk5eTFVbTlEa05PVEs0d3VIM2FoMnBOeVNxRDEyS0c1Y3BzdU9CU19hZFkwbUxEVEdtQUFTa2NCUDktdW1nMGk0UnF5STdna0JfTXdyX0Myc3FiYmVFaWRzRC1HR0pacEk4RjJKMXdfdDVpeW82aVBEQmVUcGk2dXVsVWE5MUl4a0dUU1pPdWN2WFBNTm9B0gGoAUFVX3lxTE9fV1ZJUGF6MHAzUkxWSVZWR2ZGQmQxZmpSN0xZejFSZ0oxQm1NbFVtMlh6Q1RyM0dMLW13Q0lkZGVUOFdmaC1xdEJMeWg5SlI2dWlTNERRNGJXWkRhU3UtUlRGMXpvNFEzQmpsaGg3eENkc1c3TjVfNy1JYmwxX3kxNmVWeC1jdDlyWURlaXF3cjluWjByVGlFNG0zWVgzOGc4ZjMwd09iTg?oc=5)
+
+---
+
+### [Cow-Calf Corner Mark Johnson: Bovine Congestive Heart Failure in Feedlot Cattle - Oklahoma Farm Report](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNkQ5VUlWV2xZaXhSZzVoQmpGQmdlSDZ3NTA5ZmR0RmRGWVlBRU1yUS1rX2Z1UGtGVFY5T0J3aW83bmRqOEdpRDBZbWpkN2F0TC1aOHpXeDNiQ2gwT0tzME9QanJlLUpJZjBXbG9fVTlKS1dPdWRFekpsamswLTAyQnM5R0VGNzZPZVRLR0d4cHI3VHlzZTZSZGxES1ZTY055ZFR2V2N1cnc5MEh5SXhOZnZnTEpSSDlXUnJ2a0lDcUpkeFJRWVRzNQ?oc=5)
+
+2026-12-16
+
+Source: [Oklahoma Farm Report](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNkQ5VUlWV2xZaXhSZzVoQmpGQmdlSDZ3NTA5ZmR0RmRGWVlBRU1yUS1rX2Z1UGtGVFY5T0J3aW83bmRqOEdpRDBZbWpkN2F0TC1aOHpXeDNiQ2gwT0tzME9QanJlLUpJZjBXbG9fVTlKS1dPdWRFekpsamswLTAyQnM5R0VGNzZPZVRLR0d4cHI3VHlzZTZSZGxES1ZTY055ZFR2V2N1cnc5MEh5SXhOZnZnTEpSSDlXUnJ2a0lDcUpkeFJRWVRzNQ?oc=5)
 
 ---
 

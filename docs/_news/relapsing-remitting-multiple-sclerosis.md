@@ -3,9 +3,9 @@ layout: default
 title: "relapsing-remitting multiple sclerosis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about relapsing-remitting multiple sclerosis. 1 articles, 5 related drugs."
+description: "Health news about relapsing-remitting multiple sclerosis. 1 articles, 7 related drugs."
 permalink: /news/relapsing-remitting-multiple-sclerosis/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-22
 ---
 
 # relapsing-remitting multiple sclerosis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about relapsing-remitting multiple sclerosis?">
-<strong>relapsing-remitting multiple sclerosis</strong> currently has <strong>1 news articles</strong> and 5 related drugs.
+<strong>relapsing-remitting multiple sclerosis</strong> currently has <strong>1 news articles</strong> and 7 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -27,6 +27,7 @@ This page brings together the latest health news about “relapsing-remitting mu
 <p>The AI-predicted indications of the following drugs include this disease. Predictions have not been clinically validated:</p>
 <ul>
 <li><a href="{{ '/drugs/bendamustine/' | relative_url }}">Bendamustine</a></li>
+<li><a href="{{ '/drugs/chlormethine/' | relative_url }}">Chlormethine</a></li>
 <li><a href="{{ '/drugs/dactinomycin/' | relative_url }}">Dactinomycin</a></li>
 <li><a href="{{ '/drugs/mechlorethamine/' | relative_url }}">Mechlorethamine</a></li>
 <li><a href="{{ '/drugs/nelarabine/' | relative_url }}">Nelarabine</a></li>

@@ -3,9 +3,9 @@ layout: default
 title: "HIV infection (hiv infectious disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about HIV infection (hiv infectious disease). 1 articles, 47 related drugs."
+description: "Health news about HIV infection (hiv infectious disease). 1 articles, 49 related drugs."
 permalink: /news/hiv-infectious-disease/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-22
 ---
 
 # HIV infection (hiv infectious disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about HIV infection (hiv infectious disease)?">
-<strong>HIV infection (hiv infectious disease)</strong> currently has <strong>1 news articles</strong> and 47 related drugs.
+<strong>HIV infection (hiv infectious disease)</strong> currently has <strong>1 news articles</strong> and 49 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -46,6 +46,7 @@ This page brings together the latest health news about “HIV infection” and l
 <li><a href="{{ '/drugs/remdesivir/' | relative_url }}">Remdesivir</a></li>
 <li><a href="{{ '/drugs/rifabutin/' | relative_url }}">Rifabutin</a></li>
 <li><a href="{{ '/drugs/rifampicin/' | relative_url }}">Rifampicin</a></li>
+<li><a href="{{ '/drugs/rifampin/' | relative_url }}">Rifampin</a></li>
 <li><a href="{{ '/drugs/rivaroxaban/' | relative_url }}">Rivaroxaban</a></li>
 <li><a href="{{ '/drugs/rosuvastatin/' | relative_url }}">Rosuvastatin</a></li>
 <li><a href="{{ '/drugs/simvastatin/' | relative_url }}">Simvastatin</a></li>

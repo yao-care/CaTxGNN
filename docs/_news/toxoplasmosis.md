@@ -3,9 +3,9 @@ layout: default
 title: "toxoplasmosis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about toxoplasmosis. 3 articles, 1 related drugs."
+description: "Health news about toxoplasmosis. 3 articles, 2 related drugs."
 permalink: /news/toxoplasmosis/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # toxoplasmosis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about toxoplasmosis?">
-<strong>toxoplasmosis</strong> currently has <strong>3 news articles</strong> and 1 related drugs.
+<strong>toxoplasmosis</strong> currently has <strong>3 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">

@@ -3,9 +3,9 @@ layout: default
 title: "sleeplessness (sleep disorder, initiating and maintaining sleep) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about sleeplessness (sleep disorder, initiating and maintaining sleep). 14 articles, 3 related drugs."
+description: "Health news about sleeplessness (sleep disorder, initiating and maintaining sleep). 14 articles, 4 related drugs."
 permalink: /news/sleep-disorder-initiating-and-maintaining-sleep/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-22
 ---
 
 # sleeplessness (sleep disorder, initiating and maintaining sleep) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about sleeplessness (sleep disorder, initiating and maintaining sleep)?">
-<strong>sleeplessness (sleep disorder, initiating and maintaining sleep)</strong> currently has <strong>14 news articles</strong> and 3 related drugs.
+<strong>sleeplessness (sleep disorder, initiating and maintaining sleep)</strong> currently has <strong>14 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">

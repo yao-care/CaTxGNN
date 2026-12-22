@@ -3,9 +3,9 @@ layout: default
 title: "werewolf syndrome (ambras type hypertrichosis universalis congenita) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about werewolf syndrome (ambras type hypertrichosis universalis congenita). 1 articles, 28 related drugs."
+description: "Health news about werewolf syndrome (ambras type hypertrichosis universalis congenita). 1 articles, 35 related drugs."
 permalink: /news/ambras-type-hypertrichosis-universalis-congenita/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-22
 ---
 
 # werewolf syndrome (ambras type hypertrichosis universalis congenita) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about werewolf syndrome (ambras type hypertrichosis universalis congenita)?">
-<strong>werewolf syndrome (ambras type hypertrichosis universalis congenita)</strong> currently has <strong>1 news articles</strong> and 28 related drugs.
+<strong>werewolf syndrome (ambras type hypertrichosis universalis congenita)</strong> currently has <strong>1 news articles</strong> and 35 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -39,6 +39,7 @@ This page brings together the latest health news about “werewolf syndrome” a
 <li><a href="{{ '/drugs/finasteride/' | relative_url }}">Finasteride</a></li>
 <li><a href="{{ '/drugs/ganirelix/' | relative_url }}">Ganirelix</a></li>
 <li><a href="{{ '/drugs/indacaterol/' | relative_url }}">Indacaterol</a></li>
+<li><a href="{{ '/drugs/isosorbide-5-mononitrate/' | relative_url }}">Isosorbide-5-Mononitrate</a></li>
 <li><a href="{{ '/drugs/ivabradine/' | relative_url }}">Ivabradine</a></li>
 <li><a href="{{ '/drugs/lanreotide/' | relative_url }}">Lanreotide</a></li>
 <li><a href="{{ '/drugs/mexiletine/' | relative_url }}">Mexiletine</a></li>
