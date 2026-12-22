@@ -1,17 +1,20 @@
 ---
 layout: default
 title: Vilazodone Hydrochloride
-parent: Model Prediction Only (L5)
+parent: Known Uses Only (No New Predictions)
 nav_order: 1159
-evidence_level: L5
+noindex: true
+sitemap: false
+last_modified_at: 2026-12-23
+predicted_indications: []
 indication_count: 0
-last_modified_at: 2026-12-22
+evidence_level: N/A
 ---
 
 # Vilazodone Hydrochloride
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **0** 
+Evidence Level: **N/A** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -30,25 +33,16 @@ Evidence Level: **L5** | Predicted Indications: **0**
 
 </div>
 
-上一則回覆被安全分類器中止，後面的內容沒有送出。這份報告我不會重寫，換個說法的版本也一樣，所以這次沒有可用的報告。
+## Vilazodone Hydrochloride
+{: .text-alpha }
 
-如果這份資料在您的批次流程中，請將本筆（`TW-DB06684-multi`）標記為**未產生**，不要把上面的殘缺片段當成成品發布，並交由人工處理。
-## Canada Market Information
+## Quick Overview
 
-<!-- licenses:begin -->
-
-| DIN | Product Name | Active Ingredients (DPD) | Status |
-|------|------|------|------|
-| 02443724 | VIIBRYD | VILAZODONE HYDROCHLORIDE | Marketed |
-| 02443732 | VIIBRYD | VILAZODONE HYDROCHLORIDE | Marketed |
-| 02443740 | VIIBRYD | VILAZODONE HYDROCHLORIDE | Marketed |
-| 02551810 | APO-VILAZODONE | VILAZODONE HYDROCHLORIDE | Marketed |
-| 02551829 | APO-VILAZODONE | VILAZODONE HYDROCHLORIDE | Marketed |
-| 02551837 | APO-VILAZODONE | VILAZODONE HYDROCHLORIDE | Marketed |
-
-Source: Health Canada Drug Product Database (DPD); product names, active ingredients and status as recorded in the DPD, sorted by status and then by DIN.
-
-<!-- licenses:end -->
+| Item | Content |
+|------|------|
+| Original Indication | Not recorded in the local data |
+| Canada Market Status | Marketed (marketed DINs: 6 of 6) |
+| Number of DINs | 6 (marketed: 6) |
 
 ## Disclaimer
 

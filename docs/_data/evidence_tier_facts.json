@@ -1979,13 +1979,13 @@
   }
  },
  "low": {
-  "count": 902,
+  "count": 894,
   "by_level": {
-   "L5": 902
+   "L5": 894
   },
-  "with_current": 889,
+  "with_current": 881,
   "none_current": 13,
-  "without_data": 140,
+  "without_data": 136,
   "with_reviews": 833,
   "rows": [
    {
@@ -2464,17 +2464,6 @@
    {
     "t": "L-Phenylalanine",
     "u": "/drugs/l-phenylalanine/",
-    "l": "L5",
-    "i": "",
-    "lt": 0,
-    "lv": 20,
-    "r": 0,
-    "rs": "",
-    "x": null
-   },
-   {
-    "t": "L-Threonine",
-    "u": "/drugs/l-threonine/",
     "l": "L5",
     "i": "",
     "lt": 0,
@@ -3089,17 +3078,6 @@
     "x": 0
    },
    {
-    "t": "Doxylamine Succinate",
-    "u": "/drugs/doxylamine-succinate/",
-    "l": "L5",
-    "i": "",
-    "lt": 0,
-    "lv": 19,
-    "r": 0,
-    "rs": "",
-    "x": null
-   },
-   {
     "t": "Emtricitabine",
     "u": "/drugs/emtricitabine/",
     "l": "L5",
@@ -3353,17 +3331,6 @@
     "x": 0
    },
    {
-    "t": "Clindamycin Phosphate",
-    "u": "/drugs/clindamycin-phosphate/",
-    "l": "L5",
-    "i": "",
-    "lt": 0,
-    "lv": 18,
-    "r": 0,
-    "rs": "",
-    "x": null
-   },
-   {
     "t": "Codeine",
     "u": "/drugs/codeine/",
     "l": "L5",
@@ -3593,17 +3560,6 @@
     "r": 2,
     "rs": "„At least 20 valid single-ingredient licences …“ → single-ingredient DINs in the table, current status in the…",
     "x": 0
-   },
-   {
-    "t": "Docusate Sodium",
-    "u": "/drugs/docusate-sodium/",
-    "l": "L5",
-    "i": "",
-    "lt": 0,
-    "lv": 17,
-    "r": 0,
-    "rs": "",
-    "x": null
    },
    {
     "t": "Irbesartan",
@@ -4231,17 +4187,6 @@
     "r": 2,
     "rs": "Removed: \", so those columns are left blank\"",
     "x": 0
-   },
-   {
-    "t": "Pramoxine Hydrochloride",
-    "u": "/drugs/pramoxine-hydrochloride/",
-    "l": "L5",
-    "i": "",
-    "lt": 13,
-    "lv": 13,
-    "r": 0,
-    "rs": "",
-    "x": null
    },
    {
     "t": "Soybean Oil",
@@ -5685,17 +5630,6 @@
     "x": 0
    },
    {
-    "t": "Pheniramine Maleate",
-    "u": "/drugs/pheniramine-maleate/",
-    "l": "L5",
-    "i": "",
-    "lt": 9,
-    "lv": 7,
-    "r": 0,
-    "rs": "",
-    "x": null
-   },
-   {
     "t": "Phenytoin",
     "u": "/drugs/phenytoin/",
     "l": "L5",
@@ -6189,17 +6123,6 @@
     "r": 2,
     "rs": "Removed: \"One more valid licence (DIN 02443724, VIIBRYD) is also on record, for six in total.\"",
     "x": 1
-   },
-   {
-    "t": "Vilazodone Hydrochloride",
-    "u": "/drugs/vilazodone-hydrochloride/",
-    "l": "L5",
-    "i": "",
-    "lt": 6,
-    "lv": 6,
-    "r": 0,
-    "rs": "",
-    "x": null
    },
    {
     "t": "Vortioxetine",
@@ -9753,17 +9676,6 @@
     "r": 1,
     "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
     "x": 0
-   },
-   {
-    "t": "Triprolidine Hydrochloride",
-    "u": "/drugs/triprolidine-hydrochloride/",
-    "l": "L5",
-    "i": "",
-    "lt": 2,
-    "lv": 2,
-    "r": 0,
-    "rs": "",
-    "x": null
    },
    {
     "t": "Ubrogepant",

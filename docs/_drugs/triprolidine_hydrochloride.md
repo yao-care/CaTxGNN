@@ -1,17 +1,20 @@
 ---
 layout: default
 title: Triprolidine Hydrochloride
-parent: Model Prediction Only (L5)
+parent: Known Uses Only (No New Predictions)
 nav_order: 1129
-evidence_level: L5
+noindex: true
+sitemap: false
+last_modified_at: 2026-12-23
+predicted_indications: []
 indication_count: 0
-last_modified_at: 2026-12-22
+evidence_level: N/A
 ---
 
 # Triprolidine Hydrochloride
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **0** 
+Evidence Level: **N/A** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -30,21 +33,16 @@ Evidence Level: **L5** | Predicted Indications: **0**
 
 </div>
 
-上一則回覆被安全分類器中止，因此我不會重新產生那份報告，換個寫法也不行。這不是工具或 API 錯誤。
+## Triprolidine Hydrochloride
+{: .text-alpha }
 
-如有需要，我可以改為整理這份資料的缺口清單與補件步驟（例如 Health Canada 仿單的警語與禁忌、作用機轉資料），供人工審查前使用。
-## Canada Market Information
+## Quick Overview
 
-<!-- licenses:begin -->
-
-| DIN | Product Name | Active Ingredients (DPD) | Status |
-|------|------|------|------|
-| 02053403 | TEVA-COTRIDIN EXPECTORANT | CODEINE PHOSPHATE; GUAIFENESIN; PSEUDOEPHEDRINE HYDROCHLORIDE; TRIPROLIDINE HYDROCHLORIDE | Marketed |
-| 02169126 | TEVA-COTRIDIN | CODEINE PHOSPHATE; PSEUDOEPHEDRINE HYDROCHLORIDE; TRIPROLIDINE HYDROCHLORIDE | Marketed |
-
-Source: Health Canada Drug Product Database (DPD); product names, active ingredients and status as recorded in the DPD, sorted by status and then by DIN.
-
-<!-- licenses:end -->
+| Item | Content |
+|------|------|
+| Original Indication | Not recorded in the local data |
+| Canada Market Status | Marketed (marketed DINs: 2 of 2) |
+| Number of DINs | 2 (marketed: 2) |
 
 ## Disclaimer
 

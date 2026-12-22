@@ -1,17 +1,20 @@
 ---
 layout: default
 title: Pheniramine Maleate
-parent: Model Prediction Only (L5)
+parent: Known Uses Only (No New Predictions)
 nav_order: 859
-evidence_level: L5
+noindex: true
+sitemap: false
+last_modified_at: 2026-12-23
+predicted_indications: []
 indication_count: 0
-last_modified_at: 2026-12-22
+evidence_level: N/A
 ---
 
 # Pheniramine Maleate
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **0** 
+Evidence Level: **N/A** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -30,28 +33,16 @@ Evidence Level: **L5** | Predicted Indications: **0**
 
 </div>
 
-抱歉，我上一則回覆被安全分類器中止，並非工具或 API 錯誤，後面的內容沒有送出。我不會重新產生或改寫該內容，因此這次無法提供這份報告。
+## Pheniramine Maleate
+{: .text-alpha }
 
-從您的請求來看，這是一般的藥物再利用評估工作，但我無法得知分類器中止回覆的原因。如果您認為是誤判，可以透過產品內的意見回饋功能回報。若您有 CaTxGNN 專案的其他工作，例如報告產生流程或資料處理程式，請貼上相關內容，我可以協助檢視。
-## Canada Market Information
+## Quick Overview
 
-<!-- licenses:begin -->
-
-| DIN | Product Name | Active Ingredients (DPD) | Status |
-|------|------|------|------|
-| 00481408 | NAPHCON A | NAPHAZOLINE HYDROCHLORIDE; PHENIRAMINE MALEATE | Marketed |
-| 00750794 | SOOTHE ALLERGY | NAPHAZOLINE HYDROCHLORIDE; PHENIRAMINE MALEATE | Marketed |
-| 02047349 | HOT LEMON RELIEF FOR SYMPTOMS OF COLD AND FLU REGULAR STRENGTH | ACETAMINOPHEN; ASCORBIC ACID; PHENIRAMINE MALEATE; PHENYLEPHRINE HYDROCHLORIDE | Marketed |
-| 02198630 | CALMYLIN ACE | CODEINE PHOSPHATE; GUAIFENESIN; PHENIRAMINE MALEATE | Marketed |
-| 02215403 | NEOCITRAN EXTRA STRENGTH COLD & SINUS NIGHT | ACETAMINOPHEN; PHENIRAMINE MALEATE; PHENYLEPHRINE HYDROCHLORIDE | Marketed |
-| 02238890 | HOT LEMON RELIEF FOR SYMPTOMS OF COLD AND FLU EXTRA STRENGTH | ACETAMINOPHEN; ASCORBIC ACID; PHENIRAMINE MALEATE; PHENYLEPHRINE HYDROCHLORIDE | Marketed |
-| 02242764 | VISINE FOR ALLERGY WITH ANTIHISTAMINE | NAPHAZOLINE HYDROCHLORIDE; PHENIRAMINE MALEATE | Marketed |
-| 02246602 | NEOCITRAN COLD & SORE THROAT NIGHT | ACETAMINOPHEN; PHENIRAMINE MALEATE; PHENYLEPHRINE HYDROCHLORIDE | Cancelled post market |
-| 02456982 | NEOCITRAN EXTRA STRENGTH COLD & SINUS NIGHT - APPLE CINNAMON | ACETAMINOPHEN; PHENIRAMINE MALEATE; PHENYLEPHRINE HYDROCHLORIDE | Cancelled post market |
-
-Source: Health Canada Drug Product Database (DPD); product names, active ingredients and status as recorded in the DPD, sorted by status and then by DIN.
-
-<!-- licenses:end -->
+| Item | Content |
+|------|------|
+| Original Indication | Not recorded in the local data |
+| Canada Market Status | Marketed (marketed DINs: 7 of 9; cancelled: 2) |
+| Number of DINs | 9 (marketed: 7) |
 
 ## Disclaimer
 

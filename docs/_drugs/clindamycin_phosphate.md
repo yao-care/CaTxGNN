@@ -1,17 +1,20 @@
 ---
 layout: default
 title: Clindamycin Phosphate
-parent: Model Prediction Only (L5)
+parent: Known Uses Only (No New Predictions)
 nav_order: 230
-evidence_level: L5
+noindex: true
+sitemap: false
+last_modified_at: 2026-12-23
+predicted_indications: []
 indication_count: 0
-last_modified_at: 2026-12-22
+evidence_level: N/A
 ---
 
 # Clindamycin Phosphate
 {: .fs-9 }
 
-Evidence Level: **L5** | Predicted Indications: **0** 
+Evidence Level: **N/A** | Predicted Indications: **0** 
 {: .fs-6 .fw-300 }
 
 ---
@@ -30,41 +33,16 @@ Evidence Level: **L5** | Predicted Indications: **0**
 
 </div>
 
-我上一則回覆被安全分類器中止了，其餘內容沒有送出。這不是工具或 API 錯誤。我不會重新產生或改寫那份內容，所以這次的報告並不完整，請不要把已顯示的部分當成定稿使用或發布。
+## Clindamycin Phosphate
+{: .text-alpha }
 
-如果這是批次流程的一部分，建議把這筆案例標記為「未完成」，交由人工撰寫或審閱。其他藥物的 Evidence Pack 可以另外交給我處理。
-## Canada Market Information
+## Quick Overview
 
-<!-- licenses:begin -->
-
-| DIN | Product Name | Active Ingredients (DPD) | Status |
-|------|------|------|------|
-| 00225851 | DALACIN C FLAVOURED GRANULES | CLINDAMYCIN (CLINDAMYCIN 2-PALMITATE HYDROCHLORIDE) | Marketed |
-| 02230535 | CLINDAMYCIN INJECTION USP | CLINDAMYCIN (CLINDAMYCIN PHOSPHATE) | Marketed |
-| 02230540 | CLINDAMYCIN INJECTION USP | CLINDAMYCIN (CLINDAMYCIN PHOSPHATE) | Marketed |
-| 02266938 | TARO-CLINDAMYCIN | CLINDAMYCIN (CLINDAMYCIN PHOSPHATE) | Marketed |
-| 02400529 | CLINDAMYCIN | CLINDAMYCIN (CLINDAMYCIN HYDROCHLORIDE) | Marketed |
-| 02408511 | CLINDAMYCIN IV INFUSION | CLINDAMYCIN (CLINDAMYCIN PHOSPHATE) | Marketed |
-| 02436906 | AURO-CLINDAMYCIN | CLINDAMYCIN (CLINDAMYCIN HYDROCHLORIDE) | Marketed |
-| 02436914 | AURO-CLINDAMYCIN | CLINDAMYCIN (CLINDAMYCIN HYDROCHLORIDE) | Marketed |
-| 02462656 | MED-CLINDAMYCIN | CLINDAMYCIN (CLINDAMYCIN HYDROCHLORIDE) | Marketed |
-| 02462664 | MED-CLINDAMYCIN | CLINDAMYCIN (CLINDAMYCIN HYDROCHLORIDE) | Marketed |
-| 02468484 | RIVA-CLINDAMYCIN | CLINDAMYCIN (CLINDAMYCIN HYDROCHLORIDE) | Marketed |
-| 02479931 | M-CLINDAMYCIN | CLINDAMYCIN (CLINDAMYCIN HYDROCHLORIDE) | Marketed |
-| 02483734 | JAMP CLINDAMYCIN | CLINDAMYCIN (CLINDAMYCIN HYDROCHLORIDE) | Marketed |
-| 02483742 | JAMP CLINDAMYCIN | CLINDAMYCIN (CLINDAMYCIN HYDROCHLORIDE) | Marketed |
-| 02485478 | CLINDAMYCIN INJECTION IN 5% DEXTROSE | CLINDAMYCIN (CLINDAMYCIN PHOSPHATE) | Marketed |
-| 02485486 | CLINDAMYCIN INJECTION IN 5% DEXTROSE | CLINDAMYCIN (CLINDAMYCIN PHOSPHATE) | Marketed |
-| 02493748 | NRA-CLINDAMYCIN | CLINDAMYCIN (CLINDAMYCIN HYDROCHLORIDE) | Marketed |
-| 02493756 | NRA-CLINDAMYCIN | CLINDAMYCIN (CLINDAMYCIN HYDROCHLORIDE) | Marketed |
-| 00260436 | DALACIN C PHOSPHATE | CLINDAMYCIN (CLINDAMYCIN PHOSPHATE) | Cancelled post market |
-| 02060604 | DALACIN VAGINAL CREAM | CLINDAMYCIN (CLINDAMYCIN PHOSPHATE) | Cancelled post market |
-
-Source: Health Canada Drug Product Database (DPD); product names, active ingredients and status as recorded in the DPD, sorted by status and then by DIN.
-
-The data contain only part of the DINs for this ingredient; the list may be incomplete.
-
-<!-- licenses:end -->
+| Item | Content |
+|------|------|
+| Original Indication | Not recorded in the local data |
+| Canada Market Status | Marketed (marketed DINs on record: at least 18; cancelled: 2) |
+| Number of DINs | at least 20 |
 
 ## Disclaimer
 
