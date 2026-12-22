@@ -19,7 +19,7 @@ Drug repurposing predictions for Canada Health Canada-approved drugs using the T
 
 | Item | Count |
 |------|------|
-| **Drug Reports** | 1,130 |
+| **Drug Reports** | 1,129 |
 | **Total Predictions** | 21,875,687 |
 | **Unique Drugs** | 1,264 |
 | **Unique Indications** | 17,081 |
@@ -30,11 +30,11 @@ Drug repurposing predictions for Canada Health Canada-approved drugs using the T
 
 | Evidence Level | Report Count | Description |
 |---------|-------|------|
-| **L1** | 12 | Multiple Phase 3 RCTs |
-| **L2** | 41 | Single RCT or multiple Phase 2 |
-| **L3** | 36 | Observational studies |
-| **L4** | 62 | Preclinical / mechanistic studies |
-| **L5** | 729 | Computational prediction only |
+| **L1** | 14 | Multiple Phase 3 RCTs |
+| **L2** | 46 | Single RCT or multiple Phase 2 |
+| **L3** | 44 | Observational studies |
+| **L4** | 71 | Preclinical / mechanistic studies |
+| **L5** | 902 | Computational prediction only |
 | **N/A** | 52 | Known uses only (no new prediction) |
 
 ### By Source
