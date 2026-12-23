@@ -3,7 +3,7 @@ layout: default
 title: "arthritis (rheumatoid arthritis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about arthritis (rheumatoid arthritis). 29 articles, 47 related drugs."
+description: "Health news about arthritis (rheumatoid arthritis). 30 articles, 47 related drugs."
 permalink: /news/rheumatoid-arthritis/
 last_modified_at: 2026-12-23
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about arthritis (rheumatoid arthritis)?">
-<strong>arthritis (rheumatoid arthritis)</strong> currently has <strong>29 news articles</strong> and 47 related drugs.
+<strong>arthritis (rheumatoid arthritis)</strong> currently has <strong>30 news articles</strong> and 47 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -79,7 +79,15 @@ This page brings together the latest health news about “arthritis” and lists
 </ul>
 </div>
 
-## Related News (29)
+## Related News (30)
+
+### [PRP Reduces Recurrent Knee Arthritis Pain 48% Six Months After BMAC Treatment, Study Finds](https://news.google.com/rss/articles/CBMiigFBVV95cUxQRVVRWnlvSXdpbXI4NTFFTDJyek1OdTR6UnppUy15RUc4V2hjaDdncENEaDJJNHlPUVBNcTdBVDdral8yX24tcjRjUENSSFNtYlZZbVQwQ2tlOEFuLWo3blZidkx3SVdFNGo2aXpMb1JCUEZveGI0aHBsZldsYzM0bEQ1dnc2WkJ1QkE?oc=5)
+
+2026-12-23
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxQRVVRWnlvSXdpbXI4NTFFTDJyek1OdTR6UnppUy15RUc4V2hjaDdncENEaDJJNHlPUVBNcTdBVDdral8yX24tcjRjUENSSFNtYlZZbVQwQ2tlOEFuLWo3blZidkx3SVdFNGo2aXpMb1JCUEZveGI0aHBsZldsYzM0bEQ1dnc2WkJ1QkE?oc=5)
+
+---
 
 ### [Knee Pain? This Affordable Drugstore Find Eases Arthritis Aches Fast - Woman's World](https://news.google.com/rss/articles/CBMirgFBVV95cUxNVHJqU0J5UmlreWltZ01DTHFvWThkY0JmMXRhZ2NkRFJkOGxhMjdQcXYtVXBaMGFDeFR3SjJvZDR0Q2g1c0Q0Sjlha2NlS3NWeUpKRGc2Vml5Yl9zWGh1LWFPdUZ2RGtOZ3J0aVhmYm1xaVMtSDV1eHJsSVdhMnFTN1dJamI5TzRybm54V1FjQndZbk5iNG8zaklxVEplc3gya0NWZkwwcUVOWC1ZSWc?oc=5)
 

@@ -40,6 +40,46 @@ This page combines the AI-predicted indications for Mesalazine with the latest h
 
 ## Related News (50)
 
+### [Exercise May Be the Best First-Line Treatment for Osteoarthritis, Experts Say](https://news.google.com/rss/articles/CBMipgFBVV95cUxNYkpQVFZ1S1hWY0VjZVRaVm95cTdsSEZEUE9JUjZuUjV1eHZmcU9kSVhPWXdmcWdKRG5Dcm5EaVBUM0dfa3dvTE9hSURvNTJmaTVacGp5V210OG9rOG1UY3diWGJQVC1MNEZ6b05jRkFsV0lpWkoyeGdYdWNUajRkMHpMaV80VlRubTc2emIyYkpvUEtTSzN6SEIyQ21fV25aLXVFUmV3?oc=5)
+
+2026-12-23 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [SSBCrack](https://news.google.com/rss/articles/CBMipgFBVV95cUxNYkpQVFZ1S1hWY0VjZVRaVm95cTdsSEZEUE9JUjZuUjV1eHZmcU9kSVhPWXdmcWdKRG5Dcm5EaVBUM0dfa3dvTE9hSURvNTJmaTVacGp5V210OG9rOG1UY3diWGJQVC1MNEZ6b05jRkFsV0lpWkoyeGdYdWNUajRkMHpMaV80VlRubTc2emIyYkpvUEtTSzN6SEIyQ21fV25aLXVFUmV3?oc=5)
+
+---
+
+### [PRP Reduces Recurrent Knee Arthritis Pain 48% Six Months After BMAC Treatment, Study Finds](https://news.google.com/rss/articles/CBMiigFBVV95cUxQRVVRWnlvSXdpbXI4NTFFTDJyek1OdTR6UnppUy15RUc4V2hjaDdncENEaDJJNHlPUVBNcTdBVDdral8yX24tcjRjUENSSFNtYlZZbVQwQ2tlOEFuLWo3blZidkx3SVdFNGo2aXpMb1JCUEZveGI0aHBsZldsYzM0bEQ1dnc2WkJ1QkE?oc=5)
+
+2026-12-23 <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxQRVVRWnlvSXdpbXI4NTFFTDJyek1OdTR6UnppUy15RUc4V2hjaDdncENEaDJJNHlPUVBNcTdBVDdral8yX24tcjRjUENSSFNtYlZZbVQwQ2tlOEFuLWo3blZidkx3SVdFNGo2aXpMb1JCUEZveGI0aHBsZldsYzM0bEQ1dnc2WkJ1QkE?oc=5)
+
+---
+
+### [Nghe An Traditional Medicine Hospital: Combining Eastern and Western medicine helps patients with knee osteoarthritis improve mobility.](https://news.google.com/rss/articles/CBMizAFBVV95cUxOREtVcEY0TXBiNV9BRUNJLUZHa2dXSjJqaUs0cm9yazVHa3B2c1NiekFtNXRDSURCejQxR3lrMnEwaEdMUTlkanI1aU9CMTBJaGRDTk9pZVUzRGw5Tmdvb2F6SHlELTA1bG9wTnRQM1F4ek1ITURqTnFwRzZFZVFNWXhMVzAtWFRUYm53M2YwZjFRem5LUFdqNUwwX1hfTkNfUGdaaFV6Zlc3Tk9IMlBnSnI3WERQV2s5VTRZTHY5aG9ZWXJHc3ZPWFozTXQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMizAFBVV95cUxOREtVcEY0TXBiNV9BRUNJLUZHa2dXSjJqaUs0cm9yazVHa3B2c1NiekFtNXRDSURCejQxR3lrMnEwaEdMUTlkanI1aU9CMTBJaGRDTk9pZVUzRGw5Tmdvb2F6SHlELTA1bG9wTnRQM1F4ek1ITURqTnFwRzZFZVFNWXhMVzAtWFRUYm53M2YwZjFRem5LUFdqNUwwX1hfTkNfUGdaaFV6Zlc3Tk9IMlBnSnI3WERQV2s5VTRZTHY5aG9ZWXJHc3ZPWFozTXQ?oc=5)
+
+---
+
+### [ScienceAlert spotlight on osteoarthritis research - University of Colorado Boulder](https://news.google.com/rss/articles/CBMijwFBVV95cUxOOHhaM1czbFJzR3FMekVKQXIycS1xc3VPVVEtbFJ2M0w3d25qemk2V2h5eE1HWEFnZDN6NTZVbnIyRlY0Umg4VTduWFVNeFptTXRxckVBdkRwazJGelVObkZ5SGlrR1BnSEFzSU5GMFFMNGRMbWJmbU80ZW5UQ3pESzgtWHZoUEhZVkRIQ1RPUQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [University of Colorado Boulder](https://news.google.com/rss/articles/CBMijwFBVV95cUxOOHhaM1czbFJzR3FMekVKQXIycS1xc3VPVVEtbFJ2M0w3d25qemk2V2h5eE1HWEFnZDN6NTZVbnIyRlY0Umg4VTduWFVNeFptTXRxckVBdkRwazJGelVObkZ5SGlrR1BnSEFzSU5GMFFMNGRMbWJmbU80ZW5UQ3pESzgtWHZoUEhZVkRIQ1RPUQ?oc=5)
+
+---
+
 ### [Arch contouring foot orthoses do not provide greater relief compared to flat inserts for midfoot osteoarthritis - 2 Minute Medicine](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPUTh5X1NJTWV5d0VzTzdLUkp3WkVqbTUwYzlsbHpHNTJuQXRLY29aZm1xLWtCTVhOeWFMQlZpWVR6T0diZUI0MUoxWFI0WEVLUnhsQzZqT2x3cEg0YXY3QkROMVlTMGhRZ1FIVnJmeEI3Uk9Bb3lBaC04Z2J2ZHBUXzJqbEFZNC00MzJYcElyZXBsNHRkbGU0YkV6UV9CdUJ0ZU8wd0JBSmJxbFpYTVpVczhZSDl3Ylc4cXBtQklIeHhGbXZ5Vks2VkxXYVZxZGkxNnB4bmQyc2pXQTI0?oc=5)
 
 2026-12-22 <span class="news-indication-tag">osteoarthritis</span>
@@ -497,46 +537,6 @@ Source: [GlobeNewswire](https://news.google.com/rss/articles/CBMiyAJBVV95cUxQSHR
 <span class="news-basis">Link: “colitis” → original (approved) indication</span>
 
 Source: [Business Insider](https://news.google.com/rss/articles/CBMilgJBVV95cUxNVGlwcmxhR2pRdXI3aWxvWk9zbzcxM2RHTXkxdW9veVBjMXNtUzN3QlUxdFhfQ21VZlFTOVhxdHZ5QjBOZS0zOFJuQmpBSXR0a3hJXzRMbUg2bktDYW5IYUVKYXU0WndIRF91Ni1DY1p4aUpET1Bsd2lqaHRCY0JjUG5DVDNydF9EVDNScXQtNG5Pa3VKQ3dXT0RURkJPZGF2UDZ6dlhGOVR6bzU2TUJJaDU0eHlyTEQtUHhFOENXSWMySHVVY19TVWRMMTNTVUgtakFrNmh3MWFSaUlWSm9pdENaOU9MTlQzcUpsaHVCNDR1THhnN0tBdjVPdmVaRVhpNTVKcEtxT0Zaai1zcWdYLV9JRVBYdw?oc=5)
-
----
-
-### [The inspiring teenager helping young arthritis patients through a tough winter](https://news.google.com/rss/articles/CBMiswFBVV95cUxNU1Q3WEp2Nl9HU2lvbFZvVE5tdUJGSVBwd1lLVlU3Y3otRDg0OWJmejdnU3FQMlVFM09KbzFaTVU5VGQ0SklucTVBdjZJYTkyX05oNDBkVHRkSW0yb3o2NUVKeER3SWZxLVhXSnpRdlZoQkhING1kNXNKT3FjVVktVGJQM24zT0ZtZlNnbnNqX0txM0huYXNDX0lHNHBlV3FjOXdITlUyeWRzeWZ6a3k4cUE2OA?oc=5)
-
-2026-12-08 <span class="news-indication-tag">arthritis</span>
-
-<span class="news-basis">Link: “arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
-
-Source: [InYourArea](https://news.google.com/rss/articles/CBMiswFBVV95cUxNU1Q3WEp2Nl9HU2lvbFZvVE5tdUJGSVBwd1lLVlU3Y3otRDg0OWJmejdnU3FQMlVFM09KbzFaTVU5VGQ0SklucTVBdjZJYTkyX05oNDBkVHRkSW0yb3o2NUVKeER3SWZxLVhXSnpRdlZoQkhING1kNXNKT3FjVVktVGJQM24zT0ZtZlNnbnNqX0txM0huYXNDX0lHNHBlV3FjOXdITlUyeWRzeWZ6a3k4cUE2OA?oc=5)
-
----
-
-### [Conditional TERT Expression Reduces Cartilage Degradation in a Mouse Osteoarthritis Model](https://news.google.com/rss/articles/CBMitAFBVV95cUxPSVJySllIejZzQTRlR2MzYVlCZy1pb2owNjZPQ093NTI4eHR6ZnIwX3lrM0VUemR3a3g3RXJQRklHU2swYTVxN2xHRVZxa3BJdDFtVW94bDVkMGVGb0VSeXJ3SG5SMkJrbW9mTkdEMHo5VTVOLXJkUUhyQkFaR2h2akw0Ukw2S3dqck12WW95OW50QlZCUWh4NDdURGk1T3ZXbEJneXgwTUllMHRxVkcwM0c5Z3I?oc=5)
-
-2026-12-05 <span class="news-indication-tag">osteoarthritis</span>
-
-<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMitAFBVV95cUxPSVJySllIejZzQTRlR2MzYVlCZy1pb2owNjZPQ093NTI4eHR6ZnIwX3lrM0VUemR3a3g3RXJQRklHU2swYTVxN2xHRVZxa3BJdDFtVW94bDVkMGVGb0VSeXJ3SG5SMkJrbW9mTkdEMHo5VTVOLXJkUUhyQkFaR2h2akw0Ukw2S3dqck12WW95OW50QlZCUWh4NDdURGk1T3ZXbEJneXgwTUllMHRxVkcwM0c5Z3I?oc=5)
-
----
-
-### [What should inflammatory bowel disease (IBD) research focus on next? Have your say - Crohn's & Colitis UK](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOSzNJaHdlWXBmdWpiZm1BbmtkT0FPZ3FheDlUWTgxcUdSWG0ybzdBelhPRlNCalBzUWFvNnRvS19jSVVHeGk1VnVWRlJyTGdkZWtreEZ4RkV0ZUpBUmpET18yMXVpVDlUdXktSE1VQlROR3V0dkhUZElaeWlTZVhveW1OOU55b3FkN29hRDlmdEhWMWhONjg4dmZDUEtHNEZ6dGpDQ2VsV3RCQlZBd0N4UHBlY1NsYVlCX3RrVi1lUVZ5Szh3cC1nTnpzenV5aTZG?oc=5)
-
-2026-12-04 <span class="news-indication-tag">inflammatory bowel disease</span>
-
-<span class="news-basis">Link: “inflammatory bowel disease” → original (approved) indication</span>
-
-Source: [Crohn's & Colitis UK](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOSzNJaHdlWXBmdWpiZm1BbmtkT0FPZ3FheDlUWTgxcUdSWG0ybzdBelhPRlNCalBzUWFvNnRvS19jSVVHeGk1VnVWRlJyTGdkZWtreEZ4RkV0ZUpBUmpET18yMXVpVDlUdXktSE1VQlROR3V0dkhUZElaeWlTZVhveW1OOU55b3FkN29hRDlmdEhWMWhONjg4dmZDUEtHNEZ6dGpDQ2VsV3RCQlZBd0N4UHBlY1NsYVlCX3RrVi1lUVZ5Szh3cC1nTnpzenV5aTZG?oc=5)
-
----
-
-### [The Crohn's Disease Treatment Market is projected to grow at a compound annual growth rate of 7.8% by 2030. - EIN Presswire](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQcUM4LXdJSGxkVDhJRkVjRmhBaFVtRGY0MTFzaTdnaEZwcE9UMVFaQmNqRjdlazFrQjRaaW1tZlZuOFJtNzRsTWhkWVZ3dHFncF9GamVudGFfazJKVUNLd0ltU3pDRU9VeWFfQ256dXAtamVneS14cHNEYU5BTzBialBpb1p2QTlldWplT2o3UkUyWGotNTVQVHZWZ2Z4NFRnNldkSFdLOGdkaFlyS1ZTbkdzRTZiOGNhQUNnZzNvNWRFb0dValUtVVFjSDdTekZBOGFWOTFsMERETUZLeEI5RlFUbXNydlU?oc=5)
-
-2026-12-02 <span class="news-indication-tag">Crohn's</span>
-
-<span class="news-basis">Link: “Crohn's” → original (approved) indication</span>
-
-Source: [EIN Presswire](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQcUM4LXdJSGxkVDhJRkVjRmhBaFVtRGY0MTFzaTdnaEZwcE9UMVFaQmNqRjdlazFrQjRaaW1tZlZuOFJtNzRsTWhkWVZ3dHFncF9GamVudGFfazJKVUNLd0ltU3pDRU9VeWFfQ256dXAtamVneS14cHNEYU5BTzBialBpb1p2QTlldWplT2o3UkUyWGotNTVQVHZWZ2Z4NFRnNldkSFdLOGdkaFlyS1ZTbkdzRTZiOGNhQUNnZzNvNWRFb0dValUtVVFjSDdTekZBOGFWOTFsMERETUZLeEI5RlFUbXNydlU?oc=5)
 
 ---
 

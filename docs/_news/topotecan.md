@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Topotecan. 2 predicted indications."
 permalink: /news/topotecan/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Topotecan News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Topotecan?">
-<strong>Topotecan</strong> currently has <strong>15 news articles</strong>, with 2 predicted indications.
+<strong>Topotecan</strong> currently has <strong>21 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,67 @@ This page combines the AI-predicted indications for Topotecan with the latest he
 <p><a href="{{ '/drugs/topotecan/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (15)
+## Related News (21)
+
+### [UNCW Freshman Guard Jazlyn Bowman Opens Up About Stage 3 Ovarian Cancer Battle](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQVDdDQVB3cW9PMERDdlBfVkdXSkhNbHQ0YzVsaFZ6SHR4a0txaUJSRUpUX21NZlVyWUVmY3h6UW5NTHpzQ1R1ZkNWZkhRby0taXkySVMydE5HOVAzR09HNk5vRF82X1NxSU42RTJGR1djTmlmZEM0LWYyMEJUbjdLbk9ZQzBCZzZqbHYxR1VWZy1VbEtwMElJTjNjeFdESDBiU19pdG9wQ3BLUW9tZFllUHNUQXVDRVNjbXVuNFJXOWpqU3h2U3MxRGJkdkRXUUJuUGNFSFBjVmcwdw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">ovarian cancer</span>
+
+<span class="news-basis">Link: “ovarian cancer” → original (approved) indication</span>
+
+Source: [EssentiallySports](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQVDdDQVB3cW9PMERDdlBfVkdXSkhNbHQ0YzVsaFZ6SHR4a0txaUJSRUpUX21NZlVyWUVmY3h6UW5NTHpzQ1R1ZkNWZkhRby0taXkySVMydE5HOVAzR09HNk5vRF82X1NxSU42RTJGR1djTmlmZEM0LWYyMEJUbjdLbk9ZQzBCZzZqbHYxR1VWZy1VbEtwMElJTjNjeFdESDBiU19pdG9wQ3BLUW9tZFllUHNUQXVDRVNjbXVuNFJXOWpqU3h2U3MxRGJkdkRXUUJuUGNFSFBjVmcwdw?oc=5)
+
+---
+
+### [Abhishek Shankar։ Calling on Women in India to Participate in the Lancet Ovarian Cancer Commission's Global Patient Survey](https://news.google.com/rss/articles/CBMiekFVX3lxTFBpbmhNVXJqN1N3R1ZLVy1ZNGZnQm9DNVpWaDQydW1OMnhfbTNHbGwtdnZUZTdKdGF0c3AyQkhGaWFWR1hiMS0yOWxZb1FHb2NzX2RLRElHMXpkMzRINDlMSnVkLXctcjlZTENnQUdMWHhhbG9uX0FLYWFR?oc=5)
+
+2026-12-23 <span class="news-indication-tag">ovarian cancer</span>
+
+<span class="news-basis">Link: “ovarian cancer” → original (approved) indication</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiekFVX3lxTFBpbmhNVXJqN1N3R1ZLVy1ZNGZnQm9DNVpWaDQydW1OMnhfbTNHbGwtdnZUZTdKdGF0c3AyQkhGaWFWR1hiMS0yOWxZb1FHb2NzX2RLRElHMXpkMzRINDlMSnVkLXctcjlZTENnQUdMWHhhbG9uX0FLYWFR?oc=5)
+
+---
+
+### [UCLH begins European recruitment for experimental ovarian cancer treatment trial - London Daily News](https://news.google.com/rss/articles/CBMirwFBVV95cUxNMGcxeWVhbW5QU05TSl9oc1ZBZ3lpTm4xUGZVcGVPcGkwOGtQQk1NVFBrbk5pWFh6MnJFRGNjbjhpT09sQ2NUM0FaV2F1Z1pLM0VWRlZHYXV3NlhTNWRVMjgxWlBDMGtDblNCU1NEVU1BeVVWUG93YXAzX0kwUk5Kc2hIUV9kNHJUMGtqbHBWY3RPSFp6ZVctU0JPVHNicDFMUVl3RWc4VGdSWER3akh3?oc=5)
+
+2026-12-23 <span class="news-indication-tag">ovarian cancer</span>
+
+<span class="news-basis">Link: “ovarian cancer” → original (approved) indication</span>
+
+Source: [London Daily News](https://news.google.com/rss/articles/CBMirwFBVV95cUxNMGcxeWVhbW5QU05TSl9oc1ZBZ3lpTm4xUGZVcGVPcGkwOGtQQk1NVFBrbk5pWFh6MnJFRGNjbjhpT09sQ2NUM0FaV2F1Z1pLM0VWRlZHYXV3NlhTNWRVMjgxWlBDMGtDblNCU1NEVU1BeVVWUG93YXAzX0kwUk5Kc2hIUV9kNHJUMGtqbHBWY3RPSFp6ZVctU0JPVHNicDFMUVl3RWc4VGdSWER3akh3?oc=5)
+
+---
+
+### [UK Markey Cancer Center Expands Free Ovarian Cancer Screening Program to Ashland](https://news.google.com/rss/articles/CBMic0FVX3lxTE5pZXFqTk1lb0ZsVm01WHlXM0ZHdDBtYUFCYnl6aFBRNWZ4X25XWVFBY1JKdDc4VHh3WXBjRmlCajFtVFlDdjZsUnA2NFdzOG92eTk0QllnczFKWEZwSGp5d0JFZGdGOUxmR1NzNGZfRGJFVDA?oc=5)
+
+2026-12-23 <span class="news-indication-tag">ovarian cancer</span>
+
+<span class="news-basis">Link: “ovarian cancer” → original (approved) indication</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMic0FVX3lxTE5pZXFqTk1lb0ZsVm01WHlXM0ZHdDBtYUFCYnl6aFBRNWZ4X25XWVFBY1JKdDc4VHh3WXBjRmlCajFtVFlDdjZsUnA2NFdzOG92eTk0QllnczFKWEZwSGp5d0JFZGdGOUxmR1NzNGZfRGJFVDA?oc=5) · [UKNow](https://news.google.com/rss/articles/CBMiswFBVV95cUxOTzVwRUhXaW1oRjBGeXNtWWczcGEwSUg4RFNKWGl6NGlRcjBLOHJPZFhnRk5VcnJ4TEpNTTlfMGM5UU02TVlLWXhrM3dPRXZsX01VTEdGUmZvamRVMl9MM3NJNWdVV1llZXFqNlM2d2d0d1ktbUxVNE9vWXI4RzVEY0V5dGVocDBwMTRSYmpnUDFvLXFJaXJBQzZLQ0xUZVNWMU5PWmR0X2V3clRUSjZrVEZNUQ?oc=5)
+
+---
+
+### [Dr. Mitch Shulman: Ovarian cancer](https://news.google.com/rss/articles/CBMi5gFBVV95cUxOVVZzRFBXV3ktS1FNWENYM3UzM3FEb1dRSFVubzR6ZF93UWlSR1ZKVlB1ZDdVRDJscnBhLWlWNE5FMVpnTjdySTRrX0hrZ0V3NVhJZFp1cDhZRUkwcFhpQWVOSkZCZHNodkc5Z1M3TFJQSVg1UzZqbkhwTEpRSEM5d0tUZDd0Tk1mODkyTlViMUxCbzNuUl9xemRNcm1HS2Y1YWNjRGllSVlFZndqVDhEeFQyOTA4ZjN2MFAzVUlMeElKY2dMNDlWczQzOTV1SUFfUUdCQUM5dHBzV0ZkZ3FoeUc0Yk8tdw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">ovarian cancer</span>
+
+<span class="news-basis">Link: “ovarian cancer” → original (approved) indication</span>
+
+Source: [TheSuburban.com](https://news.google.com/rss/articles/CBMi5gFBVV95cUxOVVZzRFBXV3ktS1FNWENYM3UzM3FEb1dRSFVubzR6ZF93UWlSR1ZKVlB1ZDdVRDJscnBhLWlWNE5FMVpnTjdySTRrX0hrZ0V3NVhJZFp1cDhZRUkwcFhpQWVOSkZCZHNodkc5Z1M3TFJQSVg1UzZqbkhwTEpRSEM5d0tUZDd0Tk1mODkyTlViMUxCbzNuUl9xemRNcm1HS2Y1YWNjRGllSVlFZndqVDhEeFQyOTA4ZjN2MFAzVUlMeElKY2dMNDlWczQzOTV1SUFfUUdCQUM5dHBzV0ZkZ3FoeUc0Yk8tdw?oc=5)
+
+---
+
+### [Majority of ovarian cancer cases in Malaysia detected at stage 3 or above - NST Online](https://news.google.com/rss/articles/CBMi6wFBVV95cUxPdXZwaTQ2bWJVa1gzS2pmX2pkQ0V6VVZ4Y3F4T0dGTWlOcjc5bDVVRGpBeWFpVGczZDdNbnduaGZfSW9KOTM3YmtITDl4SDBWWjdmbE84YlVGMlRwWXFHSEp0RGlCY2dSemxkdGVWUWJfaWFjZlhhclBYMVFkX3Q2T2QwalQ2c2pNQzZyTXlsNUZkSWRpdVd2Y2NJQklPMXg5SWFVekZKUUhDcl95bjRYdnZfWkRwTEdVNFVoSjdQS1RQRnJ0SkNTWUU0RmdsT2hscjdiVWtESTBmT1c5eVpvdzJwNVAyQmtQREdJ0gG6AUFVX3lxTE9yZTRJWC11X2RsdkJ2S24tNzdxem95V0N1U2l4bFNXdlZTZUFxQy1GRHN0UXZ3NmVTcEhWMEFTbW5Cd2Z3dF94My1CVVF5U2czRE9lWWNwMU9Zbkd5bXdaeHJhT0h6UXg0SGdidnhrMy04REphVVhpZll3eFNjMVJfX2ZOdTBkNE9zZkcyTHFnRjRZWVNvMm1mU0FkNVhCLW9sNWk0czVpaGRTY2RNVndpa1lQWVBzLWwyUQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">ovarian cancer</span>
+
+<span class="news-basis">Link: “ovarian cancer” → original (approved) indication</span>
+
+Source: [NST Online](https://news.google.com/rss/articles/CBMi6wFBVV95cUxPdXZwaTQ2bWJVa1gzS2pmX2pkQ0V6VVZ4Y3F4T0dGTWlOcjc5bDVVRGpBeWFpVGczZDdNbnduaGZfSW9KOTM3YmtITDl4SDBWWjdmbE84YlVGMlRwWXFHSEp0RGlCY2dSemxkdGVWUWJfaWFjZlhhclBYMVFkX3Q2T2QwalQ2c2pNQzZyTXlsNUZkSWRpdVd2Y2NJQklPMXg5SWFVekZKUUhDcl95bjRYdnZfWkRwTEdVNFVoSjdQS1RQRnJ0SkNTWUU0RmdsT2hscjdiVWtESTBmT1c5eVpvdzJwNVAyQmtQREdJ0gG6AUFVX3lxTE9yZTRJWC11X2RsdkJ2S24tNzdxem95V0N1U2l4bFNXdlZTZUFxQy1GRHN0UXZ3NmVTcEhWMEFTbW5Cd2Z3dF94My1CVVF5U2czRE9lWWNwMU9Zbkd5bXdaeHJhT0h6UXg0SGdidnhrMy04REphVVhpZll3eFNjMVJfX2ZOdTBkNE9zZkcyTHFnRjRZWVNvMm1mU0FkNVhCLW9sNWk0czVpaGRTY2RNVndpa1lQWVBzLWwyUQ?oc=5)
+
+---
 
 ### [Probiotics With Chemotherapy for Ovarian Cancer: A Clinical Trials Success Story - Health US News](https://news.google.com/rss/articles/CBMiygFBVV95cUxNM0tSWTVSUnZ1cFZ4UG9fTnNMOUVWbVV6TUQ4NGZKcDVaeERVOW5pak1Pd2R6azcwaG1scC1tdWtQUkVBRUc0SHR4RC1JdGtIY1dfbERpUUJfYm5BTmxFSk9GX0xzaXVlZ0ttanlmUDhvdEwxVUJJdm9wRG53VjlsRmxqUDRXek1zOW5nd3dCNGg0RmVFSWJiX1NSYnFqWG56U2ZCT2pCYnBiOTVkUnJSdnduX09fR3U4Q3RQallXWWFLMzJ6V1V0LWJn?oc=5)
 
