@@ -44,6 +44,26 @@ This page combines the AI-predicted indications for Ustekinumab with the latest 
 
 ## Related News (50)
 
+### [Adults With Atopic Dermatitis Had More Positive Patch Reactions in Study](https://news.google.com/rss/articles/CBMingFBVV95cUxOLVlxNWwzLUl6dnduX1JrNUtIV3NaZ0g2ekZzWjRQU3AxblFyY3UxUDhXRVl2dXlwVlJGNzBQbURPaFpCd2VRTXhwWXU2bWV2Y0F1VENJejh5YTVLOEJTUGZZQ2xlemRRSTBQS2NCMzZWdGhwcUlXZzRSckFuelFwVHZCb0JGTHRYTDU0YWxrdjVUc0xYdWxEbnI0dFF1dw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “dermatitis” → predicted indication “dermatitis” (L2)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMingFBVV95cUxOLVlxNWwzLUl6dnduX1JrNUtIV3NaZ0g2ekZzWjRQU3AxblFyY3UxUDhXRVl2dXlwVlJGNzBQbURPaFpCd2VRTXhwWXU2bWV2Y0F1VENJejh5YTVLOEJTUGZZQ2xlemRRSTBQS2NCMzZWdGhwcUlXZzRSckFuelFwVHZCb0JGTHRYTDU0YWxrdjVUc0xYdWxEbnI0dFF1dw?oc=5)
+
+---
+
+### [Review Links Workplace Dermatitis to Barrier Damage and Sensitization](https://news.google.com/rss/articles/CBMimgFBVV95cUxPQ1UzUEFwOU5GYmt6TFlfOEI2QnlDUHY1Sl9QT2JNLXNpWFFHNHRaNU5acFZoQzVCR2VWdF9KWFJOcENWUW0yTTFDZTY2UzNiaUo2eUc1bG43elMwZEFLN2tWTnBKUTgyYjVXY3dwU3VBTl9oNFBEZFI1aE8zWEtHSjdXWTZFUUZzT3dJZTlQLWhveXlKS1BEZU53?oc=5)
+
+2026-12-23 <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “dermatitis” → predicted indication “dermatitis” (L2)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimgFBVV95cUxPQ1UzUEFwOU5GYmt6TFlfOEI2QnlDUHY1Sl9QT2JNLXNpWFFHNHRaNU5acFZoQzVCR2VWdF9KWFJOcENWUW0yTTFDZTY2UzNiaUo2eUc1bG43elMwZEFLN2tWTnBKUTgyYjVXY3dwU3VBTl9oNFBEZFI1aE8zWEtHSjdXWTZFUUZzT3dJZTlQLWhveXlKS1BEZU53?oc=5)
+
+---
+
 ### [Knee Pain? This Affordable Drugstore Find Eases Arthritis Aches Fast - Woman's World](https://news.google.com/rss/articles/CBMirgFBVV95cUxNVHJqU0J5UmlreWltZ01DTHFvWThkY0JmMXRhZ2NkRFJkOGxhMjdQcXYtVXBaMGFDeFR3SjJvZDR0Q2g1c0Q0Sjlha2NlS3NWeUpKRGc2Vml5Yl9zWGh1LWFPdUZ2RGtOZ3J0aVhmYm1xaVMtSDV1eHJsSVdhMnFTN1dJamI5TzRybm54V1FjQndZbk5iNG8zaklxVEplc3gya0NWZkwwcUVOWC1ZSWc?oc=5)
 
 2026-12-22 <span class="news-indication-tag">arthritis</span>
@@ -111,6 +131,16 @@ Source: [Men's Journal](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPODN
 <span class="news-basis">Link: “dermatitis” → predicted indication “dermatitis” (L2)</span>
 
 Source: [Yahoo News Singapore](https://news.google.com/rss/articles/CBMigwFBVV95cUxPTUYyY3o1cmYwTFlkLThmampqV2pDOEZiSlhva2w3UVZTLVhmWGtuUWpjdldQcENBM0Q0ZVdTSVIwdWZ4TlFaa1VSX3BwVTJNYzAwVTA5Mkh4enh0M1lKS3hoV24yakhjNnl5bV9ldlhVWlczanQ2akJ4V1o3OGFRNDhFbw?oc=5)
+
+---
+
+### [FDA says start with pediatric patients in atopic dermatitis trials - Dermatology Times](https://news.google.com/rss/articles/CBMinAFBVV95cUxQMjBwRW1sWmM4STF2NEE3VDN6MzNKbENPeV9MeE1aaGZpUmJhRnRhX1l5VEVRM1VtRl9uckh4OHZSRDdEMWVQOTBjdzBYZWZhM3p4NUhSZ0oyMklMaTBFSXl0a3FFMFU2MzYtZUx2eVNGN2FSN1FQT3U5c2xsWWtwUzdLOTFXTFJ2VUdGX2xMeHYyWHZncU1sNGZVLUk?oc=5)
+
+2026-12-21 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “dermatitis” → predicted indication “dermatitis” (L2)</span>
+
+Source: [Dermatology Times](https://news.google.com/rss/articles/CBMinAFBVV95cUxQMjBwRW1sWmM4STF2NEE3VDN6MzNKbENPeV9MeE1aaGZpUmJhRnRhX1l5VEVRM1VtRl9uckh4OHZSRDdEMWVQOTBjdzBYZWZhM3p4NUhSZ0oyMklMaTBFSXl0a3FFMFU2MzYtZUx2eVNGN2FSN1FQT3U5c2xsWWtwUzdLOTFXTFJ2VUdGX2xMeHYyWHZncU1sNGZVLUk?oc=5)
 
 ---
 
@@ -511,36 +541,6 @@ Source: [Contract Pharma](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNO
 <span class="news-basis">Link: “rheumatoid arthritis” → original (approved) indication</span>
 
 Source: [St Pete Catalyst](https://news.google.com/rss/articles/CBMikwFBVV95cUxPcGxncG12ZW1IS1QxZi1WTUdlclRiNG5FTVJoamVvdzdkNENWYUY0WVluY0xJVFZrVHVsTHd4XzVVd2RTblRyekNCUkM0b3doNzc2SnlhX3ZBcUx3dkRkZnhocmkwMmVrYUR4MjRwT0xKWmREci1YNXhEZWZ3OGdLcE9GRVpYZExPWk5OTWZMcmdjZ28?oc=5)
-
----
-
-### [Topical PDE4 Inhibition Evidence in Seborrheic Dermatitis - Dermatology Times](https://news.google.com/rss/articles/CBMimwFBVV95cUxNZmwyeUxZbUIwWGg3MTBXLVlQRl9nUmthWXpNMXNvQnloZ1c0MTFwRkpoMjhxV0NnTmIxX3JUSFFqclhyVTh4LVdSMThsbnVPaHlkV2ZuS3VqM05IOXMwWHNUdnlBMWV0YXNPa1FqdTBvTGtGSkYybW4weWRPSGxaVDFTNWtwbTJRWXdrWm9mWkJDS0NaeHJjT2FrYw?oc=5)
-
-2026-12-11 <span class="news-indication-tag">dermatitis</span> <span class="news-indication-tag">seborrheic dermatitis</span>
-
-<span class="news-basis">Link: “dermatitis” → predicted indication “dermatitis” (L2)</span>
-
-Source: [Dermatology Times](https://news.google.com/rss/articles/CBMimwFBVV95cUxNZmwyeUxZbUIwWGg3MTBXLVlQRl9nUmthWXpNMXNvQnloZ1c0MTFwRkpoMjhxV0NnTmIxX3JUSFFqclhyVTh4LVdSMThsbnVPaHlkV2ZuS3VqM05IOXMwWHNUdnlBMWV0YXNPa1FqdTBvTGtGSkYybW4weWRPSGxaVDFTNWtwbTJRWXdrWm9mWkJDS0NaeHJjT2FrYw?oc=5)
-
----
-
-### [Topical Corticosteroid Stewardship in Seborrheic Dermatitis - Dermatology Times](https://news.google.com/rss/articles/CBMingFBVV95cUxQRWdVNVU4TklnVUpGRlZIVEgwcms4bTNKU2luc2swdFF6bUNSVlA1QTBfSzQtRUI2N3ZJck5SVG5KUEhaRU5rMHprSU91Ykdhc2hLNXFSUzcwN3B5R21YTkNKRHJXU2FuMEhuWFBqYTA5WWVaODBLMjZxSmljQVdMUU1FdlNSa0JlbTUyUl8ydGVnenVLM05kcnJnVlJ4UQ?oc=5)
-
-2026-12-11 <span class="news-indication-tag">dermatitis</span> <span class="news-indication-tag">seborrheic dermatitis</span>
-
-<span class="news-basis">Link: “dermatitis” → predicted indication “dermatitis” (L2)</span>
-
-Source: [Dermatology Times](https://news.google.com/rss/articles/CBMingFBVV95cUxQRWdVNVU4TklnVUpGRlZIVEgwcms4bTNKU2luc2swdFF6bUNSVlA1QTBfSzQtRUI2N3ZJck5SVG5KUEhaRU5rMHprSU91Ykdhc2hLNXFSUzcwN3B5R21YTkNKRHJXU2FuMEhuWFBqYTA5WWVaODBLMjZxSmljQVdMUU1FdlNSa0JlbTUyUl8ydGVnenVLM05kcnJnVlJ4UQ?oc=5)
-
----
-
-### [Dr. Damianka Yordanova to Fakti: Psoriatic arthritis can be successfully treated if detected early](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNNmpSM2lZSzRyZDJVbW1FZS1LQW85bUxCcWhrM2pmTENzZjNmcjcxeWJwTGFESTRGTUlMQ0s0N1hsa2g5cnp2M1NtTVB5Q093T2c1NmdYZENvNVBIZ1FIakZ0aktrSjJCLVR0OGhEOTcwRTE2S29tcDFqQWlsaGU1MGkzMTJLV1oyMEhDTTNDLXdieWVQclRWX3lhLUZxd3dhSEp3WmU0bFBwTFZDWjA4b2lDU1hzMERVZlJaZU5lN0I2OGRYUFVkcVJoLVZUUzNv?oc=5)
-
-2026-12-11 <span class="news-indication-tag">arthritis</span>
-
-<span class="news-basis">Link: “arthritis” → original (approved) indication</span>
-
-Source: [Fakti.bg](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNNmpSM2lZSzRyZDJVbW1FZS1LQW85bUxCcWhrM2pmTENzZjNmcjcxeWJwTGFESTRGTUlMQ0s0N1hsa2g5cnp2M1NtTVB5Q093T2c1NmdYZENvNVBIZ1FIakZ0aktrSjJCLVR0OGhEOTcwRTE2S29tcDFqQWlsaGU1MGkzMTJLV1oyMEhDTTNDLXdieWVQclRWX3lhLUZxd3dhSEp3WmU0bFBwTFZDWjA4b2lDU1hzMERVZlJaZU5lN0I2OGRYUFVkcVJoLVZUUzNv?oc=5)
 
 ---
 
