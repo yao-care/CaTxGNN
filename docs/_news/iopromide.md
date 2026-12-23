@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Iopromide. 9 predicted indications."
 permalink: /news/iopromide/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Iopromide News
@@ -32,7 +32,7 @@ This page combines the AI-predicted indications for Iopromide with the latest he
 <li>brachyolmia</li>
 <li>acromesomelic dysplasia, Hunter-Thompson type</li>
 <li>brachyolmia-amelogenesis imperfecta syndrome</li>
-<li class="indication-matched">alopecia<span class="indication-tag">📰 hair loss</span></li>
+<li class="indication-matched">alopecia<span class="indication-tag">📰 baldness</span></li>
 <li>myosclerosis</li>
 <li>hemoglobinopathy</li>
 <li>pseudoachondroplasia</li>
@@ -73,6 +73,16 @@ Source: [Woman's World](https://news.google.com/rss/articles/CBMirgFBVV95cUxNVHJ
 
 ---
 
+### [Inflammatory Arthritis Tied to VTE Risk Across Subtypes](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdm1JSUFsQ3hNOWU0dnRaRFdISTctSmNic2Z1Zkx5WnpHSkljX2M5VjFwaUtaWEI1am5nUFl2YUdJRWUxVVJzenM0dGJEOGwtMXZza3AzUExfR1E5WXEwRmZFMVV0aGlPU20yQS1KV1J1eExVZzliTWU1dFRpb3pCOHVsOXFUUGJ5T2VvMkZtZGtfZTdRU3FrZkdzcmRhejBTOGZCN2ZsNVVNaTg?oc=5)
+
+2026-12-22 <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdm1JSUFsQ3hNOWU0dnRaRFdISTctSmNic2Z1Zkx5WnpHSkljX2M5VjFwaUtaWEI1am5nUFl2YUdJRWUxVVJzenM0dGJEOGwtMXZza3AzUExfR1E5WXEwRmZFMVV0aGlPU20yQS1KV1J1eExVZzliTWU1dFRpb3pCOHVsOXFUUGJ5T2VvMkZtZGtfZTdRU3FrZkdzcmRhejBTOGZCN2ZsNVVNaTg?oc=5)
+
+---
+
 ### [Colorado Researchers Reverse Osteoarthritis With Single Injection](https://news.google.com/rss/articles/CBMie0FVX3lxTE5sNUdRZWQ0RTRETXlzTHlvY2F1eVZhUzRlcl9TZnBEMVFlUTBReVRLckd0RmpPRzZaN2NtOTNzdkNxMjNRcnotTDJ3anlsb3VPa0s2eUtaWHlqcGFKaEdMWUF0ZnROSmNJZTlMQUxfSVZHSmRTQ3lSNEVQMA?oc=5)
 
 2026-12-22 <span class="news-indication-tag">osteoarthritis</span>
@@ -100,6 +110,26 @@ Source: [bsinews.id](https://news.google.com/rss/articles/CBMickFVX3lxTE54Ty10eU
 <span class="news-basis">Link: “arthritis” → predicted indication “rheumatoid arthritis” (L5); “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
 
 Source: [EMJ](https://news.google.com/rss/articles/CBMi-wFBVV95cUxQeEtSWjhpcHNWMGltY2c4ajF4azkyNkZwUTUyQ3VQUUVXQ2xBZzdIaTVPcThEOFM5c1p4OXkxMnRubDhjdUVndDl4bWZ2VFptdm9hSmFlS0VsSmpubGhWSG9hcDNENnpHYXFzR19jRy14NGFtWDRYX1lkUjBuMFBDREhtdkRaUzNoNnlmZkxWM0tNamN5YURPek1nMjNDMVdjVkZvQW11dnRCN0NEVTYtY0tIdmZYQ1FKZlpyWmJSVW43MUhxOXBDaXozblowVGk3aWIxWldyMlNwYzBpRGIyTXlybElmdmY0R3pZcW8xOWJobVFKUlZaV25Dbw?oc=5)
+
+---
+
+### [Osteoarthritis Clinical Trials Assessment, Emerging](https://news.google.com/rss/articles/CBMijwFBVV95cUxPazlrZXRvVzAtSjlycDlxOHZlcXJMb3ozQ0haMkYyWUl5SHV3VkItZjBVM0dRUER4NjJiZWVUU2huYThQS0EzUS1qWmtqd2w1RzdueWh1ZVJYbGlnanpIVEhZQTdHbWZzNXRYa28tVnRJX2Q3dnlqeTM3a3JEX2NyUklFRm1WUmh2Qk1iTkVQRQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMijwFBVV95cUxPazlrZXRvVzAtSjlycDlxOHZlcXJMb3ozQ0haMkYyWUl5SHV3VkItZjBVM0dRUER4NjJiZWVUU2huYThQS0EzUS1qWmtqd2w1RzdueWh1ZVJYbGlnanpIVEhZQTdHbWZzNXRYa28tVnRJX2Q3dnlqeTM3a3JEX2NyUklFRm1WUmh2Qk1iTkVQRQ?oc=5)
+
+---
+
+### [What To Know About Vitamin D Deficiency and Hair Loss - Cleveland Clinic Health Essentials](https://news.google.com/rss/articles/CBMic0FVX3lxTFAzYVBscURCamtvYk5jdk1oX3Ezak1UeU50WFRPcmE3N2FyZmNYaTF6cDFmNG5DQkZzazEweVhTbU1tSS1lU1BQRWw4S1NfbUpONTJ1ZHpUUEc1TG9yTy1idzVqNlZMdG1OelRqcEtEbEhiV2M?oc=5)
+
+2026-12-22 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [Cleveland Clinic Health Essentials](https://news.google.com/rss/articles/CBMic0FVX3lxTFAzYVBscURCamtvYk5jdk1oX3Ezak1UeU50WFRPcmE3N2FyZmNYaTF6cDFmNG5DQkZzazEweVhTbU1tSS1lU1BQRWw4S1NfbUpONTJ1ZHpUUEc1TG9yTy1idzVqNlZMdG1OelRqcEtEbEhiV2M?oc=5)
 
 ---
 
@@ -510,36 +540,6 @@ Source: [BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTFBPVVJ
 <span class="news-basis">Link: “arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
 
 Source: [Medical Republic](https://news.google.com/rss/articles/CBMigwFBVV95cUxQR05ueF9sbjFRSzItZ2FTZDNBSVRrZHk0eXhuX3JfRlpoM1EybGtNQXFCN29sa2YyUDZRZ2NfTUV0cnpyWnBhVG5kTGppODA4T1RIbGt3RjZvMkpHY1pkNG1VWldoWHNFU0xmd0tqc3JNckx2UWEyNlFwVmczU2hYeThlMA?oc=5)
-
----
-
-### [Umbrella Review Finds Strongest Periodontitis Associations in Arthritis, Psoriasis](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZUZsdFUycHNpeHl1Q1BTdTVGOEVZZ2huTVgzUjBSSXplR2VpVDM5YkxYdk5YN1RjV1dBNW9vdTdtRU51MVB6M015Q0t0X0ZKdnJiTzlQb1NKWTlZMWlTZFJ4VDNKanowNzA0WkctVEJoYVI5UWs0dEIyUzBTNkthSXo0WTJUbmxfbGZZOTVTMzdHZXd0UUhzTUs2T1pfaHA4S3hhaHNVV0dsUQ?oc=5)
-
-2026-12-10 <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">psoriasis</span>
-
-<span class="news-basis">Link: “arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZUZsdFUycHNpeHl1Q1BTdTVGOEVZZ2huTVgzUjBSSXplR2VpVDM5YkxYdk5YN1RjV1dBNW9vdTdtRU51MVB6M015Q0t0X0ZKdnJiTzlQb1NKWTlZMWlTZFJ4VDNKanowNzA0WkctVEJoYVI5UWs0dEIyUzBTNkthSXo0WTJUbmxfbGZZOTVTMzdHZXd0UUhzTUs2T1pfaHA4S3hhaHNVV0dsUQ?oc=5)
-
----
-
-### [GLP-1 hair loss: Causes, treatment, and how to prevent it](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQbkdiWEFQQkR6UFA2ZU4tclEtYW4xdXVvVS1yYmZOVlpxdUpGTThfemlRRVAxSjh6ZDlObGhWRzJ3V1BkdnI3M0MyRG1COEU1QVZScEJwa0N4OXZQUjdGWU9pRmQzNVh2RzZuMHZsUGR3WHM1UmhGeEFFTENUbHdZTXk1LU5UVjgtY09KT2FkQUViVHM3OEMwd05KaFBST2R0cWJIN0hpbUtvLVgyUHA0YzQ0aERIajA0STVkZGhfWXJpblNtR3JjdWJKYXZSeHMwN2lRX3N6OWV2ZFBKZUE?oc=5)
-
-2026-12-10 <span class="news-indication-tag">hair loss</span>
-
-<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
-
-Source: [themercury.com](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQbkdiWEFQQkR6UFA2ZU4tclEtYW4xdXVvVS1yYmZOVlpxdUpGTThfemlRRVAxSjh6ZDlObGhWRzJ3V1BkdnI3M0MyRG1COEU1QVZScEJwa0N4OXZQUjdGWU9pRmQzNVh2RzZuMHZsUGR3WHM1UmhGeEFFTENUbHdZTXk1LU5UVjgtY09KT2FkQUViVHM3OEMwd05KaFBST2R0cWJIN0hpbUtvLVgyUHA0YzQ0aERIajA0STVkZGhfWXJpblNtR3JjdWJKYXZSeHMwN2lRX3N6OWV2ZFBKZUE?oc=5) · [Northwest Signal](https://news.google.com/rss/articles/CBMimAFBVV95cUxNQWpaa2VYaXBwYWdMalg1VF9uandNamdrenZxS1AtZFlLLUhuZjE5TjlZWmxoUXN2Tl9CY3NBRDR5enpxVEJEZ2VOcEdoamZQYXJXT0owUERGVGR0VXRjem1FYVBmV1lXSnJYT1ZISFcyWTNaY08ySkNyNm9QSTdfTjRtd0FubkJpbm5FV2dkRHd2UVdMM2xhRw?oc=5)
-
----
-
-### [Sotyktu’s Psoriatic Arthritis Launch Gains Traction Among](https://news.google.com/rss/articles/CBMiyAJBVV95cUxQSHR4WVI1bUEwQkNnQWtaVS1OZFFWSklCZmpfbXRua1F5Y2xzN0N3cjlZT3RIYW16MWgxWVJaMUp5VW1Fci10XzF5TUJ0SXhnU1gtNHE1aTlHQlh3QllVWmpzQUQ3OHIwYkNtSVdBZDEwWlE0SWNReGZwY3dXSkJqRFN3N1hTYWdacncycXlIa3RvWmhBanJVUmRFNkdNaXRSSDl0NFdHeDM0NXM1M0xnTVU3TWdycUhsUWZnemxZTW5aMzUxUFl0VnBQaXR2cDJ5NU00RHB4WUNtVWxJOHhUQU1JQ0FKa2hPQ3RuWmZFLXRnM2l4dWdCUkVUQjJIc2thWTlpLVhfN1dFWlVIU2VOQ01NV1FNLW1qaS1aVDVYSEEzcmJBRTVqSG5EUk1ab0V2RC1HSHRUQlNwNkxYc09vci1vLTdzU1RO?oc=5)
-
-2026-12-10 <span class="news-indication-tag">arthritis</span>
-
-<span class="news-basis">Link: “arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
-
-Source: [GlobeNewswire](https://news.google.com/rss/articles/CBMiyAJBVV95cUxQSHR4WVI1bUEwQkNnQWtaVS1OZFFWSklCZmpfbXRua1F5Y2xzN0N3cjlZT3RIYW16MWgxWVJaMUp5VW1Fci10XzF5TUJ0SXhnU1gtNHE1aTlHQlh3QllVWmpzQUQ3OHIwYkNtSVdBZDEwWlE0SWNReGZwY3dXSkJqRFN3N1hTYWdacncycXlIa3RvWmhBanJVUmRFNkdNaXRSSDl0NFdHeDM0NXM1M0xnTVU3TWdycUhsUWZnemxZTW5aMzUxUFl0VnBQaXR2cDJ5NU00RHB4WUNtVWxJOHhUQU1JQ0FKa2hPQ3RuWmZFLXRnM2l4dWdCUkVUQjJIc2thWTlpLVhfN1dFWlVIU2VOQ01NV1FNLW1qaS1aVDVYSEEzcmJBRTVqSG5EUk1ab0V2RC1HSHRUQlNwNkxYc09vci1vLTdzU1RO?oc=5)
 
 ---
 

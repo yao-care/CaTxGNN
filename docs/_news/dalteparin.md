@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dalteparin. 5 predicted indications."
 permalink: /news/dalteparin/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Dalteparin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Dalteparin?">
-<strong>Dalteparin</strong> currently has <strong>9 news articles</strong>, with 5 predicted indications.
+<strong>Dalteparin</strong> currently has <strong>11 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,27 @@ This page combines the AI-predicted indications for Dalteparin with the latest h
 <p><a href="{{ '/drugs/dalteparin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (9)
+## Related News (11)
+
+### [Bilateral Pulmonary Embolism in a Patient With Acute Brucellosis: A Diagnostic Challenge in the Emergency Department](https://news.google.com/rss/articles/CBMigwJBVV95cUxPVk5LaHVidmVjdFhheVRJY2xDZE1FTDdIMjFfdzRrZ09DQUNWcER4WE43am1mM1NxQU9wbTZSZlY2NVVDX01iUG5PWGFBZXdvZm9YMzdQQ0RxZmNQWGRZVklTOFpvVnNFVDJOM0VKNDZ3ZDFra2RMWnI4d2dpYUh2ZTV4N2VYSmFMal94NjloVTl6d2RmSlgxOEQtN19wcFd5OXZ2T2MyTFE3QUR2TjRkdkx0TkloLThOOERWQ2lTX2QwNlpVdFpwdHpuNndGMkRjZ2hVdjZDS2ZmVUZ2bmttem1xT25sb1NUOEQwamdkUnFoS3lzWHJlbjVMaG93dF9NY2ZN?oc=5)
+
+2026-12-22 <span class="news-indication-tag">pulmonary embolism</span>
+
+<span class="news-basis">Link: “pulmonary embolism” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMigwJBVV95cUxPVk5LaHVidmVjdFhheVRJY2xDZE1FTDdIMjFfdzRrZ09DQUNWcER4WE43am1mM1NxQU9wbTZSZlY2NVVDX01iUG5PWGFBZXdvZm9YMzdQQ0RxZmNQWGRZVklTOFpvVnNFVDJOM0VKNDZ3ZDFra2RMWnI4d2dpYUh2ZTV4N2VYSmFMal94NjloVTl6d2RmSlgxOEQtN19wcFd5OXZ2T2MyTFE3QUR2TjRkdkx0TkloLThOOERWQ2lTX2QwNlpVdFpwdHpuNndGMkRjZ2hVdjZDS2ZmVUZ2bmttem1xT25sb1NUOEQwamdkUnFoS3lzWHJlbjVMaG93dF9NY2ZN?oc=5)
+
+---
+
+### [Recurrent Early Coronary Stent Thrombosis With Venous Thromboembolism and Cardiogenic Shock in a Patient With Suspected Antiphospholipid Syndrome](https://news.google.com/rss/articles/CBMiqwJBVV95cUxNNFAwMUN2QXVadnlHcC1qVl9HV3V6X2NzV1F4dXI3Z2E5dlA5bEJjRW9pNmhoRzJhZmpzSmJ5dWRWeHFTd3U1a0gyMDF3RnBqMUc4M3lpREJoNlJVUEJ2M3NrWXpiZUhfV1ZsbWh1QWJPMk9HZ19sUjd0bG0tbU5LbWRmRENXTG9HaVJST3dMYVdDNXpUOENlbndQTlE3R3AxdGp1Y2JTMUFiVnNMd0c0RHJZYWFVS0pWdnJTSEd5dWdBNEhYUlBKQjdjZ205VG5XbDFtSVd2SjhLd1VuakRvMjRUSHc0d3l3TVVZbGphY1U4U1lxdklWLUJiZTFRVXZJajlZWFFHTjBmZDM3OWRyUWwwOFg1MXl5Y2pkWFl2SlBpYWVfb0t4RGpRQQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">venous thromboembolism</span>
+
+<span class="news-basis">Link: “venous thromboembolism” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMiqwJBVV95cUxNNFAwMUN2QXVadnlHcC1qVl9HV3V6X2NzV1F4dXI3Z2E5dlA5bEJjRW9pNmhoRzJhZmpzSmJ5dWRWeHFTd3U1a0gyMDF3RnBqMUc4M3lpREJoNlJVUEJ2M3NrWXpiZUhfV1ZsbWh1QWJPMk9HZ19sUjd0bG0tbU5LbWRmRENXTG9HaVJST3dMYVdDNXpUOENlbndQTlE3R3AxdGp1Y2JTMUFiVnNMd0c0RHJZYWFVS0pWdnJTSEd5dWdBNEhYUlBKQjdjZ205VG5XbDFtSVd2SjhLd1VuakRvMjRUSHc0d3l3TVVZbGphY1U4U1lxdklWLUJiZTFRVXZJajlZWFFHTjBmZDM3OWRyUWwwOFg1MXl5Y2pkWFl2SlBpYWVfb0t4RGpRQQ?oc=5)
+
+---
 
 ### [Adult with deep vein thrombosis moved to intensive care unit, Rocky Mount NC - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPVkRwb2lISWQtbnVoQzM0VC1VUFVjdVFLT3ZrdE9IcWx0LUVVSlBPbC01dDdLcGJncW9HaTVNRTVLY3d1TWtEbmdxSzczQ3NqNHpMdGRTUVBVYnVJenp1MDZqYmVCa3NNdkUwZVNtZHpLa2RjY2FQUGh0MV9qclpfWTBOR0taT25Dbk1hRWpWd0xkUk43VEVLS2Z1UmU4SDlEQXhSYTRtY1hXTmlTMjlyZ20tc1JheDNNaDRWNEg0bjlyTUNmOXFoV0laNFlmYW5YX05KNw?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Solriamfetol. 10 predicted indications."
 permalink: /news/solriamfetol/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-23
 ---
 
 # Solriamfetol News
@@ -43,6 +43,106 @@ This page combines the AI-predicted indications for Solriamfetol with the latest
 </div>
 
 ## Related News (50)
+
+### [Schools Give Extra Time and Frequent Breaks to Children With ADHD. More and More Research Casts Doubt on Whether Accommodations Work - The Good Men Project](https://news.google.com/rss/articles/CBMihwJBVV95cUxPdi1RNGh4WFZfLWJ6UHdfMnV1NTV2RXFDT3RKVDhhTnNZZ0pRUUdBWXpTM1c1TjdnTkliak5xelg4enluMk5qLUg3TlpWaGVoR2VuSXJwU1BESnZWV0c1QTNaYU5wTFVHbjN1b1VCWDgwYm1LVWYtNEVTX0FPMC05WFhVWU9ncHVjZXFLZVZZT3pEeFZDamZVNDU1dlQxbVd3bjFDc0EyUmFaaGdtcldWYjJxdjZpZThrRHB3WC1nbmw1dEdoWFdzUVNWazdRT3hVb0NFcnllV25iV1pRYW1hNm1ERDhpWmtHWXlmNVVpMW9rXzlHRUR0Y3dEVHV5VW45Y2xOcEdCYw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L2)</span>
+
+Source: [The Good Men Project](https://news.google.com/rss/articles/CBMihwJBVV95cUxPdi1RNGh4WFZfLWJ6UHdfMnV1NTV2RXFDT3RKVDhhTnNZZ0pRUUdBWXpTM1c1TjdnTkliak5xelg4enluMk5qLUg3TlpWaGVoR2VuSXJwU1BESnZWV0c1QTNaYU5wTFVHbjN1b1VCWDgwYm1LVWYtNEVTX0FPMC05WFhVWU9ncHVjZXFLZVZZT3pEeFZDamZVNDU1dlQxbVd3bjFDc0EyUmFaaGdtcldWYjJxdjZpZThrRHB3WC1nbmw1dEdoWFdzUVNWazdRT3hVb0NFcnllV25iV1pRYW1hNm1ERDhpWmtHWXlmNVVpMW9rXzlHRUR0Y3dEVHV5VW45Y2xOcEdCYw?oc=5)
+
+---
+
+### [Tynwald back plans for new ADHD and autism support service](https://news.google.com/rss/articles/CBMimAFBVV95cUxQSkhlNjBPMmR2aGJmdEZZYUZZeXJQUF8wZmU3SHBMQTY2NTJKOUNDc0NjMGhfS1hzdmhlbFNGal9Zck8zblZ1Nzg0YXJUNUJYOXhkd2hJYmEtMlNjMlBQU1lKS0xMTGI1UHFVVW5SZWpONzd0MjFDZUxyTHFUaElLclZhUXBDSXY1ZXNDaG1MMmNkanNDNS1GVw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L2)</span>
+
+Source: [Buttondown](https://news.google.com/rss/articles/CBMimAFBVV95cUxQSkhlNjBPMmR2aGJmdEZZYUZZeXJQUF8wZmU3SHBMQTY2NTJKOUNDc0NjMGhfS1hzdmhlbFNGal9Zck8zblZ1Nzg0YXJUNUJYOXhkd2hJYmEtMlNjMlBQU1lKS0xMTGI1UHFVVW5SZWpONzd0MjFDZUxyTHFUaElLclZhUXBDSXY1ZXNDaG1MMmNkanNDNS1GVw?oc=5)
+
+---
+
+### [Live Webinar February 10: First-Ever U.S. Guidelines for Adults with ADHD: What You Need to Know](https://news.google.com/rss/articles/CBMihAFBVV95cUxPV2VKRHQ3bEg4aVkzMHFjRTZsY1R4VDl6VzFsTVFkRDY1WHh3cEpmLUhHd1F6QWMtbnpiT19QN3lIZ09aMWd0NWFDS05jbU9HQ1A5dU42ZHFOVXFNWlVpV2hORWc0SXNnNTl6bHlFM0UtcjZLSmFTS001eUp4Mzg4ZWJIZVM?oc=5)
+
+2026-12-22 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L2)</span>
+
+Source: [ADDitude](https://news.google.com/rss/articles/CBMihAFBVV95cUxPV2VKRHQ3bEg4aVkzMHFjRTZsY1R4VDl6VzFsTVFkRDY1WHh3cEpmLUhHd1F6QWMtbnpiT19QN3lIZ09aMWd0NWFDS05jbU9HQ1A5dU42ZHFOVXFNWlVpV2hORWc0SXNnNTl6bHlFM0UtcjZLSmFTS001eUp4Mzg4ZWJIZVM?oc=5)
+
+---
+
+### [ICPS Explains How In-Person ADHD Testing Differs From AI Screening Tools - EIN Presswire](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYnk4Z0FwcHRQem5zMDBuV2FXRVc0aEQ2UlRRLU9xNGtpRjh2MnBSenloa3ZyZTBuclBZSmtweW9ZUlctakRpX25ROEQ1ZGJsOWVaRTZFTkJJWHlMVnQzVkNlUThJSS11dUliWWw1eldUclY1UEZHVVB3NjFMRFpfcnM5d1BBcjRfNWRyVlZpdUdjOVlJb0F5VFl0a0lJeWhCT3ZLUGMxbWphQzRIZVFHNnNzbHlBaXNtWjdj?oc=5)
+
+2026-12-22 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L2)</span>
+
+Source: [EIN Presswire](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYnk4Z0FwcHRQem5zMDBuV2FXRVc0aEQ2UlRRLU9xNGtpRjh2MnBSenloa3ZyZTBuclBZSmtweW9ZUlctakRpX25ROEQ1ZGJsOWVaRTZFTkJJWHlMVnQzVkNlUThJSS11dUliWWw1eldUclY1UEZHVVB3NjFMRFpfcnM5d1BBcjRfNWRyVlZpdUdjOVlJb0F5VFl0a0lJeWhCT3ZLUGMxbWphQzRIZVFHNnNzbHlBaXNtWjdj?oc=5)
+
+---
+
+### [One diagnosis, two developmental routes: Brain charts reveal hidden diversity in ADHD - Medical Xpress](https://news.google.com/rss/articles/CBMikAFBVV95cUxPR0U0UDl2R0ZmZzcyYTY5MVQ4VGdIdldwNnpqTWZiOXVEMno5QUpQNUNSNEN3NjZmbEd0Z3NmenljbnlNNlR2enhpZzNvbXp6dFo0blZRQmw0OU5QUUFpY1QtMmR1ZWRmam0wRERhakxCWDZOcVFwY3d3dVJBSlB5Q0FaV09fOEtjVnRSVS1ZZjc?oc=5)
+
+2026-12-22 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L2)</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMikAFBVV95cUxPR0U0UDl2R0ZmZzcyYTY5MVQ4VGdIdldwNnpqTWZiOXVEMno5QUpQNUNSNEN3NjZmbEd0Z3NmenljbnlNNlR2enhpZzNvbXp6dFo0blZRQmw0OU5QUUFpY1QtMmR1ZWRmam0wRERhakxCWDZOcVFwY3d3dVJBSlB5Q0FaV09fOEtjVnRSVS1ZZjc?oc=5)
+
+---
+
+### [Maple Tree Counselling Expands Psychology Services in Hong Kong for ADHD, Autism, Anxiety and Trauma With Registered Psychologist Poh Wong - The Manila Times](https://news.google.com/rss/articles/CBMitAJBVV95cUxPeWlqbFc0RUtSWVgzMkpLbUF5b3R1WU5oYjB6QTRsSXBZYnFZVkRhTVdoaC1XSk5MRFpCR3dQVGR5YU9ZdDlvSTdYLUROWnVlNVNxZWhEcXpkSFhSbi1iTjNIOEhqLWVqb0dDb2NqU2dROHQyVHdyTExFbElLWDdMc1BaeUd5V19qUS01RHFKWDF6LVF0T0NqVkxSZ0M5SlJrMXJ1R2l3Y3NVY1ZNRmhlc2NyMURMc0VmZVd1Q0FVd3FtLWZ1d3o5ZlBzRVNpV2xVdUxuNGdqNXoxdXQ5RkllVzhIeFBQUjFkTFBNbW9VTEJobUMwS2xMNmdINmNKX3daZzBkQWNldkRwMGhYY3RVbVc4MTM1VTlUbWxuZlo5WjBVNmlIdU01SkVMaDFDR2hlQ2ZYeNIBugJBVV95cUxNbFBNNTRyUVpOU1NRbEl4NWEyb1JERDhieEgxRGc1MWZjM3YyWU92RHVlTU5Rd0hLV25OOGtwTEhCa0FSNFJyR2VBMTJxV210a1JvMkdvR19ZY0hzd0JzampXeDF2dkl6TXk5Q0NqcmZsY2lRVHpDdnBzbHB3NEtqb1ZMNEN6bzRLNDdidlJyaEZLbkVXX2QxZUpuM1JJRURoNHFUdW9zV0hPRk04d3ZuemdOeElYRm1LSk9YNUlMc0t6N2w3QmpSOW9hV2ZUaFVDTUhXUWxJaDJTdGc0SFBsUU5fQkJfQU5mRXNzZmlRUWFSU3k5OWo5NnlYNWs1bzJiSkR5WnFaVlhGTk1jeE1pN1c2SDVxQ3cteVVnN3laSFNobHRmNWlwTFh2QTBTeF9USGgxTXBxNTRKUQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">anxiety</span> <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L2)</span>
+
+Source: [The Manila Times](https://news.google.com/rss/articles/CBMitAJBVV95cUxPeWlqbFc0RUtSWVgzMkpLbUF5b3R1WU5oYjB6QTRsSXBZYnFZVkRhTVdoaC1XSk5MRFpCR3dQVGR5YU9ZdDlvSTdYLUROWnVlNVNxZWhEcXpkSFhSbi1iTjNIOEhqLWVqb0dDb2NqU2dROHQyVHdyTExFbElLWDdMc1BaeUd5V19qUS01RHFKWDF6LVF0T0NqVkxSZ0M5SlJrMXJ1R2l3Y3NVY1ZNRmhlc2NyMURMc0VmZVd1Q0FVd3FtLWZ1d3o5ZlBzRVNpV2xVdUxuNGdqNXoxdXQ5RkllVzhIeFBQUjFkTFBNbW9VTEJobUMwS2xMNmdINmNKX3daZzBkQWNldkRwMGhYY3RVbVc4MTM1VTlUbWxuZlo5WjBVNmlIdU01SkVMaDFDR2hlQ2ZYeNIBugJBVV95cUxNbFBNNTRyUVpOU1NRbEl4NWEyb1JERDhieEgxRGc1MWZjM3YyWU92RHVlTU5Rd0hLV25OOGtwTEhCa0FSNFJyR2VBMTJxV210a1JvMkdvR19ZY0hzd0JzampXeDF2dkl6TXk5Q0NqcmZsY2lRVHpDdnBzbHB3NEtqb1ZMNEN6bzRLNDdidlJyaEZLbkVXX2QxZUpuM1JJRURoNHFUdW9zV0hPRk04d3ZuemdOeElYRm1LSk9YNUlMc0t6N2w3QmpSOW9hV2ZUaFVDTUhXUWxJaDJTdGc0SFBsUU5fQkJfQU5mRXNzZmlRUWFSU3k5OWo5NnlYNWs1bzJiSkR5WnFaVlhGTk1jeE1pN1c2SDVxQ3cteVVnN3laSFNobHRmNWlwTFh2QTBTeF9USGgxTXBxNTRKUQ?oc=5)
+
+---
+
+### [Jessica McCabe makes 'How to ADHD' with the help of these digital organization tools](https://news.google.com/rss/articles/CBMigwFBVV95cUxOS1RPQXJYT0pMeWFDY0VvQkZzbjdQaWlBRTdoQnBoeEFDR2RsMWtZRHQyS3M0ZTJYNzBCdUtMN3BjbUdIVjhMSTh2U2tTUG9UcWZaeFhXdU5Xb3FkX3VxaWI3RTN6YUQ4SzhBVUhVRUZrUDdFa1J6WjNzVzNPdWEyQUljNA?oc=5)
+
+2026-12-22 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L2)</span>
+
+Source: [Mashable](https://news.google.com/rss/articles/CBMigwFBVV95cUxOS1RPQXJYT0pMeWFDY0VvQkZzbjdQaWlBRTdoQnBoeEFDR2RsMWtZRHQyS3M0ZTJYNzBCdUtMN3BjbUdIVjhMSTh2U2tTUG9UcWZaeFhXdU5Xb3FkX3VxaWI3RTN6YUQ4SzhBVUhVRUZrUDdFa1J6WjNzVzNPdWEyQUljNA?oc=5)
+
+---
+
+### [‘Significant weaknesses’ at GP clinic in gender and ADHD care, watchdog finds](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeG5waDVEbXpyYXVIZFdRQ29hdFBnckU0NGRZcF9wZjh5VF9uNkVxaGk0YmkxeUNZVVdRMFJRcUxPcTUwd0NmUXR0T2FCdmhTU09pblJuSlI3VEZZOVIxY1dkLWJodG9SZGJhakdJdmlCb210Z3NHSndYYzdORnZ5SDhHU2VETGVjVENPcHJHdFIyaVcyY0N4c3lSWGFJS1pkVkwzUGJXSkR5QQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L2)</span>
+
+Source: [Doctors.net.uk](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeG5waDVEbXpyYXVIZFdRQ29hdFBnckU0NGRZcF9wZjh5VF9uNkVxaGk0YmkxeUNZVVdRMFJRcUxPcTUwd0NmUXR0T2FCdmhTU09pblJuSlI3VEZZOVIxY1dkLWJodG9SZGJhakdJdmlCb210Z3NHSndYYzdORnZ5SDhHU2VETGVjVENPcHJHdFIyaVcyY0N4c3lSWGFJS1pkVkwzUGJXSkR5QQ?oc=5)
+
+---
+
+### [How ADHD Shapes Speech Patterns in Children and Adults](https://news.google.com/rss/articles/CBMingFBVV95cUxNclhCTVhLeG1HOUhoQ1VCcjVqb3ZYY1V4UjJzSG9saVowNWNTX0J2bzIzYzlaa253d0dEVG5pRDkycnJoVUszeXF5OGllLTA5YjFYX0VBV0xQXzk1MUNtdmFHaldDVXR6bERzb2U4b0lhZDRHM2QtR0MtUXg0MFBLcVhvWnVxc3BVNW51bVRPd05DUHFOS2d2anRrYXI3UQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L2)</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMingFBVV95cUxNclhCTVhLeG1HOUhoQ1VCcjVqb3ZYY1V4UjJzSG9saVowNWNTX0J2bzIzYzlaa253d0dEVG5pRDkycnJoVUszeXF5OGllLTA5YjFYX0VBV0xQXzk1MUNtdmFHaldDVXR6bERzb2U4b0lhZDRHM2QtR0MtUXg0MFBLcVhvWnVxc3BVNW51bVRPd05DUHFOS2d2anRrYXI3UQ?oc=5)
+
+---
+
+### [Autism and ADHD Often Occur Together and Can Hide Each Other](https://news.google.com/rss/articles/CBMiowFBVV95cUxQbF9GWW0wOEotNXJuT20zYlUtaDRwOVlOUHNtM3V3WHVhVEwtbDR2ZENkbFVRSEczTlFzVzh2SDJGQ29tWS0tWDdRakh3QmxxM0xoSDRwSlFrSlBQZmlMem9MOHFSa3RXbEtJOFZfWXhSSFhULWJUeFFVQ3p0OGMxcGZPNUxpWHhabmNJeWcwUFdfbkxONjVxUXVSRlp6QTRhVnpz?oc=5)
+
+2026-12-22 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L2)</span>
+
+Source: [GreaterGood](https://news.google.com/rss/articles/CBMiowFBVV95cUxQbF9GWW0wOEotNXJuT20zYlUtaDRwOVlOUHNtM3V3WHVhVEwtbDR2ZENkbFVRSEczTlFzVzh2SDJGQ29tWS0tWDdRakh3QmxxM0xoSDRwSlFrSlBQZmlMem9MOHFSa3RXbEtJOFZfWXhSSFhULWJUeFFVQ3p0OGMxcGZPNUxpWHhabmNJeWcwUFdfbkxONjVxUXVSRlp6QTRhVnpz?oc=5)
+
+---
 
 ### [First-in-Class ADHD Therapy Simtriyo Now Available in the US - Neurology Advisor](https://news.google.com/rss/articles/CBMilwFBVV95cUxQbWl1S21vVlFLTVRTRmZ0Y0llZy1lTGJfYmJRWEFwS3FzNGZmaG4xcm5LSDZReTI2QVBLUkdCR3ZfTGktTG9YX2o2ZDZzbWVHR3pqcDg1NVBqd1JaZjVieDhZZzhOM2gzdjlveU5WT24xUEVyVDJpYkgyWXVoakRKZWdxb2hnS3FjS21abWxCcDhoZGtwY0R3?oc=5)
 
@@ -441,106 +541,6 @@ Source: [YouTube](https://news.google.com/rss/articles/CBMiQkFVX3lxTE9iWW0yV2NHc
 <span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
 
 Source: [Sportstar](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQZ1FXM0s3ZmVhNU5Tc1JFcldLTnJNRlhIWmdScXlUZnF3dmdIekZxTWxlY3FnWmtXSjRCakdhUXJVWTlaVFdtc19sUVFrRHBibFJ4NDRVdTBLdU8tNm1mZS04QmVzdS1kZURSWXNkdGI0TnBrMHJqODhNWEZVSTl5SXRFS1VRUWliMjZqUklnTXU0SDliUkwxWExQNlRETjhXN3RmZS1uM3hWNDZaRUEwOHR3cDRSNWZpNWtsbEkzX3JQanFZU19WeXRyWGRxbFlpa05PUTlGdTM1YTJhQVBmNw?oc=5)
-
----
-
-### [North Omaha Pottery Tour brings patrons to pots for over two decades - Omaha Reader](https://news.google.com/rss/articles/CBMipAFBVV95cUxQakZudnY0ZHNuallmcEFzV2hFOURKRHZqSEh5OWt4YksyM0xOWVhUS2I2UHRfeElPMFNULXlOMzRMU3VHMWloVm5ZRlh2ZE5MaTdReEFZZXEzVW0tanQ5NGlIdWsxUWM1UFBpMkhSbk4wMk5KS21wT2hIdEVNUm5JRnhXYU0xUUxQWXhaZUZaS1ZNeWFMaHpOajJiZ3hYbXJqbUxpbg?oc=5)
-
-2026-12-04 <span class="news-indication-tag">POTS</span>
-
-<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
-
-Source: [Omaha Reader](https://news.google.com/rss/articles/CBMipAFBVV95cUxQakZudnY0ZHNuallmcEFzV2hFOURKRHZqSEh5OWt4YksyM0xOWVhUS2I2UHRfeElPMFNULXlOMzRMU3VHMWloVm5ZRlh2ZE5MaTdReEFZZXEzVW0tanQ5NGlIdWsxUWM1UFBpMkhSbk4wMk5KS21wT2hIdEVNUm5JRnhXYU0xUUxQWXhaZUZaS1ZNeWFMaHpOajJiZ3hYbXJqbUxpbg?oc=5)
-
----
-
-### [Pensions industry urged to rethink how savers turn pension pots into retirement income - IFA Magazine](https://news.google.com/rss/articles/CBMia0FVX3lxTE1MdjFoNHFxS2lwQnlJcFRZc3dnTkEyTGl3NDd5UTZ2UlNUUVpjRVhrUE51WlRnUVl0dzJJbFdBYXh1Xzg3dmh5NEhBUmZYNXZFa0tUdXA4U0RRMzYxTVRlZHlUN3NQVnVUVlQ0?oc=5)
-
-2026-12-04 <span class="news-indication-tag">POTS</span>
-
-<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
-
-Source: [IFA Magazine](https://news.google.com/rss/articles/CBMia0FVX3lxTE1MdjFoNHFxS2lwQnlJcFRZc3dnTkEyTGl3NDd5UTZ2UlNUUVpjRVhrUE51WlRnUVl0dzJJbFdBYXh1Xzg3dmh5NEhBUmZYNXZFa0tUdXA4U0RRMzYxTVRlZHlUN3NQVnVUVlQ0?oc=5)
-
----
-
-### [Bondi Beach glows with 5,000 handmade clay pots one year after terror attack](https://news.google.com/rss/articles/CBMijAFBVV95cUxQb2pmRE8zU09BNUFQTzJsWXpwdGNuQ0Z1ZGdVdHlnQ1RfWEhFQkRNbWY3STMwVUV4WUsyX0tYbkY2NGZQMzlnQU1xNlZBcTNQT2VJTkQyUll3a0FPd1pXODRzRVVCVlBrckJUQ2lIXzNmcEE1U3pTS3ktM05sQ3piZm91RlFLTy0yUkdCbA?oc=5)
-
-2026-12-04 <span class="news-indication-tag">POTS</span>
-
-<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
-
-Source: [9Now](https://news.google.com/rss/articles/CBMijAFBVV95cUxQb2pmRE8zU09BNUFQTzJsWXpwdGNuQ0Z1ZGdVdHlnQ1RfWEhFQkRNbWY3STMwVUV4WUsyX0tYbkY2NGZQMzlnQU1xNlZBcTNQT2VJTkQyUll3a0FPd1pXODRzRVVCVlBrckJUQ2lIXzNmcEE1U3pTS3ktM05sQ3piZm91RlFLTy0yUkdCbA?oc=5)
-
----
-
-### [When is the Euro 2028 qualifying draw? Date, start time, pots and how to watch - Paddy Power News](https://news.google.com/rss/articles/CBMitAFBVV95cUxNbnducGZyOEVZVmtSTTg1YW1ER09SdUE4bXdxaFJpMTNWQXBTNlllQTJlc0lhNW50bUcyZ2d6d1I2MmVZeHpGS3pMLWZCY2xyV1ZPN3F3c3hZUWc4QjRyREhSSWpTQjVhV0NqalpBUFh6UHkxM21XOXdoRDRMX05BWHlMUEg1TFcxMTljTnBsQkVIOE5XOW9DVmdjTnZXRk4yMVE0Z1puRkFyQ0dKNHBWTDIyTG0?oc=5)
-
-2026-12-04 <span class="news-indication-tag">POTS</span>
-
-<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
-
-Source: [Paddy Power News](https://news.google.com/rss/articles/CBMitAFBVV95cUxNbnducGZyOEVZVmtSTTg1YW1ER09SdUE4bXdxaFJpMTNWQXBTNlllQTJlc0lhNW50bUcyZ2d6d1I2MmVZeHpGS3pMLWZCY2xyV1ZPN3F3c3hZUWc4QjRyREhSSWpTQjVhV0NqalpBUFh6UHkxM21XOXdoRDRMX05BWHlMUEg1TFcxMTljTnBsQkVIOE5XOW9DVmdjTnZXRk4yMVE0Z1puRkFyQ0dKNHBWTDIyTG0?oc=5)
-
----
-
-### [Why Alterity Therapeutics (ASX:ATH) is seeking a path to fund its Phase 3 trial in multiple system atrophy](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQMUgwT21CVW50cXpIUlA0MFVhRzl2RUp1OXcxZWxYSFlmQmJUV09tSHVudk8wWTdPbjM3R2RoVFJSSG1xaF9BLXV2U3VTUzhJTlBTbVVSbkVGSk8yb1JaQXNiYnFmdms4ZGR5enR5U0R1a2RJcDJCN2JSYjJNdTItOVhLcG9zXzJuV29ZQ2dPdjJlZEtLbWxCTmQxQnNIYTZFd0lVMVNNU05Jc0Vrak5wWGUxVEs4ekdFTWRYQ1h1dlRYZmstTDZ3S2FHcVZpZWlsSnhaakdBc3NpQQ?oc=5)
-
-2026-12-04 <span class="news-indication-tag">multiple system atrophy</span>
-
-<span class="news-basis">Link: “multiple system atrophy” → predicted indication “multiple system atrophy” (L5)</span>
-
-Source: [Kalkine](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQMUgwT21CVW50cXpIUlA0MFVhRzl2RUp1OXcxZWxYSFlmQmJUV09tSHVudk8wWTdPbjM3R2RoVFJSSG1xaF9BLXV2U3VTUzhJTlBTbVVSbkVGSk8yb1JaQXNiYnFmdms4ZGR5enR5U0R1a2RJcDJCN2JSYjJNdTItOVhLcG9zXzJuV29ZQ2dPdjJlZEtLbWxCTmQxQnNIYTZFd0lVMVNNU05Jc0Vrak5wWGUxVEs4ekdFTWRYQ1h1dlRYZmstTDZ3S2FHcVZpZWlsSnhaakdBc3NpQQ?oc=5)
-
----
-
-### [Stars' Mikko Rantanen: Pots goal in loss - CBS Sports](https://news.google.com/rss/articles/CBMijgFBVV95cUxPV040eUV2aWh2NWU0WllPMDdFZlhveE8tak50Q3pyWjJoZHVrZGcxOGQ1eWFCYUQ1eHExYjZnSVBNbFhEbHJrQWZOVkpENmd3OVdqdklKSUFOVFFqT3I1M0tQRXBBRTRab21LQTJCUDZLcnA0ZnlFbXZMU0ltNXBNYXJ4NFdrYnh5WUFzYmxR?oc=5)
-
-2026-12-04 <span class="news-indication-tag">POTS</span>
-
-<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
-
-Source: [CBS Sports](https://news.google.com/rss/articles/CBMijgFBVV95cUxPV040eUV2aWh2NWU0WllPMDdFZlhveE8tak50Q3pyWjJoZHVrZGcxOGQ1eWFCYUQ1eHExYjZnSVBNbFhEbHJrQWZOVkpENmd3OVdqdklKSUFOVFFqT3I1M0tQRXBBRTRab21LQTJCUDZLcnA0ZnlFbXZMU0ltNXBNYXJ4NFdrYnh5WUFzYmxR?oc=5)
-
----
-
-### [Mikko Rantanen News: Pots goal in loss](https://news.google.com/rss/articles/CBMijwFBVV95cUxOaUExS2NmcFVRbml0SjgxTEVxRzFKXzQzZ0wwXzFuQy0xTEUzendjU2w4ck5KaW95S1c2UjZVbllnTjdwdXpPY0JmQmxobGhsT2dISHM4N1dHWUV6QTJKOXA2T29VcFpiM3Y0aFNvSi1HbG5yaTNpaDZaN2lLTE5QR044NU96RDNDRkxzVU04WQ?oc=5)
-
-2026-12-04 <span class="news-indication-tag">POTS</span>
-
-<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
-
-Source: [RotoWire](https://news.google.com/rss/articles/CBMijwFBVV95cUxOaUExS2NmcFVRbml0SjgxTEVxRzFKXzQzZ0wwXzFuQy0xTEUzendjU2w4ck5KaW95S1c2UjZVbllnTjdwdXpPY0JmQmxobGhsT2dISHM4N1dHWUV6QTJKOXA2T29VcFpiM3Y0aFNvSi1HbG5yaTNpaDZaN2lLTE5QR044NU96RDNDRkxzVU04WQ?oc=5)
-
----
-
-### [UEFA Euro 2028 qualifying draw: When is it, how to watch, full pots and new format explained](https://news.google.com/rss/articles/CBMijgFBVV95cUxNQ1lWeGttc2I2M0xjWVpOSlFCT2xWVzAwWUNLaDhCejR5WUFYb3J0THJXMWNxZnlrR1NhRFQwZ0JCRUxHLXJjalBTRHhyNFB2ZjhmcG01TGxfemtiaWlPOVk5MzlYWHNsdnBuMVBzdTZKdU9KT29sbF9GeHlUZkNBb0NISkNfbnBReDZ6T3lR?oc=5)
-
-2026-12-04 <span class="news-indication-tag">POTS</span>
-
-<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
-
-Source: [football360.com.au](https://news.google.com/rss/articles/CBMijgFBVV95cUxNQ1lWeGttc2I2M0xjWVpOSlFCT2xWVzAwWUNLaDhCejR5WUFYb3J0THJXMWNxZnlrR1NhRFQwZ0JCRUxHLXJjalBTRHhyNFB2ZjhmcG01TGxfemtiaWlPOVk5MzlYWHNsdnBuMVBzdTZKdU9KT29sbF9GeHlUZkNBb0NISkNfbnBReDZ6T3lR?oc=5)
-
----
-
-### [What Does Alterity Therapeutics' (ASX:ATH) FDA Meeting Outcome Mean for Its Multiple System Atrophy Program?](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNVjBPcGFCdHRybmpVWUd4dUJCdnNrblAwNE9QblEyWDhrUDJYd2pDem9HY0k4SENTcndwM1czdV9DOFpYTVlOQURCemZnbE8tUm9CemRpU3BhMDdkaDhVVlBfSGExbExvMUVuMC1BbHc4a29ybV9PTGp0cG5FSlk1RmVQYW05eC15dG15dzk1OEd4Y3Zuc1h4Z1A5eEV0c29QMmNiMWlsSEdYRXJONDlYU2JKYzVzVTRocUx6Wjl3SXdSS2p5VGVzbkJuRS1YTHE4ZXlibXF4MTZIQQ?oc=5)
-
-2026-12-04 <span class="news-indication-tag">multiple system atrophy</span>
-
-<span class="news-basis">Link: “multiple system atrophy” → predicted indication “multiple system atrophy” (L5)</span>
-
-Source: [Kalkine](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNVjBPcGFCdHRybmpVWUd4dUJCdnNrblAwNE9QblEyWDhrUDJYd2pDem9HY0k4SENTcndwM1czdV9DOFpYTVlOQURCemZnbE8tUm9CemRpU3BhMDdkaDhVVlBfSGExbExvMUVuMC1BbHc4a29ybV9PTGp0cG5FSlk1RmVQYW05eC15dG15dzk1OEd4Y3Zuc1h4Z1A5eEV0c29QMmNiMWlsSEdYRXJONDlYU2JKYzVzVTRocUx6Wjl3SXdSS2p5VGVzbkJuRS1YTHE4ZXlibXF4MTZIQQ?oc=5)
-
----
-
-### [Civil servant with 'undiagnosed ADHD' who was consistently late to meetings and missed deadlines sues Home Office for disability discrimination - Daily Mail](https://news.google.com/rss/articles/CBMipAFBVV95cUxNWDZyaGRaZlBqNnk3UXEzd2xxTFloVmtVMFVlY3c4eFdZbGh3d1g5UWhXdGQ5OVdJeDJFQlFHOV9PMXVsNklVVmQ0VEFSUnJmODZlSjZ5cVZjdTcwa3R4YzdoQ3dTZkpwZVBOcUwtYzBYeTM0Vms4aDI4WjUydzNlSHVIUEJVZHQtVWlPMjhZV045aVF3dUJiSzItMGlwVjU5SVh4M9IBqgFBVV95cUxNTThrbjFiR3VCX1J4eHhfSGdxMUFNYkxPM01aNENyX0c5bWVqVThWZU1iZHNkdTJoMTVRLUducmlDdFdYN3J1ZUdpM0NHLUlyVUxPenRmT1hDcC1ES3MxbzNpMXhNY1FWLVpzdkJtVHUtVDdJWnV1N2tqb0ozcjlEYkE3dE5saS1wTmlfLUY1cnBWVU9BYVlweU5EdVdWUklKNnZRNkFjWVotUQ?oc=5)
-
-2026-12-03 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L2)</span>
-
-Source: [Daily Mail](https://news.google.com/rss/articles/CBMipAFBVV95cUxNWDZyaGRaZlBqNnk3UXEzd2xxTFloVmtVMFVlY3c4eFdZbGh3d1g5UWhXdGQ5OVdJeDJFQlFHOV9PMXVsNklVVmQ0VEFSUnJmODZlSjZ5cVZjdTcwa3R4YzdoQ3dTZkpwZVBOcUwtYzBYeTM0Vms4aDI4WjUydzNlSHVIUEJVZHQtVWlPMjhZV045aVF3dUJiSzItMGlwVjU5SVh4M9IBqgFBVV95cUxNTThrbjFiR3VCX1J4eHhfSGdxMUFNYkxPM01aNENyX0c5bWVqVThWZU1iZHNkdTJoMTVRLUducmlDdFdYN3J1ZUdpM0NHLUlyVUxPenRmT1hDcC1ES3MxbzNpMXhNY1FWLVpzdkJtVHUtVDdJWnV1N2tqb0ozcjlEYkE3dE5saS1wTmlfLUY1cnBWVU9BYVlweU5EdVdWUklKNnZRNkFjWVotUQ?oc=5)
 
 ---
 

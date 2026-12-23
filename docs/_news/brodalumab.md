@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Brodalumab. 10 predicted indications."
 permalink: /news/brodalumab/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Brodalumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Brodalumab?">
-<strong>Brodalumab</strong> currently has <strong>10 news articles</strong>, with 10 predicted indications.
+<strong>Brodalumab</strong> currently has <strong>13 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Brodalumab with the latest h
 <p><a href="{{ '/drugs/brodalumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (10)
+## Related News (13)
 
 ### [The FDA is fast-tracking an Italian drug for a rare eye condition - Il Sole 24 ORE](https://news.google.com/rss/articles/CBMiogFBVV95cUxNalJ5MVNlN3Z0WVBaR3Bza09ZT2s0eVZuNUpFR0tXdndtYlpGZDhOblNyckEySTQ3eXcxaEs3czhzS2tGbFdLLUJvVVdkMzVGeFZJMURTZE9IcHVXQWJTTml5N0RxcWI0UXE2RXlWZXdUQ3NCdG80VUNHaUhkTWNUZlhObXpKYWhObU5ZYnBPMEFCbU1VME5sNVhXRUtNOTlFWGc?oc=5)
 
@@ -51,6 +51,36 @@ This page combines the AI-predicted indications for Brodalumab with the latest h
 <span class="news-basis">Link: “eye condition” → predicted indication “eye disease” (L5)</span>
 
 Source: [Il Sole 24 ORE](https://news.google.com/rss/articles/CBMiogFBVV95cUxNalJ5MVNlN3Z0WVBaR3Bza09ZT2s0eVZuNUpFR0tXdndtYlpGZDhOblNyckEySTQ3eXcxaEs3czhzS2tGbFdLLUJvVVdkMzVGeFZJMURTZE9IcHVXQWJTTml5N0RxcWI0UXE2RXlWZXdUQ3NCdG80VUNHaUhkTWNUZlhObXpKYWhObU5ZYnBPMEFCbU1VME5sNVhXRUtNOTlFWGc?oc=5)
+
+---
+
+### [Man, 69, taking fat jab dies with brain damage after vitamin deficiency - The Mirror](https://news.google.com/rss/articles/CBMidkFVX3lxTE5UU2pkbHFvNjd4Y3pHX0tSNDJleXdNMW5IQU1oR3ZOVk5CVUt3YVZpaXdpbEQ0QmlTSUIzVDVISnp1S2h6Ry1RZ2EwY2JSWTRzeXB3aExLRTF3TG16Q1FqOURVc1Z2S0hCQW9JUmhVN19XeHVNWnfSAXtBVV95cUxQY2s2eThlQWV5WjdQTHVjTmstTXZlUGFxam5tTkJ4WU1jdmdwekZmdDJJVkZveDUyTGpvZEd1TDdscU55cWFxZk1BSTNOVkttdG1HeVJvaGFhbG5ZWmU2SE9TUGpnOWlMeHZpeVZjVDJyX0d5aEI5VHZOdEE?oc=5)
+
+2026-12-17 <span class="news-indication-tag">vitamin deficiency</span>
+
+<span class="news-basis">Link: “vitamin deficiency” → predicted indication “vitamin deficiency disorder” (L5)</span>
+
+Source: [The Mirror](https://news.google.com/rss/articles/CBMidkFVX3lxTE5UU2pkbHFvNjd4Y3pHX0tSNDJleXdNMW5IQU1oR3ZOVk5CVUt3YVZpaXdpbEQ0QmlTSUIzVDVISnp1S2h6Ry1RZ2EwY2JSWTRzeXB3aExLRTF3TG16Q1FqOURVc1Z2S0hCQW9JUmhVN19XeHVNWnfSAXtBVV95cUxQY2s2eThlQWV5WjdQTHVjTmstTXZlUGFxam5tTkJ4WU1jdmdwekZmdDJJVkZveDUyTGpvZEd1TDdscU55cWFxZk1BSTNOVkttdG1HeVJvaGFhbG5ZWmU2SE9TUGpnOWlMeHZpeVZjVDJyX0d5aEI5VHZOdEE?oc=5)
+
+---
+
+### [Fat jab warning after man, 69, dies with BRAIN damage triggered by vitamin deficiency - The Sun](https://news.google.com/rss/articles/CBMiggFBVV95cUxOLThlbWU3R2hWczNxR1RCYmNkR0dKaElCRlVCdTU5S0RzOS1fYnBya3JyQzU3RjRnOERpVEEyVnJmOVRlMWhxaXgyU2hIYWlCaXhiakJFaGszLVZWTUJwY1JyQ1pLZEFvd19uRjVzLXNTTGFXUVg2aXFsNURuRG9LRTFR?oc=5)
+
+2026-12-16 <span class="news-indication-tag">vitamin deficiency</span>
+
+<span class="news-basis">Link: “vitamin deficiency” → predicted indication “vitamin deficiency disorder” (L5)</span>
+
+Source: [The Sun](https://news.google.com/rss/articles/CBMiggFBVV95cUxOLThlbWU3R2hWczNxR1RCYmNkR0dKaElCRlVCdTU5S0RzOS1fYnBya3JyQzU3RjRnOERpVEEyVnJmOVRlMWhxaXgyU2hIYWlCaXhiakJFaGszLVZWTUJwY1JyQ1pLZEFvd19uRjVzLXNTTGFXUVg2aXFsNURuRG9LRTFR?oc=5)
+
+---
+
+### [The One Vitamin Deficiency That May Increase Your Risk of Uterine Fibroids - Verywell Health](https://news.google.com/rss/articles/CBMiigFBVV95cUxQMnZLMFQweE9XdlJJLWZnYmNndHJtN2NWbGFxQTN5V1BMcC00S2RtektLcHNqM2V0TnloLVRYaDZBOE9PNkFPOUc0Wl9hcTM3SWJpdDgybG43VmloVXhobEJ3dUw0VW5GWHRzYnJRZWJxTmV2TFpGZkhBMjZsMnlaM29Tb1hra29BOEE?oc=5)
+
+2026-12-16 <span class="news-indication-tag">vitamin deficiency</span>
+
+<span class="news-basis">Link: “vitamin deficiency” → predicted indication “vitamin deficiency disorder” (L5)</span>
+
+Source: [Verywell Health](https://news.google.com/rss/articles/CBMiigFBVV95cUxQMnZLMFQweE9XdlJJLWZnYmNndHJtN2NWbGFxQTN5V1BMcC00S2RtektLcHNqM2V0TnloLVRYaDZBOE9PNkFPOUc0Wl9hcTM3SWJpdDgybG43VmloVXhobEJ3dUw0VW5GWHRzYnJRZWJxTmV2TFpGZkhBMjZsMnlaM29Tb1hra29BOEE?oc=5)
 
 ---
 

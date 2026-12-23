@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Chlorthalidone. 9 predicted indications."
 permalink: /news/chlorthalidone/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Chlorthalidone News
@@ -63,6 +63,16 @@ Source: [Syracuse.com](https://news.google.com/rss/articles/CBMizgFBVV95cUxPUFFj
 
 ---
 
+### [Vitamin D Deficiency Linked to Poor Sleep in Hospitalized Heart Failure Patients](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWHZmUHBwZVRUTlNDcHRvWmltM1YwOWFzSnprVGVqVkN2RWdiREp4ZGNrU3NlM1R0NGJxQ0xjMUdxODR2U2tqejdsMlZLcXM2UnNjSUwyR1U4ajFWR2xQSTM2THY1Mlc2ckt6czlxbVhnZlh2V2VxVEI1c3VKS2k5M0hsdkxvLTdYazhLa1pmRFVjLUhoNXl1YUdIMEVOUXNTN0lQenBRdG0?oc=5)
+
+2026-12-22 <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWHZmUHBwZVRUTlNDcHRvWmltM1YwOWFzSnprVGVqVkN2RWdiREp4ZGNrU3NlM1R0NGJxQ0xjMUdxODR2U2tqejdsMlZLcXM2UnNjSUwyR1U4ajFWR2xQSTM2THY1Mlc2ckt6czlxbVhnZlh2V2VxVEI1c3VKS2k5M0hsdkxvLTdYazhLa1pmRFVjLUhoNXl1YUdIMEVOUXNTN0lQenBRdG0?oc=5)
+
+---
+
 ### [Epidemiological Profile of Heart Failure at the Hassan II Regional Hospital Center in Agadir](https://news.google.com/rss/articles/CBMiywFBVV95cUxORG1zcXlsTUxBYnNlSmZJUVg1SE82eW5VQ0F3UHBWUUZYV2RKY0tmdmIwV0htNERqUG5JRmVjc3RXMXgyTXlTOV9oaEJwSmx6ODRSTmJtalF4SFFKeFlmUEdpUXcyMmhTdmtsS1AzOWF5RU4xWF9pQ1J4RDl1VFViMlFvaWF5UG1jUWJTSkFiZTBfSGdFcDNoNFNCWEJYRlNtT1BrbVdVWjdscEFDT1NBNWFOQU9QczlEZ0xycVkyVFktbzcwMHVoZWc4Zw?oc=5)
 
 2026-12-21 <span class="news-indication-tag">heart failure</span>
@@ -80,6 +90,16 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMiywFBVV95cUxORG1zcXlsTU
 <span class="news-basis">Link: “heart failure” → original (approved) indication</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQckVqSml6WVduUzNMbDBseGtVNDZQend1WUV5cWJXSWdqbm5VcjRpU1E2VDNETFg0dTFZQ0xTZE0yMzNtUTQxdGJ3eUxjNXJfUnlTaldCeWNLb012bzBnUjRjNFFadmU4VXlsbndFRC1IS3JNNHlFeFFTbDV2YWh2YlhBRWxOVmlsVzdvRkdUWUpzT3BIT1BYaFlJYXZIZEc3di10WHNDZ0g1cnFQTldjV1RFLTVHZE1teUczbUktTkR2dTg?oc=5)
+
+---
+
+### [Refractory Right-Sided Heart Failure Associated With Persistent Bradycardia in Transthyretin Cardiac Amyloidosis: Rapid Decongestion After Permanent Pacing](https://news.google.com/rss/articles/CBMingJBVV95cUxQRlZyN29uZWszX2FydWN6MVg1MHNUcE0xd2p6ZEF1djFwZWFpU2Fpb2wzRlRpY2lOaUkxc05jaVJqMmNqREM3VUQ3Y253MDNGVjhPQVhUc1JSX3d6a1IzZHhGQkNobjhIRDBEOEthZVd0YUEyZzJFMmlIWHFVY2VxQWtGTi1Jb2ZpMEtEWG12NldmSW1LbDRXczhQY215VnV4a2luQlRfdVZBeWZJVHF1bV96d0cwS1hTM09PT0plbnpRYkNTa0JSeXhlVjlGR3Y1WkJzeUdyYnZmQjlmbTBVS0lZem9FN3RNV3NkbldzRHRxUUxGcmxUZm9fUUF6MUh5SENFY2ljZmpvd2NoTVRtZmpoUWtpVmN6cUE2R0FB?oc=5)
+
+2026-12-20 <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMingJBVV95cUxQRlZyN29uZWszX2FydWN6MVg1MHNUcE0xd2p6ZEF1djFwZWFpU2Fpb2wzRlRpY2lOaUkxc05jaVJqMmNqREM3VUQ3Y253MDNGVjhPQVhUc1JSX3d6a1IzZHhGQkNobjhIRDBEOEthZVd0YUEyZzJFMmlIWHFVY2VxQWtGTi1Jb2ZpMEtEWG12NldmSW1LbDRXczhQY215VnV4a2luQlRfdVZBeWZJVHF1bV96d0cwS1hTM09PT0plbnpRYkNTa0JSeXhlVjlGR3Y1WkJzeUdyYnZmQjlmbTBVS0lZem9FN3RNV3NkbldzRHRxUUxGcmxUZm9fUUF6MUh5SENFY2ljZmpvd2NoTVRtZmpoUWtpVmN6cUE2R0FB?oc=5)
 
 ---
 
@@ -520,26 +540,6 @@ Source: [The Eastleigh Voice](https://news.google.com/rss/articles/CBMitwFBVV95c
 <span class="news-basis">Link: “heart failure” → original (approved) indication</span>
 
 Source: [News-Medical](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUlkwYUpXMWl6U1hCSzhpbF96MDZUcDc5ZU9DU0lucEF4VThkRjZEcmQtcm9mWDB5MUdpX0pob1B1WDRxU2lQRUNfbFdhQjNfWlNSTy1qb0o5OWdYaUFfRktYQXRnN29PUjdrdEVUUERFbTZTS2ZyOXBNb0VpOW1jV3p2ZlpxYURfcnNkbVhHUjBZX2V4ZEJjRVVPc180SmNrcU82OVRhelpMRkNvbzJMZkZNSEs3Q011M2RRaWNWd25Rdw?oc=5)
-
----
-
-### [What Most People Miss About High Blood Pressure During Pregn - ИФЗ РАН](https://news.google.com/rss/articles/CBMigwFBVV95cUxOSHktZndmZnVqTmJzYXFSZXkxbElmcldibWdsRUc3ODYtQTVYQWpkdndOQldpQ1pNNTcyQmtWVzZLZVB6X0J6eTIwZ1FwcmlMX0tGVTBsNlc2eVktV3hfWGdFWTNwMDFIRnpuZHUzQ0lSM09hT1lvVGE2RDZzci1XaVFkdw?oc=5)
-
-2026-12-04 <span class="news-indication-tag">high blood pressure</span>
-
-<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
-
-Source: [ИФЗ РАН](https://news.google.com/rss/articles/CBMigwFBVV95cUxOSHktZndmZnVqTmJzYXFSZXkxbElmcldibWdsRUc3ODYtQTVYQWpkdndOQldpQ1pNNTcyQmtWVzZLZVB6X0J6eTIwZ1FwcmlMX0tGVTBsNlc2eVktV3hfWGdFWTNwMDFIRnpuZHUzQ0lSM09hT1lvVGE2RDZzci1XaVFkdw?oc=5)
-
----
-
-### [Predictive Tech: Preventing Heart Failure Crises Before They Start](https://news.google.com/rss/articles/CBMinAFBVV95cUxPVkxjZWNNd1NSdFJ0Smcwb2xFUUlPVHBuNGFQSVU3ZWp3ekNDeDN3WEVHTmxfZDRRb0FpMThIalk1V3hYd1d3TXljM3lobDFwVlNBZXdwNTdhdDdJTW1XaWRuOTkwWlBnenVGT3BHaTRRMU5CU2hTNjVDbUZxRjVXbEh5RVRCUUFOUDVnZGlYM1dDYU41Qk5TT2dYOEk?oc=5)
-
-2026-12-04 <span class="news-indication-tag">heart failure</span>
-
-<span class="news-basis">Link: “heart failure” → original (approved) indication</span>
-
-Source: [HCPLive](https://news.google.com/rss/articles/CBMinAFBVV95cUxPVkxjZWNNd1NSdFJ0Smcwb2xFUUlPVHBuNGFQSVU3ZWp3ekNDeDN3WEVHTmxfZDRRb0FpMThIalk1V3hYd1d3TXljM3lobDFwVlNBZXdwNTdhdDdJTW1XaWRuOTkwWlBnenVGT3BHaTRRMU5CU2hTNjVDbUZxRjVXbEh5RVRCUUFOUDVnZGlYM1dDYU41Qk5TT2dYOEk?oc=5)
 
 ---
 

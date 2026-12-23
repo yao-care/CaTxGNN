@@ -3,9 +3,9 @@ layout: default
 title: "osteoarthritis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about osteoarthritis. 17 articles, 12 related drugs."
+description: "Health news about osteoarthritis. 18 articles, 12 related drugs."
 permalink: /news/osteoarthritis/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # osteoarthritis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about osteoarthritis?">
-<strong>osteoarthritis</strong> currently has <strong>17 news articles</strong> and 12 related drugs.
+<strong>osteoarthritis</strong> currently has <strong>18 news articles</strong> and 12 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ This page brings together the latest health news about “osteoarthritis” and 
 </ul>
 </div>
 
-## Related News (17)
+## Related News (18)
 
 ### [Arch contouring foot orthoses do not provide greater relief compared to flat inserts for midfoot osteoarthritis - 2 Minute Medicine](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPUTh5X1NJTWV5d0VzTzdLUkp3WkVqbTUwYzlsbHpHNTJuQXRLY29aZm1xLWtCTVhOeWFMQlZpWVR6T0diZUI0MUoxWFI0WEVLUnhsQzZqT2x3cEg0YXY3QkROMVlTMGhRZ1FIVnJmeEI3Uk9Bb3lBaC04Z2J2ZHBUXzJqbEFZNC00MzJYcElyZXBsNHRkbGU0YkV6UV9CdUJ0ZU8wd0JBSmJxbFpYTVpVczhZSDl3Ylc4cXBtQklIeHhGbXZ5Vks2VkxXYVZxZGkxNnB4bmQyc2pXQTI0?oc=5)
 
@@ -78,6 +78,14 @@ Source: [bsinews.id](https://news.google.com/rss/articles/CBMickFVX3lxTE54Ty10eU
 2026-12-22
 
 Source: [EMJ](https://news.google.com/rss/articles/CBMi-wFBVV95cUxQeEtSWjhpcHNWMGltY2c4ajF4azkyNkZwUTUyQ3VQUUVXQ2xBZzdIaTVPcThEOFM5c1p4OXkxMnRubDhjdUVndDl4bWZ2VFptdm9hSmFlS0VsSmpubGhWSG9hcDNENnpHYXFzR19jRy14NGFtWDRYX1lkUjBuMFBDREhtdkRaUzNoNnlmZkxWM0tNamN5YURPek1nMjNDMVdjVkZvQW11dnRCN0NEVTYtY0tIdmZYQ1FKZlpyWmJSVW43MUhxOXBDaXozblowVGk3aWIxWldyMlNwYzBpRGIyTXlybElmdmY0R3pZcW8xOWJobVFKUlZaV25Dbw?oc=5)
+
+---
+
+### [Osteoarthritis Clinical Trials Assessment, Emerging](https://news.google.com/rss/articles/CBMijwFBVV95cUxPazlrZXRvVzAtSjlycDlxOHZlcXJMb3ozQ0haMkYyWUl5SHV3VkItZjBVM0dRUER4NjJiZWVUU2huYThQS0EzUS1qWmtqd2w1RzdueWh1ZVJYbGlnanpIVEhZQTdHbWZzNXRYa28tVnRJX2Q3dnlqeTM3a3JEX2NyUklFRm1WUmh2Qk1iTkVQRQ?oc=5)
+
+2026-12-22
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMijwFBVV95cUxPazlrZXRvVzAtSjlycDlxOHZlcXJMb3ozQ0haMkYyWUl5SHV3VkItZjBVM0dRUER4NjJiZWVUU2huYThQS0EzUS1qWmtqd2w1RzdueWh1ZVJYbGlnanpIVEhZQTdHbWZzNXRYa28tVnRJX2Q3dnlqeTM3a3JEX2NyUklFRm1WUmh2Qk1iTkVQRQ?oc=5)
 
 ---
 

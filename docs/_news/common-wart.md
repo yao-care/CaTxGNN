@@ -3,9 +3,9 @@ layout: default
 title: "warts (common wart) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about warts (common wart). 5 articles, 2 related drugs."
+description: "Health news about warts (common wart). 11 articles, 2 related drugs."
 permalink: /news/common-wart/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-23
 ---
 
 # warts (common wart) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about warts (common wart)?">
-<strong>warts (common wart)</strong> currently has <strong>5 news articles</strong> and 2 related drugs.
+<strong>warts (common wart)</strong> currently has <strong>11 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,55 @@ This page brings together the latest health news about “warts” and lists the
 </ul>
 </div>
 
-## Related News (5)
+## Related News (11)
+
+### [EDITORIAL – Carney shows some warts but deserves ‘top newsmaker’ title](https://news.google.com/rss/articles/CBMipgFBVV95cUxPYzZKTnpJM3ZsTjloMWlPTi1jTWFiaFlzRDRsVF9IMnNYdGR4RUxFXzZOeHZHRUoybTlCcDZWMVNoR0dYUEZWRWpoQlQ2WHRZWUE2V1RqOGJITU9YWUhvdDVnSjhYYUtFWEtnaU4yMlloSHFycG5ncmJ0TjdfeDgwNjBxY1p1SkM4OS1jcmxFRHBtQXFMQlEtN1MxR3Z1RW1kNng2QUhB?oc=5)
+
+2026-12-22
+
+Source: [ArmchairMayor.ca](https://news.google.com/rss/articles/CBMipgFBVV95cUxPYzZKTnpJM3ZsTjloMWlPTi1jTWFiaFlzRDRsVF9IMnNYdGR4RUxFXzZOeHZHRUoybTlCcDZWMVNoR0dYUEZWRWpoQlQ2WHRZWUE2V1RqOGJITU9YWUhvdDVnSjhYYUtFWEtnaU4yMlloSHFycG5ncmJ0TjdfeDgwNjBxY1p1SkM4OS1jcmxFRHBtQXFMQlEtN1MxR3Z1RW1kNng2QUhB?oc=5)
+
+---
+
+### [MMR Showed Higher Distant Wart Clearance in a Review of 17 Trials](https://news.google.com/rss/articles/CBMilAFBVV95cUxQeHpxUmxCSXZleVY1MWh4a0k3dUxnaXJMVzAwODIyT1QydUVWNl9kZlVETk1sbWVkSlhpTEQ1dFUzUENsMWtyME5jRzY1bDhqa0FNbnJJQ2NBaHYwTm13bXVxSXY5V3J3N0llc1NUR3hhblRNdjVYdnJZWlRDcDdMcmwwbzJBN3dfSnBLWnZKRVViTGZV?oc=5)
+
+2026-12-21
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilAFBVV95cUxQeHpxUmxCSXZleVY1MWh4a0k3dUxnaXJMVzAwODIyT1QydUVWNl9kZlVETk1sbWVkSlhpTEQ1dFUzUENsMWtyME5jRzY1bDhqa0FNbnJJQ2NBaHYwTm13bXVxSXY5V3J3N0llc1NUR3hhblRNdjVYdnJZWlRDcDdMcmwwbzJBN3dfSnBLWnZKRVViTGZV?oc=5)
+
+---
+
+### [Canadian Growers to Trial More Than 70 Wart-Resistant Potato Lines in 2027](https://news.google.com/rss/articles/CBMioAFBVV95cUxOZlpBNi1tNmhzOGVlM0h0Zm1xclRCbFlpRFdSNW1wRjFzMzdvWEZqTEo1UTVZbTJOWjV2Zl93eGJpT01VUlNHQkxzZnd1eXVZNlZwMVhDUmxUSTd3R0VybFAzNm9xU3JiNy1rMEtmUVVtTzI5NUFhOU1wdGlTSUNMd2ZfZ0JxVGkzR3ZCbFFGSzY5amRnbmtKRmZ5RDMwb3V3?oc=5)
+
+2026-12-20
+
+Source: [PotatoPro](https://news.google.com/rss/articles/CBMioAFBVV95cUxOZlpBNi1tNmhzOGVlM0h0Zm1xclRCbFlpRFdSNW1wRjFzMzdvWEZqTEo1UTVZbTJOWjV2Zl93eGJpT01VUlNHQkxzZnd1eXVZNlZwMVhDUmxUSTd3R0VybFAzNm9xU3JiNy1rMEtmUVVtTzI5NUFhOU1wdGlTSUNMd2ZfZ0JxVGkzR3ZCbFFGSzY5amRnbmtKRmZ5RDMwb3V3?oc=5)
+
+---
+
+### [Canada to trial over 70 wart-resistant potato breeding lines in 2027](https://news.google.com/rss/articles/CBMixAFBVV95cUxPUHlDWTdPMWtEcVVabGd0QTFwTmtUeWRJV1hFLWlCVVl2SlFzUHA2VzdEYVhVclQtMERtbTVMQmR4bUoxUm12bUhUcjd3ZHVsVXluZkw3c29WYU1sUzE2b1h6V3MyNUlXR1JIRElLamtpVURySjRHR19lWkc4SUlNLXF2dWl6NVQ5VjduWjc2ZEhlMWw3MjZjNUtnRHd4WGVCS0JZSTdaaTcweTVjVl9raUx4SjFiUEVKdG44aGl5Q3JCSEtv?oc=5)
+
+2026-12-18
+
+Source: [FreshPlaza](https://news.google.com/rss/articles/CBMixAFBVV95cUxPUHlDWTdPMWtEcVVabGd0QTFwTmtUeWRJV1hFLWlCVVl2SlFzUHA2VzdEYVhVclQtMERtbTVMQmR4bUoxUm12bUhUcjd3ZHVsVXluZkw3c29WYU1sUzE2b1h6V3MyNUlXR1JIRElLamtpVURySjRHR19lWkc4SUlNLXF2dWl6NVQ5VjduWjc2ZEhlMWw3MjZjNUtnRHd4WGVCS0JZSTdaaTcweTVjVl9raUx4SjFiUEVKdG44aGl5Q3JCSEtv?oc=5)
+
+---
+
+### [More than 70 wart-resistant potato lines headed for Canadian grower trials in 2027 - Potato News Today](https://news.google.com/rss/articles/CBMixAFBVV95cUxPcUtJSTVDWGhpbFRLR0NiSWE4OXJJT0ZSdHJhTFdKUmk5d3hscEpxTVB0b25BVmRSVDY2d2JJMi1qaHFncWFoamFwYkt4N0hVMFA2VzBvY0VoOUdVdjEyTkNSZjFzVTN3ZTc5UENsdFFMRFZ2LXdjLWRBU1lkNXc2MDBBV1JiVUNyYjJYeXRsN2d0OVhOOXctZGt4NU5LSmNaN0ZkUElrU2EzZHc4TkZiNHZyTTRFNHJDTkdtTS1LMGRZR00x?oc=5)
+
+2026-12-17
+
+Source: [Potato News Today](https://news.google.com/rss/articles/CBMixAFBVV95cUxPcUtJSTVDWGhpbFRLR0NiSWE4OXJJT0ZSdHJhTFdKUmk5d3hscEpxTVB0b25BVmRSVDY2d2JJMi1qaHFncWFoamFwYkt4N0hVMFA2VzBvY0VoOUdVdjEyTkNSZjFzVTN3ZTc5UENsdFFMRFZ2LXdjLWRBU1lkNXc2MDBBV1JiVUNyYjJYeXRsN2d0OVhOOXctZGt4NU5LSmNaN0ZkUElrU2EzZHc4TkZiNHZyTTRFNHJDTkdtTS1LMGRZR00x?oc=5)
+
+---
+
+### [Potato industry developing new wart-resistant varieties to safeguard against disease - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi8wFBVV95cUxQenVldm1TSHp3ZlV4VDBGTjJpcGdOQ2czUWRrLWVraHRNM2pPa2MzczBnYS1qVGoxeGItdjl2R0NzX3BWdDZSNTVLU21qXzY1ZlJUbmtEZWtsVHFTOUlobDhVVkp1MllnUjlqb2ZiZmVTd19kZG9YR1ByTEFSSU9JMzNWWVFBNDU4SThmcnl4LWlTb3hqNGNlamdRdURQcEtTbmNmdmY2cmVsOURuRkRkc0Q0RTl2a0J0MGlmN0VMVGNIY1U5R1FrM3RLdEN5MHBfM1dMdEJ3SmNSNVYzNTVud2xOLWRHTHE2cXBvdmtrMkk3UXM?oc=5)
+
+2026-12-16
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi8wFBVV95cUxQenVldm1TSHp3ZlV4VDBGTjJpcGdOQ2czUWRrLWVraHRNM2pPa2MzczBnYS1qVGoxeGItdjl2R0NzX3BWdDZSNTVLU21qXzY1ZlJUbmtEZWtsVHFTOUlobDhVVkp1MllnUjlqb2ZiZmVTd19kZG9YR1ByTEFSSU9JMzNWWVFBNDU4SThmcnl4LWlTb3hqNGNlamdRdURQcEtTbmNmdmY2cmVsOURuRkRkc0Q0RTl2a0J0MGlmN0VMVGNIY1U5R1FrM3RLdEN5MHBfM1dMdEJ3SmNSNVYzNTVud2xOLWRHTHE2cXBvdmtrMkk3UXM?oc=5)
+
+---
 
 ### [About 22 million Americans have common warts; no FDA-approved prescription drug treats them. Both trials are fully enrolled. - Stock Titan](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQb0xJUlUyQ3VZMTdvUGRCR25za0tiUjJJSEdYUVRTelBHSEgtM091SDYxTkJNR0hVTWVJVHdqVm85eE5yay1Ud2VSd2xwY1lpakNYVHlUZzAwanVEaDdJVWFSRWp5R3ktUG5xTVdNNGxhNXFpQWlGZjNmYlFzbTV6bkZKSmxfVjhoR3JQSjJiMTRNVXZPTTVFMm5EcHNuQ3Y1cVRna3FXQThZVGQxTnVWRXE0dDJNU2VHbDhTUVo3eTU?oc=5)
 
