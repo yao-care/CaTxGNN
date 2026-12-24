@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dronedarone. 9 predicted indications."
 permalink: /news/dronedarone/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Dronedarone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about Dronedarone?">
-<strong>Dronedarone</strong> currently has <strong>6 news articles</strong>, with 9 predicted indications.
+<strong>Dronedarone</strong> currently has <strong>7 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Dronedarone with the latest 
 <p><a href="{{ '/drugs/dronedarone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (7)
+
+### [When Atrial Fibrillation Conceals an Infiltrative Substrate: Unveiling Clinically Silent Transthyretin Amyloid Cardiomyopathy](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQZFQ5WGp3R1hpNFR6VEpkVFBkTGN1Tk1SeW14WW9wWlZPSEJMYmpFcmMwNkFMQ1lQUlNraVh5YVRZYm5jaU9vYzlOUG1oT3VJRGVQQndud2J0QzIwblZrZXBCZy1kM2tZcENQRU01ekl2M0J3YlVocWpRSVMxRkZoUGV2Vml4YThIc3RIZDhxOTBIMW1DQ1V3UEw4S1lrRHhwbkJ4a2FrZGNIR1ZUZXRISHVYLVdTRElJbk9VdWFJR19uczZSNEdKTi1MQkozYWxfdWxDeGhmWEJjMERBWmZYZTJZLXFBdll6d2dsdGt3ek45c2ZndEE?oc=5)
+
+2026-12-24 <span class="news-indication-tag">atrial fibrillation</span> <span class="news-indication-tag">cardiomyopathy</span>
+
+<span class="news-basis">Link: “atrial fibrillation” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQZFQ5WGp3R1hpNFR6VEpkVFBkTGN1Tk1SeW14WW9wWlZPSEJMYmpFcmMwNkFMQ1lQUlNraVh5YVRZYm5jaU9vYzlOUG1oT3VJRGVQQndud2J0QzIwblZrZXBCZy1kM2tZcENQRU01ekl2M0J3YlVocWpRSVMxRkZoUGV2Vml4YThIc3RIZDhxOTBIMW1DQ1V3UEw4S1lrRHhwbkJ4a2FrZGNIR1ZUZXRISHVYLVdTRElJbk9VdWFJR19uczZSNEdKTi1MQkozYWxfdWxDeGhmWEJjMERBWmZYZTJZLXFBdll6d2dsdGt3ek45c2ZndEE?oc=5)
+
+---
 
 ### [Recurring Heart Palpitations May Signal Arrhythmia, Including Atrial Fibrillation and Stroke Risk](https://news.google.com/rss/articles/CBMiigFBVV95cUxPbEtkS3lFVk5aaEVMVFNOQjhHa1dEWk1jbThwYUtja19sSDJaS3N0OVFKZ01tOTZ5ODJnRUNaY0lmWjdJU2NSZTIyd21MaHZ3ZUJ6LXgxdmVCMHhGd29tdkFsaHA5Q1hHVVVwa2VXVHhKd2IxcmVZT24xNklIY1BYNU1WVW9uSlhnekE?oc=5)
 

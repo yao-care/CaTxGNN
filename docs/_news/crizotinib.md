@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Crizotinib. 9 predicted indications."
 permalink: /news/crizotinib/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-24
 ---
 
 # Crizotinib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="What news is there about Crizotinib?">
-<strong>Crizotinib</strong> currently has <strong>33 news articles</strong>, with 9 predicted indications.
+<strong>Crizotinib</strong> currently has <strong>34 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Crizotinib with the latest h
 <p><a href="{{ '/drugs/crizotinib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (33)
+## Related News (34)
+
+### [Navigating TROP2-Directed ADCs in EGFR-Mutated NSCLC and Metastatic TNBC](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWHdXbE5fSTFDSFpja0h2a3Ezcl9HTnR4a2xSM25US1g2YUx5YmxfT3lfUVdsa0tITTdhRTlKU1VmZ09vMHNHTWkybk1UVHZrbktRMDNHRndHeUJyTnhibVRLSVVjbTNrUUJvRE12T01qWnV1a2wwQXRZeF9QaXhhVXNkNVNOYVlocHVwandsTTdrcjJna0RHWUQyLUhYeTRIajh5RGhJdlgzSlU?oc=5)
+
+2026-12-22 <span class="news-indication-tag">NSCLC</span>
+
+<span class="news-basis">Link: “NSCLC” → original (approved) indication</span>
+
+Source: [CancerNetwork](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWHdXbE5fSTFDSFpja0h2a3Ezcl9HTnR4a2xSM25US1g2YUx5YmxfT3lfUVdsa0tITTdhRTlKU1VmZ09vMHNHTWkybk1UVHZrbktRMDNHRndHeUJyTnhibVRLSVVjbTNrUUJvRE12T01qWnV1a2wwQXRZeF9QaXhhVXNkNVNOYVlocHVwandsTTdrcjJna0RHWUQyLUhYeTRIajh5RGhJdlgzSlU?oc=5)
+
+---
 
 ### [Oral Drug Sevabertinib Shrank Tumors in 75% of Untreated Patients With HER2-Mutant Lung Cancer in Early Trial - Medical Daily](https://news.google.com/rss/articles/CBMijwFBVV95cUxOUjJGaFpPR3J3Z2RfUFE0aC1qd2djTS1yTURWVUZGOU1jZnlpYnZ0c2ZsbzQ5NnNSTlBTV0ZWSi1aa2p1ZGV4YnRqbF9DcUItT0NuUGlIeXdQbTFPd0hXZlkwc1RpS0xtZktZS3RVWE5nVV9seFJnM0ppNzAzMTAwNlYtSFdXNHJranN5enpnWQ?oc=5)
 

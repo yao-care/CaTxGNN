@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "warts (common wart) News"
+title: "wart (common wart) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about warts (common wart). 11 articles, 2 related drugs."
+description: "Health news about wart (common wart). 12 articles, 2 related drugs."
 permalink: /news/common-wart/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
-# warts (common wart) News
+# wart (common wart) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about warts (common wart)?">
-<strong>warts (common wart)</strong> currently has <strong>11 news articles</strong> and 2 related drugs.
+<p class="key-answer" data-question="What news is there about wart (common wart)?">
+<strong>wart (common wart)</strong> currently has <strong>12 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “warts” and lists the drugs in the CaTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “wart” and lists the drugs in the CaTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “warts” and lists the
 </ul>
 </div>
 
-## Related News (11)
+## Related News (12)
+
+### [How To Try to Treat a Wart on Your Own - Cleveland Clinic Health Essentials](https://news.google.com/rss/articles/CBMiakFVX3lxTE9fWmRrZEx6QTZZS0d6dWlPaGFYcnpadXl3eUZVNDVvUHdUd0FFZjIyZXliV2dRTjhBZFFOVjNiTzB1cFplcVFINEpYSGtfN285Vmg2MDFGYzQtZUFPVm54NkRIMzU3ZENISnc?oc=5)
+
+2026-12-24
+
+Source: [Cleveland Clinic Health Essentials](https://news.google.com/rss/articles/CBMiakFVX3lxTE9fWmRrZEx6QTZZS0d6dWlPaGFYcnpadXl3eUZVNDVvUHdUd0FFZjIyZXliV2dRTjhBZFFOVjNiTzB1cFplcVFINEpYSGtfN285Vmg2MDFGYzQtZUFPVm54NkRIMzU3ZENISnc?oc=5)
+
+---
 
 ### [EDITORIAL – Carney shows some warts but deserves ‘top newsmaker’ title](https://news.google.com/rss/articles/CBMipgFBVV95cUxPYzZKTnpJM3ZsTjloMWlPTi1jTWFiaFlzRDRsVF9IMnNYdGR4RUxFXzZOeHZHRUoybTlCcDZWMVNoR0dYUEZWRWpoQlQ2WHRZWUE2V1RqOGJITU9YWUhvdDVnSjhYYUtFWEtnaU4yMlloSHFycG5ncmJ0TjdfeDgwNjBxY1p1SkM4OS1jcmxFRHBtQXFMQlEtN1MxR3Z1RW1kNng2QUhB?oc=5)
 

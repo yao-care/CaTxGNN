@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about breast cancer. 50 articles, 2 related drugs."
 permalink: /news/breast-cancer/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-24
 ---
 
 # breast cancer News
@@ -32,6 +32,14 @@ This page brings together the latest health news about “breast cancer” and l
 </div>
 
 ## Related News (50)
+
+### [Boston 25 News. . A Massachusetts law designed to increase access to potentially lifesaving breast cancer screenings has created widespread confusion among health care providers, according to a Reading resident who spent six months attempting to schedule supplemental imaging.  #BreastCancerScreening #MassachusettsLaw #HealthCoverage #HealthcareNews](https://news.google.com/rss/articles/CBMitgFBVV95cUxQQ2Rmc1FSTFVuZ1Q0dFVXSzVwV1FaeTBVdUZ1NGFsektTLXNHRFRLNEFKeHpVVGhnTU9NZndqQkFCMXhjRzkwWlBRZlJwcHR3Ql8zRU9OYVZNTC1DUFY5VmpQaEozQmtyblVuQWtwSlB5T1ZMM0R2ZmMycFV5MnJSSzhfcFp5VndoNjBreS0yY1hkbFMxblJjc0c2U2pXbWR4cGJ2LTQwcHlaMU4xVloxeGRibUh6QQ?oc=5)
+
+2026-12-22
+
+Source: [Facebook](https://news.google.com/rss/articles/CBMitgFBVV95cUxQQ2Rmc1FSTFVuZ1Q0dFVXSzVwV1FaeTBVdUZ1NGFsektTLXNHRFRLNEFKeHpVVGhnTU9NZndqQkFCMXhjRzkwWlBRZlJwcHR3Ql8zRU9OYVZNTC1DUFY5VmpQaEozQmtyblVuQWtwSlB5T1ZMM0R2ZmMycFV5MnJSSzhfcFp5VndoNjBreS0yY1hkbFMxblJjc0c2U2pXbWR4cGJ2LTQwcHlaMU4xVloxeGRibUh6QQ?oc=5)
+
+---
 
 ### [ctDNA, Oral Therapies and Cost in Breast Cancer - Oncology Nursing News](https://news.google.com/rss/articles/CBMiigFBVV95cUxNRzNaRTBuWjY0aWZYNW1lZlpFMHczdkw1TnpIbnBPWmJSTkhndFVxeEJhamhIWGh4THBIc2xzX19FMVBTbTlISzhWNGc5SG53UTB5N21YNmE3MmxpSVZpdUpZb19Yb3RRNDliWlhTVlBIQlVkVXUyOXlkUHZFRXBGZlRiRGVHSWVwbVE?oc=5)
 
@@ -174,6 +182,14 @@ Source: [OncLive](https://news.google.com/rss/articles/CBMisAFBVV95cUxQZ3ExaU94O
 2026-12-17
 
 Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5VR2s2NXpEYlF5bVpISTh1dzkwcGV3Wjc3LXhRbWRJSm5lT0xHZnVoVGhkbmI5d3ZNNjRmNFlMRnpHVzdEd3dBSFoteC05U1IyQUIweGxYZ1U4NGxB?oc=5)
+
+---
+
+### [Male Breast Cancer: Signs, Risks and What to Know](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5RY0lPZVMyeDk4UGVZalI1OGhpcnhyVVRsbVIwSmdZbUh6X2tId2o4NzV5b0NrV0Z3bXRFVzlTQnk5bWhldEE0cVB2ZU5YT0xDanlLZGNBT2FCbmpUN2c?oc=5)
+
+2026-12-17
+
+Source: [NewBeauty](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5RY0lPZVMyeDk4UGVZalI1OGhpcnhyVVRsbVIwSmdZbUh6X2tId2o4NzV5b0NrV0Z3bXRFVzlTQnk5bWhldEE0cVB2ZU5YT0xDanlLZGNBT2FCbmpUN2c?oc=5)
 
 ---
 
@@ -414,22 +430,6 @@ Source: [CancerNetwork](https://news.google.com/rss/articles/CBMisAFBVV95cUxPOW5
 2026-12-04
 
 Source: [OncLive](https://news.google.com/rss/articles/CBMirAFBVV95cUxPd3libE9STlliN3hmdWF3WVE0Yk40WG14dVFPMl9PNmFRXzN3OTNYWURmeXN2LThnN3ZtTURuVy1oZHloeWE0NFI1bVlVcU1jV3pBLUZUVVhzS3VGbGlIV1RRS1pIZEtyRi1CeEhkY3lhbmpsbzMzQktDUzJzOU55Nk10QkRJUnV2UjB3M0tFdVkwU2pVa1dvRGw1RWI0eGRMdTM4Y3ZrMmxzMWJI?oc=5)
-
----
-
-### [Roswell Park Experts Report Latest Breast Cancer Discoveries at SABCS 2026 | Newswise](https://news.google.com/rss/articles/CBMirAFBVV95cUxPNlRtdEh2NG5EWXlYb3N2a3R6MjJPZHFvYWdDV2JCVXlzYVVHRmhVUjV0WjlKY0NkYjlLa1lYSVcxVlNoTlNwVXFleVE4M2dJSV9LcTVSek5fS2RnOGZYY1hnYkV5Z0xiLUF3U2JVWVBFeTVLRG9ra0JXc0VhcVNmcVpXbjR2WFk2em5OYTZqWGtzeEZ4TUlNaU5BQnNtc2RWZl94NGdjaXJNU0gy0gGsAUFVX3lxTE82VG10SHY0bkRZeVhvc3ZrdHoyMk9kcW9hZ0NXYkJVeXNhVUdGaFVSNXRaOUpjQ2RiOUtrWVhJVzFWU2hOU3BVcWV5UTgzZ0lJX0txNVJ6Tl9LZGc4ZlhjWGdiRXlnTGItQXdTYlVZUEV5NUtEb2trQldzRWFxU2ZxWlduNHZYWTZ6bk5hNmpYa3N4RnhNSU1pTkFCc21zZFZmX3g0Z2Npck1TSDI?oc=5)
-
-2026-12-04
-
-Source: [Newswise](https://news.google.com/rss/articles/CBMirAFBVV95cUxPNlRtdEh2NG5EWXlYb3N2a3R6MjJPZHFvYWdDV2JCVXlzYVVHRmhVUjV0WjlKY0NkYjlLa1lYSVcxVlNoTlNwVXFleVE4M2dJSV9LcTVSek5fS2RnOGZYY1hnYkV5Z0xiLUF3U2JVWVBFeTVLRG9ra0JXc0VhcVNmcVpXbjR2WFk2em5OYTZqWGtzeEZ4TUlNaU5BQnNtc2RWZl94NGdjaXJNU0gy0gGsAUFVX3lxTE82VG10SHY0bkRZeVhvc3ZrdHoyMk9kcW9hZ0NXYkJVeXNhVUdGaFVSNXRaOUpjQ2RiOUtrWVhJVzFWU2hOU3BVcWV5UTgzZ0lJX0txNVJ6Tl9LZGc4ZlhjWGdiRXlnTGItQXdTYlVZUEV5NUtEb2trQldzRWFxU2ZxWlduNHZYWTZ6bk5hNmpYa3N4RnhNSU1pTkFCc21zZFZmX3g0Z2Npck1TSDI?oc=5)
-
----
-
-### [T-DXd Reshapes Treatment Sequencing in HER2+ Breast Cancer](https://news.google.com/rss/articles/CBMijwFBVV95cUxQN2ZDSUw1b2ZrU0c5LTVoR1pMZ0NmeGduOXBJMXNYYk9GQmZCY3VRZVZyRG43UjdLRHo0M3ExVldhZy1Hb0hpRjJFSnNVUmxhWHFvdjZJQWxoVlZyU3R0LV9fMGFPeG5Wcjhkb0l3aWQzdWhacXR1dmNNYW9sUWFZUXpIMmNoWkxhWGF4Q3Z4RQ?oc=5)
-
-2026-12-03
-
-Source: [OncLive](https://news.google.com/rss/articles/CBMijwFBVV95cUxQN2ZDSUw1b2ZrU0c5LTVoR1pMZ0NmeGduOXBJMXNYYk9GQmZCY3VRZVZyRG43UjdLRHo0M3ExVldhZy1Hb0hpRjJFSnNVUmxhWHFvdjZJQWxoVlZyU3R0LV9fMGFPeG5Wcjhkb0l3aWQzdWhacXR1dmNNYW9sUWFZUXpIMmNoWkxhWGF4Q3Z4RQ?oc=5)
 
 ---
 

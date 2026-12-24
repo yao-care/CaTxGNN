@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Acyclovir. 10 predicted indications."
 permalink: /news/acyclovir/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Acyclovir News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about Acyclovir?">
-<strong>Acyclovir</strong> currently has <strong>22 news articles</strong>, with 10 predicted indications.
+<strong>Acyclovir</strong> currently has <strong>23 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Acyclovir with the latest he
 <p><a href="{{ '/drugs/acyclovir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (22)
+## Related News (23)
+
+### [How To Try to Treat a Wart on Your Own - Cleveland Clinic Health Essentials](https://news.google.com/rss/articles/CBMiakFVX3lxTE9fWmRrZEx6QTZZS0d6dWlPaGFYcnpadXl3eUZVNDVvUHdUd0FFZjIyZXliV2dRTjhBZFFOVjNiTzB1cFplcVFINEpYSGtfN285Vmg2MDFGYzQtZUFPVm54NkRIMzU3ZENISnc?oc=5)
+
+2026-12-24 <span class="news-indication-tag">wart</span>
+
+<span class="news-basis">Link: “wart” → predicted indication “common wart” (L5)</span>
+
+Source: [Cleveland Clinic Health Essentials](https://news.google.com/rss/articles/CBMiakFVX3lxTE9fWmRrZEx6QTZZS0d6dWlPaGFYcnpadXl3eUZVNDVvUHdUd0FFZjIyZXliV2dRTjhBZFFOVjNiTzB1cFplcVFINEpYSGtfN285Vmg2MDFGYzQtZUFPVm54NkRIMzU3ZENISnc?oc=5)
+
+---
 
 ### [EDITORIAL – Carney shows some warts but deserves ‘top newsmaker’ title](https://news.google.com/rss/articles/CBMipgFBVV95cUxPYzZKTnpJM3ZsTjloMWlPTi1jTWFiaFlzRDRsVF9IMnNYdGR4RUxFXzZOeHZHRUoybTlCcDZWMVNoR0dYUEZWRWpoQlQ2WHRZWUE2V1RqOGJITU9YWUhvdDVnSjhYYUtFWEtnaU4yMlloSHFycG5ncmJ0TjdfeDgwNjBxY1p1SkM4OS1jcmxFRHBtQXFMQlEtN1MxR3Z1RW1kNng2QUhB?oc=5)
 
