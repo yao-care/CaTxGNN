@@ -1,7 +1,971 @@
 {
-  "generated": "2026-12-24T06:38:24.301422+00:00",
-  "count": 1521,
+  "generated": "2026-12-24T19:08:04.076139+00:00",
+  "count": 1545,
   "news": [
+    {
+      "id": "627edf727107",
+      "title": "Patient with low blood pressure on Upper East Side, New York NY - NewsBreak: Local News & Alerts",
+      "published": "2026-12-24T13:14:27+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNa0Z4UnRWRF94UlJXSHY4MjNUWDhQSzlCUFRzY1RKczZEbUhibDZ0TlA0VE9iMTRiWjF3YjhRdFpFQzBGYlJHeU1MR1VuMHZJOUUzMW9abEl3MFh0MjlramNfRHFjamFjU0RGalh6YTh4UWR5OVhwV0h0QjIzVkszcTM3T0M1QkhrOFpZNnJrVjlfcHJKZm02UGFTcGg2MmVzWi1zb0lkVzJuNE1BVFRXSG1UdnQxeUR5UmtjS3hWZmZRdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "blood pressure",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "hypotensive disorder",
+          "keyword": "low blood pressure",
+          "related_drugs": [
+            {
+              "slug": "midodrine",
+              "name": "Midodrine",
+              "url": "/drugs/midodrine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "47d3612a4291",
+      "title": "Med Op-Ed: Headache Concierge Care, Dementia Partners, Lewy Body Gaps",
+      "published": "2026-12-24T08:13:03+00:00",
+      "sources": [
+        {
+          "name": "Medscape",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVXZqUG95NHRHNHFCNlJ6aC1OUHQwUGlDeU0wN3FxaFhRTk1pVW45OTZYdG5QdDBpZVpOQk9Wbl9sUzNCMjUxVVJFbU1PSDY5Zl9WQWFNZ2t4bmJ0T0pnMlJ5S01lLXJCc184aUxzQ2VBSWQydnUxXzRwcEl0cG4xcUdPaldNN3N2Tks1bHlrV3dnWG5RLTRENTFOanZTQ3JBakNORjdiMmxJZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "Alzheimer disease",
+          "keyword": "dementia",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "migraine",
+          "keyword": "headache",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "87a21fd4d4e7",
+      "title": "Tonix’s TONMYA Fibromyalgia Treatment Expands Medicare Coverage to 48 Million Lives - citybuzz -",
+      "published": "2026-12-24T02:14:35+00:00",
+      "sources": [
+        {
+          "name": "citybuzz -",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQ3RZRlVacmVjVE1nUFdHWlpuSEhPZEdhMnNDVFp3dE5sNXpaeFF6WWJQN0hzRHNvU2lZMzk5YXg2VWRfR1hfdDJiaUZnbzByVFQtVDBBX2hzakVMZXlZb1JEVnVLMC03UW5EVDVqSGo3bzNVbDA5QjNUZm9mRzVUdkVMU2ZiVzJ4SG5NRjV0N0NjcTh3QnZVNTJoeDFWY3dybnpITUJidVppeFJJVjNvQUpFX2p3dk9kMkE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "fibromyalgia",
+          "keyword": "fibromyalgia",
+          "related_drugs": [
+            {
+              "slug": "fosphenytoin",
+              "name": "Fosphenytoin",
+              "url": "/drugs/fosphenytoin/"
+            },
+            {
+              "slug": "sevoflurane",
+              "name": "Sevoflurane",
+              "url": "/drugs/sevoflurane/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bd43c8f206c5",
+      "title": "New Drug for Uncontrolled Blood Pressure Gets FDA Okay - Everyday Health",
+      "published": "2026-12-23T23:43:40+00:00",
+      "sources": [
+        {
+          "name": "Everyday Health",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdnJURFpCU09xcFRhTkt1dlJzX3MzTWFTNGxQajJYN1hrbW9wTEYyRXdBa1h5ZV9SLUhEbGl5NjJQM3ViQ3ppeTl1MThUMHZJVS03UDhJdlNxWV9GaWdBQkRnZVNtbDgxa1FlWDNhYlAwUlQ1bFYzMi16RmYzWEw4Xzd4d0Z4eUNTZ2tPSW5WZVhKSnhjSzZQWXBTaU5vR2I2dE10QTNod1Jsb2JN?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "blood pressure",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "c3dbd4bae6bb",
+      "title": "NIH launches first large US trial to test long COVID treatment in kids",
+      "published": "2026-12-23T22:39:23+00:00",
+      "sources": [
+        {
+          "name": "NewsNation",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNU2k0WUYzbzdmLW9sbDdadU9uTFVNbFVFZ3VUcWVBeTBkNzVfbFpBdzFOdG9WanRBek52Wi1RRXNRRk5PejRNdnlGZFpkUG4tdlA3Mk1kQjhncjlNYzEtOXpocTFCSmstczA4YzBuM0NfRnhTeTVqUnhCVHJ0bTJYcmZ6MNIBiAFBVV95cUxPd0VEOENoNzhRVVIyUExnaGs1cS05dU5pclVKLVBkSFg0RXA2bTR4X0Y1Ul9KMzM1WWZVTFI4c2k1YnBrSkZOOG9CVDI5dGFqU0E1blh6c3h3SzJuaUs3MVl2NmUtOU54N0wtNzJUYVlCYlp4ZExQS3RlYW1sRWRiU2VzUU9IZ2pt?oc=5"
+        },
+        {
+          "name": "AOL.co.uk",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1CSGFnMXhuQVBVeTQ4NXVXT28yQXhvamJVT3drV0FtR2R4Q1QyOVlNd2dJaWY5U2RzUzc5MGM2LU9XSzZPc3NkRko5OEN4VFJ2dXYxYVhwTmE3aWpjRkJCZUFaUFVlSTh4WlY5NmtXRVlQNkhmNkpJQW5hY0NZQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sequela of covid-19",
+          "keyword": "long COVID",
+          "related_drugs": [
+            {
+              "slug": "acyclovir",
+              "name": "Acyclovir",
+              "url": "/drugs/acyclovir/"
+            },
+            {
+              "slug": "famciclovir",
+              "name": "Famciclovir",
+              "url": "/drugs/famciclovir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3537116f179f",
+      "title": "Elderly woman with low blood pressure on I-880, Union City CA - NewsBreak: Local News & Alerts",
+      "published": "2026-12-23T20:48:55+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPY0dETTFjaTBsN2o4Z2xjZkJWTHJzQkt1Nm5wcDlnUFdjSnpMWVNpenEteDVxaVRIZE03Y3dBdFVwLW1JWWpuSUVDcGNqbXNydmR5NERBa3ZXTjhRVEptOTBzOGVHeDctZ2h3Nmp3S0ppNW5oWWRSa0l4RmNpNFpGb01pSUZMNGlhRERwdk5qdWRpM2o0ejhRdnVJNWhQY3hQSUNRQzAwRU9Wa1BITk9LMEhwNFBZYzlkbnc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "blood pressure",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "hypotensive disorder",
+          "keyword": "low blood pressure",
+          "related_drugs": [
+            {
+              "slug": "midodrine",
+              "name": "Midodrine",
+              "url": "/drugs/midodrine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "84ecd520f19a",
+      "title": "Man with low potassium at Westland Villa, Westland MI - NewsBreak: Local News & Alerts",
+      "published": "2026-12-23T19:13:47+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTHNTWHRVU2hlLThkVkhYRlg3UE5tZ2FMZ3dCOFlyVnAzckhNemRHMVNNQi1OMTJORGhjZjc2X0NzRXZLdXF0MTBKbjRad21wcE9WdERhYkh3b0VCck4zS2hyNi02MTd6bVBVV3VWT3FQMFhDRXZHZjUyYzZGck5CSERQU0Q0SnYyLXpoazRfWEl3cG1ULU1CLS0tbTZXc0tlVzdDOTdUanFIUEtGcmVlOS1lME0?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "potassium deficiency disease",
+          "keyword": "low potassium",
+          "related_drugs": [
+            {
+              "slug": "inclisiran",
+              "name": "Inclisiran",
+              "url": "/drugs/inclisiran/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6bf3f2a90754",
+      "title": "70-year-old male with low blood pressure at Cleveland Clinic, Independence OH - NewsBreak: Local News & Alerts",
+      "published": "2026-12-23T16:48:38+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQelNXX214S2dFTTN5VkNqdWlLTG1xVUlLdGE1N0h1QkZDTEphalYtRTJjYXBzczdhS0RBQ0pqbFFSS1Y4SXh5X1E0M1VycWJqQkUzTlM2dzdvZEZ5Q1dXR29tNFVYMzhzSFhhY2RyZ3YxeG1hemN3X1lwSHdjVDN4b1VlNUlVODllZDIzRzJrTVlJTG9DRGVPRHJUelVCSURyY0M3QXZ4aUFwX0ZzNlpfa3VsMW84LXhjOHNnYlJtSlV0N3VpSm9BVjg5em5JbFE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "blood pressure",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "hypotensive disorder",
+          "keyword": "low blood pressure",
+          "related_drugs": [
+            {
+              "slug": "midodrine",
+              "name": "Midodrine",
+              "url": "/drugs/midodrine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f2b524355fb2",
+      "title": "Antoine Italiano: Important Advances and Unresolved Challenges in Liposarcoma Treatment",
+      "published": "2026-12-23T16:47:36+00:00",
+      "sources": [
+        {
+          "name": "Oncodaily",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBJN1R4azZ4QV9FU1c2aG5RZnZWeUdkN3lMS1VIVXZ4Y3ZPQVI5YzZxbG1lc3QtVWZzV0JOR3cwSkJscDFZVW5CWm5XV3lvMlFyYUk1RmItcS1kN2JUZXJTcVFkdnVJUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "liposarcoma",
+          "keyword": "liposarcoma",
+          "related_drugs": [
+            {
+              "slug": "axitinib",
+              "name": "Axitinib",
+              "url": "/drugs/axitinib/"
+            },
+            {
+              "slug": "cabozantinib",
+              "name": "Cabozantinib",
+              "url": "/drugs/cabozantinib/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "imatinib",
+              "name": "Imatinib",
+              "url": "/drugs/imatinib/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "nintedanib",
+              "name": "Nintedanib",
+              "url": "/drugs/nintedanib/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "ponatinib",
+              "name": "Ponatinib",
+              "url": "/drugs/ponatinib/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "romidepsin",
+              "name": "Romidepsin",
+              "url": "/drugs/romidepsin/"
+            },
+            {
+              "slug": "ruxolitinib",
+              "name": "Ruxolitinib",
+              "url": "/drugs/ruxolitinib/"
+            },
+            {
+              "slug": "sirolimus",
+              "name": "Sirolimus",
+              "url": "/drugs/sirolimus/"
+            },
+            {
+              "slug": "sorafenib",
+              "name": "Sorafenib",
+              "url": "/drugs/sorafenib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "temsirolimus",
+              "name": "Temsirolimus",
+              "url": "/drugs/temsirolimus/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b98f015d9302",
+      "title": "NIH launches first large clinical trial for possible long COVID treatment",
+      "published": "2026-12-23T16:21:58+00:00",
+      "sources": [
+        {
+          "name": "Audacy",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdm4tTzNPN2oyNUswZXN0X083T2tSMjU5SjhOT0JlbldoZ2RvcEFsdnJYOUhSRmdVRlY1U1dtSU5OeFlJT1Z4Njh5YlJZUmlxYnRBWGlodERnandKTURicWtGYWlMRVdpbVhqTXdjUFFxcnRwemVNUW5ZNmN6UHk1Qy1vTnBBMExkWWh2SXNZSnNBdjljMDJMV1V6VEcySlFjbk5qSFh4MzBZNENxTEotMnpR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sequela of covid-19",
+          "keyword": "long COVID",
+          "related_drugs": [
+            {
+              "slug": "acyclovir",
+              "name": "Acyclovir",
+              "url": "/drugs/acyclovir/"
+            },
+            {
+              "slug": "famciclovir",
+              "name": "Famciclovir",
+              "url": "/drugs/famciclovir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0be554422b6a",
+      "title": "Volta Regional Minister supports cured leprosy patients with Christmas donation",
+      "published": "2026-12-23T15:18:08+00:00",
+      "sources": [
+        {
+          "name": "Adomonline.com",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTEVyMmZTUXNkRkdBazdJN2ViNmFHTlhKNVg0elJSaWNBQnhwejJXZEQ3cy16U05mcGV0UndsWDlwZGZyaFF1TlozOE14bk5xV3BhdlI3ZjV3U2YzSHdhTldMbTVyVXNNUGNabEZDWkVoX2Z3Rm9yMVJCY0RSYkJWZFFPWm15VEN5QWdkNVNGZm5SS2lZQ2VVXzJBaFhUbXZfU2hab0VUX19rdzg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "leprosy",
+          "keyword": "leprosy",
+          "related_drugs": [
+            {
+              "slug": "aprepitant",
+              "name": "Aprepitant",
+              "url": "/drugs/aprepitant/"
+            },
+            {
+              "slug": "bicalutamide",
+              "name": "Bicalutamide",
+              "url": "/drugs/bicalutamide/"
+            },
+            {
+              "slug": "ergometrine",
+              "name": "Ergometrine",
+              "url": "/drugs/ergometrine/"
+            },
+            {
+              "slug": "fosaprepitant",
+              "name": "Fosaprepitant",
+              "url": "/drugs/fosaprepitant/"
+            },
+            {
+              "slug": "lumacaftor",
+              "name": "Lumacaftor",
+              "url": "/drugs/lumacaftor/"
+            },
+            {
+              "slug": "prasugrel",
+              "name": "Prasugrel",
+              "url": "/drugs/prasugrel/"
+            },
+            {
+              "slug": "rifabutin",
+              "name": "Rifabutin",
+              "url": "/drugs/rifabutin/"
+            },
+            {
+              "slug": "tezacaftor",
+              "name": "Tezacaftor",
+              "url": "/drugs/tezacaftor/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6f8c71ddcf9d",
+      "title": "Applications Open for LRI Flagship Grant for Leprosy Research",
+      "published": "2026-12-23T12:02:56+00:00",
+      "sources": [
+        {
+          "name": "fundsforNGOs",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNEtCQy1HWkw3NFlLQnNzMmp4UmlYM1I0ZTBhWnowcW5iN1gtWFBJWmFrOFdoRTZBSi1VdXk5VkcwVXM0ZjFfcnRlZzFFclQ0R3BJb2lXS1ljYkhRbE9QZkE3WFZJaUxwTk55cG9BUk5ENHlCQ25DM251ZW1zbG5nMUtfR051XzlWZjRhNzltVHRXVDd1bmlpSm5idkFXTkZabXlDLWRkUdIBrAFBVV95cUxOVl9yQVFxRWx5a3pCanhhT0lreks1bVZhVGMzWXRIVk1zc0RUM2ItVFo0WXF2V0FydEVObVZBNnBIUVVQNW5wdFVxNHdObngza2tmWno1dGlXUVluYlMtRURaQXNlSlE2OVNDNi1hNGUtemV1eG1aTmc2QU9PcXBqTnN5WjVFR21jUEtIejNmZGxBMHA1NHF2NlpMVmtIRTlsYlBmZFY5TEVuZnhJ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "leprosy",
+          "keyword": "leprosy",
+          "related_drugs": [
+            {
+              "slug": "aprepitant",
+              "name": "Aprepitant",
+              "url": "/drugs/aprepitant/"
+            },
+            {
+              "slug": "bicalutamide",
+              "name": "Bicalutamide",
+              "url": "/drugs/bicalutamide/"
+            },
+            {
+              "slug": "ergometrine",
+              "name": "Ergometrine",
+              "url": "/drugs/ergometrine/"
+            },
+            {
+              "slug": "fosaprepitant",
+              "name": "Fosaprepitant",
+              "url": "/drugs/fosaprepitant/"
+            },
+            {
+              "slug": "lumacaftor",
+              "name": "Lumacaftor",
+              "url": "/drugs/lumacaftor/"
+            },
+            {
+              "slug": "prasugrel",
+              "name": "Prasugrel",
+              "url": "/drugs/prasugrel/"
+            },
+            {
+              "slug": "rifabutin",
+              "name": "Rifabutin",
+              "url": "/drugs/rifabutin/"
+            },
+            {
+              "slug": "tezacaftor",
+              "name": "Tezacaftor",
+              "url": "/drugs/tezacaftor/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "586010a2c615",
+      "title": "Tuberculosis Cases Top 5,000 In Nasarawa As Drug, Testing Shortages Threaten Control Efforts - LEADERSHIP Newspapers",
+      "published": "2026-12-23T11:22:45+00:00",
+      "sources": [
+        {
+          "name": "LEADERSHIP Newspapers",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNOG9tWDFjblhlSzhwUko2QngxT1hvVWRFcjlnV2hqOFNYSHRfLWxlM3E1TE94TzFTSloyam03R2FzTXU4MWh6NE5ZaGtrOUFvRFU0VUZWWnVwaEhwYldRZHZGUXVvWnVMSjRmdDBac0lqUHJES2FSUjlFbXZiWEFPaXowLS1adnFKMmExcDhNS1V6ZFg3ejVwTC13SnpvdWs4SEJ6d1dUelI0WHA4a3BSV0lpQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "tuberculosis",
+          "keyword": "tuberculosis",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "fbc9cacde09e",
+      "title": "Lohypto Approved for Stubborn High Blood Pressure, but Patients Will Need Regular Potassium and Sodium Tests - Medical Daily",
+      "published": "2026-12-23T07:21:11+00:00",
+      "sources": [
+        {
+          "name": "Medical Daily",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSTlFQzlJaEs3UVJFMDZvZDBidGRibXI2ZW1iTnA1X3Q1MWRwNmpmX0J2U3NYWXBpbkJDQjN0d1dtV1lKbFZZVTZUcUQxaXdEc0tRZUFCQUtLOG9MbFdRc3dWcDFpOWgza2VTbVBmeE9CZnpWWE9EYXBENjU4a1dSdGx3enpDa0liWU5vRHpnX0dlQkU?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "high blood pressure",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "0edfb5123c32",
+      "title": "Hypertension: The silent killer we must not ignore - Qatar Tribune",
+      "published": "2026-12-23T04:40:45+00:00",
+      "sources": [
+        {
+          "name": "Qatar Tribune",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdXVWNzdjZFcyenJDWmdSZWZGZDRDcmNKdUltWUNUTFhFVjZENmdZZDUzc2U3ZWNfRUh5YnFnd3g2eWQ1RjhIdzd1ZmZIZzJ5ZjR1VmNWUGZ6S0ZlNVg2ZmVaanJobmltbXlZNVM0eFZ1OG00Mk1PelZPaWlsa19uSXg4eTQ4M0VxQlNmTi1ZVjlVclBZTURrWV9UNTRPRTJRMDJrUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "hypertension",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "9c52d179d456",
+      "title": "Kidney Stone Cases Rise: Men Account for 63% of Patients Tr… - Gujarat Samachar",
+      "published": "2026-12-23T04:18:01+00:00",
+      "sources": [
+        {
+          "name": "Gujarat Samachar",
+          "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOV3BBdGxueTVQQ1ZZcGs4dlNuclEwSi0wY29IXzhkQXNYYjhfLXVCbDl6c1ExckprSU1NaFJlZGtnMDQ2UV9oYWN1eUNvNjBwTUFuR29mVGxiYzlNcDNUeVhXMVEyRF9SV3Ytd1JxeWUwSC1teGdFTjkyYjVMMENsWVhjcFVvUFhnb0tDTHk3VmxKWEUweS1DVDJiVVhXN1lhUjVqNHp4U1I2MHpKek1rSnI3czROTE5jSFR3bFBtS1hUbzJ1TnJjSmJHSVhaendNQXdKQlk5VlJKaF90Mmw0LUhlUmtvdm5KdUlHcUFGU2Z6UQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "nephrolithiasis",
+          "keyword": "kidney stone",
+          "related_drugs": [
+            {
+              "slug": "lactulose",
+              "name": "Lactulose",
+              "url": "/drugs/lactulose/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ed9dc5ffff9b",
+      "title": "Elderly man with low potassium level at care facility, Carbondale IL - NewsBreak: Local News & Alerts",
+      "published": "2026-12-23T01:29:49+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxObWhnc3VrdEl1T0c1aENCRDdxVTc0NWMwNFl2Z1hfVnJFUjhpblNfLUxldERoV2NCVVlCRWVlbl9PRDd4TWxjR0FhSXZUUXBaa3M0cm1ib1hncHlxTUFtUVVsZ3d3ay04dlZOc2s5blFmZUdham9qd0IzVDBoSzZhOUpEdlZjLXNqcWppa0ZlSW1iTWlkaVUxdmFJaHlhMXRPRFNiVUFocU5IRF9ISlhTZEIzWVdXOGhmUUU1OFhvZUY4ek9CME5NXw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "potassium deficiency disease",
+          "keyword": "low potassium",
+          "related_drugs": [
+            {
+              "slug": "inclisiran",
+              "name": "Inclisiran",
+              "url": "/drugs/inclisiran/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ac6d56a0c844",
+      "title": "Health Canada investigates progesterone pill Prometrium after thousands of complaints",
+      "published": "2026-12-22T20:49:39+00:00",
+      "sources": [
+        {
+          "name": "CBC",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTU5UeVdrekYyVnNET096cko0WloxY1IxWk5SeG4wUlJBVnNvWWducHg5TTVkRE5PNko5VWptVUdOYmphTVpCOUJwSmVDV2FCTm1zNzdIRzc2ZXBfTk1wM2NiREh0bFF6U1dYekxYWVZGaHlnNEhKaGEzSnhmN254c3RQZjVDaXdySEduRDAtTlZiWHpic0VMWlVIRk0?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "progesterone",
+          "name": "Progesterone",
+          "slug": "progesterone",
+          "url": "/drugs/progesterone/"
+        }
+      ]
+    },
+    {
+      "id": "6b3037bfc532",
+      "title": "Measuring Gene Expression in Parkinson's Patients With Depression",
+      "published": "2026-12-22T17:00:00+00:00",
+      "sources": [
+        {
+          "name": "Labroots",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSm9QNHZzOUJxR2hLOXNNd1RObTc1Sk1Kak1xdldoSzViQ3ozYmZiR2RfUlIyWEJuRVVVQlE5ZzJ4WHdrc2VYT3BUdUI2Ml84SUV0M2x1eThlMkRFMmhvX2o5RnRvNUR3S3E5ZlpmWU5pV2ZvN1VCQ3hRVDk5aTJNYjl1Q1dqUzJBZW9iYlRWNEdhemh3dWlvTTZWMkhVMGtFOU5OX2ZLTktkd9IBrwFBVV95cUxQdGhjUHo3QTNSNk5fNWVZMFRxYll5ZUNydUxYdklYbzd5QWg3UjFpY2Y1emEzdDZxNnhwV2w4S2ZJOWlrMkpYRjc4SmNESGlxNWgwOXltZ0tvTzdRUEg3enZBMXFLNkFjQTJ0alFGY3hIMnU3VWJKQ2NaRXJDblZLT0lyRHlVX2RFOTRscTBqQUJNZ1VCSjVHYl8xQUg4REc0RUV1U0lNTWtyUl91cWlZ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "Parkinson disease",
+          "keyword": "Parkinson's",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "depression",
+          "keyword": "depression",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "75f1e8a501bb",
+      "title": "Epik High reveals 95% profit margin as Tablo recounts kidney stone ordeal",
+      "published": "2026-12-22T15:40:00+00:00",
+      "sources": [
+        {
+          "name": "Chosunbiz",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSWJjVUo1RUhkRFNKMExLOVRXa2FONm1IUGVwb1hoLWJOVlBkOENKTmtUNHJrNEd3WVlHQnJ2YkNnaER4SWU3WjdzbUtkempHcEJSbGM5S3pCdXBQdXJoTzlnUGUwd3BsTVhoYUt1Yk1STE5wYXJ2NkdpVjBRdkFWYU9FMHN2dDNI0gGcAUFVX3lxTFBxVVhvS1JYamNrMDhwY3RyeE1Td3NaRkxhemFxZUNHcGIxaEcxSkpmMVVOc20wdmNIVGxfSVFOTkdwdEFfNDFJYlFOSlNnb0tVMzA1YUdoWVRYd1k0MzUzYU5hR1dLZXpORHVVZ2w4a2tNSlFWV3RPbkYyeTk3MTFRamx1b2NJRWJiaDU4V0JmWm5ISVp0b3dzSFNDQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "nephrolithiasis",
+          "keyword": "kidney stone",
+          "related_drugs": [
+            {
+              "slug": "lactulose",
+              "name": "Lactulose",
+              "url": "/drugs/lactulose/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2429a7c565cf",
+      "title": "Hidden in plain sight: can targeting a common virus help treat multiple sclerosis? - Innovation News Network",
+      "published": "2026-12-22T11:14:42+00:00",
+      "sources": [
+        {
+          "name": "Innovation News Network",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSWlMR3JQcVlDZUcwdGhSZWtkZ0I3eVdIY1NVZjh2OFVpLVMxX1NEbWdnYTF3ajItM3RSVHBHS29IenFwb1hfTGkzQ2JLMHhBclJaRE9CUHNDY1FFNDdjTTVVcDRrNFFPM1FuSFEwQk83OHVOakg5WjkxSHZkU0FXV2VmMXVjSThVV3ZQdl9xckdqdXdCVnRTaG1ZTnhMNXBEMWwwc2lTTzNDWERaMkpxUWFXMnVtMmtVZ3JTZXNNMEtFa28?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "multiple sclerosis",
+          "keyword": "multiple sclerosis",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "c4414f90029e",
+      "title": "Tablo recalls near-fatal kidney stone attack in London",
+      "published": "2026-12-22T10:20:00+00:00",
+      "sources": [
+        {
+          "name": "Chosunbiz",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPU2xXRUtPVjRDeU9sZ3BQcGhUTGlFV21BSXNuODlPNzdZVXBJVy04NXl3OHN5LU9Jek0wMmFEMEZ6RFJwVklsQTlfeTFMQTc0bGVRWnM0dlU0dFNkeTFubjFLZVpBcFlPZktOWGd1TGlCdXVMRG9NRXF6dHBGZVU3UWt0RHVxUWJk0gGcAUFVX3lxTE92aW9hX2l5T3pQaTE0ZmJ6Z00yajdJbHNvc3ZFc3RzSVlRTjRfRksxaE5zYTNxWmdaaUlPTzBTSW5Mc1hzbENNNGtTNGFBampEeUo3NkxkYlU5dDVGdVNILWNkd3lWUzB0by1jclkyWm1QeFdvVUxfTEhEakJXQlVjVXgtM3p1TGxJQlRrMVJTS3d1dEJQOThUV0xfXw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "nephrolithiasis",
+          "keyword": "kidney stone",
+          "related_drugs": [
+            {
+              "slug": "lactulose",
+              "name": "Lactulose",
+              "url": "/drugs/lactulose/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6c63ff171f8e",
+      "title": "Woman with kidney stones transported to hospital, Gettysburg PA - NewsBreak: Local News & Alerts",
+      "published": "2026-12-22T09:35:27+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNnlJdThwcnBPY1ZLTUNKQjJxVjB4dHh6Qy1aeTdTeGx2R1VTdXJaYVlFVGotWEozLU9pa0F0b3NFajVJSWFoYVNTWVpzMXFaRlM0YlY1Y1g0eGQ5UzdCajlZZXN2MVJQd0JpdUJWMlJVd1N2Nll0NU8zNFFORzNqa2dTWkFma0YzdGJfRllTQU1USTZqUzRLOC1QX3VoV0Y1QWZ3di1hZ0Z5X0FKMUIzX3FkRHZ4bTNmRUd6d3NYeFRWV0E?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "nephrolithiasis",
+          "keyword": "kidney stones",
+          "related_drugs": [
+            {
+              "slug": "lactulose",
+              "name": "Lactulose",
+              "url": "/drugs/lactulose/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "87f6971f682e",
+      "title": "Why do older adults and people with diabetes need to take special precautions against kidney stones in cold weather?",
+      "published": "2026-12-22T08:43:47+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTVpGTE5JSTE3MTNmM0dtUDhuXzN1YlVTbUpXVVkwamRwSF9yWVBsd2Rjc0RvVi1rdXJybU5KbHdPNFpRUDExQXpiVlA2clRfQ2tiajlDNVByRHEwNWV5NklqOENVUnBEVUQ2Z3pQUl9yZWNvMU9wUklNdFlIRDd2R3NYTkowTGY4SVF6VTI5X1dJdWU0TDdiNktBZVVyQTlYenM4S1czS0E?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "nephrolithiasis",
+          "keyword": "kidney stones",
+          "related_drugs": [
+            {
+              "slug": "lactulose",
+              "name": "Lactulose",
+              "url": "/drugs/lactulose/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "76199c9f379a",
+      "title": "What To Know About Vitamin D Deficiency and Hair Loss - Cleveland Clinic Health Essentials",
+      "published": "2026-12-22T05:08:25+00:00",
+      "sources": [
+        {
+          "name": "Cleveland Clinic Health Essentials",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAzYVBscURCamtvYk5jdk1oX3Ezak1UeU50WFRPcmE3N2FyZmNYaTF6cDFmNG5DQkZzazEweVhTbU1tSS1lU1BQRWw4S1NfbUpONTJ1ZHpUUEc1TG9yTy1idzVqNlZMdG1OelRqcEtEbEhiV2M?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "hair loss",
+          "related_drugs": [
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "diazoxide",
+              "name": "Diazoxide",
+              "url": "/drugs/diazoxide/"
+            },
+            {
+              "slug": "dobutamine",
+              "name": "Dobutamine",
+              "url": "/drugs/dobutamine/"
+            },
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            },
+            {
+              "slug": "glycerin",
+              "name": "Glycerin",
+              "url": "/drugs/glycerin/"
+            },
+            {
+              "slug": "iopromide",
+              "name": "Iopromide",
+              "url": "/drugs/iopromide/"
+            },
+            {
+              "slug": "ioversol",
+              "name": "Ioversol",
+              "url": "/drugs/ioversol/"
+            },
+            {
+              "slug": "isosorbide-5-mononitrate",
+              "name": "Isosorbide-5-Mononitrate",
+              "url": "/drugs/isosorbide-5-mononitrate/"
+            },
+            {
+              "slug": "milrinone",
+              "name": "Milrinone",
+              "url": "/drugs/milrinone/"
+            },
+            {
+              "slug": "naphazoline",
+              "name": "Naphazoline",
+              "url": "/drugs/naphazoline/"
+            },
+            {
+              "slug": "nitroprusside",
+              "name": "Nitroprusside",
+              "url": "/drugs/nitroprusside/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "olsalazine",
+              "name": "Olsalazine",
+              "url": "/drugs/olsalazine/"
+            },
+            {
+              "slug": "sennosides",
+              "name": "Sennosides",
+              "url": "/drugs/sennosides/"
+            },
+            {
+              "slug": "tamsulosin",
+              "name": "Tamsulosin",
+              "url": "/drugs/tamsulosin/"
+            },
+            {
+              "slug": "terazosin",
+              "name": "Terazosin",
+              "url": "/drugs/terazosin/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "44604fe83dd5",
+      "title": "Novartis closes out 2026 with another late-stage failure in immune thrombocytopenia",
+      "published": "2026-12-21T15:45:00+00:00",
+      "sources": [
+        {
+          "name": "BioSpace",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQYnlUSExKd3JMc0NwT1lNOWhUcG5ldWM3cWh5SmVScUhCUk10UXU4TkJMcGwxeHNoUnJxVkNyV24zQUx0YVNnQlMzSUxCc3FRMGc3SXlMSWc4UFBwalQwNHNCN2xsQmY3NkpvanNCMjFjNWJsMndESkcxSGJ5WUNPc0VQdExvbjBNUXNrdEpKWWpZdjJtbTB2RjktOTlGSnhhZ2pVc2UwbFB2Z1FaLUV3NzZKaXBnQlRHNmtmZFdrS1JUSHc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "thrombocytopenia",
+          "keyword": "thrombocytopenia",
+          "related_drugs": [
+            {
+              "slug": "lomitapide",
+              "name": "Lomitapide",
+              "url": "/drugs/lomitapide/"
+            },
+            {
+              "slug": "ribociclib",
+              "name": "Ribociclib",
+              "url": "/drugs/ribociclib/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "57d6e8252d2d",
+      "title": "Cleveland Clinic Names Drinks for Blood Pressure, From Beet Juice and Skim Milk to Hibiscus Tea, With a Cardiologist Weighing In - NewsBreak: Local News & Alerts",
+      "published": "2026-12-21T02:20:15+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOMGE1ZkNJdTI4Yi13UmNZaDRSYk50bEtfemlldm92TW5qaWpDN0huYl9VeWMzbHZSeTlRVVQ2QjFHQ19HN2ltSjlEcVUxTmY3SmpqemkzY1d5WTRtMnRxTnVUb2hFNDhNdEIzYTk3LThSUzNXN0o2WW9adzh0NE9xQ1FoQ3AwOTJJVGdlbm1CU2o5LTRldTBlYjM1TElLNTZIdGdLazJOeTRGbnEwcUl1NHZJR3MwN18wSnRKR2RoaFA1UVdvamllX0pQcnFCUEI2bEw4bmkxNEVBcGFhV3dyd0ZqNG1rOFlwUWVlOXYyN3RwXzNZRXY1eTduTGNlVUxPZjkwSkZhZDFMb09pVWdzb2lzQ1cwcTVBMFhmQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "blood pressure",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "8ff4f0976daa",
+      "title": "7 signs that may indicate leukemia and require immediate medical attention.",
+      "published": "2026-12-19T23:53:25+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBFX1VDeHVNRlZ5bHFzeWlKTXFJaFFMY25iUTNKdDlIQTRBSUNqLUdGaGpsQjdhajJoVDFxWUVlQnRZNHVLZ04zZEZWdkdOUmoxVmM0Um5ZdFdHYlZCU0RFQmQ0bkhkZjlSdk1CZjd1OXljTkxkY3BnMUlaVUwxS1U?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "leukemia",
+          "keyword": "leukemia",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "8368044af8fc",
+      "title": "Experts point out warning signs of leukemia that many people easily overlook.",
+      "published": "2026-12-18T04:12:59+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUzllbWx0Z2tiNDNXR1VUeUdQTmVGakR1M1VzRVhTb3lpQ0NxQUVid3hJaDNTZ1NpaHpOcE80R2pQUGpWa0hDNHhqU0padzBLa3I0NnB6d0U0eU9nanlhbmZzR0x1dUFHR1ZZMC0yb1lTekJWS3A5OVRBbFF4TlNzWU05YW45czVvZGVBOWRNV3ZmWmhIOHpOT3dDSVZmdXJvQ0ww?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "leukemia",
+          "keyword": "leukemia",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "8f928dba7014",
+      "title": "Health Canada Approves Weight-Loss Drug For Sleep Apnea In Patients With Obesity",
+      "published": "2026-12-17T23:07:00+00:00",
+      "sources": [
+        {
+          "name": "Forbes",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxObnZlajdUVFFPdjFlUEF1ZjNQVmdDbjZYaHJpal9DVThTYUM1U3JhMm9WSXhDdEp3bW9Bc01aUVRYd0ZCMGtWWmtSdXVTNEVSNGNVTDVOOFZtUUY4ZWtFbmJDQzJpeUgweHBVeThPOWxmZUtIc2Q3UnI2MFhuZzJ4NkJQN1FOQlRESlFDS19PMl84UTRpSXJ6dGRrV250SUZyUGh3QUNRQU51TDU4eE9xcFc2Vll6akM3eFlwdjNjOA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obesity",
+          "keyword": "obesity",
+          "related_drugs": []
+        }
+      ]
+    },
     {
       "id": "6fda549ac5ad",
       "title": "When Atrial Fibrillation Conceals an Infiltrative Substrate: Unveiling Clinically Silent Transthyretin Amyloid Cardiomyopathy",
@@ -1358,26 +2322,6 @@
       ]
     },
     {
-      "id": "ac6d56a0c844",
-      "title": "Health Canada investigates progesterone pill Prometrium after thousands of complaints",
-      "published": "2026-12-22T20:49:39+00:00",
-      "sources": [
-        {
-          "name": "CBC",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTU5UeVdrekYyVnNET096cko0WloxY1IxWk5SeG4wUlJBVnNvWWducHg5TTVkRE5PNko5VWptVUdOYmphTVpCOUJwSmVDV2FCTm1zNzdIRzc2ZXBfTk1wM2NiREh0bFF6U1dYekxYWVZGaHlnNEhKaGEzSnhmN254c3RQZjVDaXdySEduRDAtTlZiWHpic0VMWlVIRk0?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "progesterone",
-          "name": "Progesterone",
-          "slug": "progesterone",
-          "url": "/drugs/progesterone/"
-        }
-      ]
-    },
-    {
       "id": "e3bd6df45b3c",
       "title": "Boston 25 News. . A Massachusetts law designed to increase access to potentially lifesaving breast cancer screenings has created widespread confusion among health care providers, according to a Reading resident who spent six months attempting to schedule supplemental imaging.  #BreastCancerScreening #MassachusettsLaw #HealthCoverage #HealthcareNews",
       "published": "2026-12-22T00:42:00+00:00",
@@ -1587,25 +2531,6 @@
               "url": "/drugs/acyclovir/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "8f928dba7014",
-      "title": "Health Canada Approves Weight-Loss Drug For Sleep Apnea In Patients With Obesity",
-      "published": "2026-12-17T23:07:00+00:00",
-      "sources": [
-        {
-          "name": "Forbes",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxObnZlajdUVFFPdjFlUEF1ZjNQVmdDbjZYaHJpal9DVThTYUM1U3JhMm9WSXhDdEp3bW9Bc01aUVRYd0ZCMGtWWmtSdXVTNEVSNGNVTDVOOFZtUUY4ZWtFbmJDQzJpeUgweHBVeThPOWxmZUtIc2Q3UnI2MFhuZzJ4NkJQN1FOQlRESlFDS19PMl84UTRpSXJ6dGRrV250SUZyUGh3QUNRQU51TDU4eE9xcFc2Vll6akM3eFlwdjNjOA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "obesity",
-          "keyword": "obesity",
-          "related_drugs": []
         }
       ]
     },
@@ -3199,31 +4124,6 @@
               "url": "/drugs/tildrakizumab/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "6b3037bfc532",
-      "title": "Measuring Gene Expression in Parkinson's Patients With Depression",
-      "published": "2026-12-22T17:00:00+00:00",
-      "sources": [
-        {
-          "name": "Labroots",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSm9QNHZzOUJxR2hLOXNNd1RObTc1Sk1Kak1xdldoSzViQ3ozYmZiR2RfUlIyWEJuRVVVQlE5ZzJ4WHdrc2VYT3BUdUI2Ml84SUV0M2x1eThlMkRFMmhvX2o5RnRvNUR3S3E5ZlpmWU5pV2ZvN1VCQ3hRVDk5aTJNYjl1Q1dqUzJBZW9iYlRWNEdhemh3dWlvTTZWMkhVMGtFOU5OX2ZLTktkd9IBrwFBVV95cUxQdGhjUHo3QTNSNk5fNWVZMFRxYll5ZUNydUxYdklYbzd5QWg3UjFpY2Y1emEzdDZxNnhwV2w4S2ZJOWlrMkpYRjc4SmNESGlxNWgwOXltZ0tvTzdRUEg3enZBMXFLNkFjQTJ0alFGY3hIMnU3VWJKQ2NaRXJDblZLT0lyRHlVX2RFOTRscTBqQUJNZ1VCSjVHYl8xQUg4REc0RUV1U0lNTWtyUl91cWlZ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "Parkinson disease",
-          "keyword": "Parkinson's",
-          "related_drugs": []
-        },
-        {
-          "type": "indication",
-          "name": "depression",
-          "keyword": "depression",
-          "related_drugs": []
         }
       ]
     },
@@ -6026,111 +6926,6 @@
               "slug": "desonide",
               "name": "Desonide",
               "url": "/drugs/desonide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "76199c9f379a",
-      "title": "What To Know About Vitamin D Deficiency and Hair Loss - Cleveland Clinic Health Essentials",
-      "published": "2026-12-22T05:08:25+00:00",
-      "sources": [
-        {
-          "name": "Cleveland Clinic Health Essentials",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAzYVBscURCamtvYk5jdk1oX3Ezak1UeU50WFRPcmE3N2FyZmNYaTF6cDFmNG5DQkZzazEweVhTbU1tSS1lU1BQRWw4S1NfbUpONTJ1ZHpUUEc1TG9yTy1idzVqNlZMdG1OelRqcEtEbEhiV2M?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "alopecia",
-          "keyword": "hair loss",
-          "related_drugs": [
-            {
-              "slug": "bimatoprost",
-              "name": "Bimatoprost",
-              "url": "/drugs/bimatoprost/"
-            },
-            {
-              "slug": "diazoxide",
-              "name": "Diazoxide",
-              "url": "/drugs/diazoxide/"
-            },
-            {
-              "slug": "dobutamine",
-              "name": "Dobutamine",
-              "url": "/drugs/dobutamine/"
-            },
-            {
-              "slug": "dorzolamide",
-              "name": "Dorzolamide",
-              "url": "/drugs/dorzolamide/"
-            },
-            {
-              "slug": "glycerin",
-              "name": "Glycerin",
-              "url": "/drugs/glycerin/"
-            },
-            {
-              "slug": "iopromide",
-              "name": "Iopromide",
-              "url": "/drugs/iopromide/"
-            },
-            {
-              "slug": "ioversol",
-              "name": "Ioversol",
-              "url": "/drugs/ioversol/"
-            },
-            {
-              "slug": "isosorbide-5-mononitrate",
-              "name": "Isosorbide-5-Mononitrate",
-              "url": "/drugs/isosorbide-5-mononitrate/"
-            },
-            {
-              "slug": "milrinone",
-              "name": "Milrinone",
-              "url": "/drugs/milrinone/"
-            },
-            {
-              "slug": "naphazoline",
-              "name": "Naphazoline",
-              "url": "/drugs/naphazoline/"
-            },
-            {
-              "slug": "nitroprusside",
-              "name": "Nitroprusside",
-              "url": "/drugs/nitroprusside/"
-            },
-            {
-              "slug": "olmesartan",
-              "name": "Olmesartan",
-              "url": "/drugs/olmesartan/"
-            },
-            {
-              "slug": "olsalazine",
-              "name": "Olsalazine",
-              "url": "/drugs/olsalazine/"
-            },
-            {
-              "slug": "sennosides",
-              "name": "Sennosides",
-              "url": "/drugs/sennosides/"
-            },
-            {
-              "slug": "tamsulosin",
-              "name": "Tamsulosin",
-              "url": "/drugs/tamsulosin/"
-            },
-            {
-              "slug": "terazosin",
-              "name": "Terazosin",
-              "url": "/drugs/terazosin/"
-            },
-            {
-              "slug": "varenicline",
-              "name": "Varenicline",
-              "url": "/drugs/varenicline/"
             }
           ]
         }
@@ -10679,25 +11474,6 @@
       ]
     },
     {
-      "id": "5c780394a184",
-      "title": "Public drug coverage lags Health Canada breast cancer approvals: report - Benefits and Pensions Monitor",
-      "published": "2026-11-24T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "Benefits and Pensions Monitor",
-          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOa2pTcERXY1h0M1UzenpNQzVCUlNVby1BcG5KOTdrd0RpckVRUHdNS1Rmb3VwNnI0ZVR2RmctNDNpMVFTUjRSU3FfWE8xdW5mdm9KQkxnZE9qUGhwTi1qMGNFSTNhVnVhZDFPRncyT1lQaUszVjNFdUY0VkVLSlFaN0VnTGxURXVFdjJ4cnQ5ajdfbXBuUmthOXdfcW1qTFhkdUhISndZaFhjNVVJcDFoeFpzZnExOTRIWjZ2c3plRFNxbEhBdXdQNFBKdFZUci1EQTVpbFBMUXM0TGFRYWNON2l3Z3dPMUg5ZzVvQXViOA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "breast cancer",
-          "keyword": "breast cancer",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
       "id": "a10410e04b78",
       "title": "Clinical and neurocognitive outcomes in patients with supra-arch vascular disease following transcatheter aortic valve replacement",
       "published": "2026-12-21T02:43:19+00:00",
@@ -12629,25 +13405,6 @@
           "type": "indication",
           "name": "hypertension",
           "keyword": "blood pressure",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "8368044af8fc",
-      "title": "Experts point out warning signs of leukemia that many people easily overlook.",
-      "published": "2026-12-18T04:12:59+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUzllbWx0Z2tiNDNXR1VUeUdQTmVGakR1M1VzRVhTb3lpQ0NxQUVid3hJaDNTZ1NpaHpOcE80R2pQUGpWa0hDNHhqU0padzBLa3I0NnB6d0U0eU9nanlhbmZzR0x1dUFHR1ZZMC0yb1lTekJWS3A5OVRBbFF4TlNzWU05YW45czVvZGVBOWRNV3ZmWmhIOHpOT3dDSVZmdXJvQ0ww?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "leukemia",
-          "keyword": "leukemia",
           "related_drugs": []
         }
       ]

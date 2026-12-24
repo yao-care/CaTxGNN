@@ -3,9 +3,9 @@ layout: default
 title: "multiple sclerosis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about multiple sclerosis. 14 articles, 2 related drugs."
+description: "Health news about multiple sclerosis. 15 articles, 2 related drugs."
 permalink: /news/multiple-sclerosis/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-24
 ---
 
 # multiple sclerosis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about multiple sclerosis?">
-<strong>multiple sclerosis</strong> currently has <strong>14 news articles</strong> and 2 related drugs.
+<strong>multiple sclerosis</strong> currently has <strong>15 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “multiple sclerosis” 
 </ul>
 </div>
 
-## Related News (14)
+## Related News (15)
+
+### [Hidden in plain sight: can targeting a common virus help treat multiple sclerosis? - Innovation News Network](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSWlMR3JQcVlDZUcwdGhSZWtkZ0I3eVdIY1NVZjh2OFVpLVMxX1NEbWdnYTF3ajItM3RSVHBHS29IenFwb1hfTGkzQ2JLMHhBclJaRE9CUHNDY1FFNDdjTTVVcDRrNFFPM1FuSFEwQk83OHVOakg5WjkxSHZkU0FXV2VmMXVjSThVV3ZQdl9xckdqdXdCVnRTaG1ZTnhMNXBEMWwwc2lTTzNDWERaMkpxUWFXMnVtMmtVZ3JTZXNNMEtFa28?oc=5)
+
+2026-12-22
+
+Source: [Innovation News Network](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSWlMR3JQcVlDZUcwdGhSZWtkZ0I3eVdIY1NVZjh2OFVpLVMxX1NEbWdnYTF3ajItM3RSVHBHS29IenFwb1hfTGkzQ2JLMHhBclJaRE9CUHNDY1FFNDdjTTVVcDRrNFFPM1FuSFEwQk83OHVOakg5WjkxSHZkU0FXV2VmMXVjSThVV3ZQdl9xckdqdXdCVnRTaG1ZTnhMNXBEMWwwc2lTTzNDWERaMkpxUWFXMnVtMmtVZ3JTZXNNMEtFa28?oc=5)
+
+---
 
 ### [Landmark study helps understand role of vitamin D and glandular fever in multiple sclerosis - ABC News & Headlines – Australian Broadcasting Corporation](https://news.google.com/rss/articles/CBMinAFBVV95cUxOOGxqSlMySnFyb25rT1hFeV9jdXVRMlR2WUFMZHdIVG9NNkE3aDJPazEwaXBxRGZnLTJENTZTVmZpZS1UWENaeGE4Q0ZEUzU0VURWWmUyMXY4cHJsa0pvSG9sTGRrenExRE5tZHluRzRjMVJMaG5nejJPRmxKRmswM2lud0VabVhQNXI0ZnVtNGVtXzROVUxKbFFubDI?oc=5)
 

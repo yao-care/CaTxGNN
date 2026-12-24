@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Eribulin. 9 predicted indications."
 permalink: /news/eribulin/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # Eribulin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Eribulin?">
-<strong>Eribulin</strong> currently has <strong>16 news articles</strong>, with 9 predicted indications.
+<strong>Eribulin</strong> currently has <strong>17 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Eribulin with the latest hea
 <p><a href="{{ '/drugs/eribulin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (16)
+## Related News (17)
+
+### [Antoine Italiano: Important Advances and Unresolved Challenges in Liposarcoma Treatment](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBJN1R4azZ4QV9FU1c2aG5RZnZWeUdkN3lMS1VIVXZ4Y3ZPQVI5YzZxbG1lc3QtVWZzV0JOR3cwSkJscDFZVW5CWm5XV3lvMlFyYUk1RmItcS1kN2JUZXJTcVFkdnVJUQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">liposarcoma</span>
+
+<span class="news-basis">Link: “liposarcoma” → original (approved) indication</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBJN1R4azZ4QV9FU1c2aG5RZnZWeUdkN3lMS1VIVXZ4Y3ZPQVI5YzZxbG1lc3QtVWZzV0JOR3cwSkJscDFZVW5CWm5XV3lvMlFyYUk1RmItcS1kN2JUZXJTcVFkdnVJUQ?oc=5)
+
+---
 
 ### [The Malignant Mesothelioma Market Is Projected to Grow to $3.53 Billion by 2030, Expanding at a 6.3% CAGR - The National Law Review](https://news.google.com/rss/articles/CBMitAFBVV95cUxPdk8yeTAyWnpxdjhsa3VBTnMtSkpDbUhPckg4OFNsNW83N0dXWGpEcmR4bEc2SmtIU2M0Y1ZqUUhfTVlkMUo5UFAwSko1M3BfanNxazdhSGJSZVRBZU5jbVp0V1JJRlBGc1dqaW5GVG1HZEtSV0VIbGFWTldhWkxGNVRSQ1pNS0c5eEFBYnBTZnFBMHFqUEVlckthai1iTjhWaTV1MVcxTW4ybmRSUVJRVUhKcmc?oc=5)
 

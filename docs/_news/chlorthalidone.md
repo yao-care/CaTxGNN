@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Chlorthalidone. 9 predicted indications."
 permalink: /news/chlorthalidone/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Chlorthalidone News
@@ -43,6 +43,46 @@ This page combines the AI-predicted indications for Chlorthalidone with the late
 
 ## Related News (50)
 
+### [Patient with low blood pressure on Upper East Side, New York NY - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNa0Z4UnRWRF94UlJXSHY4MjNUWDhQSzlCUFRzY1RKczZEbUhibDZ0TlA0VE9iMTRiWjF3YjhRdFpFQzBGYlJHeU1MR1VuMHZJOUUzMW9abEl3MFh0MjlramNfRHFjamFjU0RGalh6YTh4UWR5OVhwV0h0QjIzVkszcTM3T0M1QkhrOFpZNnJrVjlfcHJKZm02UGFTcGg2MmVzWi1zb0lkVzJuNE1BVFRXSG1UdnQxeUR5UmtjS3hWZmZRdw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">blood pressure</span> <span class="news-indication-tag">low blood pressure</span>
+
+<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNa0Z4UnRWRF94UlJXSHY4MjNUWDhQSzlCUFRzY1RKczZEbUhibDZ0TlA0VE9iMTRiWjF3YjhRdFpFQzBGYlJHeU1MR1VuMHZJOUUzMW9abEl3MFh0MjlramNfRHFjamFjU0RGalh6YTh4UWR5OVhwV0h0QjIzVkszcTM3T0M1QkhrOFpZNnJrVjlfcHJKZm02UGFTcGg2MmVzWi1zb0lkVzJuNE1BVFRXSG1UdnQxeUR5UmtjS3hWZmZRdw?oc=5)
+
+---
+
+### [New Drug for Uncontrolled Blood Pressure Gets FDA Okay - Everyday Health](https://news.google.com/rss/articles/CBMirAFBVV95cUxPdnJURFpCU09xcFRhTkt1dlJzX3MzTWFTNGxQajJYN1hrbW9wTEYyRXdBa1h5ZV9SLUhEbGl5NjJQM3ViQ3ppeTl1MThUMHZJVS03UDhJdlNxWV9GaWdBQkRnZVNtbDgxa1FlWDNhYlAwUlQ1bFYzMi16RmYzWEw4Xzd4d0Z4eUNTZ2tPSW5WZVhKSnhjSzZQWXBTaU5vR2I2dE10QTNod1Jsb2JN?oc=5)
+
+2026-12-23 <span class="news-indication-tag">blood pressure</span>
+
+<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
+
+Source: [Everyday Health](https://news.google.com/rss/articles/CBMirAFBVV95cUxPdnJURFpCU09xcFRhTkt1dlJzX3MzTWFTNGxQajJYN1hrbW9wTEYyRXdBa1h5ZV9SLUhEbGl5NjJQM3ViQ3ppeTl1MThUMHZJVS03UDhJdlNxWV9GaWdBQkRnZVNtbDgxa1FlWDNhYlAwUlQ1bFYzMi16RmYzWEw4Xzd4d0Z4eUNTZ2tPSW5WZVhKSnhjSzZQWXBTaU5vR2I2dE10QTNod1Jsb2JN?oc=5)
+
+---
+
+### [Elderly woman with low blood pressure on I-880, Union City CA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiugFBVV95cUxPY0dETTFjaTBsN2o4Z2xjZkJWTHJzQkt1Nm5wcDlnUFdjSnpMWVNpenEteDVxaVRIZE03Y3dBdFVwLW1JWWpuSUVDcGNqbXNydmR5NERBa3ZXTjhRVEptOTBzOGVHeDctZ2h3Nmp3S0ppNW5oWWRSa0l4RmNpNFpGb01pSUZMNGlhRERwdk5qdWRpM2o0ejhRdnVJNWhQY3hQSUNRQzAwRU9Wa1BITk9LMEhwNFBZYzlkbnc?oc=5)
+
+2026-12-23 <span class="news-indication-tag">blood pressure</span> <span class="news-indication-tag">low blood pressure</span>
+
+<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiugFBVV95cUxPY0dETTFjaTBsN2o4Z2xjZkJWTHJzQkt1Nm5wcDlnUFdjSnpMWVNpenEteDVxaVRIZE03Y3dBdFVwLW1JWWpuSUVDcGNqbXNydmR5NERBa3ZXTjhRVEptOTBzOGVHeDctZ2h3Nmp3S0ppNW5oWWRSa0l4RmNpNFpGb01pSUZMNGlhRERwdk5qdWRpM2o0ejhRdnVJNWhQY3hQSUNRQzAwRU9Wa1BITk9LMEhwNFBZYzlkbnc?oc=5)
+
+---
+
+### [70-year-old male with low blood pressure at Cleveland Clinic, Independence OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxQelNXX214S2dFTTN5VkNqdWlLTG1xVUlLdGE1N0h1QkZDTEphalYtRTJjYXBzczdhS0RBQ0pqbFFSS1Y4SXh5X1E0M1VycWJqQkUzTlM2dzdvZEZ5Q1dXR29tNFVYMzhzSFhhY2RyZ3YxeG1hemN3X1lwSHdjVDN4b1VlNUlVODllZDIzRzJrTVlJTG9DRGVPRHJUelVCSURyY0M3QXZ4aUFwX0ZzNlpfa3VsMW84LXhjOHNnYlJtSlV0N3VpSm9BVjg5em5JbFE?oc=5)
+
+2026-12-23 <span class="news-indication-tag">blood pressure</span> <span class="news-indication-tag">low blood pressure</span>
+
+<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxQelNXX214S2dFTTN5VkNqdWlLTG1xVUlLdGE1N0h1QkZDTEphalYtRTJjYXBzczdhS0RBQ0pqbFFSS1Y4SXh5X1E0M1VycWJqQkUzTlM2dzdvZEZ5Q1dXR29tNFVYMzhzSFhhY2RyZ3YxeG1hemN3X1lwSHdjVDN4b1VlNUlVODllZDIzRzJrTVlJTG9DRGVPRHJUelVCSURyY0M3QXZ4aUFwX0ZzNlpfa3VsMW84LXhjOHNnYlJtSlV0N3VpSm9BVjg5em5JbFE?oc=5)
+
+---
+
 ### [Idiopathic Intracranial Hypertension Initially Suspected to Be Vogt-Koyanagi-Harada Disease](https://news.google.com/rss/articles/CBMiygFBVV95cUxQcGtETDhKVDJ5eG44N1hodnYtT3JuSVBaNm54R0w5RWt6RjdKUVlocnNzazgwSjFPRS1ndnFKUjdTd29hQXIzNGxTbXlBOTMzYzlXNWF1SXdJRWFpa29JSDlSTGk5emd0eXpxWlBLSWhRUUpteUJ2N2c3OHJVNG41dGdXMGVJWGstUFhkUUxFOWlNRmxZcUpoQlR0LVE3aGNpbVdsSjFaam5JVFpHRzVwQW5WbERUTExhNW45S2NCczNGWGRNT1l1QmVB?oc=5)
 
 2026-12-23 <span class="news-indication-tag">hypertension</span>
@@ -50,6 +90,26 @@ This page combines the AI-predicted indications for Chlorthalidone with the late
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMiygFBVV95cUxQcGtETDhKVDJ5eG44N1hodnYtT3JuSVBaNm54R0w5RWt6RjdKUVlocnNzazgwSjFPRS1ndnFKUjdTd29hQXIzNGxTbXlBOTMzYzlXNWF1SXdJRWFpa29JSDlSTGk5emd0eXpxWlBLSWhRUUpteUJ2N2c3OHJVNG41dGdXMGVJWGstUFhkUUxFOWlNRmxZcUpoQlR0LVE3aGNpbVdsSjFaam5JVFpHRzVwQW5WbERUTExhNW45S2NCczNGWGRNT1l1QmVB?oc=5)
+
+---
+
+### [Lohypto Approved for Stubborn High Blood Pressure, but Patients Will Need Regular Potassium and Sodium Tests - Medical Daily](https://news.google.com/rss/articles/CBMikwFBVV95cUxPSTlFQzlJaEs3UVJFMDZvZDBidGRibXI2ZW1iTnA1X3Q1MWRwNmpmX0J2U3NYWXBpbkJDQjN0d1dtV1lKbFZZVTZUcUQxaXdEc0tRZUFCQUtLOG9MbFdRc3dWcDFpOWgza2VTbVBmeE9CZnpWWE9EYXBENjU4a1dSdGx3enpDa0liWU5vRHpnX0dlQkU?oc=5)
+
+2026-12-23 <span class="news-indication-tag">high blood pressure</span>
+
+<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
+
+Source: [Medical Daily](https://news.google.com/rss/articles/CBMikwFBVV95cUxPSTlFQzlJaEs3UVJFMDZvZDBidGRibXI2ZW1iTnA1X3Q1MWRwNmpmX0J2U3NYWXBpbkJDQjN0d1dtV1lKbFZZVTZUcUQxaXdEc0tRZUFCQUtLOG9MbFdRc3dWcDFpOWgza2VTbVBmeE9CZnpWWE9EYXBENjU4a1dSdGx3enpDa0liWU5vRHpnX0dlQkU?oc=5)
+
+---
+
+### [Hypertension: The silent killer we must not ignore - Qatar Tribune](https://news.google.com/rss/articles/CBMipAFBVV95cUxOdXVWNzdjZFcyenJDWmdSZWZGZDRDcmNKdUltWUNUTFhFVjZENmdZZDUzc2U3ZWNfRUh5YnFnd3g2eWQ1RjhIdzd1ZmZIZzJ5ZjR1VmNWUGZ6S0ZlNVg2ZmVaanJobmltbXlZNVM0eFZ1OG00Mk1PelZPaWlsa19uSXg4eTQ4M0VxQlNmTi1ZVjlVclBZTURrWV9UNTRPRTJRMDJrUQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Qatar Tribune](https://news.google.com/rss/articles/CBMipAFBVV95cUxOdXVWNzdjZFcyenJDWmdSZWZGZDRDcmNKdUltWUNUTFhFVjZENmdZZDUzc2U3ZWNfRUh5YnFnd3g2eWQ1RjhIdzd1ZmZIZzJ5ZjR1VmNWUGZ6S0ZlNVg2ZmVaanJobmltbXlZNVM0eFZ1OG00Mk1PelZPaWlsa19uSXg4eTQ4M0VxQlNmTi1ZVjlVclBZTURrWV9UNTRPRTJRMDJrUQ?oc=5)
 
 ---
 
@@ -80,6 +140,16 @@ Source: [Syracuse.com](https://news.google.com/rss/articles/CBMizgFBVV95cUxPUFFj
 <span class="news-basis">Link: “heart failure” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWHZmUHBwZVRUTlNDcHRvWmltM1YwOWFzSnprVGVqVkN2RWdiREp4ZGNrU3NlM1R0NGJxQ0xjMUdxODR2U2tqejdsMlZLcXM2UnNjSUwyR1U4ajFWR2xQSTM2THY1Mlc2ckt6czlxbVhnZlh2V2VxVEI1c3VKS2k5M0hsdkxvLTdYazhLa1pmRFVjLUhoNXl1YUdIMEVOUXNTN0lQenBRdG0?oc=5)
+
+---
+
+### [Cleveland Clinic Names Drinks for Blood Pressure, From Beet Juice and Skim Milk to Hibiscus Tea, With a Cardiologist Weighing In - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMinAJBVV95cUxOMGE1ZkNJdTI4Yi13UmNZaDRSYk50bEtfemlldm92TW5qaWpDN0huYl9VeWMzbHZSeTlRVVQ2QjFHQ19HN2ltSjlEcVUxTmY3SmpqemkzY1d5WTRtMnRxTnVUb2hFNDhNdEIzYTk3LThSUzNXN0o2WW9adzh0NE9xQ1FoQ3AwOTJJVGdlbm1CU2o5LTRldTBlYjM1TElLNTZIdGdLazJOeTRGbnEwcUl1NHZJR3MwN18wSnRKR2RoaFA1UVdvamllX0pQcnFCUEI2bEw4bmkxNEVBcGFhV3dyd0ZqNG1rOFlwUWVlOXYyN3RwXzNZRXY1eTduTGNlVUxPZjkwSkZhZDFMb09pVWdzb2lzQ1cwcTVBMFhmQQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">blood pressure</span>
+
+<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMinAJBVV95cUxOMGE1ZkNJdTI4Yi13UmNZaDRSYk50bEtfemlldm92TW5qaWpDN0huYl9VeWMzbHZSeTlRVVQ2QjFHQ19HN2ltSjlEcVUxTmY3SmpqemkzY1d5WTRtMnRxTnVUb2hFNDhNdEIzYTk3LThSUzNXN0o2WW9adzh0NE9xQ1FoQ3AwOTJJVGdlbm1CU2o5LTRldTBlYjM1TElLNTZIdGdLazJOeTRGbnEwcUl1NHZJR3MwN18wSnRKR2RoaFA1UVdvamllX0pQcnFCUEI2bEw4bmkxNEVBcGFhV3dyd0ZqNG1rOFlwUWVlOXYyN3RwXzNZRXY1eTduTGNlVUxPZjkwSkZhZDFMb09pVWdzb2lzQ1cwcTVBMFhmQQ?oc=5)
 
 ---
 
@@ -470,76 +540,6 @@ Source: [Medical Xpress](https://news.google.com/rss/articles/CBMiiAFBVV95cUxObF
 <span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxOSzNyRWxfWHVmNUVnMDZwN0lzZHhKbTlYakdkSEhINjBWVXU3OGFRWEVQenIyeTh5UjhyMkFkUWxxS0gyZGd2VENPc2xPRXV2ZzdZTndMeGVQd1BiYWI1emtRaThtQlFWVGc3bzRkNUFiLVZRZl83OW9EZXlSQW9SVUsxUnF5WHpiN2Y5ak1jelRtTkRIclV0bng5TDA?oc=5)
-
----
-
-### [Singapore study highlights role of potassium in managing hypertension](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZFd3VC1EYzMxRjVwa0FRbTY2X3hpSnZfbV81MUZyN1NfMVZqSUVxUGg3OVdoQmEtYlUtbkgyd1NHQnRJMmxBaWh0MnJvYkVVNS1abllmVWQ4RUxKY0lRYzBHbEtsYlNObDg2ZWttNXI4d0FxRVpjWUxycEVIajM5NEoxUmRPRXpWVjJwSVFnaU9pZk9lSnl2eW9VdlBEQmFwNmxiM1g1WGZwMl9qTjBDdlNxUE5yRzFa?oc=5)
-
-2026-12-07 <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [News-Medical](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZFd3VC1EYzMxRjVwa0FRbTY2X3hpSnZfbV81MUZyN1NfMVZqSUVxUGg3OVdoQmEtYlUtbkgyd1NHQnRJMmxBaWh0MnJvYkVVNS1abllmVWQ4RUxKY0lRYzBHbEtsYlNObDg2ZWttNXI4d0FxRVpjWUxycEVIajM5NEoxUmRPRXpWVjJwSVFnaU9pZk9lSnl2eW9VdlBEQmFwNmxiM1g1WGZwMl9qTjBDdlNxUE5yRzFa?oc=5)
-
----
-
-### [Singapore study finds that adequate potassium intake reduces sodium levels in the body and lowers blood pressure](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9FYkhYV2ZJY1VoaWQxajk1NG5FS1BBaFhXdVNJSFpWVVc4U0RqSjM1S1owWHp3cUNfbkVBcGlDdkoxbUNBcV9NLXV4eDFmUnJMQ3h6Y2ZnOTFZUEpP?oc=5)
-
-2026-12-07 <span class="news-indication-tag">blood pressure</span>
-
-<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
-
-Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9FYkhYV2ZJY1VoaWQxajk1NG5FS1BBaFhXdVNJSFpWVVc4U0RqSjM1S1owWHp3cUNfbkVBcGlDdkoxbUNBcV9NLXV4eDFmUnJMQ3h6Y2ZnOTFZUEpP?oc=5)
-
----
-
-### [Unmasking Suspected Cardiac Sarcoidosis: A Complex Journey From Myocardial Infarction to Heart Failure and Takotsubo Cardiomyopathy](https://news.google.com/rss/articles/CBMi_gFBVV95cUxQVndCRlR4UU9nMGxjSWRUMWRpdjFiNG1uTS1hYTFLMEVRek1TOWZvTGFVWS1sQ0t6Q1F2WHd3a1c5QXRWOEZZRzJRQ2ZxcnVyNm1DUnFsNkxtYmh0RXRaVFBYd0pvNUhCMFI5XzFjZEwzYThwbzlobTJfWkxfcDcxbGtGNFExaGVwUHdVajJTU3hKZ2JWUXVFUGIxNEJzcjBoQWdJYTRGaXlCLWs5N3E2QTJQSjZrWUJzamVIMzU5RU8wQnhBcjFGd3lLZTNHWlZZS3A0WUdnVFd2R0RsZFdZZEpFcVVlbjg1bEZoRDdVOF9GQTRJeDZDT2IydXhfdw?oc=5)
-
-2026-12-07 <span class="news-indication-tag">heart failure</span> <span class="news-indication-tag">cardiomyopathy</span>
-
-<span class="news-basis">Link: “heart failure” → original (approved) indication</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMi_gFBVV95cUxQVndCRlR4UU9nMGxjSWRUMWRpdjFiNG1uTS1hYTFLMEVRek1TOWZvTGFVWS1sQ0t6Q1F2WHd3a1c5QXRWOEZZRzJRQ2ZxcnVyNm1DUnFsNkxtYmh0RXRaVFBYd0pvNUhCMFI5XzFjZEwzYThwbzlobTJfWkxfcDcxbGtGNFExaGVwUHdVajJTU3hKZ2JWUXVFUGIxNEJzcjBoQWdJYTRGaXlCLWs5N3E2QTJQSjZrWUJzamVIMzU5RU8wQnhBcjFGd3lLZTNHWlZZS3A0WUdnVFd2R0RsZFdZZEpFcVVlbjg1bEZoRDdVOF9GQTRJeDZDT2IydXhfdw?oc=5)
-
----
-
-### [Singapore study: Appropriate potassium supplementation helps reduce sodium and blood pressure](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPaWtsa3BMblM0cjFBSGFsX2o4WEJBbzhMSXI0VWpGWndiNTdNbHU5dlAxTzVxaFZnbmttYXBoZGl6YnFIWXVkSXBQZmNGX0xCR3RxTTFEWjlkNThjYllmMUlfNHdyVmVZR01KUzZtSnFsTWtNMzZVd2lsTk5qNnJDNV9BT19ON01sYXBqV0FGLU9EM3MtUlNwMUk4V015VnRjbWxZNjVvRXlQUWU1MS1OQWV0NHJaN2VFLTV1Z3pfWnZHSGVnc2VqXy1GLW5uUFppY0E?oc=5)
-
-2026-12-07 <span class="news-indication-tag">blood pressure</span>
-
-<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
-
-Source: [联合早报](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPaWtsa3BMblM0cjFBSGFsX2o4WEJBbzhMSXI0VWpGWndiNTdNbHU5dlAxTzVxaFZnbmttYXBoZGl6YnFIWXVkSXBQZmNGX0xCR3RxTTFEWjlkNThjYllmMUlfNHdyVmVZR01KUzZtSnFsTWtNMzZVd2lsTk5qNnJDNV9BT19ON01sYXBqV0FGLU9EM3MtUlNwMUk4V015VnRjbWxZNjVvRXlQUWU1MS1OQWV0NHJaN2VFLTV1Z3pfWnZHSGVnc2VqXy1GLW5uUFppY0E?oc=5)
-
----
-
-### [Blood Pressure Drugs Prevent More Cardiovascular Events Than Serious Falls Caused](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbHBxaktBeS01TTBfVDd1NUt1S2ZLeW1TTkZFZEhFaHRDSDRVcVlSX0M4dkxlNGswN0tBQXJGSjRjMzRLdFdmZ2lmQk5lY0JZc2FRbXdCX0VPZHhQeDlHMDFrTHRCZTgwbXRxLXcwNndwMkx1dEZtbUV0RUwxenJ3OVZfQW94WWtjMy01TDVTc1BJb2k5T25YSlFOdm90TkJMSkwwX1phcFdoZw?oc=5)
-
-2026-12-06 <span class="news-indication-tag">blood pressure</span>
-
-<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbHBxaktBeS01TTBfVDd1NUt1S2ZLeW1TTkZFZEhFaHRDSDRVcVlSX0M4dkxlNGswN0tBQXJGSjRjMzRLdFdmZ2lmQk5lY0JZc2FRbXdCX0VPZHhQeDlHMDFrTHRCZTgwbXRxLXcwNndwMkx1dEZtbUV0RUwxenJ3OVZfQW94WWtjMy01TDVTc1BJb2k5T25YSlFOdm90TkJMSkwwX1phcFdoZw?oc=5)
-
----
-
-### [TRPM6 variant rs3750425 linked to pulmonary hypertension risk in exploratory study](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYkVYVGVZLUNTX21JeW1LRlRlWmJnb3haRE1lYjdBbU1OOVVCSHQ4WmduS3V3c0lWSm9memY2T2xKbVgxemlrYmtKTkVGdlZVaGlXSEFJY1VYaHNwTnEtNXpoYjJZNXcxNWxjMEZzbXlKLWIxV2FybVFEOTVhSHFGS3BYcWZXNjZxZW5xdldxMFk4QXFyemQ4dWduV3RGV2xCYzhlcDZ1WWdXdDQ?oc=5)
-
-2026-12-06 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYkVYVGVZLUNTX21JeW1LRlRlWmJnb3haRE1lYjdBbU1OOVVCSHQ4WmduS3V3c0lWSm9memY2T2xKbVgxemlrYmtKTkVGdlZVaGlXSEFJY1VYaHNwTnEtNXpoYjJZNXcxNWxjMEZzbXlKLWIxV2FybVFEOTVhSHFGS3BYcWZXNjZxZW5xdldxMFk4QXFyemQ4dWduV3RGV2xCYzhlcDZ1WWdXdDQ?oc=5)
-
----
-
-### [Perimenopause may be key window to spot heart failure risk, study suggests - The Eastleigh Voice](https://news.google.com/rss/articles/CBMitwFBVV95cUxORm5xTElDb2E4Q1lLUGFON25ETDlZNjJ3NklNN1ZwaGRaMGhPYjlmdGxHYnpDZXU1anlGMWxGeWQ4SjJtc1M0VmRvS2w0anFOZG4yNFVCTDZrb1BrQngtTGJXLVpJOXF4aDhUZHM4M05PVmlFb2RUSWJVRnZ1c2U2N2NQNUsxRTc4YXh6UDBIV3RMV3pEX0UyTmtieFU4Rl81Uy1WaUtlM25OWEFXT2Q1MUxSRU1ydXM?oc=5)
-
-2026-12-05 <span class="news-indication-tag">heart failure</span>
-
-<span class="news-basis">Link: “heart failure” → original (approved) indication</span>
-
-Source: [The Eastleigh Voice](https://news.google.com/rss/articles/CBMitwFBVV95cUxORm5xTElDb2E4Q1lLUGFON25ETDlZNjJ3NklNN1ZwaGRaMGhPYjlmdGxHYnpDZXU1anlGMWxGeWQ4SjJtc1M0VmRvS2w0anFOZG4yNFVCTDZrb1BrQngtTGJXLVpJOXF4aDhUZHM4M05PVmlFb2RUSWJVRnZ1c2U2N2NQNUsxRTc4YXh6UDBIV3RMV3pEX0UyTmtieFU4Rl81Uy1WaUtlM25OWEFXT2Q1MUxSRU1ydXM?oc=5)
 
 ---
 

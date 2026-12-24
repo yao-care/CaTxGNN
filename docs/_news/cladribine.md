@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cladribine. 7 predicted indications."
 permalink: /news/cladribine/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # Cladribine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Cladribine?">
-<strong>Cladribine</strong> currently has <strong>30 news articles</strong>, with 7 predicted indications.
+<strong>Cladribine</strong> currently has <strong>31 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ This page combines the AI-predicted indications for Cladribine with the latest h
 <p><a href="{{ '/drugs/cladribine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (30)
+## Related News (31)
 
 ### [PTCy-Based Prophylaxis Reduces Acute and Chronic GVHD After Matched Related Donor Transplant in Acute Leukemia](https://news.google.com/rss/articles/CBMivAFBVV95cUxQNXowSlFIQ0sxeUFqTTdzZ3BiU0lLdDhON1hUSVVJeTRwV0NxNWdGcFdyb05yOE16bUpiZmZLNkJlUVViT2tCRzd4NDRiNXZGQXdkSnBwd1R6WldWbmh4SVFLSnQ3LVVqRUxtOE96OWlyTmhsZFk3WU42R0RhWTFJQnRicUxRemxGTXVUak40dWJUU29NcDdHdUdVS1Jsb2VZZWZGeS1IR2hkRWZVdExDOEtuLWJXb3AwV2lfdw?oc=5)
 
@@ -58,6 +58,16 @@ Source: [OncLive](https://news.google.com/rss/articles/CBMivAFBVV95cUxQNXowSlFIQ
 <span class="news-basis">Link: “blood cancer” → original (approved) indication</span>
 
 Source: [MedCity News](https://news.google.com/rss/articles/CBMimgFBVV95cUxOWmczMDczcTFCdFBVZGl6TGxpTExMb3VMQ0dHbGlYYk1HQzM0M1R6SU9BaDBBWGxUYi1lRjRhYTdtNUJrTWNDWllTZWkzRzd2QmJ1eGg0cG5kU05VUTl1d3Rad3VJTW51NklGVXRlVVYwdXF2dUFxX0oyMTRLUUQtdmJ4YXE3VjBYMnpJQktWdE8zcVhJZzZzUWtR?oc=5)
+
+---
+
+### [7 signs that may indicate leukemia and require immediate medical attention.](https://news.google.com/rss/articles/CBMif0FVX3lxTFBFX1VDeHVNRlZ5bHFzeWlKTXFJaFFMY25iUTNKdDlIQTRBSUNqLUdGaGpsQjdhajJoVDFxWUVlQnRZNHVLZ04zZEZWdkdOUmoxVmM0Um5ZdFdHYlZCU0RFQmQ0bkhkZjlSdk1CZjd1OXljTkxkY3BnMUlaVUwxS1U?oc=5)
+
+2026-12-19 <span class="news-indication-tag">leukemia</span>
+
+<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMif0FVX3lxTFBFX1VDeHVNRlZ5bHFzeWlKTXFJaFFMY25iUTNKdDlIQTRBSUNqLUdGaGpsQjdhajJoVDFxWUVlQnRZNHVLZ04zZEZWdkdOUmoxVmM0Um5ZdFdHYlZCU0RFQmQ0bkhkZjlSdk1CZjd1OXljTkxkY3BnMUlaVUwxS1U?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Bosentan. 8 predicted indications."
 permalink: /news/bosentan/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Bosentan News
@@ -42,6 +42,46 @@ This page combines the AI-predicted indications for Bosentan with the latest hea
 
 ## Related News (50)
 
+### [Patient with low blood pressure on Upper East Side, New York NY - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNa0Z4UnRWRF94UlJXSHY4MjNUWDhQSzlCUFRzY1RKczZEbUhibDZ0TlA0VE9iMTRiWjF3YjhRdFpFQzBGYlJHeU1MR1VuMHZJOUUzMW9abEl3MFh0MjlramNfRHFjamFjU0RGalh6YTh4UWR5OVhwV0h0QjIzVkszcTM3T0M1QkhrOFpZNnJrVjlfcHJKZm02UGFTcGg2MmVzWi1zb0lkVzJuNE1BVFRXSG1UdnQxeUR5UmtjS3hWZmZRdw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">blood pressure</span> <span class="news-indication-tag">low blood pressure</span>
+
+<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNa0Z4UnRWRF94UlJXSHY4MjNUWDhQSzlCUFRzY1RKczZEbUhibDZ0TlA0VE9iMTRiWjF3YjhRdFpFQzBGYlJHeU1MR1VuMHZJOUUzMW9abEl3MFh0MjlramNfRHFjamFjU0RGalh6YTh4UWR5OVhwV0h0QjIzVkszcTM3T0M1QkhrOFpZNnJrVjlfcHJKZm02UGFTcGg2MmVzWi1zb0lkVzJuNE1BVFRXSG1UdnQxeUR5UmtjS3hWZmZRdw?oc=5)
+
+---
+
+### [New Drug for Uncontrolled Blood Pressure Gets FDA Okay - Everyday Health](https://news.google.com/rss/articles/CBMirAFBVV95cUxPdnJURFpCU09xcFRhTkt1dlJzX3MzTWFTNGxQajJYN1hrbW9wTEYyRXdBa1h5ZV9SLUhEbGl5NjJQM3ViQ3ppeTl1MThUMHZJVS03UDhJdlNxWV9GaWdBQkRnZVNtbDgxa1FlWDNhYlAwUlQ1bFYzMi16RmYzWEw4Xzd4d0Z4eUNTZ2tPSW5WZVhKSnhjSzZQWXBTaU5vR2I2dE10QTNod1Jsb2JN?oc=5)
+
+2026-12-23 <span class="news-indication-tag">blood pressure</span>
+
+<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
+
+Source: [Everyday Health](https://news.google.com/rss/articles/CBMirAFBVV95cUxPdnJURFpCU09xcFRhTkt1dlJzX3MzTWFTNGxQajJYN1hrbW9wTEYyRXdBa1h5ZV9SLUhEbGl5NjJQM3ViQ3ppeTl1MThUMHZJVS03UDhJdlNxWV9GaWdBQkRnZVNtbDgxa1FlWDNhYlAwUlQ1bFYzMi16RmYzWEw4Xzd4d0Z4eUNTZ2tPSW5WZVhKSnhjSzZQWXBTaU5vR2I2dE10QTNod1Jsb2JN?oc=5)
+
+---
+
+### [Elderly woman with low blood pressure on I-880, Union City CA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiugFBVV95cUxPY0dETTFjaTBsN2o4Z2xjZkJWTHJzQkt1Nm5wcDlnUFdjSnpMWVNpenEteDVxaVRIZE03Y3dBdFVwLW1JWWpuSUVDcGNqbXNydmR5NERBa3ZXTjhRVEptOTBzOGVHeDctZ2h3Nmp3S0ppNW5oWWRSa0l4RmNpNFpGb01pSUZMNGlhRERwdk5qdWRpM2o0ejhRdnVJNWhQY3hQSUNRQzAwRU9Wa1BITk9LMEhwNFBZYzlkbnc?oc=5)
+
+2026-12-23 <span class="news-indication-tag">blood pressure</span> <span class="news-indication-tag">low blood pressure</span>
+
+<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiugFBVV95cUxPY0dETTFjaTBsN2o4Z2xjZkJWTHJzQkt1Nm5wcDlnUFdjSnpMWVNpenEteDVxaVRIZE03Y3dBdFVwLW1JWWpuSUVDcGNqbXNydmR5NERBa3ZXTjhRVEptOTBzOGVHeDctZ2h3Nmp3S0ppNW5oWWRSa0l4RmNpNFpGb01pSUZMNGlhRERwdk5qdWRpM2o0ejhRdnVJNWhQY3hQSUNRQzAwRU9Wa1BITk9LMEhwNFBZYzlkbnc?oc=5)
+
+---
+
+### [70-year-old male with low blood pressure at Cleveland Clinic, Independence OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxQelNXX214S2dFTTN5VkNqdWlLTG1xVUlLdGE1N0h1QkZDTEphalYtRTJjYXBzczdhS0RBQ0pqbFFSS1Y4SXh5X1E0M1VycWJqQkUzTlM2dzdvZEZ5Q1dXR29tNFVYMzhzSFhhY2RyZ3YxeG1hemN3X1lwSHdjVDN4b1VlNUlVODllZDIzRzJrTVlJTG9DRGVPRHJUelVCSURyY0M3QXZ4aUFwX0ZzNlpfa3VsMW84LXhjOHNnYlJtSlV0N3VpSm9BVjg5em5JbFE?oc=5)
+
+2026-12-23 <span class="news-indication-tag">blood pressure</span> <span class="news-indication-tag">low blood pressure</span>
+
+<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxQelNXX214S2dFTTN5VkNqdWlLTG1xVUlLdGE1N0h1QkZDTEphalYtRTJjYXBzczdhS0RBQ0pqbFFSS1Y4SXh5X1E0M1VycWJqQkUzTlM2dzdvZEZ5Q1dXR29tNFVYMzhzSFhhY2RyZ3YxeG1hemN3X1lwSHdjVDN4b1VlNUlVODllZDIzRzJrTVlJTG9DRGVPRHJUelVCSURyY0M3QXZ4aUFwX0ZzNlpfa3VsMW84LXhjOHNnYlJtSlV0N3VpSm9BVjg5em5JbFE?oc=5)
+
+---
+
 ### [Idiopathic Intracranial Hypertension Initially Suspected to Be Vogt-Koyanagi-Harada Disease](https://news.google.com/rss/articles/CBMiygFBVV95cUxQcGtETDhKVDJ5eG44N1hodnYtT3JuSVBaNm54R0w5RWt6RjdKUVlocnNzazgwSjFPRS1ndnFKUjdTd29hQXIzNGxTbXlBOTMzYzlXNWF1SXdJRWFpa29JSDlSTGk5emd0eXpxWlBLSWhRUUpteUJ2N2c3OHJVNG41dGdXMGVJWGstUFhkUUxFOWlNRmxZcUpoQlR0LVE3aGNpbVdsSjFaam5JVFpHRzVwQW5WbERUTExhNW45S2NCczNGWGRNT1l1QmVB?oc=5)
 
 2026-12-23 <span class="news-indication-tag">hypertension</span>
@@ -49,6 +89,26 @@ This page combines the AI-predicted indications for Bosentan with the latest hea
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMiygFBVV95cUxQcGtETDhKVDJ5eG44N1hodnYtT3JuSVBaNm54R0w5RWt6RjdKUVlocnNzazgwSjFPRS1ndnFKUjdTd29hQXIzNGxTbXlBOTMzYzlXNWF1SXdJRWFpa29JSDlSTGk5emd0eXpxWlBLSWhRUUpteUJ2N2c3OHJVNG41dGdXMGVJWGstUFhkUUxFOWlNRmxZcUpoQlR0LVE3aGNpbVdsSjFaam5JVFpHRzVwQW5WbERUTExhNW45S2NCczNGWGRNT1l1QmVB?oc=5)
+
+---
+
+### [Lohypto Approved for Stubborn High Blood Pressure, but Patients Will Need Regular Potassium and Sodium Tests - Medical Daily](https://news.google.com/rss/articles/CBMikwFBVV95cUxPSTlFQzlJaEs3UVJFMDZvZDBidGRibXI2ZW1iTnA1X3Q1MWRwNmpmX0J2U3NYWXBpbkJDQjN0d1dtV1lKbFZZVTZUcUQxaXdEc0tRZUFCQUtLOG9MbFdRc3dWcDFpOWgza2VTbVBmeE9CZnpWWE9EYXBENjU4a1dSdGx3enpDa0liWU5vRHpnX0dlQkU?oc=5)
+
+2026-12-23 <span class="news-indication-tag">high blood pressure</span>
+
+<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
+
+Source: [Medical Daily](https://news.google.com/rss/articles/CBMikwFBVV95cUxPSTlFQzlJaEs3UVJFMDZvZDBidGRibXI2ZW1iTnA1X3Q1MWRwNmpmX0J2U3NYWXBpbkJDQjN0d1dtV1lKbFZZVTZUcUQxaXdEc0tRZUFCQUtLOG9MbFdRc3dWcDFpOWgza2VTbVBmeE9CZnpWWE9EYXBENjU4a1dSdGx3enpDa0liWU5vRHpnX0dlQkU?oc=5)
+
+---
+
+### [Hypertension: The silent killer we must not ignore - Qatar Tribune](https://news.google.com/rss/articles/CBMipAFBVV95cUxOdXVWNzdjZFcyenJDWmdSZWZGZDRDcmNKdUltWUNUTFhFVjZENmdZZDUzc2U3ZWNfRUh5YnFnd3g2eWQ1RjhIdzd1ZmZIZzJ5ZjR1VmNWUGZ6S0ZlNVg2ZmVaanJobmltbXlZNVM0eFZ1OG00Mk1PelZPaWlsa19uSXg4eTQ4M0VxQlNmTi1ZVjlVclBZTURrWV9UNTRPRTJRMDJrUQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Qatar Tribune](https://news.google.com/rss/articles/CBMipAFBVV95cUxOdXVWNzdjZFcyenJDWmdSZWZGZDRDcmNKdUltWUNUTFhFVjZENmdZZDUzc2U3ZWNfRUh5YnFnd3g2eWQ1RjhIdzd1ZmZIZzJ5ZjR1VmNWUGZ6S0ZlNVg2ZmVaanJobmltbXlZNVM0eFZ1OG00Mk1PelZPaWlsa19uSXg4eTQ4M0VxQlNmTi1ZVjlVclBZTURrWV9UNTRPRTJRMDJrUQ?oc=5)
 
 ---
 
@@ -109,6 +169,16 @@ Source: [Men's Journal](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPODN
 <span class="news-basis">Link: “arthritis” → predicted indication “rheumatoid arthritis” (L4)</span>
 
 Source: [조선일보](https://news.google.com/rss/articles/CBMijgFBVV95cUxPWERnOVpmZXQwdHdueTdoY2dyRFVPb1oyR2t0Rk91aF96dktZRllwSXdWbjRUVi1EUnVraVdSQkR4OTBpLUhpbnNTbU45NE9yVDZnaFFrVFNXLVh3bi1hRVpfeFc2dFhSTTYtOHBDc3BydzBjSVVSWDc2ek9ESm1mVjBLRU1oUkRrVU1KSlFn?oc=5)
+
+---
+
+### [Cleveland Clinic Names Drinks for Blood Pressure, From Beet Juice and Skim Milk to Hibiscus Tea, With a Cardiologist Weighing In - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMinAJBVV95cUxOMGE1ZkNJdTI4Yi13UmNZaDRSYk50bEtfemlldm92TW5qaWpDN0huYl9VeWMzbHZSeTlRVVQ2QjFHQ19HN2ltSjlEcVUxTmY3SmpqemkzY1d5WTRtMnRxTnVUb2hFNDhNdEIzYTk3LThSUzNXN0o2WW9adzh0NE9xQ1FoQ3AwOTJJVGdlbm1CU2o5LTRldTBlYjM1TElLNTZIdGdLazJOeTRGbnEwcUl1NHZJR3MwN18wSnRKR2RoaFA1UVdvamllX0pQcnFCUEI2bEw4bmkxNEVBcGFhV3dyd0ZqNG1rOFlwUWVlOXYyN3RwXzNZRXY1eTduTGNlVUxPZjkwSkZhZDFMb09pVWdzb2lzQ1cwcTVBMFhmQQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">blood pressure</span>
+
+<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMinAJBVV95cUxOMGE1ZkNJdTI4Yi13UmNZaDRSYk50bEtfemlldm92TW5qaWpDN0huYl9VeWMzbHZSeTlRVVQ2QjFHQ19HN2ltSjlEcVUxTmY3SmpqemkzY1d5WTRtMnRxTnVUb2hFNDhNdEIzYTk3LThSUzNXN0o2WW9adzh0NE9xQ1FoQ3AwOTJJVGdlbm1CU2o5LTRldTBlYjM1TElLNTZIdGdLazJOeTRGbnEwcUl1NHZJR3MwN18wSnRKR2RoaFA1UVdvamllX0pQcnFCUEI2bEw4bmkxNEVBcGFhV3dyd0ZqNG1rOFlwUWVlOXYyN3RwXzNZRXY1eTduTGNlVUxPZjkwSkZhZDFMb09pVWdzb2lzQ1cwcTVBMFhmQQ?oc=5)
 
 ---
 
@@ -469,76 +539,6 @@ Source: [St Pete Catalyst](https://news.google.com/rss/articles/CBMikwFBVV95cUxP
 <span class="news-basis">Link: “arthritis” → predicted indication “rheumatoid arthritis” (L4)</span>
 
 Source: [Fakti.bg](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNNmpSM2lZSzRyZDJVbW1FZS1LQW85bUxCcWhrM2pmTENzZjNmcjcxeWJwTGFESTRGTUlMQ0s0N1hsa2g5cnp2M1NtTVB5Q093T2c1NmdYZENvNVBIZ1FIakZ0aktrSjJCLVR0OGhEOTcwRTE2S29tcDFqQWlsaGU1MGkzMTJLV1oyMEhDTTNDLXdieWVQclRWX3lhLUZxd3dhSEp3WmU0bFBwTFZDWjA4b2lDU1hzMERVZlJaZU5lN0I2OGRYUFVkcVJoLVZUUzNv?oc=5)
-
----
-
-### [Growth in the Systemic Juvenile Idiopathic Arthritis Market Driven by Increased Investment and Innovation](https://news.google.com/rss/articles/CBMimwFBVV95cUxNSndLbmExWkJ1NTV6dnhBT3FxSUU1cTFWeWlFRm1RSnlRY3dfS1g5dUtrZzF5UXV5eldsaFE0UDRRRnNHV3NWaXhFM3EwZGxIQWRYWm5IbWlTaWRxRUJ1Z0FUTDdnNnF2T0JFZm9lS0hoTjBVQW5nZVFFbW8zajJ2M04xME4yTml4X2g5X1k5bWRpY0FJQjZ0eGV4TQ?oc=5)
-
-2026-12-11 <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">juvenile idiopathic arthritis</span>
-
-<span class="news-basis">Link: “arthritis” → predicted indication “rheumatoid arthritis” (L4)</span>
-
-Source: [openPR.com](https://news.google.com/rss/articles/CBMimwFBVV95cUxNSndLbmExWkJ1NTV6dnhBT3FxSUU1cTFWeWlFRm1RSnlRY3dfS1g5dUtrZzF5UXV5eldsaFE0UDRRRnNHV3NWaXhFM3EwZGxIQWRYWm5IbWlTaWRxRUJ1Z0FUTDdnNnF2T0JFZm9lS0hoTjBVQW5nZVFFbW8zajJ2M04xME4yTml4X2g5X1k5bWRpY0FJQjZ0eGV4TQ?oc=5)
-
----
-
-### [South Korea's Penitrium Bio Returns Rheumatoid Arthritis Rights to CnPharm, Bets on Cancer Drug with 3 Billion Won Licensing Deal - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTFBPVVJnWklPT21CUDFzMWxkMkdyekRQYXpsMVJDR2o1bkNZNFg4d3c4QWh4MXFEWkIyUGVzSnJfY0ZoUGJzVFVEMDYyXzZnSWJqZ3ZVRUtRZ2ItQmxub3g0WkU3aDJGMTlLRVJZTVZDZU52QnBOekE?oc=5)
-
-2026-12-11 <span class="news-indication-tag">rheumatoid arthritis</span>
-
-<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L4)</span>
-
-Source: [BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTFBPVVJnWklPT21CUDFzMWxkMkdyekRQYXpsMVJDR2o1bkNZNFg4d3c4QWh4MXFEWkIyUGVzSnJfY0ZoUGJzVFVEMDYyXzZnSWJqZ3ZVRUtRZ2ItQmxub3g0WkU3aDJGMTlLRVJZTVZDZU52QnBOekE?oc=5)
-
----
-
-### [Arthritis’s $625 billion wake-up call - Medical Republic](https://news.google.com/rss/articles/CBMigwFBVV95cUxQR05ueF9sbjFRSzItZ2FTZDNBSVRrZHk0eXhuX3JfRlpoM1EybGtNQXFCN29sa2YyUDZRZ2NfTUV0cnpyWnBhVG5kTGppODA4T1RIbGt3RjZvMkpHY1pkNG1VWldoWHNFU0xmd0tqc3JNckx2UWEyNlFwVmczU2hYeThlMA?oc=5)
-
-2026-12-11 <span class="news-indication-tag">arthritis</span>
-
-<span class="news-basis">Link: “arthritis” → predicted indication “rheumatoid arthritis” (L4)</span>
-
-Source: [Medical Republic](https://news.google.com/rss/articles/CBMigwFBVV95cUxQR05ueF9sbjFRSzItZ2FTZDNBSVRrZHk0eXhuX3JfRlpoM1EybGtNQXFCN29sa2YyUDZRZ2NfTUV0cnpyWnBhVG5kTGppODA4T1RIbGt3RjZvMkpHY1pkNG1VWldoWHNFU0xmd0tqc3JNckx2UWEyNlFwVmczU2hYeThlMA?oc=5)
-
----
-
-### [Umbrella Review Finds Strongest Periodontitis Associations in Arthritis, Psoriasis](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZUZsdFUycHNpeHl1Q1BTdTVGOEVZZ2huTVgzUjBSSXplR2VpVDM5YkxYdk5YN1RjV1dBNW9vdTdtRU51MVB6M015Q0t0X0ZKdnJiTzlQb1NKWTlZMWlTZFJ4VDNKanowNzA0WkctVEJoYVI5UWs0dEIyUzBTNkthSXo0WTJUbmxfbGZZOTVTMzdHZXd0UUhzTUs2T1pfaHA4S3hhaHNVV0dsUQ?oc=5)
-
-2026-12-10 <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">psoriasis</span>
-
-<span class="news-basis">Link: “arthritis” → predicted indication “rheumatoid arthritis” (L4)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZUZsdFUycHNpeHl1Q1BTdTVGOEVZZ2huTVgzUjBSSXplR2VpVDM5YkxYdk5YN1RjV1dBNW9vdTdtRU51MVB6M015Q0t0X0ZKdnJiTzlQb1NKWTlZMWlTZFJ4VDNKanowNzA0WkctVEJoYVI5UWs0dEIyUzBTNkthSXo0WTJUbmxfbGZZOTVTMzdHZXd0UUhzTUs2T1pfaHA4S3hhaHNVV0dsUQ?oc=5)
-
----
-
-### [Sotyktu’s Psoriatic Arthritis Launch Gains Traction Among](https://news.google.com/rss/articles/CBMiyAJBVV95cUxQSHR4WVI1bUEwQkNnQWtaVS1OZFFWSklCZmpfbXRua1F5Y2xzN0N3cjlZT3RIYW16MWgxWVJaMUp5VW1Fci10XzF5TUJ0SXhnU1gtNHE1aTlHQlh3QllVWmpzQUQ3OHIwYkNtSVdBZDEwWlE0SWNReGZwY3dXSkJqRFN3N1hTYWdacncycXlIa3RvWmhBanJVUmRFNkdNaXRSSDl0NFdHeDM0NXM1M0xnTVU3TWdycUhsUWZnemxZTW5aMzUxUFl0VnBQaXR2cDJ5NU00RHB4WUNtVWxJOHhUQU1JQ0FKa2hPQ3RuWmZFLXRnM2l4dWdCUkVUQjJIc2thWTlpLVhfN1dFWlVIU2VOQ01NV1FNLW1qaS1aVDVYSEEzcmJBRTVqSG5EUk1ab0V2RC1HSHRUQlNwNkxYc09vci1vLTdzU1RO?oc=5)
-
-2026-12-10 <span class="news-indication-tag">arthritis</span>
-
-<span class="news-basis">Link: “arthritis” → predicted indication “rheumatoid arthritis” (L4)</span>
-
-Source: [GlobeNewswire](https://news.google.com/rss/articles/CBMiyAJBVV95cUxQSHR4WVI1bUEwQkNnQWtaVS1OZFFWSklCZmpfbXRua1F5Y2xzN0N3cjlZT3RIYW16MWgxWVJaMUp5VW1Fci10XzF5TUJ0SXhnU1gtNHE1aTlHQlh3QllVWmpzQUQ3OHIwYkNtSVdBZDEwWlE0SWNReGZwY3dXSkJqRFN3N1hTYWdacncycXlIa3RvWmhBanJVUmRFNkdNaXRSSDl0NFdHeDM0NXM1M0xnTVU3TWdycUhsUWZnemxZTW5aMzUxUFl0VnBQaXR2cDJ5NU00RHB4WUNtVWxJOHhUQU1JQ0FKa2hPQ3RuWmZFLXRnM2l4dWdCUkVUQjJIc2thWTlpLVhfN1dFWlVIU2VOQ01NV1FNLW1qaS1aVDVYSEEzcmJBRTVqSG5EUk1ab0V2RC1HSHRUQlNwNkxYc09vci1vLTdzU1RO?oc=5)
-
----
-
-### [Wearable Device May Help Detect Hidden, Curable Cause of High Blood Pressure](https://news.google.com/rss/articles/CBMipAFBVV95cUxPcXhfMkRPbTNzNUtwVER0Y1c0OVVtb0tZcERNeW1DRjhqdXE2NXNuZE5YeE9penR2WlBTbllISndxZDlpQXROejZVNVhMNXJoWkY2VFI1MDNXOUN0Uk9WRHhzTmgzNF92NGZuaGhycUU5RnRIdTlycE1RNURaYWdaaWdJbGlBdW5LRHdNclJESDRPOVlFTDRoRGwyei0yQmRRQ3pTZA?oc=5)
-
-2026-12-09 <span class="news-indication-tag">high blood pressure</span>
-
-<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
-
-Source: [SSBCrack](https://news.google.com/rss/articles/CBMipAFBVV95cUxPcXhfMkRPbTNzNUtwVER0Y1c0OVVtb0tZcERNeW1DRjhqdXE2NXNuZE5YeE9penR2WlBTbllISndxZDlpQXROejZVNVhMNXJoWkY2VFI1MDNXOUN0Uk9WRHhzTmgzNF92NGZuaGhycUU5RnRIdTlycE1RNURaYWdaaWdJbGlBdW5LRHdNclJESDRPOVlFTDRoRGwyei0yQmRRQ3pTZA?oc=5)
-
----
-
-### [The inspiring teenager helping young arthritis patients through a tough winter](https://news.google.com/rss/articles/CBMiswFBVV95cUxNU1Q3WEp2Nl9HU2lvbFZvVE5tdUJGSVBwd1lLVlU3Y3otRDg0OWJmejdnU3FQMlVFM09KbzFaTVU5VGQ0SklucTVBdjZJYTkyX05oNDBkVHRkSW0yb3o2NUVKeER3SWZxLVhXSnpRdlZoQkhING1kNXNKT3FjVVktVGJQM24zT0ZtZlNnbnNqX0txM0huYXNDX0lHNHBlV3FjOXdITlUyeWRzeWZ6a3k4cUE2OA?oc=5)
-
-2026-12-08 <span class="news-indication-tag">arthritis</span>
-
-<span class="news-basis">Link: “arthritis” → predicted indication “rheumatoid arthritis” (L4)</span>
-
-Source: [InYourArea](https://news.google.com/rss/articles/CBMiswFBVV95cUxNU1Q3WEp2Nl9HU2lvbFZvVE5tdUJGSVBwd1lLVlU3Y3otRDg0OWJmejdnU3FQMlVFM09KbzFaTVU5VGQ0SklucTVBdjZJYTkyX05oNDBkVHRkSW0yb3o2NUVKeER3SWZxLVhXSnpRdlZoQkhING1kNXNKT3FjVVktVGJQM24zT0ZtZlNnbnNqX0txM0huYXNDX0lHNHBlV3FjOXdITlUyeWRzeWZ6a3k4cUE2OA?oc=5)
 
 ---
 

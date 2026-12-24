@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Galcanezumab. 3 predicted indications."
 permalink: /news/galcanezumab/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-24
 ---
 
 # Galcanezumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="What news is there about Galcanezumab?">
-<strong>Galcanezumab</strong> currently has <strong>5 news articles</strong>, with 3 predicted indications.
+<strong>Galcanezumab</strong> currently has <strong>6 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ This page combines the AI-predicted indications for Galcanezumab with the latest
 <p><a href="{{ '/drugs/galcanezumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (6)
+
+### [Med Op-Ed: Headache Concierge Care, Dementia Partners, Lewy Body Gaps](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVXZqUG95NHRHNHFCNlJ6aC1OUHQwUGlDeU0wN3FxaFhRTk1pVW45OTZYdG5QdDBpZVpOQk9Wbl9sUzNCMjUxVVJFbU1PSDY5Zl9WQWFNZ2t4bmJ0T0pnMlJ5S01lLXJCc184aUxzQ2VBSWQydnUxXzRwcEl0cG4xcUdPaldNN3N2Tks1bHlrV3dnWG5RLTRENTFOanZTQ3JBakNORjdiMmxJZw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">dementia</span> <span class="news-indication-tag">headache</span>
+
+<span class="news-basis">Link: “headache” → original (approved) indication</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVXZqUG95NHRHNHFCNlJ6aC1OUHQwUGlDeU0wN3FxaFhRTk1pVW45OTZYdG5QdDBpZVpOQk9Wbl9sUzNCMjUxVVJFbU1PSDY5Zl9WQWFNZ2t4bmJ0T0pnMlJ5S01lLXJCc184aUxzQ2VBSWQydnUxXzRwcEl0cG4xcUdPaldNN3N2Tks1bHlrV3dnWG5RLTRENTFOanZTQ3JBakNORjdiMmxJZw?oc=5)
+
+---
 
 ### [Review Maps Migraine Treatment Choices Across Mood Disorders](https://news.google.com/rss/articles/CBMijgFBVV95cUxNWTEzMXdDMHVTZjRwZW1LSzY4VUZRVklfNUZNSWtYVVo5SlNMRUdmTDFnSHVac1lfWUY5eXlmMDFiYXROUDk5MFRjT3FBUXh1eU9IUGtibXhKQXV2aWg1M3hiTnVZdlhBYTFKQTNzRi14M2plUFlBYldtZmtFemxLamVhM3Q4QVE4dFRvNnJB?oc=5)
 

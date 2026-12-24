@@ -3,9 +3,9 @@ layout: default
 title: "dementia (Alzheimer disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about dementia (Alzheimer disease). 35 articles, 2 related drugs."
+description: "Health news about dementia (Alzheimer disease). 36 articles, 2 related drugs."
 permalink: /news/alzheimer-disease/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # dementia (Alzheimer disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about dementia (Alzheimer disease)?">
-<strong>dementia (Alzheimer disease)</strong> currently has <strong>35 news articles</strong> and 2 related drugs.
+<strong>dementia (Alzheimer disease)</strong> currently has <strong>36 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “dementia” and lists 
 </ul>
 </div>
 
-## Related News (35)
+## Related News (36)
+
+### [Med Op-Ed: Headache Concierge Care, Dementia Partners, Lewy Body Gaps](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVXZqUG95NHRHNHFCNlJ6aC1OUHQwUGlDeU0wN3FxaFhRTk1pVW45OTZYdG5QdDBpZVpOQk9Wbl9sUzNCMjUxVVJFbU1PSDY5Zl9WQWFNZ2t4bmJ0T0pnMlJ5S01lLXJCc184aUxzQ2VBSWQydnUxXzRwcEl0cG4xcUdPaldNN3N2Tks1bHlrV3dnWG5RLTRENTFOanZTQ3JBakNORjdiMmxJZw?oc=5)
+
+2026-12-24
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVXZqUG95NHRHNHFCNlJ6aC1OUHQwUGlDeU0wN3FxaFhRTk1pVW45OTZYdG5QdDBpZVpOQk9Wbl9sUzNCMjUxVVJFbU1PSDY5Zl9WQWFNZ2t4bmJ0T0pnMlJ5S01lLXJCc184aUxzQ2VBSWQydnUxXzRwcEl0cG4xcUdPaldNN3N2Tks1bHlrV3dnWG5RLTRENTFOanZTQ3JBakNORjdiMmxJZw?oc=5)
+
+---
 
 ### [CSF Tau Markers Track Faster Memory Decline in Two Dementia Groups](https://news.google.com/rss/articles/CBMilgFBVV95cUxPeGNZRHUwTUxKbjFXWFRvTmpfUTRXNl85Vzh4TVU2djBuOXlaNHpkRVdWb1Bmb28tLV90Y0VGTHBocDV5NXU0eFYtLU9icDFjVDgtMkE0Si0yVUNtb05nbWM3MmZiMjYwRjAzbE1Mb0ZLbnJ2SUtBdlJQRGxMN0dVOEMtTEZENWktNi0wQUpzMDZBY3ZuN3c?oc=5)
 

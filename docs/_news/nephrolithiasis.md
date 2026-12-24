@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "kidney stones (nephrolithiasis) News"
+title: "kidney stone (nephrolithiasis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about kidney stones (nephrolithiasis). 7 articles, 3 related drugs."
+description: "Health news about kidney stone (nephrolithiasis). 12 articles, 3 related drugs."
 permalink: /news/nephrolithiasis/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
-# kidney stones (nephrolithiasis) News
+# kidney stone (nephrolithiasis) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about kidney stones (nephrolithiasis)?">
-<strong>kidney stones (nephrolithiasis)</strong> currently has <strong>7 news articles</strong> and 3 related drugs.
+<p class="key-answer" data-question="What news is there about kidney stone (nephrolithiasis)?">
+<strong>kidney stone (nephrolithiasis)</strong> currently has <strong>12 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “kidney stones” and lists the drugs in the CaTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “kidney stone” and lists the drugs in the CaTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,47 @@ This page brings together the latest health news about “kidney stones” and l
 </ul>
 </div>
 
-## Related News (7)
+## Related News (12)
+
+### [Kidney Stone Cases Rise: Men Account for 63% of Patients Tr… - Gujarat Samachar](https://news.google.com/rss/articles/CBMi8gFBVV95cUxOV3BBdGxueTVQQ1ZZcGs4dlNuclEwSi0wY29IXzhkQXNYYjhfLXVCbDl6c1ExckprSU1NaFJlZGtnMDQ2UV9oYWN1eUNvNjBwTUFuR29mVGxiYzlNcDNUeVhXMVEyRF9SV3Ytd1JxeWUwSC1teGdFTjkyYjVMMENsWVhjcFVvUFhnb0tDTHk3VmxKWEUweS1DVDJiVVhXN1lhUjVqNHp4U1I2MHpKek1rSnI3czROTE5jSFR3bFBtS1hUbzJ1TnJjSmJHSVhaendNQXdKQlk5VlJKaF90Mmw0LUhlUmtvdm5KdUlHcUFGU2Z6UQ?oc=5)
+
+2026-12-23
+
+Source: [Gujarat Samachar](https://news.google.com/rss/articles/CBMi8gFBVV95cUxOV3BBdGxueTVQQ1ZZcGs4dlNuclEwSi0wY29IXzhkQXNYYjhfLXVCbDl6c1ExckprSU1NaFJlZGtnMDQ2UV9oYWN1eUNvNjBwTUFuR29mVGxiYzlNcDNUeVhXMVEyRF9SV3Ytd1JxeWUwSC1teGdFTjkyYjVMMENsWVhjcFVvUFhnb0tDTHk3VmxKWEUweS1DVDJiVVhXN1lhUjVqNHp4U1I2MHpKek1rSnI3czROTE5jSFR3bFBtS1hUbzJ1TnJjSmJHSVhaendNQXdKQlk5VlJKaF90Mmw0LUhlUmtvdm5KdUlHcUFGU2Z6UQ?oc=5)
+
+---
+
+### [Epik High reveals 95% profit margin as Tablo recounts kidney stone ordeal](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSWJjVUo1RUhkRFNKMExLOVRXa2FONm1IUGVwb1hoLWJOVlBkOENKTmtUNHJrNEd3WVlHQnJ2YkNnaER4SWU3WjdzbUtkempHcEJSbGM5S3pCdXBQdXJoTzlnUGUwd3BsTVhoYUt1Yk1STE5wYXJ2NkdpVjBRdkFWYU9FMHN2dDNI0gGcAUFVX3lxTFBxVVhvS1JYamNrMDhwY3RyeE1Td3NaRkxhemFxZUNHcGIxaEcxSkpmMVVOc20wdmNIVGxfSVFOTkdwdEFfNDFJYlFOSlNnb0tVMzA1YUdoWVRYd1k0MzUzYU5hR1dLZXpORHVVZ2w4a2tNSlFWV3RPbkYyeTk3MTFRamx1b2NJRWJiaDU4V0JmWm5ISVp0b3dzSFNDQQ?oc=5)
+
+2026-12-22
+
+Source: [Chosunbiz](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSWJjVUo1RUhkRFNKMExLOVRXa2FONm1IUGVwb1hoLWJOVlBkOENKTmtUNHJrNEd3WVlHQnJ2YkNnaER4SWU3WjdzbUtkempHcEJSbGM5S3pCdXBQdXJoTzlnUGUwd3BsTVhoYUt1Yk1STE5wYXJ2NkdpVjBRdkFWYU9FMHN2dDNI0gGcAUFVX3lxTFBxVVhvS1JYamNrMDhwY3RyeE1Td3NaRkxhemFxZUNHcGIxaEcxSkpmMVVOc20wdmNIVGxfSVFOTkdwdEFfNDFJYlFOSlNnb0tVMzA1YUdoWVRYd1k0MzUzYU5hR1dLZXpORHVVZ2w4a2tNSlFWV3RPbkYyeTk3MTFRamx1b2NJRWJiaDU4V0JmWm5ISVp0b3dzSFNDQQ?oc=5)
+
+---
+
+### [Tablo recalls near-fatal kidney stone attack in London](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPU2xXRUtPVjRDeU9sZ3BQcGhUTGlFV21BSXNuODlPNzdZVXBJVy04NXl3OHN5LU9Jek0wMmFEMEZ6RFJwVklsQTlfeTFMQTc0bGVRWnM0dlU0dFNkeTFubjFLZVpBcFlPZktOWGd1TGlCdXVMRG9NRXF6dHBGZVU3UWt0RHVxUWJk0gGcAUFVX3lxTE92aW9hX2l5T3pQaTE0ZmJ6Z00yajdJbHNvc3ZFc3RzSVlRTjRfRksxaE5zYTNxWmdaaUlPTzBTSW5Mc1hzbENNNGtTNGFBampEeUo3NkxkYlU5dDVGdVNILWNkd3lWUzB0by1jclkyWm1QeFdvVUxfTEhEakJXQlVjVXgtM3p1TGxJQlRrMVJTS3d1dEJQOThUV0xfXw?oc=5)
+
+2026-12-22
+
+Source: [Chosunbiz](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPU2xXRUtPVjRDeU9sZ3BQcGhUTGlFV21BSXNuODlPNzdZVXBJVy04NXl3OHN5LU9Jek0wMmFEMEZ6RFJwVklsQTlfeTFMQTc0bGVRWnM0dlU0dFNkeTFubjFLZVpBcFlPZktOWGd1TGlCdXVMRG9NRXF6dHBGZVU3UWt0RHVxUWJk0gGcAUFVX3lxTE92aW9hX2l5T3pQaTE0ZmJ6Z00yajdJbHNvc3ZFc3RzSVlRTjRfRksxaE5zYTNxWmdaaUlPTzBTSW5Mc1hzbENNNGtTNGFBampEeUo3NkxkYlU5dDVGdVNILWNkd3lWUzB0by1jclkyWm1QeFdvVUxfTEhEakJXQlVjVXgtM3p1TGxJQlRrMVJTS3d1dEJQOThUV0xfXw?oc=5)
+
+---
+
+### [Woman with kidney stones transported to hospital, Gettysburg PA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNnlJdThwcnBPY1ZLTUNKQjJxVjB4dHh6Qy1aeTdTeGx2R1VTdXJaYVlFVGotWEozLU9pa0F0b3NFajVJSWFoYVNTWVpzMXFaRlM0YlY1Y1g0eGQ5UzdCajlZZXN2MVJQd0JpdUJWMlJVd1N2Nll0NU8zNFFORzNqa2dTWkFma0YzdGJfRllTQU1USTZqUzRLOC1QX3VoV0Y1QWZ3di1hZ0Z5X0FKMUIzX3FkRHZ4bTNmRUd6d3NYeFRWV0E?oc=5)
+
+2026-12-22
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNnlJdThwcnBPY1ZLTUNKQjJxVjB4dHh6Qy1aeTdTeGx2R1VTdXJaYVlFVGotWEozLU9pa0F0b3NFajVJSWFoYVNTWVpzMXFaRlM0YlY1Y1g0eGQ5UzdCajlZZXN2MVJQd0JpdUJWMlJVd1N2Nll0NU8zNFFORzNqa2dTWkFma0YzdGJfRllTQU1USTZqUzRLOC1QX3VoV0Y1QWZ3di1hZ0Z5X0FKMUIzX3FkRHZ4bTNmRUd6d3NYeFRWV0E?oc=5)
+
+---
+
+### [Why do older adults and people with diabetes need to take special precautions against kidney stones in cold weather?](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTVpGTE5JSTE3MTNmM0dtUDhuXzN1YlVTbUpXVVkwamRwSF9yWVBsd2Rjc0RvVi1rdXJybU5KbHdPNFpRUDExQXpiVlA2clRfQ2tiajlDNVByRHEwNWV5NklqOENVUnBEVUQ2Z3pQUl9yZWNvMU9wUklNdFlIRDd2R3NYTkowTGY4SVF6VTI5X1dJdWU0TDdiNktBZVVyQTlYenM4S1czS0E?oc=5)
+
+2026-12-22
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTVpGTE5JSTE3MTNmM0dtUDhuXzN1YlVTbUpXVVkwamRwSF9yWVBsd2Rjc0RvVi1rdXJybU5KbHdPNFpRUDExQXpiVlA2clRfQ2tiajlDNVByRHEwNWV5NklqOENVUnBEVUQ2Z3pQUl9yZWNvMU9wUklNdFlIRDd2R3NYTkowTGY4SVF6VTI5X1dJdWU0TDdiNktBZVVyQTlYenM4S1czS0E?oc=5)
+
+---
 
 ### [A Christmas tree made of 3,000 kidney stones | Top 5 interesting stories - Bhaskar English](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWnpnNFZMLU9OVDAxR24xMHZDNGNZN3pSVjR3eWYzcXNrekY3SjVaa2psdDdlbGZSRDhJcGZIUHprQjVkX1BmaFBMSjlPcG1kT0lEbWZUTWtueWZ4ZGY1NGh6R1NjdzVYTmtvM0Q2VXlnTExoeWVYbEJ4ekFud0J5ZWxOVHptWjJMTTg3Ukk2NjNXaHRCYndYSlBKcHM4M2dTZjFaZUtldUEzc2F5MkZDQUFzdFlwQ2s0YVRkT1Q5SEJEeWM?oc=5)
 

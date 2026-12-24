@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Isoniazid. 1 predicted indications."
 permalink: /news/isoniazid/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-24
 ---
 
 # Isoniazid News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="What news is there about Isoniazid?">
-<strong>Isoniazid</strong> currently has <strong>6 news articles</strong>, with 1 predicted indications.
+<strong>Isoniazid</strong> currently has <strong>7 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ This page combines the AI-predicted indications for Isoniazid with the latest he
 <p><a href="{{ '/drugs/isoniazid/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (7)
+
+### [Tuberculosis Cases Top 5,000 In Nasarawa As Drug, Testing Shortages Threaten Control Efforts - LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMiswFBVV95cUxNOG9tWDFjblhlSzhwUko2QngxT1hvVWRFcjlnV2hqOFNYSHRfLWxlM3E1TE94TzFTSloyam03R2FzTXU4MWh6NE5ZaGtrOUFvRFU0VUZWWnVwaEhwYldRZHZGUXVvWnVMSjRmdDBac0lqUHJES2FSUjlFbXZiWEFPaXowLS1adnFKMmExcDhNS1V6ZFg3ejVwTC13SnpvdWs4SEJ6d1dUelI0WHA4a3BSV0lpQQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">tuberculosis</span>
+
+<span class="news-basis">Link: “tuberculosis” → original (approved) indication</span>
+
+Source: [LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMiswFBVV95cUxNOG9tWDFjblhlSzhwUko2QngxT1hvVWRFcjlnV2hqOFNYSHRfLWxlM3E1TE94TzFTSloyam03R2FzTXU4MWh6NE5ZaGtrOUFvRFU0VUZWWnVwaEhwYldRZHZGUXVvWnVMSjRmdDBac0lqUHJES2FSUjlFbXZiWEFPaXowLS1adnFKMmExcDhNS1V6ZFg3ejVwTC13SnpvdWs4SEJ6d1dUelI0WHA4a3BSV0lpQQ?oc=5)
+
+---
 
 ### [Sustained Drug-Free Remission After Premature Discontinuation of Treatment for Multidrug-Resistant Pulmonary Tuberculosis Complicated by Hepatotoxicity: A Case Report](https://news.google.com/rss/articles/CBMirAJBVV95cUxNci00YmlSUjZfVnhMeDg2UERqWjZybFFITmF3aFVibHE3RzZOdHh5aDBpemhaX0xPN2pETTFhN2pRdEJqTlYxdzQzaGVoajN1cXk2QzEzOTJYNHpnOFJpdkxZUmZGQWYwTXdWWDBhczFHeFBZM1RLU3JIVXVMclRJc1JxQTczNmV2SG15eUlYVDRmdXV5cVZVTEFFSnNzVTZ2TS1WZmw1OHRMX0RVS25ScE5zQVZheHQxeC0yR3ZHWTVCYndoOUJ6LXFZeFdlcFBncldEZEFXTTdVOEtwMTltWE4ybEQ2NkhRazIyTEJRMlktMmFUUnJqMkJvc1p1Z0ZEd2pWbWExSlhkSHpHNDdHNWNxdmJCOWZPT3FhN2wzVHFqZS1LUDNRV251eXY?oc=5)
 

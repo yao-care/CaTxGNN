@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Temsirolimus. 3 predicted indications."
 permalink: /news/temsirolimus/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Temsirolimus News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about Temsirolimus?">
-<strong>Temsirolimus</strong> currently has <strong>31 news articles</strong>, with 3 predicted indications.
+<strong>Temsirolimus</strong> currently has <strong>32 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ This page combines the AI-predicted indications for Temsirolimus with the latest
 <p><a href="{{ '/drugs/temsirolimus/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (31)
+## Related News (32)
+
+### [Antoine Italiano: Important Advances and Unresolved Challenges in Liposarcoma Treatment](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBJN1R4azZ4QV9FU1c2aG5RZnZWeUdkN3lMS1VIVXZ4Y3ZPQVI5YzZxbG1lc3QtVWZzV0JOR3cwSkJscDFZVW5CWm5XV3lvMlFyYUk1RmItcS1kN2JUZXJTcVFkdnVJUQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">liposarcoma</span>
+
+<span class="news-basis">Link: “liposarcoma” → predicted indication “liposarcoma” (L5)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBJN1R4azZ4QV9FU1c2aG5RZnZWeUdkN3lMS1VIVXZ4Y3ZPQVI5YzZxbG1lc3QtVWZzV0JOR3cwSkJscDFZVW5CWm5XV3lvMlFyYUk1RmItcS1kN2JUZXJTcVFkdnVJUQ?oc=5)
+
+---
 
 ### [Deciphera and Ono Pharma Announce Tirabrutinib (VELEXBRU™) Added to NCCN Guidelines® as Category 2A Recommendation for Patients with Relapsed/Refractory Primary Central Nervous System Lymphoma](https://news.google.com/rss/articles/CBMizAJBVV95cUxQeGRwNGcwb2pjQ1BlaUJ3eVFNekhNNE9UY0FDVHlCaXBkblI5MFJSMjEyU2NiY0loVzAtcnYwZXo4a1ZKcUt0b2xUQWNyOW1MMUdjQmZPM1VteTZRMDdTUllTWmltdGRqMzk2azVnV0dSakNqU294VEptZEpmY1NubThVbDROUkNqUDFzTFBBanVlN1NoWmRMVVpCWW00MnY3V0RtZDBQVlhFR3FfbmVvSXEyTVZuS2UxNS1DcHk1RDhmZE9idkdOX1VwUHFydXZjQlZUZW5uVEVGeEFlQl9fZExfcWs1Y0lhRVE3RWZpVVlxakNHb1kzY0NoMW01TFJiWm0wU3BHQm9GTkVYLVFIekR1X3dEYmJPeW85UXliempBN0F2S3J3QlBoc1pXeGY4RGRDUHVWQ3p4TTBFLXVGVWZ5ZEZnY2dvT3JQaA?oc=5)
 
