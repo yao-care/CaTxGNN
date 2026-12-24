@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Progesterone. 6 predicted indications."
 permalink: /news/progesterone/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-22
 ---
 
 # Progesterone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Progesterone?">
-<strong>Progesterone</strong> currently has <strong>2 news articles</strong>, with 6 predicted indications.
+<strong>Progesterone</strong> currently has <strong>3 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ This page combines the AI-predicted indications for Progesterone with the latest
 <p><a href="{{ '/drugs/progesterone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [Health Canada investigates progesterone pill Prometrium after thousands of complaints](https://news.google.com/rss/articles/CBMinAFBVV95cUxNTU5UeVdrekYyVnNET096cko0WloxY1IxWk5SeG4wUlJBVnNvWWducHg5TTVkRE5PNko5VWptVUdOYmphTVpCOUJwSmVDV2FCTm1zNzdIRzc2ZXBfTk1wM2NiREh0bFF6U1dYekxYWVZGaHlnNEhKaGEzSnhmN254c3RQZjVDaXdySEduRDAtTlZiWHpic0VMWlVIRk0?oc=5)
+
+2026-12-22 <span class="news-drug-tag">Progesterone</span>
+
+<span class="news-basis">Link: “progesterone” → the news mentions this drug</span>
+
+Source: [CBC](https://news.google.com/rss/articles/CBMinAFBVV95cUxNTU5UeVdrekYyVnNET096cko0WloxY1IxWk5SeG4wUlJBVnNvWWducHg5TTVkRE5PNko5VWptVUdOYmphTVpCOUJwSmVDV2FCTm1zNzdIRzc2ZXBfTk1wM2NiREh0bFF6U1dYekxYWVZGaHlnNEhKaGEzSnhmN254c3RQZjVDaXdySEduRDAtTlZiWHpic0VMWlVIRk0?oc=5)
+
+---
 
 ### [FDA Approves First Generic Progesterone Vaginal Gel for Infertility Treatment - Medical Dialogues](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQQno0MWRPNWlFY0Z5SWZIVXlaWkVyMjJLNHZwQmh6LTI4SU10NkdiNWJWVG9TUlRkX2w1V25zQlFGZXlDSjAyeTItcExtZnBYSUd1SDNMV2tUQnhieHpJdENXMzlZM0xSZGlnbGVXa2plUlNSUURYajR4anZ1NEdPNmdPRUxOVmxtUTM4bDBQZ2FoSjlqa0dobmdodHJoeWwtSHdqSnJpVHFVYXg3aV9WWTUwbDBLUWtaZlQ1d0VvcjRoejNKWElQY3V1TTZKWXVhN0ZzdVB5VdIB3AFBVV95cUxNaEFOUDJha3MwSTRWTVBQN2FBUG1BNXFyUjlWeTFXRmtRaTBfelVsMlV2cmp0cUo4cHBSalVkdGRsMXZHNDZQSjF0cVNDaTdVaEdxdXdJMUlsSlhVZ1pUOUZlYUdRVHNueFlsN1lHeWdkMVVCQUVnOEtOdFFpMWRYR3NITUx4WUtTRTdob1VwaEVUYlBBOUZJX0lobkZwT0pYeElNRVdfQVlZVE4wUG1Nc1FDeVBZMlVFUHBJMHA3TUlJZ2pzdzRrWm5ub1Nsemx4clRNbDdhaF9vSFY0?oc=5)
 

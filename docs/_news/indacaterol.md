@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Indacaterol?">
-<strong>Indacaterol</strong> currently has <strong>31 news articles</strong>, with 10 predicted indications.
+<strong>Indacaterol</strong> currently has <strong>34 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Indacaterol with the latest 
 <p><a href="{{ '/drugs/indacaterol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (31)
+## Related News (34)
 
 ### [Integrated Clinic Finds Hidden Heart Disease in Selected COPD Patients](https://news.google.com/rss/articles/CBMimwFBVV95cUxQdXpGa1ltaTR5TWpMSjRWa3QxbmtTOFNNQUVMSGhIT2MxYmZEZ3hPRERwbHYtT2pjVkVXNXJJUTJJSF84czRaMkRTWHhzQ1ZxamFFbFdQdHpuVlBLZ2dMeG5mQWE5S3FPZlAxSnZJYjN2Um9yZTk0S3lxdk4zZENKTDRFc3JMU0dGYS1rY2ZuTDVid29sMjJGSEFBZw?oc=5)
 
@@ -51,6 +51,16 @@ This page combines the AI-predicted indications for Indacaterol with the latest 
 <span class="news-basis">Link: “COPD” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxQdXpGa1ltaTR5TWpMSjRWa3QxbmtTOFNNQUVMSGhIT2MxYmZEZ3hPRERwbHYtT2pjVkVXNXJJUTJJSF84czRaMkRTWHhzQ1ZxamFFbFdQdHpuVlBLZ2dMeG5mQWE5S3FPZlAxSnZJYjN2Um9yZTk0S3lxdk4zZENKTDRFc3JMU0dGYS1rY2ZuTDVid29sMjJGSEFBZw?oc=5)
+
+---
+
+### [Real-World Data Show Heavier COPD Burden on Triple Therapy](https://news.google.com/rss/articles/CBMipgFBVV95cUxNREQ2ckh3c042Q1dKSGkxckdrYTlSamNUZ2VRRUtORU1Bem1hbFY1NlhJdVBzaTlFN0QtaFl5Q3IwZF85alRidFdIclVTR1dya2NJQndONm5uLXhiQlJCTVlCNWNoX1V0QW96Qmw4RktIenJvVHBSYXZObUpwQ2c5OWxtMDAtdlBobUQyOVhndnNscGt2eHd0SUs4emRHQU50OVQtd1RR?oc=5)
+
+2026-12-22 <span class="news-indication-tag">COPD</span>
+
+<span class="news-basis">Link: “COPD” → original (approved) indication</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMipgFBVV95cUxNREQ2ckh3c042Q1dKSGkxckdrYTlSamNUZ2VRRUtORU1Bem1hbFY1NlhJdVBzaTlFN0QtaFl5Q3IwZF85alRidFdIclVTR1dya2NJQndONm5uLXhiQlJCTVlCNWNoX1V0QW96Qmw4RktIenJvVHBSYXZObUpwQ2c5OWxtMDAtdlBobUQyOVhndnNscGt2eHd0SUs4emRHQU50OVQtd1RR?oc=5)
 
 ---
 
@@ -74,6 +84,16 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 
 ---
 
+### [Anemia Frequency and Six-Month Outcomes in Chronic Obstructive Pulmonary Disease: A Prospective Cohort Study at a Bangladeshi Tertiary Hospital](https://news.google.com/rss/articles/CBMijgJBVV95cUxOZnV2dUNPeWhJUUpmSk9DaEJUMmxvYk1HV0lJekt6Z1BzSFRMRGpvdjNjdnF6bnlKVXR1V1hkT0JwdjByWGY1b01HcWdRT1hmQTk3QVdIYjEyVFJlaTFYYV9EbFVLSWJEY01SUi1pN2poT0NOSUx5ak5JdVlxTEdZZTVlLU1BSFJLbkFLWlhTaTdreEcwU2xaNDlXMFYyQUl4M0pxRmI5ejdaa3BZbUpiWGFBS0xaWUQwSWNnR0hFMUZKQU1IekpOWXU4UVc4OVZlTkdzdE80NFhnamdFcXJneFlfWkR1VnJqRnJaUS1UQl93dVFzdmhkcVpmWEZtY3doc1NsbUpaWkptWUxrblE?oc=5)
+
+2026-12-17 <span class="news-indication-tag">chronic obstructive pulmonary disease</span>
+
+<span class="news-basis">Link: “chronic obstructive pulmonary disease” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMijgJBVV95cUxOZnV2dUNPeWhJUUpmSk9DaEJUMmxvYk1HV0lJekt6Z1BzSFRMRGpvdjNjdnF6bnlKVXR1V1hkT0JwdjByWGY1b01HcWdRT1hmQTk3QVdIYjEyVFJlaTFYYV9EbFVLSWJEY01SUi1pN2poT0NOSUx5ak5JdVlxTEdZZTVlLU1BSFJLbkFLWlhTaTdreEcwU2xaNDlXMFYyQUl4M0pxRmI5ejdaa3BZbUpiWGFBS0xaWUQwSWNnR0hFMUZKQU1IekpOWXU4UVc4OVZlTkdzdE80NFhnamdFcXJneFlfWkR1VnJqRnJaUS1UQl93dVFzdmhkcVpmWEZtY3doc1NsbUpaWkptWUxrblE?oc=5)
+
+---
+
 ### [MHRA recalls asthma and COPD tablets over seizure 'increased risk' - The Mirror](https://news.google.com/rss/articles/CBMihAFBVV95cUxPcGFyTk5VVWpqTjdpV2l5SEZTQklkZG5PbVF0ek5uQlhXM0pYanVaYUpuYWEyUU5lUGprWmxaRHVCOU5SRFk3d2FfbzRFMXdpdkRvZUR5S2dvejdILWhpd2dfaW55Y2VWeFZQTEJRblVPTXVNbzRaNEo5cnJobzg3VVZvaTk?oc=5)
 
 2026-12-17 <span class="news-indication-tag">COPD</span> <span class="news-indication-tag">asthma</span>
@@ -91,6 +111,16 @@ Source: [The Mirror](https://news.google.com/rss/articles/CBMihAFBVV95cUxPcGFyTk
 <span class="news-basis">Link: “COPD” → original (approved) indication</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxNUVBSNDVPVkZwaG5fb2hiSUI3YW9lclozeEU4UGxIbnlPbDFocVAxa3FZNHozX3FLUXU5MW5pSVV3U3ptSFRFSmNqMUdjSE43ZVd3SmtjU0NKbEo2R1BYTnJlVGJXVjlaMTh5X241V1d4SWlWQWppemh2YURCTi05a2lMZTRrclF0TzBmTHBrN1FKWXJ3R3UtM3RVSlE0WmlJbllHOUlPWm9rVHFUaDBYS2xQOWtvVFYzck96SjZmMWE3M0J1ZlVCOG13?oc=5)
+
+---
+
+### [The Year COPD Biologics Stopped Being Simple - HCP Live](https://news.google.com/rss/articles/CBMifkFVX3lxTE1IQjdmdmVPaG5xcEZwaDhteVU5a0NJeUVxbm8wdmZGeG1YWkZIQmZZbERhNDlVYzlMR0dURnY4MEFrcWd1ZTJKWEo0TFdGdkMwZXVLUC1JZW1NQWc5bkNFM3p1MEdZUVF4UW5OeE9yRGJOb2hZbVVlaGN4dGpyUQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">COPD</span>
+
+<span class="news-basis">Link: “COPD” → original (approved) indication</span>
+
+Source: [HCP Live](https://news.google.com/rss/articles/CBMifkFVX3lxTE1IQjdmdmVPaG5xcEZwaDhteVU5a0NJeUVxbm8wdmZGeG1YWkZIQmZZbERhNDlVYzlMR0dURnY4MEFrcWd1ZTJKWEo0TFdGdkMwZXVLUC1JZW1NQWc5bkNFM3p1MEdZUVF4UW5OeE9yRGJOb2hZbVVlaGN4dGpyUQ?oc=5)
 
 ---
 

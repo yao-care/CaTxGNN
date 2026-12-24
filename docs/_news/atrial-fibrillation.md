@@ -3,9 +3,9 @@ layout: default
 title: "irregular heartbeat (atrial fibrillation) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about irregular heartbeat (atrial fibrillation). 4 articles, 4 related drugs."
+description: "Health news about irregular heartbeat (atrial fibrillation). 6 articles, 4 related drugs."
 permalink: /news/atrial-fibrillation/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-24
 ---
 
 # irregular heartbeat (atrial fibrillation) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="What news is there about irregular heartbeat (atrial fibrillation)?">
-<strong>irregular heartbeat (atrial fibrillation)</strong> currently has <strong>4 news articles</strong> and 4 related drugs.
+<strong>irregular heartbeat (atrial fibrillation)</strong> currently has <strong>6 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,23 @@ This page brings together the latest health news about “irregular heartbeat”
 </ul>
 </div>
 
-## Related News (4)
+## Related News (6)
+
+### [When Atrial Fibrillation Conceals an Infiltrative Substrate: Unveiling Clinically Silent Transthyretin Amyloid Cardiomyopathy](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQZFQ5WGp3R1hpNFR6VEpkVFBkTGN1Tk1SeW14WW9wWlZPSEJMYmpFcmMwNkFMQ1lQUlNraVh5YVRZYm5jaU9vYzlOUG1oT3VJRGVQQndud2J0QzIwblZrZXBCZy1kM2tZcENQRU01ekl2M0J3YlVocWpRSVMxRkZoUGV2Vml4YThIc3RIZDhxOTBIMW1DQ1V3UEw4S1lrRHhwbkJ4a2FrZGNIR1ZUZXRISHVYLVdTRElJbk9VdWFJR19uczZSNEdKTi1MQkozYWxfdWxDeGhmWEJjMERBWmZYZTJZLXFBdll6d2dsdGt3ek45c2ZndEE?oc=5)
+
+2026-12-24
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQZFQ5WGp3R1hpNFR6VEpkVFBkTGN1Tk1SeW14WW9wWlZPSEJMYmpFcmMwNkFMQ1lQUlNraVh5YVRZYm5jaU9vYzlOUG1oT3VJRGVQQndud2J0QzIwblZrZXBCZy1kM2tZcENQRU01ekl2M0J3YlVocWpRSVMxRkZoUGV2Vml4YThIc3RIZDhxOTBIMW1DQ1V3UEw4S1lrRHhwbkJ4a2FrZGNIR1ZUZXRISHVYLVdTRElJbk9VdWFJR19uczZSNEdKTi1MQkozYWxfdWxDeGhmWEJjMERBWmZYZTJZLXFBdll6d2dsdGt3ek45c2ZndEE?oc=5)
+
+---
+
+### [Recurring Heart Palpitations May Signal Arrhythmia, Including Atrial Fibrillation and Stroke Risk](https://news.google.com/rss/articles/CBMiigFBVV95cUxPbEtkS3lFVk5aaEVMVFNOQjhHa1dEWk1jbThwYUtja19sSDJaS3N0OVFKZ01tOTZ5ODJnRUNaY0lmWjdJU2NSZTIyd21MaHZ3ZUJ6LXgxdmVCMHhGd29tdkFsaHA5Q1hHVVVwa2VXVHhKd2IxcmVZT24xNklIY1BYNU1WVW9uSlhnekE?oc=5)
+
+2026-12-21
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxPbEtkS3lFVk5aaEVMVFNOQjhHa1dEWk1jbThwYUtja19sSDJaS3N0OVFKZ01tOTZ5ODJnRUNaY0lmWjdJU2NSZTIyd21MaHZ3ZUJ6LXgxdmVCMHhGd29tdkFsaHA5Q1hHVVVwa2VXVHhKd2IxcmVZT24xNklIY1BYNU1WVW9uSlhnekE?oc=5)
+
+---
 
 ### [One-Day Heart Monitoring Found Atrial Fibrillation in 1.4% After Stroke](https://news.google.com/rss/articles/CBMimwFBVV95cUxPNjVjMm9wN1VIeXdaLU9XekZfLW9EY3hDOHlPWFNFMGJZTHZueGgxWTViTXZfWWRwRnlIdW4yOW9TZVo0V0NBQnZXOFBOeGE0ZVRYTzY5enVkRFpCRjRIclVXbW1TSHlRTzRmVm5rMC1nWFRfRDREUjhOaHFnM2Z1SGwzNHBoc0tKdEpucVVlV0VIbDhlMHYzWS1vRQ?oc=5)
 

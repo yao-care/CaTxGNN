@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Alitretinoin. 10 predicted indications."
 permalink: /news/alitretinoin/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Alitretinoin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Alitretinoin?">
-<strong>Alitretinoin</strong> currently has <strong>15 news articles</strong>, with 10 predicted indications.
+<strong>Alitretinoin</strong> currently has <strong>18 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ This page combines the AI-predicted indications for Alitretinoin with the latest
 <p><a href="{{ '/drugs/alitretinoin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (15)
+## Related News (18)
+
+### [Palmoplantar Pustulosis Differential Diagnosis: Tinea, Eczema, and ACH - HCP Live](https://news.google.com/rss/articles/CBMinAFBVV95cUxOUnozd0NCSjlWdDE3MzNzMTZkTnY3aWtMNHN3UGNyN2FxXzZNWGtCVDdVUWVBMkt6ejFnZ3hhM1prb3RzTzZybkpORVp0cHdfWng4a1JaNGpGZ0plX1o3Y2tTbWxIc0pUbnBldVVpYzJYeFRmclo4bnhYdGJGYjB3Y25SVUdtVVE4MEZNeW1hZ0kzclVYZ19qaVRzN1Y?oc=5)
+
+2026-12-23 <span class="news-indication-tag">eczema</span>
+
+<span class="news-basis">Link: “eczema” → original (approved) indication</span>
+
+Source: [HCP Live](https://news.google.com/rss/articles/CBMinAFBVV95cUxOUnozd0NCSjlWdDE3MzNzMTZkTnY3aWtMNHN3UGNyN2FxXzZNWGtCVDdVUWVBMkt6ejFnZ3hhM1prb3RzTzZybkpORVp0cHdfWng4a1JaNGpGZ0plX1o3Y2tTbWxIc0pUbnBldVVpYzJYeFRmclo4bnhYdGJGYjB3Y25SVUdtVVE4MEZNeW1hZ0kzclVYZ19qaVRzN1Y?oc=5)
+
+---
+
+### [Adults With Atopic Dermatitis Had More Positive Patch Reactions in Study](https://news.google.com/rss/articles/CBMingFBVV95cUxOLVlxNWwzLUl6dnduX1JrNUtIV3NaZ0g2ekZzWjRQU3AxblFyY3UxUDhXRVl2dXlwVlJGNzBQbURPaFpCd2VRTXhwWXU2bWV2Y0F1VENJejh5YTVLOEJTUGZZQ2xlemRRSTBQS2NCMzZWdGhwcUlXZzRSckFuelFwVHZCb0JGTHRYTDU0YWxrdjVUc0xYdWxEbnI0dFF1dw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “atopic dermatitis” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMingFBVV95cUxOLVlxNWwzLUl6dnduX1JrNUtIV3NaZ0g2ekZzWjRQU3AxblFyY3UxUDhXRVl2dXlwVlJGNzBQbURPaFpCd2VRTXhwWXU2bWV2Y0F1VENJejh5YTVLOEJTUGZZQ2xlemRRSTBQS2NCMzZWdGhwcUlXZzRSckFuelFwVHZCb0JGTHRYTDU0YWxrdjVUc0xYdWxEbnI0dFF1dw?oc=5)
+
+---
 
 ### [Active-Ingredient Emollient Improved Local Atopic Dermatitis Scores](https://news.google.com/rss/articles/CBMilwFBVV95cUxPVkZvSHVRbWdtaWFQY01KZW9Mdk02ZG4ySmZ0UGI5dGVNRUhObGlpR05sdkFmSHdvZWpzQnRpaEE2elp6cW5yVlJKd0EwVGFYVnkzMDhfZlhjTzlNRVBUdWhEQWNsZmZ4OWVBMFZsWlQ1WUpNWFFyM005V1FIck5pWlRNTFJJcnhsODNLWkxFYWQzRlpfMmFB?oc=5)
 
@@ -61,6 +81,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxPV
 <span class="news-basis">Link: “atopic dermatitis” → original (approved) indication</span>
 
 Source: [Yahoo News Singapore](https://news.google.com/rss/articles/CBMigwFBVV95cUxPTUYyY3o1cmYwTFlkLThmampqV2pDOEZiSlhva2w3UVZTLVhmWGtuUWpjdldQcENBM0Q0ZVdTSVIwdWZ4TlFaa1VSX3BwVTJNYzAwVTA5Mkh4enh0M1lKS3hoV24yakhjNnl5bV9ldlhVWlczanQ2akJ4V1o3OGFRNDhFbw?oc=5)
+
+---
+
+### [FDA says start with pediatric patients in atopic dermatitis trials - Dermatology Times](https://news.google.com/rss/articles/CBMinAFBVV95cUxQMjBwRW1sWmM4STF2NEE3VDN6MzNKbENPeV9MeE1aaGZpUmJhRnRhX1l5VEVRM1VtRl9uckh4OHZSRDdEMWVQOTBjdzBYZWZhM3p4NUhSZ0oyMklMaTBFSXl0a3FFMFU2MzYtZUx2eVNGN2FSN1FQT3U5c2xsWWtwUzdLOTFXTFJ2VUdGX2xMeHYyWHZncU1sNGZVLUk?oc=5)
+
+2026-12-21 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Link: “atopic dermatitis” → original (approved) indication</span>
+
+Source: [Dermatology Times](https://news.google.com/rss/articles/CBMinAFBVV95cUxQMjBwRW1sWmM4STF2NEE3VDN6MzNKbENPeV9MeE1aaGZpUmJhRnRhX1l5VEVRM1VtRl9uckh4OHZSRDdEMWVQOTBjdzBYZWZhM3p4NUhSZ0oyMklMaTBFSXl0a3FFMFU2MzYtZUx2eVNGN2FSN1FQT3U5c2xsWWtwUzdLOTFXTFJ2VUdGX2xMeHYyWHZncU1sNGZVLUk?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Doxycycline. 10 predicted indications."
 permalink: /news/doxycycline/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-23
 ---
 
 # Doxycycline News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Doxycycline?">
-<strong>Doxycycline</strong> currently has <strong>21 news articles</strong>, with 10 predicted indications.
+<strong>Doxycycline</strong> currently has <strong>22 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Doxycycline with the latest 
 <p><a href="{{ '/drugs/doxycycline/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (21)
+## Related News (22)
+
+### [Persistent Ear Itching Reveals Ear Mites in 63-Year-Old Man, Raising Otitis Externa Risk](https://news.google.com/rss/articles/CBMiigFBVV95cUxNcHFTWlBndlFvZjJobnF4NkQzaWl3Vmg0M1Vvc2tJRHM2UjdTTlA2eE9wSDRMYXFjaWJvb2MxcTFuTUlBTGF2Qjh3T3BJdlU4RmcyNTRydUVnSExrVVQtWWJfVUp6cGxLenV6WGw4ejR1dzE0N09pV3RmcjdULXdnWDFlS0ZqVzBid0E?oc=5)
+
+2026-12-23 <span class="news-indication-tag">otitis externa</span>
+
+<span class="news-basis">Link: “otitis externa” → predicted indication “otitis externa” (L5)</span>
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxNcHFTWlBndlFvZjJobnF4NkQzaWl3Vmg0M1Vvc2tJRHM2UjdTTlA2eE9wSDRMYXFjaWJvb2MxcTFuTUlBTGF2Qjh3T3BJdlU4RmcyNTRydUVnSExrVVQtWWJfVUp6cGxLenV6WGw4ejR1dzE0N09pV3RmcjdULXdnWDFlS0ZqVzBid0E?oc=5)
+
+---
 
 ### [Digital Acrocyanosis, Reactive Arthritis, and Organizing Pneumonia With Fibrotic Progression Associated With Mycoplasma pneumoniae: A Case Report](https://news.google.com/rss/articles/CBMipwJBVV95cUxOTk90UGYwMzdKcDZLY3VqMlI5MERsZGhxUW5LVnB5ZVhIVmtJZ1JtTHJlTlF0WFFFdHlEQktfSXFPbVRfNGhfMFpvRV9nVHRWUTRQMEN0MlN4OHduRjJpUkVHNnpyaFhONW5jc2RNQUdYRTdFdlpGaUY2cjZNQmJsNmNwc2hyTFEwVm4tN21XVnNhQThQdThLa1VrWnBPUFFJajdyOHU2Z3NOYXlJZ0s1cVduSV91LUloUjhlZUVnX2VlRTlaSVFkQTB6bTlpNXVHSzNuR3pWZ2pLeTQ0bjBGT19mVUZsQ0VUa2p4NGFheGhnSXdNSGotOE1VUll5akpibXR6NGwyYm9SMVk0MVRoS0ZvRTI5ZjlwLWZFeWRFTlR3YkRoejNz?oc=5)
 

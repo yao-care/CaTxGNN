@@ -3,9 +3,9 @@ layout: default
 title: "dementia (Alzheimer disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about dementia (Alzheimer disease). 34 articles, 2 related drugs."
+description: "Health news about dementia (Alzheimer disease). 35 articles, 2 related drugs."
 permalink: /news/alzheimer-disease/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # dementia (Alzheimer disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about dementia (Alzheimer disease)?">
-<strong>dementia (Alzheimer disease)</strong> currently has <strong>34 news articles</strong> and 2 related drugs.
+<strong>dementia (Alzheimer disease)</strong> currently has <strong>35 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “dementia” and lists 
 </ul>
 </div>
 
-## Related News (34)
+## Related News (35)
+
+### [CSF Tau Markers Track Faster Memory Decline in Two Dementia Groups](https://news.google.com/rss/articles/CBMilgFBVV95cUxPeGNZRHUwTUxKbjFXWFRvTmpfUTRXNl85Vzh4TVU2djBuOXlaNHpkRVdWb1Bmb28tLV90Y0VGTHBocDV5NXU0eFYtLU9icDFjVDgtMkE0Si0yVUNtb05nbWM3MmZiMjYwRjAzbE1Mb0ZLbnJ2SUtBdlJQRGxMN0dVOEMtTEZENWktNi0wQUpzMDZBY3ZuN3c?oc=5)
+
+2026-12-23
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilgFBVV95cUxPeGNZRHUwTUxKbjFXWFRvTmpfUTRXNl85Vzh4TVU2djBuOXlaNHpkRVdWb1Bmb28tLV90Y0VGTHBocDV5NXU0eFYtLU9icDFjVDgtMkE0Si0yVUNtb05nbWM3MmZiMjYwRjAzbE1Mb0ZLbnJ2SUtBdlJQRGxMN0dVOEMtTEZENWktNi0wQUpzMDZBY3ZuN3c?oc=5)
+
+---
 
 ### [Losing muscle as you age could signal a 42% higher risk of dementia - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE1DVnVqZnduLTdPSWVoWHI0aW15dEpYYi1SWWtaV2FZVEQxajdnWXZCU3EwakVnNl9uNTJ0RHFOZmF6bmVhUTRFdmJPekJOUVY3SFJqdy1JRUM2OHZiRFlrZE5PM2xkNlhOMnFwWEwzdw?oc=5)
 

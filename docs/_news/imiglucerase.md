@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Imiglucerase. 5 predicted indications."
 permalink: /news/imiglucerase/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-24
 ---
 
 # Imiglucerase News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Imiglucerase?">
-<strong>Imiglucerase</strong> currently has <strong>1 news articles</strong>, with 5 predicted indications.
+<strong>Imiglucerase</strong> currently has <strong>2 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ This page combines the AI-predicted indications for Imiglucerase with the latest
 <p><a href="{{ '/drugs/imiglucerase/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [CESD, Red Deer Catholic seek permission to display Treaty, Métis, world flags - The Albertan](https://news.google.com/rss/articles/CBMixAFBVV95cUxNaFh2NTNuQy1NcGg3cWg4TGdYTXdDTGstUUlCS0h4LUkySDZ2MkxYRGxtUUs5eGtYeHViUndSNHlOeFRIU3MyTWxha0tTVXM0aWdiMXpoZVhmaXFpSGctN1laVlo0SkJRb0VySnlEdHVWRFh1Wm4tODFKTkxpOWpNcW85TkgxZ2hTZmZVZVEtUmVRRV9reG8ycWpndjM4MC1iU3JEQm4zNlU3bmpmaEd2eDlrY1d5cUlfa3ZCWWU1Rlp3VjQ4?oc=5)
+
+2026-12-22 <span class="news-indication-tag">CESD</span>
+
+<span class="news-basis">Link: “CESD” → predicted indication “cholesteryl ester storage disease” (L5)</span>
+
+Source: [The Albertan](https://news.google.com/rss/articles/CBMixAFBVV95cUxNaFh2NTNuQy1NcGg3cWg4TGdYTXdDTGstUUlCS0h4LUkySDZ2MkxYRGxtUUs5eGtYeHViUndSNHlOeFRIU3MyTWxha0tTVXM0aWdiMXpoZVhmaXFpSGctN1laVlo0SkJRb0VySnlEdHVWRFh1Wm4tODFKTkxpOWpNcW85TkgxZ2hTZmZVZVEtUmVRRV9reG8ycWpndjM4MC1iU3JEQm4zNlU3bmpmaEd2eDlrY1d5cUlfa3ZCWWU1Rlp3VjQ4?oc=5)
+
+---
 
 ### [Lysosomal Acid Lipase Deficiency (LAL-D) Treatment Market in Mexico: Size, Trends and Forecast to 2035](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNnNtYU82aUpLSTF4Nng4cW1kSFlDSVk5UTlGc1hCVFpiVVVBOEIzY3RmM190NENNdEx1YS1lVkpkWXBxWGYyclRvTWpPWGtCSUxQM0pkZmVpNFI0NlJfYVZQQlNLRXFhbDVIVUZNb0FwSkdSYVo4Q0FGUHM0TTlPN0swb0V1ZjhlQlpKWmFKX1pYVFE1Z2wyaDA3RFpzcDYzd1MtSjM5MmtNc1F6MU1Nbl9aRWRld3FOdVVDMG9VWHJwUDd2NE1QMnpRdGtrZFFyT0E?oc=5)
 

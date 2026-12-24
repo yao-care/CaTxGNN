@@ -3,9 +3,9 @@ layout: default
 title: "depression News"
 parent: Health News
 nav_exclude: true
-description: "Health news about depression. 15 articles, 2 related drugs."
+description: "Health news about depression. 16 articles, 2 related drugs."
 permalink: /news/depression/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # depression News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about depression?">
-<strong>depression</strong> currently has <strong>15 news articles</strong> and 2 related drugs.
+<strong>depression</strong> currently has <strong>16 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “depression” and list
 </ul>
 </div>
 
-## Related News (15)
+## Related News (16)
+
+### [Measuring Gene Expression in Parkinson's Patients With Depression](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSm9QNHZzOUJxR2hLOXNNd1RObTc1Sk1Kak1xdldoSzViQ3ozYmZiR2RfUlIyWEJuRVVVQlE5ZzJ4WHdrc2VYT3BUdUI2Ml84SUV0M2x1eThlMkRFMmhvX2o5RnRvNUR3S3E5ZlpmWU5pV2ZvN1VCQ3hRVDk5aTJNYjl1Q1dqUzJBZW9iYlRWNEdhemh3dWlvTTZWMkhVMGtFOU5OX2ZLTktkd9IBrwFBVV95cUxQdGhjUHo3QTNSNk5fNWVZMFRxYll5ZUNydUxYdklYbzd5QWg3UjFpY2Y1emEzdDZxNnhwV2w4S2ZJOWlrMkpYRjc4SmNESGlxNWgwOXltZ0tvTzdRUEg3enZBMXFLNkFjQTJ0alFGY3hIMnU3VWJKQ2NaRXJDblZLT0lyRHlVX2RFOTRscTBqQUJNZ1VCSjVHYl8xQUg4REc0RUV1U0lNTWtyUl91cWlZ?oc=5)
+
+2026-12-22
+
+Source: [Labroots](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSm9QNHZzOUJxR2hLOXNNd1RObTc1Sk1Kak1xdldoSzViQ3ozYmZiR2RfUlIyWEJuRVVVQlE5ZzJ4WHdrc2VYT3BUdUI2Ml84SUV0M2x1eThlMkRFMmhvX2o5RnRvNUR3S3E5ZlpmWU5pV2ZvN1VCQ3hRVDk5aTJNYjl1Q1dqUzJBZW9iYlRWNEdhemh3dWlvTTZWMkhVMGtFOU5OX2ZLTktkd9IBrwFBVV95cUxQdGhjUHo3QTNSNk5fNWVZMFRxYll5ZUNydUxYdklYbzd5QWg3UjFpY2Y1emEzdDZxNnhwV2w4S2ZJOWlrMkpYRjc4SmNESGlxNWgwOXltZ0tvTzdRUEg3enZBMXFLNkFjQTJ0alFGY3hIMnU3VWJKQ2NaRXJDblZLT0lyRHlVX2RFOTRscTBqQUJNZ1VCSjVHYl8xQUg4REc0RUV1U0lNTWtyUl91cWlZ?oc=5)
+
+---
 
 ### [Winter depression: Psychiatrist lists signs that set seasonal affective disorder apart from usual low mood](https://news.google.com/rss/articles/CBMiygFBVV95cUxNWlFrUEYzZmtDcXUyY2g4U1VuYjZtSmdoT19zNkVnaHVwZlkyXzUxWTdjamRSR0oxRDJRMzVfMVJwUjF3UUJCQVFmUDZWUjNTVHoxQmRiZ2dkdXlwYXQzbU14ODJPb19kQzNYWFprY3NCOEptOXgtd085RENNb2M2VlFsZi10STAyRWV3b2c0XzBoVHNkRFhEb2JJdTlOVWVnZV9UWDNSVmhYcXBPUXhNVldMMGViWjB0UXJ0NldOZzhvOE9sbFZkd1N30gHPAUFVX3lxTE1UYmthREVBQUhwUEpPMHZaTmlwV052S0NVQUJHcVEwUDU0TTl4UHI2cjBzUE1JcHVGSzE0YUhRdENpdmE4em80SWdxTk5LVTlNU09yT1dSbjNNZDhwY25CMl9jWlhjSnp6WGtleGRPTTJVZVNhUkNqbmlMYk5KZ2MzcHZ6SndGVjIzMVFqdmo0Q1pkajVGNFNGMHpWMkt2Z1U1MEhuU2RvYTBUeHNocVgyMFV1MHA1aHVYSy02NHlmUnFmamExOF9JZWNOMEtzQQ?oc=5)
 

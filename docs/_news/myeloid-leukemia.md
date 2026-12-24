@@ -3,7 +3,7 @@ layout: default
 title: "myeloid leukemia News"
 parent: Health News
 nav_exclude: true
-description: "Health news about myeloid leukemia. 8 articles, 12 related drugs."
+description: "Health news about myeloid leukemia. 8 articles, 11 related drugs."
 permalink: /news/myeloid-leukemia/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about myeloid leukemia?">
-<strong>myeloid leukemia</strong> currently has <strong>8 news articles</strong> and 12 related drugs.
+<strong>myeloid leukemia</strong> currently has <strong>8 news articles</strong> and 11 related drugs.
 </p>
 
 <div class="key-takeaway">

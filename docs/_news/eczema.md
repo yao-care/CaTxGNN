@@ -3,9 +3,9 @@ layout: default
 title: "atopic dermatitis (eczema) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about atopic dermatitis (eczema). 14 articles, 6 related drugs."
+description: "Health news about atopic dermatitis (eczema). 17 articles, 6 related drugs."
 permalink: /news/eczema/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # atopic dermatitis (eczema) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about atopic dermatitis (eczema)?">
-<strong>atopic dermatitis (eczema)</strong> currently has <strong>14 news articles</strong> and 6 related drugs.
+<strong>atopic dermatitis (eczema)</strong> currently has <strong>17 news articles</strong> and 6 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,23 @@ This page brings together the latest health news about “atopic dermatitis” a
 </ul>
 </div>
 
-## Related News (14)
+## Related News (17)
+
+### [Palmoplantar Pustulosis Differential Diagnosis: Tinea, Eczema, and ACH - HCP Live](https://news.google.com/rss/articles/CBMinAFBVV95cUxOUnozd0NCSjlWdDE3MzNzMTZkTnY3aWtMNHN3UGNyN2FxXzZNWGtCVDdVUWVBMkt6ejFnZ3hhM1prb3RzTzZybkpORVp0cHdfWng4a1JaNGpGZ0plX1o3Y2tTbWxIc0pUbnBldVVpYzJYeFRmclo4bnhYdGJGYjB3Y25SVUdtVVE4MEZNeW1hZ0kzclVYZ19qaVRzN1Y?oc=5)
+
+2026-12-23
+
+Source: [HCP Live](https://news.google.com/rss/articles/CBMinAFBVV95cUxOUnozd0NCSjlWdDE3MzNzMTZkTnY3aWtMNHN3UGNyN2FxXzZNWGtCVDdVUWVBMkt6ejFnZ3hhM1prb3RzTzZybkpORVp0cHdfWng4a1JaNGpGZ0plX1o3Y2tTbWxIc0pUbnBldVVpYzJYeFRmclo4bnhYdGJGYjB3Y25SVUdtVVE4MEZNeW1hZ0kzclVYZ19qaVRzN1Y?oc=5)
+
+---
+
+### [Adults With Atopic Dermatitis Had More Positive Patch Reactions in Study](https://news.google.com/rss/articles/CBMingFBVV95cUxOLVlxNWwzLUl6dnduX1JrNUtIV3NaZ0g2ekZzWjRQU3AxblFyY3UxUDhXRVl2dXlwVlJGNzBQbURPaFpCd2VRTXhwWXU2bWV2Y0F1VENJejh5YTVLOEJTUGZZQ2xlemRRSTBQS2NCMzZWdGhwcUlXZzRSckFuelFwVHZCb0JGTHRYTDU0YWxrdjVUc0xYdWxEbnI0dFF1dw?oc=5)
+
+2026-12-23
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMingFBVV95cUxOLVlxNWwzLUl6dnduX1JrNUtIV3NaZ0g2ekZzWjRQU3AxblFyY3UxUDhXRVl2dXlwVlJGNzBQbURPaFpCd2VRTXhwWXU2bWV2Y0F1VENJejh5YTVLOEJTUGZZQ2xlemRRSTBQS2NCMzZWdGhwcUlXZzRSckFuelFwVHZCb0JGTHRYTDU0YWxrdjVUc0xYdWxEbnI0dFF1dw?oc=5)
+
+---
 
 ### [Active-Ingredient Emollient Improved Local Atopic Dermatitis Scores](https://news.google.com/rss/articles/CBMilwFBVV95cUxPVkZvSHVRbWdtaWFQY01KZW9Mdk02ZG4ySmZ0UGI5dGVNRUhObGlpR05sdkFmSHdvZWpzQnRpaEE2elp6cW5yVlJKd0EwVGFYVnkzMDhfZlhjTzlNRVBUdWhEQWNsZmZ4OWVBMFZsWlQ1WUpNWFFyM005V1FIck5pWlRNTFJJcnhsODNLWkxFYWQzRlpfMmFB?oc=5)
 
@@ -49,6 +65,14 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxPV
 2026-12-21
 
 Source: [Yahoo News Singapore](https://news.google.com/rss/articles/CBMigwFBVV95cUxPTUYyY3o1cmYwTFlkLThmampqV2pDOEZiSlhva2w3UVZTLVhmWGtuUWpjdldQcENBM0Q0ZVdTSVIwdWZ4TlFaa1VSX3BwVTJNYzAwVTA5Mkh4enh0M1lKS3hoV24yakhjNnl5bV9ldlhVWlczanQ2akJ4V1o3OGFRNDhFbw?oc=5)
+
+---
+
+### [FDA says start with pediatric patients in atopic dermatitis trials - Dermatology Times](https://news.google.com/rss/articles/CBMinAFBVV95cUxQMjBwRW1sWmM4STF2NEE3VDN6MzNKbENPeV9MeE1aaGZpUmJhRnRhX1l5VEVRM1VtRl9uckh4OHZSRDdEMWVQOTBjdzBYZWZhM3p4NUhSZ0oyMklMaTBFSXl0a3FFMFU2MzYtZUx2eVNGN2FSN1FQT3U5c2xsWWtwUzdLOTFXTFJ2VUdGX2xMeHYyWHZncU1sNGZVLUk?oc=5)
+
+2026-12-21
+
+Source: [Dermatology Times](https://news.google.com/rss/articles/CBMinAFBVV95cUxQMjBwRW1sWmM4STF2NEE3VDN6MzNKbENPeV9MeE1aaGZpUmJhRnRhX1l5VEVRM1VtRl9uckh4OHZSRDdEMWVQOTBjdzBYZWZhM3p4NUhSZ0oyMklMaTBFSXl0a3FFMFU2MzYtZUx2eVNGN2FSN1FQT3U5c2xsWWtwUzdLOTFXTFJ2VUdGX2xMeHYyWHZncU1sNGZVLUk?oc=5)
 
 ---
 

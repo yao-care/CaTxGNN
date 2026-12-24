@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Telmisartan. 9 predicted indications."
 permalink: /news/telmisartan/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-23
 ---
 
 # Telmisartan News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Telmisartan with the latest 
 
 ## Related News (50)
 
+### [Idiopathic Intracranial Hypertension Initially Suspected to Be Vogt-Koyanagi-Harada Disease](https://news.google.com/rss/articles/CBMiygFBVV95cUxQcGtETDhKVDJ5eG44N1hodnYtT3JuSVBaNm54R0w5RWt6RjdKUVlocnNzazgwSjFPRS1ndnFKUjdTd29hQXIzNGxTbXlBOTMzYzlXNWF1SXdJRWFpa29JSDlSTGk5emd0eXpxWlBLSWhRUUpteUJ2N2c3OHJVNG41dGdXMGVJWGstUFhkUUxFOWlNRmxZcUpoQlR0LVE3aGNpbVdsSjFaam5JVFpHRzVwQW5WbERUTExhNW45S2NCczNGWGRNT1l1QmVB?oc=5)
+
+2026-12-23 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMiygFBVV95cUxQcGtETDhKVDJ5eG44N1hodnYtT3JuSVBaNm54R0w5RWt6RjdKUVlocnNzazgwSjFPRS1ndnFKUjdTd29hQXIzNGxTbXlBOTMzYzlXNWF1SXdJRWFpa29JSDlSTGk5emd0eXpxWlBLSWhRUUpteUJ2N2c3OHJVNG41dGdXMGVJWGstUFhkUUxFOWlNRmxZcUpoQlR0LVE3aGNpbVdsSjFaam5JVFpHRzVwQW5WbERUTExhNW45S2NCczNGWGRNT1l1QmVB?oc=5)
+
+---
+
 ### [Heart Strain Improved After Vasospastic Angina Treatment in Pilot Study](https://news.google.com/rss/articles/CBMinAFBVV95cUxObzQySGh0RjIyMVpFd1FXOTBnVFVwQk1LSWJnbl9TMlhwVUFieXh1X2tOUDdoRWYya3B5T05MRlNhWHR3aWZRSlVubUlLSWJrZDBtLW1rTW9LWldobVQxY1hNQWMtc2VqMjBFQ1RIa3A2dDVHek9FcjduNGlCc2hWT2VpV2IzMklRN3VhTEhVa0FKUHA2RmhOb1FVdDA?oc=5)
 
 2026-12-21 <span class="news-indication-tag">vasospastic angina</span>
@@ -50,6 +60,16 @@ This page combines the AI-predicted indications for Telmisartan with the latest 
 <span class="news-basis">Link: “vasospastic angina” → predicted indication “Prinzmetal angina” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxObzQySGh0RjIyMVpFd1FXOTBnVFVwQk1LSWJnbl9TMlhwVUFieXh1X2tOUDdoRWYya3B5T05MRlNhWHR3aWZRSlVubUlLSWJrZDBtLW1rTW9LWldobVQxY1hNQWMtc2VqMjBFQ1RIa3A2dDVHek9FcjduNGlCc2hWT2VpV2IzMklRN3VhTEhVa0FKUHA2RmhOb1FVdDA?oc=5)
+
+---
+
+### [Influencer’s Vitamin K Claims Influenced Mother to Refuse Newborn Shot Before Baby Developed Brain Bleed](https://news.google.com/rss/articles/CBMiygFBVV95cUxNOHQ4NmVlb2xWYUh3X1BGSHJPNVN4R3Zqcms1REE4VG10ZnZRUUt0V0hqcVNiWG5uTlhOYjN2U0p0YmJhVTZyQzJhRGVGRGs4VTJWaDl1ZEFUUUNBbXdDN1h2OGNNWHdLNGZkT0w4ZU5KRGZNaW4xOGkzNlRCVm5CYzdRa1J0cGtTaHJZeXhpc2hCU1VqMEhGMmtIYXpMQ2J0U1VqdUYtVDhVRV9sZmgtY183VS1fUlZ5RWFVOTFVUHE3emhMX1kwT1F3?oc=5)
+
+2026-12-20 <span class="news-indication-tag">brain bleed</span>
+
+<span class="news-basis">Link: “brain bleed” → predicted indication “intracerebral hemorrhage” (L5)</span>
+
+Source: [SSBCrack](https://news.google.com/rss/articles/CBMiygFBVV95cUxNOHQ4NmVlb2xWYUh3X1BGSHJPNVN4R3Zqcms1REE4VG10ZnZRUUt0V0hqcVNiWG5uTlhOYjN2U0p0YmJhVTZyQzJhRGVGRGs4VTJWaDl1ZEFUUUNBbXdDN1h2OGNNWHdLNGZkT0w4ZU5KRGZNaW4xOGkzNlRCVm5CYzdRa1J0cGtTaHJZeXhpc2hCU1VqMEhGMmtIYXpMQ2J0U1VqdUYtVDhVRV9sZmgtY183VS1fUlZ5RWFVOTFVUHE3emhMX1kwT1F3?oc=5)
 
 ---
 
@@ -550,26 +570,6 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE01amF3ck9SRk
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [Via Medica Journals](https://news.google.com/rss/articles/CBMiekFVX3lxTE43b1ZibHVfRlIxSjl2UnBocnJOLWVBd21NS0xfYU96d2dvVk16aDdBb3pUTGQ2OXdlZk1uemdiWnd2NVJVN2w5NjVKaFNVSFliY1ZUSS1FenJraVVNNU5EOVBScHVXMGMxbExGMWtUNXVTMDB3bTM4OWlB?oc=5)
-
----
-
-### [Adequate potassium intake reduces sodium levels in the body and lowers blood pressure, study finds - Medical Xpress](https://news.google.com/rss/articles/CBMiiAFBVV95cUxObFNHajI4cTNUaVE1aGc1bTU4TFFITlJ6d3g4QXR0TDFmdWVSRE9nVk5TcjdjRE5uQWluZURabV9iT25aVGNvUUNUZ1ZpRkpIMVFtU1YxdnFYOGV0YTdfdnJuVGJ1M2ZYYXdJbHl4ZUNJZWVwWTVVM21maDBIWVdDUTlLX25zcFl1?oc=5)
-
-2026-12-07 <span class="news-indication-tag">blood pressure</span>
-
-<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
-
-Source: [Medical Xpress](https://news.google.com/rss/articles/CBMiiAFBVV95cUxObFNHajI4cTNUaVE1aGc1bTU4TFFITlJ6d3g4QXR0TDFmdWVSRE9nVk5TcjdjRE5uQWluZURabV9iT25aVGNvUUNUZ1ZpRkpIMVFtU1YxdnFYOGV0YTdfdnJuVGJ1M2ZYYXdJbHl4ZUNJZWVwWTVVM21maDBIWVdDUTlLX25zcFl1?oc=5)
-
----
-
-### [Potassium supplements lowered blood pressure and muscle sodium in trial](https://news.google.com/rss/articles/CBMinAFBVV95cUxOSzNyRWxfWHVmNUVnMDZwN0lzZHhKbTlYakdkSEhINjBWVXU3OGFRWEVQenIyeTh5UjhyMkFkUWxxS0gyZGd2VENPc2xPRXV2ZzdZTndMeGVQd1BiYWI1emtRaThtQlFWVGc3bzRkNUFiLVZRZl83OW9EZXlSQW9SVUsxUnF5WHpiN2Y5ak1jelRtTkRIclV0bng5TDA?oc=5)
-
-2026-12-07 <span class="news-indication-tag">blood pressure</span>
-
-<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxOSzNyRWxfWHVmNUVnMDZwN0lzZHhKbTlYakdkSEhINjBWVXU3OGFRWEVQenIyeTh5UjhyMkFkUWxxS0gyZGd2VENPc2xPRXV2ZzdZTndMeGVQd1BiYWI1emtRaThtQlFWVGc3bzRkNUFiLVZRZl83OW9EZXlSQW9SVUsxUnF5WHpiN2Y5ak1jelRtTkRIclV0bng5TDA?oc=5)
 
 ---
 

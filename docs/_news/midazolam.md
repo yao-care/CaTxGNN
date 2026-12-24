@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Midazolam. 1 predicted indications."
 permalink: /news/midazolam/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Midazolam News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Midazolam?">
-<strong>Midazolam</strong> currently has <strong>31 news articles</strong>, with 1 predicted indications.
+<strong>Midazolam</strong> currently has <strong>32 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ This page combines the AI-predicted indications for Midazolam with the latest he
 <p><a href="{{ '/drugs/midazolam/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (31)
+## Related News (32)
+
+### [Maple Tree Counselling Expands Psychology Services in Hong Kong for ADHD, Autism, Anxiety and Trauma With Registered Psychologist Poh Wong - The Manila Times](https://news.google.com/rss/articles/CBMitAJBVV95cUxPeWlqbFc0RUtSWVgzMkpLbUF5b3R1WU5oYjB6QTRsSXBZYnFZVkRhTVdoaC1XSk5MRFpCR3dQVGR5YU9ZdDlvSTdYLUROWnVlNVNxZWhEcXpkSFhSbi1iTjNIOEhqLWVqb0dDb2NqU2dROHQyVHdyTExFbElLWDdMc1BaeUd5V19qUS01RHFKWDF6LVF0T0NqVkxSZ0M5SlJrMXJ1R2l3Y3NVY1ZNRmhlc2NyMURMc0VmZVd1Q0FVd3FtLWZ1d3o5ZlBzRVNpV2xVdUxuNGdqNXoxdXQ5RkllVzhIeFBQUjFkTFBNbW9VTEJobUMwS2xMNmdINmNKX3daZzBkQWNldkRwMGhYY3RVbVc4MTM1VTlUbWxuZlo5WjBVNmlIdU01SkVMaDFDR2hlQ2ZYeNIBugJBVV95cUxNbFBNNTRyUVpOU1NRbEl4NWEyb1JERDhieEgxRGc1MWZjM3YyWU92RHVlTU5Rd0hLV25OOGtwTEhCa0FSNFJyR2VBMTJxV210a1JvMkdvR19ZY0hzd0JzampXeDF2dkl6TXk5Q0NqcmZsY2lRVHpDdnBzbHB3NEtqb1ZMNEN6bzRLNDdidlJyaEZLbkVXX2QxZUpuM1JJRURoNHFUdW9zV0hPRk04d3ZuemdOeElYRm1LSk9YNUlMc0t6N2w3QmpSOW9hV2ZUaFVDTUhXUWxJaDJTdGc0SFBsUU5fQkJfQU5mRXNzZmlRUWFSU3k5OWo5NnlYNWs1bzJiSkR5WnFaVlhGTk1jeE1pN1c2SDVxQ3cteVVnN3laSFNobHRmNWlwTFh2QTBTeF9USGgxTXBxNTRKUQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">anxiety</span> <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [The Manila Times](https://news.google.com/rss/articles/CBMitAJBVV95cUxPeWlqbFc0RUtSWVgzMkpLbUF5b3R1WU5oYjB6QTRsSXBZYnFZVkRhTVdoaC1XSk5MRFpCR3dQVGR5YU9ZdDlvSTdYLUROWnVlNVNxZWhEcXpkSFhSbi1iTjNIOEhqLWVqb0dDb2NqU2dROHQyVHdyTExFbElLWDdMc1BaeUd5V19qUS01RHFKWDF6LVF0T0NqVkxSZ0M5SlJrMXJ1R2l3Y3NVY1ZNRmhlc2NyMURMc0VmZVd1Q0FVd3FtLWZ1d3o5ZlBzRVNpV2xVdUxuNGdqNXoxdXQ5RkllVzhIeFBQUjFkTFBNbW9VTEJobUMwS2xMNmdINmNKX3daZzBkQWNldkRwMGhYY3RVbVc4MTM1VTlUbWxuZlo5WjBVNmlIdU01SkVMaDFDR2hlQ2ZYeNIBugJBVV95cUxNbFBNNTRyUVpOU1NRbEl4NWEyb1JERDhieEgxRGc1MWZjM3YyWU92RHVlTU5Rd0hLV25OOGtwTEhCa0FSNFJyR2VBMTJxV210a1JvMkdvR19ZY0hzd0JzampXeDF2dkl6TXk5Q0NqcmZsY2lRVHpDdnBzbHB3NEtqb1ZMNEN6bzRLNDdidlJyaEZLbkVXX2QxZUpuM1JJRURoNHFUdW9zV0hPRk04d3ZuemdOeElYRm1LSk9YNUlMc0t6N2w3QmpSOW9hV2ZUaFVDTUhXUWxJaDJTdGc0SFBsUU5fQkJfQU5mRXNzZmlRUWFSU3k5OWo5NnlYNWs1bzJiSkR5WnFaVlhGTk1jeE1pN1c2SDVxQ3cteVVnN3laSFNobHRmNWlwTFh2QTBTeF9USGgxTXBxNTRKUQ?oc=5)
+
+---
 
 ### [Anxiety-Related Complaints in Adolescents With Atopic Dermatitis During the COVID-19 Pandemic: A Descriptive Cross-Sectional Report](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNeXh3anUzckMxRjcwNTBYSE9DOVZEMTBxNVhxNkF5WFhrTDhzOXRBN05weUVIUXBLS0lUemc2MDlScEt4Qmk5MTczVzlzUk5Hb1pLZWVCbWxSYWJfSE0xTTVEMUN3R2FVR0tKZXdJemQ4UUtKcHdJb1dlcmFSdDZoZkhCQTdCelFlNTFNX1ROYUNrdTlNR1d4S3JLVWtvT0tnWVRMaVgzX2d6RjBVcnhPUHU0NWQwREFLS19qSHF5MFp1Qy1JYVQzRzk2cEJ3VTgzaFhWSGNHZTYyelhVQi1YM2lxM0pDbXlUcUFOODNVbHJHMkU2U0ZOeUFGSk9IUQ?oc=5)
 

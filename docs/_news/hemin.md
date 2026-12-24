@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Hemin. 10 predicted indications."
 permalink: /news/hemin/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-23
 ---
 
 # Hemin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about Hemin?">
-<strong>Hemin</strong> currently has <strong>7 news articles</strong>, with 10 predicted indications.
+<strong>Hemin</strong> currently has <strong>9 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ This page combines the AI-predicted indications for Hemin with the latest health
 <p><a href="{{ '/drugs/hemin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (7)
+## Related News (9)
+
+### [Metagenomi to Host Virtual R&D Day Event Highlighting MGX-001: an Investigational, One-Time Genome Editing Treatment for Hemophilia A Advancing into the Clinic - The Manila Times](https://news.google.com/rss/articles/CBMizwJBVV95cUxNa1NDOEd5YldJdUJJVTlkM0haTHhhZWFIYmZkc25GazlsMmVxSzRiY1Y3c1VmT2NiX3pEdEFmdVhSUk9sd2NFSFFxS3k5OU83QVhIWjQ5bjV2RXZNdzBvQms1RE1kQ3pNbDJROEtmMFVrYnU4a01oRjVQTnNqLUZqaWZENG10YTdrOG9tV0ZpdFBXZ3RscHREaTdGbzI4NGxialltTHJScnhZd1l4ZzNUTU9MSXNveGtaamM0aHR3cUZJdTVuUkpqaUt0VDE2bTlPMWhnZ1huRlR4d21RTjJQUU4zUlFaNVdpMnEtYm1ka2wzSkhRTXY1UE5MTFpVQ1BHZ3ZPamdRTFlWaEM2TVA2WGlXTGJHZ1VvbEJnSWMwN2lVNjNsOVhfY3BRdFJ2eGlkeXh5NGxNU0dLbTk5cXk3b3RWdVF5a05hNk1GZ2U4VdIB1AJBVV95cUxPUlRHU182TTJFTTJtcVlVVjY3UXJDUUdzd1FmTnk4VTJtMVM3bm54Znh2ZFFhTkl6MVRPSVU4Z0ZfbVlHOW5nVW5tUFNaNmwzN2RQUTdYTmI5UWlJNWpNYzZmTTFSRnZGZUFGSnJyUlNTMjNiVTRDeURUX2FTd20wdWRQY25TVDJaOVFnN2d2ZnowVGRzY3N0SDJTTEExRGtKSTh4Z2Y2ZS1fcmNPT0hRcXVlM0dmZ2MtUGVfRTFaZ0VyaXFXajNYVkR3MmFjbmVQWVVqWVZQVm93bUFheXdqS2w4MEFjOFpLWVk2cFRncERRXzZkc2lISF9xZVFKYjFLdzRUTk1ua0JDMzc5SE1NZDgzV3Uzd1E4dVlwcWtrb0h3bEFQRTJBV0RKS3pZLUw5MHoxU1Z0U2gtSEJkal95RGxDUjNUVXdGQWhlN2VNN1Exb1lZ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">hemophilia</span>
+
+<span class="news-basis">Link: “hemophilia” → predicted indication “hemophilia” (L5)</span>
+
+Source: [The Manila Times](https://news.google.com/rss/articles/CBMizwJBVV95cUxNa1NDOEd5YldJdUJJVTlkM0haTHhhZWFIYmZkc25GazlsMmVxSzRiY1Y3c1VmT2NiX3pEdEFmdVhSUk9sd2NFSFFxS3k5OU83QVhIWjQ5bjV2RXZNdzBvQms1RE1kQ3pNbDJROEtmMFVrYnU4a01oRjVQTnNqLUZqaWZENG10YTdrOG9tV0ZpdFBXZ3RscHREaTdGbzI4NGxialltTHJScnhZd1l4ZzNUTU9MSXNveGtaamM0aHR3cUZJdTVuUkpqaUt0VDE2bTlPMWhnZ1huRlR4d21RTjJQUU4zUlFaNVdpMnEtYm1ka2wzSkhRTXY1UE5MTFpVQ1BHZ3ZPamdRTFlWaEM2TVA2WGlXTGJHZ1VvbEJnSWMwN2lVNjNsOVhfY3BRdFJ2eGlkeXh5NGxNU0dLbTk5cXk3b3RWdVF5a05hNk1GZ2U4VdIB1AJBVV95cUxPUlRHU182TTJFTTJtcVlVVjY3UXJDUUdzd1FmTnk4VTJtMVM3bm54Znh2ZFFhTkl6MVRPSVU4Z0ZfbVlHOW5nVW5tUFNaNmwzN2RQUTdYTmI5UWlJNWpNYzZmTTFSRnZGZUFGSnJyUlNTMjNiVTRDeURUX2FTd20wdWRQY25TVDJaOVFnN2d2ZnowVGRzY3N0SDJTTEExRGtKSTh4Z2Y2ZS1fcmNPT0hRcXVlM0dmZ2MtUGVfRTFaZ0VyaXFXajNYVkR3MmFjbmVQWVVqWVZQVm93bUFheXdqS2w4MEFjOFpLWVk2cFRncERRXzZkc2lISF9xZVFKYjFLdzRUTk1ua0JDMzc5SE1NZDgzV3Uzd1E4dVlwcWtrb0h3bEFQRTJBV0RKS3pZLUw5MHoxU1Z0U2gtSEJkal95RGxDUjNUVXdGQWhlN2VNN1Exb1lZ?oc=5)
+
+---
+
+### [What I’m carrying into the new year, and what I’m leaving behind - Hemophilia News Today](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOLXBETGlUUWdBbkFnLWtVTFdXVkZUSU1iWnUzTlo1TWRndm56NTlIUGl2LUs2X0Z3WDlNR2taanpIYUcxTWM3bjZTcjdlcm1oa0VtWGswTklHS2h0eXVGLTJlaFp4ZHc4S1dmQ1FqdklyNHhzLXhiUDFPbEVlcWVYSnczUmpKaUV4?oc=5)
+
+2026-12-18 <span class="news-indication-tag">hemophilia</span>
+
+<span class="news-basis">Link: “hemophilia” → predicted indication “hemophilia” (L5)</span>
+
+Source: [Hemophilia News Today](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOLXBETGlUUWdBbkFnLWtVTFdXVkZUSU1iWnUzTlo1TWRndm56NTlIUGl2LUs2X0Z3WDlNR2taanpIYUcxTWM3bjZTcjdlcm1oa0VtWGswTklHS2h0eXVGLTJlaFp4ZHc4S1dmQ1FqdklyNHhzLXhiUDFPbEVlcWVYSnczUmpKaUV4?oc=5)
+
+---
 
 ### [The Thrombotic Thrombocytopenic Purpura (TTP) Market is Projected to Grow at a 4.3% CAGR Until 2030](https://news.google.com/rss/articles/CBMijwFBVV95cUxQUWF0eVJ6TUpNWUtQTnRNNGNKNEpnNWliV0FiYWRKME5UM2VpcUVVdE5UTmR6QzJoU1ZQdm5QT1B5a1J5VFpkREJGN3pMX29iSmpORTMzMHJHdGJvNHNQanVCZ1pfeXFacmlSZ3Z1c1JZVGlRbm9zSGRUaUlETXIwMHltZklzREdLSFdGeFRSdw?oc=5)
 

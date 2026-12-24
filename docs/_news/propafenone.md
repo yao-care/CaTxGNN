@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Propafenone. 6 predicted indications."
 permalink: /news/propafenone/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-24
 ---
 
 # Propafenone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="What news is there about Propafenone?">
-<strong>Propafenone</strong> currently has <strong>16 news articles</strong>, with 6 predicted indications.
+<strong>Propafenone</strong> currently has <strong>19 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,27 @@ This page combines the AI-predicted indications for Propafenone with the latest 
 <p><a href="{{ '/drugs/propafenone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (16)
+## Related News (19)
+
+### [When Atrial Fibrillation Conceals an Infiltrative Substrate: Unveiling Clinically Silent Transthyretin Amyloid Cardiomyopathy](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQZFQ5WGp3R1hpNFR6VEpkVFBkTGN1Tk1SeW14WW9wWlZPSEJMYmpFcmMwNkFMQ1lQUlNraVh5YVRZYm5jaU9vYzlOUG1oT3VJRGVQQndud2J0QzIwblZrZXBCZy1kM2tZcENQRU01ekl2M0J3YlVocWpRSVMxRkZoUGV2Vml4YThIc3RIZDhxOTBIMW1DQ1V3UEw4S1lrRHhwbkJ4a2FrZGNIR1ZUZXRISHVYLVdTRElJbk9VdWFJR19uczZSNEdKTi1MQkozYWxfdWxDeGhmWEJjMERBWmZYZTJZLXFBdll6d2dsdGt3ek45c2ZndEE?oc=5)
+
+2026-12-24 <span class="news-indication-tag">atrial fibrillation</span> <span class="news-indication-tag">cardiomyopathy</span>
+
+<span class="news-basis">Link: “atrial fibrillation” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQZFQ5WGp3R1hpNFR6VEpkVFBkTGN1Tk1SeW14WW9wWlZPSEJMYmpFcmMwNkFMQ1lQUlNraVh5YVRZYm5jaU9vYzlOUG1oT3VJRGVQQndud2J0QzIwblZrZXBCZy1kM2tZcENQRU01ekl2M0J3YlVocWpRSVMxRkZoUGV2Vml4YThIc3RIZDhxOTBIMW1DQ1V3UEw4S1lrRHhwbkJ4a2FrZGNIR1ZUZXRISHVYLVdTRElJbk9VdWFJR19uczZSNEdKTi1MQkozYWxfdWxDeGhmWEJjMERBWmZYZTJZLXFBdll6d2dsdGt3ek45c2ZndEE?oc=5)
+
+---
+
+### [Recurring Heart Palpitations May Signal Arrhythmia, Including Atrial Fibrillation and Stroke Risk](https://news.google.com/rss/articles/CBMiigFBVV95cUxPbEtkS3lFVk5aaEVMVFNOQjhHa1dEWk1jbThwYUtja19sSDJaS3N0OVFKZ01tOTZ5ODJnRUNaY0lmWjdJU2NSZTIyd21MaHZ3ZUJ6LXgxdmVCMHhGd29tdkFsaHA5Q1hHVVVwa2VXVHhKd2IxcmVZT24xNklIY1BYNU1WVW9uSlhnekE?oc=5)
+
+2026-12-21 <span class="news-indication-tag">atrial fibrillation</span>
+
+<span class="news-basis">Link: “atrial fibrillation” → original (approved) indication</span>
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxPbEtkS3lFVk5aaEVMVFNOQjhHa1dEWk1jbThwYUtja19sSDJaS3N0OVFKZ01tOTZ5ODJnRUNaY0lmWjdJU2NSZTIyd21MaHZ3ZUJ6LXgxdmVCMHhGd29tdkFsaHA5Q1hHVVVwa2VXVHhKd2IxcmVZT24xNklIY1BYNU1WVW9uSlhnekE?oc=5)
+
+---
 
 ### [Heart Strain Improved After Vasospastic Angina Treatment in Pilot Study](https://news.google.com/rss/articles/CBMinAFBVV95cUxObzQySGh0RjIyMVpFd1FXOTBnVFVwQk1LSWJnbl9TMlhwVUFieXh1X2tOUDdoRWYya3B5T05MRlNhWHR3aWZRSlVubUlLSWJrZDBtLW1rTW9LWldobVQxY1hNQWMtc2VqMjBFQ1RIa3A2dDVHek9FcjduNGlCc2hWT2VpV2IzMklRN3VhTEhVa0FKUHA2RmhOb1FVdDA?oc=5)
 
@@ -77,6 +97,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxPN
 <span class="news-basis">Link: “ventricular tachycardia” → original (approved) indication</span>
 
 Source: [McGill University Health Centre](https://news.google.com/rss/articles/CBMiowFBVV95cUxOaURxaEVIaUUwTE1MMk5HRTNKVVBOQzIxR2MzVGlJLUxoWDRNVnViazdXalBuT1NCNHFIQ3NUQk43R25MejdST3hJSU95MXVOWEFlX2dZMzJDMVlzQUtOSm1BN1F4aXhka3IyeGY3eWhCMzVlZXpsSTNmcnhxSVVLN18wYVp1YUlYSVBiRXNDSDQ5NHNHN2tQNmRPT3BmanVDakYw?oc=5)
+
+---
+
+### [Field Medical Enrolls First Patient in VERITAS Scar VT Pivotal Study of FieldForce™ Pulsed Field Ablation System for Ventricular Tachycardia - Yahoo Finance](https://news.google.com/rss/articles/CBMinAFBVV95cUxNc1U3YUJneExJUU9Sd3hfdVpUaGpEaVMtY29YRlpaVm9xajEyRXk2bkNHaGR2V0w0dlFGWmthUkxiOFZKdDFOdzhlS0pvLXlQdmI5MmpOdkpHZy0wb19MS0tkQkZsOTE2ZTBZZi1SdFE5YmlhajdtemhaOWZDaEtUZzRvM0VUX3VNTG5RZ085Njl3UG9pd0pScjlaZ28?oc=5)
+
+2026-12-17 <span class="news-indication-tag">ventricular tachycardia</span>
+
+<span class="news-basis">Link: “ventricular tachycardia” → original (approved) indication</span>
+
+Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMinAFBVV95cUxNc1U3YUJneExJUU9Sd3hfdVpUaGpEaVMtY29YRlpaVm9xajEyRXk2bkNHaGR2V0w0dlFGWmthUkxiOFZKdDFOdzhlS0pvLXlQdmI5MmpOdkpHZy0wb19MS0tkQkZsOTE2ZTBZZi1SdFE5YmlhajdtemhaOWZDaEtUZzRvM0VUX3VNTG5RZ085Njl3UG9pd0pScjlaZ28?oc=5)
 
 ---
 

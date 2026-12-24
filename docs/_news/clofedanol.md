@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Clofedanol. 6 predicted indications."
 permalink: /news/clofedanol/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-23
 ---
 
 # Clofedanol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="What news is there about Clofedanol?">
-<strong>Clofedanol</strong> currently has <strong>13 news articles</strong>, with 6 predicted indications.
+<strong>Clofedanol</strong> currently has <strong>14 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -32,13 +32,23 @@ This page combines the AI-predicted indications for Clofedanol with the latest h
 <li>papillary conjunctivitis</li>
 <li>cold urticaria</li>
 <li>faucial diphtheria</li>
-<li>cervical disc degenerative disorder</li>
+<li class="indication-matched">cervical disc degenerative disorder<span class="indication-tag">📰 degenerative disc disease</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/clofedanol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (13)
+## Related News (14)
+
+### [RIT Research Minute: Stem Cell Therapy for Degenerative Disc Disease - Rochester Institute of Technology](https://news.google.com/rss/articles/CBMimgFBVV95cUxQNHpFLTZoTXlpcUxlVzFrTXZyTWlhbkRiYkpqRWhrc1IyM1FQakZIY3M4b2RfWjUwdHVBeGZ4X2dPRXROd2FfMjFlZlJYQ1NRSWJPcjRPQmlwYTJ1enNaTWgxenRfbHp0OXBYeEZQNTZ6V0tnX3drcDc2NFJwZk1pbkJzd1RvWWlLdzh0OHZtNkpFYjJBOGRaVGhR?oc=5)
+
+2026-12-22 <span class="news-indication-tag">degenerative disc disease</span>
+
+<span class="news-basis">Link: “degenerative disc disease” → predicted indication “cervical disc degenerative disorder” (L5)</span>
+
+Source: [Rochester Institute of Technology](https://news.google.com/rss/articles/CBMimgFBVV95cUxQNHpFLTZoTXlpcUxlVzFrTXZyTWlhbkRiYkpqRWhrc1IyM1FQakZIY3M4b2RfWjUwdHVBeGZ4X2dPRXROd2FfMjFlZlJYQ1NRSWJPcjRPQmlwYTJ1enNaTWgxenRfbHp0OXBYeEZQNTZ6V0tnX3drcDc2NFJwZk1pbkJzd1RvWWlLdzh0OHZtNkpFYjJBOGRaVGhR?oc=5)
+
+---
 
 ### [Children With Allergic Rhinitis Had Higher Atopic Dermatitis Prevalence](https://news.google.com/rss/articles/CBMinAFBVV95cUxOaURUWmVid3E5TEdjWk5oeUEzWF9KNmxhUGN2QURQaldwRzVGSFdSWEY1RW1IX2tualBXQXVUVUVTelNYOVUtU0k2QnZhaERMUldHZFB6Rnd6Q0FobkgxSHNzQ3VvaVpQQ043Q3NvQXpxYjBndjJ0VzEzQlFkZjFvQlRTa0cwWVBrODBpVGVwWUcyOC0tMkREbWJPbWc?oc=5)
 

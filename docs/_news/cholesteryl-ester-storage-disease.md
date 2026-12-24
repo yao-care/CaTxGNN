@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "lysosomal acid lipase deficiency (cholesteryl ester storage disease) News"
+title: "CESD (cholesteryl ester storage disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about lysosomal acid lipase deficiency (cholesteryl ester storage disease). 1 articles, 3 related drugs."
+description: "Health news about CESD (cholesteryl ester storage disease). 2 articles, 3 related drugs."
 permalink: /news/cholesteryl-ester-storage-disease/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-24
 ---
 
-# lysosomal acid lipase deficiency (cholesteryl ester storage disease) News
+# CESD (cholesteryl ester storage disease) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about lysosomal acid lipase deficiency (cholesteryl ester storage disease)?">
-<strong>lysosomal acid lipase deficiency (cholesteryl ester storage disease)</strong> currently has <strong>1 news articles</strong> and 3 related drugs.
+<p class="key-answer" data-question="What news is there about CESD (cholesteryl ester storage disease)?">
+<strong>CESD (cholesteryl ester storage disease)</strong> currently has <strong>2 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “lysosomal acid lipase deficiency” and lists the drugs in the CaTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “CESD” and lists the drugs in the CaTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “lysosomal acid lipase 
 </ul>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [CESD, Red Deer Catholic seek permission to display Treaty, Métis, world flags - The Albertan](https://news.google.com/rss/articles/CBMixAFBVV95cUxNaFh2NTNuQy1NcGg3cWg4TGdYTXdDTGstUUlCS0h4LUkySDZ2MkxYRGxtUUs5eGtYeHViUndSNHlOeFRIU3MyTWxha0tTVXM0aWdiMXpoZVhmaXFpSGctN1laVlo0SkJRb0VySnlEdHVWRFh1Wm4tODFKTkxpOWpNcW85TkgxZ2hTZmZVZVEtUmVRRV9reG8ycWpndjM4MC1iU3JEQm4zNlU3bmpmaEd2eDlrY1d5cUlfa3ZCWWU1Rlp3VjQ4?oc=5)
+
+2026-12-22
+
+Source: [The Albertan](https://news.google.com/rss/articles/CBMixAFBVV95cUxNaFh2NTNuQy1NcGg3cWg4TGdYTXdDTGstUUlCS0h4LUkySDZ2MkxYRGxtUUs5eGtYeHViUndSNHlOeFRIU3MyTWxha0tTVXM0aWdiMXpoZVhmaXFpSGctN1laVlo0SkJRb0VySnlEdHVWRFh1Wm4tODFKTkxpOWpNcW85TkgxZ2hTZmZVZVEtUmVRRV9reG8ycWpndjM4MC1iU3JEQm4zNlU3bmpmaEd2eDlrY1d5cUlfa3ZCWWU1Rlp3VjQ4?oc=5)
+
+---
 
 ### [Lysosomal Acid Lipase Deficiency (LAL-D) Treatment Market in Mexico: Size, Trends and Forecast to 2035](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNnNtYU82aUpLSTF4Nng4cW1kSFlDSVk5UTlGc1hCVFpiVVVBOEIzY3RmM190NENNdEx1YS1lVkpkWXBxWGYyclRvTWpPWGtCSUxQM0pkZmVpNFI0NlJfYVZQQlNLRXFhbDVIVUZNb0FwSkdSYVo4Q0FGUHM0TTlPN0swb0V1ZjhlQlpKWmFKX1pYVFE1Z2wyaDA3RFpzcDYzd1MtSjM5MmtNc1F6MU1Nbl9aRWRld3FOdVVDMG9VWHJwUDd2NE1QMnpRdGtrZFFyT0E?oc=5)
 

@@ -3,7 +3,7 @@ layout: default
 title: "POTS (postural orthostatic tachycardia syndrome) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about POTS (postural orthostatic tachycardia syndrome). 17 articles, 6 related drugs."
+description: "Health news about POTS (postural orthostatic tachycardia syndrome). 17 articles, 5 related drugs."
 permalink: /news/postural-orthostatic-tachycardia-syndrome/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about POTS (postural orthostatic tachycardia syndrome)?">
-<strong>POTS (postural orthostatic tachycardia syndrome)</strong> currently has <strong>17 news articles</strong> and 6 related drugs.
+<strong>POTS (postural orthostatic tachycardia syndrome)</strong> currently has <strong>17 news articles</strong> and 5 related drugs.
 </p>
 
 <div class="key-takeaway">

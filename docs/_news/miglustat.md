@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Miglustat. 10 predicted indications."
 permalink: /news/miglustat/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-24
 ---
 
 # Miglustat News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Miglustat?">
-<strong>Miglustat</strong> currently has <strong>5 news articles</strong>, with 10 predicted indications.
+<strong>Miglustat</strong> currently has <strong>6 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Miglustat with the latest he
 <p><a href="{{ '/drugs/miglustat/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (6)
+
+### [CESD, Red Deer Catholic seek permission to display Treaty, Métis, world flags - The Albertan](https://news.google.com/rss/articles/CBMixAFBVV95cUxNaFh2NTNuQy1NcGg3cWg4TGdYTXdDTGstUUlCS0h4LUkySDZ2MkxYRGxtUUs5eGtYeHViUndSNHlOeFRIU3MyTWxha0tTVXM0aWdiMXpoZVhmaXFpSGctN1laVlo0SkJRb0VySnlEdHVWRFh1Wm4tODFKTkxpOWpNcW85TkgxZ2hTZmZVZVEtUmVRRV9reG8ycWpndjM4MC1iU3JEQm4zNlU3bmpmaEd2eDlrY1d5cUlfa3ZCWWU1Rlp3VjQ4?oc=5)
+
+2026-12-22 <span class="news-indication-tag">CESD</span>
+
+<span class="news-basis">Link: “CESD” → predicted indication “cholesteryl ester storage disease” (L5)</span>
+
+Source: [The Albertan](https://news.google.com/rss/articles/CBMixAFBVV95cUxNaFh2NTNuQy1NcGg3cWg4TGdYTXdDTGstUUlCS0h4LUkySDZ2MkxYRGxtUUs5eGtYeHViUndSNHlOeFRIU3MyTWxha0tTVXM0aWdiMXpoZVhmaXFpSGctN1laVlo0SkJRb0VySnlEdHVWRFh1Wm4tODFKTkxpOWpNcW85TkgxZ2hTZmZVZVEtUmVRRV9reG8ycWpndjM4MC1iU3JEQm4zNlU3bmpmaEd2eDlrY1d5cUlfa3ZCWWU1Rlp3VjQ4?oc=5)
+
+---
 
 ### [The Krabbe Disease Treatment Market is Experiencing Rapid Growth and is Projected to Reach $3.36 Billion by 2030 - EIN Presswire](https://news.google.com/rss/articles/CBMi7wFBVV95cUxNVmxtYl9GX2U1T2tuYXhWVFhoNnh6cUlENndGZnlIQk8zVE5IT2F5aFdpbndwSk5sSHYxSE43T3RZRjh1ZjNwZ2k1RmRCSUNLd0loRXB2V2ZDczVpUW5QN2RJdmQ1X0JNWUQ0bC1GU1JRSTJjRzExOXhyN014ZEFFRmJpVWZNSVphTHJ5Znk5U3BZY3kxUlA0LV9BVDlXZEprS1JTem15bVdTV055TV9YdTJJd0pCRnRfU0RmWmlyQnowSUI4Z2xKbGs4d3g0UHU2YWlhQjY2ZDNnU290YmJjY0JFUXFfZlhuaEFYaE1HOA?oc=5)
 

@@ -3,7 +3,7 @@ layout: default
 title: "smoldering myeloma (indolent plasma cell myeloma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about smoldering myeloma (indolent plasma cell myeloma). 11 articles, 2 related drugs."
+description: "Health news about smoldering myeloma (indolent plasma cell myeloma). 11 articles, 1 related drugs."
 permalink: /news/indolent-plasma-cell-myeloma/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about smoldering myeloma (indolent plasma cell myeloma)?">
-<strong>smoldering myeloma (indolent plasma cell myeloma)</strong> currently has <strong>11 news articles</strong> and 2 related drugs.
+<strong>smoldering myeloma (indolent plasma cell myeloma)</strong> currently has <strong>11 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">

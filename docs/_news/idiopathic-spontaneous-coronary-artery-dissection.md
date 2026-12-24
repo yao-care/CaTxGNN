@@ -3,7 +3,7 @@ layout: default
 title: "spontaneous coronary artery dissection (idiopathic spontaneous coronary artery dissection) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about spontaneous coronary artery dissection (idiopathic spontaneous coronary artery dissection). 3 articles, 5 related drugs."
+description: "Health news about spontaneous coronary artery dissection (idiopathic spontaneous coronary artery dissection). 3 articles, 4 related drugs."
 permalink: /news/idiopathic-spontaneous-coronary-artery-dissection/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about spontaneous coronary artery dissection (idiopathic spontaneous coronary artery dissection)?">
-<strong>spontaneous coronary artery dissection (idiopathic spontaneous coronary artery dissection)</strong> currently has <strong>3 news articles</strong> and 5 related drugs.
+<strong>spontaneous coronary artery dissection (idiopathic spontaneous coronary artery dissection)</strong> currently has <strong>3 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">

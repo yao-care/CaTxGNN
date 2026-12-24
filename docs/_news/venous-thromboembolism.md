@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "deep vein thrombosis (venous thromboembolism) News"
+title: "pulmonary embolism (venous thromboembolism) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about deep vein thrombosis (venous thromboembolism). 8 articles, 5 related drugs."
+description: "Health news about pulmonary embolism (venous thromboembolism). 10 articles, 4 related drugs."
 permalink: /news/venous-thromboembolism/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
-# deep vein thrombosis (venous thromboembolism) News
+# pulmonary embolism (venous thromboembolism) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about deep vein thrombosis (venous thromboembolism)?">
-<strong>deep vein thrombosis (venous thromboembolism)</strong> currently has <strong>8 news articles</strong> and 5 related drugs.
+<p class="key-answer" data-question="What news is there about pulmonary embolism (venous thromboembolism)?">
+<strong>pulmonary embolism (venous thromboembolism)</strong> currently has <strong>10 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “deep vein thrombosis” and lists the drugs in the CaTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “pulmonary embolism” and lists the drugs in the CaTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -40,7 +40,23 @@ This page brings together the latest health news about “deep vein thrombosis�
 </ul>
 </div>
 
-## Related News (8)
+## Related News (10)
+
+### [Bilateral Pulmonary Embolism in a Patient With Acute Brucellosis: A Diagnostic Challenge in the Emergency Department](https://news.google.com/rss/articles/CBMigwJBVV95cUxPVk5LaHVidmVjdFhheVRJY2xDZE1FTDdIMjFfdzRrZ09DQUNWcER4WE43am1mM1NxQU9wbTZSZlY2NVVDX01iUG5PWGFBZXdvZm9YMzdQQ0RxZmNQWGRZVklTOFpvVnNFVDJOM0VKNDZ3ZDFra2RMWnI4d2dpYUh2ZTV4N2VYSmFMal94NjloVTl6d2RmSlgxOEQtN19wcFd5OXZ2T2MyTFE3QUR2TjRkdkx0TkloLThOOERWQ2lTX2QwNlpVdFpwdHpuNndGMkRjZ2hVdjZDS2ZmVUZ2bmttem1xT25sb1NUOEQwamdkUnFoS3lzWHJlbjVMaG93dF9NY2ZN?oc=5)
+
+2026-12-22
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMigwJBVV95cUxPVk5LaHVidmVjdFhheVRJY2xDZE1FTDdIMjFfdzRrZ09DQUNWcER4WE43am1mM1NxQU9wbTZSZlY2NVVDX01iUG5PWGFBZXdvZm9YMzdQQ0RxZmNQWGRZVklTOFpvVnNFVDJOM0VKNDZ3ZDFra2RMWnI4d2dpYUh2ZTV4N2VYSmFMal94NjloVTl6d2RmSlgxOEQtN19wcFd5OXZ2T2MyTFE3QUR2TjRkdkx0TkloLThOOERWQ2lTX2QwNlpVdFpwdHpuNndGMkRjZ2hVdjZDS2ZmVUZ2bmttem1xT25sb1NUOEQwamdkUnFoS3lzWHJlbjVMaG93dF9NY2ZN?oc=5)
+
+---
+
+### [Recurrent Early Coronary Stent Thrombosis With Venous Thromboembolism and Cardiogenic Shock in a Patient With Suspected Antiphospholipid Syndrome](https://news.google.com/rss/articles/CBMiqwJBVV95cUxNNFAwMUN2QXVadnlHcC1qVl9HV3V6X2NzV1F4dXI3Z2E5dlA5bEJjRW9pNmhoRzJhZmpzSmJ5dWRWeHFTd3U1a0gyMDF3RnBqMUc4M3lpREJoNlJVUEJ2M3NrWXpiZUhfV1ZsbWh1QWJPMk9HZ19sUjd0bG0tbU5LbWRmRENXTG9HaVJST3dMYVdDNXpUOENlbndQTlE3R3AxdGp1Y2JTMUFiVnNMd0c0RHJZYWFVS0pWdnJTSEd5dWdBNEhYUlBKQjdjZ205VG5XbDFtSVd2SjhLd1VuakRvMjRUSHc0d3l3TVVZbGphY1U4U1lxdklWLUJiZTFRVXZJajlZWFFHTjBmZDM3OWRyUWwwOFg1MXl5Y2pkWFl2SlBpYWVfb0t4RGpRQQ?oc=5)
+
+2026-12-21
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMiqwJBVV95cUxNNFAwMUN2QXVadnlHcC1qVl9HV3V6X2NzV1F4dXI3Z2E5dlA5bEJjRW9pNmhoRzJhZmpzSmJ5dWRWeHFTd3U1a0gyMDF3RnBqMUc4M3lpREJoNlJVUEJ2M3NrWXpiZUhfV1ZsbWh1QWJPMk9HZ19sUjd0bG0tbU5LbWRmRENXTG9HaVJST3dMYVdDNXpUOENlbndQTlE3R3AxdGp1Y2JTMUFiVnNMd0c0RHJZYWFVS0pWdnJTSEd5dWdBNEhYUlBKQjdjZ205VG5XbDFtSVd2SjhLd1VuakRvMjRUSHc0d3l3TVVZbGphY1U4U1lxdklWLUJiZTFRVXZJajlZWFFHTjBmZDM3OWRyUWwwOFg1MXl5Y2pkWFl2SlBpYWVfb0t4RGpRQQ?oc=5)
+
+---
 
 ### [Adult with deep vein thrombosis moved to intensive care unit, Rocky Mount NC - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPVkRwb2lISWQtbnVoQzM0VC1VUFVjdVFLT3ZrdE9IcWx0LUVVSlBPbC01dDdLcGJncW9HaTVNRTVLY3d1TWtEbmdxSzczQ3NqNHpMdGRTUVBVYnVJenp1MDZqYmVCa3NNdkUwZVNtZHpLa2RjY2FQUGh0MV9qclpfWTBOR0taT25Dbk1hRWpWd0xkUk43VEVLS2Z1UmU4SDlEQXhSYTRtY1hXTmlTMjlyZ20tc1JheDNNaDRWNEg0bjlyTUNmOXFoV0laNFlmYW5YX05KNw?oc=5)
 

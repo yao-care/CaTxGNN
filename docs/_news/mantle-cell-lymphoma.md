@@ -3,7 +3,7 @@ layout: default
 title: "mantle cell lymphoma News"
 parent: Health News
 nav_exclude: true
-description: "Health news about mantle cell lymphoma. 8 articles, 6 related drugs."
+description: "Health news about mantle cell lymphoma. 8 articles, 5 related drugs."
 permalink: /news/mantle-cell-lymphoma/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about mantle cell lymphoma?">
-<strong>mantle cell lymphoma</strong> currently has <strong>8 news articles</strong> and 6 related drugs.
+<strong>mantle cell lymphoma</strong> currently has <strong>8 news articles</strong> and 5 related drugs.
 </p>
 
 <div class="key-takeaway">

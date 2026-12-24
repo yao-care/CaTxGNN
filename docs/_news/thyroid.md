@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Thyroid. 6 predicted indications."
 permalink: /news/thyroid/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Thyroid News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Thyroid?">
-<strong>Thyroid</strong> currently has <strong>1 news articles</strong>, with 6 predicted indications.
+<strong>Thyroid</strong> currently has <strong>4 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,27 @@ This page combines the AI-predicted indications for Thyroid with the latest heal
 <p><a href="{{ '/drugs/thyroid/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (4)
+
+### [13 Thyroid Symptoms to Watch Out For](https://news.google.com/rss/articles/CBMieEFVX3lxTE0wNGV4OFBxSmJITmk5N0pBME5kcjJDaGRURVZod2J2alpDc1ZDZURMNTBWQXNuY0E4V0JWTVhtRG5OVVBOT25HY0xwZ01sdV9FNW9HVUdPOXVIZmVWRjJjQTRuM1NtcE9sV0lCQXZUQ3dwbUdmQnRhUQ?oc=5)
+
+2026-12-22 <span class="news-drug-tag">Thyroid</span>
+
+<span class="news-basis">Link: “thyroid” → the news mentions this drug</span>
+
+Source: [AOL.com](https://news.google.com/rss/articles/CBMieEFVX3lxTE0wNGV4OFBxSmJITmk5N0pBME5kcjJDaGRURVZod2J2alpDc1ZDZURMNTBWQXNuY0E4V0JWTVhtRG5OVVBOT25HY0xwZ01sdV9FNW9HVUdPOXVIZmVWRjJjQTRuM1NtcE9sV0lCQXZUQ3dwbUdmQnRhUQ?oc=5)
+
+---
+
+### [A 10-centimeter neck cyst looked like thyroid disease—but it was producing excess parathyroid hormone - Medical Daily](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWU1LUDZydHJRUm5UV1RWdXBOZXFMUDVZSXMydHhQRm95bkhkWGpHaUk1U0pub3J4eDdtemRZU0hnZDJiUVJUUm85QmxGNkFFLWVKNzlsODZxZ0dsUTJYWnVzTkJqaEpnR1BfODdyWXd0eGdoaVpsNXlhN0NWZ1JscDAydkRiSDN6VkdB?oc=5)
+
+2026-12-22 <span class="news-drug-tag">Thyroid</span>
+
+<span class="news-basis">Link: “thyroid” → the news mentions this drug</span>
+
+Source: [Medical Daily](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWU1LUDZydHJRUm5UV1RWdXBOZXFMUDVZSXMydHhQRm95bkhkWGpHaUk1U0pub3J4eDdtemRZU0hnZDJiUVJUUm85QmxGNkFFLWVKNzlsODZxZ0dsUTJYWnVzTkJqaEpnR1BfODdyWXd0eGdoaVpsNXlhN0NWZ1JscDAydkRiSDN6VkdB?oc=5)
+
+---
 
 ### [Heart Strain Improved After Vasospastic Angina Treatment in Pilot Study](https://news.google.com/rss/articles/CBMinAFBVV95cUxObzQySGh0RjIyMVpFd1FXOTBnVFVwQk1LSWJnbl9TMlhwVUFieXh1X2tOUDdoRWYya3B5T05MRlNhWHR3aWZRSlVubUlLSWJrZDBtLW1rTW9LWldobVQxY1hNQWMtc2VqMjBFQ1RIa3A2dDVHek9FcjduNGlCc2hWT2VpV2IzMklRN3VhTEhVa0FKUHA2RmhOb1FVdDA?oc=5)
 
@@ -47,6 +67,16 @@ This page combines the AI-predicted indications for Thyroid with the latest heal
 <span class="news-basis">Link: “vasospastic angina” → predicted indication “Prinzmetal angina” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxObzQySGh0RjIyMVpFd1FXOTBnVFVwQk1LSWJnbl9TMlhwVUFieXh1X2tOUDdoRWYya3B5T05MRlNhWHR3aWZRSlVubUlLSWJrZDBtLW1rTW9LWldobVQxY1hNQWMtc2VqMjBFQ1RIa3A2dDVHek9FcjduNGlCc2hWT2VpV2IzMklRN3VhTEhVa0FKUHA2RmhOb1FVdDA?oc=5)
+
+---
+
+### [A Cleveland Clinic Endocrinologist Says Soy Can Inhibit the Absorption of Thyroid Replacement Medicine - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi_AFBVV95cUxPcVpLWFg1ekxIY3VfOEhUNE9hUld5NGpGeGstdktEZExmLU1FS0VTeTNWc1ZrRS1rOE5NUlJ5aXpETVR4X25PSHpZZ3RRdloxanRaMkpoZmxDLTNCTHBzRjJJYnhBRXpNUDltcTZHSjFOckxOWDFLYXhYcEZFQU5YdHNIaUx4WkxWc3ZBRW91THpEVGRuM3hpdjZadG82Zkh0RzllYjhxU3ozU0c1NTg3MVUtRmxSMngyaFduT1NHQUpyNXdrXzdWLVlsUTI0Qk9nS1A4VEtoa0JhaHJfUlBxTGljaFJ1UURQb2d3aEl0M3BhajE4MTdsbzUxWWk?oc=5)
+
+2026-12-20 <span class="news-drug-tag">Thyroid</span>
+
+<span class="news-basis">Link: “thyroid” → the news mentions this drug</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi_AFBVV95cUxPcVpLWFg1ekxIY3VfOEhUNE9hUld5NGpGeGstdktEZExmLU1FS0VTeTNWc1ZrRS1rOE5NUlJ5aXpETVR4X25PSHpZZ3RRdloxanRaMkpoZmxDLTNCTHBzRjJJYnhBRXpNUDltcTZHSjFOckxOWDFLYXhYcEZFQU5YdHNIaUx4WkxWc3ZBRW91THpEVGRuM3hpdjZadG82Zkh0RzllYjhxU3ozU0c1NTg3MVUtRmxSMngyaFduT1NHQUpyNXdrXzdWLVlsUTI0Qk9nS1A4VEtoa0JhaHJfUlBxTGljaFJ1UURQb2d3aEl0M3BhajE4MTdsbzUxWWk?oc=5)
 
 ---
 
