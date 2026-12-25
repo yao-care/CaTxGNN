@@ -97,6 +97,30 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-dicyclomine-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for RIVA-DICYCLOMINE (DIN 00557102), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> RIVA-DICYCLOMINE (dicyclomine hydrochloride capsules USP) is indicated for the treatment of functional gastrointestinal tract conditions involving smooth muscle spasm such as irritable colon (mucous colitis, spastic colon, irritable bowel syndrome) and spastic constipation. It can also be used as adjunctive therapy in organic gastrointestinal conditions to relieve associated smooth muscle spasm such as in colitis, diverticulitis, regional enteritis, gastritis, and peptic ulcer.
+
+Source: [RIVA-DICYCLOMINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00044829.PDF), section 1 INDICATIONS; DIN 00557102; product monograph date 2017-12-08; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-dicyclomine-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-dicyclomine-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for RIVA-DICYCLOMINE (DIN 00557102), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> RIVA-DICYCLOMINE (chlorhydrate de dicyclomine USP) est indiqué pour le traitement des troubles gastro-intestinaux fonctionnels entraînant le spasme des muscles lisses, comme le syndrome du côlon irritable (colite muqueuse, colite spasmodique, colopathie fonctionnelle) et la constipation spasmodique. On peut aussi l'utiliser comme traitement d'appoint dans les affections gastro-intestinales organiques pour éliminer le spasme secondaire du muscle lisse, comme dans les cas de colite, de diverticulite, d'entérite régionale, de gastrite et d'ulcère gastro-duodénal.
+
+Source: [RIVA-DICYCLOMINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00044830.PDF), section 1 INDICATIONS (French product monograph); DIN 00557102; product monograph date 2017-12-08; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-dicyclomine-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 100 interactions were recorded. Most listed ones are of moderate severity, including:
@@ -127,11 +151,13 @@ The prediction has no supporting trials or publications (evidence level L5). The
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data for dicyclomine are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: dicyclomine hydrochloride prescribing information, Slate Run Pharmaceuticals, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e20a1ccf-2f3a-4872-811e-d93fb56b8e83) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for RIVA-DICYCLOMINE added as a quotation | Added a sourced section | [RIVA-DICYCLOMINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00044829.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for RIVA-DICYCLOMINE added as a quotation | Added a sourced section | [RIVA-DICYCLOMINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00044830.PDF) |
 
 <!-- review:end log -->
 

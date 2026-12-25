@@ -87,6 +87,30 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-chromium-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for MICRO CR (DIN 00786985), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Micro Cr (Chromic Chloride Injection USP) is indicated as a supplement to intravenous solutions given for TPN. Its administration in TPN solutions helps to maintain plasma chromium levels and to prevent depletion of endogenous stores of chromium and subsequent deficiency symptoms.
+
+Source: [MICRO CR — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00082395.PDF), section 1 INDICATIONS; DIN 00786985; product monograph date 2025-11-10; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-chromium-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-chromium-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for MICRO CR (DIN 00786985), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Micro Cr (Chlorure chromique injection USP) est indiqué comme supplément aux solutions intraveineuses pour alimentation parentérale totale. Son administration dans les solutions d’alimentation parentérale totale aide à maintenir les taux plasmatiques de chrome et à prévenir la déplétion des réserves endogènes de chrome et l’apparition de symptômes de carence subséquents.
+
+Source: [MICRO CR — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00082664.PDF), section 1 INDICATIONS (French product monograph); DIN 00786985; product monograph date 2025-11-10; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-chromium-1 -->
+
 ## Safety Considerations
 
 Please refer to the package insert for safety information.
@@ -94,6 +118,19 @@ Please refer to the package insert for safety information.
 One safety-relevant point does come from the literature. Chromium released from cobalt-chromium implants is linked to metal hypersensitivity and adverse local tissue reactions, and occupational chromium exposure is a recognized sensitizer. Hypersensitivity should therefore be considered in any clinical use for arthritis. No drug interactions were found in the data compiled for this report.
 
 ---
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for MICRO CR added as a quotation | Added a sourced section | [MICRO CR — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00082395.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for MICRO CR added as a quotation | Added a sourced section | [MICRO CR — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00082664.PDF) |
+
+<!-- review:end log -->
 
 ## Disclaimer
 

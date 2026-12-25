@@ -110,6 +110,30 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-sucralfate-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for TEVA-SUCRALFATE (DIN 02045702), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> TEVA-SUCRALFATE (sucralfate) is indicated in the treatment of duodenal and nonmalignant gastric ulcer. TEVA-SUCRALFATE is also indicated for the prophylaxis of duodenal ulcer recurrence.
+
+Source: [TEVA-SUCRALFATE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00013456.PDF), section 1 INDICATIONS; DIN 02045702; product monograph date 2011-06-09; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-sucralfate-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-sucralfate-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for TEVA-SUCRALFATE (DIN 02045702), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> TEVA-SUCRALFATE (sucralfate) est indiqué pour le traitement de l’ulcère duodénal et de l’ulcère gastrique bénin. TEVA-SUCRALFATE est également indiqué pour la prophylaxie de la récidive de l’ulcère duodénal.
+
+Source: [TEVA-SUCRALFATE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00013869.PDF), section 1 INDICATIONS (French product monograph); DIN 02045702; product monograph date 2011-06-09; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-sucralfate-1 -->
+
 ## Safety Considerations
 
 - **Contraindications flagged in the knowledge graph (not label text)**: hyperglycemia, chronic kidney disease, chronic renal failure syndrome, end-stage renal failure.
@@ -144,11 +168,13 @@ The mechanistic rationale is plausible, and two small randomized trials plus sev
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Sucralfate Oral Suspension (sucralfate) prescribing information, Glenmark Pharmaceuticals Inc., USA](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1e595c2a-edd0-43f7-a2db-69553b9557d9) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for TEVA-SUCRALFATE added as a quotation | Added a sourced section | [TEVA-SUCRALFATE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00013456.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for TEVA-SUCRALFATE added as a quotation | Added a sourced section | [TEVA-SUCRALFATE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00013869.PDF) |
 
 <!-- review:end log -->
 

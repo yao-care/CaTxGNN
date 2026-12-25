@@ -103,6 +103,32 @@ The DINs in the table above are single-ingredient products; the table shows the 
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-riluzole-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for RILUTEK (DIN 02242763), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> RILUTEK (riluzole):
+>  may extend survival and/or time to tracheostomy in some patients with amyotrophic lateral sclerosis (ALS).
+
+Source: [RILUTEK — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00010806.PDF), section 1 INDICATIONS; DIN 02242763; product monograph date 2010-05-11; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-riluzole-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-riluzole-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for RILUTEK (DIN 02242763), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> L'emploi de RILUTEK (riluzole)
+> • peut allonger la survie, retarder l'exécution de la trachéotomie ou avoir ces 2 effets à la fois chez des personnes atteintes de sclérose latérale amyotrophique (SLA).
+
+Source: [RILUTEK — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00010812.PDF), section 1 INDICATIONS (French product monograph); DIN 02242763; product monograph date 2010-05-11; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-riluzole-1 -->
+
 ## Safety Considerations
 
 **Knowledge-graph contraindication associations** (these come from a knowledge graph, not from package insert text):
@@ -145,6 +171,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-12-01 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-12-01; earlier version kept in the record) | [ChEMBL CHEMBL744 (riluzole): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL744) |
 | 2026-12-01 | „All three authorizations are valid single-ingredient products.“ → „The DINs in the table above are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for RILUTEK added as a quotation | Added a sourced section | [RILUTEK — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00010806.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for RILUTEK added as a quotation | Added a sourced section | [RILUTEK — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00010812.PDF) |
 
 <!-- review:end log -->
 

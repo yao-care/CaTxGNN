@@ -122,6 +122,34 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-flutamide-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for FLUTAMIDE (DIN 02238560), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> FLUTAMIDE (flutamide) is indicated:
+>  For use in combination with LHRH agonistic analogues (such as leuprolide acetate) for the treatment of metastatic prostatic carcinoma (stage D2). To achieve the benefit of the adjunctive therapy with FLUTAMIDE, treatment must be started simultaneously using both drugs.
+
+Source: [FLUTAMIDE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00064881.PDF), section 1 INDICATIONS; DIN 02238560; product monograph date 2022-02-25; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-flutamide-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-flutamide-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for FLUTAMIDE (DIN 02238560), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> FLUTAMIDE (flutamide) est indiqué :
+> • Pour un usage en association avec un analogue (agoniste) de l’hormone de libération de la lutéinostimuline (LH-RH) (comme l’acétate de leuprolide) pour le traitement du carcinome métastatique de la prostate (stade D2). Pour obtenir le bienfait du traitement d’appoint par FLUTAMIDE, on doit administrer simultanément les deux médicaments dès le début du traitement.
+> • Comme traitement d’appoint à l’orchidectomie, afin d’obtenir un blocage androgénique complet.
+> • FLUTAMIDE en association avec un agoniste de la LH-RH est également indiqué avant et pendant une radiothérapie externe conventionnelle chez les patients présentant un carcinome prostatique volumineux localement avancé de stade B2 et de stade C. Voir 3 POSOLOGIE ET ADMINISTRATION.
+
+Source: [FLUTAMIDE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00065137.PDF), section 1 INDICATIONS (French product monograph); DIN 02238560; product monograph date 2022-02-25; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-flutamide-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -164,11 +192,13 @@ The predicted benign reproductive system neoplasm indication has no linked clini
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL806 (flutamide): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL806) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for FLUTAMIDE added as a quotation | Added a sourced section | [FLUTAMIDE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00064881.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for FLUTAMIDE added as a quotation | Added a sourced section | [FLUTAMIDE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00065137.PDF) |
 
 <!-- review:end log -->
 

@@ -142,6 +142,32 @@ Other licensed products include UCERIS, ENTOCORT, CORTIMENT, JORVEZA, PULMICORT 
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-budesonide-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for PULMICORT TURBUHALER (DIN 00851752), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Patients with bronchial asthma:
+>  In patients who require inhaled steroids;
+
+Source: [PULMICORT TURBUHALER — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00042073.PDF), section 1 INDICATIONS; DIN 00851752; product monograph date 2017-11-08; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-budesonide-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-budesonide-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for PULMICORT TURBUHALER (DIN 00851752), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Dans le traitement de l’asthme bronchique :
+>  Chez les patients qui doivent recevoir un stéroïde par inhalation;
+
+Source: [PULMICORT TURBUHALER — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00042304.PDF), section 1 INDICATIONS (French product monograph); DIN 00851752; product monograph date 2017-11-08; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-budesonide-1 -->
+
 ## Safety Considerations
 
 **Contraindication signals from the knowledge graph (not label text):**
@@ -192,6 +218,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Budesonide Inhalation Suspension (budesonide) prescribing information, Cipla USA Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c52c5382-1400-44b9-95be-a30e1cf706da) |
 | 2026-12-01 | „Budesonide has 20 valid single-ingredient licences in Canada and none cancelled.“ → „The DINs in the table below are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for PULMICORT TURBUHALER added as a quotation | Added a sourced section | [PULMICORT TURBUHALER — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00042073.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for PULMICORT TURBUHALER added as a quotation | Added a sourced section | [PULMICORT TURBUHALER — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00042304.PDF) |
 
 <!-- review:end log -->
 

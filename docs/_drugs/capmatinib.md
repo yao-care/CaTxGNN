@@ -94,6 +94,32 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-capmatinib-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for TABRECTA (DIN 02527391), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> TABRECTA® (capmatinib tablets) is indicated for:
+> • the treatment of adult patients with locally advanced unresectable or metastatic non-small cell lung cancer (NSCLC) harbouring mesenchymal-epithelial transition (MET) exon 14 skipping alterations.
+
+Source: [TABRECTA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00071417.PDF), section 1 INDICATIONS; DIN 02527391; product monograph date 2023-06-26; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-capmatinib-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-capmatinib-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for TABRECTA (DIN 02527391), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> TABRECTAMD (comprimés de capmatinib) est indiqué pour :
+>  le traitement des patients adultes atteints d’un cancer du poumon non à petites cellules (CPNPC) localement avancé, inopérable ou métastatique et porteurs d’altérations causant l’omission de l’exon 14 du gène lié à la transition mésenchymateuse-épithéliale (mesenchymal-epithelial transition ou MET).
+
+Source: [TABRECTA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00071701.PDF), section 1 INDICATIONS (French product monograph); DIN 02527391; product monograph date 2023-06-26; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-capmatinib-1 -->
+
 ## Cytotoxicity
 
 Capmatinib is a targeted anticancer therapy (MET kinase inhibitor), but no cytotoxicity data are available in the compiled data. Please refer to the package insert warnings and precautions.
@@ -140,11 +166,13 @@ The prediction rests on a model score alone. There are no clinical trials, and t
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Tabrecta (capmatinib) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=455892c3-d144-4ba8-9ab4-79cabff9876d) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for TABRECTA added as a quotation | Added a sourced section | [TABRECTA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00071417.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for TABRECTA added as a quotation | Added a sourced section | [TABRECTA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00071701.PDF) |
 
 <!-- review:end log -->
 

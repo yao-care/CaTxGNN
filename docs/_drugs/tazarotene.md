@@ -90,6 +90,32 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-tazarotene-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for ARAZLO (DIN 02517868), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> ARAZLO™ (tazarotene lotion), is indicated for:
+> • For the topical treatment of acne vulgaris in patients 10 years of age and older.
+
+Source: [ARAZLO — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00082613.PDF), section 1 INDICATIONS; DIN 02517868; product monograph date 2025-11-28; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-tazarotene-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-tazarotene-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for ARAZLO (DIN 02517868), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> ARAZLOMC (lotion de tazarotène), est indiqué pour :
+> • le traitement topique de l’acné vulgaire chez les patients âgés de 10 ans et plus.
+
+Source: [ARAZLO — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00083270.PDF), section 1 INDICATIONS (French product monograph); DIN 02517868; product monograph date 2025-11-28; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-tazarotene-1 -->
+
 ## Safety Considerations
 
 - **Knowledge-graph contraindication signals** (not label text): photoparoxysmal response, photosensitivity disease, sunburn.
@@ -119,11 +145,13 @@ The prediction for seborrheic dermatitis relies solely on a model score, with no
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Tazorac (tazarotene) prescribing information, Almirall, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4e4e4b81-420e-4492-8a74-80b692a80057) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for ARAZLO added as a quotation | Added a sourced section | [ARAZLO — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00082613.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for ARAZLO added as a quotation | Added a sourced section | [ARAZLO — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00083270.PDF) |
 
 <!-- review:end log -->
 

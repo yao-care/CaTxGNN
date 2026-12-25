@@ -98,6 +98,34 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-sacituzumab_govitecan-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for TRODELVY (DIN 02520788), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> TRODELVY (sacituzumab govitecan) is indicated for:
+> • the treatment of adult patients with unresectable locally advanced or metastatic triple-negative breast cancer (mTNBC) who have received two or more prior therapies, at least one of them for metastatic disease.
+> • the treatment of adult patients with unresectable locally advanced or metastatic hormone receptor (HR)-positive, human epidermal growth factor receptor 2 (HER2)-negative (IHC 0, IHC 1+ or IHC 2+/ISH-) breast cancer who have received endocrine-based therapy and at least two additional systemic therapies in the metastatic setting.
+
+Source: [TRODELVY — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00080546.PDF), section 1 INDICATIONS; DIN 02520788; product monograph date 2025-05-14; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-sacituzumab_govitecan-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-sacituzumab_govitecan-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for TRODELVY (DIN 02520788), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> TRODELVY (sacituzumab govitecan) est indiqué pour :
+> • le traitement des patients adultes atteints de cancer du sein triple négatif non résécable, localement avancé ou métastatique (CSTN-m), qui ont reçu deux traitements antérieurs ou plus, dont au moins un doit avoir été administré dans un contexte métastatique;
+> • le traitement des patients adultes atteints de cancer du sein positif aux récepteurs hormonaux (RH positif) et négatif au récepteur 2 du facteur de croissance épidermique humain (HER2 négatif; IHC 0, IHC 1+ ou IHC 2+/HIS-) non résécable, localement avancé ou métastatique, qui ont reçu une thérapie endocrinienne et au moins deux autres traitements systémiques dans un contexte métastatique.
+
+Source: [TRODELVY — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00080740.PDF), section 1 INDICATIONS (French product monograph); DIN 02520788; product monograph date 2025-05-14; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-sacituzumab_govitecan-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -146,6 +174,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Trodelvy (sacituzumab govitecan) prescribing information, Gilead Sciences, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=57a597d2-03f0-472e-b148-016d7169169d) |
 | 2026-12-01 | „Sacituzumab govitecan (marketed in Canada as TRODELVY) is a Trop-2-directed antibody-drug…“ → „Sacituzumab govitecan (listed in the Health Canada Drug Product Database as TRODELVY) is …“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for TRODELVY added as a quotation | Added a sourced section | [TRODELVY — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00080546.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for TRODELVY added as a quotation | Added a sourced section | [TRODELVY — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00080740.PDF) |
 
 <!-- review:end log -->
 

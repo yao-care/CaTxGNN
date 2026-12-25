@@ -137,6 +137,36 @@ Other brands include JAMP, GLN, AURO, PRO, MINT, MYLAN and NRA topiramate produc
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-topiramate-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for TEVA-TOPIRAMATE (DIN 02248860), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Epilepsy
+> TEVA-TOPIRAMATE (topiramate) is indicated:
+> • as monotherapy for the management of patients (adults and children six years and older) with newly diagnosed epilepsy.
+> • as adjunctive therapy for the management of patients (adults and children two years and older) with epilepsy who are not satisfactorily controlled with conventional therapy.
+
+Source: [TEVA-TOPIRAMATE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00082750.PDF), section 1 INDICATIONS; DIN 02248860; product monograph date 2025-12-12; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-topiramate-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-topiramate-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for TEVA-TOPIRAMATE (DIN 02248860), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Épilepsie
+> TEVA-TOPIRAMATE (topiramate) est indiqué :
+> • en monothérapie pour la maîtrise de l’épilepsie chez les patients (adultes et enfants âgés de six ans ou plus) ayant récemment reçu un diagnostic.
+> • comme traitement adjuvant chez les patients (adultes et enfants âgés de deux ans ou plus) atteints d’épilepsie dont l’état n’est pas maîtrisé de façon satisfaisante avec le traitement classique.
+
+Source: [TEVA-TOPIRAMATE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00083091.PDF), section 1 INDICATIONS (French product monograph); DIN 02248860; product monograph date 2025-12-12; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-topiramate-1 -->
+
 ## Safety Considerations
 
 **Contraindications flagged in the knowledge graph** (these come from drug-disease graph links, not from package insert text):
@@ -175,6 +205,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-05 | Removed: "There are 20 valid single-ingredient licences in total, and none are cancelled" | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Trokendi Xr (topiramate) prescribing information, Supernus Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2dc7957e-a3e5-46bb-aa66-f3250f872f5e) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for TEVA-TOPIRAMATE added as a quotation | Added a sourced section | [TEVA-TOPIRAMATE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00082750.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for TEVA-TOPIRAMATE added as a quotation | Added a sourced section | [TEVA-TOPIRAMATE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00083091.PDF) |
 
 <!-- review:end log -->
 

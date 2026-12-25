@@ -89,6 +89,32 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-teriflunomide-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for NAT-TERIFLUNOMIDE (DIN 02500310), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> NAT-TERIFLUNOMIDE (teriflunomide) is indicated for:
+> • monotherapy for the treatment of patients with relapsing remitting multiple sclerosis (RRMS) to reduce the frequency of clinical exacerbations and to delay the accumulation of physical disability.
+
+Source: [NAT-TERIFLUNOMIDE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00073931.PDF), section 1 INDICATIONS; DIN 02500310; product monograph date 2023-10-27; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-teriflunomide-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-teriflunomide-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for NAT-TERIFLUNOMIDE (DIN 02500310), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> NAT-TERIFLUNOMIDE (tériflunomide) est indiqué pour :
+> • monothérapie pour le traitement des patients qui souffrent de sclérose en plaques (SP) rémittente pour réduire la fréquence des poussées cliniques et retarder l'aggravation de l'invalidité physique.
+
+Source: [NAT-TERIFLUNOMIDE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00074419.PDF), section 1 INDICATIONS (French product monograph); DIN 02500310; product monograph date 2023-10-27; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-teriflunomide-1 -->
+
 ## Safety Considerations
 
 **Drug Interactions**: The interaction screening returned 100 interacting drugs; the most prominent are listed below.
@@ -97,6 +123,19 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 - **Minor**: zinc sulfate, zinc acetate
 
 For warnings and contraindications, please refer to the package insert.
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for NAT-TERIFLUNOMIDE added as a quotation | Added a sourced section | [NAT-TERIFLUNOMIDE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00073931.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for NAT-TERIFLUNOMIDE added as a quotation | Added a sourced section | [NAT-TERIFLUNOMIDE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00074419.PDF) |
+
+<!-- review:end log -->
 
 ## Disclaimer
 

@@ -89,6 +89,44 @@ The DINs in the table above are single-ingredient products; the table shows the 
 
 <!-- review:end ca-lic-20261201s-cefoxitin-1 -->
 
+<!-- review:begin ca-lsmpc-20261225-cefoxitin-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for CEFOXITIN FOR INJECTION (DIN 02128187), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> CEFOXITIN FOR INJECTION (cefoxitin sodium for injection) is indicated for the treatment of the following infections when due to susceptible organisms:
+> • Intra-abdominal infections such as peritonitis and intra-abdominal abscess
+> • Gynecological infections such as endometritis and pelvic cellulitis
+> • Septicemia
+> • Urinary tract infections (including those caused by Serratia marcescens and Serratia spp.)
+> • Lower respiratory tract infections
+> • Bone and joint infections caused by Staphylococcus aureus
+> • Soft tissue infections such as cellulitis, abscesses and wound infections
+
+Source: [CEFOXITIN FOR INJECTION — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086658.PDF), section 1 INDICATIONS; DIN 02128187; product monograph date 2026-11-09; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-cefoxitin-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-cefoxitin-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for CEFOXITIN FOR INJECTION (DIN 02128187), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> CÉFOXITINE POUR INJECTION (céfoxitine sodique pour injection) est indiqué pour le traitement des infections suivantes causées par un microorganisme sensible :
+> • Infections intra–abdominales telles que la péritonite et l’abcès intra–abdominal;
+> • Infections gynécologiques telles que l’endométrite et la cellulite pelvienne;
+> • Septicémie;
+> • Infections des voies urinaires (y compris celles qui sont causées par Serratia marcescens et Serratia spp.);
+> • Infections des voies respiratoires inférieures;
+> • Infections des os ou des articulations causées par Staphylococcus aureus;
+> • Infections des tissus mous telles que la cellulite, les abcès et les plaies infectées.
+
+Source: [CEFOXITIN FOR INJECTION — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00087025.PDF), section 1 INDICATIONS (French product monograph); DIN 02128187; product monograph date 2026-11-09; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-cefoxitin-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 35 interactions were identified in total. The main ones rated Moderate are kanamycin, neomycin, streptomycin, picosulfuric acid and dicoumarol. Heparin is rated Minor. Many others (for example vancomycin, metronidazole, omeprazole, morphine) have no assigned severity level.
@@ -117,6 +155,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Cefoxitin And Dextrose (cefoxitin sodium) prescribing information, B. Braun Medical Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6c7e9485-1ede-411c-8c46-911439332864) |
 | 2026-12-01 | „Both authorisations are single-ingredient products and both are currently valid.“ → „The DINs in the table above are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for CEFOXITIN FOR INJECTION added as a quotation | Added a sourced section | [CEFOXITIN FOR INJECTION — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086658.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for CEFOXITIN FOR INJECTION added as a quotation | Added a sourced section | [CEFOXITIN FOR INJECTION — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00087025.PDF) |
 
 <!-- review:end log -->
 

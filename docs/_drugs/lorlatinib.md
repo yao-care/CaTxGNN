@@ -112,6 +112,33 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-lorlatinib-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for LORBRENA (DIN 02485966), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> LORBRENA (lorlatinib) is indicated as:
+> • monotherapy for the first-line treatment of adult patients with anaplastic lymphoma kinase (ALK)-positive locally advanced (not amenable to curative therapy) or metastatic non-small cell lung cancer (NSCLC)
+
+Source: [LORBRENA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00083472.PDF), section 1 INDICATIONS; DIN 02485966; product monograph date 2026-02-11; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-lorlatinib-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-lorlatinib-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for LORBRENA (DIN 02485966), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> LORBRENA (lorlatinib) est indiqué :
+> • en monothérapie pour le traitement de première intention des patients adultes atteints d’un cancer du poumon non à petites cellules (CPNPC) ALK (anaplastic lymphoma kinase)-positif, localement avancé (pour lequel il n’existe aucun traitement curatif) ou métastatique;
+> • en monothérapie pour le traitement du cancer du poumon non à petites cellules (CPNPC) métastatique ALK (anaplastic lymphoma kinase)-positif chez les patients adultes dont la maladie a évolué au cours d’un traitement par le crizotinib et au moins un autre inhibiteur d’ALK, ou chez les patients dont la maladie a progressé au cours d’un traitement par le céritinib ou l’alectinib.
+
+Source: [LORBRENA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00084295.PDF), section 1 INDICATIONS (French product monograph); DIN 02485966; product monograph date 2026-02-11; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-lorlatinib-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -158,11 +185,13 @@ The gingival fibromatosis prediction has a very high model score (0.9981) but no
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Lorbrena (lorlatinib) prescribing information, Pfizer Laboratories Div Pfizer Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2b34d62d-e02a-4af3-bc0d-1571dd4ee76d) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for LORBRENA added as a quotation | Added a sourced section | [LORBRENA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00083472.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for LORBRENA added as a quotation | Added a sourced section | [LORBRENA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00084295.PDF) |
 
 <!-- review:end log -->
 

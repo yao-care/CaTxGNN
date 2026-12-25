@@ -104,6 +104,34 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-mexiletine-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for TEVA-MEXILETINE (DIN 02230359), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> TEVA-MEXILETINE (mexiletine hydrochloride) is indicated for:
+> • the treatment of documented life-threatening ventricular arrhythmias, such as sustained ventricular tachycardia.
+> • the treatment of patients with documented symptomatic ventricular arrhythmias when the symptoms are of sufficient severity to require treatment. Because of the proarrhythmic effects of mexiletine, its use should be reserved for patients in whom, in the opinion of the physician, the benefit of treatment clearly outweighs the risks.
+
+Source: [TEVA-MEXILETINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00073596.PDF), section 1 INDICATIONS; DIN 02230359; product monograph date 2023-11-27; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-mexiletine-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-mexiletine-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for TEVA-MEXILETINE (DIN 02230359), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> TEVA-MEXILETINE (chlorhydrate de mexilétine) est indiqué pour :
+> • le traitement des arythmies ventriculaires documentées potentiellement mortelles, comme la tachycardie ventriculaire soutenue;
+> • le traitement des patients présentant une arythmie ventriculaire symptomatique documentée, lorsque les symptômes sont suffisamment prononcés pour justifier un traitement. En raison de ses effets proarythmiques, la mexilétine devrait être réservée aux patients chez lesquels, de l’avis du médecin, les avantages du traitement dépassent nettement les risques.
+
+Source: [TEVA-MEXILETINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00073799.PDF), section 1 INDICATIONS (French product monograph); DIN 02230359; product monograph date 2023-11-27; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-mexiletine-1 -->
+
 ## Safety Considerations
 
 - **Knowledge-graph contraindication signals** (from the TxGNN knowledge graph, not from label text): epilepsy, liver disease, gallbladder disease, hypotensive disorder, myocardial infarction, coronary thrombosis, hemoglobinopathy, atrioventricular block, sick sinus syndrome, familial sick sinus syndrome.
@@ -133,11 +161,13 @@ Please refer to the package insert for full warnings and contraindications.
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not currently available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: mexiletine hydrochloride prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c09f68fa-759e-4772-9f6b-11005d8f83d5) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for TEVA-MEXILETINE added as a quotation | Added a sourced section | [TEVA-MEXILETINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00073596.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for TEVA-MEXILETINE added as a quotation | Added a sourced section | [TEVA-MEXILETINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00073799.PDF) |
 
 <!-- review:end log -->
 

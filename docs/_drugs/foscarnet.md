@@ -109,6 +109,35 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-foscarnet-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for VOCARVI (DIN 02505924), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Vocarvi™ is indicated for:
+> Cytomegalovirus Retinitis
+>  the treatment of cytomegalovirus (CMV) retinitis in patients with acquired immunodeficiency syndrome (AIDS);
+
+Source: [VOCARVI — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00058230.PDF), section 1 INDICATIONS; DIN 02505924; product monograph date 2020-10-05; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-foscarnet-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-foscarnet-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for VOCARVI (DIN 02505924), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> L’emploi de VocarviMC est indiqué dans les cas suivants :
+> Rétinite à cytomégalovirus
+> • Le traitement de la rétinite à cytomégalovirus (CMV) chez les patients atteints du syndrome d’immunodéficience acquise (sida);
+> • Le traitement combiné de VocarviMC et du ganciclovir pour les rétinites à CMV chez les patients qui ont le SIDA ayant récidivé à la suite d’une monothérapie avec l’un ou l’autre médicament; et
+
+Source: [VOCARVI — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00058991.PDF), section 1 INDICATIONS (French product monograph); DIN 02505924; product monograph date 2020-10-05; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-foscarnet-1 -->
+
 ## Safety Considerations
 
 **Knowledge-graph contraindication signals** (from drug-disease contraindication links in the TxGNN knowledge graph, not from label text):
@@ -147,11 +176,13 @@ The prediction rests on a model score alone (evidence level L5), with no clinica
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Foscavir (foscarnet sodium) prescribing information, Clinigen Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=90e3da4e-3b1f-428b-99ca-e4bed1c80028) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for VOCARVI added as a quotation | Added a sourced section | [VOCARVI — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00058230.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for VOCARVI added as a quotation | Added a sourced section | [VOCARVI — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00058991.PDF) |
 
 <!-- review:end log -->
 

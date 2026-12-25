@@ -109,6 +109,34 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- review:end ca-lic-20261125-turoctocog_alfa-2 -->
 
+<!-- review:begin ca-lsmpc-20261225-turoctocog_alfa-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for ZONOVATE (DIN 02435187), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> ZONOVATE® (Antihemophilic Factor (Recombinant, B-Domain Truncated)), is indicated for use in adults and children with hemophilia A (congenital Factor VIII deficiency or classic hemophilia) for:
+> • Treatment and control of bleeding episodes
+> • Perioperative management
+> • Routine prophylaxis to prevent or reduce the frequency of bleeding episodes
+
+Source: [ZONOVATE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00083457.PDF), section 1 INDICATIONS; DIN 02435187; product monograph date 2026-02-10; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-turoctocog_alfa-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-turoctocog_alfa-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for ZONOVATE (DIN 02435187), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> ZONOVATE®, le facteur antihémophilique recombinant à domaine B tronqué, est indiqué chez les adultes et les enfants atteints d’hémophilie A (déficit congénital en facteur VIII ou hémophilie classique) pour :
+>  le traitement et la maîtrise des épisodes hémorragiques;
+
+Source: [ZONOVATE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00084124.PDF), section 1 INDICATIONS (French product monograph); DIN 02435187; product monograph date 2026-02-10; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-turoctocog_alfa-1 -->
+
 ## Safety Considerations
 
 Please refer to the package insert for safety information. No drug interaction records were found in the data compiled for this report.
@@ -148,6 +176,8 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-11-25 | Corrected: "Turoctocog alfa is authorized in Canada under 20 valid single-ingredient licences." | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html); [Health Canada DPD API (drugproduct, activeingredient)](https://health-products.canada.ca/api/drug/activeingredient/?lang=en&type=json) |
 | 2026-11-25 | Removed: "Note: the licence list also includes products carrying other brand names (OBIZUR, HUMATE-P, ELOCTATE, ADYNOVATE). These should be verified against Health Canada records to confirm which licences correspond to turoctocog alfa itself." | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html); [Health Canada DPD API (drugproduct, activeingredient)](https://health-products.canada.ca/api/drug/activeingredient/?lang=en&type=json) |
 | 2026-11-25 | Corrected: "Confirmation of which Canadian licences correspond to turoctocog alfa, with dosage form and indication text" | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html); [Health Canada DPD API (drugproduct, activeingredient)](https://health-products.canada.ca/api/drug/activeingredient/?lang=en&type=json) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for ZONOVATE added as a quotation | Added a sourced section | [ZONOVATE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00083457.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for ZONOVATE added as a quotation | Added a sourced section | [ZONOVATE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00084124.PDF) |
 
 <!-- review:end log -->
 

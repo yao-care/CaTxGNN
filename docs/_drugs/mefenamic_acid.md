@@ -89,6 +89,40 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-mefenamic_acid-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for MEFENAMIC (DIN 02229452), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Adult (>18 years old)
+> MEFENAMIC (mefenamic acid) is indicated for the relief of pain of moderate severity in conditions such as:
+> • muscular aches and pains
+> • primary dysmenorrhea
+> • headache
+> • dental pain
+
+Source: [MEFENAMIC — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00076905.PDF), section 1 INDICATIONS; DIN 02229452; product monograph date 2024-09-03; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-mefenamic_acid-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-mefenamic_acid-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for MEFENAMIC (DIN 02229452), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Adultes (> 18 ans)
+> MEFENAMIC (acide méfénamique) est indiqué pour le soulagement de la douleur d’intensité modérée dans les situations telles que :
+> • courbatures et douleurs musculaires
+> • dysménorrhée primaire
+> • céphalées
+> • maux de dents
+
+Source: [MEFENAMIC — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00076906.PDF), section 1 INDICATIONS (French product monograph); DIN 02229452; product monograph date 2024-09-03; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-mefenamic_acid-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 100 interactions were found in the interaction database. Those listed here include moderate-level interactions with acetylsalicylic acid, metformin, chlorpropamide, and the corticosteroids hydrocortisone, dexamethasone, betamethasone, budesonide and triamcinolone. Other moderate interactions include aprepitant, mesalazine, balsalazide, and the potassium citrate and bicarbonate salts. Minor interactions include famotidine, ranitidine, cimetidine and dapagliflozin.
@@ -113,11 +147,13 @@ Small randomized double-blind trials in migraine support efficacy, which gives a
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: mefenamic acid prescribing information, Lupin Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d15733a9-d5fd-4d5f-86ce-e7ed8c706c7f) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for MEFENAMIC added as a quotation | Added a sourced section | [MEFENAMIC — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00076905.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for MEFENAMIC added as a quotation | Added a sourced section | [MEFENAMIC — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00076906.PDF) |
 
 <!-- review:end log -->
 

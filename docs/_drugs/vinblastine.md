@@ -103,6 +103,37 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-vinblastine-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for VINBLASTINE SULFATE INJECTION (DIN 02183056), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Vinblastine Sulfate Injection (vinblastine sulfate) is indicated in the palliative treatment of the following neoplastic diseases:
+> Frequently Responsive Malignancies
+> • Generalized Hodgkin's disease (Stages III and IV, Ann Arbor modification of Rye)
+> • Lymphocytic lymphoma (modular and diffuse, poorly and well differentiated)
+> • Histiocytic lymphoma
+> • Mycosis fungoides (advanced stages)
+> • Advanced carcinoma of the testis
+> • Kaposi's Sarcoma
+
+Source: [VINBLASTINE SULFATE INJECTION — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00077958.PDF), section 1 INDICATIONS; DIN 02183056; product monograph date 2024-12-05; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-vinblastine-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-vinblastine-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for VINBLASTINE SULFATE INJECTION (DIN 02183056), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Sulfate de vinblastine injectable (sulfate de vinblastine) est indiqué dans le traitement palliatif des affections néoplasiques suivantes :
+
+Source: [VINBLASTINE SULFATE INJECTION — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00078154.PDF), section 1 INDICATIONS (French product monograph); DIN 02183056; product monograph date 2024-12-05; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-vinblastine-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -154,6 +185,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-20 | "Detailed mechanism-of-action data are not available in the data compiled for this report, so this description reflects the established pharmacology of vinca alkaloids" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-11-20; earlier version kept in the record) | [DailyMed: vinblastine sulfate prescribing information, Fresenius Kabi USA, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f073b58e-56d6-4c8d-a2ce-b37719402d77) |
 | 2026-12-01 | „for the two marketed vinblastine products“ → „for the vinblastine products“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for VINBLASTINE SULFATE INJECTION added as a quotation | Added a sourced section | [VINBLASTINE SULFATE INJECTION — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00077958.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for VINBLASTINE SULFATE INJECTION added as a quotation | Added a sourced section | [VINBLASTINE SULFATE INJECTION — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00078154.PDF) |
 
 <!-- review:end log -->
 

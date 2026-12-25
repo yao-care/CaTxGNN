@@ -119,6 +119,32 @@ The DINs in the table above are single-ingredient products; the table shows the 
 
 <!-- review:end ca-lic-20261201s-pemetrexed-1 -->
 
+<!-- review:begin ca-lsmpc-20261225-pemetrexed-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for PEMETREXED DISODIUM FOR INJECTION (DIN 02394227), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Malignant Pleural Mesothelioma
+> PEMETREXED DISODIUM FOR INJECTION (pemetrexed disodium) in combination with cisplatin is indicated for the first-line treatment of patients with malignant pleural mesothelioma whose disease is unresectable or who are otherwise not candidates for curative surgery.
+
+Source: [PEMETREXED DISODIUM FOR INJECTION — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00037290.PDF), section 1 INDICATIONS; DIN 02394227; product monograph date 2016-12-01; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-pemetrexed-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-pemetrexed-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for TARO-PEMETREXED (DIN 02429195), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Mésothéliome pleural malin
+> TARO-PEMETREXED (pemetrexed disodique) en association avec le cisplatine est indiqué comme traitement de première intention du mésothéliome pleural malin chez les sujets qui ont une tumeur non résécable ou qui ne peuvent subir une chirurgie à visée curative.
+
+Source: [TARO-PEMETREXED — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00047512.PDF), section 1 INDICATIONS (French product monograph); DIN 02429195; product monograph date 2018-08-30; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-pemetrexed-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -171,6 +197,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the source record" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Pemfexy (pemetrexed) prescribing information, Acacia Pharma, Ltd.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=caef07ce-066b-4c48-98dc-974b05ebbbe0) |
 | 2026-12-01 | „Fourteen valid single-ingredient licences are on record in total.“ → „The DINs in the table above are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for PEMETREXED DISODIUM FOR INJECTION added as a quotation | Added a sourced section | [PEMETREXED DISODIUM FOR INJECTION — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00037290.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for TARO-PEMETREXED added as a quotation | Added a sourced section | [TARO-PEMETREXED — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00047512.PDF) |
 
 <!-- review:end log -->
 

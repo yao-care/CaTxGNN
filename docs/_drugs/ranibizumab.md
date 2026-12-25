@@ -95,6 +95,36 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-ranibizumab-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for LUCENTIS (DIN 02296810), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> LUCENTIS® (ranibizumab injection) is indicated in adults for:
+> • the treatment of neovascular (wet) age related macular degeneration (AMD).
+> • the treatment of visual impairment due to diabetic macular edema (DME).
+> • the treatment of visual impairment due to macular edema secondary to retinal vein occlusion (RVO).
+> • the treatment of visual impairment due to choroidal neovascularisation (CNV) secondary to pathologic myopia (PM).
+> • the treatment of visual impairment due to choroidal neovascularisation (CNV) secondary to ocular conditions other than AMD or PM, including but not limited to angioid streaks, post-inflammatory retinochoroidopathy, central serous chorioretinopathy or idiopathic chorioretinopathy.
+
+Source: [LUCENTIS — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00075717.PDF), section 1 INDICATIONS; DIN 02296810; product monograph date 2024-05-27; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-ranibizumab-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-ranibizumab-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for LUCENTIS (DIN 02296810), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> LUCENTISMD (ranibizumab injectable) est indiqué chez l’adulte pour :
+> • le traitement de la forme néovasculaire (humide) de la dégénérescence maculaire liée à l’âge (DMLA).
+
+Source: [LUCENTIS — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00076003.PDF), section 1 INDICATIONS (French product monograph); DIN 02296810; product monograph date 2024-05-27; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-ranibizumab-1 -->
+
 ## Safety Considerations
 
 - **Contraindications (from the knowledge graph, not label text)**: eye infectious disease; conjunctivitis.
@@ -135,6 +165,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Nufymco (ranibizumab-leyk) prescribing information, Zydus Pharmaceuticals USA Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=05ed75bc-ae21-480b-9be4-cbc51689dd8a) |
 | 2026-12-01 | „and the drug is marketed in Canada under 4 DINs.“ → „and the drug is listed in the Health Canada Drug Product Database (DPD).“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for LUCENTIS added as a quotation | Added a sourced section | [LUCENTIS — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00075717.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for LUCENTIS added as a quotation | Added a sourced section | [LUCENTIS — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00076003.PDF) |
 
 <!-- review:end log -->
 

@@ -117,6 +117,34 @@ The data contain only part of the DINs for this ingredient; the list may be inco
 
 The full list also includes Exelon patch strengths (5, 15), Mylan, Sandoz, Apo and Jamp generics, covering both capsule and patch products.
 
+<!-- review:begin ca-lsmpc-20261225-rivastigmine-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for EXELON (DIN 02242115), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> EXELON® (rivastigmine hydrogen tartrate) is indicated for:
+> • The symptomatic treatment of patients with mild to moderate dementia of the Alzheimer's type.
+> • The symptomatic treatment of mild to moderate dementia in patients with idiopathic Parkinson’s disease, with onset at least 2 years after the initial diagnosis of Parkinson’s disease, and in whom other causes of dementia have been ruled out.
+
+Source: [EXELON — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00085220.PDF), section 1 INDICATIONS; DIN 02242115; product monograph date 2026-07-02; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-rivastigmine-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-rivastigmine-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for EXELON (DIN 02242115), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> EXELONMD (tartrate hydrogéné de rivastigmine) est indiqué pour :
+> • Le traitement symptomatique des patients atteints de démence de type Alzheimer d'intensité légère à modérément sévère.
+> • Le traitement symptomatique des patients atteints de démence légère à modérée apparue au moins 2 ans après un diagnostic initial de maladie de Parkinson idiopathique, une fois écartées les autres causes de démence.
+
+Source: [EXELON — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00085545.PDF), section 1 INDICATIONS (French product monograph); DIN 02242115; product monograph date 2026-07-02; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-rivastigmine-1 -->
+
 ## Safety Considerations
 
 - **Contraindication-related conditions (from the knowledge graph, not label text):** epilepsy, basal ganglia disease, focal hand dystonia, blepharospasm, chronic obstructive pulmonary disease, asthma (including intrinsic and allergic), diarrheal disease, sudden cardiac arrest, heart conduction disease, sick sinus syndrome, atrioventricular block, anorexia nervosa, active peptic ulcer disease, urinary tract obstruction, and parkinsonian disorders including Parkinson disease.
@@ -154,6 +182,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-24 | Removed: "The compiled data list 20 valid single-ingredient licences, but dosage form and approved indication text are not recorded"; revised 2026-11-24 to remove the DIN count and the reference to the earlier licence table | Corrected (revised 2026-11-24; earlier version kept in the record) | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available from the compiled sources" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: rivastigmine tartrate prescribing information, American Health Packaging](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=52781229-ee82-43f9-a113-4419a611978d) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for EXELON added as a quotation | Added a sourced section | [EXELON — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00085220.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for EXELON added as a quotation | Added a sourced section | [EXELON — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00085545.PDF) |
 
 <!-- review:end log -->
 

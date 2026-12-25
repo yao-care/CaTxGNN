@@ -111,6 +111,38 @@ The data contain only part of the DINs for this ingredient; the list may be inco
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-fluconazole-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for DIFLUCAN (DIN 00891835), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Treatment
+> DIFLUCAN (fluconazole) is indicated for the treatment of:
+> 1. Oropharyngeal and esophageal candidiasis. DIFLUCAN is also effective for the treatment of serious systemic candidal infections, including urinary tract infection, peritonitis, and pneumonia.
+> 2. Cryptococcal meningitis.
+> 3. Prevention of the recurrence of cryptococcal meningitis in patients with acquired immunodeficiency syndrome (AIDS).
+
+Source: [DIFLUCAN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00085459.PDF), section 1 INDICATIONS; DIN 00891835; product monograph date 2026-07-21; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-fluconazole-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-fluconazole-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for DIFLUCAN (DIN 00891835), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Traitement
+> DIFLUCAN (fluconazole) est indiqué dans les cas suivants :
+> 1. Les candidoses buccales et œsophagiennes. DIFLUCAN est également efficace pour traiter les candidoses profondes graves, y compris les candidoses urinaires, péritonéales et pulmonaires.
+> 2. La méningite cryptococcique.
+> 3. La prévention des récurrences de méningite cryptococcique chez les patients atteints du syndrome d’immunodéficience acquise (sida).
+
+Source: [DIFLUCAN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00085778.PDF), section 1 INDICATIONS (French product monograph); DIN 00891835; product monograph date 2026-07-21; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-fluconazole-1 -->
+
 ## Safety Considerations
 
 - **Disease-related cautions (from the knowledge graph, not label text)**: Long QT syndrome, familial long QT syndrome, kidney disease, pyoureter, liver disease, and gallbladder disease are flagged as contraindication-related conditions.
@@ -146,6 +178,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Diflucan (fluconazole) prescribing information, Roerig](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f694c617-3383-416c-91b6-b94fda371204) |
 | 2026-12-01 | „Fluconazole has 20 valid single-ingredient authorizations in Canada and no cancelled ones.“ → „The DINs in the table below are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for DIFLUCAN added as a quotation | Added a sourced section | [DIFLUCAN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00085459.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for DIFLUCAN added as a quotation | Added a sourced section | [DIFLUCAN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00085778.PDF) |
 
 <!-- review:end log -->
 

@@ -120,6 +120,32 @@ The data contain only part of the DINs for this ingredient; the list may be inco
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-metoprolol-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for APO-METOPROLOL (DIN 00618632), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Hypertension
+> APO-METOPROLOL / APO-METOPROLOL (Type L) (metoprolol tartrate) is indicated for mild or moderate hypertension. Usually combined with other antihypertensive agents (thiazide diuretics), it may be tried alone when the physician judges that a beta-blocker, rather than a diuretic, should be the initial treatment.
+
+Source: [APO-METOPROLOL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00085409.PDF), section 1 INDICATIONS; DIN 00618632; product monograph date 2026-07-10; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-metoprolol-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-metoprolol-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for APO-METOPROLOL (DIN 00618632), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Hypertension
+> APO-METOPROLOL / APO-METOPROLOL (type L) (tartrate de métoprolol) est indiqué pour l’hypertension légère ou modérée. Il est habituellement associé à d’autres antihypertenseurs (diurétiques thiazidiques), mais on peut cependant l’utiliser seul comme traitement initial chez les patients qui, selon l’avis du médecin, doivent prendre un bêtabloquant plutôt qu’un diurétique.
+
+Source: [APO-METOPROLOL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00085613.PDF), section 1 INDICATIONS (French product monograph); DIN 00618632; product monograph date 2026-07-10; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-metoprolol-1 -->
+
 ## Safety Considerations
 
 - **Relations recorded in the knowledge graph (not label text):** The knowledge graph lists many conditions as contraindicated or of concern with metoprolol. They include diabetes mellitus and diabetic ketoacidosis, liver disease and hepatic encephalopathy, pancreatitis, gallbladder disease, myasthenia gravis, systemic lupus erythematosus, psoriasis, gout, hypotensive disorder, pheochromocytoma, anxiety and mood disorders, and several electrolyte and parathyroid disorders. These are model-graph relations and should be checked against the product monograph.
@@ -145,11 +171,13 @@ The prediction has a very high model score, but no trial or publication studies 
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Toprol Xl (metoprolol succinate) prescribing information, Melinta Therapeutics, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=496ddfaa-7c9c-4888-b747-a210249b367a) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for APO-METOPROLOL added as a quotation | Added a sourced section | [APO-METOPROLOL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00085409.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for APO-METOPROLOL added as a quotation | Added a sourced section | [APO-METOPROLOL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00085613.PDF) |
 
 <!-- review:end log -->
 

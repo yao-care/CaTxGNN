@@ -89,6 +89,32 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-ivermectin-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for ROSIVER (DIN 02440342), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> ROSIVER (ivermectin) Cream, 1% is indicated for the topical treatment of inflammatory lesions (papules and pustules) of rosacea in adults 18 years of age or older.
+> Geriatrics (≥ 65 years of age):
+> Approximately 300 subjects aged 65 years and older were treated over all clinical trials with ROSIVER. In pivotal trials, efficacy and safety in subjects ≥ 65 years of age were found to be comparable to that in adults less than 65 years of age.
+
+Source: [ROSIVER — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00056342.PDF), section 1 INDICATIONS; DIN 02440342; product monograph date 2020-05-05; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-ivermectin-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-ivermectin-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for ROSIVER (DIN 02440342), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> ROSIVER (ivermectine, crème à 1 %) est indiqué pour le traitement topique des lésions inflammatoires (papules et pustules) de la rosacée chez les adultes (≥ 18 ans).
+
+Source: [ROSIVER — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00058507.PDF), section 1 INDICATIONS (French product monograph); DIN 02440342; product monograph date 2020-05-05; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-ivermectin-1 -->
+
 ## Safety Considerations
 
 - **Contraindications (knowledge graph, not label text)**: Loiasis and filariasis are listed as disease contraindications in the TxGNN knowledge graph.
@@ -115,11 +141,13 @@ The prediction is supported only by the model score. There are no clinical trial
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data for ivermectin is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Stromectol (ivermectin) prescribing information, Merck Sharp & Dohme LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=681888c9-af79-4b7d-ae80-c3f4f6f1effd) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for ROSIVER added as a quotation | Added a sourced section | [ROSIVER — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00056342.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for ROSIVER added as a quotation | Added a sourced section | [ROSIVER — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00058507.PDF) |
 
 <!-- review:end log -->
 

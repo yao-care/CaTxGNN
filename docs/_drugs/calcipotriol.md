@@ -118,6 +118,34 @@ The table above lists each DIN with its current status in the DPD.
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-calcipotriol-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for DOVONEX (DIN 01976133), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> DOVONEX (calcipotriol) ointment is indicated for:
+> • the topical treatment of psoriasis
+> • combination use with a moderate to very potent topical corticosteroid, cyclosporin A or acitretin.
+
+Source: [DOVONEX — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086704.PDF), section 1 INDICATIONS; DIN 01976133; product monograph date 2026-11-16; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-calcipotriol-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-calcipotriol-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for DOVONEX (DIN 01976133), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> L’onguent DOVONEX (calcipotriol) est indiqué :
+> • pour le traitement topique du psoriasis;
+> • en association avec un corticostéroïde topique d’activité modérée à très forte, la cyclosporine A ou l’acitrétine.
+
+Source: [DOVONEX — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086984.PDF), section 1 INDICATIONS (French product monograph); DIN 01976133; product monograph date 2026-11-16; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-calcipotriol-1 -->
+
 ## Safety Considerations
 
 Package insert warnings and contraindications were not available in the data compiled for this report. Please refer to the package insert for safety information.
@@ -156,6 +184,8 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-11-24 | Removed: "e single-ingredient-typ"; revised 2026-11-24 to remove the DIN count and the reference to the earlier licence table | Corrected (revised 2026-11-24; earlier version kept in the record) | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 | 2026-11-24 | Removed: "A sixth authorization, DOVOBET OINTMENT (DIN 02244126), is also valid." | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 | 2026-12-01 | "Detailed mechanism-of-action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Sorilux (calcipotriene) prescribing information, Mayne Pharma](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=51f208d0-7b3f-44cc-8bed-92fa3d2e7bbe) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for DOVONEX added as a quotation | Added a sourced section | [DOVONEX — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086704.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for DOVONEX added as a quotation | Added a sourced section | [DOVONEX — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086984.PDF) |
 
 <!-- review:end log -->
 

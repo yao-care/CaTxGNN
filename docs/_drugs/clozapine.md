@@ -124,6 +124,30 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-clozapine-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for CLOZARIL (DIN 00894737), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> CLOZARIL® (clozapine) tablet is indicated in the management of symptoms of treatment- resistant schizophrenia. In controlled clinical trials, clozapine was found to improve both positive and negative symptoms.
+
+Source: [CLOZARIL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00081000.PDF), section 1 INDICATIONS; DIN 00894737; product monograph date 2025-07-10; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-clozapine-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-clozapine-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for CLOZARIL (DIN 00894737), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> CLOZARILMD (clozapine) sous forme de comprimés est indiqué dans le traitement symptomatique de la schizophrénie réfractaire. Au cours d’essais cliniques contrôlés, la clozapine a amélioré tant les symptômes positifs que les symptômes négatifs.
+
+Source: [CLOZARIL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00081298.PDF), section 1 INDICATIONS (French product monograph); DIN 00894737; product monograph date 2025-07-10; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-clozapine-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 100 interactions were found in the interaction screening. Major-level examples include bupropion, morphine and potassium citrate. Moderate-level examples include metformin, pioglitazone, other antidiabetic agents (acarbose, alogliptin, canagliflozin), anticholinergic agents (atropine, hyoscyamine, glycopyrronium), famotidine, cimetidine and omeprazole.
@@ -156,6 +180,8 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-11-19 | "Detailed mechanism-of-action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Versacloz (clozapine) prescribing information, TruPharma LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2592c9a8-fd74-4e0d-a895-b07b014cf355) |
 | 2026-12-01 | „Clozapine has 17 valid single-ingredient licences in Canada.“ → „The DINs in the table below are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 | 2026-12-01 | „marketed in Canada under 17 valid licences.“ → „listed in the Health Canada Drug Product Database (DPD).“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for CLOZARIL added as a quotation | Added a sourced section | [CLOZARIL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00081000.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for CLOZARIL added as a quotation | Added a sourced section | [CLOZARIL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00081298.PDF) |
 
 <!-- review:end log -->
 

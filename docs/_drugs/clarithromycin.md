@@ -122,6 +122,44 @@ The data contain only part of the DINs for this ingredient; the list may be inco
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-clarithromycin-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for BIAXIN BID (DIN 01984853), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> BIAXIN BID® (clarithromycin tablets USP, film-coated)
+> BIAXIN BID® may be indicated in the treatment of mild to moderate infections caused by susceptible strains of the designated microorganisms in the diseases listed below:
+> • Upper Respiratory Tract
+> • Pharyngiitis/tonsillitis, caused by Streptococcus pyogenes (Group A beta-hemolytic streptococci).
+> • Acute maxillary sinusitis caused by Streptococcus pneumoniae (S. pneumoniae), Haemophilus influenzae (H. influenzae), and Moraxella (Branhamella) catarrhalis \[M. (Branhamella) catarrhalis\].
+> • Lower Respiratory Tract
+> • Acute bacterial exacerbation of chronic bronchitis caused by S. pneumoniae, H. influenzae (including beta-lactamase producing strains), M. (Branhamella) catarrhalis (including beta- lactamase producing strains).
+> • Pneumonia caused by S. pneumoniae and Mycoplasma. pneumoniae (M. pneumoniae). See WARNINGS AND PRECAUTIONS, Susceptibility/Resistance.
+
+Source: [BIAXIN BID — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00078094.PDF), section 1 INDICATIONS; DIN 01984853; product monograph date 2024-12-17; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-clarithromycin-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-clarithromycin-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for BIAXIN BID (DIN 01984853), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> BIAXIN BID® (clarithromycine en comprimés USP, enrobés)
+> BIAXIN BID® peut être indiqué pour traiter les infections légères ou modérées causées par des souches sensibles des microorganismes responsables des infections dont la liste figure ci-dessous :
+> • Infections des voies respiratoires supérieures
+> • Pharyngite et amygdalite à Streptococcus pyogenes (streptocoques bêta-hémolytiques du groupe A).
+> • Sinusite maxillaire aiguë à Streptococcus pneumoniae (S. pneumoniae), à Haemophilus influenzae (H. influenzae) et à Moraxella (Branhamella) catarrhalis (M. \[Branhamella\] catarrhalis)
+> • Infections des voies respiratoires inférieures
+> • Surinfection bactérienne de bronchite chronique à S. pneumoniae, à H. influenzae (y compris les souches productrices de bêtalactamases) et à M. (Branhamella) catarrhalis (y compris les souches productrices de bêtalactamases).
+> • Pneumonie à S. pneumoniae et à Mycoplasma pneumoniae (M. pneumoniae). Voir MISES EN GARDE ET PRÉCAUTIONS, Susceptibilité/résistance.
+
+Source: [BIAXIN BID — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00078183.PDF), section 1 INDICATIONS (French product monograph); DIN 01984853; product monograph date 2024-12-17; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-clarithromycin-1 -->
+
 ## Safety Considerations
 
 - **Disease contraindications from the knowledge graph** (not label text): long QT syndrome, torsades de pointes, ventricular tachycardia, liver failure, liver disease, cholestasis, kidney disease, porphyria, myasthenia gravis, *Clostridium difficile* colitis, osteoporosis, bone fracture, gallbladder disease, and infectious mononucleosis, among others.
@@ -154,6 +192,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: clarithromycin prescribing information, PD-Rx Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ba216276-b0bd-420a-9e0d-090bdfcc2460) |
 | 2026-12-01 | „Twenty valid single-ingredient licenses are listed.“ → „The DINs in the table below are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for BIAXIN BID added as a quotation | Added a sourced section | [BIAXIN BID — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00078094.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for BIAXIN BID added as a quotation | Added a sourced section | [BIAXIN BID — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00078183.PDF) |
 
 <!-- review:end log -->
 

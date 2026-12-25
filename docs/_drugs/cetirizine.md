@@ -114,6 +114,32 @@ The data contain only part of the DINs for this ingredient; the list may be inco
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-cetirizine-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for REACTINE 20 MG TABLET (DIN 01900978), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Adults and children 12 years of age and over: REACTINE® 20 mg Tablet (cetirizine hydrochloride) is indicated:
+> • for the fast relief of nasal and non-nasal symptoms associated with seasonal and perennial allergic rhinitis (i.e. sneezing, rhinorrhea, post-nasal discharge, nasal congestion/stuffiness, tearing and redness of the eyes, itchy nose/throat) and chronic idiopathic urticaria (e.g. pruritus and hives).
+
+Source: [REACTINE 20 MG TABLET — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00084353.PDF), section 1 INDICATIONS; DIN 01900978; product monograph date 2026-04-17; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-cetirizine-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-cetirizine-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for REACTINE 20 MG TABLET (DIN 01900978), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Adultes et enfants de 12 ans et plus : REACTINE® 20 mg comprimé (chlorhydrate de cétirizine) est indiqué :
+> • pour le soulagement rapide des symptômes nasaux et non nasaux associés à la rhinite allergique saisonnière et apériodique (éternuements, rhinorrhée, écoulement post-nasal, congestion/obstruction nasale, larmoiement, rougeur des yeux et démangeaisons au nez/à la gorge) et à l’urticaire idiopathique chronique (démangeaisons et urticaire).
+
+Source: [REACTINE 20 MG TABLET — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00084354.PDF), section 1 INDICATIONS (French product monograph); DIN 01900978; product monograph date 2026-04-17; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-cetirizine-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: Moderate-level interactions are listed with bupropion, dronabinol, loperamide, metoclopramide, morphine (including liposomal), nabilone, opium, sibutramine, difenoxin and diphenoxylate. Several of these involve additive sedation or central nervous system effects. Further interactions of unknown severity are also listed (for example calcitriol, vitamin A, phentermine and pantoprazole).
@@ -137,11 +163,13 @@ No clinical trial or publication directly studies cetirizine in nasal cavity dis
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Quzyttir (cetirizine hydrochloride) prescribing information, ESTEVE PHARMACEUTICALS, S.A.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=573770f6-b76e-f6ba-e063-6294a90aa54d) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for REACTINE 20 MG TABLET added as a quotation | Added a sourced section | [REACTINE 20 MG TABLET — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00084353.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for REACTINE 20 MG TABLET added as a quotation | Added a sourced section | [REACTINE 20 MG TABLET — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00084354.PDF) |
 
 <!-- review:end log -->
 

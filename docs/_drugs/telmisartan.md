@@ -150,6 +150,32 @@ The data contain only part of the DINs for this ingredient; the list may be inco
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-telmisartan-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for MICARDIS 80MG TAB (DIN 02240770), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Treatment of Essential Hypertension
+> MICARDIS (telmisartan) is indicated for the treatment of mild to moderate essential hypertension in adults.
+
+Source: [MICARDIS 80MG TAB — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00067655.PDF), section 1 INDICATIONS; DIN 02240770; product monograph date 2022-10-04; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-telmisartan-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-telmisartan-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for MICARDIS 80MG TAB (DIN 02240770), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Traitement de l’hypertension essentielle
+> MICARDIS (telmisartan) est indiqué pour le traitement de l’hypertension essentielle légère à modérée chez les adultes.
+
+Source: [MICARDIS 80MG TAB — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00067876.PDF), section 1 INDICATIONS (French product monograph); DIN 02240770; product monograph date 2022-10-04; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-telmisartan-1 -->
+
 ## Safety Considerations
 
 - **Disease-related cautions (from the knowledge graph, not label text):** Telmisartan is flagged as contraindicated or to be used with caution in conditions including liver failure, kidney disease, anuria, renal artery obstruction, hypotensive disorder, potassium deficiency, diabetes mellitus and diabetic ketoacidosis, gout, hypercalcemia, systemic lupus erythematosus, pancreatitis, gallbladder disease, and cholestasis.
@@ -185,6 +211,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: telmisartan prescribing information, PD-Rx Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=56a72ddf-c2a2-45ce-91b1-1fcfbff52c10) |
 | 2026-12-01 | „Telmisartan has 20 valid single-ingredient authorizations in Canada.“ → „The DINs in the table below are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for MICARDIS 80MG TAB added as a quotation | Added a sourced section | [MICARDIS 80MG TAB — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00067655.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for MICARDIS 80MG TAB added as a quotation | Added a sourced section | [MICARDIS 80MG TAB — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00067876.PDF) |
 
 <!-- review:end log -->
 

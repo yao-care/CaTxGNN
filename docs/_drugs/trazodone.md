@@ -135,6 +135,32 @@ The data contain only part of the DINs for this ingredient; the list may be inco
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-trazodone-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for PMS TRAZODONE HCL TAB 50MG (DIN 01937227), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> pms-TRAZODONE (trazodone hydrochloride) is of value in the symptomatic relief of depressive illness.
+
+Source: [PMS TRAZODONE HCL TAB 50MG — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00030282.PDF), section 1 INDICATIONS; DIN 01937227; product monograph date 2015-04-15; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-trazodone-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-trazodone-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for PMS TRAZODONE HCL TAB 50MG (DIN 01937227), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> pms-TRAZODONE (chlorhydrate de trazodone) est indiqué dans le traitement symptomatique des troubles dépressifs.
+> Gériatrie (> 65 ans) :
+> pms-TRAZODONE doit être utilisé avec prudence chez les personnes âgées. Voir MISES EN GARDE ET PRÉCAUTIONS: Populations particulière.
+
+Source: [PMS TRAZODONE HCL TAB 50MG — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00031534.PDF), section 1 INDICATIONS (French product monograph); DIN 01937227; product monograph date 2015-04-15; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-trazodone-1 -->
+
 ## Safety Considerations
 
 **Knowledge-graph contraindications** (from the TxGNN knowledge graph, not label text):
@@ -176,6 +202,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: trazodone hydrochloride prescribing information, Aphena Pharma Solutions - Tennessee, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5e861818-6e7b-fe6d-e063-6294a90a7768) |
 | 2026-12-01 | „Trazodone has 20 valid single-ingredient authorizations in Canada.“ → „The DINs in the table below are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for PMS TRAZODONE HCL TAB 50MG added as a quotation | Added a sourced section | [PMS TRAZODONE HCL TAB 50MG — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00030282.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for PMS TRAZODONE HCL TAB 50MG added as a quotation | Added a sourced section | [PMS TRAZODONE HCL TAB 50MG — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00031534.PDF) |
 
 <!-- review:end log -->
 

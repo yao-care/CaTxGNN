@@ -94,6 +94,34 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-tizanidine-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for APO-TIZANIDINE (DIN 02259893), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Adults:
+> APO-TIZANIDINE (tizanidine tablets) is a short-acting drug indicated for:
+> • the management of spasticity.
+
+Source: [APO-TIZANIDINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00082729.PDF), section 1 INDICATIONS; DIN 02259893; product monograph date 2025-12-11; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-tizanidine-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-tizanidine-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for APO-TIZANIDINE (DIN 02259893), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Adultes :
+> APO-TIZANIDINE (comprimés de tizanidine) est un médicament à courte durée d’action indiqué pour :
+> • la prise en charge de la spasticité.
+
+Source: [APO-TIZANIDINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00082989.PDF), section 1 INDICATIONS (French product monograph); DIN 02259893; product monograph date 2025-12-11; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-tizanidine-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 100 interactions were found. Major-level examples include famotidine, cimetidine, morphine, dolasetron and obeticholic acid. Moderate-level examples include hyoscyamine, loperamide, atropine, clarithromycin and levofloxacin. Known risks to manage include sedation, hypotension, liver toxicity and CYP1A2 inhibitors such as fluvoxamine and ciprofloxacin.
@@ -117,11 +145,13 @@ One placebo-controlled randomized trial in chronic daily headache (mostly migrai
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Zanaflex (tizanidine hydrochloride) prescribing information, Legacy Pharma USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=60c27d35-7349-4fc6-86ad-70fffdbe3e08) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for APO-TIZANIDINE added as a quotation | Added a sourced section | [APO-TIZANIDINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00082729.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for APO-TIZANIDINE added as a quotation | Added a sourced section | [APO-TIZANIDINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00082989.PDF) |
 
 <!-- review:end log -->
 

@@ -83,6 +83,32 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-apraclonidine-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for IOPIDINE (DIN 00888354), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> IOPIDINE® 1%
+> IOPIDINE 1% (apraclonidine ophthalmic solution) is indicated for the control or prevention of postsurgical elevations in intraocular pressure (IOP) that occur in patients after anterior segment laser ophthalmic surgery including argon laser trabeculoplasty, argon laser iridotomy and neodymium:yttrium aluminum garnet (Nd:YAG) laser posterior capsulotomy.
+
+Source: [IOPIDINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00070835.PDF), section 1 INDICATIONS; DIN 00888354; product monograph date 2023-05-19; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-apraclonidine-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-apraclonidine-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for IOPIDINE (DIN 00888354), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> IOPIDINEMD 1 %
+> IOPIDINE 1 % (solution ophtalmique d'apraclonidine) est indiqué pour le contrôle ou la prévention de la hausse de la pression intra-oculaire (PIO) qui se produit après une opération ophtalmique au laser du segment antérieur, y compris la trabéculoplastie au laser argon, l'iridotomie au laser argon et la capsulotomie postérieure au laser Nd:YAG (grenat d'yttrium et d'aluminium dopé au néodyme).
+
+Source: [IOPIDINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00070836.PDF), section 1 INDICATIONS (French product monograph); DIN 00888354; product monograph date 2023-05-19; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-apraclonidine-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 60 interactions were recorded. Most of the ones listed are of moderate severity, and one is major:
@@ -94,6 +120,19 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 Package insert warnings and contraindications were not available. Please refer to the package insert for the full safety information.
 
 ---
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for IOPIDINE added as a quotation | Added a sourced section | [IOPIDINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00070835.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for IOPIDINE added as a quotation | Added a sourced section | [IOPIDINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00070836.PDF) |
+
+<!-- review:end log -->
 
 ## Disclaimer
 

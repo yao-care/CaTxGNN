@@ -136,6 +136,32 @@ The listed products are mainly ophthalmic lubricants, not constipation products.
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-glycerin-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for NEGATIVE SKIN TEST CONTROL - GLYCERIN (DIN 02426773), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> ALLERGENIC EXTRACT – POLLENS and ALLERGENIC EXTRACT – NON-POLLENS Scratch, Prick, Puncture (Percutaneous) Diagnostic Testing labeled in 50 % Glycerin are indicated for:
+> • Diagnosis of allergic conditions.
+
+Source: [NEGATIVE SKIN TEST CONTROL - GLYCERIN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00083693.PDF), section 1 INDICATIONS; DIN 02426773; product monograph date 2026-02-27; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-glycerin-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-glycerin-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for NEGATIVE SKIN TEST CONTROL - GLYCERIN (DIN 02426773), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> EXTRAIT ALLERGÉNIQUE – POLLENS et EXTRAIT ALLERGÉNIQUE – NON-POLLENS pour les tests de grattage, de piqûre et de ponction (percutanés), préparés dans de la glycérine à 50 %, sont indiqués pour :
+> • Diagnostic des maladies allergiques.
+
+Source: [NEGATIVE SKIN TEST CONTROL - GLYCERIN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00084102.PDF), section 1 INDICATIONS (French product monograph); DIN 02426773; product monograph date 2026-02-27; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-glycerin-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 220 interactions were recorded. The listed ones are mostly Moderate, for example abiraterone, tramadol, acetazolamide, hydrocortisone, salbutamol, hydrochlorothiazide, amiodarone and propofol. Doxycycline is the only Minor one on the list.
@@ -167,6 +193,8 @@ Below is the review log for this page: statements checked against official Healt
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-05 | Removed: "There are 13 valid single-ingredient licences in total" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for NEGATIVE SKIN TEST CONTROL - GLYCERIN added as a quotation | Added a sourced section | [NEGATIVE SKIN TEST CONTROL - GLYCERIN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00083693.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for NEGATIVE SKIN TEST CONTROL - GLYCERIN added as a quotation | Added a sourced section | [NEGATIVE SKIN TEST CONTROL - GLYCERIN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00084102.PDF) |
 
 <!-- review:end log -->
 

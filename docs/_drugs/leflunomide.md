@@ -109,6 +109,32 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-leflunomide-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for APO-LEFLUNOMIDE (DIN 02256495), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> APO-LEFLUNOMIDE (leflunomide) should be used only by physicians who have fully familiarized themselves with the efficacy and safety profile of APO-LEFLUNOMIDE and who are experienced in the therapy of rheumatoid diseases.
+> APO-LEFLUNOMIDE is indicated in adults for the treatment of active rheumatoid arthritis.
+
+Source: [APO-LEFLUNOMIDE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00084757.PDF), section 1 INDICATIONS; DIN 02256495; product monograph date 2026-05-15; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-leflunomide-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-leflunomide-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for APO-LEFLUNOMIDE (DIN 02256495), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> APO-LEFLUNOMIDE (léflunomide) doit être uniquement prescrit par des médecins qui connaissent très bien le profil d’efficacité et d’innocuité de ce médicament, et qui ont de l’expérience dans le traitement des maladies rhumatoïdes.
+> L’emploi d’APO-LEFLUNOMIDE est indiqué pour le traitement de la polyarthrite rhumatoïde évolutive chez l’adulte.
+
+Source: [APO-LEFLUNOMIDE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00084970.PDF), section 1 INDICATIONS (French product monograph); DIN 02256495; product monograph date 2026-05-15; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-leflunomide-1 -->
+
 ## Safety Considerations
 
 Label-based warnings and contraindications were not available in the data compiled for this report. Please refer to the package insert for full safety information.
@@ -146,6 +172,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-12 | Removed: "with 18 valid single-ingredient licences, none cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Arava (leflunomide) prescribing information, sanofi-aventis U.S. LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=320f63f2-fac3-4aee-aff8-85724e00ef52) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for APO-LEFLUNOMIDE added as a quotation | Added a sourced section | [APO-LEFLUNOMIDE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00084757.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for APO-LEFLUNOMIDE added as a quotation | Added a sourced section | [APO-LEFLUNOMIDE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00084970.PDF) |
 
 <!-- review:end log -->
 

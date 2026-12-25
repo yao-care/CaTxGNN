@@ -101,6 +101,31 @@ The table above lists each DIN with its current status in the DPD.
 
 <!-- review:end ca-lic-20261106-entacapone-1 -->
 
+<!-- review:begin ca-lsmpc-20261225-entacapone-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for TEVA-ENTACAPONE (DIN 02375559), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> TEVA-ENTACAPONE (entacapone) is indicated as an adjunct to levodopa/carbidopa or levodopa/ benserazide preparations to treat patients with idiopathic Parkinson’s Disease who experience the signs and symptoms of end-of-dose “wearing-off” (see CLINICAL PHARMACOLOGY: Clinical Trials).
+> Entacapone’s effectiveness has not been systematically evaluated in patients with idiopathic Parkinson’s Disease who do not experience end-of-dose “wearing-off”.
+
+Source: [TEVA-ENTACAPONE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00028127.PDF), section 1 INDICATIONS; DIN 02375559; product monograph date 2014-11-03; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-entacapone-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-entacapone-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for SANDOZ ENTACAPONE (DIN 02380005), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Sandoz Entacapone est indiqué à titre d’adjuvant à l'association lévodopa-carbidopa ou lévodopa-bensérazide dans le traitement de la maladie de Parkinson idiopathique caractérisée par l'épuisement de l'effet thérapeutique en fin de dose (voir la section MODE D’ACTION ET PHARMACOLOGIE CLINIQUE, Essais cliniques).
+
+Source: [SANDOZ ENTACAPONE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00024179.PDF), section 1 INDICATIONS (French product monograph); DIN 02380005; product monograph date 2014-01-21; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-entacapone-1 -->
+
 ## Safety Considerations
 
 - **Contraindications flagged in the knowledge graph (not label text):** The graph links entacapone to contraindications in several groups.
@@ -164,6 +189,8 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-11-24 | Removed: "single-ingredient"; revised 2026-11-24 to remove the DIN count and the reference to the earlier licence table | Corrected (revised 2026-11-24; earlier version kept in the record) | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 | 2026-11-19 | "Detailed mechanism-of-action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: entacapone prescribing information, Rising Pharma Holdings, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ee02a04a-4b42-4cfa-8d9d-b1459c0ee9fd) |
 | 2026-12-01 | „No licences have been cancelled.“ → removed | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for TEVA-ENTACAPONE added as a quotation | Added a sourced section | [TEVA-ENTACAPONE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00028127.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for SANDOZ ENTACAPONE added as a quotation | Added a sourced section | [SANDOZ ENTACAPONE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00024179.PDF) |
 
 <!-- review:end log -->
 

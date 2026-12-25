@@ -119,6 +119,30 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-magnesium_sulfate-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for MAGNESIUM SULFATE INJECTION USP (DIN 00392618), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Magnesium Sulfate Injection USP is mainly used as an anticonvulsant for the prevention and control of seizures in severe preeclampsia or in eclampsia. Parentally administrated magnesium sulfate is an important drug in the empirical management of convulsive toxemia of pregnancy.
+
+Source: [MAGNESIUM SULFATE INJECTION USP — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00083832.PDF), section 1 INDICATIONS; DIN 00392618; product monograph date 2026-02-13; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-magnesium_sulfate-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-magnesium_sulfate-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for MAGNESIUM SULFATE INJECTION USP (DIN 00392618), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Le Sulfate de Magnésium injection USP est indiquée principalement comme anticonvulsivant pour la prévention et le contrôle des convulsions dans l’éclampsie ou la pré-éclampsie sévère. Le sulfate de magnésium par voie parentérale est un médicament important dans le contrôle empirique de la toxémie convulsive de la grossesse.
+
+Source: [MAGNESIUM SULFATE INJECTION USP — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00083833.PDF), section 1 INDICATIONS (French product monograph); DIN 00392618; product monograph date 2026-02-13; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-magnesium_sulfate-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 92 potential interactions are recorded. Major-level interactions include dolutegravir, amikacin and bictegravir. Moderate-level interactions include nifedipine, amlodipine, doxycycline, tetracycline, ciprofloxacin, cisatracurium, several corticosteroids, and bisphosphonates such as alendronic acid and risedronic acid.
@@ -151,6 +175,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-24 | Removed: "single-ingredient"; revised 2026-11-24 to remove the DIN count and the reference to the earlier licence table | Corrected (revised 2026-11-24; earlier version kept in the record) | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 | 2026-12-01 | "Detailed mechanism-of-action data for magnesium sulfate are not available in the data compiled for this report. The mechanistic reasoning below therefore rests on published preclinical work rather than on an established label mechanism" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Magnesium Sulfate In Dextrose (magnesium sulfate) prescribing information, WG Critical Care, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=fc5d7e38-c05c-4219-a4b2-2488a7da044a) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for MAGNESIUM SULFATE INJECTION USP added as a quotation | Added a sourced section | [MAGNESIUM SULFATE INJECTION USP — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00083832.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for MAGNESIUM SULFATE INJECTION USP added as a quotation | Added a sourced section | [MAGNESIUM SULFATE INJECTION USP — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00083833.PDF) |
 
 <!-- review:end log -->
 

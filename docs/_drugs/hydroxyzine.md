@@ -107,6 +107,35 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-hydroxyzine-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for ATARAX (DIN 00024694), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> ATARAX (hydroxyzine hydrochloride) is indicated in adults for:
+>  Management of anxiety
+
+Source: [ATARAX — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00067726.PDF), section 1 INDICATIONS; DIN 00024694; product monograph date 2022-10-11; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-hydroxyzine-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-hydroxyzine-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for ATARAX (DIN 00024694), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> ATARAX (chlorhydrate d’hydroxyzine) est indiqué chez les adultes pour:
+> • La prise en charge de l’anxiété
+> • La pré-médication, par exemple lors de la préparation à une chirurgie dentaire.
+> • Le traitement du prurit d’origine allergique comme l’urticaire chronique, ou la dermite atopique ou de contact.
+> • Le traitement des nausées et des vomissements, sauf lorsqu’associés à la grossesse (voir 2 CONTRE- INDICATIONS).
+
+Source: [ATARAX — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00082986.PDF), section 1 INDICATIONS (French product monograph); DIN 00024694; product monograph date 2022-10-11; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-hydroxyzine-1 -->
+
 ## Safety Considerations
 
 - **Contraindication-related conditions (from the knowledge graph, not label text):** The knowledge graph links hydroxyzine to a number of conditions, including:
@@ -152,11 +181,13 @@ The mechanism fits well and urticaria is already an original indication, but the
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: hydroxyzine hydrochloride prescribing information, PD-Rx Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1a3e389f-391d-4f37-9e34-ce3c6f5fe8c1) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for ATARAX added as a quotation | Added a sourced section | [ATARAX — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00067726.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for ATARAX added as a quotation | Added a sourced section | [ATARAX — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00082986.PDF) |
 
 <!-- review:end log -->
 

@@ -109,6 +109,18 @@ Most of these DINs are multi-ingredient electrolyte, dialysis, irrigation or par
 
 <!-- review:end ca-lic-20261125-sodium_acetate-1 -->
 
+<!-- review:begin ca-lsmpc-20261225-sodium_acetate-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for SODIUM ACETATE INJECTION, USP (DIN 02139529), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Sodium Acetate Injection, USP is indicated as a source of sodium, for addition to large volume intravenous fluids to prevent or correct hyponatremia in patients with restricted or no oral intake. It is also useful as an additive for preparing specific intravenous fluid formulas when the needs of the patient cannot be met by standard electrolyte or nutrient solutions.
+
+Source: [SODIUM ACETATE INJECTION, USP — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00077807.PDF), section 1 INDICATIONS; DIN 02139529; product monograph date 2024-11-20; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-sodium_acetate-1 -->
+
 ## Safety Considerations
 
 Label-based warnings and contraindications were not available. Please refer to the package insert for safety information.
@@ -143,6 +155,7 @@ Below is the review log for this page: statements checked against official Healt
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-25 | Corrected: "A total of 20 valid licenses are on record. All are single-ingredient entries, and none is cancelled." | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html); [Health Canada DPD API (drugproduct, activeingredient)](https://health-products.canada.ca/api/drug/activeingredient/?lang=en&type=json) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for SODIUM ACETATE INJECTION, USP added as a quotation | Added a sourced section | [SODIUM ACETATE INJECTION, USP — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00077807.PDF) |
 
 <!-- review:end log -->
 

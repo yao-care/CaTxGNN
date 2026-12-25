@@ -97,6 +97,21 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-trastuzumab_deruxtecan-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for ENHERTU (DIN 02514400), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> ENHERTU (trastuzumab deruxtecan for injection) is indicated for:
+> HER2-Positive Early Breast Cancer
+> • the neoadjuvant treatment of adult patients with HER2-positive (IHC 3+ or ISH+) locally advanced Stage II (high-risk) or Stage III breast cancer, followed by THP (a taxane, trastuzumab, and pertuzumab) (see 14 Clinical Trials).
+> • as monotherapy for the treatment of adult patients with high risk HER2-positive (IHC 3+ or ISH+) breast cancer who have residual invasive disease after neoadjuvant taxane- based chemotherapy and HER2-targeted treatment (trastuzumab-based treatment) (see 14 Clinical Trials).
+
+Source: [ENHERTU — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00087117.PDF), section 1 INDICATIONS; DIN 02514400; product monograph date 2026-12-21; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-trastuzumab_deruxtecan-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -143,6 +158,7 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Enhertu (fam-trastuzumab deruxtecan-nxki) prescribing information, Daiichi Sankyo Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7e67e73e-ddf4-4e4d-8b50-09d7514910b6) |
 | 2026-12-01 | „Trastuzumab deruxtecan is a HER2-directed antibody-drug conjugate marketed in Canada as E…“ → „Trastuzumab deruxtecan is a HER2-directed antibody-drug conjugate listed in the Health Ca…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for ENHERTU added as a quotation | Added a sourced section | [ENHERTU — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00087117.PDF) |
 
 <!-- review:end log -->
 

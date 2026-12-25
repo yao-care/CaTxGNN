@@ -102,6 +102,32 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-sevoflurane-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for SEVORANE AF (DIN 02172763), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> SEVORANE AF (sevoflurane) is indicated for:
+>  induction and maintenance of general anesthesia in adult and pediatric patients for inpatient and outpatient surgery.
+
+Source: [SEVORANE AF — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00060974.PDF), section 1 INDICATIONS; DIN 02172763; product monograph date 2021-05-13; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-sevoflurane-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-sevoflurane-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for SEVORANE AF (DIN 02172763), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> SEVORANE AF (sévoflurane) est indiqué :
+>  pour l’induction et le maintien de l’anesthésie générale chez les adultes et les enfants en chirurgie, qu’ils soient hospitalisés ou non.
+
+Source: [SEVORANE AF — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00061718.PDF), section 1 INDICATIONS (French product monograph); DIN 02172763; product monograph date 2021-05-13; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-sevoflurane-1 -->
+
 ## Safety Considerations
 
 - **Disease-related cautions (knowledge graph, not label text)**: The TxGNN knowledge graph links sevoflurane with contraindication edges for epilepsy, kidney disease, liver disease, gallbladder disease, pyoureter, hypotensive disorder, malignant hyperthermia of anesthesia, exercise-induced malignant hyperthermia, pseudotumor cerebri, intracranial hypertension, Duchenne muscular dystrophy, Becker muscular dystrophy, muscular dystrophy and proteinuria. Hypotension is relevant to any cardiovascular use.
@@ -135,6 +161,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1200694 (sevoflurane): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200694) |
 | 2026-12-01 | „marketed in Canada under three licences.“ → „listed in the Health Canada Drug Product Database (DPD).“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for SEVORANE AF added as a quotation | Added a sourced section | [SEVORANE AF — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00060974.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for SEVORANE AF added as a quotation | Added a sourced section | [SEVORANE AF — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00061718.PDF) |
 
 <!-- review:end log -->
 

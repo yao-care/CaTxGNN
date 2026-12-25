@@ -102,6 +102,33 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-cabergoline-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for DOSTINEX (DIN 02242471), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> DOSTINEX\* is indicated for:
+> Treatment of hyperprolactinemic disorders:
+> DOSTINEX (cabergoline) is indicated for the treatment of hyperprolactinemic disorders, either idiopathic or due to pituitary adenomas.
+
+Source: [DOSTINEX — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00021383.PDF), section 1 INDICATIONS; DIN 02242471; product monograph date 2013-07-23; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-cabergoline-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-cabergoline-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for DOSTINEX (DIN 02242471), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> DOSTINEXMD est indiqué pour :
+> • Le traitement des troubles hyperprolactinémiques
+
+Source: [DOSTINEX — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00021583.PDF), section 1 INDICATIONS (French product monograph); DIN 02242471; product monograph date 2013-07-23; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-cabergoline-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 60 interacting drugs were identified. The main ones are:
@@ -136,6 +163,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data for cabergoline is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: cabergoline prescribing information, Mylan Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e497366b-a124-4d7f-bd45-a883c392d4bb) |
 | 2026-12-01 | „Three single-ingredient cabergoline products hold valid licences in Canada.“ → „The cabergoline DINs in the table below are single-ingredient products; the table shows t…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for DOSTINEX added as a quotation | Added a sourced section | [DOSTINEX — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00021383.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for DOSTINEX added as a quotation | Added a sourced section | [DOSTINEX — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00021583.PDF) |
 
 <!-- review:end log -->
 

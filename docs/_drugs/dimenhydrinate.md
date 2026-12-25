@@ -122,6 +122,30 @@ The licences also include injection, liquid gel, chewable, liquid, suppository a
 
 <!-- review:end ca-lic-20261124b-dimenhydrinate-1 -->
 
+<!-- review:begin ca-lsmpc-20261225-dimenhydrinate-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for GRAVOL SUPPOSITORIES (DIN 00013609), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> GRAVOL (dimenhydrinate) is indicated for use in the prevention and relief of nausea, vomiting and/or vertigo. These symptoms may be associated with clinical situations such as motion sickness, radiation sickness, postoperative recovery, drug-induced nausea and vomiting, Menière’s disease and other labyrinthine disturbances. Parenteral therapy is available when oral or rectal therapy is inappropriate.
+
+Source: [GRAVOL SUPPOSITORIES — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00033512.PDF), section 1 INDICATIONS; DIN 00013609; product monograph date 2016-01-25; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-dimenhydrinate-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-dimenhydrinate-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for DIMENHYDRINATE INJECTION USP (DIN 00392537), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Dimenhydrinate Injection USP et Sandoz Dimenhydrinate (dimenhydrinate) sont indiqués pour la prévention et le soulagement des nausées, des vomissements et/ou des vertiges. Ces symptômes peuvent être associés à des situations cliniques telles que le mal des transports, le mal des rayons, la récupération postopératoire, les nausées et vomissements induits par les médicaments, la maladie de Ménière et autres troubles labyrinthiques. Un traitement par voie parentérale est disponible si un traitement rectal est inapproprié.
+
+Source: [DIMENHYDRINATE INJECTION USP — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00082663.PDF), section 1 INDICATIONS (French product monograph); DIN 00392537; product monograph date 2025-11-25; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-dimenhydrinate-1 -->
+
 ## Safety Considerations
 
 **Knowledge-graph contraindications.** These come from drug-disease contraindication edges in the knowledge graph, not from label text, and should be confirmed against the package insert. Listed conditions include:
@@ -162,6 +186,8 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: dimenhydrinate prescribing information, Fresenius Kabi USA, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=bc71539e-1a33-4709-8a24-c2894e8dbc1c) |
 | 2026-11-24 | Reworded: "The remaining licences include injection," | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 | 2026-12-01 | „None has been cancelled.“ → removed | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for GRAVOL SUPPOSITORIES added as a quotation | Added a sourced section | [GRAVOL SUPPOSITORIES — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00033512.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for DIMENHYDRINATE INJECTION USP added as a quotation | Added a sourced section | [DIMENHYDRINATE INJECTION USP — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00082663.PDF) |
 
 <!-- review:end log -->
 

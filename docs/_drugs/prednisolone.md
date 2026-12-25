@@ -104,6 +104,32 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-prednisolone-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for PMS-PREDNISOLONE (DIN 02245532), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Management of conditions known to be responsive to prednisone or prednisolone where anti-inflammatory action or immunosuppression or adrenocortical supplementation and replacement is required.
+> For most indications, glucocorticoid administration provides symptomatic relief, but has no effect on the underlying disease processes. Use of these medications does not eliminate the need for other therapies that may be required.
+
+Source: [PMS-PREDNISOLONE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00075127.PDF), section 1 INDICATIONS; DIN 02245532; product monograph date 2024-03-28; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-prednisolone-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-prednisolone-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for PMS-PREDNISOLONE (DIN 02245532), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Traitement des états médicaux connus comme répondant à la prednisone ou à la prednisolone quand une action anti-inflammatoire ou encore immunosuppressive ou corticosurrénale supplémentaire ou substitutive s’impose.
+> Dans la plupart des indications, l’administration d’un glucocorticoïde procure un soulagement symptomatique sans toutefois exercer d’effet sur la pathologie sous-jacente. L’usage de ces médicaments n’écarte pas le recours aux autres traitements qui pourraient être requis.
+
+Source: [PMS-PREDNISOLONE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00075359.PDF), section 1 INDICATIONS (French product monograph); DIN 02245532; product monograph date 2024-03-28; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-prednisolone-1 -->
+
 ## Safety Considerations
 
 - **Disease associations flagged in the knowledge graph (not label text):** the knowledge graph links prednisolone with contraindications including hypertension, congestive heart failure, hyperglycaemia, epilepsy, herpes simplex keratitis, measles, porphyria, and several urea cycle and pituitary-related disorders. These should be checked against the product label.
@@ -143,11 +169,13 @@ Evidence for alopecia areata includes a network meta-analysis, systematic review
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not currently available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Orapred Odt (prednisolone sodium phosphate) prescribing information, Advanz Pharma (US) Corp.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1e379543-c4cf-4e72-953b-db15b7f0c2a1) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for PMS-PREDNISOLONE added as a quotation | Added a sourced section | [PMS-PREDNISOLONE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00075127.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for PMS-PREDNISOLONE added as a quotation | Added a sourced section | [PMS-PREDNISOLONE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00075359.PDF) |
 
 <!-- review:end log -->
 

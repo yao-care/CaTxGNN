@@ -104,6 +104,32 @@ The DINs in the table above are single-ingredient products; the table shows the 
 
 <!-- review:end ca-lic-20261201s-cabazitaxel-1 -->
 
+<!-- review:begin ca-lsmpc-20261225-cabazitaxel-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for CABAZITAXEL FOR INJECTION (DIN 02487497), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Cabazitaxel for Injection in combination with prednisone or prednisolone is indicated for:
+> • the treatment of patients with castration resistant (hormone refractory) metastatic prostate cancer previously treated with a docetaxel containing regimen.
+
+Source: [CABAZITAXEL FOR INJECTION — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00077813.PDF), section 1 INDICATIONS; DIN 02487497; product monograph date 2024-11-21; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-cabazitaxel-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-cabazitaxel-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for CABAZITAXEL FOR INJECTION (DIN 02487497), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Cabazitaxel pour Injection (cabazitaxel) en association avec la prednisone ou la prednisolone est indiqué pour :
+> • le traitement du cancer de la prostate métastatique résistant à la castration (réfractaire à l'hormonothérapie) et déjà traité par un schéma à base de docetaxel.
+
+Source: [CABAZITAXEL FOR INJECTION — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00080092.PDF), section 1 INDICATIONS (French product monograph); DIN 02487497; product monograph date 2024-11-21; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-cabazitaxel-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -147,6 +173,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data are not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Jevtana (cabazitaxel) prescribing information, Sanofi-Aventis U.S. LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=de3d9c26-572b-4ea4-9b2d-dd58a2b3e8fa) |
 | 2026-12-01 | „All five licences are valid single-ingredient products.“ → „The DINs in the table above are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for CABAZITAXEL FOR INJECTION added as a quotation | Added a sourced section | [CABAZITAXEL FOR INJECTION — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00077813.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for CABAZITAXEL FOR INJECTION added as a quotation | Added a sourced section | [CABAZITAXEL FOR INJECTION — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00080092.PDF) |
 
 <!-- review:end log -->
 

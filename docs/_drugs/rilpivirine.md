@@ -115,6 +115,30 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-rilpivirine-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for EDURANT (DIN 02370603), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> EDURANT® (rilpivirine), in combination with other antiretroviral agents, is indicated for the treatment of human immunodeficiency virus type 1 (HIV-1) infection in antiretroviral treatment- naïve adult and pediatric patients 12 years of age and older (and weighing ≥35 kg) with HIV-1 RNA less than or equal to 100,000 copies/mL at the start of therapy.
+
+Source: [EDURANT — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00077884.PDF), section 1 INDICATIONS; DIN 02370603; product monograph date 2024-11-25; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-rilpivirine-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-rilpivirine-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for EDURANT (DIN 02370603), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> EDURANT® (rilpivirine), en association avec d’autres agents antirétroviraux, est indiqué pour le traitement de l’infection par le virus de l’immunodéficience humaine de type 1 (VIH-1) chez des patients, adultes et enfants âgés de 12 ans et plus (et pesant au moins 35 kg), n’ayant jamais reçu de traitement antirétroviral et ayant un taux d’ARN du VIH-1 inférieur ou égal à 100 000 copies/mL au début du traitement.
+
+Source: [EDURANT — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00078080.PDF), section 1 INDICATIONS (French product monograph); DIN 02370603; product monograph date 2024-11-25; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-rilpivirine-1 -->
+
 ## Safety Considerations
 
 - **Contraindications recorded in the knowledge graph** (not taken from label text): long QT syndrome, familial long QT syndrome, torsades de pointes, liver failure, liver disease, fatty liver disease, non-alcoholic steatohepatitis, kidney disease, chronic hepatitis B virus infection, lactic acidosis, Fanconi renotubular syndrome, hypophosphatemia, osteomalacia, rickets, gallbladder disease, pyoureter, obesity disorder, monogenic obesity and pathologic fracture. Several of these probably reflect other components of combination products (for example tenofovir) rather than rilpivirine alone.
@@ -149,6 +173,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Edurant (rilpivirine hydrochloride) prescribing information, Janssen Products, LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=03880372-2c68-45c6-a53a-f420c49541d6) |
 | 2026-11-24 | Removed: "A sixth authorization, ODEFSEY (DIN 02461463), is also valid." | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for EDURANT added as a quotation | Added a sourced section | [EDURANT — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00077884.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for EDURANT added as a quotation | Added a sourced section | [EDURANT — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00078080.PDF) |
 
 <!-- review:end log -->
 

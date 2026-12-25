@@ -113,6 +113,30 @@ The table above lists each DIN with its current status in the DPD.
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-methylene_blue-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for METHYLENE BLUE INJECTION USP (DIN 02230770), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Used in the treatment of methemoglobinemia. Also used as a bacteriological stain, as a dye in diagnostic procedures such as fistula detection, and for the delineation of certain body tissues during surgery.
+
+Source: [METHYLENE BLUE INJECTION USP — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086611.PDF), section 1 INDICATIONS; DIN 02230770; product monograph date 2026-11-05; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-methylene_blue-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-methylene_blue-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for METHYLENE BLUE INJECTION USP (DIN 02230770), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Utilisé dans le traitement de la méthémoglobinémie. Également utilisé comme colorant en bactériologie, comme marqueur pour diagnostiquer par exemple une fistule, et pour délimiter certains tissus au cours d’une intervention chirurgicale.
+
+Source: [METHYLENE BLUE INJECTION USP — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086612.PDF), section 1 INDICATIONS (French product monograph); DIN 02230770; product monograph date 2026-11-05; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-methylene_blue-1 -->
+
 ## Safety Considerations
 
 - **Contraindications (from the knowledge graph, not label text):** The TxGNN knowledge graph links methylene blue to contraindications in G6PD deficiency, hypertension, liver failure and liver disease, kidney disease, congestive heart failure, coronary artery disease, anaemia, diabetes mellitus and diabetic ketoacidosis, blood coagulation disorders and haemophilia, myasthenia gravis, and heart conduction disease, among others. These need verification against the product monograph.
@@ -145,6 +169,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-24 | Removed: "single-ingredient"; revised 2026-11-24 to remove the DIN count and the reference to the earlier licence table | Corrected (revised 2026-11-24; earlier version kept in the record) | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Provayblue (methylene blue) prescribing information, American Regent, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4f6848e5-35ed-4046-b13c-3032b5ba3232) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for METHYLENE BLUE INJECTION USP added as a quotation | Added a sourced section | [METHYLENE BLUE INJECTION USP — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086611.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for METHYLENE BLUE INJECTION USP added as a quotation | Added a sourced section | [METHYLENE BLUE INJECTION USP — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086612.PDF) |
 
 <!-- review:end log -->
 

@@ -126,6 +126,32 @@ The DINs in the table above are single-ingredient products; the table shows the 
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-vincristine-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for VINCRISTINE SULFATE INJECTION (DIN 02143305), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> VINCRISTINE SULFATE INJECTION is indicated in the treatment of acute leukemia.
+> It has also been shown to be useful in combination with other oncolytic agents in Hodgkin's disease, soft-tissue sarcoma, bony-tissue sarcoma, sarcomas of specialized structures, breast cancer, small cell cancer of the lung, cancer of the uterine cervix, malignant melanoma, colorectal cancer, non-Hodgkin's lymphoma and Wilms' tumor.
+
+Source: [VINCRISTINE SULFATE INJECTION — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00067738.PDF), section 1 INDICATIONS; DIN 02143305; product monograph date 2022-10-12; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-vincristine-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-vincristine-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for VINCRISTINE SULFATE INJECTION (DIN 02143305), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Le SULFATE DE VINCRISTINE INJECTABLE est indiqué pour le traitement des cas de leucémie aiguë.
+> La vincristine s'est également révélée utile en association avec d'autres agents oncolytiques dans le traitement des affections suivantes : maladie de Hodgkin, sarcomes des tissus mous et de structures spécialisées, sarcome ostéogénique, cancer du sein, cancer du poumon à petites cellules, cancer du col, mélanome malin, cancer recto-colique, lymphome non hodgkinien et tumeur de Wilms.
+
+Source: [VINCRISTINE SULFATE INJECTION — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00067880.PDF), section 1 INDICATIONS (French product monograph); DIN 02143305; product monograph date 2022-10-12; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-vincristine-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -176,6 +202,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: vincristine sulfate prescribing information, Hospira, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b22e4c8e-dbe1-4d4b-a026-e1812974071c) |
 | 2026-12-01 | „Both are valid single-ingredient licences.“ → „The DINs in the table above are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for VINCRISTINE SULFATE INJECTION added as a quotation | Added a sourced section | [VINCRISTINE SULFATE INJECTION — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00067738.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for VINCRISTINE SULFATE INJECTION added as a quotation | Added a sourced section | [VINCRISTINE SULFATE INJECTION — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00067880.PDF) |
 
 <!-- review:end log -->
 

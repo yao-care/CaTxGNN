@@ -105,6 +105,32 @@ The data contain only part of the DINs for this ingredient; the list may be inco
 
 Only part of the licence list is held in the data; the list may be incomplete.
 
+<!-- review:begin ca-lsmpc-20261225-diltiazem-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for AA-DILTIAZ (DIN 00771384), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> AA-DILTIAZ (diltiazem hydrochloride) is indicated for:
+> • Angina
+
+Source: [AA-DILTIAZ — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00082380.PDF), section 1 INDICATIONS; DIN 00771384; product monograph date 2025-11-07; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-diltiazem-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-diltiazem-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for AA-DILTIAZ (DIN 00771384), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> AA-DILTIAZ (chlorhydrate de diltiazem) est indiqué pour :
+> • Angine de poitrine
+
+Source: [AA-DILTIAZ — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00082549.PDF), section 1 INDICATIONS (French product monograph); DIN 00771384; product monograph date 2025-11-07; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-diltiazem-1 -->
+
 ## Safety Considerations
 
 - **Contraindications flagged in the knowledge graph (not label text):** Several disease associations are recorded, including:
@@ -122,6 +148,19 @@ Only part of the licence list is held in the data; the list may be incomplete.
   - Calcium salts: carbonate, chloride, citrate, acetate and others
 
 Label warnings and contraindications from the Health Canada package insert are not available, so please refer to the package insert for authoritative safety information.
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for AA-DILTIAZ added as a quotation | Added a sourced section | [AA-DILTIAZ — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00082380.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for AA-DILTIAZ added as a quotation | Added a sourced section | [AA-DILTIAZ — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00082549.PDF) |
+
+<!-- review:end log -->
 
 ## Disclaimer
 

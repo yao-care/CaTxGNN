@@ -82,9 +82,48 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-efinaconazole-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for JUBLIA (DIN 02413388), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> JUBLIA (Efinaconazole Topical Solution, 10% w/w), a triazole antifungal agent, is indicated for:
+> • the topical treatment of mild to moderate onychomycosis (tinea unguium) of toenails without lunula involvement due to Trichophyton rubrum and Trichophyton mentagrophytes in immunocompetent adult patients.
+
+Source: [JUBLIA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00083961.PDF), section 1 INDICATIONS; DIN 02413388; product monograph date 2026-03-06; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-efinaconazole-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-efinaconazole-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for JUBLIA (DIN 02413388), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> JUBLIA (solution topique d’éfinaconazole à 10 % p/p), un antifongique triazolé, est indiqué pour :
+> • le traitement topique de l’onychomycose légère à modérée (tinea unguium) des orteils sans atteinte de la lunule, due à Trichophyton rubrum et Trichophyton mentagrophytes, chez des patients adultes immunocompétents.
+
+Source: [JUBLIA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00084089.PDF), section 1 INDICATIONS (French product monograph); DIN 02413388; product monograph date 2026-03-06; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-efinaconazole-1 -->
+
 ## Safety Considerations
 
 Please refer to the package insert for safety information.
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for JUBLIA added as a quotation | Added a sourced section | [JUBLIA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00083961.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for JUBLIA added as a quotation | Added a sourced section | [JUBLIA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00084089.PDF) |
+
+<!-- review:end log -->
 
 ## Disclaimer
 

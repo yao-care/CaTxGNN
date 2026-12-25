@@ -105,6 +105,32 @@ The DINs in the table above are single-ingredient products; the table shows the 
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-venetoclax-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for VENCLEXTA (DIN 02458039), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> • VENCLEXTA (venetoclax), in combination with obinutuzumab, is indicated for the treatment of patients with previously untreated chronic lymphocytic leukemia (CLL).
+> • VENCLEXTA, in combination with ibrutinib, is indicated for the treatment of adult patients with previously untreated CLL.
+
+Source: [VENCLEXTA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00084496.PDF), section 1 INDICATIONS; DIN 02458039; product monograph date 2026-04-28; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-venetoclax-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-venetoclax-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for VENCLEXTA (DIN 02458039), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> • VENCLEXTA (vénétoclax) en association avec l’obinutuzumab est indiqué pour le traitement des patients atteints de leucémie lymphoïde chronique (LLC) n’ayant jamais été traités.
+> • VENCLEXTA en association avec l’ibrutinib est indiqué pour le traitement des adultes atteints de leucémie lymphoïde chronique (LLC) n’ayant jamais été traités.
+
+Source: [VENCLEXTA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00084778.PDF), section 1 INDICATIONS (French product monograph); DIN 02458039; product monograph date 2026-04-28; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-venetoclax-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -160,6 +186,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Venclexta (venetoclax) prescribing information, AbbVie Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b118a40d-6b56-cee3-10f6-ded821a97018) |
 | 2026-12-01 | „All four authorizations are valid single-ingredient products.“ → „The DINs in the table above are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for VENCLEXTA added as a quotation | Added a sourced section | [VENCLEXTA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00084496.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for VENCLEXTA added as a quotation | Added a sourced section | [VENCLEXTA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00084778.PDF) |
 
 <!-- review:end log -->
 

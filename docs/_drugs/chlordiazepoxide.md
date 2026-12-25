@@ -101,6 +101,32 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-chlordiazepoxide-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for CHLORDIAZEPOXIDE (DIN 00522996), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> CHLORDIAZEPOXIDE (chlordiazepoxide hydrochloride) is indicated:
+>  For the symptomatic relief of mild anxiety and tension, and for reduction of tension states that may accompany muscle spasm.
+
+Source: [CHLORDIAZEPOXIDE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00066938.PDF), section 1 INDICATIONS; DIN 00522996; product monograph date 2022-08-08; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-chlordiazepoxide-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-chlordiazepoxide-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for CHLORDIAZEPOXIDE (DIN 00522996), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> CHLORDIAZEPOXIDE (chlordiazepoxide hydrochloride) is indicated:
+>  For the symptomatic relief of mild anxiety and tension, and for reduction of tension states that may accompany muscle spasm.
+
+Source: [CHLORDIAZEPOXIDE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00066939.PDF), section 1 INDICATIONS (French product monograph); DIN 00522996; product monograph date 2022-08-08; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-chlordiazepoxide-1 -->
+
 ## Safety Considerations
 
 - **Contraindications flagged in the knowledge graph (not from label text):** hypertension, orthostatic hypotension, long QT syndrome and torsades de pointes, epilepsy, gastric ulcer, kidney disease, liver disease, porphyria, hypothyroidism, open-angle glaucoma, systemic lupus erythematosus, psychotic disorders, and manic bipolar disorder, among others.
@@ -128,11 +154,13 @@ The high TxGNN score is supported only by indirect, class-level literature. Ther
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: chlordiazepoxide hydrochloride prescribing information, PD-Rx Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3cbd7cee-c4d7-4c95-93d8-09428169b937) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for CHLORDIAZEPOXIDE added as a quotation | Added a sourced section | [CHLORDIAZEPOXIDE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00066938.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for CHLORDIAZEPOXIDE added as a quotation | Added a sourced section | [CHLORDIAZEPOXIDE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00066939.PDF) |
 
 <!-- review:end log -->
 

@@ -104,6 +104,32 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-landiolol-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for SIBBORAN (DIN 02543338), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> SIBBORAN (landiolol hydrochloride) is indicated for:
+> • The short-term reduction of ventricular rate in patients with supraventricular tachycardia including atrial fibrillation and atrial flutter in perioperative, postoperative, or other acute circumstances where short-term control of the ventricular rate with a short acting agent is desirable.
+
+Source: [SIBBORAN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086245.PDF), section 1 INDICATIONS; DIN 02543338; product monograph date 2026-09-25; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-landiolol-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-landiolol-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for SIBBORAN (DIN 02543338), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> SIBBORAN (chlorhydrate de landiolol) est indiqué pour:
+> • La réduction à court terme de la fréquence ventriculaire chez les patients atteints de tachycardie supraventriculaire, y compris la fibrillation auriculaire et le flutter auriculaire dans les circonstances périopératoires, postopératoires ou autres circonstances aiguës où un contrôle à court terme de la fréquence ventriculaire avec un agent à action brève est souhaitable.
+
+Source: [SIBBORAN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086246.PDF), section 1 INDICATIONS (French product monograph); DIN 02543338; product monograph date 2026-09-25; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-landiolol-1 -->
+
 ## Safety Considerations
 
 **Pharmacological profile:** Landiolol acts on the beta-1 adrenoceptor (ADRB1) and, to a much lesser degree, the beta-2 adrenoceptor (ADRB2). It is given intravenously in a critical care setting. No specific drug-drug interactions are recorded in the data compiled for this report. The two entries are the drug's pharmacological targets, not interacting drugs.
@@ -130,11 +156,13 @@ The prediction rests on a model score alone. There are no clinical trials or pub
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Rapiblyk (landiolol) prescribing information, AOP Orphan Pharmaceuticals GmbH](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=27e7f20f-78a4-f1a9-e063-6394a90ae465) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for SIBBORAN added as a quotation | Added a sourced section | [SIBBORAN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086245.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for SIBBORAN added as a quotation | Added a sourced section | [SIBBORAN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086246.PDF) |
 
 <!-- review:end log -->
 

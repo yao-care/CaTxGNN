@@ -118,6 +118,32 @@ The DINs in the table above are single-ingredient products; the table shows the 
 
 <!-- review:end ca-lic-20261201s-ertapenem-1 -->
 
+<!-- review:begin ca-lsmpc-20261225-ertapenem-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for INVANZ (DIN 02247437), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Treatment
+> INVANZ® (ertapenem sodium) is indicated for the treatment of patients with the following moderate to severe infections caused by susceptible strains of the designated microorganisms (see 4 DOSAGE AND ADMINISTRATION).
+
+Source: [INVANZ — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00066189.PDF), section 1 INDICATIONS; DIN 02247437; product monograph date 2022-06-03; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-ertapenem-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-ertapenem-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for INVANZ (DIN 02247437), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Traitement
+> INVANZ® (ertapénem sodique) est indiqué pour le traitement des infections modérées ou graves suivantes causées par les souches sensibles des micro-organismes énumérés ci-dessous (voir 4 POSOLOGIE ET ADMINISTRATION).
+
+Source: [INVANZ — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00066495.PDF), section 1 INDICATIONS (French product monograph); DIN 02247437; product monograph date 2022-06-03; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-ertapenem-1 -->
+
 ## Safety Considerations
 
 - **Contraindication-related conditions (knowledge graph, not label text)**: epilepsy, kidney disease, pyoureter, *Clostridium difficile* colitis, and perinatal necrotizing enterocolitis. These come from a drug-disease relationship database and should be verified against the product labelling.
@@ -150,6 +176,8 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Invanz (ertapenem sodium) prescribing information, Merck Sharp & Dohme LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=33f3b99b-fa82-42e0-26bf-f49891ae3d22) |
 | 2026-11-24 | Removed: "A sixth licence (DIN 02511150, ERTAPENEM FOR INJECTION) is also valid." | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 | 2026-12-01 | „All 6 licences are single-ingredient products in valid status.“ → „The DINs in the table above are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for INVANZ added as a quotation | Added a sourced section | [INVANZ — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00066189.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for INVANZ added as a quotation | Added a sourced section | [INVANZ — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00066495.PDF) |
 
 <!-- review:end log -->
 

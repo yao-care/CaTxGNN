@@ -114,6 +114,34 @@ The data contain only part of the DINs for this ingredient; the list may be inco
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-atenolol-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for APO-ATENOL (DIN 00773689), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> APO-ATENOL (atenolol) is indicated for:
+> • patients with mild or moderate hypertension.
+> • the long-term management of patients with angina pectoris due to ischemic heart disease.
+
+Source: [APO-ATENOL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00074716.PDF), section 1 INDICATIONS; DIN 00773689; product monograph date 2024-02-02; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-atenolol-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-atenolol-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for APO-ATENOL (DIN 00773689), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> APO-ATENOL (aténolol) est indiqué pour:
+> • les patients atteints d’hypertension légère ou modérée.
+> • le traitement à long-terme des patients atteints d’angine de poitrine causée par une cardiopathie ischémique.
+
+Source: [APO-ATENOL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00074740.PDF), section 1 INDICATIONS (French product monograph); DIN 00773689; product monograph date 2024-02-02; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-atenolol-1 -->
+
 ## Safety Considerations
 
 - **Relations recorded in the knowledge graph (not label text):** The knowledge graph links atenolol with contraindication to several conditions. These include asthma, atrioventricular block, diabetes mellitus (types 1 and 2) and diabetic ketoacidosis, Raynaud disease, anaphylaxis, liver failure, pancreatitis, systemic lupus erythematosus, psoriasis, gout, anuria, and anxiety-related disorders. These should be checked against the official label.
@@ -143,6 +171,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not currently available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Tenormin (atenolol) prescribing information, Upsher-Smith Laboratories, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6e850b1e-28a4-4ff8-8ed7-bb0b29faa28a) |
 | 2026-12-01 | „Health Canada records show atenolol single-ingredient products as valid and marketed.“ → „The atenolol DINs in the table below are single-ingredient products; the table shows the …“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for APO-ATENOL added as a quotation | Added a sourced section | [APO-ATENOL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00074716.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for APO-ATENOL added as a quotation | Added a sourced section | [APO-ATENOL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00074740.PDF) |
 
 <!-- review:end log -->
 

@@ -83,6 +83,32 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-erenumab-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for AIMOVIG (DIN 02479613), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> AIMOVIG® (erenumab injection) is indicated for:
+>  prevention of migraine in adults who have at least 4 migraine days per month
+
+Source: [AIMOVIG — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00067962.PDF), section 1 INDICATIONS; DIN 02479613; product monograph date 2022-10-27; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-erenumab-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-erenumab-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for AIMOVIG (DIN 02479613), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> AIMOVIGMD (injection d’érénumab) est indiqué pour :
+> • la prévention de la migraine chez l’adulte qui souffre de migraines au moins 4 jours par mois.
+
+Source: [AIMOVIG — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00068811.PDF), section 1 INDICATIONS (French product monograph); DIN 02479613; product monograph date 2022-10-27; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-erenumab-1 -->
+
 ## Safety Considerations
 
 - **Vascular risk:** Aura and brainstem symptoms can overlap with ischemic events. The available hemodynamic and vascular-risk studies in general migraine populations are reassuring, but they do not cover brainstem aura specifically.
@@ -91,6 +117,19 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 Please refer to the package insert for warnings and contraindications.
 
 ---
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for AIMOVIG added as a quotation | Added a sourced section | [AIMOVIG — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00067962.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for AIMOVIG added as a quotation | Added a sourced section | [AIMOVIG — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00068811.PDF) |
+
+<!-- review:end log -->
 
 ## Disclaimer
 

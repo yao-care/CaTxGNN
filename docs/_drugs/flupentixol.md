@@ -83,6 +83,32 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-flupentixol-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for FLUANXOL 0.5MG - TAB (DIN 02156008), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Fluanxol tablets (flupentixol dihydrochloride) and Fluanxol Depot (flupentixol decanoate) are indicated for:
+>  maintenance therapy of chronic schizophrenic patients whose main manifestations do not include excitement, agitation or hyperactivity.
+
+Source: [FLUANXOL 0.5MG - TAB — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00042575.PDF), section 1 INDICATIONS; DIN 02156008; product monograph date 2017-12-12; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-flupentixol-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-flupentixol-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for FLUANXOL 0.5MG - TAB (DIN 02156008), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Les comprimés Fluanxol (dichlorhydrate de flupentixol) et la solution injectable Fluanxol Dépôt (décanoate de flupentixol) sont indiqués dans :
+>  le traitement d'entretien chez les patients qui souffrent de schizophrénie chronique et dont les principaux symptômes ne comprennent pas l'excitation, l'agitation et l'hyperactivité.
+
+Source: [FLUANXOL 0.5MG - TAB — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00043009.PDF), section 1 INDICATIONS (French product monograph); DIN 02156008; product monograph date 2017-12-12; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-flupentixol-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: The interaction search completed, but it returned only pharmacological target-binding records, not drug-drug interactions. Flupentixol binds the dopamine D1, D2, D3 and D5 receptors.
@@ -103,6 +129,20 @@ The prediction rests only on a TxGNN model (deep learning) score. There are no c
 - Preclinical or mechanistic evidence connecting dopamine receptor pharmacology to retinal dystrophy
 - A literature and trial search specific to the predicted indication
 - Assessment of route compatibility and the risk-benefit balance for the target population
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for FLUANXOL 0.5MG - TAB added as a quotation | Added a sourced section | [FLUANXOL 0.5MG - TAB — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00042575.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for FLUANXOL 0.5MG - TAB added as a quotation | Added a sourced section | [FLUANXOL 0.5MG - TAB — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00043009.PDF) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

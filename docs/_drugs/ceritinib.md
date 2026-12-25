@@ -87,6 +87,34 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-ceritinib-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for ZYKADIA (DIN 02436779), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> ZYKADIA® (ceritinib) as monotherapy is indicated for:
+> • the first-line treatment of adult patients with anaplastic lymphoma kinase (ALK)-positive locally advanced (not amenable to curative therapy) or metastatic non-small cell lung cancer (NSCLC)
+> • the treatment of adult patients with ALK-positive locally advanced (not amenable to curative therapy) or metastatic NSCLC who have progressed on or who were intolerant to crizotinib
+
+Source: [ZYKADIA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00082721.PDF), section 1 INDICATIONS; DIN 02436779; product monograph date 2025-12-10; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-ceritinib-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-ceritinib-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for ZYKADIA (DIN 02436779), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> ZYKADIAMD (céritinib) en monothérapie est indiqué pour :
+> • le traitement de première intention des patients adultes atteints d’un cancer du poumon non à petites cellules (CPNPC) ALK (anaplastic lymphoma kinase)-positif, localement avancé (pour lequel il n’existe aucun traitement curatif) ou métastatique;
+> • le traitement des patients adultes atteints d’un CPNPC ALK-positif localement avancé (pour lequel il n’existe aucun traitement curatif) ou métastatique qui a évolué malgré l’emploi du crizotinib ou lorsque ce médicament n’a pas été toléré.
+
+Source: [ZYKADIA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00082977.PDF), section 1 INDICATIONS (French product monograph); DIN 02436779; product monograph date 2025-12-10; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-ceritinib-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -125,11 +153,13 @@ The prediction rests only on a score from the TxGNN model (deep learning), which
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Zykadia (ceritinib) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=fff5d805-4ffd-4e8e-8e63-6f129697563e) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for ZYKADIA added as a quotation | Added a sourced section | [ZYKADIA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00082721.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for ZYKADIA added as a quotation | Added a sourced section | [ZYKADIA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00082977.PDF) |
 
 <!-- review:end log -->
 

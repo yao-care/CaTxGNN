@@ -117,6 +117,32 @@ The DINs in the table above are single-ingredient products; the table shows the 
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-imiquimod-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for ALDARA P (DIN 02239505), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> ALDARA P (imiquimod) cream is indicated in immunocompetent adults for the following conditions.
+> • Treatment of biopsy-confirmed, primary superficial basal cell carcinoma (sBCC) with a maximum tumor diameter of 2.0 cm, located on the trunk (excluding anogenital skin), neck, or extremities (excluding hands and feet), otherwise amenable to simple surgical excision, in patients who, in consultation with their physician, choose not to have surgery and are willing to undergo regular follow-up. Note: Surgical excision is the usual treatment of choice for these sBCC tumors.
+
+Source: [ALDARA P — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00051827.PDF), section 1 INDICATIONS; DIN 02239505; product monograph date 2019-06-17; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-imiquimod-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-imiquimod-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for ALDARA P (DIN 02239505), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> La crème ALDARA P (imiquimod) est indiquée chez les adultes immunocompétents pour:
+> • le traitement des carcinomes basocellulaires superficiels (CBCs) primaires confirmés à la biopsie, d’un diamètre maximal de 2,0 cm, situés sur le tronc (à l’exclusion de la région anogénitale), le cou ou les extrémités (à l’exclusion des mains et des pieds), qui peuvent par ailleurs être enlevés par une simple excision chirurgicale chez des patients qui, en consultation avec leur médecin, ont choisi de ne pas avoir recours à un traitement
+
+Source: [ALDARA P — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00061452.PDF), section 1 INDICATIONS (French product monograph); DIN 02239505; product monograph date 2019-06-17; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-imiquimod-1 -->
+
 ## Cytotoxicity
 
 Imiquimod is used for skin cancer and pre-cancerous lesions, but it is an immune response modifier rather than a conventional cytotoxic chemotherapy agent. Detailed cytotoxicity and handling data were not available in the compiled data, so please refer to the package insert warnings and precautions.
@@ -157,6 +183,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-12-01 | "Detailed mechanism-of-action data were not otherwise available in the compiled data, so this description comes from the mechanistic rationale in the evidence review" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-12-01; earlier version kept in the record) | [ChEMBL CHEMBL1282 (imiquimod): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1282) |
 | 2026-12-01 | „All four products are valid single-ingredient authorisations; none are cancelled.“ → „The DINs in the table above are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for ALDARA P added as a quotation | Added a sourced section | [ALDARA P — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00051827.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for ALDARA P added as a quotation | Added a sourced section | [ALDARA P — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00061452.PDF) |
 
 <!-- review:end log -->
 

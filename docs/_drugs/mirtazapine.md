@@ -131,6 +131,32 @@ Other marketed products include AURO-MIRTAZAPINE (and OD), SANDOZ MIRTAZAPINE, P
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-mirtazapine-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for REMERON RD (DIN 02248542), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> REMERON RD® (mirtazapine) is indicated for:
+> • the symptomatic relief of depressive illness.
+
+Source: [REMERON RD — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00075143.PDF), section 1 INDICATIONS; DIN 02248542; product monograph date 2021-05-10; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-mirtazapine-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-mirtazapine-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for REMERON RD (DIN 02248542), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> REMERON RD® (mirtazapine) est indiqué pour :
+> • le soulagement des symptômes de la dépression.
+
+Source: [REMERON RD — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00075144.PDF), section 1 INDICATIONS (French product monograph); DIN 02248542; product monograph date 2021-05-10; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-mirtazapine-1 -->
+
 ## Safety Considerations
 
 **Contraindication-related conditions (from the knowledge graph, not label text):**
@@ -169,6 +195,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Remeronsoltab (mirtazapine) prescribing information, Organon LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=98ad1917-a094-44f5-a28f-a64a8cfcd887) |
 | 2026-12-01 | „Mirtazapine has 20 valid single-ingredient licences in Canada (no combination products, n…“ → „The DINs in the table below are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for REMERON RD added as a quotation | Added a sourced section | [REMERON RD — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00075143.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for REMERON RD added as a quotation | Added a sourced section | [REMERON RD — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00075144.PDF) |
 
 <!-- review:end log -->
 

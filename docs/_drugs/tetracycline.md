@@ -98,6 +98,34 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-tetracycline-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for TETRACYCLINE (DIN 00580929), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> TETRACYCLINE (tetracycline hydrochloride capsules) is indicated for infections caused by the following microorganisms:
+> • Rickettsiae (Rocky Mountain spotted fever, typhus fever and the typhus group, Q fever, rickettsialpox, tick fevers), M. pneumoniae (PPLO, Eaton agent), agents of psittacosis and ornithosis, agents of L. venereum and G. inguinale, and the spirochetal agent of relapsing fever (B. recurrentis).
+> • The following gram-negative organisms: H. ducreyi (chancroid), P. pestis and P. tularensis, B.
+
+Source: [TETRACYCLINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00084169.PDF), section 1 INDICATIONS; DIN 00580929; product monograph date 2026-03-17; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-tetracycline-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-tetracycline-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for TETRACYCLINE (DIN 00580929), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> TETRACYCLINE (capsules de chlorhydrate de tétracycline) est indiqué pour les infections causées par les micro-organismes suivants :
+> • Rickettsiae (fièvre pourprée des montagnes Rocheuses, fièvre typhoïde et fièvre Q du groupe typhus, rickettsiose varicelliforme, fièvres à tiques), M. pneumoniae (mycoplasme, agent de Eaton), agents de psittacose et d’ornithose, agents de L. venereum et de G. inguinale et agent spirochétal de fièvres récurrentes (B. recurrentis).
+> • Les organismes à Gram négatif suivants : H. ducreyi (chancre mou), P. pestis et P. tularensis, B.
+
+Source: [TETRACYCLINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00084170.PDF), section 1 INDICATIONS (French product monograph); DIN 00580929; product monograph date 2026-03-17; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-tetracycline-1 -->
+
 ## Safety Considerations
 
 - **Contraindication signals from the knowledge graph (not label text):** liver failure and liver disease, kidney disease and kidney failure, uremia, epilepsy, diabetes mellitus and diabetic ketoacidosis, neutropenia and agranulocytosis, G6PD deficiency, blood coagulation disease, *Clostridium difficile* colitis, gout, peripheral neuropathy, atrial fibrillation and atrioventricular block, respiratory failure, and others. These need confirmation against the Health Canada package insert.
@@ -140,11 +168,13 @@ Chronic rhinosinusitis has the most supporting literature, but it is mostly abou
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not currently available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1440 (tetracycline): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1440) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for TETRACYCLINE added as a quotation | Added a sourced section | [TETRACYCLINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00084169.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for TETRACYCLINE added as a quotation | Added a sourced section | [TETRACYCLINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00084170.PDF) |
 
 <!-- review:end log -->
 

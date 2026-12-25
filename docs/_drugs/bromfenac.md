@@ -123,6 +123,32 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-bromfenac-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for PROLENSA (DIN 02439123), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> PROLENSA (bromfenac ophthalmic solution 0.07% w/v) is indicated for:
+>  treatment of postoperative inflammation and reduction of ocular pain in patients who have undergone cataract surgery
+
+Source: [PROLENSA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00059151.PDF), section 1 INDICATIONS; DIN 02439123; product monograph date 2020-12-08; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-bromfenac-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-bromfenac-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for AURO-BROMFENAC (DIN 02540789), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Auro-Bromfenac (solution ophtalmique de bromfénac à 0,07 % p/v) est indiqué pour :
+>  Le traitement de l'inflammation et la réduction de la douleur oculaires post-opératoires chez les patients ayant subi une chirurgie de la cataracte.
+
+Source: [AURO-BROMFENAC — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00073562.PDF), section 1 INDICATIONS (French product monograph); DIN 02540789; product monograph date 2023-08-22; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-bromfenac-1 -->
+
 ## Safety Considerations
 
 - **Knowledge-graph contraindication signals** (from drug-disease relationships in the TxGNN knowledge graph, not from label text): rheumatoid arthritis, diabetes mellitus, diabetic ketoacidosis. These should be checked against the official product monograph.
@@ -157,11 +183,13 @@ Phase 3 trials are completed in dry eye disease and in postoperative ocular infl
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Bromfenac Ophthalmic Solution, 0.07% (bromfenac sodium) prescribing information, Apotex Corp.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4246c669-3c2a-2a2b-3b1c-696deb4ab519) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for PROLENSA added as a quotation | Added a sourced section | [PROLENSA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00059151.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for AURO-BROMFENAC added as a quotation | Added a sourced section | [AURO-BROMFENAC — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00073562.PDF) |
 
 <!-- review:end log -->
 

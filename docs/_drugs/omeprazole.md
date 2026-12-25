@@ -126,6 +126,44 @@ The table above lists each DIN with its current status in the DPD.
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-omeprazole-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for LOSEC (DIN 00846503), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> LOSEC (omeprazole) is indicated in the treatment of conditions where a reduction of gastric acid secretion is required, such as:
+> • duodenal ulcer;
+> • gastric ulcer;
+> • NSAID-associated gastric and duodenal ulcers;
+> • reflux esophagitis;
+> • symptomatic gastroesophageal reflux disease (GERD), i.e., heartburn and regurgitation;
+> • Zollinger-Ellison syndrome (pathological hypersecretory condition);
+> • eradication of Helicobacter pylori (H. pylori).
+
+Source: [LOSEC — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00072924.PDF), section 1 INDICATIONS; DIN 00846503; product monograph date 2023-10-17; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-omeprazole-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-omeprazole-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for LOSEC (DIN 00846503), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> LOSEC (oméprazole) en est indiqué dans le traitement des affections où une diminution de la sécrétion acide gastrique est nécessaire, comme dans les cas suivants :
+> • ulcère duodénal
+> • ulcère gastrique
+> • ulcères duodénal et gastrique associés aux AINS
+> • œsophagite par reflux
+> • reflux gastro-œsophagien (RGO) symptomatique, c.-à-d. brûlures gastriques et régurgitations
+> • syndrome de Zollinger-Ellison (état pathologique associé à une hypersécrétion)
+> • éradication de Helicobacter pylori (H. pylori).
+
+Source: [LOSEC — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00073232.PDF), section 1 INDICATIONS (French product monograph); DIN 00846503; product monograph date 2023-10-17; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-omeprazole-1 -->
+
 ## Safety Considerations
 
 - **Contraindication signals from the knowledge graph (not label text):** liver failure, liver disease, gallbladder disease, congestive heart failure, osteoporosis, postmenopausal osteoporosis, bone fracture and chronic atrophic gastritis.
@@ -159,6 +197,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-24 | Removed: "Fourteen single-ingredient licences are valid in Canada and none are cancelled"; revised 2026-11-24 to remove the DIN count and the reference to the earlier licence table | Corrected (revised 2026-11-24; earlier version kept in the record) | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Prilosec (omeprazole magnesium) prescribing information, Covis Pharma US, Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b6761f84-53ac-4745-a8c8-1e5427d7e179) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for LOSEC added as a quotation | Added a sourced section | [LOSEC — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00072924.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for LOSEC added as a quotation | Added a sourced section | [LOSEC — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00073232.PDF) |
 
 <!-- review:end log -->
 

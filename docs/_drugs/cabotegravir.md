@@ -105,6 +105,33 @@ The table above lists each DIN with its current status in the DPD.
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-cabotegravir-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for VOCABRIA (DIN 02497204), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> VOCABRIA (cabotegravir tablets) is indicated, in combination with EDURANT (rilpivirine tablets), as a complete regimen for short-term treatment of human immunodeficiency virus type 1 (HIV-1) infection in patients, at least 12 years of age and weighing at least 35 kg, who are virologically stable and suppressed (HIV-1 RNA less than 50 copies/mL) as:
+> • an oral lead-in to assess tolerability of cabotegravir prior to initiating CABENUVA
+> • oral bridging therapy for missed CABENUVA injections
+
+Source: [VOCABRIA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00080949.PDF), section 1 INDICATIONS; DIN 02497204; product monograph date 2025-06-30; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-cabotegravir-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-cabotegravir-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for VOCABRIA (DIN 02497204), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> VOCABRIA (comprimés de cabotégravir) est indiqué, en association avec EDURANT (comprimés de rilpivirine), comme schéma complet de traitement de courte durée de l’infection par le virus de l’immunodéficience humaine de type 1 (VIH-1) chez les patients âgés d’au moins 12 ans et pesant au moins 35 kg qui présentent une suppression virologique stable (taux d’ARN du VIH-1 inférieur à 50 copies par mL) :
+>  comme traitement préliminaire par voie orale afin d’évaluer la tolérance du patient à l’égard du cabotégravir avant d’amorcer le traitement par CABENUVA;
+
+Source: [VOCABRIA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00081166.PDF), section 1 INDICATIONS (French product monograph); DIN 02497204; product monograph date 2025-06-30; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-cabotegravir-1 -->
+
 ## Safety Considerations
 
 **Drug Interactions** (7 moderate-level interactions identified, all with polyvalent-cation antacids or buffering agents):
@@ -144,6 +171,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-24 | Removed: "single-ingredient"; revised 2026-11-24 to remove the DIN count and the reference to the earlier licence table | Corrected (revised 2026-11-24; earlier version kept in the record) | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Vocabria (cabotegravir sodium) prescribing information, ViiV Healthcare Company](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=66d450fb-cca4-476c-b0c7-c0730e3e4cf3) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for VOCABRIA added as a quotation | Added a sourced section | [VOCABRIA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00080949.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for VOCABRIA added as a quotation | Added a sourced section | [VOCABRIA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00081166.PDF) |
 
 <!-- review:end log -->
 

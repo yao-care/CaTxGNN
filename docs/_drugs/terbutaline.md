@@ -97,6 +97,30 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-terbutaline-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for BRICANYL TURBUHALER (DIN 00786616), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> BRICANYL TURBUHALER (terbutaline sulfate) is indicated as a bronchodilator for the symptomatic relief of bronchial asthma and for relief of reversible bronchospasm which may occur in association with bronchitis and emphysema.
+
+Source: [BRICANYL TURBUHALER — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00070898.PDF), section 1 INDICATIONS; DIN 00786616; product monograph date 2023-05-24; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-terbutaline-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-terbutaline-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for BRICANYL TURBUHALER (DIN 00786616), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> BRICANYL TURBUHALER (sulfate de terbutaline) est indiqué comme bronchodilatateur pour soulager les symptômes de l’asthme bronchique et le bronchospasme réversible pouvant survenir en association avec la bronchite et l’emphysème.
+
+Source: [BRICANYL TURBUHALER — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00071241.PDF), section 1 INDICATIONS (French product monograph); DIN 00786616; product monograph date 2023-05-24; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-terbutaline-1 -->
+
 ## Safety Considerations
 
 - **Conditions listed as contraindications in reference data (not label text)**: hypertension, epilepsy, hyperglycemia, diabetes mellitus and diabetic ketoacidosis, potassium deficiency, hyperthyroidism and thyrotoxicosis, heart conduction disease, sudden cardiac arrest, myocardial ischemia and coronary artery disease, respiratory failure, pulmonary edema, and placental abruption.
@@ -126,6 +150,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: terbutaline sulfate prescribing information, Chartwell RX, LLC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=859267c6-3d14-4123-9b9d-4fc248f09726) |
 | 2026-12-01 | „Terbutaline is a β2-adrenergic agonist bronchodilator marketed in Canada.“ → „Terbutaline is a β2-adrenergic agonist bronchodilator listed in the Health Canada Drug Pr…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for BRICANYL TURBUHALER added as a quotation | Added a sourced section | [BRICANYL TURBUHALER — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00070898.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for BRICANYL TURBUHALER added as a quotation | Added a sourced section | [BRICANYL TURBUHALER — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00071241.PDF) |
 
 <!-- review:end log -->
 

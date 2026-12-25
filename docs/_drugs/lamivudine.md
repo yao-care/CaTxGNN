@@ -112,6 +112,30 @@ The licences also include lamivudine/zidovudine and abacavir/lamivudine products
 
 <!-- review:end ca-lic-20261124b-lamivudine-1 -->
 
+<!-- review:begin ca-lsmpc-20261225-lamivudine-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for 3TC (DIN 02192683), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> 3TC (lamivudine) in combination with other antiretroviral agents is indicated for the treatment of HIV infection.
+
+Source: [3TC — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00071185.PDF), section 1 INDICATIONS; DIN 02192683; product monograph date 2023-05-03; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-lamivudine-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-lamivudine-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for 3TC (DIN 02192683), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> 3TC (lamivudine) en association avec d’autres agents antirétroviraux est indiqué pour le traitement des patients atteints d’une infection par le VIH.
+
+Source: [3TC — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00070892.PDF), section 1 INDICATIONS (French product monograph); DIN 02192683; product monograph date 2023-05-03; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-lamivudine-1 -->
+
 ## Safety Considerations
 
 - **Contraindication or risk signals from the knowledge graph (not label text):** liver failure, liver disease, fatty liver disease, non-alcoholic steatohepatitis, kidney disease, pancreatitis, gallbladder disease, lactic acidosis, neutropenia, agranulocytosis, anemia, myopathy, myositis, dermatomyositis, hypertriglyceridemia, and obesity-related disorders.
@@ -143,6 +167,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Epivir (lamivudine) prescribing information, ViiV Healthcare Company](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=89226149-47fa-4f7d-bb1f-1aa7034486b8) |
 | 2026-11-24 | Reworded: "The others include lamivudine/zidovudine" | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for 3TC added as a quotation | Added a sourced section | [3TC — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00071185.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for 3TC added as a quotation | Added a sourced section | [3TC — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00070892.PDF) |
 
 <!-- review:end log -->
 

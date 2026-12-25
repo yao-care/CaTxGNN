@@ -105,6 +105,34 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-fluorescein-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for FLUORESCITE (DIN 00505005), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> FLUORESCITE is indicated in:
+> • Diagnostic fluorescein angiography
+> • Angioscopy of the fundus and of the iris vasculature
+
+Source: [FLUORESCITE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00082487.PDF), section 1 INDICATIONS; DIN 00505005; product monograph date 2025-11-07; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-fluorescein-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-fluorescein-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for FLUORESCITE (DIN 00505005), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> FLUORESCITE est indiqué pour :
+> • l’angiographie diagnostique à la fluorescéine
+> • l’angioscopie du fond de l’œil et du système vasculaire de l’iris
+
+Source: [FLUORESCITE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00082775.PDF), section 1 INDICATIONS (French product monograph); DIN 00505005; product monograph date 2025-11-07; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-fluorescein-1 -->
+
 ## Safety Considerations
 
 Please refer to the package insert for safety information.
@@ -134,6 +162,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Ak-Fluor (fluorescein) prescribing information, Long Grove Pharmaceuticals, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=73511e79-c050-4dc0-aa2f-a79ed320b5b0) |
 | 2026-12-01 | „and it is marketed in Canada under 3 licences.“ → „and it is listed in the Health Canada Drug Product Database (DPD).“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for FLUORESCITE added as a quotation | Added a sourced section | [FLUORESCITE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00082487.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for FLUORESCITE added as a quotation | Added a sourced section | [FLUORESCITE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00082775.PDF) |
 
 <!-- review:end log -->
 

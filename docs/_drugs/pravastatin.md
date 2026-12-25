@@ -133,6 +133,30 @@ The data contain only part of the DINs for this ingredient; the list may be inco
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-pravastatin-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for APO-PRAVASTATIN (DIN 02243508), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Therapy with lipid-altering agents should be considered a component of multiple risk factor intervention in those individuals at increased risk for atherosclerotic vascular disease due to dyslipidemia. APO-PRAVASTATIN (pravastatin sodium) should be used in addition to a diet restricted in saturated fat and cholesterol when the response to diet and other non- pharmacological measures alone has been inadequate.
+
+Source: [APO-PRAVASTATIN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00081202.PDF), section 1 INDICATIONS; DIN 02243508; product monograph date 2025-07-24; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-pravastatin-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-pravastatin-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for APO-PRAVASTATIN (DIN 02243508), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Le traitement par des agents modifiant les lipides doit être considéré comme un élément d’une intervention sur de multiples facteurs de risque chez les personnes présentant un risque accru de maladie vasculaire athéroscléreuse due à une dyslipidémie. Le traitement par APO- PRAVASTATIN (pravastatine sodique) doit être utilisé en complément d’un régime alimentaire limité en graisses saturées et en cholestérol lorsque la réponse au régime alimentaire et aux autres mesures non pharmacologiques seules s’est avérée inadéquate.
+
+Source: [APO-PRAVASTATIN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00081362.PDF), section 1 INDICATIONS (French product monograph); DIN 02243508; product monograph date 2025-07-24; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-pravastatin-1 -->
+
 ## Safety Considerations
 
 - **Contraindication-related conditions (from the knowledge graph, not label text)**: kidney disease, liver disease, gallbladder disease, thrombocytopenia, peptic ulcer disease, myopathy and other muscle diseases, rhabdomyolysis, gout, hemophilia, anemia, nephrolithiasis, hypercalcemia, sarcoidosis, hyperparathyroidism, and substance abuse/dependence, among others.
@@ -169,6 +193,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: pravastatin sodium prescribing information, A-S Medication Solutions](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=be592e98-8a17-4c18-99b8-0f3a67000e2d) |
 | 2026-11-24 | Removed: "None are cancelled." | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for APO-PRAVASTATIN added as a quotation | Added a sourced section | [APO-PRAVASTATIN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00081202.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for APO-PRAVASTATIN added as a quotation | Added a sourced section | [APO-PRAVASTATIN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00081362.PDF) |
 
 <!-- review:end log -->
 

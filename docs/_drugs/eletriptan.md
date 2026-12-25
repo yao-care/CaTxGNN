@@ -129,6 +129,32 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-eletriptan-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for RELPAX (DIN 02256290), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Adults
+> RELPAX (eletriptan hydrobromide) is indicated for the acute treatment of migraine with or without aura in adults.
+
+Source: [RELPAX — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00072295.PDF), section 1 INDICATIONS; DIN 02256290; product monograph date 2023-08-30; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-eletriptan-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-eletriptan-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for RELPAX (DIN 02256290), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Adultes
+> Les comprimés RELPAX (bromhydrate d’élétriptan) sont indiqués pour le traitement ponctuel de la migraine avec ou sans aura chez l’adulte.
+
+Source: [RELPAX — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00072296.PDF), section 1 INDICATIONS (French product monograph); DIN 02256290; product monograph date 2023-08-30; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-eletriptan-1 -->
+
 ## Safety Considerations
 
 **Contraindication-related conditions (from the drug-disease knowledge graph, not from label text):**
@@ -174,6 +200,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Relpax (eletriptan hydrobromide) prescribing information, Viatris Specialty LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2a501dbd-3ea8-47e4-9fcb-07035b8c8c9e) |
 | 2026-12-01 | Corrected: "Eletriptan has 14 valid single-ingredient authorisations in Canada and none are cancelled." | Corrected (revised 2026-12-01; earlier version kept in the record) | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for RELPAX added as a quotation | Added a sourced section | [RELPAX — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00072295.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for RELPAX added as a quotation | Added a sourced section | [RELPAX — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00072296.PDF) |
 
 <!-- review:end log -->
 

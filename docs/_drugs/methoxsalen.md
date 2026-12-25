@@ -100,6 +100,32 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-methoxsalen-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for UVADEX (DIN 02406233), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> UVADEX® (methoxsalen) Sterile Solution is indicated for extracorporeal administration with the THERAKOS® CELLEX® Photopheresis System in the palliative treatment of the skin manifestations of Cutaneous T-Cell Lymphoma (CTCL) that is unresponsive to other forms of treatment.
+> The indication was authorized based on response rate (25% reduction in skin score maintained for four consecutive weeks) demonstrated in a single -arm phase II study (see 14 CLINICAL TRIALS).
+
+Source: [UVADEX — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00062697.PDF), section 1 INDICATIONS; DIN 02406233; product monograph date 2021-08-30; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-methoxsalen-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-methoxsalen-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for UVADEX (DIN 02406233), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> La solution stérile UVADEX® (méthoxsalène) est indiquée pour l’administration extracorporelle avec le système de photophérèse THERAKOS® CELLEX® dans le traitement palliatif des manifestations cutanées du lymphome cutané à cellules T (LCCT) ne répondant pas à d’autres formes de traitement.
+> L’indication autorisée a été autorisée en fonction du taux de réponse (réduction de 25 % du score de la peau maintenue pendant quatre semaines consécutives) démontré dans une étude de phase II sur un seul groupe (voir 14 ESSAIS CLINIQUES).
+
+Source: [UVADEX — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00062948.PDF), section 1 INDICATIONS (French product monograph); DIN 02406233; product monograph date 2021-08-30; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-methoxsalen-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -141,11 +167,13 @@ The predicted indication is mechanistically close to the approved use, but no tr
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL416 (methoxsalen): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL416) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for UVADEX added as a quotation | Added a sourced section | [UVADEX — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00062697.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for UVADEX added as a quotation | Added a sourced section | [UVADEX — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00062948.PDF) |
 
 <!-- review:end log -->
 

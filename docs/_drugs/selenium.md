@@ -111,6 +111,30 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-selenium-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for MICRO SE (DIN 01986007), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> MICRO Se (Selenious Acid Injection USP) is indicated as a supplement to intravenous
+
+Source: [MICRO SE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00082714.PDF), section 1 INDICATIONS; DIN 01986007; product monograph date 2025-12-08; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-selenium-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-selenium-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for MICRO SE (DIN 01986007), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> MICRO Se (acide sélénieux injection USP) est recommandé comme supplément aux
+
+Source: [MICRO SE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00082836.PDF), section 1 INDICATIONS (French product monograph); DIN 01986007; product monograph date 2025-12-08; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-selenium-1 -->
+
 ## Safety Considerations
 
 **Drug Interactions** (6 interactions found, from a DDInter query):
@@ -151,6 +175,8 @@ Below is the review log for this page: statements checked against official Healt
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-24 | Removed: "A sixth license, ADDNUTRIV (DIN 02497697), is also on the market." | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for MICRO SE added as a quotation | Added a sourced section | [MICRO SE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00082714.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for MICRO SE added as a quotation | Added a sourced section | [MICRO SE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00082836.PDF) |
 
 <!-- review:end log -->
 

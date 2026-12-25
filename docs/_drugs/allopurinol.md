@@ -122,6 +122,37 @@ The DINs in the table above are single-ingredient products; the table shows the 
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-allopurinol-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for APO-ALLOPURINOL TABLETS (DIN 00402796), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> APO-ALLOPURINOL TABLETS (Allopurinol) is indicated for:
+> • Treatment of gout, either primary, or secondary to hyperuricemia which occurs in blood dyscrasias and their therapy.
+> • Treatment of primary or secondary uric acid nephropathy, with or without accompanying signs or symptoms of gout.
+> • Prophylactically, to prevent tissue urate deposition or renal calculi in patients with leukemias, lymphomas or other malignancies, receiving antineoplastic treatment (radiation or cytotoxic drugs) which might induce increased uricemia levels. Also in the therapy and prophylaxis of acute urate nephropathy and resultant renal failure in patients with neoplastic disease who are particularly susceptible to hyperuricemia and uric acid stone formation (especially after radiation therapy or use of antineoplastic drugs).
+> • Prevention of the occurrence and recurrence of uric acid stones or gravel and renal calcium lithiasis in patients with hyperuricemia and/or hyperuricosuria.
+
+Source: [APO-ALLOPURINOL TABLETS — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00076177.PDF), section 1 INDICATIONS; DIN 00402796; product monograph date 2024-07-05; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-allopurinol-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-allopurinol-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for APO-ALLOPURINOL TABLETS (DIN 00402796), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> APO-ALLOPURINOL TABLETS (allopurinol) est indiqué :
+> • dans le traitement de la goutte primaire ou secondaire à une hyperuricémie, concomitante à des dyscrasies sanguines et à leur traitement;
+> • dans le traitement des néphropathies primaires ou secondaires liées à l’acide urique, avec ou sans signes ou symptômes concomitants de goutte;
+> • comme prophylaxie, pour prévenir les dépôts d’urate dans les tissus ou les calculs rénaux chez les patients atteints de leucémie, de lymphomes ou d’autres tumeurs malignes, qui reçoivent un traitement antinéoplasique (radiothérapie ou médicaments cytotoxiques) susceptible de faire augmenter l’uricémie; dans le traitement et la prophylaxie des néphropathies uratiques aiguës et de l’insuffisance rénale qui s’ensuit chez les patients atteints d’une maladie néoplasique particulièrement vulnérables à l’hyperuricémie et à la formation de calculs d’acide urique (notamment après une radiothérapie ou l’administration de médicaments antinéoplasiques);
+
+Source: [APO-ALLOPURINOL TABLETS — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00076178.PDF), section 1 INDICATIONS (French product monograph); DIN 00402796; product monograph date 2024-07-05; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-allopurinol-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: The interaction screening returned 100 records. Those graded Moderate include aluminum hydroxide, attapulgite, kaolin, magaldrate and sucralfate. Amoxicillin and chlorpropamide are graded Minor. Several others (for example metformin, omeprazole, pantoprazole, morphine, doxycycline) are of unknown severity.
@@ -154,6 +185,8 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-11-19 | "Detailed mechanism-of-action data for allopurinol is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Aloprim (allopurinol) prescribing information, Mylan Institutional LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=10cc918f-aa44-415b-932d-2404695ac449) |
 | 2026-12-01 | „is a xanthine oxidase inhibitor that is marketed in Canada in 12 single-ingredient licenc…“ → „is a xanthine oxidase inhibitor listed in the Health Canada Drug Product Database (DPD) a…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 | 2026-12-01 | „All 12 licences are single-ingredient products and currently valid.“ → „The DINs in the table above are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for APO-ALLOPURINOL TABLETS added as a quotation | Added a sourced section | [APO-ALLOPURINOL TABLETS — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00076177.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for APO-ALLOPURINOL TABLETS added as a quotation | Added a sourced section | [APO-ALLOPURINOL TABLETS — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00076178.PDF) |
 
 <!-- review:end log -->
 

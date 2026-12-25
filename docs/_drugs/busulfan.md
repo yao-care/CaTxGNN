@@ -136,6 +136,32 @@ The DINs in the table above are single-ingredient products; the table shows the 
 
 <!-- review:end ca-lic-20261201s-busulfan-1 -->
 
+<!-- review:begin ca-lsmpc-20261225-busulfan-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for MYLERAN (DIN 00004618), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> MYLERAN® (busulfan) is indicated for:
+> Chronic granulocytic (myelocytic, myeloid) leukemia for the production of remissions. May be used with extreme caution in patients with prior radiation or P 32 therapy and in those untreated by any other means.
+
+Source: [MYLERAN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00059855.PDF), section 1 INDICATIONS; DIN 00004618; product monograph date 2021-02-01; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-busulfan-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-busulfan-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for MYLERAN (DIN 00004618), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> MYLERANMD (busulfan) est indiqué :
+> dans le traitement de la leucémie granulocytaire chronique (myélocytaire, myéloïde) en vue de produire la rémission. Le busulfan doit être utilisé avec une extrême précaution chez les patients ayant préalablement eu recours à un traitement par radiation ou thérapie par P32 et chez les patients qui n’ont pas fait l’objet d’aucun traitement.
+
+Source: [MYLERAN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00061080.PDF), section 1 INDICATIONS (French product monograph); DIN 00004618; product monograph date 2021-02-01; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-busulfan-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -187,6 +213,8 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-11-19 | "Detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: busulfan prescribing information, Sagent Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=086a715e-4958-4bb5-9ebd-86171e6b6203) |
 | 2026-12-01 | „All three are valid single-ingredient licences.“ → „The DINs in the table above are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 | 2026-12-01 | „marketed in Canada in three products (injection, oral and generic).“ → „listed in the Health Canada Drug Product Database (DPD) as injection and oral products.“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for MYLERAN added as a quotation | Added a sourced section | [MYLERAN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00059855.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for MYLERAN added as a quotation | Added a sourced section | [MYLERAN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00061080.PDF) |
 
 <!-- review:end log -->
 

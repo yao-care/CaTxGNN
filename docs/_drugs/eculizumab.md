@@ -89,6 +89,32 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-eculizumab-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for SOLIRIS (DIN 02322285), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> SOLIRIS (eculizumab for injection) is indicated for:
+> • Paroxysmal Nocturnal Hemoglobinuria (PNH)
+
+Source: [SOLIRIS — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00081316.PDF), section 1 INDICATIONS; DIN 02322285; product monograph date 2025-08-07; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-eculizumab-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-eculizumab-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for SOLIRIS (DIN 02322285), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> SOLIRIS (éculizumab pour injection) est indiqué pour :
+> • Hémoglobinurie paroxystique nocturne (HPN)
+
+Source: [SOLIRIS — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00081730.PDF), section 1 INDICATIONS (French product monograph); DIN 02322285; product monograph date 2025-08-07; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-eculizumab-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: Four minor interactions were identified, all with human immunoglobulin G products (intravenous, subcutaneous, intramuscular, and combined intravenous and subcutaneous).
@@ -113,11 +139,13 @@ The prediction has only a model score (0.9997), with no clinical trials or direc
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Soliris (eculizumab) prescribing information, Alexion Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ebcd67fa-b4d1-4a22-b33d-ee8bf6b9c722) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for SOLIRIS added as a quotation | Added a sourced section | [SOLIRIS — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00081316.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for SOLIRIS added as a quotation | Added a sourced section | [SOLIRIS — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00081730.PDF) |
 
 <!-- review:end log -->
 

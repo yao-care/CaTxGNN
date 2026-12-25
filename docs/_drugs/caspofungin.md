@@ -94,6 +94,35 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-caspofungin-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for CANCIDAS (DIN 02244266), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> CANCIDAS® is indicated for use in adults and children 12 months and older for:
+>  Empirical therapy for presumed fungal infections in febrile, neutropenic patients (see CLINICAL TRIALS).
+
+Source: [CANCIDAS — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00039081.PDF), section 1 INDICATIONS; DIN 02244266; product monograph date 2017-04-28; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-caspofungin-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-caspofungin-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for CANCIDAS (DIN 02244266), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> CANCIDAS® est indiqué chez les adultes et les enfants de 12 mois et plus dans les cas suivants :
+> • Traitement empirique des infections fongiques présumées chez les patients neutropéniques fébriles (voir ÉTUDES CLINIQUES).
+> • Traitement de la candidose invasive, y compris la candidémie, les abcès intra- abdominaux, la péritonite et les infections de la cavité pleurale. CANCIDAS® n’a pas été évalué dans le traitement de l’endocardite, de l’ostéomyélite et de la méningite causées par Candida (voir ÉTUDES CLINIQUES).
+> • Traitement de la candidose œsophagienne (voir ÉTUDES CLINIQUES).
+> • Traitement de l’aspergillose invasive chez les patients qui ne répondent pas à d’autres traitements ou qui ne les tolèrent pas. Cette indication est fondée sur les résultats d’une étude non comparative menée au su auprès de 69 adultes présentant une aspergillose invasive établie, qui n’avaient pas répondu aux traitements antifongiques antérieurs ou qui ne les avaient pas tolérés. CANCIDAS® n’a pas été évalué dans le traitement initial de l’aspergillose invasive (voir ÉTUDES CLINIQUES).
+
+Source: [CANCIDAS — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00039208.PDF), section 1 INDICATIONS (French product monograph); DIN 02244266; product monograph date 2017-04-28; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-caspofungin-1 -->
+
 ## Safety Considerations
 
 - **Contraindications flagged in the knowledge graph** (these come from drug-disease relationship data, not from label text): liver disease, gallbladder disease, potassium deficiency disease.
@@ -129,6 +158,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-24 | Removed: "Six valid single-ingredient authorizations are listed in Canada"; revised 2026-11-24 to remove the DIN count and the reference to the earlier licence table | Corrected (revised 2026-11-24; earlier version kept in the record) | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Cancidas (caspofungin acetate) prescribing information, Merck Sharp & Dohme LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3bad23a6-09a6-4194-9182-093ed61bc71c) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for CANCIDAS added as a quotation | Added a sourced section | [CANCIDAS — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00039081.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for CANCIDAS added as a quotation | Added a sourced section | [CANCIDAS — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00039208.PDF) |
 
 <!-- review:end log -->
 

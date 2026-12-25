@@ -115,6 +115,32 @@ The DINs in the table above are single-ingredient products; the table shows the 
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-nitric_oxide-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for INOMAX (DIN 02270846), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> INOmax, in conjunction with ventilatory support and other appropriate agents, is indicated for:
+> • the treatment of term and late-pre-term (≥ 34 weeks) neonates with hypoxic respiratory failure associated with clinical or echocardiographic evidence of pulmonary hypertension, where it improves oxygenation and reduces the need for extracorporeal membrane oxygenation.
+
+Source: [INOMAX — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086506.PDF), section 1 INDICATIONS; DIN 02270846; product monograph date 2026-10-15; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-nitric_oxide-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-nitric_oxide-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for INOMAX (DIN 02270846), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> INOmax, utilisé en conjonction avec une assistance respiratoire et d’autres agents appropriés, est indiqué pour :
+> • le traitement des nouveau-nés à terme ou peu prématurés (≥ 34 semaines) souffrant d’une insuffisance respiratoire hypoxique associée à une preuve clinique ou échocardiographique d’hypertension pulmonaire, lorsqu’il améliore l’oxygénation et réduit le recours à l’oxygénation par membrane extracorporelle.
+
+Source: [INOMAX — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086655.PDF), section 1 INDICATIONS (French product monograph); DIN 02270846; product monograph date 2026-10-15; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-nitric_oxide-1 -->
+
 ## Safety Considerations
 
 - **Contraindication-related conditions (from the knowledge graph, not label text)**: methemoglobinemia, sulfhemoglobinemia and heart failure.
@@ -150,6 +176,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Inomax (nitric oxide) prescribing information, INO Therapeutics LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=762b51be-1893-4cd1-9511-e645fc420d3a) |
 | 2026-12-01 | „Both are valid single-ingredient authorisations.“ → „The DINs in the table above are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for INOMAX added as a quotation | Added a sourced section | [INOMAX — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086506.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for INOMAX added as a quotation | Added a sourced section | [INOMAX — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086655.PDF) |
 
 <!-- review:end log -->
 

@@ -112,6 +112,32 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-mercaptopurine-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for PURINETHOL (DIN 00004723), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> PURINETHOL® (mercaptopurine tablets) is indicated for:
+> • The maintenance therapy of the acute lymphatic (lymphocytic, lymphoblastic) leukemia as part of a combination regimen.
+
+Source: [PURINETHOL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00070047.PDF), section 1 INDICATIONS; DIN 00004723; product monograph date 2023-03-23; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-mercaptopurine-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-mercaptopurine-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for PURINETHOL (DIN 00004723), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> PURINETHOL® (comprimés de mercaptopurine) est indiqué pour :
+>  le traitement d’entretien de la leucémie lymphatique aiguë (lymphocytaire ou lymphoblastique), dans le cadre d’un traitement d’association.
+
+Source: [PURINETHOL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00070174.PDF), section 1 INDICATIONS (French product monograph); DIN 00004723; product monograph date 2023-03-23; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-mercaptopurine-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -150,6 +176,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data were not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: mercaptopurine prescribing information, Hikma Pharmaceuticals USA Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0a366cf3-91f0-4aa4-8f34-a7a27cad8f15) |
 | 2026-12-01 | „Health Canada records show two valid single-ingredient licences for mercaptopurine.“ → „The DINs in the table below are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for PURINETHOL added as a quotation | Added a sourced section | [PURINETHOL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00070047.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for PURINETHOL added as a quotation | Added a sourced section | [PURINETHOL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00070174.PDF) |
 
 <!-- review:end log -->
 

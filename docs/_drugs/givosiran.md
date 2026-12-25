@@ -91,6 +91,32 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-givosiran-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for GIVLAARI (DIN 02506343), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> GIVLAARI (givosiran) is indicated for:
+> • the treatment of acute hepatic porphyria (AHP) in adults.
+
+Source: [GIVLAARI — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00085704.PDF), section 1 INDICATIONS; DIN 02506343; product monograph date 2026-08-07; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-givosiran-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-givosiran-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for GIVLAARI (DIN 02506343), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> GIVLAARI (givosiran) est indiqué pour :
+> • le traitement de la porphyrie hépatique aiguë (PHA) chez les adultes.
+
+Source: [GIVLAARI — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00085936.PDF), section 1 INDICATIONS (French product monograph); DIN 02506343; product monograph date 2026-08-07; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-givosiran-1 -->
+
 ## Safety Considerations
 
 **Drug Interactions:** 87 interactions are recorded. The 20 reviewed include one major interaction and the rest moderate.
@@ -119,6 +145,20 @@ The prediction rests on a model score alone. There are no trials or publications
 - Preclinical or early clinical evidence in this condition
 - Review of the Health Canada package insert for warnings, contraindications, and hepatic safety in patients with liver disease
 - Consider redirecting effort to the ALAD porphyria prediction, which has a stronger biological rationale. It would first need evidence that resolves the question of erythroid ALA production.
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for GIVLAARI added as a quotation | Added a sourced section | [GIVLAARI — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00085704.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for GIVLAARI added as a quotation | Added a sourced section | [GIVLAARI — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00085936.PDF) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

@@ -120,6 +120,34 @@ The licences also include generics (for example Sandoz, Jamp, Auro, NRA and Taro
 
 <!-- review:end ca-lic-20261105-lurasidone-2 -->
 
+<!-- review:begin ca-lsmpc-20261225-lurasidone-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for TARO-LURASIDONE (DIN 02504499), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Adults
+> Schizophrenia
+> Taro-Lurasidone (lurasidone hydrochloride tablets) is indicated for the management of the manifestations of schizophrenia.
+
+Source: [TARO-LURASIDONE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00065650.PDF), section 1 INDICATIONS; DIN 02504499; product monograph date 2020-08-28; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-lurasidone-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-lurasidone-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for TARO-LURASIDONE (DIN 02504499), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Adultes
+> Schizophrénie
+> Taro-Lurasidone (comprimés de chlorhydrate de lurasidone) est indiqué dans le traitement des manifestations de la schizophrénie.
+
+Source: [TARO-LURASIDONE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00065936.PDF), section 1 INDICATIONS (French product monograph); DIN 02504499; product monograph date 2020-08-28; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-lurasidone-1 -->
+
 ## Safety Considerations
 
 **Contraindication-related conditions** (drawn from the knowledge graph, not from label text): the drug is linked to caution or contraindication in conditions including:
@@ -169,6 +197,8 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-10-31 | Removed: "The indication is largely on-label, but the only mania-specific trial was withdrawn with no participants, and most of the literature address" | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 | 2026-11-24 | Removed: "These are 5 of 20 valid single-ingredient lurasidone authorisations in Canada"; revised 2026-11-24 to remove the DIN count and the reference to the earlier licence table | Corrected (revised 2026-11-24; earlier version kept in the record) | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 | 2026-11-19 | "Currently, detailed mechanism of action data compiled for this report is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Latuda (lurasidone hydrochloride) prescribing information, Sumitomo Pharma America, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=afad3051-9df2-4c54-9684-e8262a133af8) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for TARO-LURASIDONE added as a quotation | Added a sourced section | [TARO-LURASIDONE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00065650.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for TARO-LURASIDONE added as a quotation | Added a sourced section | [TARO-LURASIDONE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00065936.PDF) |
 
 <!-- review:end log -->
 

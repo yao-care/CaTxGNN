@@ -120,6 +120,33 @@ The data contain only part of the DINs for this ingredient; the list may be inco
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-lacosamide-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for VIMPAT (DIN 02357615), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> VIMPAT (lacosamide) is indicated as:
+>  Monotherapy in the management of partial-onset seizures in adult (>18 years of age) patients with epilepsy. All patients who participated in the monotherapy trial were newly or recently diagnosed with epilepsy (see 14 CLINICAL TRIALS).
+
+Source: [VIMPAT — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00068756.PDF), section 1 INDICATIONS; DIN 02357615; product monograph date 2022-09-15; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-lacosamide-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-lacosamide-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for VIMPAT (DIN 02357615), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> VIMPAT (lacosamide) est indiqué :
+> • En monothérapie dans la prise en charge des crises d’épilepsie partielles chez les adultes (> 18 ans) épileptiques. Tous les patients ayant participé à l'essai clinique sur la monothérapie avaient nouvellement ou récemment reçu un diagnostic d'épilepsie (voir 14 ÉTUDES CLINIQUES).
+> • Comme traitement adjuvant dans la prise en charge des crises d’épilepsie partielles chez les adultes épileptiques dont les crises ne sont pas maîtrisées de manière satisfaisante par les traitements classiques.
+
+Source: [VIMPAT — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00068045.PDF), section 1 INDICATIONS (French product monograph); DIN 02357615; product monograph date 2022-09-15; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-lacosamide-1 -->
+
 ## Safety Considerations
 
 - **Contraindication signals from the knowledge graph** (not taken from label text): the knowledge graph links lacosamide to cardiac conduction and rhythm conditions, including atrioventricular block, sick sinus syndrome, atrial fibrillation and flutter, coronary artery disease and myocardial ischaemia. It also links it to orthostatic hypotension, postural orthostatic tachycardia syndrome, multiple system atrophy, liver disease and gallbladder disease.
@@ -155,6 +182,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-05 | Removed: "Lacosamide has 20 valid single-ingredient licences in Canada" | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 | 2026-11-19 | "Detailed mechanism-of-action data for lacosamide was not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Lacosamide Oral Solution (lacosamide) prescribing information, AvKARE](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5b10986e-0809-b6d1-e063-6394a90a5738) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for VIMPAT added as a quotation | Added a sourced section | [VIMPAT — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00068756.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for VIMPAT added as a quotation | Added a sourced section | [VIMPAT — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00068045.PDF) |
 
 <!-- review:end log -->
 

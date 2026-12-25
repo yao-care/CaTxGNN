@@ -116,6 +116,33 @@ The DINs in the table above are single-ingredient products; the table shows the 
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-posaconazole-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for POSANOL (DIN 02293404), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> POSANOL® (posaconazole) Solution for Injection, Delayed-Release Tablets and Oral Suspension are indicated for:
+>  Prophylaxis of Aspergillus and Candida infections in patients who are at high risk of developing these infections, such as patients with prolonged neutropenia or hematopoietic stem cell transplant (HSCT) recipients.
+
+Source: [POSANOL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00064506.PDF), section 1 INDICATIONS; DIN 02293404; product monograph date 2022-01-04; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-posaconazole-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-posaconazole-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for POSANOL (DIN 02293404), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> La solution pour injection, les comprimés à libération retardée et la suspension orale POSANOL® (posaconazole) sont indiqués dans :
+> • la prévention des infections à Aspergillus et à Candida chez les patients qui ont un risque élevé de présenter de telles infections, tels que les patients présentant une neutropénie prolongée ou ceux ayant reçu une greffe de cellules souches hématopoïétiques (GCSH);
+> • le traitement de l’aspergillose invasive chez les patients dont la maladie est réfractaire à l’amphotéricine B ou à l’itraconazole, ou chez les patients qui ne tolèrent pas ces médicaments;
+
+Source: [POSANOL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00064507.PDF), section 1 INDICATIONS (French product monograph); DIN 02293404; product monograph date 2022-01-04; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-posaconazole-1 -->
+
 ## Safety Considerations
 
 **Drug Interactions:** The interaction screening returned 100 interacting drugs in total. The records examined here include the following:
@@ -151,6 +178,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Noxafil (posaconazole) prescribing information, Merck Sharp & Dohme LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b073b082-7b57-4423-8c06-4fd4263d6f84) |
 | 2026-12-01 | „Eight single-ingredient authorizations are currently valid in total.“ → „The DINs in the table above are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for POSANOL added as a quotation | Added a sourced section | [POSANOL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00064506.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for POSANOL added as a quotation | Added a sourced section | [POSANOL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00064507.PDF) |
 
 <!-- review:end log -->
 

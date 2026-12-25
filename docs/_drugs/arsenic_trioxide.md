@@ -91,6 +91,32 @@ The DINs in the table above are single-ingredient products for injection; the ta
 
 <!-- review:end ca-lic-20261201s-arsenic_trioxide-1 -->
 
+<!-- review:begin ca-lsmpc-20261225-arsenic_trioxide-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for ARSENIC TRIOXIDE SOLUTION FOR INJECTION (DIN 02487357), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> ARSENIC TRIOXIDE SOLUTION FOR INJECTION (arsenic trioxide) is indicated for:
+> • induction of remission and consolidation in patients with acute promyelocytic leukemia (APL), which is refractory to or has relapsed from retinoid and anthracycline therapy, and whose APL is characterized by the presence of the t(15;17) translocation or promyelocytic leukemia-retinoic- acid-receptor alpha (PML-RARα) gene expression.
+
+Source: [ARSENIC TRIOXIDE SOLUTION FOR INJECTION — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00085892.PDF), section 1 INDICATIONS; DIN 02487357; product monograph date 2026-08-27; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-arsenic_trioxide-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-arsenic_trioxide-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for ARSENIC TRIOXIDE SOLUTION FOR INJECTION (DIN 02487357), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> SOLUTION DE TRIOXYDE D’ARSENIC POUR INJECTION (trioxyde d’arsenic) est indiqué :
+> • en traitement d’induc�on de la rémission et en consolida�on chez le pa�ent ateint de leucémie aiguë promyélocytaire (LAP) réfractaire à un traitement à base d’un ré�noïde et d’une anthracycline, ou ayant rechuté après un tel traitement, et dont la LAP est caractérisée par la présence de la transloca�on t(15;17) ou l’expression du gène PMLRARα.
+
+Source: [ARSENIC TRIOXIDE SOLUTION FOR INJECTION — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086151.PDF), section 1 INDICATIONS (French product monograph); DIN 02487357; product monograph date 2026-08-27; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-arsenic_trioxide-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -158,6 +184,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data for this drug is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Trisenox (arsenic trioxide) prescribing information, Cephalon, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=101fc347-d0ad-4aee-8b06-9feb187fd741) |
 | 2026-12-01 | „Health Canada records show the drug is marketed, with 4 valid licences. All are single-in…“ → „The DINs in the table above are single-ingredient products for injection; the table shows…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for ARSENIC TRIOXIDE SOLUTION FOR INJECTION added as a quotation | Added a sourced section | [ARSENIC TRIOXIDE SOLUTION FOR INJECTION — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00085892.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for ARSENIC TRIOXIDE SOLUTION FOR INJECTION added as a quotation | Added a sourced section | [ARSENIC TRIOXIDE SOLUTION FOR INJECTION — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086151.PDF) |
 
 <!-- review:end log -->
 

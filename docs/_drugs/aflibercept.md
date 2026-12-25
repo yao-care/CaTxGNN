@@ -98,6 +98,40 @@ The licences also cover AFLIVU, PAVBLU, ENZEEVU, EYDENZELT and further YESAFILI 
 
 <!-- review:end ca-lic-20261125b-aflibercept-1 -->
 
+<!-- review:begin ca-lsmpc-20261225-aflibercept-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for EYLEA (DIN 02415992), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> EYLEA (aflibercept injection) is indicated in adults for:
+> • the treatment of neovascular (wet) age-related macular degeneration (AMD)
+> • the treatment of visual impairment due to macular edema secondary to central retinal vein occlusion (CRVO)
+> • the treatment of visual impairment due to macular edema secondary to branch retinal vein occlusion (BRVO)
+> • the treatment of diabetic macular edema (DME)
+> • the treatment of myopic choroidal neovascularization (myopic CNV)
+
+Source: [EYLEA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00080435.PDF), section 1 INDICATIONS; DIN 02415992; product monograph date 2025-05-02; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-aflibercept-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-aflibercept-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for EYLEA (DIN 02415992), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> EYLEA (aflibercept pour injection) est indiqué chez les adultes pour le traitement :
+> • de la forme néovasculaire (humide) de la dégénérescence maculaire liée à l’âge (DMLA)
+> • de la déficience visuelle due à un œdème maculaire secondaire à une occlusion de la veine centrale de la rétine (OVCR)
+> • de la déficience visuelle due à un œdème maculaire secondaire à une occlusion de la branche veineuse rétinienne (OBVR)
+> • de l’œdème maculaire diabétique (OMD)
+> • de la néovascularisation choroïdienne (NVC) myopique.
+
+Source: [EYLEA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00080703.PDF), section 1 INDICATIONS (French product monograph); DIN 02415992; product monograph date 2025-05-02; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-aflibercept-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 78 interactions were identified. Major-level examples include deferiprone, samarium (153Sm) lexidronam, adalimumab, baricitinib, certolizumab pegol, cladribine and clozapine. Moderate-level examples include strontium chloride Sr-89, roflumilast, chloramphenicol, zidovudine and azathioprine.
@@ -127,6 +161,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-20 | "Detailed mechanism-of-action data were not available in the data compiled for this report, so this description relies on the drug's known class" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-11-20; earlier version kept in the record) | [DailyMed: Pavblu (aflibercept-ayyh) prescribing information, Amgen, Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c61062f3-80ec-4a20-8c28-46e468592a06) |
 | 2026-12-01 | Corrected: "Ten licences are currently valid in total (also covering AFLIVU, PAVBLU, ENZEEVU and further YESAFILI products)." | Corrected (revised 2026-12-01; earlier version kept in the record) | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for EYLEA added as a quotation | Added a sourced section | [EYLEA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00080435.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for EYLEA added as a quotation | Added a sourced section | [EYLEA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00080703.PDF) |
 
 <!-- review:end log -->
 

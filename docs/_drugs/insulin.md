@@ -96,6 +96,34 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-insulin-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for MYXREDLIN (DIN 02529602), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Indications have been granted on the basis of similarity between MYXREDLIN and the reference biologic drug Novolin ge Toronto.
+> MYXREDLIN (Insulin Human in 0.9% Sodium Chloride Injection) is indicated for:
+>  The treatment of patients with diabetes mellitus who require insulin by intravenous administration for the control of hyperglycemia.
+
+Source: [MYXREDLIN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00066928.PDF), section 1 INDICATIONS; DIN 02529602; product monograph date 2022-08-03; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-insulin-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-insulin-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for MYXREDLIN (DIN 02529602), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Des indications ont été accordées sur la base de la similarité entre MYXREDLIN et le médicament biologique de référence Novolin®ge Toronto.
+> MYXREDLIN (insuline humaine dans du chlorure de sodium à 0,9 % injectable) est indiquée pour :
+> • Le traitement des patients atteints de diabète sucré qui ont besoin d’insuline par voie intraveineuse pour maîtriser l’hyperglycémie.
+
+Source: [MYXREDLIN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00082846.PDF), section 1 INDICATIONS (French product monograph); DIN 02529602; product monograph date 2022-08-03; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-insulin-1 -->
+
 ## Safety Considerations
 
 Please refer to the package insert for safety information.
@@ -121,11 +149,13 @@ The prediction rests on a model score alone. No clinical trials or publications 
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-21 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | No longer present after the report was regenerated (2026-12-22: 報告 2026-12-22 重產，原句已不在頁面（checker 已確認新文字與事實層一致）; was: Statement that mechanism-of-action data were not available replaced with a sourced excerpt) | [DailyMed: Humulin R U-500 Kwikpen (insulin human) prescribing information, Eli Lilly and Company](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b60e8dd0-1d48-4dc9-87fd-e14675255e8c) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for MYXREDLIN added as a quotation | Added a sourced section | [MYXREDLIN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00066928.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for MYXREDLIN added as a quotation | Added a sourced section | [MYXREDLIN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00082846.PDF) |
 
 <!-- review:end log -->
 

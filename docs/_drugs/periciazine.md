@@ -109,6 +109,34 @@ The DINs in the table above are single-ingredient products; the table shows the 
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-periciazine-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for NEULEPTIL (DIN 01926756), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> NEULEPTIL (Periciazine capsules; Periciazine oral drops) is indicated:
+> • as adjunctive medication in some psychotic patients and;
+> • for the control of residual prevailing hostility, impulsiveness and aggressiveness.
+
+Source: [NEULEPTIL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00081810.PDF), section 1 INDICATIONS; DIN 01926756; product monograph date 2025-09-19; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-periciazine-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-periciazine-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for NEULEPTIL (DIN 01926756), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> NEULEPTIL (Capsules de périciazine; Gouttes orales de périciazine) est indiqué :
+> • comme médicament d’appoint chez certains patients psychotiques;
+> • pour combattre les manifestations résiduelles d’hostilité, d’impulsivité et d’agressivité.
+
+Source: [NEULEPTIL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00085631.PDF), section 1 INDICATIONS (French product monograph); DIN 01926756; product monograph date 2025-09-19; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-periciazine-1 -->
+
 ## Safety Considerations
 
 Please refer to the package insert for safety information.
@@ -141,6 +169,8 @@ Below is the review log for this page: statements checked against official Healt
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-01 | „All three authorizations are valid single-ingredient products.“ → „The DINs in the table above are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for NEULEPTIL added as a quotation | Added a sourced section | [NEULEPTIL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00081810.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for NEULEPTIL added as a quotation | Added a sourced section | [NEULEPTIL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00085631.PDF) |
 
 <!-- review:end log -->
 

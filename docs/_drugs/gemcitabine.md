@@ -106,6 +106,37 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-gemcitabine-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for GEMCITABINE INJECTION (DIN 02402831), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Pr
+> Gemcitabine Injection (gemcitabine hydrochloride) is indicated for the:
+> • Treatment of patients with locally advanced (non-resectable Stage II or Stage III) or metastatic (Stage IV) adenocarcinoma of the pancreas to achieve a Clinical Benefit Response (a composite measure of clinical improvement).
+> • Treatment of patients with locally advanced or metastatic non-small cell lung cancer (NSCLC) as either a single agent or in combination with cisplatin.
+> • Treatment of patients with Stage IV (locally advanced or metastatic) transitional cell carcinoma (TCC) of the bladder in combination with cisplatin.
+> • Treatment, in combination with paclitaxel, of patients with unresectable, locally recurrent or metastatic breast cancer, who have good performance status and have relapsed following adjuvant anthracycline-based chemotherapy.
+
+Source: [GEMCITABINE INJECTION — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00078192.PDF), section 1 INDICATIONS; DIN 02402831; product monograph date 2025-01-03; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-gemcitabine-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-gemcitabine-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for GEMCITABINE INJECTION (DIN 02402831), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Pr
+> Gemcitabine injectable (chlorhydrate de gemcitabine) est indiqué :
+>  pour le traitement des patients atteints d’un adénocarcinome du pancréas au stade local avancé (stade II ou III non résécable) ou métastatique (stade IV) en vue d’obtenir une réponse clinique (un critère composite de l’amélioration clinique);
+
+Source: [GEMCITABINE INJECTION — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00078277.PDF), section 1 INDICATIONS (French product monograph); DIN 02402831; product monograph date 2025-01-03; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-gemcitabine-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -145,11 +176,13 @@ Several Phase 2 and Phase 3 trials, plus multiple reviews, support gemcitabine-b
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Avgemsi (gemcitabine) prescribing information, Avyxa Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e11eeff7-bcaf-4bf1-8da8-88138e01af84) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for GEMCITABINE INJECTION added as a quotation | Added a sourced section | [GEMCITABINE INJECTION — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00078192.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for GEMCITABINE INJECTION added as a quotation | Added a sourced section | [GEMCITABINE INJECTION — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00078277.PDF) |
 
 <!-- review:end log -->
 

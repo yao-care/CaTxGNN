@@ -97,6 +97,32 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-panitumumab-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for VECTIBIX (DIN 02308487), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> VECTIBIX (panitumumab for injection) is indicated:
+>  for the treatment of previously untreated patients with non-mutated (wild-type) RAS metastatic colorectal carcinoma (mCRC) in combination with FOLFOX (infusional 5- fluorouracil, leucovorin, and oxaliplatin).
+
+Source: [VECTIBIX — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00063326.PDF), section 1 INDICATIONS; DIN 02308487; product monograph date 2021-10-25; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-panitumumab-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-panitumumab-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for VECTIBIX (DIN 02308487), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> VECTIBIX (panitumumab pour injection) est indiqué :
+>  en association avec FOLFOX (5-fluorouracile, leucovorine et oxaliplatine en perfusion) pour le traitement des patients atteints d’un carcinome colorectal métastatique (CCRm) comportant le gène RAS non muté (type sauvage) qui n’ont reçu aucun traitement antérieur;
+
+Source: [VECTIBIX — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00063678.PDF), section 1 INDICATIONS (French product monograph); DIN 02308487; product monograph date 2021-10-25; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-panitumumab-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -138,11 +164,13 @@ The prediction rests only on a computational score, with no supporting clinical 
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Vectibix (panitumumab) prescribing information, Amgen, Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e0fa4bca-f245-4d92-ae29-b0c630a315c2) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for VECTIBIX added as a quotation | Added a sourced section | [VECTIBIX — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00063326.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for VECTIBIX added as a quotation | Added a sourced section | [VECTIBIX — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00063678.PDF) |
 
 <!-- review:end log -->
 

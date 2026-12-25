@@ -122,6 +122,32 @@ The data contain only part of the DINs for this ingredient; the list may be inco
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-amlodipine-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for SANDOZ AMLODIPINE (DIN 02284391), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Sandoz Amlodipine (amlodipine besylate tablets) is indicated for:
+> • Hypertension
+
+Source: [SANDOZ AMLODIPINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00072683.PDF), section 1 INDICATIONS; DIN 02284391; product monograph date 2023-09-29; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-amlodipine-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-amlodipine-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for SANDOZ AMLODIPINE (DIN 02284391), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Sandoz Amlodipine (comprimés de bésylate d’amlodipine) est indiqué pour :
+> • Hypertension
+
+Source: [SANDOZ AMLODIPINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00072821.PDF), section 1 INDICATIONS (French product monograph); DIN 02284391; product monograph date 2023-09-29; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-amlodipine-1 -->
+
 ## Safety Considerations
 
 Warnings and contraindications from the package insert are not available in the compiled data. Please refer to the package insert for these.
@@ -163,6 +189,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data is not currently available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Sdamlo (amlodipine) prescribing information, Pangea Pharmaceuticals, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=886a7f97-60a4-4206-a6c7-5206069ed487) |
 | 2026-12-01 | „Amlodipine is marketed in Canada. Health Canada records show 20 valid single-ingredient l…“ → „The DINs in the table below are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for SANDOZ AMLODIPINE added as a quotation | Added a sourced section | [SANDOZ AMLODIPINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00072683.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for SANDOZ AMLODIPINE added as a quotation | Added a sourced section | [SANDOZ AMLODIPINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00072821.PDF) |
 
 <!-- review:end log -->
 

@@ -111,6 +111,32 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-sodium_oxybate-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for XYREM (DIN 02268272), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> XYREM (sodium oxybate) oral solution is indicated for:
+> • Treatment of cataplexy in patients with narcolepsy.
+
+Source: [XYREM — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00078409.PDF), section 1 INDICATIONS; DIN 02268272; product monograph date 2025-01-23; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-sodium_oxybate-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-sodium_oxybate-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for XYREM (DIN 02268272), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> La solution orale XYREM (oxybate de sodium) est indiquée pour :
+> • le traitement des cataplexies chez les patients atteints de narcolepsie.
+
+Source: [XYREM — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00078569.PDF), section 1 INDICATIONS (French product monograph); DIN 02268272; product monograph date 2025-01-23; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-sodium_oxybate-1 -->
+
 ## Safety Considerations
 
 - **Contraindications suggested by the knowledge graph** (not label text): hypertension, epilepsy, anxiety disorder, neurotic disorder, dysthymic disorder, liver disease, gallbladder disease, substance abuse/dependence, substance-related disorder, obstructive sleep apnea syndrome, sleep apnea syndrome, congenital central hypoventilation syndrome, respiratory failure, succinic semialdehyde dehydrogenase deficiency, and parasomnia.
@@ -139,11 +165,13 @@ The only direct evidence is one small Phase 2 trial (n=48) against zolpidem, wit
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Xyrem (sodium oxybate) prescribing information, Jazz Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=926eb076-a4a8-45e4-91ef-411f0aa4f3ca) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for XYREM added as a quotation | Added a sourced section | [XYREM — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00078409.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for XYREM added as a quotation | Added a sourced section | [XYREM — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00078569.PDF) |
 
 <!-- review:end log -->
 

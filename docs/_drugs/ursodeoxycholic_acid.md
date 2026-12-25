@@ -95,6 +95,32 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- review:end ca-lic-20261124b-ursodeoxycholic_acid-1 -->
 
+<!-- review:begin ca-lsmpc-20261225-ursodeoxycholic_acid-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for PMS-URSODIOL C (DIN 02273497), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> pms-URSODIOL C (ursodiol tablets, USP), also known as ursodeoxycholic acid (UDCA) is indicated for:
+> • the management of cholestatic liver diseases, such as primary biliary cirrhosis (PBC).
+
+Source: [PMS-URSODIOL C — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00072506.PDF), section 1 INDICATIONS; DIN 02273497; product monograph date 2023-09-11; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-ursodeoxycholic_acid-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-ursodeoxycholic_acid-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for PMS-URSODIOL C (DIN 02273497), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> pms—URSODIOL C (comprimés d’ursodiol), également connu sous le nom d’acide ursodéoxycholique (AUDC), sont indiqués pour :
+> • le traitement des cholestases hépatiques, comme la cirrhose biliaire primitive (CBP).
+
+Source: [PMS-URSODIOL C — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00072703.PDF), section 1 INDICATIONS (French product monograph); DIN 02273497; product monograph date 2023-09-11; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-ursodeoxycholic_acid-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: The interaction screen returned 100 records; the first 20 reviewed are listed below. Most are of unknown severity.
@@ -128,6 +154,8 @@ Below is the review log for this page: statements checked against official Healt
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-24 | Removed: "None of the licences is cancelled." | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for PMS-URSODIOL C added as a quotation | Added a sourced section | [PMS-URSODIOL C — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00072506.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for PMS-URSODIOL C added as a quotation | Added a sourced section | [PMS-URSODIOL C — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00072703.PDF) |
 
 <!-- review:end log -->
 

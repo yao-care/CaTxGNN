@@ -135,6 +135,36 @@ Other products include Advil caplets and tablets, Children's Advil, Children's M
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-ibuprofen-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for APO-IBUPROFEN (DIN 00441643), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> APO-IBUPROFEN and APO-IBUPROFEN CAPLET (ibuprofen tablets) are indicated for fast and effective relief of:
+> • headache pain (including mild to moderate migraine and tension headache)
+> • menstrual pain
+> • toothache (dental pain)
+
+Source: [APO-IBUPROFEN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00078209.PDF), section 1 INDICATIONS; DIN 00441643; product monograph date 2025-01-07; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-ibuprofen-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-ibuprofen-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for APO-IBUPROFEN (DIN 00441643), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> APO-IBUPROFEN et APO-IBUPROFEN CAPLET (comprimés d'ibuprofène) sont indiqués pour le soulagement rapide et efficace de :
+> • la douleur des céphalées (y compris la migraine d’intensité légère à modérée et les céphalées de tension)
+> • les douleurs menstruelles
+> • le mal de dents (douleurs dentaires)
+
+Source: [APO-IBUPROFEN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00078343.PDF), section 1 INDICATIONS (French product monograph); DIN 00441643; product monograph date 2025-01-07; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-ibuprofen-1 -->
+
 ## Safety Considerations
 
 **Contraindications / Disease Conflicts (from the knowledge graph, not label text):**
@@ -179,6 +209,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Caldolor (ibuprofen) prescribing information, Cumberland Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1eaa7790-f1a1-4f51-b10a-cbbaf033f684) |
 | 2026-12-01 | „Ibuprofen has 20 valid single-ingredient licences in Canada and none cancelled.“ → „The DINs in the table below are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for APO-IBUPROFEN added as a quotation | Added a sourced section | [APO-IBUPROFEN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00078209.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for APO-IBUPROFEN added as a quotation | Added a sourced section | [APO-IBUPROFEN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00078343.PDF) |
 
 <!-- review:end log -->
 

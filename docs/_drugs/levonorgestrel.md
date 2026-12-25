@@ -123,6 +123,34 @@ The data contain only part of the DINs for this ingredient; the list may be inco
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-levonorgestrel-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for MIRENA (DIN 02243005), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> MIRENA (levonorgestrel-releasing intrauterine system) is indicated for:
+> • conception control for maximum up to 8 years
+> • treatment of idiopathic menorrhagia following appropriate diagnostic investigation for up to 5 years in individuals accepting the contraceptive effect of MIRENA
+
+Source: [MIRENA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00081240.PDF), section 1 INDICATIONS; DIN 02243005; product monograph date 2025-07-30; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-levonorgestrel-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-levonorgestrel-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for MIRENA (DIN 02243005), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> MIRENA (système intra-utérin libérant du lévonorgestrel) est indiqué pour :
+> • la contraception pendant au maximum 8 ans
+> • le traitement de la ménorragie idiopathique mise en évidence par un examen diagnostique convenable, pendant un maximum de 5 ans, chez les personnes qui acceptent l’effet contraceptif de MIRENA.
+
+Source: [MIRENA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00081241.PDF), section 1 INDICATIONS (French product monograph); DIN 02243005; product monograph date 2025-07-30; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-levonorgestrel-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: The interaction screening returned 100 entries. The 20 reviewed were all of moderate severity. They include several glucose-lowering agents (acarbose, canagliflozin, dapagliflozin, ertugliflozin, exenatide, liraglutide, linagliptin, nateglinide and multiple insulin products), as well as aprepitant, clotrimazole, glycerol phenylbutyrate and linaclotide.
@@ -154,6 +182,8 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-11-19 | "Detailed mechanism of action data is not currently available for this drug" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Skyla (levonorgestrel) prescribing information, Bayer HealthCare Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=9f44ff35-e052-49cd-a1c2-0bfd87d49309) |
 | 2026-12-01 | „Levonorgestrel is a synthetic progestin with 20 valid single-ingredient licences in Canad…“ → „Levonorgestrel is a synthetic progestin listed in the Health Canada Drug Product Database…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 | 2026-12-01 | „Health Canada records show 20 valid single-ingredient licences.“ → „The table below lists each DIN with its current status in the DPD.“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for MIRENA added as a quotation | Added a sourced section | [MIRENA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00081240.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for MIRENA added as a quotation | Added a sourced section | [MIRENA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00081241.PDF) |
 
 <!-- review:end log -->
 

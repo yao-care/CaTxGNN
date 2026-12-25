@@ -93,6 +93,33 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-treosulfan-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for TRECONDYV (DIN 02517388), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Trecondyv® (treosulfan) is indicated in combination with fludarabine as part of conditioning treatment prior to allogeneic hematopoietic stem cell transplantation (alloHSCT)
+>  in adult patients with AML or MDS at increased risk for standard conditioning therapies,
+
+Source: [TRECONDYV — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00061950.PDF), section 1 INDICATIONS; DIN 02517388; product monograph date 2021-06-25; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-treosulfan-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-treosulfan-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for TRECONDYV (DIN 02517388), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Trecondyv® (tréosulfan) est indiqué en association avec la fludarabine dans le cadre du traitement de conditionnement précédant une allogreffe de cellules souches :
+> • chez les patients adultes souffrant de leucémie myéloïde aiguë (AML) ou de syndrome myélodysplasique (MDS) qui sont plus à risque accru avec les traitements de conditionnement conventionnels,
+> • chez les patients pédiatriques de plus d’un an atteints d’AML ou de MDS.
+
+Source: [TRECONDYV — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00062272.PDF), section 1 INDICATIONS (French product monograph); DIN 02517388; product monograph date 2021-06-25; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-treosulfan-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -131,11 +158,13 @@ The prediction rests only on a model score, with no clinical trials, literature,
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Grafapex (treosulfan) prescribing information, Medexus Pharma, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2d06b03c-17aa-0492-e063-6294a90abd8f) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for TRECONDYV added as a quotation | Added a sourced section | [TRECONDYV — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00061950.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for TRECONDYV added as a quotation | Added a sourced section | [TRECONDYV — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00062272.PDF) |
 
 <!-- review:end log -->
 

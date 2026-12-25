@@ -114,6 +114,33 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-tenecteplase-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for TNKASE (DIN 02244826), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> TNKase (tenecteplase for injection) is indicated for:
+> • intravenous use in adults for the treatment of acute ischemic stroke (AIS). Treatment is to be initiated within 4.5 hours from the onset of AIS symptoms and after exclusion of intracranial haemorrhage.
+> • intravenous use in adults for the lysis of suspected occlusive coronary artery thrombi associated with evolving transmural and myocardial infarction to reduce the mortality associated with acute myocardial infarction (AMI). Treatment should be initiated as soon as possible after the onset of AMI symptoms.
+
+Source: [TNKASE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00082394.PDF), section 1 INDICATIONS; DIN 02244826; product monograph date 2025-11-13; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-tenecteplase-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-tenecteplase-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for TNKASE (DIN 02244826), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> TNKase (tenecteplase pour injection) est indiqué pour :
+>  l’administration intraveineuse à des adultes pour le traitement de l’accident vasculaire cérébral (AVC) ischémique aigu. Le traitement doit être amorcé dans les 4,5 heures suivant le début des symptômes d’AVC ischémique aigu, et après que l’on a écarté la possibilité d’une hémorragie intracrânienne;
+
+Source: [TNKASE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00082731.PDF), section 1 INDICATIONS (French product monograph); DIN 02244826; product monograph date 2025-11-13; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-tenecteplase-1 -->
+
 ## Safety Considerations
 
 **Drug Interactions**: The interaction screening returned 100 interacting drugs. The entries reviewed include the following.
@@ -143,11 +170,13 @@ Please refer to the package insert for warnings and contraindications.
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Tnkase (tenecteplase) prescribing information, Genentech, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e647640d-c395-4b4b-a0be-1162f9c21d84) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for TNKASE added as a quotation | Added a sourced section | [TNKASE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00082394.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for TNKASE added as a quotation | Added a sourced section | [TNKASE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00082731.PDF) |
 
 <!-- review:end log -->
 

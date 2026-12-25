@@ -99,6 +99,34 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-plecanatide-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for TRULANCE (DIN 02493012), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> TRULANCE (plecanatide) is indicated for:
+> • treatment of irritable bowel syndrome with constipation (IBS-C) in adults
+> • treatment of chronic idiopathic constipation (CIC) in adults
+
+Source: [TRULANCE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00078195.PDF), section 1 INDICATIONS; DIN 02493012; product monograph date 2024-12-24; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-plecanatide-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-plecanatide-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for TRULANCE (DIN 02493012), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> TRULANCE (plécanatide) est indiqué pour :
+> • Le traitement du syndrome du côlon irritable avec constipation (SCI-C) chez l’adulte.
+> • Le traitement de la constipation idiopathique chronique (CIC) chez les adultes.
+
+Source: [TRULANCE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00078808.PDF), section 1 INDICATIONS (French product monograph); DIN 02493012; product monograph date 2024-12-24; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-plecanatide-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: Two entries were compiled.
@@ -133,6 +161,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the compiled record" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Trulance Immediate Release (plecanatide) prescribing information, Salix Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=fe2895bf-71a6-493a-b0ca-e06b2dfefc82) |
 | 2026-12-01 | „Plecanatide is a guanylate cyclase-C (GC-C) agonist, marketed in Canada as TRULANCE and u…“ → „Plecanatide is a guanylate cyclase-C (GC-C) agonist, listed in the Health Canada Drug Pro…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for TRULANCE added as a quotation | Added a sourced section | [TRULANCE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00078195.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for TRULANCE added as a quotation | Added a sourced section | [TRULANCE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00078808.PDF) |
 
 <!-- review:end log -->
 

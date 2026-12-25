@@ -101,6 +101,31 @@ The DINs in the table above are single-ingredient products; the table shows the 
 
 <!-- review:end ca-lic-20261201s-neostigmine-1 -->
 
+<!-- review:begin ca-lsmpc-20261225-neostigmine-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for NEOSTIGMINE OMEGA (DIN 02230592), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Prophylaxis and treatment of postoperative intestinal atony, urinary retention; in serious cases of myasthenia gravis: to neutralize effect of curare in surgical anesthesia and shock therapy.
+
+Source: [NEOSTIGMINE OMEGA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00016573.PDF), section 1 INDICATIONS; DIN 02230592; product monograph date 2012-05-24; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-neostigmine-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-neostigmine-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for NEOSTIGMINE OMEGA (DIN 02230592), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Prophylaxie et traitement postopératoire de l’atonie intestinale ou de la rétention urinaire ;
+> dans les cas sérieux de myasthénie grave : pour neutraliser les effets du curare employé en anesthésie chirurgicale et lors de traitements de choc.
+
+Source: [NEOSTIGMINE OMEGA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00020430.PDF), section 1 INDICATIONS (French product monograph); DIN 02230592; product monograph date 2012-05-24; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-neostigmine-1 -->
+
 ## Safety Considerations
 
 **Contraindication signals from the knowledge graph** (not taken from label text): epilepsy, peptic ulcer disease, asthma (intrinsic and allergic), sudden cardiac arrest, heart conduction disease, peritonitis, hyperthyroidism (including Graves disease and thyrotoxicosis), urinary tract obstruction, and Hirschsprung disease and related syndromes (including Mowat-Wilson syndrome).
@@ -143,6 +168,8 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-11-20 | "Detailed mechanism-of-action data were not available in the data compiled for this report, so this description comes from general pharmacology" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-11-20; earlier version kept in the record) | [DailyMed: neostigmine prescribing information, Medical Purchasing Solutions, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=95fb1b3d-be9a-fdb4-e053-2a95a90a5e90) |
 | 2026-11-24 | Removed: "The sixth is NEOSTIGMINE METHYLSULFATE INJECTION, USP (DIN 02537516)." | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 | 2026-12-01 | „Six valid single-ingredient licences are held in total.“ → „The DINs in the table above are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for NEOSTIGMINE OMEGA added as a quotation | Added a sourced section | [NEOSTIGMINE OMEGA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00016573.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for NEOSTIGMINE OMEGA added as a quotation | Added a sourced section | [NEOSTIGMINE OMEGA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00020430.PDF) |
 
 <!-- review:end log -->
 

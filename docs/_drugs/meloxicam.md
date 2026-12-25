@@ -101,6 +101,33 @@ The DINs in the table above are single-ingredient products; the table shows the 
 
 <!-- review:end ca-lic-20261201s-meloxicam-1 -->
 
+<!-- review:begin ca-lsmpc-20261225-meloxicam-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for PMS-MELOXICAM (DIN 02248267), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> pms-MELOXICAM (meloxicam) is indicated for the symptomatic treatment of:
+>  Rheumatoid arthritis in adults, and
+
+Source: [PMS-MELOXICAM — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00064407.PDF), section 1 INDICATIONS; DIN 02248267; product monograph date 2022-01-19; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-meloxicam-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-meloxicam-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for PMS-MELOXICAM (DIN 02248267), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> pms-MELOXICAM (meloxicam) est indiqué pour le traitement symptomatique :
+> • de la polyarthrite rhumatoïde chez les adultes ; et
+> • de la douleur arthrosique (arthrose, maladie articulaire dégénérative) chez les adultes.
+
+Source: [PMS-MELOXICAM — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00064449.PDF), section 1 INDICATIONS (French product monograph); DIN 02248267; product monograph date 2022-01-19; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-meloxicam-1 -->
+
 ## Safety Considerations
 
 - **Contraindications flagged in the knowledge graph (not label text):** hypertension, kidney disease and impaired renal function, congestive heart failure and other heart or cardiovascular disease, myocardial infarction, stroke and cerebrovascular disorders, active peptic ulcer disease, gastritis, blood coagulation disease, anaemia and haemoglobinopathy, diabetes mellitus and diabetic ketoacidosis, hyperlipidaemia, and substance abuse/dependence.
@@ -131,6 +158,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Zybic (meloxicam) prescribing information, Redmont Pharmaceuticals, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a1c2d65f-ebb1-48bf-8fa1-c216f7d570ec) |
 | 2026-12-01 | „All 10 licences are valid single-ingredient products.“ → „The DINs in the table above are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for PMS-MELOXICAM added as a quotation | Added a sourced section | [PMS-MELOXICAM — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00064407.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for PMS-MELOXICAM added as a quotation | Added a sourced section | [PMS-MELOXICAM — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00064449.PDF) |
 
 <!-- review:end log -->
 

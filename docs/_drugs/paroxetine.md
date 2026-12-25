@@ -110,6 +110,37 @@ The data contain only part of the DINs for this ingredient; the list may be inco
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-paroxetine-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for APO-PAROXETINE (DIN 02240907), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> APO-PAROXETINE (paroxetine hydrochloride) is indicated in adults for the symptomatic treatment of:
+>  Major Depressive Disorder (MDD)
+
+Source: [APO-PAROXETINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00068147.PDF), section 1 INDICATIONS; DIN 02240907; product monograph date 2022-11-09; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-paroxetine-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-paroxetine-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for APO-PAROXETINE (DIN 02240907), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> APO-PAROXETINE (chlorhydrate de paroxétine) est indiqué chez les adultes pour le traitement symptomatique des affections suivantes :
+> • trouble dépressif majeur (TDM);
+> • trouble obsessionnel-compulsif(TOC);
+> • trouble panique (avec ou sans agoraphobie);
+> • phobie sociale;
+> • trouble anxieux généralisé (TAG);
+> • état de stress post-traumatique (ESPT);
+
+Source: [APO-PAROXETINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00068468.PDF), section 1 INDICATIONS (French product monograph); DIN 02240907; product monograph date 2022-11-09; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-paroxetine-1 -->
+
 ## Safety Considerations
 
 - **Conditions flagged in the knowledge graph as contraindication-related** (from drug-disease relationships, not from label text): epilepsy, bipolar disorder, major affective disorder, liver disease, gallbladder disease, blood coagulation disease, neuroleptic malignant syndrome, inappropriate ADH syndrome, nephrogenic syndrome of inappropriate antidiuresis, serotonin syndrome, drug-induced akathisia.
@@ -150,6 +181,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Paxil Cr (paroxetine hydrochloride) prescribing information, Apotex Corp](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=483bd97f-c4d0-4e23-aaa8-6334f4471e0c) |
 | 2026-12-01 | „Paroxetine has 20 valid single-ingredient authorizations in Canada and no cancelled ones.“ → „The DINs in the table below are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for APO-PAROXETINE added as a quotation | Added a sourced section | [APO-PAROXETINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00068147.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for APO-PAROXETINE added as a quotation | Added a sourced section | [APO-PAROXETINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00068468.PDF) |
 
 <!-- review:end log -->
 

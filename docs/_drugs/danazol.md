@@ -92,6 +92,32 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-danazol-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for CYCLOMEN (DIN 02018152), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Endometriosis:
+> Cyclomen (danazol) is indicated for the treatment of endometriosis associated symptoms and/or to reduce the extent of endometriotic foci. Cyclomen may be used either in conjunction with surgery or, as sole hormonal therapy, in patients not responding to other treatments.
+
+Source: [CYCLOMEN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00039595.PDF), section 1 INDICATIONS; DIN 02018152; product monograph date 2017-05-18; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-danazol-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-danazol-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for CYCLOMEN (DIN 02018152), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Endométriose :
+> Cyclomen (danazol) est indiqué pour le traitement des symptômes associés à l’endométriose et/ou pour la réduction de l’extension des foyers d’endométriose. Il peut être utilisé, en conjonction avec la chirurgie ou en traitement hormonal unique, chez les patientes ne répondant à aucun autre traitement.
+
+Source: [CYCLOMEN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00039662.PDF), section 1 INDICATIONS (French product monograph); DIN 02018152; product monograph date 2017-05-18; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-danazol-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 100 interactions were found in the interaction database. Examples include a major interaction with cisapride, and moderate interactions with several diabetes medicines (acarbose, glimepiride, glipizide, glyburide, insulin, and the gliflozins and GLP-1 agonists listed), as well as budesonide and eliglustat.
@@ -117,11 +143,13 @@ Amenorrhea is a well-understood pharmacological effect of danazol, and a recent 
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: danazol prescribing information, Chartwell RX, LLC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=55ad6325-16f6-4f0c-a1dc-734847052d0b) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for CYCLOMEN added as a quotation | Added a sourced section | [CYCLOMEN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00039595.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for CYCLOMEN added as a quotation | Added a sourced section | [CYCLOMEN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00039662.PDF) |
 
 <!-- review:end log -->
 

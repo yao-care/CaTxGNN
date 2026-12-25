@@ -107,6 +107,36 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-alfacalcidol-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for ONE-ALPHA (DIN 00474517), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> ONE-ALPHA (alfacalcidol; capsules, oral drops, injection) is indicated in adult patients with chronic renal failure for:
+> • Management of hypocalcemia
+> • Secondary hyperparathyroidism
+> • Osteodystrophy
+
+Source: [ONE-ALPHA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00083360.PDF), section 1 INDICATIONS; DIN 00474517; product monograph date 2026-02-02; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-alfacalcidol-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-alfacalcidol-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for ONE-ALPHA (DIN 00474517), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> ONE-ALPHA (alfacalcidol, capsules, gouttes orales, injection) est indiqué pour les patients adultes souffrant d’insuffisance rénale chronique pour :
+> • Traiter l’hypocalcémie
+> • L’hyperparathyroïdie secondaire
+> • L’ostéodystrophie
+
+Source: [ONE-ALPHA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00083683.PDF), section 1 INDICATIONS (French product monograph); DIN 00474517; product monograph date 2026-02-02; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-alfacalcidol-1 -->
+
 ## Safety Considerations
 
 Please refer to the package insert for safety information.
@@ -137,6 +167,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not currently available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1601669 (alfacalcidol): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1601669) |
 | 2026-12-01 | „All 6 authorisations are valid single-ingredient products.“ → „The DINs in the table below are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for ONE-ALPHA added as a quotation | Added a sourced section | [ONE-ALPHA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00083360.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for ONE-ALPHA added as a quotation | Added a sourced section | [ONE-ALPHA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00083683.PDF) |
 
 <!-- review:end log -->
 

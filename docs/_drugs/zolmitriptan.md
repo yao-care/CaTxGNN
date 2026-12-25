@@ -139,6 +139,32 @@ The authorizations also include generic products, including Sandoz, Teva (OD), M
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-zolmitriptan-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for ZOMIG (DIN 02238660), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> ZOMIG (zolmitriptan; tablets, orally disintegrating tablets, nasal spray) is indicated for:
+> • the acute treatment of migraine attacks with or without aura, in adults.
+
+Source: [ZOMIG — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00078682.PDF), section 1 INDICATIONS; DIN 02238660; product monograph date 2025-02-24; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-zolmitriptan-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-zolmitriptan-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for ZOMIG (DIN 02238660), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> ZOMIG (zolmitriptan; comprimés, comprimés fondants, vaporisateur nasal) est indiqué pour :
+> • le traitement aigu des crises de migraine avec ou sans aura chez les adultes.
+
+Source: [ZOMIG — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00081100.PDF), section 1 INDICATIONS (French product monograph); DIN 02238660; product monograph date 2025-02-24; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-zolmitriptan-1 -->
+
 ## Safety Considerations
 
 - **Contraindication-related conditions (from the knowledge graph, not label text)**: the drug-disease contraindication links include
@@ -177,6 +203,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-24 | Reworded: "The remaining 11 authorizations are generic products, including" | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 | 2026-11-25 | Corrected: "Zolmitriptan has 16 valid single-ingredient authorizations in Canada." | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for ZOMIG added as a quotation | Added a sourced section | [ZOMIG — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00078682.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for ZOMIG added as a quotation | Added a sourced section | [ZOMIG — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00081100.PDF) |
 
 <!-- review:end log -->
 

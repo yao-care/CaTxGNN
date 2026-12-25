@@ -97,6 +97,32 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- review:end ca-lic-20261124b-vilazodone-1 -->
 
+<!-- review:begin ca-lsmpc-20261225-vilazodone-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for VIIBRYD (DIN 02443724), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> VIIBRYD (vilazodone hydrochloride tablets) is indicated for the symptomatic relief of Major Depressive Disorder (MDD).
+> The short-term efficacy of VIIBRYD was demonstrated in randomized, double-blind, placebo-controlled studies of 8 to 10-weeks (see 14 CLINICAL TRIALS). Long-term maintenance efficacy has not been established. Physicians should periodically re-evaluate the usefulness of the drug for individual patients.
+
+Source: [VIIBRYD — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00073801.PDF), section 1 INDICATIONS; DIN 02443724; product monograph date 2023-12-08; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-vilazodone-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-vilazodone-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for VIIBRYD (DIN 02443724), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> VIIBRYD (comprimés de chlorhydrate de vilazodone) est indiqué pour le soulagement symptomatique du trouble dépressif majeur (TDM).
+> L’efficacité à court terme de VIIBRYD a été démontrée dans le cadre de plusieurs études à répartition aléatoire et à double insu, avec contrôle par placebo, d’une durée de 8 à 10 semaines (voir 14 ÉTUDES CLINIQUES). L’efficacité du traitement d’entretien à long terme n’a pas été établie. Le médecin doit réévaluer périodiquement l’utilité du médicament chez chaque patient.
+
+Source: [VIIBRYD — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00074053.PDF), section 1 INDICATIONS (French product monograph); DIN 02443724; product monograph date 2023-12-08; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-vilazodone-1 -->
+
 ## Safety Considerations
 
 - **Contraindications recorded in the knowledge graph** (these are graph relations, not label text): epilepsy, bipolar disorder, major affective disorder, blood coagulation disease, neuroleptic malignant syndrome, inappropriate ADH syndrome, nephrogenic syndrome of inappropriate antidiuresis, serotonin syndrome.
@@ -127,6 +153,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Viibryd (vilazodone hydrochloride) prescribing information, Allergan, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4c55ccfb-c4cf-11df-851a-0800200c9a66) |
 | 2026-11-24 | Removed: "One more valid licence (DIN 02443724, VIIBRYD) is also on record, for six in total." | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for VIIBRYD added as a quotation | Added a sourced section | [VIIBRYD — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00073801.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for VIIBRYD added as a quotation | Added a sourced section | [VIIBRYD — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00074053.PDF) |
 
 <!-- review:end log -->
 

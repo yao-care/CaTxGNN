@@ -110,6 +110,35 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-regorafenib-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for STIVARGA (DIN 02403390), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> STIVARGA (regorafenib) is indicated for:
+> • Treatment of patients with metastatic colorectal cancer (CRC) who have been previously treated with fluoropyrimidine-based chemotherapy, oxaliplatin, irinotecan, an anti-VEGF therapy, and, if RAS wild type, an anti-EGFR therapy.
+> • Treatment of adult patients with metastatic and/or unresectable gastrointestinal stromal tumors (GIST) who have had disease progression on or intolerance to imatinib mesylate and sunitinib malate treatment. Approval of STIVARGA is based on Progression Free Survival (PFS) (see 14 Clinical Trials).
+> • Treatment of patients with hepatocellular carcinoma (HCC) who have been previously treated with sorafenib.
+
+Source: [STIVARGA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00082381.PDF), section 1 INDICATIONS; DIN 02403390; product monograph date 2025-11-12; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-regorafenib-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-regorafenib-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for STIVARGA (DIN 02403390), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> STIVARGA (régorafenib) est indiqué pour :
+> • le traitement des patients souffrant de cancer colorectal (CCR) métastatique qui ont déjà reçu une chimiothérapie à base de fluoropyrimidine, l’oxaliplatine, l’irinotécan et un traitement anti-VEGF, et chez les porteurs d’un gène RAS de type sauvage (ou non muté), un traitement anti-EGFR;
+> • le traitement des adultes atteints de tumeurs stromales gastro-intestinales (TSGI) métastatiques et/ou non résécables chez qui la maladie a progressé pendant le traitement par le mésylate d’imatinib et le malate de sunitinib ou qui ne tolèrent pas ces médicaments.
+
+Source: [STIVARGA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00082678.PDF), section 1 INDICATIONS (French product monograph); DIN 02403390; product monograph date 2025-11-12; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-regorafenib-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -152,6 +181,8 @@ Below is the review log for this page: statements checked against official Healt
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-01 | „Regorafenib is an oral multi-kinase inhibitor marketed in Canada as STIVARGA.“ → „Regorafenib is an oral multi-kinase inhibitor listed in the Health Canada Drug Product Da…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for STIVARGA added as a quotation | Added a sourced section | [STIVARGA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00082381.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for STIVARGA added as a quotation | Added a sourced section | [STIVARGA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00082678.PDF) |
 
 <!-- review:end log -->
 

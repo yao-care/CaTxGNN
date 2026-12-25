@@ -121,6 +121,33 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-nepafenac-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for NEVANAC (DIN 02308983), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> ®
+> NEVANAC (nepafenac) ophthalmic suspension, 0.1% is indicated for management of pain and inflammation associated with cataract surgery.
+
+Source: [NEVANAC — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00043689.PDF), section 1 INDICATIONS; DIN 02308983; product monograph date 2018-01-18; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-nepafenac-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-nepafenac-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for NEVANAC (DIN 02308983), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> La suspension ophtalmique 0,1 % NEVANACMD (népafénac) est indiquée pour le traitement de la douleur et de l’inflammation, associées à l’extraction de la cataracte.
+> Personnes âgées (> 65 ans) :
+> On n’a observé aucune différence d’innocuité et d’efficacité entre les patients âgés et les patients plus jeunes.
+
+Source: [NEVANAC — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00043690.PDF), section 1 INDICATIONS (French product monograph); DIN 02308983; product monograph date 2018-01-18; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-nepafenac-1 -->
+
 ## Safety Considerations
 
 - **Corneal risk**: A published case report describes corneal melt with nepafenac after cataract surgery in a patient with a predisposing condition (graft-versus-host disease). Topical NSAIDs may promote corneal melting in compromised corneas.
@@ -149,11 +176,13 @@ Multiple completed Phase 3 trials (several with more than 800 participants) supp
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data was not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Ilevro (nepafenac) prescribing information, Harrow Eye, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=10f411d3-a81e-074a-e063-6294a90ab547) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for NEVANAC added as a quotation | Added a sourced section | [NEVANAC — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00043689.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for NEVANAC added as a quotation | Added a sourced section | [NEVANAC — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00043690.PDF) |
 
 <!-- review:end log -->
 

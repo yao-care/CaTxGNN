@@ -106,6 +106,32 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- review:end ca-lic-20261124b-olopatadine-1 -->
 
+<!-- review:begin ca-lsmpc-20261225-olopatadine-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for PATANOL (DIN 02233143), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> PATANOL® (olopatadine hydrochloride ophthalmic solution) is indicated for the treatment of allergic conjunctivitis.
+> Geriatrics: No overall difference in safety has been observed between elderly and other adult patients.
+
+Source: [PATANOL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00044108.PDF), section 1 INDICATIONS; DIN 02233143; product monograph date 2018-03-02; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-olopatadine-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-olopatadine-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for PATANOL (DIN 02233143), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> La solution ophtalmique PATANOLMD (chlorhydrate d’olopatadine) est indiquée pour le traitement de la conjonctivite allergique.
+> Personnes âgées : Globalement, aucune différence d’innocuité n’a été observée entre les personnes âgées et les autres adultes.
+
+Source: [PATANOL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00044546.PDF), section 1 INDICATIONS (French product monograph); DIN 02233143; product monograph date 2018-03-02; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-olopatadine-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: The interaction screen returned 100 entries, all without a severity level. Examples include pantoprazole, doxycycline, metformin, omeprazole, prednisone, simvastatin, and epinephrine. The clinical significance of these entries has not been established and needs review.
@@ -138,6 +164,8 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-11-24 | Removed: "single-ingredient"; revised 2026-11-24 to remove the DIN count and the reference to the earlier licence table | Corrected (revised 2026-11-24; earlier version kept in the record) | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: olopatadine hydrochloride prescribing information, Apotex Corp.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3aa27224-7b72-38eb-0c21-b8d73525ee85) |
 | 2026-11-24 | Removed: "Five more authorizations are valid: MINT-OLOPATADINE (02422727), OLOPATADINE (02521172), PATANOL (02233143), PATADAY (02362171), and RYALTRIS (02531186)." | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for PATANOL added as a quotation | Added a sourced section | [PATANOL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00044108.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for PATANOL added as a quotation | Added a sourced section | [PATANOL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00044546.PDF) |
 
 <!-- review:end log -->
 

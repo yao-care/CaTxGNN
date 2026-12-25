@@ -82,6 +82,30 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-cortisone_acetate-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for CORTISONE ACETATE (DIN 00280437), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Corticosteroids are indicated in the management of disorders responsive to adrenocortical hormone therapy such as:
+
+Source: [CORTISONE ACETATE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00052705.PDF), section 1 INDICATIONS; DIN 00280437; product monograph date 2019-06-17; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-cortisone_acetate-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-cortisone_acetate-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for CORTISONE ACETATE (DIN 00280437), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Les corticostéroïdes sont indiqués dans le traitement des troubles, des maladies et des états qui répondent à l’hormonothérapie corticosurrénale dont voici une liste.
+
+Source: [CORTISONE ACETATE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00052706.PDF), section 1 INDICATIONS (French product monograph); DIN 00280437; product monograph date 2019-06-17; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-cortisone_acetate-1 -->
+
 ## Safety Considerations
 
 - **Contraindications recorded for related conditions (not label text):** hypertension, epilepsy, gastric ulcer, kidney disease, liver disease, gallbladder disease, hyperglycemia, measles, herpes simplex keratitis, human papillomavirus infections (including common wart), and pituitary hormone deficiency conditions such as hypopituitarism and Kallmann syndrome.
@@ -100,6 +124,20 @@ The only direct evidence is two case-level reports from 1952 without abstracts, 
 - Detailed mechanism of action data
 - Comparison against current corticosteroid and other alopecia areata treatments
 - Controlled clinical data on efficacy, relapse after withdrawal, and safety
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for CORTISONE ACETATE added as a quotation | Added a sourced section | [CORTISONE ACETATE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00052705.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for CORTISONE ACETATE added as a quotation | Added a sourced section | [CORTISONE ACETATE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00052706.PDF) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

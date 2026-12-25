@@ -108,6 +108,32 @@ The table above lists each DIN with its current status in the DPD.
 
 <!-- review:end ca-lic-20261106-cilazapril-1 -->
 
+<!-- review:begin ca-lsmpc-20261225-cilazapril-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for INHIBACE (DIN 01911481), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> INHIBACE (cilazapril) is indicated in the treatment of mild to moderate essential hypertension.
+> INHIBACE may be used alone or in combination with thiazide-type diuretics. INHIBACE is also indicated in the treatment of congestive heart failure as an adjunctive therapy with digitalis and/or diuretics.
+
+Source: [INHIBACE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00056636.PDF), section 1 INDICATIONS; DIN 01911481; product monograph date 2020-06-02; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-cilazapril-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-cilazapril-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for INHIBACE (DIN 01911481), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> INHIBACE (cilazapril) est indiqué dans le traitement de l’hypertension essentielle légère ou modérée.
+> INHIBACE peut être administré seul ou en association avec des diurétiques thiazidiques. INHIBACE est aussi indiqué comme traitement d’appoint avec des digitaliques ou des diurétiques, voire les deux, chez les patients atteints d’insuffisance cardiaque congestive.
+
+Source: [INHIBACE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00057582.PDF), section 1 INDICATIONS (French product monograph); DIN 01911481; product monograph date 2020-06-02; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-cilazapril-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: The only interaction record is the pharmacological target relationship, which confirms cilazapril acts on angiotensin-converting enzyme (ACE). No drug-drug interaction details with severity levels are available.
@@ -144,6 +170,8 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-11-24 | Removed: "single-ingredient"; revised 2026-11-24 to remove the DIN count and the reference to the earlier licence table | Corrected (revised 2026-11-24; earlier version kept in the record) | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL515606 (cilazapril): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL515606) |
 | 2026-11-24 | Removed: "The others include APO-CILAZAPRIL (02291150), INHIBACE PLUS (02181479) and APO-CILAZAPRIL/HCTZ (02284987)." | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for INHIBACE added as a quotation | Added a sourced section | [INHIBACE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00056636.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for INHIBACE added as a quotation | Added a sourced section | [INHIBACE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00057582.PDF) |
 
 <!-- review:end log -->
 

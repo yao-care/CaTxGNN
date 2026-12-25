@@ -105,6 +105,34 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-lomustine-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for CEENU (DIN 00360422), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> CeeNU (lomustine-CCNU) is indicated as palliative therapy in addition to surgery and radiotherapy or in combination therapy with other chemotherapeutic agents in the following:
+> 1. Brain tumors - both primary and metastatic, in patients who have already received appropriate surgical and/or radiotherapeutic procedures.
+> 2. Hodgkin's Disease – as a secondary therapy, alone or in combination with other active drugs.
+
+Source: [CEENU — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00085229.PDF), section 1 INDICATIONS; DIN 00360422; product monograph date 2026-06-29; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-lomustine-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-lomustine-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for CEENU (DIN 00360422), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> CeeNU (lomustine-CCNU) est indiqué comme traitement palliatif chez les patients ayant subi une chirurgie ou une radiothérapie, ou en association avec d'autres agents chimiothérapeutiques dans les cas suivants:
+> 1. Tumeurs cérébrales - primitives et métastatiques, chez les patients ayant déjà subi les interventions chirurgicales ou la radiothérapie appropriées, ou les deux.
+> 2. Maladie de Hodgkin - comme traitement secondaire, en monothérapie ou en association à d'autres médicaments actifs.
+
+Source: [CEENU — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00085230.PDF), section 1 INDICATIONS (French product monograph); DIN 00360422; product monograph date 2026-06-29; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-lomustine-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -141,11 +169,13 @@ The prediction score is high (0.9990), and lomustine is plausible mechanisticall
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data for lomustine are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Gleostine (lomustine) prescribing information, Azurity Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3529fe2f-3c23-4862-bb20-b48026957082) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for CEENU added as a quotation | Added a sourced section | [CEENU — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00085229.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for CEENU added as a quotation | Added a sourced section | [CEENU — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00085230.PDF) |
 
 <!-- review:end log -->
 

@@ -136,6 +136,35 @@ The DINs in the table above are single-ingredient products; the table shows the 
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-metoclopramide-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for PMS-METOCLOPRAMIDE TABLETS (DIN 02230431), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> pms-METOCLOPRAMIDE TABLETS and pms-METOCLOPRAMIDE ORAL SOLUTION (metoclopramide hydrochloride) are indicated:
+>  As an adjunct in the management of delayed gastric emptying associated with subacute and chronic gastritis or following vagotomy, pyloroplasty and other surgical procedures.
+
+Source: [PMS-METOCLOPRAMIDE TABLETS — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00066018.PDF), section 1 INDICATIONS; DIN 02230431; product monograph date 2022-05-24; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-metoclopramide-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-metoclopramide-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for PMS-METOCLOPRAMIDE TABLETS (DIN 02230431), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> pms-METOCLOPRAMIDE TABLETS et pms-METOCLOPRAMIDE ORAL SOLUTION (chlorhydrate de métoclopramide) sont indiqués :
+> • à titre d’adjuvant pour la prise en charge de la vidange gastrique retardée associée à une gastrite subaiguë et chronique ou suite à une vagotomie, à une pyloroplastie et à d’autres interventions chirurgicales.
+> • en tant que complément pour faciliter l’intubation de l’intestin grêle.
+> • en tant que complément pour faciliter l’évacuation gastro-duodénale des repas barytés et pour améliorer la visualisation radiologique de la région gastro-duodénale chez les patients atteints d’atonie gastrique, de pylorospasme, de spasme du bulbe duodénal ou d’obstruction mécanique de la vidange gastrique. Le métoclopramide a également démontré une capacité d’accélération du transit intestinal du repas baryté au niveau de l’intestin grêle et de facilitation de la radioscopie de l’iléon terminal.
+> • pour réduire les vomissements postopératoires induits par les narcotiques lorsqu’ils sont utilisés de façon préopératoire par administration orale.
+
+Source: [PMS-METOCLOPRAMIDE TABLETS — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00066069.PDF), section 1 INDICATIONS (French product monograph); DIN 02230431; product monograph date 2022-05-24; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-metoclopramide-1 -->
+
 ## Safety Considerations
 
 Package insert warnings and contraindications were not available in the data compiled for this report. Please refer to the package insert for safety information.
@@ -183,6 +212,8 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Reglan (metoclopramide hydrochloride) prescribing information, ANI Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=de55c133-eb08-4a35-91a2-5dc093027397) |
 | 2026-11-24 | Removed: "The dosage form column is inferred from product names, as the compiled data lists no dosage form." | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 | 2026-12-01 | „Nine valid single-ingredient DINs are registered in total.“ → „The DINs in the table above are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for PMS-METOCLOPRAMIDE TABLETS added as a quotation | Added a sourced section | [PMS-METOCLOPRAMIDE TABLETS — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00066018.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for PMS-METOCLOPRAMIDE TABLETS added as a quotation | Added a sourced section | [PMS-METOCLOPRAMIDE TABLETS — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00066069.PDF) |
 
 <!-- review:end log -->
 

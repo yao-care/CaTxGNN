@@ -80,6 +80,31 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-inosine_pranobex-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for IMUNOVIR (DIN 02240713), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> May be beneficial in retarding neurological deterioration and prolonging life in patients with slowly progressive subacute sclerosing panencephalitis (SSPE). Inosine pranobex is not indicated for any condition other than SSPE.
+
+Source: [IMUNOVIR — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00057022.PDF), section 1 INDICATIONS; DIN 02240713; product monograph date 2020-06-30; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-inosine_pranobex-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-inosine_pranobex-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for IMUNOVIR (DIN 02240713), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Peut être bénéfique pour retarder la dégradation neurologique et prolonger la vie chez les patients atteints d'une panencéphalite sclérosante subaiguë (PESS) à évolution lente.
+> L'inosine pranobex n'est indiquée pour aucune autre affection que la PESS.
+
+Source: [IMUNOVIR — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00058627.PDF), section 1 INDICATIONS (French product monograph); DIN 02240713; product monograph date 2020-06-30; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-inosine_pranobex-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: No interaction records were found in the query.
@@ -87,6 +112,19 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 Please refer to the package insert for warnings and contraindications, because this information was not available in the data compiled for this report.
 
 ---
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for IMUNOVIR added as a quotation | Added a sourced section | [IMUNOVIR — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00057022.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for IMUNOVIR added as a quotation | Added a sourced section | [IMUNOVIR — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00058627.PDF) |
+
+<!-- review:end log -->
 
 ## Disclaimer
 

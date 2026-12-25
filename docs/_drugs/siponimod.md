@@ -100,6 +100,32 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-siponimod-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for MAYZENT (DIN 02496429), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> MAYZENT® (siponimod) is indicated for the treatment of patients with secondary progressive multiple sclerosis (SPMS) with active disease evidenced by relapses or imaging features characteristic of multiple sclerosis inflammatory activity, to delay the progression of physical disability.
+> MAYZENT should only be prescribed by neurologists who are experienced in the treatment of multiple sclerosis, and are knowledgeable of the efficacy and safety profile of MAYZENT and are able to discuss benefits/harms with patients.
+
+Source: [MAYZENT — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00085948.PDF), section 1 INDICATIONS; DIN 02496429; product monograph date 2026-09-01; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-siponimod-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-siponimod-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for MAYZENT (DIN 02496429), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> MAYZENTMD (siponimod) est indiqué pour le traitement des patients atteints de sclérose en plaques progressive secondaire (SPPS) active, caractérisée par la survenue de poussées ou la présence de lésions inflammatoires typiques de la sclérose en plaques aux épreuves d’imagerie, afin de retarder la progression de l’incapacité physique.
+> MAYZENT ne doit être prescrit que par un neurologue expérimenté dans le traitement de la sclérose en plaques, qui connaît bien le profil d’efficacité et d’innocuité de MAYZENT et qui est en mesure de discuter des risques et des bienfaits du traitement avec le patient.
+
+Source: [MAYZENT — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086198.PDF), section 1 INDICATIONS (French product monograph); DIN 02496429; product monograph date 2026-09-01; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-siponimod-1 -->
+
 ## Safety Considerations
 
 **Drug Interactions:** The interaction screening returned 100 interacting drugs in total. The 20 reviewed for this report include many rated Major, such as:
@@ -136,11 +162,13 @@ The prediction for pulmonary hypertension rests only on a computational score. T
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Mayzent (siponimod) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=44492772-5aed-4627-bd85-e8e89f308bb3) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for MAYZENT added as a quotation | Added a sourced section | [MAYZENT — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00085948.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for MAYZENT added as a quotation | Added a sourced section | [MAYZENT — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086198.PDF) |
 
 <!-- review:end log -->
 

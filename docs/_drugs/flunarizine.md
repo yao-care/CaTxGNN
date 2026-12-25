@@ -82,6 +82,32 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-flunarizine-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for FLUNARIZINE (DIN 02246082), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> FLUNARIZINE (flunarizine hydrochloride) is indicated for:
+>  Prophylaxis of migraine (with and without aura) in patients with frequent and severe attacks, who have not responded satisfactorily to other treatment and/or in whom other therapy has resulted in unacceptable side effects.
+
+Source: [FLUNARIZINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00064788.PDF), section 1 INDICATIONS; DIN 02246082; product monograph date 2022-02-15; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-flunarizine-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-flunarizine-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for FLUNARIZINE (DIN 02246082), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> FLUNARIZINE (chlorhydrate de flunarizine) est indiqué pour :
+> • La prophylaxie de la migraine (avec et sans aura) chez les patients présentant des crises fréquentes et sévères, qui n’ont pas répondu de manière satisfaisante à un autre traitement et/ou chez qui un autre traitement a entraîné des effets secondaires inacceptables.
+
+Source: [FLUNARIZINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00065007.PDF), section 1 INDICATIONS (French product monograph); DIN 02246082; product monograph date 2022-02-15; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-flunarizine-1 -->
+
 ## Safety Considerations
 
 - **Known adverse effects (general pharmacological knowledge, not from the Canadian label):** sedation, weight gain, depression, and extrapyramidal symptoms or parkinsonism. Extra caution is warranted in elderly patients and in those with a history of depression.
@@ -90,6 +116,19 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 Please refer to the package insert for the full warnings and contraindications.
 
 ---
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for FLUNARIZINE added as a quotation | Added a sourced section | [FLUNARIZINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00064788.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for FLUNARIZINE added as a quotation | Added a sourced section | [FLUNARIZINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00065007.PDF) |
+
+<!-- review:end log -->
 
 ## Disclaimer
 

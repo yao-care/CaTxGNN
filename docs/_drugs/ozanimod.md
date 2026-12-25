@@ -83,6 +83,34 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-ozanimod-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for ZEPOSIA (DIN 02505991), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> ZEPOSIA® (ozanimod) is indicated for:
+> Multiple sclerosis (MS)
+> • the treatment of patients with relapsing remitting multiple sclerosis (RRMS) to decrease the frequency of clinical exacerbations.
+
+Source: [ZEPOSIA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00076824.PDF), section 1 INDICATIONS; DIN 02505991; product monograph date 2024-08-28; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-ozanimod-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-ozanimod-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for ZEPOSIA (DIN 02505991), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> ZEPOSIAMD (ozanimod) est indiqué pour :
+> Sclérose en plaques (SEP)
+> • le traitement des patients atteints de sclérose en plaques récurrente-rémittente (SEP RR) afin de diminuer la fréquence des exacerbations cliniques.
+
+Source: [ZEPOSIA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00077093.PDF), section 1 INDICATIONS (French product monograph); DIN 02505991; product monograph date 2024-08-28; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-ozanimod-1 -->
+
 ## Safety Considerations
 
 - **Contraindications suggested by the knowledge graph** (these come from drug-disease relationship data, not package insert text, and need to be checked against the label):
@@ -98,6 +126,19 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 - **Moderate** interactions include ranitidine, cimetidine, epinephrine, loperamide, picosulfuric acid and polyethylene glycol (3350 with electrolytes).
 
 Please refer to the package insert for the full warnings and contraindications.
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for ZEPOSIA added as a quotation | Added a sourced section | [ZEPOSIA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00076824.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for ZEPOSIA added as a quotation | Added a sourced section | [ZEPOSIA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00077093.PDF) |
+
+<!-- review:end log -->
 
 ## Disclaimer
 

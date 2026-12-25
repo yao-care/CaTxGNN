@@ -97,6 +97,19 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-isoproterenol_hydrochloride-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for ISOPROTERENOL HYDROCHLORIDE INJECTION USP (DIN 02502615), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Symptomatic relief of bronchial asthma and in cases of emphysema, bronchitis and other chronic bronchopulmonary disorders in which bronchospasm is a complicating factor.
+> Injectable form is particularly suitable for the treatment and prevention of (1) Adams-Stokes syndrome and other episodes of heart-block, except when caused by ventricular tachycardia of fibrillation (2) cardiac arrest (3) carotid sinus hypersensitivity (4) ventricular tachycardia and fibrillation (5) laryngobronchospasm during anesthesia (6) as adjunctive therapy in shock.
+
+Source: [ISOPROTERENOL HYDROCHLORIDE INJECTION USP — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00064254.PDF), section 1 INDICATIONS; DIN 02502615; product monograph date 2022-01-04; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-isoproterenol_hydrochloride-1 -->
+
 ## Safety Considerations
 
 Please refer to the package insert for safety information.
@@ -121,11 +134,12 @@ The prediction score is high, but no trial or publication studies isoproterenol 
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-22 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: isoproterenol hydrochloride prescribing information, KVK-Tech, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=051acbc2-7bf8-4059-e063-6394a90a115b) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for ISOPROTERENOL HYDROCHLORIDE INJECTION USP added as a quotation | Added a sourced section | [ISOPROTERENOL HYDROCHLORIDE INJECTION USP — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00064254.PDF) |
 
 <!-- review:end log -->
 

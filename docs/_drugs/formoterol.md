@@ -121,6 +121,32 @@ The table above lists each DIN with its current status in the DPD.
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-formoterol-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for OXEZE TURBUHALER (DIN 02237224), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Asthma:
+> OXEZE TURBUHALER (formoterol fumarate dihydrate) is indicated for the treatment of asthma only as add-on therapy to an inhaled corticosteroid, a long-term asthma control medication, in patients 6 years of age and older with reversible obstructive airways disease, including patients with symptoms of nocturnal asthma.
+
+Source: [OXEZE TURBUHALER — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00044980.PDF), section 1 INDICATIONS; DIN 02237224; product monograph date 2018-04-23; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-formoterol-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-formoterol-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for OXEZE TURBUHALER (DIN 02237224), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Asthme
+> OXEZE TURBUHALER (fumarate de formotérol dihydraté) est indiqué uniquement comme traitement d’appoint à un traitement par corticostéroïde en inhalation, agent de maîtrise de l’asthme à long terme, chez les patients de 6 ans et plus atteints d’une maladie pulmonaire obstructive réversible, y compris les patients présentant des symptômes d'asthme nocturne.
+
+Source: [OXEZE TURBUHALER — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00045301.PDF), section 1 INDICATIONS (French product monograph); DIN 02237224; product monograph date 2018-04-23; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-formoterol-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 100 interactions were found in the interaction screening. Moderate-level examples include acarbose, famotidine, clarithromycin, cisapride, dolasetron, ephedrine, and several diabetes drugs (alogliptin, canagliflozin, dapagliflozin, empagliflozin, chlorpropamide, albiglutide, dulaglutide). Minor-level examples include the corticosteroids budesonide, beclomethasone, betamethasone and dexamethasone.
@@ -152,6 +178,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Formoterol Fumarate Inhalation Solution (formoterol fumarate dihydrate) prescribing information, Ritedose Pharmaceuticals, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2d9bf685-8886-4865-834b-2748af124b79) |
 | 2026-12-01 | „All 9 licences on record are valid.“ → „The table above lists each DIN with its current status in the DPD.“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for OXEZE TURBUHALER added as a quotation | Added a sourced section | [OXEZE TURBUHALER — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00044980.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for OXEZE TURBUHALER added as a quotation | Added a sourced section | [OXEZE TURBUHALER — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00045301.PDF) |
 
 <!-- review:end log -->
 

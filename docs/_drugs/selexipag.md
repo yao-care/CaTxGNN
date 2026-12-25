@@ -89,6 +89,32 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-selexipag-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for UPTRAVI (DIN 02451158), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> UPTRAVI® (selexipag) is indicated for:
+>  the long-term treatment of idiopathic pulmonary arterial hypertension (iPAH), heritable pulmonary arterial hypertension (HPAH), PAH associated with connective tissue disorders and PAH associated with congenital heart disease, in adult patients with WHO fun ctional class (FC) II–III to delay disease progression. Disease progression included: hospitalization for PAH, initiation of intravenous or subcutaneous prostanoids, or other disease progression events (decrease of 6-minute walk distance \[6MWD\] associated with either worsened PAH symptoms or need for additional PAH-specific treatment) (see 10.2 Pharmacodynamics).
+
+Source: [UPTRAVI — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00065527.PDF), section 1 INDICATIONS; DIN 02451158; product monograph date 2022-04-21; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-selexipag-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-selexipag-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for UPTRAVI (DIN 02451158), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> UPTRAVI® (sélexipag) est indiqué dans :
+>  le traitement prolongé de l'hypertension artérielle pulmonaire idiopathique (HTAPI), de l'hypertension artérielle pulmonaire héritable (HTAPH), de l'HTAP associée à une affection du tissu conjonctif et de l'HTAP associée à une cardiopathie congénitale, chez les patients adultes en classe fonctionnelle (CF) II ou III de l'OMS pour retarder l'évolution de la maladie.
+
+Source: [UPTRAVI — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00065808.PDF), section 1 INDICATIONS (French product monograph); DIN 02451158; product monograph date 2022-04-21; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-selexipag-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: The interaction screening returned 100 records. The ones listed here are all rated Moderate. They include:
@@ -101,6 +127,19 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 Please refer to the package insert for warnings and contraindications.
 
 ---
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for UPTRAVI added as a quotation | Added a sourced section | [UPTRAVI — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00065527.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for UPTRAVI added as a quotation | Added a sourced section | [UPTRAVI — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00065808.PDF) |
+
+<!-- review:end log -->
 
 ## Disclaimer
 

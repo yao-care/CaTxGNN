@@ -146,6 +146,32 @@ The licences also include **DOXYCYCLINE FOR INJECTION USP** (DIN 02561441), so a
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-doxycycline-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for TEVA-DOXYCYCLINE (DIN 00725250), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Teva-Doxycycline Capsules / Teva-Doxycycline Tablets (doxycycline hyclate) may be indicated for the treatment of:
+> Pneumonia: Single and multilobe pneumonia and bronchopneumonia due to susceptible strains of Streptococcus pneunomiae and other Streptococcus spp., Staphylococcus spp., H. influenzae and Klebsiella pneumoniae.
+
+Source: [TEVA-DOXYCYCLINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00050482.PDF), section 1 INDICATIONS; DIN 00725250; product monograph date 2018-11-02; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-doxycycline-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-doxycycline-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for TEVA-DOXYCYCLINE (DIN 00725250), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Teva-Doxycycline (sous forme de comprimés ou de capsules d’hyclate de doxycycline) peut être indiqué pour le traitement des infections suivantes :
+> Pneumonies : Pneumonie simple ou double et bronchopneumonie causées par les souches sensibles de Streptococcus pneumoniae et d’autres espèces du genre Streptococcus, du genre Staphylococcus, de H.
+
+Source: [TEVA-DOXYCYCLINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00050483.PDF), section 1 INDICATIONS (French product monograph); DIN 00725250; product monograph date 2018-11-02; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-doxycycline-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: A screening query returned 100 interacting drugs. The first 20 reviewed include these:
@@ -189,6 +215,8 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-11-19 | "Detailed mechanism of action data is not available for this drug" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Doxycyclate Hyclate (doxycycline hyclate) prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4dc319c1-b7ef-40e4-9e66-fb24cfdefea8) |
 | 2026-11-24 | Reworded: "One further licence is **DOXYCYCLINE FOR INJECTION USP** (DIN 02561441)" | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 | 2026-11-25 | Corrected: "Seventeen single-ingredient licences are currently valid in Canada." | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for TEVA-DOXYCYCLINE added as a quotation | Added a sourced section | [TEVA-DOXYCYCLINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00050482.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for TEVA-DOXYCYCLINE added as a quotation | Added a sourced section | [TEVA-DOXYCYCLINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00050483.PDF) |
 
 <!-- review:end log -->
 

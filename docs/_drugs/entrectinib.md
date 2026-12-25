@@ -83,6 +83,19 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-entrectinib-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for ROZLYTREK (DIN 02495007), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> NOC/c NTRK gene fusion positive solid tumours:
+> ROZLYTREK (entrectinib) is indicated for the treatment of adult patients with unresectable locally advanced or metastatic extracranial solid tumours, including brain metastases, that have a neurotrophic tyrosine receptor kinase (NTRK) gene fusion without a known acquired resistance mutation, and with no satisfactory treatment options.
+
+Source: [ROZLYTREK — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00084359.PDF), section 1 INDICATIONS; DIN 02495007; product monograph date 2026-04-20; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-entrectinib-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -110,6 +123,18 @@ Examples of **Moderate** interactions include famotidine, loperamide, cimetidine
 Please refer to the package insert for warnings and contraindications.
 
 ---
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for ROZLYTREK added as a quotation | Added a sourced section | [ROZLYTREK — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00084359.PDF) |
+
+<!-- review:end log -->
 
 ## Disclaimer
 

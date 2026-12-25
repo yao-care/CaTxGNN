@@ -136,6 +136,32 @@ Other marketed brands include TEVA-LORAZEPAM, PRO-LORAZEPAM, APO-LORAZEPAM and P
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-lorazepam-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for TEVA-LORAZEPAM (DIN 00637742), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> TEVA-LORAZEPAM (lorazepam) is indicated for:
+> • the short-term relief of manifestations of excessive anxiety in patients with anxiety neurosis.
+
+Source: [TEVA-LORAZEPAM — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00070208.PDF), section 1 INDICATIONS; DIN 00637742; product monograph date 2023-03-24; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-lorazepam-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-lorazepam-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for TEVA-LORAZEPAM (DIN 00637742), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> TEVA-LORAZEPAM (lorazépam) est indiqué pour :
+>  le soulagement à court terme des manifestations d’anxiété excessive chez les patients souffrant de névrose d’angoisse.
+
+Source: [TEVA-LORAZEPAM — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00070299.PDF), section 1 INDICATIONS (French product monograph); DIN 00637742; product monograph date 2023-03-24; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-lorazepam-1 -->
+
 ## Safety Considerations
 
 Package insert warnings and contraindications were not available in the data compiled for this report. Please refer to the package insert for full safety information.
@@ -180,6 +206,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-05 | Removed: "Lorazepam has 19 valid single-ingredient authorizations in Canada" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 | 2026-11-19 | "Detailed mechanism-of-action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Loreev Xr (lorazepam) prescribing information, Almatica Pharma LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=227734c1-bf01-9607-73ea-5a1f38a89bd9) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for TEVA-LORAZEPAM added as a quotation | Added a sourced section | [TEVA-LORAZEPAM — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00070208.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for TEVA-LORAZEPAM added as a quotation | Added a sourced section | [TEVA-LORAZEPAM — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00070299.PDF) |
 
 <!-- review:end log -->
 

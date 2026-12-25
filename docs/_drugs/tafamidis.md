@@ -84,6 +84,32 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-tafamidis-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for VYNDAMAX (DIN 02517841), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> VYNDAMAX (tafamidis) is indicated for:
+> • the treatment of adult patients with cardiomyopathy due to transthyretin-mediated amyloidosis (ATTR-CM), wildtype or hereditary, to reduce cardiovascular mortality and cardiovascular-related hospitalization.
+
+Source: [VYNDAMAX — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00084659.PDF), section 1 INDICATIONS; DIN 02517841; product monograph date 2026-05-07; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-tafamidis-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-tafamidis-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for VYNDAMAX (DIN 02517841), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> VYNDAMAX (tafamidis) est indiqué pour :
+> • le traitement des adultes atteints d’une cardiomyopathie causée par une amyloïdose à transthyrétine (ATTR-CM), sénile ou héréditaire, afin de réduire la mortalité cardiovasculaire et les hospitalisations reliées aux manifestations cardiovasculaires.
+
+Source: [VYNDAMAX — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00084940.PDF), section 1 INDICATIONS (French product monograph); DIN 02517841; product monograph date 2026-05-07; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-tafamidis-1 -->
+
 ## Safety Considerations
 
 **Drug Interactions** (13 records; one is the target-binding entry for TTR rather than an interacting drug):
@@ -94,6 +120,19 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 Please refer to the package insert for warnings and contraindications.
 
 ---
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for VYNDAMAX added as a quotation | Added a sourced section | [VYNDAMAX — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00084659.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for VYNDAMAX added as a quotation | Added a sourced section | [VYNDAMAX — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00084940.PDF) |
+
+<!-- review:end log -->
 
 ## Disclaimer
 

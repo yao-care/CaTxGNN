@@ -115,6 +115,30 @@ The DINs in the table above are single-ingredient products (LUPRON DEPOT, ELIGAR
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-leuprolide-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for LUPRON DEPOT (DIN 00836273), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> LUPRON DEPOT (leuprolide acetate for extended-release injectable suspension) must be administered by a healthcare professional.
+
+Source: [LUPRON DEPOT — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086593.PDF), section 1 INDICATIONS; DIN 00836273; product monograph date 2026-11-05; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-leuprolide-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-leuprolide-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for LUPRON DEPOT (DIN 00836273), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> LUPRON DEPOT (acétate de leuprolide pour suspension injectable à libération prolongée) doit être administré par un professionnel de la santé.
+
+Source: [LUPRON DEPOT — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086871.PDF), section 1 INDICATIONS (French product monograph); DIN 00836273; product monograph date 2026-11-05; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-leuprolide-1 -->
+
 ## Safety Considerations
 
 - **Conditions flagged as contraindications in the knowledge graph** (these come from the model's knowledge graph, not from the product label): hypertension, hyperglycemia, diabetes mellitus, diabetic ketoacidosis, obesity, stroke and other cerebrovascular disorders, cerebral infarction, myocardial infarction, coronary thrombosis, hemoglobinopathy, and urinary tract obstruction.
@@ -149,6 +173,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Vabrinty (leuprolide acetate) prescribing information, URONOVA PHARMACEUTICALS, INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=008776cc-83f1-4f8c-819b-6471425da15f) |
 | 2026-12-01 | „Twelve valid single-ingredient licenses are on record in total (LUPRON DEPOT, ELIGARD and…“ → „The DINs in the table above are single-ingredient products (LUPRON DEPOT, ELIGARD and ZEU…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for LUPRON DEPOT added as a quotation | Added a sourced section | [LUPRON DEPOT — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086593.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for LUPRON DEPOT added as a quotation | Added a sourced section | [LUPRON DEPOT — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086871.PDF) |
 
 <!-- review:end log -->
 

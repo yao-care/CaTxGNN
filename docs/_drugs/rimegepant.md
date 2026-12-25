@@ -103,6 +103,32 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-rimegepant-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for NURTEC ODT (DIN 02543605), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> NURTEC ODT (rimegepant orally disintegrating tablets) is indicated for:
+> • Acute treatment of migraine with or without aura in adults
+
+Source: [NURTEC ODT — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00084268.PDF), section 1 INDICATIONS; DIN 02543605; product monograph date 2026-04-13; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-rimegepant-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-rimegepant-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for NURTEC ODT (DIN 02543605), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> NURTEC ODT (comprimés de rimégépant à dissolution orale) est indiqué pour :
+> • le traitement ponctuel de la migraine avec ou sans aura chez l’adulte;
+
+Source: [NURTEC ODT — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00084644.PDF), section 1 INDICATIONS (French product monograph); DIN 02543605; product monograph date 2026-04-13; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-rimegepant-1 -->
+
 ## Safety Considerations
 
 **Drug Interactions:** The interaction screening returned 57 interacting drugs. Examples include:
@@ -131,11 +157,13 @@ The predicted indication is a subtype of the disease rimegepant is already appro
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-20 | "The mechanism of action data compiled for this report is not available, so this description relies on published literature about the drug class" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-11-20; earlier version kept in the record) | [DailyMed: Nurtec Odt (rimegepant sulfate) prescribing information, Pfizer Laboratories Div Pfizer Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=9ef08e09-1098-35cc-e053-2a95a90a3e1d) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for NURTEC ODT added as a quotation | Added a sourced section | [NURTEC ODT — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00084268.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for NURTEC ODT added as a quotation | Added a sourced section | [NURTEC ODT — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00084644.PDF) |
 
 <!-- review:end log -->
 

@@ -111,6 +111,32 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-trabectedin-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for YONDELIS (DIN 02351528), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> YONDELIS® (trabectedin) in combination with CAELYX® (pegylated liposomal doxorubicin hydrochloride \[PLD\]) is indicated for the treatment of patients with platinum-sensitive ovarian cancer for whom one first-line platinum-based chemotherapy regimen, including adjuvant therapy, has failed, and who are not expected to benefit, are ineligible or not willing to receive retreatment with platinum-based chemotherapy.
+> Approval of YONDELIS® in combination with CAELYX® is based on progression-free survival (PFS) benefit in patients with relapsed ovarian cancer. A prolongation of overall survival or quality of life benefit has not been demonstrated (see PART II: CLINICAL TRIALS).
+
+Source: [YONDELIS — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086749.PDF), section 1 INDICATIONS; DIN 02351528; product monograph date 2026-11-10; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-trabectedin-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-trabectedin-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for YONDELIS (DIN 02351528), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> YONDELIS® (trabectédine) en association avec CAELYX® (chlorhydrate de doxorubicine sous forme liposomale pégylée \[DLP\]) est indiqué dans le traitement des patientes atteintes d’un cancer de l’ovaire sensible au platine, chez qui une chimiothérapie de première intention à base de platine, incluant un traitement adjuvant, a échoué, et qui ne sont pas censées tirer avantage de, ne sont pas admissibles à, ou ne souhaitent pas recevoir de nouveau un traitement par chimiothérapie à base de platine.
+> L’approbation de YONDELIS® en association avec CAELYX® repose sur un effet favorable sur la survie sans progression (SSP) chez des patientes atteintes d’un cancer de l’ovaire récidivant.
+
+Source: [YONDELIS — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086750.PDF), section 1 INDICATIONS (French product monograph); DIN 02351528; product monograph date 2026-11-10; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-trabectedin-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -149,11 +175,13 @@ The mechanistic rationale is plausible, particularly for BRCA-deficient and trip
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data is not available in the database record compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Evdi (trabectedin) prescribing information, Apotex Corp.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c1d50f5c-4202-27f3-4798-a9708114ddea) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for YONDELIS added as a quotation | Added a sourced section | [YONDELIS — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086749.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for YONDELIS added as a quotation | Added a sourced section | [YONDELIS — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086750.PDF) |
 
 <!-- review:end log -->
 

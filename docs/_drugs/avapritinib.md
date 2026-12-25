@@ -91,6 +91,34 @@ The DINs in the table above are single-ingredient products; the table shows the 
 
 <!-- review:end ca-lic-20261201s-avapritinib-1 -->
 
+<!-- review:begin ca-lsmpc-20261225-avapritinib-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for AYVAKYT (DIN 02551764), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> AYVAKYT (avapritinib tablets) is indicated for:
+> • the treatment of adult patients with advanced systemic mastocytosis (AdvSM). AdvSM includes patients with aggressive systemic mastocytosis (ASM), systemic mastocytosis with an associated hematological neoplasm (SM-AHN), and mast cell leukemia (MCL).
+> • the treatment of adult patients with indolent systemic mastocytosis (ISM) with moderate to severe symptoms inadequately controlled on symptomatic treatment.
+
+Source: [AYVAKYT — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086909.PDF), section 1 INDICATIONS; DIN 02551764; product monograph date 2026-12-03; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-avapritinib-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-avapritinib-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for AYVAKYT (DIN 02551764), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> AYVAKYT (comprimés d’avapritinib) est indiqué pour :
+> • Le traitement de la mastocytose systémique avancée (MSAv) chez les patients adultes. La MSAv comprend la mastocytose systémique agressive (MSA), la mastocytose systémique associée à un néoplasme hématologique (MS-ANH) et la leucémie à mastocytes (LM).
+> • Le traitement de la mastocytose systémique indolente (MSI) chez les patients adultes présentant des symptômes modérés à sévères insuffisamment contrôlés par un traitement symptomatique.
+
+Source: [AYVAKYT — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086910.PDF), section 1 INDICATIONS (French product monograph); DIN 02551764; product monograph date 2026-12-03; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-avapritinib-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -132,6 +160,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Ayvakit (avapritinib) prescribing information, Blueprint Medicines Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=645c887c-8cd4-4623-8da9-ac223d71a8b9) |
 | 2026-12-01 | „All four single-ingredient licences are currently valid.“ → „The DINs in the table above are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for AYVAKYT added as a quotation | Added a sourced section | [AYVAKYT — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086909.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for AYVAKYT added as a quotation | Added a sourced section | [AYVAKYT — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086910.PDF) |
 
 <!-- review:end log -->
 

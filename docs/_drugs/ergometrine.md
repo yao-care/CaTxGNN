@@ -108,6 +108,31 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-ergometrine-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for ERGONOVINE MALEATE INJECTION USP (DIN 02441241), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Ergonovine Maleate Injection USP (ergonovine maleate injection) is indicated for:
+> Prevention or treatment of postpartum or post-abortal hemorrhage due to uterine atony.
+
+Source: [ERGONOVINE MALEATE INJECTION USP — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00065531.PDF), section 1 INDICATIONS; DIN 02441241; product monograph date 2022-04-20; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-ergometrine-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-ergometrine-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for ERGONOVINE MALEATE INJECTION USP (DIN 02441241), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> L'injection de maléate d’ergonovine USP (injection de maléate d’ergonovine) est indiqué dans la prévention ou le traitement des hémorragies post-partum ou post-abortum causées par l’atonie utérine.
+
+Source: [ERGONOVINE MALEATE INJECTION USP — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00065532.PDF), section 1 INDICATIONS (French product monograph); DIN 02441241; product monograph date 2022-04-20; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-ergometrine-1 -->
+
 ## Safety Considerations
 
 - **Contraindications recorded in the knowledge graph** (drug–disease relations, not label text): hypertensive disorder, hypertension, epilepsy, kidney disease, pyoureter, liver disease, gallbladder disease, stroke disorder, cerebrovascular disorder, susceptibility to ischaemic stroke (obsolete term), cerebral infarction, arteriosclerosis obliterans, HELLP syndrome.
@@ -130,6 +155,20 @@ The top prediction (hypertrichosis) rests only on a TxGNN model (deep learning) 
 - Mechanism-of-action data from DrugBank
 - For migraine, if pursued: a targeted literature review of ergometrine itself and a vascular safety assessment
 - No further work is suggested for the other predicted diseases without new supporting evidence
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for ERGONOVINE MALEATE INJECTION USP added as a quotation | Added a sourced section | [ERGONOVINE MALEATE INJECTION USP — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00065531.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for ERGONOVINE MALEATE INJECTION USP added as a quotation | Added a sourced section | [ERGONOVINE MALEATE INJECTION USP — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00065532.PDF) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

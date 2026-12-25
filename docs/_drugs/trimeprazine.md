@@ -84,6 +84,32 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 Both licences are single-ingredient products and both are cancelled.
 
+<!-- review:begin ca-lsmpc-20261225-trimeprazine-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for PANECTYL (DIN 01926292), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Pruritus regardless of site or etiology such as may occur in : neurodermatitis, eczema, urticaria, pruritus ani, pruritus vulvae, drug eruption, dermatitis herpetiformis, insect bites, contact dermatitis; pruritus due to non-dermatological conditions : chicken pox, measles, Hodgkin’s disease, obstructive jaundice, diabetes, zona.
+> Cough of various etiologies such as may occur in : acute or chronic conditions of the upper respiratory tract, persistent cough, bronchial irritation, whooping cough, asthma-like dyspnea, asthma, hay fever.
+
+Source: [PANECTYL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00067895.PDF), section 1 INDICATIONS; DIN 01926292; product monograph date 2022-10-17; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-trimeprazine-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-trimeprazine-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for PANECTYL (DIN 01926292), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Prurit quel qu'en soit le siège ou l'étiologie comme : névrodermite, eczéma, urticaire, prurit anal, prurit vulvaire, éruption médicamenteuse, dermatite herpétiforme, piqûres d’insectes, dermatite de contact, prurit non causé par un problème dermatologique : varicelle, rougeole, maladie de Hodgkin, ictère obstructif, diabète, zona.
+> Toux d'origines diverses comme : affection aiguë ou chronique des voies respiratoires supérieures, toux persistante, irritation des bronches, coqueluche, dyspnée de type asthmatique, asthme, rhume des foins.
+
+Source: [PANECTYL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00067896.PDF), section 1 INDICATIONS (French product monograph); DIN 01926292; product monograph date 2022-10-17; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-trimeprazine-1 -->
+
 ## Safety Considerations
 
 Please refer to the package insert for safety information.
@@ -103,6 +129,20 @@ The prediction has a high model score but no supporting clinical trials or publi
 - Any preclinical, observational or clinical studies that directly address atopic IgE responsiveness
 - A safety review of phenothiazine-related concerns (such as QT effects, sedation and anticholinergic burden) for the intended population
 - Clarification of whether a marketed Canadian product or an alternative route to supply exists, since all licences are cancelled
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for PANECTYL added as a quotation | Added a sourced section | [PANECTYL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00067895.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for PANECTYL added as a quotation | Added a sourced section | [PANECTYL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00067896.PDF) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

@@ -108,6 +108,34 @@ They include the Cyklokapron brand (500 mg and 100 mg/mL).
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-tranexamic_acid-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for CYKLOKAPRON 500 MG (DIN 02064405), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> CYKLOKAPRON® (tranexamic acid) is indicated for:
+> • Hereditary angioneurotic oedema.
+> • Increased local fibrinolysis when the diagnosis is indicative of hyperfibrinolysis, as with conization of the cervix, dental extraction in patients with coagulopathies (in conjunction with antihaemophilic factor) epistaxis, hyphaema, and menorrhagia (hypermenorrhea).
+
+Source: [CYKLOKAPRON 500 MG — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086350.PDF), section 1 INDICATIONS; DIN 02064405; product monograph date 2026-10-09; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-tranexamic_acid-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-tranexamic_acid-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for CYKLOKAPRON 500 MG (DIN 02064405), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> CYKLOKAPRONMD (acide tranexamique) est indiqué pour :
+> • Œdème angioneurotique héréditaire.
+> • Fibrinolyse locale accrue lorsque le diagnostic indique une hyperfibrinolyse comme dans les cas d’une conisation du col utérin, d’une extraction dentaire chez les patients présentant des troubles de la coagulation (conjointement avec le facteur antihémophilique), d’une épistaxis, d’un hyphéma, et d’une ménorragie (hyperménorrhée).
+
+Source: [CYKLOKAPRON 500 MG — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086627.PDF), section 1 INDICATIONS (French product monograph); DIN 02064405; product monograph date 2026-10-09; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-tranexamic_acid-1 -->
+
 ## Safety Considerations
 
 **Contraindication-related conditions (from the knowledge graph, not label text):**
@@ -139,11 +167,13 @@ The prediction rests on a high model score and two reviews that address reduced 
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Cyklokapron (tranexamic acid) prescribing information, Pfizer Laboratories Div Pfizer Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6e89a7d9-4da4-42aa-b7f8-c602c24eefe5) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for CYKLOKAPRON 500 MG added as a quotation | Added a sourced section | [CYKLOKAPRON 500 MG — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086350.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for CYKLOKAPRON 500 MG added as a quotation | Added a sourced section | [CYKLOKAPRON 500 MG — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086627.PDF) |
 
 <!-- review:end log -->
 

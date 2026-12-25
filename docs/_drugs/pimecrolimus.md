@@ -97,6 +97,32 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-pimecrolimus-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for ELIDEL (DIN 02247238), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> ELIDEL (pimecrolimus) Cream 1% is indicated for:
+>  second-line therapy for short term and intermittent long-term therapy of mild to moderate atopic dermatitis in non-immunocompromised patients 3 months of age and older, in whom the use of alternative, conventional therapies is deemed inadvisable because of potential risks, or in the treatment of patients who are not adequately responsive to or intolerant of alternative, conventional therapies.
+
+Source: [ELIDEL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00054703.PDF), section 1 INDICATIONS; DIN 02247238; product monograph date 2020-01-16; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-pimecrolimus-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-pimecrolimus-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for ELIDEL (DIN 02247238), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> ELIDELMD (crème de pimécrolimus à 1 %) est indiqué pour :
+> • Deuxième intention pour le traitement à court terme ou le traitement intermittent à long terme de la dermatite atopique légère ou modérée chez les patients non immunodéprimés de 3 mois ou plus, chez qui l’emploi des traitements traditionnels est à proscrire en raison des risques qu’ils comportent, ou en cas de réponse inadéquate ou d’intolérance aux traitements traditionnels.
+
+Source: [ELIDEL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00082526.PDF), section 1 INDICATIONS (French product monograph); DIN 02247238; product monograph date 2020-01-16; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-pimecrolimus-1 -->
+
 ## Safety Considerations
 
 - **Contraindication-related conditions (from the knowledge graph, not label text)**: The knowledge graph links pimecrolimus with caution in viral and infectious skin conditions, including common wart, epidermodysplasia verruciformis, anogenital human papillomavirus infection, herpes simplex infection, herpes simplex dermatitis, herpes zoster, chickenpox, infectious mononucleosis and chronic Epstein-Barr virus infection. It also lists lymphatic system disease, Netherton syndrome and ichthyosis linearis circumflexa.
@@ -124,11 +150,13 @@ A completed Phase 2 randomized, double-blind trial (n=113) and two systematic re
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the compiled records" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: pimecrolimus prescribing information, Oceanside Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6601e43e-ce7d-446a-8568-8e7b24b86f06) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for ELIDEL added as a quotation | Added a sourced section | [ELIDEL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00054703.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for ELIDEL added as a quotation | Added a sourced section | [ELIDEL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00082526.PDF) |
 
 <!-- review:end log -->
 

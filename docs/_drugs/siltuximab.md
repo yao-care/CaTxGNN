@@ -101,6 +101,32 @@ The DINs in the table above are single-ingredient products; the table shows the 
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-siltuximab-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for SYLVANT (DIN 02435128), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> SYLVANT® (siltuximab) is indicated for:
+> • The treatment of patients with multicentric Castleman’s disease (MCD) who are human immunodeficiency virus (HIV)-negative and human herpes virus-8 (HHV-8)-negative.
+
+Source: [SYLVANT — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00076491.PDF), section 1 INDICATIONS; DIN 02435128; product monograph date 2024-07-30; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-siltuximab-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-siltuximab-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for SYLVANT (DIN 02435128), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> SYLVANT® (siltuximab) est indiqué pour :
+> • le traitement de la maladie de Castleman multicentrique (MCM) chez les patients non infectés par le virus de l’immunodéficience humaine (VIH) et l’herpès-virus humain 8 (HHV-8).
+
+Source: [SYLVANT — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00082569.PDF), section 1 INDICATIONS (French product monograph); DIN 02435128; product monograph date 2024-07-30; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-siltuximab-1 -->
+
 ## Safety Considerations
 
 **Drug Interactions:** The interaction screen found 100 potential interactions. Examples from the 20 reviewed entries:
@@ -142,6 +168,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Sylvant (siltuximab) prescribing information, Recordati Rare Diseases, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8d663642-f52e-49c0-a023-2da083fdfc0b) |
 | 2026-12-01 | „Both are valid single-ingredient authorizations.“ → „The DINs in the table above are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for SYLVANT added as a quotation | Added a sourced section | [SYLVANT — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00076491.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for SYLVANT added as a quotation | Added a sourced section | [SYLVANT — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00082569.PDF) |
 
 <!-- review:end log -->
 

@@ -109,6 +109,32 @@ The table above lists each DIN with its current status in the DPD.
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-tetracaine-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for AMETOP GEL 4% (DIN 02230575), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> AMETOP Gel 4% (Tetracaine Hydrochloride Gel) is indicated for:
+> • Percutaneous local anaesthetic to produce anaesthesia of the skin prior to venepuncture or venous cannulation, including intravenous injections of medications.
+
+Source: [AMETOP GEL 4% — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086708.PDF), section 1 INDICATIONS; DIN 02230575; product monograph date 2026-11-13; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-tetracaine-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-tetracaine-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for AMETOP GEL 4% (DIN 02230575), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> AMETOP Gel 4% (Gel de chlorhydrate de tétracaïne) est indiqué pour :
+> • Anesthésique local percutané, pour produire une anesthésie de la peau avant une ponction veineuse ou la mise en place d’une canule veineuse, notamment pour l’injection intraveineuse de médicaments.
+
+Source: [AMETOP GEL 4% — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086709.PDF), section 1 INDICATIONS (French product monograph); DIN 02230575; product monograph date 2026-11-13; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-tetracaine-1 -->
+
 ## Safety Considerations
 
 - **Contraindication signals from the knowledge graph (not label text):** epilepsy, kidney disease, liver disease, gallbladder disease, heart disease (including cardiovascular disease, sudden cardiac arrest and heart conduction disease), respiratory failure, myasthenia gravis and other neuromuscular junction diseases, butyrylcholinesterase deficiency, hyperthyroidism (Graves disease, thyrotoxicosis), and several eye conditions (uveitis, iris and ciliary body disease, panuveitis, eye infections, conjunctivitis).
@@ -143,6 +169,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-24 | Removed: "single-ingredient"; revised 2026-11-24 to remove the DIN count and the reference to the earlier licence table | Corrected (revised 2026-11-24; earlier version kept in the record) | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: tetracaine hydrochloride prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=01fba5f8-a60a-444c-9abd-299540b8815a) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for AMETOP GEL 4% added as a quotation | Added a sourced section | [AMETOP GEL 4% — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086708.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for AMETOP GEL 4% added as a quotation | Added a sourced section | [AMETOP GEL 4% — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086709.PDF) |
 
 <!-- review:end log -->
 

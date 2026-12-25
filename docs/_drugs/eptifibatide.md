@@ -106,6 +106,32 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-eptifibatide-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for EPTIFIBATIDE INJECTION (DIN 02540819), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Eptifibatide Injection is indicated for the treatment of patients presenting withsymptoms of unstable angina (UA)/non-ST-segment elevation myocardial infarction (NSTEMI), including those patients who may subsequently undergo percutaneous coronary intervention (PCI) as well as those who will be managed medically.
+> Eptifibatide Injection is indicated for the treatment of patients undergoing PCI including those undergoing intracoronary stenting.
+
+Source: [EPTIFIBATIDE INJECTION — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00084903.PDF), section 1 INDICATIONS; DIN 02540819; product monograph date 2026-05-29; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-eptifibatide-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-eptifibatide-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for EPTIFIBATIDE INJECTION (DIN 02540819), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Eptifibatide Injectable est indiqué pour le traitement des patients présentant dessymptômes d’angine instable ou d’infarctus du myocarde sans élévation du segment ST, ycompris les patients susceptibles de subir, par la suite, une intervention coronarienne percutanée (ICP) et ceux qui seront soumis à un traitement médical.
+> Eptifibatide Injectable est indiqué pour le traitement des patients qui subissent une ICP, y comprisl’installation d’une endoprothèse coronarienne.
+
+Source: [EPTIFIBATIDE INJECTION — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00084904.PDF), section 1 INDICATIONS (French product monograph); DIN 02540819; product monograph date 2026-05-29; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-eptifibatide-1 -->
+
 ## Safety Considerations
 
 - **Conditions flagged as contraindications in the knowledge graph** (not taken from label text): thrombocytopenia, blood coagulation disease, and impaired renal function disease.
@@ -137,11 +163,13 @@ Hemoglobinopathy (sickle cell disease) is the most credible prediction, with a p
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available for this drug" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: eptifibatide prescribing information, Avenacy, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c0781dae-3ef6-4cab-b084-01d2e45f3764) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for EPTIFIBATIDE INJECTION added as a quotation | Added a sourced section | [EPTIFIBATIDE INJECTION — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00084903.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for EPTIFIBATIDE INJECTION added as a quotation | Added a sourced section | [EPTIFIBATIDE INJECTION — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00084904.PDF) |
 
 <!-- review:end log -->
 

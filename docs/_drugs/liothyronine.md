@@ -100,6 +100,35 @@ The DINs in the table above are single-ingredient products; the table shows the 
 
 <!-- review:end ca-lic-20261201s-liothyronine-1 -->
 
+<!-- review:begin ca-lsmpc-20261225-liothyronine-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for TEVA-LIOTHYRONINE (DIN 02494337), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> TEVA-LIOTHYRONINE is indicated in conditions of inadequate endogenous thyroid production.
+> These include:
+> a. HYPOTHYROIDISM: As replacement or supplemental therapy in patients with hypothyroidism of any etiology except transient hypothyroidism during the recovery phase of subacute thyroiditis
+> b. SIMPLE (non-toxic) GOITER: TEVA-LIOTHYRONINE may be tried therapeutically in an attempt to reduce the size of such a goiter, the rationale being that suppression of pituitary thyroid stimulating hormone (TSH) removes at least one of the growth- promoting factors.
+
+Source: [TEVA-LIOTHYRONINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00054012.PDF), section 1 INDICATIONS; DIN 02494337; product monograph date 2019-11-20; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-liothyronine-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-liothyronine-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for TEVA-LIOTHYRONINE (DIN 02494337), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> TEVA-LIOTHYRONINE est indiqué dans les cas de production déficiente d’hormones thyroïdiennes endogènes, dont les suivants :
+> a) HYPOTHYROÏDISME : Comme hormonothérapie substitutive ou supplétive dans les cas d’hypothyroïdie, quelle qu’en soit la cause, à l’exception de l’hypothyroïdie transitoire durant la phase de rétablissement d’une thyroïdite subaiguë.
+> b) GOITRE SIMPLE (non toxique) : On peut essayer le traitement par TEVA-
+
+Source: [TEVA-LIOTHYRONINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00054080.PDF), section 1 INDICATIONS (French product monograph); DIN 02494337; product monograph date 2019-11-20; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-liothyronine-1 -->
+
 ## Safety Considerations
 
 **Contraindication signals from the knowledge graph (not label text):**
@@ -140,6 +169,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Cytomel (liothyronine sodium) prescribing information, Pfizer Laboratories Div Pfizer Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=51452b31-ff68-4e0c-b982-c15502ebf1d3) |
 | 2026-12-01 | „Eight valid single-ingredient licences are held in total.“ → „The DINs in the table above are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for TEVA-LIOTHYRONINE added as a quotation | Added a sourced section | [TEVA-LIOTHYRONINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00054012.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for TEVA-LIOTHYRONINE added as a quotation | Added a sourced section | [TEVA-LIOTHYRONINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00054080.PDF) |
 
 <!-- review:end log -->
 

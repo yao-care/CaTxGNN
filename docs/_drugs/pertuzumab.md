@@ -107,6 +107,35 @@ The table above lists each DIN with its current status in the DPD. Dosage form a
 
 <!-- review:end ca-lic-20261106-pertuzumab-1 -->
 
+<!-- review:begin ca-lsmpc-20261225-pertuzumab-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for PERJETA (DIN 02405016), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Early Breast Cancer
+> PERJETA (pertuzumab for injection) in combination with trastuzumab and chemotherapy is indicated for the:
+> • neoadjuvant treatment of patients with HER2-positive, locally advanced, inflammatory, or early stage breast cancer (either >2 cm in diameter or node positive) (see 14 Clinical Trials Section).
+> • adjuvant treatment of patients with HER2-positive early breast cancer with lymph node positive and/or hormone receptor negative disease (see 14 Clinical Trials section).
+
+Source: [PERJETA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00083133.PDF), section 1 INDICATIONS; DIN 02405016; product monograph date 2026-01-08; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-pertuzumab-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-pertuzumab-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for PERJETA (DIN 02405016), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Cancer du sein au stade précoce
+> PERJETA (pertuzumab pour injection), en association avec le trastuzumab et une chimiothérapie, est indiqué pour :
+>  le traitement néoadjuvant des patients atteints d’un cancer du sein localement avancé, inflammatoire ou au stade précoce (d’un diamètre > 2 cm ou avec atteinte ganglionnaire) surexprimant HER2 (voir la section 14 ÉTUDES CLINIQUES);
+
+Source: [PERJETA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00083338.PDF), section 1 INDICATIONS (French product monograph); DIN 02405016; product monograph date 2026-01-08; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-pertuzumab-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -149,6 +178,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-24 | Removed: "single-ingredient"; revised 2026-11-24 to remove the DIN count and the reference to the earlier licence table | Corrected (revised 2026-11-24; earlier version kept in the record) | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Perjeta (pertuzumab) prescribing information, Genentech, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=17f85d17-ab71-4f5b-9fe3-0b8c822f69ff) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for PERJETA added as a quotation | Added a sourced section | [PERJETA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00083133.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for PERJETA added as a quotation | Added a sourced section | [PERJETA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00083338.PDF) |
 
 <!-- review:end log -->
 

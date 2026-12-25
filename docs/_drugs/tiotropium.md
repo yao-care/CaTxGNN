@@ -97,6 +97,32 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-tiotropium-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for SPIRIVA (DIN 02246793), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> SPIRIVA (tiotropium bromide monohydrate) is indicated for:
+>  long-term once-daily maintenance bronchodilator treatment of airflow obstruction in patients with chronic obstructive pulmonary disease (COPD), including chronic bronchitis and/or emphysema.
+
+Source: [SPIRIVA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00065560.PDF), section 1 INDICATIONS; DIN 02246793; product monograph date 2022-04-22; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-tiotropium-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-tiotropium-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for SPIRIVA (DIN 02246793), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> SPIRIVA (bromure de tiotropium monohydraté) est indiqué pour :
+> • le traitement bronchodilatateur d’entretien uniquotidien prolongé de l’obstruction des voies aériennes chez les patients atteints de maladie pulmonaire obstructive chronique (MPOC), y compris la bronchite chronique et/ou l’emphysème.
+
+Source: [SPIRIVA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00065857.PDF), section 1 INDICATIONS (French product monograph); DIN 02246793; product monograph date 2022-04-22; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-tiotropium-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 100 interactions were identified. The main ones are moderate-level interactions with other anticholinergic agents, including hyoscyamine, atropine, glycopyrronium, clidinium, dicyclomine, trospium, scopolamine, propantheline, methscopolamine and mepenzolate. Moderate interactions were also listed with eluxadoline, prucalopride and inhaled human insulin. Cimetidine is listed as minor.
@@ -121,11 +147,13 @@ The prediction score is very high (0.9995), but no cited trial or publication st
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Spiriva Handihaler (tiotropium bromide) prescribing information, Boehringer Ingelheim Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=820839ef-e53d-47e8-a3b9-d911ff92e6a9) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for SPIRIVA added as a quotation | Added a sourced section | [SPIRIVA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00065560.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for SPIRIVA added as a quotation | Added a sourced section | [SPIRIVA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00065857.PDF) |
 
 <!-- review:end log -->
 

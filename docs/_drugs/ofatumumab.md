@@ -107,6 +107,19 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-ofatumumab-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for KESIMPTA (DIN 02511355), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> KESIMPTA® (ofatumumab injection) is indicated for:
+> • the treatment of adult patients with relapsing remitting multiple sclerosis (RRMS) with active disease defined by clinical and imaging features (see 14 Clinical Trials).
+
+Source: [KESIMPTA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086862.PDF), section 1 INDICATIONS; DIN 02511355; product monograph date 2026-12-01; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-ofatumumab-1 -->
+
 ## Safety Considerations
 
 **Drug Interactions**: 80 interactions were identified. Major-level examples include deferiprone, samarium (153Sm) lexidronam, adalimumab, baricitinib, certolizumab pegol, cladribine and clozapine. Moderate-level examples include alemtuzumab, azathioprine, anakinra, canakinumab, chloramphenicol, zidovudine and several vaccines.
@@ -131,11 +144,12 @@ Multiple completed Phase 2 trials, including randomised studies, directly examin
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Kesimpta (ofatumumab) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6a8a3f53-2062-48ff-9dbe-b939df133ca3) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for KESIMPTA added as a quotation | Added a sourced section | [KESIMPTA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086862.PDF) |
 
 <!-- review:end log -->
 

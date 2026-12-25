@@ -94,6 +94,34 @@ The DINs in the table above are single-ingredient products; the table shows the 
 
 <!-- review:end ca-lic-20261201s-metreleptin-1 -->
 
+<!-- review:begin ca-lsmpc-20261225-metreleptin-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for MYALEPTA (DIN 02544555), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> MYALEPTA (metreleptin for injection) is indicated as an adjunct to diet as a replacement therapy to treat the complications of leptin deficiency in lipodystrophy (LD) patients:
+> • with confirmed congenital generalised LD (Berardinelli-Seip syndrome) or acquired generalised LD (Lawrence syndrome) in adults and children 2 years of age and above
+> • with confirmed familial partial LD (PL) or acquired PL (Barraquer-Simons syndrome), in adults and children 12 years of age and above with persistent significant metabolic disease for whom standard treatments have failed to achieve adequate metabolic control.
+
+Source: [MYALEPTA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00076551.PDF), section 1 INDICATIONS; DIN 02544555; product monograph date 2024-08-02; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-metreleptin-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-metreleptin-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for MYALEPTA (DIN 02544555), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Myalepta (métréleptine pour injection) est indiqué en complément d’un régime alimentaire comme traitement substitutif pour traiter les complications associées à un déficit en leptine chez les patients atteints de lipodystrophie :
+> • présentant une lipodystrophie généralisée congénitale (syndrome de Berardinelli-Seip) ou acquise (syndrome de Lawrence) confirmée chez les adultes ou les enfants âgés de 2 ans et plus;
+> • présentant une lipodystrophie partielle familiale ou acquise (syndrome de Barraquer-Simons) confirmée chez les adultes ou les enfants âgés de 12 ans et plus atteints d’une maladie métabolique importante et persistante chez qui les traitements standards n’ont pas permis d’obtenir une maîtrise métabolique suffisante.
+
+Source: [MYALEPTA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00082409.PDF), section 1 INDICATIONS (French product monograph); DIN 02544555; product monograph date 2024-08-02; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-metreleptin-1 -->
+
 ## Safety Considerations
 
 **Drug Interactions**: The interaction screen was completed and returned 100 interacting drugs. The 20 shown in the data compiled for this report are almost all rated Moderate, with one Minor (bortezomib). Examples include:
@@ -128,6 +156,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Myalept (metreleptin) prescribing information, Chiesi USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d3b50bbd-140b-425c-b5ec-d4682aad62bc) |
 | 2026-12-01 | „All three authorizations are valid single-ingredient products.“ → „The DINs in the table above are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for MYALEPTA added as a quotation | Added a sourced section | [MYALEPTA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00076551.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for MYALEPTA added as a quotation | Added a sourced section | [MYALEPTA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00082409.PDF) |
 
 <!-- review:end log -->
 

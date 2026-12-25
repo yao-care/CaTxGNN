@@ -88,6 +88,38 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-mecasermin-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for INCRELEX (DIN 02509733), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Increlex® (mecasermin) is indicated for the treatment of growth failure in children and adolescents from 2 to 18 years with confirmed severe primary insulin-like growth factor-1 deficiency (SPIGFD). SPIGFD is defined by:
+> • height standard deviation score ≤ –3.0 and;
+> • basal IGF-1 levels below the 2.5th percentile for age and gender and;
+> • GH sufficiency.
+> • Exclusion of secondary forms of IGF-1 deficiency, such as malnutrition, hypopituitarism, hypothyroidism, or chronic treatment with pharmacologic doses of anti-inflammatory steroids.
+
+Source: [INCRELEX — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00084619.PDF), section 1 INDICATIONS; DIN 02509733; product monograph date 2026-05-08; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-mecasermin-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-mecasermin-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for INCRELEX (DIN 02509733), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> IncrelexMD (mécasermine) est indiqué pour le traitement du retard de croissance chez les enfants et les adolescents âgés de 2 à 18 ans présentant un déficit primaire sévère confirmé en facteur de croissance insulinomimétique de type 1 (IGF-1). Un déficit primaire sévère en IGF-1 est défini par les caractéristiques suivantes :
+> • score z pour la taille inférieur ou égal à -3,0;
+> • taux d’IGF-1 initial inférieur au 2,5e percentile pour l’âge et le sexe;
+> • taux d’hormone de croissance (GH) adéquat; et
+> • exclusion des formes secondaires de déficit en IGF-1 (malnutrition, hypopituitarisme, hypothyroïdie ou traitement prolongé par des stéroïdes anti-inflammatoires à dose pharmacologique).
+
+Source: [INCRELEX — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00084838.PDF), section 1 INDICATIONS (French product monograph); DIN 02509733; product monograph date 2026-05-08; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-mecasermin-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 24 interactions were identified in the interaction screening, and the 20 detailed records available are all rated Moderate. They fall into two groups, both related to blood glucose:
@@ -115,11 +147,13 @@ All five predicted indications are supported only by the model score, with no cl
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Increlex (mecasermin) prescribing information, Eton Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d5b2b0e1-c523-468d-9a0b-4ae4e4a8dbce) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for INCRELEX added as a quotation | Added a sourced section | [INCRELEX — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00084619.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for INCRELEX added as a quotation | Added a sourced section | [INCRELEX — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00084838.PDF) |
 
 <!-- review:end log -->
 

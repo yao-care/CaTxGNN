@@ -159,6 +159,36 @@ The data contain only part of the DINs for this ingredient; the list may be inco
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-lamotrigine-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for LAMICTAL (DIN 02142082), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Adults ( 18 years of age)
+> LAMICTAL (lamotrigine) is indicated:
+> • as adjunctive therapy for the management of epilepsy not satisfactorily controlled by conventional therapy;
+> • for use as monotherapy following withdrawal of concomitant antiepileptic drugs;
+> • as adjunctive therapy for the management of the seizures associated with Lennox-Gastaut syndrome.
+
+Source: [LAMICTAL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00080062.PDF), section 1 INDICATIONS; DIN 02142082; product monograph date 2025-03-26; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-lamotrigine-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-lamotrigine-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for LAMICTAL (DIN 02142082), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Adultes (≥ 18 ans)
+> LAMICTAL (lamotrigine) est indiqué :
+>  comme traitement d’appoint chez les patients atteints d’épilepsie dont l’état n’est pas maîtrisé de façon satisfaisante par les traitements classiques;
+
+Source: [LAMICTAL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00080314.PDF), section 1 INDICATIONS (French product monograph); DIN 02142082; product monograph date 2025-03-26; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-lamotrigine-1 -->
+
 ## Safety Considerations
 
 - **Knowledge-graph contraindication associations:** anxiety disorder, neurotic disorder, dysthymic disorder, liver disease, gallbladder disease, thrombocytopenia, neutropenia, agranulocytosis, anaemia, macrocytic anaemia, pancytopenia, idiopathic aplastic anaemia, aplastic anaemia and non-infectious meningitis. These come from the knowledge graph, not from label text, and should be checked against the Canadian product monograph.
@@ -197,6 +227,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Lamotrigine Kit (lamotrigine) prescribing information, OWP Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=474fb321-575c-4b97-9dbe-080061652ee4) |
 | 2026-12-01 | „Lamotrigine has 20 valid single-ingredient authorisations in Canada and none are cancelle…“ → „The DINs in the table below are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for LAMICTAL added as a quotation | Added a sourced section | [LAMICTAL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00080062.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for LAMICTAL added as a quotation | Added a sourced section | [LAMICTAL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00080314.PDF) |
 
 <!-- review:end log -->
 

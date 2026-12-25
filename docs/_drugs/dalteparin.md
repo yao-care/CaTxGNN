@@ -114,6 +114,37 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-dalteparin-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for FRAGMIN (DIN 02132621), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Fragmin (dalteparin sodium injection) is indicated for:
+> • Thromboprophylaxis in conjunction with surgery
+> • Treatment of acute deep venous thrombosis
+> • Unstable coronary artery disease (UCAD), i.e., unstable angina and non-Q-wave myocardial infarction
+> • Prevention of clotting in the extracorporeal system during hemodialysis and hemofiltration in connection with acute renal failure or chronic renal insufficiency
+> • Extended treatment of symptomatic venous thromboembolism (VTE) to prevent recurrence of venous thromboembolism in patients with cancer
+> • Reduction of deep vein thrombosis (DVT) in hospitalized patients with severely restricted mobility during acute illness. Decreased mortality due to thromboembolic events and complications has not been demonstrated.
+
+Source: [FRAGMIN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00083068.PDF), section 1 INDICATIONS; DIN 02132621; product monograph date 2025-12-22; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-dalteparin-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-dalteparin-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for FRAGMIN (DIN 02132621), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Fragmin (daltéparine sodique injectable) est indiqué pour :
+>  la thromboprophylaxie dans le cadre d’une intervention chirurgicale;
+
+Source: [FRAGMIN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00083272.PDF), section 1 INDICATIONS (French product monograph); DIN 02132621; product monograph date 2025-12-22; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-dalteparin-1 -->
+
 ## Safety Considerations
 
 **Contraindication signals from the knowledge graph (not label text):**
@@ -158,6 +189,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Fragmin (dalteparin sodium) prescribing information, Pfizer Laboratories Div Pfizer Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=23527b8b-9b28-4e6d-9751-33b143975ac7) |
 | 2026-12-01 | „Dalteparin is marketed in Canada as FRAGMIN under 10 valid single-ingredient licences.“ → „The DINs in the table below are single-ingredient FRAGMIN products; the table shows the c…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for FRAGMIN added as a quotation | Added a sourced section | [FRAGMIN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00083068.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for FRAGMIN added as a quotation | Added a sourced section | [FRAGMIN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00083272.PDF) |
 
 <!-- review:end log -->
 

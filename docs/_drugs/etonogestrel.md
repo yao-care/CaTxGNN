@@ -104,6 +104,32 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-etonogestrel-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for NEXPLANON (DIN 02499509), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> NEXPLANON® (etonogestrel) is indicated for:
+> • Prevention of pregnancy for up to 3 years.
+
+Source: [NEXPLANON — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00085224.PDF), section 1 INDICATIONS; DIN 02499509; product monograph date 2026-07-02; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-etonogestrel-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-etonogestrel-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for NEXPLANON (DIN 02499509), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> NEXPLANON® (étonogestrel) est indiqué pour :
+> • la prévention de la grossesse pour une période allant jusqu’à 3 ans.
+
+Source: [NEXPLANON — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00085543.PDF), section 1 INDICATIONS (French product monograph); DIN 02499509; product monograph date 2026-07-02; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-etonogestrel-1 -->
+
 ## Safety Considerations
 
 **Knowledge-graph contraindication signals** (from drug-disease links in the TxGNN knowledge graph, not from label text) include:
@@ -139,11 +165,13 @@ The evidence is model prediction only (L5). No trials exist, and the one linked 
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available from the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Nexplanon (etonogestrel) prescribing information, Organon LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=487f8a62-e142-457c-97cc-2e398fde7594) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for NEXPLANON added as a quotation | Added a sourced section | [NEXPLANON — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00085224.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for NEXPLANON added as a quotation | Added a sourced section | [NEXPLANON — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00085543.PDF) |
 
 <!-- review:end log -->
 

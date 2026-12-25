@@ -101,6 +101,32 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-darunavir-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for AURO-DARUNAVIR (DIN 02486121), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Auro-Darunavir (darunavir), co-administered with 100 mg ritonavir, and with other antiretroviral agents, is indicated for the treatment of HIV-1 infection in patients ≥ 40 kg.
+> For a description of the clinical data in support of this indication, refer to 14 CLINICAL TRIALS.
+
+Source: [AURO-DARUNAVIR — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00073833.PDF), section 1 INDICATIONS; DIN 02486121; product monograph date 2023-12-07; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-darunavir-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-darunavir-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for APO-DARUNAVIR (DIN 02487241), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> APO-DARUNAVIR (darunavir), administré en concomitance avec du ritonavir à 100 mg et avec d’autres agents antirétroviraux, est indiqué pour le traitement de l’infection au VIH-1 chez les patients pesant ≥ 40 kg.
+> Pour une description des données cliniques à l’appui de cette indication, voir 14 ESSAIS CLINIQUES.
+
+Source: [APO-DARUNAVIR — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00071380.PDF), section 1 INDICATIONS (French product monograph); DIN 02487241; product monograph date 2023-06-15; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-darunavir-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 100 interactions were found. Examples from the list include the following.
@@ -128,11 +154,13 @@ The prediction has no supporting trials or publications, and FIV protease is lik
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not currently available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Prezista (darunavir) prescribing information, Janssen Products LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=814301f9-c990-46a5-b481-2879a521a16f) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for AURO-DARUNAVIR added as a quotation | Added a sourced section | [AURO-DARUNAVIR — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00073833.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for APO-DARUNAVIR added as a quotation | Added a sourced section | [APO-DARUNAVIR — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00071380.PDF) |
 
 <!-- review:end log -->
 

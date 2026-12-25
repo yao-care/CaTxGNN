@@ -102,6 +102,34 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- review:end ca-lic-20261124b-domperidone-1 -->
 
+<!-- review:begin ca-lsmpc-20261225-domperidone-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for TEVA-DOMPERIDONE (DIN 01912070), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> TEVA-DOMPERIDONE (domperidone maleate) is indicated for:
+> • Symptomatic management of upper gastrointestinal motility disorders associated with chronic and subacute gastritis and diabetic gastroparesis.
+> • Prevent gastrointestinal symptoms associated with the use of dopamine agonist antiparkinsonian agents.
+
+Source: [TEVA-DOMPERIDONE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00077081.PDF), section 1 INDICATIONS; DIN 01912070; product monograph date 2024-09-13; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-domperidone-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-domperidone-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for TEVA-DOMPERIDONE (DIN 01912070), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> TEVA-DOMPERIDONE (maléate de dompéridone) est indiqué dans :
+> • le traitement symptomatique des troubles de la motilité des voies digestives supérieures associés à une gastrite chronique ou subaiguë, et à la gastroparésie diabétique;
+> • la prévention des troubles digestifs associés aux agents antiparkinsoniens dopaminergiques.
+
+Source: [TEVA-DOMPERIDONE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00077275.PDF), section 1 INDICATIONS (French product monograph); DIN 01912070; product monograph date 2024-09-13; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-domperidone-1 -->
+
 ## Safety Considerations
 
 - **Disease associations flagged in the knowledge graph (not label text):** long QT syndrome, familial long QT syndrome, torsades de pointes, liver disease and gallbladder disease. These point to cardiac rhythm (QT prolongation) and hepatobiliary concerns that need verification against the product monograph.
@@ -133,6 +161,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data for domperidone is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL219916 (domperidone): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL219916) |
 | 2026-11-24 | Reworded: "(The others are TEVA-, APO-, TARO-, MAR- and PRZ-DOMPERIDONE products.)" | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for TEVA-DOMPERIDONE added as a quotation | Added a sourced section | [TEVA-DOMPERIDONE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00077081.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for TEVA-DOMPERIDONE added as a quotation | Added a sourced section | [TEVA-DOMPERIDONE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00077275.PDF) |
 
 <!-- review:end log -->
 

@@ -93,6 +93,32 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-fidaxomicin-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for DIFICID (DIN 02387174), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> DIFICID® (fidaxomicin) is indicated in adults (≥18 years of age) for the treatment of Clostridium difficile infection (CDI).
+> To reduce the development of drug-resistant bacteria and maintain the effectiveness of DIFICID® and other antibacterial drugs, DIFICID® should be used only to treat infections that are proven or strongly suspected to be caused by Clostridium difficile.
+
+Source: [DIFICID — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00050425.PDF), section 1 INDICATIONS; DIN 02387174; product monograph date 2019-03-29; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-fidaxomicin-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-fidaxomicin-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for DIFICID (DIN 02387174), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> DIFICID® (fidaxomicine) est indiqué chez les adultes (18 ans et plus) pour le traitement des infections par Clostridium difficile (ICD).
+> Pour réduire l’apparition de bactéries pharmacorésistantes et pour maintenir l’efficacité de DIFICID® et des autres médicaments antibactériens, DIFICID® doit être utilisé uniquement pour traiter les infections pour lesquelles il est démontré ou fortement présumé que Clostridium difficile en est la cause.
+
+Source: [DIFICID — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00050926.PDF), section 1 INDICATIONS (French product monograph); DIN 02387174; product monograph date 2019-03-29; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-fidaxomicin-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 79 interactions were identified in total. The sample reviewed is mostly Minor, with some Moderate and one Major.
@@ -120,11 +146,13 @@ The prediction score is high (0.9971), but it is supported only by the model. Th
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Dificid (fidaxomicin) prescribing information, Merck Sharp & Dohme LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=dd966338-c820-4270-b704-09ef75fa3ceb) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for DIFICID added as a quotation | Added a sourced section | [DIFICID — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00050425.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for DIFICID added as a quotation | Added a sourced section | [DIFICID — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00050926.PDF) |
 
 <!-- review:end log -->
 

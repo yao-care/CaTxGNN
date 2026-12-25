@@ -110,6 +110,30 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-goserelin-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for ZOLADEX (DIN 02049325), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> ZOLADEX® (goserelin acetate) is indicated for a number of hormone-dependent conditions as shown below under the headings Prostate Cancer, Breast Cancer and Benign Conditions:
+
+Source: [ZOLADEX — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00042728.PDF), section 1 INDICATIONS; DIN 02049325; product monograph date 2017-12-21; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-goserelin-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-goserelin-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for ZOLADEX (DIN 02049325), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> L’emploi de ZOLADEX® (acétate de goséréline) est indiqué dans le traitement de plusieurs affections hormonodépendantes. Elles sont regroupées ci-après sous les rubriques Cancer de la prostate, Cancer du sein et Affections bénignes :
+
+Source: [ZOLADEX — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00043337.PDF), section 1 INDICATIONS (French product monograph); DIN 02049325; product monograph date 2017-12-21; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-goserelin-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -151,11 +175,13 @@ The high TxGNN score reflects a pharmacological effect that is already expected:
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Zoladex (goserelin) prescribing information, TerSera Therapeutics LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=294b168b-6e5f-4db9-bf70-d599271458b3) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for ZOLADEX added as a quotation | Added a sourced section | [ZOLADEX — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00042728.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for ZOLADEX added as a quotation | Added a sourced section | [ZOLADEX — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00043337.PDF) |
 
 <!-- review:end log -->
 

@@ -104,6 +104,34 @@ The DINs in the table above are single-ingredient products; the table shows the 
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-pinaverium-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for DICETEL (DIN 01950592), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> DICETEL® (pinaverium bromide) is indicated:
+> - for the treatment and relief of symptoms associated with irritable bowel syndrome (IBS):
+> abdominal pain, bowel disturbances and intestinal discomfort.
+> - for the treatment of symptoms related to functional disorders of the biliary tract.
+
+Source: [DICETEL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00028699.PDF), section 1 INDICATIONS; DIN 01950592; product monograph date 2014-12-18; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-pinaverium-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-pinaverium-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for DICETEL (DIN 01950592), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> DICETEL (bromure de pinavérium) est indiqué :
+> ­ pour le traitement et le soulagement des symptômes associés au syndrome du côlon irritable (SCI), à savoir : douleurs abdominales, troubles du fonctionnement intestinal et sensation d'inconfort intestinal.
+
+Source: [DICETEL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00030018.PDF), section 1 INDICATIONS (French product monograph); DIN 01950592; product monograph date 2014-12-18; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-pinaverium-1 -->
+
 ## Safety Considerations
 
 Please refer to the package insert for safety information. No drug-interaction records were found in the data compiled for this report.
@@ -134,6 +162,8 @@ Below is the review log for this page: statements checked against official Healt
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-01 | „All four licences are valid single-ingredient products.“ → „The DINs in the table above are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for DICETEL added as a quotation | Added a sourced section | [DICETEL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00028699.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for DICETEL added as a quotation | Added a sourced section | [DICETEL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00030018.PDF) |
 
 <!-- review:end log -->
 

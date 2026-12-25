@@ -83,6 +83,32 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-olaparib-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for LYNPARZA (DIN 02475200), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Breast Cancer
+> LYNPARZA (olaparib) is indicated for the adjuvant treatment of adult patients with deleterious or suspected deleterious germline BRCA-mutated (gBRCAm), human epidermal growth factor receptor 2 (HER2)-negative high risk early breast cancer who have been treated with neoadjuvant or adjuvant chemotherapy. Patients must have confirmation of a germline BRCA mutation before LYNPARZA treatment is initiated (see 14 Clinical Trials, OlympiA).
+
+Source: [LYNPARZA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00080849.PDF), section 1 INDICATIONS; DIN 02475200; product monograph date 2025-06-23; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-olaparib-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-olaparib-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for LYNPARZA (DIN 02475200), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Cancer du sein
+> LYNPARZA (olaparib) est indiqué pour le traitement adjuvant des personnes adultes atteintes d’un cancer du sein au stade précoce comportant un risque élevé, HER2 négatif (absence de surexpression des récepteurs 2 du facteur de croissance épidermique humain) et exprimant une mutation germinale délétère ou présumée délétère d’un gène BRCA (mgBRCA), qui ont déjà reçu une chimiothérapie néoadjuvante ou adjuvante. La présence d’une mutation germinale de BRCA doit être confirmée avant le début du traitement par LYNPARZA (voir 14 Études cliniques, OlympiA).
+
+Source: [LYNPARZA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00081083.PDF), section 1 INDICATIONS (French product monograph); DIN 02475200; product monograph date 2025-06-23; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-olaparib-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -98,6 +124,19 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 - **Drug Interactions**: The interaction screening returned 100 interacting drugs. The most clinically important are those rated **Major**: aprepitant, dexamethasone and clarithromycin. These are likely related to CYP3A-mediated metabolism, so concomitant use needs review. Many others are rated Moderate, including metformin, bupropion, cimetidine, miconazole, clotrimazole, glyburide, ondansetron, repaglinide, rosuvastatin and simvastatin. Prucalopride is rated Minor.
 
 For other safety information, such as warnings and contraindications, please refer to the package insert.
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for LYNPARZA added as a quotation | Added a sourced section | [LYNPARZA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00080849.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for LYNPARZA added as a quotation | Added a sourced section | [LYNPARZA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00081083.PDF) |
+
+<!-- review:end log -->
 
 ## Disclaimer
 

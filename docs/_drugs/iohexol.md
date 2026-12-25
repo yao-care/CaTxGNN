@@ -107,6 +107,30 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-iohexol-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for OMNIPAQUE 240 (DIN 02172739), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> OMNIPAQUE (iohexol injection USP) is indicated for:
+
+Source: [OMNIPAQUE 240 — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00087007.PDF), section 1 INDICATIONS; DIN 02172739; product monograph date 2026-12-03; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-iohexol-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-iohexol-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for OMNIPAQUE 240 (DIN 02172739), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> OMNIPAQUE (iohexol injectable, USP) est indiqué pour :
+
+Source: [OMNIPAQUE 240 — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00087060.PDF), section 1 INDICATIONS (French product monograph); DIN 02172739; product monograph date 2026-12-03; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-iohexol-1 -->
+
 ## Safety Considerations
 
 **Drug Interactions:** The interaction screen returned 100 interacting drugs, many rated Major. Examples include:
@@ -142,11 +166,13 @@ The insomnia prediction has no clinical trials or literature, and iohexol has no
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Omnipaque (iohexol) prescribing information, Medical Purchasing Solutions, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=508c42eb-f5e5-44f1-e063-6294a90a4d1f) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for OMNIPAQUE 240 added as a quotation | Added a sourced section | [OMNIPAQUE 240 — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00087007.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for OMNIPAQUE 240 added as a quotation | Added a sourced section | [OMNIPAQUE 240 — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00087060.PDF) |
 
 <!-- review:end log -->
 

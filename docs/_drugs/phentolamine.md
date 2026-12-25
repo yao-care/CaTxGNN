@@ -105,6 +105,19 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-phentolamine-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for ORAVERSE (DIN 02421666), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Adults: OraVerse (phentolamine mesylate) is indicated for reversal of soft-tissue anesthesia resulting from an intraoral submucosal injection of a local anesthetic containing a vasoconstrictor, following a non-invasive routine dental procedure.
+> Pediatrics (6 to 18 years of age): OraVerse is indicated for reversal of soft-tissue anesthesia resulting from an intraoral submucosal injection of a local anesthetic containing a vasoconstrictor, following a non-invasive routine dental procedure.
+
+Source: [ORAVERSE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00024114.PDF), section 1 INDICATIONS; DIN 02421666; product monograph date 2014-02-24; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-phentolamine-1 -->
+
 ## Safety Considerations
 
 - **Disease contraindications (from the knowledge graph, not label text)**: liver disease, gallbladder disease, hypotensive disorders, coronary artery disease, myocardial infarction, coronary thrombosis, haemoglobinopathy, sudden cardiac arrest, heart conduction disease, glaucoma, atrioventricular block.
@@ -132,11 +145,12 @@ Please refer to the package insert for the official warnings and contraindicatio
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: phentolamine mesylate prescribing information, Precision Dose Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e146c7ee-d2fa-433c-8768-0945e4ff0990) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for ORAVERSE added as a quotation | Added a sourced section | [ORAVERSE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00024114.PDF) |
 
 <!-- review:end log -->
 

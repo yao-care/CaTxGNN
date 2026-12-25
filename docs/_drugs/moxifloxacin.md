@@ -116,6 +116,30 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 Other authorisations include VIGAMOX, SANDOZ MOXIFLOXACIN, APO-MOXIFLOXACIN, MOXIFLOXACIN INJECTION, JAMP-MOXIFLOXACIN and AURO-MOXIFLOXACIN.
 
+<!-- review:begin ca-lsmpc-20261225-moxifloxacin-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for VIGAMOX (DIN 02252260), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> VIGAMOX® (moxifloxacin ophthalmic solution) is indicated for the treatment of patients 1 year of age and older with bacterial conjunctivitis caused by susceptible strains of the following organisms:
+
+Source: [VIGAMOX — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00042774.PDF), section 1 INDICATIONS; DIN 02252260; product monograph date 2017-12-01; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-moxifloxacin-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-moxifloxacin-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for VIGAMOX (DIN 02252260), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> VIGAMOXMD (solution ophtalmique de moxifloxacine) est indiqué pour le traitement de la conjonctivite bactérienne causée par des souches sensibles des organismes suivants chez les patients à partir de 1 an :
+
+Source: [VIGAMOX — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00042784.PDF), section 1 INDICATIONS (French product monograph); DIN 02252260; product monograph date 2017-12-01; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-moxifloxacin-1 -->
+
 ## Safety Considerations
 
 **Contraindications (from knowledge graph drug-disease edges, not label text):**
@@ -154,6 +178,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Moxifloxacin (moxifloxacin hydrochloride) prescribing information, Kesin Pharma Corportation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5a6d3ff1-e853-a3d8-e063-6394a90a18f5) |
 | 2026-12-01 | „Moxifloxacin is marketed in Canada under 14 valid single-ingredient DINs.“ → „The DINs in the table below are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for VIGAMOX added as a quotation | Added a sourced section | [VIGAMOX — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00042774.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for VIGAMOX added as a quotation | Added a sourced section | [VIGAMOX — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00042784.PDF) |
 
 <!-- review:end log -->
 

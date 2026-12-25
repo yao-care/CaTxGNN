@@ -109,6 +109,18 @@ The table above lists each DIN with its current status in the DPD. None of the l
 
 <!-- review:end ca-lic-20261106-trimethoprim-1 -->
 
+<!-- review:begin ca-lsmpc-20261225-trimethoprim-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for TRIMETHOPRIM TABLETS (DIN 02243116), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> For the treatment of acute, uncomplicated urinary tract infections due to susceptible strains of Escherichia coli and Klebsiella pneumoniae. Limited clinical experience suggests the probability of therapeutic response in infections due to susceptible strains of Proteus mirabilis and Enterobacter species.
+
+Source: [TRIMETHOPRIM TABLETS — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00025165.PDF), section 1 INDICATIONS; DIN 02243116; product monograph date 2014-05-14; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-trimethoprim-1 -->
+
 ## Safety Considerations
 
 - **Contraindications and disease associations (from the knowledge graph, not label text):** inherited porphyria and other porphyrin metabolism disorders, kidney disease, liver disease, gallbladder disease, thrombocytopenia, neutropenia, agranulocytosis, *Clostridium difficile* colitis, perinatal necrotizing enterocolitis, G6PD deficiency, glycogen storage disease, cystinuria, galactosemia, and folic acid deficiency anemia.
@@ -139,6 +151,7 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-24 | Removed: "single-ingredient"; revised 2026-11-24 to remove the DIN count and the reference to the earlier licence table | Corrected (revised 2026-11-24; earlier version kept in the record) | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: trimethoprim prescribing information, SQUARE PHARMACEUTICALS PLC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e53ccf1b-315f-4454-824e-f69769908597) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for TRIMETHOPRIM TABLETS added as a quotation | Added a sourced section | [TRIMETHOPRIM TABLETS — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00025165.PDF) |
 
 <!-- review:end log -->
 

@@ -130,6 +130,32 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-methyl_aminolevulinate-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for METVIX (DIN 02323273), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> METVIX® (methyl aminolevulinate topical cream) is indicated for:
+> • Actinic Keratosis
+
+Source: [METVIX — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00085364.PDF), section 1 INDICATIONS; DIN 02323273; product monograph date 2026-07-17; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-methyl_aminolevulinate-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-methyl_aminolevulinate-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for METVIX (DIN 02323273), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> METVIX® (crème topique d’aminolévulinate méthylique) est indiqué pour :
+>  Kératoses actiniques
+
+Source: [METVIX — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00085765.PDF), section 1 INDICATIONS (French product monograph); DIN 02323273; product monograph date 2026-07-17; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-methyl_aminolevulinate-1 -->
+
 ## Safety Considerations
 
 - **TxGNN model contraindication signals (deep learning):** the TxGNN model links methyl aminolevulinate to *photoparoxysmal response* and *photosensitivity disease*. These signals come from the TxGNN model (deep learning), not from label text, and may reflect similarities the model learned between related diseases, not biological evidence. They are consistent with its photosensitizing action.
@@ -165,6 +191,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-12-01 | „Methyl aminolevulinate (MAL) is a topical photosensitizer precursor that is marketed in C…“ → „Methyl aminolevulinate (MAL) is a topical photosensitizer precursor that is listed in the…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 | 2026-12-01 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1201093 (methyl aminolevulinate hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201093) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for METVIX added as a quotation | Added a sourced section | [METVIX — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00085364.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for METVIX added as a quotation | Added a sourced section | [METVIX — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00085765.PDF) |
 
 <!-- review:end log -->
 

@@ -103,6 +103,34 @@ The DINs in the table above are single-ingredient products; the table shows the 
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-fluphenazine-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for FLUPHENAZINE (DIN 00405345), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> FLUPHENAZINE (fluphenazine hydrochloride) is indicated for:
+> • Management of manifestations of psychotic disorders.
+> • Treatment of behavioral disorders in adults.
+
+Source: [FLUPHENAZINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00069653.PDF), section 1 INDICATIONS; DIN 00405345; product monograph date 2023-02-21; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-fluphenazine-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-fluphenazine-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for FLUPHENAZINE (DIN 00405345), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> FLUPHENAZINE (chlorhydrate de fluphénazine) est indiqué pour :
+> • la prise en charge des manifestations de troubles psychotiques.
+> • le traitement de troubles comportementaux chez les adultes.
+
+Source: [FLUPHENAZINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00069953.PDF), section 1 INDICATIONS (French product monograph); DIN 00405345; product monograph date 2023-02-21; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-fluphenazine-1 -->
+
 ## Safety Considerations
 
 **Contraindication-related conditions (from the TxGNN knowledge graph, not label text):**
@@ -149,6 +177,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Fluphenazine Hydrochoride (fluphenazine hydrochloride) prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=91b85b8d-4c10-4395-915e-272b81ef3b12) |
 | 2026-12-01 | „All three are valid single-ingredient authorizations.“ → „The DINs in the table above are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for FLUPHENAZINE added as a quotation | Added a sourced section | [FLUPHENAZINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00069653.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for FLUPHENAZINE added as a quotation | Added a sourced section | [FLUPHENAZINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00069953.PDF) |
 
 <!-- review:end log -->
 

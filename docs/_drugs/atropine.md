@@ -133,6 +133,34 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-atropine-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for ALCON ATROPINE (DIN 00035017), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> ALCON ATROPINE (atropine sulfate ophthalmic solution, BP) is a cycloplegic and mydriatic agent indicated for uveitis and refraction.
+> Geriatrics (> 65 years of age):
+> Elderly patients may be at a higher risk for undiagnosed glaucoma as well as atropine-induced psychotic reactions and behavioural disturbances.
+
+Source: [ALCON ATROPINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00065579.PDF), section 1 INDICATIONS; DIN 00035017; product monograph date 2022-03-30; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-atropine-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-atropine-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for ALCON ATROPINE (DIN 00035017), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> ALCON ATROPINE (solution ophtalmique de sulfate d’atropine, BP) est un agent cycloplégique et mydriatique indiqué pour le traitement de l’uvéite et pour l’examen de la réfraction.
+> Personnes âgées (> 65 ans) :
+> Les patients âgés peuvent être exposés à un risque accru de glaucome non diagnostiqué, ainsi qu’à des réactions psychotiques et à des troubles du comportement provoqués par l’atropine.
+
+Source: [ALCON ATROPINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00065580.PDF), section 1 INDICATIONS (French product monograph); DIN 00035017; product monograph date 2022-03-30; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-atropine-1 -->
+
 ## Safety Considerations
 
 **Drug Interactions:** The interaction screen returned 100 interacting drugs. Most of those listed are Moderate, and a few are Minor. The main ones are:
@@ -168,6 +196,8 @@ Below is the review log for this page: statements checked against official Healt
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-24 | Removed: "Eleven valid single-ingredient licences are on record" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for ALCON ATROPINE added as a quotation | Added a sourced section | [ALCON ATROPINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00065579.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for ALCON ATROPINE added as a quotation | Added a sourced section | [ALCON ATROPINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00065580.PDF) |
 
 <!-- review:end log -->
 

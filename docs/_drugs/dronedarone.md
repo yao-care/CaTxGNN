@@ -104,6 +104,32 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-dronedarone-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for MULTAQ (DIN 02330989), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> MULTAQ (dronedarone hydrochloride) is indicated for:
+> • the treatment of patients with paroxysmal or persistent atrial fibrillation (AF) who are in sinus rhythm or who are intended to be cardioverted, to reduce the risk of cardiovascular hospitalization due to atrial fibrillation (see 14 CLINICAL TRIALS). MULTAQ should only be prescribed after alternative treatment options have been considered.
+
+Source: [MULTAQ — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00077212.PDF), section 1 INDICATIONS; DIN 02330989; product monograph date 2024-10-01; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-dronedarone-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-dronedarone-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for MULTAQ (DIN 02330989), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> MULTAQ (chlorhydrate de dronédarone) est indiqué pour :
+> • le traitement des patients atteints de fibrillation auriculaire (FA) paroxystique ou persistante qui sont en rythme sinusal ou chez qui on a l’intention de procéder à une cardioversion, afin de réduire le risque d’hospitalisation pour cause d’affection cardiovasculaire attribuable à la fibrillation auriculaire (voir la section 14 ESSAIS CLINIQUES). MULTAQ ne doit être prescrit qu’après avoir envisagé les autres options thérapeutiques.
+
+Source: [MULTAQ — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00077830.PDF), section 1 INDICATIONS (French product monograph); DIN 02330989; product monograph date 2024-10-01; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-dronedarone-1 -->
+
 ## Safety Considerations
 
 - **Contraindication-related conditions (from the knowledge graph, not label text)**: long QT syndrome, familial long QT syndrome, torsades de pointes, liver failure, potassium deficiency disease, atrioventricular block, sick sinus syndrome, familial sick sinus syndrome.
@@ -132,11 +158,13 @@ The TxGNN score is high, but the supporting evidence is indirect: AF management 
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Multaq (dronedarone) prescribing information, Cardinal Health 107, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3bd4006a-8bad-4909-ac6d-b6d84390155c) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for MULTAQ added as a quotation | Added a sourced section | [MULTAQ — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00077212.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for MULTAQ added as a quotation | Added a sourced section | [MULTAQ — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00077830.PDF) |
 
 <!-- review:end log -->
 

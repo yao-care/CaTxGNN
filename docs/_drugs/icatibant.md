@@ -89,6 +89,32 @@ The DINs in the table above are single-ingredient products; the table shows the 
 
 <!-- review:end ca-lic-20261201s-icatibant-1 -->
 
+<!-- review:begin ca-lsmpc-20261225-icatibant-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for FIRAZYR (DIN 02425696), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> FIRAZYR (icatibant injection) is indicated for:
+> • the treatment of acute attacks of hereditary angioedema (HAE) in adults, adolescents and children aged 2 years and older with C1-esterase inhibitor deficiency.
+
+Source: [FIRAZYR — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00077521.PDF), section 1 INDICATIONS; DIN 02425696; product monograph date 2024-10-24; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-icatibant-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-icatibant-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for FIRAZYR (DIN 02425696), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> FIRAZYR (icatibant injectable) est indiqué pour :
+> • le traitement des crises aiguës d’angio-œdème héréditaire (AOH) chez l’adulte, l’adolescent et l’enfant de 2 ans et plus ayant un déficit en inhibiteur de la C1 estérase.
+
+Source: [FIRAZYR — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00077775.PDF), section 1 INDICATIONS (French product monograph); DIN 02425696; product monograph date 2024-10-24; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-icatibant-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 10 moderate-level interactions were identified, all with ACE inhibitors: benazepril, captopril, enalapril, perindopril, trandolapril, moexipril, lisinopril, quinapril, ramipril and fosinopril.
@@ -118,6 +144,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Firazyr (icatibant acetate) prescribing information, Takeda Pharmaceuticals America, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ed6657ca-ab68-477a-9968-e12dc928b540) |
 | 2026-12-01 | „Both licences are single-ingredient products and both are currently valid.“ → „The DINs in the table above are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for FIRAZYR added as a quotation | Added a sourced section | [FIRAZYR — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00077521.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for FIRAZYR added as a quotation | Added a sourced section | [FIRAZYR — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00077775.PDF) |
 
 <!-- review:end log -->
 

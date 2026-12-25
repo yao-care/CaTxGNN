@@ -94,6 +94,32 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-hydroxocobalamin-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for CYANOKIT (DIN 02375370), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Cyanokit contains hydroxocobalamin, an antidote indicated for the treatment of known or suspected cyanide poisoning.
+> Cyanokit is to be administered together with appropriate decontamination and supportive measures.
+
+Source: [CYANOKIT — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00043786.PDF), section 1 INDICATIONS; DIN 02375370; product monograph date 2018-02-01; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-hydroxocobalamin-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-hydroxocobalamin-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for CYANOKIT (DIN 02375370), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Cyanokit contient de l’hydroxocobalamine, un antidote indiqué pour le traitement d’une intoxication connu ou soupçonné au cyanure.
+> Cyanokit doit être administré en association aux mesures de décontamination et de soins appropriées.
+
+Source: [CYANOKIT — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00044340.PDF), section 1 INDICATIONS (French product monograph); DIN 02375370; product monograph date 2018-02-01; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-hydroxocobalamin-1 -->
+
 ## Safety Considerations
 
 - **Knowledge-graph contraindication signal**: The TxGNN knowledge graph links hydroxocobalamin to hypertensive disorder and hypertension as contraindications. This comes from graph edges, not label text. It is relevant because patients with portal hypertension are hemodynamically sensitive, and a blood pressure rise would be a concern.
@@ -128,11 +154,13 @@ The prediction rests on a TxGNN model (deep learning) score alone (Evidence Leve
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Cyanokit (hydroxocobalamin) prescribing information, BTG INTERNATIONAL INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d56fcc8d-bd64-46ab-b0c0-2124bd745a6b) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for CYANOKIT added as a quotation | Added a sourced section | [CYANOKIT — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00043786.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for CYANOKIT added as a quotation | Added a sourced section | [CYANOKIT — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00044340.PDF) |
 
 <!-- review:end log -->
 

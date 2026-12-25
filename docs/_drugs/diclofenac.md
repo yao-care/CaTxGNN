@@ -124,6 +124,34 @@ The product names suggest oral, topical gel and ophthalmic formulations are all 
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-diclofenac-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for VOLTAREN (DIN 00632724), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Pr
+> VOLTAREN® (diclofenac sodium suppositories) is indicated for:
+> • The symptomatic treatment of rheumatoid arthritis and osteoarthritis, including degenerative joint disease of the hip.
+
+Source: [VOLTAREN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00084503.PDF), section 1 INDICATIONS; DIN 00632724; product monograph date 2026-04-29; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-diclofenac-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-diclofenac-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for VOLTAREN (DIN 00632724), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Pr
+> VOLTARENMD (suppositoires de diclofénac sodique) est indiqué pour :
+>  le traitement symptomatique de la polyarthrite rhumatoïde et de l’arthrose, y compris de l’arthropathie dégénérative de la hanche.
+
+Source: [VOLTAREN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00084810.PDF), section 1 INDICATIONS (French product monograph); DIN 00632724; product monograph date 2026-04-29; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-diclofenac-1 -->
+
 ## Safety Considerations
 
 - **Disease-level cautions** (conditions in which diclofenac is flagged as contraindicated or to be avoided; these are not label text):
@@ -163,6 +191,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-05 | Removed: "Diclofenac has 20 valid single-ingredient authorizations in Canada and none are cancelled" | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Diclofenac Sodium Delayed Release (diclofenac sodium) prescribing information, Preferred Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=bc99e6af-7050-4653-a681-5b252305a970) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for VOLTAREN added as a quotation | Added a sourced section | [VOLTAREN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00084503.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for VOLTAREN added as a quotation | Added a sourced section | [VOLTAREN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00084810.PDF) |
 
 <!-- review:end log -->
 

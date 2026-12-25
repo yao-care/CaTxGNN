@@ -86,6 +86,32 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-lurbinectedin-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for ZEPZELCA (DIN 02520834), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> ZEPZELCA (lurbinectedin) is indicated:
+> o in combination with atezolizumab for the maintenance treatment of adult patients with extensive-stage small cell lung cancer (ES-SCLC), whose disease has not progressed following first-line induction therapy with atezolizumab, carboplatin and etoposide.
+
+Source: [ZEPZELCA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00085271.PDF), section 1 INDICATIONS; DIN 02520834; product monograph date 2026-06-29; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-lurbinectedin-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-lurbinectedin-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for ZEPZELCA (DIN 02520834), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> ZEPZELCA (lurbinectédine) est indiqué :
+> o en association avec l’atézolizumab pour le traitement d’entretien des patients adultes dont le cancer pulmonaire à petites cellules de stade étendu (CPPC SE) n’a pas progressé après un traitement d’induction de première ligne avec l’atézolizumab, le carboplatine et l’étoposide.
+
+Source: [ZEPZELCA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00085399.PDF), section 1 INDICATIONS (French product monograph); DIN 02520834; product monograph date 2026-06-29; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-lurbinectedin-1 -->
+
 ## Cytotoxicity
 
 Lurbinectedin is an antineoplastic agent that acts on DNA and transcription. Product-specific toxicity data were not available in the compiled data.
@@ -140,6 +166,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-05 | Removed: "Lurbinectedin is marketed in Canada as ZEPZELCA, but the data compiled for this report do not include an approved indication text" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Zepzelca (lurbinectedin) prescribing information, Jazz Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=632bb50c-3bcb-4c85-9056-fc33410550ae) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for ZEPZELCA added as a quotation | Added a sourced section | [ZEPZELCA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00085271.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for ZEPZELCA added as a quotation | Added a sourced section | [ZEPZELCA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00085399.PDF) |
 
 <!-- review:end log -->
 

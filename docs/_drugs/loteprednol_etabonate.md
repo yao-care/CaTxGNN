@@ -115,6 +115,32 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-loteprednol_etabonate-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for ALREX (DIN 02320924), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Alrex® (loteprednol etabonate) Ophthalmic Suspension is indicated for:
+> • temporary short-term relief of the signs and symptoms of seasonal allergic conjunctivitis
+
+Source: [ALREX — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00007116.PDF), section 1 INDICATIONS; DIN 02320924; product monograph date 2008-12-22; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-loteprednol_etabonate-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-loteprednol_etabonate-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for ALREX (DIN 02320924), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> La suspension ophtalmique Alrex® (étabonate de lotéprednol) est indiquée pour :
+>  le soulagement temporaire à court terme des signes et symptômes de conjonctivite allergique saisonnière
+
+Source: [ALREX — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00008204.PDF), section 1 INDICATIONS (French product monograph); DIN 02320924; product monograph date 2008-12-22; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-loteprednol_etabonate-1 -->
+
 ## Safety Considerations
 
 - **Disease-level cautions (from the knowledge graph, not label text)**: Ocular hypertension, glaucoma, herpes simplex virus keratitis, fungal eye infection, viral eye infection, ocular tuberculosis, and ophthalmic herpes zoster are flagged as contraindicated conditions. This matters because several predicted indications are infectious.
@@ -143,11 +169,13 @@ The prediction score is very high (0.9969), but the evidence level is L5. No tri
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Lotemax Sm (loteprednol etabonate) prescribing information, Bausch & Lomb Incorporated](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6f9477b5-699f-4d3b-b9a6-0cc238266237) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for ALREX added as a quotation | Added a sourced section | [ALREX — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00007116.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for ALREX added as a quotation | Added a sourced section | [ALREX — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00008204.PDF) |
 
 <!-- review:end log -->
 

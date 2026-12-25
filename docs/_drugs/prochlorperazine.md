@@ -96,6 +96,32 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-prochlorperazine-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for ODAN-PROCHLORPERAZINE (DIN 00789720), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> In the management of manifestations of psychotic disorders such as agitation, confusion, delusion, tension and anxiety.
+> Prochlorperazine is also effective in controlling nausea and vomiting due to stimulation of the chemoreceptor trigger zone (CTZ).
+
+Source: [ODAN-PROCHLORPERAZINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00072556.PDF), section 1 INDICATIONS; DIN 00789720; product monograph date 2023-09-20; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-prochlorperazine-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-prochlorperazine-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for ODAN-PROCHLORPERAZINE (DIN 00789720), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Pour le traitement des manifestations des troubles psychotiques, comme l'agitation, la confusion, les illusions, la tension et l'anxiété.
+> La prochlorpérazine est également efficace pour le traitement des nausées et des vomissements provoqués par la stimulation de la zone de déclenchement des chimiorécepteurs.
+
+Source: [ODAN-PROCHLORPERAZINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00082864.PDF), section 1 INDICATIONS (French product monograph); DIN 00789720; product monograph date 2023-09-20; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-prochlorperazine-1 -->
+
 ## Safety Considerations
 
 **Contraindications flagged in the knowledge graph** (these come from knowledge-graph drug-disease edges, not from package insert text):
@@ -128,11 +154,13 @@ The top prediction, retinal dystrophy, is a purely computational result with no 
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL728 (prochlorperazine): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL728) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for ODAN-PROCHLORPERAZINE added as a quotation | Added a sourced section | [ODAN-PROCHLORPERAZINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00072556.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for ODAN-PROCHLORPERAZINE added as a quotation | Added a sourced section | [ODAN-PROCHLORPERAZINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00082864.PDF) |
 
 <!-- review:end log -->
 

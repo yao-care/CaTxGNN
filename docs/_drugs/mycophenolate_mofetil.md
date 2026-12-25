@@ -130,6 +130,33 @@ The licences also cover generic products (Sandoz, Teva, ACH, JAMP, Mar and other
 
 <!-- review:end ca-lic-20261124b-mycophenolate_mofetil-1 -->
 
+<!-- review:begin ca-lsmpc-20261225-mycophenolate_mofetil-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for CELLCEPT (DIN 02192748), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> CellCept® (mycophenolate mofetil) is indicated for:
+> Adults
+> • The prophylaxis of organ rejection in patients receiving allogeneic renal, cardiac or hepatic transplants. CellCept should be used concomitantly with cyclosporine and corticosteroids.
+> • CellCept i.v. (mycophenolate mofetil hydrochloride for intravenous infusion) is an alternative dosage form to CellCept capsules, tablets and oral suspension. CellCept i.v. should be administered within 24 hours following transplantation. CellCept i.v. can be administered for up to 14 days;
+
+Source: [CELLCEPT — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00083512.PDF), section 1 INDICATIONS; DIN 02192748; product monograph date 2026-11-09; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-mycophenolate_mofetil-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-mycophenolate_mofetil-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for CELLCEPT (DIN 02192748), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> CellCept® (mofétilmycophénolate) est indiqué dans :
+
+Source: [CELLCEPT — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086893.PDF), section 1 INDICATIONS (French product monograph); DIN 02192748; product monograph date 2026-11-09; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-mycophenolate_mofetil-1 -->
+
 ## Cytotoxicity
 
 MMF is not a conventional anticancer drug, but it is an antiproliferative immunosuppressant, so the relevant haematological risks are summarised below.
@@ -183,6 +210,8 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-11-19 | "Detailed mechanism-of-action data for MMF were not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Myhibbin (mycophenolate mofetil) prescribing information, Azurity Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d9af72d6-7b3e-4c08-94b9-1d8b499cb7f9) |
 | 2026-11-24 | Reworded: "The remaining 10 licences cover generic products" | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 | 2026-11-25 | Corrected: "Health Canada lists 15 valid single-ingredient licences." | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for CELLCEPT added as a quotation | Added a sourced section | [CELLCEPT — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00083512.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for CELLCEPT added as a quotation | Added a sourced section | [CELLCEPT — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086893.PDF) |
 
 <!-- review:end log -->
 

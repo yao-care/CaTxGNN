@@ -107,6 +107,30 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- review:end ca-lic-20261124b-thiamine-1 -->
 
+<!-- review:begin ca-lsmpc-20261225-thiamine-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for THIAMINE HYDROCHLORIDE INJECTION USP (DIN 02193221), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Prophylaxis and treatment of thiamine deficiency including beri-beri and Wernicke's encephalopathy.
+
+Source: [THIAMINE HYDROCHLORIDE INJECTION USP — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00087121.PDF), section 1 INDICATIONS; DIN 02193221; product monograph date 2026-12-16; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-thiamine-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-thiamine-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for THIAMINE HYDROCHLORIDE INJECTION USP (DIN 02193221), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Prophylaxie et traitement des carences en thiamine dont le béribéri et l’encéphalopathie de Wernicke.
+
+Source: [THIAMINE HYDROCHLORIDE INJECTION USP — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00087122.PDF), section 1 INDICATIONS (French product monograph); DIN 02193221; product monograph date 2026-12-16; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-thiamine-1 -->
+
 ## Safety Considerations
 
 Please refer to the package insert for safety information.
@@ -134,6 +158,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-24 | Removed: "single-ingredient"; revised 2026-11-24 to remove the DIN count and the reference to the earlier licence table | Corrected (revised 2026-11-24; earlier version kept in the record) | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 | 2026-11-24 | Removed: "The remaining four licences (PREGVIT FOLIC 5, PREGNANCY MULTIVITAMIN, PREGVIT, PREGNANCY MULTIVITAMIN FOLIC 5) are also valid and have no recorded indication text." | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for THIAMINE HYDROCHLORIDE INJECTION USP added as a quotation | Added a sourced section | [THIAMINE HYDROCHLORIDE INJECTION USP — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00087121.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for THIAMINE HYDROCHLORIDE INJECTION USP added as a quotation | Added a sourced section | [THIAMINE HYDROCHLORIDE INJECTION USP — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00087122.PDF) |
 
 <!-- review:end log -->
 

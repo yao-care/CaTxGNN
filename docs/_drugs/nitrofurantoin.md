@@ -121,6 +121,32 @@ The DINs in the table above are single-ingredient products; the table shows the 
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-nitrofurantoin-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for NITROFURANTOIN (DIN 00312738), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> NITROFURANTOIN (Nitrofurantoin Tablets) is indicated for:
+> • The treatment of pyelonephritis, pyelitis, and cystitis when due to susceptible organisms.
+
+Source: [NITROFURANTOIN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086495.PDF), section 1 INDICATIONS; DIN 00312738; product monograph date 2026-10-19; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-nitrofurantoin-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-nitrofurantoin-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for NITROFURANTOIN (DIN 00312738), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> NITROFURANTOIN (Comprimés de nitrofurantoïne) est indiqué pour :
+> • Le traitement de la pyélonéphrite, la pyélite et la cystite lorsqu’elles sont causées par des souches sensibles de micro-organismes.
+
+Source: [NITROFURANTOIN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086670.PDF), section 1 INDICATIONS (French product monograph); DIN 00312738; product monograph date 2026-10-19; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-nitrofurantoin-1 -->
+
 ## Safety Considerations
 
 - **Knowledge-graph contraindication signals** (not label text): diabetes mellitus and diabetic ketoacidosis, anuria, impaired renal function, peripheral neuropathy and other peripheral nervous system disease, interstitial lung disease, pulmonary fibrosis, G6PD deficiency, drug-induced liver injury, hepatitis, obstructive jaundice and biliary tract disease, *Clostridium difficile* colitis, vitamin B12 and other B-vitamin deficiencies (including beriberi and ariboflavinosis), optic neuritis, cystinuria, galactosemia, glycogen storage disease, and perinatal necrotizing enterocolitis.
@@ -156,6 +182,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: nitrofurantoin prescribing information, Somerset Therapeutics, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=dd99ba40-edff-47c3-9ee4-7e5b7774e5b5) |
 | 2026-12-01 | „All 9 licences are valid single-ingredient products.“ → „The DINs in the table above are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for NITROFURANTOIN added as a quotation | Added a sourced section | [NITROFURANTOIN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086495.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for NITROFURANTOIN added as a quotation | Added a sourced section | [NITROFURANTOIN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086670.PDF) |
 
 <!-- review:end log -->
 

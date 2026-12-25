@@ -83,6 +83,32 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-anidulafungin-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for ERAXIS (DIN 02330695), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> ERAXIS (anidulafungin) is indicated for:
+> • treatment of invasive candidiasis/candidemia in non-neutropenic adult and pediatric patients one month and older (see 14 CLINICAL TRIALS)
+
+Source: [ERAXIS — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00070611.PDF), section 1 INDICATIONS; DIN 02330695; product monograph date 2023-05-08; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-anidulafungin-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-anidulafungin-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for ERAXIS (DIN 02330695), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> ERAXIS (anidulafungine) est indiqué pour :
+>  le traitement des candidoses invasives et de la candidémie chez les adultes non neutropéniques et chez les enfants à partir de un mois (voir 14 ÉTUDES CLINIQUES)
+
+Source: [ERAXIS — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00070986.PDF), section 1 INDICATIONS (French product monograph); DIN 02330695; product monograph date 2023-05-08; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-anidulafungin-1 -->
+
 ## Safety Considerations
 
 - **Knowledge-graph contraindication signals:** liver disease and gallbladder disease. These come from drug-disease relationships in the knowledge graph, not from product label text, and should be checked against the package insert.
@@ -91,6 +117,19 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 Please refer to the package insert for full warnings and contraindications.
 
 ---
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for ERAXIS added as a quotation | Added a sourced section | [ERAXIS — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00070611.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for ERAXIS added as a quotation | Added a sourced section | [ERAXIS — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00070986.PDF) |
+
+<!-- review:end log -->
 
 ## Disclaimer
 

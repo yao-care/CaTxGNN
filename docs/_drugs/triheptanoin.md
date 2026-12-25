@@ -118,6 +118,30 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-triheptanoin-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for DOJOLVI (DIN 02512556), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> DOJOLVITM (triheptanoin) is indicated as a source of calories and fatty acids for the treatment of adult and pediatric patients with long-chain fatty acid oxidation disorders (LC-FAOD).
+
+Source: [DOJOLVI — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00060022.PDF), section 1 INDICATIONS; DIN 02512556; product monograph date 2021-02-12; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-triheptanoin-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-triheptanoin-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for DOJOLVI (DIN 02512556), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> DOJOLVIMC (triheptanoïne) est indiqué comme source de calories et d’acides gras pour le traitement des adultes et des enfants atteints de troubles d’oxydation des acides gras à longue chaîne (TOAG-LC).
+
+Source: [DOJOLVI — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00061508.PDF), section 1 INDICATIONS (French product monograph); DIN 02512556; product monograph date 2021-02-12; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-triheptanoin-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: One interaction was identified in the compiled data: **Orlistat** (Major severity, DDInter). Orlistat reduces fat absorption, so it may interfere with absorption of a triglyceride product. Co-administration should be avoided or reviewed carefully.
@@ -152,6 +176,8 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Dojolvi (triheptanoin) prescribing information, Ultragenyx Pharmaceutical Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4cfeb8bd-143e-4dd7-bc34-b0bcda02460d) |
 | 2026-12-01 | „Triheptanoin is a medium odd-chain triglyceride (C7) that supplies heptanoate as an energ…“ → „Triheptanoin is a medium odd-chain triglyceride (C7) that supplies heptanoate as an energ…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 | 2026-12-01 | „It is marketed for long-chain fatty acid oxidation disorders, where cells have difficulty…“ → „It is used for long-chain fatty acid oxidation disorders, where cells have difficulty pro…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for DOJOLVI added as a quotation | Added a sourced section | [DOJOLVI — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00060022.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for DOJOLVI added as a quotation | Added a sourced section | [DOJOLVI — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00061508.PDF) |
 
 <!-- review:end log -->
 

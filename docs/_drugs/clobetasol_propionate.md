@@ -144,6 +144,32 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-clobetasol_propionate-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for TEVA-CLOBETASOL (DIN 01910272), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> TEVA-CLOBETASOL (clobetasol 17-propionate 0.05%): Cream and Ointment: For the topical therapy of recalcitrant corticosteroid-responsive dermatoses, including severe cases of psoriasis (excluding widespread plaque psoriasis) and eczematous dermatitis.
+> Scalp lotion: Application is indicated for the topical treatment of recalcitrant corticosteroid-responsive dermatoses of the scalp, including recalcitrant cases of psoriasis and seborrheic dermatitis.
+
+Source: [TEVA-CLOBETASOL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00042697.PDF), section 1 INDICATIONS; DIN 01910272; product monograph date 2017-12-18; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-clobetasol_propionate-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-clobetasol_propionate-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for TEVA-CLOBETASOL (DIN 01910272), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> TEVA-CLOBETASOL (17-propionate de clobétasol à 0,05 %) – Crème et onguent :
+> Traitement topique des dermatoses rebelles répondant aux corticostéroïdes, incluant les cas graves de psoriasis (mais non de psoriasis en plaques étendu) et d’eczéma.
+
+Source: [TEVA-CLOBETASOL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00042698.PDF), section 1 INDICATIONS (French product monograph); DIN 01910272; product monograph date 2017-12-18; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-clobetasol_propionate-1 -->
+
 ## Safety Considerations
 
 **Contraindication-related disease associations (from the knowledge graph, not label text):** hyperglycaemia, adrenocortical insufficiency, Addison disease, diabetes mellitus, diabetic ketoacidosis, folliculitis, seborrheic dermatitis, glaucoma, skin atrophy, peripheral vascular disease, intermittent claudication, and peripheral arterial disease.
@@ -191,6 +217,8 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-11-05 | Removed: "Twenty valid single-ingredient licences are held; the first five are shown" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Clobetasol Propionate (Emollient) (clobetasol propionate) prescribing information, The J. Molner Company LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=26ccb1d8-c466-e238-e063-6394a90a0069) |
 | 2026-12-01 | „Clobetasol is already marketed in Canada in 20 products.“ → „Clobetasol is already listed in the Health Canada Drug Product Database (DPD).“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for TEVA-CLOBETASOL added as a quotation | Added a sourced section | [TEVA-CLOBETASOL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00042697.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for TEVA-CLOBETASOL added as a quotation | Added a sourced section | [TEVA-CLOBETASOL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00042698.PDF) |
 
 <!-- review:end log -->
 

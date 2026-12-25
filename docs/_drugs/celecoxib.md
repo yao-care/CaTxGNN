@@ -125,6 +125,36 @@ The DINs in the table above are single-ingredient products; the table shows the 
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-celecoxib-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for CELEBREX (DIN 02239942), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> CELEBREX (celecoxib capsules) is indicated for relief of symptoms associated with:
+> • Osteoarthritis,
+> • Adult Rheumatoid Arthritis, and
+> • Ankylosing Spondylitis
+
+Source: [CELEBREX — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00080998.PDF), section 1 INDICATIONS; DIN 02239942; product monograph date 2025-07-09; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-celecoxib-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-celecoxib-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for CELEBREX (DIN 02239942), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> CELEBREX (capsules de célécoxib) est indiqué pour soulager les symptômes associés à :
+> • l’arthrose;
+> • la polyarthrite rhumatoïde chez l’adulte;
+> • la spondylarthrite ankylosante.
+
+Source: [CELEBREX — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00082350.PDF), section 1 INDICATIONS (French product monograph); DIN 02239942; product monograph date 2025-07-09; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-celecoxib-1 -->
+
 ## Safety Considerations
 
 - **Disease associations flagged as contraindicated or to be used with caution** (from disease associations in the data, not label text):
@@ -167,6 +197,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Vyscoxa (celecoxib) prescribing information, Carwin Pharmaceutical Associates, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5094d47e-f791-4190-9397-b7500143a74d) |
 | 2026-12-01 | „All 20 authorizations are single-ingredient products and currently valid. None are cancel…“ → „The DINs in the table above are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for CELEBREX added as a quotation | Added a sourced section | [CELEBREX — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00080998.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for CELEBREX added as a quotation | Added a sourced section | [CELEBREX — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00082350.PDF) |
 
 <!-- review:end log -->
 

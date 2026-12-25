@@ -122,6 +122,30 @@ The table above lists each DIN with its current status in the DPD.
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-tenofovir_alafenamide-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for VEMLIDY (DIN 02464241), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> VEMLIDY is indicated for the treatment of chronic hepatitis B in adults with compensated liver disease (see WARNINGS AND PRECAUTIONS).
+
+Source: [VEMLIDY — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00058101.PDF), section 1 INDICATIONS; DIN 02464241; product monograph date 2020-08-20; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-tenofovir_alafenamide-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-tenofovir_alafenamide-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for VEMLIDY (DIN 02464241), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> VEMLIDY est indiqué pour le traitement d’une infection chronique par le virus de l’hépatite B chez les adultes présentant une maladie hépatique compensée (voir MISES EN GARDE ET PRÉCAUTIONS).
+
+Source: [VEMLIDY — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00072604.PDF), section 1 INDICATIONS (French product monograph); DIN 02464241; product monograph date 2020-08-20; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-tenofovir_alafenamide-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: The interaction query completed with one pharmacology entry. TAF is listed as a ligand of the bitter taste receptor TAS2R39. This is a target association, not a clinically established drug interaction.
@@ -154,6 +178,8 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available from the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Vemlidy (tenofovir alafenamide) prescribing information, Gilead Sciences, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=72e6b33c-0351-4070-9172-eeaa186c01d2) |
 | 2026-11-24 | Removed: "Two more authorizations are valid: GENVOYA (02449498) and SYMTUZA (02473720)." | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 | 2026-12-01 | „All 7 are currently valid.“ → „The table above lists each DIN with its current status in the DPD.“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for VEMLIDY added as a quotation | Added a sourced section | [VEMLIDY — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00058101.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for VEMLIDY added as a quotation | Added a sourced section | [VEMLIDY — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00072604.PDF) |
 
 <!-- review:end log -->
 

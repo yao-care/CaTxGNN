@@ -113,6 +113,44 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-ifosfamide-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for IFEX (DIN 02241356), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> IFEX (ifosfamide) is indicated for:
+> • Soft Tissue Sarcoma
+> • first-line single agent therapy
+> • second-line single agent therapy in patients who have failed to respond or who have relapsed on other chemotherapeutic regimens.
+> • Pancreatic Carcinoma
+> • second-line single agent therapy in patients who have failed to respond or who have relapsed on other chemotherapeutic regimens.
+> • Cervical Carcinoma
+> • as a single agent or in combination with Cisplatin and Bleomycin in advanced or recurrent disease.
+
+Source: [IFEX — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00077700.PDF), section 1 INDICATIONS; DIN 02241356; product monograph date 2024-11-12; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-ifosfamide-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-ifosfamide-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for IFEX (DIN 02241356), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> IFEX (ifosfamide) est indiqué pour :
+> • Sarcome des tissus mous
+> • monothérapie de première intention;
+> • monothérapie de deuxième intention dans les cas d’échec thérapeutique ou de rechute après d’autres chimiothérapies.
+> • Cancer du pancréas
+> • monothérapie de deuxième intention dans les cas d’échec thérapeutique ou de rechute après d’autres chimiothérapies.
+> • Cancer du col de l’utérus
+> • monothérapie ou traitement d’association avec le cisplatine et la bléomycine, en cas de maladie avancée ou récurrente.
+
+Source: [IFEX — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00077961.PDF), section 1 INDICATIONS (French product monograph); DIN 02241356; product monograph date 2024-11-12; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-ifosfamide-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -158,11 +196,13 @@ Health Canada package insert warnings and contraindications were not captured in
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data are not available in the compiled drug record, but t" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Ifex (ifosfamide) prescribing information, Baxter Healthcare Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b7241707-7538-4d1a-91e7-3a25a91e0b9a) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for IFEX added as a quotation | Added a sourced section | [IFEX — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00077700.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for IFEX added as a quotation | Added a sourced section | [IFEX — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00077961.PDF) |
 
 <!-- review:end log -->
 

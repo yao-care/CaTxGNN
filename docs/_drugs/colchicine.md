@@ -88,6 +88,30 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-colchicine-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for COLCHICINE TAB 0.6MG (DIN 00572349), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Gout: prophylaxis and treatment of gout flares in adults. Colchicine is effective in relieving the pain of acute attacks, especially if therapy is begun early in the attack and in adequate dosage. Many therapists use colchicine as interval therapy to prevent acute attacks of gout.
+
+Source: [COLCHICINE TAB 0.6MG — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00034804.PDF), section 1 INDICATIONS; DIN 00572349; product monograph date 2016-05-04; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-colchicine-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-colchicine-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for MYINFLA (DIN 02519380), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> MYINFLA (comprimés de colchicine à libération prolongée) est indiqué pour la réduction des événements athérothrombotiques, en appoint aux traitements standard, y compris les traitements par des médicaments abaissant le taux de C-LDL et par des antithrombotiques, chez les patients adultes qui ont une maladie coronarienne préexistante.
+
+Source: [MYINFLA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00062604.PDF), section 1 INDICATIONS (French product monograph); DIN 02519380; product monograph date 2021-08-20; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-colchicine-1 -->
+
 ## Safety Considerations
 
 Safety information comes from the drug-disease contraindication links in the knowledge graph, not from the package insert. It should be confirmed against the Health Canada label.
@@ -121,11 +145,13 @@ The prediction has no clinical trial support, and the only two papers are in vit
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Mitigare (colchicine) prescribing information, Hikma Specialty USA Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=cb5f9d85-6b81-49f8-bcd6-17b7bfbc10f2) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for COLCHICINE TAB 0.6MG added as a quotation | Added a sourced section | [COLCHICINE TAB 0.6MG — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00034804.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for MYINFLA added as a quotation | Added a sourced section | [MYINFLA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00062604.PDF) |
 
 <!-- review:end log -->
 

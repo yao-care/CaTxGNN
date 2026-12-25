@@ -82,6 +82,34 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-avatrombopag-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for DOPTELET (DIN 02542706), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> DOPTELET (avatrombopag) is indicated for:
+> • the treatment of severe thrombocytopenia in adult patients with chronic liver disease (CLD) who are scheduled to undergo an invasive procedure.
+> • the treatment of thrombocytopenia in adult patients with chronic immune thrombocytopenia (ITP) who have had an insufficient response to a previous treatment.
+
+Source: [DOPTELET — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00076787.PDF), section 1 INDICATIONS; DIN 02542706; product monograph date 2024-08-22; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-avatrombopag-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-avatrombopag-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for DOPTELET (DIN 02542706), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> DOPTELET (avatrombopag) est indiqué pour :
+> • le traitement de la thrombocytopénie grave chez les patients adultes atteints d'une maladie hépatique chronique (MHC) et ayant une intervention invasive planifiée.
+> • le traitement de la thrombocytopénie chez les patients adultes atteints d'une thrombocytopénie immunitaire (TPI) chronique et ayant répondu de manière insuffisante au traitement précédent.
+
+Source: [DOPTELET — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00077019.PDF), section 1 INDICATIONS (French product monograph); DIN 02542706; product monograph date 2024-08-22; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-avatrombopag-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 52 interactions were found in the interaction database. Examples of those rated **Major**: fosphenytoin, carbamazepine, carfilzomib, dabrafenib, enzalutamide, fluconazole and imatinib. Examples rated **Moderate**: clarithromycin, nitisinone, cobicistat, fosamprenavir, gemfibrozil, fenofibrate, apalutamide, atazanavir, amprenavir, boceprevir, ceritinib, delavirdine and idelalisib.
@@ -106,11 +134,13 @@ The prediction is supported only by the model score, with no clinical trials or 
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL2103883 (avatrombopag): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2103883) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for DOPTELET added as a quotation | Added a sourced section | [DOPTELET — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00076787.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for DOPTELET added as a quotation | Added a sourced section | [DOPTELET — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00077019.PDF) |
 
 <!-- review:end log -->
 

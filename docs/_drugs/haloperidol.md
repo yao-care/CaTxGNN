@@ -116,6 +116,30 @@ The licences also include other haloperidol injection products and a long-acting
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-haloperidol-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for HALOPERIDOL INJ 5MG/ML USP (DIN 00808652), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Haloperidol Injection USP (intramuscular) is indicated for the rapid control of the acute manifestations of schizophrenia and manic states. It may also be of value in the management of aggressive and agitated behaviour in patients with chronic brain syndrome and mental retardation and in the symptomatic control of Gilles de la Tourette's syndrome.
+
+Source: [HALOPERIDOL INJ 5MG/ML USP — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00022709.PDF), section 1 INDICATIONS; DIN 00808652; product monograph date 2013-11-13; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-haloperidol-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-haloperidol-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for HALOPERIDOL INJ 5MG/ML USP (DIN 00808652), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Halopéridol injection USP (intramusculaire) est indiqué dans le traitement rapide des manifestations aiguës de schizophrénie et d’états maniaques. Il peut être utile dans le contrôle du comportement agressif et agité chez les malades atteints d'un syndrome cérébral chronique, d'arriération mentale et dans le traitement symptomatique du syndrome de Gilles de la Tourette.
+
+Source: [HALOPERIDOL INJ 5MG/ML USP — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00022726.PDF), section 1 INDICATIONS (French product monograph); DIN 00808652; product monograph date 2013-11-13; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-haloperidol-1 -->
+
 ## Safety Considerations
 
 Label-based warnings and contraindications were not available in the data compiled for this report. Please refer to the package insert for these.
@@ -155,6 +179,8 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-11-20 | "Detailed mechanism of action data was not available in the data compiled for this report, so this description rests on the drug's well-established pharmacology" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-11-20; earlier version kept in the record) | [DailyMed: haloperidol decanoate prescribing information, BluePoint Laboratories](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3d011250-a517-4c27-8ce3-d59d441ea61c) |
 | 2026-11-24 | Reworded: "The remaining four include other haloperidol injection products" | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 | 2026-12-01 | „Nine valid single-ingredient authorizations exist in Canada.“ → „The DINs in the table below are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for HALOPERIDOL INJ 5MG/ML USP added as a quotation | Added a sourced section | [HALOPERIDOL INJ 5MG/ML USP — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00022709.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for HALOPERIDOL INJ 5MG/ML USP added as a quotation | Added a sourced section | [HALOPERIDOL INJ 5MG/ML USP — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00022726.PDF) |
 
 <!-- review:end log -->
 

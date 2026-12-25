@@ -82,6 +82,30 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-polatuzumab_vedotin-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for POLIVY (DIN 02499614), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> POLIVY® (polatuzumab vedotin for injection) in combination with rituximab, cyclophosphamide, doxorubicin, and prednisone (R-CHP) is indicated for the treatment of adult patients with previously untreated large B-cell lymphoma (LBCL), including diffuse large B-cell lymphoma (DLBCL) not otherwise specified (NOS), high grade B-cell lymphoma, Epstein-Barr virus- positive (EBV+) DLBCL NOS, and T-cell/histiocyte rich LBCL.
+
+Source: [POLIVY — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00083996.PDF), section 1 INDICATIONS; DIN 02499614; product monograph date 2026-03-25; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-polatuzumab_vedotin-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-polatuzumab_vedotin-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for POLIVY (DIN 02499614), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> POLIVY® (polatuzumab védotine pour injection) est indiqué, en association avec le rituximab, le cyclophosphamide, la doxorubicine et la prednisone (R-CHP), pour le traitement des patients adultes atteints d’un lymphome à grandes cellules B (LGCB) n’ayant jamais été traité, y compris le lymphome diffus à grandes cellules B (LDGCB) sans autre indication (SAI), le lymphome à cellules B de haut grade, le LDGCB positif pour le virus d’Epstein-Barr (EBV+) SAI et le LGCB riche en cellules T/histiocytes.
+
+Source: [POLIVY — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00084284.PDF), section 1 INDICATIONS (French product monograph); DIN 02499614; product monograph date 2026-03-25; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-polatuzumab_vedotin-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -118,11 +142,13 @@ The prediction has no supporting clinical trials or publications (Evidence Level
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Polivy (polatuzumab vedotin) prescribing information, Genentech, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=20a16ab2-f338-4abb-9dcd-254bd949a2bc) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for POLIVY added as a quotation | Added a sourced section | [POLIVY — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00083996.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for POLIVY added as a quotation | Added a sourced section | [POLIVY — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00084284.PDF) |
 
 <!-- review:end log -->
 

@@ -124,6 +124,34 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 Other licences include AA-IPRAVENT, IPRAVENT, TEVA-COMBO STERINEBS and an ipratropium/salbutamol inhalation solution. Several of these are combination-type products registered as single entries.
 
+<!-- review:begin ca-lsmpc-20261225-ipratropium-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for AA-IPRAVENT (DIN 02126222), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> AA-IPRAVENT (ipratropium bromide inhalation solution) is indicated for:
+> • the treatment of bronchospasm associated with acute exacerbations of chronic obstructive pulmonary disease (COPD), including chronic bronchitis and emphysema.
+> • the treatment of bronchospasm associated with acute severe exacerbations of bronchial asthma when used in conjunction with a beta2 adrenergic agonist such as salbutamol.
+
+Source: [AA-IPRAVENT — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00072339.PDF), section 1 INDICATIONS; DIN 02126222; product monograph date 2023-09-05; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-ipratropium-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-ipratropium-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for AA-IPRAVENT (DIN 02126222), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> AA-IPRAVENT (solution de bromure d’ipratropium pour inhalation) est indiqué pour les cas suivants :
+> • le traitement du bronchospasme associé aux exacerbations aiguës de la maladie pulmonaire obstructive chronique (MPOC), notamment la bronchite chronique et l’emphysème;
+> • le traitement du bronchospasme associé aux exacerbations aiguës graves d’asthme bronchique, lorsqu’elle est utilisée en association avec un agoniste des récepteurs β2- adrénergiques (comme le salbutamol).
+
+Source: [AA-IPRAVENT — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00073598.PDF), section 1 INDICATIONS (French product monograph); DIN 02126222; product monograph date 2023-09-05; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-ipratropium-1 -->
+
 ## Safety Considerations
 
 - **Disease contraindication signals (knowledge graph, not label text):** The graph links ipratropium to caution in angle-closure glaucoma, benign prostatic hyperplasia and bladder neck obstruction, which fit anticholinergic effects. It also lists cardiovascular conditions (hypertension, long QT syndrome, myocardial ischaemia, coronary artery disease, sudden cardiac arrest, heart conduction disease), diabetes and diabetic ketoacidosis, hyperthyroidism, epilepsy, potassium deficiency and metabolic acidosis. Some of these probably reflect the salbutamol component of combination products. They should be confirmed against the approved labelling.
@@ -169,6 +197,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-24 | Removed: "single-ingredient"; revised 2026-11-24 to remove the DIN count and the reference to the earlier licence table | Corrected (revised 2026-11-24; earlier version kept in the record) | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 | 2026-11-19 | "Detailed mechanism-of-action data was not available in the data compiled for this report, but t" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Atrovent Hfa (ipratropium bromide) prescribing information, Boehringer Ingelheim Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=170e98ef-5560-4068-be7d-e649068eb884) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for AA-IPRAVENT added as a quotation | Added a sourced section | [AA-IPRAVENT — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00072339.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for AA-IPRAVENT added as a quotation | Added a sourced section | [AA-IPRAVENT — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00073598.PDF) |
 
 <!-- review:end log -->
 

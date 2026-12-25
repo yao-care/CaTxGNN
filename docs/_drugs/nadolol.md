@@ -115,6 +115,32 @@ The DINs in the table above are single-ingredient products; the table shows the 
 
 <!-- review:end ca-lic-20261201s-nadolol-1 -->
 
+<!-- review:begin ca-lsmpc-20261225-nadolol-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for APO-NADOLOL (DIN 00782467), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Angina:
+> APO-NADOLOL (nadolol) is indicated for prophylaxis of angina pectoris.
+
+Source: [APO-NADOLOL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00057965.PDF), section 1 INDICATIONS; DIN 00782467; product monograph date 2020-08-27; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-nadolol-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-nadolol-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for APO-NADOLOL (DIN 00782467), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Angine de poitrine
+> APO-NADOLOL (nadolol) est indiqué dans le traitement prophylactique de l’angine de poitrine.
+
+Source: [APO-NADOLOL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00058669.PDF), section 1 INDICATIONS (French product monograph); DIN 00782467; product monograph date 2020-08-27; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-nadolol-1 -->
+
 ## Safety Considerations
 
 - **Contraindication-related conditions (from the knowledge graph, not label text):** anxiety and neurotic disorders, dysthymic disorder, kidney disease, anuria, liver disease, hepatic coma and encephalopathy, pancreatitis, gallbladder disease, systemic lupus erythematosus, diabetes mellitus and diabetic ketoacidosis, gout and hyperuricaemia, hyperparathyroidism, hypercalcaemia, nephrocalcinosis, potassium deficiency, phosphorus metabolism disease, myasthenia gravis and other neuromuscular junction disease, atrioventricular block, pulmonary emphysema, and bronchial disease.
@@ -150,6 +176,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: nadolol prescribing information, BluePoint Laboratories](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f11553f1-18ec-41b0-a7ad-1c9f21ef2c9f) |
 | 2026-12-01 | „All 5 licences are valid single-ingredient products.“ → „The DINs in the table above are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for APO-NADOLOL added as a quotation | Added a sourced section | [APO-NADOLOL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00057965.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for APO-NADOLOL added as a quotation | Added a sourced section | [APO-NADOLOL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00058669.PDF) |
 
 <!-- review:end log -->
 

@@ -106,6 +106,31 @@ The DINs in the table above are single-ingredient products; the table shows the 
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-tetrabenazine-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for NITOMAN (DIN 02199270), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> NITOMAN (tetrabenazine) has been found useful in the treatment of hyperkinetic movement disorders such as Huntington’s chorea, hemiballismus, senile chorea, tic and Gille’s de la Tourette’s syndrome and tardive dyskinesia.
+
+Source: [NITOMAN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00058267.PDF), section 1 INDICATIONS; DIN 02199270; product monograph date 2020-10-01; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-tetrabenazine-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-tetrabenazine-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for NITOMAN (DIN 02199270), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> NITOMAN (tétrabénazine) s’est révélé efficace dans le traitement des troubles hyperkinetiques tels que la chorée de Huntington, l’hémiballisme, la chorée sénile, les tics, le syndrome de Gilles de la Tourette et la dyskinesie tardive.
+> La tetrabenazine n’est pas indiquee dans le traitement des mouvements dyskinetiques/choreiques induits par la levodopa (voir MISES EN GARDE).
+
+Source: [NITOMAN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00058268.PDF), section 1 INDICATIONS (French product monograph); DIN 02199270; product monograph date 2020-10-01; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-tetrabenazine-1 -->
+
 ## Safety Considerations
 
 - **Contraindications (TxGNN model output, not label text)**: The TxGNN model (deep learning) links tetrabenazine with contraindications in the following conditions. These links may reflect similarities the model learned between related diseases, not biological evidence:
@@ -148,6 +173,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Xenazine (tetrabenazine) prescribing information, Lundbeck Pharmaceuticals LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ac768bab-8afa-4446-bc7f-caeeffec0cda) |
 | 2026-12-01 | „All three products are valid single-ingredient authorizations; none is cancelled.“ → „The DINs in the table above are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for NITOMAN added as a quotation | Added a sourced section | [NITOMAN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00058267.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for NITOMAN added as a quotation | Added a sourced section | [NITOMAN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00058268.PDF) |
 
 <!-- review:end log -->
 

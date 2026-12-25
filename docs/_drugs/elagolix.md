@@ -100,6 +100,30 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-elagolix-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for ORILISSA (DIN 02481332), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> ORILISSA (elagolix) is indicated for the treatment of moderate to severe pain associated with endometriosis.
+
+Source: [ORILISSA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00075728.PDF), section 1 INDICATIONS; DIN 02481332; product monograph date 2024-05-28; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-elagolix-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-elagolix-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for ORILISSA (DIN 02481332), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> ORILISSA (élagolix) est indiqué pour le traitement des douleurs modérées à intenses associées à l’endométriose.
+
+Source: [ORILISSA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00075960.PDF), section 1 INDICATIONS (French product monograph); DIN 02481332; product monograph date 2024-05-28; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-elagolix-1 -->
+
 ## Safety Considerations
 
 - **Knowledge-graph contraindication signals** (from the drug-disease network, not label text): liver failure, osteoporosis, postmenopausal osteoporosis. Consistent with the hypoestrogenic mechanism, bone loss is a relevant concern.
@@ -129,11 +153,13 @@ The high score probably reflects the drug's menstrual-suppressing effect rather 
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Orilissa (elagolix) prescribing information, AbbVie Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a86757b3-09c5-fd3b-1223-244e94f50a66) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for ORILISSA added as a quotation | Added a sourced section | [ORILISSA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00075728.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for ORILISSA added as a quotation | Added a sourced section | [ORILISSA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00075960.PDF) |
 
 <!-- review:end log -->
 

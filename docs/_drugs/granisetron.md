@@ -104,6 +104,34 @@ The DINs in the table above are single-ingredient products; the table shows the 
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-granisetron-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for APO-GRANISETRON (DIN 02308894), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Indications
+
+Source: [APO-GRANISETRON — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00035599.PDF), section 1 INDICATIONS; DIN 02308894; product monograph date 2016-06-30; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-granisetron-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-granisetron-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for APO-GRANISETRON (DIN 02308894), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Indications
+> APO-GRANISETRON (chlorhydrate de granisétron) est indiqué pour :
+> Adultes
+> • La prévention des nausées et des vomissements associés à la chimiothérapie anticancéreuse émétisante, y compris le traitement par le cisplatine à dose élevée.
+> • La prévention des nausées et des vomissements associés à la radiation, y compris l’irradiation corporelle totale et la radiation abdominale fractionnée.
+
+Source: [APO-GRANISETRON — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00035780.PDF), section 1 INDICATIONS (French product monograph); DIN 02308894; product monograph date 2016-06-30; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-granisetron-1 -->
+
 ## Safety Considerations
 
 - **Knowledge-graph contraindication signals** (from drug-disease relationships in the TxGNN knowledge graph, not from label text): long QT syndrome, familial long QT syndrome, potassium deficiency disease, sudden cardiac arrest, heart conduction disease. These point to a cardiac conduction/QT concern.
@@ -140,6 +168,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Sustol (granisetron) prescribing information, Heron Therapeutics, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f7c7ffdd-8270-4030-bc1e-a1cb28a6de56) |
 | 2026-12-01 | „All three authorizations are valid single-ingredient products.“ → „The DINs in the table above are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for APO-GRANISETRON added as a quotation | Added a sourced section | [APO-GRANISETRON — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00035599.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for APO-GRANISETRON added as a quotation | Added a sourced section | [APO-GRANISETRON — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00035780.PDF) |
 
 <!-- review:end log -->
 

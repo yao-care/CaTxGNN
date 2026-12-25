@@ -83,6 +83,32 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-chlorpromazine-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for TEVA-CHLORPROMAZINE (DIN 00232807), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> TEVA-CHLORPROMAZINE (Chlorpromazine Hydrochloride) is indicated for:
+>  Management of psychotic disorders such as schizophrenia.
+
+Source: [TEVA-CHLORPROMAZINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00018580.PDF), section 1 INDICATIONS; DIN 00232807; product monograph date 2012-12-11; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-chlorpromazine-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-chlorpromazine-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for TEVA-CHLORPROMAZINE (DIN 00232807), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> TEVA-CHLOPROMAZINE (chlorhydrate de chlorpromazine) est indiqué pour :
+>  le traitement des troubles psychotiques tels que la schizophrénie;
+
+Source: [TEVA-CHLORPROMAZINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00022577.PDF), section 1 INDICATIONS (French product monograph); DIN 00232807; product monograph date 2012-12-11; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-chlorpromazine-1 -->
+
 ## Safety Considerations
 
 - **Disease-level cautions (from the knowledge graph, not label text):** Chlorpromazine is linked to contraindications in many conditions. The main groups are:
@@ -116,11 +142,13 @@ The predicted indication rests on a model score alone. The only publication repo
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: chlorpromazine prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=bd02d051-2a34-4cd3-a137-b965c0381267) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for TEVA-CHLORPROMAZINE added as a quotation | Added a sourced section | [TEVA-CHLORPROMAZINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00018580.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for TEVA-CHLORPROMAZINE added as a quotation | Added a sourced section | [TEVA-CHLORPROMAZINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00022577.PDF) |
 
 <!-- review:end log -->
 

@@ -84,6 +84,32 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-edaravone-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for RADICAVA (DIN 02532611), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Pr
+> RADICAVA® is indicated for the treatment of patients with amyotrophic lateral sclerosis (ALS).
+
+Source: [RADICAVA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00085234.PDF), section 1 INDICATIONS; DIN 02532611; product monograph date 2026-06-29; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-edaravone-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-edaravone-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for RADICAVA (DIN 02532611), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> RADICAVAMD est indiqué pour le traitement de patients atteint de sclérose latérale amyotrophique Pr
+> (SLA).
+
+Source: [RADICAVA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00085235.PDF), section 1 INDICATIONS (French product monograph); DIN 02532611; product monograph date 2026-06-29; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-edaravone-1 -->
+
 ## Safety Considerations
 
 Please refer to the package insert for safety information. No drug interaction records were found in the data compiled for this report.
@@ -110,6 +136,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: edaravone prescribing information, Piramal Critical Care Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=19862ae9-d6e1-70e6-e063-6394a90ae749) |
 | 2026-12-01 | „Edaravone is marketed in Canada under the brand RADICAVA.“ → „Edaravone is listed in the Health Canada Drug Product Database (DPD) under the brand RADI…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for RADICAVA added as a quotation | Added a sourced section | [RADICAVA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00085234.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for RADICAVA added as a quotation | Added a sourced section | [RADICAVA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00085235.PDF) |
 
 <!-- review:end log -->
 

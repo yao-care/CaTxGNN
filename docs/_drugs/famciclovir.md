@@ -116,6 +116,36 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-famciclovir-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for FAMVIR (DIN 02177102), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> FAMVIR® (famciclovir) tablets are indicated :
+> • for the treatment of acute herpes zoster (shingles)
+> • for the treatment or suppression of recurrent episodes of genital herpes in immunocompetent adults.
+> • for the treatment of recurrent episodes of mucocutaneous herpes simplex infections in HIV-infected patients.
+
+Source: [FAMVIR — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00078599.PDF), section 1 INDICATIONS; DIN 02177102; product monograph date 2025-02-13; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-famciclovir-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-famciclovir-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for FAMVIR (DIN 02177102), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Les comprimés FAMVIRMD (famciclovir) sont indiqués :
+> • pour le traitement du zona aigu;
+> • pour le traitement ou la suppression des récidives d’herpès génital chez des adultes immunocompétents;
+> • pour le traitement des infections cutanéomuqueuses récurrentes causées par le virus de l’herpès (HSV) chez les sujets infectés par le VIH.
+
+Source: [FAMVIR — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00078600.PDF), section 1 INDICATIONS (French product monograph); DIN 02177102; product monograph date 2025-02-13; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-famciclovir-1 -->
+
 ## Safety Considerations
 
 - **Disease-level contraindications (from a knowledge graph, not label text):** kidney disease and pyoureter. This is relevant because famciclovir is cleared by the kidneys. Confirm against the Canadian product monograph before any use.
@@ -152,6 +182,8 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-11-19 | "Detailed mechanism-of-action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: famciclovir prescribing information, PD-Rx Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2c44b8d2-3b70-4e8b-af03-2e917178f761) |
 | 2026-11-24 | Removed: "*(5 of 6 authorizations shown; the sixth is another APO-FAMCICLOVIR product, DIN 02292025.)*" | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 | 2026-12-01 | „Six valid single-ingredient authorizations are on the Canadian market.“ → „The DINs in the table below are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for FAMVIR added as a quotation | Added a sourced section | [FAMVIR — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00078599.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for FAMVIR added as a quotation | Added a sourced section | [FAMVIR — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00078600.PDF) |
 
 <!-- review:end log -->
 

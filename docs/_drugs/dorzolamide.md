@@ -114,6 +114,34 @@ The table above lists each DIN with its current status in the DPD. Dosage form a
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-dorzolamide-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for SANDOZ DORZOLAMIDE (DIN 02316307), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Sandoz Dorzolamide (Dorzolamide Hydrochloride Ophthalmic Solution) 2% is indicated in the treatment of elevated intraocular pressure in patients with:
+> • ocular hypertension
+> • open-angle glaucoma
+
+Source: [SANDOZ DORZOLAMIDE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00075318.PDF), section 1 INDICATIONS; DIN 02316307; product monograph date 2024-04-17; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-dorzolamide-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-dorzolamide-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for SANDOZ DORZOLAMIDE (DIN 02316307), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Sandoz Dorzolamide (collyre de chlorhydrate de dorzolamide) à 2% est indiqué pour réduire la pression intraoculaire élevée chez les patients présentant :
+> • une hypertension oculaire;
+> • un glaucome à angle ouvert.
+
+Source: [SANDOZ DORZOLAMIDE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00075355.PDF), section 1 INDICATIONS (French product monograph); DIN 02316307; product monograph date 2024-04-17; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-dorzolamide-1 -->
+
 ## Safety Considerations
 
 Please refer to the package insert for safety information.
@@ -143,6 +171,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action text is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Dorzolamide Hydrochloride Ophthalmic Solution (dorzolamide hydrochloride) prescribing information, Micro Labs Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4698e4e1-c5f6-4db1-9328-74464a85afea) |
 | 2026-12-01 | „Dorzolamide is marketed in Canada, and every licence on record is valid.“ → „The table above lists each DIN with its current status in the DPD.“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for SANDOZ DORZOLAMIDE added as a quotation | Added a sourced section | [SANDOZ DORZOLAMIDE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00075318.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for SANDOZ DORZOLAMIDE added as a quotation | Added a sourced section | [SANDOZ DORZOLAMIDE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00075355.PDF) |
 
 <!-- review:end log -->
 

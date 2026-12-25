@@ -101,6 +101,34 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-deferiprone-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for FERRIPROX (DIN 02436523), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> FERRIPROX and FERRIPROX MR (deferiprone) are indicated for:
+> • the treatment of patients with transfusional iron overload due to thalassemia syndromes when current chelation therapy is inadequate.
+> • the treatment of patients with transfusional iron overload due to sickle cell disease or other anemias Safety and effectiveness have not been established for the treatment of transfusional iron overload in patients with myelodysplastic syndrome or in patients with Diamond Blackfan anemia.
+
+Source: [FERRIPROX — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086136.PDF), section 1 INDICATIONS; DIN 02436523; product monograph date 2026-09-17; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-deferiprone-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-deferiprone-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for FERRIPROX (DIN 02436523), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> FERRIPROX et FERRIPROX MR (défériprone) sont indiqués pour :
+> • le traitement de patients présentant une surcharge en fer causée par les transfusions associées au traitement de la thalassémie, lorsque le traitement de chélation utilisé est inadéquat.
+> • le traitement des patients présentant une surcharge en fer d’origine transfusionnelle due à la drépanocytose ou à d’autres anémies L’innocuité et l’efficacité n’ont pas été établies pour le traitement de patients présentant une surcharge en fer causée par les transfusions associées au traitement du syndrome myélodysplasique ou de l’anémie Diamond Blackfan.
+
+Source: [FERRIPROX — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086426.PDF), section 1 INDICATIONS (French product monograph); DIN 02436523; product monograph date 2026-09-17; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-deferiprone-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: The interaction screen returned 100 records; the 20 shown are all rated Moderate. They are mainly polyvalent metal-containing products, which may bind the chelator and reduce its effect:
@@ -135,11 +163,13 @@ The prediction score is high, but there are no clinical trials and the literatur
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Ferriprox (deferiprone) prescribing information, Chiesi USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=946718ff-df43-1baa-74d1-e5bcfbe8ad86) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for FERRIPROX added as a quotation | Added a sourced section | [FERRIPROX — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086136.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for FERRIPROX added as a quotation | Added a sourced section | [FERRIPROX — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086426.PDF) |
 
 <!-- review:end log -->
 

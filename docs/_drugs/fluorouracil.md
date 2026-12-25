@@ -125,6 +125,30 @@ The table above lists each DIN with its current status in the DPD.
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-fluorouracil-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for FLUOROURACIL INJECTION (DIN 00012882), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Fluorouracil Injection (5-fluorouracil) is indicated in the palliative management of carcinoma of the breast, colon, rectum, stomach and pancreas. In clinical practice, 5-fluorouracil is often combined with other cytotoxic agents such as methotrexate, cyclophosphamide, cisplatin, vincristine, mitomycin, adriamycin, levamisole and interferon alpha-2a; or drugs which may enhance its effect on killing tumor cells such as calcium leucovorin.
+
+Source: [FLUOROURACIL INJECTION — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00084520.PDF), section 1 INDICATIONS; DIN 00012882; product monograph date 2026-05-01; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-fluorouracil-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-fluorouracil-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for FLUOROURACIL INJECTION (DIN 00012882), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Injection de Fluorouracile (5-fluorouracile) est indiqué dans la prise en charge palliative du cancer du sein, du colon, du rectum, de l’estomac et du pancréas. En clinique, le 5-fluorouracile est souvent combiné à d’autres agents cytotoxiques tels le méthotrexate, la cyclophosphamide, la cisplatine, la vincristine, la mitomycine, l’adriamycine, le lévamisole et l’interféron alpha-2a; ou encore à des médicaments pouvant augmenter son effet létal sur les cellules tumorales comme la leucovorine calcique.
+
+Source: [FLUOROURACIL INJECTION — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00084811.PDF), section 1 INDICATIONS (French product monograph); DIN 00012882; product monograph date 2026-05-01; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-fluorouracil-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -176,6 +200,8 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-11-24 | Removed: "single-ingredient products and"; revised 2026-11-24 to remove the DIN count and the reference to the earlier licence table | Corrected (revised 2026-11-24; earlier version kept in the record) | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Favlyxa (fluorouracil) prescribing information, Avyxa Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1daf714b-704c-4bcc-b6e0-6f0eb2bfe66b) |
 | 2026-11-24 | Removed: "Two further authorizations are also valid: 02413450 (Fluorouracil Injection USP) and 02428946 (Actikerall)." | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for FLUOROURACIL INJECTION added as a quotation | Added a sourced section | [FLUOROURACIL INJECTION — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00084520.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for FLUOROURACIL INJECTION added as a quotation | Added a sourced section | [FLUOROURACIL INJECTION — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00084811.PDF) |
 
 <!-- review:end log -->
 

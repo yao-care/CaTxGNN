@@ -110,6 +110,32 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-clobetasone-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for SPECTRO ECZEMACARE MEDICATED CREAM (DIN 02214415), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Spectro EczemaCare Medicated Cream (clobetasone butyrate) is indicated for:
+> • Treatment and control of small patches of eczema and dermatitis including atopic eczema and irritant and allergic contact dermatitis.
+
+Source: [SPECTRO ECZEMACARE MEDICATED CREAM — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00076956.PDF), section 1 INDICATIONS; DIN 02214415; product monograph date 2024-09-05; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-clobetasone-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-clobetasone-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for SPECTRO ECZEMACARE MEDICATED CREAM (DIN 02214415), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> La Crème médicamenteuse Spectro EczemaCare (butyrate de clobétasone) est indiquée pour :
+> • Le traitement et la maîtrise des petites plaques d’eczéma et de dermatite, y compris l’eczéma atopique et la dermatite de contact irritative et allergique.
+
+Source: [SPECTRO ECZEMACARE MEDICATED CREAM — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00077132.PDF), section 1 INDICATIONS (French product monograph); DIN 02214415; product monograph date 2024-09-05; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-clobetasone-1 -->
+
 ## Safety Considerations
 
 Please refer to the package insert for safety information.
@@ -142,6 +168,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-12-01 | „Clobetasone is a moderate-potency topical corticosteroid, marketed in Canada in a medicat…“ → „Clobetasone is a moderate-potency topical corticosteroid, listed in the Health Canada Dru…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 | 2026-12-01 | „(the single product is marketed as an eczema-care medicated cream)“ → „(the product is an eczema-care medicated cream)“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for SPECTRO ECZEMACARE MEDICATED CREAM added as a quotation | Added a sourced section | [SPECTRO ECZEMACARE MEDICATED CREAM — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00076956.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for SPECTRO ECZEMACARE MEDICATED CREAM added as a quotation | Added a sourced section | [SPECTRO ECZEMACARE MEDICATED CREAM — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00077132.PDF) |
 
 <!-- review:end log -->
 

@@ -99,6 +99,32 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 Twelve licences are recorded in the local data, of which ten are valid and two are cancelled. Only the first five are listed here.
 
+<!-- review:begin ca-lsmpc-20261225-memantine_hydrochloride-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for PMS-MEMANTINE (DIN 02321130), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> pms-MEMANTINE (memantine hydrochloride) may be useful as monotherapy or as adjunctive therapy with cholinesterase inhibitors1 for the symptomatic treatment of patients with moderate to severe dementia of the Alzheimer’s type.
+> pms-MEMANTINE tablets should only be prescribed by (or following consultation with) clinicians who are experienced in the diagnosis and management of Alzheimer’s disease.
+
+Source: [PMS-MEMANTINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00034930.PDF), section 1 INDICATIONS; DIN 02321130; product monograph date 2016-05-18; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-memantine_hydrochloride-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-memantine_hydrochloride-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for PMS-MEMANTINE (DIN 02321130), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> pms-MEMANTINE (chlorhydrate de mémantine) peut être utilisé en monothérapie ou comme adjuvant aux inhibiteurs de la cholinéstirase1 pour le traitement symptomatique de la démence de type Alzheimer d’intensité modérée à sévère.
+> Le traitement par pms-MEMANTINE ne devrait être amorcé que par un médecin ayant la formation nécessaire pour poser le diagnostic et commencer le traitement de la démence de type Alzheimer.
+
+Source: [PMS-MEMANTINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00034931.PDF), section 1 INDICATIONS (French product monograph); DIN 02321130; product monograph date 2016-05-18; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-memantine_hydrochloride-1 -->
+
 ## Safety Considerations
 
 Please refer to the package insert for safety information.
@@ -120,11 +146,12 @@ The prediction score is high, but there are no clinical trials and no publicatio
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
-| 2026-12-22 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: memantine hydrochloride prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0e6977ef-6a0a-4bd9-b500-6ceb15abbd5e) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for PMS-MEMANTINE added as a quotation | Added a sourced section | [PMS-MEMANTINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00034930.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for PMS-MEMANTINE added as a quotation | Added a sourced section | [PMS-MEMANTINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00034931.PDF) |
 
 <!-- review:end log -->
 

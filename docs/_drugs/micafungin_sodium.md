@@ -91,6 +91,34 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 The list shows five of the eight licences on record; six are valid and two (both MYCAMINE) are cancelled.
 
+<!-- review:begin ca-lsmpc-20261225-micafungin_sodium-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for MICAFUNGIN SODIUM FOR INJECTION (DIN 02524953), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Micafungin Sodium for Injection (micafungin sodium) is indicated for use in adults and children 4 months and older for:
+>  Treatment of patients with Candidemia, Acute Disseminated Candidiasis, Candida
+
+Source: [MICAFUNGIN SODIUM FOR INJECTION — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00064616.PDF), section 1 INDICATIONS; DIN 02524953; product monograph date 2022-02-04; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-micafungin_sodium-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-micafungin_sodium-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for MICAFUNGIN SODIUM FOR INJECTION (DIN 02524953), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Micafungine sodique pour injection (micafungine sodique) est indiqué pour les adultes et les enfants de 4 mois et plus pour:
+> • le traitement des patients qui souffrent de candidémie, de candidose disséminée aiguë, de péritonite causée par Candida et d’abcès infectieux. Micafungine sodique pour injection n’a pas été suffisamment évalué auprès de patients atteints d’endocardite, d’ostéomyélite ou de méningite causées par une infection à Candida.
+> • le traitement des patients atteints de candidose œsophagienne.
+> • la prophylaxie des infections à Candida chez les patients qui subissent une greffe de cellules souches hématopoïétiques.
+
+Source: [MICAFUNGIN SODIUM FOR INJECTION — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00080190.PDF), section 1 INDICATIONS (French product monograph); DIN 02524953; product monograph date 2022-02-04; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-micafungin_sodium-1 -->
+
 ## Safety Considerations
 
 Please refer to the package insert for safety information.
@@ -112,11 +140,13 @@ The prediction has no supporting trials or publications, and the mechanism (anti
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-21 | "Detailed mechanism of action data were not available for this report" replaced with a sourced mechanism-of-action statement | No longer present after the report was regenerated (2026-12-22: Report regenerated on 2026-12-22; the original sentence is no longer on the page.; was: Statement that mechanism-of-action data were not available replaced with a sourced excerpt) | [DailyMed: Micafungin (micafungin sodium) prescribing information, Sagent Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=33e579c1-b315-44cb-a690-e2dd2cdf44ee) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for MICAFUNGIN SODIUM FOR INJECTION added as a quotation | Added a sourced section | [MICAFUNGIN SODIUM FOR INJECTION — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00064616.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for MICAFUNGIN SODIUM FOR INJECTION added as a quotation | Added a sourced section | [MICAFUNGIN SODIUM FOR INJECTION — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00080190.PDF) |
 
 <!-- review:end log -->
 

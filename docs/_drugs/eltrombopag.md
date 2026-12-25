@@ -107,6 +107,32 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-eltrombopag-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for REVOLADE (DIN 02361825), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+>  REVOLADE (eltrombopag) tablets are indicated for the treatment of chronic immune thrombocytopenia (ITP) to increase platelet counts in adult and pediatric patients one year and older who have had an insufficient response to corticosteroids or immunoglobuli ns.
+>  REVOLADE is indicated to increase platelet counts in thrombocytopenic patients with chronic hepatitis C virus (HCV) infection to allow the initiation and maintenance of interferon -based therapy.
+
+Source: [REVOLADE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00063465.PDF), section 1 INDICATIONS; DIN 02361825; product monograph date 2021-11-03; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-eltrombopag-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-eltrombopag-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for REVOLADE (DIN 02361825), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+>  Les comprimés REVOLADE (eltrombopag) sont indiqués dans le traitement de la thrombopénie immunologique (TI) chronique, pour augmenter le nombre de plaquettes chez les patients adultes et les enfants de 1 an et plus qui n’ont pas répondu de façon satisfaisante aux corticostéroïdes ou aux immunoglobulines.
+>  REVOLADE est indiqué pour augmenter le nombre de plaquettes chez les patients atteints d’une thrombopénie associée à l’infection chronique par le virus de l’hépatite C (VHC) en vue de l’instauration et de la poursuite d’un traitement à base d’interféron.
+
+Source: [REVOLADE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00063688.PDF), section 1 INDICATIONS (French product monograph); DIN 02361825; product monograph date 2021-11-03; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-eltrombopag-1 -->
+
 ## Safety Considerations
 
 - **Disease-related cautions (from the knowledge graph, not label text)**: The TxGNN knowledge graph links eltrombopag to cautions in these conditions: kidney disease, liver disease (including acute liver failure and hepatitis), gallbladder disease, hepatic vein thrombosis and Budd-Chiari syndrome, anaemia, leukopenia, myelodysplastic syndrome, thrombocytosis, and hyperbilirubinaemia (including Gilbert syndrome). These should be checked against the official labelling.
@@ -137,11 +163,13 @@ The evidence for HIV is limited to case reports, a case series, reviews and one 
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Eltrombopag Olamine (eltrombopag) prescribing information, AvKARE](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4af8f855-f710-e96f-e063-6294a90abb46) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for REVOLADE added as a quotation | Added a sourced section | [REVOLADE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00063465.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for REVOLADE added as a quotation | Added a sourced section | [REVOLADE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00063688.PDF) |
 
 <!-- review:end log -->
 

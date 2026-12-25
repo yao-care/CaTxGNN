@@ -121,6 +121,32 @@ The DINs in the table above are single-ingredient products; the table shows the 
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-modafinil-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for ALERTEC (DIN 02239665), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> ALERTEC (modafinil) is indicated for:
+> • The symptomatic treatment of excessive sleepiness in adult patients with narcolepsy.
+
+Source: [ALERTEC — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00085569.PDF), section 1 INDICATIONS; DIN 02239665; product monograph date 2026-07-23; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-modafinil-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-modafinil-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for ALERTEC (DIN 02239665), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> ALERTEC (modafinil) est indiqué pour :
+> • Le traitement symptomatique de l’hypersomnolence chez les patients d’âge adulte atteints de narcolepsie.
+
+Source: [ALERTEC — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00085570.PDF), section 1 INDICATIONS (French product monograph); DIN 02239665; product monograph date 2026-07-23; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-modafinil-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 100 interactions were found. Moderate-level examples include rabeprazole, omeprazole, esomeprazole, dexamethasone, eliglustat, linagliptin and cisapride. Most others listed are minor (for example hydrocortisone, cimetidine, clarithromycin).
@@ -151,6 +177,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Provigil (modafinil) prescribing information, Apotex Corp](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0391f182-1958-9fef-a944-53b229ce99e7) |
 | 2026-12-01 | „All 7 single-ingredient licences are currently valid.“ → „The DINs in the table above are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for ALERTEC added as a quotation | Added a sourced section | [ALERTEC — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00085569.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for ALERTEC added as a quotation | Added a sourced section | [ALERTEC — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00085570.PDF) |
 
 <!-- review:end log -->
 

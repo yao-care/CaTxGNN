@@ -92,6 +92,34 @@ The DINs in the table above are single-ingredient products; the table shows the 
 
 <!-- review:end ca-lic-20261201s-guselkumab-1 -->
 
+<!-- review:begin ca-lsmpc-20261225-guselkumab-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for TREMFYA (DIN 02469758), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Plaque Psoriasis
+> TREMFYA (guselkumab injection) is indicated for:
+> • the treatment of adult patients with moderate-to-severe plaque psoriasis who are candidates for systemic therapy or phototherapy.
+
+Source: [TREMFYA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00085777.PDF), section 1 INDICATIONS; DIN 02469758; product monograph date 2026-08-14; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-guselkumab-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-guselkumab-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for TREMFYA (DIN 02469758), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Psoriasis en plaques
+> TREMFYA (injection de guselkumab) est indiqué pour :
+>  le traitement du psoriasis en plaques modéré à grave chez les adultes qui sont candidats à un traitement systémique ou à une photothérapie.
+
+Source: [TREMFYA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086071.PDF), section 1 INDICATIONS (French product monograph); DIN 02469758; product monograph date 2026-08-14; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-guselkumab-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions:** 100 interactions are recorded. The most notable are listed below.
@@ -130,6 +158,8 @@ Below is the review log for this page: statements checked against official Healt
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-01 | „All five authorizations are valid single-ingredient products.“ → „The DINs in the table above are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for TREMFYA added as a quotation | Added a sourced section | [TREMFYA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00085777.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for TREMFYA added as a quotation | Added a sourced section | [TREMFYA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086071.PDF) |
 
 <!-- review:end log -->
 

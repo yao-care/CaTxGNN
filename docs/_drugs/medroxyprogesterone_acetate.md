@@ -107,6 +107,38 @@ The DINs in the table above are single-ingredient products; the table shows the 
 
 <!-- review:end ca-lic-20261201s-medroxyprogesterone_acetate-1 -->
 
+<!-- review:begin ca-lsmpc-20261225-medroxyprogesterone_acetate-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for TEVA-MEDROXYPROGESTERONE (DIN 02221284), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> TEVA-MEDROXYPROGESTERONE (medroxyprogesterone acetate) is indicated for:
+> • Hormonal replacement therapy, to oppose the effects of estrogen on the endometrium and significantly reduce the risk of hyperplasia and carcinoma;
+> • Functional menstrual disorders due to hormonal imbalance in non-pregnant women, in the absence of organic pathology;
+> • Adjunctive and/or palliative treatment of recurrent and/or metastatic endometrial carcinoma;
+> • Adjunctive and/or palliative treatment of hormonally-dependent, recurrent metastatic breast cancer in postmenopausal women.
+
+Source: [TEVA-MEDROXYPROGESTERONE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00084321.PDF), section 1 INDICATIONS; DIN 02221284; product monograph date 2026-04-17; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-medroxyprogesterone_acetate-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-medroxyprogesterone_acetate-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for TEVA-MEDROXYPROGESTERONE (DIN 02221284), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> TEVA-MEDROXYPROGESTERONE (acétate de médroxyprogestérone) est indiqué dans :
+> • l’hormonothérapie substitutive, pour contrebalancer les effets des œstrogènes sur l’endomètre et diminuer considérablement le risque d’hyperplasie et de cancer;
+> • les troubles menstruels fonctionnels dus à un déséquilibre hormonal chez la femme non enceinte, en l’absence de maladie organique;
+> • le traitement adjuvant et/ou palliatif du cancer récurrent et/ou métastatique de l’endomètre; et
+> • le traitement adjuvant et/ou palliatif du cancer du sein hormonodépendant, récurrent et métastatique, chez la femme ménopausée.
+
+Source: [TEVA-MEDROXYPROGESTERONE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00084695.PDF), section 1 INDICATIONS (French product monograph); DIN 02221284; product monograph date 2026-04-17; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-medroxyprogesterone_acetate-1 -->
+
 ## Safety Considerations
 
 - **Breast tissue signals**: Combined estrogen-progestin regimens have been associated with increased breast density and epithelial proliferation, and one review notes a two- to fourfold higher breast cancer risk in fibrocystic disease. This calls for caution.
@@ -137,6 +169,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Depo-Provera (medroxyprogesterone acetate) prescribing information, Pharmacia & Upjohn Company LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=199cf13e-0859-4a73-9b45-e700d0cd1049) |
 | 2026-12-01 | „All 8 single-ingredient licences are valid.“ → „The DINs in the table above are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for TEVA-MEDROXYPROGESTERONE added as a quotation | Added a sourced section | [TEVA-MEDROXYPROGESTERONE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00084321.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for TEVA-MEDROXYPROGESTERONE added as a quotation | Added a sourced section | [TEVA-MEDROXYPROGESTERONE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00084695.PDF) |
 
 <!-- review:end log -->
 

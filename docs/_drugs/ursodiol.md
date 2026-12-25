@@ -104,6 +104,32 @@ Ursodiol is marketed in Canada, and the local records list valid single-ingredie
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-ursodiol-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for PMS-URSODIOL C (DIN 02273497), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> pms-URSODIOL C (ursodiol tablets, USP), also known as ursodeoxycholic acid (UDCA) is indicated for:
+> • the management of cholestatic liver diseases, such as primary biliary cirrhosis (PBC).
+
+Source: [PMS-URSODIOL C — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00072506.PDF), section 1 INDICATIONS; DIN 02273497; product monograph date 2023-09-11; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-ursodiol-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-ursodiol-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for PMS-URSODIOL C (DIN 02273497), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> pms—URSODIOL C (comprimés d’ursodiol), également connu sous le nom d’acide ursodéoxycholique (AUDC), sont indiqués pour :
+> • le traitement des cholestases hépatiques, comme la cirrhose biliaire primitive (CBP).
+
+Source: [PMS-URSODIOL C — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00072703.PDF), section 1 INDICATIONS (French product monograph); DIN 02273497; product monograph date 2023-09-11; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-ursodiol-1 -->
+
 ## Safety Considerations
 
 Please refer to the package insert for safety information.
@@ -129,11 +155,13 @@ Please refer to the package insert for safety information.
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-22 | "Detailed mechanism-of-action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: ursodiol prescribing information, Cardinal Health 107, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=61dcaec8-3acb-4ef0-afde-65a66e99afa7) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for PMS-URSODIOL C added as a quotation | Added a sourced section | [PMS-URSODIOL C — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00072506.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for PMS-URSODIOL C added as a quotation | Added a sourced section | [PMS-URSODIOL C — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00072703.PDF) |
 
 <!-- review:end log -->
 

@@ -99,6 +99,30 @@ All three records are single-ingredient products. Dosage form and indication tex
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-thyroid-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for THYROID (DIN 00023949), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Specific replacement therapy for decreased or absent thyroid function.
+
+Source: [THYROID — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00067593.PDF), section 1 INDICATIONS; DIN 00023949; product monograph date 2022-10-04; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-thyroid-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-thyroid-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for THYROID (DIN 00023949), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Traitement substitutif spécifique de l’insuffisance thyroïdienne partielle ou totale.
+
+Source: [THYROID — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00067594.PDF), section 1 INDICATIONS (French product monograph); DIN 00023949; product monograph date 2022-10-04; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-thyroid-1 -->
+
 ## Safety Considerations
 
 Please refer to the package insert for safety information.
@@ -123,11 +147,13 @@ The only support for migraine disorder is a model prediction (L5). No clinical t
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-21 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Amerithroid (thyroid) prescribing information, Oliva Therapeutics, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=03e79049-65b2-4f47-9c98-7ebb324cbc14) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for THYROID added as a quotation | Added a sourced section | [THYROID — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00067593.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for THYROID added as a quotation | Added a sourced section | [THYROID — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00067594.PDF) |
 
 <!-- review:end log -->
 

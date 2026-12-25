@@ -144,6 +144,36 @@ The data contain only part of the DINs for this ingredient; the list may be inco
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-simvastatin-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for APO-SIMVASTATIN (DIN 02247015), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> APO-SIMVASTATIN (simvastatin tablets) is indicated in adults as an adjunct to diet for:
+> • Reduction of risk of total mortality, myocardial infarction and ischemic stroke in patients with high risk of coronary events (because of existing Coronary Heart Disease (CHD), occlusive arterial disease, or diabetic over the age of 40) regardless of their lipid status.
+> • Slowing progression of coronary atherosclerosis, including reducing the development of new lesions and new total occlusions in hypercholesterolemic patients with CHD.
+> • Reduction of elevated total cholesterol (total-C) and Low-Density Lipoprotein- cholesterol (LDL-C), apolipoprotein B (apo B), and triglycerides (TG) levels in patients with primary hypercholesterolemia (Type IIa)† or combined (mixed) hyperlipidemia (Type IIb)†
+
+Source: [APO-SIMVASTATIN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00074901.PDF), section 1 INDICATIONS; DIN 02247015; product monograph date 2024-02-20; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-simvastatin-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-simvastatin-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for APO-SIMVASTATIN (DIN 02247015), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> APO-SIMVASTATIN (comprimés de simvastatine) est indiqué chez les adultes comme traitement d’appoint à un régime alimentaire pour :
+> • Réduire le risque de mortalité générale, d’infarctus du myocarde et d’accident vasculaire ischémique cérébral chez les patients présentant un risque élevé d’événements coronariens (en raison d’une maladie coronarienne, d’une maladie artérielle occlusive, ou d’un diabète après l’âge de 40 ans), quels que soient leurs taux lipidiques;
+> • Ralentir la progression de l’athérosclérose coronarienne et réduire le nombre de nouvelles lésions et de nouvelles occlusions complètes chez les patients hypercholestérolémiques qui sont atteints de maladie coronarienne;
+> • Abaisser les taux élevés de cholestérol total, de cholestérol lié aux lipoprotéines de basse densité (LDL-cholestérol), d’apolipoprotéine B et de triglycérides chez les patients atteints d’hypercholestérolémie primitive (type IIa)† ou d’hyperlipidémie mixte (type IIb) †.
+
+Source: [APO-SIMVASTATIN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00075064.PDF), section 1 INDICATIONS (French product monograph); DIN 02247015; product monograph date 2024-02-20; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-simvastatin-1 -->
+
 ## Safety Considerations
 
 - **Contraindication signals (knowledge graph, not label text)**: Pancreatitis, liver disease, gallbladder disease, thrombocytopenia, hyperglycemia, peptic ulcer disease, myopathy and other muscle diseases, rhabdomyolysis, diabetes mellitus, diabetic ketoacidosis, hypotensive disorder, gout, substance abuse/dependence, blood coagulation disease, acute coronary syndrome, coronary artery disease, myocardial infarction, hemoglobinopathy, and hypophosphatemia. These should be checked against the Canadian product monograph.
@@ -180,6 +210,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-05 | Removed: "with 20 valid single-ingredient licences and no cancelled licences" | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Zocor (simvastatin) prescribing information, Organon LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8f55d5de-5a4f-4a39-8c84-c53976dd6af9) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for APO-SIMVASTATIN added as a quotation | Added a sourced section | [APO-SIMVASTATIN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00074901.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for APO-SIMVASTATIN added as a quotation | Added a sourced section | [APO-SIMVASTATIN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00075064.PDF) |
 
 <!-- review:end log -->
 

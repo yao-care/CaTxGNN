@@ -117,6 +117,32 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-dutasteride-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for AVODART (DIN 02247813), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Monotherapy: AVODART (dutasteride) is indicated for the treatment of symptomatic Benign Prostatic Hyperplasia (BPH) in men with enlarged prostates.
+> Combination therapy: AVODART (dutasteride) in combination with the alpha blocker, tamsulosin, is indicated for the treatment of moderate to severe symptomatic BPH in men with enlarged prostates.
+
+Source: [AVODART — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00085747.PDF), section 1 INDICATIONS; DIN 02247813; product monograph date 2026-08-12; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-dutasteride-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-dutasteride-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for AVODART (DIN 02247813), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Monothérapie : AVODART (dutastéride) est indiqué pour le traitement de l’hyperplasie bénigne de la prostate (HBP) symptomatique chez les hommes qui présentent une augmentation du volume de la prostate.
+> Traitement d’association : AVODART (dutastéride), en association avec la tamsulosine (un alphabloquant), est indiqué pour le traitement de l’HBP symptomatique modérée ou sévère chez les hommes qui présentent une augmentation du volume de la prostate.
+
+Source: [AVODART — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086000.PDF), section 1 INDICATIONS (French product monograph); DIN 02247813; product monograph date 2026-08-12; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-dutasteride-1 -->
+
 ## Safety Considerations
 
 - **Contraindications suggested by the knowledge graph** (model-derived, not label text): multiple system atrophy, postural orthostatic tachycardia syndrome, orthostatic hypotension, liver disease, gallbladder disease, priapism, intraoperative floppy iris syndrome.
@@ -150,6 +176,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-24 | Removed: "single-ingredient"; revised 2026-11-24 to remove the DIN count and the reference to the earlier licence table | Corrected (revised 2026-11-24; earlier version kept in the record) | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 | 2026-11-20 | "Detailed mechanism of action data was not available in the data compiled for this report, so this description reflects the drug's generally known pharmacology" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-11-20; earlier version kept in the record) | [DailyMed: dutasteride prescribing information, Strides Pharma Science Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c78d18cf-05df-4154-b2f9-39cc374ca9e3) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for AVODART added as a quotation | Added a sourced section | [AVODART — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00085747.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for AVODART added as a quotation | Added a sourced section | [AVODART — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086000.PDF) |
 
 <!-- review:end log -->
 

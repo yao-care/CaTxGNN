@@ -109,6 +109,32 @@ The data contain only part of the DINs for this ingredient; the list may be inco
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-carvedilol-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for PMS-CARVEDILOL (DIN 02245914), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> pms-CARVEDILOL (carvedilol) is indicated:
+>  for the treatment of mild, moderate or severe heart failure of ischemic or non-ischemic origin to increase survival and also, to reduce the combined risk of all-cause mortality and cardiovascular or non-cardiovascular hospitalizations
+
+Source: [PMS-CARVEDILOL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00065327.PDF), section 1 INDICATIONS; DIN 02245914; product monograph date 2022-04-04; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-carvedilol-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-carvedilol-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for PMS-CARVEDILOL (DIN 02245914), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> pms-CARVEDILOL (carvédilol) est indiqué :
+> • dans le traitement de l'insuffisance cardiaque de légère, modérée ou grave d'origine ischémique ou non, afin d'augmenter la survie et pour réduire le risque combiné de mortalité de toute cause et d'hospitalisation pour raisons cardiovasculaires ou non.
+
+Source: [PMS-CARVEDILOL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00065564.PDF), section 1 INDICATIONS (French product monograph); DIN 02245914; product monograph date 2022-04-04; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-carvedilol-1 -->
+
 ## Safety Considerations
 
 Package insert warnings and contraindications were not available in the data compiled for this report. Please refer to the package insert for these.
@@ -149,6 +175,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data for carvedilol is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Coreg (carvedilol) prescribing information, Waylis Therapeutics LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=07c619c6-4a0c-445e-94fa-664a54f68a39) |
 | 2026-12-01 | „Health Canada records show 20 valid single-ingredient carvedilol licences, with none canc…“ → „The DINs in the table below are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for PMS-CARVEDILOL added as a quotation | Added a sourced section | [PMS-CARVEDILOL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00065327.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for PMS-CARVEDILOL added as a quotation | Added a sourced section | [PMS-CARVEDILOL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00065564.PDF) |
 
 <!-- review:end log -->
 

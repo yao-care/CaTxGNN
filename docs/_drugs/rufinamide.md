@@ -113,6 +113,32 @@ The DINs in the table above are single-ingredient products; the table shows the 
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-rufinamide-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for BANZEL (DIN 02369613), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> BANZEL (rufinamide) is indicated for adjunctive treatment of seizures associated with Lennox-Gastaut syndrome in children 4 years of age and older and in adults.
+> In a placebo-controlled clinical trial of 12 weeks in duration in patients with Lennox-Gastaut syndrome, BANZEL decreased the frequency of total seizures, tonic-atonic seizures (drop attacks), and seizure severity (see CLINICAL TRIALS).
+
+Source: [BANZEL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00058487.PDF), section 1 INDICATIONS; DIN 02369613; product monograph date 2020-10-14; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-rufinamide-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-rufinamide-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for BANZEL (DIN 02369613), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> BANZEL (rufinamide) est indiqué à titre de traitement auxiliaire de convulsions associées au syndrome de Lennox-Gastaut chez les enfants âgés de 4 ans et plus et les adultes.
+> Dans un essai clinique contrôlé par placebo de 12 semaines mené auprès de patients atteints du syndrome de Lennox-Gastaut, BANZEL a diminué la fréquence du nombre total de crises, de crises toniques-atoniques (chutes brusques par dérobement des jambes) et la gravité des crises (consultez la section ESSAIS CLINIQUES).
+
+Source: [BANZEL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00083849.PDF), section 1 INDICATIONS (French product monograph); DIN 02369613; product monograph date 2020-10-14; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-rufinamide-1 -->
+
 ## Safety Considerations
 
 - **Contraindications flagged in the knowledge graph** (these come from network associations, not from package insert text): liver failure, liver disease, gallbladder disease, leukopenia, anxiety disorder, neurotic disorder, dysthymic disorder.
@@ -152,6 +178,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not currently available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Banzel (rufinamide) prescribing information, Eisai Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0a3fa925-1abd-458a-bd57-4ae780a1ef2d) |
 | 2026-12-01 | „All five licences are valid single-ingredient products.“ → „The DINs in the table above are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for BANZEL added as a quotation | Added a sourced section | [BANZEL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00058487.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for BANZEL added as a quotation | Added a sourced section | [BANZEL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00083849.PDF) |
 
 <!-- review:end log -->
 

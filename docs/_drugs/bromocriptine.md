@@ -123,6 +123,37 @@ The DINs in the table above are single-ingredient products; the table shows the 
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-bromocriptine-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for BROMOCRIPTINE (DIN 02087324), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> BROMOCRIPTINE (Bromocriptine Mesylate) is indicated for:
+>  Galactorrhea with or without amenorrhea due to hyperprolactinemia.
+
+Source: [BROMOCRIPTINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00064762.PDF), section 1 INDICATIONS; DIN 02087324; product monograph date 2022-02-16; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-bromocriptine-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-bromocriptine-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for BROMOCRIPTINE (DIN 02087324), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> BROMOCRIPTINE (mésylate de bromocriptine) est indiqué dans les cas suivants :
+> • Galactorrhée accompagnée ou non d’une aménorrhée due à une hyperprolactinémie;
+> • Troubles menstruels et infertilité dépendants de la prolactine (par exemple : aménorrhée secondaire, insuffisance ovulatoire et courte phase lutéale);
+> • Adénomes qui sécrètent de la prolactine : pour traiter des macroadénomes inopérables ou pour en faciliter le retrait avant une intervention chirurgicale, et comme solution de rechange à l’intervention chirurgicale chez les patients atteints de microadénomes;
+> • Hypogonadisme masculin dépendant de la prolactine;
+> • Acromégalie : le traitement de première intention de cette affection est l’intervention chirurgicale ou la radiothérapie – BROMOCRIPTINE (mésylate de bromocriptine) peut être un traitement d’appoint utile à un tel traitement et peut être utilisé en monothérapie dans des cas particuliers;
+> • Maladie de Parkinson : BROMOCRIPTINE est efficace lorsqu’il est utilisé comme traitement d’appoint à la lévodopa dans la prise en charge des symptômes de la maladie de Parkinson.
+
+Source: [BROMOCRIPTINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00064968.PDF), section 1 INDICATIONS (French product monograph); DIN 02087324; product monograph date 2022-02-16; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-bromocriptine-1 -->
+
 ## Safety Considerations
 
 Package insert warnings and contraindications were not available in the data compiled for this report. Please refer to the package insert for safety information.
@@ -160,6 +191,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Cycloset (bromocriptine mesylate) prescribing information, Avvisto Therapeutics LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e42ba916-16b9-4d1c-8d09-9d2fbb1b6c20) |
 | 2026-12-01 | „Both authorisations are single-ingredient products with valid status.“ → „The DINs in the table above are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for BROMOCRIPTINE added as a quotation | Added a sourced section | [BROMOCRIPTINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00064762.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for BROMOCRIPTINE added as a quotation | Added a sourced section | [BROMOCRIPTINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00064968.PDF) |
 
 <!-- review:end log -->
 

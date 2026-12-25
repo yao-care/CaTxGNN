@@ -111,6 +111,34 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-desloratadine-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for AERIUS (DIN 02243919), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> AERIUS® (desloratadine) tablets and AERIUS KIDS® (desloratadine) syrup are indicated for:
+> • fast 24 hour and effective relief of multi nasal and non-nasal symptoms associated with allergic rhinitis, including sneezing, nasal discharge/rhinorrhea and itching, nasal congestion/stuffiness, itching of the palate and/or ears and/or throat and/or eyes and allergic cough, as well as burning, swollen, tearing and redness of the eyes.
+> • rapid and effective relief of symptoms associated with chronic idiopathic urticaria, such as pruritus and hives.
+
+Source: [AERIUS — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00078402.PDF), section 1 INDICATIONS; DIN 02243919; product monograph date 2025-01-22; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-desloratadine-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-desloratadine-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for AERIUS (DIN 02243919), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Les comprimés AERIUS® (desloratadine) et le sirop AERIUS® POUR ENFANTS (desloratadine) sont indiqués pour :
+> • le soulagement rapide et efficace pendant 24 heures de multiples symptômes nasaux ou autres de la rhinite allergique, dont éternuements, rhinorrhée, démangeaisons nasales, congestion nasale/embarras de la respiration nasale, prurit du palais et/ou des oreilles et/ou de la gorge et/ou des yeux, toux allergique, sensation de brûlure oculaire, gonflement des yeux, larmoiement et rougeur des yeux;
+> • le soulagement rapide et efficace des symptômes associés à l’urticaire chronique idiopathique, comme le prurit et les éruptions urticariennes.
+
+Source: [AERIUS — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00080808.PDF), section 1 INDICATIONS (French product monograph); DIN 02243919; product monograph date 2025-01-22; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-desloratadine-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: The interaction screen recorded 100 interacting drugs. Severity levels are not graded ("Unknown"). Examples include calcitriol, phentermine, pantoprazole, doxycycline, morphine, metformin, omeprazole, cimetidine, prednisone, simvastatin and epinephrine. These entries need clinical review before any use.
@@ -143,6 +171,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-24 | Removed: "single-ingredient"; revised 2026-11-24 to remove the DIN count and the reference to the earlier licence table | Corrected (revised 2026-11-24; earlier version kept in the record) | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 | 2026-11-19 | "Detailed mechanism-of-action data for desloratadine are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Desloratadine Oral Solution (desloratadine) prescribing information, INA Pharmaceutics, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=41d5e0d4-6188-847b-e063-6294a90a2e2f) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for AERIUS added as a quotation | Added a sourced section | [AERIUS — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00078402.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for AERIUS added as a quotation | Added a sourced section | [AERIUS — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00080808.PDF) |
 
 <!-- review:end log -->
 

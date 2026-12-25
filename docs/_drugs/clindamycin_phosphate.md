@@ -114,6 +114,32 @@ The data contain only part of the DINs for this ingredient; the list may be inco
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-clindamycin_phosphate-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for DALACIN C FLAVOURED GRANULES (DIN 00225851), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> DALACIN C FLAVOURED GRANULES (clindamycin palmitate hydrochloride) is indicated in the treatment of serious infections due to sensitive anaerobic bacteria, such as Bacteroides species, Peptostreptococcus, anaerobic streptococci, Clostridium species and microaerophilic streptococci.
+> DALACIN C FLAVOURED GRANULES is also indicated in serious infections due to sensitive gram-positive aerobic organisms (staphylococci, including penicillinase-producing staphylococci, streptococci and pneumococci) when the patient is intolerant of, or the organism is resistant to other appropriate antibiotics.
+
+Source: [DALACIN C FLAVOURED GRANULES — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00085121.PDF), section 1 INDICATIONS; DIN 00225851; product monograph date 2026-06-23; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-clindamycin_phosphate-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-clindamycin_phosphate-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for DALACIN C FLAVOURED GRANULES (DIN 00225851), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> DALACIN C EN GRANULES AROMATISÉS (chlorhydrate de palmitate de clindamycine) est indiqué pour le traitement d’infections graves dues à des bactéries anaérobies sensibles telles que les espèces de Bacteroides, Peptostreptococcus, les streptocoques anaérobies, les espèces de Clostridium et les streptocoques microaérophiles.
+> DALACIN C EN GRANULES AROMATISÉS est aussi indiqué pour le traitement d’infections graves dues à des souches sensibles de bactéries aérobies Gram+ (staphylocoques, y compris les staphylocoques producteurs de pénicillinase, streptocoques et pneumocoques), lorsque le patient ne tolère pas les autres antibiotiques ou que le microorganisme en cause leur est résistant.
+
+Source: [DALACIN C FLAVOURED GRANULES — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00085650.PDF), section 1 INDICATIONS (French product monograph); DIN 00225851; product monograph date 2026-06-23; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-clindamycin_phosphate-1 -->
+
 ## Safety Considerations
 
 Please refer to the package insert for safety information.
@@ -138,11 +164,12 @@ The prediction score is very high (0.9997), but no clinical trial or publication
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
-| 2026-12-22 | "Detailed mechanism-of-action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Cleocin Phosphate (clindamycin phosphate) prescribing information, Pharmacia & Upjohn Company LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=05a75685-0af5-407c-ac57-e380c882b49d) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for DALACIN C FLAVOURED GRANULES added as a quotation | Added a sourced section | [DALACIN C FLAVOURED GRANULES — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00085121.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for DALACIN C FLAVOURED GRANULES added as a quotation | Added a sourced section | [DALACIN C FLAVOURED GRANULES — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00085650.PDF) |
 
 <!-- review:end log -->
 

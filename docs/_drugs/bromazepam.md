@@ -96,6 +96,34 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-bromazepam-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for APO-BROMAZEPAM (DIN 02177161), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> APO-BROMAZEPAM (bromazepam) is useful for the short-term, symptomatic relief of manifestations of excessive anxiety in patients with anxiety neurosis.
+> Geriatrics:
+> Long-term use of APO-BROMAZEPAM should be avoided in elderly patients. Enhanced monitoring is recommended (see WARNINGS AND PRECAUTIONS, Falls and fractures;
+
+Source: [APO-BROMAZEPAM — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00067862.PDF), section 1 INDICATIONS; DIN 02177161; product monograph date 2022-10-18; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-bromazepam-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-bromazepam-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for APO-BROMAZEPAM (DIN 02177161), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> APO-BROMAZEPAM (bromazépam) est utile en traitement de courte durée pour le soulagement symptomatique des manifestations d’anxiété excessive chez les patients atteints de névrose d’angoisse.
+> Personnes âgées :
+> On doit éviter une utilisation prolongée d’APO-BROMAZEPAM chez les personnes âgées. Une surveillance attentive est recommandée (voir MISES EN GARDE ET PRÉCAUTIONS, Chutes et fractures; POSOLOGIE ET ADMINISTRATION, Considérations posologiques).
+
+Source: [APO-BROMAZEPAM — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00067863.PDF), section 1 INDICATIONS (French product monograph); DIN 02177161; product monograph date 2022-10-18; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-bromazepam-1 -->
+
 ## Safety Considerations
 
 Please refer to the package insert for safety information.
@@ -120,11 +148,13 @@ The prediction is supported only by the TxGNN score, with no registered trials o
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL277062 (bromazepam): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL277062) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for APO-BROMAZEPAM added as a quotation | Added a sourced section | [APO-BROMAZEPAM — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00067862.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for APO-BROMAZEPAM added as a quotation | Added a sourced section | [APO-BROMAZEPAM — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00067863.PDF) |
 
 <!-- review:end log -->
 

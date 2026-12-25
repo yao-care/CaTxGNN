@@ -96,6 +96,32 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-vorinostat-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for ZOLINZA (DIN 02327619), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> ZOLINZA® (vorinostat) is indicated for:
+> • the treatment of cutaneous manifestations in patients with advanced cutaneous T-cell lymphoma (CTCL) who have progressive, persistent or recurrent disease subsequent to prior systemic therapies.
+
+Source: [ZOLINZA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00082001.PDF), section 1 INDICATIONS; DIN 02327619; product monograph date 2025-10-10; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-vorinostat-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-vorinostat-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for ZOLINZA (DIN 02327619), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> ZOLINZA® (vorinostat) est indiqué pour :
+> • le traitement des manifestations cutanées du lymphome cutané à cellules T (LCCT) à un stade avancé chez les patients qui présentent une maladie évolutive, persistante ou récurrente après l’essai de traitements systémiques antérieurs.
+
+Source: [ZOLINZA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00082348.PDF), section 1 INDICATIONS (French product monograph); DIN 02327619; product monograph date 2025-10-10; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-vorinostat-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -136,6 +162,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Zolinza (vorinostat) prescribing information, Merck Sharp & Dohme LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=cd86ee78-2781-468b-930c-3c4677bcc092) |
 | 2026-12-01 | „Vorinostat (ZOLINZA) is a histone deacetylase (HDAC) inhibitor marketed in Canada.“ → „Vorinostat (ZOLINZA) is a histone deacetylase (HDAC) inhibitor listed in the Health Canad…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for ZOLINZA added as a quotation | Added a sourced section | [ZOLINZA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00082001.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for ZOLINZA added as a quotation | Added a sourced section | [ZOLINZA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00082348.PDF) |
 
 <!-- review:end log -->
 

@@ -144,6 +144,30 @@ The data contain only part of the DINs for this ingredient; the list may be inco
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-bisoprolol-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for APO-BISOPROLOL (DIN 02256134), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> APO-BISOPROLOL (bisoprolol fumarate) is indicated in the management of patients with mild to moderate hypertension. It may be used alone or in combination with other antihypertensive agents, particularly thiazide diuretics.
+
+Source: [APO-BISOPROLOL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00084194.PDF), section 1 INDICATIONS; DIN 02256134; product monograph date 2026-04-08; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-bisoprolol-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-bisoprolol-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for APO-BISOPROLOL (DIN 02256134), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> APO-BISOPROLOL (fumarate de bisoprolol) est indiqué dans la prise en charge des patients souffrant d’hypertension légère à modérée. Il peut être utilisé seul ou en association avec d’autres agents antihypertenseurs, notamment les diurétiques thiazidiques.
+
+Source: [APO-BISOPROLOL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00084490.PDF), section 1 INDICATIONS (French product monograph); DIN 02256134; product monograph date 2026-04-08; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-bisoprolol-1 -->
+
 ## Safety Considerations
 
 - **Contraindications suggested by the knowledge graph** (model-derived, not label text): anxiety disorder, kidney disease, liver disease, pancreatitis, gallbladder disease, asthma (including intrinsic and allergic), diabetes mellitus and diabetic ketoacidosis, systemic lupus erythematosus, psoriasis, gout, myasthenia gravis, hepatic coma/encephalopathy, anuria, and several metabolic conditions (potassium deficiency, hypercalcemia, hyperparathyroidism, phosphorus metabolism disease). Kidney disease appears on this list, which is relevant to the proposed renal indication and needs careful review.
@@ -178,6 +202,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: bisoprolol fumarate prescribing information, ANI Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6517d564-ea55-4084-a8ab-34fea548c24e) |
 | 2026-12-01 | „Bisoprolol is marketed in Canada as 20 valid single-ingredient authorizations.“ → „The DINs in the table below are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for APO-BISOPROLOL added as a quotation | Added a sourced section | [APO-BISOPROLOL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00084194.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for APO-BISOPROLOL added as a quotation | Added a sourced section | [APO-BISOPROLOL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00084490.PDF) |
 
 <!-- review:end log -->
 

@@ -83,6 +83,32 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-temazepam-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for RESTORIL (DIN 00604453), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> RESTORIL (temazepam) is indicated for the symptomatic relief of transient and short-term insomnia characterized by difficulty in falling asleep, frequent nocturnal awakenings and/or early morning awakenings.
+> The use of hypnotics should be restricted for insomnia where disturbed sleep results in impaired daytime functioning.
+
+Source: [RESTORIL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00063569.PDF), section 1 INDICATIONS; DIN 00604453; product monograph date 2021-11-16; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-temazepam-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-temazepam-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for RESTORIL (DIN 00604453), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> RESTORIL (témazépam) est indiqué pour le soulagement des symptômes de l’insomnie transitoire et de courte durée caractérisée par une difficulté d’endormissement, des réveils nocturnes fréquents ou des réveils précoces le matin.
+> L’emploi d’hypnotiques devrait se limiter aux cas d’insomnie où le trouble du sommeil entraîne une perturbation du fonctionnement diurne.
+
+Source: [RESTORIL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00064578.PDF), section 1 INDICATIONS (French product monograph); DIN 00604453; product monograph date 2021-11-16; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-temazepam-1 -->
+
 ## Safety Considerations
 
 - **Disease-related cautions (knowledge graph):** The TxGNN knowledge graph flags contraindication relationships with the following conditions. These come from graph data, not from label text.
@@ -97,6 +123,19 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 - **Literature signals:** Rebound insomnia on discontinuation (PMID 2567741), and dependence and abuse concerns with benzodiazepines (PMID 26438969). The guidelines and reviews also stress caution in older adults.
 
 Please refer to the package insert for full warnings and contraindications.
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for RESTORIL added as a quotation | Added a sourced section | [RESTORIL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00063569.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for RESTORIL added as a quotation | Added a sourced section | [RESTORIL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00064578.PDF) |
+
+<!-- review:end log -->
 
 ## Disclaimer
 

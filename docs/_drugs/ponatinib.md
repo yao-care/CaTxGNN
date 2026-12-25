@@ -100,6 +100,32 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-ponatinib-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for ICLUSIG (DIN 02437333), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> ICLUSIG (ponatinib tablets) is indicated for:
+> • the treatment of adult patients with chronic phase (CP), accelerated phase (AP), or blast phase (BP) chronic myeloid leukemia (CML) or Philadelphia chromosome positive acute lymphoblastic leukemia (Ph+ ALL) for whom other tyrosine kinase inhibitor (TKI) therapy is not appropriate, including CML or Ph+ ALL that is T315I mutation positive or where there is prior TKI resistance or intolerance.
+
+Source: [ICLUSIG — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00078669.PDF), section 1 INDICATIONS; DIN 02437333; product monograph date 2025-02-24; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-ponatinib-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-ponatinib-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for ICLUSIG (DIN 02437333), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> ICLUSIG (comprimés de ponatinib) est indiqué pour :
+> • le traitement de patients adultes atteints de leucémie myéloïde chronique (LMC) en phase chronique (PC), accélérée (PA) ou blastique (PB) ou de leucémie lymphoblastique aiguë (LLA) à chromosome Philadelphie positif (Ph+) et pour qui un autre traitement avec inhibiteurs de la tyrosine-kinase (ITK) ne convient pas, y compris les cas de LMC ou de LLA Ph+ avec présence de la mutation T315I ou les cas associés à une résistance ou une intolérance à l’ITK.
+
+Source: [ICLUSIG — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00078920.PDF), section 1 INDICATIONS (French product monograph); DIN 02437333; product monograph date 2025-02-24; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-ponatinib-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -142,11 +168,13 @@ The gingival fibromatosis prediction rests only on a model score, with no clinic
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Iclusig (ponatinib hydrochloride) prescribing information, Takeda Pharmaceuticals America, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=16d804b6-4957-43ee-b18c-3b36ec37c5ac) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for ICLUSIG added as a quotation | Added a sourced section | [ICLUSIG — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00078669.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for ICLUSIG added as a quotation | Added a sourced section | [ICLUSIG — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00078920.PDF) |
 
 <!-- review:end log -->
 

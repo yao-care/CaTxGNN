@@ -106,6 +106,30 @@ The DINs in the table above are single-ingredient products; the table shows the 
 
 <!-- review:end ca-lic-20261201s-cefprozil-1 -->
 
+<!-- review:begin ca-lsmpc-20261225-cefprozil-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for SPC-CEFPROZIL (DIN 02293528), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> SPC-Cefprozil (cefprozil) is indicated for the treatment of the following infections caused by susceptible strains of the designated microorganisms:
+
+Source: [SPC-CEFPROZIL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00080833.PDF), section 1 INDICATIONS; DIN 02293528; product monograph date 2025-06-18; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-cefprozil-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-cefprozil-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for SPC-CEFPROZIL (DIN 02293528), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> SPC-Cefprozil (cefprozil) est indiqué dans le traitement des infections suivantes dues à des souches sensibles des micro-organismes énumérés ci-dessous :
+
+Source: [SPC-CEFPROZIL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00081069.PDF), section 1 INDICATIONS (French product monograph); DIN 02293528; product monograph date 2025-06-18; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-cefprozil-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 55 interactions were recorded. Moderate-level interactions include balsalazide, kanamycin, neomycin, streptomycin and picosulfuric acid. Others, such as amoxicillin, pantoprazole, omeprazole, metformin, prednisone and simvastatin, have an unknown severity level.
@@ -134,6 +158,8 @@ Below is the review log for this page: statements checked against official Healt
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-01 | „All 7 single-ingredient licences are valid.“ → „The DINs in the table above are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for SPC-CEFPROZIL added as a quotation | Added a sourced section | [SPC-CEFPROZIL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00080833.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for SPC-CEFPROZIL added as a quotation | Added a sourced section | [SPC-CEFPROZIL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00081069.PDF) |
 
 <!-- review:end log -->
 

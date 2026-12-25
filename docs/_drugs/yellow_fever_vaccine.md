@@ -82,6 +82,30 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-yellow_fever_vaccine-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for YF-VAX (DIN 00428833), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> YF-VAX® is indicated for active immunization for the prevention of yellow fever in persons 9 months of age or older. It is indicated for both primary and booster vaccination.
+
+Source: [YF-VAX — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00050691.PDF), section 1 INDICATIONS; DIN 00428833; product monograph date 2019-04-17; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-yellow_fever_vaccine-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-yellow_fever_vaccine-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for YF-VAX (DIN 00428833), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Le vaccin YF-VAXMD est indiqué pour l’immunisation active et préventive de la fièvre jaune chez les personnes âgées de 9 mois ou plus. Il convient aussi bien pour la primovaccination que pour la vaccination de rappel.
+
+Source: [YF-VAX — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00052267.PDF), section 1 INDICATIONS (French product monograph); DIN 00428833; product monograph date 2019-04-17; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-yellow_fever_vaccine-1 -->
+
 ## Safety Considerations
 
 **Drug Interactions**: The interaction query completed with 100 recorded interactions. Most listed entries are rated Major:
@@ -91,6 +115,19 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 - **Radiopharmaceuticals and radioimmunotherapies**: iobenguane (I-131), ibritumomab tiuxetan, tositumomab, tositumomab (I-131) (all Major)
 
 These interactions are consistent with the general concern of giving a live vaccine to patients with suppressed immunity. For the full safety profile, please refer to the package insert.
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for YF-VAX added as a quotation | Added a sourced section | [YF-VAX — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00050691.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for YF-VAX added as a quotation | Added a sourced section | [YF-VAX — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00052267.PDF) |
+
+<!-- review:end log -->
 
 ## Disclaimer
 

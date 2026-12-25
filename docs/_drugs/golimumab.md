@@ -161,6 +161,34 @@ Dosage form and approved indication text were not available for these authorisat
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-golimumab-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for SIMPONI (DIN 02324776), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> SIMPONI® (golimumab injection)
+> Rheumatoid Arthritis (RA)
+> Simponi, in combination with methotrexate (MTX), is indicated for:
+> • Reducing signs and symptoms and improving physical function in adult patients with moderately to severely active rheumatoid arthritis.
+> • Inhibiting the progression of structural damage in adult patients with moderately to severely active rheumatoid arthritis who had not previously been treated with MTX.
+
+Source: [SIMPONI — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00084236.PDF), section 1 INDICATIONS; DIN 02324776; product monograph date 2026-04-07; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-golimumab-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-golimumab-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for SIMPONI (DIN 02324776), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> SIMPONI® (injection de golimumab)
+
+Source: [SIMPONI — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00084545.PDF), section 1 INDICATIONS (French product monograph); DIN 02324776; product monograph date 2026-04-07; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-golimumab-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 100 interactions were identified, and the main ones are listed here.
@@ -193,11 +221,13 @@ Please refer to the package insert for warnings and contraindications.
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Simponi (golimumab) prescribing information, Janssen Biotech, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f86cb4a7-c358-4136-ae57-b32bda9bba00) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for SIMPONI added as a quotation | Added a sourced section | [SIMPONI — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00084236.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for SIMPONI added as a quotation | Added a sourced section | [SIMPONI — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00084545.PDF) |
 
 <!-- review:end log -->
 

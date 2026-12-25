@@ -97,6 +97,34 @@ The DINs in the table above are single-ingredient products; the table shows the 
 
 <!-- review:end ca-lic-20261201s-cyclopentolate-1 -->
 
+<!-- review:begin ca-lsmpc-20261225-cyclopentolate-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for CYCLOGYL (DIN 00252506), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> CYCLOGYL\* (cyclopentolate hydrochloride ophthalmic solution, USP) is used to produce mydriasis and cycloplegia.
+> Geriatrics (> 65 years of age):
+> Evidence from clinical studies and experience suggests that use in the geriatric population may be associated with differences in safety or effectiveness (see WARNINGS AND PRECAUTIONS, Special Populations, Geriatrics).
+
+Source: [CYCLOGYL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00058057.PDF), section 1 INDICATIONS; DIN 00252506; product monograph date 2020-09-11; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-cyclopentolate-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-cyclopentolate-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for CYCLOGYL (DIN 00252506), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> CYCLOGYL\* (solution ophtalmique de chlorhydrate de cyclopentolate, USP) est utilisé pour produire une mydriase et une cycloplégie.
+> Personnes âgées (plus de 65 ans) :
+> Les observations des études cliniques et l’expérience suggèrent que l’utilisation du médicament chez les personnes âgées peut s’accompagner de différences en termes d’innocuité et d’efficacité (voir MISES EN GARDE ET PRÉCAUTIONS, Populations particulières, Personnes âgées).
+
+Source: [CYCLOGYL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00058945.PDF), section 1 INDICATIONS (French product monograph); DIN 00252506; product monograph date 2020-09-11; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-cyclopentolate-1 -->
+
 ## Safety Considerations
 
 - **Disease-level contraindication signals (from the knowledge graph, not label text):** The knowledge graph links cyclopentolate to contraindication with the following conditions:
@@ -134,6 +162,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Cyclogyl (cyclopentolate hydrochloride) prescribing information, Alcon Laboratories, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1d008c76-7210-4ace-90fa-7cd22762e12e) |
 | 2026-12-01 | „All three authorizations are valid single-ingredient products. None are cancelled.“ → „The DINs in the table above are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for CYCLOGYL added as a quotation | Added a sourced section | [CYCLOGYL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00058057.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for CYCLOGYL added as a quotation | Added a sourced section | [CYCLOGYL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00058945.PDF) |
 
 <!-- review:end log -->
 

@@ -107,6 +107,32 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-prednicarbate-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for DERMATOP EMOLLIENT CREAM (DIN 02230642), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> DERMATOP OINTMENT (prednicarbate ointment, 0.1% w/w) and DERMATOP EMOLLIENT
+> CREAM (prednicarbate cream, 0.1% w/w) are indicated for the relief of the inflammatory and pruritic manifestations of acute and chronic corticosteroid-responsive dermatoses.
+
+Source: [DERMATOP EMOLLIENT CREAM — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00065646.PDF), section 1 INDICATIONS; DIN 02230642; product monograph date 2022-04-27; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-prednicarbate-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-prednicarbate-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for DERMATOP EMOLLIENT CREAM (DIN 02230642), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> L'emploi de DERMATOP ONGUENT (onguent de prednicarbate à 0,1 % p/p) et DERMATOP
+> CRÈME ÉMOLLIENTE (crème de prednicarbate à 0,1 % p/p) sont indiqués pour le soulagement des manifestations inflammatoires et prurigineuses des dermatoses aiguës ou chroniques répondant à la corticothérapie.
+
+Source: [DERMATOP EMOLLIENT CREAM — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00081877.PDF), section 1 INDICATIONS (French product monograph); DIN 02230642; product monograph date 2022-04-27; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-prednicarbate-1 -->
+
 ## Safety Considerations
 
 - **Contraindication-related diseases (from the knowledge graph, not label text)**: adrenocortical insufficiency, Addison disease, skin atrophy, telangiectasis, capillary disease, hereditary hemorrhagic telangiectasia, peripheral vascular disease, intermittent vascular claudication, peripheral arterial disease.
@@ -135,11 +161,13 @@ The prediction for vulvar inverted follicular keratosis is supported only by mod
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1200386 (prednicarbate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200386) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for DERMATOP EMOLLIENT CREAM added as a quotation | Added a sourced section | [DERMATOP EMOLLIENT CREAM — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00065646.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for DERMATOP EMOLLIENT CREAM added as a quotation | Added a sourced section | [DERMATOP EMOLLIENT CREAM — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00081877.PDF) |
 
 <!-- review:end log -->
 

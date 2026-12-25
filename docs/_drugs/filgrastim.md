@@ -123,6 +123,32 @@ Other authorizations cover the same brands (NEUPOGEN, NYPOZI, NIVESTYM, GRASTOFI
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-filgrastim-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for NEUPOGEN (DIN 01968017), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> NEUPOGEN® (filgrastim injection) is indicated for:
+> • Cancer Patients Receiving Myelosuppressive Chemotherapy
+
+Source: [NEUPOGEN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00085283.PDF), section 1 INDICATIONS; DIN 01968017; product monograph date 2026-07-03; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-filgrastim-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-filgrastim-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for NEUPOGEN (DIN 01968017), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> NEUPOGENMD (filgrastim injection) est indiqué dans les cas suivants :
+>  Patients cancéreux recevant une chimiothérapie myélosuppressive
+
+Source: [NEUPOGEN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00085533.PDF), section 1 INDICATIONS (French product monograph); DIN 01968017; product monograph date 2026-07-03; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-filgrastim-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: The interaction screen returned 100 records. The 20 reviewed are all rated **Moderate**. They include radiopharmaceuticals and radioimmunotherapies (iobenguane I-131, fludeoxyglucose F-18, ibritumomab tiuxetan, tositumomab) and cytotoxic or antineoplastic agents (paclitaxel, mercaptopurine, azacitidine, bendamustine, arsenic trioxide, trimetrexate, altretamine). Other agents on the list are abemaciclib, acalabrutinib, aldesleukin, alemtuzumab, asparaginase, avapritinib, belantamab mafodotin and levamisole.
@@ -154,6 +180,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Releuko (filgrastim) prescribing information, Amneal Pharmaceuticals LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=74e1ec6e-1630-4654-895c-2bd355f939e7) |
 | 2026-12-01 | „Thirteen valid single-ingredient authorizations are listed.“ → „The DINs in the table below are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for NEUPOGEN added as a quotation | Added a sourced section | [NEUPOGEN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00085283.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for NEUPOGEN added as a quotation | Added a sourced section | [NEUPOGEN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00085533.PDF) |
 
 <!-- review:end log -->
 

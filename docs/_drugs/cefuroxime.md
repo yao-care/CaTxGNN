@@ -96,6 +96,34 @@ The DINs in the table above are single-ingredient products; the table shows the 
 
 <!-- review:end ca-lic-20261201s-cefuroxime-1 -->
 
+<!-- review:begin ca-lsmpc-20261225-cefuroxime-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for CEFTIN (DIN 02212307), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> CEFTIN (cefuroxime axetil for oral suspension) is indicated for the treatment of patients with mild to moderately severe infections caused by susceptible strains of the designated organisms in the following diseases:
+> • Upper Respiratory Tract Infections:
+> Pharyngitis and tonsillitis caused by Streptococcus pyogenes.
+
+Source: [CEFTIN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00081954.PDF), section 1 INDICATIONS; DIN 02212307; product monograph date 2025-10-03; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-cefuroxime-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-cefuroxime-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for CEFTIN (DIN 02212307), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> CEFTIN (céfuroxime axétil pour suspension orale) est indiqué pour le traitement d’infections légères à modérément sévères causées par des souches sensibles des micro-organismes identifiés comme agents causals des maladies suivantes :
+> • Infections des voies respiratoires supérieures:
+> Pharyngite et amygdalite causées par Streptococcus pyogenes.
+
+Source: [CEFTIN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00082104.PDF), section 1 INDICATIONS (French product monograph); DIN 02212307; product monograph date 2025-10-03; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-cefuroxime-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 100 interactions were found in the interaction screen. The ones listed here are all rated Moderate: acid-reducing agents (famotidine, ranitidine, cimetidine, nizatidine, omeprazole, rabeprazole, esomeprazole, lansoprazole, dexlansoprazole, pantoprazole), antacids (aluminum hydroxide, calcium carbonate, magaldrate, magnesium carbonate, magnesium hydroxide, magnesium oxide), aminoglycosides (kanamycin, neomycin) and balsalazide.
@@ -124,6 +152,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: cefuroxime sodium prescribing information, Sagent Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0a145288-733a-4966-b7ae-dc96eb103d8c) |
 | 2026-12-01 | „Nine single-ingredient licences are currently valid.“ → „The DINs in the table above are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for CEFTIN added as a quotation | Added a sourced section | [CEFTIN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00081954.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for CEFTIN added as a quotation | Added a sourced section | [CEFTIN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00082104.PDF) |
 
 <!-- review:end log -->
 

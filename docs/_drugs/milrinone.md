@@ -95,6 +95,30 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-milrinone-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for MILRINONE LACTATE INJECTION, USP (DIN 02244622), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Milrinone Lactate Injection, USP is indicated for the short-term management of severe congestive heart failure including low output states following cardiac surgery. The majority of experience with the drug has been in patients receiving digoxin and diuretics. In some patients, milrinone lactate injection has been shown to increase ventricular ectopy (see WARNINGS).
+
+Source: [MILRINONE LACTATE INJECTION, USP — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00054387.PDF), section 1 INDICATIONS; DIN 02244622; product monograph date 2019-12-16; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-milrinone-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-milrinone-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for MILRINONE LACTATE INJECTION, USP (DIN 02244622), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Le Lactate de milrinone injectable, USP est indiqué dans le traitement à court terme de l'insuffisance cardiaque congestive sévère, y compris les états de faible débit après une chirurgie cardiaque. La plupart des expériences portant sur ce médicament ont été menées auprès de patients traités par la digoxine et les diurétiques. Il a été montré que chez certains patients, le lactate de milrinone injectable augmente l'activité ectopique ventriculaire (voir MISES EN GARDE).
+
+Source: [MILRINONE LACTATE INJECTION, USP — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00054566.PDF), section 1 INDICATIONS (French product monograph); DIN 02244622; product monograph date 2019-12-16; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-milrinone-1 -->
+
 ## Safety Considerations
 
 - **Contraindication signals (knowledge-graph derived, not label text):** Prior-knowledge links flag kidney disease, hypotensive disorder, myocardial infarction, coronary thrombosis, sudden cardiac arrest, heart conduction disease, hypertrophic cardiomyopathy (including familial), pulmonary valve stenosis, hemoglobinopathy and pyoureter. These should be confirmed against the official package insert.
@@ -123,11 +147,13 @@ For context, other predictions for milrinone in the same run have far more suppo
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action text is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Milrinone Lactate In Dextrose (milrinone lactate) prescribing information, Gland Pharma Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=838da14b-c070-4c09-b088-99e7c64d9964) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for MILRINONE LACTATE INJECTION, USP added as a quotation | Added a sourced section | [MILRINONE LACTATE INJECTION, USP — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00054387.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for MILRINONE LACTATE INJECTION, USP added as a quotation | Added a sourced section | [MILRINONE LACTATE INJECTION, USP — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00054566.PDF) |
 
 <!-- review:end log -->
 

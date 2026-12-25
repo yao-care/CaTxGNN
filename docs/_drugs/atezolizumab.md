@@ -112,6 +112,24 @@ The DINs in the table above are single-ingredient products; the table shows the 
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-atezolizumab-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for TECENTRIQ (DIN 02462990), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> TECENTRIQ (atezolizumab for injection) is indicated for:
+> • First-Line Extensive-Stage Small Cell Lung Cancer (ES-SCLC)
+> - TECENTRIQ in combination with carboplatin and etoposide, is indicated for the first-line treatment of adult patients with extensive-stage small cell lung cancer (ES-SCLC).
+> - TECENTRIQ, in combination with lurbinectedin, is indicated for the maintenance treatment of adult patients with ES-SCLC whose disease has not progressed following first- line induction therapy with atezolizumab, carboplatin and etoposide.
+> • Non-Small Cell Lung Cancer (NSCLC)
+> - TECENTRIQ as monotherapy, is indicated as adjuvant treatment following complete resection and no progression after platinum-based adjuvant chemotherapy for adult patients with Stage II to IIIA\* NSCLC whose tumours have PD-L1 expression on ≥ 50% of tumour cells (TCs) (see 14 Clinical Trials).
+> \*According to American Joint Committee on Cancer \[7th edition\]
+
+Source: [TECENTRIQ — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086944.PDF), section 1 INDICATIONS; DIN 02462990; product monograph date 2026-12-08; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-atezolizumab-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 75 interactions are recorded. Examples include:
@@ -147,6 +165,7 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Tecentriq (atezolizumab) prescribing information, Genentech, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6fa682c9-a312-4932-9831-f286908660ee) |
 | 2026-12-01 | „All three are single-ingredient products with valid status.“ → „The DINs in the table above are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for TECENTRIQ added as a quotation | Added a sourced section | [TECENTRIQ — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086944.PDF) |
 
 <!-- review:end log -->
 

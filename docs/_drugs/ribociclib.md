@@ -104,6 +104,35 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-ribociclib-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for KISQALI (DIN 02473569), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Early breast cancer
+> KISQALI® (ribociclib tablets) is indicated:
+> • In combination with an aromatase inhibitor for the adjuvant treatment of adult patients with hormone receptor (HR)-positive, human epidermal growth factor receptor 2 (HER2)-negative stage II-III early breast cancer at high risk of recurrence.
+
+Source: [KISQALI — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00084180.PDF), section 1 INDICATIONS; DIN 02473569; product monograph date 2026-04-07; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-ribociclib-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-ribociclib-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for KISQALI (DIN 02473569), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Cancer du sein au stade précoce
+> KISQALIMD (comprimés de ribociclib) est indiqué :
+> • en association avec un inhibiteur de l’aromatase pour le traitement adjuvant de patients adultes atteints d’un cancer du sein au stade précoce (stade II ou III) exprimant des récepteurs hormonaux (RH+), mais pas le récepteur 2 du facteur de croissance épidermique humain (HER2−), avec un risque élevé de récidive.
+> • chez la femme en préménopause ou en périménopause, ou chez l’homme, l’inhibiteur de l’aromatase doit être associé à un agoniste de l’hormone de libération de la lutéinostimuline (LH-RH).
+
+Source: [KISQALI — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00084380.PDF), section 1 INDICATIONS (French product monograph); DIN 02473569; product monograph date 2026-04-07; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-ribociclib-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -153,6 +182,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Kisqali (ribociclib) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=aaeaef94-f3f5-4367-8ea2-b181d7be2da8) |
 | 2026-12-01 | „Ribociclib (Kisqali) is a CDK4/6 inhibitor marketed in Canada and, based on the literatur…“ → „Ribociclib (Kisqali) is a CDK4/6 inhibitor listed in the Health Canada Drug Product Datab…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for KISQALI added as a quotation | Added a sourced section | [KISQALI — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00084180.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for KISQALI added as a quotation | Added a sourced section | [KISQALI — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00084380.PDF) |
 
 <!-- review:end log -->
 

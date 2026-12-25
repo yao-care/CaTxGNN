@@ -107,6 +107,32 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-pitolisant-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for WAKIX (DIN 02516241), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> WAKIX® (pitolisant hydrochloride tablets) is indicated for:
+> • the treatment of excessive daytime sleepiness (EDS) or cataplexy in patients with narcolepsy in adults and in pediatric patients (aged 6 years and older and weighing at least 30 kg).
+
+Source: [WAKIX — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00084666.PDF), section 1 INDICATIONS; DIN 02516241; product monograph date 2026-05-12; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-pitolisant-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-pitolisant-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for WAKIX (DIN 02516241), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> WAKIX® (comprimés de chlorhydrate de pitolisant) est indiqué pour :
+> • le traitement de la somnolence diurne excessive (SDE) ou de la cataplexie chez les patients atteints de narcolepsie chez les adultes et chez les patients pédiatriques (âgés de 6 ans et plus et pesant au moins 30 kg).
+
+Source: [WAKIX — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00084667.PDF), section 1 INDICATIONS (French product monograph); DIN 02516241; product monograph date 2026-05-12; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-pitolisant-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 100 potential interactions were identified in the interaction screening. Examples of **Major** interactions are **bupropion** and **dolasetron**. Examples of **Moderate** interactions include famotidine, cimetidine, hydrocortisone, dexamethasone, betamethasone, budesonide, triamcinolone, metformin, morphine, acetylsalicylic acid, clarithromycin, loperamide, empagliflozin and eliglustat.
@@ -138,11 +164,13 @@ The prediction has no clinical trial support and no insomnia-specific literature
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Wakix (pitolisant hydrochloride) prescribing information, Harmony Biosciences, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8daa5562-824e-476c-9652-26ceef3d4b0e) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for WAKIX added as a quotation | Added a sourced section | [WAKIX — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00084666.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for WAKIX added as a quotation | Added a sourced section | [WAKIX — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00084667.PDF) |
 
 <!-- review:end log -->
 

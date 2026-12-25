@@ -160,6 +160,32 @@ The product names indicate oral, injectable and intrathecal presentations.
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-baclofen-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for PMS-BACLOFEN (DIN 02063735), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> pms-BACLOFEN (baclofen) is useful for the alleviation of signs and symptoms of spasticity resulting from multiple sclerosis.
+> pms-BACLOFEN may also be of some value in patients with spinal cord injuries and other spinal cord diseases.
+
+Source: [PMS-BACLOFEN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00059369.PDF), section 1 INDICATIONS; DIN 02063735; product monograph date 2020-12-11; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-baclofen-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-baclofen-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for PMS-BACLOFEN (DIN 02063735), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> pms-BACLOFEN (baclofène) est indiqué pour le soulagement des signes et des symptômes de la spasticité due à la sclérose en plaques.
+> pms-BACLOFEN peut aussi être utile chez les patients atteints de lésions de la moelle épinière ou autres affections médullaires.
+
+Source: [PMS-BACLOFEN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00059591.PDF), section 1 INDICATIONS (French product monograph); DIN 02063735; product monograph date 2020-12-11; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-baclofen-1 -->
+
 ## Safety Considerations
 
 **Knowledge-graph contraindication signals** (from drug-disease edges in the TxGNN knowledge graph, not from label text): epilepsy, kidney disease, psychotic and related disorders (psychotic disorder, schizophrenia, schizophreniform disorder, schizoaffective disorder, mental disorder), stroke and cerebrovascular disorders (stroke disorder, cerebrovascular disorder, cerebral infarction, susceptibility to ischemic stroke), autonomic nervous system disorders (autonomic nervous system disease, Horner syndrome, autonomic dysreflexia), and urinary conditions (pyoureter, disease of the neck of the urinary bladder).
@@ -198,6 +224,8 @@ Below is the review log for this page: statements checked against official Healt
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-01 | „Baclofen has 20 valid single-ingredient licenses in Canada (no cancelled licenses).“ → „The DINs in the table below are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for PMS-BACLOFEN added as a quotation | Added a sourced section | [PMS-BACLOFEN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00059369.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for PMS-BACLOFEN added as a quotation | Added a sourced section | [PMS-BACLOFEN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00059591.PDF) |
 
 <!-- review:end log -->
 

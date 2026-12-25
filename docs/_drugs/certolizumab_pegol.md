@@ -103,6 +103,34 @@ The DINs in the table above are single-ingredient products; the table shows the 
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-certolizumab_pegol-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for CIMZIA (DIN 02331675), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Rheumatoid Arthritis (RA)
+> CIMZIA (certolizumab pegol) in combination with methotrexate (MTX) is indicated for:
+>  reducing signs and symptoms, inducing major clinical response, and reducing the progression of joint damage as assessed by X-ray, in adult patients with moderately to severely active rheumatoid arthritis (RA).
+
+Source: [CIMZIA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00053920.PDF), section 1 INDICATIONS; DIN 02331675; product monograph date 2019-11-13; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-certolizumab_pegol-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-certolizumab_pegol-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for CIMZIA (DIN 02331675), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Polyarthrite rhumatoïde
+> CIMZIA (certolizumab pegol) en association avec le méthotrexate est indiqué pour :
+>  la diminution des signes et des symptômes, l'induction d'une réponse clinique majeure et l'atténuation de la progression des lésions articulaires visibles à la radiographie chez l'adulte atteint de polyarthrite rhumatoïde active modérée ou sévère.
+
+Source: [CIMZIA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00054169.PDF), section 1 INDICATIONS (French product monograph); DIN 02331675; product monograph date 2019-11-13; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-certolizumab_pegol-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 100 interactions are recorded in total. The main ones are:
@@ -136,6 +164,8 @@ Below is the review log for this page: statements checked against official Healt
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-01 | „Both licences are currently valid single-ingredient products.“ → „The DINs in the table above are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for CIMZIA added as a quotation | Added a sourced section | [CIMZIA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00053920.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for CIMZIA added as a quotation | Added a sourced section | [CIMZIA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00054169.PDF) |
 
 <!-- review:end log -->
 

@@ -116,6 +116,32 @@ The data contain only part of the DINs for this ingredient; the list may be inco
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-ciprofloxacin-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for CILOXAN (DIN 01945270), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> CILOXAN® (ciprofloxacin ophthalmic solution) is indicated for the treatment of the following infections of the eye and its adnexae when caused by susceptible strains of the designated bacteria.
+> Corneal Ulcers: Pseudomonas aeruginosa, Staphylococcus aureus, Staphylococcus epidermidis, Streptococcus pneumoniae.
+
+Source: [CILOXAN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00045906.PDF), section 1 INDICATIONS; DIN 01945270; product monograph date 2018-05-22; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-ciprofloxacin-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-ciprofloxacin-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for CILOXAN (DIN 01945270), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> CILOXANMD (solution ophtalmique de ciprofloxacine) est indiquée pour le traitement des infections suivantes de l'œil et de ses annexes, lorsque ces infections sont causées par des souches sensibles des bactéries indiquées.
+> Ulcères cornéens : Pseudomonas aeruginosa, Staphylococcus aureus, Staphylococcus epidermidis, Streptococcus pneumoniae.
+
+Source: [CILOXAN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00045907.PDF), section 1 INDICATIONS (French product monograph); DIN 01945270; product monograph date 2018-05-22; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-ciprofloxacin-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 100 interactions are recorded. Major-level examples include hydrocortisone, dexamethasone, betamethasone, triamcinolone and bupropion. Moderate-level examples include metformin, pioglitazone, acarbose, famotidine, loperamide and acetylsalicylic acid.
@@ -146,6 +172,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Ciprofloxacin In Dextrose (ciprofloxacin) prescribing information, Hospira, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=cbbbf939-3219-4515-a48e-ca264daa4d07) |
 | 2026-12-01 | „Ciprofloxacin has 20 valid single-ingredient licences in Canada; no indication text, dosa…“ → „The DINs in the table below are single-ingredient products, each shown with its current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for CILOXAN added as a quotation | Added a sourced section | [CILOXAN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00045906.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for CILOXAN added as a quotation | Added a sourced section | [CILOXAN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00045907.PDF) |
 
 <!-- review:end log -->
 

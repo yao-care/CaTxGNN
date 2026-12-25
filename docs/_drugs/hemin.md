@@ -96,6 +96,30 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-hemin-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for PANHEMATIN (DIN 02478765), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> PANHEMATIN (hemin for injection) is indicated for the amelioration of recurrent attacks of acute intermittent porphyria temporally related to the menstrual cycle in susceptible women, after initial carbohydrate therapy is known or suspected to be inadequate.
+
+Source: [PANHEMATIN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00046317.PDF), section 1 INDICATIONS; DIN 02478765; product monograph date 2018-07-13; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-hemin-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-hemin-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for PANHEMATIN (DIN 02478765), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> PANHEMATIN (hémine pour injection) est indiqué pour atténuer les crises récurrentes de porphyrie aiguë intermittente ayant un lien temporel avec le cycle menstruel chez les femmes qui y sont prédisposées, lorsqu’on observe ou qu’on soupçonne que le traitement initial par des glucides est inadéquat.
+
+Source: [PANHEMATIN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00046471.PDF), section 1 INDICATIONS (French product monograph); DIN 02478765; product monograph date 2018-07-13; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-hemin-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 74 potential interactions were identified. Those listed in the compiled data include:
@@ -125,11 +149,13 @@ The prediction rests on a model score alone, with no trials, no relevant literat
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Panhematin (hemin) prescribing information, Recordati Rare Diseases, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=9984267a-4d57-4444-9bb5-16bca7dea691) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for PANHEMATIN added as a quotation | Added a sourced section | [PANHEMATIN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00046317.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for PANHEMATIN added as a quotation | Added a sourced section | [PANHEMATIN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00046471.PDF) |
 
 <!-- review:end log -->
 

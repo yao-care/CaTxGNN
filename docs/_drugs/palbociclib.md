@@ -159,6 +159,34 @@ The DINs in the table above are single-ingredient products (IBRANCE, TARO-PALBOC
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-palbociclib-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for IBRANCE (DIN 02493535), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> IBRANCE (palbociclib) is indicated for:
+> • the treatment of pre/perimenopausal or postmenopausal women, or men with hormone receptor (HR)-positive, human epidermal growth factor receptor 2 (HER2)-negative locally advanced or metastatic breast cancer in combination with:
+> o an aromatase inhibitor as initial endocrine-based therapy; or o fulvestrant in patients with disease progression after prior endocrine therapy.
+
+Source: [IBRANCE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00080990.PDF), section 1 INDICATIONS; DIN 02493535; product monograph date 2025-07-04; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-palbociclib-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-palbociclib-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for IBRANCE (DIN 02493535), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> IBRANCE (palbociclib) est indiqué pour :
+>  le traitement des femmes en préménopause, en périménopause ou ménopausées et des hommes atteints d’un cancer du sein localement avancé ou métastatique avec présence de récepteurs hormonaux et absence du récepteur 2 du facteur de croissance épidermique humain (RH+/HER2−) en associa on avec :
+> o un inhibiteur de l’aromatase, à titre de traitement endocrinien initial;
+
+Source: [IBRANCE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00081249.PDF), section 1 INDICATIONS (French product monograph); DIN 02493535; product monograph date 2025-07-04; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-palbociclib-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -206,6 +234,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Ibrance (palbociclib) prescribing information, U.S. Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=89a142d5-7e61-48bf-9e77-e2cd124c4792) |
 | 2026-12-01 | „Nine valid single-ingredient licenses exist in total: 3 IBRANCE, 3 TARO-PALBOCICLIB and 3…“ → „The DINs in the table above are single-ingredient products (IBRANCE, TARO-PALBOCICLIB and…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for IBRANCE added as a quotation | Added a sourced section | [IBRANCE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00080990.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for IBRANCE added as a quotation | Added a sourced section | [IBRANCE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00081249.PDF) |
 
 <!-- review:end log -->
 

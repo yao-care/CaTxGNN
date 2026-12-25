@@ -135,6 +135,32 @@ The DINs in the table above are single-ingredient products; the table shows the 
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-cyclobenzaprine-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for TEVA-CYCLOBENZAPRINE (DIN 02080052), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Teva-Cyclobenzaprine (cyclobenzaprine hydrochloride) is indicated:
+>  As an adjunct to rest and physical therapy for relief of muscle spasm associated with acute, painful musculoskeletal conditions.
+
+Source: [TEVA-CYCLOBENZAPRINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00062662.PDF), section 1 INDICATIONS; DIN 02080052; product monograph date 2021-08-26; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-cyclobenzaprine-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-cyclobenzaprine-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for TEVA-CYCLOBENZAPRINE (DIN 02080052), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Teva-Cyclobenzaprine (chlorhydrate de cyclobenzaprine) est indiqué :
+>  comme traitement d’appoint au repos et à la physiothérapie pour le soulagement des spasmes musculaires associés aux affections musculosquelettiques aiguës douloureuses.
+
+Source: [TEVA-CYCLOBENZAPRINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00062944.PDF), section 1 INDICATIONS (French product monograph); DIN 02080052; product monograph date 2021-08-26; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-cyclobenzaprine-1 -->
+
 ## Safety Considerations
 
 - **Contraindications suggested by the knowledge graph (not label text):** liver failure, glaucoma (including open-angle glaucoma), sudden cardiac arrest, heart conduction disease, atrioventricular block and heart block, hyperthyroidism (including Graves disease and thyrotoxicosis). These should be confirmed against the Canadian product monograph.
@@ -176,6 +202,8 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Tonmya (cyclobenzaprine hydrochloride) prescribing information, Tonix Medicines, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6fa59588-ce9b-48cf-8c5f-725a448f8571) |
 | 2026-12-01 | „Ten valid single-ingredient licences are held in total.“ → „The DINs in the table above are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 | 2026-12-01 | „It is marketed in Canada under 10 licences, and“ → „It is listed in the Health Canada Drug Product Database (DPD), and“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for TEVA-CYCLOBENZAPRINE added as a quotation | Added a sourced section | [TEVA-CYCLOBENZAPRINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00062662.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for TEVA-CYCLOBENZAPRINE added as a quotation | Added a sourced section | [TEVA-CYCLOBENZAPRINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00062944.PDF) |
 
 <!-- review:end log -->
 

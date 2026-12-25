@@ -108,6 +108,32 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-exemestane-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for AROMASIN (DIN 02242705), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> AROMASIN (exemestane tablets) is indicated for:
+>  the sequential adjuvant treatment of postmenopausal women with estrogen receptor-positive early breast cancer who have received 2-3 years of initial adjuvant tamoxifen therapy.
+
+Source: [AROMASIN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00068416.PDF), section 1 INDICATIONS; DIN 02242705; product monograph date 2022-11-25; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-exemestane-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-exemestane-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for AROMASIN (DIN 02242705), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> AROMASIN (comprimés d’exémestane) est indiqué :
+>  pour le traitement adjuvant séquentiel du cancer du sein au stade précoce avec récepteurs d’estrogènes, chez des femmes ménopausées qui ont déjà suivi un premier traitement adjuvant par le tamoxifène pendant 2 à 3 ans.
+
+Source: [AROMASIN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00068726.PDF), section 1 INDICATIONS (French product monograph); DIN 02242705; product monograph date 2022-11-25; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-exemestane-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -148,6 +174,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Aromasin (exemestane) prescribing information, Pharmacia & Upjohn Company LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=cf066b7a-032a-416c-8d40-15ba581423e3) |
 | 2026-12-01 | „It is marketed in Canada under three licences, but“ → „It is listed in the Health Canada Drug Product Database (DPD), but“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for AROMASIN added as a quotation | Added a sourced section | [AROMASIN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00068416.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for AROMASIN added as a quotation | Added a sourced section | [AROMASIN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00068726.PDF) |
 
 <!-- review:end log -->
 

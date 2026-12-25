@@ -114,6 +114,32 @@ The DINs in the table above are single-ingredient products; the table shows the 
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-vandetanib-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for CAPRELSA (DIN 02378582), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> CAPRELSA (vandetanib) monotherapy is indicated for:
+> • the treatment of symptomatic or progressive medullary thyroid cancer in adult patients with unresectable locally advanced or metastatic disease CAPRELSA use should be carefully considered based on a risk:benefit assessment in patients with indolent, asymptomatic or slowly progressive disease because of the significant treatment -related risks.
+
+Source: [CAPRELSA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086334.PDF), section 1 INDICATIONS; DIN 02378582; product monograph date 2026-10-07; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-vandetanib-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-vandetanib-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for CAPRELSA (DIN 02378582), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> CAPRELSA (vandétanib) en monothérapie est indiqué pour :
+> • le traitement du cancer médullaire de la thyroïde symptomatique ou évolutif chez les patients adultes ayant une maladie non résécable, localement avancée ou métastatique.
+
+Source: [CAPRELSA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086335.PDF), section 1 INDICATIONS (French product monograph); DIN 02378582; product monograph date 2026-10-07; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-vandetanib-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -168,6 +194,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-20 | "Detailed mechanism-of-action data were not available in the data compiled for this report, so this description relies on the target profile reported in the evidence review" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-11-20; earlier version kept in the record) | [DailyMed: Caprelsa (vandetanib) prescribing information, Genzyme Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e5721cb8-4185-47b9-bbb3-1c587e558a03) |
 | 2026-12-01 | „Both licences are single-ingredient products and both are currently valid.“ → „The DINs in the table above are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for CAPRELSA added as a quotation | Added a sourced section | [CAPRELSA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086334.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for CAPRELSA added as a quotation | Added a sourced section | [CAPRELSA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086335.PDF) |
 
 <!-- review:end log -->
 

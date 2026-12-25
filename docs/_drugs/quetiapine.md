@@ -132,6 +132,33 @@ The data contain only part of the DINs for this ingredient; the list may be inco
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-quetiapine-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for SEROQUEL (DIN 02244107), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Schizophrenia
+> SEROQUEL (quetiapine tablets) is indicated for:
+> • the management of the manifestations of schizophrenia.
+
+Source: [SEROQUEL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086876.PDF), section 1 INDICATIONS; DIN 02244107; product monograph date 2026-11-26; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-quetiapine-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-quetiapine-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for PMS-QUETIAPINE (DIN 02296551), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Schizophrénie pms-QUETIAPINE (fumarate de quétiapine à libération immédiate) est indiqué pour :
+> • Le traitement des manifestations de la schizophrénie.
+
+Source: [PMS-QUETIAPINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00064829.PDF), section 1 INDICATIONS (French product monograph); DIN 02296551; product monograph date 2022-02-09; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-quetiapine-1 -->
+
 ## Safety Considerations
 
 Package insert warnings and contraindications were not available. Please refer to the package insert for these.
@@ -180,6 +207,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Quetiapine Extended Release (quetiapine) prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6953175c-78ec-442c-b91d-97dfb57db933) |
 | 2026-12-01 | „Quetiapine has 20 valid single-ingredient licences in Canada.“ → „The DINs in the table below are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for SEROQUEL added as a quotation | Added a sourced section | [SEROQUEL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086876.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for PMS-QUETIAPINE added as a quotation | Added a sourced section | [PMS-QUETIAPINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00064829.PDF) |
 
 <!-- review:end log -->
 

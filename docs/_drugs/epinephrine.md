@@ -143,6 +143,44 @@ The licences also include other epinephrine injections, ADRENALIN, and several d
 
 <!-- review:end ca-lic-20261124b-epinephrine-1 -->
 
+<!-- review:begin ca-lsmpc-20261225-epinephrine-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for ADRENALIN (DIN 00155357), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> ADRENALIN® (Epinephrine Injection) is indicated:
+> • to relieve respiratory distress due to bronchospasm and bronchial asthmatic paroxysms;
+> • to restore cardiac rhythm in cardiac arrest due to various causes, cardiac resuscitation in cardiac arrest following anesthetic accidents, and in syncope due to complete heart block or carotid sinus hypersensitivity;
+> • to prolong the action of local and intraspinal anesthetics (see 2. Contraindications);
+> • in simple (open angle) glaucoma;
+> • to provide rapid relief of hypersensitivity reactions to drugs and other allergens;
+> • to treat mucosal congestion of hay fever, rhinitis, and acute sinusitis;
+> • for symptomatic relief of serum sickness, urticaria, angioneurotic edema;
+
+Source: [ADRENALIN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086154.PDF), section 1 INDICATIONS; DIN 00155357; product monograph date 2026-09-17; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-epinephrine-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-epinephrine-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for ADRENALIN (DIN 00155357), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> ADRENALINMD (injection d’épinéphrine) est indiqué :
+> • pour soulager la détresse respiratoire due aux bronchospasmes et aux paroxysmes asthmatiques bronchiques;
+> • pour rétablir le rythme cardiaque en cas d’arrêt cardiaque dû à diverses causes, pour la réanimation cardiaque en cas d’arrêt cardiaque à la suite d’accidents liés à l’anesthésie et en cas de syncope due à un bloc cardiaque complet ou à une hypersensibilité du sinus carotidien;
+> • pour prolonger l’action des anesthésiques locaux et rachidiens (voir 2. Contre-indications);
+> • pour le glaucome simple (à angle ouvert);
+> • pour soulager rapidement les réactions d’hypersensibilité aux médicaments et autres allergènes;
+> • pour traiter la congestion des muqueuses due au rhume des foins, à la rhinite et à la sinusite aiguë;
+> • pour le soulagement symptomatique de la maladie sérique, de l’urticaire et de l’angiœdème;
+
+Source: [ADRENALIN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086317.PDF), section 1 INDICATIONS (French product monograph); DIN 00155357; product monograph date 2026-09-17; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-epinephrine-1 -->
+
 ## Safety Considerations
 
 - **Contraindications suggested by the knowledge graph (not label text):** hypertension, coronary artery disease, myocardial infarction, atrial fibrillation, heart conduction disease, sudden cardiac arrest, cardiovascular and heart disease, hyperthyroidism, diabetes mellitus, diabetic ketoacidosis, angle-closure glaucoma, epilepsy, liver and kidney disease, benign prostatic hyperplasia, myasthenia gravis and respiratory failure. These flags need confirmation against the official labelling.
@@ -188,6 +226,8 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-11-20 | "Detailed mechanism-of-action data was not available in the data compiled for this report, so this description is based on the established pharmacology of the drug" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-11-20; earlier version kept in the record) | [DailyMed: Auvi-Q (epinephrine) prescribing information, Sportpharm LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5f40988b-8365-4f7b-84d1-b88e053725cf) |
 | 2026-11-24 | Reworded: "The remaining licences include other epinephrine injections," | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 | 2026-12-01 | „and the drug is already marketed in Canada with 20 valid licences.“ → „and the drug is already listed in the Health Canada Drug Product Database (DPD).“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for ADRENALIN added as a quotation | Added a sourced section | [ADRENALIN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086154.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for ADRENALIN added as a quotation | Added a sourced section | [ADRENALIN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086317.PDF) |
 
 <!-- review:end log -->
 

@@ -120,6 +120,32 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-isosorbide_dinitrate-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for ISDN (DIN 00441686), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> ISDN (isosorbide dinitrate tablets) is indicated for:
+>  Prophylaxis of ischemic heart pain associated with coronary insufficiency. ISDN may reduce the number, duration and severity of anginal attacks; exercise tolerance may be increased and nitroglycerin requirements curtailed.
+
+Source: [ISDN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00080707.PDF), section 1 INDICATIONS; DIN 00441686; product monograph date 2025-05-30; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-isosorbide_dinitrate-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-isosorbide_dinitrate-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for ISDN (DIN 00441686), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> L’ISDN (comprimés de dinitrate d’isosorbide) est indiqué pour :
+> • la prophylaxie des douleurs cardiaques ischémiques associées à une insuffisance coronarienne. L’ISDN serait associé à une réduction du nombre, de la durée et de la gravité des attaques d’angine; à une augmentation de la tolérance à l’effort et à une diminution des besoins en nitroglycérine.
+
+Source: [ISDN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00080750.PDF), section 1 INDICATIONS (French product monograph); DIN 00441686; product monograph date 2025-05-30; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-isosorbide_dinitrate-1 -->
+
 ## Safety Considerations
 
 - **Relations recorded in the knowledge graph (not label text):** The TxGNN knowledge graph records contraindication relations with conditions including hypotensive disorder, hypertrophic cardiomyopathy, coronary artery disease, myocardial infarction, stroke and cerebrovascular disorders, intracerebral hemorrhage, intracranial hypertension, anaemias and hemoglobinopathy, and hyperthyroidism/Graves disease. These come from the graph, not from product labelling, and should be checked against the package insert.
@@ -148,11 +174,13 @@ The alopecia prediction has a very high model score but no clinical trials or pu
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Bidil (hydralazine hydrochloride and isosorbide dinitrate) prescribing information, Azurity Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e1e63cd5-d1e4-4af5-bad5-1ad41ea46b00) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for ISDN added as a quotation | Added a sourced section | [ISDN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00080707.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for ISDN added as a quotation | Added a sourced section | [ISDN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00080750.PDF) |
 
 <!-- review:end log -->
 

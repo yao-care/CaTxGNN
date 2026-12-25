@@ -94,6 +94,32 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-sodium_tetradecyl_sulfate-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for TROMBOJECT 3% (DIN 00511226), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Tromboject® 1% and Tromboject® 3% are indicated for:
+>  the treatment in adults of varicose veins of the legs by compression sclerotherapy.
+
+Source: [TROMBOJECT 3% — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00063198.PDF), section 1 INDICATIONS; DIN 00511226; product monograph date 2021-10-12; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-sodium_tetradecyl_sulfate-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-sodium_tetradecyl_sulfate-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for TROMBOJECT 3% (DIN 00511226), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Tromboject® 1% et Tromboject® 3% sont indiqués pour :
+>  le traitement des veines variqueuses au niveau des jambes par la technique de sclérothérapie avec compression chez l’adulte.
+
+Source: [TROMBOJECT 3% — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00083103.PDF), section 1 INDICATIONS (French product monograph); DIN 00511226; product monograph date 2021-10-12; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-sodium_tetradecyl_sulfate-1 -->
+
 ## Safety Considerations
 
 - **Disease-level cautions from the knowledge graph (not label text):** the knowledge graph links STS to contraindication-type relationships with thrombophlebitis, thrombophlebitis migrans, venous insufficiency, thromboangiitis obliterans, arteriosclerosis and atherosclerosis, hyperthyroidism and thyrotoxicosis (including Graves disease), hematologic disease, infectious disease, and cancer.
@@ -121,6 +147,20 @@ The mechanism plausibly carries over from varicose veins to esophageal varices, 
 - A safety plan covering perforation, stricture and the conditions listed in the TxGNN model (deep learning) output, which may reflect similarities the model learned between related diseases, not biological evidence
 
 **Other predictions:** Esophageal varices without bleeding (score 0.9997, L2) is a research question only, because the risk-benefit balance is less favorable in patients who have not bled. The remaining eight predictions (for example Steel syndrome, pseudo-von Willebrand disease and hypophosphatasia) have no trials or literature and no plausible mechanistic link, so the recommendation is **Hold**.
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for TROMBOJECT 3% added as a quotation | Added a sourced section | [TROMBOJECT 3% — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00063198.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for TROMBOJECT 3% added as a quotation | Added a sourced section | [TROMBOJECT 3% — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00083103.PDF) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

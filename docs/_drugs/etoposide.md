@@ -138,6 +138,36 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-etoposide-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for VEPESID (DIN 00616192), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> VEPESID (etoposide) is indicated for:
+> Small Cell Carcinoma of the Lung
+> • first-line therapy in combination with other established antineoplastic agents.
+> • second-line combination or single agent therapy in patients who have not responded or relapsed on other chemotherapeutic regimens.
+
+Source: [VEPESID — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00076442.PDF), section 1 INDICATIONS; DIN 00616192; product monograph date 2024-07-24; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-etoposide-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-etoposide-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for VEPESID (DIN 00616192), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> VEPESID (étoposide) est indiqué pour :
+> Épithélioma à petites cellules du poumon
+> • traitement de premier recours, en association avec d'autres agents antinéoplasiques reconnus;
+> • traitement de second recours, seul ou en association, chez les patients qui n'ont pas répondu au traitement ou qui ont subi une rechute après une chimiothérapie avec d'autres agents.
+
+Source: [VEPESID — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00076727.PDF), section 1 INDICATIONS (French product monograph); DIN 00616192; product monograph date 2024-07-24; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-etoposide-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -179,11 +209,13 @@ Please refer to the package insert warnings and precautions for details.
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Avopef (etoposide) prescribing information, AVYXA Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=acc1e443-ef7b-486f-a638-710a20e81059) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for VEPESID added as a quotation | Added a sourced section | [VEPESID — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00076442.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for VEPESID added as a quotation | Added a sourced section | [VEPESID — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00076727.PDF) |
 
 <!-- review:end log -->
 

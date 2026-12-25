@@ -84,6 +84,30 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-mirvetuximab_soravtansine-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for ELAHERE (DIN 02560771), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> ELAHERE (mirvetuximab soravtansine for injection) as monotherapy is indicated for the treatment of adult patients with folate receptor-alpha (FRα) positive, platinum-resistant epithelial ovarian, fallopian tube, or primary peritoneal cancer, who have received one to three prior systemic treatment regimens (see 4.1. Dosing Considerations).
+
+Source: [ELAHERE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00081563.PDF), section 1 INDICATIONS; DIN 02560771; product monograph date 2025-08-29; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-mirvetuximab_soravtansine-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-mirvetuximab_soravtansine-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for ELAHERE (DIN 02560771), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> ELAHERE (mirvétuximab soravtansine pour injection) est indiqué en monothérapie pour le traitement des personnes adultes qui sont atteintes d’un cancer épithélial de l’ovaire, d’un cancer de la trompe de Fallope ou d’un cancer péritonéal primaire résistants au platine et exprimant le récepteur alpha du folate (FRα), et qui ont déjà reçu de 1 à 3 traitements systémiques (voir 4.1 Considérations posologiques).
+
+Source: [ELAHERE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00081835.PDF), section 1 INDICATIONS (French product monograph); DIN 02560771; product monograph date 2025-08-29; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-mirvetuximab_soravtansine-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -100,6 +124,19 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 - **Drug Interactions**: The interaction query found only the drug's pharmacological target, folate receptor alpha (FOLR1). No specific interacting drugs were identified.
 
 For other safety information, please refer to the package insert.
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for ELAHERE added as a quotation | Added a sourced section | [ELAHERE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00081563.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for ELAHERE added as a quotation | Added a sourced section | [ELAHERE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00081835.PDF) |
+
+<!-- review:end log -->
 
 ## Disclaimer
 

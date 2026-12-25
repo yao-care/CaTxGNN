@@ -100,6 +100,32 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-chloroprocaine-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for CLOROTEKAL (DIN 02551063), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> CLOROTEKAL (chloroprocaine hydrochloride injection) is indicated for:
+> • the induction of spinal anaesthesia by intrathecal administration, in adults undergoing surgical procedures no longer than 40 minutes in duration.
+
+Source: [CLOROTEKAL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00076780.PDF), section 1 INDICATIONS; DIN 02551063; product monograph date 2024-08-22; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-chloroprocaine-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-chloroprocaine-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for CLOROTEKAL (DIN 02551063), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> CLOROTEKAL (chlorhydrate de chloroprocaïne injectable) est indiqué pour :
+> • l’induction d’une rachianesthésie par administration intrathécale chez les adultes subissant une intervention chirurgicale ne durant pas plus de 40 minutes.
+
+Source: [CLOROTEKAL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00077165.PDF), section 1 INDICATIONS (French product monograph); DIN 02551063; product monograph date 2024-08-22; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-chloroprocaine-1 -->
+
 ## Safety Considerations
 
 - **Knowledge-graph contraindication signals** (from drug-disease relationships in the TxGNN knowledge graph, not label text): kidney disease, pyoureter, liver disease, gallbladder disease, myasthenia gravis (including adult-onset), neuromuscular junction disease, butyrylcholinesterase deficiency, cardiovascular disease, and heart disease.
@@ -130,11 +156,13 @@ Package insert warnings and contraindications were not available in the compiled
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Nesacaine (chloroprocaine hydrochloride) prescribing information, Fresenius Kabi USA, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a844e68a-1462-40e4-be5e-f56214906eb9) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for CLOROTEKAL added as a quotation | Added a sourced section | [CLOROTEKAL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00076780.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for CLOROTEKAL added as a quotation | Added a sourced section | [CLOROTEKAL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00077165.PDF) |
 
 <!-- review:end log -->
 

@@ -108,6 +108,36 @@ The DINs in the table above are single-ingredient products; the table shows the 
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-dabigatran_etexilate-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for PRADAXA (DIN 02312441), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> PRADAXA (dabigatran etexilate) is indicated for the:
+> • prevention of venous thromboembolic events (VTE) in patients who have undergone elective total hip replacement (THR) or total knee replacement (TKR) surgery
+> • treatment of venous thromboembolism events (deep vein thrombosis \[DVT\], pulmonary embolism \[PE\]) and prevention of recurrent DVT and PE
+> • prevention of stroke and systemic embolism in patients with atrial fibrillation, in whom anticoagulation is appropriate
+
+Source: [PRADAXA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00080323.PDF), section 1 INDICATIONS; DIN 02312441; product monograph date 2025-04-22; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-dabigatran_etexilate-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-dabigatran_etexilate-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for PRADAXA (DIN 02312441), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> PRADAXA (dabigatran etexilate) est indiqué pour :
+> • la prévention de la thromboembolie veineuse (TEV) chez les patients ayant subi une arthroplastie totale de la hanche ou du genou élective;
+> • le traitement de la thromboembolie veineuse (thrombose veineuse profonde \[TVP\], embolie pulmonaire \[EP\]) et la prévention de la récurrence de la thrombose veineuse profonde et de l’embolie pulmonaire;
+> • la prévention de l’AVC et de l’embolie systémique chez les patients atteints de fibrillation auriculaire pouvant recevoir une anticoagulothérapie.
+
+Source: [PRADAXA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00080554.PDF), section 1 INDICATIONS (French product monograph); DIN 02312441; product monograph date 2025-04-22; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-dabigatran_etexilate-1 -->
+
 ## Safety Considerations
 
 - **Knowledge-graph contraindication signals** (from the TxGNN knowledge graph, not from label text): blood coagulation disease, anaemia, macrocytic anaemia and intracerebral haemorrhage. Bleeding risk is the central concern for any anticoagulant, so this applies directly to patients with liver disease, who often have impaired coagulation.
@@ -139,6 +169,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Dabigatran (dabigatran etexilate) prescribing information, AvPAK](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=39ac558a-b375-f3c1-e063-6394a90aa901) |
 | 2026-12-01 | „All five licences are valid single-ingredient products.“ → „The DINs in the table above are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for PRADAXA added as a quotation | Added a sourced section | [PRADAXA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00080323.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for PRADAXA added as a quotation | Added a sourced section | [PRADAXA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00080554.PDF) |
 
 <!-- review:end log -->
 

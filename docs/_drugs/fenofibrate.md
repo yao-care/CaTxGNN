@@ -97,6 +97,32 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 The remainder include AA-FENO-MICRO (2), SPC-FENOFIBRATE E, LIPIDIL SUPRA and a second LIPIDIL EZ.
 
+<!-- review:begin ca-lsmpc-20261225-fenofibrate-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for AA-FENO-MICRO (DIN 02239864), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> FENOFIBRATE (fenofibrate, non-micronized formulation) and AA-FENO-MICRO (fenofibrate, micronized formulation) are indicated as an adjunct to diet and other therapeutic measures for:
+
+Source: [AA-FENO-MICRO — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00053567.PDF), section 1 INDICATIONS; DIN 02239864; product monograph date 2019-10-08; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-fenofibrate-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-fenofibrate-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for AA-FENO-MICRO (DIN 02239864), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> FENOFIBRATE (fénofibrate, formule non micronisée) et AA-FENO-MICRO (fénofibrate, formule micronisée) sont indiqués comme traitement d’appoint à un régime alimentaire ou à d’autres mesures thérapeutiques dans les cas suivants :
+> 1) Traitement des patients présentant une hypercholestérolémie, de type IIa ou une hyperlipidémie mixte de type IIb, selon la classification de Frederickson, pour réguler les taux de lipides (réduire les taux de triglycérides sériques et des LDL, et augmenter les taux de HDL).
+> 2) Traitement des adultes atteints d’une hypertriglycéridémie très élevée, une hyperlipidémie de type IV et V selon la classification de Fredrickson, qui présentent un risque important de séquelles et de complications (p. ex., une pancréatite) en raison de cette hyperlipidémie.
+
+Source: [AA-FENO-MICRO — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00053788.PDF), section 1 INDICATIONS (French product monograph); DIN 02239864; product monograph date 2019-10-08; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-fenofibrate-1 -->
+
 ## Safety Considerations
 
 **Contraindication-type relations recorded in the knowledge graph** (not label text): liver failure and liver disease, pancreatitis, gallbladder disease (including cholelithiasis), muscle disorders (myopathy, rhabdomyolysis), thrombocytopenia, anaemia, impaired renal function, and leukopenia/neutropenia-related conditions.
@@ -126,11 +152,13 @@ The prediction rests on model score alone. No clinical trials exist, and no cite
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Antara (fenofibrate) prescribing information, Lupin Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=24790a18-0291-4b88-a724-acac43b616ce) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for AA-FENO-MICRO added as a quotation | Added a sourced section | [AA-FENO-MICRO — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00053567.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for AA-FENO-MICRO added as a quotation | Added a sourced section | [AA-FENO-MICRO — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00053788.PDF) |
 
 <!-- review:end log -->
 

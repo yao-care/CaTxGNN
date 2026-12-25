@@ -80,6 +80,32 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-sebelipase_alfa-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for KANUMA (DIN 02469596), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> KANUMA® (sebelipase alfa for injection) is indicated for the treatment of infants, children and adults diagnosed with lysosomal acid lipase (LAL) deficiency.
+> Kanuma treatment should be supervised by a healthcare professional experienced in the management of patients with LAL deficiency, other metabolic disorders, or chronic liver diseases. Kanuma should be administered by a trained healthcare professional who can manage medical emergencies.
+
+Source: [KANUMA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00072859.PDF), section 1 INDICATIONS; DIN 02469596; product monograph date 2023-10-11; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-sebelipase_alfa-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-sebelipase_alfa-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for KANUMA (DIN 02469596), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> KANUMAMD (sébélipase alfa pour injection) est indiqué à titre de traitement des nourrissons, des enfants et des adultes ayant reçu un diagnostic de déficit en lipase acide lysosomale (LAL).
+> Le traitement par Kanuma doit être supervisé par un professionnel de la santé ayant de l’expérience dans la prise en charge de patients présentant un déficit en LAL, d’autres troubles métaboliques ou des hépatopathies chroniques. Kanuma doit être administré par un professionnel de la santé dûment formé qui peut prendre en charge des urgences médicales.
+
+Source: [KANUMA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00073173.PDF), section 1 INDICATIONS (French product monograph); DIN 02469596; product monograph date 2023-10-11; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-sebelipase_alfa-1 -->
+
 ## Safety Considerations
 
 Please refer to the package insert for safety information.
@@ -103,11 +129,13 @@ The prediction has no supporting clinical trials or publications, and there is n
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not currently available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL3039537 (sebelipase alfa): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3039537) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for KANUMA added as a quotation | Added a sourced section | [KANUMA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00072859.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for KANUMA added as a quotation | Added a sourced section | [KANUMA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00073173.PDF) |
 
 <!-- review:end log -->
 

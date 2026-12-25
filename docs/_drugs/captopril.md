@@ -120,6 +120,32 @@ The DINs in the table above are single-ingredient products; the table shows the 
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-captopril-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for APO-CAPTO TAB 12.5MG (DIN 00893595), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Hypertension
+> APO-CAPTO (captopril) is indicated for the treatment of essential or renovascular hypertension.
+
+Source: [APO-CAPTO TAB 12.5MG — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00022606.PDF), section 1 INDICATIONS; DIN 00893595; product monograph date 2013-11-01; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-captopril-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-captopril-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for APO-CAPTO TAB 12.5MG (DIN 00893595), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Hypertension
+> APO-CAPTO (captopril) est indiqué dans le traitement de l'hypertension essentielle ou rénovasculaire. On l'administre habituellement en association avec d'autres médicaments, surtout des diurétiques thiazidiques. Les effets antihypertenseurs du captopril et des diurétiques thiazidiques sont à peu près additifs.
+
+Source: [APO-CAPTO TAB 12.5MG — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00024614.PDF), section 1 INDICATIONS (French product monograph); DIN 00893595; product monograph date 2013-11-01; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-captopril-1 -->
+
 ## Safety Considerations
 
 - **Contraindication-related conditions (from the knowledge graph, not label text)**: kidney disease, liver disease, pancreatitis, gallbladder disease, angioedema (including hereditary and ACE inhibitor-induced forms), systemic lupus erythematosus, diabetes mellitus and diabetic ketoacidosis, neutropenia and agranulocytosis, aortic stenosis and aortic valve disease, hypotensive disorder, hyperparathyroidism, hepatic coma/encephalopathy, connective tissue disease, bone disease, potassium deficiency and hyperuricemia.
@@ -159,6 +185,8 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-11-19 | "Detailed mechanism-of-action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: captopril prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ccbffd30-4b21-4522-bdb8-abba8d592017) |
 | 2026-11-24 | Reworded: "The others include NOYADA (two licences) and further TEVA-CAPTOPRIL strengths." | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 | 2026-12-01 | „Nine single-ingredient licences are valid in total.“ → „The DINs in the table above are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for APO-CAPTO TAB 12.5MG added as a quotation | Added a sourced section | [APO-CAPTO TAB 12.5MG — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00022606.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for APO-CAPTO TAB 12.5MG added as a quotation | Added a sourced section | [APO-CAPTO TAB 12.5MG — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00024614.PDF) |
 
 <!-- review:end log -->
 

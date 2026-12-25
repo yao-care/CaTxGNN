@@ -82,6 +82,32 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-ripretinib-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for QINLOCK (DIN 02500833), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> QINLOCK™ (ripretinib) is indicated for:
+> • the treatment of adult patients with advanced gastrointestinal stromal tumor (GIST) who have received prior treatment with imatinib, sunitinib, and regorafenib.
+
+Source: [QINLOCK — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00082687.PDF), section 1 INDICATIONS; DIN 02500833; product monograph date 2025-12-05; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-ripretinib-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-ripretinib-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for QINLOCK (DIN 02500833), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> QINLOCKMD (riprétinib) est indiqué pour :
+> • le traitement des patients adultes souffrant d’une tumeur stromale gastro-intestinale (TSGI) avancée qui ont déjà pris imatinib, sunitinib et regorafenib.
+
+Source: [QINLOCK — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00082861.PDF), section 1 INDICATIONS (French product monograph); DIN 02500833; product monograph date 2025-12-05; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-ripretinib-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -106,6 +132,19 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 Please refer to the package insert for warnings and contraindications.
 
 ---
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for QINLOCK added as a quotation | Added a sourced section | [QINLOCK — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00082687.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for QINLOCK added as a quotation | Added a sourced section | [QINLOCK — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00082861.PDF) |
+
+<!-- review:end log -->
 
 ## Disclaimer
 

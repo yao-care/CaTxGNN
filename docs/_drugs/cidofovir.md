@@ -101,6 +101,30 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-cidofovir-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for MAR-CIDOFOVIR (DIN 02473925), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Mar-Cidofovir is indicated for the treatment of cytomegalovirus (CMV) retinitis in adult patients having acquired immunodeficiency syndrome (AIDS).
+
+Source: [MAR-CIDOFOVIR — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00044242.PDF), section 1 INDICATIONS; DIN 02473925; product monograph date 2018-03-13; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-cidofovir-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-cidofovir-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for MAR-CIDOFOVIR (DIN 02473925), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Mar-Cidofovir est indiqué pour le traitement du cytomégalovirus (CMV) rétinite chez les patients adultes ayant le syndrome d'immunodéficience acquise (SIDA).
+
+Source: [MAR-CIDOFOVIR — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00044434.PDF), section 1 INDICATIONS (French product monograph); DIN 02473925; product monograph date 2018-03-13; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-cidofovir-1 -->
+
 ## Cytotoxicity
 
 Cidofovir is an antiviral, not an antineoplastic agent, so this section does not apply.
@@ -151,6 +175,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data for cidofovir is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Cidofovir (cidofovir anhydrous) prescribing information, Mylan Institutional LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=56541229-8c1a-4550-8951-2415ed08e7e9) |
 | 2026-12-01 | „and has a single marketed product in Canada.“ → „and is listed in the Health Canada Drug Product Database (DPD).“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for MAR-CIDOFOVIR added as a quotation | Added a sourced section | [MAR-CIDOFOVIR — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00044242.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for MAR-CIDOFOVIR added as a quotation | Added a sourced section | [MAR-CIDOFOVIR — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00044434.PDF) |
 
 <!-- review:end log -->
 

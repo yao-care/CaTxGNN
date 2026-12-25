@@ -114,6 +114,38 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-ruxolitinib-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for JAKAVI (DIN 02388006), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> JAKAVI® (ruxolitinib) is indicated for:
+> • the treatment of splenomegaly and/or its associated symptoms in adult patients with primary myelofibrosis (MF) (also known as chronic idiopathic myelofibrosis \[MF\]), post- polycythemia vera myelofibrosis or post-essential thrombocythemia myelofibrosis.
+> • the control of hematocrit in adult patients with polycythemia vera (PV) resistant to or intolerant of a cytoreductive agent.
+> • the treatment of steroid refractory or dependent acute graft-versus-host disease (GVHD) in adult and pediatric patients 12 years and older.
+> • the treatment of chronic graft-versus-host disease (GVHD) in adults and pediatric patients aged 12 years and older who have inadequate response to corticosteroids or other systemic therapies.
+
+Source: [JAKAVI — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00070470.PDF), section 1 INDICATIONS; DIN 02388006; product monograph date 2023-04-28; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-ruxolitinib-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-ruxolitinib-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for JAKAVI (DIN 02388006), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> JAKAVIMD (ruxolitinib) est indiqué pour :
+> • le traitement de la splénomégalie et/ou des symptômes qui y sont associés chez les patients adultes atteints de myélofibrose primitive (aussi connue sous le nom de myélofibrose idiopathique chronique), de myélofibrose consécutive à une polycythémie vraie ou de myélofibrose consécutive à une thrombocythémie essentielle;
+> • le contrôle de l’hématocrite chez les patients adultes atteints de polycythémie vraie présentant une résistance ou une intolérance à un agent cytoréducteur;
+> • le traitement d’une réaction du greffon contre l’hôte (GVH) aiguë, réfractaire aux stéroïdes ou dépendante des stéroïdes chez les adultes et les enfants âgés d’au moins 12 ans;
+> • le traitement d’une réaction du greffon contre l’hôte (GVH) chronique chez les adultes et les enfants âgés d’au moins 12 ans qui présentent une réponse inadéquate aux corticostéroïdes ou aux autres traitements à action générale.
+
+Source: [JAKAVI — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00070936.PDF), section 1 INDICATIONS (French product monograph); DIN 02388006; product monograph date 2023-04-28; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-ruxolitinib-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -157,11 +189,13 @@ For hemophagocytic syndrome associated with an infection, there is a plausible J
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data for ruxolitinib is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Jakafi (ruxolitinib) prescribing information, Incyte Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f1c82580-87ae-11e0-bc84-0002a5d5c51b) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for JAKAVI added as a quotation | Added a sourced section | [JAKAVI — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00070470.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for JAKAVI added as a quotation | Added a sourced section | [JAKAVI — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00070936.PDF) |
 
 <!-- review:end log -->
 

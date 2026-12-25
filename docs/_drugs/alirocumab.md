@@ -82,6 +82,19 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-alirocumab-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for PRALUENT (DIN 02453819), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> 4. Dosage and Administration
+> 7. Warnings and Precautions, 7.1.3 Pediatrics
+
+Source: [PRALUENT — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086777.PDF), section 1 INDICATIONS; DIN 02453819; product monograph date 2026-11-20; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-alirocumab-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: The interaction query completed and returned one entry, which is a pharmacological target relationship rather than a drug-drug interaction. Alirocumab binds its target, PCSK9 (human). No interacting drugs with a defined severity level were identified.
@@ -105,11 +118,12 @@ The prediction rests on a model score alone. There are no trials or publications
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Praluent (alirocumab) prescribing information, Regeneron Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7bcfbac2-e8ac-4569-8edc-bcde3b1fd172) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for PRALUENT added as a quotation | Added a sourced section | [PRALUENT — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086777.PDF) |
 
 <!-- review:end log -->
 

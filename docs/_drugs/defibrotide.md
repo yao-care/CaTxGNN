@@ -87,6 +87,34 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-defibrotide-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for DEFITELIO (DIN 02465981), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> DEFITELIO™ (defibrotide sodium) solution for intravenous infusion is indicated for the treatment of adult and pediatric patients with severe hepatic veno-occlusive disease (VOD) also known as sinusoidal obstruction syndrome (SOS), following haematopoietic stem-cell transplantation (HSCT).
+> Geriatrics (> 65 years of age):
+> Clinical studies of DEFITELIO™ did not include sufficient numbers of subjects aged 65 and over to determine whether they respond differently from younger subjects. Other reported clinical experience has not identified differences in responses between the elderly and younger patients.
+
+Source: [DEFITELIO — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00054199.PDF), section 1 INDICATIONS; DIN 02465981; product monograph date 2019-12-04; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-defibrotide-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-defibrotide-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for DEFITELIO (DIN 02465981), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> DEFITELIOMC (défibrotide sodique) solution pour perfusion intraveineuse est indiqué pour le traitement des patients adultes et pédiatriques atteints d’une maladie veino-occlusive (MVO) hépatique sévère, également appelée syndrome d’obstruction sinusoïdale (SOS), à la suite d’une transplantation de cellules souches hématopoïétiques (TCSH).
+> Gériatrie (> 65 ans) :
+> Les essais cliniques avec DEFITELIOMC n’incluaient pas un nombre suffisant de sujets âgés de 65 ans et plus pour déterminer si leur réponse au traitement diffère de celle des sujets plus jeunes.
+
+Source: [DEFITELIO — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00054421.PDF), section 1 INDICATIONS (French product monograph); DIN 02465981; product monograph date 2019-12-04; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-defibrotide-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 100 interacting drugs were identified in the interaction screening; examples of those rated Major include:
@@ -127,6 +155,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Defitelio (defibrotide sodium) prescribing information, Jazz Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2c3db989-d7ad-41ed-9ebf-698dcf6c24ec) |
 | 2026-12-01 | „Defibrotide is an endothelial-protective, profibrinolytic oligonucleotide mixture markete…“ → „Defibrotide is an endothelial-protective, profibrinolytic oligonucleotide mixture listed …“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for DEFITELIO added as a quotation | Added a sourced section | [DEFITELIO — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00054199.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for DEFITELIO added as a quotation | Added a sourced section | [DEFITELIO — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00054421.PDF) |
 
 <!-- review:end log -->
 

@@ -115,6 +115,31 @@ The licences also include SMOFKABIVEN variants (Electrolyte Free, Extra Nitrogen
 
 <!-- review:end ca-lic-20261124b-soybean_oil-1 -->
 
+<!-- review:begin ca-lsmpc-20261225-soybean_oil-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for INTRALIPID 20% (DIN 02065673), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> INTRALIPID should be used as an energy source in patients for whom the usual intravenous fluid therapy would not be adequate and as a source of essential fatty acids to prevent essential fatty acid deficiency.
+
+Source: [INTRALIPID 20% — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00054616.PDF), section 1 INDICATIONS; DIN 02065673; product monograph date 2020-01-06; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-soybean_oil-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-soybean_oil-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for INTRALIPID 20% (DIN 02065673), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> INTRALIPID devrait être utilisé comme source d’énergie chez les patients auxquels le traitement habituel d’apport liquidien intraveineux ne conviendrait pas et comme source d’acides gras essentiels pour en prévenir la carence.
+> Désordres nutritifs pré- ou post-opératoires où l’administration d’un surplus d’énergie s’impose.
+
+Source: [INTRALIPID 20% — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00054828.PDF), section 1 INDICATIONS (French product monograph); DIN 02065673; product monograph date 2020-01-06; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-soybean_oil-1 -->
+
 ## Safety Considerations
 
 Please refer to the package insert for safety information. No drug-drug interaction records were found, and no contraindication data were identified for this drug.
@@ -144,6 +169,8 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-11-24 | Removed: "single-ingredient"; revised 2026-11-24 to remove the DIN count and the reference to the earlier licence table | Corrected (revised 2026-11-24; earlier version kept in the record) | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Nutrilipid I.V. Fat Emulsion (soybean oil) prescribing information, B. Braun Medical Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=193290b1-a0a1-4054-a22a-de5c9e7a8b73) |
 | 2026-11-24 | Reworded: "The remaining licences are SMOFKABIVEN variants" | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for INTRALIPID 20% added as a quotation | Added a sourced section | [INTRALIPID 20% — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00054616.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for INTRALIPID 20% added as a quotation | Added a sourced section | [INTRALIPID 20% — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00054828.PDF) |
 
 <!-- review:end log -->
 

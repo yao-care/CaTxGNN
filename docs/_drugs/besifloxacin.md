@@ -116,6 +116,30 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-besifloxacin-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for BESIVANCE (DIN 02336847), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> BESIVANCE™ (besifloxacin ophthalmic suspension) 0.6% w/v is indicated for the treatment of patients one year of age and older with bacterial conjunctivitis caused by susceptible strains of the following organisms:
+
+Source: [BESIVANCE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00043976.PDF), section 1 INDICATIONS; DIN 02336847; product monograph date 2018-02-08; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-besifloxacin-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-besifloxacin-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for BESIVANCE (DIN 02336847), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> BESIVANCEMC (suspension ophtalmique de bésifloxacine) à 0,6 % p/v est indiqué chez les patients âgés d’un an et plus atteints d’une conjonctivite bactérienne causée par une souche sensible des micro-organismes suivants :
+
+Source: [BESIVANCE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00043977.PDF), section 1 INDICATIONS (French product monograph); DIN 02336847; product monograph date 2018-02-08; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-besifloxacin-1 -->
+
 ## Safety Considerations
 
 - **Contraindications (knowledge graph, not label text)**: The knowledge graph lists an association with obsolete superimposed infection.
@@ -150,6 +174,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Besivance (besifloxacin) prescribing information, Sportpharm LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f312ddb2-3173-4c2c-bf1b-4ade8fb75d94) |
 | 2026-12-01 | „However, besifloxacin is marketed only as an ophthalmic suspension with minimal systemic …“ → „However, besifloxacin is formulated as an ophthalmic suspension with minimal systemic exp…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for BESIVANCE added as a quotation | Added a sourced section | [BESIVANCE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00043976.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for BESIVANCE added as a quotation | Added a sourced section | [BESIVANCE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00043977.PDF) |
 
 <!-- review:end log -->
 

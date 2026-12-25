@@ -129,6 +129,33 @@ The DINs in the table above are single-ingredient products; the table shows the 
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-zolpidem-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for SUBLINOX (DIN 02370433), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> SUBLINOX (zolpidem) is indicated for short-term (usually not exceeding 7-10 days) use for:
+>  treatment and symptomatic relief of insomnia characterized by difficulty in falling asleep
+
+Source: [SUBLINOX — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00065109.PDF), section 1 INDICATIONS; DIN 02370433; product monograph date 2022-03-17; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-zolpidem-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-zolpidem-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for SUBLINOX (DIN 02370433), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> SUBLINOX (tartrate de zolpidem) est indiqué pour une courte durée (normalement ne pas dépasser 7 à 10 jours) :
+> • en traitement et pour soulager les symptômes de l’insomnie caractérisée par une difficulté d’endormissement
+> • des réveils nocturnes fréquents et/ou des réveils matinaux précoces.
+
+Source: [SUBLINOX — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00065569.PDF), section 1 INDICATIONS (French product monograph); DIN 02370433; product monograph date 2022-03-17; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-zolpidem-1 -->
+
 ## Safety Considerations
 
 - **Contraindication signals (from the knowledge graph, not label text)**: anxiety disorder, neurotic disorder, dysthymic disorder, liver disease, gallbladder disease, obstructive sleep apnea syndrome, sleep apnea syndrome, congenital central hypoventilation syndrome, amnestic disorder, retrograde amnesia, substance-related disorder, substance abuse/dependence, and attention deficit hyperactivity disorder.
@@ -180,6 +207,8 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-11-24 | Reworded: "The remaining seven are other zolpidem ODT products" | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 | 2026-12-01 | „Twelve valid single-ingredient licences are held in total.“ → „The DINs in the table above are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 | 2026-12-01 | „It is also marketed in Canada under 12 licences.“ → „It is also listed in the Health Canada Drug Product Database (DPD).“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for SUBLINOX added as a quotation | Added a sourced section | [SUBLINOX — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00065109.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for SUBLINOX added as a quotation | Added a sourced section | [SUBLINOX — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00065569.PDF) |
 
 <!-- review:end log -->
 

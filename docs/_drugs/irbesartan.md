@@ -127,6 +127,34 @@ The data contain only part of the DINs for this ingredient; the list may be inco
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-irbesartan-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for AVAPRO (DIN 02237924), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> AVAPRO® (irbesartan) is indicated for the treatment of:
+> • essential hypertension. AVAPRO may be used alone or concomitantly with thiazide diuretics.
+> • hypertensive patients with type 2 diabetes mellitus and renal disease to reduce the rate of progression of nephropathy as measured by the reduction of microalbuminuria, and the occurrence of doubling of serum creatinine (see CLINICAL TRIALS).
+
+Source: [AVAPRO — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00083554.PDF), section 1 INDICATIONS; DIN 02237924; product monograph date 2026-02-18; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-irbesartan-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-irbesartan-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for AVAPRO (DIN 02237924), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> AVAPRO® (irbesartan) est indiqué pour le traitement de :
+> • l’hypertension essentielle. AVAPRO peut être administré en monothérapie ou en association avec un diurétique thiazidique.
+> • patients hypertendus souffrant de diabète de type 2 et de néphropathie afin de ralentir l’évolution de la néphropathie, mesurée par la réduction de la microalbuminurie et le doublement de la créatinine sérique (voir la section Études cliniques).
+
+Source: [AVAPRO — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00084200.PDF), section 1 INDICATIONS (French product monograph); DIN 02237924; product monograph date 2026-02-18; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-irbesartan-1 -->
+
 ## Safety Considerations
 
 Package insert warnings and contraindications are not available in the data compiled for this report. Please refer to the package insert for these.
@@ -183,6 +211,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-05 | Removed: "with 20 valid licences (none cancelled)" | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Avapro (irbesartan) prescribing information, Sanofi-Aventis U.S. LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7885b2a8-be4e-48ab-8113-4e6ab791eb98) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for AVAPRO added as a quotation | Added a sourced section | [AVAPRO — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00083554.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for AVAPRO added as a quotation | Added a sourced section | [AVAPRO — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00084200.PDF) |
 
 <!-- review:end log -->
 

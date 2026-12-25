@@ -92,6 +92,44 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-chloramphenicol-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for CHLOROMYCETIN SUCCINATE INJECTION (DIN 00312363), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Chloramphenicol must not be used in the treatment of trivial infections.
+> In accordance with the concepts in the ‘Warning’ and this Indications section, chloramphenicol should be used only in those conditions for which it may be the antibiotic of choice. These would include:
+> 1. Acute infections caused by Salmonella typhi. It is not recommended for the routine treatment of the typhoid ‘carrier’ state.
+> 2. Serious infections caused by susceptible strains:
+> (a) Salmonella species with systemic involvement.
+> (b) H. influenzae, specifically meningeal infections.
+> (c) Rickettsia; psittacosis in children.
+> (d) Various Gram-negative bacteria causing bacteremia, meningitis or other serious Gram-negative infections.
+
+Source: [CHLOROMYCETIN SUCCINATE INJECTION — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00067906.PDF), section 1 INDICATIONS; DIN 00312363; product monograph date 2022-10-17; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-chloramphenicol-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-chloramphenicol-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for CHLOROMYCETIN SUCCINATE INJECTION (DIN 00312363), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Le chloramphénicol ne doit pas être employé pour le traitement des infections banales.
+> Conformément aux directives énoncées sous la rubrique Mises en garde et sous la présente rubrique, le chloramphénicol ne doit être employé que dans les cas où il s’avère le meilleur choix, c’est-à-dire :
+> 1. Les infections aiguës causées par Salmonella typhi; le chloramphénicol n’est pas recommandé pour le traitement habituel des « porteurs » de germes typhiques.
+> 2. Les infections graves causées par les souches sensibles des micro-organismes suivants :
+> (a) les espèces du genre Salmonella avec atteinte générale;
+> (b) H. influenzae, particulièrement dans les infections méningées;
+> (c) les espèces du genre Rickettsia; la psittacose chez l’enfant;
+> (d) différentes bactéries Gram– causant une bactériémie, une méningite ou d’autres infections graves;
+
+Source: [CHLOROMYCETIN SUCCINATE INJECTION — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00067907.PDF), section 1 INDICATIONS (French product monograph); DIN 00312363; product monograph date 2022-10-17; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-chloramphenicol-1 -->
+
 ## Cytotoxicity
 
 Chloramphenicol is an antibacterial, not an antineoplastic drug, so cytotoxic-drug classification does not apply.
@@ -128,6 +166,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available for this drug" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: chloramphenicol sodium succinate prescribing information, Fresenius Kabi USA, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=aed29594-211d-49ef-813f-131975a8d0e3) |
 | 2026-12-01 | „Chloramphenicol is an antibiotic with one valid single-ingredient licence in Canada.“ → „Chloramphenicol is an antibiotic listed in the Health Canada Drug Product Database (DPD) …“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for CHLOROMYCETIN SUCCINATE INJECTION added as a quotation | Added a sourced section | [CHLOROMYCETIN SUCCINATE INJECTION — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00067906.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for CHLOROMYCETIN SUCCINATE INJECTION added as a quotation | Added a sourced section | [CHLOROMYCETIN SUCCINATE INJECTION — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00067907.PDF) |
 
 <!-- review:end log -->
 

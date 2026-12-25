@@ -101,6 +101,36 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-selpercatinib-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for RETEVMO (DIN 02516918), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> RETEVMO (selpercatinib) is indicated as monotherapy for the treatment of:
+> • metastatic RET fusion-positive non-small cell lung cancer (NSCLC) in adult patients,
+> • RET-mutant medullary thyroid cancer (MTC) in adult and pediatric patients 12 years of age and older with unresectable advanced or metastatic disease,
+> • RET fusion-positive differentiated thyroid carcinoma in adult patients with advanced or metastatic disease (not amenable to surgery or radioactive iodine therapy) following prior treatment with sorafenib and/or lenvatinib.
+
+Source: [RETEVMO — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086472.PDF), section 1 INDICATIONS; DIN 02516918; product monograph date 2026-10-19; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-selpercatinib-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-selpercatinib-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for RETEVMO (DIN 02516918), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> RETEVMO (selpercatinib) est indiqué en monothérapie pour le traitement :
+> • des adultes atteints d’un cancer du poumon non à petites cellules (CPNPC) métastatique comportant une fusion du gène RET,
+> • des adultes et des enfants de 12 ans et plus atteints d’un cancer médullaire de la thyroïde (CMT) non résécable de stade avancé ou métastatique comportant des mutations du gène RET,
+> • des adultes atteints d’un cancer de la thyroïde différencié de stade avancé ou métastatique comportant une fusion du gène RET (ne se prêtant pas à une intervention chirurgicale ou à un traitement par de l’iode radioactif) ayant reçu un traitement antérieur par le sorafénib ou le lenvatinib, ou les deux.
+
+Source: [RETEVMO — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086671.PDF), section 1 INDICATIONS (French product monograph); DIN 02516918; product monograph date 2026-10-19; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-selpercatinib-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -141,11 +171,13 @@ The prediction rests on model output alone (L5), with no clinical trials and no 
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Retevmo (selpercatinib) prescribing information, Eli Lilly and Company](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7fa848ba-a59c-4144-9f52-64d090f4d828) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for RETEVMO added as a quotation | Added a sourced section | [RETEVMO — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086472.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for RETEVMO added as a quotation | Added a sourced section | [RETEVMO — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086671.PDF) |
 
 <!-- review:end log -->
 

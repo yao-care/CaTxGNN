@@ -110,6 +110,31 @@ The DINs in the table above are single-ingredient products; the table shows the 
 
 <!-- review:end ca-lic-20261201s-oxybutynin-1 -->
 
+<!-- review:begin ca-lsmpc-20261225-oxybutynin-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for APO-OXYBUTYNIN (DIN 02163543), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> APO-OXYBUTYNIN (oxybutynin chloride) is indicated for the relief of symptoms associated with voiding in patients with uninhibited neurogenic bladder and reflex neurogenic bladder (i.e.
+> urgency, frequency, urinary leakage, urge incontinence, dysuria).
+
+Source: [APO-OXYBUTYNIN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00064481.PDF), section 1 INDICATIONS; DIN 02163543; product monograph date 2022-01-24; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-oxybutynin-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-oxybutynin-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for PMS-OXYBUTYNIN (DIN 02223376), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> pms-OXYBUTYNIN (chlorure d’oxybutynine) est indiqué pour le soulagement des symptômes associés à la miction chez les patients présentant une vessie neurogène non inhibée et neurogène réflexe (p. ex. urgence, fréquence, écoulement urinaire, incontinence par impériosité, dysurie).
+
+Source: [PMS-OXYBUTYNIN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00025546.PDF), section 1 INDICATIONS (French product monograph); DIN 02223376; product monograph date 2010-10-28; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-oxybutynin-1 -->
+
 ## Safety Considerations
 
 - **Contraindications suggested by the knowledge graph** (not label text, so they must be confirmed against the package insert): conditions that commonly rule out anticholinergics include
@@ -146,6 +171,8 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Oxybutynin Chloride Extended Release (oxybutynin chloride) prescribing information, PD-Rx Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b5653b7e-1e3b-4da3-b3a2-33318f448c67) |
 | 2026-11-24 | Removed: "One further authorisation (02230394, TEVA-OXYBUTYNIN) is also valid." | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 | 2026-12-01 | „All 6 licences are single-ingredient products with valid status.“ → „The DINs in the table above are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for APO-OXYBUTYNIN added as a quotation | Added a sourced section | [APO-OXYBUTYNIN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00064481.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for PMS-OXYBUTYNIN added as a quotation | Added a sourced section | [PMS-OXYBUTYNIN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00025546.PDF) |
 
 <!-- review:end log -->
 

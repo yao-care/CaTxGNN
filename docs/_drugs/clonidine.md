@@ -146,6 +146,31 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-clonidine-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for TEVA-CLONIDINE (DIN 02046121), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> TEVA-CLONIDINE (clonidine hydrochloride) is indicated for the treatment of hypertension. It may be used alone or in combination with thiazide diuretics. Clonidine should normally be used in those patients in whom treatment with diuretic or beta-blocker was found ineffective or has been associated with unacceptable adverse effects.
+
+Source: [TEVA-CLONIDINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00024986.PDF), section 1 INDICATIONS; DIN 02046121; product monograph date 2014-04-25; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-clonidine-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-clonidine-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for TEVA-CLONIDINE (DIN 02046121), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> TEVA-CLONIDINE (chlorhydrate de clonidine) est indiqué pour le traitement de l'hypertension.
+> Il peut être utilisé seul ou en association avec des diurétiques thiazidiques. La clonidine devrait normalement être utilisée chez les patients pour lesquels un traitement par diurétiques ou bêtabloquants s'est avéré inefficace ou associé à des manifestations indésirables inacceptables.
+
+Source: [TEVA-CLONIDINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00025158.PDF), section 1 INDICATIONS (French product monograph); DIN 02046121; product monograph date 2014-04-25; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-clonidine-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 100 interactions were found, and all 20 listed in the data are rated Moderate.
@@ -184,6 +209,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Qlonilik (clonidine hydrochloride) prescribing information, CMP Pharma, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=826de1dc-378e-4c90-86d1-e33f7a4248cd) |
 | 2026-12-01 | „Health Canada lists 14 valid single-ingredient authorizations for clonidine and no cancel…“ → „The DINs in the table below are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for TEVA-CLONIDINE added as a quotation | Added a sourced section | [TEVA-CLONIDINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00024986.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for TEVA-CLONIDINE added as a quotation | Added a sourced section | [TEVA-CLONIDINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00025158.PDF) |
 
 <!-- review:end log -->
 

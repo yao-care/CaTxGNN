@@ -109,6 +109,30 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 All six are single-ingredient products.
 
+<!-- review:begin ca-lsmpc-20261225-ropivacaine-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for NAROPIN (DIN 02229411), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> NAROPIN (ropivacaine hydrochloride) is indicated for:
+
+Source: [NAROPIN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00081827.PDF), section 1 INDICATIONS; DIN 02229411; product monograph date 2025-09-22; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-ropivacaine-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-ropivacaine-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for NAROPIN (DIN 02229411), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> NAROPIN (chlorhydrate de ropivacaïne) est indiqué dans les cas suivants :
+
+Source: [NAROPIN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00082079.PDF), section 1 INDICATIONS (French product monograph); DIN 02229411; product monograph date 2025-09-22; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-ropivacaine-1 -->
+
 ## Safety Considerations
 
 - **Conditions flagged in the knowledge graph (not label text):** The knowledge graph links ropivacaine to possible contraindications in several disease groups.
@@ -151,6 +175,8 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Naropin (ropivacaine hydrochloride) prescribing information, Fresenius Kabi USA, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=cb6583ff-cde4-4280-aa5b-0bea2b844792) |
 | 2026-11-24 | Removed: "A sixth licence (DIN 02439387, ROPIVACAINE HYDROCHLORIDE INJECTION, USP) is also valid." | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 | 2026-12-01 | „marketed in Canada under six active licences.“ → „listed in the Health Canada Drug Product Database (DPD).“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for NAROPIN added as a quotation | Added a sourced section | [NAROPIN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00081827.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for NAROPIN added as a quotation | Added a sourced section | [NAROPIN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00082079.PDF) |
 
 <!-- review:end log -->
 

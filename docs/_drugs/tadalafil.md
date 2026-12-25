@@ -129,6 +129,32 @@ The data contain only part of the DINs for this ingredient; the list may be inco
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-tadalafil-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for MYLAN-TADALAFIL (DIN 02410648), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> MYLAN-TADALAFIL (tadalafil) is indicated for the treatment of erectile dysfunction (ED) in men.
+> MYLAN-TADALAFIL is indicated for the treatment of the signs and symptoms of benign prostatic hyperplasia (BPH).
+
+Source: [MYLAN-TADALAFIL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00038182.PDF), section 1 INDICATIONS; DIN 02410648; product monograph date 2017-02-07; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-tadalafil-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-tadalafil-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for MYLAN-TADALAFIL (DIN 02410648), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> MYLAN-TADALAFIL (tadalafil) est indiqué pour le traitement de la dysfonction érectile (DÉ) chez l’homme.
+> MYLAN-TADALAFIL est indiqué pour le traitement des signes et des symptômes de l'hyperplasie bénigne de la prostate (HBP).
+
+Source: [MYLAN-TADALAFIL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00040898.PDF), section 1 INDICATIONS (French product monograph); DIN 02410648; product monograph date 2017-02-07; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-tadalafil-1 -->
+
 ## Safety Considerations
 
 - **Contraindications suggested by the knowledge graph** (these come from knowledge-graph relationships, not from package insert text):
@@ -166,6 +192,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Cialis (tadalafil) prescribing information, Eli Lilly and Company](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=bcd8f8ab-81a2-4891-83db-24a0b0e25895) |
 | 2026-12-01 | „There are 20 valid single-ingredient authorisations, with none cancelled.“ → „The DINs in the table below are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for MYLAN-TADALAFIL added as a quotation | Added a sourced section | [MYLAN-TADALAFIL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00038182.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for MYLAN-TADALAFIL added as a quotation | Added a sourced section | [MYLAN-TADALAFIL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00040898.PDF) |
 
 <!-- review:end log -->
 

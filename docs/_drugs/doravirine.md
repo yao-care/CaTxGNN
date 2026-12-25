@@ -93,6 +93,18 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-doravirine-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for PIFELTRO (DIN 02481545), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> PIFELTRO® (doravirine) is indicated, in combination with other antiretroviral medicinal products, for the treatment of HIV-1 infection in adults and pediatric patients 12 years of age and older and weighing at least 35kg without past or present evidence of viral resistance to doravirine.
+
+Source: [PIFELTRO — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00087009.PDF), section 1 INDICATIONS; DIN 02481545; product monograph date 2026-12-11; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-doravirine-1 -->
+
 ## Safety Considerations
 
 **Drug Interactions:** 59 interactions were identified. Examples among those listed:
@@ -120,11 +132,12 @@ The prediction is supported only by the TxGNN model score (evidence level L5), w
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Pifeltro (doravirine) prescribing information, A-S Medication Solutions](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ff06e5cc-f47a-4779-816b-0e5b13e88a25) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for PIFELTRO added as a quotation | Added a sourced section | [PIFELTRO — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00087009.PDF) |
 
 <!-- review:end log -->
 

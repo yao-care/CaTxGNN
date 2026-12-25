@@ -100,6 +100,35 @@ The DINs in the table above are single-ingredient products; the table shows the 
 
 <!-- review:end ca-lic-20261201s-leucovorin-1 -->
 
+<!-- review:begin ca-lsmpc-20261225-leucovorin-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for LEUCOVORIN CALCIUM INJECTION (DIN 02087316), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> LEUCOVORIN CALCIUM INJECTION (leucovorin calcium) is indicated:
+> • To diminish the toxicity and counteract the effect of impaired methotrexate elimination, and of accidental overdosages of folic acid antagonist
+> • To treat megaloblastic anemias due to folate deficiency, as in sprue and other nutritional deficiencies; and megaloblastic anemias of pregnancy and infancy (see 2
+
+Source: [LEUCOVORIN CALCIUM INJECTION — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00080522.PDF), section 1 INDICATIONS; DIN 02087316; product monograph date 2025-05-13; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-leucovorin-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-leucovorin-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for LEUCOVORIN CALCIUM INJECTION (DIN 02087316), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> LEUCOVORINE CALCIQUE INJECTABLE (leucovorine calcique) est indiqué :
+> • Pour réduire la toxicité et contrecarrer l’effet d’une élimination déficiente du méthotrexate ou d’un surdosage accidentel d’un antagoniste de l’acide folique.
+> • Pour traiter les anémies mégaloblastiques dues à une carence en folates, comme en présence de sprue et d’autres carences nutritionnelles, ainsi que les anémies mégaloblastiques de la grossesse et de l’enfance (voir 2 CONTRE-INDICATIONS).
+> • Comme traitement préalable, suivi de fluorouracile, pour prolonger la survie pendant le traitement palliatif des patients atteints de cancer colorectal avancé.
+
+Source: [LEUCOVORIN CALCIUM INJECTION — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00080685.PDF), section 1 INDICATIONS (French product monograph); DIN 02087316; product monograph date 2025-05-13; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-leucovorin-1 -->
+
 ## Safety Considerations
 
 - **Contraindications (from knowledge-graph disease associations, not label text):** vitamin B12 deficiency and pernicious anemia. This is consistent with the risk that leucovorin can mask megaloblastic anemia while neurological damage from B12 deficiency progresses.
@@ -135,6 +164,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Vykoura (leucovorin calcium) prescribing information, Avyxa Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d122b875-435e-4e00-b945-7a0546df95c2) |
 | 2026-12-01 | „Nine valid single-ingredient authorizations are listed in total.“ → „The DINs in the table above are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for LEUCOVORIN CALCIUM INJECTION added as a quotation | Added a sourced section | [LEUCOVORIN CALCIUM INJECTION — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00080522.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for LEUCOVORIN CALCIUM INJECTION added as a quotation | Added a sourced section | [LEUCOVORIN CALCIUM INJECTION — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00080685.PDF) |
 
 <!-- review:end log -->
 

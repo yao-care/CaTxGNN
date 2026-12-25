@@ -92,6 +92,33 @@ The DINs in the table above are single-ingredient products; the table shows the 
 
 <!-- review:end ca-lic-20261201s-belimumab-1 -->
 
+<!-- review:begin ca-lsmpc-20261225-belimumab-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for BENLYSTA (DIN 02370050), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> BENLYSTA is indicated in addition to standard therapy for:
+> • reducing disease activity in adult and pediatric patients aged 5 years and older with active, autoantibody-positive, systemic lupus erythematosus (SLE).
+> • treatment of active lupus nephritis in adult and pediatric patients aged 5 years and older.
+
+Source: [BENLYSTA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00083088.PDF), section 1 INDICATIONS; DIN 02370050; product monograph date 2025-12-23; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-belimumab-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-belimumab-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for BENLYSTA (DIN 02370050), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> BENLYSTA est indiqué en appoint au traitement standard :
+>  pour réduire l’activité pathologique chez les patients adultes et les enfants âgés de 5 ans et plus atteints de lupus érythémateux disséminé (LED) évolutif avec expression d’autoanticorps;
+
+Source: [BENLYSTA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00083254.PDF), section 1 INDICATIONS (French product monograph); DIN 02370050; product monograph date 2025-12-23; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-belimumab-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 69 interactions were found in total. The list reviewed here includes the following main ones:
@@ -124,6 +151,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-20 | "Detailed mechanism-of-action data was not available in the data compiled for this report, so this description relies on the drug's known class" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-11-20; earlier version kept in the record) | [DailyMed: Benlysta (belimumab) prescribing information, GlaxoSmithKline LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2fa3c528-1777-4628-8a55-a69dae2381a3) |
 | 2026-12-01 | „All three licences are valid single-ingredient products.“ → „The DINs in the table above are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for BENLYSTA added as a quotation | Added a sourced section | [BENLYSTA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00083088.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for BENLYSTA added as a quotation | Added a sourced section | [BENLYSTA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00083254.PDF) |
 
 <!-- review:end log -->
 

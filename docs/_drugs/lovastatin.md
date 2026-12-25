@@ -85,6 +85,32 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-lovastatin-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for LOVASTATIN (DIN 02220172), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> LOVASTATIN (lovastatin tablets) is indicated for:
+> • Hyperlipidemia
+
+Source: [LOVASTATIN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00081238.PDF), section 1 INDICATIONS; DIN 02220172; product monograph date 2025-07-29; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-lovastatin-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-lovastatin-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for LOVASTATIN (DIN 02220172), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> LOVASTATIN (comprimés de lovastatine) est indiqué pour :
+> • Hyperlipidémie
+
+Source: [LOVASTATIN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00081365.PDF), section 1 INDICATIONS (French product monograph); DIN 02220172; product monograph date 2025-07-29; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-lovastatin-1 -->
+
 ## Safety Considerations
 
 The following items come from knowledge-graph relations, not from package insert text.
@@ -116,11 +142,13 @@ The prediction is supported only by the model score. No clinical trial exists, a
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: lovastatin prescribing information, PD-Rx Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ac86821f-d741-4ab1-bd03-ce8797dd4f34) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for LOVASTATIN added as a quotation | Added a sourced section | [LOVASTATIN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00081238.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for LOVASTATIN added as a quotation | Added a sourced section | [LOVASTATIN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00081365.PDF) |
 
 <!-- review:end log -->
 

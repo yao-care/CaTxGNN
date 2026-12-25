@@ -106,6 +106,36 @@ The data contain only part of the DINs for this ingredient; the list may be inco
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-lidocaine-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for XYLOCAINE 1% (DIN 00001732), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> XYLOCAINE Parenteral Solutions (lidocaine hydrochloride) are indicated for production of local or regional anesthesia by:
+> • infiltration techniques including percutaneous injection,
+> • peripheral nerve block techniques such as brachial plexus and intercostal blocks, and
+> • central neural techniques including epidural and caudal blocks, when the accepted procedures for these techniques, as described in standard textbooks, are observed.
+
+Source: [XYLOCAINE 1% — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00078260.PDF), section 1 INDICATIONS; DIN 00001732; product monograph date 2025-01-08; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-lidocaine-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-lidocaine-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for XYLOCAINE 1% (DIN 00001732), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> XYLOCAINE en solutions parentérales (chlorhydrate de lidocaïne) est indiqué dans la production d’une anesthésie locale ou régionale à l’aide de :
+> • techniques d’infiltration comme l’injection percutanée,
+> • techniques de blocages nerveux périphériques comme le bloc du plexus brachial et le bloc des nerfs intercostaux, et
+> • techniques d’anesthésie nerveuse centrale comme les blocs péridural et caudal, quand ces techniques sont exécutées conformément aux descriptions dans les manuels standards.
+
+Source: [XYLOCAINE 1% — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00078453.PDF), section 1 INDICATIONS (French product monograph); DIN 00001732; product monograph date 2025-01-08; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-lidocaine-1 -->
+
 ## Safety Considerations
 
 - **Relations recorded in the knowledge graph (not label text)**: the knowledge graph lists contraindication relations with, among others, hypertension, liver failure and liver disease, cirrhosis, epilepsy, kidney disease, adrenocortical insufficiency, hypothyroidism, open-angle glaucoma, herpes simplex virus keratitis, varicella zoster infection, atopic eczema, osteoporosis, psychotic and other mental disorders, fungal infections and gastritis. These should be verified against the package insert.
@@ -136,11 +166,13 @@ The prediction is supported only by a model score. No trial or publication studi
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Lidocaine Hydrochloride And Dextrose (lidocaine hydrochloride) prescribing information, Baxter Healthcare Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f21512ea-c7c3-4766-b976-b2c0b5616bf0) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for XYLOCAINE 1% added as a quotation | Added a sourced section | [XYLOCAINE 1% — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00078260.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for XYLOCAINE 1% added as a quotation | Added a sourced section | [XYLOCAINE 1% — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00078453.PDF) |
 
 <!-- review:end log -->
 

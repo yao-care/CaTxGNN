@@ -110,6 +110,30 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 Other licences include latanoprost/timolol combination products (for example, MED-LATANOPROST-TIMOLOL and TEVA-LATANOPROST-TIMOLOL), which are listed in the data as single entries.
 
+<!-- review:begin ca-lsmpc-20261225-latanoprost-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for XALATAN (DIN 02231493), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> XALATAN (latanoprost) is indicated for the reduction of intraocular pressure in patients with open-angle glaucoma or ocular hypertension. XALATAN may be used for the reduction of intraocular pressure in patients with chronic angle-closure glaucoma who underwent peripheral iridotomy or laser iridoplasty.
+
+Source: [XALATAN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00077198.PDF), section 1 INDICATIONS; DIN 02231493; product monograph date 2024-09-25; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-latanoprost-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-latanoprost-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for XALATAN (DIN 02231493), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> XALATAN (latanoprost) est indiqué pour la réduction de la pression intra-oculaire chez les patients souffrant de glaucome à angle ouvert ou d’hypertension oculaire. Il peut également être employé pour réduire la pression intra-oculaire chez les patients atteints de glaucome à angle fermé chronique ayant subi une iridotomie périphérique ou une iridoplastie au laser.
+
+Source: [XALATAN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00077269.PDF), section 1 INDICATIONS (French product monograph); DIN 02231493; product monograph date 2024-09-25; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-latanoprost-1 -->
+
 ## Safety Considerations
 
 - **Conditions flagged in the drug–disease knowledge graph (not label text)**: uveitis, iris disease, ciliary body disease, panuveitis, macular retinal edema, cystoid macular edema, iritis, and conjunctivitis (including acute contagious conjunctivitis). These are signals to check against the package insert, not confirmed label contraindications.
@@ -142,6 +166,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-05 | Removed: "Latanoprost has 17 valid single-entry licences in Canada and no cancelled ones" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 | 2026-11-19 | "Detailed mechanism-of-action data was not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Xelpros (latanoprost) prescribing information, Sun Pharmaceutical Industries, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=34ad5cf6-4df0-4104-bddd-4c7631133ded) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for XALATAN added as a quotation | Added a sourced section | [XALATAN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00077198.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for XALATAN added as a quotation | Added a sourced section | [XALATAN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00077269.PDF) |
 
 <!-- review:end log -->
 

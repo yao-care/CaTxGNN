@@ -108,6 +108,32 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-fluorometholone-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for FML (DIN 00247855), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> FML® (fluorometholone) is indicated for:
+> • the treatment of steroid-responsive inflammation of the palpebral and bulbar conjunctiva, cornea, and anterior segment of the globe.
+
+Source: [FML — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00076578.PDF), section 1 INDICATIONS; DIN 00247855; product monograph date 2024-07-31; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-fluorometholone-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-fluorometholone-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for FML (DIN 00247855), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> FML® (fluorométholone) est indiqué pour :
+> • le traitement de l’inflammation corticosensible de la conjonctive palpébrale et bulbaire, de la cornée et du segment antérieur du globe.
+
+Source: [FML — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00076775.PDF), section 1 INDICATIONS (French product monograph); DIN 00247855; product monograph date 2024-07-31; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-fluorometholone-1 -->
+
 ## Safety Considerations
 
 - **Contraindications suggested by the knowledge graph (not label text):** herpes simplex virus keratitis, viral eye infection, fungal infection of eye, ocular tuberculosis, eye infectious disease, conjunctivitis (infectious), open-angle glaucoma, ocular hypertension, diabetes mellitus, diabetic ketoacidosis, porphyria (including inherited porphyria and porphyrin metabolism disease), G6PD deficiency, glycogen storage disease, cystinuria, galactosemia and corneal pigmentation.
@@ -136,11 +162,13 @@ The prediction for postinfectious vasculitis has no supporting trials or literat
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Fluorometholone Ophthalmic Suspension (fluorometholone) prescribing information, Amneal Pharmaceuticals LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e7988a3b-e432-4d42-a8d2-63ca017e6a01) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for FML added as a quotation | Added a sourced section | [FML — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00076578.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for FML added as a quotation | Added a sourced section | [FML — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00076775.PDF) |
 
 <!-- review:end log -->
 

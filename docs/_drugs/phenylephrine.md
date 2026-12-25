@@ -118,6 +118,30 @@ The licences also include over-the-counter cold and sinus products (for example 
 
 <!-- review:end ca-lic-20261105-phenylephrine-1 -->
 
+<!-- review:begin ca-lsmpc-20261225-phenylephrine-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for PHENYLEPHRINE HYDROCHLORIDE INJECTION USP (DIN 01953583), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Phenylephrine Hydrochloride Injection USP is intended for the maintenance of an adequate level of blood pressure during spinal and inhalation anesthesia and for the treatment of vascular failure in shock, shock-like states, and drug-induced hypotension, or hypersensitivity. It is also employed to overcome paroxysmal supraventricular tachycardia, to prolong spinal anesthesia, and as a vasoconstrictor in regional analgesia.
+
+Source: [PHENYLEPHRINE HYDROCHLORIDE INJECTION USP — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00084916.PDF), section 1 INDICATIONS; DIN 01953583; product monograph date 2026-06-01; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-phenylephrine-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-phenylephrine-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for PHENYLEPHRINE HYDROCHLORIDE INJECTION USP (DIN 01953583), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> L’Injection de chlorhydrate de phényléphrine USP est conçue pour maintenir la tension artérielle à un niveau adéquat pendant une anesthésie spinale et par inhalation, et pour le traitement d’insuffisance vasculaire pendant un choc, pour traiter les états de choc et pour traiter l’hypotension induite par des médicaments ou l’hypersensibilité aux médicaments. Elle est aussi utilisée pour prendre en charge la tachycardie supraventriculaire paroxysmale, pour prolonger l’anesthésie spinale et en tant que vasoconstricteur pour une anesthésie locale.
+
+Source: [PHENYLEPHRINE HYDROCHLORIDE INJECTION USP — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00085159.PDF), section 1 INDICATIONS (French product monograph); DIN 01953583; product monograph date 2026-06-01; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-phenylephrine-1 -->
+
 ## Safety Considerations
 
 - **Contraindications suggested by the knowledge graph (not label text):** hypertension and hypertensive disorder, liver failure and liver disease, kidney disease, epilepsy, insomnia, COPD, peptic and gastric ulcer, porphyria, hypothyroidism, adrenocortical insufficiency (Addison disease), inflammatory bowel disease, pancreatitis, gallbladder disease, thrombocytopenia, and psychotic or other mental disorders.
@@ -156,6 +180,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-24 | Removed: "These are 5 of 20 valid single-ingredient licences"; revised 2026-11-24 to remove the DIN count and the reference to the earlier licence table | Corrected (revised 2026-11-24; earlier version kept in the record) | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Biorphen (phenylephrine hydrochloride) prescribing information, Dr. Reddy's Laboratories Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2f715e4e-b269-b935-d2c9-003cb29770be) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for PHENYLEPHRINE HYDROCHLORIDE INJECTION USP added as a quotation | Added a sourced section | [PHENYLEPHRINE HYDROCHLORIDE INJECTION USP — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00084916.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for PHENYLEPHRINE HYDROCHLORIDE INJECTION USP added as a quotation | Added a sourced section | [PHENYLEPHRINE HYDROCHLORIDE INJECTION USP — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00085159.PDF) |
 
 <!-- review:end log -->
 

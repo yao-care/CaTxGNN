@@ -111,6 +111,32 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-mitoxantrone-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for MITOXANTRONE INJECTION (DIN 02286300), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Mitoxantrone Injection, USP is indicated for:
+>  chemotherapy in patients with metastatic carcinoma of the breast;
+
+Source: [MITOXANTRONE INJECTION — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00036608.PDF), section 1 INDICATIONS; DIN 02286300; product monograph date 2016-09-28; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-mitoxantrone-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-mitoxantrone-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for MITOXANTRONE INJECTION (DIN 02286300), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> La Mitoxantrone injectable, USP est destinée aux indications suivantes :
+>  comme agent chimiothérapeutique chez des patients atteints d'un cancer du sein métastatique;
+
+Source: [MITOXANTRONE INJECTION — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00036651.PDF), section 1 INDICATIONS (French product monograph); DIN 02286300; product monograph date 2016-09-28; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-mitoxantrone-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -179,6 +205,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: mitoxantrone prescribing information, Meitheal Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1634528a-30c5-4309-acc8-4c0293ae14ae) |
 | 2026-12-01 | „since the only Canadian product (DIN 02286300) is a standard injection“ → „since the Canadian product in the data (DIN 02286300) is a standard injection“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for MITOXANTRONE INJECTION added as a quotation | Added a sourced section | [MITOXANTRONE INJECTION — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00036608.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for MITOXANTRONE INJECTION added as a quotation | Added a sourced section | [MITOXANTRONE INJECTION — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00036651.PDF) |
 
 <!-- review:end log -->
 

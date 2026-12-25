@@ -98,6 +98,32 @@ Approved indication text and dosage form details were not available in the compi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-lomitapide-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for JUXTAPID (DIN 02420341), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> JUXTAPID® (lomitapide capsules) is indicated as an adjunct to a low-fat diet and other lipid- lowering drugs, with or without LDL apheresis, to reduce low-density lipoprotein cholesterol (LDL-C) in adult patients with homozygous familial hypercholesterolemia (HoFH).
+> Due to its benefit-risk profile, the prescribing of JUXTAPID should be limited to physicians experienced in the diagnosis and treatment of familial hypercholesterolemia.
+
+Source: [JUXTAPID — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00074705.PDF), section 1 INDICATIONS; DIN 02420341; product monograph date 2024-02-23; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-lomitapide-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-lomitapide-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for JUXTAPID (DIN 02420341), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> JUXTAPIDMD (capsules de lomitapide) est indiqué comme traitement d’appoint à un régime alimentaire faible en graisses et à d’autres médicaments hypolipidémiants, avec ou sans aphérèse des LDL, pour réduire le cholestérol des lipoprotéines de basse densité (C-LDL) chez les patients adultes atteints d’hypercholestérolémie familiale homozygote (HFHo).
+> En raison de son profil bienfait-risque, JUXTAPID ne doit être prescrit que par des médecins expérimentés dans le diagnostic et le traitement de l’hypercholestérolémie familiale.
+
+Source: [JUXTAPID — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00074706.PDF), section 1 INDICATIONS (French product monograph); DIN 02420341; product monograph date 2024-02-23; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-lomitapide-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: The data lists 100 potential interactions. Examples flagged as **Major** include:
@@ -131,6 +157,20 @@ The prediction rests only on a TxGNN model (deep learning) score. There are no t
 - Retrieval of the Canadian package insert warnings and contraindications
 - Formal mechanism of action data
 - A risk-benefit assessment for any non-lipid population, given the hepatic and interaction risks
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for JUXTAPID added as a quotation | Added a sourced section | [JUXTAPID — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00074705.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for JUXTAPID added as a quotation | Added a sourced section | [JUXTAPID — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00074706.PDF) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

@@ -101,6 +101,32 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-nevirapine-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for AURO-NEVIRAPINE (DIN 02318601), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> AURO-NEVIRAPINE (nevirapine) is indicated as an alternative for:
+>  treatment of HIV-1 infection in combination with other antiretroviral agents.
+
+Source: [AURO-NEVIRAPINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00058912.PDF), section 1 INDICATIONS; DIN 02318601; product monograph date 2020-11-16; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-nevirapine-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-nevirapine-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for AURO-NEVIRAPINE (DIN 02318601), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> AURO-NEVIRAPINE (névirapine) est indiqué comme médicament de remplacement :
+> • dans le traitement de l’infection par le VIH-1, en association avec d’autres antirétroviraux.
+
+Source: [AURO-NEVIRAPINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00058943.PDF), section 1 INDICATIONS (French product monograph); DIN 02318601; product monograph date 2020-11-16; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-nevirapine-1 -->
+
 ## Safety Considerations
 
 - **Disease associations flagged in the knowledge graph (not label text):** liver failure, liver disease, drug-induced liver injury, gallbladder disease, chronic hepatitis B and C virus infection, hepatitis C virus infection, rash (exanthem), Stevens-Johnson syndrome, toxic epidermal necrolysis (Lyell syndrome), rhabdomyolysis and nodular fasciitis. The liver and severe skin reactions are the most clinically important.
@@ -125,11 +151,13 @@ The only supporting evidence is preclinical (in vitro and animal studies), and i
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: nevirapine prescribing information, Aurobindo Pharma Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5f6c3eed-2a5d-46ed-9a7c-59715f338a15) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for AURO-NEVIRAPINE added as a quotation | Added a sourced section | [AURO-NEVIRAPINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00058912.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for AURO-NEVIRAPINE added as a quotation | Added a sourced section | [AURO-NEVIRAPINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00058943.PDF) |
 
 <!-- review:end log -->
 

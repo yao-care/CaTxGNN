@@ -84,6 +84,30 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-ranolazine-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for CORZYNA (DIN 02510219), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> CORZYNA (ranolazine extended-release tablets) is indicated, as add-on therapy, for symptomatic treatment of adult patients with stable angina pectoris who are inadequately controlled or intolerant to first-line antianginal therapies, including beta-blockers and calcium channel blockers.
+
+Source: [CORZYNA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00080946.PDF), section 1 INDICATIONS; DIN 02510219; product monograph date 2025-06-30; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-ranolazine-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-ranolazine-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for CORZYNA (DIN 02510219), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> CORZYNA (comprimés à libération prolongée de ranolazine) indiqué, comme traitement d’appoint, pour le traitement symptomatique des patients adultes souffrant d’angine de poitrine stable qui sont insuffisamment contrôlés ou intolérants aux traitements antiangineux de première intention (y compris les bêtabloquants et les inhibiteurs calciques).
+
+Source: [CORZYNA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00081226.PDF), section 1 INDICATIONS (French product monograph); DIN 02510219; product monograph date 2025-06-30; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-ranolazine-1 -->
+
 ## Safety Considerations
 
 - **Contraindications suggested by the knowledge graph** (these come from drug-disease relationship data, not from package insert text): long QT syndrome, familial long QT syndrome, torsades de pointes, kidney disease, pyoureter, cirrhosis of liver.
@@ -125,6 +149,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Aspruzyo Sprinkle (ranolazine) prescribing information, SUN PHARMACEUTICAL INDUSTRIES, INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=dd9f81e4-50da-4551-aed5-559d304df42e) |
 | 2026-11-25 | Corrected: "dosage forms for the two CORZYNA licenses" | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for CORZYNA added as a quotation | Added a sourced section | [CORZYNA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00080946.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for CORZYNA added as a quotation | Added a sourced section | [CORZYNA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00081226.PDF) |
 
 <!-- review:end log -->
 

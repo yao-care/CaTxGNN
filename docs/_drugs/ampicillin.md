@@ -115,6 +115,32 @@ The DINs in the table above are single-ingredient products; the table shows the 
 
 <!-- review:end ca-lic-20261201s-ampicillin-1 -->
 
+<!-- review:begin ca-lsmpc-20261225-ampicillin-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for TEVA-AMPICILLIN (DIN 00020877), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> The treatment of infections due to susceptible gram-negative organisms (including strains of shigellae, S.
+> typhosa and other salmonellae, E. coli, H. influenzae and P. mirabilis) and susceptible gram positive organisms (including streptococci, pneumococci, and non beta lactamase producing staphylococci).
+
+Source: [TEVA-AMPICILLIN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00057464.PDF), section 1 INDICATIONS; DIN 00020877; product monograph date 2020-03-26; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-ampicillin-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-ampicillin-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for TEVA-AMPICILLIN (DIN 00020877), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Traitement des infections causées par des microorganismes sensibles à Gram négatif (comprenant les souches de Shigella, S. typhosa et autres salmonelles, E. coli, H. influenzæ et P. mirabilis) ou à Gram positif (comprenant les streptocoques, les pneumocoques et les staphylocoques non producteurs de bêtalactamase).
+> Afin de réduire l’apparition de bactéries résistantes au médicament et de préserver l’efficacité de TEVA-AMPICILLIN et d’autres agents antibactériens, TEVA-AMPICILLIN ne doit être utilisé que pour traiter des infections que l’on sait ou que l’on soupçonne fortement être causées par des bactéries sensibles.
+
+Source: [TEVA-AMPICILLIN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00057465.PDF), section 1 INDICATIONS (French product monograph); DIN 00020877; product monograph date 2020-03-26; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-ampicillin-1 -->
+
 ## Safety Considerations
 
 Package insert warnings and contraindications are not available in the data compiled for this report; please refer to the package insert.
@@ -145,6 +171,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: ampicillin prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4134cd79-c895-4e6e-b1d5-8e01c38bf2d1) |
 | 2026-12-01 | „All 17 licences recorded for ampicillin are valid single-ingredient products.“ → „The DINs in the table above are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for TEVA-AMPICILLIN added as a quotation | Added a sourced section | [TEVA-AMPICILLIN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00057464.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for TEVA-AMPICILLIN added as a quotation | Added a sourced section | [TEVA-AMPICILLIN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00057465.PDF) |
 
 <!-- review:end log -->
 

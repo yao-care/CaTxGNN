@@ -119,6 +119,30 @@ The DINs belong to the INVEGA, INVEGA SUSTENNA and INVEGA TRINZA product familie
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-paliperidone-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for INVEGA (DIN 02300273), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> INVEGA® (paliperidone) is indicated for the treatment of schizophrenia and related psychotic disorders. In controlled clinical trials, INVEGA® was found to improve the symptoms of schizophrenia, including positive and negative symptoms.
+
+Source: [INVEGA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00059282.PDF), section 1 INDICATIONS; DIN 02300273; product monograph date 2020-12-17; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-paliperidone-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-paliperidone-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for INVEGA (DIN 02300273), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> INVEGA® (palipéridone) est indiqué pour le traitement de la schizophrénie et des troubles psychotiques apparentés. Des essais cliniques contrôlés ont montré qu’INVEGA® améliorait à la fois les symptômes positifs et négatifs de la schizophrénie.
+
+Source: [INVEGA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00059762.PDF), section 1 INDICATIONS (French product monograph); DIN 02300273; product monograph date 2020-12-17; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-paliperidone-1 -->
+
 ## Safety Considerations
 
 - **Disease-level contraindication signals (knowledge graph, not label text)**: Conditions flagged include:
@@ -164,6 +188,8 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Invega (paliperidone) prescribing information, Janssen Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7b8e5b26-b9e4-4704-921b-3c3c0d159916) |
 | 2026-11-24 | Reworded: "The remaining DINs belong to the same INVEGA, INVEGA SUSTENNA and INVEGA TRINZA product families." | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 | 2026-12-01 | „Paliperidone has 11 valid single-ingredient authorizations in Canada, with no cancelled l…“ → „The DINs in the table below are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for INVEGA added as a quotation | Added a sourced section | [INVEGA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00059282.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for INVEGA added as a quotation | Added a sourced section | [INVEGA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00059762.PDF) |
 
 <!-- review:end log -->
 

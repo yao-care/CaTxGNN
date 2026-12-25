@@ -95,6 +95,32 @@ The DINs in the table above are single-ingredient products; the table shows the 
 
 <!-- review:end ca-lic-20261201s-dipyridamole-2 -->
 
+<!-- review:begin ca-lsmpc-20261225-dipyridamole-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for PERSANTINE (DIN 00637734), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> PERSANTINE (5 mg/mL dipyridamole) is indicated for:
+> • intravenous use to induce pharmacologic vasodilation for myocardial perfusion imaging.
+
+Source: [PERSANTINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00073190.PDF), section 1 INDICATIONS; DIN 00637734; product monograph date 2023-10-31; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-dipyridamole-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-dipyridamole-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for PERSANTINE (DIN 00637734), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> PERSANTINE (dipyridamole à 5 mg/mL) est indiqué pour
+> • utilisation par voie intraveineuse pour provoquer une vasodilatation pharmacologique en vue d’une scintigraphie myocardique.
+
+Source: [PERSANTINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00073490.PDF), section 1 INDICATIONS (French product monograph); DIN 00637734; product monograph date 2023-10-31; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-dipyridamole-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: Interaction screening returned 100 records. The ones graded Moderate are dexfenfluramine, sibutramine and fenfluramine. Other listed interactions (for example acetylsalicylic acid, cimetidine, omeprazole, metformin, morphine and simvastatin) have no severity grade recorded.
@@ -126,6 +152,8 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-11-19 | "Detailed mechanism of action data is not currently available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: dipyridamole prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=226099e2-70bb-4b9b-bb52-c20fbca2aec5) |
 | 2026-12-01 | „Dipyridamole is an antiplatelet and vasodilating drug with two valid single-ingredient li…“ → „Dipyridamole is an antiplatelet and vasodilating drug listed in the Health Canada Drug Pr…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 | 2026-12-01 | „Both are single-ingredient products with valid status.“ → „The DINs in the table above are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for PERSANTINE added as a quotation | Added a sourced section | [PERSANTINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00073190.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for PERSANTINE added as a quotation | Added a sourced section | [PERSANTINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00073490.PDF) |
 
 <!-- review:end log -->
 

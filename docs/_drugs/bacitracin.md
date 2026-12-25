@@ -92,6 +92,34 @@ The table above lists each DIN with its current status in the DPD.
 
 <!-- review:end ca-lic-20261106-bacitracin-1 -->
 
+<!-- review:begin ca-lsmpc-20261225-bacitracin-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for BACIJECT (DIN 02245571), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> BaciJect (Bacitracin for Injection USP) is indicated for:
+> • The treatment of infants with pneumonia and empyema caused by staphylococci shown to be susceptible to the drug.
+> • The treatment of secondarily infected wounds, ulcers, pyodermas and other superficial skin and eye infections when used as a topically applied solution.
+
+Source: [BACIJECT — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00069588.PDF), section 1 INDICATIONS; DIN 02245571; product monograph date 2023-01-24; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-bacitracin-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-bacitracin-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for BACIJECT (DIN 02245571), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> BaciJect (Bacitracine pour injection USP) est indiqué pour :
+> • Le traitement des nourrissons atteints de pneumonie ou d'empyème causés par des staphylocoques manifestement sensibles au médicament.
+> • Des plaies secondairement infectées, des ulcères, des pyodermites et autres infections cutanées superficielles, de même que les infections superficielles de l'œil causées par des micro-organismes sensibles à la bacitracine, lorsqu'il est utilisé comme solution à application locale.
+
+Source: [BACIJECT — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00069589.PDF), section 1 INDICATIONS (French product monograph); DIN 02245571; product monograph date 2023-01-24; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-bacitracin-1 -->
+
 ## Safety Considerations
 
 Label-based warnings and contraindications were not available in the data compiled for this report. Please refer to the package insert for full safety information.
@@ -125,6 +153,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-24 | Removed: "single-ingredient"; revised 2026-11-24 to remove the DIN count and the reference to the earlier licence table | Corrected (revised 2026-11-24; earlier version kept in the record) | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 | 2026-11-19 | "Detailed mechanism-of-action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1200558 (bacitracin): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200558) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for BACIJECT added as a quotation | Added a sourced section | [BACIJECT — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00069588.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for BACIJECT added as a quotation | Added a sourced section | [BACIJECT — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00069589.PDF) |
 
 <!-- review:end log -->
 

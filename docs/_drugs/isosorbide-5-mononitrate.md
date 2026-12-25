@@ -101,6 +101,32 @@ Four single-ingredient licences are valid; one (IMDUR) is recorded as not market
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-isosorbide-5-mononitrate-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for APO-ISMN (DIN 02272830), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> APO-ISMN (isosorbide-5-mononitrate) is indicated for the prevention of anginal attacks in patients with chronic stable angina pectoris associated with coronary artery disease.
+> APO-ISMN is not intended for the immediate relief of acute attacks of angina pectoris.
+
+Source: [APO-ISMN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00012129.PDF), section 1 INDICATIONS; DIN 02272830; product monograph date 2010-12-15; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-isosorbide-5-mononitrate-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-isosorbide-5-mononitrate-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for APO-ISMN (DIN 02272830), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> APO-ISMN (5-mononitrate d’isosorbide) est indiqué pour prévenir les crises d’angine dans les cas d’angine chronique stable associée à une coronaropathie.
+> APO-ISMN n’est pas destiné au soulagement immédiat des crises aiguës d’angine.
+
+Source: [APO-ISMN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00012434.PDF), section 1 INDICATIONS (French product monograph); DIN 02272830; product monograph date 2010-12-15; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-isosorbide-5-mononitrate-1 -->
+
 ## Safety Considerations
 
 Please refer to the package insert for safety information.
@@ -123,11 +149,13 @@ The prediction has no supporting trials or literature and no plausible mechanism
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-21 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | No longer present after the report was regenerated (2026-12-22: 報告 2026-12-22 重產，原句已不在頁面（checker 已確認新文字與事實層一致）; was: Statement that mechanism-of-action data were not available replaced with a sourced excerpt) | [DailyMed: isosorbide mononitrate prescribing information, Ingenus Pharmaceuticals, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c950760f-0e32-483f-96f2-eecaf057c0ec) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for APO-ISMN added as a quotation | Added a sourced section | [APO-ISMN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00012129.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for APO-ISMN added as a quotation | Added a sourced section | [APO-ISMN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00012434.PDF) |
 
 <!-- review:end log -->
 

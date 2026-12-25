@@ -104,6 +104,30 @@ DINs 02474522 and 02515776 are for TRELEGY ELLIPTA. The table above lists each D
 
 <!-- review:end ca-lic-20261201s-fluticasone_furoate-1 -->
 
+<!-- review:begin ca-lsmpc-20261225-fluticasone_furoate-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for AVAMYS (DIN 02298589), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> AVAMYS (fluticasone furoate nasal spray) is indicated for the treatment of the symptoms of seasonal and perennial allergic rhinitis in patients 2 years of age and older.
+
+Source: [AVAMYS — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00063816.PDF), section 1 INDICATIONS; DIN 02298589; product monograph date 2021-12-02; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-fluticasone_furoate-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-fluticasone_furoate-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for AVAMYS (DIN 02298589), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> AVAMYS (furoate de fluticasone en vaporisateur nasal) est indiqué pour le traitement des symptômes de la rhinite allergique saisonnière ainsi que de la rhinite allergique apériodique chez les patients de 2 ans et plus.
+
+Source: [AVAMYS — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00071669.PDF), section 1 INDICATIONS (French product monograph); DIN 02298589; product monograph date 2021-12-02; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-fluticasone_furoate-1 -->
+
 ## Safety Considerations
 
 - **Contraindication signals from the knowledge graph** (drug–disease links, not label text): measles, herpes simplex keratitis, varicella zoster infection, fungal infections, dermatophytosis, pulmonary tuberculosis, parasitic and other infectious diseases, ocular hypertension, glaucoma, adrenocortical insufficiency, Addison disease, adrenal gland hyperfunction, Cushing syndrome, and diseases of the upper and lower respiratory tract, nasal cavity and paranasal sinuses.
@@ -139,6 +163,8 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Fluticasone Furoate Ellipta (fluticasone furoate) prescribing information, Prasco Laboratories](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d3e797fc-2636-49a0-b89e-5246b18ee440) |
 | 2026-11-24 | Reworded: "Two further DINs (02474522 and 02515776) are for TRELEGY ELLIPTA." | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 | 2026-12-01 | „All 7 licences are currently valid.“ → „The table above lists each DIN with its current status in the DPD.“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for AVAMYS added as a quotation | Added a sourced section | [AVAMYS — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00063816.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for AVAMYS added as a quotation | Added a sourced section | [AVAMYS — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00071669.PDF) |
 
 <!-- review:end log -->
 

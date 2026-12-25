@@ -81,6 +81,32 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-cromolyn_sodium-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for NALCROM (DIN 00500895), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> NALCROM is indicated for:
+>  The treatment of food allergy (where adequate investigations have been performed to determine sensitivity to one or more ingested allergens) in conjunction with restriction of main causative allergens.
+
+Source: [NALCROM — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00078787.PDF), section 1 INDICATIONS; DIN 00500895; product monograph date 2025-03-05; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-cromolyn_sodium-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-cromolyn_sodium-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for NALCROM (DIN 00500895), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> NALCROM est indiqué pour :
+> • le traitement des allergies alimentaires (chez les patients qui ont été soumis à des explorations allergologiques appropriées visant à déterminer la sensibilité à un ou à plusieurs allergènes ingérés) en association avec un régime d’éviction des principaux allergènes en cause.
+
+Source: [NALCROM — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00078788.PDF), section 1 INDICATIONS (French product monograph); DIN 00500895; product monograph date 2025-03-05; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-cromolyn_sodium-1 -->
+
 ## Safety Considerations
 
 Please refer to the package insert for safety information. No drug interaction records were found in the data compiled for this report.
@@ -102,11 +128,13 @@ The prediction score is very high (0.9999), but there are no clinical trials or 
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-22 | "Detailed mechanism of action data is not currently available for this drug" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Gastrocrom (cromolyn sodium) prescribing information, Viatris Specialty LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=00623958-a8fe-47d1-a0d2-0aa4e2f7966e) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for NALCROM added as a quotation | Added a sourced section | [NALCROM — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00078787.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for NALCROM added as a quotation | Added a sourced section | [NALCROM — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00078788.PDF) |
 
 <!-- review:end log -->
 

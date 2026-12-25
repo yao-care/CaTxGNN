@@ -77,6 +77,38 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-anti-inhibitor_coagulant_complex-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for FEIBA NF (DIN 02202581), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> FEIBA NF (Anti-Inhibitor Coagulant Complex) is indicated for:
+> • Use in Hemophilia A and B patients with inhibitors for:
+> • Control of spontaneous bleeding episodes
+> • Surgical interventions
+> • Routine prophylaxis to prevent or reduce the frequency of bleeding episodes in adults and children older than 6 years of age.
+
+Source: [FEIBA NF — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00076301.PDF), section 1 INDICATIONS; DIN 02202581; product monograph date 2024-07-11; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-anti-inhibitor_coagulant_complex-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-anti-inhibitor_coagulant_complex-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for FEIBA NF (DIN 02202581), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> FEIBA NF (complexe coagulant anti-inhibiteur) est indiqué :
+> • chez les patients atteints d’hémophilie A et B associée à la présence d’inhibiteurs pour :
+> • la maîtrise des épisodes hémorragiques spontanés;
+> • les interventions chirurgicales;
+> • la prophylaxie systématique pour prévenir ou réduire la fréquence des épisodes hémorragiques chez les adultes et les enfants âgés de plus de 6 ans.
+
+Source: [FEIBA NF — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00076608.PDF), section 1 INDICATIONS (French product monograph); DIN 02202581; product monograph date 2024-07-11; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-anti-inhibitor_coagulant_complex-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions** (5 interactions found):
@@ -105,11 +137,13 @@ The prediction has a plausible mechanistic basis, but there are no clinical tria
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available from the source database" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Feiba (anti-inhibitor coagulant complex) prescribing information, Takeda Pharmaceuticals America, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=752604e5-4ea2-44f4-83ed-1569373f6412) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for FEIBA NF added as a quotation | Added a sourced section | [FEIBA NF — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00076301.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for FEIBA NF added as a quotation | Added a sourced section | [FEIBA NF — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00076608.PDF) |
 
 <!-- review:end log -->
 

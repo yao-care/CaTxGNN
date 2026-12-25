@@ -102,6 +102,32 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-spironolactone-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for TEVA-SPIRONOLACTONE (DIN 00613215), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> TEVA-SPIRONOLACTONE (spironolactone) is indicated for:
+> • Primary Hyperaldosteronism
+
+Source: [TEVA-SPIRONOLACTONE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00083325.PDF), section 1 INDICATIONS; DIN 00613215; product monograph date 2026-01-29; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-spironolactone-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-spironolactone-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for TEVA-SPIRONOLACTONE (DIN 00613215), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> TEVA-SPIRONOLACTONE (spironolactone) est indiqué pour les affections suivantes :
+> • Hyperaldostéronisme primaire
+
+Source: [TEVA-SPIRONOLACTONE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00083593.PDF), section 1 INDICATIONS (French product monograph); DIN 00613215; product monograph date 2026-01-29; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-spironolactone-1 -->
+
 ## Safety Considerations
 
 - **Contraindications (from the TxGNN model (deep learning), not label text; these may reflect similarities the model learned between related diseases, not biological evidence):** kidney disease, anuria, diabetes mellitus, diabetic ketoacidosis, potassium deficiency disease, hypercalcemia, hyperparathyroidism, nephrocalcinosis, phosphorus metabolism disease, gout, hyperuricemia, hepatic coma and hepatic encephalopathy, pancreatitis, systemic lupus erythematosus (including pediatric), pyoureter, osteitis fibrosa, and neonatal jaundice.
@@ -136,6 +162,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-05 | Removed: "Ten single-ingredient authorisations are valid, none cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Aldactone (spironolactone) prescribing information, Pfizer Laboratories Div Pfizer Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0fed2822-3a03-4b64-9857-c682fcd462bc) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for TEVA-SPIRONOLACTONE added as a quotation | Added a sourced section | [TEVA-SPIRONOLACTONE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00083325.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for TEVA-SPIRONOLACTONE added as a quotation | Added a sourced section | [TEVA-SPIRONOLACTONE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00083593.PDF) |
 
 <!-- review:end log -->
 

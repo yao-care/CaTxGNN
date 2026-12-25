@@ -113,6 +113,30 @@ The DINs in the table above are single-ingredient products; the table shows the 
 
 <!-- review:end ca-lic-20261201s-midodrine-1 -->
 
+<!-- review:begin ca-lsmpc-20261225-midodrine-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for APO-MIDODRINE (DIN 02278677), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Because midodrine hydrochloride can cause marked elevation of supine blood pressure, it should only be used in patients whose lives are considerably impaired despite standard clinical care including non-pharmacologic treatment, plasma volume expansion and lifestyle alterations. The use of midodrine hydrochloride in the management of symptomatic orthostatic hypotension is based primarily on a change in a surrogate endpoint of effectiveness, an increase in systolic blood pressure measured one minute after standing, a surrogate endpoint considered likely to correspond to clinical benefits.
+
+Source: [APO-MIDODRINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00047855.PDF), section 1 INDICATIONS; DIN 02278677; product monograph date 2018-10-16; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-midodrine-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-midodrine-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for APO-MIDODRINE (DIN 02278677), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Le chlorhydrate de midodrine peut entraîner une élévation marquée de la pression artérielle en décubitus. L’agent doit donc être utilisé uniquement chez les patients dont la vie est considérablement altérée malgré les soins cliniques habituels, notamment le traitement non pharmacologique, l’expansion du volume plasmatique et les modifications du mode de vie.
+
+Source: [APO-MIDODRINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00048449.PDF), section 1 INDICATIONS (French product monograph); DIN 02278677; product monograph date 2018-10-16; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-midodrine-1 -->
+
 ## Safety Considerations
 
 - **Contraindications suggested by the knowledge graph** (not taken from label text): pheochromocytoma (adrenal and sympathetic paraganglioma), thyrotoxicosis, hyperthyroidism, Graves disease, and several cancers (duodenum, small intestine, heart, adrenal gland).
@@ -145,6 +169,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: midodrine hydrochloride prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5a6705af-bb72-4edb-863a-93a351bd6dba) |
 | 2026-12-01 | „Ten single-ingredient DINs are currently valid and none are cancelled.“ → „The DINs in the table above are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for APO-MIDODRINE added as a quotation | Added a sourced section | [APO-MIDODRINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00047855.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for APO-MIDODRINE added as a quotation | Added a sourced section | [APO-MIDODRINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00048449.PDF) |
 
 <!-- review:end log -->
 

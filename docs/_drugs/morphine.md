@@ -134,6 +134,32 @@ The data contain only part of the DINs for this ingredient; the list may be inco
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-morphine-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for MORPHINE SULFATE INJ 15MG/ML USP (DIN 00392561), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Adults
+> Morphine Sulfate Injection USP, administered by slow intravenous injection, is indicated exclusively for the symptomatic relief of moderate to severe pain.
+
+Source: [MORPHINE SULFATE INJ 15MG/ML USP — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00057801.PDF), section 1 INDICATIONS; DIN 00392561; product monograph date 2020-07-15; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-morphine-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-morphine-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for MORPHINE SULFATE INJ 15MG/ML USP (DIN 00392561), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Adultes
+> Sulfate de morphine injectable USP administré par injection intraveineuse lente est indiqué pour le soulagement de la douleur modérée ou intense.
+
+Source: [MORPHINE SULFATE INJ 15MG/ML USP — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00058366.PDF), section 1 INDICATIONS (French product monograph); DIN 00392561; product monograph date 2020-07-15; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-morphine-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 100 interactions are recorded. Major-level interactions include fentanyl, codeine, dihydrocodeine, tramadol, butalbital, dichloralphenazone, alprazolam and ethanol. Combining morphine with other central nervous system depressants or opioids needs particular caution. Moderate-level interactions include chlorpheniramine, cetirizine, nifedipine, hydrochlorothiazide and metformin.
@@ -166,6 +192,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data were not available in the data compiled for this report, so t" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Ms Contin (morphine sulfate) prescribing information, Rhodes Pharmaceuticals LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c354b3bf-86c0-4bb8-8b1f-be2164942698) |
 | 2026-12-01 | „Morphine is marketed in Canada with 20 valid single-ingredient licences and no cancelled …“ → „The DINs in the table below are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for MORPHINE SULFATE INJ 15MG/ML USP added as a quotation | Added a sourced section | [MORPHINE SULFATE INJ 15MG/ML USP — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00057801.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for MORPHINE SULFATE INJ 15MG/ML USP added as a quotation | Added a sourced section | [MORPHINE SULFATE INJ 15MG/ML USP — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00058366.PDF) |
 
 <!-- review:end log -->
 

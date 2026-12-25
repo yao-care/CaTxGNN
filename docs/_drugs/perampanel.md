@@ -122,6 +122,32 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-perampanel-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for FYCOMPA (DIN 02404516), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> FYCOMPA (perampanel) tablets are indicated as:
+> • adjunctive therapy in the management of partial-onset seizures in patients 7 years of age and older
+
+Source: [FYCOMPA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00073371.PDF), section 1 INDICATIONS; DIN 02404516; product monograph date 2023-11-16; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-perampanel-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-perampanel-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for FYCOMPA (DIN 02404516), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Les comprimés de FYCOMPA (pérampanel) sont indiqués :
+>  comme traitement d’appoint dans la prise en charge des crises partielles chez les patients de 7 ans ou plus atteints d’une épilepsie qui n’est pas maîtrisée de façon satisfaisante par un traitement classique;
+
+Source: [FYCOMPA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00077411.PDF), section 1 INDICATIONS (French product monograph); DIN 02404516; product monograph date 2023-11-16; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-perampanel-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: The interaction screening found 56 interacting drugs, mostly rated Moderate. Examples include:
@@ -160,6 +186,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data was not available in the structured drug record" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Fycompa (perampanel) prescribing information, Eisai Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=71cf3309-e182-473c-8b0b-280cabd0e122) |
 | 2026-12-01 | „Health Canada holds 12 valid single-ingredient authorizations for perampanel, with no can…“ → „The DINs in the table below are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for FYCOMPA added as a quotation | Added a sourced section | [FYCOMPA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00073371.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for FYCOMPA added as a quotation | Added a sourced section | [FYCOMPA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00077411.PDF) |
 
 <!-- review:end log -->
 

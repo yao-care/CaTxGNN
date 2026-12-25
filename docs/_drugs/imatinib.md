@@ -151,6 +151,39 @@ Other licensed products include IMATINIB (generic), MINT-IMATINIB and ACH-IMATIN
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-imatinib-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for GLEEVEC (DIN 02253275), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> GLEEVEC® (imatinib mesylate) is indicated for:
+> • the treatment of adult patients with newly diagnosed, Philadelphia chromosome-positive, chronic myeloid leukemia (CML) in chronic phase (see 14 Clinical Trials ).
+> • the treatment of adult patients with Philadelphia chromosome-positive chronic myeloid leukemia (CML) in blast crisis or accelerated phase, or in chronic phase after failure of interferon- alpha therapy (see 14 Clinical Trials ).
+> • use as a single agent for induction phase therapy in adult patients with newly diagnosed Philadelphia chromosome-positive acute lymphoblastic leukemia (Ph+ALL) (see 14 Clinical Trials ).
+> • the treatment of adult patients with relapsed or refractory Ph+ALL as monotherapy (see 14 Clinical Trials ).
+> • the treatment of adult patients with myelodysplastic/myeloproliferative diseases (MDS/MPD) associated with platelet-derived growth factor receptor (PDGFR) gene re-arrangements (see 14 Clinical Trials ).
+
+Source: [GLEEVEC — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086964.PDF), section 1 INDICATIONS; DIN 02253275; product monograph date 2026-12-09; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-imatinib-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-imatinib-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for APO-IMATINIB (DIN 02355337), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> APO-IMATINIB (mésylate d’imatinib) est indiqué :
+> • Dans le traitement des patients adultes porteurs du chromosome de Philadelphie qui ont récemment reçu un diagnostic de leucémie myéloïde chronique (LMC) en phase chronique (voir 14 Études cliniques).
+> • Dans le traitement des patients adultes porteurs du chromosome de Philadelphie atteints de LMC en crise blastique, en phase d’accélération ou en phase chronique après l’échec du traitement par l’interféron alfa (voir 14 Études cliniques).
+> • Dans le traitement des patients adultes porteurs du chromosome de Philadelphie qui ont récemment reçu un diagnostic de leucémie lymphoblastique aiguë (LLA Ph+), comme agent seul en phase d’induction du traitement (voir 14 Études cliniques ).
+> • Dans le traitement des patients adultes en rechute de la LLA Ph+ réfractaire ou en rechute, en monothérapie (voir 14 Études cliniques).
+
+Source: [APO-IMATINIB — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00084386.PDF), section 1 INDICATIONS (French product monograph); DIN 02355337; product monograph date 2026-04-01; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-imatinib-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -204,6 +237,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Gleevec (imatinib mesylate) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=211ef2da-2868-4a77-8055-1cb2cd78e24b) |
 | 2026-12-01 | „Sixteen valid single-ingredient licences are on record, and none is cancelled.“ → „The DINs in the table below are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for GLEEVEC added as a quotation | Added a sourced section | [GLEEVEC — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086964.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for APO-IMATINIB added as a quotation | Added a sourced section | [APO-IMATINIB — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00084386.PDF) |
 
 <!-- review:end log -->
 

@@ -101,6 +101,33 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-esketamine-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for SPRAVATO (DIN 02499290), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> SPRAVATO® (esketamine) is indicated:
+> • in combination with a SSRI or SNRI, for the treatment of major depressive disorder in adults who have not responded adequately to at least two separate courses of treatment with different antidepressants, each of adequate dose and duration, in the current moderate to severe depressive episode.
+> • in combination with oral antidepressant therapy, as short-term treatment, for the rapid reduction of depressive symptoms in adult patients with a moderate to severe episode of major depressive disorder, which according to clinical judgement requires urgent psychiatric care. See 14.1 Clinical Trials by Indication for a description of the population studied.
+
+Source: [SPRAVATO — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00080608.PDF), section 1 INDICATIONS; DIN 02499290; product monograph date 2025-05-23; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-esketamine-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-esketamine-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for SPRAVATO (DIN 02499290), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> SPRAVATO® (eskétamine) est indiqué :
+>  en association avec un inhibiteur sélectif du recaptage de la sérotonine (ISRS) ou un inhibiteur du recaptage de la sérotonine et de la noradrénaline (IRSN), pour le traitement du trouble dépressif majeur chez les adultes qui n’ont pas répondu adéquatement à au moins deux traitements distincts par des antidépresseurs différents (chacun ayant été administré à une dose et pendant une durée adéquates) durant l’épisode dépressif modéré à sévère en cours.
+
+Source: [SPRAVATO — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00080862.PDF), section 1 INDICATIONS (French product monograph); DIN 02499290; product monograph date 2025-05-23; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-esketamine-1 -->
+
 ## Safety Considerations
 
 - **Contraindications (knowledge graph, not label text)**: vascular disease; arteriovenous hemangioma/malformation.
@@ -142,6 +169,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available from the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Spravato (esketamine hydrochloride) prescribing information, Janssen Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d81a6a79-a74a-44b7-822c-0dfa3036eaed) |
 | 2026-12-01 | „Esketamine was originally associated with anxiety disorder, neurotic disorder and dysthym…“ → „Esketamine was originally associated with anxiety disorder, neurotic disorder and dysthym…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for SPRAVATO added as a quotation | Added a sourced section | [SPRAVATO — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00080608.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for SPRAVATO added as a quotation | Added a sourced section | [SPRAVATO — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00080862.PDF) |
 
 <!-- review:end log -->
 

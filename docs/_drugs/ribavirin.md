@@ -112,6 +112,30 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-ribavirin-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for VIRAZOLE (DIN 02170140), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> RSV infection should be documented by a rapid diagnostic method such as demonstration of viral antigen in respiratory tract secretions by immunofluorescence or ELISA before or during the first 24 hours of treatment. VIRAZOLE (ribavirin for inhalation solution, USP) aerosol is indicated only for lower respiratory tract infection due to RSV. Treatment may be initiated while awaiting rapid diagnostic test results. However, treatment should not be continued without documentation of RSV infection.
+
+Source: [VIRAZOLE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00058173.PDF), section 1 INDICATIONS; DIN 02170140; product monograph date 2020-09-28; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-ribavirin-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-ribavirin-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for VIRAZOLE (DIN 02170140), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> La ribavirine en aérosol est indiquée uniquement dans le cas d'une infection des voies respiratoires inférieures attribuable au virus respiratoire syncytial. Aussi faut-il s'assurer que l'infection est bien due à ce virus, à l'aide d'une méthode diagnostique rapide - telle que le dépistage d'antigènes viraux dans les sécrétions respiratoires, par immunofluorescence ou par une technique ELISA - soit avant soit pendant les 24 premières heures du traitement. On peut commencer celui-ci alors que l'on attend le résultat des épreuves diagnostiques; mais on doit l'interrompre si l'on n'a pas la preuve que l'infection est bien due au virus respiratoire syncytial.
+
+Source: [VIRAZOLE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00058174.PDF), section 1 INDICATIONS (French product monograph); DIN 02170140; product monograph date 2020-09-28; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-ribavirin-1 -->
+
 ## Safety Considerations
 
 No package-insert warnings or contraindications were available in the compiled data. Please refer to the package insert for safety information. The following items come from the knowledge graph and drug-interaction data.
@@ -146,11 +170,13 @@ The TxGNN score is high, and one Phase 3 trial tested ribavirin plus peginterfer
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: ribavirin prescribing information, Aurobindo Pharma Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=eee304d0-c2ea-44f4-97d9-92a414d31b6c) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for VIRAZOLE added as a quotation | Added a sourced section | [VIRAZOLE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00058173.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for VIRAZOLE added as a quotation | Added a sourced section | [VIRAZOLE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00058174.PDF) |
 
 <!-- review:end log -->
 

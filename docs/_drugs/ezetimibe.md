@@ -155,6 +155,30 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-ezetimibe-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for EZETROL (DIN 02247521), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> EZETROL® (ezetimibe) is indicated as an adjunct to lifestyle changes, including diet, when the response to diet and other non-pharmacological measures alone has been inadequate.
+
+Source: [EZETROL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00074278.PDF), section 1 INDICATIONS; DIN 02247521; product monograph date 2024-01-16; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-ezetimibe-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-ezetimibe-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for EZETROL (DIN 02247521), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> EZETROL® (ézétimibe) est indiqué comme traitement d’appoint aux modifications du mode de vie, y compris du régime alimentaire, lorsque la réponse au traitement diététique et aux autres mesures non pharmacologiques est insuffisante.
+
+Source: [EZETROL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00074493.PDF), section 1 INDICATIONS (French product monograph); DIN 02247521; product monograph date 2024-01-16; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-ezetimibe-1 -->
+
 ## Safety Considerations
 
 Warnings and contraindications from the Canadian package insert are not available in the data compiled for this report. Please refer to the package insert for full safety information.
@@ -197,6 +221,8 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: ezetimibe prescribing information, A-S Medication Solutions](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c37c695b-fb40-423c-9b73-d1aa58a34db9) |
 | 2026-11-24 | Removed: "Five main authorizations are listed." | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 | 2026-11-25 | Corrected: "Ezetimibe has 19 valid single-ingredient authorizations in Canada." | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for EZETROL added as a quotation | Added a sourced section | [EZETROL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00074278.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for EZETROL added as a quotation | Added a sourced section | [EZETROL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00074493.PDF) |
 
 <!-- review:end log -->
 

@@ -146,6 +146,32 @@ The data contain only part of the DINs for this ingredient; the list may be inco
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-duloxetine-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for PMS-DULOXETINE (DIN 02429446), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> pms-DULOXETINE (Duloxetine Delayed-Release Capsules) is indicated in adults for:
+> • Major Depressive Disorder pms-DULOXETINE is indicated for the symptomatic relief of major depressive disorder (MDD).
+
+Source: [PMS-DULOXETINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00084896.PDF), section 1 INDICATIONS; DIN 02429446; product monograph date 2026-05-29; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-duloxetine-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-duloxetine-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for PMS-DULOXETINE (DIN 02429446), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> pms-DULOXETINE (Capsules de duloxétine à libération retardée) est indiqué chez les adultes pour :
+> • Le trouble dépressif majeur pms-DULOXETINE est indiqué pour le soulagement des symptômes du trouble dépressif majeur (TDM).
+
+Source: [PMS-DULOXETINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00084971.PDF), section 1 INDICATIONS (French product monograph); DIN 02429446; product monograph date 2026-05-29; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-duloxetine-1 -->
+
 ## Safety Considerations
 
 The following comes from knowledge-graph contraindication links and an interaction database. It is not package insert text, and warnings and contraindications from the label are not available.
@@ -192,6 +218,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Duloxetine Delayed-Release (duloxetine hydrochloride) prescribing information, Golden State Medical Supply, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=00628e5e-4c5b-2573-e063-6294a90a0e3b) |
 | 2026-12-01 | „Duloxetine has 20 valid single-ingredient licences in Canada and none cancelled.“ → „The DINs in the table below are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for PMS-DULOXETINE added as a quotation | Added a sourced section | [PMS-DULOXETINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00084896.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for PMS-DULOXETINE added as a quotation | Added a sourced section | [PMS-DULOXETINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00084971.PDF) |
 
 <!-- review:end log -->
 

@@ -129,6 +129,34 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-etanercept-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for ENBREL (DIN 02274728), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> ENBREL is indicated for:
+> • treatment of moderately to severely active rheumatoid arthritis (RA) in adults. Treatment is effective in reducing the signs and symptoms of RA, inducing major clinical response, inhibiting the progression of structural damage, and improving physical function. ENBREL can be initiated in combination with methotrexate (MTX) in adult patients or used alone.
+> • reducing signs and symptoms of moderately to severely active polyarticular juvenile idiopathic arthritis (JIA) in patients aged 4 to 17 years who have had an inadequate response to one or more disease-modifying antirheumatic drugs (DMARDs). Efficacy and safety have not been established in children less than 4 years of age.
+> • reducing signs and symptoms, inhibiting the progression of structural damage of active arthritis, and improving physical function in adult patients with psoriatic arthritis (PsA).
+
+Source: [ENBREL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00080484.PDF), section 1 INDICATIONS; DIN 02274728; product monograph date 2025-05-07; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-etanercept-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-etanercept-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for ENBREL (DIN 02274728), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> ENBREL est indiqué pour :
+>  le traitement des poussées évolutives des formes modérées ou graves de la polyarthrite rhumatoïde chez les adultes. Le traitement est efficace pour réduire les signes et les symptômes de la polyarthrite rhumatoïde, induire une réponse clinique marquée, inhiber la détérioration structurale et améliorer la capacité physique. Le traitement par ENBREL peut être instauré en association avec le méthotrexate (MTX) chez les adultes ou être utilisé seul;
+
+Source: [ENBREL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00080699.PDF), section 1 INDICATIONS (French product monograph); DIN 02274728; product monograph date 2025-05-07; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-etanercept-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions:** The interaction screening returned 100 interacting drugs. The main ones are:
@@ -163,6 +191,8 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-11-19 | "Detailed mechanism-of-action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Enbrel (etanercept) prescribing information, Immunex Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a002b40c-097d-47a5-957f-7a7b1807af7f) |
 | 2026-11-24 | Removed: "Three more authorizations are also valid: RYMTI (02530295) and BRENZYS (02455323, 02455331)." | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 | 2026-12-01 | „Eight valid single-ingredient authorizations are listed.“ → „The DINs in the table below are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for ENBREL added as a quotation | Added a sourced section | [ENBREL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00080484.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for ENBREL added as a quotation | Added a sourced section | [ENBREL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00080699.PDF) |
 
 <!-- review:end log -->
 

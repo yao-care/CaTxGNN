@@ -115,6 +115,32 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-andexanet_alfa-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for ONDEXXYA (DIN 02538539), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> ONDEXXYA (andexanet alfa) is indicated for:
+> • adult patients treated with FXa inhibitors (rivaroxaban or apixaban) when rapid reversal of anticoagulation is needed due to life-threatening or uncontrolled bleeding.
+
+Source: [ONDEXXYA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00071399.PDF), section 1 INDICATIONS; DIN 02538539; product monograph date 2023-06-16; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-andexanet_alfa-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-andexanet_alfa-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for ONDEXXYA (DIN 02538539), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> ONDEXXYA (andexanet alfa) est indiqué chez :
+>  les patients adultes traités par des inhibiteurs du FXa (rivaroxaban ou apixaban) lorsque la neutralisation rapide de l’anticoagulation est nécessaire en raison d’une hémorragie non maîtrisée ou mettant la vie en danger.
+
+Source: [ONDEXXYA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00071601.PDF), section 1 INDICATIONS (French product monograph); DIN 02538539; product monograph date 2023-06-16; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-andexanet_alfa-1 -->
+
 ## Safety Considerations
 
 Please refer to the package insert for safety information. No drug interaction records were found in the compiled data.
@@ -144,6 +170,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-05 | Removed: "marketed in Canada as ONDEXXYA" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 | 2026-11-19 | "Detailed mechanism-of-action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Andexxa (andexanet alfa) prescribing information, AstraZeneca Pharmaceuticals LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2d9d90a6-63e6-46ef-96ff-dd6519ae7b6c) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for ONDEXXYA added as a quotation | Added a sourced section | [ONDEXXYA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00071399.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for ONDEXXYA added as a quotation | Added a sourced section | [ONDEXXYA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00071601.PDF) |
 
 <!-- review:end log -->
 

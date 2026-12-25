@@ -95,6 +95,36 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-abatacept-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for ORENCIA (DIN 02282097), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Adult Rheumatoid Arthritis (RA)
+> ORENCIA (abatacept) is indicated in the treatment of Rheumatoid Arthritis for:
+> 1. reducing signs and symptoms
+> 2. inducing clinical responses
+
+Source: [ORENCIA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00070861.PDF), section 1 INDICATIONS; DIN 02282097; product monograph date 2023-05-19; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-abatacept-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-abatacept-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for ORENCIA (DIN 02282097), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Polyarthrite rhumatoïde (PAR) chez les adultes
+> ORENCIA (abatacept) est indiqué dans le traitement de la polyarthrite rhumatoïde (PAR) chez les adultes pour :
+> 1. atténuer les signes et les symptômes
+> 2. déclencher des réponses cliniques
+
+Source: [ORENCIA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00071238.PDF), section 1 INDICATIONS (French product monograph); DIN 02282097; product monograph date 2023-05-19; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-abatacept-1 -->
+
 ## Safety Considerations
 
 Warnings and contraindications from the Canadian product label were not available in the data compiled for this report; please refer to the package insert.
@@ -124,11 +154,13 @@ The mechanism is plausible, but the only direct evidence is a small, uncontrolle
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Orencia (abatacept) prescribing information, E.R. Squibb & Sons, L.L.C.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0836c6ac-ee37-5640-2fed-a3185a0b16eb) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for ORENCIA added as a quotation | Added a sourced section | [ORENCIA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00070861.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for ORENCIA added as a quotation | Added a sourced section | [ORENCIA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00071238.PDF) |
 
 <!-- review:end log -->
 

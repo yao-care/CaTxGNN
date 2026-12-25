@@ -112,6 +112,31 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-entecavir-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for BARACLUDE (DIN 02282224), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> BARACLUDE (entecavir) is indicated for the treatment of chronic hepatitis B virus infection in adults with evidence of active viral replication and either evidence of persistent elevations in serum aminotransferases (ALT or AST) or histologically active disease.
+> This indication is based on efficacy and safety data in nucleoside-treatment-naive and in lamivudine-refractory adult patients with HBeAg-positive or HBeAg-negative chronic HBV infection with compensated liver disease and on more limited data in adult patients with HIV/HBV co-infection who have received prior lamivudine therapy.
+
+Source: [BARACLUDE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00058046.PDF), section 1 INDICATIONS; DIN 02282224; product monograph date 2020-09-23; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-entecavir-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-entecavir-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for BARACLUDE (DIN 02282224), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> BARACLUDE (entécavir) est indiqué dans le traitement de l’infection chronique par le virus de l’hépatite B (VHB) chez l’adulte en présence de réplication virale active et de hausses persistantes des aminotransférases sériques (ALAT ou ASAT) ou de maladie évolutive démontrée à l’histologie.
+
+Source: [BARACLUDE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00058360.PDF), section 1 INDICATIONS (French product monograph); DIN 02282224; product monograph date 2020-09-23; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-entecavir-1 -->
+
 ## Safety Considerations
 
 - **Contraindication-related conditions (from the knowledge graph, not label text):** impaired renal function, fatty liver disease, non-alcoholic steatohepatitis, and lactic acidosis.
@@ -150,6 +175,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Baraclude (entecavir) prescribing information, E.R. Squibb & Sons, L.L.C.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=046e61c9-9298-4b2e-b76e-b26b81fecd20) |
 | 2026-12-01 | „Entecavir has 10 valid single-ingredient licenses in Canada, and no cancelled ones.“ → „The DINs in the table below are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for BARACLUDE added as a quotation | Added a sourced section | [BARACLUDE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00058046.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for BARACLUDE added as a quotation | Added a sourced section | [BARACLUDE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00058360.PDF) |
 
 <!-- review:end log -->
 

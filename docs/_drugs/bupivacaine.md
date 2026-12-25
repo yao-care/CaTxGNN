@@ -104,6 +104,38 @@ The table above lists each DIN with its current status in the DPD.
 
 <!-- review:end ca-lic-20261106-bupivacaine-1 -->
 
+<!-- review:begin ca-lsmpc-20261225-bupivacaine-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for SENSORCAINE (DIN 01976141), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> SENSORCAINE (bupivacaine hydrochloride) and SENSORCAINE with Epinephrine (bupivacaine hydrochloride and epinephrine) are indicated for the production of local or regional anaesthesia or analgesia with the following procedures:
+> • Local infiltration
+> • Peripheral minor or major nerve blocks
+> • Epidural block for surgery
+> • Epidural block by continuous infusion or intermittent bolus for postoperative or labour pain relief.
+
+Source: [SENSORCAINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00065418.PDF), section 1 INDICATIONS; DIN 01976141; product monograph date 2022-04-12; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-bupivacaine-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-bupivacaine-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for SENSORCAINE (DIN 01976141), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> SENSORCAINE (chlorhydrate de bupivacaïne) et SENSORCAINE avec épinéphrine (chlorhydrate de bupivacaïne et épinéphrine) sont indiqués pour la production d'une analgésie ou d'une anesthésie locale ou régionale en vue des interventions suivantes :
+> • infiltration locale
+> • blocs des nerfs majeurs ou mineurs périphériques
+> • bloc péridural en vue d’une chirurgie
+> • bloc péridural par perfusion continue ou bolus intermittent pour le soulagement des douleurs postopératoires ou des douleurs de l'accouchement (travail)
+
+Source: [SENSORCAINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00065814.PDF), section 1 INDICATIONS (French product monograph); DIN 01976141; product monograph date 2022-04-12; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-bupivacaine-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 56 interactions were recorded. Those with a "Moderate" level are aprepitant and liposomal morphine. Others, such as pantoprazole, omeprazole, vancomycin, atropine, and several corticosteroids (prednisone, hydrocortisone, dexamethasone), have an unclassified severity level.
@@ -135,6 +167,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-24 | Removed: "single-ingredient"; revised 2026-11-24 to remove the DIN count and the reference to the earlier licence table | Corrected (revised 2026-11-24; earlier version kept in the record) | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Exparel (bupivacaine) prescribing information, Pacira Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=bb5a9e59-0f51-11df-8a39-0800200c9a66) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for SENSORCAINE added as a quotation | Added a sourced section | [SENSORCAINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00065418.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for SENSORCAINE added as a quotation | Added a sourced section | [SENSORCAINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00065814.PDF) |
 
 <!-- review:end log -->
 

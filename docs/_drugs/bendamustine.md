@@ -129,6 +129,32 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-bendamustine-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for TREANDA (DIN 02392550), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> TREANDA (bendamustine hydrochloride for injection) is indicated for treatment of patients with:
+> • Relapsed indolent B-cell non-Hodgkin lymphoma (NHL) who did not respond to or progressed during or shortly following treatment with a rituximab regimen.
+
+Source: [TREANDA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00069312.PDF), section 1 INDICATIONS; DIN 02392550; product monograph date 2023-01-25; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-bendamustine-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-bendamustine-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for TREANDA (DIN 02392550), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> TREANDA (chlorhydrate de bendamustine pour injection) est indiqué pour le traitement d’un(e) :
+> • Lymphome non hodgkinien (LNH) à cellules B indolent récidivant n'ayant pas répondu à un traitement à base de rituximab ou ayant progressé durant le traitement à base de rituximab ou peu de temps après.
+
+Source: [TREANDA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00071648.PDF), section 1 INDICATIONS (French product monograph); DIN 02392550; product monograph date 2023-01-25; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-bendamustine-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -172,6 +198,8 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-11-19 | "Detailed mechanism-of-action data are not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Vivimusta (bendamustine hydrochloride) prescribing information, Azurity Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=bf0e08b3-50ab-48e0-a52b-89c04787a75f) |
 | 2026-12-01 | „Bendamustine is an alkylating chemotherapy drug that damages DNA in B-cell cancers and is…“ → „Bendamustine is an alkylating chemotherapy drug that damages DNA in B-cell cancers and is…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 | 2026-12-01 | „Bendamustine has 11 valid single-ingredient licences in Canada.“ → „The DINs in the table below are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for TREANDA added as a quotation | Added a sourced section | [TREANDA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00069312.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for TREANDA added as a quotation | Added a sourced section | [TREANDA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00071648.PDF) |
 
 <!-- review:end log -->
 

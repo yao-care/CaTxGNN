@@ -83,11 +83,50 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-eptinezumab-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for VYEPTI (DIN 02510839), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> VYEPTI (eptinezumab for injection) is indicated for:
+> • the prevention of migraine in adults who have at least 4 migraine days per month.
+
+Source: [VYEPTI — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086596.PDF), section 1 INDICATIONS; DIN 02510839; product monograph date 2026-11-03; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-eptinezumab-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-eptinezumab-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for VYEPTI (DIN 02510839), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> VYEPTI (eptinézumab pour injection) est indiqué pour :
+>  la prévention de la migraine chez l’adulte ayant au moins 4 jours avec migraine par mois.
+
+Source: [VYEPTI — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086788.PDF), section 1 INDICATIONS (French product monograph); DIN 02510839; product monograph date 2026-11-03; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-eptinezumab-1 -->
+
 ## Safety Considerations
 
 Please refer to the package insert for safety information.
 
 Two recent observational studies in the literature examined class-level safety signals for CGRP inhibitors: glaucoma risk and cerebrovascular events (ischaemic stroke/TIA). These are worth reviewing in any follow-up safety assessment.
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for VYEPTI added as a quotation | Added a sourced section | [VYEPTI — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086596.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for VYEPTI added as a quotation | Added a sourced section | [VYEPTI — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086788.PDF) |
+
+<!-- review:end log -->
 
 ## Disclaimer
 

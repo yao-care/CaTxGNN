@@ -102,6 +102,30 @@ The DINs in the table above are single-ingredient products; the table shows the 
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-canakinumab-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for ILARIS (DIN 02460351), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> ILARIS® (canakinumab) is an interleukin-1 beta (IL-1β) inhibitor indicated for the treatment of the following autoinflammatory Periodic Fever Syndromes.
+
+Source: [ILARIS — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00080999.PDF), section 1 INDICATIONS; DIN 02460351; product monograph date 2025-06-19; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-canakinumab-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-canakinumab-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for ILARIS (DIN 02460351), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> ILARISMD (canakinumab) est un inhibiteur de l’interleukine-1 bêta (IL-1β) indiqué dans le traitement des syndromes auto-inflammatoires de fièvre périodique suivants.
+
+Source: [ILARIS — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00081161.PDF), section 1 INDICATIONS (French product monograph); DIN 02460351; product monograph date 2025-06-19; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-canakinumab-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 100 interactions are recorded, and the main ones are listed below.
@@ -139,6 +163,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Ilaris (canakinumab) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7d271f3b-e4f9-4d80-8dcf-28d49123f80e) |
 | 2026-12-01 | „The licence is valid and single-ingredient.“ → „The DINs in the table above are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for ILARIS added as a quotation | Added a sourced section | [ILARIS — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00080999.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for ILARIS added as a quotation | Added a sourced section | [ILARIS — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00081161.PDF) |
 
 <!-- review:end log -->
 

@@ -108,6 +108,36 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-melphalan-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for ALKERAN (DIN 00004715), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> ALKERAN® (melphalan) is indicated for:
+> • the palliative treatment of multiple myeloma
+> • the palliation of nonresectable epithelial carcinoma of the ovary.
+> • ALKERAN® for injection has been administered by hyperthermic isolated limb perfusion as an adjuvant to surgery in the treatment of malignant melanoma. However, there have been no prospective controlled or uncontrolled trials evaluating dose and its relationship to disease response and/or toxicity.
+
+Source: [ALKERAN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00076418.PDF), section 1 INDICATIONS; DIN 00004715; product monograph date 2024-07-23; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-melphalan-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-melphalan-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for ALKERAN (DIN 00004715), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> ALKERANMD (melphalan) est indiqué dans les cas suivants :
+> • traitement palliatif du myélome multiple;
+> • palliation du cancer de l’épithélium ovarien non résécable;
+> • ALKERANMD pour injection a été administré par perfusion hyperthermique d’un membre isolé comme adjuvant à la chirurgie dans le traitement du mélanome malin. Cependant, aucune étude prospective contrôlée ou non contrôlée n’a été réalisée pour évaluer la posologie et son lien avec la maladie ou la toxicité.
+
+Source: [ALKERAN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00076989.PDF), section 1 INDICATIONS (French product monograph); DIN 00004715; product monograph date 2024-07-23; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-melphalan-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -147,11 +177,13 @@ The TxGNN score is high, but the supporting trials are small, early-phase, and m
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Evomela (melphalan) prescribing information, Acrotech Biopharma Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=69f55869-dc11-408e-8fc7-47634269a52c) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for ALKERAN added as a quotation | Added a sourced section | [ALKERAN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00076418.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for ALKERAN added as a quotation | Added a sourced section | [ALKERAN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00076989.PDF) |
 
 <!-- review:end log -->
 

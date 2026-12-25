@@ -122,6 +122,34 @@ The table above lists each DIN with its current status in the DPD.
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-sofosbuvir-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for SOVALDI (DIN 02418355), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> SOVALDI is indicated for the treatment of genotype 1, 2, 3, or 4 chronic hepatitis C virus (CHC) infection as a component of a combination antiviral treatment regimen.
+> The following points should be considered when initiating treatment with SOVALDI:
+>  SOVALDI must not be administered as monotherapy (see 7 WARNINGS AND
+
+Source: [SOVALDI — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00061948.PDF), section 1 INDICATIONS; DIN 02418355; product monograph date 2021-06-21; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-sofosbuvir-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-sofosbuvir-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for SOVALDI (DIN 02418355), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> SOVALDI est indiqué pour le traitement de l’hépatite C chronique (HCC) de génotype 1, 2, 3 ou 4 dans le cadre d’une association de traitements antiviraux.
+> Il convient de prendre en considération les éléments suivants avant d’entreprendre un traitement avec SOVALDI :
+>  SOVALDI ne doit pas être administré en monothérapie (voir la section 7 MISES EN GARDE ET PRÉCAUTIONS, Généralités).
+
+Source: [SOVALDI — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00062268.PDF), section 1 INDICATIONS (French product monograph); DIN 02418355; product monograph date 2021-06-21; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-sofosbuvir-1 -->
+
 ## Safety Considerations
 
 - **Hepatitis B reactivation:** Several publications describe hepatitis B reactivation in co-infected patients during sofosbuvir-based therapy, including a case with an immune-escape mutant. Screening and monitoring or prophylaxis are therefore important.
@@ -157,6 +185,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Sovaldi (sofosbuvir) prescribing information, Gilead Sciences, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=80beab2c-396e-4a37-a4dc-40fdb62859cf) |
 | 2026-12-01 | „All four authorizations are currently valid.“ → „The table above lists each DIN with its current status in the DPD.“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for SOVALDI added as a quotation | Added a sourced section | [SOVALDI — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00061948.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for SOVALDI added as a quotation | Added a sourced section | [SOVALDI — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00062268.PDF) |
 
 <!-- review:end log -->
 

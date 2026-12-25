@@ -81,6 +81,33 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-icosapent_ethyl-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for VASCEPA (DIN 02495244), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> VASCEPA® (icosapent ethyl) is indicated to reduce the risk of cardiovascular events (cardiovascular death, non-fatal myocardial infarction, non-fatal stroke, coronary revascularization or hospitalization for unstable angina) in statin-treated patients with elevated triglycerides, who are at high risk of cardiovascular events due to:
+>  established cardiovascular disease, or
+
+Source: [VASCEPA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00065525.PDF), section 1 INDICATIONS; DIN 02495244; product monograph date 2022-04-20; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-icosapent_ethyl-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-icosapent_ethyl-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for VASCEPA (DIN 02495244), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> VASCEPAMD (icosapent éthyl) est indiqué pour réduire le risque d’événements cardiovasculaires (décès cardiovasculaire, infarctus du myocarde non fatal, accident vasculaire cérébral non fatal, revascularisation coronaire ou hospitalisation pour angine de poitrine instable) chez les patients traités avec des statines présentant un taux de triglycérides élevé, à risque élevé d’événements cardiovasculaires causés par :
+> • une maladie cardiovasculaire établie ou
+> • le diabète et au moins un autre facteur de risque cardiovasculaire.
+
+Source: [VASCEPA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00065828.PDF), section 1 INDICATIONS (French product monograph); DIN 02495244; product monograph date 2022-04-20; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-icosapent_ethyl-1 -->
+
 ## Safety Considerations
 
 Please refer to the package insert for safety information.
@@ -102,11 +129,13 @@ The prediction is supported only by a model score (Evidence Level L5). No clinic
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Icosapent (icosapent ethyl) prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=cc28828d-beab-45cc-a3b6-151c5fee3924) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for VASCEPA added as a quotation | Added a sourced section | [VASCEPA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00065525.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for VASCEPA added as a quotation | Added a sourced section | [VASCEPA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00065828.PDF) |
 
 <!-- review:end log -->
 

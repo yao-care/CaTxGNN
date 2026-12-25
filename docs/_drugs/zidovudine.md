@@ -126,6 +126,32 @@ The table above lists each DIN with its current status in the DPD. Dosage form a
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-zidovudine-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for RETROVIR (AZT) (DIN 01902644), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> RETROVIR (AZT) (zidovudine syrup, and solution for infusion) is indicated for the treatment of HIV infection when antiretroviral therapy is warranted.
+> Therapy with RETROVIR (AZT) has been shown to prolong survival and decrease the incidence of opportunistic infections in patients with advanced HIV disease at the initiation of therapy and to delay disease progression in asymptomatic HIV-infected patients.
+
+Source: [RETROVIR (AZT) — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00078474.PDF), section 1 INDICATIONS; DIN 01902644; product monograph date 2025-01-28; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-zidovudine-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-zidovudine-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for RETROVIR (AZT) (DIN 01902644), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> RETROVIR (AZT) (sirop et solution pour perfusion de zidovudine) est indiqué pour le traitement des patients infectés par le VIH chez qui une médication antirétrovirale est justifiée.
+> Le traitement par RETROVIR (AZT) s’est révélé prolonger la survie et réduire la fréquence des infections opportunistes chez les patients qui accusent une infection par le VIH parvenue à un stade avancé à l’instauration de la thérapie, ainsi que retarder la progression de la maladie chez les patients dont l’infection par le VIH est asymptomatique.
+
+Source: [RETROVIR (AZT) — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00078632.PDF), section 1 INDICATIONS (French product monograph); DIN 01902644; product monograph date 2025-01-28; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-zidovudine-1 -->
+
 ## Safety Considerations
 
 - **Contraindications and risk conditions from the knowledge graph (not label text):** These are the disease associations recorded in the TxGNN knowledge graph:
@@ -171,6 +197,8 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-11-19 | "Detailed mechanism-of-action data was not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Retrovir (zidovudine) prescribing information, ViiV Healthcare Company](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6df09f15-b102-431c-adde-d7aeef6f5d84) |
 | 2026-11-24 | Removed: "A sixth authorization, 02502801 (JAMP LAMIVUDINE / ZIDOVUDINE), is also valid." | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 | 2026-12-01 | „All six licences are currently valid.“ → „The table above lists each DIN with its current status in the DPD.“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for RETROVIR (AZT) added as a quotation | Added a sourced section | [RETROVIR (AZT) — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00078474.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for RETROVIR (AZT) added as a quotation | Added a sourced section | [RETROVIR (AZT) — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00078632.PDF) |
 
 <!-- review:end log -->
 

@@ -108,6 +108,32 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-selegiline-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for SELEGILINE (DIN 02230641), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> SELEGILINE (selegiline hydrochloride) may be of value:
+> – as an adjunct to levodopa (with or without a decarboxylase inhibitor) in the management of the
+
+Source: [SELEGILINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00060473.PDF), section 1 INDICATIONS; DIN 02230641; product monograph date 2021-03-19; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-selegiline-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-selegiline-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for SELEGILINE (DIN 02230641), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> SELEGILINE (chlorhydrate de sélégiline) peut être utile :
+> – en tant que traitement d’appoint à la lévodopa (avec ou sans inhibiteur de la décarboxylase)
+
+Source: [SELEGILINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00061583.PDF), section 1 INDICATIONS (French product monograph); DIN 02230641; product monograph date 2021-03-19; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-selegiline-1 -->
+
 ## Safety Considerations
 
 - **Contraindications flagged in the drug-disease knowledge graph (not label text)**: These include multiple system atrophy, orthostatic hypotension, postural orthostatic tachycardia syndrome, kidney disease, liver disease, gallbladder disease, bipolar disorder and other major affective disorders, psychotic disorders (including schizophreniform and schizoaffective disorder), mental disorder, phaeochromocytoma and related adrenal or paraganglioma tumours, melanoma, sudden cardiac arrest, heart conduction disease, tardive dyskinesia, and some gastrointestinal and cardiac cancers. The listing of psychotic disorders is particularly relevant to the schizophrenia direction and needs careful clinical review.
@@ -149,6 +175,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Zelapar (selegiline hydrochloride) prescribing information, Bausch Health US, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=380d7717-2a79-42f3-a712-efe5e7696ba0) |
 | 2026-12-01 | „and the drug is already marketed in Canada.“ → „and the drug is already listed in the Health Canada Drug Product Database (DPD).“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for SELEGILINE added as a quotation | Added a sourced section | [SELEGILINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00060473.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for SELEGILINE added as a quotation | Added a sourced section | [SELEGILINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00061583.PDF) |
 
 <!-- review:end log -->
 

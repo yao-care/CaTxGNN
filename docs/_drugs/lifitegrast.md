@@ -102,6 +102,30 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-lifitegrast-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for XIIDRA (DIN 02471027), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> XIIDRA® (Lifitegrast) is indicated for the treatment of the signs and symptoms of dry eye disease.
+
+Source: [XIIDRA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00076733.PDF), section 1 INDICATIONS; DIN 02471027; product monograph date 2024-08-20; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-lifitegrast-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-lifitegrast-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for XIIDRA (DIN 02471027), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> XIIDRAMD (lifitegrast) est indiqué pour le traitement des signes et des symptômes de la sécheresse oculaire.
+
+Source: [XIIDRA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00076734.PDF), section 1 INDICATIONS (French product monograph); DIN 02471027; product monograph date 2024-08-20; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-lifitegrast-1 -->
+
 ## Safety Considerations
 
 **Drug Interactions**
@@ -129,11 +153,13 @@ The prediction for penile fibromatosis has a very high model score (0.9959) but 
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-20 | "Note that the formal mechanism-of-action field was not available in the data compiled for this report. The mechanism described here comes from pharmacology data on the drug's target" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-11-20; earlier version kept in the record) | [DailyMed: Xiidra (lifitegrast) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8589d376-ac10-4ddb-9c53-2e0c8d5675c4) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for XIIDRA added as a quotation | Added a sourced section | [XIIDRA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00076733.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for XIIDRA added as a quotation | Added a sourced section | [XIIDRA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00076734.PDF) |
 
 <!-- review:end log -->
 

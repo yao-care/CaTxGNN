@@ -83,6 +83,32 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-abemaciclib-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for VERZENIO (DIN 02487098), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Early Breast Cancer
+> VERZENIO® (abemaciclib tablets) is indicated in combination with endocrine therapy for the adjuvant treatment of adult patients with hormone receptor (HR)-positive, human epidermal growth factor receptor 2 (HER2)-negative, node-positive, early breast cancer at high risk of disease recurrence based on clinicopathological features.
+
+Source: [VERZENIO — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00085990.PDF), section 1 INDICATIONS; DIN 02487098; product monograph date 2026-09-04; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-abemaciclib-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-abemaciclib-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for VERZENIO (DIN 02487098), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Cancer du sein au stade précoce
+> VERZENIO® (comprimés d’abémaciclib) est indiqué en association avec une endocrinothérapie pour le traitement adjuvant des patientes et des patients adultes atteints d’un cancer du sein au stade précoce exprimant des récepteurs hormonaux (RH positif) et ne surexprimant pas le récepteur 2 du facteur de croissance épidermique humain (HER2 négatif) avec atteinte ganglionnaire, dont la maladie présente un risque élevé de récidive, à en juger par ses caractéristiques clinicopathologiques.
+
+Source: [VERZENIO — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086216.PDF), section 1 INDICATIONS (French product monograph); DIN 02487098; product monograph date 2026-09-04; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-abemaciclib-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -103,6 +129,19 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 Package insert warnings and contraindications were not available for this report; please refer to the package insert for full safety information.
 
 ---
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for VERZENIO added as a quotation | Added a sourced section | [VERZENIO — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00085990.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for VERZENIO added as a quotation | Added a sourced section | [VERZENIO — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086216.PDF) |
+
+<!-- review:end log -->
 
 ## Disclaimer
 

@@ -127,6 +127,44 @@ Other products include Methotrexate Tablets USP (02182750), PMS-Methotrexate Inj
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-methotrexate-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for METHOTREXATE SODIUM INJECTION (DIN 02099705), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Methotrexate Sodium Injection is indicated for Neoplastic diseases:
+> • Choriocarcinoma: Methotrexate - as single chemotherapy or in combination with other drugs.
+> • Intermediate, or high-grade Non-Hodgkin's Lymphoma as part of ProMACE-CytaBOM, ProMACE-MOPP, and Magrath protocols.
+> • Breast Cancer - as part of CMF (cyclophosphamide-methotrexate-fluorouracil) therapy.
+> • Acute Lymphoblastic Leukemia (ALL) - as maintenance therapy.
+> • Head and Neck Cancer - in combination with other chemotherapies.
+> • Gastric Cancer - palliative combination chemotherapy.
+> • Metastasis of unknown primary - as palliative combination chemotherapy.
+
+Source: [METHOTREXATE SODIUM INJECTION — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00078529.PDF), section 1 INDICATIONS; DIN 02099705; product monograph date 2025-02-07; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-methotrexate-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-methotrexate-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for METHOTREXATE SODIUM INJECTION (DIN 02099705), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Méthotrexate sodique injectable est indiqué comme antinéoplasique contre les affections suivantes :
+> • Comme agent chimiothérapeutique unique ou en association avec d’autres médicaments dans le traitement du choriocarcinome.
+> • Traitement du lymphome non hodgkinien au stade intermédiaire ou avancé, comme partie du protocole ProMACE-CytaBOM, ProMACE-MOPP ou Magrath.
+> • Comme partie du protocole CMF (cyclophosphamide-méthotrexate-fluorouracile) dans le traitement du cancer du sein.
+> • Traitement d’entretien de la leucémie aiguë lymphoblastique (LAL).
+> • En association avec d’autres agents antinéoplasiques dans la chimiothérapie du cancer de la tête et du cou.
+> • Chimiothérapie d’association palliative dans le traitement du cancer de l’estomac.
+> • Chimiothérapie d’association palliative pour le traitement de métastases de foyer primitif inconnu.
+
+Source: [METHOTREXATE SODIUM INJECTION — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00078756.PDF), section 1 INDICATIONS (French product monograph); DIN 02099705; product monograph date 2025-02-07; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-methotrexate-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -195,6 +233,8 @@ Below is the review log for this page: statements checked against official Healt
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-05 | Removed: "Methotrexate has 20 valid single-ingredient authorizations in Canada and none have been cancelled" | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for METHOTREXATE SODIUM INJECTION added as a quotation | Added a sourced section | [METHOTREXATE SODIUM INJECTION — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00078529.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for METHOTREXATE SODIUM INJECTION added as a quotation | Added a sourced section | [METHOTREXATE SODIUM INJECTION — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00078756.PDF) |
 
 <!-- review:end log -->
 

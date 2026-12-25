@@ -95,6 +95,32 @@ Dosage form and approved indication text are not available in the compiled data.
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-vismodegib-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for ERIVEDGE (DIN 02409267), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> ERIVEDGE (vismodegib) is indicated for the treatment of adult patients with histologically confirmed metastatic basal cell carcinoma (BCC) or locally advanced basal cell carcinoma inappropriate for surgery or radiotherapy.
+> The indication is granted market authorization based on objective response rate (ORR) demonstrated in a single-arm Phase II trial (see CLINICAL TRIALS). Overall survival (OS) benefit in a single-arm trial cannot be confirmed.
+
+Source: [ERIVEDGE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00056365.PDF), section 1 INDICATIONS; DIN 02409267; product monograph date 2020-05-11; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-vismodegib-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-vismodegib-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for ERIVEDGE (DIN 02409267), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> ERIVEDGE (vismodegib) est indiqué dans le traitement des adultes atteints d’un carcinome basocellulaire (CBC) métastatique ou d’un carcinome basocellulaire localement avancé, confirmés par examen histologique, quand une intervention chirurgicale ou une radiothérapie ne sont pas appropriées.
+> L’indication octroyée autorise la commercialisation du produit sur la base des taux de réponse objective (TRO) démontrés lors d’un essai de phase II à groupe unique (voir ESSAIS CLINIQUES). L’avantage quant à la survie globale (SG) ne peut être confirmé par un essai à groupe unique.
+
+Source: [ERIVEDGE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00057286.PDF), section 1 INDICATIONS (French product monograph); DIN 02409267; product monograph date 2020-05-11; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-vismodegib-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -134,6 +160,20 @@ Other candidates in the compiled data have more support:
 - A search for trials and literature on SMO inhibitors in medulloblastoma, including the extensive nodularity variant.
 - Confirmation of Hedgehog pathway dependence in this histological variant.
 - A paediatric-specific safety assessment, since medulloblastoma commonly affects children.
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for ERIVEDGE added as a quotation | Added a sourced section | [ERIVEDGE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00056365.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for ERIVEDGE added as a quotation | Added a sourced section | [ERIVEDGE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00057286.PDF) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

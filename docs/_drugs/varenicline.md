@@ -114,6 +114,32 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-varenicline-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for APO-VARENICLINE (DIN 02419882), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Adults
+> APO-VARENICLINE (varenicline tartrate) is indicated for smoking-cessation treatment in adults, in conjunction with smoking-cessation counselling.
+
+Source: [APO-VARENICLINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00073865.PDF), section 1 INDICATIONS; DIN 02419882; product monograph date 2023-12-18; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-varenicline-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-varenicline-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for APO-VARENICLINE (DIN 02419882), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Adultes
+> APO-VARENICLINE (tartrate de varénicline) est indiqué pour la désaccoutumance au tabac chez l’adulte en association avec un programme de counselling antitabagique.
+
+Source: [APO-VARENICLINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00074521.PDF), section 1 INDICATIONS (French product monograph); DIN 02419882; product monograph date 2023-12-18; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-varenicline-1 -->
+
 ## Safety Considerations
 
 - **Disease contraindication signals (from the knowledge graph, not label text):** anxiety disorder, neurotic disorder, dysthymic disorder, bipolar disorder, major affective disorder, substance abuse/dependence, schizophrenia, acute coronary syndrome, peripheral vascular disease, intermittent vascular claudication, and peripheral arterial disease.
@@ -147,6 +173,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Chantix (varenicline tartrate) prescribing information, Pfizer Laboratories Div Pfizer Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f0ff4f27-5185-4881-a749-c6b7a0ca5696) |
 | 2026-12-01 | Corrected: "Eleven valid single-ingredient licenses are listed." | Corrected (revised 2026-12-01; earlier version kept in the record) | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for APO-VARENICLINE added as a quotation | Added a sourced section | [APO-VARENICLINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00073865.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for APO-VARENICLINE added as a quotation | Added a sourced section | [APO-VARENICLINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00074521.PDF) |
 
 <!-- review:end log -->
 

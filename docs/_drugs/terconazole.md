@@ -98,6 +98,30 @@ The DINs in the table above are single-ingredient products; the table shows the 
 
 <!-- review:end ca-lic-20261201s-terconazole-2 -->
 
+<!-- review:begin ca-lsmpc-20261225-terconazole-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for TARO-TERCONAZOLE (DIN 02247651), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> TARO-TERCONAZOLE (terconazole) Vaginal Cream 0.4% is indicated for the local treatment of vulvovaginal candidiasis (moniliasis). The diagnosis of monilial infection should be confirmed by
+
+Source: [TARO-TERCONAZOLE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00064148.PDF), section 1 INDICATIONS; DIN 02247651; product monograph date 2021-12-23; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-terconazole-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-terconazole-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for TARO-TERCONAZOLE (DIN 02247651), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> La crème vaginale TARO-TERCONAZOLE (terconazole) à 0,4 % est indiquée pour le traitement local de la candidose (moniliase) vulvovaginale. On devrait confirmer le diagnostic de la candidose par l’examen microscopique d’un frottis au KOH et/ou par une culture.
+
+Source: [TARO-TERCONAZOLE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00065472.PDF), section 1 INDICATIONS (French product monograph); DIN 02247651; product monograph date 2021-12-23; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-terconazole-1 -->
+
 ## Safety Considerations
 
 Please refer to the package insert for safety information.
@@ -126,6 +150,8 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-11-19 | "Detailed mechanism-of-action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Terconazole Vaginal Cream 0.8% (terconazole) prescribing information, E. Fougera & Co. a division of Fougera Pharmaceuticals, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f59448bd-f730-46d2-a785-c2d6205579ff) |
 | 2026-12-01 | „Terconazole is a topical triazole antifungal that is currently marketed in Canada.“ → „Terconazole is a topical triazole antifungal listed in the Health Canada Drug Product Dat…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 | 2026-12-01 | „Terconazole has one valid single-ingredient licence in Canada, and the drug is marketed.“ → „The DINs in the table above are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for TARO-TERCONAZOLE added as a quotation | Added a sourced section | [TARO-TERCONAZOLE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00064148.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for TARO-TERCONAZOLE added as a quotation | Added a sourced section | [TARO-TERCONAZOLE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00065472.PDF) |
 
 <!-- review:end log -->
 

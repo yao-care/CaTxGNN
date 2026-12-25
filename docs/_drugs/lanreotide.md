@@ -104,6 +104,34 @@ The DINs in the table above are single-ingredient products; the table shows the 
 
 <!-- review:end ca-lic-20261201s-lanreotide-1 -->
 
+<!-- review:begin ca-lsmpc-20261225-lanreotide-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for SOMATULINE AUTOGEL (DIN 02283395), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> SOMATULINE® AUTOGEL® \[lanreotide (as lanreotide acetate) injection\] is indicated for:
+> • The long-term treatment of adult patients with acromegaly due to pituitary tumours who have had an inadequate response to or cannot be treated with surgery and/or radiotherapy.
+> • The relief of symptoms associated with acromegaly.
+
+Source: [SOMATULINE AUTOGEL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00071957.PDF), section 1 INDICATIONS; DIN 02283395; product monograph date 2023-08-08; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-lanreotide-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-lanreotide-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for SOMATULINE AUTOGEL (DIN 02283395), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> SOMATULINEMD AUTOGELMD (lanréotide \[sous forme d’acétate de lanréotide\] injectable) est indiqué pour :
+> • Le traitement au long cours des patients adultes atteints d’une acromégalie résultant d’adénomes hypophysaires, qui ont présenté une réponse inadéquate au traitement chirurgical ou à la radiothérapie ou qui ne peuvent pas être traités par ces méthodes.
+> • Le soulagement des symptômes associés à l’acromégalie.
+
+Source: [SOMATULINE AUTOGEL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00072150.PDF), section 1 INDICATIONS (French product monograph); DIN 02283395; product monograph date 2023-08-08; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-lanreotide-1 -->
+
 ## Safety Considerations
 
 Package insert warnings and contraindications were not available in the data compiled for this report. Please refer to the package insert for safety information.
@@ -141,6 +169,8 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Somatuline Depot (lanreotide acetate) prescribing information, Ipsen Biopharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6e4a41fd-a753-4362-87ee-8cc56ed3660d) |
 | 2026-11-24 | Removed: "A sixth authorization (DIN 02555875, MYTOLAC) is also valid." | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 | 2026-12-01 | „All six are single-ingredient products and none is cancelled.“ → „The DINs in the table above are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for SOMATULINE AUTOGEL added as a quotation | Added a sourced section | [SOMATULINE AUTOGEL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00071957.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for SOMATULINE AUTOGEL added as a quotation | Added a sourced section | [SOMATULINE AUTOGEL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00072150.PDF) |
 
 <!-- review:end log -->
 

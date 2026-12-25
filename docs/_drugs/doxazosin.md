@@ -102,6 +102,32 @@ The DINs in the table above are single-ingredient products (APO, TEVA and JAMP b
 
 <!-- review:end ca-lic-20261201s-doxazosin-1 -->
 
+<!-- review:begin ca-lsmpc-20261225-doxazosin-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for APO-DOXAZOSIN (DIN 02240588), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Hypertension
+> APO-DOXAZOSIN (doxazosin mesylate) is indicated in the treatment of mild to moderate essential hypertension. It is employed in a general treatment program in association with a thiazide diuretic and/or other antihypertensive agents, as needed, for proper patient response.
+
+Source: [APO-DOXAZOSIN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00048001.PDF), section 1 INDICATIONS; DIN 02240588; product monograph date 2018-10-29; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-doxazosin-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-doxazosin-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for APO-DOXAZOSIN (DIN 02240588), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Hypertension
+> APO-DOXAZOSIN (mésylate de doxazosine) est indiqué pour le traitement de l'hypertension essentielle légère ou modérée. Il est employé dans le cadre d'un programme thérapeutique global en association avec un diurétique thiazidique et/ou d'autres agents antihypertensifs, au besoin, pour obtenir la réponse souhaitée chez le patient.
+
+Source: [APO-DOXAZOSIN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00048399.PDF), section 1 INDICATIONS (French product monograph); DIN 02240588; product monograph date 2018-10-29; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-doxazosin-1 -->
+
 ## Safety Considerations
 
 - **Disease-level contraindication signals (from the knowledge graph, not label text)**: multiple system atrophy, postural orthostatic tachycardia syndrome, orthostatic hypotension, hypotensive disorder, liver failure, liver disease, gallbladder disease, pyloric stenosis, intestinal obstruction, priapism, and intraoperative floppy iris syndrome.
@@ -139,6 +165,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Cardura (doxazosin) prescribing information, Viatris Specialty LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5e1f5e49-2da1-43ab-9795-228a8bcc5a82) |
 | 2026-12-01 | „Nine single-ingredient licences are valid in total (APO, TEVA and JAMP brands).“ → „The DINs in the table above are single-ingredient products (APO, TEVA and JAMP brands); t…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for APO-DOXAZOSIN added as a quotation | Added a sourced section | [APO-DOXAZOSIN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00048001.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for APO-DOXAZOSIN added as a quotation | Added a sourced section | [APO-DOXAZOSIN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00048399.PDF) |
 
 <!-- review:end log -->
 

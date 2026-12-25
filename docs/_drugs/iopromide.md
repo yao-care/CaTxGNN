@@ -91,6 +91,34 @@ The DINs in the table above are single-ingredient products; the table shows the 
 
 <!-- review:end ca-lic-20261201s-iopromide-1 -->
 
+<!-- review:begin ca-lsmpc-20261225-iopromide-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for ULTRAVIST 300 (DIN 02078600), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> ULTRAVIST (iopromide), provided as 300 mg I/mL and 370 mg I/mL, is indicated for:
+> • Intravascular use to provide diagnostic information in a number of radiographic contrast procedures.
+> • Visualization of various body cavities, eg, arthrography and hysterosalpingography.
+
+Source: [ULTRAVIST 300 — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00087008.PDF), section 1 INDICATIONS; DIN 02078600; product monograph date 2026-12-03; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-iopromide-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-iopromide-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for ULTRAVIST 300 (DIN 02078600), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> ULTRAVIST (iopromide) est un produit de contraste à injecter par voie intravasculaire qui est offert en solution à 300 mg d’I/ml et 370 mg d’I/ml et est indiqué pour :
+> • divers examens radiologiques diagnostiques;
+> • la visualisation de diverses cavités corporelles, par exemple pour l’arthrographie et l’hystérosalpingographie;
+
+Source: [ULTRAVIST 300 — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00087028.PDF), section 1 INDICATIONS (French product monograph); DIN 02078600; product monograph date 2026-12-03; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-iopromide-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: The interaction query completed with 100 recorded interactions. Most of those listed are rated Major. Examples:
@@ -128,6 +156,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Ultravist (iopromide) prescribing information, Bayer HealthCare Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=df917c3a-59a2-4ed1-8470-8a5394c73325) |
 | 2026-12-01 | „Both are single-ingredient products with valid status.“ → „The DINs in the table above are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for ULTRAVIST 300 added as a quotation | Added a sourced section | [ULTRAVIST 300 — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00087008.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for ULTRAVIST 300 added as a quotation | Added a sourced section | [ULTRAVIST 300 — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00087028.PDF) |
 
 <!-- review:end log -->
 

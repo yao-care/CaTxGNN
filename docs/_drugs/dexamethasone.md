@@ -101,6 +101,34 @@ The table above lists each DIN with its current status in the DPD.
 
 <!-- review:end ca-lic-20261201s-dexamethasone-1 -->
 
+<!-- review:begin ca-lsmpc-20261225-dexamethasone-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for MAXIDEX (DIN 00042560), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> MAXIDEX® (dexamethasone ophthalmic ointment, USP and dexamethasone ophthalmic suspension, BP) is indicated for:
+> • Steroid responsive inflammatory conditions of the palpebral and bulbar conjunctiva, cornea and anterior segment of the globe, such as allergic conjunctivitis, acne rosacea, superficial punctate keratitis, iritis, cyclitis, and selected infective conjunctivitis when the inherit hazard of steroid use is acceptable to obtain an advisable diminution in edema and inflammation.
+> • Corneal injury from chemical, radiation or thermal burns, or penetration of foreign bodies.
+
+Source: [MAXIDEX — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00072175.PDF), section 1 INDICATIONS; DIN 00042560; product monograph date 2023-07-31; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-dexamethasone-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-dexamethasone-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for MAXIDEX (DIN 00042560), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> MAXIDEXMD (onguent ophtalmique de dexaméthasone, USP et suspension ophtalmique de dexaméthasone, BP) est indiqué pour :
+> • les affections inflammatoires des conjonctives palpébrale et bulbaire, de la cornée et du segment antérieur du globe oculaire qui répondent aux stéroïdes, comme la conjonctivite allergique, la rosacée, la kératite ponctuée superficielle, l’iritis, la cyclite et certaines conjonctivites infectieuses quand le danger inhérent aux stéroïdes est acceptable pour obtenir une diminution utile de l’œdème et de l’inflammation.
+> • les lésions cornéennes dues à des produits chimiques, à des rayonnements, à des brûlures thermiques ou à la pénétration de corps étrangers.
+
+Source: [MAXIDEX — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00072176.PDF), section 1 INDICATIONS (French product monograph); DIN 00042560; product monograph date 2023-07-31; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-dexamethasone-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: The interaction screening returned 100 interacting drugs. Major-level interactions include **fentanyl** and **adalimumab**. Moderate-level interactions include zidovudine, paclitaxel, abemaciclib, isotretinoin, acalabrutinib, acarbose, acebutolol, codeine, dihydrocodeine, acetazolamide, ketorolac, nifedipine and ibuprofen.
@@ -130,6 +158,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available for this drug" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Hemady (dexamethasone) prescribing information, Edenbridge Pharmaceuticals LLC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6b9cf32c-6d60-4853-bbfd-2304ffc2c129) |
 | 2026-12-01 | „All listed licences are valid single-ingredient products.“ → „The table above lists each DIN with its current status in the DPD.“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for MAXIDEX added as a quotation | Added a sourced section | [MAXIDEX — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00072175.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for MAXIDEX added as a quotation | Added a sourced section | [MAXIDEX — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00072176.PDF) |
 
 <!-- review:end log -->
 

@@ -135,6 +135,32 @@ The DINs in the table above are single-ingredient authorizations; the current nu
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-bimatoprost-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for LUMIGAN RC (DIN 02324997), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> LUMIGAN RC® (bimatoprost) is indicated for:
+>  the reduction of elevated intraocular pressure in patients with open angle glaucoma or ocular hypertension
+
+Source: [LUMIGAN RC — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00067324.PDF), section 1 INDICATIONS; DIN 02324997; product monograph date 2022-09-09; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-bimatoprost-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-bimatoprost-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for LUMIGAN RC (DIN 02324997), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> LUMIGAN RC® (bimatoprost) est indiqué pour :
+>  réduire la pression intraoculaire élevée chez les patients atteints de glaucome à angle ouvert ou d’hypertension oculaire.
+
+Source: [LUMIGAN RC — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00067325.PDF), section 1 INDICATIONS (French product monograph); DIN 02324997; product monograph date 2022-09-09; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-bimatoprost-1 -->
+
 ## Safety Considerations
 
 - **Contraindications flagged in the knowledge graph** (graph-derived associations, not label text): liver disease, gallbladder disease, uveitis, iris disease, ciliary body disease, panuveitis, macular retinal edema, cystoid macular edema, iritis.
@@ -169,6 +195,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Durysta (bimatoprost) prescribing information, Allergan, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3f59da84-0bcc-4c84-b3e2-e215681ef341) |
 | 2026-12-01 | Corrected: "All four are valid single-ingredient authorizations." | Corrected (revised 2026-12-01; earlier version kept in the record) | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for LUMIGAN RC added as a quotation | Added a sourced section | [LUMIGAN RC — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00067324.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for LUMIGAN RC added as a quotation | Added a sourced section | [LUMIGAN RC — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00067325.PDF) |
 
 <!-- review:end log -->
 

@@ -109,6 +109,32 @@ The data contain only part of the DINs for this ingredient; the list may be inco
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-methadone-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for METADOL (DIN 02241377), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> METADOL (methadone hydrochloride tablets, oral solution and concentrate) is indicated in adult patients for:
+> • the relief of severe pain.
+
+Source: [METADOL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00083949.PDF), section 1 INDICATIONS; DIN 02241377; product monograph date 2026-03-20; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-methadone-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-methadone-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for METADOL (DIN 02241377), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> METADOL (chlorhydrate de méthadone en comprimés, en solution orale et en concentré oral) est indiqué :
+> • dans le soulagement de la douleur intense.
+
+Source: [METADOL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00083950.PDF), section 1 INDICATIONS (French product monograph); DIN 02241377; product monograph date 2026-03-20; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-methadone-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions** (100 interactions recorded; examples of major-level interactions): alvimopan, bupropion, morphine, dexamethasone, clarithromycin, picosulfuric acid, polyethylene glycol (3350 with electrolytes), cisapride.
@@ -134,11 +160,13 @@ The only direct support for Tourette syndrome is a single small 1992 clinical re
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Methadose Dispersible (methadone hydrochloride) prescribing information, SpecGx LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=544483e6-6f9d-4371-9e93-313e54e0ea05) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for METADOL added as a quotation | Added a sourced section | [METADOL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00083949.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for METADOL added as a quotation | Added a sourced section | [METADOL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00083950.PDF) |
 
 <!-- review:end log -->
 

@@ -107,6 +107,36 @@ The single-ingredient licences include EPURIS, CLARUS, ABSORICA LD and ACCUTANE.
 
 <!-- review:end ca-lic-20261201s-isotretinoin-1 -->
 
+<!-- review:begin ca-lsmpc-20261225-isotretinoin-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for ACCUTANE (DIN 00582344), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> ACCUTANE™ (isotretinoin) is indicated for the treatment of:
+> • Severe Nodular and/or Inflammatory Acne
+> • Acne Conglobata
+> • Recalcitrant Acne
+
+Source: [ACCUTANE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00081681.PDF), section 1 INDICATIONS; DIN 00582344; product monograph date 2025-09-05; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-isotretinoin-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-isotretinoin-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for ACCUTANE (DIN 00582344), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> ACCUTANE™ (isotrétinoïne) est indiqué pour le traitement de :
+> • l’acné nodulaire et/ou inflammatoire sévère
+> • l’acne conglobata
+> • l’acné réfractaire À cause des effets indésirables importants associés à son emploi, ACCUTANE doit être réservé dans les cas où les affections précitées ne répondent pas aux traitements de première ligne traditionnels.
+
+Source: [ACCUTANE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00081876.PDF), section 1 INDICATIONS (French product monograph); DIN 00582344; product monograph date 2025-09-05; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-isotretinoin-1 -->
+
 ## Safety Considerations
 
 - **Disease-level contraindication signals (knowledge graph, not label text):** The knowledge graph links isotretinoin to contraindications in many conditions. Those most relevant to the proposed use include:
@@ -153,6 +183,8 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Zenatane (isotretinoin) prescribing information, Dr. Reddy's Laboratories Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=27b3cf26-f22e-5b70-1c24-009933b7c6ee) |
 | 2026-11-24 | Reworded: "Showing 5 of 12 valid single-ingredient licences (EPURIS, CLARUS, ABSORICA LD, ACCUTANE)." | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 | 2026-12-01 | „The single-ingredient licences include EPURIS, CLARUS, ABSORICA LD and ACCUTANE. None are…“ → „The single-ingredient licences include EPURIS, CLARUS, ABSORICA LD and ACCUTANE.“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for ACCUTANE added as a quotation | Added a sourced section | [ACCUTANE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00081681.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for ACCUTANE added as a quotation | Added a sourced section | [ACCUTANE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00081876.PDF) |
 
 <!-- review:end log -->
 

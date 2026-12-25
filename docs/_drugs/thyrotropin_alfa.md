@@ -100,6 +100,34 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-thyrotropin_alfa-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for THYROGEN (DIN 02246016), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> THYROGEN ® (thyrotropin alfa for injection) is indicated for:
+> • use as an adjunctive treatment as pre-therapeutic stimulation for radioiodine ablation of thyroid tissue remnants in patients maintained on thyroid hormone suppression therapy who have undergone a near-total or total thyroidectomy for well-differentiated thyroid cancer without evidence of distant metastatic thyroid cancer.
+> • use as an adjunctive diagnostic tool for serum thyroglobulin (Tg) testing, with or without radioiodine imaging, in the follow-up of patients with well-differentiated thyroid cancer.
+
+Source: [THYROGEN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00075217.PDF), section 1 INDICATIONS; DIN 02246016; product monograph date 2024-04-11; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-thyrotropin_alfa-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-thyrotropin_alfa-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for THYROGEN (DIN 02246016), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> THYROGEN® (thyrotropine alfa pour injection) est indiqué comme :
+> • Traitement d’appoint pour stimulation préthérapeutique en vue d’une ablation à l’iode radioactif du tissu thyroïdien résiduel chez des patients maintenus sous hormonothérapie thyroïdienne freinatrice (HTTF) qui ont subi une thyroïdectomie totale ou quasi totale pour un cancer bien différencié de la thyroïde, sans signe de cancer thyroïdien métastatique à distance.
+> • Agent diagnostique d’appoint pour le dosage de la thyroglobuline (Tg) sérique, avec ou sans scintigraphie à l’iode radioactif, pour le suivi des patients atteints d’un cancer bien différencié de la thyroïde.
+
+Source: [THYROGEN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00075464.PDF), section 1 INDICATIONS (French product monograph); DIN 02246016; product monograph date 2024-04-11; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-thyrotropin_alfa-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: The interaction screening completed and found 45 interactions in total. The 20 listed in the data compiled for this report are all rated Moderate. They are almost all with glucose-lowering drugs, including:
@@ -142,6 +170,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Thyrogen (thyrotropin alfa) prescribing information, Genzyme Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b52dfa36-f90b-4e19-9b5e-26db9d04df2b) |
 | 2026-12-01 | „Thyrotropin alfa (Thyrogen) is a recombinant thyroid-stimulating hormone (TSH) that is ma…“ → „Thyrotropin alfa (Thyrogen) is a recombinant thyroid-stimulating hormone (TSH) listed in …“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for THYROGEN added as a quotation | Added a sourced section | [THYROGEN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00075217.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for THYROGEN added as a quotation | Added a sourced section | [THYROGEN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00075464.PDF) |
 
 <!-- review:end log -->
 

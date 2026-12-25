@@ -88,6 +88,32 @@ The table above lists each DIN with its current status in the DPD.
 
 <!-- review:end ca-lic-20261201s-carbetocin-1 -->
 
+<!-- review:begin ca-lsmpc-20261225-carbetocin-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for CARBETOCIN INJECTION (DIN 02489244), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Carbetocin Injection is indicated for:
+> • the prevention of uterine atony and postpartum hemorrhage following cesarean section under epidural or spinal anaesthesia.
+
+Source: [CARBETOCIN INJECTION — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00085265.PDF), section 1 INDICATIONS; DIN 02489244; product monograph date 2026-08-08; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-carbetocin-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-carbetocin-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for CARBETOCIN INJECTION (DIN 02489244), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> L’Injection de carbétocine est indiquée dans les cas suivants :
+> • pour la prévention de l’atonie utérine et de l’hémorragie postpartum après une césarienne pratiquée sous anesthésie épidurale ou rachidienne.
+
+Source: [CARBETOCIN INJECTION — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00085266.PDF), section 1 INDICATIONS (French product monograph); DIN 02489244; product monograph date 2026-08-08; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-carbetocin-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: The only record compiled is pharmacological: carbetocin acts on the oxytocin receptor (OXTR). No drug–drug interaction with a specific co-medication has been recorded.
@@ -117,6 +143,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL3301668 (carbetocin): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3301668) |
 | 2026-12-01 | „Both licences are currently valid.“ → „The table above lists each DIN with its current status in the DPD.“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for CARBETOCIN INJECTION added as a quotation | Added a sourced section | [CARBETOCIN INJECTION — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00085265.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for CARBETOCIN INJECTION added as a quotation | Added a sourced section | [CARBETOCIN INJECTION — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00085266.PDF) |
 
 <!-- review:end log -->
 

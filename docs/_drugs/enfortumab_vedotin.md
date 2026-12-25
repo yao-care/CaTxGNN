@@ -113,6 +113,32 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-enfortumab_vedotin-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for PADCEV (DIN 02521903), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> PADCEV (enfortumab vedotin for injection), in combination with pembrolizumab, as neoadjuvant treatment and then continued after radical cystectomy as adjuvant treatment, is indicated for the treatment of adult patients with muscle invasive bladder cancer (MIBC) who are ineligible for cisplatin- containing chemotherapy.
+> PADCEV (enfortumab vedotin for injection), in combination with pembrolizumab, is indicated for the treatment of adult patients with unresectable locally advanced or metastatic urothelial cancer (mUC) with no prior systemic therapy for mUC.
+
+Source: [PADCEV — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00085161.PDF), section 1 INDICATIONS; DIN 02521903; product monograph date 2026-06-26; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-enfortumab_vedotin-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-enfortumab_vedotin-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for PADCEV (DIN 02521903), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> PADCEV (enfortumab védotine pour injection), en association avec le pembrolizumab à titre de traitement néoadjuvant et poursuivi en tant que traitement adjuvant après une cystectomie radicale, est indiqué pour le traitement des adultes atteints d’un cancer de la vessie avec envahissement musculaire (CVEM) qui ne sont pas admissibles à une chimiothérapie contenant du cisplatine.
+> PADCEV (enfortumab védotine pour injection), en association avec le pembrolizumab, est indiqué pour le traitement des adultes atteints d’un cancer urothélial non résécable localement avancé ou métastatique n’ayant jamais reçu de traitement à action générale contre un cancer urothélial métastatique.
+
+Source: [PADCEV — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00085549.PDF), section 1 INDICATIONS (French product monograph); DIN 02521903; product monograph date 2026-06-26; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-enfortumab_vedotin-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -151,11 +177,13 @@ The top-ranked predictions, including leprosy, have no clinical or literature su
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Padcev Ejfv (enfortumab vedotin) prescribing information, SEAGEN INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b5631d3e-4604-4363-8f20-11dfc5a4a8ed) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for PADCEV added as a quotation | Added a sourced section | [PADCEV — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00085161.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for PADCEV added as a quotation | Added a sourced section | [PADCEV — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00085549.PDF) |
 
 <!-- review:end log -->
 

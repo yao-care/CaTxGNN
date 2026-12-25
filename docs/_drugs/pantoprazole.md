@@ -150,6 +150,40 @@ Injectable products (for example DIN 02458969 and 02306727) are also among the a
 
 <!-- review:end ca-lic-20261201s-pantoprazole-1 -->
 
+<!-- review:begin ca-lsmpc-20261225-pantoprazole-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for TECTA (DIN 02267233), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> TECTA (pantoprazole magnesium enteric-coated tablets) is indicated for the treatment of conditions where a reduction of gastric acid secretion is required, such as the following:
+> • Duodenal ulcer
+> • Gastric ulcer
+> • Reflux esophagitis
+> • Symptomatic gastro-esophageal reflux disease (such as, acid regurgitation and heartburn)
+> • Helicobacter pylori (H. pylori) associated duodenal ulcer
+
+Source: [TECTA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086650.PDF), section 1 INDICATIONS; DIN 02267233; product monograph date 2026-11-10; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-pantoprazole-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-pantoprazole-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for TECTA (DIN 02267233), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> TECTA (comprimés de pantoprazole magnésien à enrobage entéro-soluble) est indiqué dans le traitement des affections où une diminution de la sécrétion d’acide gastrique est nécessaire, telles :
+> • l’ulcère duodénal
+> • l’ulcère gastrique
+> • l’œsophagite par reflux gastro-œsophagien
+> • le reflux gastro-œsophagien symptomatique (c’est-à-dire, régurgitation d’acide gastrique et brûlures d’estomac)
+> • l’ulcère duodénal associé à l’infection à Helicobacter pylori (H. pylori)
+
+Source: [TECTA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086926.PDF), section 1 INDICATIONS (French product monograph); DIN 02267233; product monograph date 2026-11-10; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-pantoprazole-1 -->
+
 ## Safety Considerations
 
 - **Contraindications from the knowledge graph (not label text)**: osteoporosis, postmenopausal osteoporosis, bone fracture, pernicious anemia. These reflect known concerns with long-term acid suppression, such as effects on bone health and vitamin B12 absorption.
@@ -194,6 +228,8 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-11-05 | Removed: "with 20 valid authorizations" | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Protonix I.V. (pantoprazole sodium) prescribing information, Cardinal Health 107, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3cde88e6-28f2-4cbe-8c3f-770b05cc0e1b) |
 | 2026-12-01 | „are also among the valid authorizations.“ → „are also among the authorizations.“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for TECTA added as a quotation | Added a sourced section | [TECTA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086650.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for TECTA added as a quotation | Added a sourced section | [TECTA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086926.PDF) |
 
 <!-- review:end log -->
 

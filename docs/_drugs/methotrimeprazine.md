@@ -102,6 +102,32 @@ The DINs in the table above are single-ingredient products; the table shows the 
 
 <!-- review:end ca-lic-20261201s-methotrimeprazine-1 -->
 
+<!-- review:begin ca-lsmpc-20261225-methotrimeprazine-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for NOZINAN (DIN 01927698), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> NOZINAN (methotrimeprazine hydrochloride injection) is indicated for:
+>  Psychotic disturbances: acute and chronic schizophrenias, senile psychoses, manic-depressive syndromes.
+
+Source: [NOZINAN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00073362.PDF), section 1 INDICATIONS; DIN 01927698; product monograph date 2023-11-15; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-methotrimeprazine-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-methotrimeprazine-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for NOZINAN (DIN 01927698), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> NOZINAN (solution injectable de chlorhydrate de méthotriméprazine) est indiqué dans les cas suivants :
+> ● Troubles psychotiques : schizophrénies aiguës et chroniques, psychoses séniles, syndromes maniaco-dépressifs.
+
+Source: [NOZINAN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00073363.PDF), section 1 INDICATIONS (French product monograph); DIN 01927698; product monograph date 2023-11-15; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-methotrimeprazine-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: Interaction screening returned 100 entries. Major-level interactions include **bupropion** and **potassium citrate**. Moderate-level interactions include metformin, pioglitazone and other antidiabetic agents, epinephrine, morphine, atropine and other anticholinergics, famotidine, loperamide, clarithromycin and others. Combined use with sedatives, anticholinergics and glucose-lowering drugs needs careful review.
@@ -131,6 +157,8 @@ Below is the review log for this page: statements checked against official Healt
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-01 | „All five licences are single-ingredient products and currently valid.“ → „The DINs in the table above are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for NOZINAN added as a quotation | Added a sourced section | [NOZINAN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00073362.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for NOZINAN added as a quotation | Added a sourced section | [NOZINAN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00073363.PDF) |
 
 <!-- review:end log -->
 

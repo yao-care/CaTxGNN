@@ -107,6 +107,33 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-alectinib-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for ALECENSARO (DIN 02458136), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> ALECENSARO (alectinib) is indicated for:
+> • for the first-line treatment of patients with anaplastic lymphoma kinase (ALK)-positive, locally advanced (not amenable to curative therapy) or metastatic non-small cell lung cancer (NSCLC).
+> • as monotherapy for the treatment of patients with ALK-positive, locally advanced (not amenable to curative therapy) or metastatic NSCLC who have progressed on or are intolerant to crizotinib.
+
+Source: [ALECENSARO — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00085370.PDF), section 1 INDICATIONS; DIN 02458136; product monograph date 2026-07-17; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-alectinib-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-alectinib-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for ALECENSARO (DIN 02458136), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> ALECENSARO (alectinib) est indiqué :
+>  pour le traitement de première intention des patients atteints d’un cancer du poumon non à petites cellules (CPNPC) exprimant la kinase du lymphome anaplasique (ALK-positif) localement avancé (incurable) ou métastatique;
+
+Source: [ALECENSARO — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00085617.PDF), section 1 INDICATIONS (French product monograph); DIN 02458136; product monograph date 2026-07-17; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-alectinib-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -147,11 +174,13 @@ No label-based warnings or contraindications were available in the data compiled
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Alecensa (alectinib hydrochloride) prescribing information, Genentech, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=42c49deb-713b-427a-9670-08af08adcffb) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for ALECENSARO added as a quotation | Added a sourced section | [ALECENSARO — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00085370.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for ALECENSARO added as a quotation | Added a sourced section | [ALECENSARO — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00085617.PDF) |
 
 <!-- review:end log -->
 

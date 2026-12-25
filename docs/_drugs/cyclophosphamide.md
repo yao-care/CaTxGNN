@@ -98,6 +98,25 @@ The DINs in the table above are single-ingredient products; the table shows the 
 
 <!-- review:end ca-lic-20261201s-cyclophosphamide-1 -->
 
+<!-- review:begin ca-lsmpc-20261225-cyclophosphamide-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for PROCYTOX (DIN 02241795), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> PROCYTOX (Cyclophosphamide tablets and Cyclophosphamide for injection), used alone or as a component of combination therapy is indicated for:
+> A: Frequently responsive myeloproliferative and lymphoproliferative disorders
+> 1. Malignant lymphomas (See 4 Dosage and Administration)
+> a. Hodgkin's disease \[Cotswold stages II & III (massive mediastinal disease) and IIIA1,2 - IV E\] Non-Hodgkin's lymphomas (Working Formulation. Low Grade A, B, C; Intermediate Grade D, E, F, G; High Grade H, I, J)
+> b. Follicular lymphoma (B, C, D)
+> c. Lymphocytic lymphoma (A, B, E; mixed histiocytic, C, F)
+> \*\* Note: Type A, small diffuse and well differentiated malignant lymphocytic lymphoma is consistent with chronic lymphocytic leukemia, to be considered a heterogenous group of chronic B-cell disorders.
+> d. Diffuse histiocytic lymphoma (G, H)
+
+Source: [PROCYTOX — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00087064.PDF), section 1 INDICATIONS; DIN 02241795; product monograph date 2026-12-16; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-cyclophosphamide-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -137,6 +156,7 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Frindovyx (cyclophosphamide) prescribing information, AVYXA Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5ad8ea65-4c98-487a-9c8d-df778765ec5e) |
 | 2026-12-01 | „All 12 licences on record are valid single-ingredient products.“ → „The DINs in the table above are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for PROCYTOX added as a quotation | Added a sourced section | [PROCYTOX — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00087064.PDF) |
 
 <!-- review:end log -->
 

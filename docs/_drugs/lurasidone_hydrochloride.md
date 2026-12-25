@@ -118,6 +118,34 @@ Lurasidone is marketed in Canada under several single-ingredient brand and gener
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-lurasidone_hydrochloride-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for TARO-LURASIDONE (DIN 02504499), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Adults
+> Schizophrenia
+> Taro-Lurasidone (lurasidone hydrochloride tablets) is indicated for the management of the manifestations of schizophrenia.
+
+Source: [TARO-LURASIDONE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00065650.PDF), section 1 INDICATIONS; DIN 02504499; product monograph date 2020-08-28; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-lurasidone_hydrochloride-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-lurasidone_hydrochloride-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for TARO-LURASIDONE (DIN 02504499), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Adultes
+> Schizophrénie
+> Taro-Lurasidone (comprimés de chlorhydrate de lurasidone) est indiqué dans le traitement des manifestations de la schizophrénie.
+
+Source: [TARO-LURASIDONE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00065936.PDF), section 1 INDICATIONS (French product monograph); DIN 02504499; product monograph date 2020-08-28; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-lurasidone_hydrochloride-1 -->
+
 ## Safety Considerations
 
 Please refer to the package insert for safety information.
@@ -141,11 +169,13 @@ The prediction has no supporting clinical trials or publications, and no mechani
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-21 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | No longer present after the report was regenerated (2026-12-22: Report regenerated on 2026-12-22; the original sentence is no longer on the page.; was: Statement that mechanism-of-action data were not available replaced with a sourced excerpt) | [DailyMed: Latuda (lurasidone hydrochloride) prescribing information, Sumitomo Pharma America, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=afad3051-9df2-4c54-9684-e8262a133af8) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for TARO-LURASIDONE added as a quotation | Added a sourced section | [TARO-LURASIDONE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00065650.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for TARO-LURASIDONE added as a quotation | Added a sourced section | [TARO-LURASIDONE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00065936.PDF) |
 
 <!-- review:end log -->
 

@@ -112,6 +112,32 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-hexaminolevulinate-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for CYSVIEW (DIN 02436639), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> CYSVIEW (hexaminolevulinate hydrochloride) is indicated for:
+> As an adjunct to white-light cystoscopy in the diagnosis and follow up of non-muscle invasive bladder cancer, including carcinoma in situ (CIS), in patients with known or suspected bladder cancer to increase tumor detection.
+
+Source: [CYSVIEW — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00075018.PDF), section 1 INDICATIONS; DIN 02436639; product monograph date 2024-03-21; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-hexaminolevulinate-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-hexaminolevulinate-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for CYSVIEW (DIN 02436639), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Cysview (chlorhydrate d'hexaminolévulinate) est indiqué :
+> Comme un adjuvant à la cystoscopie en lumière blanche dans le diagnostic et le suivi du cancer de la vessie sans envahissement musculaire, incluant le carcinome in situ (CIS), pour augmenter la détection des tumeurs chez les patients avec cancer de la vessie confirmé ou soupçonné.
+
+Source: [CYSVIEW — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00075266.PDF), section 1 INDICATIONS (French product monograph); DIN 02436639; product monograph date 2024-03-21; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-hexaminolevulinate-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: One interaction is recorded. **Valrubicin** is rated **Major** (DDInter).
@@ -144,6 +170,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Cysview (hexaminolevulinate hydrochloride) prescribing information, Photocure Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5aeed40d-6841-4adf-8940-f51d439fdfa3) |
 | 2026-12-01 | „Hexaminolevulinate (HAL) is a photosensitizer precursor marketed in Canada as CYSVIEW.“ → „Hexaminolevulinate (HAL) is a photosensitizer precursor listed in the Health Canada Drug …“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for CYSVIEW added as a quotation | Added a sourced section | [CYSVIEW — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00075018.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for CYSVIEW added as a quotation | Added a sourced section | [CYSVIEW — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00075266.PDF) |
 
 <!-- review:end log -->
 

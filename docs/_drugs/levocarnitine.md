@@ -112,6 +112,33 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-levocarnitine-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for ODAN LEVOCARNITINE (DIN 02492105), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> ODAN LEVOCARNITINE (levocarnitine oral solution) is indicated for:
+>  Treatment of primary systemic carnitine deficiency
+
+Source: [ODAN LEVOCARNITINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00052976.PDF), section 1 INDICATIONS; DIN 02492105; product monograph date 2019-09-05; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-levocarnitine-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-levocarnitine-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for ODAN LEVOCARNITINE (DIN 02492105), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> ODAN LEVOCARNITINE (lévocarnitine en solution par voie orale) est indiqué pour :
+> • Le traitement de la carence en carnitine systémique primaire
+> • Le traitement aigu et chronique des patients souffrant d’une erreur innée du métabolisme qui entraîne une carence en carnitine secondaire
+
+Source: [ODAN LEVOCARNITINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00059466.PDF), section 1 INDICATIONS (French product monograph); DIN 02492105; product monograph date 2019-09-05; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-levocarnitine-1 -->
+
 ## Safety Considerations
 
 - **Disease associations in the knowledge graph (not label text)**: The TxGNN knowledge graph links levocarnitine to contraindication edges for epilepsy, kidney disease, pyoureter, liver disease, gallbladder disease, hypotensive disorder, blood coagulation disease, cholestasis, benign recurrent intrahepatic cholestasis and familial intrahepatic cholestasis. These come from the graph, not the package insert, and should be verified against the label.
@@ -140,6 +167,20 @@ Other predictions are weaker:
 - Mechanism of action data from DrugBank
 - A review of safety in patients taking anticoagulants (warfarin, dicoumarol) and in those with kidney or liver disease
 - Long-term safety assessment of oral use, including the TMAO-related concern
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for ODAN LEVOCARNITINE added as a quotation | Added a sourced section | [ODAN LEVOCARNITINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00052976.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for ODAN LEVOCARNITINE added as a quotation | Added a sourced section | [ODAN LEVOCARNITINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00059466.PDF) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

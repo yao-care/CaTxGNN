@@ -118,6 +118,30 @@ All six are single-ingredient products.
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-eplerenone-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for INSPRA (DIN 02323052), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> INSPRA (eplerenone) is indicated as an adjunct to standard therapy to reduce the risk of cardiovascular mortality and hospitalization for heart failure in patients with NYHA class II systolic chronic heart failure and left ventricular systolic dysfunction. In patients 75 years and older a reduction in cardiovascular mortality was not observed with INSPRA (see WARNINGS AND PRECAUTIONS - Special Populations - Geriatrics, and CLINICAL TRIALS – EMHASIS-HF Study).
+
+Source: [INSPRA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00071512.PDF), section 1 INDICATIONS; DIN 02323052; product monograph date 2023-07-05; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-eplerenone-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-eplerenone-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for INSPRA (DIN 02323052), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> INSPRA (éplérénone) est indiqué comme adjuvant au traitement classique pour réduire le risque de mortalité cardiovasculaire et d’hospitalisation pour cause d’insuffisance cardiaque chez les patients qui présentent une insuffisance cardiaque systolique chronique de classe II de la NYHA et une dysfonction systolique ventriculaire gauche. Chez les patients de 75 ans et plus, INSPRA n’a pas été associé à une réduction de la mortalité cardiovasculaire (voir les sections MISES EN GARDE ET PRÉCAUTIONS – Populations particulières – Personnes âgées et ESSAIS CLINIQUES – Étude EMPHASIS-HF).
+
+Source: [INSPRA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00071513.PDF), section 1 INDICATIONS (French product monograph); DIN 02323052; product monograph date 2023-07-05; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-eplerenone-1 -->
+
 ## Safety Considerations
 
 - **Disease-level contraindication signals (from the knowledge graph, not label text)**: liver disease, gallbladder disease, diabetic nephropathy, and impaired renal function disease.
@@ -155,6 +179,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Inspra (eplerenone) prescribing information, Viatris Specialty LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1a52bedc-8e2c-4116-a296-a87770676b4a) |
 | 2026-11-24 | Removed: "A sixth authorization, MINT-EPLERENONE (DIN 02471450), is also valid." | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for INSPRA added as a quotation | Added a sourced section | [INSPRA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00071512.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for INSPRA added as a quotation | Added a sourced section | [INSPRA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00071513.PDF) |
 
 <!-- review:end log -->
 

@@ -114,6 +114,38 @@ The DINs in the table above are single-ingredient products; the table shows the 
 
 <!-- review:end ca-lic-20261201s-midazolam-1 -->
 
+<!-- review:begin ca-lsmpc-20261225-midazolam-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for MIDAZOLAM INJECTION (DIN 02240285), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> MIDAZOLAM INJECTION (midazolam) is indicated as:
+> • an intramuscular premedication prior to surgical or diagnostic procedures.
+> • an intravenous agent for patients requiring sedation/anxiolysis/amnesia prior to and during short endoscopic or short diagnostic procedures and direct-current cardioversion.
+> • an alternative intravenous agent for the induction of anesthesia.
+> • a continuous intravenous infusion in intubated, mechanically ventilated patients requiring sedation in the Intensive Care Unit (ICU).
+
+Source: [MIDAZOLAM INJECTION — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00083597.PDF), section 1 INDICATIONS; DIN 02240285; product monograph date 2026-02-18; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-midazolam-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-midazolam-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for MIDAZOLAM INJECTION, USP (DIN 02242904), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Le Midazolam injectable, USP (midazolam) est indiqué comme :
+> • prémédication intramusculaire avant les interventions chirurgicales ou diagnostiques;
+> • agent intraveineux pour les patients qui ont besoin de sédation, d’un effet anxiolytique et d’amnésie avant et pendant de courtes procédures endoscopiques ou diagnostiques et une cardioversion électrique;
+> • agent intraveineux de substitution pour l’induction de l’anesthésie;
+> • perfusion intraveineuse continue chez des patients intubés et ventilés mécaniquement nécessitant une sédation à l’unité de soins intensifs (USI).
+
+Source: [MIDAZOLAM INJECTION, USP — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00081081.PDF), section 1 INDICATIONS (French product monograph); DIN 02242904; product monograph date 2025-06-09; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-midazolam-1 -->
+
 ## Safety Considerations
 
 - **Contraindications flagged by the knowledge graph** (not taken from label text): chronic obstructive pulmonary disease (including severe early onset), cirrhosis of liver, angle-closure glaucoma, and chronic kidney disease (including chronic renal failure and end stage renal failure).
@@ -146,6 +178,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data for midazolam is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Midazolam In Sodium Chloride (midazolam) prescribing information, WG Critical Care, LLC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f051776f-94c5-4e34-80ed-f45b9c36881e) |
 | 2026-12-01 | „Fourteen valid single-ingredient DINs are listed in total; no authorisations are cancelle…“ → „The DINs in the table above are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for MIDAZOLAM INJECTION added as a quotation | Added a sourced section | [MIDAZOLAM INJECTION — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00083597.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for MIDAZOLAM INJECTION, USP added as a quotation | Added a sourced section | [MIDAZOLAM INJECTION, USP — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00081081.PDF) |
 
 <!-- review:end log -->
 

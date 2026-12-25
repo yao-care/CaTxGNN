@@ -91,6 +91,32 @@ The DINs in the table above are single-ingredient products; the table shows the 
 
 <!-- review:end ca-lic-20261201s-brigatinib-1 -->
 
+<!-- review:begin ca-lsmpc-20261225-brigatinib-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for ALUNBRIG (DIN 02479206), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> ALUNBRIG (brigatinib) is indicated:
+>  as a monotherapy for the first line treatment of adult patients with anaplastic lymphoma kinase (ALK)-positive locally advanced (not amenable to curative therapy) or metastatic non-small cell lung cancer (NSCLC).
+
+Source: [ALUNBRIG — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00066731.PDF), section 1 INDICATIONS; DIN 02479206; product monograph date 2022-07-19; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-brigatinib-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-brigatinib-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for ALUNBRIG (DIN 02479206), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> ALUNBRIG (brigatinib) est indiqué :
+>  pour le traitement de première intention en monothérapie des patients adultes atteints d’un cancer du poumon non à petites cellules (CPNPC) ALK (kinase du lymphome anaplasique)-positif localement avancé (incurable) ou métastatique;
+
+Source: [ALUNBRIG — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00066998.PDF), section 1 INDICATIONS (French product monograph); DIN 02479206; product monograph date 2022-07-19; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-brigatinib-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -130,6 +156,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Alunbrig (brigatinib) prescribing information, Takeda Pharmaceuticals America, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0fe9ff20-d402-41f3-bc1e-7002ea7007db) |
 | 2026-12-01 | „All four single-ingredient licences are valid.“ → „The DINs in the table above are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for ALUNBRIG added as a quotation | Added a sourced section | [ALUNBRIG — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00066731.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for ALUNBRIG added as a quotation | Added a sourced section | [ALUNBRIG — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00066998.PDF) |
 
 <!-- review:end log -->
 

@@ -83,6 +83,32 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-anifrolumab-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for SAPHNELO (DIN 02522845), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> SAPHNELO (anifrolumab for injection, anifrolumab injection) is indicated in addition to standard therapy for:
+> • the treatment of adult patients with active, autoantibody positive, systemic lupus erythematosus (SLE).
+
+Source: [SAPHNELO — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00083796.PDF), section 1 INDICATIONS; DIN 02522845; product monograph date 2026-03-05; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-anifrolumab-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-anifrolumab-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for SAPHNELO (DIN 02522845), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> SAPHNELO (anifrolumab pour injection, anifrolumab injectable) est indiqué en appoint au traitement de référence pour :
+> • le traitement des patients adultes atteints du lupus érythémateux disséminé (LED) évolutif avec expression d’auto-anticorps.
+
+Source: [SAPHNELO — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00083965.PDF), section 1 INDICATIONS (French product monograph); DIN 02522845; product monograph date 2026-03-05; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-anifrolumab-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: The interaction query completed and returned one pharmacology entry rather than a drug-drug interaction: anifrolumab's target is the interferon α/β receptor 1 (IFNAR1), where it acts as an antibody inhibitor. No clinically graded interactions were reported.
@@ -90,6 +116,19 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 Please refer to the package insert for warnings and contraindications.
 
 ---
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for SAPHNELO added as a quotation | Added a sourced section | [SAPHNELO — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00083796.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for SAPHNELO added as a quotation | Added a sourced section | [SAPHNELO — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00083965.PDF) |
+
+<!-- review:end log -->
 
 ## Disclaimer
 

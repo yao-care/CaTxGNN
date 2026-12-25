@@ -101,6 +101,34 @@ The DINs in the table above are single-ingredient products; the table shows the 
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-plerixafor-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for PLERIXAFOR INJECTION (DIN 02529815), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Adult
+> Plerixafor Injection (plerixafor) is indicated in combination with granulocyte-colony stimulating factor (G-CSF) to:
+> • mobilize hematopoietic stem cells (HSCs) to the peripheral blood for collection and subsequent autologous transplantation in patients with non-Hodgkin’s lymphoma (NHL) and multiple myeloma (MM). Some patients with NHL and MM are able to meet minimal and target HSC collection criteria with G-CSF alone (see 14 CLINICAL TRIALS).
+
+Source: [PLERIXAFOR INJECTION — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00077310.PDF), section 1 INDICATIONS; DIN 02529815; product monograph date 2024-10-08; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-plerixafor-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-plerixafor-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for PLERIXAFOR INJECTION (DIN 02529815), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Adultes
+> Plérixafor injectable (plérixafor) est indiqué en association avec le facteur de stimulation des colonies de granulocytes (G-CSF) pour :
+> • mobiliser les cellules souches hématopoïétiques (CSH) dans le sang périphérique en vue de la collecte et de l’autogreffe subséquente chez les patients atteints de lymphome non hodgkinien (LNH) et de myélome multiple (MM). Certains patients atteints de LNH et de MM sont capables d’atteindre les critères minimaux et cibles de collecte de CSH avec le G-CSF en monothérapie (voir la section 14 ESSAIS CLINIQUES).
+
+Source: [PLERIXAFOR INJECTION — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00077641.PDF), section 1 INDICATIONS (French product monograph); DIN 02529815; product monograph date 2024-10-08; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-plerixafor-1 -->
+
 ## Safety Considerations
 
 - **Conditions flagged in the knowledge graph (not label text):** The TxGNN knowledge graph links plerixafor to caution in thrombocytopenia, impaired renal function and leukaemia. Treat these as signals to verify against the official label, not as confirmed contraindications.
@@ -132,6 +160,8 @@ Below is the review log for this page: statements checked against official Healt
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-01 | „Both authorisations are valid single-ingredient products.“ → „The DINs in the table above are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for PLERIXAFOR INJECTION added as a quotation | Added a sourced section | [PLERIXAFOR INJECTION — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00077310.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for PLERIXAFOR INJECTION added as a quotation | Added a sourced section | [PLERIXAFOR INJECTION — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00077641.PDF) |
 
 <!-- review:end log -->
 

@@ -107,6 +107,32 @@ The approved indication text is not recorded in the local data.
 
 <!-- review:end ca-lic-20261105-cefazolin-1 -->
 
+<!-- review:begin ca-lsmpc-20261225-cefazolin-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for CEFAZOLIN FOR INJECTION (DIN 02108119), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> CEFAZOLIN FOR INJECTION (cefazolin sodium) is indicated in the treatment of the following infections when caused by susceptible strains of the listed organisms:
+> Respiratory Tract Infections caused by Streptococcus pneumoniae, Klebsiella pneumoniae, Hemophilus influenzae, Staphylococcus aureus (penicillin-sensitive and penicillin-resistant) and group A beta- haemolytic streptococci.
+
+Source: [CEFAZOLIN FOR INJECTION — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00082995.PDF), section 1 INDICATIONS; DIN 02108119; product monograph date 2025-12-29; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-cefazolin-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-cefazolin-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for CEFAZOLIN FOR INJECTION (DIN 02108119), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> CÉFAZOLINE POUR INJECTION (céfazoline sodique) est indiqué pour le traitement des infections ci-dessous causées par des souches de microorganismes sensibles :
+> Infections des voies respiratoires causées par Streptococcus pneumoniæ, Klebsiella pneumoniæ, Hæmophilus influenzæ, Staphylococcus aureus (sensible ou résistant à la pénicilline) et par des streptocoques bêta-hémolytiques du groupe A.
+
+Source: [CEFAZOLIN FOR INJECTION — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00083287.PDF), section 1 INDICATIONS (French product monograph); DIN 02108119; product monograph date 2025-12-29; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-cefazolin-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: The interaction check completed with 100 records. The first entries were rated Moderate for the aminoglycosides kanamycin, neomycin and streptomycin, and for picosulfuric acid. Other listed interactions (for example calcitriol, epinephrine, amphotericin B, mannitol, acetylsalicylic acid, amoxicillin, metformin and omeprazole) have an unknown severity level.
@@ -136,6 +162,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-05 | Removed: "Sixteen single-ingredient licences are valid; this table lists five of them" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 | 2026-11-19 | "Detailed mechanism-of-action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Cefazolin (cefazolin sodium) prescribing information, Baxter Healthcare Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d91a8d13-99a0-4d87-88dc-71cbd37922b4) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for CEFAZOLIN FOR INJECTION added as a quotation | Added a sourced section | [CEFAZOLIN FOR INJECTION — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00082995.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for CEFAZOLIN FOR INJECTION added as a quotation | Added a sourced section | [CEFAZOLIN FOR INJECTION — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00083287.PDF) |
 
 <!-- review:end log -->
 

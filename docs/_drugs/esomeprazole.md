@@ -122,6 +122,32 @@ The data contain only part of the DINs for this ingredient; the list may be inco
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-esomeprazole-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for NEXIUM - 20MG (DIN 02244521), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> NEXIUM (esomeprazole delayed release tablets or esomeprazole delayed release granules) is indicated in adults (18 years of age and above) for treatment of conditions where a reduction in gastric acid secretion is required such as:
+>  reflux esophagitis
+
+Source: [NEXIUM - 20MG — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00062936.PDF), section 1 INDICATIONS; DIN 02244521; product monograph date 2021-09-16; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-esomeprazole-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-esomeprazole-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for NEXIUM - 20MG (DIN 02244521), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> NEXIUM (esoméprazole en comprimés à libération retardée ou en granules à libération retardée) est indiqué chez les adultes (18 ans et plus) pour le traitement des affections nécessitant une diminution de la sécrétion d’acide gastrique, comme dans les cas suivants :
+>  œsophagite par reflux
+
+Source: [NEXIUM - 20MG — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00063142.PDF), section 1 INDICATIONS (French product monograph); DIN 02244521; product monograph date 2021-09-16; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-esomeprazole-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 100 interactions were found. Major-level ones include **acalabrutinib** and **atazanavir**. Moderate-level ones include hydrochlorothiazide, atorvastatin, amphotericin B, amikacin, amphetamine, fenofibrate, apalutamide, armodafinil, bendamustine, bosutinib and bumetanide. Minor-level ones include acetylsalicylic acid, axitinib, bortezomib, brivaracetam and cyanocobalamin.
@@ -156,6 +182,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Nexium (esomeprazole magnesium) prescribing information, AstraZeneca Pharmaceuticals LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f4853677-1622-4037-688b-fdf533a11d96) |
 | 2026-12-01 | „Esomeprazole has 20 valid single-ingredient authorizations in Canada and none are cancell…“ → „The DINs in the table below are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for NEXIUM - 20MG added as a quotation | Added a sourced section | [NEXIUM - 20MG — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00062936.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for NEXIUM - 20MG added as a quotation | Added a sourced section | [NEXIUM - 20MG — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00063142.PDF) |
 
 <!-- review:end log -->
 

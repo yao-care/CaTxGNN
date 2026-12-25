@@ -118,6 +118,30 @@ The DINs in the table above are single-ingredient products; the table shows the 
 
 <!-- review:end ca-lic-20261201s-sotalol-1 -->
 
+<!-- review:begin ca-lsmpc-20261225-sotalol-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for APO-SOTALOL (DIN 02167794), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> No antiarrhythmic drug has been shown to reduce the incidence of sudden death in patients with asymptomatic ventricular arrhythmias. Most antiarrhythmic drugs have the potential to cause dangerous arrhythmias; some have been shown to be associated with an increased incidence of sudden death. In light of the above, physicians should carefully consider the risks and benefits of antiarrhythmic therapy for all patients with ventricular arrhythmias.
+
+Source: [APO-SOTALOL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00066796.PDF), section 1 INDICATIONS; DIN 02167794; product monograph date 2022-07-22; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-sotalol-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-sotalol-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for APO-SOTALOL (DIN 02167794), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Aucun médicament antiarythmique ne s’est avéré réduire l’incidence de mort subite chez les patients présentant des arythmies ventriculaires asymptomatiques. La plupart des antiarythmiques ont la capacité de provoquer de dangereuses arythmies; on a effectivement démontré que certains d’entre eux sont associés à une incidence accrue de mort subite. En conséquence, les médecins doivent sérieusement étudier les risques et les bienfaits d’un traitement antiarythmique chez tout patient souffrant d’arythmies ventriculaires.
+
+Source: [APO-SOTALOL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00066979.PDF), section 1 INDICATIONS (French product monograph); DIN 02167794; product monograph date 2022-07-22; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-sotalol-1 -->
+
 ## Safety Considerations
 
 - **Disease-level contraindications (knowledge graph, not label text)**: long QT syndrome (including familial), torsades de pointes, asthma (intrinsic and allergic), bronchial disease, potassium deficiency, diabetes mellitus, diabetic ketoacidosis, hypotension, impaired renal function, atrioventricular block, sick sinus syndrome (including familial), and anaphylaxis.
@@ -157,6 +181,8 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Betapace (sotalol hydrochloride) prescribing information, Legacy Pharma USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a6a7702f-36c9-45db-b640-453dc324baee) |
 | 2026-11-25 | Corrected: "details for the four Canadian authorizations" | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 | 2026-12-01 | „All six authorizations are valid single-ingredient products.“ → „The DINs in the table above are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for APO-SOTALOL added as a quotation | Added a sourced section | [APO-SOTALOL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00066796.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for APO-SOTALOL added as a quotation | Added a sourced section | [APO-SOTALOL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00066979.PDF) |
 
 <!-- review:end log -->
 

@@ -115,6 +115,32 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-pioglitazone-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for TEVA-PIOGLITAZONE (DIN 02302861), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Indications
+> Teva-Pioglitazone (pioglitazone hydrochloride) is indicated as monotherapy in patients not controlled by diet and exercise alone, to decrease blood glucose levels in patients with type 2 diabetes mellitus (non-insulin dependent diabetes mellitus, NIDDM).
+
+Source: [TEVA-PIOGLITAZONE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00082763.PDF), section 1 INDICATIONS; DIN 02302861; product monograph date 2025-12-12; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-pioglitazone-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-pioglitazone-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for TEVA-PIOGLITAZONE (DIN 02302861), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Indications
+> Teva-Pioglitazone (chlorhydrate de pioglitazone) est indiqué en monothérapie dans les cas de diabète de type 2 (diabète sucré non insulinodépendant, DNID) lorsque le régime alimentaire et l’exercice seuls ne parviennent pas à réduire la glycémie.
+
+Source: [TEVA-PIOGLITAZONE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00083038.PDF), section 1 INDICATIONS (French product monograph); DIN 02302861; product monograph date 2025-12-12; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-pioglitazone-1 -->
+
 ## Safety Considerations
 
 **Drug Interactions**: 100 interactions were found in the DDInter database. Most of those listed are Moderate, and some are Minor. Examples include:
@@ -157,6 +183,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Actos (pioglitazone) prescribing information, Takeda Pharmaceuticals America, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d2ddc491-88a9-4063-9150-443b4fa4330c) |
 | 2026-12-01 | „Pioglitazone is marketed in Canada with 13 valid single-ingredient licences (no combinati…“ → „The DINs in the table below are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for TEVA-PIOGLITAZONE added as a quotation | Added a sourced section | [TEVA-PIOGLITAZONE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00082763.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for TEVA-PIOGLITAZONE added as a quotation | Added a sourced section | [TEVA-PIOGLITAZONE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00083038.PDF) |
 
 <!-- review:end log -->
 

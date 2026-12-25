@@ -105,6 +105,32 @@ The data contain only part of the DINs for this ingredient; the list may be inco
 
 Only part of the licence list is held in the data; the list may be incomplete.
 
+<!-- review:begin ca-lsmpc-20261225-sumatriptan-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for IMITREX (DIN 02212188), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> IMITREX DF (sumatriptan succinate) and IMITREX (sumatriptan succinate/sumatriptan hemisulphate) are indicated for the acute treatment of migraine attacks with or without aura.
+> IMITREX DF and IMITREX are not intended for the prophylactic therapy of migraine or for use in the management of hemiplegic, basilar, or ophthalmoplegic migraine (see 2 Contraindications). Safety and efficacy have not been established for cluster headache, which is present in an older, predominantly male population.
+
+Source: [IMITREX — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00082699.PDF), section 1 INDICATIONS; DIN 02212188; product monograph date 2025-12-09; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-sumatriptan-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-sumatriptan-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for IMITREX (DIN 02212188), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> IMITREX DF (succinate de sumatriptan) et IMITREX (succinate de sumatriptan/hémisulfate de sumatriptan) sont indiqués pour le traitement des crises de migraine avec ou sans aura.
+> IMITREX DF et IMITREX ne sont pas destinés au traitement prophylactique de la migraine ni au traitement de la migraine hémiplégique, basilaire ou ophtalmoplégique (voir la section 2 Contre-indications). L’innocuité et l’efficacité du médicament n’ont pas été établies pour la céphalée vasculaire de Horton, qui survient chez des sujets plus âgés, surtout de sexe masculin.
+
+Source: [IMITREX — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00083011.PDF), section 1 INDICATIONS (French product monograph); DIN 02212188; product monograph date 2025-12-09; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-sumatriptan-1 -->
+
 ## Safety Considerations
 
 **Contraindication-related conditions from the knowledge graph** (these come from drug–disease contraindication links in the knowledge graph, not from package insert text):
@@ -121,6 +147,19 @@ Only part of the licence list is held in the data; the list may be incomplete.
 Package insert warnings and contraindications were not available for this report; please refer to the Health Canada package insert.
 
 ---
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for IMITREX added as a quotation | Added a sourced section | [IMITREX — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00082699.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for IMITREX added as a quotation | Added a sourced section | [IMITREX — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00083011.PDF) |
+
+<!-- review:end log -->
 
 ## Disclaimer
 

@@ -95,6 +95,35 @@ The DINs in the table above are single-ingredient products; the table shows the 
 
 <!-- review:end ca-lic-20261201s-ketoprofen-1 -->
 
+<!-- review:begin ca-lsmpc-20261225-ketoprofen-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for KETOPROFEN-E (DIN 00790435), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> KETOPROFEN, KETOPROFEN-E and KETOPROFEN SR (Ketoprofen Capsules BP, Ketoprofen
+> Enteric-coated Tablets and Ketoprofen Sustained-release Tablets) are indicated for:
+>  the treatment of the signs and symptoms of rheumatoid arthritis, osteoarthritis,
+
+Source: [KETOPROFEN-E — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00065749.PDF), section 1 INDICATIONS; DIN 00790435; product monograph date 2022-05-10; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-ketoprofen-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-ketoprofen-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for KETOPROFEN-E (DIN 00790435), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> KETOPROFEN, KETOPROFEN-E et KETOPROFEN SR (kétoprofène en capsules BP, kétoprofène en comprimés entérosolubles et kétoprofène en comprimés à libération prolongée) sont indiqués pour :
+> • le traitement des signes et des symptômes de la polyarthrite rhumatoïde et de l’arthrose;
+> • le traitement de la dysménorrhée primaire;
+> • le soulagement de la douleur aiguë légère à modérée associée à un traumatisme musculotendineux (entorses et foulures), de la douleur postopératoire (y compris une chirurgie dentaire) ou après l’accouchement.
+
+Source: [KETOPROFEN-E — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00066068.PDF), section 1 INDICATIONS (French product monograph); DIN 00790435; product monograph date 2022-05-10; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-ketoprofen-1 -->
+
 ## Safety Considerations
 
 - **Contraindications suggested by the knowledge graph** (these come from model relationships, not package insert text): hypertension and hypertensive disorder, liver failure, kidney disease, peptic ulcer disease (including active), blood coagulation disease, myocardial infarction, coronary thrombosis, hemoglobinopathy, cardiovascular disease and heart disease.
@@ -127,6 +156,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Orudis (ketoprofen) prescribing information, Allegis Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=47d0b808-7142-c7a9-e063-6394a90a6e0d) |
 | 2026-12-01 | „All three licences are valid single-ingredient products. None are cancelled.“ → „The DINs in the table above are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for KETOPROFEN-E added as a quotation | Added a sourced section | [KETOPROFEN-E — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00065749.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for KETOPROFEN-E added as a quotation | Added a sourced section | [KETOPROFEN-E — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00066068.PDF) |
 
 <!-- review:end log -->
 

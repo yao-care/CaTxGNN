@@ -111,6 +111,32 @@ The data contain only part of the DINs for this ingredient; the list may be inco
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-caffeine-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for PEYONA (DIN 02496771), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> PEYONATM (caffeine citrate), 20 mg / mL solution for infusion and oral use, is indicated:
+>  for the short-term treatment of primary apnea of premature newborns.
+
+Source: [PEYONA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00055283.PDF), section 1 INDICATIONS; DIN 02496771; product monograph date 2020-03-03; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-caffeine-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-caffeine-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for PEYONA (DIN 02496771), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> PEYONAMC (citrate de caféine), 20 mg / mL, solution pour perfusion et voie orale, est indiqué pour :
+>  le traitement à court terme de l’apnée primaire des nouveau-nés prématurés.
+
+Source: [PEYONA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00055399.PDF), section 1 INDICATIONS (French product monograph); DIN 02496771; product monograph date 2020-03-03; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-caffeine-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 75 interactions are recorded. Examples include major interactions with nasal and topical cocaine, and moderate interactions with alosetron, obeticholic acid, adenosine, anagrelide, bendamustine, capmatinib, ciprofloxacin, cycloserine, dipyridamole and duloxetine.
@@ -134,11 +160,13 @@ The prediction score is very high, but no clinical trial or publication directly
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: caffeine citrate prescribing information, Sagent Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5f38c395-0093-4afd-89ec-f96e5dc0934a) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for PEYONA added as a quotation | Added a sourced section | [PEYONA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00055283.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for PEYONA added as a quotation | Added a sourced section | [PEYONA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00055399.PDF) |
 
 <!-- review:end log -->
 

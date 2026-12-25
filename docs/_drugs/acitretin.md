@@ -120,6 +120,34 @@ All six licences are single-ingredient products.
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-acitretin-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for SORIATANE (DIN 02070847), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> SORIATANE (acitretin) is indicated for:
+> • Severe psoriasis (includes erythrodermic and pustular types)
+> • Other disorders of keratinization
+
+Source: [SORIATANE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00080165.PDF), section 1 INDICATIONS; DIN 02070847; product monograph date 2025-04-04; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-acitretin-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-acitretin-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for SORIATANE (DIN 02070847), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> SORIATANE (acitrétine) est indiqué pour le traitement des affections suivantes :
+> • Psoriasis sévère (dont les formes érythrodermiques et pustuleuses)
+> • Autres troubles de la kératinisation
+
+Source: [SORIATANE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00080376.PDF), section 1 INDICATIONS (French product monograph); DIN 02070847; product monograph date 2025-04-04; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-acitretin-1 -->
+
 ## Safety Considerations
 
 - **Teratogenicity**: Acitretin is a known human teratogen, contraindicated in pregnancy, and requires contraception for up to 3 years after treatment.
@@ -154,6 +182,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-12-01 | "Currently, detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-12-01; earlier version kept in the record) | [ChEMBL CHEMBL1131 (acitretin): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1131) |
 | 2026-11-24 | Removed: "A sixth licence (02466074, TARO-ACITRETIN) is also valid." | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for SORIATANE added as a quotation | Added a sourced section | [SORIATANE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00080165.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for SORIATANE added as a quotation | Added a sourced section | [SORIATANE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00080376.PDF) |
 
 <!-- review:end log -->
 

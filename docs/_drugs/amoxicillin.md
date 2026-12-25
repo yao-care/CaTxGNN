@@ -122,6 +122,32 @@ The data contain only part of the DINs for this ingredient; the list may be inco
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-amoxicillin-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for NOVAMOXIN (DIN 00406716), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Novamoxin (amoxicillin) may be indicated in the treatment of infections due to susceptible strains of the following micro-organisms: Gram-negative organisms: H. influenzae, P. mirabilis and N. gonorrhoeae.
+> Gram-positive organisms: Streptococci (including Streptococcus faecalis and Streptococcus pneumoniae).
+
+Source: [NOVAMOXIN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00080491.PDF), section 1 INDICATIONS; DIN 00406716; product monograph date 2025-05-13; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-amoxicillin-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-amoxicillin-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for NOVAMOXIN (DIN 00406716), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Novamoxin (amoxicilline) peut être indiqué dans le traitement des infections causées par les souches sensibles des microorganismes à Gram négatif suivants : H. influenzæ, P. mirabilis et N. gonorrhœæ, ainsi que des microorganismes à Gram positif suivants : streptocoques (y compris Streptococcus fæcalis et Streptococcus pneumoniæ).
+> L’amoxicilline n’est pas active contre Pseudomonas æruginosa, ni contre les espèces du genre Proteus indole positif, Serratia marcescens et les genres Klebsiella et Enterobacter.
+
+Source: [NOVAMOXIN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00080687.PDF), section 1 INDICATIONS (French product monograph); DIN 00406716; product monograph date 2025-05-13; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-amoxicillin-1 -->
+
 ## Safety Considerations
 
 - **Contraindications flagged in the knowledge graph** (these are graph associations, not label text): long QT syndrome, torsades de pointes, liver failure, liver disease, cholestasis, kidney disease, porphyria, myasthenia gravis, osteoporosis, bone fracture, Clostridium difficile colitis, infectious mononucleosis, ventricular tachycardia, and others.
@@ -157,6 +183,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: amoxicillin prescribing information, PD-Rx Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=98e9274c-c02e-44d9-8cc5-17536ef03a77) |
 | 2026-12-01 | „Amoxicillin has 20 valid single-ingredient licences in Canada and none cancelled.“ → „The DINs in the table below are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for NOVAMOXIN added as a quotation | Added a sourced section | [NOVAMOXIN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00080491.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for NOVAMOXIN added as a quotation | Added a sourced section | [NOVAMOXIN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00080687.PDF) |
 
 <!-- review:end log -->
 

@@ -84,6 +84,32 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-brinzolamide-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for AZOPT (DIN 02238873), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> AZOPT® (brinzolamide ophthalmic suspension) is indicated for:
+> • the treatment of elevated intraocular pressure (IOP) in adult patients with ocular hypertension or open-angle glaucoma.
+
+Source: [AZOPT — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00069562.PDF), section 1 INDICATIONS; DIN 02238873; product monograph date 2023-02-09; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-brinzolamide-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-brinzolamide-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for AZOPT (DIN 02238873), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> AZOPTMD (Suspension ophtalmique de brinzolamide) est indiqué pour :
+> • le traitement de la pression intra-oculaire (PIO) élevée chez les patients adultes atteints d’hypertension oculaire ou de glaucome à angle ouvert.
+
+Source: [AZOPT — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00069809.PDF), section 1 INDICATIONS (French product monograph); DIN 02238873; product monograph date 2023-02-09; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-brinzolamide-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 32 potential interactions were identified in the interaction screening, but none has a severity level assigned. Examples include:
@@ -96,6 +122,19 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 Systemic carbonic anhydrase inhibitor exposure raises safety concerns in children, which matters for the congenital and pediatric forms of hereditary glaucoma.
 
 Please refer to the package insert for warnings and contraindications.
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for AZOPT added as a quotation | Added a sourced section | [AZOPT — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00069562.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for AZOPT added as a quotation | Added a sourced section | [AZOPT — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00069809.PDF) |
+
+<!-- review:end log -->
 
 ## Disclaimer
 

@@ -107,6 +107,30 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-dolutegravir-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for TIVICAY (DIN 02414945), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> TIVICAY, in combination with other antiretroviral agents, is indicated for the treatment of human immunodeficiency virus (HIV-1) infection in adults and in INSTI-naïve pediatric patients aged 4 weeks and older and weighing at least 3 kg.
+
+Source: [TIVICAY — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00082179.PDF), section 1 INDICATIONS; DIN 02414945; product monograph date 2025-10-24; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-dolutegravir-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-dolutegravir-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for TIVICAY (DIN 02414945), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> TIVICAY est indiqué en association avec d’autres agents antirétroviraux pour le traitement de l’infection par le virus de l’immunodéficience humaine de type 1 (VIH-1) chez les adultes ainsi que chez les enfants âgés d’au moins 4 semaines et pesant au moins 3 kg n’ayant jamais reçu d’inhibiteur de transfert de brin de l’intégrase (ITBI).
+
+Source: [TIVICAY — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00082497.PDF), section 1 INDICATIONS (French product monograph); DIN 02414945; product monograph date 2025-10-24; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-dolutegravir-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 62 interactions were identified. Major interactions are mainly with polyvalent cation products, which can reduce dolutegravir absorption by chelation:
@@ -138,11 +162,13 @@ The prediction is supported by only one veterinary preclinical study of a combin
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-20 | "Detailed mechanism of action data is not available in the data compiled for this report, so this description is based on the drug's known class" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-11-20; earlier version kept in the record) | [DailyMed: Tivicay (dolutegravir sodium) prescribing information, ViiV Healthcare Company](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=63df5af3-b8ac-4e76-9830-2dbb340af922) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for TIVICAY added as a quotation | Added a sourced section | [TIVICAY — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00082179.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for TIVICAY added as a quotation | Added a sourced section | [TIVICAY — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00082497.PDF) |
 
 <!-- review:end log -->
 

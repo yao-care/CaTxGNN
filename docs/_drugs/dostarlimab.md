@@ -82,6 +82,19 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-dostarlimab-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for JEMPERLI (DIN 02523434), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> JEMPERLI (dostarlimab for injection) is indicated:
+> • in combination with carboplatin and paclitaxel for the treatment of adult patients with primary advanced or first recurrent endometrial cancer who are candidates for systemic therapy.
+
+Source: [JEMPERLI — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086873.PDF), section 1 INDICATIONS; DIN 02523434; product monograph date 2026-12-02; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-dostarlimab-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: The interaction query completed with one pharmacology entry. It is a target record (PD-1, CD279) rather than an interaction with another drug, so it does not point to a clinically relevant drug interaction.
@@ -90,6 +103,18 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 Please refer to the package insert for warnings and contraindications.
 
 ---
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for JEMPERLI added as a quotation | Added a sourced section | [JEMPERLI — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086873.PDF) |
+
+<!-- review:end log -->
 
 ## Disclaimer
 

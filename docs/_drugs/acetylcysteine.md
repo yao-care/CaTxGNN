@@ -115,6 +115,30 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-acetylcysteine-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for ACETYLCYSTEINE SOLUTION (DIN 02243098), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Acetylcysteine Solution is indicated as adjuvant therapy for patients with abnormal, viscid, or inspissated mucous secretions in such conditions as: chronic bronchopulmonary disease (chronic emphysema, emphysema with bronchitis, chronic asthmatic bronchitis, tuberculosis, bronchiectasis and primary amyloidosis of the lung); acute bronchopulmonary disease (pneumonia, bronchitis, tracheobronchitis); pulmonary complications of cystic fibrosis; post tracheostomy care;
+
+Source: [ACETYLCYSTEINE SOLUTION — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00083664.PDF), section 1 INDICATIONS; DIN 02243098; product monograph date 2026-02-27; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-acetylcysteine-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-acetylcysteine-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for ACETYLCYSTEINE SOLUTION (DIN 02243098), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> La solution d’acétylcystéine est indiquée en tant que traitement adjuvant pour les patients dont les sécrétions de mucus sont anormales, viscides ou épaissies en présence d’une affection telle que : maladie bronchopulmonaire chronique (emphysème chronique, emphysème avec bronchite, bronchite asthmatique chronique, tuberculose, bronchiectasie et amylose primaire du poumon); maladie bronchopulmonaire aiguë (pneumonie, bronchite, trachéobronchite); complications pulmonaires de la fibrose kystique; soins post- trachéostomie; complications pulmonaires associées à la chirurgie; utilisation pendant l’anesthésie; affections thoraciques post-traumatiques; atélectasie en raison d’une obstruction de mucus; études diagnostiques bronchiques (bronchogrammes, bronchospirométrie et la mesure de la pression capillaire bloquée).
+
+Source: [ACETYLCYSTEINE SOLUTION — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00083936.PDF), section 1 INDICATIONS (French product monograph); DIN 02243098; product monograph date 2026-02-27; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-acetylcysteine-1 -->
+
 ## Safety Considerations
 
 - **Contraindications suggested by the drug-disease knowledge graph (not label text):** peptic ulcer disease, hypotensive disorder, respiratory failure, asthma, bronchial disease, esophageal varices.
@@ -146,11 +170,13 @@ A completed Phase 3 trial and a follow-up Phase 2/3 trial in transplant-associat
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data are not available in the compiled drug record, but t" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Acetadote (acetylcysteine) prescribing information, Cumberland Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=472f158a-5ab9-4308-8e49-1116e6ea3d39) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for ACETYLCYSTEINE SOLUTION added as a quotation | Added a sourced section | [ACETYLCYSTEINE SOLUTION — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00083664.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for ACETYLCYSTEINE SOLUTION added as a quotation | Added a sourced section | [ACETYLCYSTEINE SOLUTION — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00083936.PDF) |
 
 <!-- review:end log -->
 

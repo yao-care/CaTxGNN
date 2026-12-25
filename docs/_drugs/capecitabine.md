@@ -103,6 +103,30 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- review:end ca-lic-20261124b-capecitabine-1 -->
 
+<!-- review:begin ca-lsmpc-20261225-capecitabine-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for SANDOZ CAPECITABINE (DIN 02421917), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Caution: Sandoz Capecitabine (capecitabine tablets) is a potent drug and should be prescribed only by physicians experienced with cancer chemotherapeutic drugs.
+
+Source: [SANDOZ CAPECITABINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00084234.PDF), section 1 INDICATIONS; DIN 02421917; product monograph date 2026-04-09; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-capecitabine-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-capecitabine-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for SANDOZ CAPECITABINE (DIN 02421917), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Avertissement : Sandoz Capecitabine (comprimés de capécitabine) est un médicament puissant qui doit uniquement être prescrit par des médecins expérimentés dans la chimiothérapie anticancéreuse.
+
+Source: [SANDOZ CAPECITABINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00084383.PDF), section 1 INDICATIONS (French product monograph); DIN 02421917; product monograph date 2026-04-09; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-capecitabine-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -147,6 +171,8 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Xeloda (capecitabine) prescribing information, H2-Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e702d84d-7162-4751-bf37-d724cc7e45a5) |
 | 2026-11-24 | Removed: "The remaining six licences are SANDOZ CAPECITABINE (02421917, 02421925), MINT-CAPECITABINE (02508028), ACH-CAPECITABINE (02426757) and CAPECITABINE (02519887, 02514990)." | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 | 2026-12-01 | „Eleven valid single-ingredient licences are listed.“ → „The DINs in the table below are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for SANDOZ CAPECITABINE added as a quotation | Added a sourced section | [SANDOZ CAPECITABINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00084234.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for SANDOZ CAPECITABINE added as a quotation | Added a sourced section | [SANDOZ CAPECITABINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00084383.PDF) |
 
 <!-- review:end log -->
 

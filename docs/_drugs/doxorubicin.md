@@ -109,6 +109,30 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-doxorubicin-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for DOXORUBICIN HYDROCHLORIDE FOR INJECTION USP (DIN 02194465), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Doxorubicin Hydrochloride for Injection USP (doxorubicin hydrochloride) has been used successfully both as a single-agent and also in combination with other approved cancer chemotherapeutic agents to produce regression in neoplastic conditions such as acute lymphoblastic leukemia, acute myeloblastic leukemia, Wilms’ tumor, neuroblastomas, soft tissue sarcomas, bone sarcomas, breast carcinoma, gynecologic carcinomas, testicular carcinomas, bronchogenic carcinoma, Hodgkin’s disease, non- Hodgkin’s lymphoma, thyroid carcinoma, bladder carcinomas, squamous cell carcinoma of the head and neck, and gastric carcinoma.
+
+Source: [DOXORUBICIN HYDROCHLORIDE FOR INJECTION USP — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00078225.PDF), section 1 INDICATIONS; DIN 02194465; product monograph date 2025-01-09; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-doxorubicin-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-doxorubicin-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for DOXORUBICIN HYDROCHLORIDE FOR INJECTION USP (DIN 02194465), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Chlorhydrate de doxorubicine pour injection USP (chlorhydrate de doxorubicine) a été employé avec succès seul ou en association avec d’autres agents chimiothérapeutiques homologués, en vue d’obtenir la régression d’affections néoplasiques telles que la leucémie lymphoblastique aiguë, la leucémie myéloïde aiguë, la tumeur de Wilms, le neuroblastome, le sarcome des tissus mous, l’ostéosarcome, les cancers du sein, de l’appareil reproducteur féminin, des testicules, du poumon, de la thyroïde, de la vessie et de l’estomac, les lymphomes de types hodgkinien et non hodgkinien, ainsi que l’épithélioma spinocellulaire de la tête et du cou.
+
+Source: [DOXORUBICIN HYDROCHLORIDE FOR INJECTION USP — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00078563.PDF), section 1 INDICATIONS (French product monograph); DIN 02194465; product monograph date 2025-01-09; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-doxorubicin-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -144,11 +168,13 @@ Several completed Phase 3 randomized trials and RCT publications study Ewing sar
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data was not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Oxderys (doxorubicin hydrochloride) prescribing information, Avyxa Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f280fb2e-5070-46e1-a4ed-ba191359cedd) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for DOXORUBICIN HYDROCHLORIDE FOR INJECTION USP added as a quotation | Added a sourced section | [DOXORUBICIN HYDROCHLORIDE FOR INJECTION USP — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00078225.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for DOXORUBICIN HYDROCHLORIDE FOR INJECTION USP added as a quotation | Added a sourced section | [DOXORUBICIN HYDROCHLORIDE FOR INJECTION USP — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00078563.PDF) |
 
 <!-- review:end log -->
 

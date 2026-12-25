@@ -88,6 +88,34 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-amiloride-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for MIDAMOR (DIN 02249510), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> MIDAMOR (amiloride hydrochloride tablets) is indicated:
+> • For use alone or concomitantly with thiazide diuretics or other kaliuretic-diuretic agents in the treatment of patients with cirrhosis of the liver with ascites and edema.
+> • As an adjunct to thiazide diuretics or other kaliuretic-diuretic agents for the treatment of edema of cardiac origin or of hypertension in patients who have hypokalemia, or in whom maintenance of normal serum potassium levels is considered to be clinically important, e.g., digitalized patients, patients in whom adequate dietary intake of potassium is not feasible, or patients with cardiac arrhythmias.
+
+Source: [MIDAMOR — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00080786.PDF), section 1 INDICATIONS; DIN 02249510; product monograph date 2025-06-10; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-amiloride-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-amiloride-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for MIDAMOR (DIN 02249510), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> MIDAMOR (comprimés de chlorhydrate d’amiloride) est indiqué :
+> • seul ou en association avec des diurétiques thiazidiques ou d’autres agents diurétiques kaliurétiques dans le traitement des patients atteints de cirrhose hépatique accompagnée d’ascite et d’œdème.
+> • En complément des diurétiques thiazidiques ou d’autres agents diurétiques kaliurétiques pour le traitement de l’œdème d’origine cardiaque ou de l’hypertension chez les patients atteints d’hypokaliémie ou chez qui le maintien de taux sériques normaux de potassium est considéré comme cliniquement important, par exemple les patients digitalisés, les patients chez qui un apport alimentaire adéquat en potassium n’est pas possible ou les patients atteints d’arythmies cardiaques.
+
+Source: [MIDAMOR — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00081068.PDF), section 1 INDICATIONS (French product monograph); DIN 02249510; product monograph date 2025-06-10; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-amiloride-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 100 interactions were found in the interaction database. The examples listed here are rated Moderate:
@@ -126,6 +154,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-24 | Removed: "single-ingredient"; revised 2026-11-24 to remove the DIN count and the reference to the earlier licence table | Corrected (revised 2026-11-24; earlier version kept in the record) | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 | 2026-11-19 | "Detailed mechanism-of-action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: amiloride hydrochloride prescribing information, Kesin Pharma Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5eedadbd-9be9-b920-e063-6394a90afa68) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for MIDAMOR added as a quotation | Added a sourced section | [MIDAMOR — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00080786.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for MIDAMOR added as a quotation | Added a sourced section | [MIDAMOR — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00081068.PDF) |
 
 <!-- review:end log -->
 

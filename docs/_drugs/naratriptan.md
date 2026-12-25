@@ -95,6 +95,31 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-naratriptan-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for TEVA-NARATRIPTAN (DIN 02314290), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> TEVA-NARATRIPTAN (naratriptan hydrochloride) Tablets are indicated for the acute treatment of migraine attacks with or without aura in adults.
+
+Source: [TEVA-NARATRIPTAN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00038181.PDF), section 1 INDICATIONS; DIN 02314290; product monograph date 2017-02-07; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-naratriptan-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-naratriptan-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for SANDOZ NARATRIPTAN (DIN 02322323), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Sandoz Naratriptan (chlorhydrate de naratriptan) est indiqué dans le traitement de crises de migraine avec ou sans aura chez l’adulte.
+> Sandoz Naratriptan n’est pas destiné au traitement prophylactique de la migraine ni au traitement de la migraine hémiplégique, basilaire ou ophtalmoplégique (voir CONTRE- INDICATIONS). L’innocuité et l’efficacité du médicament n’ont pas été établies pour la céphalée vasculaire de Horton, qui survient chez des sujets plus âgés, surtout de sexe masculin.
+
+Source: [SANDOZ NARATRIPTAN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00040424.PDF), section 1 INDICATIONS (French product monograph); DIN 02322323; product monograph date 2017-07-22; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-naratriptan-1 -->
+
 ## Safety Considerations
 
 - **Contraindications (from the knowledge graph, not label text)**: The knowledge graph links naratriptan to contraindications in the following conditions:
@@ -129,11 +154,13 @@ The TxGNN score is very high and the pathophysiology overlaps closely with appro
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data was not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: naratriptan prescribing information, ASCLEMED USA INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=63ea356f-0895-4540-b242-8e611eacd938) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for TEVA-NARATRIPTAN added as a quotation | Added a sourced section | [TEVA-NARATRIPTAN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00038181.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for SANDOZ NARATRIPTAN added as a quotation | Added a sourced section | [SANDOZ NARATRIPTAN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00040424.PDF) |
 
 <!-- review:end log -->
 

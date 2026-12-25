@@ -130,6 +130,32 @@ The data contain only part of the DINs for this ingredient; the list may be inco
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-perindopril-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for AURO-PERINDOPRIL (DIN 02459833), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> AURO-PERINDOPRIL (perindopril erbumine) is indicated for:
+> • Hypertension o The treatment of mild to moderate essential hypertension. It may be used alone or in association with other drugs, particularly thiazide diuretics.
+
+Source: [AURO-PERINDOPRIL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00071111.PDF), section 1 INDICATIONS; DIN 02459833; product monograph date 2023-06-06; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-perindopril-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-perindopril-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for AURO-PERINDOPRIL (DIN 02459833), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> AURO-PERINDOPRIL (perindopril erbumine) est indiqué pour :
+> • Hypertension o Le traitement de l’hypertension essentielle légère à modérée. Il peut être utilisé seul ou en association avec d’autres médicaments, en particulier des diurétiques de type thiazidique.
+
+Source: [AURO-PERINDOPRIL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00071374.PDF), section 1 INDICATIONS (French product monograph); DIN 02459833; product monograph date 2023-06-06; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-perindopril-1 -->
+
 ## Safety Considerations
 
 - **Disease contraindications (knowledge-graph data, not label text):** kidney disease, liver disease, gallbladder disease, angioedema (including acquired, hereditary, and RAAS-blocker-induced forms), neutropenia, agranulocytosis, hypotensive disorder, connective tissue disease, bone and cartilage disease, renal artery obstruction, and pyoureter. Renal artery obstruction and kidney disease are especially relevant to the predicted renal indications.
@@ -164,6 +190,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-12-01 | „Perindopril has 20 valid single-ingredient authorisations in Canada, with no cancelled li…“ → „The DINs in the table below are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 | 2026-12-01 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: perindopril erbumine prescribing information, Aurobindo Pharma Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=87768fbf-7c63-47da-8925-0316f343d6ef) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for AURO-PERINDOPRIL added as a quotation | Added a sourced section | [AURO-PERINDOPRIL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00071111.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for AURO-PERINDOPRIL added as a quotation | Added a sourced section | [AURO-PERINDOPRIL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00071374.PDF) |
 
 <!-- review:end log -->
 

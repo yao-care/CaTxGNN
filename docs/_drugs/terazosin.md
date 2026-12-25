@@ -131,6 +131,34 @@ The DINs in the table above are single-ingredient products (PMS-TERAZOSIN and AP
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-terazosin-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for APO-TERAZOSIN (DIN 02234502), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> APO-TERAZOSIN (terazosin hydrochloride) is indicated for:
+> - the treatment of mild to moderate hypertension.
+> - the treatment of symptoms of benign prostatic hyperplasia (BPH).
+
+Source: [APO-TERAZOSIN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00063013.PDF), section 1 INDICATIONS; DIN 02234502; product monograph date 2021-09-16; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-terazosin-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-terazosin-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for APO-TERAZOSIN (DIN 02234502), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> APO-TERAZOSIN (chlorhydrate de térazosine) est indiqué dans le traitement :
+> - de l’hypertension légère ou modérée;
+> - des symptômes de l’hyperplasie bénigne de la prostate (HBP).
+
+Source: [APO-TERAZOSIN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00063360.PDF), section 1 INDICATIONS (French product monograph); DIN 02234502; product monograph date 2021-09-16; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-terazosin-1 -->
+
 ## Safety Considerations
 
 - **Contraindication-related conditions (from the knowledge graph, not label text)**: multiple system atrophy, postural orthostatic tachycardia syndrome, orthostatic hypotension, priapism, intraoperative floppy iris syndrome.
@@ -171,6 +199,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available from the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Tezruly (terazosin) prescribing information, ANI Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=69582e0c-6569-490c-8c14-999f3750336f) |
 | 2026-12-01 | „Eight valid single-ingredient licences are held in total (PMS-TERAZOSIN and APO-TERAZOSIN…“ → „The DINs in the table above are single-ingredient products (PMS-TERAZOSIN and APO-TERAZOS…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for APO-TERAZOSIN added as a quotation | Added a sourced section | [APO-TERAZOSIN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00063013.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for APO-TERAZOSIN added as a quotation | Added a sourced section | [APO-TERAZOSIN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00063360.PDF) |
 
 <!-- review:end log -->
 

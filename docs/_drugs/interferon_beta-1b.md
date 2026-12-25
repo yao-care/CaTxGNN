@@ -93,6 +93,34 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-interferon_beta-1b-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for BETASERON (DIN 02169649), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> BETASERON (interferon beta-1b) is indicated for:
+> • the treatment of patients with a single demyelinating event accompanied by at least two clinically silent lesions typical of multiple sclerosis (MS) on magnetic resonance imaging, to delay progression to definite MS. Before initiating treatment with Betaseron, alternate diagnoses should first be excluded.
+> • the reduction of the frequency of clinical exacerbations in ambulatory patients with relapsing- remitting multiple sclerosis. Relapsing-remitting MS is characterized by recurrent attacks of neurologic dysfunction followed by complete or incomplete recovery.
+> • the slowing of progression in disability and the reduction of the frequency of clinical exacerbations in patients with secondary-progressive multiple sclerosis.
+
+Source: [BETASERON — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00072199.PDF), section 1 INDICATIONS; DIN 02169649; product monograph date 2023-08-10; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-interferon_beta-1b-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-interferon_beta-1b-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for BETASERON (DIN 02169649), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> BETASERON (interféron bêta-1b) est indiqué pour :
+> • retarder la progression vers la sclérose en plaques (SEP) certaine chez les patients qui ont présenté un seul épisode de démyélinisation accompagné, selon l’imagerie par résonance magnétique (IRM), d’au moins deux lésions cliniquement muettes caractéristiques de la SEP.
+
+Source: [BETASERON — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00074486.PDF), section 1 INDICATIONS (French product monograph); DIN 02169649; product monograph date 2023-08-10; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-interferon_beta-1b-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: The interaction screen returned 100 interacting drugs, of which the first 20 were reviewed.
@@ -122,11 +150,13 @@ For context, the model's second-ranked prediction, autoimmune disease of the cen
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available for this drug in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Betaseron (interferon beta-1b) prescribing information, Bayer HealthCare Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=66311f74-0472-4fa3-848a-06002ca0def5) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for BETASERON added as a quotation | Added a sourced section | [BETASERON — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00072199.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for BETASERON added as a quotation | Added a sourced section | [BETASERON — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00074486.PDF) |
 
 <!-- review:end log -->
 

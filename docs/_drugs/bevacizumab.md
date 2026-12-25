@@ -100,6 +100,43 @@ The DINs in the table above are single-ingredient products; the table shows the 
 
 <!-- review:end ca-lic-20261201s-bevacizumab-1 -->
 
+<!-- review:begin ca-lsmpc-20261225-bevacizumab-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for AVASTIN (DIN 02270994), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> AVASTIN (bevacizumab for injection) is indicated for:
+> • Metastatic Colorectal Cancer (mCRC)
+> - Avastin in combination with fluoropyrimidine-based chemotherapy is indicated for first-line treatment of patients with metastatic carcinoma of the colon or rectum.
+> - Consideration should be given to current standard of care guidelines for colorectal cancer.
+> - See Drug-Drug Interactions for further information on the use of Avastin in combination with irinotecan.
+> - Please refer to the Product Monographs for irinotecan, 5-fluorouracil and leucovorin for additional information on these products, and specifically DOSING AND ADMINISTRATION for guidance on dose adjustments.
+> • Locally Advanced, Metastatic or Recurrent Non-Small Cell Lung Cancer (NSCLC)
+> - Avastin, in combination with carboplatin/paclitaxel chemotherapy regimen, is indicated for treatment of patients with unresectable advanced, metastatic or recurrent non- squamous non-small cell lung cancer.
+
+Source: [AVASTIN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00071938.PDF), section 1 INDICATIONS; DIN 02270994; product monograph date 2023-08-04; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-bevacizumab-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-bevacizumab-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for AVASTIN (DIN 02270994), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> AVASTIN (bevacizumab pour injection) est indiqué pour :
+> • Cancer colorectal métastatique (CCRm)
+> - Avastin est indiqué en association avec une chimiothérapie à base de fluoropyrimidine dans le traitement de première intention du carcinome métastatique du côlon ou du rectum.
+> - Il faut tenir compte des lignes directrices actuelles sur le niveau de diligence à respecter dans le traitement du cancer colorectal.
+> - Veuillez consulter la section Interactions médicament-médicament pour obtenir plus de renseignements sur l’emploi de Avastin en association avec l’irinotécan.
+> - Pour plus d’information sur l’irinotécan, le 5-fluorouracile et la leucovorine, veuillez consulter les monographies respectives, plus précisément la section POSOLOGIE ET ADMINISTRATION pour des recommandations sur les ajustements posologiques.
+> • Cancer du poumon non à petites cellules (CPNPC) localement avancé, métastatique ou récidivant
+
+Source: [AVASTIN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00073570.PDF), section 1 INDICATIONS (French product monograph); DIN 02270994; product monograph date 2023-08-04; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-bevacizumab-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -138,6 +175,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-20 | "Detailed mechanism-of-action data are not available in the data compiled for this report, so this description reflects the general, well-known action of the drug" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-11-20; earlier version kept in the record) | [DailyMed: Vegzelma (bevacizumab-adcd) prescribing information, CELLTRION USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4cdcccda-7b9a-49d0-ac50-f4605a3c0ebe) |
 | 2026-12-01 | „All 13 licences in the local data are valid single-ingredient authorizations.“ → „The DINs in the table above are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for AVASTIN added as a quotation | Added a sourced section | [AVASTIN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00071938.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for AVASTIN added as a quotation | Added a sourced section | [AVASTIN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00073570.PDF) |
 
 <!-- review:end log -->
 

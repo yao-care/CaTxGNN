@@ -83,6 +83,31 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-ergonovine_maleate-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for ERGONOVINE MALEATE INJECTION USP (DIN 02441241), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Ergonovine Maleate Injection USP (ergonovine maleate injection) is indicated for:
+> Prevention or treatment of postpartum or post-abortal hemorrhage due to uterine atony.
+
+Source: [ERGONOVINE MALEATE INJECTION USP — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00065531.PDF), section 1 INDICATIONS; DIN 02441241; product monograph date 2022-04-20; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-ergonovine_maleate-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-ergonovine_maleate-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for ERGONOVINE MALEATE INJECTION USP (DIN 02441241), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> L'injection de maléate d’ergonovine USP (injection de maléate d’ergonovine) est indiqué dans la prévention ou le traitement des hémorragies post-partum ou post-abortum causées par l’atonie utérine.
+
+Source: [ERGONOVINE MALEATE INJECTION USP — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00065532.PDF), section 1 INDICATIONS (French product monograph); DIN 02441241; product monograph date 2022-04-20; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-ergonovine_maleate-1 -->
+
 ## Safety Considerations
 
 Please refer to the package insert for safety information.
@@ -99,6 +124,20 @@ The prediction for hypertrichosis has no supporting trials or publications and n
 - Detailed mechanism of action data
 - Any preclinical or clinical evidence that directly studies ergonovine in hypertrichosis or hair growth regulation
 - A plausible pharmacological rationale linking ergonovine to hair follicle biology
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for ERGONOVINE MALEATE INJECTION USP added as a quotation | Added a sourced section | [ERGONOVINE MALEATE INJECTION USP — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00065531.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for ERGONOVINE MALEATE INJECTION USP added as a quotation | Added a sourced section | [ERGONOVINE MALEATE INJECTION USP — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00065532.PDF) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

@@ -80,6 +80,32 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-calaspargase_pegol-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for ASPARLAS (DIN 02542943), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> ASPARLAS ® (calaspargase pegol for injection) is indicated as:
+> • A component of a multi-agent chemotherapeutic regimen for the treatment of acute lymphoblastic leukaemia (ALL) in pediatric and young adult patients age 1 to 21 years.
+
+Source: [ASPARLAS — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00075980.PDF), section 1 INDICATIONS; DIN 02542943; product monograph date 2024-03-08; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-calaspargase_pegol-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-calaspargase_pegol-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for ASPARLAS (DIN 02542943), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> ASPARLAS® (calaspargase pégol pour injection) est indiqué :
+> • comme élément d’un schéma de polychimiothérapie pour le traitement de la leucémie aiguë lymphoblastique (LAL) chez les enfants et les jeunes adultes âgés de 1 à 21 ans.
+
+Source: [ASPARLAS — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00073542.PDF), section 1 INDICATIONS (French product monograph); DIN 02542943; product monograph date 2024-03-08; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-calaspargase_pegol-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -114,11 +140,13 @@ The insomnia prediction rests only on a model score, with no clinical trials, no
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Asparlas (calaspargase pegol) prescribing information, Servier Pharmaceuticals LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6585bd0d-bd78-4341-9e87-0f7664821f05) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for ASPARLAS added as a quotation | Added a sourced section | [ASPARLAS — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00075980.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for ASPARLAS added as a quotation | Added a sourced section | [ASPARLAS — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00073542.PDF) |
 
 <!-- review:end log -->
 

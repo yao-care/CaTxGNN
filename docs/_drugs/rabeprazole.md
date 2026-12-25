@@ -90,6 +90,32 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-rabeprazole-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for PARIET, ENTERIC-COATED TABLET 10MG (DIN 02243796), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> PARIET ® (rabeprazole sodium) is indicated for treatment of conditions where a reduction of gastric acid secretion is required, such as:
+>  Symptomatic relief and healing of erosive or ulcerative gastroesophageal reflux disease (GERD).
+
+Source: [PARIET, ENTERIC-COATED TABLET 10MG — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00066947.PDF), section 1 INDICATIONS; DIN 02243796; product monograph date 2022-08-08; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-rabeprazole-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-rabeprazole-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for PARIET, ENTERIC-COATED TABLET 10MG (DIN 02243796), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> PARIET® (rabéprazole sodique) est indiqué dans le traitement des maladies où une réduction de la sécrétion d’acide gastrique est nécessaire, entre autres :
+>  Soulagement symptomatique et cicatrisation de l’œsophagite érosive ou ulcéreuse liée au reflux gastro-œsophagien (RGO)
+
+Source: [PARIET, ENTERIC-COATED TABLET 10MG — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00067213.PDF), section 1 INDICATIONS (French product monograph); DIN 02243796; product monograph date 2022-08-08; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-rabeprazole-1 -->
+
 ## Safety Considerations
 
 - **Disease-level contraindication signals (knowledge graph, not label text)**: liver disease, gallbladder disease, osteoporosis, postmenopausal osteoporosis, bone fracture.
@@ -99,6 +125,19 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
   - **Minor**: acetylsalicylic acid, axitinib
 
 Please refer to the package insert for the official warnings and contraindications.
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for PARIET, ENTERIC-COATED TABLET 10MG added as a quotation | Added a sourced section | [PARIET, ENTERIC-COATED TABLET 10MG — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00066947.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for PARIET, ENTERIC-COATED TABLET 10MG added as a quotation | Added a sourced section | [PARIET, ENTERIC-COATED TABLET 10MG — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00067213.PDF) |
+
+<!-- review:end log -->
 
 ## Disclaimer
 

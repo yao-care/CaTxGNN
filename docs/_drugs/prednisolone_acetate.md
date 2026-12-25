@@ -125,6 +125,32 @@ The DINs in the table above are single-ingredient products; the table shows the 
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-prednisolone_acetate-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for PRED FORTE (DIN 00301175), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> PRED FORTE® (prednisolone acetate) is indicated for:
+> • the treatment of steroid‐responsive inflammation of the palpebral and bulbar conjunctiva, cornea and anterior segment of the globe.
+
+Source: [PRED FORTE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00074796.PDF), section 1 INDICATIONS; DIN 00301175; product monograph date 2024-02-28; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-prednisolone_acetate-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-prednisolone_acetate-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for PRED FORTE (DIN 00301175), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> PRED FORTE® (acétate de prednisolone) est indiqué pour :
+> • le traitement des inflammations de la conjonctive des paupières ou de l’œil, de la cornée et du segment antérieur du globe, répondant à la stéroïdothérapie.
+
+Source: [PRED FORTE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00075033.PDF), section 1 INDICATIONS (French product monograph); DIN 00301175; product monograph date 2024-02-28; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-prednisolone_acetate-1 -->
+
 ## Safety Considerations
 
 **Contraindications** (from the knowledge graph, not label text): the data compiled for this report list the following conditions.
@@ -168,6 +194,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Orapred Odt (prednisolone sodium phosphate) prescribing information, Advanz Pharma (US) Corp.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1e379543-c4cf-4e72-953b-db15b7f0c2a1) |
 | 2026-12-01 | „All three licences are valid single-ingredient products.“ → „The DINs in the table above are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for PRED FORTE added as a quotation | Added a sourced section | [PRED FORTE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00074796.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for PRED FORTE added as a quotation | Added a sourced section | [PRED FORTE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00075033.PDF) |
 
 <!-- review:end log -->
 

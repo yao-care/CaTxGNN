@@ -116,6 +116,32 @@ The DINs in the table above are single-ingredient products; the table shows the 
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-hydroxyurea-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for HYDREA (DIN 00465283), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> HYDREA (hydroxyurea) is indicated for:
+> • concomitant use with irradiation therapy in the treatment of primary squamous cell (epidermoid) carcinomas of the head and neck, excluding the lip.
+
+Source: [HYDREA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00082626.PDF), section 1 INDICATIONS; DIN 00465283; product monograph date 2025-11-28; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-hydroxyurea-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-hydroxyurea-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for HYDREA (DIN 00465283), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> HYDREA (hydroxyurée) est indiqué pour :
+> • association avec la radiothérapie dans le traitement de l’épithélioma spinocellulaire (épidermoïde) primaire de la tête et du cou, à l’exclusion des lèvres.
+
+Source: [HYDREA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00082941.PDF), section 1 INDICATIONS (French product monograph); DIN 00465283; product monograph date 2025-11-28; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-hydroxyurea-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -160,6 +186,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data is not available in the drug database records" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Xromi (hydroxyurea) prescribing information, Nova Laboratories, Ltd.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4b37d336-86da-4363-aef1-34a7d3ba973b) |
 | 2026-12-01 | „All four are valid single-ingredient licences.“ → „The DINs in the table above are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for HYDREA added as a quotation | Added a sourced section | [HYDREA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00082626.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for HYDREA added as a quotation | Added a sourced section | [HYDREA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00082941.PDF) |
 
 <!-- review:end log -->
 

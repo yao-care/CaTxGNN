@@ -113,6 +113,30 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-emicizumab-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for HEMLIBRA (DIN 02479621), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Hemlibra® (emicizumab injection) is indicated for hemophilia A (congenital factor VIII deficiency) patients with or without factor VIII inhibitors as routine prophylaxis to prevent bleeding or reduce the frequency of bleeding episodes.
+
+Source: [HEMLIBRA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00081308.PDF), section 1 INDICATIONS; DIN 02479621; product monograph date 2025-08-05; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-emicizumab-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-emicizumab-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for HEMLIBRA (DIN 02479621), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Hemlibra® (émicizumab injectable) est indiqué en prophylaxie de routine pour prévenir les hémorragies ou réduire la fréquence des épisodes hémorragiques chez les patients atteints d’hémophilie A (déficit congénital en facteur VIII) présentant ou non des inhibiteurs du facteur VIII.
+
+Source: [HEMLIBRA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00081585.PDF), section 1 INDICATIONS (French product monograph); DIN 02479621; product monograph date 2025-08-05; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-emicizumab-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions** (5 recorded):
@@ -172,6 +196,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data were not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Hemlibra (emicizumab) prescribing information, Genentech, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2483adba-fab6-4d1b-96c5-c195577ed071) |
 | 2026-11-25 | Corrected: "the approved indication text for the four DINs" | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for HEMLIBRA added as a quotation | Added a sourced section | [HEMLIBRA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00081308.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for HEMLIBRA added as a quotation | Added a sourced section | [HEMLIBRA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00081585.PDF) |
 
 <!-- review:end log -->
 

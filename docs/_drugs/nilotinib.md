@@ -97,6 +97,32 @@ The DINs in the table above are single-ingredient products; the table shows the 
 
 <!-- review:end ca-lic-20261201s-nilotinib-1 -->
 
+<!-- review:begin ca-lsmpc-20261225-nilotinib-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for TASIGNA (DIN 02315874), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Tasigna® (nilotinib) 150 mg and 200 mg capsules are indicated for:
+> • The treatment of adult patients with newly diagnosed Philadelphia chromosome positive chronic myeloid leukemia (Ph+ CML) in chronic phase (CP).
+
+Source: [TASIGNA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00085162.PDF), section 1 INDICATIONS; DIN 02315874; product monograph date 2026-06-26; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-nilotinib-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-nilotinib-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for TASIGNA (DIN 02315874), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Les gélules TasignaMD (nilotinib) dosées à 150 mg et à 200 mg sont indiquées pour :
+> • le traitement de la leucémie myéloïde chronique (LMC) en phase chronique nouvellement diagnostiquée chez les patients adultes porteurs du chromosome Philadelphie.
+
+Source: [TASIGNA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00085424.PDF), section 1 INDICATIONS (French product monograph); DIN 02315874; product monograph date 2026-06-26; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-nilotinib-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -144,6 +170,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Cavhanza (nilotinib) prescribing information, Cycle Pharmaceuticals Ltd](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=98b197ea-bca4-427e-8737-97f70a3262bc) |
 | 2026-12-01 | „Six valid single-ingredient licences are listed in total.“ → „The DINs in the table above are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for TASIGNA added as a quotation | Added a sourced section | [TASIGNA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00085162.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for TASIGNA added as a quotation | Added a sourced section | [TASIGNA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00085424.PDF) |
 
 <!-- review:end log -->
 

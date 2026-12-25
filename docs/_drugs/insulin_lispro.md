@@ -126,6 +126,30 @@ The table above lists each DIN with its current status in the DPD. Other product
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-insulin_lispro-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for HUMALOG (DIN 02229704), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> HUMALOG (insulin lispro injection), HUMALOG MIX25 (25% insulin lispro injection, 75% insulin lispro protamine suspension), and HUMALOG MIX50 (50% insulin lispro injection, 50% insulin lispro protamine suspension) are indicated for the treatment of patients with diabetes mellitus who require insulin for the maintenance of normal glucose homeostasis. HUMALOG insulins are also indicated for the initial stabilization of diabetes mellitus. HUMALOG (insulin lispro injection) is a fast-acting insulin analogue and is for use in conjunction with a longer
+
+Source: [HUMALOG — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00063278.PDF), section 1 INDICATIONS; DIN 02229704; product monograph date 2021-04-12; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-insulin_lispro-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-insulin_lispro-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for HUMALOG (DIN 02229704), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> HUMALOG (insuline lispro injectable), HUMALOG MIX25 (25 % insuline lispro injectable, 75 % insuline lispro protamine en suspension) et HUMALOG MIX50 (50 % insuline lispro injectable, 50 % insuline lispro protamine en suspension) sont indiqués dans le traitement des patients atteints de diabète sucré ayant besoin d’insuline pour maintenir l’homéostasie de la glycémie. Les insulines HUMALOG sont aussi indiquées pour la stabilisation initiale du diabète sucré.
+
+Source: [HUMALOG — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00063279.PDF), section 1 INDICATIONS (French product monograph); DIN 02229704; product monograph date 2021-04-12; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-insulin_lispro-1 -->
+
 ## Safety Considerations
 
 **Drug Interactions:** 100 interactions were identified. The most notable ones in the data compiled for this report are rated Moderate:
@@ -169,6 +193,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-24 | Removed: "single-ingredient"; revised 2026-11-24 to remove the DIN count and the reference to the earlier licence table | Corrected (revised 2026-11-24; earlier version kept in the record) | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Admelog (insulin lispro) prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=12ec9e3f-e2ac-43a1-b334-8b6538cf2bb0) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for HUMALOG added as a quotation | Added a sourced section | [HUMALOG — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00063278.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for HUMALOG added as a quotation | Added a sourced section | [HUMALOG — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00063279.PDF) |
 
 <!-- review:end log -->
 

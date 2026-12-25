@@ -90,6 +90,30 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-desmopressin-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for DDAVP INJ 4MCG/ML (DIN 00873993), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> DDAVP injection is indicated for prophylaxis of mild hemophilia A and mild von Willebrand’s disease Type I, and for the treatment of central diabetes insipidus.
+
+Source: [DDAVP INJ 4MCG/ML — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00044657.PDF), section 1 INDICATIONS; DIN 00873993; product monograph date 2018-04-05; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-desmopressin-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-desmopressin-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for DDAVP INJ 4MCG/ML (DIN 00873993), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> L’utilisation du DDAVP pour injection est indiquée pour la prévention des formes légères de l’hémophilie A et de la maladie de von Willebrand de Type 1 et pour le traitement du diabète insipide central.
+
+Source: [DDAVP INJ 4MCG/ML — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00045723.PDF), section 1 INDICATIONS (French product monograph); DIN 00873993; product monograph date 2018-04-05; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-desmopressin-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 100 interactions were found in the interaction screen. Examples include:
@@ -116,11 +140,13 @@ Desmopressin works through vWF and factor VIII release and has no known effect o
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data is not currently available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Ddavp (desmopressin acetate) prescribing information, Ferring Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=651f6fee-a2c7-431b-8d5d-58b156c72244) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for DDAVP INJ 4MCG/ML added as a quotation | Added a sourced section | [DDAVP INJ 4MCG/ML — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00044657.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for DDAVP INJ 4MCG/ML added as a quotation | Added a sourced section | [DDAVP INJ 4MCG/ML — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00045723.PDF) |
 
 <!-- review:end log -->
 

@@ -86,6 +86,32 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-trastuzumab_emtansine-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for KADCYLA (DIN 02412365), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Metastatic Breast Cancer (MBC)
+> Kadcyla (trastuzumab emtansine for injection) monotherapy is indicated for the treatment of HER2-positive metastatic breast cancer patients who received both prior treatment with trastuzumab and a taxane, separately or in combination. Patients should have either received prior therapy for metastatic disease, or developed disease recurrence during or within 6 months of completing adjuvant therapy.
+
+Source: [KADCYLA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00067729.PDF), section 1 INDICATIONS; DIN 02412365; product monograph date 2022-10-13; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-trastuzumab_emtansine-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-trastuzumab_emtansine-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for KADCYLA (DIN 02412365), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Cancer du sein métastatique (CSM)
+> Kadcyla (trastuzumab emtansine pour injection), administré en monothérapie, est indiqué dans le traitement du cancer du sein métastatique surexprimant HER2 chez les patients qui ont reçu au préalable un traitement par le trastuzumab et un taxane, séparément ou en association. Les patients doivent soit avoir reçu un traitement antérieur pour un cancer métastatique, soit avoir présenté une récurrence durant le traitement adjuvant ou dans les 6 mois ayant suivi l’arrêt de ce traitement.
+
+Source: [KADCYLA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00068011.PDF), section 1 INDICATIONS (French product monograph); DIN 02412365; product monograph date 2022-10-13; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-trastuzumab_emtansine-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -103,6 +129,19 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 - **Moderate**: clarithromycin, dexfenfluramine, fenfluramine, metronidazole, naltrexone, rosuvastatin, sibutramine, simvastatin, tinidazole, cobicistat
 
 Please refer to the package insert for warnings and contraindications.
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for KADCYLA added as a quotation | Added a sourced section | [KADCYLA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00067729.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for KADCYLA added as a quotation | Added a sourced section | [KADCYLA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00068011.PDF) |
+
+<!-- review:end log -->
 
 ## Disclaimer
 

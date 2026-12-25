@@ -109,6 +109,37 @@ The data contain only part of the DINs for this ingredient; the list may be inco
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-fentanyl-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for FENTANYL CITRATE INJECTION USP (DIN 02240434), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Adults
+> Fentanyl Citrate Injection SDZ and Fentanyl Citrate Injection USP, administered by intravenous or intramuscular injection, are indicated:
+>  For analgesic action of short duration during the anesthetic periods, premedication, induction and maintenance, and in the immediate postoperative period (recovery room) as the need arises;
+
+Source: [FENTANYL CITRATE INJECTION USP — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00045206.PDF), section 1 INDICATIONS; DIN 02240434; product monograph date 2018-05-08; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-fentanyl-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-fentanyl-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for FENTANYL CITRATE INJECTION USP (DIN 02240434), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Adultes
+> Citrate de fentanyl injection SDZ et Citrate de fentanyl injection USP, administrés par voie intraveineuse ou intramusculaire, sont indiqués dans les cas suivants :
+> • Comme analgésique de courte durée d’action au cours des étapes de prémédication, d'induction et de maintien de l'anesthésie, et, au besoin, pendant la période postopératoire immédiate (en salle de réveil);
+> • Comme supplément analgésique narcotique dans l'anesthésie générale ou régionale;
+> • Comme prémédication anesthésique administrée en association avec un neuroleptique tel le dropéridol injectable, pour l'induction de l'anesthésie, et comme appoint thérapeutique dans le maintien de l'anesthésie générale et régionale;
+> • Comme agent anesthésique associé à l'oxygène chez certains patients à risque élevé, dans les cas notamment d’intervention à cœur ouvert ou d’interventions neurologiques ou orthopédiques compliquées.
+
+Source: [FENTANYL CITRATE INJECTION USP — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00045207.PDF), section 1 INDICATIONS (French product monograph); DIN 02240434; product monograph date 2018-05-08; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-fentanyl-1 -->
+
 ## Safety Considerations
 
 - **Disease associations flagged in the knowledge graph (not label text):** The knowledge graph links fentanyl to contraindication-type relationships with many conditions, including:
@@ -148,6 +179,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: fentanyl citrate prescribing information, Phlow Corp.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=58dcd3f7-e3d8-4929-a186-8f680a51ff11) |
 | 2026-12-01 | „Fentanyl has 20 valid single-ingredient licences in Canada.“ → „The DINs in the table below are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for FENTANYL CITRATE INJECTION USP added as a quotation | Added a sourced section | [FENTANYL CITRATE INJECTION USP — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00045206.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for FENTANYL CITRATE INJECTION USP added as a quotation | Added a sourced section | [FENTANYL CITRATE INJECTION USP — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00045207.PDF) |
 
 <!-- review:end log -->
 

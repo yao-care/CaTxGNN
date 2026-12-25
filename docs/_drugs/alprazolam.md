@@ -109,6 +109,32 @@ The DINs in the table above are single-ingredient products; the table shows the 
 
 <!-- review:end ca-lic-20261201s-alprazolam-1 -->
 
+<!-- review:begin ca-lsmpc-20261225-alprazolam-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for XANAX (DIN 00548359), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Adults:
+> XANAX and XANAX TS (alprazolam) are indicated for the management of Anxiety Disorders or the short-term symptomatic relief of symptoms of excessive anxiety. Anxiety or tension associated with the stress of everyday life usually does not require treatment with an anxiolytic.
+
+Source: [XANAX — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00070545.PDF), section 1 INDICATIONS; DIN 00548359; product monograph date 2023-04-20; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-alprazolam-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-alprazolam-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for XANAX (DIN 00548359), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Adultes :
+> XANAX et XANAX TS (alprazolam) sont indiqués pour le traitement des troubles anxieux ou le soulagement à court terme des symptômes d’anxiété excessive. L’anxiété ou la tension associée au stress de la vie quotidienne ne justifie pas en règle générale l’administration d’un anxiolytique.
+
+Source: [XANAX — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00070546.PDF), section 1 INDICATIONS (French product monograph); DIN 00548359; product monograph date 2023-04-20; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-alprazolam-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 100 interactions were recorded. Major interactions include morphine and liposomal morphine. Moderate interactions include aprepitant, bupropion, cimetidine, clarithromycin, clotrimazole, dronabinol, eliglustat, glycerol phenylbutyrate, metoclopramide and miconazole. Antacids such as aluminum hydroxide, calcium carbonate and magnesium salts, and corticosteroids such as betamethasone and dexamethasone, are minor.
@@ -138,6 +164,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Alprazolam Xr (alprazolam) prescribing information, Mylan Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1338d1c9-7c75-42ed-95f3-9eb1b6fc51d3) |
 | 2026-12-01 | „All 13 single-ingredient licences are valid.“ → „The DINs in the table above are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for XANAX added as a quotation | Added a sourced section | [XANAX — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00070545.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for XANAX added as a quotation | Added a sourced section | [XANAX — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00070546.PDF) |
 
 <!-- review:end log -->
 

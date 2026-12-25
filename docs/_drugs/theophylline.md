@@ -102,6 +102,32 @@ The DINs in the table above are single-ingredient products; the table shows the 
 
 <!-- review:end ca-lic-20261201s-theophylline-1 -->
 
+<!-- review:begin ca-lsmpc-20261225-theophylline-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for AA-THEO LA (DIN 00692689), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> AA-THEO LA (theophylline) Tablets are indicated for:
+> Symptomatic treatment of reversible bronchospasm associated with asthma, chronic bronchitis, emphysema and related bronchospastic disorders in patients 12 years and older.
+
+Source: [AA-THEO LA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00064324.PDF), section 1 INDICATIONS; DIN 00692689; product monograph date 2022-01-13; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-theophylline-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-theophylline-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for AA-THEO LA (DIN 00692689), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> AA-THEO LA (théophylline) en comprimés est indiqué dans :
+> • le traitement symptomatique du bronchospasme réversible associé à l’asthme, à la bronchite chronique, à l’emphysème et aux troubles bronchospastiques associés chez les patients âgés de 12 ans ou plus.
+
+Source: [AA-THEO LA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00064730.PDF), section 1 INDICATIONS (French product monograph); DIN 00692689; product monograph date 2022-01-13; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-theophylline-1 -->
+
 ## Safety Considerations
 
 - **Contraindications recorded in the knowledge graph** (not label text): hypertension, liver failure and liver disease, epilepsy, anxiety and other mental disorders, porphyria, kidney disease, peptic ulcer disease, hypothyroidism, open-angle glaucoma, diabetes mellitus and diabetic ketoacidosis, benign prostatic hyperplasia, thrombocytopenia, neutropenia and agranulocytosis, and others. Thrombocytopenia is of particular note for any antithrombotic use.
@@ -134,6 +160,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Theo-24 (theophylline anhydrous) prescribing information, ENDO USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7a108fa0-c230-475f-be93-6f864b98a410) |
 | 2026-12-01 | „All six licences are valid single-ingredient products.“ → „The DINs in the table above are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for AA-THEO LA added as a quotation | Added a sourced section | [AA-THEO LA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00064324.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for AA-THEO LA added as a quotation | Added a sourced section | [AA-THEO LA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00064730.PDF) |
 
 <!-- review:end log -->
 

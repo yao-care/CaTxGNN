@@ -119,6 +119,32 @@ The DINs in the table above are single-ingredient products; the table shows the 
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-rasagiline-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for AZILECT (DIN 02284642), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> AZILECT (rasagiline tablets) is indicated for:
+>  the treatment of the signs and symptoms of idiopathic Parkinson’s disease as initial monotherapy, and as adjunct therapy to dopamine agonists or to levodopa.
+
+Source: [AZILECT — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00064719.PDF), section 1 INDICATIONS; DIN 02284642; product monograph date 2022-02-10; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-rasagiline-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-rasagiline-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for AZILECT (DIN 02284642), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> AZILECT (comprimés de rasagiline) est indiqué pour :
+>  le traitement des signes et des symptômes de la maladie de Parkinson idiopathique en monothérapie initiale ainsi que comme traitement d’appoint aux agonistes dopaminergiques ou à la lévodopa.
+
+Source: [AZILECT — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00064909.PDF), section 1 INDICATIONS (French product monograph); DIN 02284642; product monograph date 2022-02-10; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-rasagiline-1 -->
+
 ## Safety Considerations
 
 - **Contraindications suggested by the knowledge graph** (not label text, so these need verification against the package insert): hypertension and hypertensive disorder, multiple system atrophy, postural orthostatic tachycardia syndrome, orthostatic hypotension, drug-induced dyskinesia, epilepsy, bipolar disorder, major affective disorder, liver disease, gallbladder disease, melanoma, pheochromocytoma and related adrenal or paraganglioma tumours, and several cancers (duodenum, small intestine, heart, adrenal gland).
@@ -154,6 +180,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Azilect (rasagiline mesylate) prescribing information, Teva Neuroscience, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a40d0e73-3f9f-4b01-979d-402c9cdaeb60) |
 | 2026-12-01 | „Eight valid single-ingredient licences are on record. None are cancelled.“ → „The DINs in the table above are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for AZILECT added as a quotation | Added a sourced section | [AZILECT — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00064719.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for AZILECT added as a quotation | Added a sourced section | [AZILECT — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00064909.PDF) |
 
 <!-- review:end log -->
 

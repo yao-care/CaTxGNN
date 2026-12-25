@@ -103,6 +103,34 @@ The data contain only part of the DINs for this ingredient; the list may be inco
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-adalimumab-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for HUMIRA (DIN 02458349), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Humira is indicated for:
+> Rheumatoid Arthritis
+>  reducing the signs and symptoms, inducing major clinical response and clinical remission, inhibiting the progression of structural damage and improving physical function in adult patients with moderately to severely active rheumatoid arthritis. Humira can be used alone or in combination with methotrexate (MTX) or other disease-modifying anti-rheumatic drugs (DMARDs).
+
+Source: [HUMIRA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00067414.PDF), section 1 INDICATIONS; DIN 02458349; product monograph date 2022-09-16; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-adalimumab-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-adalimumab-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for HUMIRA (DIN 02458349), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Humira est indiqué pour :
+> Polyarthrite rhumatoïde
+> • Atténuer les signes et les symptômes, induire une réponse clinique et une rémission clinique importantes, freiner l’évolution des lésions structurelles et améliorer les capacités physiques fonctionnelles chez les adultes atteints de polyarthrite rhumatoïde modérément à fortement évolutive. Humira peut être utilisé seul ou en association avec le méthotrexate ou d’autres antirhumatismaux modificateurs de la maladie.
+
+Source: [HUMIRA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00068049.PDF), section 1 INDICATIONS (French product monograph); DIN 02458349; product monograph date 2022-09-16; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-adalimumab-1 -->
+
 ## Safety Considerations
 
 **Drug Interactions** (100 interactions were recorded; the first 20 are summarised below):
@@ -132,11 +160,13 @@ The prediction rests only on a model score. No trials or publications address th
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-20 | "Detailed mechanism-of-action data were not available in the data compiled for this report. The description here reflects the drug's known class" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-11-20; earlier version kept in the record) | [DailyMed: Simlandi (adalimumab-ryvk) prescribing information, Teva Pharmaceuticals USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=12f609c9-2088-bb05-e063-6394a90a9ecc) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for HUMIRA added as a quotation | Added a sourced section | [HUMIRA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00067414.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for HUMIRA added as a quotation | Added a sourced section | [HUMIRA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00068049.PDF) |
 
 <!-- review:end log -->
 

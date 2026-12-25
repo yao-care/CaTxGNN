@@ -102,6 +102,19 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-meperidine-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for MEPERIDINE HYDROCHLORIDE INJECTION USP (DIN 00725765), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Meperidine Hydrochloride Injection USP is indicated for the relief of acute episodes of moderate to severe pain in many medical, surgical, obstetrical and dental situations (see DOSAGE AND ADMINISTRATION).
+> Meperidine Hydrochloride Injection USP is not indicated as an as-needed (prn) analgesic.
+
+Source: [MEPERIDINE HYDROCHLORIDE INJECTION USP — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00070434.PDF), section 1 INDICATIONS; DIN 00725765; product monograph date 2023-05-02; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-meperidine-1 -->
+
 ## Safety Considerations
 
 - **Disease-level contraindication signals (knowledge graph, not label text)**: The TxGNN knowledge graph links meperidine to contraindications in many conditions. Main groups include:
@@ -143,6 +156,7 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Demerol (meperidine hydrochloride) prescribing information, Hospira, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b31d1308-28c3-43f4-e0a6-2f3ed76b8975) |
 | 2026-12-01 | „Meperidine is an opioid medicine marketed in Canada as an injectable hydrochloride produc…“ → „Meperidine is an opioid medicine listed in the Health Canada Drug Product Database (DPD) …“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for MEPERIDINE HYDROCHLORIDE INJECTION USP added as a quotation | Added a sourced section | [MEPERIDINE HYDROCHLORIDE INJECTION USP — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00070434.PDF) |
 
 <!-- review:end log -->
 

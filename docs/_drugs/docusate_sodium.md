@@ -110,6 +110,19 @@ The data contain only part of the DINs for this ingredient; the list may be inco
 
 Docusate sodium is marketed in Canada, with valid single-ingredient authorizations. The licence records available for this report are a partial list, and they do not include dosage forms or approved indication text.
 
+<!-- review:begin ca-lsmpc-20261225-docusate_sodium-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for PMS-DOCUSATE SODIUM (DIN 00703494), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> In the management and prophylaxis of constipation due to hard, dry stools, when peristaltic stimulants are contraindicated and maximum ease of passage is desirable to avoid difficult or painful defecation.
+> In patients who should not strain during defecation such as those with an episiotomy wound, painful thrombosed hemorrhoids, fissures or perianal abscesses, body wall and diaphragmatic hernias, anorectal stenosis, or postmyocardial infarction.
+
+Source: [PMS-DOCUSATE SODIUM — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00057904.PDF), section 1 INDICATIONS; DIN 00703494; product monograph date 2012-02-14; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-docusate_sodium-1 -->
+
 ## Safety Considerations
 
 Please refer to the package insert for safety information.
@@ -132,11 +145,11 @@ The prediction rests on the model score alone, with no trials, no publications a
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
-| 2026-12-22 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1477036 (docusate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1477036) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for PMS-DOCUSATE SODIUM added as a quotation | Added a sourced section | [PMS-DOCUSATE SODIUM — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00057904.PDF) |
 
 <!-- review:end log -->
 

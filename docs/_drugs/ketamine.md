@@ -127,6 +127,30 @@ The DINs in the table above are single-ingredient products; the table shows the 
 
 <!-- review:end ca-lic-20261201s-ketamine-2 -->
 
+<!-- review:begin ca-lsmpc-20261225-ketamine-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for KETAMINE HYDROCHLORIDE INJECTION USP (DIN 02246795), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> 1. As the sole anesthetic agent for recommended diagnostic and surgical procedures.
+
+Source: [KETAMINE HYDROCHLORIDE INJECTION USP — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00060020.PDF), section 1 INDICATIONS; DIN 02246795; product monograph date 2021-02-11; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-ketamine-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-ketamine-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for KETAMINE HYDROCHLORIDE INJECTION USP (DIN 02246795), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> 1. Comme agent anesthésique unique pour les épreuves diagnostiques et les interventions chirurgicales recommandées. Bien qu’ils conviennent mieux aux opérations de courte durée, Chlorhydrate de kétamine injection USP peut être utilisé, avec des doses additionnelles, pour des interventions de longue durée.
+
+Source: [KETAMINE HYDROCHLORIDE INJECTION USP — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00061331.PDF), section 1 INDICATIONS (French product monograph); DIN 02246795; product monograph date 2021-02-11; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-ketamine-1 -->
+
 ## Safety Considerations
 
 - **Disease contraindications (from a knowledge graph, not label text):** The TxGNN knowledge graph links ketamine to contraindication with hypertension and hypertensive disorders, stroke and cerebrovascular disorders, cerebral infarction, myocardial infarction, coronary thrombosis, coronary artery disease and myocardial ischaemia, ocular hypertension, intracranial hypertension and pseudotumor cerebri, respiratory failure, thyrotoxicosis/hyperthyroidism/Graves disease, hemoglobinopathy, delirium, and substance abuse/dependence. These should be confirmed against the Canadian product monograph.
@@ -165,6 +189,8 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-11-20 | "Detailed mechanism-of-action data were not available in the compiled records, so this reasoning rests on ketamine's well-known pharmacology rather than on a curated mechanism entry" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-11-20; earlier version kept in the record) | [DailyMed: Ketalar (ketamine hydrochloride) prescribing information, Par Health USA, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=14e8f864-8b8a-4e7e-8439-e510d3107063) |
 | 2026-12-01 | „Ketamine is an injectable drug with seven valid single-ingredient licences in Canada, but…“ → „Ketamine is an injectable drug listed in the Health Canada Drug Product Database (DPD) as…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 | 2026-12-01 | „Seven licences are valid in total (all single-ingredient).“ → „The DINs in the table above are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for KETAMINE HYDROCHLORIDE INJECTION USP added as a quotation | Added a sourced section | [KETAMINE HYDROCHLORIDE INJECTION USP — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00060020.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for KETAMINE HYDROCHLORIDE INJECTION USP added as a quotation | Added a sourced section | [KETAMINE HYDROCHLORIDE INJECTION USP — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00061331.PDF) |
 
 <!-- review:end log -->
 

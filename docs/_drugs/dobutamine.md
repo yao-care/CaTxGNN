@@ -98,6 +98,32 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-dobutamine-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for DOBUTAMINE INJECTION USP (DIN 02462729), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Dobutamine Injection USP is indicated in the treatment of adults with cardiac decompensation due to depressed contractility resulting from organic heart disease or following cardiac surgical procedures in which parenteral therapy is necessary for inotropic support.
+> Most clinical experience with dobutamine is short-term - up to several hours in duration. In the limited number of patients who were studied for 24, 48 and 72 hours, a persistent increase in cardiac output occurred in some, whereas the output of others returned toward baseline values.
+
+Source: [DOBUTAMINE INJECTION USP — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00066130.PDF), section 1 INDICATIONS; DIN 02462729; product monograph date 2022-06-01; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-dobutamine-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-dobutamine-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for DOBUTAMINE INJECTION USP (DIN 02462729), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Dobutamine Injection USP est indiqué pour le traitement des adultes souffrant de décompensation cardiaque entraînée par une diminution de la contractilité causée par une maladie cardiaque organique ou après une intervention chirurgicale cardiaque au cours de laquelle un agent inotrope à administrer par voie parentérale se révèle indispensable.
+> L'expérience clinique avec la dobutamine se limite surtout à l'administration à court terme, c.-à- d. limitée en durée à quelques heures.
+
+Source: [DOBUTAMINE INJECTION USP — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00066131.PDF), section 1 INDICATIONS (French product monograph); DIN 02462729; product monograph date 2022-06-01; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-dobutamine-1 -->
+
 ## Safety Considerations
 
 - **Disease associations flagged in the knowledge graph (not label text):** hypertension and hypertensive disorder, potassium deficiency, atrial fibrillation, aortic stenosis (including aortic valve and supravalvular forms), myocardial infarction and coronary thrombosis, hemoglobinopathy, and hypertrophic cardiomyopathy (including the familial form).
@@ -124,11 +150,13 @@ The prediction rests on model score alone. There are no clinical trials and no s
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Dobutamine Hydrochloride In Dextrose (dobutamine hydrochloride) prescribing information, Baxter Healthcare Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6b17b98b-e06d-42ed-925f-69aa2699dead) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for DOBUTAMINE INJECTION USP added as a quotation | Added a sourced section | [DOBUTAMINE INJECTION USP — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00066130.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for DOBUTAMINE INJECTION USP added as a quotation | Added a sourced section | [DOBUTAMINE INJECTION USP — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00066131.PDF) |
 
 <!-- review:end log -->
 

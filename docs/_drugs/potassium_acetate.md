@@ -82,6 +82,19 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-potassium_acetate-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for POTASSIUM ACETATE INJECTION USP (DIN 02362597), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Potassium Acetate Injection USP should be used only under medical supervision.
+> Potassium Acetate Injection USP is for addition to large volume IV fluids for replacement and maintenance of normokalemia when a source of acetate is also required or when potassium chloride cannot be used.
+
+Source: [POTASSIUM ACETATE INJECTION USP — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00082101.PDF), section 1 INDICATIONS; DIN 02362597; product monograph date 2025-10-10; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-potassium_acetate-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 40 interactions were recorded. The data compiled for this report show the following:
@@ -106,6 +119,19 @@ The prediction score is high (0.9990), but there are no clinical trials or publi
 - Define the RTA subtypes in which use would be appropriate, with exclusion of hyperkalemic RTA
 - Prepare a potassium monitoring plan for patients taking interacting drugs (potassium-sparing diuretics, ACE inhibitors, ARBs)
 - Confirm route compatibility, since the marketed product is an injection
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for POTASSIUM ACETATE INJECTION USP added as a quotation | Added a sourced section | [POTASSIUM ACETATE INJECTION USP — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00082101.PDF) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

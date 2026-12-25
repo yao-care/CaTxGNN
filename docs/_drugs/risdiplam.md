@@ -88,6 +88,32 @@ All of the following predictions are at evidence level L5, with no trials or pub
 
 The melanoma predictions (ranks 5, 7, 9 and 10) are likely correlated rather than independent signals.
 
+<!-- review:begin ca-lsmpc-20261225-risdiplam-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for EVRYSDI (DIN 02514931), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> EVRYSDI (risdiplam) is indicated for the treatment of patients with spinal muscular atrophy (SMA).
+> Adult: There are limited data on EVRYSDI for patients over 25 years of age.
+
+Source: [EVRYSDI — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00084425.PDF), section 1 INDICATIONS; DIN 02514931; product monograph date 2026-04-22; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-risdiplam-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-risdiplam-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for EVRYSDI (DIN 02514931), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> EVRYSDI (risdiplam) est indiqué pour le traitement des patients atteints d’amyotrophie spinale.
+> Adultes : il existe peu de données sur l’emploi de EVRYSDI chez les patients de plus de 25 ans.
+
+Source: [EVRYSDI — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00084753.PDF), section 1 INDICATIONS (French product monograph); DIN 02514931; product monograph date 2026-04-22; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-risdiplam-1 -->
+
 ## Safety Considerations
 
 **Drug Interactions** (2 moderate-level interactions found):
@@ -114,11 +140,13 @@ The prediction rests entirely on a model score. There are no clinical trials, no
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Evrysdi (risdiplam) prescribing information, Genentech, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=eceb9a99-7191-4be5-87c3-0102707cf98e) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for EVRYSDI added as a quotation | Added a sourced section | [EVRYSDI — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00084425.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for EVRYSDI added as a quotation | Added a sourced section | [EVRYSDI — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00084753.PDF) |
 
 <!-- review:end log -->
 

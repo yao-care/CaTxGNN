@@ -100,6 +100,34 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-triptorelin-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for TRELSTAR (DIN 02240000), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> TRELSTAR (triptorelin for injectable suspension) is indicated for:
+> • The management and relief of chronic pain associated with endometriosis.
+> • The palliative treatment of hormone dependent advanced carcinoma of the prostate gland (stage D2).
+
+Source: [TRELSTAR — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00085331.PDF), section 1 INDICATIONS; DIN 02240000; product monograph date 2026-07-14; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-triptorelin-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-triptorelin-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for TRELSTAR (DIN 02240000), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> TRELSTAR (triptoréline pour suspension injectable) est indiqué pour :
+> • La prise en charge et le soulagement de la douleur chronique associée à l’endométriose.
+> • Le traitement palliatif du cancer de la prostate hormono-dépendant à un stade avancé (stade D2).
+
+Source: [TRELSTAR — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00085547.PDF), section 1 INDICATIONS (French product monograph); DIN 02240000; product monograph date 2026-07-14; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-triptorelin-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 100 interactions were recorded. The most notable is **Dolasetron** (Major). Moderate interactions include several antidiabetic drugs (e.g. metformin, pioglitazone, glimepiride, chlorpropamide, acarbose, alogliptin, saxagliptin, canagliflozin, dapagliflozin, empagliflozin, dulaglutide, albiglutide). Others are clarithromycin, famotidine, loperamide, palonosetron, and the bowel-preparation agents bisacodyl, picosulfuric acid and polyethylene glycol.
@@ -124,11 +152,13 @@ The only evidence for this prediction is the model score. The single publication
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available for this drug" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Trelstar (triptorelin pamoate) prescribing information, Verity Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b1b84d62-a369-a4b7-5c41-dd1f553a18f3) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for TRELSTAR added as a quotation | Added a sourced section | [TRELSTAR — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00085331.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for TRELSTAR added as a quotation | Added a sourced section | [TRELSTAR — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00085547.PDF) |
 
 <!-- review:end log -->
 

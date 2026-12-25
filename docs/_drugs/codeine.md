@@ -128,6 +128,31 @@ The data contain only part of the DINs for this ingredient; the list may be inco
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-codeine-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for CODEINE PHOSPHATE SYRUP (DIN 00050024), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> CODEINE PHOSPHATE SYRUP is indicated for the symptomatic treatment of mild to moderate pain.
+
+Source: [CODEINE PHOSPHATE SYRUP — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00047134.PDF), section 1 INDICATIONS; DIN 00050024; product monograph date 2018-08-30; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-codeine-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-codeine-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for TEVA-CODEINE (DIN 00593435), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Adultes
+> TEVA-CODEINE est indiqué pour le traitement symptomatique de douleurs légères à modérées de causes diverses, ainsi que pour la maîtrise des cas de toux non productive exténuante qui ne répondent pas aux antitussifs non opioïdes. TEVA-CODEINE n’est pas indiqué comme analgésique à prendre au besoin (prn).
+
+Source: [TEVA-CODEINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00053944.PDF), section 1 INDICATIONS (French product monograph); DIN 00593435; product monograph date 2019-11-05; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-codeine-1 -->
+
 ## Safety Considerations
 
 - **Contraindications flagged in the knowledge graph** (these come from drug-disease relationships in the knowledge graph, not from label text): hypertension, liver failure and liver disease, kidney disease, epilepsy, insomnia, chronic obstructive pulmonary disease, anxiety and other mental disorders (including psychotic disorders), porphyria, pancreatitis, gallbladder disease, thrombocytopenia, hypothyroidism, peptic ulcer disease, inflammatory bowel disease, gastritis and dermatitis herpetiformis.
@@ -162,6 +187,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-05 | Removed: "Twenty valid single-ingredient licences are on record" | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: codeine sulfate prescribing information, Lannett Company, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5819bdf7-300e-45b8-8f3a-447b53656293) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for CODEINE PHOSPHATE SYRUP added as a quotation | Added a sourced section | [CODEINE PHOSPHATE SYRUP — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00047134.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for TEVA-CODEINE added as a quotation | Added a sourced section | [TEVA-CODEINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00053944.PDF) |
 
 <!-- review:end log -->
 

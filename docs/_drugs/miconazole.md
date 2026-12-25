@@ -117,6 +117,30 @@ The table above lists each DIN with its current status in the DPD.
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-miconazole-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for MONISTAT 7 VAGINAL CREAM (DIN 02084309), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> MONISTAT\* 7 Vaginal Cream and MONISTAT\* 3 Vaginal Ovules are indicated for the local treatment of vulvovaginal candidiasis (moniliasis). MONISTAT\* 7 DUAL-PAK and MONISTAT\* 3 DUAL-PAK are indicated for the local treatment of vulvovaginal candidiasis (moniliasis) and for the relief of particularly severe external itching and irritation associated with vulvovaginal candidiasis.
+
+Source: [MONISTAT 7 VAGINAL CREAM — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00014907.PDF), section 1 INDICATIONS; DIN 02084309; product monograph date 2011-11-24; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-miconazole-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-miconazole-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for MICATIN MICONAZOLE NITRATE CREAM 2% USP (DIN 02085852), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> MicatinMD est indiqué dans le traitement topique des infections à dermatophytes
+
+Source: [MICATIN MICONAZOLE NITRATE CREAM 2% USP — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00057572.PDF), section 1 INDICATIONS (French product monograph); DIN 02085852; product monograph date 2020-05-12; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-miconazole-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 100 interactions were found in the interaction database. Most of those listed are Moderate, for example paclitaxel, fentanyl, acalabrutinib, nifedipine, ethinylestradiol, alfentanil, alfuzosin, aliskiren, estradiol, alosetron, alprazolam, amiodarone, amitriptyline, amlodipine and hydrocodone. Minor ones include dolutegravir, loratadine, amphotericin B and ambrisentan.
@@ -148,6 +172,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Oravig (miconazole) prescribing information, Galt Pharmaceuticals, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=dc2427ff-e566-4b48-b289-9e51c011250a) |
 | 2026-12-01 | „Nine of the ten licences are valid and one (MONICURE COMBO) is cancelled.“ → „The table above lists each DIN with its current status in the DPD.“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for MONISTAT 7 VAGINAL CREAM added as a quotation | Added a sourced section | [MONISTAT 7 VAGINAL CREAM — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00014907.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for MICATIN MICONAZOLE NITRATE CREAM 2% USP added as a quotation | Added a sourced section | [MICATIN MICONAZOLE NITRATE CREAM 2% USP — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00057572.PDF) |
 
 <!-- review:end log -->
 

@@ -120,6 +120,31 @@ The DINs in the table above are single-ingredient products; the table shows the 
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-fosinopril-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for TEVA-FOSINOPRIL (DIN 02247802), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> TEVA-FOSINOPRIL (fosinopril sodium) is indicated in the treatment of mild to moderate essential hypertension. It may be used alone or in association with thiazide diuretics.
+
+Source: [TEVA-FOSINOPRIL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00074853.PDF), section 1 INDICATIONS; DIN 02247802; product monograph date 2024-03-07; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-fosinopril-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-fosinopril-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for TEVA-FOSINOPRIL (DIN 02247802), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> TEVA-FOSINOPRIL (fosinopril sodique) est indiqué seul ou en association avec un diurétique thiazidique pour le traitement de l’hypertension essentielle légère ou modérée.
+> Le risque d’œdème de Quincke doit être pris en considération lorsqu’on utilise TEVA- FOSINOPRIL (voir MISES EN GARDE).
+
+Source: [TEVA-FOSINOPRIL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00075358.PDF), section 1 INDICATIONS (French product monograph); DIN 02247802; product monograph date 2024-03-07; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-fosinopril-1 -->
+
 ## Safety Considerations
 
 - **Disease-level contraindication signals** (from the knowledge graph, not from label text):
@@ -167,6 +192,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available from the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Fosinopril Sodium (fosinopril) prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=fc38f1bb-f175-4a81-8ed9-c8701efdea35) |
 | 2026-12-01 | „All 6 licences are valid single-ingredient products with none cancelled.“ → „The DINs in the table above are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for TEVA-FOSINOPRIL added as a quotation | Added a sourced section | [TEVA-FOSINOPRIL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00074853.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for TEVA-FOSINOPRIL added as a quotation | Added a sourced section | [TEVA-FOSINOPRIL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00075358.PDF) |
 
 <!-- review:end log -->
 

@@ -103,6 +103,32 @@ The table above lists each DIN with its current status in the DPD.
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-miglustat-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for ZAVESCA (DIN 02250519), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> ZAVESCA® (miglustat) is indicated for:
+>  the treatment of adult patients with mild to moderate Type 1 Gaucher disease for whom enzyme replacement therapy is not a therapeutic option.
+
+Source: [ZAVESCA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00064388.PDF), section 1 INDICATIONS; DIN 02250519; product monograph date 2022-01-17; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-miglustat-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-miglustat-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for ZAVESCA (DIN 02250519), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> ZAVESCA® (miglustat) est indiqué pour :
+>  traiter les patients adultes atteints de la maladie de Gaucher de type 1 légère à modérée à qui la thérapie de remplacement enzymatique ne convient pas.
+
+Source: [ZAVESCA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00064643.PDF), section 1 INDICATIONS (French product monograph); DIN 02250519; product monograph date 2022-01-17; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-miglustat-1 -->
+
 ## Safety Considerations
 
 - **Conditions linked to contraindications in the knowledge graph** (these are graph associations, not label text): peripheral nervous system disease, peripheral neuropathy, and impaired renal function disease.
@@ -137,6 +163,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Yargesa (miglustat) prescribing information, Edenbridge Pharmaceuticals LLC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2b371dfe-e2b0-47fe-b677-a7bde7149f87) |
 | 2026-12-01 | „All three licences are valid, and the drug is marketed in this country.“ → „The table above lists each DIN with its current status in the DPD.“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for ZAVESCA added as a quotation | Added a sourced section | [ZAVESCA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00064388.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for ZAVESCA added as a quotation | Added a sourced section | [ZAVESCA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00064643.PDF) |
 
 <!-- review:end log -->
 

@@ -145,6 +145,30 @@ Other licences cover further injection, tablet and controlled-release capsule pr
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-hydromorphone-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for DILAUDID (DIN 00125083), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> DILAUDID® (HYDROmorphone hydrochloride) is indicated for the relief of moderate to severe pain in adults.
+
+Source: [DILAUDID — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00072218.PDF), section 1 INDICATIONS; DIN 00125083; product monograph date 2023-08-29; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-hydromorphone-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-hydromorphone-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for DILAUDID (DIN 00125083), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> DILAUDID® (chlorhydrate d’HYDROmorphone) est indiqué pour le soulagement des douleurs modérées ou intenses chez l’adulte.
+
+Source: [DILAUDID — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00072526.PDF), section 1 INDICATIONS (French product monograph); DIN 00125083; product monograph date 2023-08-29; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-hydromorphone-1 -->
+
 ## Safety Considerations
 
 **Contraindications (from knowledge graph drug-disease edges, not label text):**
@@ -184,11 +208,13 @@ Package insert warnings and contraindications for the Canadian products have not
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available from the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Dilaudid (hydromorphone hydrochloride) prescribing information, Fresenius Kabi USA, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=9eebd88a-5632-460f-b7b6-26c8a180540d) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for DILAUDID added as a quotation | Added a sourced section | [DILAUDID — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00072218.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for DILAUDID added as a quotation | Added a sourced section | [DILAUDID — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00072526.PDF) |
 
 <!-- review:end log -->
 

@@ -86,6 +86,32 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-aztreonam-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for CAYSTON (DIN 02329840), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> CAYSTON (aztreonam for inhalation solution) is indicated for the management of cystic fibrosis (CF) patients with chronic pulmonary Pseudomonas aeruginosa infections.
+> Safety and efficacy have not been demonstrated in patients with FEV1 &lt;25% or >75% predicted or in patients infected with Burkholderia cepacia complex.
+
+Source: [CAYSTON — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00056574.PDF), section 1 INDICATIONS; DIN 02329840; product monograph date 2020-05-15; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-aztreonam-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-aztreonam-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for CAYSTON (DIN 02329840), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> CAYSTON (solution d'aztréonam pour inhalation) est indiqué pour la prise en charge des patients atteints de fibrose kystique ayant des infections pulmonaires chroniques à Pseudomonas aeruginosa.
+> L'innocuité et l'efficacité n'ont pas été démontrées chez les patients ayant un VEMS prévu inférieur à 25 % ou supérieur à 75 % ni chez les patients infectés par le complexe Burkholderia cepacia.
+
+Source: [CAYSTON — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00057100.PDF), section 1 INDICATIONS (French product monograph); DIN 02329840; product monograph date 2020-05-15; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-aztreonam-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 27 potential interactions were identified in the interaction databases. Those with a Moderate level include picosulfuric acid, dicoumarol and warfarin (anticoagulant effect should be monitored when combined). Others, such as vancomycin, amikacin, amphotericin B, tacrolimus, heparin and acetylsalicylic acid, have no rated severity.
@@ -115,6 +141,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: aztreonam prescribing information, Hospira, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d4500795-3b07-4a7d-b432-73cafbb3dbc6) |
 | 2026-12-01 | „Aztreonam is a monobactam antibiotic that acts against aerobic Gram-negative bacteria and…“ → „Aztreonam is a monobactam antibiotic that acts against aerobic Gram-negative bacteria and…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for CAYSTON added as a quotation | Added a sourced section | [CAYSTON — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00056574.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for CAYSTON added as a quotation | Added a sourced section | [CAYSTON — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00057100.PDF) |
 
 <!-- review:end log -->
 

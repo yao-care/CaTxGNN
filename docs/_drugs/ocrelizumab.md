@@ -105,6 +105,35 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-ocrelizumab-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for OCREVUS (DIN 02467224), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Relapsing Remitting Multiple Sclerosis (RRMS)
+> OCREVUS (ocrelizumab for injection) is indicated for:
+> • the treatment of adult patients with relapsing remitting multiple sclerosis (RRMS) with active disease defined by clinical and imaging features (see 14 Clinical Trials).
+> • the treatment of pediatric patients aged 10 years and older with relapsing remitting multiple sclerosis (RRMS) (see 14 Clinical Trials).
+
+Source: [OCREVUS — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086785.PDF), section 1 INDICATIONS; DIN 02467224; product monograph date 2026-11-23; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-ocrelizumab-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-ocrelizumab-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for OCREVUS (DIN 02467224), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Sclérose en plaques récurrente rémittente (SPRR)
+> OCREVUS (ocrélizumab pour injection) est indiqué :
+>  pour le traitement des patients adultes atteints de SPRR évolutive, définie par des caractéristiques cliniques et des résultats d’imagerie (voir 14 Études cliniques);
+
+Source: [OCREVUS — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00087033.PDF), section 1 INDICATIONS (French product monograph); DIN 02467224; product monograph date 2026-11-23; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-ocrelizumab-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: The interaction screen returned 100 interactions. The main ones listed are:
@@ -132,11 +161,13 @@ The prediction rests only on the TxGNN model score. There are no clinical trials
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Ocrevus (ocrelizumab) prescribing information, Genentech, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=9da42362-3bb5-4b83-b4bb-b59fd4e55f0d) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for OCREVUS added as a quotation | Added a sourced section | [OCREVUS — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086785.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for OCREVUS added as a quotation | Added a sourced section | [OCREVUS — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00087033.PDF) |
 
 <!-- review:end log -->
 

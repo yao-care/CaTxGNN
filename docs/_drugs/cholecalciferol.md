@@ -137,6 +137,33 @@ The data contain only part of the DINs for this ingredient; the list may be inco
 
 Other listed products include D-TABS, SANDOZ D 10 000, LUXA-D, alendronate/vitamin D3 products (FOSAVANCE, APO-ALENDRONATE/VITAMIN D3, JAMP ALENDRONATE / VITAMIN D3) and prenatal multivitamins (PREGVIT, PREGNANCY MULTIVITAMIN).
 
+<!-- review:begin ca-lsmpc-20261225-cholecalciferol-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for EURO-D 50000 IU (DIN 02371502), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> EURO-D 5 000 IU, EURO-D 10 000 IU and EURO-D 50 000 IU are indicated for:
+> • the treatment of refractory rickets (vitamin D resistant rickets)
+> • the treatment of hypoparathyrodism
+
+Source: [EURO-D 50000 IU — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00073525.PDF), section 1 INDICATIONS; DIN 02371502; product monograph date 2023-11-10; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-cholecalciferol-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-cholecalciferol-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for EURO-D 50000 IU (DIN 02371502), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> EURO-D 5 000 UI, EURO-D 10 000 UI et EURO-D 50 000 UI sont indiqués pour :
+>  le traitement du rachitisme réfractaire (rachitisme résistant à la vitamine D);
+
+Source: [EURO-D 50000 IU — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00073807.PDF), section 1 INDICATIONS (French product monograph); DIN 02371502; product monograph date 2023-11-10; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-cholecalciferol-1 -->
+
 ## Safety Considerations
 
 - **Contraindications recorded in the knowledge graph (not label text)**: These include hypercalcaemia, nephrocalcinosis, hyperparathyroidism, sarcoidosis, kidney disease, liver disease, phosphorus metabolism disorders, primary hyperoxaluria, and several others (for example hypertension, diabetes and certain cancers). Their clinical relevance should be checked against the product monograph.
@@ -169,6 +196,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-12 | Removed: "Twenty valid single-ingredient licences are recorded" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1042 (cholecalciferol): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1042) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for EURO-D 50000 IU added as a quotation | Added a sourced section | [EURO-D 50000 IU — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00073525.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for EURO-D 50000 IU added as a quotation | Added a sourced section | [EURO-D 50000 IU — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00073807.PDF) |
 
 <!-- review:end log -->
 

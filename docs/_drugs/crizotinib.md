@@ -103,6 +103,32 @@ The DINs in the table above are single-ingredient products; the table shows the 
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-crizotinib-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for XALKORI (DIN 02384256), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> XALKORI (crizotinib) is indicated for
+> • use as monotherapy in patients with anaplastic lymphoma kinase (ALK)-positive locally advanced (not amenable to curative therapy) or metastatic non-small cell lung cancer (NSCLC).
+
+Source: [XALKORI — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00070448.PDF), section 1 INDICATIONS; DIN 02384256; product monograph date 2023-04-17; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-crizotinib-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-crizotinib-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for XALKORI (DIN 02384256), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> XALKORI (crizotinib) est indiqué :
+>  en monothérapie chez les patients atteints d’un cancer du poumon non à petites cellules (CPNPC) localement avancé (pour lequel il n’existe aucun traitement curatif) ou métastatique ALK (anaplastic lymphoma kinase)-positif;
+
+Source: [XALKORI — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00070621.PDF), section 1 INDICATIONS (French product monograph); DIN 02384256; product monograph date 2023-04-17; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-crizotinib-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -148,6 +174,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Xalkori (crizotinib) prescribing information, Pfizer Laboratories Div Pfizer Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2a51b0de-47d6-455e-a94c-d2c737b04ff7) |
 | 2026-12-01 | „Both licences are valid single-ingredient products. None are cancelled.“ → „The DINs in the table above are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for XALKORI added as a quotation | Added a sourced section | [XALKORI — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00070448.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for XALKORI added as a quotation | Added a sourced section | [XALKORI — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00070621.PDF) |
 
 <!-- review:end log -->
 

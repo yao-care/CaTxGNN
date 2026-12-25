@@ -137,6 +137,32 @@ The data contain only part of the DINs for this ingredient; the list may be inco
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-aripiprazole-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for ABILIFY (DIN 02322412), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> ABILIFY (aripiprazole) is indicated for:
+>  the treatment of schizophrenia and related psychotic disorders in adults. In controlled clinical trials, ABILIFY was found to improve both positive and negative symptoms. ABILIFY has been shown to be more effective than placebo in maintaining clinical improvement for up to 26 weeks in adults.
+
+Source: [ABILIFY — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00060025.PDF), section 1 INDICATIONS; DIN 02322412; product monograph date 2021-02-11; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-aripiprazole-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-aripiprazole-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for ABILIFY (DIN 02322412), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> ABILIFY (aripiprazole) est indiqué pour :
+>  le traitement de la schizophrénie et des troubles psychotiques apparentés chez l’adulte.
+
+Source: [ABILIFY — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00061166.PDF), section 1 INDICATIONS (French product monograph); DIN 02322412; product monograph date 2021-02-11; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-aripiprazole-1 -->
+
 ## Safety Considerations
 
 **Contraindications flagged in related drug-disease records** (these are not label text; verify against the Canadian product monograph): orthostatic hypotension, epilepsy, hyperglycemia and diabetes, diabetic ketoacidosis, neutropenia, agranulocytosis and leukopenia, hyperlipidemia, obesity, myocardial infarction and coronary artery disease, heart conduction disease, neuroleptic malignant syndrome, and cerebrovascular disorder.
@@ -168,6 +194,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-20 | "Formal mechanism-of-action data were not available in the data compiled for this report, so this description reflects the established pharmacology summarized in the repurposing rationale" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-11-20; earlier version kept in the record) | [DailyMed: Abilify Asimtufii (aripiprazole) prescribing information, Otsuka America Pharmaceutical, Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=da4c07fd-1130-4341-bb44-63acfa4162be) |
 | 2026-12-01 | „Twenty single-ingredient licences are currently valid.“ → „The DINs in the table below are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for ABILIFY added as a quotation | Added a sourced section | [ABILIFY — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00060025.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for ABILIFY added as a quotation | Added a sourced section | [ABILIFY — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00061166.PDF) |
 
 <!-- review:end log -->
 

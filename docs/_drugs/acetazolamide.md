@@ -90,6 +90,36 @@ The approved indication text is not recorded in the local data. The DINs in the 
 
 <!-- review:end ca-lic-20261201s-acetazolamide-1 -->
 
+<!-- review:begin ca-lsmpc-20261225-acetazolamide-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for ACETAZOLAMIDE (DIN 00545015), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> ACETAZOLAMIDE (acetazolamide tablets) is indicated:
+> • To decrease ocular aqueous humor secretion in glaucoma (chronic, simple and secondary types).
+> • For use as an adjunct in the treatment of selected cases of epilepsy.
+> • To alkalinize the urine in selected cases of salicylate overdosage.
+
+Source: [ACETAZOLAMIDE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00080474.PDF), section 1 INDICATIONS; DIN 00545015; product monograph date 2025-05-07; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-acetazolamide-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-acetazolamide-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for ACETAZOLAMIDE (DIN 00545015), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> L'ACETAZOLAMIDE (comprimés d'acétazolamide) est indiqué:
+> • Diminuer la sécrétion oculaire de l’humeur aqueuse dans le glaucome (types chronique, simple et secondaire).
+> • À utiliser comme adjuvant dans le traitement de certains cas d’épilepsie.
+> • Pour alcaliniser l’urine dans certains cas de surdosage aux salicylates.
+
+Source: [ACETAZOLAMIDE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00080660.PDF), section 1 INDICATIONS (French product monograph); DIN 00545015; product monograph date 2025-05-07; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-acetazolamide-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions** (100 interactions were found; examples shown):
@@ -121,6 +151,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not currently available for acetazolamide" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: acetazolamide prescribing information, Chartwell RX, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e8e48a25-5f6c-4b5a-a5f2-ee87aabea33b) |
 | 2026-12-01 | „All three licences are currently valid single-ingredient products.“ → „The DINs in the table above are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for ACETAZOLAMIDE added as a quotation | Added a sourced section | [ACETAZOLAMIDE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00080474.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for ACETAZOLAMIDE added as a quotation | Added a sourced section | [ACETAZOLAMIDE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00080660.PDF) |
 
 <!-- review:end log -->
 

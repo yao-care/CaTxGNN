@@ -119,6 +119,32 @@ The data contain only part of the DINs for this ingredient; the list may be inco
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-ramipril-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for ALTACE (DIN 02221853), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> ALTACE (ramipril) is indicated for:
+>  Treatment of Essential Hypertension. It may be used alone or in association with thiazide diuretics or with the calcium channel blocker felodipine.
+
+Source: [ALTACE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00059606.PDF), section 1 INDICATIONS; DIN 02221853; product monograph date 2021-01-08; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-ramipril-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-ramipril-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for ALTACE (DIN 02221853), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> L’emploi d’ALTACE (ramipril) est indiqué dans les cas suivants :
+> • Traitement de l’hypertension essentielle. Il peut être utilisé seul ou en association avec des diurétiques thiazidiques ou la félodipine, un inhibiteur calcique.
+
+Source: [ALTACE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00061335.PDF), section 1 INDICATIONS (French product monograph); DIN 02221853; product monograph date 2021-01-08; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-ramipril-1 -->
+
 ## Safety Considerations
 
 - **Contraindications suggested by the knowledge graph** (model-derived, not label text): kidney disease, liver disease, gallbladder disease, systemic lupus erythematosus, neutropenia and agranulocytosis, hereditary angioedema, hypotensive disorder, connective tissue disease (including scleroderma and systemic sclerosis), bone and cartilage disease, and renal artery obstruction.
@@ -162,6 +188,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-05 | Removed: "with 20 valid single-ingredient licences and no cancelled licences" | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 | 2026-11-19 | "Detailed mechanism-of-action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: ramipril prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=245d3580-77c6-4c0f-b324-c8514b792c59) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for ALTACE added as a quotation | Added a sourced section | [ALTACE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00059606.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for ALTACE added as a quotation | Added a sourced section | [ALTACE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00061335.PDF) |
 
 <!-- review:end log -->
 

@@ -98,6 +98,30 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-eribulin_mesylate-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for HALAVEN (DIN 02377438), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> HALAVEN is indicated for the treatment of patients with metastatic breast cancer who have previously received at least two chemotherapeutic regimens for the treatment of metastatic disease. Prior therapy should have included an anthracycline and a taxane administered in either the adjuvant or metastatic setting.
+
+Source: [HALAVEN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00040614.PDF), section 1 INDICATIONS; DIN 02377438; product monograph date 2017-08-04; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-eribulin_mesylate-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-eribulin_mesylate-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for HALAVEN (DIN 02377438), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> HALAVEN est indiqué dans le traitement des patients atteints d’un cancer du sein métastatique qui ont déjà reçu au moins deux traitements chimiothérapeutiques pour le traitement de la maladie métastatique. Le traitement antérieur doit avoir compris une anthracycline et une taxane administrées dans le contexte adjuvant ou métastatique.
+
+Source: [HALAVEN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00041044.PDF), section 1 INDICATIONS (French product monograph); DIN 02377438; product monograph date 2017-08-04; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-eribulin_mesylate-1 -->
+
 ## Cytotoxicity
 
 Eribulin is a cytotoxic antineoplastic agent. The compiled data contain no drug-specific toxicity details, so the entries below reflect general class knowledge. Please refer to the package insert warnings and precautions for authoritative information.
@@ -139,6 +163,8 @@ Below is the review log for this page: statements checked against official Healt
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-05 | Removed: "**[Regulatory]** Cross-check Health Canada's Drug Product Database (DPD) directly for any DINs associated with eribulin mesylate, as the cur" | No longer present after the report was regenerated (2026-12-22: 報告 2026-12-22 重產，原句已不在頁面（checker 已確認新文字與事實層一致）; was: Corrected (revised 2026-11-24; earlier version kept in the record)) | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for HALAVEN added as a quotation | Added a sourced section | [HALAVEN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00040614.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for HALAVEN added as a quotation | Added a sourced section | [HALAVEN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00041044.PDF) |
 
 <!-- review:end log -->
 

@@ -109,6 +109,32 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 Ketorolac tromethamine is marketed in Canada and has valid single-ingredient licences, including injectable products. Dosage forms are not recorded in the local data. Several trials used an intranasal form, and the availability of such a product in Canada cannot be confirmed from these data.
 
+<!-- review:begin ca-lsmpc-20261225-ketorolac_tromethamine-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for ACULAR (DIN 01968300), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> ACULAR® (ketorolac tromethamine ophthalmic solution 0.5% w/v) is indicated for:
+> • the prophylaxis and the relief of postoperative ocular inflammation in patients undergoing cataract extraction with or without implantation of an intraocular lens.
+
+Source: [ACULAR — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086101.PDF), section 1 INDICATIONS; DIN 01968300; product monograph date 2026-09-11; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-ketorolac_tromethamine-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-ketorolac_tromethamine-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for ACULAR (DIN 01968300), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> ACULAR® (solution ophtalmique de kétorolac trométhamine à 0,5 % p/v) est indiqué pour :
+> • la prévention et le soulagement de l’inflammation oculaire postopératoire chez les patients ayant subi une extraction de la cataracte suivie ou non de l’implantation d’un cristallin artificiel.
+
+Source: [ACULAR — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086411.PDF), section 1 INDICATIONS (French product monograph); DIN 01968300; product monograph date 2026-09-11; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-ketorolac_tromethamine-1 -->
+
 ## Safety Considerations
 
 Please refer to the package insert for safety information.
@@ -133,11 +159,13 @@ Please refer to the package insert for safety information.
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-21 | "Detailed mechanism of action data were not available for this report" replaced with a sourced mechanism-of-action statement | No longer present after the report was regenerated (2026-12-22: 報告 2026-12-22 重產，原句已不在頁面（checker 已確認新文字與事實層一致）; was: Statement that mechanism-of-action data were not available replaced with a sourced excerpt) | [DailyMed: Toronova Ii Suik (ketorolac tromethamine) prescribing information, Advanced Rx of Tennessee, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=49dd153c-10e8-505b-e063-6394a90a595f) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for ACULAR added as a quotation | Added a sourced section | [ACULAR — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086101.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for ACULAR added as a quotation | Added a sourced section | [ACULAR — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086411.PDF) |
 
 <!-- review:end log -->
 

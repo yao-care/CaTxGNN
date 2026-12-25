@@ -132,6 +132,42 @@ The data contain only part of the DINs for this ingredient; the list may be inco
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-atorvastatin-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for LIPITOR (DIN 02230714), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> LIPITOR (atorvastatin calcium) is indicated in adults as an adjunct to lifestyle changes, including diet for:
+> • the reduction of elevated total cholesterol (total-C), LDL-C, triglycerides (TG), apolipoprotein B (apo B), the Total-C/HDL-C ratio and for increasing HDL-C in hyperlipidemic and dyslipidemic conditions, including:
+> • Primary hypercholesterolemia (Type IIa);
+> • Combined (mixed) hyperlipidemia (Type IIb), including familial combined hyperlipidemia, regardless of whether cholesterol or triglycerides are the lipid abnormality of concern;
+> • Dysbetalipoproteinemia (Type III);
+> • Hypertriglyceridemia (Type IV);
+> • Familial hypercholesterolemia (homozygous and heterozygous). For homozygous familial hypercholesterolemia, LIPITOR should be used as an adjunct to treatments such as LDL apheresis, or as monotherapy if such treatments are not available.
+
+Source: [LIPITOR — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00081136.PDF), section 1 INDICATIONS; DIN 02230714; product monograph date 2025-07-22; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-atorvastatin-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-atorvastatin-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for LIPITOR (DIN 02230714), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> LIPITOR (atorvastatine calcique) est indiqué chez les adultes comme adjuvant aux changements du mode de vie, y compris l’adoption d’une diète, pour :
+> • réduire les taux trop élevés de CT, de C-LDL, de triglycérides, d’apolipoprotéine B (apo B) et le rapport cholestérol total (CT)/C-HDL de même que pour accroître le taux de C-HDL dans les cas d’hyperlipidémie et de dyslipidémie, y compris :
+> • l’hypercholestérolémie primitive (type IIa);
+> • l’hyperlipidémie combinée (ou mixte; type IIb), dont l’hyperlipidémie familiale combinée, indépendamment de la fraction lipidique en cause (cholestérol ou triglycérides);
+> • la dysbêtalipoprotéinémie (type III);
+> • l’hypertriglycéridémie (type IV); et
+> • l’hypercholestérolémie familiale (homozygote et hétérozygote). En présence d’hypercholestérolémie familiale homozygote, LIPITOR devrait être utilisé comme adjuvant à des traitements tels que l’aphérèse des LDL, ou en monothérapie si on ne peut avoir recours à ce type de traitement;
+
+Source: [LIPITOR — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00081419.PDF), section 1 INDICATIONS (French product monograph); DIN 02230714; product monograph date 2025-07-22; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-atorvastatin-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: The data compiled for this report list 100 recorded interactions.
@@ -165,6 +201,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Lipitor (atorvastatin calcium) prescribing information, Viatris Specialty LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a60cc18b-0631-4cf0-b021-9f52224ece65) |
 | 2026-12-01 | „Health Canada records show 20 valid licences for single-ingredient atorvastatin products,…“ → „The DINs in the table below are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for LIPITOR added as a quotation | Added a sourced section | [LIPITOR — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00081136.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for LIPITOR added as a quotation | Added a sourced section | [LIPITOR — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00081419.PDF) |
 
 <!-- review:end log -->
 

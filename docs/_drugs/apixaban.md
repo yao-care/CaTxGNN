@@ -115,6 +115,35 @@ The apixaban DINs in the table above are single-ingredient products, and the lis
 
 <!-- review:end ca-lic-20261201p-apixaban-1 -->
 
+<!-- review:begin ca-lsmpc-20261225-apixaban-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for TEVA-APIXABAN (DIN 02484994), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Teva-Apixaban is indicated for:
+> 
+>  the prevention of venous thromboembolic events (VTE) in adult patients who have undergone elective knee or hip replacement surgery.
+
+Source: [TEVA-APIXABAN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00081545.PDF), section 1 INDICATIONS; DIN 02484994; product monograph date 2025-08-19; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-apixaban-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-apixaban-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for TEVA-APIXABAN (DIN 02484994), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Teva-Apixaban est indiqué pour :
+> • la prévention de la thromboembolie veineuse (TEV) chez les adultes qui ont subi une arthroplastie non urgente de la hanche ou du genou;
+> • la prévention de l’accident vasculaire cérébral (AVC) et de l’embolie systémique chez les patients atteints de fibrillation auriculaire;
+> • le traitement de la thromboembolie veineuse (thrombose veineuse profonde \[TVP\] et embolie pulmonaire \[EP\]) et la prévention des récidives de TVP et d’EP.
+
+Source: [TEVA-APIXABAN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00081754.PDF), section 1 INDICATIONS (French product monograph); DIN 02484994; product monograph date 2025-08-19; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-apixaban-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 100 interactions were found in total. Major-level interactions include acetylsalicylic acid, cobicistat, deferasirox, ibritumomab tiuxetan, and tositumomab (including I-131). Moderate-level interactions include aprepitant, clarithromycin, clotrimazole, dexamethasone, miconazole, and others.
@@ -143,6 +172,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Eliquis (apixaban) prescribing information, Aphena Pharma Solutions - Tennessee, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=41a133ef-e461-48ad-8221-b735bdd0ec25) |
 | 2026-12-01 | „Twenty single-ingredient apixaban licences … (19 valid)“ → single-ingredient DINs in the table above, current status in the table | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for TEVA-APIXABAN added as a quotation | Added a sourced section | [TEVA-APIXABAN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00081545.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for TEVA-APIXABAN added as a quotation | Added a sourced section | [TEVA-APIXABAN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00081754.PDF) |
 
 <!-- review:end log -->
 

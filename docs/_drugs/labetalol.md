@@ -120,6 +120,32 @@ The table above lists each DIN with its current status in the DPD.
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-labetalol-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for TRANDATE (DIN 02106272), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> TRANDATE (labetalol hydrochloride tablets) is indicated for:
+> • the treatment of hypertension.
+
+Source: [TRANDATE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00082955.PDF), section 1 INDICATIONS; DIN 02106272; product monograph date 2025-12-29; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-labetalol-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-labetalol-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for TRANDATE (DIN 02106272), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> TRANDATE (comprimés de chlorhydrate de labétalol) est indiqué pour le traitement de:
+> • l’hypertension.
+
+Source: [TRANDATE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00082956.PDF), section 1 INDICATIONS (French product monograph); DIN 02106272; product monograph date 2025-12-29; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-labetalol-1 -->
+
 ## Safety Considerations
 
 - **Contraindications suggested by the knowledge graph** (not taken from the product label): these include liver failure, liver disease, hepatic encephalopathy, kidney disease, anuria, diabetes mellitus, diabetic ketoacidosis, atrioventricular block, pulmonary emphysema, bronchial disease, hypotensive disorder, pancreatitis, gout, systemic lupus erythematosus, and others.
@@ -156,6 +182,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-24 | Removed: "Eleven valid single-ingredient licences are listed in total"; revised 2026-11-24 to remove the DIN count and the reference to the earlier licence table | Corrected (revised 2026-11-24; earlier version kept in the record) | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Labetalol Hcl In Dextrose (labetalol hydrochloride) prescribing information, Hikma Pharmaceuticals USA Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=99a715a0-4579-410c-b102-7ef6fab8db55) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for TRANDATE added as a quotation | Added a sourced section | [TRANDATE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00082955.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for TRANDATE added as a quotation | Added a sourced section | [TRANDATE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00082956.PDF) |
 
 <!-- review:end log -->
 

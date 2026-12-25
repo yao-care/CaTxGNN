@@ -99,6 +99,33 @@ The DINs in the table above are single-ingredient products; the table shows the 
 
 <!-- review:end ca-lic-20261201s-raloxifene-1 -->
 
+<!-- review:begin ca-lsmpc-20261225-raloxifene-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for APO-RALOXIFENE (DIN 02279215), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> APO-RALOXIFENE (raloxifene hydrochloride) is indicated for the treatment and prevention of osteoporosis in postmenopausal women.
+> For either osteoporosis treatment or prevention, supplemental calcium and/or vitamin D should be added to the diet if daily intake is inadequate.
+
+Source: [APO-RALOXIFENE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00002184.PDF), section 1 INDICATIONS; DIN 02279215; product monograph date 2006-03-24; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-raloxifene-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-raloxifene-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for APO-RALOXIFENE (DIN 02279215), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> APO-RALOXIFENE (chlorhydrate de raloxifène) est indiqué dans :
+> • le traitement de l’ostéoporose chez les femmes ménopausées;
+> • la prévention de l’ostéoporose chez les femmes ménopausées.
+
+Source: [APO-RALOXIFENE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00019869.PDF), section 1 INDICATIONS (French product monograph); DIN 02279215; product monograph date 2006-03-24; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-raloxifene-1 -->
+
 ## Safety Considerations
 
 - **Contraindication-related conditions (from the knowledge graph, not label text)**: hypertensive disorder, hypertension, liver disease, gallbladder disease, atrial fibrillation, hypertriglyceridemia, thrombophlebitis, coronary artery disease, stroke disorder, cerebrovascular disorder, susceptibility to ischemic stroke, cerebral infarction, pulmonary embolism, retinal artery occlusion, thrombophilia, impaired renal function, transient ischemic attack, vertebrobasilar insufficiency, antiphospholipid syndrome. Many of these relate to thromboembolic and cardiovascular risk.
@@ -130,6 +157,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Evista (raloxifene hydrochloride) prescribing information, Eli Lilly and Company](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=fcaaa6dc-74e8-4fb8-800c-5574bf0f8de9) |
 | 2026-12-01 | „All three are valid single-ingredient authorizations.“ → „The DINs in the table above are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for APO-RALOXIFENE added as a quotation | Added a sourced section | [APO-RALOXIFENE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00002184.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for APO-RALOXIFENE added as a quotation | Added a sourced section | [APO-RALOXIFENE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00019869.PDF) |
 
 <!-- review:end log -->
 

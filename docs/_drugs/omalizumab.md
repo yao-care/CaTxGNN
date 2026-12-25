@@ -100,6 +100,32 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-omalizumab-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for XOLAIR (DIN 02260565), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Allergic Asthma
+> XOLAIR (omalizumab) is indicated for adult and pediatric patients (6 years of age and above) with moderate to severe persistent asthma who have a positive skin test or in vitro reactivity to a perennial aeroallergen and whose symptoms are inadequately controlled with inhaled corticosteroids.
+
+Source: [XOLAIR — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00080108.PDF), section 1 INDICATIONS; DIN 02260565; product monograph date 2025-02-04; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-omalizumab-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-omalizumab-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for XOLAIR (DIN 02260565), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Asthme allergique
+> XOLAIR (omalizumab) est indiqué chez les adultes et les enfants (de 6 ans et plus) atteints d’asthme persistant modéré à grave qui ont obtenu un résultat positif à un test cutané ou à une épreuve de réactivité in vitro après avoir été exposés à un pneumallergène apériodique, et dont les symptômes ne sont pas parfaitement maîtrisés au moyen d’une corticothérapie en inhalation.
+
+Source: [XOLAIR — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00080327.PDF), section 1 INDICATIONS (French product monograph); DIN 02260565; product monograph date 2025-02-04; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-omalizumab-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 8 interaction records were compiled.
@@ -119,6 +145,19 @@ The TxGNN score is very high, but no published study supports omalizumab in bron
 - Controlled clinical data in that population, with bronchitis as the primary condition.
 - Package insert warnings and contraindications from Health Canada, and the approved indication and dosage form for each licence.
 - A review of the interaction with omacetaxine mepesuccinate before any clinical use.
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for XOLAIR added as a quotation | Added a sourced section | [XOLAIR — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00080108.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for XOLAIR added as a quotation | Added a sourced section | [XOLAIR — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00080327.PDF) |
+
+<!-- review:end log -->
 
 ## Disclaimer
 

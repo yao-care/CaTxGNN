@@ -119,6 +119,34 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-insulin_glulisine-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for APIDRA (DIN 02279460), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> APIDRA \[insulin glulisine injection (rDNA origin)\] is a recombinant human insulin analogue indicated for:
+> - the treatment of adult patients with diabetes mellitus where treatment with insulin is required.
+> - the treatment of pediatric patients with type 1 diabetes mellitus who require a short acting insulin. There is insufficient clinical data on the use of APIDRA in children below the age of 6 years (see 7 WARNINGS AND PRECAUTIONS, Special Populations, Pediatrics).
+
+Source: [APIDRA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00063799.PDF), section 1 INDICATIONS; DIN 02279460; product monograph date 2021-12-01; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-insulin_glulisine-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-insulin_glulisine-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for APIDRA (DIN 02279460), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> APIDRA (insuline glulisine injectable \[ADN recombiné\]) est un analogue recombiné de l’insuline humaine indiqué pour :
+> - le traitement des adultes atteints de diabète devant prendre de l’insuline.
+> - le traitement des enfants atteints de diabète de type 1 qui doivent prendre une insuline à action rapide. Il n’existe pas de données cliniques suffisantes portant sur l’emploi d’APIDRA chez les enfants âgés de moins de 6 ans (voir la section 7 MISES EN GARDE ET PRÉCAUTIONS, Populations particulières, Enfants).
+
+Source: [APIDRA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00066182.PDF), section 1 INDICATIONS (French product monograph); DIN 02279460; product monograph date 2021-12-01; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-insulin_glulisine-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 100 interactions were identified in the interaction database. Most of those reviewed are of moderate severity, and a few are minor. Examples include:
@@ -152,11 +180,13 @@ Several completed Phase 3 trials and randomised studies, along with systematic r
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Apidra (insulin glulisine) prescribing information, sanofi-aventis U.S. LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e7af6a7a-8046-4fb4-9979-4ec4230b23aa) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for APIDRA added as a quotation | Added a sourced section | [APIDRA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00063799.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for APIDRA added as a quotation | Added a sourced section | [APIDRA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00066182.PDF) |
 
 <!-- review:end log -->
 

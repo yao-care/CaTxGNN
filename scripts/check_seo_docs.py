@@ -786,6 +786,12 @@ errors += _si_cov_errors()
 #     （drug_reviews.json action=mechanism，由 scripts/build_mechanism_reviews.py 產生），要嘛列在待查清單並寫明補不到的原因。
 from build_mechanism_reviews import gate_errors as _moa_errors  # noqa: E402
 errors += _moa_errors()
+# 24) 在地仿單區塊（2026-12-25）：公開頁要嘛有附出處的 Health Canada 產品專論第 1 節區塊
+#     （drug_reviews.json action=section、id ca-lsmpc-*＝英文版、ca-lsmpcfr-*＝法文版，由
+#     scripts/build_local_smpc_reviews.py 產生），要嘛列在待查清單並寫明原因（英文版、法文版各一份）；
+#     區塊內容要等於依紀錄的來源重算的結果，同一頁不得有兩個同名標題。
+from build_local_smpc_reviews import gate_errors as _lsmpc_errors  # noqa: E402
+errors += _lsmpc_errors()
 from rewrite_license_counts import check_errors as _count_errors  # noqa: E402
 errors += _count_errors()  # 22) 正文許可證張數＝程式改寫結果（2026-11-24）
 import importlib.util as _ilk  # noqa: E402

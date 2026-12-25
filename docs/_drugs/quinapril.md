@@ -132,6 +132,34 @@ The table above lists each DIN with its current status in the DPD. The licences 
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-quinapril-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for PMS-QUINAPRIL (DIN 02340569), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> pms-QUINAPRIL (quinapril tablets) is indicated for:
+> • Hypertension: treatment of essential hypertension. It is usually administered in association with other drugs, particularly thiazide diuretics.
+> • Congestive Heart Failure: treatment of congestive heart failure as adjunctive therapy when added to diuretics and/or digitalis glycosides.
+
+Source: [PMS-QUINAPRIL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00071767.PDF), section 1 INDICATIONS; DIN 02340569; product monograph date 2023-07-19; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-quinapril-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-quinapril-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for PMS-QUINAPRIL (DIN 02340569), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> pms-QUINAPRIL (comprimés de quinapril) est indiqué dans les cas suivants :
+> • Hypertension : pour le traitement de l’hypertension artérielle essentielle. Il est habituellement administré en association avec d’autres médicaments, en particulier des diurétiques thiazidiques.
+> • Insuffisance cardiaque congestive : pour le traitement de l’insuffisance cardiaque congestive à titre de traitement adjuvant aux diurétiques et/ou aux glucosides digitaliques.
+
+Source: [PMS-QUINAPRIL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00071855.PDF), section 1 INDICATIONS (French product monograph); DIN 02340569; product monograph date 2023-07-19; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-quinapril-1 -->
+
 ## Safety Considerations
 
 - **Contraindications suggested by the knowledge graph** (not taken from label text): kidney disease, angioedema (including hereditary, acquired and RAAS-blocker-induced forms), pancreatitis, liver disease, hepatic coma/encephalopathy, gallbladder disease, systemic lupus erythematosus, diabetes mellitus and diabetic ketoacidosis, potassium deficiency, hypotensive disorder, anuria, neutropenia/agranulocytosis, gout, hyperparathyroidism, and connective tissue, bone and cartilage diseases.
@@ -167,6 +195,8 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-11-24 | Removed: "single-ingredient"; revised 2026-11-24 to remove the DIN count and the reference to the earlier licence table | Corrected (revised 2026-11-24; earlier version kept in the record) | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: quinapril prescribing information, Proficient Rx LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f33dbbb1-1a4a-42b0-a5c5-3ac905823206) |
 | 2026-11-24 | Reworded: "The remainder include quinapril/hydrochlorothiazide products" | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for PMS-QUINAPRIL added as a quotation | Added a sourced section | [PMS-QUINAPRIL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00071767.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for PMS-QUINAPRIL added as a quotation | Added a sourced section | [PMS-QUINAPRIL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00071855.PDF) |
 
 <!-- review:end log -->
 

@@ -83,6 +83,30 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-chlorambucil-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for LEUKERAN (DIN 00004626), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> LEUKERAN® (chlorambucil) is indicated as monotherapy in the treatment of chronic lymphocytic leukemia. It is also indicated as monotherapy or in combination with other agents in non-Hodgkin’s lymphomas including follicular lymphoma, indolent lymphoma, MALT-lymphoma, mantle-cell lymphoma; Waldenström’s macroglobulinemia and Hodgkin's disease. It is not curative but produces remissions.
+
+Source: [LEUKERAN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00052423.PDF), section 1 INDICATIONS; DIN 00004626; product monograph date 2019-07-03; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-chlorambucil-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-chlorambucil-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for LEUKERAN (DIN 00004626), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> LEUKERANMD (chlorambucil) est indiqué en monothérapie dans le traitement de la leucémie lymphoïde chronique. Il est également indiqué en monothérapie ou en association avec d’autres agents dans le traitement de lymphomes non hodgkiniens, y compris le lymphome folliculaire, le lymphome indolent, le lymphome de MALT, le lymphome à cellule du manteau, et dans le traitement de la macroglobulinémie de Waldenström et de la maladie de Hodgkin. Bien qu’il ne guérisse pas, il produit néanmoins une rémission.
+
+Source: [LEUKERAN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00057088.PDF), section 1 INDICATIONS (French product monograph); DIN 00004626; product monograph date 2019-07-03; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-chlorambucil-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -121,11 +145,13 @@ The model score is very high, but no trial or study directly examines chlorambuc
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Leukeran (chlorambucil) prescribing information, Waylis Therapeutics LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=58a3c995-5ad6-465d-8437-5970c9088213) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for LEUKERAN added as a quotation | Added a sourced section | [LEUKERAN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00052423.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for LEUKERAN added as a quotation | Added a sourced section | [LEUKERAN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00057088.PDF) |
 
 <!-- review:end log -->
 

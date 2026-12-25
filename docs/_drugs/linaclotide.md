@@ -92,6 +92,36 @@ The DINs in the table above are single-ingredient products; the table shows the 
 
 <!-- review:end ca-lic-20261201s-linaclotide-1 -->
 
+<!-- review:begin ca-lsmpc-20261225-linaclotide-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for CONSTELLA (DIN 02417162), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> CONSTELLA (linaclotide capsules) is indicated for the treatment of:
+> • irritable bowel syndrome with constipation (IBS-C) in adults.
+> • chronic idiopathic constipation (CIC) in adults.
+> • functional constipation (FC) in pediatric patients 6 to 17 years of age.
+
+Source: [CONSTELLA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00077012.PDF), section 1 INDICATIONS; DIN 02417162; product monograph date 2024-09-05; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-linaclotide-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-linaclotide-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for CONSTELLA (DIN 02417162), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> CONSTELLA (capsules de linaclotide) est indiqué pour le traitement :
+> • du syndrome du côlon irritable avec constipation chez les adultes;
+> • de la constipation idiopathique chronique chez les adultes;
+> • de la constipation fonctionnelle chez les enfants âgés de 6 à 17 ans.
+
+Source: [CONSTELLA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00077223.PDF), section 1 INDICATIONS (French product monograph); DIN 02417162; product monograph date 2024-09-05; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-linaclotide-1 -->
+
 ## Safety Considerations
 
 **Drug Interactions**: The interaction screen found 56 interacting drugs in total. The 20 entries in the data compiled for this report are mostly minor. The moderate-level interactions are:
@@ -129,6 +159,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-20 | "Detailed mechanism-of-action data was not available in the data compiled for this report, so the reasoning above relies on general pharmacological knowledge" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-11-20; earlier version kept in the record) | [DailyMed: Linzess (linaclotide) prescribing information, A-S Medication Solutions](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2d09771d-69da-4c9d-92b6-74374ffa130f) |
 | 2026-12-01 | „All three authorizations are valid single-ingredient products.“ → „The DINs in the table above are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for CONSTELLA added as a quotation | Added a sourced section | [CONSTELLA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00077012.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for CONSTELLA added as a quotation | Added a sourced section | [CONSTELLA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00077223.PDF) |
 
 <!-- review:end log -->
 

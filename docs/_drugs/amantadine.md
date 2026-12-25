@@ -83,6 +83,30 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-amantadine-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for PDP-AMANTADINE HYDROCHLORIDE CAPSULES (DIN 01990403), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Antiparkinsonian Treatment pdp-AMANTADINE HYDROCHLORIDE is useful in the treatment of Parkinson's Syndrome and in the short-term management of drug-induced extrapyramidal symptoms.
+
+Source: [PDP-AMANTADINE HYDROCHLORIDE CAPSULES — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00066300.PDF), section 1 INDICATIONS; DIN 01990403; product monograph date 2022-06-13; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-amantadine-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-amantadine-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for PDP-AMANTADINE HYDROCHLORIDE CAPSULES (DIN 01990403), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Traitement antiparkinsonien pdp-AMANTADINE HYDROCHLORIDE est utilisé dans le traitement du syndrome de Parkinson et dans la prise en charge à court terme des symptômes extrapyramidaux induits par le médicament.
+
+Source: [PDP-AMANTADINE HYDROCHLORIDE CAPSULES — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00066839.PDF), section 1 INDICATIONS (French product monograph); DIN 01990403; product monograph date 2022-06-13; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-amantadine-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 93 interactions were recorded. The main ones listed include:
@@ -109,11 +133,13 @@ The prediction score is very high (0.9948), but no clinical trials or publicatio
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Gocovri (amantadine) prescribing information, Adamas Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=82ff865f-78f3-4c94-b6a9-727a54944b28) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for PDP-AMANTADINE HYDROCHLORIDE CAPSULES added as a quotation | Added a sourced section | [PDP-AMANTADINE HYDROCHLORIDE CAPSULES — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00066300.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for PDP-AMANTADINE HYDROCHLORIDE CAPSULES added as a quotation | Added a sourced section | [PDP-AMANTADINE HYDROCHLORIDE CAPSULES — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00066839.PDF) |
 
 <!-- review:end log -->
 

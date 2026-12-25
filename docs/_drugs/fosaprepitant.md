@@ -116,6 +116,34 @@ The DINs in the table above are single-ingredient products; the table shows the 
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-fosaprepitant-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for EMEND IV (DIN 02363356), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> EMEND® IV (fosaprepitant dimeglumine), in combination with a 5-HT3 antagonist class of antiemetics and dexamethasone, is indicated for the:
+> 1. prevention of acute and delayed nausea and vomiting due to highly emetogenic cancer chemotherapy.
+> 2. prevention of nausea and vomiting due to treatment with moderately emetogenic cancer chemotherapy.
+
+Source: [EMEND IV — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00047888.PDF), section 1 INDICATIONS; DIN 02363356; product monograph date 2018-10-17; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-fosaprepitant-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-fosaprepitant-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for EMEND IV (DIN 02363356), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> EMEND® IV (fosaprépitant diméglumine), en association avec un antiémétique de la classe des antagonistes des récepteurs 5-HT3 et la dexaméthasone, est indiqué :
+> 1. pour la prévention des nausées et des vomissements immédiats et différés induits par l’administration d’une chimiothérapie anticancéreuse hautement émétisante;
+> 2. pour la prévention des nausées et des vomissements induits par l’administration d’une chimiothérapie anticancéreuse modérément émétisante.
+
+Source: [EMEND IV — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00048087.PDF), section 1 INDICATIONS (French product monograph); DIN 02363356; product monograph date 2018-10-17; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-fosaprepitant-1 -->
+
 ## Safety Considerations
 
 - **Knowledge-graph contraindication signal**: The TxGNN knowledge graph (not label text) links fosaprepitant to a contraindication in **liver failure**.
@@ -155,6 +183,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Navitrux (fosaprepitant) prescribing information, AVYXA Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a41b7c3a-1376-43a7-b5b9-6ba2eba1e169) |
 | 2026-12-01 | „Both licenses are valid single-ingredient products. No cancelled licenses are recorded.“ → „The DINs in the table above are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for EMEND IV added as a quotation | Added a sourced section | [EMEND IV — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00047888.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for EMEND IV added as a quotation | Added a sourced section | [EMEND IV — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00048087.PDF) |
 
 <!-- review:end log -->
 

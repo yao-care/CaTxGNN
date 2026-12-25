@@ -97,6 +97,34 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-prednisone-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for WINPRED (DIN 00271373), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> WINPRED (prednisone tablets) is indicated for:
+> • Adrenocortical function abnormalities: Chronic primary adrenocortical insufficiency (Addison's disease) together with mineralocorticoid or sodium supplementation; secondary adrenocortical insufficiency; adrenogenital syndrome (congenital adrenal hyperplasia).
+> • Allergic Disorders: Drug-induced allergic reactions; adjunct treatment in anaphylactic or anaphylactoid reactions; adjunct treatment in angioedema; severe allergic, perennial or seasonal rhinitis; serum sickness.
+> • Collagen Disorders: Maintenance therapy in selected cases of acute rheumatic carditis;
+
+Source: [WINPRED — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00082812.PDF), section 1 INDICATIONS; DIN 00271373; product monograph date 2025-11-12; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-prednisone-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-prednisone-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for WINPRED (DIN 00271373), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Le traitement par WINPRED (Comprimés de prednisone) est indiqué pour :
+> • Anomalies de la fonction corticosurrénale : insuffisance corticosurrénale chronique primaire (maladie d’Addison) en association avec un minéralocorticoïde ou un supplément de sodium;
+
+Source: [WINPRED — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00082813.PDF), section 1 INDICATIONS (French product monograph); DIN 00271373; product monograph date 2025-11-12; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-prednisone-1 -->
+
 ## Safety Considerations
 
 - **Knowledge-graph contraindication signals** (not label text): hypertension, congestive heart failure, epilepsy, hyperglycaemia, measles, herpes simplex virus keratitis, urea-cycle disorders (carbamoyl phosphate synthetase I deficiency, hyperargininemia, citrullinemia), and a range of pituitary hormone deficiency and hypogonadotropic hypogonadism conditions.
@@ -135,11 +163,13 @@ Alopecia areata is the strongest of the ten predictions. It has a plausible immu
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Prednisone Delayed Release (prednisone) prescribing information, Dr. Reddys Laboratories Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=01bdc479-1f1f-af94-837c-12e7e861321a) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for WINPRED added as a quotation | Added a sourced section | [WINPRED — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00082812.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for WINPRED added as a quotation | Added a sourced section | [WINPRED — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00082813.PDF) |
 
 <!-- review:end log -->
 

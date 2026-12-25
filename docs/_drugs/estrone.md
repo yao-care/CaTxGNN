@@ -98,6 +98,32 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-estrone-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for ESTRAGYN VAGINAL CREAM (DIN 00727369), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Estragyn Vaginal Cream is indicated for the treatment of the symptoms of vulvovaginal atrophy due to estrogen deficiency.
+> Estragyn Vaginal Cream should be prescribed with an appropriate dosage of a progestin for women with intact uteri to prevent endometrial hyperplasia/carcinoma.
+
+Source: [ESTRAGYN VAGINAL CREAM — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00036132.PDF), section 1 INDICATIONS; DIN 00727369; product monograph date 2016-08-17; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-estrone-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-estrone-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for ESTRAGYN VAGINAL CREAM (DIN 00727369), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> La crème vaginale Estragyn est indiquée pour le traitement des symptômes de l'atrophie vulvo-vaginale due à une carence en œstrogènes.
+> La crème vaginale Estragyn doit être prescrite avec une dose appropriée de progestatifs, chez les femmes dont l’utérus est intact, afin de prévenir l’hyperplasie et le carcinome de l’endomètre.
+
+Source: [ESTRAGYN VAGINAL CREAM — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00085884.PDF), section 1 INDICATIONS (French product monograph); DIN 00727369; product monograph date 2016-08-17; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-estrone-1 -->
+
 ## Safety Considerations
 
 - **Contraindications (from the knowledge graph, not label text):** The knowledge graph links estrone with a wide range of conditions, including:
@@ -134,11 +160,13 @@ The prediction rests on a model score alone (Evidence Level L5). There are no cl
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1405 (estrone): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1405) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for ESTRAGYN VAGINAL CREAM added as a quotation | Added a sourced section | [ESTRAGYN VAGINAL CREAM — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00036132.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for ESTRAGYN VAGINAL CREAM added as a quotation | Added a sourced section | [ESTRAGYN VAGINAL CREAM — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00085884.PDF) |
 
 <!-- review:end log -->
 

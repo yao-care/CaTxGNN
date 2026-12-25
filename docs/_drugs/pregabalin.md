@@ -145,6 +145,38 @@ The data contain only part of the DINs for this ingredient; the list may be inco
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-pregabalin-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for LYRICA (DIN 02268418), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Adults
+> LYRICA (pregabalin capsules) is indicated for the management of neuropathic pain associated with:
+> • Diabetic peripheral neuropathy;
+> • Postherpetic neuralgia;
+> • Spinal cord injury
+
+Source: [LYRICA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00087119.PDF), section 1 INDICATIONS; DIN 02268418; product monograph date 2026-12-21; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-pregabalin-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-pregabalin-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for TEVA-PREGABALIN (DIN 02361175), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Adultes
+> Teva-Pregabalin (capsules de prégabaline) est indiqué pour le traitement de la douleur neuropathique associée :
+> • à la neuropathie diabétique périphérique ;
+> • aux névralgies postzostériennes ;
+> • aux lésions de la moelle épinière.
+
+Source: [TEVA-PREGABALIN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00080330.PDF), section 1 INDICATIONS (French product monograph); DIN 02361175; product monograph date 2025-04-04; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-pregabalin-1 -->
+
 ## Safety Considerations
 
 - **Knowledge-graph contraindication signals** (from the TxGNN knowledge graph, not label text): thrombocytopenia, angioedema (including hereditary and ACE/RAAS-blocker-induced forms), myopathy and rhabdomyolysis, impaired renal function, atrioventricular block, and some psychiatric entries (anxiety, neurotic and dysthymic disorders).
@@ -188,6 +220,8 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-10-31 | Removed: "The only Phase 3 migraine trial was withdrawn, and the supporting clinical evidence is mostly small pediatric trials, so the provisional L1 " | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 | 2026-11-19 | "Detailed mechanism-of-action data is not currently available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Lyrica Cr (pregabalin) prescribing information, Viatris Specialty LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f280bbd8-2af2-444a-bd96-e409337ca6dd) |
 | 2026-12-01 | „Twenty single-ingredient licences are currently valid.“ → „The DINs in the table below are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for LYRICA added as a quotation | Added a sourced section | [LYRICA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00087119.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for TEVA-PREGABALIN added as a quotation | Added a sourced section | [TEVA-PREGABALIN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00080330.PDF) |
 
 <!-- review:end log -->
 

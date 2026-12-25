@@ -87,6 +87,32 @@ The table above lists each DIN with its current status in the DPD.
 
 <!-- review:end ca-lic-20261201s-adapalene-1 -->
 
+<!-- review:begin ca-lsmpc-20261225-adapalene-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for DIFFERIN (DIN 02148749), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> DIFFERIN (adapalene) topical cream, gel and lotion, and DIFFERIN XP ( adapalene) topical gel are indicated for:
+>  Treatment of acne vulgaris in patients 12 years of age and older.
+
+Source: [DIFFERIN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00063048.PDF), section 1 INDICATIONS; DIN 02148749; product monograph date 2021-09-28; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-adapalene-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-adapalene-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for DIFFERIN (DIN 02148749), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> La crème, le gel et la lotion topiques DIFFERIN (adapalène) et le gel topique DIFFERIN XP (adapalène) sont indiqués pour :
+> • le traitement de l’acné vulgaire chez les patients âgés de 12 ans et plus.
+
+Source: [DIFFERIN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00063234.PDF), section 1 INDICATIONS (French product monograph); DIN 02148749; product monograph date 2021-09-28; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-adapalene-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 58 potential interactions were identified in the interaction database, all with an unspecified severity level. Examples include doxycycline, minocycline, tetracycline, metronidazole, prednisone, triamcinolone, budesonide, ibuprofen and fluconazole.
@@ -116,6 +142,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data for adapalene are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Differin (adapalene) prescribing information, Galderma Laboratories, L.P.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a0031324-92a6-4c11-90e2-c2818f7278ec) |
 | 2026-12-01 | „Ten valid licences are on record.“ → „The table above lists each DIN with its current status in the DPD.“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for DIFFERIN added as a quotation | Added a sourced section | [DIFFERIN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00063048.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for DIFFERIN added as a quotation | Added a sourced section | [DIFFERIN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00063234.PDF) |
 
 <!-- review:end log -->
 

@@ -126,6 +126,36 @@ The data contain only part of the DINs for this ingredient; the list may be inco
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-rivaroxaban-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for XARELTO (DIN 02316986), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> XARELTO® (rivaroxaban) film-coated tablet (10 mg, 15 mg, 20 mg) is indicated for the:
+> • prevention of venous thromboembolic events (VTE) in patients who have undergone elective total hip replacement (THR) or total knee replacement (TKR) surgery.
+> • treatment of venous thromboembolic events (deep vein thrombosis \[DVT\], pulmonary embolism \[PE\]) and prevention of recurrent DVT and PE.
+> • prevention of stroke and systemic embolism in patients with atrial fibrillation, in whom anticoagulation is appropriate.
+
+Source: [XARELTO — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00082020.PDF), section 1 INDICATIONS; DIN 02316986; product monograph date 2025-09-23; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-rivaroxaban-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-rivaroxaban-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for XARELTO (DIN 02316986), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Le comprimé pelliculé XARELTO® (rivaroxaban à 10 mg, 15 mg et 20 mg) est indiqué pour :
+> • la prévention de la thromboembolie veineuse (TEV) chez les patients qui ont subi une arthroplastie totale élective de la hanche (ATH) ou du genou (ATG)
+> • le traitement de la thromboembolie veineuse (thrombose veineuse profonde \[TVP\], embolie pulmonaire \[EP\]) et la prévention de la TVP et de l’EP récurrentes
+> • la prévention de l’accident vasculaire cérébral (AVC) et de l’embolie systémique chez les patients qui présentent une fibrillation auriculaire à qui un traitement anticoagulant convient.
+
+Source: [XARELTO — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00082021.PDF), section 1 INDICATIONS (French product monograph); DIN 02316986; product monograph date 2025-09-23; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-rivaroxaban-1 -->
+
 ## Safety Considerations
 
 - **Disease associations flagged in the knowledge graph** (taken from drug-disease contraindication links in the TxGNN knowledge graph, not from label text): liver failure, kidney disease, pyoureter, liver disease, gallbladder disease, and blood coagulation disease.
@@ -169,6 +199,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Xarelto (rivaroxaban) prescribing information, Janssen Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=10db92f9-2300-4a80-836b-673e1ae91610) |
 | 2026-12-01 | „Rivaroxaban has 20 valid single-ingredient authorizations in Canada.“ → „The DINs in the table below are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for XARELTO added as a quotation | Added a sourced section | [XARELTO — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00082020.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for XARELTO added as a quotation | Added a sourced section | [XARELTO — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00082021.PDF) |
 
 <!-- review:end log -->
 

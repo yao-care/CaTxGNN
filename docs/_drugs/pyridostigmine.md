@@ -108,6 +108,30 @@ The DINs in the table above are single-ingredient products; the table shows the 
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-pyridostigmine-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for MESTINON-SR (DIN 00869953), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> MESTINON and MESTINON-SR are indicated for the symptomatic treatment of myasthenia gravis. In acute myasthenic crises where difficulty in breathing and swallowing is present, the parenteral form should be used. The patient can be transferred to the oral form as soon as it can be tolerated.
+
+Source: [MESTINON-SR — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00052033.PDF), section 1 INDICATIONS; DIN 00869953; product monograph date 2019-07-03; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-pyridostigmine-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-pyridostigmine-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for MESTINON-SR (DIN 00869953), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> MESTINONMD et MESTINONMD-SR sont indiqués pour le traitement symptomatique de la myasthénie grave. Lors des crises aiguës de myasthénie où le patient a de la difficulté à respirer et à avaler, il faut utiliser la forme parentérale. Le patient peut ensuite prendre la forme dès qu'il est capable de la tolérer.
+
+Source: [MESTINON-SR — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00052034.PDF), section 1 INDICATIONS (French product monograph); DIN 00869953; product monograph date 2019-07-03; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-pyridostigmine-1 -->
+
 ## Safety Considerations
 
 - **Contraindication-related diseases (from the knowledge graph, not label text)**: kidney disease, pyoureter, asthma (including intrinsic and allergic asthma) and urinary tract obstruction.
@@ -144,6 +168,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Pryidostigmine Bromide (pyridostigmine bromide) prescribing information, Rising Pharma Holdings, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=beda905e-005a-439d-ac74-92db4e269780) |
 | 2026-12-01 | „All four are valid single-ingredient products.“ → „The DINs in the table above are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for MESTINON-SR added as a quotation | Added a sourced section | [MESTINON-SR — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00052033.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for MESTINON-SR added as a quotation | Added a sourced section | [MESTINON-SR — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00052034.PDF) |
 
 <!-- review:end log -->
 

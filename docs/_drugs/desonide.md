@@ -81,6 +81,38 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-desonide-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for PDP-DESONIDE (DIN 02229315), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> pdp-DESONIDE (desonide) 0.05% topical preparations are intended for use in the management of acute or chronic dermatoses. They have been demonstrated to have anti-inflammatory activity when used topically in:
+>  Atopic Dermatitis
+
+Source: [PDP-DESONIDE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00060564.PDF), section 1 INDICATIONS; DIN 02229315; product monograph date 2021-03-26; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-desonide-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-desonide-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for PDP-DESONIDE (DIN 02229315), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Les préparations topiques pdp-DESONIDE (désonide) 0,05% sont destinées à être utilisées dans le traitement des dermatoses aiguës ou chroniques. Il a été démontré qu'ils ont une activité anti- inflammatoire lorsqu'ils sont utilisés par voie topique dans:
+> • La dermatite atopique
+> • Dermatite de contact (y compris Poison Ivy et Venenata)
+> • Psoriasis
+> • Eczéma (y compris l'eczéma nummulaire)
+> • Neurodermatite
+> • Dermatite séborrhéique
+> • Lichen Simplex Chronicus (Lichen Planus)
+
+Source: [PDP-DESONIDE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00061581.PDF), section 1 INDICATIONS (French product monograph); DIN 02229315; product monograph date 2021-03-26; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-desonide-1 -->
+
 ## Safety Considerations
 
 Please refer to the package insert for safety information.
@@ -102,11 +134,13 @@ No clinical trials or publications support this prediction, the mechanism of act
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-01 | "Detailed mechanism of action data is not currently available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-12-01; earlier version kept in the record) | [ChEMBL CHEMBL1201109 (desonide): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201109) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for PDP-DESONIDE added as a quotation | Added a sourced section | [PDP-DESONIDE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00060564.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for PDP-DESONIDE added as a quotation | Added a sourced section | [PDP-DESONIDE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00061581.PDF) |
 
 <!-- review:end log -->
 

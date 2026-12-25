@@ -108,6 +108,40 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-zanubrutinib-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for BRUKINSA (DIN 02512963), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> BRUKINSA (zanubrutinib) is indicated:
+> • for the treatment of adult patients with Waldenström’s macroglobulinemia (WM).
+> • for the treatment of adult patients with mantle cell lymphoma (MCL) who have received at least one prior therapy.
+> • for the treatment of adult patients with marginal zone lymphoma (MZL) who have received at least one prior anti-CD20-based therapy.
+> • for the treatment of adult patients with chronic lymphocytic leukemia (CLL).
+> • in combination with obinutuzumab for the treatment of adult patients with relapsed or refractory grade 1, 2 or 3a follicular lymphoma (FL) who have received at least 2 prior systemic therapies.
+
+Source: [BRUKINSA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00084559.PDF), section 1 INDICATIONS; DIN 02512963; product monograph date 2026-05-01; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-zanubrutinib-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-zanubrutinib-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for BRUKINSA (DIN 02512963), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> BRUKINSA (zanubrutinib) est indiqué :
+> • pour le traitement de patients adultes atteints de la macroglobulinémie de Waldenström (MW).
+> • pour le traitement de patients adultes atteints du lymphome à cellules du manteau (LCM) ayant reçu au moins un traitement antérieur.
+> • pour le traitement de patients adultes atteints du lymphome de la zone marginale (LZM) ayant reçu au moins un traitement antérieur à base d’anti-CD20.
+> • pour le traitement de patients adultes atteints de leucémie lymphoïde chronique (LLC).
+> • en association avec l’obinutuzumab pour le traitement de patients adultes atteints d'un lymphome folliculaire (LF) récidivant ou réfractaire de grade 1, 2 ou 3a ayant reçu au moins 2 traitements systémiques antérieurs.
+
+Source: [BRUKINSA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00084834.PDF), section 1 INDICATIONS (French product monograph); DIN 02512963; product monograph date 2026-05-01; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-zanubrutinib-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -147,11 +181,13 @@ The prediction rests mainly on the model score. The only linked trial is a Phase
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Brukinsa (zanubrutinib) prescribing information, BeOne Medicines USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3e08fe23-d70e-424c-bc51-1222e320f902) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for BRUKINSA added as a quotation | Added a sourced section | [BRUKINSA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00084559.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for BRUKINSA added as a quotation | Added a sourced section | [BRUKINSA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00084834.PDF) |
 
 <!-- review:end log -->
 

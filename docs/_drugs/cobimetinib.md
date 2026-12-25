@@ -93,6 +93,32 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-cobimetinib-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for COTELLIC (DIN 02452340), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> COTELLIC® (cobimetinib) is indicated for use in combination with vemurafenib for the treatment of patients with unresectable or metastatic melanoma with a BRAF V600 mutation.
+> Prior to initiation of treatment with COTELLIC in combination with vemurafenib, patients must have BRAF V600 mutation-positive melanoma tumour status confirmed by a validated test.
+
+Source: [COTELLIC — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00070061.PDF), section 1 INDICATIONS; DIN 02452340; product monograph date 2023-03-24; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-cobimetinib-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-cobimetinib-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for COTELLIC (DIN 02452340), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> COTELLIC® (cobimétinib) est indiqué, en association avec le vémurafénib, dans le traitement des patients atteints d’un mélanome métastatique ou non résécable, à mutation BRAF V600.
+> Avant l’administration du traitement par COTELLIC en association avec le vémurafénib, la présence d’un mélanome à mutation BRAF V600 doit être confirmée par un test validé.
+
+Source: [COTELLIC — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00070269.PDF), section 1 INDICATIONS (French product monograph); DIN 02452340; product monograph date 2023-03-24; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-cobimetinib-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -134,11 +160,13 @@ The prediction rests only on the model score, with no clinical trials or publica
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Cotellic (cobimetinib) prescribing information, Genentech, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c387579e-cee0-4334-bd1e-73f93ac1bde6) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for COTELLIC added as a quotation | Added a sourced section | [COTELLIC — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00070061.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for COTELLIC added as a quotation | Added a sourced section | [COTELLIC — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00070269.PDF) |
 
 <!-- review:end log -->
 

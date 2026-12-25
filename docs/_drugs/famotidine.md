@@ -140,6 +140,35 @@ The table above lists each DIN with its current status in the DPD.
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-famotidine-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for TEVA-FAMOTIDINE (DIN 02022133), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> TEVA-FAMOTIDINE is indicated in the treatment of the following conditions where a
+> controlled reduction of gastric secretion is required:
+> 1. Treatment of acute duodenal ulcer;
+> 2. Prophylactic use in duodenal ulcer;
+> 3. Treatment of acute benign gastric ulcer;
+> 4. Treatment of pathological hypersecretory conditions (e.g., Zollinger-Ellison
+
+Source: [TEVA-FAMOTIDINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00062204.PDF), section 1 INDICATIONS; DIN 02022133; product monograph date 2021-07-20; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-famotidine-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-famotidine-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for TEVA-FAMOTIDINE (DIN 02022133), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> TEVA-FAMOTIDINE (famotidine) est indiqué pour le traitement des affections
+
+Source: [TEVA-FAMOTIDINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00062263.PDF), section 1 INDICATIONS (French product monograph); DIN 02022133; product monograph date 2021-07-20; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-famotidine-1 -->
+
 ## Safety Considerations
 
 - **Contraindication-related conditions (from the knowledge graph, not label text)**: kidney disease, impaired renal function, liver disease, gallbladder disease, nephrolithiasis, hypercalcemia, hyperparathyroidism, sarcoidosis, constipation, diarrheal disease, and gastric cancer or neoplasm. These links come from a drug-disease network and should be checked against the official label.
@@ -172,6 +201,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-24 | Removed: "single-ingredient"; revised 2026-11-24 to remove the DIN count and the reference to the earlier licence table | Corrected (revised 2026-11-24; earlier version kept in the record) | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Pepcid (famotidine) prescribing information, Bausch Health US LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a06502d9-7903-4f37-833e-e5763d502def) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for TEVA-FAMOTIDINE added as a quotation | Added a sourced section | [TEVA-FAMOTIDINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00062204.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for TEVA-FAMOTIDINE added as a quotation | Added a sourced section | [TEVA-FAMOTIDINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00062263.PDF) |
 
 <!-- review:end log -->
 

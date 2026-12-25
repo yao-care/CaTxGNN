@@ -116,6 +116,34 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-teriparatide-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for TEVA-TERIPARATIDE INJECTION (DIN 02486423), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> TEVA-TERIPARATIDE INJECTION is indicated:
+> • For the treatment of postmenopausal women with severe osteoporosis who are at high risk of fracture or who have failed or are intolerant to previous osteoporosis therapy.
+> • To increase bone mass in men with primary or hypogonadal severe osteoporosis who have failed or are intolerant to previous osteoporosis therapy. The effects of teriparatide on risk for fracture in men have not been demonstrated.
+> • For the treatment of osteoporosis associated with sustained systemic glucocorticoid therapy in men and women who are at increased risk for fracture.
+
+Source: [TEVA-TERIPARATIDE INJECTION — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00070471.PDF), section 1 INDICATIONS; DIN 02486423; product monograph date 2023-04-17; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-teriparatide-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-teriparatide-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for TEVA-TERIPARATIDE INJECTION (DIN 02486423), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> TEVA-TERIPARATIDE INJECTABLE est indiqué pour :
+>  traiter l’ostéoporose grave chez les femmes ménopausées chez qui le risque de fracture est élevé ou chez qui un autre traitement contre l’ostéoporose a échoué ou n’a pas été toléré;
+
+Source: [TEVA-TERIPARATIDE INJECTION — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00070623.PDF), section 1 INDICATIONS (French product monograph); DIN 02486423; product monograph date 2023-04-17; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-teriparatide-1 -->
+
 ## Safety Considerations
 
 **Contraindications suggested by the knowledge graph** (these are model-derived associations, not label text): hypercalcemia, hyperparathyroidism, nephrocalcinosis, urolithiasis, phosphorus metabolism disease, bone osteosarcoma, bone Paget disease, juvenile Paget disease, osteomalacia, rickets, renal osteodystrophy, osteitis fibrosa and hypotensive disorder.
@@ -157,6 +185,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-05 | Removed: "All four licences are valid single-ingredient products" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Bonsity (teriparatide) prescribing information, Alvogen Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2d0c89a2-3849-adf6-007d-aeca21cf417c) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for TEVA-TERIPARATIDE INJECTION added as a quotation | Added a sourced section | [TEVA-TERIPARATIDE INJECTION — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00070471.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for TEVA-TERIPARATIDE INJECTION added as a quotation | Added a sourced section | [TEVA-TERIPARATIDE INJECTION — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00070623.PDF) |
 
 <!-- review:end log -->
 

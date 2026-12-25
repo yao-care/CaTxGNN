@@ -108,6 +108,32 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-amikacin-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for AMIKACIN SULFATE INJECTION USP (DIN 02242971), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Amikacin Sulfate Injection USP is indicated in the short-term treatment of serious infections due to susceptible strains of Pseudomonas species, Escherichia coli, Proteus species, Klebsiella - Enterobacter - Serratia species, Providencia species, Salmonella species, Citrobacter species and Staphylococcus aureus.
+> Clinical effectiveness has been shown in bacteremia, septicemia (including neonatal sepsis), osteomyelitis, septic arthritis; respiratory tract, urinary tract, intra-abdominal (including peritonitis) infections and soft tissue abscesses.
+
+Source: [AMIKACIN SULFATE INJECTION USP — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00085205.PDF), section 1 INDICATIONS; DIN 02242971; product monograph date 2026-06-26; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-amikacin-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-amikacin-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for AMIKACIN SULFATE INJECTION USP (DIN 02242971), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Le Sulfate d’Amikacine injection USP est indiqué dans le traitement de courte durée des infections graves dues aux souches sensibles Escherichia coli, des espèces Pseudomonas, Proteus, Klebsiella – Enterobacter – Serratia, Providencia, Salmonella et Citrobacter, ainsi qu'à Staphylococcus aureus.
+> L’efficacité clinique a été démontrée dans les cas de bactériémie, de septicémie (incluant la septicémie néonatale), d'ostéomyélite, d'arthrite septique, d'infections des voies respiratoires et des voies urinaires, d'infections intra-abdominales (incluant la péritonite) et d'abcès des tissus mous.
+
+Source: [AMIKACIN SULFATE INJECTION USP — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00085290.PDF), section 1 INDICATIONS (French product monograph); DIN 02242971; product monograph date 2026-06-26; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-amikacin-1 -->
+
 ## Safety Considerations
 
 - **Contraindication signals (from knowledge-graph drug-disease links, not label text)**: kidney disease, pyoureter, hypercalcemia, nephrocalcinosis, phosphorus metabolism disease, central nervous system vertigo, myasthenia gravis (including adult-onset), neuromuscular junction disease, parkinsonian disorders and Parkinson disease.
@@ -136,11 +162,13 @@ The TxGNN score is high, but there are no clinical trials, and the literature is
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: amikacin sulfate prescribing information, Sagent Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f260ff2a-76a0-4672-9516-91c344b67890) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for AMIKACIN SULFATE INJECTION USP added as a quotation | Added a sourced section | [AMIKACIN SULFATE INJECTION USP — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00085205.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for AMIKACIN SULFATE INJECTION USP added as a quotation | Added a sourced section | [AMIKACIN SULFATE INJECTION USP — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00085290.PDF) |
 
 <!-- review:end log -->
 

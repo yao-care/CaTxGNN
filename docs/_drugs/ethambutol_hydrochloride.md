@@ -97,6 +97,32 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-ethambutol_hydrochloride-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for ETIBI (DIN 00247960), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> ETIBI (ethambutol) is indicated in combination with other antituberculosis medications for:
+> • Treatment of all forms of tuberculosis, including tuberculous meningitis, caused by Mycobacterium tuberculosis.
+
+Source: [ETIBI — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00082029.PDF), section 1 INDICATIONS; DIN 00247960; product monograph date 2025-09-26; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-ethambutol_hydrochloride-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-ethambutol_hydrochloride-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for ETIBI (DIN 00247960), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> ETIBI (éthambutol) est indiqué en association avec d'autres médicaments antituberculeux pour :
+> • Le traitement de toutes les formes de tuberculose, y compris la méningite tuberculeuse, causées par Mycobacterium tuberculosis.
+
+Source: [ETIBI — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00082030.PDF), section 1 INDICATIONS (French product monograph); DIN 00247960; product monograph date 2025-09-26; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-ethambutol_hydrochloride-1 -->
+
 ## Safety Considerations
 
 Please refer to the package insert for safety information.
@@ -114,6 +140,20 @@ No clinical trial or publication directly studies ethambutol in epiglottitis. Th
 - Direct clinical or microbiological evidence that ethambutol is effective in epiglottitis, rather than in tuberculosis of the larynx
 - Review of the Health Canada package insert for warnings and contraindications, which are not yet available
 - Detailed mechanism-of-action data with an assessment of whether the mechanism applies to the pathogens that cause epiglottitis
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for ETIBI added as a quotation | Added a sourced section | [ETIBI — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00082029.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for ETIBI added as a quotation | Added a sourced section | [ETIBI — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00082030.PDF) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

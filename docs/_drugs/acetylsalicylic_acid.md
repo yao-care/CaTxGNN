@@ -109,6 +109,31 @@ The data contain only part of the DINs for this ingredient; the list may be inco
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-acetylsalicylic_acid-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for ASAPHEN (DIN 02009013), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Acetylsalicylic acid (ASA) is indicated for fever and the relief of mild to moderate pain of a variety of conditions such as, ache and pains, cold and flu, headache, arthritis or rheumatism, migraine, menstrual cramps, following dental work or intervention, toothache, muscle sprains and strains.
+> ASAPHEN® 80 mg chewable is indicated for relief of mild to moderate pain and fever.
+
+Source: [ASAPHEN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00053978.PDF), section 1 INDICATIONS; DIN 02009013; product monograph date 2019-10-16; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-acetylsalicylic_acid-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-acetylsalicylic_acid-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for ASAPHEN (DIN 02009013), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> L’acide acétylsalicylique (AAS) est indiqué pour la fièvre et le soulagement des douleurs d’intensité faible à modérée dans diverses conditions relatives telles que des douleurs musculaires,
+
+Source: [ASAPHEN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00053979.PDF), section 1 INDICATIONS (French product monograph); DIN 02009013; product monograph date 2019-10-16; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-acetylsalicylic_acid-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 100 interactions were found in the interaction screening. Examples rated **Major** include acalabrutinib, acetazolamide, ketorolac, trastuzumab emtansine, ibuprofen and fondaparinux. Examples rated Moderate include abciximab, nifedipine, hydrocortisone, ethanol, alendronic acid and fluvoxamine. These mostly reflect additive bleeding or gastrointestinal risk.
@@ -138,6 +163,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Aspirin And Extended - Release Dipyridamole Capsules, 25 Mg / 200 Mg (aspirin and extended - release dipyridamole) prescribing information, Major Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a6e652e1-b2e4-47ba-bed2-c5e902f8b8f1) |
 | 2026-12-01 | „Health Canada records list 20 valid single-ingredient licences for aspirin products, and …“ → „The aspirin DINs in the table below are single-ingredient products, and the records may b…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for ASAPHEN added as a quotation | Added a sourced section | [ASAPHEN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00053978.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for ASAPHEN added as a quotation | Added a sourced section | [ASAPHEN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00053979.PDF) |
 
 <!-- review:end log -->
 

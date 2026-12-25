@@ -86,6 +86,30 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-pilocarpine-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for ISOPTO CARPINE (DIN 00000868), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> ISOPTO® CARPINE (Pilocarpine hydrochloride ophthalmic solution, USP) is indicated for the reduction of intraocular pressure.
+
+Source: [ISOPTO CARPINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00072411.PDF), section 1 INDICATIONS; DIN 00000868; product monograph date 2023-05-30; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-pilocarpine-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-pilocarpine-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for ISOPTO CARPINE (DIN 00000868), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> ISOPTOMD CARPINE (solution ophtalmique de chlorhydrate de pilocarpine, USP) est indiqué pour la réduction de la pression intraoculaire.
+
+Source: [ISOPTO CARPINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00072412.PDF), section 1 INDICATIONS (French product monograph); DIN 00000868; product monograph date 2023-05-30; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-pilocarpine-1 -->
+
 ## Safety Considerations
 
 - **Disease-related cautions (from knowledge-graph contraindication links, not label text)**:
@@ -98,6 +122,19 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 Please refer to the package insert for official warnings and contraindications.
 
 ---
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for ISOPTO CARPINE added as a quotation | Added a sourced section | [ISOPTO CARPINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00072411.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for ISOPTO CARPINE added as a quotation | Added a sourced section | [ISOPTO CARPINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00072412.PDF) |
+
+<!-- review:end log -->
 
 ## Disclaimer
 

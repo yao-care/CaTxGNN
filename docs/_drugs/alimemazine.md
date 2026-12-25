@@ -86,6 +86,32 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-alimemazine-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for PANECTYL (DIN 01926292), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Pruritus regardless of site or etiology such as may occur in : neurodermatitis, eczema, urticaria, pruritus ani, pruritus vulvae, drug eruption, dermatitis herpetiformis, insect bites, contact dermatitis; pruritus due to non-dermatological conditions : chicken pox, measles, Hodgkin’s disease, obstructive jaundice, diabetes, zona.
+> Cough of various etiologies such as may occur in : acute or chronic conditions of the upper respiratory tract, persistent cough, bronchial irritation, whooping cough, asthma-like dyspnea, asthma, hay fever.
+
+Source: [PANECTYL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00067895.PDF), section 1 INDICATIONS; DIN 01926292; product monograph date 2022-10-17; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-alimemazine-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-alimemazine-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for PANECTYL (DIN 01926292), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Prurit quel qu'en soit le siège ou l'étiologie comme : névrodermite, eczéma, urticaire, prurit anal, prurit vulvaire, éruption médicamenteuse, dermatite herpétiforme, piqûres d’insectes, dermatite de contact, prurit non causé par un problème dermatologique : varicelle, rougeole, maladie de Hodgkin, ictère obstructif, diabète, zona.
+> Toux d'origines diverses comme : affection aiguë ou chronique des voies respiratoires supérieures, toux persistante, irritation des bronches, coqueluche, dyspnée de type asthmatique, asthme, rhume des foins.
+
+Source: [PANECTYL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00067896.PDF), section 1 INDICATIONS (French product monograph); DIN 01926292; product monograph date 2022-10-17; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-alimemazine-1 -->
+
 ## Safety Considerations
 
 - **Contraindication-related conditions (not from label text):** The compiled data flag possible concerns in conditions including long QT syndrome, torsades de pointes, orthostatic hypotension, epilepsy, liver disease, neutropenia, agranulocytosis, leukopenia, thrombocytopenia, benign prostatic hyperplasia, hyperglycemia, and myocardial infarction. These should be checked against the official label.
@@ -115,6 +141,8 @@ Below is the review log for this page: statements checked against official Healt
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-05 | Removed: "marketed in Canada" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for PANECTYL added as a quotation | Added a sourced section | [PANECTYL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00067895.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for PANECTYL added as a quotation | Added a sourced section | [PANECTYL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00067896.PDF) |
 
 <!-- review:end log -->
 

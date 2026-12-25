@@ -94,6 +94,30 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-levomilnacipran-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for FETZIMA (DIN 02440970), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> FETZIMA® (levomilnacipran extended release capsules) is indicated for the symptomatic relief of major depressive disorder (MDD).
+
+Source: [FETZIMA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00072043.PDF), section 1 INDICATIONS; DIN 02440970; product monograph date 2023-08-11; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-levomilnacipran-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-levomilnacipran-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for FETZIMA (DIN 02440970), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> FETZIMA® (capsules de lévomilnacipran à libération prolongée) est indiqué pour le soulagement des symptômes de trouble dépressif majeur (TDM).
+
+Source: [FETZIMA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00072316.PDF), section 1 INDICATIONS (French product monograph); DIN 02440970; product monograph date 2023-08-11; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-levomilnacipran-1 -->
+
 ## Safety Considerations
 
 - **Contraindications (knowledge graph, not label text)**: angle-closure (closed-angle) glaucoma.
@@ -120,11 +144,13 @@ The top prediction has only a model score (evidence level L5), with no trials, n
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Fetzima (levomilnacipran hydrochloride) prescribing information, Allergan, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f371258d-91b3-4b6a-ac99-434a1964c3af) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for FETZIMA added as a quotation | Added a sourced section | [FETZIMA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00072043.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for FETZIMA added as a quotation | Added a sourced section | [FETZIMA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00072316.PDF) |
 
 <!-- review:end log -->
 

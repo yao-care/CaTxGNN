@@ -111,6 +111,32 @@ The DINs in the table above are single-ingredient products; the table shows the 
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-tiaprofenic_acid-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for TEVA-TIAPROFENIC ACID (DIN 02179679), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> TEVA–TIAPROFENIC ACID (Tiaprofenic acid) is indicated for:
+>  The relief of signs and symptoms of rheumatoid arthritis and osteoarthritis (degenerative joint disease).
+
+Source: [TEVA-TIAPROFENIC ACID — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00067067.PDF), section 1 INDICATIONS; DIN 02179679; product monograph date 2022-08-15; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-tiaprofenic_acid-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-tiaprofenic_acid-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for TEVA-TIAPROFENIC ACID (DIN 02179679), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> TEVA-TIAPROFENIC ACID (acide tiaprofénique) est indiqué pour :
+>  le soulagement des signes et symptômes de la polyarthrite rhumatoïde et de l’arthrose (arthropathie dégénérative).
+
+Source: [TEVA-TIAPROFENIC ACID — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00067212.PDF), section 1 INDICATIONS (French product monograph); DIN 02179679; product monograph date 2022-08-15; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-tiaprofenic_acid-1 -->
+
 ## Safety Considerations
 
 Please refer to the package insert for safety information.
@@ -141,6 +167,8 @@ Below is the review log for this page: statements checked against official Healt
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-01 | „Both licences are valid single-ingredient products.“ → „The DINs in the table above are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for TEVA-TIAPROFENIC ACID added as a quotation | Added a sourced section | [TEVA-TIAPROFENIC ACID — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00067067.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for TEVA-TIAPROFENIC ACID added as a quotation | Added a sourced section | [TEVA-TIAPROFENIC ACID — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00067212.PDF) |
 
 <!-- review:end log -->
 

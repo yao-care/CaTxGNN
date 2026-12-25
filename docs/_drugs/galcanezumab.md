@@ -85,6 +85,33 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-galcanezumab-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for EMGALITY (DIN 02491060), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> EMGALITY® (galcanezumab) is indicated for:
+> • the prevention of migraine in adults who have at least 4 migraine days per month.
+> • the reduction in the frequency of attacks throughout a cluster period in adults with episodic cluster headache with prior cluster headache periods lasting at least 6 weeks and who have had an inadequate response to, or tolerated poorly, or had contraindications to conventional preventive therapies established by Canadian practice guidelines.
+
+Source: [EMGALITY — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00058039.PDF), section 1 INDICATIONS; DIN 02491060; product monograph date 2020-09-17; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-galcanezumab-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-galcanezumab-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for EMGALITY (DIN 02491060), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> EMGALITYMC (galcanézumab) est indiqué :
+>  pour la prévention de la migraine chez les adultes ayant au moins 4 jours de migraine par mois;
+
+Source: [EMGALITY — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00058597.PDF), section 1 INDICATIONS (French product monograph); DIN 02491060; product monograph date 2020-09-17; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-galcanezumab-1 -->
+
 ## Safety Considerations
 
 Please refer to the package insert for safety information.
@@ -109,11 +136,13 @@ The predictions are supported only by the model score. There are no clinical tri
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Emgality (galcanezumab-gnlm) prescribing information, Eli Lilly and Company](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=33a147be-233a-40e8-a55e-e40936e28db0) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for EMGALITY added as a quotation | Added a sourced section | [EMGALITY — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00058039.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for EMGALITY added as a quotation | Added a sourced section | [EMGALITY — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00058597.PDF) |
 
 <!-- review:end log -->
 

@@ -82,6 +82,32 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-triazolam-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for TRIAZOLAM (DIN 00808571), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> TRIAZOLAM (Triazolam Tablets USP) is indicated for
+>  the symptomatic relief of transient and short-term insomnia in patients who have difficulty falling asleep. Triazolam is not recommended for early morning awakenings.
+
+Source: [TRIAZOLAM — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00064008.PDF), section 1 INDICATIONS; DIN 00808571; product monograph date 2021-12-16; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-triazolam-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-triazolam-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for TRIAZOLAM (DIN 00808571), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> TRIAZOLAM (triazolam en comprimés USP) est indiqué pour
+> • le soulagement des symptômes de l’insomnie transitoire et de courte durée caractérisée par la difficulté à s’endormir. Le triazolam n’est pas recommandé pour les réveils précoces le matin.
+
+Source: [TRIAZOLAM — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00064210.PDF), section 1 INDICATIONS (French product monograph); DIN 00808571; product monograph date 2021-12-16; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-triazolam-1 -->
+
 ## Safety Considerations
 
 Product-label warnings and contraindications are not available in the data compiled for this report. Please refer to the package insert for these.
@@ -94,6 +120,19 @@ Product-label warnings and contraindications are not available in the data compi
 - **Literature-noted risks**: rebound insomnia after stopping, residual effects on driving, tolerance and dependence concerns with benzodiazepines, and special caution in older adults.
 
 ---
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for TRIAZOLAM added as a quotation | Added a sourced section | [TRIAZOLAM — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00064008.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for TRIAZOLAM added as a quotation | Added a sourced section | [TRIAZOLAM — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00064210.PDF) |
+
+<!-- review:end log -->
 
 ## Disclaimer
 

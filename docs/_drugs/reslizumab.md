@@ -101,6 +101,32 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-reslizumab-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for CINQAIR (DIN 02456419), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> CINQAIR™ (reslizumab) is indicated as an add-on maintenance treatment of adult patients with severe eosinophilic asthma who:
+>  are inadequately controlled with medium-to-high-dose inhaled corticosteroids and an additional asthma controller(s) (eg, LABA) and
+
+Source: [CINQAIR — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00038484.PDF), section 1 INDICATIONS; DIN 02456419; product monograph date 2017-03-16; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-reslizumab-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-reslizumab-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for CINQAIR (DIN 02456419), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> CINQAIR (reslizumab) est indiqué comme appoint au traitement de l’asthme éosinophile sévère chez l’adulte :
+>  dont l’asthme n’est pas bien maîtrisé malgré l’administration de corticostéroïdes pour inhalation en doses intermédiaires ou élevées et d’un ou de plusieurs autres antiasthmatiques d’appoint (p. ex., bêta2-agoniste à longue durée d’action \[BALA\]), et
+
+Source: [CINQAIR — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00038529.PDF), section 1 INDICATIONS (French product monograph); DIN 02456419; product monograph date 2017-03-16; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-reslizumab-1 -->
+
 ## Safety Considerations
 
 Please refer to the package insert for safety information. No warnings, contraindications or drug interaction data were available for this report.
@@ -125,11 +151,13 @@ Both predictions rest only on model scores, with no clinical trials and no suppo
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Cinqair (reslizumab) prescribing information, Teva Respiratory, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=053b9158-2a5b-48b9-bf47-5fa78a35ec33) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for CINQAIR added as a quotation | Added a sourced section | [CINQAIR — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00038484.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for CINQAIR added as a quotation | Added a sourced section | [CINQAIR — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00038529.PDF) |
 
 <!-- review:end log -->
 

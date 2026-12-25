@@ -108,6 +108,32 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-raltegravir-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for ISENTRESS (DIN 02301881), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> ISENTRESS® (raltegravir) is indicated in combination with other antiretroviral agents for the treatment of human immunodeficiency virus (HIV-1) infection in adults and pediatric patients 6 years of age and older and weighing at least 25 kg.
+> ISENTRESS HD® (raltegravir) is indicated in combination with other antiretroviral agents for the treatment of human immunodeficiency virus (HIV-1) infection in adults and pediatric patients weighing at least 40 kg.
+
+Source: [ISENTRESS — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086496.PDF), section 1 INDICATIONS; DIN 02301881; product monograph date 2026-10-20; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-raltegravir-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-raltegravir-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for ISENTRESS (DIN 02301881), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> ISENTRESS® (raltégravir) est indiqué en association avec d’autres antirétroviraux pour le traitement de l’infection par le virus de l’immunodéficience humaine de type 1 (VIH-1) chez les adultes et les enfants âgés de 6 ans et plus et pesant au moins 25 kg.
+> ISENTRESS HD® (raltégravir) est indiqué en association avec d’autres antirétroviraux pour le traitement de l’infection par le virus de l’immunodéficience humaine de type 1 (VIH-1) chez les adultes, les enfants et les adolescents pesant au moins 40 kg.
+
+Source: [ISENTRESS — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086712.PDF), section 1 INDICATIONS (French product monograph); DIN 02301881; product monograph date 2026-10-20; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-raltegravir-1 -->
+
 ## Safety Considerations
 
 - **Knowledge-graph contraindication signals** (from disease associations, not label text): myopathy, muscular disease, skeletal muscle disease, familial periodic paralysis, rhabdomyolysis, nodular fasciitis. Muscle-related conditions are the common theme.
@@ -137,11 +163,13 @@ The top prediction is supported only by the model score, with no clinical trials
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Isentress (raltegravir) prescribing information, A-S Medication Solutions](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7e659505-c902-4906-9461-1cc83e2236d2) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for ISENTRESS added as a quotation | Added a sourced section | [ISENTRESS — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086496.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for ISENTRESS added as a quotation | Added a sourced section | [ISENTRESS — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086712.PDF) |
 
 <!-- review:end log -->
 

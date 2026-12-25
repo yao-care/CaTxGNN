@@ -105,6 +105,36 @@ The DINs in the table above are single-ingredient products; the table shows the 
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-piroxicam-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for APO PIROXICAM CAP 10MG (DIN 00642886), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> APO-PIROXICAM (piroxicam) is indicated for the symptomatic treatment of:
+> • rheumatoid arthritis,
+> • osteoarthritis (degenerative joint disease) and
+> • ankylosing spondylitis.
+
+Source: [APO PIROXICAM CAP 10MG — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00071325.PDF), section 1 INDICATIONS; DIN 00642886; product monograph date 2023-05-16; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-piroxicam-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-piroxicam-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for APO PIROXICAM CAP 10MG (DIN 00642886), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> APO-PIROXICAM (piroxicam) est indiqué pour le traitement symptomatique des affections suivantes:
+> • polyarthrite rhumatoïde;
+> • arthrose (maladie dégénérative des articulations);
+> • spondylite ankylosante.
+
+Source: [APO PIROXICAM CAP 10MG — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00071465.PDF), section 1 INDICATIONS (French product monograph); DIN 00642886; product monograph date 2023-05-16; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-piroxicam-1 -->
+
 ## Safety Considerations
 
 - **Contraindications suggested by the knowledge graph** (not taken from the product label): hypertension, kidney disease, liver disease (including acute liver failure, hepatitis and drug-induced liver injury), congestive heart failure and other cardiovascular disease, myocardial infarction, stroke and cerebrovascular disorders, active peptic ulcer disease, blood coagulation disorders, thrombotic disease, anaemia and haemoglobinopathies, gallbladder disease, substance abuse/dependence, and vision disorders.
@@ -141,6 +171,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: piroxicam prescribing information, Sportpharm LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=41425352-2a59-43ef-bccc-f8cc69e72be4) |
 | 2026-12-01 | „All four authorizations are valid single-ingredient products, and none are cancelled.“ → „The DINs in the table above are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for APO PIROXICAM CAP 10MG added as a quotation | Added a sourced section | [APO PIROXICAM CAP 10MG — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00071325.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for APO PIROXICAM CAP 10MG added as a quotation | Added a sourced section | [APO PIROXICAM CAP 10MG — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00071465.PDF) |
 
 <!-- review:end log -->
 

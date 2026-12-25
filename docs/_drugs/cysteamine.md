@@ -90,6 +90,32 @@ The DINs in the table above are single-ingredient products; the table shows the 
 
 <!-- review:end ca-lic-20261201s-cysteamine-1 -->
 
+<!-- review:begin ca-lsmpc-20261225-cysteamine-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for PROCYSBI (DIN 02464705), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> PROCYSBI (cysteamine delayed-release capsules) is indicated for the treatment of nephropathic cystinosis.
+> PROCYSBI treatment should be initiated under the supervision of a physician experienced in the treatment of cystinosis.
+
+Source: [PROCYSBI — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00080315.PDF), section 1 INDICATIONS; DIN 02464705; product monograph date 2025-04-17; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-cysteamine-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-cysteamine-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for PROCYSBI (DIN 02464705), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> PROCYSBI (capsules de cystéamine à libération retardée) est indiqué pour le traitement de la cystinose néphropathique.
+> Le traitement par PROCYSBI doit être instauré sous la supervision d’un médecin expérimenté dans le traitement de la cystinose.
+
+Source: [PROCYSBI — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00080316.PDF), section 1 INDICATIONS (French product monograph); DIN 02464705; product monograph date 2025-04-17; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-cysteamine-1 -->
+
 ## Safety Considerations
 
 Please refer to the package insert for safety information.
@@ -117,6 +143,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not currently available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Procysbi (cysteamine bitartrate) prescribing information, Horizon Therapeutics USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d3a3ec28-f746-463a-bb92-3bc8826db09e) |
 | 2026-12-01 | „All three single-ingredient licences are currently valid.“ → „The DINs in the table above are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for PROCYSBI added as a quotation | Added a sourced section | [PROCYSBI — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00080315.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for PROCYSBI added as a quotation | Added a sourced section | [PROCYSBI — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00080316.PDF) |
 
 <!-- review:end log -->
 

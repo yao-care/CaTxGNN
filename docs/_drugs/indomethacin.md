@@ -114,6 +114,30 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-indomethacin-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for TEVA-INDOMETHACIN (DIN 00337420), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> TEVA-INDOMETHACIN (indomethacin capsules) is indicated for the symptomatic treatment of the following:
+
+Source: [TEVA-INDOMETHACIN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00064684.PDF), section 1 INDICATIONS; DIN 00337420; product monograph date 2022-02-07; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-indomethacin-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-indomethacin-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for TEVA-INDOMETHACIN (DIN 00337420), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> TEVA-INDOMETHACIN (capsules d’indométacine) est indiqué dans les cas suivants :
+
+Source: [TEVA-INDOMETHACIN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00064876.PDF), section 1 INDICATIONS (French product monograph); DIN 00337420; product monograph date 2022-02-07; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-indomethacin-1 -->
+
 ## Safety Considerations
 
 Label-based warnings and contraindications were not available. Please refer to the package insert for safety information.
@@ -159,6 +183,8 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Indocin (indomethacin) prescribing information, Zyla Life Sciences US LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=73878376-1d24-423b-9f37-3666e83c95da) |
 | 2026-11-24 | Removed: "Two further authorizations (02499223 AURO-INDOMETHACIN, 02231800 ODAN-INDOMETHACIN) are also valid but not listed here." | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 | 2026-12-01 | „Seven valid single-ingredient authorizations are on the Canadian market.“ → „The DINs in the table below are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for TEVA-INDOMETHACIN added as a quotation | Added a sourced section | [TEVA-INDOMETHACIN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00064684.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for TEVA-INDOMETHACIN added as a quotation | Added a sourced section | [TEVA-INDOMETHACIN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00064876.PDF) |
 
 <!-- review:end log -->
 

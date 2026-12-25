@@ -118,6 +118,35 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-insulin_detemir-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for LEVEMIR PENFILL (DIN 02271842), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> LEVEMIR® (insulin detemir) is indicated for:
+>  the treatment of type 1 diabetes mellitus in adults, adolescent and children 2 years and above;
+
+Source: [LEVEMIR PENFILL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00062477.PDF), section 1 INDICATIONS; DIN 02271842; product monograph date 2021-08-12; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-insulin_detemir-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-insulin_detemir-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for LEVEMIR PENFILL (DIN 02271842), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> LEVEMIR® (insuline détémir) est indiqué pour :
+> • le traitement des adultes, des adolescents et des enfants de 2 ans ou plus atteints du diabète de type 1.
+> • le traitement des adultes atteints du diabète de type 2 qui ont besoin d’insuline pour maîtriser l’hyperglycémie.
+> • le traitement du diabète de type 2 en association avec des antidiabétiques oraux chez les adultes dont la régulation métabolique est inadéquate lorsque les antidiabétiques oraux sont administrés seuls. Pour des raisons de sécurité, l’utilisation d’insuline en association avec une thiazolidinédione n’est pas indiquée (voir la section Mises en garde et précautions);
+> • le traitement du diabète de type 2 en association avec Victoza® (liraglutide) et la metformine chez les patients adultes où la bithérapie avec Victoza® et la metformine ne maîtrise pas adéquatement la glycémie (voir la section ESSAIS CLINIQUES).
+
+Source: [LEVEMIR PENFILL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00062714.PDF), section 1 INDICATIONS (French product monograph); DIN 02271842; product monograph date 2021-08-12; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-insulin_detemir-1 -->
+
 ## Safety Considerations
 
 **Drug Interactions**: The interaction screening returned 100 interactions in total. The first 20 returned were mostly Moderate, with a few Minor. Examples of Moderate interactions:
@@ -166,6 +195,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-05 | Removed: "and the drug is marketed in Canada" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 | 2026-11-19 | "Detailed mechanism-of-action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Levemir (insulin detemir) prescribing information, A-S Medication Solutions](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=82192527-99aa-4b53-8ce9-9173668d309c) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for LEVEMIR PENFILL added as a quotation | Added a sourced section | [LEVEMIR PENFILL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00062477.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for LEVEMIR PENFILL added as a quotation | Added a sourced section | [LEVEMIR PENFILL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00062714.PDF) |
 
 <!-- review:end log -->
 

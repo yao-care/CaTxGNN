@@ -117,6 +117,30 @@ Triamcinolone acetonide is currently marketed in Canada under multiple valid lic
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-triamcinolone_acetonide-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for TRIAMCINOLONE ACETONIDE INJECTABLE SUSPENSION USP (DIN 01977563), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Intramuscular (I.M.): The I.M. administration is indicated for systemic corticosteroid therapy in such conditions as dermatoses, or generalized rheumatoid arthritis and other connective tissue disorders. It is also indicated for allergic diseases; however, for acute allergic reactions, epinephrine is the drug of choice, steroid therapy being adjunctive.
+
+Source: [TRIAMCINOLONE ACETONIDE INJECTABLE SUSPENSION USP — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00066303.PDF), section 1 INDICATIONS; DIN 01977563; product monograph date 2022-06-08; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-triamcinolone_acetonide-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-triamcinolone_acetonide-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for TRIAMCINOLONE ACETONIDE INJECTABLE SUSPENSION USP (DIN 01977563), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Par voie intramusculaire (I.M.) : L'administration intramusculaire est indiquée pour une corticothérapie systémique pour des affections comme les dermatoses ou la polyarthrite rhumatoïde généralisée et d'autres troubles du tissu conjonctif. L'administration intramusculaire est également indiquée pour les maladies allergiques; toutefois, pour les réactions allergiques aiguës, l'épinéphrine est le médicament de choix, la stéroïdothérapie jouant le rôle de traitement d’appoint.
+
+Source: [TRIAMCINOLONE ACETONIDE INJECTABLE SUSPENSION USP — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00066304.PDF), section 1 INDICATIONS (French product monograph); DIN 01977563; product monograph date 2022-06-08; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-triamcinolone_acetonide-1 -->
+
 ## Safety Considerations
 
 Please refer to the package insert for safety information.
@@ -141,11 +165,13 @@ The prediction is mechanistically plausible but has no direct supporting evidenc
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-21 | "Detailed mechanism-of-action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | No longer present after the report was regenerated (2026-12-22: 報告 2026-12-22 重產，原句已不在頁面（checker 已確認新文字與事實層一致）; was: Statement that mechanism-of-action data were not available replaced with a sourced excerpt) | [DailyMed: Kenalog-40 (triamcinolone acetonide) prescribing information, A-S Medication Solutions](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4ce116aa-b330-4da9-9cdd-ba8e6be0c4ad) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for TRIAMCINOLONE ACETONIDE INJECTABLE SUSPENSION USP added as a quotation | Added a sourced section | [TRIAMCINOLONE ACETONIDE INJECTABLE SUSPENSION USP — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00066303.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for TRIAMCINOLONE ACETONIDE INJECTABLE SUSPENSION USP added as a quotation | Added a sourced section | [TRIAMCINOLONE ACETONIDE INJECTABLE SUSPENSION USP — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00066304.PDF) |
 
 <!-- review:end log -->
 

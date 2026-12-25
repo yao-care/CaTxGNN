@@ -106,6 +106,34 @@ The DINs in the table above are single-ingredient products; the current number a
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-maraviroc-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for CELSENTRI (DIN 02299844), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> CELSENTRI (maraviroc), in combination with other antiretroviral agents, is indicated for adult patients infected with CCR5-tropic HIV-1.
+> The following points should be considered when initiating therapy with CELSENTRI:
+> • CCR5 tropism should be confirmed using a highly sensitive tropism assay prior to initiation of CELSENTRI therapy. Outgrowth of pre-existing low-level CXCR4- or dual/mixed-tropic HIV-1 not detected by tropism testing at screening has been associated with virologic failure on CELSENTRI (see 15 MICROBIOLOGY).
+> • CELSENTRI is not recommended in patients infected with dual/mixed- or CXCR4-tropic HIV-1;
+
+Source: [CELSENTRI — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00071613.PDF), section 1 INDICATIONS; DIN 02299844; product monograph date 2023-07-12; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-maraviroc-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-maraviroc-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for CELSENTRI (DIN 02299844), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> CELSENTRI (maraviroc) est indiqué en association avec d’autres agents antirétroviraux pour le traitement de l’infection par le VIH-1 à tropisme CCR5 chez les adultes.
+> Les éléments suivants doivent être pris en considération au moment de l’instauration du traitement par CELSENTRI.
+
+Source: [CELSENTRI — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00071876.PDF), section 1 INDICATIONS (French product monograph); DIN 02299844; product monograph date 2023-07-12; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-maraviroc-1 -->
+
 ## Safety Considerations
 
 - **Contraindication signals from the knowledge graph** (these come from drug-disease links in a computational knowledge graph, not from label text): orthostatic hypotension, postural orthostatic tachycardia syndrome, multiple system atrophy, liver disease (including drug-induced liver injury, chronic hepatitis B and hepatitis C infection), kidney disease (including chronic and end-stage renal failure), coronary artery disease, myocardial infarction and ischemia, gallbladder disease, and hemoglobinopathy.
@@ -138,6 +166,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Selzentry (maraviroc) prescribing information, A-S Medication Solutions](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3c52dddd-0457-41cd-99e0-d30d4fd00ec5) |
 | 2026-12-01 | Corrected: "Both authorizations are valid single-ingredient products." | Corrected (revised 2026-12-01; earlier version kept in the record) | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for CELSENTRI added as a quotation | Added a sourced section | [CELSENTRI — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00071613.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for CELSENTRI added as a quotation | Added a sourced section | [CELSENTRI — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00071876.PDF) |
 
 <!-- review:end log -->
 

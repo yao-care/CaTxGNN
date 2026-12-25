@@ -84,6 +84,32 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-ivosidenib-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for TIBSOVO (DIN 02549980), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> • TIBSOVO (ivosidenib) in combination with azacitidine is indicated for the treatment of adult patients with newly diagnosed acute myeloid leukemia (AML) with an isocitrate dehydrogenase-1 (IDH1) R132 mutation who are not eligible to receive intensive induction chemotherapy.
+> • TIBSOVO monotherapy is indicated for the treatment of adult patients with locally advanced or metastatic cholangiocarcinoma with an IDH1 R132 mutation who were previously treated by at least one prior line of systemic therapy.
+
+Source: [TIBSOVO — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00076398.PDF), section 1 INDICATIONS; DIN 02549980; product monograph date 2024-07-19; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-ivosidenib-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-ivosidenib-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for TIBSOVO (DIN 02549980), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> • TIBSOVO (ivosidenib) en association avec l’azacitidine, est indiqué dans le traitement des patients adultes atteints de leucémie aiguë myéloïde (LAM) nouvellement diagnostiquée avec une mutation de l’isocitrate déshydrogénase 1 (IDH1) (R132), non éligibles à la chimiothérapie d’induction intensive.
+> • TIBSOVO en monothérapie est indiqué dans le traitement des patients adultes atteints d’un cholangiocarcinome localement avancé ou métastatique avec une mutation IDH1 R132 et précédemment traités avec au moins une ligne de traitement systémique.
+
+Source: [TIBSOVO — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00076634.PDF), section 1 INDICATIONS (French product monograph); DIN 02549980; product monograph date 2024-07-19; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-ivosidenib-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -122,11 +148,13 @@ The prediction for bulbar polio has no clinical trials, no literature, and no pl
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Tibsovo (ivosidenib) prescribing information, Servier Pharmaceutical LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=65d254c0-67ad-42c4-b972-ad463b755b2d) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for TIBSOVO added as a quotation | Added a sourced section | [TIBSOVO — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00076398.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for TIBSOVO added as a quotation | Added a sourced section | [TIBSOVO — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00076634.PDF) |
 
 <!-- review:end log -->
 

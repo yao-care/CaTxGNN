@@ -86,6 +86,30 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-potassium_citrate-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for UROCIT-K (DIN 02353997), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> UROCIT®-K (Potassium Citrate Extended-Release Tablets, USP) is indicated for the management or renal tubular acidosis (RTA) with calcium stones, hypocitraturic calcium oxalate nephrolithiasis of any etiology, and uric acid lithiasis with or without calcium stones.
+
+Source: [UROCIT-K — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00011179.PDF), section 1 INDICATIONS; DIN 02353997; product monograph date 2010-08-04; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-potassium_citrate-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-potassium_citrate-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for UROCIT-K (DIN 02353997), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> UROCIT®-K (comprimés de citrate de potassium à libération prolongée, USP) est indiqué pour le traitement de l’acidose tubulo-rénale (ATR) avec calculs calciques, de la lithiase rénale calcique avec hypocitraturie de toute étiologie, et de la lithiase d’acide urique avec ou sans calculs rénaux.
+
+Source: [UROCIT-K — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00011874.PDF), section 1 INDICATIONS (French product monograph); DIN 02353997; product monograph date 2010-08-04; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-potassium_citrate-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: The interaction screening returned 100 records. Major-level interactions include:
@@ -121,6 +145,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-12-01 | „Potassium citrate is an alkalinizing potassium salt that is marketed in Canada as a singl…“ → „Potassium citrate is an alkalinizing potassium salt listed in the Health Canada Drug Prod…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 | 2026-12-01 | "Detailed mechanism-of-action data is not available for potassium citrate" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Potassium Citrate Extended Release (potassium citrate) prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3dd9c9eb-df19-4ec9-bc77-f3a159b33d94) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for UROCIT-K added as a quotation | Added a sourced section | [UROCIT-K — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00011179.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for UROCIT-K added as a quotation | Added a sourced section | [UROCIT-K — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00011874.PDF) |
 
 <!-- review:end log -->
 

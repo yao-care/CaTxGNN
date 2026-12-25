@@ -83,6 +83,30 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-dihydroergotamine-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for DIHYDROERGOTAMINE (DHE) (DIN 00027243), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Dihydroergotamine (DHE) (dihydroergotamine mesylate injection) is indicated for the
+
+Source: [DIHYDROERGOTAMINE (DHE) — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00059070.PDF), section 1 INDICATIONS; DIN 00027243; product monograph date 2020-10-01; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-dihydroergotamine-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-dihydroergotamine-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for DIHYDROERGOTAMINE (DHE) (DIN 00027243), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Dihydroergotamine (DHE) (mésylate de dihydroergotamine) est recommandé pour enrayer les
+
+Source: [DIHYDROERGOTAMINE (DHE) — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00059071.PDF), section 1 INDICATIONS (French product monograph); DIN 00027243; product monograph date 2020-10-01; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-dihydroergotamine-1 -->
+
 ## Safety Considerations
 
 - **Disease-level contraindication signals (from the TxGNN knowledge graph, not label text)**: hypertension and hypertensive disorders, liver failure, porphyria (inherited porphyria and porphyrin metabolism disease), coronary artery disease, Prinzmetal angina, and peripheral vascular disease (including peripheral arterial disease and intermittent claudication).
@@ -92,6 +116,19 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 Please refer to the package insert for the full warnings and contraindications.
 
 ---
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for DIHYDROERGOTAMINE (DHE) added as a quotation | Added a sourced section | [DIHYDROERGOTAMINE (DHE) — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00059070.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for DIHYDROERGOTAMINE (DHE) added as a quotation | Added a sourced section | [DIHYDROERGOTAMINE (DHE) — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00059071.PDF) |
+
+<!-- review:end log -->
 
 ## Disclaimer
 

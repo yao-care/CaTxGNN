@@ -104,6 +104,31 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-nitrazepam-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for MOGADON (DIN 00511528), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Sleep disturbance may be the presenting manifestation of a physical and/or psychiatric disorder.
+> Consequently, a decision to initiate symptomatic treatment of insomnia should only be made after the patient has been carefully evaluated.
+
+Source: [MOGADON — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00062484.PDF), section 1 INDICATIONS; DIN 00511528; product monograph date 2021-08-12; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-nitrazepam-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-nitrazepam-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for MOGADON (DIN 00511528), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Une difficulté à dormir peut être l’indice d’un trouble physique ou psychiatrique sous-jacent. Par conséquent, il ne faut instaurer un traitement symptomatique de l’insomnie qu’après avoir soigneusement évalué le patient.
+
+Source: [MOGADON — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00063004.PDF), section 1 INDICATIONS (French product monograph); DIN 00511528; product monograph date 2021-08-12; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-nitrazepam-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 55 potential interactions were identified, but none has a severity level recorded. Examples include morphine, metformin, metronidazole, bupropion, omeprazole, pantoprazole, lansoprazole, dexamethasone and hydrocortisone. Concomitant opioids warrant particular caution given additive central nervous system depression.
@@ -126,6 +151,20 @@ The top prediction largely restates nitrazepam's existing insomnia indication, s
 - Approved indication text and dosage forms for the two Canadian DINs
 - Severity grading for the identified drug interactions
 - If pursuing the encephalopathy or Wernicke-Korsakoff predictions, any supporting clinical or preclinical studies, along with a risk assessment of sedation and respiratory depression in those populations
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for MOGADON added as a quotation | Added a sourced section | [MOGADON — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00062484.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for MOGADON added as a quotation | Added a sourced section | [MOGADON — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00063004.PDF) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

@@ -94,6 +94,19 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-verteporfin-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for VISUDYNE (DIN 02242367), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> VISUDYNE (verteporfin for injection) as part of photodynamic therapy (i.e., VISUDYNE Therapy) is indicated for the treatment of predominantly classic subfoveal choroidal neovascularization in patients with:
+>  age-related macular degeneration (AMD),
+
+Source: [VISUDYNE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00056455.PDF), section 1 INDICATIONS; DIN 02242367; product monograph date 2020-05-20; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-verteporfin-1 -->
+
 ## Safety Considerations
 
 - **Disease-level contraindication signals (knowledge graph, not label text)**: inherited porphyria, porphyrin metabolism disease, porphyria, liver disease, gallbladder disease.
@@ -127,11 +140,12 @@ The prediction rests on a model score alone, with no clinical trials, no literat
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL5314346 (verteporfin): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL5314346) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for VISUDYNE added as a quotation | Added a sourced section | [VISUDYNE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00056455.PDF) |
 
 <!-- review:end log -->
 

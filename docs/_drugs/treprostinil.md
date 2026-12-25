@@ -123,6 +123,32 @@ The DINs in the table above are single-ingredient products; the table shows the 
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-treprostinil-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for REMODULIN (DIN 02246552), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> REMODULIN (treprostinil) Injection is indicated for the long-term, subcutaneous or intravenous treatment of pulmonary arterial hypertension (PAH) in NYHA Class III and IV patients who did not respond adequately to conventional therapy.
+> REMODULIN should be used only by healthcare professionals experienced in the diagnosis and treatment of PAH. REMODULIN is a potent pulmonary and systemic vasodilator. Initiation of REMODULIN must be performed in a setting with adequate personnel and equipment for physiological monitoring and emergency care.
+
+Source: [REMODULIN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00084417.PDF), section 1 INDICATIONS; DIN 02246552; product monograph date 2026-04-21; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-treprostinil-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-treprostinil-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for REMODULIN (DIN 02246552), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> REMODULIN (trepros nil) injectable est indiqué pour le traitement sous-cutané ou intraveineux à long terme de l'hypertension artérielle pulmonaire (HTAP) chez des pa ents de classe NYHA III et IV qui n'ont pas bien répondu au traitement conven onnel.
+> REMODULIN ne devrait être u lisé que par des professionnels de la santé chevronnés dans le diagnos c et le traitement de l'HTAP. REMODULIN est un puissant vasodilatateur pulmonaire et systémique.
+
+Source: [REMODULIN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00084724.PDF), section 1 INDICATIONS (French product monograph); DIN 02246552; product monograph date 2026-04-21; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-treprostinil-1 -->
+
 ## Safety Considerations
 
 **Contraindications flagged in the knowledge graph** (these are graph associations, not package-insert text): kidney disease, pyoureter, liver disease, gallbladder disease, hypotensive disorder, blood coagulation disease, lung disease, and one obsolete rare pulmonary disease entry.
@@ -167,6 +193,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Tyvaso (treprostinil) prescribing information, United Therapeutics Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=cbc31ab1-a80f-4b50-a3b1-39910b0fb609) |
 | 2026-12-01 | „All four authorizations are valid single-ingredient products; none are cancelled.“ → „The DINs in the table above are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for REMODULIN added as a quotation | Added a sourced section | [REMODULIN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00084417.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for REMODULIN added as a quotation | Added a sourced section | [REMODULIN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00084724.PDF) |
 
 <!-- review:end log -->
 

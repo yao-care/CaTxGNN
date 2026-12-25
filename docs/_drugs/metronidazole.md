@@ -129,6 +129,30 @@ The table above lists each DIN with its current status in the DPD. Others includ
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-metronidazole-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for APO-METRONIDAZOLE TABLETS (DIN 00545066), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> APO-METRONIDAZOLE TABLETS (Metronidazole Tablets) is indicated for:
+
+Source: [APO-METRONIDAZOLE TABLETS — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00084527.PDF), section 1 INDICATIONS; DIN 00545066; product monograph date 2026-04-20; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-metronidazole-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-metronidazole-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for APO-METRONIDAZOLE TABLETS (DIN 00545066), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> APO-METRONIDAZOLE TABLETS (comprimés de métronidazole) est indiqué pour :
+
+Source: [APO-METRONIDAZOLE TABLETS — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00084692.PDF), section 1 INDICATIONS (French product monograph); DIN 00545066; product monograph date 2026-04-20; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-metronidazole-1 -->
+
 ## Safety Considerations
 
 **Contraindication-related conditions (knowledge graph, not label text):** liver failure, liver disease, epilepsy, kidney disease, haematological disease, neutropenia, leukopenia, agranulocytosis, blood coagulation disease, peripheral neuropathy and other peripheral nervous system disease, brain disease, optic nerve disease, visual pathway disease, congestive heart failure, diabetes mellitus, diabetic ketoacidosis, gout, gallbladder disease, dermatitis, substance abuse/dependence, non-infectious meningitis, and pyoureter.
@@ -164,6 +188,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-24 | Removed: "single-ingredient"; revised 2026-11-24 to remove the DIN count and the reference to the earlier licence table | Corrected (revised 2026-11-24; earlier version kept in the record) | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available from the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: metronidazole prescribing information, Hospira, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=49360d6f-c8b3-420e-af75-154cf7b05255) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for APO-METRONIDAZOLE TABLETS added as a quotation | Added a sourced section | [APO-METRONIDAZOLE TABLETS — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00084527.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for APO-METRONIDAZOLE TABLETS added as a quotation | Added a sourced section | [APO-METRONIDAZOLE TABLETS — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00084692.PDF) |
 
 <!-- review:end log -->
 

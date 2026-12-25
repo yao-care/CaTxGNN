@@ -106,6 +106,30 @@ The DINs in the table above are single-ingredient products; the table shows the 
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-vasopressin-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for VASOPRESSIN INJECTION, USP (DIN 02139502), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Vasopressin Injection, USP (vasopressin) is indicated for prevention and treatment of postoperative abdominal distention, in abdominal roentgenography to dispel interfering gas shadows, and in diabetes insipidus.
+
+Source: [VASOPRESSIN INJECTION, USP — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00065477.PDF), section 1 INDICATIONS; DIN 02139502; product monograph date 2022-03-28; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-vasopressin-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-vasopressin-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for VASOPRESSIN INJECTION, USP (DIN 02139502), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> La Vasopressine injectable, USP (vasopressine) est indiquée pour la prévention et le traitement de la distension abdominale postopératoire, en roentgénographie abdominale pour dissiper les images de gaz interférents, et dans le diabète insipide.
+
+Source: [VASOPRESSIN INJECTION, USP — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00065478.PDF), section 1 INDICATIONS (French product monograph); DIN 02139502; product monograph date 2022-03-28; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-vasopressin-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: The interaction screening returned 100 potential interactions. Examples of the main ones, by severity:
@@ -140,6 +164,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available for vasopressin in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Vasostrict (vasopressin) prescribing information, Par Health USA, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b1147beb-743e-4c62-8927-91192447f8b8) |
 | 2026-12-01 | „Both licences are valid single-ingredient products.“ → „The DINs in the table above are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for VASOPRESSIN INJECTION, USP added as a quotation | Added a sourced section | [VASOPRESSIN INJECTION, USP — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00065477.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for VASOPRESSIN INJECTION, USP added as a quotation | Added a sourced section | [VASOPRESSIN INJECTION, USP — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00065478.PDF) |
 
 <!-- review:end log -->
 

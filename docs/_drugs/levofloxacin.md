@@ -105,6 +105,32 @@ The table above lists each DIN with its current status in the DPD.
 
 <!-- review:end ca-lic-20261106-levofloxacin-1 -->
 
+<!-- review:begin ca-lsmpc-20261225-levofloxacin-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for APO-LEVOFLOXACIN (DIN 02284707), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> APO-LEVOFLOXACIN (levofloxacin tablets) are indicated for the treatment of adults with bacterial infections caused by susceptible strains of the designated microorganisms in the infections listed below.
+> • To reduce the development of drug-resistant bacteria and maintain the effectiveness of APO- LEVOFLOXACIN and other antibacterial drugs, APO-LEVOFLOXACIN should be used only to treat infections that are proven or strongly suspected to be caused by susceptible bacteria. When culture and susceptibility information are available, they should be considered in selecting or modifying antibacterial therapy.
+
+Source: [APO-LEVOFLOXACIN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00078730.PDF), section 1 INDICATIONS; DIN 02284707; product monograph date 2025-02-14; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-levofloxacin-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-levofloxacin-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for APO-LEVOFLOXACIN (DIN 02284707), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> APO-LEVOFLOXACIN (comprimés de lévofloxacine) est indiqué pour le traitement des adultes présentant des infections bactériennes mentionnées ci-dessous et causées par les souches sensibles des micro-organismes cités.
+> • Pour réduire l’apparition de bactéries résistantes aux médicaments et maintenir l’efficacité d’APO-LEVOFLOXACIN et d’autres agents antibactériens, APO-LEVOFLOXACIN ne doit être utilisé que pour traiter des infections causées par des bactéries dont on sait ou dont on soupçonne fortement qu’elles sont sensibles à ce produit.
+
+Source: [APO-LEVOFLOXACIN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00078771.PDF), section 1 INDICATIONS (French product monograph); DIN 02284707; product monograph date 2025-02-14; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-levofloxacin-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: Interaction screening returned 100 entries. Major-level interactions include tramadol and hydrocortisone. Many moderate-level interactions were also found, including with antidiabetic agents (acarbose, alogliptin, metformin, pioglitazone, albiglutide), NSAIDs (ibuprofen, ketorolac), famotidine, abiraterone, adenosine, alfuzosin, amifampridine, ethinylestradiol, formoterol and salbutamol.
@@ -133,6 +159,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-24 | Removed: "single-ingredient"; revised 2026-11-24 to remove the DIN count and the reference to the earlier licence table | Corrected (revised 2026-11-24; earlier version kept in the record) | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: levofloxacin prescribing information, PD-Rx Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=814450ae-439e-4a5d-8c60-9b21b6f14be5) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for APO-LEVOFLOXACIN added as a quotation | Added a sourced section | [APO-LEVOFLOXACIN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00078730.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for APO-LEVOFLOXACIN added as a quotation | Added a sourced section | [APO-LEVOFLOXACIN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00078771.PDF) |
 
 <!-- review:end log -->
 

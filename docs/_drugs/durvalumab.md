@@ -102,6 +102,38 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-durvalumab-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for IMFINZI (DIN 02468816), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Locally Advanced or Metastatic Urothelial Carcinoma
+> IMFINZI® (durvalumab for injection) is indicated for:
+> • the treatment of patients with locally advanced or metastatic urothelial carcinoma who:
+> - have disease progression during or following platinum-containing chemotherapy
+> - have disease progression within 12 months of neoadjuvant or adjuvant treatment with platinum-containing chemotherapy Marketing authorization with conditions was based on a promising tumour response rate and durability of response. An improvement in survival or disease-related symptoms has not been established (see 14 Clinical Trials).
+
+Source: [IMFINZI — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086448.PDF), section 1 INDICATIONS; DIN 02468816; product monograph date 2026-10-19; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-durvalumab-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-durvalumab-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for IMFINZI (DIN 02468816), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Carcinome urothélial localement avancé ou métastatique
+> IMFINZI® (durvalumab pour injection) est indiqué pour :
+> • le traitement des patients atteints d’un carcinome urothélial localement avancé ou métastatique, dont :
+> - la maladie a progressé durant ou après une chimiothérapie à base de sels de platine;
+> - la maladie a progressé au cours des 12 mois suivant une chimiothérapie néoadjuvante ou adjuvante à base de sels de platine.
+
+Source: [IMFINZI — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086623.PDF), section 1 INDICATIONS (French product monograph); DIN 02468816; product monograph date 2026-10-19; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-durvalumab-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -147,6 +179,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Imfinzi (durvalumab) prescribing information, AstraZeneca Pharmaceuticals LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8baba4ea-2855-42fa-9bd9-5a7548d4cec3) |
 | 2026-12-01 | „Durvalumab is marketed in Canada as IMFINZI, and transitional cell carcinoma is listed as…“ → „Durvalumab is listed in the Health Canada Drug Product Database (DPD) as IMFINZI, and tra…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for IMFINZI added as a quotation | Added a sourced section | [IMFINZI — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086448.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for IMFINZI added as a quotation | Added a sourced section | [IMFINZI — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086623.PDF) |
 
 <!-- review:end log -->
 

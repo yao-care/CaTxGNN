@@ -121,6 +121,34 @@ The DINs in the table above are single-ingredient products; the table shows the 
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-oxaliplatin-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for OXALIPLATIN INJECTION (DIN 02435071), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> OXALIPLATIN INJECTION (oxaliplatin) in combination with infusional 5-fluorouracil/ leucovorin (5-FU/LV) is indicated for:
+> - Adjuvant treatment of patients with stage III (Dukes’ C) colon cancer after complete resection of primary tumor. The indication is based on a demonstrated improvement in disease-free survival. Survival data at 6 years show a numerical improvement in overall survival.
+> - Treatment of patients with metastatic colorectal cancer.
+
+Source: [OXALIPLATIN INJECTION — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00050435.PDF), section 1 INDICATIONS; DIN 02435071; product monograph date 2019-03-19; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-oxaliplatin-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-oxaliplatin-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for OXALIPLATIN INJECTION (DIN 02435071), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> L’OXALIPLATINE INJECTABLE (oxaliplatine) en combinaison avec le 5-fluorouracile et la leucovorine (5-FU/LV) en perfusion est indiqué dans les cas suivants :
+> − Traitement d’appoint du cancer du côlon de stade III (stade C selon la classification de Duke) après résection complète de la tumeur primitive. L’homologation de cette indication repose sur des données ayant démontré une amélioration de la survie sans maladie. Les données sur la survie au bout de 6 ans montrent une amélioration quantitative de la survie globale;
+> − Traitement du cancer colorectal métastatique.
+
+Source: [OXALIPLATIN INJECTION — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00050463.PDF), section 1 INDICATIONS (French product monograph); DIN 02435071; product monograph date 2019-03-19; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-oxaliplatin-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -179,6 +207,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: oxaliplatin prescribing information, Gland Pharma Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a6f89dc3-a594-4b5b-8728-272e20c1ecb5) |
 | 2026-12-01 | „All five licences are valid single-ingredient products.“ → „The DINs in the table above are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for OXALIPLATIN INJECTION added as a quotation | Added a sourced section | [OXALIPLATIN INJECTION — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00050435.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for OXALIPLATIN INJECTION added as a quotation | Added a sourced section | [OXALIPLATIN INJECTION — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00050463.PDF) |
 
 <!-- review:end log -->
 

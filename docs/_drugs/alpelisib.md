@@ -98,6 +98,30 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-alpelisib-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for PIQRAY (DIN 02497069), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> PIQRAY® (alpelisib), in combination with fulvestrant, is indicated for the treatment of postmenopausal women, and men, with hormone receptor-positive, HER2-negative, PIK3CA- mutated advanced or metastatic breast cancer after disease progression following an endocrine-based regimen.
+
+Source: [PIQRAY — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00082186.PDF), section 1 INDICATIONS; DIN 02497069; product monograph date 2025-10-24; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-alpelisib-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-alpelisib-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for PIQRAY (DIN 02497069), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> PIQRAYMD (alpelisib), en association avec le fulvestrant, est indiqué pour le traitement de femmes ménopausées ou d’hommes atteints d’un cancer du sein avancé ou métastatique porteur d’une mutation du gène PIK3CA et exprimant des récepteurs hormonaux (RH+), mais pas HER2 (HER2-), et ayant progressé après un traitement reposant sur une hormonothérapie.
+
+Source: [PIQRAY — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00082514.PDF), section 1 INDICATIONS (French product monograph); DIN 02497069; product monograph date 2025-10-24; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-alpelisib-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -136,11 +160,13 @@ The prediction has no supporting clinical trials, and the only publication is a 
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Piqray (alpelisib) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b20b4e18-7a4b-4500-a08f-06c6dab0ee5b) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for PIQRAY added as a quotation | Added a sourced section | [PIQRAY — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00082186.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for PIQRAY added as a quotation | Added a sourced section | [PIQRAY — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00082514.PDF) |
 
 <!-- review:end log -->
 

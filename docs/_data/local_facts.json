@@ -21,12 +21,13 @@
   "items_current": 4175
  },
  "reviews": {
-  "records": 1604,
-  "pages": 1017,
-  "public_pages_with_records": 878,
+  "records": 3235,
+  "pages": 1090,
+  "public_pages_with_records": 951,
   "by_action": {
    "correct": 670,
-   "mechanism": 934
+   "mechanism": 934,
+   "section": 1631
   }
  },
  "fhir": {
@@ -40,7 +41,7 @@
    "l": "L5",
    "lt": 20,
    "lv": 20,
-   "r": 2,
+   "r": 4,
    "i": "punctate epithelial keratoconjunctivitis"
   },
   {
@@ -49,7 +50,7 @@
    "l": "L4",
    "lt": 20,
    "lv": 20,
-   "r": 2,
+   "r": 4,
    "i": "acute intermittent porphyria"
   },
   {
@@ -58,7 +59,7 @@
    "l": "L4",
    "lt": 20,
    "lv": 20,
-   "r": 2,
+   "r": 4,
    "i": "obsessive-compulsive disorder"
   },
   {
@@ -67,7 +68,7 @@
    "l": "L5",
    "lt": 20,
    "lv": 20,
-   "r": 3,
+   "r": 5,
    "i": "allergic urticaria"
   },
   {
@@ -76,7 +77,7 @@
    "l": "L5",
    "lt": 20,
    "lv": 20,
-   "r": 2,
+   "r": 4,
    "i": "duodenal obstruction"
   },
   {
@@ -94,7 +95,7 @@
    "l": "L5",
    "lt": 20,
    "lv": 19,
-   "r": 1,
+   "r": 3,
    "i": "neuroblastoma"
   },
   {
@@ -103,7 +104,7 @@
    "l": "L5",
    "lt": 20,
    "lv": 19,
-   "r": 3,
+   "r": 5,
    "i": "vulvar inverted follicular keratosis"
   }
  ],
@@ -114,7 +115,7 @@
    "l": "L5",
    "lt": 2,
    "lv": 0,
-   "r": 1,
+   "r": 3,
    "i": "IgE responsiveness, atopic"
   },
   {
@@ -123,7 +124,7 @@
    "l": "L5",
    "lt": 1,
    "lv": 0,
-   "r": 2,
+   "r": 4,
    "i": "Glanzmann thrombasthenia"
   },
   {
@@ -177,7 +178,7 @@
    "l": "L5",
    "lt": 1,
    "lv": 0,
-   "r": 2,
+   "r": 4,
    "i": "autoimmune oophoritis"
   },
   {
@@ -186,7 +187,7 @@
    "l": "L5",
    "lt": 2,
    "lv": 0,
-   "r": 3,
+   "r": 5,
    "i": "osteoarthritis"
   },
   {
@@ -195,7 +196,7 @@
    "l": "L5",
    "lt": 1,
    "lv": 0,
-   "r": 1,
+   "r": 3,
    "i": "lingual-facial-buccal dyskinesia"
   },
   {
@@ -204,7 +205,7 @@
    "l": "L5",
    "lt": 1,
    "lv": 0,
-   "r": 2,
+   "r": 4,
    "i": "multiple endocrine neoplasia"
   },
   {
@@ -213,7 +214,7 @@
    "l": "L5",
    "lt": 2,
    "lv": 0,
-   "r": 1,
+   "r": 3,
    "i": "benign neoplasm of tongue"
   }
  ],
@@ -225,17 +226,8 @@
    "l": "L5",
    "lt": 6,
    "lv": 0,
-   "r": 5,
+   "r": 7,
    "i": "primary release disorder of platelets"
-  },
-  {
-   "t": "Desogestrel",
-   "u": "/drugs/desogestrel/",
-   "l": "L5",
-   "lt": 12,
-   "lv": 12,
-   "r": 4,
-   "i": "amenorrhea (disease)"
   },
   {
    "t": "Epinephrine",
@@ -243,7 +235,7 @@
    "l": "L5",
    "lt": 0,
    "lv": 18,
-   "r": 4,
+   "r": 6,
    "i": "obstructive lung disease"
   },
   {
@@ -252,7 +244,7 @@
    "l": "L4",
    "lt": 9,
    "lv": 9,
-   "r": 4,
+   "r": 6,
    "i": "restless legs syndrome"
   },
   {
@@ -261,7 +253,7 @@
    "l": "L5",
    "lt": 0,
    "lv": 19,
-   "r": 4,
+   "r": 6,
    "i": "duodenal obstruction"
   },
   {
@@ -270,8 +262,17 @@
    "l": "L5",
    "lt": 0,
    "lv": 20,
-   "r": 4,
+   "r": 6,
    "i": "tendinitis"
+  },
+  {
+   "t": "Triamcinolone",
+   "u": "/drugs/triamcinolone/",
+   "l": "L4",
+   "lt": 16,
+   "lv": 16,
+   "r": 6,
+   "i": "alopecia mucinosa"
   }
  ],
  "example": {
@@ -280,34 +281,156 @@
   "l": "L1",
   "lt": 14,
   "lv": 11,
-  "r": 2,
+  "r": 4,
   "i": "headache disorder"
  },
  "recent_reviews": [
   {
    "t": "Zuclopenthixol",
    "u": "/drugs/zuclopenthixol/",
-   "s": "„All three authorizations are valid single-ingredient products.“ → „The DINs in the table above are…",
-   "d": "2026-12-01"
+   "s": "Section 1 INDICATIONS of the French Canadian product monograph for CLOPIXOL added as a quotation",
+   "d": "2026-12-25"
   },
   {
    "t": "Zolpidem",
    "u": "/drugs/zolpidem/",
-   "s": "„It is also marketed in Canada under 12 licences.“ → „It is also listed in the Health Canada Drug Product…",
-   "d": "2026-12-01"
+   "s": "Section 1 INDICATIONS of the French Canadian product monograph for SUBLINOX added as a quotation",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Zolmitriptan",
+   "u": "/drugs/zolmitriptan/",
+   "s": "Section 1 INDICATIONS of the French Canadian product monograph for ZOMIG added as a quotation",
+   "d": "2026-12-25"
   },
   {
    "t": "Ziprasidone",
    "u": "/drugs/ziprasidone/",
-   "s": "„Eight single-ingredient licences are currently valid, and none are cancelled.“ → „The DINs in the table…",
-   "d": "2026-12-01"
+   "s": "Section 1 INDICATIONS of the French Canadian product monograph for ZELDOX added as a quotation",
+   "d": "2026-12-25"
   },
   {
    "t": "Zidovudine",
    "u": "/drugs/zidovudine/",
-   "s": "„All six licences are currently valid.“ → „The table above lists each DIN with its current status in the DPD.“",
-   "d": "2026-12-01"
+   "s": "Section 1 INDICATIONS of the French Canadian product monograph for RETROVIR (AZT) added as a quotation",
+   "d": "2026-12-25"
   },
+  {
+   "t": "Zanubrutinib",
+   "u": "/drugs/zanubrutinib/",
+   "s": "Section 1 INDICATIONS of the French Canadian product monograph for BRUKINSA added as a quotation",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Zanamivir",
+   "u": "/drugs/zanamivir/",
+   "s": "Section 1 INDICATIONS of the French Canadian product monograph for RELENZA added as a quotation",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Yellow Fever Vaccine",
+   "u": "/drugs/yellow-fever-vaccine/",
+   "s": "Section 1 INDICATIONS of the French Canadian product monograph for YF-VAX added as a quotation",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Warfarin",
+   "u": "/drugs/warfarin/",
+   "s": "Section 1 INDICATIONS of the French Canadian product monograph for TARO-WARFARIN added as a quotation",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Vortioxetine",
+   "u": "/drugs/vortioxetine/",
+   "s": "Section 1 INDICATIONS of the French Canadian product monograph for TRINTELLIX added as a quotation",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Vorinostat",
+   "u": "/drugs/vorinostat/",
+   "s": "Section 1 INDICATIONS of the French Canadian product monograph for ZOLINZA added as a quotation",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Vitamin B1",
+   "u": "/drugs/vitamin-b1/",
+   "s": "Section 1 INDICATIONS of the French Canadian product monograph for THIAMINE HYDROCHLORIDE INJECTION USP added…",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Vismodegib",
+   "u": "/drugs/vismodegib/",
+   "s": "Section 1 INDICATIONS of the French Canadian product monograph for ERIVEDGE added as a quotation",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Vinorelbine",
+   "u": "/drugs/vinorelbine/",
+   "s": "Section 1 INDICATIONS of the French Canadian product monograph for VINORELBINE TARTRATE FOR INJECTION added…",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Vincristine",
+   "u": "/drugs/vincristine/",
+   "s": "Section 1 INDICATIONS of the French Canadian product monograph for VINCRISTINE SULFATE INJECTION added as a…",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Vinblastine",
+   "u": "/drugs/vinblastine/",
+   "s": "Section 1 INDICATIONS of the French Canadian product monograph for VINBLASTINE SULFATE INJECTION added as a…",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Vilazodone Hydrochloride",
+   "u": "/drugs/vilazodone-hydrochloride/",
+   "s": "Section 1 INDICATIONS of the French Canadian product monograph for VIIBRYD added as a quotation",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Vilazodone",
+   "u": "/drugs/vilazodone/",
+   "s": "Section 1 INDICATIONS of the French Canadian product monograph for VIIBRYD added as a quotation",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Vernakalant",
+   "u": "/drugs/vernakalant/",
+   "s": "Section 1 INDICATIONS of the French Canadian product monograph for BRINAVESS added as a quotation",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Verapamil",
+   "u": "/drugs/verapamil/",
+   "s": "Section 1 INDICATIONS of the French Canadian product monograph for AA-VERAP added as a quotation",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Venetoclax",
+   "u": "/drugs/venetoclax/",
+   "s": "Section 1 INDICATIONS of the French Canadian product monograph for VENCLEXTA added as a quotation",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Vasopressin",
+   "u": "/drugs/vasopressin/",
+   "s": "Section 1 INDICATIONS of the French Canadian product monograph for VASOPRESSIN INJECTION, USP added as a…",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Varenicline",
+   "u": "/drugs/varenicline/",
+   "s": "Section 1 INDICATIONS of the French Canadian product monograph for APO-VARENICLINE added as a quotation",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Vandetanib",
+   "u": "/drugs/vandetanib/",
+   "s": "Section 1 INDICATIONS of the French Canadian product monograph for CAPRELSA added as a quotation",
+   "d": "2026-12-25"
+  }
+ ],
+ "recent_licence_reviews": [
   {
    "t": "Xylometazoline",
    "u": "/drugs/xylometazoline/",
@@ -315,69 +438,9 @@
    "d": "2026-12-01"
   },
   {
-   "t": "Warfarin",
-   "u": "/drugs/warfarin/",
-   "s": "„Sixteen valid single-ingredient licences are held in total (APO-WARFARIN and TARO-WARFARI…“ → „The DINs in…",
-   "d": "2026-12-01"
-  },
-  {
    "t": "Voxilaprevir",
    "u": "/drugs/voxilaprevir/",
    "s": "„It is marketed as part of the fixed-dose combination sofosbuvir/velpatasvir/voxilaprevir,…“ → „It is…",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Vortioxetine",
-   "u": "/drugs/vortioxetine/",
-   "s": "„All 6 licences are single-ingredient products and none are cancelled.“ → „The DINs in the table above are…",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Vorinostat",
-   "u": "/drugs/vorinostat/",
-   "s": "„Vorinostat (ZOLINZA) is a histone deacetylase (HDAC) inhibitor marketed in Canada.“ → „Vorinostat (ZOLINZA)…",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Vincristine",
-   "u": "/drugs/vincristine/",
-   "s": "„Both are valid single-ingredient licences.“ → „The DINs in the table above are single-ingredient products…",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Vinblastine",
-   "u": "/drugs/vinblastine/",
-   "s": "„for the two marketed vinblastine products“ → „for the vinblastine products“",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Venetoclax",
-   "u": "/drugs/venetoclax/",
-   "s": "„All four authorizations are valid single-ingredient products.“ → „The DINs in the table above are…",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Vasopressin",
-   "u": "/drugs/vasopressin/",
-   "s": "„Both licences are valid single-ingredient products.“ → „The DINs in the table above are single-ingredient…",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Vandetanib",
-   "u": "/drugs/vandetanib/",
-   "s": "„Both licences are single-ingredient products and both are currently valid.“ → „The DINs in the table above…",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Ustekinumab",
-   "u": "/drugs/ustekinumab/",
-   "s": "„Ustekinumab products have 20 valid licences in Canada, all single-ingredient.“ → „The DINs in the table…",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Tropicamide",
-   "u": "/drugs/tropicamide/",
-   "s": "„All four authorizations are valid single-ingredient products.“ → „The DINs in the table above are…",
    "d": "2026-12-01"
   },
   {
@@ -387,95 +450,33 @@
    "d": "2026-12-01"
   },
   {
-   "t": "Trimebutine",
-   "u": "/drugs/trimebutine/",
-   "s": "„All four licences are valid single-ingredient products.“ → „The DINs in the table above are…",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Triheptanoin",
-   "u": "/drugs/triheptanoin/",
-   "s": "„It is marketed for long-chain fatty acid oxidation disorders, where cells have difficulty…“ → „It is used…",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Triethylenetetramine",
-   "u": "/drugs/triethylenetetramine/",
-   "s": "„Both products are valid single-ingredient licences.“ → „The DINs in the table above are single-ingredient…",
-   "d": "2026-12-01"
-  },
-  {
    "t": "Triamterene",
    "u": "/drugs/triamterene/",
    "s": "„Both products are listed as valid.“ → „The table above lists each DIN with its current status in the DPD.“",
    "d": "2026-12-01"
   },
   {
-   "t": "Treprostinil",
-   "u": "/drugs/treprostinil/",
-   "s": "„All four authorizations are valid single-ingredient products; none are cancelled.“ → „The DINs in the table…",
+   "t": "Tezacaftor",
+   "u": "/drugs/tezacaftor/",
+   "s": "„Seven valid authorizations in total are listed, all for tezacaftor-containing products.“ → „The DINs in the…",
    "d": "2026-12-01"
   },
   {
-   "t": "Trazodone",
-   "u": "/drugs/trazodone/",
-   "s": "„Trazodone has 20 valid single-ingredient authorizations in Canada.“ → „The DINs in the table below are…",
+   "t": "Sacubitril",
+   "u": "/drugs/sacubitril/",
+   "s": "„Nine valid licenses are listed in total (ENTRESTO, PMS-SACUBITRIL-VALSARTAN, and SANDOZ S…“ → „The table…",
    "d": "2026-12-01"
   },
   {
-   "t": "Trastuzumab Deruxtecan",
-   "u": "/drugs/trastuzumab-deruxtecan/",
-   "s": "„Trastuzumab deruxtecan is a HER2-directed antibody-drug conjugate marketed in Canada as E…“ → „Trastuzumab…",
-   "d": "2026-12-01"
-  }
- ],
- "recent_licence_reviews": [
-  {
-   "t": "Zuclopenthixol",
-   "u": "/drugs/zuclopenthixol/",
-   "s": "„All three authorizations are valid single-ingredient products.“ → „The DINs in the table above are…",
+   "t": "Procainamide",
+   "u": "/drugs/procainamide/",
+   "s": "„Procainamide is an injectable antiarrhythmic (a class Ia sodium channel blocker) marketed…“ → „Procainamide…",
    "d": "2026-12-01"
   },
   {
-   "t": "Zolpidem",
-   "u": "/drugs/zolpidem/",
-   "s": "„It is also marketed in Canada under 12 licences.“ → „It is also listed in the Health Canada Drug Product…",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Ziprasidone",
-   "u": "/drugs/ziprasidone/",
-   "s": "„Eight single-ingredient licences are currently valid, and none are cancelled.“ → „The DINs in the table…",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Zidovudine",
-   "u": "/drugs/zidovudine/",
-   "s": "„All six licences are currently valid.“ → „The table above lists each DIN with its current status in the DPD.“",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Xylometazoline",
-   "u": "/drugs/xylometazoline/",
-   "s": "„All five licences are valid single-ingredient products. None are cancelled.“ → „The DINs in the table above…",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Warfarin",
-   "u": "/drugs/warfarin/",
-   "s": "„Sixteen valid single-ingredient licences are held in total (APO-WARFARIN and TARO-WARFARI…“ → „The DINs in…",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Voxilaprevir",
-   "u": "/drugs/voxilaprevir/",
-   "s": "„It is marketed as part of the fixed-dose combination sofosbuvir/velpatasvir/voxilaprevir,…“ → „It is…",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Vortioxetine",
-   "u": "/drugs/vortioxetine/",
-   "s": "„All 6 licences are single-ingredient products and none are cancelled.“ → „The DINs in the table above are…",
+   "t": "Oxtriphylline",
+   "u": "/drugs/oxtriphylline/",
+   "s": "„It is marketed in Canada as an expectorant product, but the data compiled for this report…“ → „It is listed…",
    "d": "2026-12-01"
   }
  ],

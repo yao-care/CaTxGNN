@@ -105,6 +105,32 @@ The table above lists each DIN with its current status in the DPD.
 
 <!-- review:end ca-lic-20261105-atazanavir-1 -->
 
+<!-- review:begin ca-lsmpc-20261225-atazanavir-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for TEVA-ATAZANAVIR (DIN 02443791), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> TEVA-ATAZANAVIR (atazanavir capsules) is indicated in combination with other antiretroviral agents for the treatment of human immunodeficiency virus-1 (HIV-1) infection in adults and pediatric patients 6 years of age and older weighing at least 20 kg.
+> This indication is based on analyses of plasma HIV-1 RNA levels and CD4 cell counts from controlled studies of 96 weeks duration in antiretroviral-naive patients and 48 weeks duration in antiretroviral-treatment- experienced patients.
+
+Source: [TEVA-ATAZANAVIR — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00078880.PDF), section 1 INDICATIONS; DIN 02443791; product monograph date 2025-03-13; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-atazanavir-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-atazanavir-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for TEVA-ATAZANAVIR (DIN 02443791), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> TEVA-ATAZANAVIR (capsules d’atazanavir) est indiqué en association avec d’autres agents antirétroviraux dans le traitement de l’infection par le virus de l’immunodéficience humaine-1 (VIH-1) chez les adultes et les enfants de 6 ans ou plus et d’au moins 20 kg.
+> Cette indication est fondée sur des analyses des taux plasmatiques d’ARN du VIH-1 et du nombre de cellules CD4, issues d’études contrôlées d’une durée de 96 semaines effectuées chez des patients n’ayant jamais reçu d’antirétroviraux et d’études contrôlées d’une durée de 48 semaines chez des patients traités antérieurement par des antirétroviraux.
+
+Source: [TEVA-ATAZANAVIR — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00080527.PDF), section 1 INDICATIONS (French product monograph); DIN 02443791; product monograph date 2025-03-13; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-atazanavir-1 -->
+
 ## Safety Considerations
 
 **Contraindication-related conditions (from the knowledge graph, not label text):**
@@ -145,6 +171,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-24 | Removed: "Eleven single-ingredient authorizations are valid in total, and none are cancelled"; revised 2026-11-24 to remove the DIN count and the reference to the earlier licence table | Corrected (revised 2026-11-24; earlier version kept in the record) | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Reyataz (atazanavir) prescribing information, E.R. Squibb & Sons, L.L.C.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=165cff62-b284-4a27-a65d-9ec8a5bfcdd8) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for TEVA-ATAZANAVIR added as a quotation | Added a sourced section | [TEVA-ATAZANAVIR — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00078880.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for TEVA-ATAZANAVIR added as a quotation | Added a sourced section | [TEVA-ATAZANAVIR — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00080527.PDF) |
 
 <!-- review:end log -->
 

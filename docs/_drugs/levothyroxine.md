@@ -121,6 +121,32 @@ The data contain only part of the DINs for this ingredient; the list may be inco
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-levothyroxine-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for SYNTHROID (DIN 02171228), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> SYNTHROID® (levothyroxine sodium) is indicated for:
+
+Source: [SYNTHROID — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00077309.PDF), section 1 INDICATIONS; DIN 02171228; product monograph date 2024-10-08; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-levothyroxine-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-levothyroxine-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for SYNTHROID (DIN 02171228), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> SYNTHROID® (lévothyroxine sodique) est indiqué dans les cas suivants :
+> Hypothyroïdie
+> • SYNTHROID® est indiqué en tant qu’hormonothérapie substitutive ou supplétive dans les cas d’hypothyroïdie primaire (thyroïdienne), secondaire (surrénale) et tertiaire (hypothalamique), quelle qu’en soit la cause, chez les patientes de tous âges, quel que soit leur état (y compris la grossesse) à l’exception des cas d’hypothyroïdie transitoire durant la phase de rétablissement d’une thyroïdite subaiguë;
+
+Source: [SYNTHROID — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00077400.PDF), section 1 INDICATIONS (French product monograph); DIN 02171228; product monograph date 2024-10-08; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-levothyroxine-1 -->
+
 ## Safety Considerations
 
 - **Knowledge-graph contraindication relations** (not label text): hypertension, pituitary hormone deficiencies and hypogonadotropic hypogonadism (including Kallmann syndrome and Sheehan syndrome), osteoporosis and postmenopausal osteoporosis, diabetes mellitus and diabetic ketoacidosis, coronary artery disease, myocardial infarction, and thymus gland disease.
@@ -153,11 +179,13 @@ The prediction rests only on a TxGNN model (deep learning) score, with no clinic
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Levoxyl (levothyroxine sodium) prescribing information, Pfizer Laboratories Div Pfizer Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=758588c3-c63e-491b-0aa2-4f50d80cb174) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for SYNTHROID added as a quotation | Added a sourced section | [SYNTHROID — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00077309.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for SYNTHROID added as a quotation | Added a sourced section | [SYNTHROID — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00077400.PDF) |
 
 <!-- review:end log -->
 

@@ -95,6 +95,32 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-zanamivir-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for RELENZA (DIN 02240863), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Treatment of Influenza
+> RELENZA (zanamivir dry powder for inhalation) is indicated for treatment of uncomplicated acute illness due to influenza A and B virus in adults and pediatric patients 7 years of age and older, who have been symptomatic for no more than 2 days.
+
+Source: [RELENZA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00046474.PDF), section 1 INDICATIONS; DIN 02240863; product monograph date 2018-07-20; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-zanamivir-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-zanamivir-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for RELENZA (DIN 02240863), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Traitement de l’influenza
+> RELENZA (zanamivir en poudre sèche pour inhalation) est indiqué pour le traitement des infections aiguës non compliquées causées par les virus de l’influenza de type A et de type B chez les adultes et les enfants de 7 ans et plus qui présentent des symptômes depuis 2 jours ou moins. Aucune donnée permettant d’établir l’innocuité et l’efficacité du zanamivir chez les patients traités plus de 48 heures après l’apparition des symptômes n’est disponible.
+
+Source: [RELENZA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00046497.PDF), section 1 INDICATIONS (French product monograph); DIN 02240863; product monograph date 2018-07-20; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-zanamivir-1 -->
+
 ## Safety Considerations
 
 **Knowledge-graph contraindication associations** (these come from the model's knowledge graph, not from label text, and should be verified against the product monograph):
@@ -128,11 +154,13 @@ Evidence is limited to a model prediction (L5). There are no clinical trials or 
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Relenza (zanamivir) prescribing information, A-S Medication Solutions](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b4e68930-4e6d-4d27-b1f0-abf60d12e28d) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for RELENZA added as a quotation | Added a sourced section | [RELENZA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00046474.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for RELENZA added as a quotation | Added a sourced section | [RELENZA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00046497.PDF) |
 
 <!-- review:end log -->
 

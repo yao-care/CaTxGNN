@@ -123,6 +123,36 @@ The data contain only part of the DINs for this ingredient; the list may be inco
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-rosuvastatin-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for APO-ROSUVASTATIN (DIN 02337975), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> APO-ROSUVASTATIN (rosuvastatin calcium tablets) is indicated in adults as an adjunct to diet, at least equivalent to the Adult Treatment Panel III (ATP III TLC diet), for the reduction of elevated total cholesterol (Total-C), LDL-C, ApoB, the Total-C/HDL-C ratio and triglycerides (TG) and for increasing HDL-C; in hyperlipidemic and dyslipidemic conditions, when response to diet and exercise alone has been inadequate including:
+> • Primary hypercholesterolemia (Type IIa including heterozygous familial hypercholesterolemia and severe non-familial hypercholesterolemia)
+> • Combined (mixed) dyslipidemia (Type IIb)
+> • Homozygous familial hypercholesterolemia where APO-ROSUVASTATIN is used either alone or as an adjunct to diet and other lipid lowering treatments such as apheresis.
+
+Source: [APO-ROSUVASTATIN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086949.PDF), section 1 INDICATIONS; DIN 02337975; product monograph date 2026-12-08; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-rosuvastatin-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-rosuvastatin-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for SANDOZ ROSUVASTATIN (DIN 02338726), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Sandoz Rosuvastatin (comprimés de rosuvastatine calcique) est indiqué chez les adultes comme traitement adjuvant à un régime alimentaire équivalant au moins à la diète ATP III (TLC = Therapeutic Lifestyle Changes) du Adult Treatment Panel III, pour la réduction d’une valeur élevée du cholestérol total (CT), du cholestérol des lipoprotéines de basse densité (C-LDL), de l’apolipoprotéine B (apo B), du ratio CT/C-HDL et des triglycérides (TG), de même que pour l’augmentation du cholestérol des lipoprotéines de haute densité (C-HDL), lorsque la réponse à un régime alimentaire et à l’exercice seuls a été insuffisante dans des cas d’hyperlipidémie et de dyslipidémie, notamment :
+> • Hypercholestérolémie primaire (type IIa, y compris l’hypercholestérolémie familiale hétérozygote et l’hypercholestérolémie non familiale grave) ;
+> • Dyslipidémie combinée (mixte ; type IIb) ;
+> • Hypercholestérolémie familiale homozygote, pour laquelle Sandoz Rosuvastatin est administré soit en monothérapie, soit comme adjuvant à un régime alimentaire et à d’autres traitements hypolipidémiants comme l’aphérèse.
+
+Source: [SANDOZ ROSUVASTATIN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00085618.PDF), section 1 INDICATIONS (French product monograph); DIN 02338726; product monograph date 2026-07-13; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-rosuvastatin-1 -->
+
 ## Safety Considerations
 
 Label-based warnings and contraindications are not available in the data compiled for this report. Please refer to the package insert for these.
@@ -160,6 +190,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Crestor (rosuvastatin) prescribing information, AstraZeneca Pharmaceuticals LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=325a5d0e-9a72-4015-9fcd-1655fb504cee) |
 | 2026-12-01 | „Rosuvastatin has 20 valid single-ingredient licences in Canada.“ → „The DINs in the table below are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for APO-ROSUVASTATIN added as a quotation | Added a sourced section | [APO-ROSUVASTATIN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086949.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for SANDOZ ROSUVASTATIN added as a quotation | Added a sourced section | [SANDOZ ROSUVASTATIN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00085618.PDF) |
 
 <!-- review:end log -->
 

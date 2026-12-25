@@ -105,6 +105,32 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-cytarabine-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for CYTARABINE INJECTION (DIN 02126656), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Cytarabine Injection (cytarabine) is indicated primarily for induction and maintenance of remission in acute leukemia in both adults and children.
+> It has been found useful in the treatment of acute myelocytic leukemia, chronic myelocytic leukemia (blast phase), acute lymphocytic leukemia and erythroleukemia. Cytarabine Injection may be used alone or in combination with other antineoplastic agents; the best results are obtained with combination therapy.
+
+Source: [CYTARABINE INJECTION — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00042056.PDF), section 1 INDICATIONS; DIN 02126656; product monograph date 2017-11-06; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-cytarabine-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-cytarabine-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for CYTARABINE INJECTION (DIN 02126656), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Cytarabine injectable (cytarabine) est essentiellement indiqué pour produire et maintenir une rémission dans la leucémie aiguë, tant chez l'adulte que chez l'enfant.
+> Cytarabine injectable s'est révélée utile pour traiter la leucémie myéloïde aiguë, la leucémie myéloïde chronique (phase blastique), la leucémie lymphoïde aiguë et la myélose érythrémique aiguë. Il peut être employé seul ou combiné avec d'autres agents antinéoplasiques; le traitement d'association donne de meilleurs résultats.
+
+Source: [CYTARABINE INJECTION — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00042152.PDF), section 1 INDICATIONS (French product monograph); DIN 02126656; product monograph date 2017-11-06; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-cytarabine-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -144,11 +170,13 @@ The prediction score is very high, but it is not backed by any registered trial 
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: cytarabine prescribing information, Hospira, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e3a8c0e9-19ed-49b7-8464-11e8806f47fd) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for CYTARABINE INJECTION added as a quotation | Added a sourced section | [CYTARABINE INJECTION — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00042056.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for CYTARABINE INJECTION added as a quotation | Added a sourced section | [CYTARABINE INJECTION — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00042152.PDF) |
 
 <!-- review:end log -->
 

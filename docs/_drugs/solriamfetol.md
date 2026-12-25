@@ -96,6 +96,34 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-solriamfetol-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for SUNOSI (DIN 02515814), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> SUNOSI® (solriamfetol) is indicated for:
+> • The treatment of excessive daytime sleepiness (EDS) in adult patients with narcolepsy.
+> • The treatment of excessive daytime sleepiness in adult patients with obstructive sleep apnea (OSA).
+
+Source: [SUNOSI — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00076056.PDF), section 1 INDICATIONS; DIN 02515814; product monograph date 2024-06-21; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-solriamfetol-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-solriamfetol-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for SUNOSI (DIN 02515814), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> SUNOSI® (solriamfétol) est indiqué pour :
+> • le traitement de la somnolence diurne excessive (SDE) chez les adultes atteints de narcolepsie.
+> • le traitement de la somnolence diurne excessive chez les adultes atteints d’apnée obstructive du sommeil (AOS).
+
+Source: [SUNOSI — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00076344.PDF), section 1 INDICATIONS (French product monograph); DIN 02515814; product monograph date 2024-06-21; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-solriamfetol-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 35 interactions were identified in total. One is rated Major: methylene blue. Most others are rated Moderate and involve adrenergic agents, including epinephrine, ephedrine, pseudoephedrine, phenylephrine, isometheptene, mazindol, and beta-agonists such as salbutamol, formoterol, olodaterol and vilanterol.
@@ -121,11 +149,13 @@ The main prediction is supported by a completed Phase 3 placebo-controlled trial
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Sunosi (solriamfetol) prescribing information, Axsome Therapeutics, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=362f206b-73e7-4009-8c34-5a9df55679ab) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for SUNOSI added as a quotation | Added a sourced section | [SUNOSI — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00076056.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for SUNOSI added as a quotation | Added a sourced section | [SUNOSI — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00076344.PDF) |
 
 <!-- review:end log -->
 

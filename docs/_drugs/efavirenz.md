@@ -120,6 +120,30 @@ Efavirenz is authorized both as single-ingredient products and in combination wi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-efavirenz-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for MYLAN-EFAVIRENZ (DIN 02381524), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Mylan-Efavirenz (efavirenz) is indicated for the treatment of HIV-1 infection in combination with other antiretroviral agents.
+
+Source: [MYLAN-EFAVIRENZ — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00076879.PDF), section 1 INDICATIONS; DIN 02381524; product monograph date 2024-08-29; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-efavirenz-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-efavirenz-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for MYLAN-EFAVIRENZ (DIN 02381524), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Mylan-Efavirenz (éfavirenz) est indiqué dans le traitement de l’infection par le VIH-1 en association avec d’autres agents antirétroviraux.
+
+Source: [MYLAN-EFAVIRENZ — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00077078.PDF), section 1 INDICATIONS (French product monograph); DIN 02381524; product monograph date 2024-08-29; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-efavirenz-1 -->
+
 ## Safety Considerations
 
 - **Contraindications (from the knowledge graph, not label text)**: Related conditions include liver failure, liver disease, fatty liver disease, non-alcoholic steatohepatitis, chronic hepatitis B and C virus infection, kidney disease, Fanconi renotubular syndrome, lactic acidosis, epilepsy, anxiety disorder, delusional disorder, paranoid schizophrenia, hypertriglyceridemia, hypophosphatemia, osteomalacia and rickets.
@@ -152,6 +176,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: efavirenz prescribing information, Macleods Pharmaceuticals Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=13ca3456-e5bf-4bb1-af95-b1378658a358) |
 | 2026-11-24 | Reworded: "Eight valid single-entity authorizations are listed in total." | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for MYLAN-EFAVIRENZ added as a quotation | Added a sourced section | [MYLAN-EFAVIRENZ — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00076879.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for MYLAN-EFAVIRENZ added as a quotation | Added a sourced section | [MYLAN-EFAVIRENZ — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00077078.PDF) |
 
 <!-- review:end log -->
 

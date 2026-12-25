@@ -93,6 +93,32 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-mitomycin-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for MITOMYCIN FOR INJECTION (DIN 02230451), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Mitomycin is indicated in the palliative treatment as an adjunct to surgery, radiation or chemotherapy for adenocarcinoma of the stomach and colon.
+> Mitomycin as a single agent is indicated as topical therapy for superficial (no invasion beyond the lamina propria) transitional cell carcinoma of the urinary bladder. Efficacy has been demonstrated both in patients who have had no prior intravesical chemotherapy and in those who have failed such therapy with Thiotepa or other antineoplastic agents.
+
+Source: [MITOMYCIN FOR INJECTION — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00040121.PDF), section 1 INDICATIONS; DIN 02230451; product monograph date 2017-06-30; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-mitomycin-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-mitomycin-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for MITOMYCIN FOR INJECTION (DIN 02230451), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> La mitomycine est indiquée dans le traitement palliatif comme adjuvant à la chirurgie, la radiothérapie ou la chimiothérapie de l'adénocarcinome de l'estomac ou du côlon.
+> Comme agent unique, la mitomycine est indiquée comme traitement topique du carcinome de type transitionnel superficiel (invasion ne dépassant pas le chorion) de la vessie. L'efficacité de la mitomycine a été démontrée chez les patients n'ayant pas eu de chimiothérapie intravésicale préalable et chez ceux dont ce traitement par le thiotepa ou par d'autres antinéoplasiques a échoué.
+
+Source: [MITOMYCIN FOR INJECTION — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00040125.PDF), section 1 INDICATIONS (French product monograph); DIN 02230451; product monograph date 2017-06-30; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-mitomycin-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -132,11 +158,13 @@ The prediction is supported only by the TxGNN model score (0.9986) and a general
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Mutamycin (mitomycin) prescribing information, Accord BioPharma Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=cbf0f6ba-3a53-4791-9a85-5c6b271eeb8e) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for MITOMYCIN FOR INJECTION added as a quotation | Added a sourced section | [MITOMYCIN FOR INJECTION — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00040121.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for MITOMYCIN FOR INJECTION added as a quotation | Added a sourced section | [MITOMYCIN FOR INJECTION — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00040125.PDF) |
 
 <!-- review:end log -->
 

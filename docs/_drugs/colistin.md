@@ -85,6 +85,32 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 All three licences are single-ingredient products and currently valid.
 
+<!-- review:begin ca-lsmpc-20261225-colistin-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for COLY-MYCIN M (DIN 00476420), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> COLY-MYCIN M (colistimethate sodium for injection U.S.P.) is indicated for:
+> • the treatment of acute or chronic infections due to sensitive strains of certain gram-negative bacilli.
+
+Source: [COLY-MYCIN M — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00077679.PDF), section 1 INDICATIONS; DIN 00476420; product monograph date 2024-10-07; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-colistin-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-colistin-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for COLY-MYCIN M (DIN 00476420), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> COLY-MYCIN M (colistiméthate de sodium pour injection U.S.P) est indiqué pour :
+> • le traitement des infections aiguës et chroniques causées par les souches sensibles de certains bacilles gram-négatifs. Particulièrement indiqué lorsque l’infection est causée par des souches sensibles de P. aeruginosa.
+
+Source: [COLY-MYCIN M — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00077680.PDF), section 1 INDICATIONS (French product monograph); DIN 00476420; product monograph date 2024-10-07; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-colistin-1 -->
+
 ## Safety Considerations
 
 Package insert warnings and contraindications were not available in the data compiled for this report. Please refer to the package insert for safety information.
@@ -109,11 +135,13 @@ The prediction has no supporting trials or publications for postinfectious vascu
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-01 | "Detailed mechanism-of-action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL6067482 (colistin sulfate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL6067482) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for COLY-MYCIN M added as a quotation | Added a sourced section | [COLY-MYCIN M — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00077679.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for COLY-MYCIN M added as a quotation | Added a sourced section | [COLY-MYCIN M — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00077680.PDF) |
 
 <!-- review:end log -->
 

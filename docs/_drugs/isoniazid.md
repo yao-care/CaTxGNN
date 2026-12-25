@@ -110,6 +110,30 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-isoniazid-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for PDP-ISONIAZID (DIN 00577790), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Used in conjunction with other antituberculosis drugs in the treatment of pulmonary and extrapulmonary tuberculosis and alone in the prophylaxis of tuberculosis.
+
+Source: [PDP-ISONIAZID — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00085659.PDF), section 1 INDICATIONS; DIN 00577790; product monograph date 2026-07-24; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-isoniazid-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-isoniazid-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for PDP-ISONIAZID (DIN 00577790), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> L'isoniazide est utilisé en combinaison avec d'autres médicaments antituberculeux dans le traitement de la tuberculose pulmonaire et extra pulmonaire; il est aussi utilisé seul dans le traitement prophylactique de la tuberculose.
+
+Source: [PDP-ISONIAZID — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00085795.PDF), section 1 INDICATIONS (French product monograph); DIN 00577790; product monograph date 2026-07-24; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-isoniazid-1 -->
+
 ## Safety Considerations
 
 **Contraindications / conditions of concern (from the drug-disease knowledge graph, not label text):**
@@ -142,11 +166,13 @@ The prediction has no registered clinical trials and no randomized evidence. The
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: isoniazid prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6dab7b7b-a3a9-47ef-b423-134bc6970d8b) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for PDP-ISONIAZID added as a quotation | Added a sourced section | [PDP-ISONIAZID — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00085659.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for PDP-ISONIAZID added as a quotation | Added a sourced section | [PDP-ISONIAZID — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00085795.PDF) |
 
 <!-- review:end log -->
 

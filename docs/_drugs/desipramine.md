@@ -105,6 +105,32 @@ The DINs in the table above are single-ingredient products; the table shows the 
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-desipramine-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for DESIPRAMINE (DIN 02216248), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> DESIPRAMINE (desipramine hydrochloride) is indicated for:
+> • the treatment of endogenous depressive illness, including the depressed phase of manic depressive illness, involutional melancholia and psychotic depression.
+
+Source: [DESIPRAMINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00068795.PDF), section 1 INDICATIONS; DIN 02216248; product monograph date 2022-12-14; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-desipramine-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-desipramine-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for DESIPRAMINE (DIN 02216248), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> DESIPRAMINE (chlorhydrate de désipramine) est indiqué pour :
+> • le traitement de la maladie dépressive endogène, y compris la phase dépressive d’une maniaco-dépression, la mélancolie d’involution et la dépression psychotique.
+
+Source: [DESIPRAMINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00068949.PDF), section 1 INDICATIONS (French product monograph); DIN 02216248; product monograph date 2022-12-14; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-desipramine-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: Screening found 100 recorded interactions. Major-level interactions include:
@@ -146,6 +172,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Norpramin (desipramine hydrochloride) prescribing information, Validus Pharmaceuticals LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=70b562ea-9f21-4e4a-b3ed-0590b2892f6a) |
 | 2026-12-01 | „Desipramine is currently marketed in Canada. All of its Health Canada licences in the dat…“ → „The DINs in the table above are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for DESIPRAMINE added as a quotation | Added a sourced section | [DESIPRAMINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00068795.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for DESIPRAMINE added as a quotation | Added a sourced section | [DESIPRAMINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00068949.PDF) |
 
 <!-- review:end log -->
 

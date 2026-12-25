@@ -94,6 +94,35 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-fremanezumab-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for AJOVY (DIN 02497859), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Pr
+> AJOVY® (fremanezumab solution for subcutaneous injection) is indicated for:
+> • the prevention of migraine in adults who have at least 4 migraine days per month.
+> • the prevention of episodic migraine (fewer than 15 migraine days per month) in pediatric patients aged 6 to 17 years and weighing at least 45 kg.
+
+Source: [AJOVY — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00083340.PDF), section 1 INDICATIONS; DIN 02497859; product monograph date 2026-01-30; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-fremanezumab-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-fremanezumab-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for AJOVY (DIN 02497859), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> PrAJOVYMD (frémanezumab) est indiqué pour :
+> • la prévention de la migraine chez les adultes qui ont des migraines pendant au moins 4 jours par mois ;
+> • la prévention de la migraine épisodique (moins de 15 jours de migraine par mois) chez les patients pédiatriques âgés de 6 à 17 ans pesant au moins 45 kg.
+
+Source: [AJOVY — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00083585.PDF), section 1 INDICATIONS (French product monograph); DIN 02497859; product monograph date 2026-01-30; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-fremanezumab-1 -->
+
 ## Safety Considerations
 
 - **Emerging safety signals (literature)**: Two recent cohort studies examine glaucoma risk (PMID 42090640) and cerebrovascular risk, namely ischemic stroke or transient ischemic attack (PMID 42390441), with CGRP-pathway inhibitors. These warrant attention, particularly in patients with aura-related neurological symptoms.
@@ -121,11 +150,13 @@ The prediction is mechanistically plausible because brainstem aura is a migraine
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Ajovy (fremanezumab-vfrm) prescribing information, Teva Pharmaceuticals USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=98e344ea-5916-4947-b6f2-4a76ccc04b6b) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for AJOVY added as a quotation | Added a sourced section | [AJOVY — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00083340.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for AJOVY added as a quotation | Added a sourced section | [AJOVY — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00083585.PDF) |
 
 <!-- review:end log -->
 

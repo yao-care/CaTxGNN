@@ -111,6 +111,33 @@ The table above lists each DIN with its current status in the DPD.
 
 <!-- review:end ca-lic-20261106-folic_acid-1 -->
 
+<!-- review:begin ca-lsmpc-20261225-folic_acid-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for FOLIC ACID (DIN 00426849), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> FOLIC ACID (folic acid) is indicated for:
+>  The prevention and treatment of folate deficiency due to inadequate dietary intake, absorption or utilization or increased excretion or need as in tropical sprue (not in all forms of sprue), chronic haemodialysis, chronic haemolytic anaemia, nutritional megaloblastic anaemia, megaloblastic anaemia of pregnancy, infancy, and childhood, and megaloblastic anaemia associated with primary liver disease, alcoholism with cirrhosis, or associated with anticonvulsant therapy.
+
+Source: [FOLIC ACID — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00065612.PDF), section 1 INDICATIONS; DIN 00426849; product monograph date 2022-04-07; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-folic_acid-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-folic_acid-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for FOLIC ACID (DIN 00426849), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> ACIDE FOLIQUE (acide folique) est indiqué pour :
+> • La prévention et le traitement d’une carence en folate attribuable à un apport alimentaire insuffisant, à une absorption ou utilisation inadéquate, ou à une excrétion ou un besoin accrus, comme dans les cas suivants : sprue tropicale (pas toutes les formes de sprue), hémodialyse chronique, anémie hémolytique chronique, anémie mégaloblastique nutritionnelle, anémie mégaloblastique de la grossesse, de la petite enfance et de l’enfance, et anémie mégaloblastique associée à une maladie primaire du foie, à l’alcoolisme avec une cirrhose, ou à un traitement anticonvulsivant.
+> • Les femmes qui planifient une grossesse ou qui sont enceintes et qui ont déjà eu une grossesse où le bébé avait une anomalie du tube neural (ATN), qui ont des antécédents familiaux d’anomalies du tube neural, qui sont atteintes de diabète ou de troubles de malabsorption, qui prennent des antagonistes de l’acide folique ou des anticonvulsivants.
+
+Source: [FOLIC ACID — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00065613.PDF), section 1 INDICATIONS (French product monograph); DIN 00426849; product monograph date 2022-04-07; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-folic_acid-1 -->
+
 ## Safety Considerations
 
 Package insert warnings and contraindications were not available. Please refer to the package insert for safety information.
@@ -146,6 +173,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-24 | Removed: "single-ingredient"; revised 2026-11-24 to remove the DIN count and the reference to the earlier licence table | Corrected (revised 2026-11-24; earlier version kept in the record) | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Quiofic (folic acid) prescribing information, Solubiomix, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b868b314-591d-458b-be82-2bcd0b73cce1) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for FOLIC ACID added as a quotation | Added a sourced section | [FOLIC ACID — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00065612.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for FOLIC ACID added as a quotation | Added a sourced section | [FOLIC ACID — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00065613.PDF) |
 
 <!-- review:end log -->
 

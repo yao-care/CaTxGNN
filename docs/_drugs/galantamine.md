@@ -101,6 +101,30 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-galantamine-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for GALANTAMINE ER (DIN 02316943), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Galantamine ER (galantamine extended release capsules) is indicated for the symptomatic treatment of patients with mild to moderate dementia of the Alzheimer’s type. Galantamine has not been studied in controlled clinical trials for longer than 6 months.
+
+Source: [GALANTAMINE ER — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00085752.PDF), section 1 INDICATIONS; DIN 02316943; product monograph date 2026-08-11; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-galantamine-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-galantamine-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for GALANTAMINE ER (DIN 02316943), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Galantamine ER (galantamine en capsules à libération prolongée) est indiqué pour le traitement symptomatique des patients atteints de démence de type Alzheimer en phase légère à modérée. La galantamine n’a pas fait l’objet d’essais cliniques contrôlés de plus de six mois.
+
+Source: [GALANTAMINE ER — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086478.PDF), section 1 INDICATIONS (French product monograph); DIN 02316943; product monograph date 2026-08-11; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-galantamine-1 -->
+
 ## Safety Considerations
 
 - **Contraindications from the knowledge graph** (derived from drug-disease relationships in the TxGNN knowledge graph, not from package insert text): familial long QT syndrome, atrioventricular block, liver failure, liver disease, kidney disease, epilepsy, asthma (including intrinsic and allergic), chronic obstructive pulmonary disease, peptic ulcer disease, duodenal ulcer, gallbladder disease, bladder neck obstruction, and pyoureter.
@@ -135,6 +159,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: galantamine prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=261889d3-41c8-4655-98f7-41317778e7a1) |
 | 2026-12-01 | Corrected: "Galantamine is marketed in Canada under 12 valid single-ingredient authorizations (none cancelled)." | Corrected (revised 2026-12-01; earlier version kept in the record) | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for GALANTAMINE ER added as a quotation | Added a sourced section | [GALANTAMINE ER — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00085752.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for GALANTAMINE ER added as a quotation | Added a sourced section | [GALANTAMINE ER — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086478.PDF) |
 
 <!-- review:end log -->
 

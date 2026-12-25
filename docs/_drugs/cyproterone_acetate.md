@@ -123,6 +123,32 @@ The table above lists each DIN with its current status in the DPD.
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-cyproterone_acetate-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for ANDROCUR (DIN 00704431), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> ANDROCUR (cyproterone acetate) is indicated for:
+> • the palliative treatment of patients with advanced prostatic carcinoma
+
+Source: [ANDROCUR — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00080518.PDF), section 1 INDICATIONS; DIN 00704431; product monograph date 2025-05-08; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-cyproterone_acetate-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-cyproterone_acetate-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for ANDROCUR (DIN 00704431), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> ANDROCUR (acétate de cyprotérone) est indiqué pour :
+> • le traitement palliatif du cancer évolué de la prostate
+
+Source: [ANDROCUR — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00080519.PDF), section 1 INDICATIONS (French product monograph); DIN 00704431; product monograph date 2025-05-08; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-cyproterone_acetate-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: The only interaction record is pharmacological. CPA acts on the androgen receptor (AR), which is its known target and not a drug-drug interaction.
@@ -167,6 +193,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-24 | Removed: "The remaining four are TEVA-CYPROTERONE / ETHINYL ESTRADIOL (02309556), CYESTRA-35 (02290308), CLÉO-35 (02436736) and TARO-CYPROTERONE/ETHINYL ESTRADIOL (02425017)." | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 | 2026-12-01 | „Ten licences are valid in total.“ → „The table above lists each DIN with its current status in the DPD.“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for ANDROCUR added as a quotation | Added a sourced section | [ANDROCUR — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00080518.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for ANDROCUR added as a quotation | Added a sourced section | [ANDROCUR — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00080519.PDF) |
 
 <!-- review:end log -->
 

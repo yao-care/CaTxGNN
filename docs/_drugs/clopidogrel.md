@@ -131,6 +131,33 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-clopidogrel-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for PLAVIX (DIN 02238682), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> PLAVIX (clopidogrel bisulfate) is indicated:
+> • for the secondary prevention of atherothrombotic events (myocardial infarction, stroke and vascular death) in patients with atherosclerosis documented by stroke, myocardial infarction, or established peripheral arterial disease.
+> • in combination with acetylsalicylic acid (ASA), for the early and long-term secondary prevention of atherothrombotic events (myocardial infarction, ischemic stroke, cardiovascular death and/or refractory ischemia) in patients with acute coronary syndromes - without ST segment elevation (i.e., unstable angina or non-Q-wave myocardial infarction). These benefits of PLAVIX have been shown only when these patients were concomitantly treated with ASA in addition to other standard therapies. These benefits were also seen in patients who were managed medically and those who were managed with percutaneous coronary intervention (with or without stent) or CABG (coronary artery bypass graft).
+
+Source: [PLAVIX — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00067958.PDF), section 1 INDICATIONS; DIN 02238682; product monograph date 2022-10-20; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-clopidogrel-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-clopidogrel-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for PLAVIX (DIN 02238682), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Infarctus du myocarde, accident vasculaire cérébral (AVC) ou maladie artérielle périphérique établie L’emploi de PLAVIX (bisulfate de clopidogrel) est indiqué :
+> • dans la prévention secondaire des événements athérothrombotiques (infarctus du myocarde, AVC et décès d'origine vasculaire) chez les patients atteints d'athérosclérose attestée par un AVC, un infarctus du myocarde ou une maladie artérielle périphérique établie.
+
+Source: [PLAVIX — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00068807.PDF), section 1 INDICATIONS (French product monograph); DIN 02238682; product monograph date 2022-10-20; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-clopidogrel-1 -->
+
 ## Safety Considerations
 
 - **Contraindication-related conditions (from the knowledge graph, not label text)**: acute liver failure, hepatitis, blood coagulation disease, injury, thrombocytopenic purpura, active peptic ulcer disease, intracranial haemorrhage.
@@ -170,6 +197,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Plavix (clopidogrel) prescribing information, Sanofi-Aventis U.S. LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=de8b0b67-eb25-4684-83b5-7ad785314227) |
 | 2026-12-01 | „Clopidogrel has 19 valid single-ingredient authorisations in Canada.“ → „The DINs in the table below are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for PLAVIX added as a quotation | Added a sourced section | [PLAVIX — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00067958.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for PLAVIX added as a quotation | Added a sourced section | [PLAVIX — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00068807.PDF) |
 
 <!-- review:end log -->
 

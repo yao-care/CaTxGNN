@@ -125,6 +125,34 @@ Other licences include APO-NAPROXEN, APO-NAPROXEN EC, TEVA-NAPROXEN, TEVA-NAPROX
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-naproxen-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for TEVA-NAPROXEN (DIN 00565350), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> TEVA-NAPROXEN (naproxen) is indicated for:
+> • The treatment of the signs and symptoms of osteoarthritis, rheumatoid arthritis, and ankylosing spondylitis.
+> • The relief of minor aches and pains in muscles, bones and joints, mild to moderate pain accompanied by inflammation in musculoskeletal injuries (sprains and strains) and primary dysmenorrhea.
+
+Source: [TEVA-NAPROXEN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00084951.PDF), section 1 INDICATIONS; DIN 00565350; product monograph date 2026-06-05; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-naproxen-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-naproxen-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for TEVA-NAPROXEN (DIN 00565350), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> TEVA-NAPROXEN (naproxen) est indiqué pour :
+> • le traitement des signes et des symptômes de l’arthrose, de la polyarthrite rhumatoïde et de la spondylarthrite ankylosante;
+> • le soulagement des douleurs mineures aux muscles, aux os et aux articulations, de la douleur légère à modérée accompagnée d’une inflammation dans les cas de traumatismes musculosquelettiques (entorses et foulures) et de dysménorrhée primaire.
+
+Source: [TEVA-NAPROXEN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00085160.PDF), section 1 INDICATIONS (French product monograph); DIN 00565350; product monograph date 2026-06-05; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-naproxen-1 -->
+
 ## Safety Considerations
 
 **Contraindication-related conditions (from the knowledge graph, not label text):**
@@ -172,6 +200,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Naprelan (naproxen sodium) prescribing information, Upsher-Smith Laboratories, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b8a51c9a-488e-4377-a041-436f6a2f8893) |
 | 2026-12-01 | „Naproxen is widely marketed in Canada, with 20 valid single-ingredient licences and none …“ → „The DINs in the table below are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for TEVA-NAPROXEN added as a quotation | Added a sourced section | [TEVA-NAPROXEN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00084951.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for TEVA-NAPROXEN added as a quotation | Added a sourced section | [TEVA-NAPROXEN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00085160.PDF) |
 
 <!-- review:end log -->
 

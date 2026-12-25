@@ -124,6 +124,32 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-fludarabine-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for FLUDARA (DIN 02246226), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> FLUDARA (fludarabine phosphate) is indicated for:
+> • Second-line treatment in patients with chronic lymphocytic leukemia (CLL) who have failed other conventional therapies.
+
+Source: [FLUDARA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00072471.PDF), section 1 INDICATIONS; DIN 02246226; product monograph date 2023-09-13; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-fludarabine-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-fludarabine-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for FLUDARA (DIN 02246226), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Les indications de FLUDARA (phosphate de fludarabine) sont comme suit :
+> • Le traitement de deuxième intention après l’échec d’autres traitements classiques chez les patients atteints de leucémie lymphoïde chronique (LLC).
+
+Source: [FLUDARA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00072991.PDF), section 1 INDICATIONS (French product monograph); DIN 02246226; product monograph date 2023-09-13; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-fludarabine-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -170,11 +196,13 @@ Fludarabine is already an established component of lymphodepletion for BCMA CAR-
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: fludarabine phosphate prescribing information, Hisun Pharmaceuticals USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=291f6ee2-f5d2-ae6c-e063-6294a90a5951) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for FLUDARA added as a quotation | Added a sourced section | [FLUDARA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00072471.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for FLUDARA added as a quotation | Added a sourced section | [FLUDARA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00072991.PDF) |
 
 <!-- review:end log -->
 

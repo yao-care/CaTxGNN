@@ -125,6 +125,32 @@ The data contain only part of the DINs for this ingredient; the list may be inco
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-citalopram-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for CELEXA 40 MG (DIN 02239608), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> CELEXA (citalopram hydrobromide) is indicated for:
+> • the symptomatic relief of depressive illness in adults
+
+Source: [CELEXA 40 MG — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00082636.PDF), section 1 INDICATIONS; DIN 02239608; product monograph date 2025-12-01; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-citalopram-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-citalopram-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for CELEXA 40 MG (DIN 02239608), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> CELEXA (bromhydrate de citalopram) est indiqué pour :
+>  le soulagement des symptômes de la dépression chez les adultes.
+
+Source: [CELEXA 40 MG — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00082981.PDF), section 1 INDICATIONS (French product monograph); DIN 02239608; product monograph date 2025-12-01; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-citalopram-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 100 interacting drugs were identified. Major-level interactions include bupropion, omeprazole, cimetidine, cisapride, clarithromycin, lorcaserin, dexfenfluramine, diethylpropion and dolasetron. Moderate-level examples include famotidine, loperamide, morphine and acetylsalicylic acid.
@@ -155,6 +181,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data for citalopram is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Celexa (citalopram) prescribing information, Allergan, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4259d9b1-de34-43a4-85a8-41dd214e9177) |
 | 2026-12-01 | „Citalopram is marketed in Canada, with all 20 licences currently valid.“ → „The table below lists each DIN with its current status in the DPD.“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for CELEXA 40 MG added as a quotation | Added a sourced section | [CELEXA 40 MG — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00082636.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for CELEXA 40 MG added as a quotation | Added a sourced section | [CELEXA 40 MG — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00082981.PDF) |
 
 <!-- review:end log -->
 

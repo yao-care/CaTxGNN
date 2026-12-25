@@ -105,6 +105,32 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-alprostadil-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for CAVERJECT STERILE POWDER - PWS 23.2MCG/VIAL (DIN 02215187), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> CAVERJECT STERILE POWDER (alprostadil) is indicated for:
+> • the intracavernosal treatment of erectile dysfunction due to neurogenic, vasculogenic, psychogenic, or mixed etiology.
+
+Source: [CAVERJECT STERILE POWDER - PWS 23.2MCG/VIAL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00068835.PDF), section 1 INDICATIONS; DIN 02215187; product monograph date 2022-12-21; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-alprostadil-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-alprostadil-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for CAVERJECT STERILE POWDER - PWS 23.2MCG/VIAL (DIN 02215187), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> CAVERJECT POUDRE STÉRILE (alprostadil) est indiqué pour :
+>  le traitement intracaverneux des troubles de l’érection d’origine nerveuse, vasculaire, psychogène ou mixte.
+
+Source: [CAVERJECT STERILE POWDER - PWS 23.2MCG/VIAL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00069238.PDF), section 1 INDICATIONS (French product monograph); DIN 02215187; product monograph date 2022-12-21; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-alprostadil-1 -->
+
 ## Safety Considerations
 
 - **Contraindications (from the knowledge graph, not label text)**: The model's drug-disease contraindication links include newborn and acute respiratory distress syndrome, hypotensive disorder, blood coagulation disease, sickle cell disease and other haemoglobinopathies, lung disease, plasma cell myeloma, leukaemias, polycythaemia, thrombocytosis, priapism, Peyronie disease, urethral stricture, urethritis, balanitis and pyloric stenosis. These must be confirmed against the Canadian product labels.
@@ -143,6 +169,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Caverject (alprostadil) prescribing information, Pharmacia & Upjohn Company LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a295fc1e-d82c-4f44-bc2d-a552bf594c98) |
 | 2026-12-01 | „- Health Canada package insert warnings, contraindications and approved indication text f…“ → „- Health Canada package insert warnings, contraindications and approved indication text f…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for CAVERJECT STERILE POWDER - PWS 23.2MCG/VIAL added as a quotation | Added a sourced section | [CAVERJECT STERILE POWDER - PWS 23.2MCG/VIAL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00068835.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for CAVERJECT STERILE POWDER - PWS 23.2MCG/VIAL added as a quotation | Added a sourced section | [CAVERJECT STERILE POWDER - PWS 23.2MCG/VIAL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00069238.PDF) |
 
 <!-- review:end log -->
 

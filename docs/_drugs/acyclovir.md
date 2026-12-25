@@ -146,6 +146,30 @@ Other authorizations include MINT-ACYCLOVIR, TEVA-ACYCLOVIR, MYLAN-ACYCLOVIR, AP
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-acyclovir-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for ZOVIRAX (DIN 00569771), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Zovirax (acyclovir 5%) cream is indicated for the topical management of initial episodes of genital herpes simplex infections. The prophylactic use of this preparation has not been established.
+
+Source: [ZOVIRAX — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00059349.PDF), section 1 INDICATIONS; DIN 00569771; product monograph date 2020-12-22; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-acyclovir-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-acyclovir-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for ZOVIRAX (DIN 00569771), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> La crème ZOVIRAX (acyclovir 5%) est indiquée pour traiter de façon topique les épisodes initiaux des infections génitales d’herpès simplex. L’emploi de cette préparation à titre prophylactique n’a pas encore été établi.
+
+Source: [ZOVIRAX — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00061455.PDF), section 1 INDICATIONS (French product monograph); DIN 00569771; product monograph date 2020-12-22; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-acyclovir-1 -->
+
 ## Safety Considerations
 
 **Contraindications (from the knowledge graph, not label text):** The TxGNN knowledge graph links acyclovir to a broad list of disease contraindications. These are model-derived associations and need verification against the label. Examples:
@@ -207,6 +231,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-24 | Removed: "single-ingredient"; revised 2026-11-24 to remove the DIN count and the reference to the earlier licence table | Corrected (revised 2026-11-24; earlier version kept in the record) | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: acyclovir prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=499c6a98-0614-4ded-8526-909942bae8a4) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for ZOVIRAX added as a quotation | Added a sourced section | [ZOVIRAX — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00059349.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for ZOVIRAX added as a quotation | Added a sourced section | [ZOVIRAX — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00061455.PDF) |
 
 <!-- review:end log -->
 

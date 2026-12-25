@@ -98,6 +98,30 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-ganirelix-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for ORGALUTRAN (DIN 02245641), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> ORGALUTRAN® (ganirelix injection) is indicated for the prevention of premature LH surges in women undergoing controlled ovarian hyperstimulation (COH).
+
+Source: [ORGALUTRAN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00078297.PDF), section 1 INDICATIONS; DIN 02245641; product monograph date 2025-01-10; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-ganirelix-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-ganirelix-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for ORGALUTRAN (DIN 02245641), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> ORGALUTRAN® (injection de ganirelix) est indiqué pour prévenir la formation de pics prématurés de LH chez les femmes soumises à une hyperstimulation ovarienne contrôlée (HOC).
+
+Source: [ORGALUTRAN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00078502.PDF), section 1 INDICATIONS (French product monograph); DIN 02245641; product monograph date 2025-01-10; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-ganirelix-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: Seven interaction records were compiled. Six are rated Moderate and involve other agents acting on the reproductive hormone axis:
@@ -126,6 +150,20 @@ The prediction rests only on a score from the TxGNN model (deep learning), which
 - Detailed mechanism-of-action data from DrugBank
 - A literature and trial search for the more plausible hormone-axis indications, with central precocious puberty as the priority, compared against the established standards of care
 - A route and formulation assessment, since ganirelix is a short-acting product intended for assisted reproduction
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for ORGALUTRAN added as a quotation | Added a sourced section | [ORGALUTRAN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00078297.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for ORGALUTRAN added as a quotation | Added a sourced section | [ORGALUTRAN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00078502.PDF) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

@@ -140,6 +140,34 @@ The data contain only part of the DINs for this ingredient; the list may be inco
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-lisinopril-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for ZESTRIL (DIN 02049333), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> ZESTRIL (lisinopril) is indicated in adults for:
+> • Hypertension: in the treatment of essential hypertension and in renovascular hypertension, alone or in combination with thiazide diuretics. A great majority of patients (>80%) with severe hypertension required combination therapy.
+> • Heart Failure: in the management of symptomatic congestive heart failure as adjunctive treatment with diuretics, and where appropriate, digitalis. Treatment with ZESTRIL should be initiated under close medical supervision, usually in a hospital. High doses of ZESTRIL reduce the risk of the combined outcomes of mortality and hospitalization (see 4 DOSAGE AND ADMINISTRATION and 10 CLINICAL PHARMACOLOGY).
+
+Source: [ZESTRIL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00073496.PDF), section 1 INDICATIONS; DIN 02049333; product monograph date 2023-11-23; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-lisinopril-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-lisinopril-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for ZESTRIL (DIN 02049333), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> ZESTRIL (lisinopril) est indiqué chez les adultes pour:
+> • Hypertension: dans le traitement de l’hypertension essentielle et de l’hypertension rénovasculaire, seul ou en association avec des diurétiques thiazidiques. Une grande majorité des patients (> 80 %) atteints d'hypertension grave ont besoin d'un traitement d’association.
+> • Insuffisance cardiaque: dans la prise en charge de l’insuffisance cardiaque congestive symptomatique en tant que traitement d’appoint avec des diurétiques et lorsqu’approprié, un dérivé digitalique. Le traitement avec ZESTRIL ne devrait être entrepris que sous surveillance médicale stricte, habituellement à l’hôpital. L’administration de doses élevées de ZESTRIL diminue le risque à la fois de mortalité et d’hospitalisation (voir 4 POSOLOGIE ET ADMINISTRATION et 10 PHARMACOLOGIE CLINIQUE).
+
+Source: [ZESTRIL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00073824.PDF), section 1 INDICATIONS (French product monograph); DIN 02049333; product monograph date 2023-11-23; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-lisinopril-1 -->
+
 ## Safety Considerations
 
 Package insert warnings and contraindications were not available. The following comes from the knowledge graph and drug-interaction databases and is not label text.
@@ -177,6 +205,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Qbrelis (lisinopril) prescribing information, Azurity Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=9f6e4e57-a489-4b36-b093-b93865d3717c) |
 | 2026-12-01 | „Lisinopril is marketed in Canada with 20 valid single-ingredient authorizations.“ → „The table below lists each DIN with its current status in the DPD.“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for ZESTRIL added as a quotation | Added a sourced section | [ZESTRIL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00073496.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for ZESTRIL added as a quotation | Added a sourced section | [ZESTRIL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00073824.PDF) |
 
 <!-- review:end log -->
 

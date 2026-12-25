@@ -94,6 +94,32 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-deoxycholic_acid-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for BELKYRA (DIN 02443910), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> BELKYRA® (deoxycholic acid injection) is indicated for:
+> • Improvement in the appearance of moderate to severe convexity or fullness associated with submental fat (SMF) in adults.
+
+Source: [BELKYRA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00080653.PDF), section 1 INDICATIONS; DIN 02443910; product monograph date 2025-05-27; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-deoxycholic_acid-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-deoxycholic_acid-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for BELKYRA (DIN 02443910), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> BELKYRA® (acide déoxycholique pour injection) est indiqué pour :
+> • améliorer l’apparence de la convexité ou de la rondeur modérée ou importante associée à la graisse sous-mentonnière chez les adultes.
+
+Source: [BELKYRA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00080877.PDF), section 1 INDICATIONS (French product monograph); DIN 02443910; product monograph date 2025-05-27; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-deoxycholic_acid-1 -->
+
 ## Safety Considerations
 
 **Drug Interactions**: 67 interactions were identified. The 20 listed in the compiled data are all rated Moderate, and most involve agents that affect bleeding or clotting:
@@ -128,6 +154,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Kybella (deoxycholic acid) prescribing information, Kythera Biopharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=fe431ed4-ea6f-4e99-b4bc-ec25ae7b8553) |
 | 2026-12-01 | „Deoxycholic acid is a secondary bile acid with cell-membrane-disrupting (cytolytic) activ…“ → „Deoxycholic acid is a secondary bile acid with cell-membrane-disrupting (cytolytic) activ…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for BELKYRA added as a quotation | Added a sourced section | [BELKYRA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00080653.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for BELKYRA added as a quotation | Added a sourced section | [BELKYRA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00080877.PDF) |
 
 <!-- review:end log -->
 

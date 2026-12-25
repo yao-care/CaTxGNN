@@ -93,6 +93,30 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-thyroid_porcine-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for THYROID (DIN 00023949), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Specific replacement therapy for decreased or absent thyroid function.
+
+Source: [THYROID — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00067593.PDF), section 1 INDICATIONS; DIN 00023949; product monograph date 2022-10-04; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-thyroid_porcine-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-thyroid_porcine-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for THYROID (DIN 00023949), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Traitement substitutif spécifique de l’insuffisance thyroïdienne partielle ou totale.
+
+Source: [THYROID — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00067594.PDF), section 1 INDICATIONS (French product monograph); DIN 00023949; product monograph date 2022-10-04; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-thyroid_porcine-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: The interaction screening found 99 interacting drugs. The 20 listed in the data are all rated Moderate. They include:
@@ -128,6 +152,8 @@ Below is the review log for this page: statements checked against official Healt
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-01 | „that is marketed in Canada under three licences.“ → „listed in the Health Canada Drug Product Database (DPD).“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for THYROID added as a quotation | Added a sourced section | [THYROID — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00067593.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for THYROID added as a quotation | Added a sourced section | [THYROID — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00067594.PDF) |
 
 <!-- review:end log -->
 

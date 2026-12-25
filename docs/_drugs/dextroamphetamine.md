@@ -95,6 +95,34 @@ The DINs in the table above are single-ingredient products; the current number a
 
 <!-- review:end ca-lic-20261125b-dextroamphetamine-1 -->
 
+<!-- review:begin ca-lsmpc-20261225-dextroamphetamine-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for DEXEDRINE (DIN 01924516), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> DEXEDRINE/DEXEDRINE SPANSULE (dextroamphetamine sulfate) is indicated:
+> • in the adjunctive treatment of narcolepsy
+> • for the treatment of attention deficit hyperactivity disorder (ADHD)
+
+Source: [DEXEDRINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00083629.PDF), section 1 INDICATIONS; DIN 01924516; product monograph date 2026-02-25; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-dextroamphetamine-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-dextroamphetamine-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for DEXEDRINE (DIN 01924516), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> DEXEDRINE/DEXEDRINE SPANSULE (sulfate de dextroamphétamine) est indiqué pour :
+> • le traitement d’appoint de la narcolepsie
+> • le traitement du trouble déficitaire de l’attention/hyperactivité (TDAH)
+
+Source: [DEXEDRINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00083630.PDF), section 1 INDICATIONS (French product monograph); DIN 01924516; product monograph date 2026-02-25; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-dextroamphetamine-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 62 interactions were recorded. Examples of major-level interactions are bupropion, dexfenfluramine, fenfluramine and sibutramine. Moderate-level examples include epinephrine, ephedrine, isometheptene, and several antacids and alkalinising agents (aluminum hydroxide, calcium carbonate, magnesium hydroxide, magnesium oxide, potassium citrate).
@@ -123,6 +151,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-20 | "Detailed mechanism-of-action data are not otherwise available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Dextroamphetamine Sulfate Extended-Release (dextroamphetamine sulfate) prescribing information, SpecGx LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=69c40af8-3710-46bf-bd3d-137fe5eea23e) |
 | 2026-12-01 | Corrected: "All six single-ingredient licences are valid." | Corrected (revised 2026-12-01; earlier version kept in the record) | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for DEXEDRINE added as a quotation | Added a sourced section | [DEXEDRINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00083629.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for DEXEDRINE added as a quotation | Added a sourced section | [DEXEDRINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00083630.PDF) |
 
 <!-- review:end log -->
 

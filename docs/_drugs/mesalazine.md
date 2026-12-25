@@ -139,6 +139,34 @@ Other marketed brands include PENTASA, MEZAVANT and TEVA-5 ASA.
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-mesalazine-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for PENTASA (DIN 02099683), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> PENTASA (mesalazine) extended-release tablets are indicated for:
+> • Treatment of mild to moderate active ulcerative colitis and for long-term maintenance therapy in order to maintain remission and prevent relapse of active disease.
+> • Management of mild to moderate Crohn’s Disease and maintenance of Crohn’s Disease in remission induced by surgery or medication
+
+Source: [PENTASA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00084316.PDF), section 1 INDICATIONS; DIN 02099683; product monograph date 2026-04-16; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-mesalazine-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-mesalazine-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for PENTASA (DIN 02099683), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Les comprimés à libération prolongée PENTASA (mésalazine) sont indiqués pour :
+> • le traitement de la colite ulcéreuse active d’intensité légère à modérée et le traitement d’entretien à long terme pour maintenir la rémission et prévenir les récidives de la maladie active;
+> • le traitement de la maladie de Crohn d’intensité légère à modérée et l’entretien de la rémission de la maladie de Crohn induite par des traitements chirurgicaux ou médicamenteux.
+
+Source: [PENTASA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00084641.PDF), section 1 INDICATIONS (French product monograph); DIN 02099683; product monograph date 2026-04-16; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-mesalazine-1 -->
+
 ## Safety Considerations
 
 - **Disease associations flagged in the knowledge graph (not label text):** kidney disease, interstitial nephritis, lipoid nephrosis, pyoureter, liver disease, gallbladder disease, neutropenia, agranulocytosis, anaemia (including macrocytic anaemia) and pyloric stenosis. These need confirmation against the package insert.
@@ -172,6 +200,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Lialda (mesalamine) prescribing information, Takeda Pharmaceuticals America, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3098a080-be86-4265-9818-7fc4beab77b7) |
 | 2026-11-25 | Corrected: "Mesalazine is marketed in Canada with 18 valid single-ingredient authorizations." | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for PENTASA added as a quotation | Added a sourced section | [PENTASA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00084316.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for PENTASA added as a quotation | Added a sourced section | [PENTASA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00084641.PDF) |
 
 <!-- review:end log -->
 

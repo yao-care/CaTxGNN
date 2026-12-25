@@ -116,6 +116,31 @@ The data contain only part of the DINs for this ingredient; the list may be inco
 
 <!-- review:end ca-lic-20261124b-vancomycin-1 -->
 
+<!-- review:begin ca-lsmpc-20261225-vancomycin-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for VANCOMYCIN HYDROCHLORIDE FOR INJECTION, USP (DIN 02139243), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Vancomycin Hydrochloride for Injection, USP is indicated in the therapy of severe or life- threatening staphylococcal infections in patients who cannot receive or have failed to respond to the penicillins or cephalosporins, or who have infections with staphylococci resistant to other antibiotics, including methicillin.
+> To reduce the development of drug-resistant bacteria and maintain the effectiveness of Vancomycin Hydrochloride for Injection, USP and other antibacterial drugs, Vancomycin Hydrochloride for Injection USP should be used only to treat infections that are proven or strongly suspected to be caused by susceptible bacteria.
+
+Source: [VANCOMYCIN HYDROCHLORIDE FOR INJECTION, USP — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00060332.PDF), section 1 INDICATIONS; DIN 02139243; product monograph date 2018-02-27; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-vancomycin-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-vancomycin-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for VANCOMYCIN HYDROCHLORIDE FOR INJECTION USP (DIN 02342863), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Chlorhydrate de vancomycine pour injection USP, est indiqué dans le traitement des infections sévères à staphylocoques ou mettant la vie du patient en danger chez le sujet qui ne peut pas recevoir de pénicillines ni de céphalosporines ou qui n’a pas répondu favorablement à l’emploi de ces antibiotiques, ou encore qui est atteint d’une infection à staphylocoques résistants aux autres antibiotiques, y compris la méthicilline.
+
+Source: [VANCOMYCIN HYDROCHLORIDE FOR INJECTION USP — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00085593.PDF), section 1 INDICATIONS (French product monograph); DIN 02342863; product monograph date 2026-07-24; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-vancomycin-1 -->
+
 ## Safety Considerations
 
 - **Conditions flagged as contraindications in the knowledge graph (not label text):** kidney disease, pyoureter, neutropenia, agranulocytosis, hearing disorder, auditory system disease.
@@ -154,6 +179,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Tyzavan (vancomycin) prescribing information, Hikma Pharmaceuticals USA Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=72e9c5e2-07cc-4a8b-ba64-b2e7619ea560) |
 | 2026-11-24 | Removed: "None are cancelled." | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for VANCOMYCIN HYDROCHLORIDE FOR INJECTION, USP added as a quotation | Added a sourced section | [VANCOMYCIN HYDROCHLORIDE FOR INJECTION, USP — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00060332.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for VANCOMYCIN HYDROCHLORIDE FOR INJECTION USP added as a quotation | Added a sourced section | [VANCOMYCIN HYDROCHLORIDE FOR INJECTION USP — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00085593.PDF) |
 
 <!-- review:end log -->
 

@@ -127,6 +127,34 @@ The drug is marketed.
 
 <!-- review:end ca-lic-20261112-travoprost-1 -->
 
+<!-- review:begin ca-lsmpc-20261225-travoprost-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for TRAVATAN Z (DIN 02318008), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> TRAVATAN® Z is indicated for the reduction of intraocular pressure in adult patients with open-angle glaucoma or ocular hypertension.
+> Pediatrics (&lt; 18 years of age):
+> The safety and effectiveness of TRAVATAN Z have not been established in pediatric patients, and its use is not recommended in these patients.
+
+Source: [TRAVATAN Z — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00050413.PDF), section 1 INDICATIONS; DIN 02318008; product monograph date 2019-02-27; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-travoprost-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-travoprost-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for TRAVATAN Z (DIN 02318008), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> TRAVATANMD Z est indiqué pour l'abaissement de la pression intra-oculaire chez les patients adultes présentant un glaucome à angle ouvert ou une hypertension oculaire.
+> Enfants et adolescents (moins de 18 ans) :
+> L’innocuité et l’efficacité de TRAVATAN Z n’ont pas été établies chez les patients en pédiatrie et son utilisation est déconseillée chez ces patients.
+
+Source: [TRAVATAN Z — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00050414.PDF), section 1 INDICATIONS (French product monograph); DIN 02318008; product monograph date 2019-02-27; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-travoprost-1 -->
+
 ## Safety Considerations
 
 - **Disease associations flagged in the knowledge graph (not label text)**: uveitis, iris disease, ciliary body disease, panuveitis, iritis, cystoid macular edema, and macular retinal edema. These are drug-disease contraindication edges and should be confirmed against the package insert.
@@ -161,6 +189,8 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-11-12 | Removed: "and 6 of the 6 licenses are valid, with none cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Travoprost Ophthalmic Soluton (travoprost) prescribing information, Sagent Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=498a376e-a74e-48d8-a022-ad15a1ecadb5) |
 | 2026-11-24 | Removed: "A sixth authorization, DUOTRAV PQ (DIN 02278251), is also valid." | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for TRAVATAN Z added as a quotation | Added a sourced section | [TRAVATAN Z — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00050413.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for TRAVATAN Z added as a quotation | Added a sourced section | [TRAVATAN Z — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00050414.PDF) |
 
 <!-- review:end log -->
 

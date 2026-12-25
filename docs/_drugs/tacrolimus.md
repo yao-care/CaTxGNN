@@ -141,6 +141,36 @@ Other products include SANDOZ TACROLIMUS, SANDOZ TACROLIMUS XR and ACH-TACROLIMU
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-tacrolimus-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for PROGRAF (DIN 02175983), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Transplantation
+> Prograf® (tacrolimus) is indicated for:
+> • prophylaxis of organ rejection in patients receiving allogeneic liver, kidney or heart transplants.
+> • treatment of refractory rejection in patients receiving allogeneic liver or kidney transplants.
+
+Source: [PROGRAF — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00082912.PDF), section 1 INDICATIONS; DIN 02175983; product monograph date 2025-12-17; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-tacrolimus-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-tacrolimus-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for PROGRAF (DIN 02175983), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Transplantation
+> Prograf® (tacrolimus) est indiqué pour :
+> • la prophylaxie du rejet d’organe chez les receveurs d’allogreffe hépatique, rénale ou cardiaque.
+> • le traitement du rejet réfractaire chez les receveurs d’allogreffe hépatique ou rénale.
+
+Source: [PROGRAF — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00083228.PDF), section 1 INDICATIONS (French product monograph); DIN 02175983; product monograph date 2025-12-17; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-tacrolimus-1 -->
+
 ## Safety Considerations
 
 - **Contraindication signals from the knowledge graph (not label text):** hypertension, long QT syndrome and torsades de pointes, liver failure, kidney disease, epilepsy, hyperglycemia and diabetes mellitus, diabetic ketoacidosis, infectious diseases (including herpes simplex and herpes zoster), cancer and lymphoma, Epstein-Barr virus-related conditions, progressive multifocal leukoencephalopathy, and posterior leukoencephalopathy syndrome. Many of these relate to systemic exposure, and topical use has minimal systemic absorption.
@@ -181,6 +211,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-20 | "Detailed mechanism-of-action data from DrugBank were not available in the data compiled for this report, so this reasoning rests on the known pharmacology of calcineurin inhibitors" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-11-20; earlier version kept in the record) | [DailyMed: Envarsus Xr (tacrolimus) prescribing information, Veloxis Pharmaceuticals, Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=de2315b0-6344-43ac-9aea-3e3b68d828e7) |
 | 2026-12-01 | „Tacrolimus has 20 valid single-ingredient licenses in Canada.“ → „The DINs in the table below are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for PROGRAF added as a quotation | Added a sourced section | [PROGRAF — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00082912.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for PROGRAF added as a quotation | Added a sourced section | [PROGRAF — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00083228.PDF) |
 
 <!-- review:end log -->
 

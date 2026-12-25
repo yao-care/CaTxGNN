@@ -132,6 +132,31 @@ Other listed products include TOBI PODHALER, TOBRADEX (two DINs), TOBREX (a seco
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-tobramycin-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for TOBREX (DIN 00513962), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> TOBREX (Tobramycin Ophthalmic Solution, USP) and TOBREX (Tobramycin Ophthalmic
+> Ointment, USP) are topical antibiotic preparations indicated in the treatment of external infections of the eye and its adnexa caused by susceptible bacteria. Appropriate monitoring of bacterial response to topical antibiotic therapy should accompany the use of TOBREX.
+
+Source: [TOBREX — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00055025.PDF), section 1 INDICATIONS; DIN 00513962; product monograph date 2020-02-12; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-tobramycin-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-tobramycin-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for TOBREX (DIN 00513962), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> TOBREX (solution ophtalmique de tobramycine, USP) et TOBREX (onguent ophtalmique de tobramycine, USP) sont des préparations antibiotiques topiques indiquées dans le traitement des infections externes de l'œil et de ses annexes causées par des bactéries sensibles. L'utilisation de TOBREX devrait s’accompagner d’une surveillance appropriée de la réponse bactérienne au traitement antibiotique topique.
+
+Source: [TOBREX — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00055107.PDF), section 1 INDICATIONS (French product monograph); DIN 00513962; product monograph date 2020-02-12; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-tobramycin-1 -->
+
 ## Safety Considerations
 
 - **Contraindications (from the TxGNN knowledge graph, not label text)**: kidney disease, myasthenia gravis and other neuromuscular junction disorders, Parkinson disease and parkinsonian disorders, herpes simplex virus keratitis, viral, fungal, and tuberculous eye infections, ophthalmic herpes zoster, glaucoma and ocular hypertension, diabetes mellitus and diabetic ketoacidosis, hypercalcemia, nephrocalcinosis, *Clostridium difficile* colitis, perinatal necrotizing enterocolitis, and others. These should be confirmed against the Canadian product labelling.
@@ -182,6 +207,8 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-11-24 | Removed: "single-ingredient"; revised 2026-11-24 to remove the DIN count and the reference to the earlier licence table | Corrected (revised 2026-11-24; earlier version kept in the record) | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Tobi Podhaler (tobramycin) prescribing information, Viatris Specialty LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c4b5bb1f-e158-4ac1-9c35-e98a416c743a) |
 | 2026-11-24 | Removed: ", so the table shows only the DIN and product name" | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for TOBREX added as a quotation | Added a sourced section | [TOBREX — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00055025.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for TOBREX added as a quotation | Added a sourced section | [TOBREX — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00055107.PDF) |
 
 <!-- review:end log -->
 

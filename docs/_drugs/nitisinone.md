@@ -96,6 +96,32 @@ The DINs in the table above are single-ingredient products; the table shows the 
 
 <!-- review:end ca-lic-20261201s-nitisinone-1 -->
 
+<!-- review:begin ca-lsmpc-20261225-nitisinone-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for MDK-NITISINONE (DIN 02457717), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> MDK-Nitisinone (nitisinone) is indicated for the treatment of patients with hereditary tyrosinemia type 1 (HT-1) in combination with dietary restriction of tyrosine and phenylalanine.
+> Treatment with MDK-Nitisinone should be initiated and supervised by a physician experienced in the treatment of HT-1.
+
+Source: [MDK-NITISINONE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00042411.PDF), section 1 INDICATIONS; DIN 02457717; product monograph date 2017-11-29; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-nitisinone-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-nitisinone-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for MDK-NITISINONE (DIN 02457717), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> MDK-Nitisinone (nitisinone) est indiqué pour le traitement des patients atteints de tyrosinémie héréditaire de type 1 (HT-1) combiné à une restriction de l’apport alimentaire en tyrosine et en phénylalanine.
+> Le traitement avec MDK-Nitisinone devrait être amorcé uniquement par un médecin expérimenté dans le traitement de l’HT-1.
+
+Source: [MDK-NITISINONE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00042458.PDF), section 1 INDICATIONS (French product monograph); DIN 02457717; product monograph date 2017-11-29; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-nitisinone-1 -->
+
 ## Safety Considerations
 
 - **Knowledge-graph contraindication signals** (from the TxGNN knowledge graph, not from label text): kidney disease, pyoureter, thrombocytopenia, leukopenia, hypophosphatemia, tyrosinemia. These should be verified against the official product monograph.
@@ -127,6 +153,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Nityr (nitisinone) prescribing information, Cycle Pharmaceuticals Ltd.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=00fd1905-27e4-420e-8dc5-a69e4ddc1526) |
 | 2026-12-01 | „Eight single-ingredient licences are currently valid (none cancelled).“ → „The DINs in the table above are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for MDK-NITISINONE added as a quotation | Added a sourced section | [MDK-NITISINONE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00042411.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for MDK-NITISINONE added as a quotation | Added a sourced section | [MDK-NITISINONE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00042458.PDF) |
 
 <!-- review:end log -->
 

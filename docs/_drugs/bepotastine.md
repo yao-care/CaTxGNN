@@ -82,12 +82,53 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-bepotastine-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for BEPREVE (DIN 02456532), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> BEPREVE (bepotastine besilate ophthalmic solution) 1.5% w/v is indicated for the treatment of itching associated with allergic conjunctivitis.
+> Geriatrics (> 65 years of age):
+> No overall difference in safety or effectiveness has been observed between elderly and younger patients.
+
+Source: [BEPREVE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00035875.PDF), section 1 INDICATIONS; DIN 02456532; product monograph date 2016-07-22; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-bepotastine-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-bepotastine-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for BEPREVE (DIN 02456532), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> BEPREVE (solution ophtalmique de bésilate de bépotastine) à 1,5 % p/v est indiqué pour le traitement de la démangeaison associée à la conjonctivite allergique.
+> Gériatrie (> 65 ans) :
+> En général, aucune différence n'a été observée sur le plan de l'innocuité ou de l'efficacité entre les patients âgés et les patients plus jeunes.
+
+Source: [BEPREVE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00035876.PDF), section 1 INDICATIONS (French product monograph); DIN 02456532; product monograph date 2016-07-22; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-bepotastine-1 -->
+
 ## Safety Considerations
 
 - **Hypersensitivity**: Rare case reports describe urticaria triggered by bepotastine itself, with cross-reactivity to other antihistamines. Patients with a history of antihistamine-induced urticaria need careful assessment.
 - **Sedation**: Large-scale surveillance of H1-antihistamines identifies sedation as the most frequent side effect of the class.
 
 Please refer to the package insert for full warnings, contraindications and drug interaction information.
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for BEPREVE added as a quotation | Added a sourced section | [BEPREVE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00035875.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for BEPREVE added as a quotation | Added a sourced section | [BEPREVE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00035876.PDF) |
+
+<!-- review:end log -->
 
 ## Disclaimer
 

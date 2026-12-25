@@ -86,6 +86,39 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-interferon_beta-1a-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for REBIF (DIN 02237319), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> REBIF (Interferon beta-1a Injection) is indicated for:
+> • The treatment of relapsing forms of multiple sclerosis (MS), to
+> • reduce the number and severity of clinical exacerbations,
+> • slow the progression of physical disability,
+> • reduce the requirement for steroids,
+> • reduce the number of hospitalizations for treatment of multiple sclerosis, and
+> • reduce T1-Gd enhanced and T2 (burden of disease) lesions as seen on MRI.
+> • The treatment of patients who have experienced a single demyelinating event, accompanied by an active inflammatory process and an abnormal MRI scan with lesions typical of MS, who are determined to be at high risk of developing clinically definite multiple sclerosis.
+
+Source: [REBIF — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00081811.PDF), section 1 INDICATIONS; DIN 02237319; product monograph date 2025-09-19; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-interferon_beta-1a-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-interferon_beta-1a-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for AVONEX (DIN 02269201), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> AVONEXMC PS, seringue préremplie et AVONEXMC PEN, auto-injecteur prérempli (interféron bêta-1a) sont indiqués pour :
+> • Le traitement des formes rémittentes de la sclérose en plaques (SEP) :
+> o afin de ralentir la progression de l’incapacité;
+
+Source: [AVONEX — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00067250.PDF), section 1 INDICATIONS (French product monograph); DIN 02269201; product monograph date 2022-08-15; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-interferon_beta-1a-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 100 interactions were recorded. Among the 20 listed in the compiled data, one is rated **Major**: bupropion. The rest are rated Moderate, including acarbose, pioglitazone, rosiglitazone, clarithromycin, levofloxacin, minocycline, naltrexone, rosuvastatin, simvastatin, orlistat, and the anabolic steroids oxandrolone, oxymetholone and stanozolol.
@@ -93,6 +126,19 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 Please refer to the package insert for warnings and contraindications.
 
 ---
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for REBIF added as a quotation | Added a sourced section | [REBIF — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00081811.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for AVONEX added as a quotation | Added a sourced section | [AVONEX — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00067250.PDF) |
+
+<!-- review:end log -->
 
 ## Disclaimer
 

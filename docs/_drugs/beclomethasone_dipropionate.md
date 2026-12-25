@@ -95,6 +95,30 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-beclomethasone_dipropionate-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for MYLAN-BECLO AQ (DIN 02172712), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> MYLAN-BECLO AQ (beclomethasone dipropionate aqueous suspension) is indicated for the treatment of perennial and seasonal allergic rhinitis unresponsive to conventional treatment.
+
+Source: [MYLAN-BECLO AQ — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00008147.PDF), section 1 INDICATIONS; DIN 02172712; product monograph date 2009-06-04; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-beclomethasone_dipropionate-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-beclomethasone_dipropionate-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for MYLAN-BECLO AQ (DIN 02172712), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> MYLAN-BECLO AQ. (dipropionate de béclométhasone en suspension aqueuse) est indiqué dans la rhinite allergique saisonnière et apériodique qui ne répond pas au traitement classique.
+
+Source: [MYLAN-BECLO AQ — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00008750.PDF), section 1 INDICATIONS (French product monograph); DIN 02172712; product monograph date 2009-06-04; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-beclomethasone_dipropionate-1 -->
+
 ## Safety Considerations
 
 **Contraindications flagged in the knowledge graph** (these come from drug-disease relationships, not from package insert text): liver disease, gallbladder disease, measles, herpes simplex keratitis, adrenocortical insufficiency, Addison disease, varicella zoster infection, fungal infections, dermatophytosis, ocular hypertension, glaucoma, parasitic infection, infectious disease in general, mycobacterial infection, leprosy, and diseases of the lower respiratory tract, upper respiratory tract, paranasal sinuses and nasal cavity.
@@ -126,11 +150,13 @@ The mechanistic plausibility is high and the TxGNN score is strong (0.9941). How
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Qnasl (beclomethasone dipropionate) prescribing information, Teva Respiratory, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4b8d8e84-b5d2-4e56-97ec-4f72971465c5) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for MYLAN-BECLO AQ added as a quotation | Added a sourced section | [MYLAN-BECLO AQ — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00008147.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for MYLAN-BECLO AQ added as a quotation | Added a sourced section | [MYLAN-BECLO AQ — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00008750.PDF) |
 
 <!-- review:end log -->
 

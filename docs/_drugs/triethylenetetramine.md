@@ -102,6 +102,32 @@ The DINs in the table above are single-ingredient products; the table shows the 
 
 <!-- review:end ca-lic-20261201s-triethylenetetramine-1 -->
 
+<!-- review:begin ca-lsmpc-20261225-triethylenetetramine-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for MAR-TRIENTINE (DIN 02504855), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> MAR-Trientine (trientine hydrochloride) is indicated for the treatment of patients with Wilson's Disease who are intolerant to penicillamine.
+> MAR-Trientine should only be initiated by physicians experienced in the management of Wilson’s Disease.
+
+Source: [MAR-TRIENTINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00057903.PDF), section 1 INDICATIONS; DIN 02504855; product monograph date 2020-09-14; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-triethylenetetramine-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-triethylenetetramine-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for MAR-TRIENTINE (DIN 02504855), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> MAR-Trientine (chlorhydrate de trientine) est indiqué pour le traitement des patients atteints de la maladie de Wilson qui sont intolérants à la pénicillamine.
+> La MAR-Trientine ne doit être prescrite que par des médecins expérimentés dans la gestion de la maladie de Wilson.
+
+Source: [MAR-TRIENTINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00058207.PDF), section 1 INDICATIONS (French product monograph); DIN 02504855; product monograph date 2020-09-14; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-triethylenetetramine-1 -->
+
 ## Safety Considerations
 
 **Contraindication signals from the knowledge graph (not label text):** The knowledge graph links the drug to a broad set of conditions, including:
@@ -144,6 +170,8 @@ Below is the review log for this page: statements checked against official Healt
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-01 | „Both products are valid single-ingredient licences.“ → „The DINs in the table above are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for MAR-TRIENTINE added as a quotation | Added a sourced section | [MAR-TRIENTINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00057903.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for MAR-TRIENTINE added as a quotation | Added a sourced section | [MAR-TRIENTINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00058207.PDF) |
 
 <!-- review:end log -->
 

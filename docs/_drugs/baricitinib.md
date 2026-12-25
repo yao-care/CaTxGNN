@@ -97,6 +97,34 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-baricitinib-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for OLUMIANT (DIN 02480018), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> OLUMIANT (baricitinib tablets) is indicated for:
+> Rheumatoid Arthritis (RA)
+> • In combination with methotrexate (MTX), for reducing the signs and symptoms of moderate to severe rheumatoid arthritis (RA) in adult patients who have responded inadequately to one or more disease-modifying anti-rheumatic drugs (DMARDs).
+
+Source: [OLUMIANT — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00074394.PDF), section 1 INDICATIONS; DIN 02480018; product monograph date 2024-01-26; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-baricitinib-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-baricitinib-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for OLUMIANT (DIN 02480018), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> OLUMIANT (comprimés de baricitinib) est indiqué dans les cas suivants :
+> Polyarthrite rhumatoïde (PR)
+> • En association avec le méthotrexate (MTX), OLUMIANT est indiqué pour atténuer les signes et les symptômes de la polyarthrite rhumatoïde (PR) modérée ou sévère chez les patients adultes qui ont obtenu une réponse insatisfaisante à un ou plusieurs antirhumatismaux modificateurs de la maladie (ARMM).
+
+Source: [OLUMIANT — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00074520.PDF), section 1 INDICATIONS (French product monograph); DIN 02480018; product monograph date 2024-01-26; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-baricitinib-1 -->
+
 ## Safety Considerations
 
 **Drug Interactions:** The data compiled for this report lists 100 interacting drugs (from DDInter). The entries shown include:
@@ -126,11 +154,13 @@ The prediction is supported only by a model score, with no clinical trials or li
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Olumiant (baricitinib) prescribing information, Eli Lilly and Company](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=866e9f35-9035-4581-a4b1-75a621ab55cf) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for OLUMIANT added as a quotation | Added a sourced section | [OLUMIANT — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00074394.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for OLUMIANT added as a quotation | Added a sourced section | [OLUMIANT — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00074520.PDF) |
 
 <!-- review:end log -->
 

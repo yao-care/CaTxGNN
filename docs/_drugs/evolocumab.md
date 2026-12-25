@@ -94,6 +94,32 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-evolocumab-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for REPATHA (DIN 02446057), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Prevention of Cardiovascular Events
+> Repatha® (evolocumab injection) is indicated as an adjunct to diet and standard of care therapy (including moderate- to high-intensity statin therapy alone or in combination with other lipid - lowering therapy), to reduce the risk of myocardial infarction, stroke, and coronary revascularization in adult patients with atherosclerotic cardiovascular disease (ASCVD) by further lowering low-density lipoprotein cholesterol (LDL-C) levels (see 14 CLINICAL TRIALS).
+
+Source: [REPATHA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00080599.PDF), section 1 INDICATIONS; DIN 02446057; product monograph date 2025-05-16; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-evolocumab-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-evolocumab-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for REPATHA (DIN 02446057), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Prévention des événements cardiovasculaires
+> RepathaMD (évolocumab injection) est indiqué comme traitement d’appoint au régime alimentaire et au traitement de référence (y compris au traitement d’intensité modérée ou élevée par une statine, seule ou en association avec un autre traitement hypolipidémiant) pour réduire le risque d’infarctus du myocarde, d’accident vasculaire cérébral ou de revascularisation coronarienne chez les patients adultes atteints d’une maladie cardiovasculaire athéroscléreuse (MCVA) grâce à une réduction supplémentaire du taux de cholestérol des lipoprotéines de basse densité (C-LDL) (voir la section 14, ESSAIS CLINIQUES).
+
+Source: [REPATHA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00080770.PDF), section 1 INDICATIONS (French product monograph); DIN 02446057; product monograph date 2025-05-16; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-evolocumab-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: The data compiled for this report list one pharmacology entry. It is the drug's own target, PCSK9 (gene PCSK9), the protein that evolocumab (also known as AMG-145 or Repatha) binds. It is not a conventional drug-drug interaction, and no interaction severity level was provided.
@@ -119,11 +145,13 @@ The prediction rests only on a TxGNN model (deep learning) score. There is no cl
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Repatha (evolocumab) prescribing information, Amgen USA Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=cd61e902-166d-4aa6-9f3c-a18c1008d07e) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for REPATHA added as a quotation | Added a sourced section | [REPATHA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00080599.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for REPATHA added as a quotation | Added a sourced section | [REPATHA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00080770.PDF) |
 
 <!-- review:end log -->
 

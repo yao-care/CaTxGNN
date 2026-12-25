@@ -84,6 +84,30 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-megestrol_acetate-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for MEGESTROL (DIN 02195917), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> MEGESTROL (megestrol acetate) is indicated for adjunctive or palliative treatment of recurrent,
+
+Source: [MEGESTROL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00063015.PDF), section 1 INDICATIONS; DIN 02195917; product monograph date 2021-09-21; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-megestrol_acetate-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-megestrol_acetate-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for MEGESTROL (DIN 02195917), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> MEGESTROL (acétate de mégestrol) est indiqué pour le traitement d’appoint ou palliatif du cancer du sein et de l’endomètre récurrent, inopérable ou métastatique et pour le traitement palliatif du cancer de la prostate avancé (stade D2) sensible aux hormones. MEGESTROL ne doit pas être utilisé au lieu d’interventions actuellement acceptées telles que les interventions chirurgicales et la radiothérapie. Des réponses objectives ou subjectives ou un arrêt de la croissance de la tumeur peuvent se produire pendant un à plusieurs mois durant le traitement.
+
+Source: [MEGESTROL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00063364.PDF), section 1 INDICATIONS (French product monograph); DIN 02195917; product monograph date 2021-09-21; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-megestrol_acetate-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -121,11 +145,13 @@ The predicted indication is effectively the drug's existing use. A completed Pha
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: megestrol acetate prescribing information, Upsher-Smith Laboratories, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2dc921d5-e423-4379-a345-151e87d13651) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for MEGESTROL added as a quotation | Added a sourced section | [MEGESTROL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00063015.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for MEGESTROL added as a quotation | Added a sourced section | [MEGESTROL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00063364.PDF) |
 
 <!-- review:end log -->
 

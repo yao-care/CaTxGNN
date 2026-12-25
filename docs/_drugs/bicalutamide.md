@@ -87,6 +87,32 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-bicalutamide-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for TEVA-BICALUTAMIDE (DIN 02270226), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> TEVA-BICALUTAMIDE (bicalutamide) 50 mg is indicated for use in combination therapy with either a luteinizing hormone releasing hormone (LHRH) analogue or surgical castration in the treatment of metastatic (Stage D2) prostate cancer.
+> Pediatrics:
+> The safety and effectiveness of bicalutamide in children has not been established.
+
+Source: [TEVA-BICALUTAMIDE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00041652.PDF), section 1 INDICATIONS; DIN 02270226; product monograph date 2017-09-27; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-bicalutamide-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-bicalutamide-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for TEVA-BICALUTAMIDE (DIN 02270226), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> TEVA-BICALUTAMIDE (bicalutamide) à 50 mg est indiqué en association avec un analogue de l'hormone de libération de la lutéostimuline (LH-RH) ou avec la castration chirurgicale dans le traitement du cancer métastatique de la prostate (stade D2).
+
+Source: [TEVA-BICALUTAMIDE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00041679.PDF), section 1 INDICATIONS (French product monograph); DIN 02270226; product monograph date 2017-09-27; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-bicalutamide-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 100 interactions were found in the interaction databases. Examples include **Major** interactions with cisapride and dolasetron, and **Moderate** interactions with clarithromycin, levofloxacin, famotidine, loperamide, aprepitant, budesonide and granisetron, among others.
@@ -110,11 +136,13 @@ The prediction score is high (0.9969), but the only human evidence is an indirec
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Casodex (bicalutamide) prescribing information, ANI Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=dfee4fe7-8478-4a3e-925d-00be3cd0ab67) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for TEVA-BICALUTAMIDE added as a quotation | Added a sourced section | [TEVA-BICALUTAMIDE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00041652.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for TEVA-BICALUTAMIDE added as a quotation | Added a sourced section | [TEVA-BICALUTAMIDE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00041679.PDF) |
 
 <!-- review:end log -->
 

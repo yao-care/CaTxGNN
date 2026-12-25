@@ -120,6 +120,32 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-isoflurane-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for FORANE (DIN 02188856), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> FORANE (isoflurane) is indicated for:
+>  induction and maintenance of general anesthesia.
+
+Source: [FORANE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00043756.PDF), section 1 INDICATIONS; DIN 02188856; product monograph date 2018-01-30; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-isoflurane-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-isoflurane-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for FORANE (DIN 02188856), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> FORANE (isoflurane) est indiqué pour :
+>  L’induction et le maintien de l’anesthésie générale.
+
+Source: [FORANE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00043807.PDF), section 1 INDICATIONS (French product monograph); DIN 02188856; product monograph date 2018-01-30; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-isoflurane-1 -->
+
 ## Safety Considerations
 
 - **Disease associations from the knowledge graph (not label text)**: The TxGNN knowledge graph lists contraindication links to liver disease, gallbladder disease, hypotensive disorder, malignant hyperthermia of anesthesia, exercise-induced malignant hyperthermia, Duchenne muscular dystrophy, muscular dystrophy and Becker muscular dystrophy. These should be verified against the official product monograph.
@@ -148,11 +174,13 @@ The top prediction, Prinzmetal angina, is supported only by the model score, wit
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1256 (isoflurane): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1256) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for FORANE added as a quotation | Added a sourced section | [FORANE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00043756.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for FORANE added as a quotation | Added a sourced section | [FORANE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00043807.PDF) |
 
 <!-- review:end log -->
 

@@ -85,6 +85,32 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 All three licences are single-ingredient products and currently valid.
 
+<!-- review:begin ca-lsmpc-20261225-benazepril-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for BENAZEPRIL (DIN 02273918), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> BENAZEPRIL (benazepril hydrochloride tablets) is indicated for:
+>  Treatment of mild to moderate essential hypertension. It may be used alone or in association with thiazide diuretics.
+
+Source: [BENAZEPRIL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00080887.PDF), section 1 INDICATIONS; DIN 02273918; product monograph date 2025-06-24; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-benazepril-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-benazepril-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for BENAZEPRIL (DIN 02273918), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> BENAZEPRIL (comprimés de chlorhydrate de bénazépril) est indiqué pour :
+> • le traitement de l’hypertension essentielle légère à modérée. Il peut être utilisé seul ou en association avec des diurétiques thiazidiques.
+
+Source: [BENAZEPRIL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00081201.PDF), section 1 INDICATIONS (French product monograph); DIN 02273918; product monograph date 2025-06-24; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-benazepril-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: The interaction screening returned 100 records; the 20 shown are all of Moderate level. They are mostly glucose-lowering agents, including insulins (human, aspart, degludec, detemir, glargine, glulisine, lispro), sulfonylureas (acetohexamide, chlorpropamide, glimepiride, glipizide, glyburide), alogliptin, dapagliflozin and exenatide. Other listed agents are hydrocortisone and glycerin. Blood glucose should be monitored when combined with these.
@@ -108,11 +134,13 @@ The prediction has a high model score, but no clinical trial or publication stud
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not currently available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Lotensin (benazepril hydrochloride) prescribing information, Validus Pharmaceuticals LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2abb091b-a53e-46b0-9b84-e5ee8f2bdd8e) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for BENAZEPRIL added as a quotation | Added a sourced section | [BENAZEPRIL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00080887.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for BENAZEPRIL added as a quotation | Added a sourced section | [BENAZEPRIL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00081201.PDF) |
 
 <!-- review:end log -->
 

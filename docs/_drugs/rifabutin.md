@@ -126,6 +126,32 @@ The DINs in the table above are single-ingredient products; the table shows the 
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-rifabutin-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for MYCOBUTIN (DIN 02063786), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> MYCOBUTIN (rifabutin) is indicated for:
+> • the prevention of disseminated Mycobacterium avium complex (MAC) disease in patients with advanced HIV infection (CD4+ cell count £ 200/mm3 with an AIDS defining diagnosis, or CD4+ cell count £ 100/mm3 without an AIDS defining diagnosis).
+
+Source: [MYCOBUTIN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086507.PDF), section 1 INDICATIONS; DIN 02063786; product monograph date 2026-10-23; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-rifabutin-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-rifabutin-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for MYCOBUTIN (DIN 02063786), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> MYCOBUTIN (rifabutine) est indiqué pour :
+> • la prévention des maladies disséminées du complexe Mycobacterium avium dans les cas avancés d’infection à VIH (numération CD4+ ≤ 200/mm3 et diagnostic relié au SIDA, ou numération CD4+ ≤ 100/mm3 sans diagnostic relié au SIDA).
+
+Source: [MYCOBUTIN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086727.PDF), section 1 INDICATIONS (French product monograph); DIN 02063786; product monograph date 2026-10-23; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-rifabutin-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: The interaction query returned 100 records. Of the 20 shown in detail, one is rated **Major** (eliglustat), one **Minor** (dolasetron), and the remainder **Moderate**. The Moderate group includes clarithromycin, metronidazole, doxycycline, several corticosteroids (dexamethasone, hydrocortisone, betamethasone, triamcinolone), morphine, aprepitant, and several antidiabetic agents (pioglitazone, saxagliptin, linagliptin, chlorpropamide, acetohexamide).
@@ -159,6 +185,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data are not currently available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: rifabutin prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=25a60937-cbbe-4a50-994f-2ce15203f589) |
 | 2026-12-01 | „One valid single-ingredient licence is on record.“ → „The DINs in the table above are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for MYCOBUTIN added as a quotation | Added a sourced section | [MYCOBUTIN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086507.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for MYCOBUTIN added as a quotation | Added a sourced section | [MYCOBUTIN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086727.PDF) |
 
 <!-- review:end log -->
 

@@ -107,6 +107,30 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-danaparoid-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for ORGARAN (DIN 02129043), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> ORGARAN® (danaparoid sodium) is indicated for treatment of patients with an acute episode of Heparin-Induced Thrombocytopenia (HIT), and for prophylaxis in patients with a history of HIT.
+
+Source: [ORGARAN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00043958.PDF), section 1 INDICATIONS; DIN 02129043; product monograph date 2018-02-09; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-danaparoid-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-danaparoid-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for ORGARAN (DIN 02129043), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> ORGARANMD (danaparoïde sodique) est indiqué pour traiter les patients présentant un épisode aigu de thrombocytopénie induite par l’héparine (TIH) et comme prophylaxie chez les patients qui ont des antécédents de TIH.
+
+Source: [ORGARAN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00066749.PDF), section 1 INDICATIONS (French product monograph); DIN 02129043; product monograph date 2018-02-09; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-danaparoid-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: The interaction screening returned 100 interacting drugs. The entries reviewed include many Major-level interactions, which are consistent with additive bleeding risk:
@@ -142,6 +166,8 @@ Below is the review log for this page: statements checked against official Healt
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-01 | „Danaparoid (marketed in Canada as ORGARAN) is a heparinoid anticoagulant.“ → „Danaparoid (listed in the Health Canada Drug Product Database as ORGARAN) is a heparinoid…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for ORGARAN added as a quotation | Added a sourced section | [ORGARAN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00043958.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for ORGARAN added as a quotation | Added a sourced section | [ORGARAN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00066749.PDF) |
 
 <!-- review:end log -->
 

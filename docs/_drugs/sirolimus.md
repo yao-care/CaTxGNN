@@ -99,6 +99,33 @@ The DINs in the table above are single-ingredient products; the table shows the 
 
 <!-- review:end ca-lic-20261201s-sirolimus-1 -->
 
+<!-- review:begin ca-lsmpc-20261225-sirolimus-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for RAPAMUNE (DIN 02243237), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Rapamune (sirolimus oral solution and tablets) is indicated for the prophylaxis of organ rejection in patients receiving allogeneic renal transplants:
+> • In patients at low to moderate immunological risk, it is recommended that Rapamune be used initially in a regimen with cyclosporine and corticosteroids. Cyclosporine should be withdrawn 2 to 4 months after transplantation and the Rapamune dose should be increased to reach recommended blood concentrations (See 4 DOSAGE AND ADMINISTRATION).
+> • In patients at high immunologic risk (defined as Black transplant recipients and/or repeat renal transplant recipients who lost a previous allograft for immunologic reason and/or patients with high-panel reactive antibodies (PRA; peak PRA level > 80%), it is recommended that Rapamune be used in combination with cyclosporine and corticosteroids for the first year following transplantation (See 4 DOSAGE AND ADMINISTRATION and 14 CLINICAL TRIALS). Thereafter, any adjustments to the immunosuppressive regimen should be considered on the basis of the clinical status of the patient.
+
+Source: [RAPAMUNE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00081192.PDF), section 1 INDICATIONS; DIN 02243237; product monograph date 2025-07-25; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-sirolimus-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-sirolimus-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for RAPAMUNE (DIN 02243237), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Rapamune (solution orale et comprimés de sirolimus) est indiqué dans la prévention du rejet d’organe chez les receveurs d’allogreffe rénale :
+>  Chez les patients à risque immunologique faible ou modéré, il est recommandé d’utiliser Rapamune en association avec la cyclosporine et un corticostéroïde pour commencer. La cyclosporine doit être retirée de 2 à 4 mois après la transplantation et la dose de Rapamune doit être augmentée pour que la concentration sanguine de sirolimus atteigne l’intervalle recommandé (voir 4 POSOLOGIE ET ADMINISTRATION).
+
+Source: [RAPAMUNE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00081443.PDF), section 1 INDICATIONS (French product monograph); DIN 02243237; product monograph date 2025-07-25; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-sirolimus-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 100 interacting drugs were identified. Major-level interactions include amphotericin B (including the lipid complex), mesalazine, balsalazide and clarithromycin. Moderate-level interactions include several diabetes medicines (acarbose, metformin, pioglitazone, alogliptin, canagliflozin, dapagliflozin, chlorpropamide, albiglutide), corticosteroids (hydrocortisone, dexamethasone, betamethasone, budesonide, triamcinolone), aprepitant and cimetidine.
@@ -128,6 +155,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Fyarro (sirolimus) prescribing information, Aadi Bioscience, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0f9bb784-53e2-46f9-a65d-1c6c2a230eaf) |
 | 2026-12-01 | „Both authorizations are valid single-ingredient licences.“ → „The DINs in the table above are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for RAPAMUNE added as a quotation | Added a sourced section | [RAPAMUNE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00081192.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for RAPAMUNE added as a quotation | Added a sourced section | [RAPAMUNE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00081443.PDF) |
 
 <!-- review:end log -->
 

@@ -104,6 +104,32 @@ All 6 authorizations are single-ingredient products. Dosage form and approved in
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-propafenone-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for RYTHMOL (DIN 00603708), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> RYTHMOL® (propafenone hydrochloride) is indicated for:
+>  the treatment of documented life-threatening ventricular arrhythmias, such as sustained ventricular tachycardia prevention.
+
+Source: [RYTHMOL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00062661.PDF), section 1 INDICATIONS; DIN 00603708; product monograph date 2021-08-26; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-propafenone-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-propafenone-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for RYTHMOL (DIN 00603708), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> RYTHMOLMD (chlorhydrate de propafénone) est indiqué pour :
+>  le traitement des arythmies ventriculaires confirmées mettant la vie du patient en danger, comme la tachycardie ventriculaire soutenue.
+
+Source: [RYTHMOL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00062943.PDF), section 1 INDICATIONS (French product monograph); DIN 00603708; product monograph date 2021-08-26; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-propafenone-1 -->
+
 ## Safety Considerations
 
 - **Contraindications and cautions (from a knowledge graph, not label text):** The TxGNN knowledge graph links propafenone to the following conditions:
@@ -137,11 +163,13 @@ Official package insert warnings were not available in the data compiled for thi
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: propafenone hydrochloride prescribing information, Northstar Rx LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2ecd6452-ccc3-493f-9a4a-69f0fbf67a42) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for RYTHMOL added as a quotation | Added a sourced section | [RYTHMOL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00062661.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for RYTHMOL added as a quotation | Added a sourced section | [RYTHMOL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00062943.PDF) |
 
 <!-- review:end log -->
 

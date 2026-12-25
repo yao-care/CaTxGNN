@@ -125,6 +125,32 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-progesterone-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for PROMETRIUM (DIN 02166704), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> PROMETRIUM® (progesterone) is indicated for:
+> women with an intact uterus as an adjunct to postmenopausal estrogen replacement therapy to significantly reduce the risk of endometrial hyperplasia and carcinoma.
+
+Source: [PROMETRIUM — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00081059.PDF), section 1 INDICATIONS; DIN 02166704; product monograph date 2025-07-17; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-progesterone-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-progesterone-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for PROMETRIUM (DIN 02166704), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> PROMETRIUM® (progestérone) est indiqué :
+> chez les femmes non hystérectomisées, comme traitement adjuvant à l’œstrogénothérapie substitutive postménopausique afin de réduire significativement les risques d’hyperplasie endométriale et de carcinome qui pourrait en résulter.
+
+Source: [PROMETRIUM — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00081375.PDF), section 1 INDICATIONS (French product monograph); DIN 02166704; product monograph date 2025-07-17; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-progesterone-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 100 interactions are recorded. The examples reviewed are all rated Moderate. They include:
@@ -162,6 +188,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-24 | Removed: "single-ingredient"; revised 2026-11-24 to remove the DIN count and the reference to the earlier licence table | Corrected (revised 2026-11-24; earlier version kept in the record) | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 | 2026-11-20 | "Detailed mechanism-of-action data for progesterone is not available in the data compiled for this report. The rationale below therefore rests on the published literature on the disease itself" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-11-20; earlier version kept in the record) | [DailyMed: Progesterone Vaginal Insert (progesterone) prescribing information, XIROMED, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=473ab609-5b9e-3cb8-68d5-4a459a2ea6c1) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for PROMETRIUM added as a quotation | Added a sourced section | [PROMETRIUM — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00081059.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for PROMETRIUM added as a quotation | Added a sourced section | [PROMETRIUM — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00081375.PDF) |
 
 <!-- review:end log -->
 

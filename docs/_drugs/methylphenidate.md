@@ -157,6 +157,32 @@ Other products include PMS-Methylphenidate CR, ACT Methylphenidate ER and Apo-Me
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-methylphenidate-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for PMS-METHYLPHENIDATE (DIN 02234749), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> pms-METHYLPHENIDATE is indicated for the treatment of:
+>  Attention Deficit Hyperactivity Disorder (ADHD)
+
+Source: [PMS-METHYLPHENIDATE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00068339.PDF), section 1 INDICATIONS; DIN 02234749; product monograph date 2022-10-17; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-methylphenidate-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-methylphenidate-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for CONCERTA (DIN 02247733), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> CONCERTA® (chlorhydrate de méthylphénidate) est indiqué pour :
+>  le traitement du trouble déficitaire de l’attention avec hyperactivité (TDAH).
+
+Source: [CONCERTA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00085437.PDF), section 1 INDICATIONS (French product monograph); DIN 02247733; product monograph date 2026-06-11; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-methylphenidate-1 -->
+
 ## Safety Considerations
 
 **Contraindication-related conditions (from the knowledge graph, not label text):**
@@ -200,6 +226,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Metadate Cd (methylphenidate hydrochloride) prescribing information, Lannett Company, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=29f06562-6b6a-4ca6-b62e-d08a45fb3dd4) |
 | 2026-12-01 | „Methylphenidate has 20 valid single-ingredient licences in Canada and none cancelled.“ → „The DINs in the table below are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for PMS-METHYLPHENIDATE added as a quotation | Added a sourced section | [PMS-METHYLPHENIDATE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00068339.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for CONCERTA added as a quotation | Added a sourced section | [CONCERTA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00085437.PDF) |
 
 <!-- review:end log -->
 

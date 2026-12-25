@@ -93,6 +93,30 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-vitamin_b1-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for THIAMINE HYDROCHLORIDE INJECTION USP (DIN 02193221), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Prophylaxis and treatment of thiamine deficiency including beri-beri and Wernicke's encephalopathy.
+
+Source: [THIAMINE HYDROCHLORIDE INJECTION USP — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00087121.PDF), section 1 INDICATIONS; DIN 02193221; product monograph date 2026-12-16; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-vitamin_b1-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-vitamin_b1-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for THIAMINE HYDROCHLORIDE INJECTION USP (DIN 02193221), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Prophylaxie et traitement des carences en thiamine dont le béribéri et l’encéphalopathie de Wernicke.
+
+Source: [THIAMINE HYDROCHLORIDE INJECTION USP — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00087122.PDF), section 1 INDICATIONS (French product monograph); DIN 02193221; product monograph date 2026-12-16; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-vitamin_b1-1 -->
+
 ## Safety Considerations
 
 Please refer to the package insert for safety information.
@@ -109,6 +133,20 @@ The prediction rests only on a model score. There are no clinical trials or publ
 - Preclinical or clinical studies that directly address this condition
 - Package insert warnings and contraindications from Health Canada, to allow safety screening
 - Confirmation of dosage forms and routes of administration, to check route compatibility with any proposed use
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for THIAMINE HYDROCHLORIDE INJECTION USP added as a quotation | Added a sourced section | [THIAMINE HYDROCHLORIDE INJECTION USP — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00087121.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for THIAMINE HYDROCHLORIDE INJECTION USP added as a quotation | Added a sourced section | [THIAMINE HYDROCHLORIDE INJECTION USP — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00087122.PDF) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

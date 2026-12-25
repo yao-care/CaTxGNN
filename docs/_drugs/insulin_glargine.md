@@ -129,6 +129,32 @@ The table above lists each DIN with its current status in the DPD.
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-insulin_glargine-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for LANTUS (DIN 02245689), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> LANTUS \[insulin glargine injection (rDNA origin)\] is a recombinant human insulin analog indicated for once-daily subcutaneous administration in the treatment of patients over 17 years of age with Type 1 or Type 2 diabetes mellitus who require basal (long-acting) insulin for the control of hyperglycemia.
+> LANTUS is also indicated in the treatment of pediatric patients (˃6 years old) with Type 1 diabetes mellitus who require basal (long-acting) insulin for the control of hyperglycemia .
+
+Source: [LANTUS — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00063800.PDF), section 1 INDICATIONS; DIN 02245689; product monograph date 2021-12-01; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-insulin_glargine-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-insulin_glargine-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for LANTUS (DIN 02245689), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> LANTUS (insuline glargine injectable \[ADN recombiné\]) est un analogue de l’insuline humaine obtenu par recombinaison génétique pour administration uniquotidienne par voie sous-cutanée, indiqué dans le traitement des patients de plus de 17 ans atteints de diabète de type 1 ou de type 2 devant prendre de l’insuline basale (à action prolongée) afin de maîtriser leur glycémie.
+> LANTUS est aussi indiqué dans le traitement des enfants (> 6 ans) atteints de diabète de type 1 devant prendre de l’insuline basale (à action prolongée) afin de maîtriser leur glycémie.
+
+Source: [LANTUS — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00064845.PDF), section 1 INDICATIONS (French product monograph); DIN 02245689; product monograph date 2021-12-01; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-insulin_glargine-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: The interaction screening returned 100 interacting drugs. Most of those listed are Moderate, with a few Minor. Main examples:
@@ -167,6 +193,8 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-11-24 | Removed: "(all single-ingredient products)"; revised 2026-11-24 to remove the DIN count and the reference to the earlier licence table | Corrected (revised 2026-11-24; earlier version kept in the record) | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Langlara (insulin glargine-aldy) prescribing information, Lanexa Biologics, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5328761e-59d3-ca7a-e063-6394a90ae810) |
 | 2026-11-24 | Removed: "The other four are LANTUS (02251930), BASAGLAR (02444844), SEMGLEE (02526441) and SOLIQUA (02478293)." | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for LANTUS added as a quotation | Added a sourced section | [LANTUS — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00063800.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for LANTUS added as a quotation | Added a sourced section | [LANTUS — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00064845.PDF) |
 
 <!-- review:end log -->
 

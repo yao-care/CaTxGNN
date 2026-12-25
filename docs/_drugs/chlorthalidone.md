@@ -106,6 +106,34 @@ The table above lists each DIN with its current status in the DPD.
 
 <!-- review:end ca-lic-20261106-chlorthalidone-1 -->
 
+<!-- review:begin ca-lsmpc-20261225-chlorthalidone-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for APO-CHLORTHALIDONE (DIN 00360279), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> APO-CHLORTHALIDONE (chlorthalidone) is indicated for:
+> • Treatment of hypertension. It may be used alone or in association with other antihypertensive agents.
+> • Adjunctive therapy of edema associated with: renal disease, congestive heart failure of mild to moderate degree (functional class II, III), glomerular filtration rate greater than 30 mL/min; ascites due to cirrhosis of the liver in stable patients; estrogen therapy;
+
+Source: [APO-CHLORTHALIDONE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00069909.PDF), section 1 INDICATIONS; DIN 00360279; product monograph date 2023-03-14; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-chlorthalidone-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-chlorthalidone-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for APO-CHLORTHALIDONE (DIN 00360279), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> APO-CHLORTHALIDONE (chlorthalidone) est indiqué :
+> • pour le traitement de l’hypertension. La chlorthalidone peut être administrée seule ou en association avec d’autres antihypertenseurs;
+> • comme traitement d’appoint chez des patients qui présentent un œdème lié à l’un des cas suivants : maladie rénale; insuffisance cardiaque congestive d’intensité légère à modérée (classe fonctionnelle II, III); taux de filtration glomérulaire supérieur à 30 mL/min; ascite due à une cirrhose chez des patients dont l’état est stable; traitement par des œstrogènes; ou traitement par des corticostéroïdes.
+
+Source: [APO-CHLORTHALIDONE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00069910.PDF), section 1 INDICATIONS (French product monograph); DIN 00360279; product monograph date 2023-03-14; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-chlorthalidone-1 -->
+
 ## Safety Considerations
 
 - **Contraindication-related conditions (from the TxGNN model (deep learning), not label text)**: liver failure, kidney disease, anuria, gout, type 2 diabetes mellitus, asthma, systemic lupus erythematosus, pancreatitis, peptic ulcer disease, myocardial infarction, hypercalcaemia, potassium deficiency, epilepsy, anxiety disorder, psoriasis and others. These may reflect similarities the model learned between related diseases, not biological evidence, and must be verified against the official Canadian product monograph.
@@ -138,6 +166,8 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-11-24 | Removed: "t single-ingredien"; revised 2026-11-24 to remove the DIN count and the reference to the earlier licence table | Corrected (revised 2026-11-24; earlier version kept in the record) | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Thalitone (chlorthalidone) prescribing information, Casper Pharma LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=bc5a0299-115b-4e60-bb3f-c75a95c51c15) |
 | 2026-11-24 | Removed: "The other three valid licences are AA-ATENIDONE (02248764) and EDARBYCLOR (02397749 and 02397765)." | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for APO-CHLORTHALIDONE added as a quotation | Added a sourced section | [APO-CHLORTHALIDONE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00069909.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for APO-CHLORTHALIDONE added as a quotation | Added a sourced section | [APO-CHLORTHALIDONE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00069910.PDF) |
 
 <!-- review:end log -->
 

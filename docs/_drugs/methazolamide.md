@@ -94,6 +94,18 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-methazolamide-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for METHAZOLAMIDE (DIN 02245882), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Adjunctive treatment of chronic simple (open-angle) glaucoma, secondary glaucoma and
+
+Source: [METHAZOLAMIDE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00010564.PDF), section 1 INDICATIONS; DIN 02245882; product monograph date 2010-05-26; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-methazolamide-1 -->
+
 ## Safety Considerations
 
 - **Contraindications (from the knowledge graph, not label text)**: liver failure, liver disease, kidney disease, renal tubular acidosis, hematologic disease, gallbladder disease, gout, respiratory failure, diabetes (type 1 and type 2), diabetic ketoacidosis, and adrenal insufficiency conditions (including Addison disease and congenital adrenal hyperplasia).
@@ -131,11 +143,12 @@ The mechanism is plausible, but the prediction is essentially an extension of th
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: methazolamide prescribing information, Ajanta Pharma USA Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=879a3c78-24dd-41f9-8fce-5f3166b0e2f4) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for METHAZOLAMIDE added as a quotation | Added a sourced section | [METHAZOLAMIDE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00010564.PDF) |
 
 <!-- review:end log -->
 

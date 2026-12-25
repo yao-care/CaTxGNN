@@ -116,6 +116,32 @@ The table above lists each DIN with its current status in the DPD.
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-fusidic_acid-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for FUCIDIN CREAM 2% (DIN 00586668), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> FUCIDIN® Cream (Fusidic acid) and Ointment (Sodium fusidate) is indicated for:
+> • Use in the treatment of primary and secondary skin infections caused by sensitive strains of Staphylococcus aureus, Streptococcus spp and Corynebacterium minutissimum. Primary skin infections include: impetigo contagiosa and erythrasma. Secondary skin infections include infected wounds and infected burns.
+
+Source: [FUCIDIN CREAM 2% — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00084620.PDF), section 1 INDICATIONS; DIN 00586668; product monograph date 2026-05-07; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-fusidic_acid-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-fusidic_acid-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for FUCIDIN CREAM 2% (DIN 00586668), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> La crème (acide fusidique) et l’onguent (fusidate de sodium) FUCIDIN® sont indiqués pour :
+> • un usage clinique dans le traitement des infections cutanées primaires et secondaires causées par des souches sensibles de Staphylococcus aureus, de Streptococcus et de Corynebacterium minutissimum. Les infections cutanées primaires comprennent l’impétigo vulgaire et l’érythrasma. Les infections cutanées secondaires comprennent les plaies et les brûlures infectées.
+
+Source: [FUCIDIN CREAM 2% — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00084858.PDF), section 1 INDICATIONS (French product monograph); DIN 00586668; product monograph date 2026-05-07; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-fusidic_acid-1 -->
+
 ## Safety Considerations
 
 The knowledge graph lists the following conditions as contraindication-related for this drug. These come from graph relationships, not from package insert text, and should be verified against the label:
@@ -158,6 +184,8 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-11-20 | "Detailed mechanism-of-action data were not available in the data compiled for this report, so this description relies on the general understanding of the drug" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-11-20; earlier version kept in the record) | [ChEMBL CHEMBL374975 (fusidic acid): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL374975) |
 | 2026-11-24 | Removed: "A sixth authorization, FUCIDIN H (DIN 02238578), is also valid." | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 | 2026-12-01 | „All 7 of 7 licenses are valid.“ → „The table above lists each DIN with its current status in the DPD.“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for FUCIDIN CREAM 2% added as a quotation | Added a sourced section | [FUCIDIN CREAM 2% — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00084620.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for FUCIDIN CREAM 2% added as a quotation | Added a sourced section | [FUCIDIN CREAM 2% — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00084858.PDF) |
 
 <!-- review:end log -->
 

@@ -86,6 +86,35 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-mepolizumab-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for NUCALA (DIN 02492989), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Severe Eosinophilic Asthma
+> NUCALA (mepolizumab for injection, mepolizumab injection) is indicated as add-on maintenance treatment for adults, adolescents, and children (aged 6 years and older) with severe eosinophilic asthma who:
+> • are inadequately controlled with high-dose inhaled corticosteroids (patients ≥ 18 years of age) or medium-to-high-dose inhaled corticosteroids (patients 6-17 years of age) and an additional asthma controller(s) (e.g., LABA); and
+> • have a blood eosinophil count of ≥ 150 cells/mcL (0.15 GI/L) at initiation of treatment with NUCALA OR ≥ 300 cells/mcL (0.3 GI/L) in the past 12 months.
+
+Source: [NUCALA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00084993.PDF), section 1 INDICATIONS; DIN 02492989; product monograph date 2026-06-09; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-mepolizumab-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-mepolizumab-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for NUCALA (DIN 02492989), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Asthme éosinophilique sévère
+> NUCALA (mépolizumab pour injection/mépolizumab injectable) est indiqué à titre de médicament d’appoint pour le traitement d’entretien de l’asthme éosinophilique sévère chez les adultes, les adolescents et les enfants (âgés de 6 ans ou plus) :
+>  dont l’état n’est pas adéquatement maîtrisé malgré une corticothérapie en inhalation à dose élevée (patients de 18 ans ou plus) ou une corticothérapie en inhalation à dose moyenne ou élevée (patients de 6 à 17 ans), jumelée à un ou plusieurs autres médicaments d’entretien de l’asthme (p. ex., un bêta2-agoniste à longue durée d’action \[BALA\]); et
+
+Source: [NUCALA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00085096.PDF), section 1 INDICATIONS (French product monograph); DIN 02492989; product monograph date 2026-06-09; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-mepolizumab-1 -->
+
 ## Safety Considerations
 
 Please refer to the package insert for safety information. No drug interaction records were found, and no contraindication records were found in the knowledge graph.
@@ -107,11 +136,13 @@ The prediction rests on a high model score and a single indirect case report. Th
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Nucala (mepolizumab) prescribing information, GlaxoSmithKline LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=fefb887c-e4ac-431e-8893-e9d1a5a63fea) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for NUCALA added as a quotation | Added a sourced section | [NUCALA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00084993.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for NUCALA added as a quotation | Added a sourced section | [NUCALA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00085096.PDF) |
 
 <!-- review:end log -->
 

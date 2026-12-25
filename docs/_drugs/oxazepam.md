@@ -108,6 +108,32 @@ The DINs in the table above are single-ingredient products (APO-, PRO- and RIVA-
 
 <!-- review:end ca-lic-20261201s-oxazepam-1 -->
 
+<!-- review:begin ca-lsmpc-20261225-oxazepam-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for APO-OXAZEPAM (DIN 00402680), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> APO-OXAZEPAM (oxazepam tablets) is indicated for the short-term symptomatic relief of excessive anxiety and tension in patients with anxiety neurosis.
+> Anxiety or tension associated with the stress of everyday life usually does not require treatment with an anxiolytic.
+
+Source: [APO-OXAZEPAM — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00072522.PDF), section 1 INDICATIONS; DIN 00402680; product monograph date 2023-09-05; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-oxazepam-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-oxazepam-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for APO-OXAZEPAM (DIN 00402680), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> APO-OXAZEPAM (comprimés d’oxazépam) est indiqué pour le soulagement symptomatique à court terme de l’anxiété et de la tension excessives chez les patients souffrant de névrose anxieuse.
+> L’anxiété ou la tension associée au stress de la vie quotidienne ne nécessitent généralement pas de traitement avec un anxiolytique.
+
+Source: [APO-OXAZEPAM — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00072825.PDF), section 1 INDICATIONS (French product monograph); DIN 00402680; product monograph date 2023-09-05; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-oxazepam-1 -->
+
 ## Safety Considerations
 
 - **Contraindications (model-derived associations, not label text)**: Associated conditions include porphyria, kidney disease, liver disease, gallbladder disease, psychotic disorders, sleep apnea syndromes, respiratory failure, lung disease, hypotensive disorder, substance-related disorders and personality disorders. These associations come from the TxGNN model (deep learning) and may reflect similarities the model learned between related diseases, not biological evidence.
@@ -140,6 +166,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL568 (oxazepam): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL568) |
 | 2026-12-01 | „Nine valid single-ingredient licences are held in total (APO-, PRO- and RIVA-OXAZEPAM).“ → „The DINs in the table above are single-ingredient products (APO-, PRO- and RIVA-OXAZEPAM)…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for APO-OXAZEPAM added as a quotation | Added a sourced section | [APO-OXAZEPAM — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00072522.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for APO-OXAZEPAM added as a quotation | Added a sourced section | [APO-OXAZEPAM — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00072825.PDF) |
 
 <!-- review:end log -->
 

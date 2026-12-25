@@ -112,6 +112,34 @@ The DINs in the table above are single-ingredient products; the table shows the 
 
 <!-- review:end ca-lic-20261201s-amiodarone-1 -->
 
+<!-- review:begin ca-lsmpc-20261225-amiodarone-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for TEVA-AMIODARONE (DIN 02239835), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Considering its potential for life-threatening side effects and the substantial management difficulties associated with its oral use, TEVA-AMIODARONE (amiodarone hydrochloride) is indicated only for the treatment of patients with the following documented life-threatening, recurrent ventricular arrhythmias when these have not responded to documented adequate doses of other available antiarrhythmics, or when alternative agents could not be tolerated:
+> • Hemodynamically unstable ventricular tachycardia (VT).
+> • Recurrent ventricular fibrillation (VF).
+
+Source: [TEVA-AMIODARONE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00084740.PDF), section 1 INDICATIONS; DIN 02239835; product monograph date 2026-05-13; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-amiodarone-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-amiodarone-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for TEVA-AMIODARONE (DIN 02239835), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Compte tenu du risque d’effets indésirables mettant la vie en danger et les difficultés considérables inhérentes à l’administration orale de TEVA-AMIODARONE (chlorhydrate d’amiodarone), celui-ci est indiqué uniquement pour le traitement des arythmies ventriculaires suivantes confirmées, potentiellement mortelles et récurrentes, lorsqu’elles n’ont pas répondu à des doses adéquates documentées d’autres antiarythmiques disponibles, ou en cas d’intolérance à ces derniers :
+> • Tachycardie ventriculaire (TV) avec instabilité hémodynamique.
+> • Fibrillation ventriculaire (FV) récurrente.
+
+Source: [TEVA-AMIODARONE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00084974.PDF), section 1 INDICATIONS (French product monograph); DIN 02239835; product monograph date 2026-05-13; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-amiodarone-1 -->
+
 ## Cytotoxicity
 
 Not applicable. Amiodarone is not an antineoplastic drug. (This section is omitted.)
@@ -146,6 +174,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Pacerone (amiodarone hydrochloride) prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=dcadce9c-d0a0-4235-8ff8-dd93c09e03b3) |
 | 2026-12-01 | „All 12 single-ingredient licences are valid.“ → „The DINs in the table above are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for TEVA-AMIODARONE added as a quotation | Added a sourced section | [TEVA-AMIODARONE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00084740.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for TEVA-AMIODARONE added as a quotation | Added a sourced section | [TEVA-AMIODARONE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00084974.PDF) |
 
 <!-- review:end log -->
 

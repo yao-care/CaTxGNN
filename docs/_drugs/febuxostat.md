@@ -116,6 +116,34 @@ All six are single-ingredient products.
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-febuxostat-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for TEVA-FEBUXOSTAT (DIN 02466198), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> TEVA-FEBUXOSTAT (febuxostat) is indicated to lower serum uric acid levels in patients with gout who have an inadequate response or intolerance to allopurinol, or for whom treatment with allopurinol is inappropriate.
+> Geriatrics (> 65 years of age):
+> No clinically significant differences in safety or efficacy were observed in geriatric patients compared to younger patients in clinical studies.
+
+Source: [TEVA-FEBUXOSTAT — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00054874.PDF), section 1 INDICATIONS; DIN 02466198; product monograph date 2020-01-27; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-febuxostat-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-febuxostat-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for TEVA-FEBUXOSTAT (DIN 02466198), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> TEVA-FEBUXOSTAT (fébuxostat) est indiqué pour réduire les taux d’acide urique sérique chez les patients atteints de la goutte qui ne répondent pas de façon satisfaisante ou qui présentent une intolérance à l’allopurinol, ou chez qui un traitement par l’allopurinol ne convient pas.
+> Gériatrie (> 65 ans) :
+> Dans les études cliniques, aucune différence d’innocuité ou d’efficacité significative sur le plan clinique n’a été observée chez les patients âgés comparativement aux patients plus jeunes.
+
+Source: [TEVA-FEBUXOSTAT — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00084536.PDF), section 1 INDICATIONS (French product monograph); DIN 02466198; product monograph date 2020-01-27; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-febuxostat-1 -->
+
 ## Safety Considerations
 
 **Disease-level contraindication signals (from the knowledge graph, not label text):** stroke and cerebrovascular disorders, cerebral infarction, myocardial infarction, coronary thrombosis, and hemoglobinopathy. These should be checked against the official labelling.
@@ -165,6 +193,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Uloric (febuxostat) prescribing information, Takeda Pharmaceuticals America, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=54de10ef-fe5f-4930-b91d-6bbb04c664bd) |
 | 2026-11-24 | Removed: "A sixth authorization, M-FEBUXOSTAT (DIN 02549425), is also valid." | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for TEVA-FEBUXOSTAT added as a quotation | Added a sourced section | [TEVA-FEBUXOSTAT — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00054874.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for TEVA-FEBUXOSTAT added as a quotation | Added a sourced section | [TEVA-FEBUXOSTAT — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00084536.PDF) |
 
 <!-- review:end log -->
 

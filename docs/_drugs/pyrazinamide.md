@@ -90,6 +90,32 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-pyrazinamide-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for PDP-PYRAZINAMIDE (DIN 00618810), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Pyrazinamide is indicated in combination with other antituberculosis agents in the treatment of clinical tuberculosis.
+> To reduce the development of drug-resistant bacteria and maintain the effectiveness of pyrazinamide, and other antibacterial drugs, pdp-PYRAZINAMIDE should be used only to treat infections that are proven or strongly suspected to be caused by susceptible bacteria. When culture and susceptibility information are available, they should be considered in selecting or modifying antibacterial therapy.
+
+Source: [PDP-PYRAZINAMIDE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00052791.PDF), section 1 INDICATIONS; DIN 00618810; product monograph date 2019-08-23; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-pyrazinamide-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-pyrazinamide-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for PDP-PYRAZINAMIDE (DIN 00618810), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Le pyrazinamide est indiqué en association avec d’autres agents antituberculeux, dans le traitement de la tuberculose en clinique.
+> De manière à réduire l'apparition de bactéries résistantes aux médicaments et à maintenir l'efficacité des comprimés de pdp-PYRAZINAMIDE et d'autres médicaments antibactériens, les comprimés de pdp-PYRAZINAMIDE devraient servir uniquement à traiter les infections confirmées ou qui sont fortement soupçonnées d'être causées par une bactérie sensible. Si l'on dispose de renseignements sur la culture et la sensibilité, ils doivent être pris en compte pour la sélection ou la modification du traitement antibactérien.
+
+Source: [PDP-PYRAZINAMIDE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00053065.PDF), section 1 INDICATIONS (French product monograph); DIN 00618810; product monograph date 2019-08-23; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-pyrazinamide-1 -->
+
 ## Safety Considerations
 
 - **Contraindications / risk conditions (from the knowledge graph, not label text)**: liver failure, acute liver failure, liver disease, hepatitis, gallbladder disease, porphyria (including inherited porphyria and porphyrin metabolism disease), gout, diabetes mellitus, diabetic ketoacidosis, peripheral neuropathy and other peripheral nervous system disease, substance abuse/dependence, and slow acetylator status.
@@ -115,11 +141,13 @@ The prediction for infectious otitis media rests only on a model score. Pyrazina
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL614 (pyrazinamide): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL614) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for PDP-PYRAZINAMIDE added as a quotation | Added a sourced section | [PDP-PYRAZINAMIDE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00052791.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for PDP-PYRAZINAMIDE added as a quotation | Added a sourced section | [PDP-PYRAZINAMIDE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00053065.PDF) |
 
 <!-- review:end log -->
 

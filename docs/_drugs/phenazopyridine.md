@@ -97,6 +97,32 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-phenazopyridine-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for PYRIDIUM (DIN 00476714), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Adults (≥18 years old)
+> PYRIDIUM® (Phenazopyridine Hydrochloride) is indicated for the symptomatic relief of pain, burning, urgency, frequency, and other discomforts resulting from irritation of the mucosa of the lower urinary tract caused by infection, trauma, surgery, endoscopic procedures, or the passage of sounds or catheters.
+
+Source: [PYRIDIUM — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00068318.PDF), section 1 INDICATIONS; DIN 00476714; product monograph date 2022-10-24; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-phenazopyridine-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-phenazopyridine-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for PYRIDIUM (DIN 00476714), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Adultes (≥18 ans)
+> PYRIDIUM® (chlorhydrate de phénazopyridine) est indiqué dans le soulagement symptomatique de la douleur, des sensations de brûlure, de l’envie impérieuse d’uriner, de la pollakiurie et d’autres malaises provenant de l’irritation de la muqueuse des voies urinaires inférieures. Cette irritation peut être causée par une infection, une blessure, une intervention chirurgicale, une endoscopie ou par l’introduction de sondes ou de cathéters.
+
+Source: [PYRIDIUM — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00068319.PDF), section 1 INDICATIONS (French product monograph); DIN 00476714; product monograph date 2022-10-24; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-phenazopyridine-1 -->
+
 ## Safety Considerations
 
 **Contraindication signals from the knowledge graph** (these are drug–disease links from PrimeKG, not package insert text; they should be confirmed against the label):
@@ -150,6 +176,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-12-01 | „Phenazopyridine is a urinary tract analgesic marketed in Canada under the brand name PYRI…“ → „Phenazopyridine is a urinary tract analgesic listed in the Health Canada Drug Product Dat…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 | 2026-12-01 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1201022 (phenazopyridine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201022) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for PYRIDIUM added as a quotation | Added a sourced section | [PYRIDIUM — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00068318.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for PYRIDIUM added as a quotation | Added a sourced section | [PYRIDIUM — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00068319.PDF) |
 
 <!-- review:end log -->
 

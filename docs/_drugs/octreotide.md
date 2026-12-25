@@ -106,6 +106,34 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-octreotide-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for SANDOSTATIN LAR (DIN 02239323), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> SANDOSTATIN® (octreotide Injection) is indicated for:
+> • The control of symptoms in patients with metastatic carcinoid and vasoactive intestinal peptide- secreting tumours (VIPomas) as well as in patients with acromegaly. Data are insufficient to determine whether SANDOSTATIN decreases the size, rate of growth, or development of metastases in patients with these tumours.
+> • The prevention of complications following pancreatic surgery in patients undergoing high-risk procedures.
+> • The emergency management of bleeding gastro-oesophageal varices in patients with cirrhosis and as protection from re-bleeding. SANDOSTATIN is used in association with specific intervention such as endoscopic sclerotherapy.
+
+Source: [SANDOSTATIN LAR — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00083516.PDF), section 1 INDICATIONS; DIN 02239323; product monograph date 2026-02-16; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-octreotide-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-octreotide-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for SANDOSTATIN LAR (DIN 02239323), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> SANDOSTATINMD (octréotide injectable) est indiqué pour :
+>  Maîtriser les symptômes chez les patients ayant des tumeurs carcinoïdes métastatiques et des tumeurs intestinales sécrétant des peptides vasoactifs (VIPomes) de même que chez les patients atteints d’acromégalie. Les données dont on dispose à l'heure actuelle ne permettent pas d'affirmer que SANDOSTATIN diminue la taille des métastases ni qu'il en ralentit la croissance ou l'évolution;
+
+Source: [SANDOSTATIN LAR — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00083891.PDF), section 1 INDICATIONS (French product monograph); DIN 02239323; product monograph date 2026-02-16; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-octreotide-1 -->
+
 ## Cytotoxicity
 
 Octreotide is not a cytotoxic anticancer drug. It is a hormone-modulating peptide, so this section does not apply.
@@ -141,6 +169,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-05 | Removed: "These are 5 of the 14 valid single-ingredient authorizations. None are cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Sandostatin (octreotide acetate) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4e2c9856-1836-49f0-9472-4dbeeb408f39) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for SANDOSTATIN LAR added as a quotation | Added a sourced section | [SANDOSTATIN LAR — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00083516.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for SANDOSTATIN LAR added as a quotation | Added a sourced section | [SANDOSTATIN LAR — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00083891.PDF) |
 
 <!-- review:end log -->
 

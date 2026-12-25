@@ -83,6 +83,30 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-basiliximab-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for SIMULECT (DIN 02242815), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> SIMULECT® (basiliximab) is indicated for the prophylaxis of acute organ rejection in de novo renal transplantation and is to be used concomitantly with NEORAL® (cyclosporine for microemulsion) and corticosteroid-based immunosuppression.
+
+Source: [SIMULECT — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00027363.PDF), section 1 INDICATIONS; DIN 02242815; product monograph date 2014-07-18; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-basiliximab-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-basiliximab-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for SIMULECT (DIN 02242815), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> SIMULECTMD (basiliximab) est indiqué en prophylaxie du rejet aigu chez les greffés rénaux de novo et doit être administré en concomitance avec un traitement immunosuppressif reposant sur NEORALMD (cyclosporine pour micro-émulsion) et des corticostéroïdes.
+
+Source: [SIMULECT — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00027364.PDF), section 1 INDICATIONS (French product monograph); DIN 02242815; product monograph date 2014-07-18; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-basiliximab-1 -->
+
 ## Safety Considerations
 
 **Drug Interactions**: 69 interactions were identified in the interaction database. Examples by severity:
@@ -93,6 +117,19 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 Package insert warnings and contraindications were not available for this report. Please refer to the package insert for these.
 
 ---
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for SIMULECT added as a quotation | Added a sourced section | [SIMULECT — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00027363.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for SIMULECT added as a quotation | Added a sourced section | [SIMULECT — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00027364.PDF) |
+
+<!-- review:end log -->
 
 ## Disclaimer
 

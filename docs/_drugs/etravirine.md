@@ -103,6 +103,32 @@ The DINs in the table above are single-ingredient products; the table shows the 
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-etravirine-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for INTELENCE (DIN 02306778), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> INTELENCE® (etravirine), in combination with other antiretroviral agents, is indicated for:
+> • the treatment of human immunodeficiency virus type 1 (HIV-1) infection in treatment- experienced adult and pediatric (from 6 to &lt;18 years of age and weighing ≥30 kg) patients who have failed prior therapy and have HIV-1 strains resistant to multiple antiretroviral agents, including NNRTIs (see 4 DOSAGE AND ADMINISTRATION).
+
+Source: [INTELENCE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00075096.PDF), section 1 INDICATIONS; DIN 02306778; product monograph date 2024-03-28; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-etravirine-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-etravirine-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for INTELENCE (DIN 02306778), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> INTELENCE® (étravirine), en association avec d’autres agents antirétroviraux, est indiqué pour :
+>  le traitement de l’infection au virus de l’immunodéficience humaine de type 1 (VIH-1) chez des patients adultes et pédiatriques (âgés de six ans à moins de 18 ans et pesant au moins 30 kg) ayant déjà été traités, mais qui n’ont pas répondu au traitement antérieur et qui présentent des souches de VIH-1 résistantes à plusieurs antirétroviraux, y compris aux INNTI (voir 4 POSOLOGIE ET ADMINISTRATION).
+
+Source: [INTELENCE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00075247.PDF), section 1 INDICATIONS (French product monograph); DIN 02306778; product monograph date 2024-03-28; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-etravirine-1 -->
+
 ## Safety Considerations
 
 - **Contraindications (from the knowledge graph, not label text)**: The knowledge graph lists chronic hepatitis C virus infection, hepatitis C virus infection, chronic hepatitis B virus infection, peripheral nervous system disease and peripheral neuropathy.
@@ -139,6 +165,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism-of-action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Intelence (etravirine) prescribing information, Janssen Products LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6a9cbc29-9f15-4b24-8d86-206b82887f3d) |
 | 2026-12-01 | „Both licences are valid single-ingredient products.“ → „The DINs in the table above are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for INTELENCE added as a quotation | Added a sourced section | [INTELENCE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00075096.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for INTELENCE added as a quotation | Added a sourced section | [INTELENCE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00075247.PDF) |
 
 <!-- review:end log -->
 

@@ -96,6 +96,32 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-imiglucerase-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for CEREZYME (DIN 02241751), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> CEREZYME® (imiglucerase for injection) is indicated for:
+> • long-term enzyme replacement therapy in patients with a confirmed diagnosis of non- neuronopathic (Type 1) or chronic neuronopathic (Type 3) Gaucher disease who exhibit non- neurological manifestations of the disease.
+
+Source: [CEREZYME — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00080303.PDF), section 1 INDICATIONS; DIN 02241751; product monograph date 2025-04-17; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-imiglucerase-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-imiglucerase-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for CEREZYME (DIN 02241751), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> CEREZYME® (imiglucérase pour injection) est indiqué comme :
+> • traitement enzymatique substitutif (TES) au long cours dans les cas diagnostiqués de maladie de Gaucher de type 1 (sans atteinte neurologique) ou de type 3 (avec atteinte neurologique chronique) chez les patients qui présentent des symptômes non neurologiques de la maladie.
+
+Source: [CEREZYME — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00080571.PDF), section 1 INDICATIONS (French product monograph); DIN 02241751; product monograph date 2025-04-17; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-imiglucerase-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: One interaction was recorded: **Miglustat** (Moderate severity). Miglustat is a substrate reduction therapy used in Gaucher disease.
@@ -131,11 +157,13 @@ The other top-10 predictions are also supported by weak or no evidence (mostly L
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Cerezyme (imiglucerase) prescribing information, Genzyme Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=df60f030-866b-4374-a31f-8ae3f6b45c38) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for CEREZYME added as a quotation | Added a sourced section | [CEREZYME — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00080303.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for CEREZYME added as a quotation | Added a sourced section | [CEREZYME — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00080571.PDF) |
 
 <!-- review:end log -->
 

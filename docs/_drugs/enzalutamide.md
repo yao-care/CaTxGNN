@@ -122,6 +122,31 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-enzalutamide-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for XTANDI (DIN 02407329), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Xtandi® (enzalutamide) is indicated for the treatment of patients with non-metastatic castration-sensitive prostate cancer (nmCSPC) with biochemical recurrence at high risk of metastasis (high-risk BCR) (see 14 Clinical Trials).
+> Xtandi® (enzalutamide) is indicated for the treatment of patients with metastatic castration-sensitive prostate cancer (mCSPC).
+
+Source: [XTANDI — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086746.PDF), section 1 INDICATIONS; DIN 02407329; product monograph date 2026-11-18; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-enzalutamide-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-enzalutamide-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for XTANDI (DIN 02407329), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Xtandi® (capsules d’enzalutamide) est indiqué pour le traitement des patients atteints d’un cancer de la prostate sensible à la castration non métastatique (CPSCnm) avec récidive biochimique à haut risque de métastases (BCR à haut risque). (voir la section 14 Études cliniques).
+
+Source: [XTANDI — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00087026.PDF), section 1 INDICATIONS (French product monograph); DIN 02407329; product monograph date 2026-11-18; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-enzalutamide-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -159,11 +184,13 @@ The top-ranked prediction (prostate leiomyoma) is supported by model score only,
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Xtandi (enzalutamide) prescribing information, Astellas Pharma US, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b129fdc9-1d8e-425c-a5a9-8a2ed36dfbdf) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for XTANDI added as a quotation | Added a sourced section | [XTANDI — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086746.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for XTANDI added as a quotation | Added a sourced section | [XTANDI — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00087026.PDF) |
 
 <!-- review:end log -->
 

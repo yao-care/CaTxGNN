@@ -92,6 +92,36 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-riociguat-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for ADEMPAS (DIN 02412764), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Pulmonary Hypertension
+> ADEMPAS (riociguat) is indicated for the treatment of:
+>  inoperable chronic thromboembolic pulmonary hypertension (CTEPH, WHO Group 4)
+
+Source: [ADEMPAS — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00067772.PDF), section 1 INDICATIONS; DIN 02412764; product monograph date 2022-10-13; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-riociguat-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-riociguat-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for ADEMPAS (DIN 02412764), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Hypertension pulmonaire
+> ADEMPAS (riociguat) est indiqué pour le traitement :
+> • de l’hypertension pulmonaire thromboembolique chronique (HPTEC, groupe 4 de l’Organisation mondiale de la santé – OMS) inopérable
+> • de l’HPTEC persistante ou récurrente après le traitement chirurgical
+> • de l’hypertension artérielle pulmonaire (HAP, groupe 1 de l’OMS), seul ou en association à un antagoniste des récepteurs de l’endothéline chez les adultes (≥ 18 ans) atteints d’hypertension pulmonaire en classe fonctionnelle II ou III de l’OMS.
+
+Source: [ADEMPAS — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00068047.PDF), section 1 INDICATIONS (French product monograph); DIN 02412764; product monograph date 2022-10-13; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-riociguat-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 75 interactions were identified. The 20 listed in the compiled data are all rated Moderate:
@@ -103,6 +133,19 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 Please refer to the package insert for warnings and contraindications.
 
 ---
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for ADEMPAS added as a quotation | Added a sourced section | [ADEMPAS — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00067772.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for ADEMPAS added as a quotation | Added a sourced section | [ADEMPAS — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00068047.PDF) |
+
+<!-- review:end log -->
 
 ## Disclaimer
 

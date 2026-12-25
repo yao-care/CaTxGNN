@@ -120,6 +120,36 @@ The data contain only part of the DINs for this ingredient; the list may be inco
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-guanfacine-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for INTUNIV XR (DIN 02409100), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Pediatrics (6 to 17 years of age)
+> INTUNIV XR (guanfacine hydrochloride extended-release tablets) is indicated as:
+> • monotherapy for the treatment of Attention Deficit Hyperactivity Disorder (ADHD) in children and adolescents aged 6 to 17 years.
+> • adjunctive therapy to psychostimulants for the treatment of ADHD in children and adolescents, aged 6 to 17 years, with a sub-optimal response to psychostimulants.
+
+Source: [INTUNIV XR — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00082036.PDF), section 1 INDICATIONS; DIN 02409100; product monograph date 2025-10-14; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-guanfacine-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-guanfacine-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for INTUNIV XR (DIN 02409100), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Enfants (6-17 ans)
+> INTUNIV XR (comprimés de chlorhydrate de guanfacine à libération prolongée) est indiqué :
+> • en monothérapie pour le traitement du trouble déficitaire de l’attention / hyperactivité (TDAH) chez les enfants et les adolescents de 6 à 17 ans.
+> • comme traitement d’appoint aux psychostimulants pour le traitement du TDAH chez les enfants et les adolescents âgés de 6 à 17 ans dont la réponse aux psychostimulants est sous-optimale.
+
+Source: [INTUNIV XR — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00082456.PDF), section 1 INDICATIONS (French product monograph); DIN 02409100; product monograph date 2025-10-14; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-guanfacine-1 -->
+
 ## Safety Considerations
 
 The package-insert warnings and contraindications were not available in the compiled data. Please refer to the Health Canada package insert for the authoritative safety information.
@@ -155,6 +185,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Guanfacine Extended-Release (guanfacine) prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3ec4fed6-cafc-49a0-9540-8d70ac435769) |
 | 2026-12-01 | Corrected: "Twelve valid single-ingredient licences are listed." | Corrected (revised 2026-12-01; earlier version kept in the record) | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for INTUNIV XR added as a quotation | Added a sourced section | [INTUNIV XR — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00082036.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for INTUNIV XR added as a quotation | Added a sourced section | [INTUNIV XR — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00082456.PDF) |
 
 <!-- review:end log -->
 

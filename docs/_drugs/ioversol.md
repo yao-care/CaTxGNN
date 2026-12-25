@@ -114,6 +114,32 @@ The DINs in the table above are single-ingredient products; the table shows the 
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-ioversol-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for OPTIRAY 320 (DIN 01900854), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Adults
+> OPTIRAY 350 administered intravascularly is recommended in adults for coronary arteriography and ventriculography, peripheral and visceral arteriography, intravenous contrast enhancement in computed tomography of the head and body, excretory urography, intravenous digital subtraction angiography and venography.
+
+Source: [OPTIRAY 320 — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00081521.PDF), section 1 INDICATIONS; DIN 01900854; product monograph date 2025-08-21; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-ioversol-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-ioversol-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for OPTIRAY 320 (DIN 01900854), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Adultes
+> OPTIRAY 350 administré par voie intravasculaire est recommandé chez l’adulte pour l’artériographie coronarienne et la ventriculographie, l’artériographie périphérique et viscérale, comme produit de contraste intraveineux en tomodensitométrie de la tête et du corps, urographie excrétrice, angiographie par soustraction numérique intraveineuse et phlébographie.
+
+Source: [OPTIRAY 320 — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00081764.PDF), section 1 INDICATIONS (French product monograph); DIN 01900854; product monograph date 2025-08-21; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-ioversol-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: The interaction query returned 100 records; the main ones are listed below. Most are rated Major.
@@ -149,6 +175,8 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-11-05 | Removed: "marketed in Canada under the brand name OPTIRAY" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Optiray 320 (ioversol) prescribing information, Liebel-Flarsheim Company LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6cb6ca5f-b249-49b0-a9eb-8aa583da7c74) |
 | 2026-12-01 | „Both records are single-ingredient products with valid status.“ → „The DINs in the table above are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for OPTIRAY 320 added as a quotation | Added a sourced section | [OPTIRAY 320 — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00081521.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for OPTIRAY 320 added as a quotation | Added a sourced section | [OPTIRAY 320 — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00081764.PDF) |
 
 <!-- review:end log -->
 

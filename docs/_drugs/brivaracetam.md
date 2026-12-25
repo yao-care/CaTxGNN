@@ -93,6 +93,32 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-brivaracetam-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for BRIVLERA (DIN 02452936), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Adults, adolescents and children 4 years of age and older:
+> BRIVLERA (brivaracetam) is indicated as adjunctive therapy in the management of partial- onset seizures in patients 4 years of age and older with epilepsy who are not satisfactorily controlled with conventional therapy.
+
+Source: [BRIVLERA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00077250.PDF), section 1 INDICATIONS; DIN 02452936; product monograph date 2024-09-24; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-brivaracetam-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-brivaracetam-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for BRIVLERA (DIN 02452936), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Adultes, adolescents et enfants âgés de 4 ans et plus :
+> BRIVLERA (brivaracétam) est indiqué comme traitement adjuvant dans la prise en charge des crises d’épilepsie partielles chez les patients épileptiques âgés de 4 ans et plus dont les crises ne sont pas maîtrisées de manière satisfaisante par les traitements classiques.
+
+Source: [BRIVLERA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00077251.PDF), section 1 INDICATIONS (French product monograph); DIN 02452936; product monograph date 2024-09-24; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-brivaracetam-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 69 interactions were identified. Examples at moderate level include morphine, dronabinol, nabilone, metoclopramide, promethazine, clopidogrel, ethanol, opium, sibutramine, diphenoxylate and difenoxin. Minor-level examples include omeprazole, pantoprazole, esomeprazole, lansoprazole, cilostazol, tolbutamide and chlorpropamide.
@@ -115,11 +141,13 @@ The prediction has no supporting trials or literature and no plausible mechanist
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data for brivaracetam are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Briviact (brivaracetam) prescribing information, UCB, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3cf2f439-0e97-443e-8e33-25ecef616f6c) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for BRIVLERA added as a quotation | Added a sourced section | [BRIVLERA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00077250.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for BRIVLERA added as a quotation | Added a sourced section | [BRIVLERA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00077251.PDF) |
 
 <!-- review:end log -->
 

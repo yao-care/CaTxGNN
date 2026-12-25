@@ -126,6 +126,34 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-tamoxifen-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for APO-TAMOX TAB 20MG (DIN 00812390), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> APO-TAMOX (tamoxifen tablets) is indicated for:
+> • the adjuvant treatment of early breast cancer in women with estrogen receptor positive tumours.
+> • the treatment of women with hormone responsive locally advanced/ metastatic breast cancer.
+
+Source: [APO-TAMOX TAB 20MG — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00081612.PDF), section 1 INDICATIONS; DIN 00812390; product monograph date 2025-09-02; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-tamoxifen-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-tamoxifen-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for APO-TAMOX TAB 20MG (DIN 00812390), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> APO-TAMOX (comprimés de tamoxifène) est indiqué :
+> • dans le traitement adjuvant du cancer du sein de stade précoce chez les femmes dont les tumeurs présentent des récepteurs des œstrogènes;
+> • comme traitement chez les femmes dont le cancer du sein hormonosensible est localement avancé ou métastatique.
+
+Source: [APO-TAMOX TAB 20MG — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00081771.PDF), section 1 INDICATIONS (French product monograph); DIN 00812390; product monograph date 2025-09-02; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-tamoxifen-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -166,11 +194,13 @@ The lead prediction rests on case reports, case series and recurrence studies, w
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Soltamox (tamoxifen citrate) prescribing information, Mayne Pharma](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1e6ff055-590c-41e6-9530-1fdf04cdbd02) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for APO-TAMOX TAB 20MG added as a quotation | Added a sourced section | [APO-TAMOX TAB 20MG — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00081612.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for APO-TAMOX TAB 20MG added as a quotation | Added a sourced section | [APO-TAMOX TAB 20MG — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00081771.PDF) |
 
 <!-- review:end log -->
 

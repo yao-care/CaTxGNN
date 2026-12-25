@@ -94,6 +94,32 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-palivizumab-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for SYNAGIS (DIN 02438364), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> SYNAGIS (palivizumab injection) is indicated for:
+>  prevention of serious lower respiratory tract disease caused by respiratory syncytial virus (RSV) in pediatric patients at high risk of RSV disease. Safety and efficacy were established in infants with bronchopulmonary dysplasia (BPD), infants with a history of prematurity (≤ 35 weeks gestational age), and children with hemodynamically significant congenital heart disease (CHD). See 14 CLINICAL TRIALS. The safety and efficacy of SYNAGIS have not been established for treatment of RSV disease.
+
+Source: [SYNAGIS — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00062121.PDF), section 1 INDICATIONS; DIN 02438364; product monograph date 2021-07-09; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-palivizumab-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-palivizumab-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for SYNAGIS (DIN 02438364), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> SYNAGIS (palivizumab injectable) est indiqué aux fins suivantes :
+> • prévention d’affections graves des voies respiratoires inférieures causées par le virus respiratoire syncytial (VRS) chez les enfants hautement susceptibles de contracter une infection par le VRS. L’innocuité et l’efficacité du palivizumab ont été établies chez des nourrissons souffrant de dysplasie bronchopulmonaire (DBP), des prématurés (nés à ≤ 35 semaines d’âge gestationnel) et des enfants atteints de cardiopathie congénitale importante sur le plan hémodynamique. Voir la section 14 ESSAIS CLINIQUES. L’innocuité et l’efficacité de SYNAGIS n’ont pas été établies dans le traitement des infections par le VRS.
+
+Source: [SYNAGIS — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00085806.PDF), section 1 INDICATIONS (French product monograph); DIN 02438364; product monograph date 2021-07-09; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-palivizumab-1 -->
+
 ## Safety Considerations
 
 Please refer to the package insert for safety information.
@@ -118,11 +144,13 @@ The prediction is supported only by a TxGNN model (deep learning) score, which m
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1201586 (palivizumab): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201586) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for SYNAGIS added as a quotation | Added a sourced section | [SYNAGIS — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00062121.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for SYNAGIS added as a quotation | Added a sourced section | [SYNAGIS — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00085806.PDF) |
 
 <!-- review:end log -->
 

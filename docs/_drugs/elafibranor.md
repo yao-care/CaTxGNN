@@ -86,6 +86,32 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-elafibranor-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for IQIRVO (DIN 02557010), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> IQIRVO® (elafibranor) is indicated for the treatment of primary biliary cholangitis (PBC) in combination with ursodeoxycholic acid (UDCA) in adults with an inadequate response to UDCA, or as monotherapy in adults unable to tolerate UDCA.
+> Marketing authorization with conditions for this indication is based on a randomized, placebo- controlled, phase III study that assessed alkaline phosphatase (ALP) and bilirubin as a composite biochemical surrogate endpoint (see 14 CLINICAL TRIALS).
+
+Source: [IQIRVO — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086270.PDF), section 1 INDICATIONS; DIN 02557010; product monograph date 2026-09-29; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-elafibranor-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-elafibranor-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for IQIRVO (DIN 02557010), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> IQIRVOMD (élafibranor) est indiqué pour :
+> • le traitement de la cholangite biliaire primitive (CBP) en association avec l’acide ursodésoxycholique (AUDC) chez les adultes qui ne répondent pas adéquatement à l’AUDC ou en monothérapie chez les adultes qui ne tolèrent pas l’AUDC.
+
+Source: [IQIRVO — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086421.PDF), section 1 INDICATIONS (French product monograph); DIN 02557010; product monograph date 2026-09-29; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-elafibranor-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: The interaction query completed, but it returned only pharmacology target records, not clinical drug–drug interactions. These records show that elafibranor acts on PPARα (PPARA) and PPARβ/δ (PPARD).
@@ -116,6 +142,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Iqirvo (elafibranor) prescribing information, Ipsen Biopharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d78aa14f-6ec1-4b1d-a4ae-e48658137a25) |
 | 2026-12-01 | „Elafibranor (marketed in Canada as IQIRVO) is a dual PPARα/δ agonist.“ → „Elafibranor (listed in the Health Canada Drug Product Database as IQIRVO) is a dual PPARα…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for IQIRVO added as a quotation | Added a sourced section | [IQIRVO — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086270.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for IQIRVO added as a quotation | Added a sourced section | [IQIRVO — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086421.PDF) |
 
 <!-- review:end log -->
 

@@ -90,6 +90,19 @@ The DINs in the table above are single-ingredient products; the table shows the 
 
 <!-- review:end ca-lic-20261201s-ravulizumab-1 -->
 
+<!-- review:begin ca-lsmpc-20261225-ravulizumab-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for ULTOMIRIS (DIN 02533448), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Paroxysmal Nocturnal Hemoglobinuria (PNH)
+> ULTOMIRIS® (ravulizumab for injection) is indicated for the treatment of adult and pediatric patients one month of age and older with paroxysmal nocturnal hemoglobinuria (PNH).
+
+Source: [ULTOMIRIS — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00085596.PDF), section 1 INDICATIONS; DIN 02533448; product monograph date 2026-08-05; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-ravulizumab-1 -->
+
 ## Safety Considerations
 
 - **Contraindications (knowledge graph)**: The knowledge graph lists meningococcal infection as a contraindicated condition. This comes from graph edges, not from package insert text.
@@ -122,6 +135,7 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Ultomiris (ravulizumab) prescribing information, Alexion Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a9a590d9-0217-43c7-908d-e62a71279791) |
 | 2026-12-01 | „Both authorizations are valid single-ingredient products.“ → „The DINs in the table above are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for ULTOMIRIS added as a quotation | Added a sourced section | [ULTOMIRIS — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00085596.PDF) |
 
 <!-- review:end log -->
 

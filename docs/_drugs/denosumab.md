@@ -126,6 +126,33 @@ The DINs in the table above are single-ingredient products; the table shows the 
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-denosumab-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for PROLIA (DIN 02343541), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> PROLIA® (denosumab injection) is indicated:
+> • Postmenopausal Osteoporosis as a treatment of postmenopausal women with osteoporosis at high risk for fracture, defined as a history of osteoporotic fracture, or multiple risk factors for fracture; or patients who have failed or are intolerant to other available osteoporosis therapy. In postmenopausal women with osteoporosis, PROLIA reduces the incidence of vertebral, nonvertebral and hip fractures (see 14 Clinical Trials).
+> • Treatment to Increase Bone Mass in Men with Osteoporosis at High Risk for Fracture as a treatment to increase bone mass in men with osteoporosis at high risk for fracture, defined as a history of osteoporotic fracture, or multiple risk factors for fracture; or patients who have failed or are intolerant to other available osteoporosis therapy (see 14 Clinical Trials).
+
+Source: [PROLIA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00085391.PDF), section 1 INDICATIONS; DIN 02343541; product monograph date 2026-07-21; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-denosumab-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-denosumab-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for PROLIA (DIN 02343541), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> PROLIAMD (denosumab injection) est indiqué :
+>  Ostéoporose postménopausique
+
+Source: [PROLIA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00085780.PDF), section 1 INDICATIONS (French product monograph); DIN 02343541; product monograph date 2026-07-21; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-denosumab-1 -->
+
 ## Safety Considerations
 
 **Drug Interactions**: The interaction screen returned 100 records. The ones listed are all rated Moderate. Main examples:
@@ -163,6 +190,8 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Conexxence (denosumab) prescribing information, Fresenius Kabi USA, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=39a0a789-778f-4695-b3a9-61643e6396cd) |
 | 2026-11-24 | Removed: "A sixth authorization, STOBOCLO (DIN 02560917), is also valid." | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 | 2026-12-01 | „All 10 authorizations are single-ingredient products with valid status.“ → „The DINs in the table above are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for PROLIA added as a quotation | Added a sourced section | [PROLIA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00085391.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for PROLIA added as a quotation | Added a sourced section | [PROLIA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00085780.PDF) |
 
 <!-- review:end log -->
 

@@ -95,6 +95,32 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-loxapine-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for LOXAPAC IM (DIN 02169991), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> LOXAPAC IM (loxapine hydrochloride injection) is indicated in the management of the manifestations of schizophrenia.
+> Geriatrics (> 65years of age): LOXAPAC IM is not indicated in elderly patients with dementia. The safety and efficacy of LOXAPAC IM in patients 65 years of age or older have not been studied (see WARNINGS AND PRECAUTIONS, Serious Warnings and Precautions Box and Special Populations).
+
+Source: [LOXAPAC IM — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00026022.PDF), section 1 INDICATIONS; DIN 02169991; product monograph date 2014-07-07; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-loxapine-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-loxapine-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for LOXAPAC IM (DIN 02169991), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> LOXAPAC IM (injection de chlorhydrate de loxapine) est indiqué dans le traitement des manifestations de la schizophrénie.
+> Gériatrie (> 65 ans) : LOXAPAC IM n’est pas indiqué chez les patients âgés atteints de démence. L’innocuité et l’efficacité de LOXAPAC IM chez les patients âgés de 65 ans ou plus n’ont pas été étudiées (voir MISES EN GARDE ET PRÉCAUTIONS, l’encadré Mises en garde et précautions importantes et Populations particulières).
+
+Source: [LOXAPAC IM — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00026818.PDF), section 1 INDICATIONS (French product monograph); DIN 02169991; product monograph date 2014-07-07; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-loxapine-1 -->
+
 ## Cytotoxicity
 
 Not applicable. Loxapine is an antipsychotic, not an antineoplastic drug.
@@ -136,6 +162,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: loxapine prescribing information, Chartwell RX, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3e412c36-66b0-444b-833b-cea79976844e) |
 | 2026-12-01 | „approved indication details for the four Canadian DINs,“ → „approved indication details for the Canadian DINs,“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for LOXAPAC IM added as a quotation | Added a sourced section | [LOXAPAC IM — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00026022.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for LOXAPAC IM added as a quotation | Added a sourced section | [LOXAPAC IM — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00026818.PDF) |
 
 <!-- review:end log -->
 

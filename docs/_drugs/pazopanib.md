@@ -128,6 +128,32 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-pazopanib-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for VOTRIENT (DIN 02352303), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Metastatic Renal Cell Carcinoma
+> VOTRIENT (pazopanib hydrochloride) is indicated for the treatment of patients with metastatic renal cell (clear cell) carcinoma (mRCC) as first-line systemic therapy or as second-line systemic therapy after treatment with cytokines for metastatic disease.
+
+Source: [VOTRIENT — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00064175.PDF), section 1 INDICATIONS; DIN 02352303; product monograph date 2021-12-30; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-pazopanib-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-pazopanib-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for VOTRIENT (DIN 02352303), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Adénocarcinome rénal métastatique
+> VOTRIENT (chlorhydrate de pazopanib) est indiqué pour le traitement des patients atteints d’un adénocarcinome rénal métastatique (ARm) (à cellules claires) comme traitement général de première intention ou comme traitement général de deuxième intention après un traitement par une cytokine pour soigner une maladie métastatique.
+
+Source: [VOTRIENT — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00064408.PDF), section 1 INDICATIONS (French product monograph); DIN 02352303; product monograph date 2021-12-30; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-pazopanib-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -177,11 +203,13 @@ Package insert warnings and contraindications were not available in the compiled
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available from the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Votrient (pazopanib hydrochloride) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=eeaaaf38-fb86-4d9f-a19d-0f61daac2fd7) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for VOTRIENT added as a quotation | Added a sourced section | [VOTRIENT — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00064175.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for VOTRIENT added as a quotation | Added a sourced section | [VOTRIENT — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00064408.PDF) |
 
 <!-- review:end log -->
 

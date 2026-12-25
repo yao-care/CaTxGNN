@@ -117,6 +117,32 @@ The DINs in the table above are single-ingredient products, including SUTENT and
 
 <!-- review:end ca-lic-20261201s-sunitinib-1 -->
 
+<!-- review:begin ca-lsmpc-20261225-sunitinib-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for SUTENT (DIN 02280795), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> SUTENT (sunitinib malate) is indicated for:
+>  the treatment of gastrointestinal stromal tumour (GIST) after failure of imatinib mesylate treatment due to resistance or intolerance.
+
+Source: [SUTENT — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00052172.PDF), section 1 INDICATIONS; DIN 02280795; product monograph date 2019-07-11; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-sunitinib-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-sunitinib-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for SUTENT (DIN 02280795), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> SUTENT (malate de sunitinib) est indiqué pour :
+> • le traitement des tumeurs stromales gastro-intestinales (TSGI, ou GIST, pour gastrointestinal stromal tumor) après l’échec du traitement par le mésylate d’imatinib pour cause de résistance ou d’intolérance.
+
+Source: [SUTENT — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00052524.PDF), section 1 INDICATIONS (French product monograph); DIN 02280795; product monograph date 2019-07-11; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-sunitinib-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -178,6 +204,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-20 | "Detailed mechanism of action data is not otherwise available in the data compiled for this report, so this description comes from the repurposing analysis" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-11-20; earlier version kept in the record) | [DailyMed: Sutent (sunitinib malate) prescribing information, Pfizer Laboratories Div Pfizer Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=43a4d7f8-48ae-4a63-9108-2fa8e3ea9d9c) |
 | 2026-12-01 | „Eighteen DINs are valid in total. All are single-ingredient products, including SUTENT“ → „The DINs in the table above are single-ingredient products, including SUTENT“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for SUTENT added as a quotation | Added a sourced section | [SUTENT — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00052172.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for SUTENT added as a quotation | Added a sourced section | [SUTENT — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00052524.PDF) |
 
 <!-- review:end log -->
 

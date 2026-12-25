@@ -97,6 +97,30 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- review:end ca-lic-20261124b-mepivacaine-1 -->
 
+<!-- review:begin ca-lsmpc-20261225-mepivacaine-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for CARBOCAINE 1% (DIN 02241999), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> CARBOCAINE is indicated for production of local or regional analgesia and/or anesthesia by local infiltration, peripheral nerve block techniques, and central neural techniques including
+
+Source: [CARBOCAINE 1% — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00082232.PDF), section 1 INDICATIONS; DIN 02241999; product monograph date 2025-10-21; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-mepivacaine-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-mepivacaine-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for CARBOCAINE 1% (DIN 02241999), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> CARBOCAINE est indiqué pour produire une analgésie locale ou régionale et/ou une anesthésie par infiltration locale, bloc nerveux périphérique et bloc central, y compris des blocs péridural et caudal. Des concentrations et présentations précises de CARBOCAINE sont recommandées pour chaque type de bloc indiqué pour la production d’une anesthésie ou analgésie locale ou régionale.
+
+Source: [CARBOCAINE 1% — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00082858.PDF), section 1 INDICATIONS (French product monograph); DIN 02241999; product monograph date 2025-10-21; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-mepivacaine-1 -->
+
 ## Safety Considerations
 
 - **Disease associations in the knowledge graph** (not taken from label text): the TxGNN knowledge graph links mepivacaine to contraindications in kidney disease, liver disease, gallbladder disease, pyoureter, myasthenia gravis (including adult-onset), neuromuscular junction disease, butyrylcholinesterase deficiency, cardiovascular disease and heart disease. These should be verified against the official labelling.
@@ -131,6 +155,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Polocaine-Mpf (mepivacaine hydrochloride) prescribing information, Fresenius Kabi USA, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a27d0815-ae6b-4a21-a8f5-564c01e83814) |
 | 2026-11-24 | Removed: "Two further single-ingredient licences (CARBOCAINE 1% and CARBOCAINE 2%) are also valid, for 7 in total." | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for CARBOCAINE 1% added as a quotation | Added a sourced section | [CARBOCAINE 1% — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00082232.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for CARBOCAINE 1% added as a quotation | Added a sourced section | [CARBOCAINE 1% — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00082858.PDF) |
 
 <!-- review:end log -->
 

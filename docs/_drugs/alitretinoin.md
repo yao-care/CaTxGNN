@@ -106,6 +106,31 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-alitretinoin-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for HANZEMA (DIN 02477432), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> HANZEMA (alitretinoin) is indicated for the treatment of severe chronic hand eczema refractory to high potency topical corticosteroids in adults.
+
+Source: [HANZEMA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00067982.PDF), section 1 INDICATIONS; DIN 02477432; product monograph date 2022-10-20; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-alitretinoin-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-alitretinoin-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for HANZEMA (DIN 02477432), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> HANZEMA (alitrétinoïne) est indiqué chez l’adulte pour le traitement des formes sévères d’eczéma chronique des mains réfractaire aux corticostéroïdes topiques puissants.
+> HANZEMA ne doit être prescrit que par des médecins bien informés sur les exigences de l’utilisation et de la surveillance des rétinoïdes à action générale, qui comprennent le risque de tératogénicité chez les femmes aptes à procréer (voir CONTRE-INDICATIONS et MISES EN GARDE ET PRÉCAUTIONS : Mises en garde et précautions importantes et Populations particulières, Femmes aptes à procréer).
+
+Source: [HANZEMA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00072539.PDF), section 1 INDICATIONS (French product monograph); DIN 02477432; product monograph date 2022-10-20; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-alitretinoin-1 -->
+
 ## Cytotoxicity
 
 Alitretinoin is used for Kaposi sarcoma, but it is a retinoid receptor agonist rather than a conventional cytotoxic drug. The data compiled for this report do not classify it as a cytotoxic antineoplastic, so a full cytotoxicity profile is not provided. Please refer to the package insert warnings and precautions.
@@ -141,11 +166,13 @@ The amenorrhea prediction rests on a TxGNN model (deep learning) score alone (L5
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not currently available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Panretin (alitretinoin) prescribing information, Advanz Pharma (US) Corp.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=49c16717-7d86-4257-80c9-baa1417e5555) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for HANZEMA added as a quotation | Added a sourced section | [HANZEMA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00067982.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for HANZEMA added as a quotation | Added a sourced section | [HANZEMA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00072539.PDF) |
 
 <!-- review:end log -->
 

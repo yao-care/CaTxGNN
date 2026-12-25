@@ -109,6 +109,32 @@ The DINs in the table above are single-ingredient products; the table shows the 
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-fulvestrant-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for FASLODEX (DIN 02248624), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> FASLODEX® (fulvestrant) is indicated for the:
+>  treatment of estrogen receptor-positive, human epidermal growth receptor 2 (HER2)- negative locally advanced or metastatic breast cancer in postmenopausal women not previously treated with endocrine therapy, or
+
+Source: [FASLODEX — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00053975.PDF), section 1 INDICATIONS; DIN 02248624; product monograph date 2019-11-15; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-fulvestrant-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-fulvestrant-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for FASLODEX (DIN 02248624), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> FASLODEX® (fulvestrant) est indiqué dans :
+>  le traitement du cancer du sein localement avancé ou métastatique à récepteurs d’œstrogènes positifs et à récepteur 2 du facteur de croissance épidermique humain (HER2) négatif chez les femmes ménopausées n’ayant jamais reçu un traitement endocrinien, ou
+
+Source: [FASLODEX — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00054243.PDF), section 1 INDICATIONS (French product monograph); DIN 02248624; product monograph date 2019-11-15; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-fulvestrant-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -152,6 +178,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Cligavyx (fulvestrant) prescribing information, AVYXA Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e20d8ca3-8837-4003-8b01-1ebec342062a) |
 | 2026-12-01 | „All six licences are valid single-ingredient products.“ → „The DINs in the table above are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for FASLODEX added as a quotation | Added a sourced section | [FASLODEX — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00053975.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for FASLODEX added as a quotation | Added a sourced section | [FASLODEX — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00054243.PDF) |
 
 <!-- review:end log -->
 

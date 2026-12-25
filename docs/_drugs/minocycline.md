@@ -84,6 +84,32 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-minocycline-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for ARESTIN MICROSPHERES (DIN 02278219), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> ARESTIN MICROSPHERES (minocycline hydrochloride) is indicated:
+> • as an adjunct to scaling and root planning (SRP) procedures to decrease pocket depth (PD) in adult patients with chronic periodontitis.
+
+Source: [ARESTIN MICROSPHERES — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00076801.PDF), section 1 INDICATIONS; DIN 02278219; product monograph date 2024-08-15; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-minocycline-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-minocycline-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for ARESTIN MICROSPHERES (DIN 02278219), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> ARESTIN MICROSPHERES (chlorhydrate de minocycline) est indiqué:
+> • comme traitement adjuvant au détartrage et au surfaçage radiculaire (DSR) pour réduire la profondeur de la poche parodontale chez les adultes présentant une parodontite chronique.
+
+Source: [ARESTIN MICROSPHERES — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00081604.PDF), section 1 INDICATIONS (French product monograph); DIN 02278219; product monograph date 2024-08-15; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-minocycline-1 -->
+
 ## Safety Considerations
 
 - **Disease associations flagged as contraindications in the knowledge graph** (not taken from label text): kidney disease, pyoureter, liver disease, gallbladder disease, *Clostridium difficile* colitis, perinatal necrotizing enterocolitis, pseudotumor cerebri, intracranial hypertension, and dyskinesia of esophagus.
@@ -113,11 +139,13 @@ The prediction has a high model score (0.9963) but no supporting clinical trials
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-01 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-12-01; earlier version kept in the record) | [ChEMBL CHEMBL1200881 (minocycline hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200881) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for ARESTIN MICROSPHERES added as a quotation | Added a sourced section | [ARESTIN MICROSPHERES — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00076801.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for ARESTIN MICROSPHERES added as a quotation | Added a sourced section | [ARESTIN MICROSPHERES — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00081604.PDF) |
 
 <!-- review:end log -->
 

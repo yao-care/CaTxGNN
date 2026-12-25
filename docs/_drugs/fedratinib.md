@@ -96,6 +96,32 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-fedratinib-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for INREBIC (DIN 02502445), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> INREBIC® (fedratinib) is indicated for:
+> • the treatment of splenomegaly and/or disease related symptoms in adult patients with intermediate-2 or high-risk primary myelofibrosis, post-polycythemia vera myelofibrosis or post-essential thrombocythemia myelofibrosis, including patients who have been previously exposed to ruxolitinib.
+
+Source: [INREBIC — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00078646.PDF), section 1 INDICATIONS; DIN 02502445; product monograph date 2025-02-20; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-fedratinib-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-fedratinib-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for INREBIC (DIN 02502445), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> INREBIC® (fédratinib) est indiqué pour :
+> • le traitement de la splénomégalie et/ou des symptômes reliés à la maladie chez les patients adultes atteints de myélofibrose primitive à risque intermédiaire 2 ou élevé, de myélofibrose consécutive à une polycythémie vraie ou à une thrombocytémie essentielle, incluant les patients qui ont déjà reçu du ruxolitinib.
+
+Source: [INREBIC — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00078917.PDF), section 1 INDICATIONS (French product monograph); DIN 02502445; product monograph date 2025-02-20; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-fedratinib-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -133,11 +159,13 @@ The prediction is supported only by a high TxGNN score (0.9984). No clinical tri
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Inrebic (fedratinib hydrochloride) prescribing information, Celgene Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f0f55a2a-4e0c-4cba-8571-03e1424486d7) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for INREBIC added as a quotation | Added a sourced section | [INREBIC — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00078646.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for INREBIC added as a quotation | Added a sourced section | [INREBIC — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00078917.PDF) |
 
 <!-- review:end log -->
 

@@ -135,6 +135,32 @@ The data contain only part of the DINs for this ingredient; the list may be inco
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-finasteride-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for PROPECIA (DIN 02238213), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> PROPECIA® (finasteride tablets) is a Type II 5α-reductase inhibitor, indicated for:
+> • the treatment of male pattern hair loss (androgenetic alopecia) in men who have mild to moderate scalp hair loss of the vertex and anterior mid-scalp.
+
+Source: [PROPECIA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00073610.PDF), section 1 INDICATIONS; DIN 02238213; product monograph date 2023-11-24; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-finasteride-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-finasteride-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for PROPECIA (DIN 02238213), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> PROPECIA® (comprimés de finastéride), un inhibiteur de la 5 α-réductase de type II, est indiqué pour :
+> • le traitement de la calvitie commune (alopécie androgénogénétique) chez les hommes dont la perte des cheveux au vertex et dans la région antéro-médiane du crâne est légère ou modérée.
+
+Source: [PROPECIA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00074052.PDF), section 1 INDICATIONS (French product monograph); DIN 02238213; product monograph date 2023-11-24; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-finasteride-1 -->
+
 ## Safety Considerations
 
 - **Contraindications (from the TxGNN model (deep learning), not label text; may reflect similarities the model learned between related diseases, not biological evidence):** liver disease and gallbladder disease.
@@ -170,6 +196,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-05 | Removed: "Finasteride has 20 valid single-ingredient licenses in Canada, with no cancelled licenses" | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Proscar (finasteride) prescribing information, Organon LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6f988153-fc74-4ca4-b29a-111f750c4a4b) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for PROPECIA added as a quotation | Added a sourced section | [PROPECIA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00073610.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for PROPECIA added as a quotation | Added a sourced section | [PROPECIA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00074052.PDF) |
 
 <!-- review:end log -->
 

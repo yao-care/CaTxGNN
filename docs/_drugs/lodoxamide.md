@@ -82,11 +82,50 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-lodoxamide-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for ALOMIDE (DIN 00893560), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> ALOMIDE\* (lodoxamide ophthalmic solution) is indicated for the treatment of the ocular signs and symptoms associated with:
+>  Vernal keratoconjunctivitis.
+
+Source: [ALOMIDE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00038609.PDF), section 1 INDICATIONS; DIN 00893560; product monograph date 2017-03-27; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-lodoxamide-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-lodoxamide-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for ALOMIDE (DIN 00893560), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> ALOMIDE\* (solution ophtalmique de lodoxamide) est indiqué pour le traitement de signes et symptômes oculaires associés à
+>  la kératoconjonctivite vernale.
+
+Source: [ALOMIDE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00038610.PDF), section 1 INDICATIONS (French product monograph); DIN 00893560; product monograph date 2017-03-27; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-lodoxamide-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: No drug-drug interaction records were found. One pharmacology record lists GPR35 as a target of lodoxamide (a target association, not a drug interaction).
 
 Please refer to the package insert for other safety information, including warnings and contraindications.
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for ALOMIDE added as a quotation | Added a sourced section | [ALOMIDE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00038609.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for ALOMIDE added as a quotation | Added a sourced section | [ALOMIDE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00038610.PDF) |
+
+<!-- review:end log -->
 
 ## Disclaimer
 

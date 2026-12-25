@@ -118,6 +118,34 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-valproic_acid-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for DEPAKENE (DIN 00443832), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> DEPAKENE (valproic acid oral solution) is indicated for:
+> • use as sole or adjunctive therapy in the treatment of simple or complex absence seizures, including petit mal, and is useful in primary generalized seizures with tonic-clonic manifestations.
+> • use adjunctively in patients with multiple seizure types which include either absence or tonic- clonic seizures.
+
+Source: [DEPAKENE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00084557.PDF), section 1 INDICATIONS; DIN 00443832; product monograph date 2026-04-30; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-valproic_acid-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-valproic_acid-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for DEPAKENE (DIN 00443832), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> DEPAKENE (solution buvable d'acide valproïque) est indiqué pour :
+> • seul ou comme adjuvant dans le traitement de l’absence simple ou complexe, y compris l’absence petit mal; il est également utile dans le cas d’épilepsie généralisée primaire se manifestant par des crises tonicocloniques.
+> • en association médicamenteuse, chez le patient atteint de plusieurs variétés d’épilepsie, incluant l’absence ou l’épilepsie tonicoclonique.
+
+Source: [DEPAKENE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00084985.PDF), section 1 INDICATIONS (French product monograph); DIN 00443832; product monograph date 2026-04-30; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-valproic_acid-1 -->
+
 ## Safety Considerations
 
 Package insert warnings and contraindications were not available for this report. The following information comes from other sources.
@@ -156,6 +184,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Valproic (valproic acid) prescribing information, Aphena Pharma Solutions - Tennessee, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=34a0d45a-4388-7d8b-e063-6394a90a6c3f) |
 | 2026-11-25 | Corrected: "Sixteen valid single-ingredient licences are on record." | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for DEPAKENE added as a quotation | Added a sourced section | [DEPAKENE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00084557.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for DEPAKENE added as a quotation | Added a sourced section | [DEPAKENE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00084985.PDF) |
 
 <!-- review:end log -->
 

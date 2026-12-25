@@ -127,6 +127,30 @@ The DINs in the table above are single-ingredient products; the table shows the 
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-norepinephrine-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for NOREPINEPHRINE BITARTRATE INJECTION USP (DIN 00893285), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> The restoration and maintenance of blood pressure in acute hypotensive or shock states, such as surgery, trauma, myocardial infarction, pheochromocytomectomy, sympathectomy, spinal anesthesia, septicemia, drug reactions, poliomyelitis, blood transfusion reactions, and hemorrhage.
+
+Source: [NOREPINEPHRINE BITARTRATE INJECTION USP — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00083459.PDF), section 1 INDICATIONS; DIN 00893285; product monograph date 2026-02-10; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-norepinephrine-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-norepinephrine-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for NOREPINEPHRINE BITARTRATE INJECTION USP (DIN 00893285), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Bitartrate de Norépinephrine injection USP 2 de 7
+
+Source: [NOREPINEPHRINE BITARTRATE INJECTION USP — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00083729.PDF), section 1 INDICATIONS (French product monograph); DIN 00893285; product monograph date 2026-02-10; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-norepinephrine-1 -->
+
 ## Safety Considerations
 
 - **Contraindications suggested by the knowledge graph** (not label text): hypertensive disorder, hypertension and thrombotic disease.
@@ -166,6 +190,8 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Norepinephrine Bitartrate In Dextrose (norepinephrine bitartrate) prescribing information, Sagent Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=be3c6f4f-54fc-4cb3-a299-8a022515d396) |
 | 2026-11-24 | Removed: "A sixth authorization (DIN 02540630, Norepinephrine Bitartrate Injection) is also valid." | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 | 2026-12-01 | „All six are single-ingredient products with valid status.“ → „The DINs in the table above are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for NOREPINEPHRINE BITARTRATE INJECTION USP added as a quotation | Added a sourced section | [NOREPINEPHRINE BITARTRATE INJECTION USP — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00083459.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for NOREPINEPHRINE BITARTRATE INJECTION USP added as a quotation | Added a sourced section | [NOREPINEPHRINE BITARTRATE INJECTION USP — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00083729.PDF) |
 
 <!-- review:end log -->
 

@@ -128,6 +128,34 @@ The table above lists each DIN with its current status in the DPD. Besides singl
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-misoprostol-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for MISOPROSTOL (DIN 02244022), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> MISOPROSTOL (Misoprostol Tablets) is indicated for:
+> • Treatment and prevention of NSAID-induced gastroduodenal ulcers.
+> • Treatment of duodenal ulcers caused by Peptic Ulcer Disease (PUD).
+
+Source: [MISOPROSTOL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086715.PDF), section 1 INDICATIONS; DIN 02244022; product monograph date 2026-11-06; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-misoprostol-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-misoprostol-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for MISOPROSTOL (DIN 02244022), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> MISOPROSTOL (comprimés de misoprostol) est indiqué pour :
+> • Traitement et prévention des ulcères gastroduodénaux induits par les AINS.
+> • Traitement des ulcères duodénaux causés par la maladie ulcéreuse peptique (MUP).
+
+Source: [MISOPROSTOL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086813.PDF), section 1 INDICATIONS (French product monograph); DIN 02244022; product monograph date 2026-11-06; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-misoprostol-1 -->
+
 ## Safety Considerations
 
 - **Contraindications suggested by the knowledge graph** (model-derived disease–drug links, not label text): hypertension, liver disease or failure, drug-induced liver injury, gallbladder disease, congestive heart failure, cardiovascular disease, myocardial infarction, stroke and cerebrovascular disorders, blood coagulation disease, inflammatory bowel disease, asthma, anaemia and haemoglobinopathy, active peptic ulcer disease, substance abuse/dependence, and non-infectious meningitis.
@@ -165,6 +193,8 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: diclofenac sodium and misoprostol prescribing information, Mylan Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a7701e8c-4e16-4165-8b83-de2c08d5ded3) |
 | 2026-11-24 | Removed: "(all single-entity records, none cancelled)" | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 | 2026-12-01 | „The data compiled for this report list 11 valid licences in total. The other products inc…“ → „The table above lists each DIN with its current status in the DPD. Besides single-ingredi…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for MISOPROSTOL added as a quotation | Added a sourced section | [MISOPROSTOL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086715.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for MISOPROSTOL added as a quotation | Added a sourced section | [MISOPROSTOL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086813.PDF) |
 
 <!-- review:end log -->
 

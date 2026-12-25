@@ -90,6 +90,32 @@ The DINs in the table above are single-ingredient products; the table shows the 
 
 <!-- review:end ca-lic-20261201s-pemigatinib-1 -->
 
+<!-- review:begin ca-lsmpc-20261225-pemigatinib-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for PEMAZYRE (DIN 02519933), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> PEMAZYRE™ (pemigatinib) is indicated for the treatment of adults with previously treated, unresectable locally advanced or metastatic cholangiocarcinoma with a fibroblast growth factor receptor 2 (FGFR2) fusion or other rearrangement.
+> Clinical effectiveness of PEMAZYRE™ is based on overall response rate (ORR) and duration of response (DoR) from a single-arm Phase 2 trial in patients with specific FGFR2 rearrangements (see 14 CLINICAL TRIALS).
+
+Source: [PEMAZYRE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00062968.PDF), section 1 INDICATIONS; DIN 02519933; product monograph date 2021-09-08; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-pemigatinib-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-pemigatinib-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for PEMAZYRE (DIN 02519933), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> PEMAZYREMC (pemigatinib) est indiqué pour le traitement des adultes atteints d’un cholangiocarcinome localement avancé ou métastatique non résécable traité antérieurement et présentant une fusion ou un autre réarrangement du récepteur du facteur de croissance des fibroblastes 2 (FGFR2).
+> L’efficacité clinique de PEMAZYREMC est basée sur le taux de réponse global (TRG) et la durée de la réponse (DR) d’un essai de phase 2 à groupe unique mené chez des patients présentant certains réarrangements particuliers de FGFR2 (voir la section 14 ESSAIS CLINIQUES).
+
+Source: [PEMAZYRE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00063144.PDF), section 1 INDICATIONS (French product monograph); DIN 02519933; product monograph date 2021-09-08; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-pemigatinib-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -141,6 +167,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-20 | "Detailed mechanism of action data is not available in the data compiled for this report, so this description is based on the drug's known class" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-11-20; earlier version kept in the record) | [DailyMed: Pemazyre (pemigatinib) prescribing information, Incyte Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=9e1f2222-1d89-4e63-989c-ccebe2ab1eb4) |
 | 2026-12-01 | „All three licenses are valid single-ingredient products.“ → „The DINs in the table above are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for PEMAZYRE added as a quotation | Added a sourced section | [PEMAZYRE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00062968.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for PEMAZYRE added as a quotation | Added a sourced section | [PEMAZYRE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00063144.PDF) |
 
 <!-- review:end log -->
 

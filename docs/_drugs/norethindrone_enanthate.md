@@ -100,12 +100,55 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-norethindrone_enanthate-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for NORLUTATE (DIN 00023760), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> NORLUTATE (norethindrone acetate tablets U.S.P.) is indicated for the treatment of:
+> • Amenorrhea
+> • Endometriosis
+> • Abnormal uterine bleeding due to hormonal imbalance in the absence of organic pathology, such as submucous fibroids or uterine cancer NORLUTATE should be prescribed only to women with intact uteri.
+
+Source: [NORLUTATE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00075150.PDF), section 1 INDICATIONS; DIN 00023760; product monograph date 2024-04-05; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-norethindrone_enanthate-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-norethindrone_enanthate-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for NORLUTATE (DIN 00023760), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> NORLUTATE (comprimés d’acétate de noréthindrone U.S.P.) est indiqué dans le traitement de:
+> • L’aménorrhée
+> • L’endométriose
+> • L’hémorragie utérine anormale causée par un déséquilibre hormonal, en l’absence d’états pathologiques organiques tels que les fibromes sous-muqueux ou le cancer de l’utérus NORLUTATE ne doit être prescrit qu’aux femmes dont l’utérus est intact.
+
+Source: [NORLUTATE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00075435.PDF), section 1 INDICATIONS (French product monograph); DIN 00023760; product monograph date 2024-04-05; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-norethindrone_enanthate-1 -->
+
 ## Safety Considerations
 
 Please refer to the package insert for safety information.
 
 The following should be noted as general considerations from the predicted indications:
 - The available cardiovascular literature is old (1969–1992) and addresses lipid effects, including a reduction in HDL with long-term use. It bears on risk assessment, not therapeutic benefit.
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for NORLUTATE added as a quotation | Added a sourced section | [NORLUTATE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00075150.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for NORLUTATE added as a quotation | Added a sourced section | [NORLUTATE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00075435.PDF) |
+
+<!-- review:end log -->
 
 ## Disclaimer
 

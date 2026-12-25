@@ -110,6 +110,32 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-dupilumab-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for DUPIXENT (DIN 02470365), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Atopic Dermatitis
+> DUPIXENT (dupilumab injection) is indicated for the treatment of patients aged 6 months and older with moderate-to-severe atopic dermatitis whose disease is not adequately controlled with topical prescription therapies or when those therapies are not advisable.
+
+Source: [DUPIXENT — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086524.PDF), section 1 INDICATIONS; DIN 02470365; product monograph date 2026-10-30; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-dupilumab-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-dupilumab-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for DUPIXENT (DIN 02470365), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Dermatite atopique
+> DUPIXENT (dupilumab injectable) est indiqué pour le traitement des patients âgés de 6 mois ou plus atteints de dermatite atopique modérée à sévère chez qui la maladie n’est pas adéquatement contrôlée par des traitements topiques sous ordonnance ou quand ces traitements ne sont pas appropriés.
+
+Source: [DUPIXENT — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086852.PDF), section 1 INDICATIONS (French product monograph); DIN 02470365; product monograph date 2026-10-30; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-dupilumab-1 -->
+
 ## Safety Considerations
 
 **Drug Interactions:** 53 interactions were identified. Examples include:
@@ -144,11 +170,13 @@ The prediction for bronchitis is supported by strong evidence in related disease
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data was not available in the structured drug record" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Dupixent (dupilumab) prescribing information, Sanofi-Aventis U.S. LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=595f437d-2729-40bb-9c62-c8ece1f82780) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for DUPIXENT added as a quotation | Added a sourced section | [DUPIXENT — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086524.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for DUPIXENT added as a quotation | Added a sourced section | [DUPIXENT — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086852.PDF) |
 
 <!-- review:end log -->
 

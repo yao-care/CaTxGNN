@@ -86,6 +86,34 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-letermovir-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for PREVYMIS (DIN 02469367), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> PREVYMIS® (letermovir) is indicated for:
+> • the prophylaxis of cytomegalovirus (CMV) infection in adult and pediatric patients 12 years of age and older and weighing at least 30 kg who are CMV-seropositive recipients \[R+\] of an allogeneic hematopoietic stem cell transplant (HSCT).
+> • the prophylaxis of CMV disease in adult and pediatric patients 12 years of age and older and weighing at least 40 kg who are kidney transplant recipients who are at high risk (donor CMV- seropositive \[D+\]/recipient CMV-seronegative \[R-\]).
+
+Source: [PREVYMIS — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086775.PDF), section 1 INDICATIONS; DIN 02469367; product monograph date 2026-11-20; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-letermovir-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-letermovir-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for PREVYMIS (DIN 02469367), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> PREVYMIS® (létermovir) est indiqué :
+> • en prophylaxie d’une infection à cytomégalovirus (CMV) chez les adultes et les enfants âgés de 12 ans et plus et pesant au moins 30 kg qui sont séropositifs pour le CMV et qui ont reçu une greffe de cellules souches hématopoïétiques (GCSH) allogénique \[R+\].
+> • en prophylaxie d’une maladie à CMV chez les adultes et les enfants âgés de 12 ans et plus pesant au moins 40 kg et ayant reçu une greffe de rein et qui présentent un risque élevé (donneur séropositif pour le CMV \[D+\] / receveur séronégatif pour le CMV \[R-\]).
+
+Source: [PREVYMIS — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00087091.PDF), section 1 INDICATIONS (French product monograph); DIN 02469367; product monograph date 2026-11-20; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-letermovir-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 100 interactions were found in the interaction databases. The first 20 records reviewed include:
@@ -113,11 +141,13 @@ The prediction is supported only by a model score. No clinical trials or publica
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Prevymis (letermovir) prescribing information, Merck Sharp & Dohme LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1b49df80-be4f-47e0-a0b7-123f3e69395b) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for PREVYMIS added as a quotation | Added a sourced section | [PREVYMIS — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086775.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for PREVYMIS added as a quotation | Added a sourced section | [PREVYMIS — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00087091.PDF) |
 
 <!-- review:end log -->
 

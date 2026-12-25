@@ -126,6 +126,32 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-salmeterol-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for SEREVENT DISKUS (50MCG/DOSE) (DIN 02231129), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Asthma
+> SEREVENT DISKUS (salmeterol xinafoate) is indicated for the treatment of asthma only as add-on therapy to an inhaled corticosteroid; a long-term asthma control medication; in patients 4 years of age and older with reversible obstructive airway disease, including patients with nocturnal asthma.
+
+Source: [SEREVENT DISKUS (50MCG/DOSE) — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00060366.PDF), section 1 INDICATIONS; DIN 02231129; product monograph date 2021-03-02; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-salmeterol-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-salmeterol-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for SEREVENT DISKUS (50MCG/DOSE) (DIN 02231129), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Asthme
+> SEREVENT DISKUS (xinafoate de salmétérol) est indiqué pour le traitement de l’asthme en appoint seulement à une corticothérapie en inhalation (médicament pour la maîtrise de l’asthme au long cours) chez les patients de 4 ans et plus souffrant de maladie obstructive réversible des voies respiratoires, y compris les patients qui souffrent d’asthme nocturne.
+
+Source: [SEREVENT DISKUS (50MCG/DOSE) — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00061152.PDF), section 1 INDICATIONS (French product monograph); DIN 02231129; product monograph date 2021-03-02; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-salmeterol-1 -->
+
 ## Safety Considerations
 
 - **Key Warnings and Contraindications**: Please refer to the package insert for safety information.
@@ -160,6 +186,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Serevent Diskus (salmeterol xinafoate) prescribing information, GlaxoSmithKline LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=12d9728e-6b5c-4aee-bfb0-745e542ed2e4) |
 | 2026-12-01 | „Health Canada records show 12 valid licences, with none cancelled.“ → „The table below lists each DIN with its current status in the DPD.“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for SEREVENT DISKUS (50MCG/DOSE) added as a quotation | Added a sourced section | [SEREVENT DISKUS (50MCG/DOSE) — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00060366.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for SEREVENT DISKUS (50MCG/DOSE) added as a quotation | Added a sourced section | [SEREVENT DISKUS (50MCG/DOSE) — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00061152.PDF) |
 
 <!-- review:end log -->
 

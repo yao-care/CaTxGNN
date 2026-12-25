@@ -120,6 +120,22 @@ The DINs in the table above are single-ingredient products; the table shows the 
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-risankizumab-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for SKYRIZI (DIN 02519283), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> SKYRIZI (risankizumab injection) is indicated for:
+> • the treatment of adult patients with moderate to severe plaque psoriasis who are candidates for systemic therapy or phototherapy.
+> • the treatment of pediatric patients aged 6 to &lt; 18 years of age with moderate to severe plaque psoriasis who are candidates for systemic therapy or phototherapy.
+> • the treatment of adult patients with active psoriatic arthritis. SKYRIZI can be used alone or in combination with a conventional non-biologic disease-modifying antirheumatic drug (cDMARD) (e.g., methotrexate).
+> • the treatment of pediatric patients aged 6 to &lt; 18 years of age with active psoriatic arthritis.
+
+Source: [SKYRIZI — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086963.PDF), section 1 INDICATIONS; DIN 02519283; product monograph date 2026-12-10; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-risankizumab-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 78 interactions were found in total; the main ones from the data compiled for this report are listed below.
@@ -156,6 +172,7 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data is not available in the data compiled for this report, but t" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Skyrizi (risankizumab-rzaa) prescribing information, AbbVie Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7148c8eb-b39e-e20a-6494-a6df82392858) |
 | 2026-12-01 | „All five authorisations are valid, single-ingredient products.“ → „The DINs in the table above are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for SKYRIZI added as a quotation | Added a sourced section | [SKYRIZI — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086963.PDF) |
 
 <!-- review:end log -->
 

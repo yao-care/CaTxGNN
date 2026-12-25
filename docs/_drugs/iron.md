@@ -97,6 +97,32 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-iron-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for FERRLECIT (DIN 02243333), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> FERRLECIT (sodium ferric gluconate complex in sucrose injection) is indicated for:
+> • the treatment of iron deficiency anemia in patients undergoing chronic hemodialysis who are receiving supplemental erythropoietin therapy.
+
+Source: [FERRLECIT — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00069678.PDF), section 1 INDICATIONS; DIN 02243333; product monograph date 2023-02-21; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-iron-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-iron-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for FERRLECIT (DIN 02243333), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> FERRLECIT (complexe de gluconate ferrique de sodium en solution de sucrose pour injection) est indiqué dans :
+> • le traitement de l'anémie ferriprive chez les patients en hémodialyse au long cours qui reçoivent un traitement complémentaire par l'érythropoïétine.
+
+Source: [FERRLECIT — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00070249.PDF), section 1 INDICATIONS (French product monograph); DIN 02243333; product monograph date 2023-02-21; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-iron-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 79 interactions are recorded. Major interactions include **dolutegravir** and **bictegravir**, likely through reduced absorption of the antiviral when taken with iron. Moderate interactions include:
@@ -119,6 +145,19 @@ The prediction has no supporting trials or publications, and the biology of this
 - A literature review to find whether any case reports or studies link iron to this specific form of anemia
 - Clinical or biochemical evidence that iron status plays a role in this condition
 - Package insert warnings and contraindications from Health Canada, for the safety screening
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for FERRLECIT added as a quotation | Added a sourced section | [FERRLECIT — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00069678.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for FERRLECIT added as a quotation | Added a sourced section | [FERRLECIT — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00070249.PDF) |
+
+<!-- review:end log -->
 
 ## Disclaimer
 

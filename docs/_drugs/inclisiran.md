@@ -108,6 +108,36 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-inclisiran-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for LEQVIO (DIN 02518376), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Primary hypercholesterolemia
+> LEQVIO® (inclisiran injection) is indicated as an adjunct to lifestyle changes, including diet, to further reduce low-density lipoprotein cholesterol (LDL-C) level in adults with the following conditions who are on maximally tolerated dose of a statin, with or without other LDL-C -lowering therapies:
+> • Heterozygous familial hypercholesterolemia (HeFH), or
+> • Non-familial hypercholesterolemia with atherosclerotic cardiovascular disease (ASCVD) The effect of LEQVIO on cardiovascular morbidity and mortality has not been determined.
+
+Source: [LEQVIO — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00085938.PDF), section 1 INDICATIONS; DIN 02518376; product monograph date 2026-08-27; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-inclisiran-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-inclisiran-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for LEQVIO (DIN 02518376), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Hypercholestérolémie primaire
+> LEQVIOMD (inclisiran pour injection) est indiqué chez l’adulte en complément de changements des habitudes de vie, notamment le régime alimentaire, afin de réduire davantage le taux de cholestérol des lipoprotéines de basse densité (C-LDL) chez les personnes présentant l’une ou l’autre des affections suivantes et prenant la dose maximale tolérée d’une statine, avec ou sans autre traitement de réduction du taux de C-LDL :
+> • Hypercholestérolémie familiale (HF) hétérozygote; ou
+> • Hypercholestérolémie non familiale avec maladie cardiovasculaire athéroscléreuse (MCVA).
+
+Source: [LEQVIO — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086111.PDF), section 1 INDICATIONS (French product monograph); DIN 02518376; product monograph date 2026-08-27; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-inclisiran-1 -->
+
 ## Safety Considerations
 
 Please refer to the package insert for safety information. No drug interaction records were found in the compiled data.
@@ -137,6 +167,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Leqvio (inclisiran) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6fc0afca-4513-4c35-b594-6544aee29a44) |
 | 2026-12-01 | „Inclisiran is a small interfering RNA (siRNA) marketed in Canada as LEQVIO.“ → „Inclisiran is a small interfering RNA (siRNA) listed in the Health Canada Drug Product Da…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for LEQVIO added as a quotation | Added a sourced section | [LEQVIO — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00085938.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for LEQVIO added as a quotation | Added a sourced section | [LEQVIO — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086111.PDF) |
 
 <!-- review:end log -->
 

@@ -84,6 +84,38 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-glatiramer-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for COPAXONE (DIN 02245619), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> COPAXONE (glatiramer acetate) is indicated for:
+> 20 mg/mL once-daily:
+> Treatment of ambulatory patients with Relapsing Remitting Multiple Sclerosis (RRMS), including patients who have experienced a single demyelinating event and have lesions typical of multiple sclerosis on brain MRI:
+> • To decrease the frequency of clinical exacerbations
+> • To reduce the number and volume of active brain lesions identified on Magnetic Resonance Imaging (MRI) scans.
+
+Source: [COPAXONE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00080212.PDF), section 1 INDICATIONS; DIN 02245619; product monograph date 2025-04-11; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-glatiramer-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-glatiramer-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for COPAXONE (DIN 02245619), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> COPAXONE (acétate de glatiramère) est indiqué pour :
+> 20 mg/mL 1 fois par jour :
+> Le traitement des patients ambulatoires atteints de sclérose en plaques (SP) rémittente, y compris ceux qui ont subi un événement démyélinisant unique et qui ont des lésions typiques de la SP détectées par examens d’imagerie par résonance magnétique (IRM) cérébrale :
+> • pour diminuer la fréquence des poussées cliniques ;
+> • pour réduire le nombre et le volume des lésions cérébrales actives détectées par examens d’IRM.
+
+Source: [COPAXONE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00080360.PDF), section 1 INDICATIONS (French product monograph); DIN 02245619; product monograph date 2025-04-11; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-glatiramer-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: One interaction is on record. **Natalizumab** is flagged as a **Major** interaction (DDInter).
@@ -108,11 +140,13 @@ The prediction is model-only (L5). There are no registered trials, the single li
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Glatopa (glatiramer acetate) prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0679689e-8930-4d6a-b922-5125082b2716) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for COPAXONE added as a quotation | Added a sourced section | [COPAXONE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00080212.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for COPAXONE added as a quotation | Added a sourced section | [COPAXONE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00080360.PDF) |
 
 <!-- review:end log -->
 

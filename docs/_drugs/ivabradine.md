@@ -91,6 +91,32 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-ivabradine-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for LANCORA (DIN 02459973), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> LANCORA® (ivabradine tablets) is indicated for:
+> • the treatment of stable chronic heart failure with reduced left ventricular ejection fraction (≤ 35%) in adult patients with NYHA Classes II or III who are in sinus rhythm with a resting heart rate ≥ 77 beats per minute, to reduce the incidence of cardiovascular mortality and hospitalisations for worsening heart failure. LANCORA® should be administered in combination with standard chronic heart failure therapies (see 14 CLINICAL TRIALS).
+
+Source: [LANCORA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00080705.PDF), section 1 INDICATIONS; DIN 02459973; product monograph date 2025-05-30; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-ivabradine-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-ivabradine-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for LANCORA (DIN 02459973), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> LANCORA® (comprimés d’ivabradine) est indiqué dans :
+> • le traitement de l’insuffisance cardiaque chronique stable avec une fraction d’éjection ventriculaire gauche diminuée (≤ 35 %) chez les patients adultes de classe NYHA II ou III en rythme sinusal et dont la fréquence cardiaque au repos est ≥ 77 battements par minute, en vue de réduire l’incidence de la mortalité cardiovasculaire et des hospitalisations pour aggravation de l’insuffisance cardiaque. LANCORA® doit être administré en association aux traitements standards de l’insuffisance cardiaque (voir 14 ETUDES CLINIQUES).
+
+Source: [LANCORA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00080870.PDF), section 1 INDICATIONS (French product monograph); DIN 02459973; product monograph date 2025-05-30; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-ivabradine-1 -->
+
 ## Safety Considerations
 
 **Drug Interactions:** The interaction screening completed and returned 100 interacting drugs. The first 20 are listed in the data compiled for this report. Of these, 11 are rated Major and 9 are rated Moderate. The data do not explain the mechanisms. Many of the Major interactions involve drugs known to prolong the QT interval or inhibit CYP3A4, so this should be confirmed against the package insert.
@@ -120,11 +146,13 @@ All six predictions rest on the TxGNN network score alone. There are no clinical
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Corlanor (ivabradine) prescribing information, Amgen Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=92018a65-38f6-45f7-91d4-a34921b81d0d) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for LANCORA added as a quotation | Added a sourced section | [LANCORA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00080705.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for LANCORA added as a quotation | Added a sourced section | [LANCORA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00080870.PDF) |
 
 <!-- review:end log -->
 

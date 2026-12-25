@@ -95,6 +95,30 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-trifarotene-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for AKLIEF (DIN 02494175), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> AKLIEF (Trifarotene 50 mcg/g) topical cream is indicated for the topical treatment of acne vulgaris of the face and/or trunk in patients 12 years of age and older.
+
+Source: [AKLIEF — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00054047.PDF), section 1 INDICATIONS; DIN 02494175; product monograph date 2019-11-25; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-trifarotene-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-trifarotene-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for AKLIEF (DIN 02494175), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> AKLIEF (crème topique de trifarotène 50 mcg/g) est indiqué pour le traitement topique de l'acné vulgaire sur le visage et/ou le tronc chez les patients de 12 ans et plus.
+
+Source: [AKLIEF — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00054310.PDF), section 1 INDICATIONS (French product monograph); DIN 02494175; product monograph date 2019-11-25; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-trifarotene-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: No drug-drug interactions are listed in the compiled data. The three entries returned are pharmacological target bindings, not interactions: trifarotene binds retinoic acid receptors α, β and γ (RARA, RARB, RARG).
@@ -121,11 +145,13 @@ The prediction rests on a TxGNN model (deep learning) score alone, which may ref
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-20 | "Detailed mechanism-of-action data are not otherwise available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Aklief (trifarotene) prescribing information, Galderma Laboratories, L.P.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=62d910db-85a6-4696-b69b-4bd2f3080cfc) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for AKLIEF added as a quotation | Added a sourced section | [AKLIEF — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00054047.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for AKLIEF added as a quotation | Added a sourced section | [AKLIEF — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00054310.PDF) |
 
 <!-- review:end log -->
 

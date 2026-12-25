@@ -113,6 +113,32 @@ The data contain only part of the DINs for this ingredient; the list may be inco
 
 Other marketed brands include AURO-TRAMADOL, RALIVIA, APO-TRAMADOL and TARO-TRAMADOL ER.
 
+<!-- review:begin ca-lsmpc-20261225-tramadol-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for ZYTRAM XL (DIN 02286424), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> ZYTRAM XL (tramadol hydrochloride controlled release tablets) is indicated for:
+> • the management of moderate to moderately severe pain in adults who require continuous treatment for several days or more.
+
+Source: [ZYTRAM XL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00082483.PDF), section 1 INDICATIONS; DIN 02286424; product monograph date 2025-11-19; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-tramadol-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-tramadol-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for ZYTRAM XL (DIN 02286424), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> ZYTRAM XL (comprimés de chlorhydrate de tramadol à libération contrôlée) est indiqué pour :
+> • la prise en charge de la douleur modérée à moyennement intense chez les adultes qui ont besoin d’un traitement continu pendant plusieurs jours ou plus.
+
+Source: [ZYTRAM XL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00082811.PDF), section 1 INDICATIONS (French product monograph); DIN 02286424; product monograph date 2025-11-19; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-tramadol-1 -->
+
 ## Safety Considerations
 
 - **Contraindication signals from the knowledge graph** (graph-derived, not label text): hypertensive disorder/hypertension, liver failure, liver disease, cirrhosis, epilepsy, anxiety and neurotic disorders, dysthymic disorder, gallbladder disease, diabetes mellitus, diabetic ketoacidosis, substance abuse/dependence, substance-related disorder, hyperlipidemia, respiratory failure, paracetamol poisoning, serotonin syndrome, pseudotumor cerebri/intracranial hypertension, alcohol withdrawal, Wernicke-Korsakoff syndrome, substance withdrawal syndrome, and central nervous system infections.
@@ -146,6 +172,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Tramadol Hydrochloride Extended-Release (tramadol hydrochloride) prescribing information, Trigen Laboratories, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c0bc7218-3fd0-4646-96f4-25355fc84aa9) |
 | 2026-12-01 | „Tramadol has 20 valid single-ingredient licences in Canada.“ → „The DINs in the table below are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for ZYTRAM XL added as a quotation | Added a sourced section | [ZYTRAM XL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00082483.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for ZYTRAM XL added as a quotation | Added a sourced section | [ZYTRAM XL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00082811.PDF) |
 
 <!-- review:end log -->
 

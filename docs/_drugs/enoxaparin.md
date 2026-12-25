@@ -112,6 +112,36 @@ The data contain only part of the DINs for this ingredient; the list may be inco
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-enoxaparin-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for LOVENOX HP (DIN 02242692), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> LOVENOX (enoxaparin) is indicated for:
+>  The prophylaxis of thromboembolic disorders (deep vein thrombosis) in patients undergoing:
+>  orthopedic surgery of the hip or knee. In addition, LOVENOX is indicated in hospital or after hospital discharge for long-term prevention of venous thromboembolic diseases following hip replacement surgery.
+
+Source: [LOVENOX HP — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00062844.PDF), section 1 INDICATIONS; DIN 02242692; product monograph date 2021-09-07; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-enoxaparin-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-enoxaparin-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for LOVENOX HP (DIN 02242692), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> L’emploi de LOVENOX (énoxaparine) est indiqué en :
+> • prophylaxie des troubles thromboemboliques (thrombose veineuse profonde − TVP) consécutifs aux interventions chirurgicales suivantes :
+> − chirurgie orthopédique de la hanche ou du genou. L’emploi de LOVENOX est indiqué pendant l’hospitalisation ou après le congé de l’hôpital pour la prévention à long terme de la maladie thromboembolique veineuse à la suite d’une chirurgie de remplacement de la hanche;
+> − chirurgie abdominale, gynécologique ou urologique comportant un risque élevé;
+> − chirurgie colorectale;
+
+Source: [LOVENOX HP — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00063147.PDF), section 1 INDICATIONS (French product monograph); DIN 02242692; product monograph date 2021-09-07; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-enoxaparin-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 100 interactions were found in the interaction database; examples of major-level interactions include acetylsalicylic acid, ibuprofen, ketorolac, alteplase, abciximab, acalabrutinib, deferasirox and trastuzumab emtansine (mostly additive bleeding risk with antiplatelet, NSAID, thrombolytic or other agents affecting haemostasis). Moderate-level examples include sibutramine, fenfluramine, sugammadex and aliskiren.
@@ -141,6 +171,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data are not available in the compiled record" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Lovenox (enoxaparin sodium) prescribing information, Sanofi-Aventis U.S. LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5017a927-2a24-4f27-89f9-27c805bf7d59) |
 | 2026-12-01 | „The local records list 20 valid single-ingredient licences (the list may be partial).“ → „The DINs in the table below are single-ingredient products, and the records may be partia…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for LOVENOX HP added as a quotation | Added a sourced section | [LOVENOX HP — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00062844.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for LOVENOX HP added as a quotation | Added a sourced section | [LOVENOX HP — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00063147.PDF) |
 
 <!-- review:end log -->
 

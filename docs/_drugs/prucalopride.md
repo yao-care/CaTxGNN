@@ -98,6 +98,31 @@ The table above lists each DIN with its current status in the DPD.
 
 <!-- review:end ca-lic-20261201s-prucalopride-1 -->
 
+<!-- review:begin ca-lsmpc-20261225-prucalopride-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for RESOTRAN (DIN 02377012), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> RESOTRAN® (prucalopride succinate tablets) is indicated for:
+> • The treatment of chronic idiopathic constipation in adult female patients in whom laxatives failed to provide adequate relief.
+
+Source: [RESOTRAN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00073288.PDF), section 1 INDICATIONS; DIN 02377012; product monograph date 2023-11-08; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-prucalopride-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-prucalopride-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for RESOTRAN (DIN 02377012), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> (mg/kg) contraire)
+
+Source: [RESOTRAN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00073480.PDF), section 1 INDICATIONS (French product monograph); DIN 02377012; product monograph date 2023-11-08; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-prucalopride-1 -->
+
 ## Safety Considerations
 
 - **Contraindications (knowledge graph, not label text)**: ulcerative colitis, inflammatory bowel disease, intestinal perforation.
@@ -133,6 +158,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Motegrity (prucalopride) prescribing information, Takeda Pharmaceuticals America, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=bca1e4c6-4b2b-4876-8ab3-654629c4ff1b) |
 | 2026-12-01 | „All 10 are valid, and none are cancelled.“ → „The table above lists each DIN with its current status in the DPD.“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for RESOTRAN added as a quotation | Added a sourced section | [RESOTRAN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00073288.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for RESOTRAN added as a quotation | Added a sourced section | [RESOTRAN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00073480.PDF) |
 
 <!-- review:end log -->
 

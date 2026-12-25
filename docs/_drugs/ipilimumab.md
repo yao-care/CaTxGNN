@@ -95,6 +95,37 @@ Dosage form and approved indication text were not available for this licence.
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-ipilimumab-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for YERVOY (DIN 02379384), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Pr
+> YERVOY® (ipilimumab for injection) is indicated for:
+> Unresectable or Metastatic Melanoma:
+> • Yervoy as a single agent is indicated for the treatment of unresectable or metastatic melanoma.
+> • Yervoy in combination with nivolumab is indicated for the treatment of adult patients with unresectable or metastatic melanoma who have not received prior systemic therapy for unresectable or metastatic melanoma.
+
+Source: [YERVOY — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086142.PDF), section 1 INDICATIONS; DIN 02379384; product monograph date 2026-09-16; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-ipilimumab-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-ipilimumab-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for YERVOY (DIN 02379384), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> YERVOY (Ipilimumab pour injec on) est indiqué pour :
+> Mélanome non résécable ou métasta que :
+> • Yervoy est indiqué en monothérapie dans le traitement du mélanome non résécable ou métasta que.
+> • Yervoy est indiqué en associa on avec le nivolumab pour le traitement des adultes a eints de mélanome non résécable ou métasta que qui n’ont reçu aucun traitement à ac on générale antérieur contre le mélanome non résécable ou métasta que.
+
+Source: [YERVOY — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086424.PDF), section 1 INDICATIONS (French product monograph); DIN 02379384; product monograph date 2026-09-16; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-ipilimumab-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -135,11 +166,13 @@ The prediction score is very high, but there are no trials or publications for c
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Yervoy (ipilimumab) prescribing information, E.R. Squibb & Sons, L.L.C.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2265ef30-253e-11df-8a39-0800200c9a66) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for YERVOY added as a quotation | Added a sourced section | [YERVOY — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086142.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for YERVOY added as a quotation | Added a sourced section | [YERVOY — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086424.PDF) |
 
 <!-- review:end log -->
 

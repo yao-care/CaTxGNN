@@ -121,6 +121,32 @@ The data contain only part of the DINs for this ingredient; the list may be inco
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-risperidone-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for PMS-RISPERIDONE (DIN 02252031), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Adults
+> Schizophrenia pms-RISPERIDONE (risperidone) is indicated for the acute treatment and maintenance treatment of schizophrenia and related psychotic disorders. In controlled clinical trials, risperidone was found to improve both positive and negative symptoms of schizophrenia.
+
+Source: [PMS-RISPERIDONE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00062538.PDF), section 1 INDICATIONS; DIN 02252031; product monograph date 2021-08-13; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-risperidone-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-risperidone-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for PMS-RISPERIDONE (DIN 02252031), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Adultes
+> Schizophrénie pms-RISPERIDONE (rispéridone) est indiqué pour le traitement aigu et le traitement d’entretien de la schizophrénie et des troubles psychotiques apparentés. Des essais cliniques contrôlés ont démontré que la rispéridone améliorait à la fois les symptômes positifs et les symptômes négatifs de la schizophrénie.
+
+Source: [PMS-RISPERIDONE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00062630.PDF), section 1 INDICATIONS (French product monograph); DIN 02252031; product monograph date 2021-08-13; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-risperidone-1 -->
+
 ## Safety Considerations
 
 Package insert warnings and contraindications were not available for this report. Please refer to the Health Canada package insert for authoritative safety information.
@@ -158,6 +184,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Risperdal (risperidone) prescribing information, Janssen Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7e117c7e-02fc-4343-92a1-230061dfc5e0) |
 | 2026-12-01 | „Risperidone has 20 valid single-ingredient authorizations in Canada and no cancelled ones.“ → „The DINs in the table below are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for PMS-RISPERIDONE added as a quotation | Added a sourced section | [PMS-RISPERIDONE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00062538.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for PMS-RISPERIDONE added as a quotation | Added a sourced section | [PMS-RISPERIDONE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00062630.PDF) |
 
 <!-- review:end log -->
 

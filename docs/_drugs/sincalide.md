@@ -83,6 +83,38 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-sincalide-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for KINEVAC (DIN 02228602), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Kinevac (sincalide) is indicated for:
+> • Inducing contraction of the gallbladder during cholecystography. In many instances, the cystic and common bile ducts can also be visualized, especially if viewed 1 to 3 minutes after injection of Kinevac (sincalide). Contraction of the gallbladder provides bile that may be aspirated from the duodenum for diagnostic purposes, e.g., to determine the degree of cholesterol saturation.
+> • In conjunction with Secretin (Secretin-Kinevac test) to stimulate pancreatic secretion for analysis of its composition and for cytological examination, e.g., in suspected cancer of the pancreas.
+> • The relief of postoperative ileus uncomplicated by inflammatory processes such as pancreatitis and peritonitis or by the presence of tumors or other obstructions in the lower digestive tract.
+> • Decreasing the small bowel transit time of contrast media.
+
+Source: [KINEVAC — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00076577.PDF), section 1 INDICATIONS; DIN 02228602; product monograph date 2024-08-02; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-sincalide-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-sincalide-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for KINEVAC (DIN 02228602), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Kinevac (sincalide) est indiqué :
+> • pour provoquer la contraction de la vésicule biliaire pendant la cholécystographie. Dans de nombreux cas, il permet aussi de voir le canal cystique et le canal cholédoque, particulièrement de 1 à 3 minutes après l’injection de Kinevac (sincalide). La contraction de la vésicule biliaire produit de la bile qui peut être recueillie par une sonde placée dans le duodénum à des fins diagnostiques, par exemple pour déterminer le degré de saturation du cholestérol;
+> • en association avec la sécrétine (épreuve à la sécrétine-Kinevac), pour stimuler la sécrétion pancréatique dans le but d’analyser sa composition et d’effectuer un examen cytologique, par exemple lorsqu’on soupçonne un cancer du pancréas;
+> • pour soulager l’iléus postopératoire non compliqué par un processus inflammatoire comme la pancréatite ou la péritonite ou par la présence de tumeurs ou d’autres obstructions des voies digestives inférieures;
+> • pour diminuer le temps de transit de l’agent de contraste dans l’intestin grêle.
+
+Source: [KINEVAC — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00076778.PDF), section 1 INDICATIONS (French product monograph); DIN 02228602; product monograph date 2024-08-02; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-sincalide-1 -->
+
 ## Safety Considerations
 
 Please refer to the package insert for safety information.
@@ -106,11 +138,13 @@ The prediction has no clinical trial or literature support (L5, model prediction
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Kinevac (sincalide) prescribing information, Bracco Diagnostics Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1408aabb-6982-48e5-ae9f-504ec43b0003) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for KINEVAC added as a quotation | Added a sourced section | [KINEVAC — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00076577.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for KINEVAC added as a quotation | Added a sourced section | [KINEVAC — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00076778.PDF) |
 
 <!-- review:end log -->
 

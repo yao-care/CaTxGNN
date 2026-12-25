@@ -125,6 +125,32 @@ The data contain only part of the DINs for this ingredient; the list may be inco
 
 Generic versions are also licensed under the TARO-, TEVA-, REDDY- and APO- brand names.
 
+<!-- review:begin ca-lsmpc-20261225-dasatinib-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for SPRYCEL (DIN 02293129), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> SPRYCEL (dasatinib) is indicated for the treatment of adults with:
+>  Newly diagnosed Philadelphia chromosome positive (Ph+) chronic myeloid leukemia (CML) in chronic phase.
+
+Source: [SPRYCEL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00080799.PDF), section 1 INDICATIONS; DIN 02293129; product monograph date 2025-06-11; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-dasatinib-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-dasatinib-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for SPRYCEL (DIN 02293129), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> SPRYCEL (dasatinib) est indiqué dans le traitement des adultes :
+> • Ayant récemment reçu un diagnostic de leucémie myéloïde chronique (LMC) à chromosome Philadelphie positif (Ph+) en phase chronique.
+
+Source: [SPRYCEL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00081148.PDF), section 1 INDICATIONS (French product monograph); DIN 02293129; product monograph date 2025-06-11; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-dasatinib-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -180,6 +206,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Sprycel (dasatinib) prescribing information, E.R. Squibb & Sons, L.L.C.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4764f37b-c9e6-4ede-bcc2-8a03b7c521df) |
 | 2026-12-01 | „The compiled data lists 20 valid single-ingredient licences (none cancelled).“ → „The DINs in the table below are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for SPRYCEL added as a quotation | Added a sourced section | [SPRYCEL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00080799.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for SPRYCEL added as a quotation | Added a sourced section | [SPRYCEL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00081148.PDF) |
 
 <!-- review:end log -->
 

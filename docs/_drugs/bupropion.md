@@ -118,6 +118,30 @@ The table above lists each DIN with its current status in the DPD. Dosage form a
 
 <!-- review:end ca-lic-20261106-bupropion-1 -->
 
+<!-- review:begin ca-lsmpc-20261225-bupropion-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for ZYBAN (DIN 02238441), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> ZYBAN (bupropion hydrochloride) is indicated as smoking cessation treatment in conjunction with behavioural modification; nicotine replacement therapy may be used together with ZYBAN. Prior to a decision to prescribe a non-nicotine treatment including ZYBAN, thorough consideration should be given to the treatment option of nicotine replacement therapy alone.
+
+Source: [ZYBAN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00080547.PDF), section 1 INDICATIONS; DIN 02238441; product monograph date 2025-05-16; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-bupropion-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-bupropion-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for ZYBAN (DIN 02238441), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> ZYBAN (chlorhydrate de bupropion) est indiqué comme aide anti-tabagique, conjointement avec une modification du comportement. Un traitement de substitution de nicotine peut être utilisé en association avec ZYBAN. Avant de prendre la décision de prescrire un traitement non nicotinique, y compris ZYBAN, il convient d’examiner attentivement la possibilité de prescrire un traitement de substitution de nicotine en monothérapie.
+
+Source: [ZYBAN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00083241.PDF), section 1 INDICATIONS (French product monograph); DIN 02238441; product monograph date 2025-05-16; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-bupropion-1 -->
+
 ## Safety Considerations
 
 - **Contraindication-type relations in the data**: Relations compiled for this report suggest caution in epilepsy, hypertension, liver disease and cirrhosis, kidney disease, myocardial infarction, psychotic and manic bipolar disorders, anorexia nervosa and bulimia nervosa, opiate and substance dependence, and central nervous system neoplasm. These are not taken from label text and should be checked against the package insert.
@@ -149,6 +173,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-24 | Removed: "single-ingredient"; revised 2026-11-24 to remove the DIN count and the reference to the earlier licence table | Corrected (revised 2026-11-24; earlier version kept in the record) | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 | 2026-11-19 | "Detailed mechanism-of-action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Bupropion Hydrochloride Sr (bupropion hydrochloride) prescribing information, A-S Medication Solutions](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=dfb45438-1116-48f2-9bfe-776ebbf1e119) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for ZYBAN added as a quotation | Added a sourced section | [ZYBAN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00080547.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for ZYBAN added as a quotation | Added a sourced section | [ZYBAN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00083241.PDF) |
 
 <!-- review:end log -->
 

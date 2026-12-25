@@ -114,6 +114,20 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-peginterferon_alfa-2a-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for PEGASYS (DIN 02248077), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> PEGASYS (peginterferon alfa-2a) is indicated for:
+> • the treatment of Chronic Hepatitis C in:
+> ∘ Adult patients without cirrhosis ∘ Adult patients with compensated cirrhosis, including HCV/HIV co-infection patients with stable HIV disease with or without antiretroviral therapy.
+
+Source: [PEGASYS — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086961.PDF), section 1 INDICATIONS; DIN 02248077; product monograph date 2026-12-11; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-peginterferon_alfa-2a-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: The interaction screening returned 100 interacting drugs. The sample reviewed includes several **Major** interactions: bupropion, deferiprone, iopamidol, iohexol, samarium (153Sm) lexidronam and eltrombopag. **Moderate** interactions include metronidazole, tinidazole, naltrexone, rosuvastatin, simvastatin, warfarin, dicoumarol, chloroquine, pegvaliase, palifermin, strontium chloride Sr-89, and bowel-preparation products (picosulfuric acid, sodium sulfate, polyethylene glycol with electrolytes).
@@ -152,6 +166,7 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Pegasys (peginterferon alfa-2a) prescribing information, pharmaand GmbH](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d9290e5b-6d40-2318-e053-2995a90a9916) |
 | 2026-12-01 | „Many Phase 3 and Phase 4 trials plus randomized trials and meta-analyses support peginter…“ → „Many Phase 3 and Phase 4 trials plus randomized trials and meta-analyses support peginter…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for PEGASYS added as a quotation | Added a sourced section | [PEGASYS — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086961.PDF) |
 
 <!-- review:end log -->
 

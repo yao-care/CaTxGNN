@@ -119,6 +119,34 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-remdesivir-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for VEKLURY (DIN 02502143), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> VEKLURY (remdesivir) is indicated for the treatment of coronavirus disease 2019 (COVID-19) in:
+> • Hospitalized adults and pediatric patients (at least 4 weeks of age and weighing at least 3 kg) with pneumonia requiring supplemental oxygen.
+> • Non-hospitalized adults and pediatric patients (weighing at least 40 kg) with positive results of direct severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2) viral testing, and who are at high risk for progression to severe COVID-19, including hospitalization or death (see 14 Clinical Trials).
+
+Source: [VEKLURY — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00081314.PDF), section 1 INDICATIONS; DIN 02502143; product monograph date 2025-08-06; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-remdesivir-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-remdesivir-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for VEKLURY (DIN 02502143), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> VEKLURY (remdésivir) est indiqué pour le traitement de la maladie à coronavirus 2019 (COVID-19) :
+> • chez les adultes et les enfants (âgés d’au moins 4 semaines et pesant au moins 3 kg) hospitalisés qui présentent une pneumonie nécessitant une oxygénothérapie,
+> • chez les adultes et les enfants (pesant au moins 40 kg) non hospitalisés ayant obtenu un résultat positif au test de dépistage direct du coronavirus du syndrome respiratoire aigu sévère 2 (SRAS-CoV-2) et dont la COVID-19 présente un risque élevé d’évoluer vers une forme grave, y compris d’entraîner une hospitalisation ou le décès (voir la section 14 Études cliniques).
+
+Source: [VEKLURY — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00081602.PDF), section 1 INDICATIONS (French product monograph); DIN 02502143; product monograph date 2025-08-06; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-remdesivir-1 -->
+
 ## Safety Considerations
 
 **Drug Interactions:** The interaction screen returned 100 interacting drugs. All of the first 20 listed are rated Moderate. Examples include:
@@ -157,6 +185,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Veklury (remdesivir) prescribing information, Gilead Sciences, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c0978fa8-53ff-4ca2-82a7-567fd3e958ca) |
 | 2026-12-01 | „Remdesivir is a nucleotide analog antiviral, marketed in Canada as VEKLURY.“ → „Remdesivir is a nucleotide analog antiviral, listed in the Health Canada Drug Product Dat…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for VEKLURY added as a quotation | Added a sourced section | [VEKLURY — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00081314.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for VEKLURY added as a quotation | Added a sourced section | [VEKLURY — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00081602.PDF) |
 
 <!-- review:end log -->
 

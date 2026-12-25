@@ -85,6 +85,32 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-safinamide-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for ONSTRYV (DIN 02484641), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> ONSTRYV (Safinamide tablets) is indicated as an add-on therapy to a regimen that includes levodopa for the treatment of the signs and symptoms of idiopathic Parkinson’s disease (PD) in patients experiencing “off” episodes while on a stable dose of levodopa (see Clinical Trials).
+> ONSTRYV has not been shown to be effective as monotherapy for the treatment of PD.
+
+Source: [ONSTRYV — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086534.PDF), section 1 INDICATIONS; DIN 02484641; product monograph date 2026-10-29; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-safinamide-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-safinamide-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for ONSTRYV (DIN 02484641), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> ONSTRYV (comprimés de safinamide) est indiqué comme traitement d’appoint à un schéma thérapeutique comprenant de la lévodopa pour le traitement des signes et des symptômes de la maladie de Parkinson idiopathique chez les patients qui présentent des périodes « OFF » pendant un traitement par une dose stable de lévodopa (voir ESSAIS CLINIQUES).
+> L’efficacité d’ONSTRYV en monothérapie pour le traitement de la maladie de Parkinson n’a pas été établie.
+
+Source: [ONSTRYV — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086535.PDF), section 1 INDICATIONS (French product monograph); DIN 02484641; product monograph date 2026-10-29; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-safinamide-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 100 interactions were identified in the DDI screening. The first 20 reviewed include one **Major** interaction and the rest **Moderate**.
@@ -110,6 +136,20 @@ The prediction has a very high model score but no clinical trials or publication
 - Approved indication text and dosage form details for the Canadian products
 - Review of the major bupropion interaction and the antidiabetic drug interactions, if any further evaluation is pursued
 - If a more plausible symptomatic use is of interest, consider evaluating PLA2G6-associated neurodegeneration first
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for ONSTRYV added as a quotation | Added a sourced section | [ONSTRYV — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086534.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for ONSTRYV added as a quotation | Added a sourced section | [ONSTRYV — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086535.PDF) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

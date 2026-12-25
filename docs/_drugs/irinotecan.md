@@ -120,6 +120,33 @@ The table above lists each DIN with its current status in the DPD.
 
 <!-- review:end ca-lic-20261105-irinotecan-1 -->
 
+<!-- review:begin ca-lsmpc-20261225-irinotecan-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for IRINOTECAN HYDROCHLORIDE INJECTION USP (DIN 02258218), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Irinotecan Hydrochloride Injection USP is indicated as :
+>  a component of first-line therapy for patients with metastatic carcinoma of the colon or rectum.
+
+Source: [IRINOTECAN HYDROCHLORIDE INJECTION USP — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00067401.PDF), section 1 INDICATIONS; DIN 02258218; product monograph date 2022-09-14; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-irinotecan-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-irinotecan-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for IRINOTECAN HYDROCHLORIDE INJECTION USP (DIN 02258218), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Chlorhydrate d’irinotécan injectable USP est indiqué :
+> • en association avec d’autres agents pour le traitement de première intention du cancer métastatique du côlon ou du rectum.
+> • en monothérapie en présence d’un cancer métastatique du côlon ou du rectum qui a récidivé ou a évolué après un traitement à base de 5-fluorouracile.
+
+Source: [IRINOTECAN HYDROCHLORIDE INJECTION USP — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00069385.PDF), section 1 INDICATIONS (French product monograph); DIN 02258218; product monograph date 2022-09-14; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-irinotecan-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -165,6 +192,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-24 | Removed: "Nine valid single-ingredient DINs are listed in total"; revised 2026-11-24 to remove the DIN count and the reference to the earlier licence table | Corrected (revised 2026-11-24; earlier version kept in the record) | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 | 2026-11-19 | "Detailed mechanism-of-action data is not available in the compiled drug record" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Camptosar (irinotecan hydrochloride) prescribing information, Pharmacia & Upjohn Company LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e518dfc6-7e93-4fee-a66c-51e1ab71c056) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for IRINOTECAN HYDROCHLORIDE INJECTION USP added as a quotation | Added a sourced section | [IRINOTECAN HYDROCHLORIDE INJECTION USP — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00067401.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for IRINOTECAN HYDROCHLORIDE INJECTION USP added as a quotation | Added a sourced section | [IRINOTECAN HYDROCHLORIDE INJECTION USP — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00069385.PDF) |
 
 <!-- review:end log -->
 

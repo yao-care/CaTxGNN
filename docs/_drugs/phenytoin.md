@@ -117,6 +117,33 @@ The DINs in the table above are single-ingredient products; the table shows the 
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-phenytoin-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for DILANTIN (DIN 00022772), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> DILANTIN (extended phenytoin sodium capsules) are indicated for:
+>  the control of generalized tonic-clonic and psychomotor (grand mal and temporal lobe) seizures; and
+
+Source: [DILANTIN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00071169.PDF), section 1 INDICATIONS; DIN 00022772; product monograph date 2023-06-07; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-phenytoin-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-phenytoin-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for DILANTIN (DIN 00022772), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> DILANTIN (capsules de phénytoïne sodique à libération prolongée) est indiqué pour :
+> • maîtriser les crises tonicocloniques généralisées (grand mal) et les crises complexes partielles (psychomotrices et temporales);
+> • prévenir et traiter les crises pendant et après une intervention neurochirurgicale.
+
+Source: [DILANTIN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00071170.PDF), section 1 INDICATIONS (French product monograph); DIN 00022772; product monograph date 2023-06-07; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-phenytoin-1 -->
+
 ## Safety Considerations
 
 - **Contraindications / risk conditions (from the knowledge graph, not label text)**: long QT syndrome and torsades de pointes, liver failure and liver disease, porphyria, kidney disease, thrombocytopenia, neutropenia and agranulocytosis, hyperglycemia, diabetes mellitus and diabetic ketoacidosis, systemic lupus erythematosus, hypotensive disorder, hepatic coma and hepatic encephalopathy, anxiety and related disorders, substance abuse/dependence, and sleep apnea syndromes.
@@ -150,6 +177,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Extended Phenytoin Sodium (phenytoin sodium) prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=363cd347-d25e-42b9-9ce7-30642f3cb353) |
 | 2026-12-01 | „Eight valid single-ingredient authorizations are listed in total. No cancelled licences w…“ → „The DINs in the table above are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for DILANTIN added as a quotation | Added a sourced section | [DILANTIN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00071169.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for DILANTIN added as a quotation | Added a sourced section | [DILANTIN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00071170.PDF) |
 
 <!-- review:end log -->
 

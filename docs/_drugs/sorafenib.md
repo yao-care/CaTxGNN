@@ -95,6 +95,32 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-sorafenib-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for NEXAVAR (DIN 02284227), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> NEXAVAR® (sorafenib tablets) is indicated for:
+> • treatment of patients with unresectable hepatocellular carcinoma (HCC)
+
+Source: [NEXAVAR — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00080756.PDF), section 1 INDICATIONS; DIN 02284227; product monograph date 2025-06-05; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-sorafenib-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-sorafenib-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for NEXAVAR (DIN 02284227), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> NEXAVAR® (comprimés de sorafenib) est indiqué pour :
+> • le traitement du carcinome hépatocellulaire (CHC) non résécable
+
+Source: [NEXAVAR — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00080932.PDF), section 1 INDICATIONS (French product monograph); DIN 02284227; product monograph date 2025-06-05; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-sorafenib-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -134,6 +160,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Nexavar (sorafenib) prescribing information, Bayer HealthCare Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b50667e4-5ebc-4968-a646-d605058dbef0) |
 | 2026-12-01 | „Sorafenib is an oral multikinase inhibitor (RAF/MEK/ERK, VEGFR, PDGFR, KIT) marketed in C…“ → „Sorafenib is an oral multikinase inhibitor (RAF/MEK/ERK, VEGFR, PDGFR, KIT) listed in the…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for NEXAVAR added as a quotation | Added a sourced section | [NEXAVAR — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00080756.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for NEXAVAR added as a quotation | Added a sourced section | [NEXAVAR — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00080932.PDF) |
 
 <!-- review:end log -->
 

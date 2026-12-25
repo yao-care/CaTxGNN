@@ -129,6 +129,38 @@ The DINs in the table above are single-ingredient APO-WARFARIN and TARO-WARFARIN
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-warfarin-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for TARO-WARFARIN (DIN 02242680), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> TARO-WARFARIN (warfarin sodium) tablets are indicated for:
+> • Prophylaxis and/or treatment of venous thrombosis and its extension,
+> • Pulmonary embolism,
+> • Atrial fibrillation with embolization, and
+> • As an adjunct in the prophylaxis of systemic embolism after myocardial infarction, including stroke and reinfarction.
+
+Source: [TARO-WARFARIN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00084195.PDF), section 1 INDICATIONS; DIN 02242680; product monograph date 2026-04-08; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-warfarin-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-warfarin-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for TARO-WARFARIN (DIN 02242680), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> TARO-WARFARIN (warfarine sodique) en comprimés est indiqué pour la prophylaxie et/ou le traitement :
+> • de la thrombose veineuse et de sa dissémination,
+> • de l’embolie pulmonaire,
+> • de la fibrillation auriculaire accompagnée d’embolie, et
+> • comme adjuvant dans la prévention de l’embolie généralisée à la suite d’un infarctus du myocarde, dont l’accident vasculaire cérébral et la récidive d’infarctus.
+
+Source: [TARO-WARFARIN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00084646.PDF), section 1 INDICATIONS (French product monograph); DIN 02242680; product monograph date 2026-04-08; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-warfarin-1 -->
+
 ## Safety Considerations
 
 **Contraindications from the knowledge graph (not label text):** conditions linked to warfarin as contraindications include liver failure and liver disease, hypertension, congestive heart failure, blood coagulation disease, impaired renal function, nephrotic syndrome, cholestasis, hypothyroidism, anemia, hyperlipidemia, psychotic and other mental disorders, substance abuse or dependence, and chronic diarrheal disease. These should be checked against the official labelling.
@@ -170,6 +202,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Jantoven (warfarin sodium) prescribing information, Upsher-Smith Laboratories, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=19a69a72-ac5d-45d5-a94d-a5aaecbe4730) |
 | 2026-12-01 | „Sixteen valid single-ingredient licences are held in total (APO-WARFARIN and TARO-WARFARI…“ → „The DINs in the table above are single-ingredient APO-WARFARIN and TARO-WARFARIN products…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for TARO-WARFARIN added as a quotation | Added a sourced section | [TARO-WARFARIN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00084195.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for TARO-WARFARIN added as a quotation | Added a sourced section | [TARO-WARFARIN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00084646.PDF) |
 
 <!-- review:end log -->
 

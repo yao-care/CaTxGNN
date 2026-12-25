@@ -118,6 +118,32 @@ The DINs in the table above are single-ingredient products; the table shows the 
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-ropinirole-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for SPC-ROPINIROLE (DIN 02314037), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Adults:
+> SPC-ROPINIROLE (Ropinirole Tablets) is indicated in the treatment of the signs and symptoms of idiopathic Parkinson's disease.
+
+Source: [SPC-ROPINIROLE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00081006.PDF), section 1 INDICATIONS; DIN 02314037; product monograph date 2025-06-26; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-ropinirole-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-ropinirole-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for SPC-ROPINIROLE (DIN 02314037), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Adultes :
+> SPC-ROPINIROLE (Comprimés de ropinirole) est indiqué pour le traitement des signes et des symptômes de la maladie de Parkinson idiopathique.
+
+Source: [SPC-ROPINIROLE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00081007.PDF), section 1 INDICATIONS (French product monograph); DIN 02314037; product monograph date 2025-06-26; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-ropinirole-1 -->
+
 ## Safety Considerations
 
 - **Disease-level contraindications (from the knowledge graph, not label text)**: multiple system atrophy, postural orthostatic tachycardia syndrome, orthostatic hypotension, hypotensive disorder, drug-induced dyskinesia, liver failure, psychotic disorder, schizophreniform disorder, schizoaffective disorder, and mental disorder.
@@ -155,6 +181,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: ropinirole prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e9ba4108-7095-4771-840e-bf1e08b5f4da) |
 | 2026-12-01 | „Eight single-ingredient licences are currently valid, and none are cancelled.“ → „The DINs in the table above are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for SPC-ROPINIROLE added as a quotation | Added a sourced section | [SPC-ROPINIROLE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00081006.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for SPC-ROPINIROLE added as a quotation | Added a sourced section | [SPC-ROPINIROLE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00081007.PDF) |
 
 <!-- review:end log -->
 

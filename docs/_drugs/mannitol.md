@@ -106,6 +106,37 @@ The licences also include another Mannitol Injection USP (00038024), Sorbitol Ma
 
 <!-- review:end ca-lic-20261124b-mannitol-1 -->
 
+<!-- review:begin ca-lsmpc-20261225-mannitol-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for OSMITROL INJECTION 10% (DIN 00060410), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Osmitrol Injection is indicated for:
+> - The promotion of diuresis, in the prevention and/or treatment of the oliguric phase of acute renal failure before irreversible renal failure becomes established;
+> - The reduction of intracranial pressure and treatment of cerebral edema by reducing brain mass;
+> - The reduction of elevated intraocular pressure when the pressure cannot be lowered by other means, and
+> - Promoting the urinary excretion of toxic substances.
+
+Source: [OSMITROL INJECTION 10% — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00056635.PDF), section 1 INDICATIONS; DIN 00060410; product monograph date 2020-05-21; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-mannitol-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-mannitol-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for OSMITROL INJECTION 10% (DIN 00060410), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Osmitrol injectable est indiqué pour :
+> - Favoriser la diurèse dans la prévention ou le traitement de la phase oligurique de l’insuffisance rénale aiguë avant la survenue d’une insuffisance rénale irréversible;
+> - Abaisser la pression intracrânienne et traiter l’œdème cérébral en réduisant la masse cérébrale;
+> - Réduire la pression intraoculaire lorsque les autres méthodes se révèlent inefficaces;
+
+Source: [OSMITROL INJECTION 10% — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00057571.PDF), section 1 INDICATIONS (French product monograph); DIN 00060410; product monograph date 2020-05-21; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-mannitol-1 -->
+
 ## Safety Considerations
 
 - **Contraindication signals (from the knowledge graph, not label text):** liver failure and liver disease, hepatic coma and encephalopathy, anuria, impaired renal function, pulmonary edema, intracranial hemorrhage, porphyria, thrombocytopenia, neutropenia, agranulocytosis, anemia, sleep apnea syndromes, substance abuse or dependence, and several anxiety and mood-related disorders. These should be checked against the official package insert.
@@ -139,6 +170,8 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-11-05 | Removed: "Mannitol holds 10 valid single-ingredient authorizations in Canada" | Corrected (revised 2026-11-24; earlier version kept in the record) | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 | 2026-11-19 | "Detailed mechanism of action data is not currently available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Osmitrol (mannitol) prescribing information, Baxter Healthcare Company](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0d914965-7001-45cb-ba51-d7c5964b05bc) |
 | 2026-11-24 | Reworded: "The remaining five include another Mannitol Injection USP (00038024)," | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for OSMITROL INJECTION 10% added as a quotation | Added a sourced section | [OSMITROL INJECTION 10% — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00056635.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for OSMITROL INJECTION 10% added as a quotation | Added a sourced section | [OSMITROL INJECTION 10% — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00057571.PDF) |
 
 <!-- review:end log -->
 

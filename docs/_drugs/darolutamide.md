@@ -111,6 +111,32 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-darolutamide-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for NUBEQA (DIN 02496348), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> NUBEQA (darolutamide) is indicated for:
+> • the treatment of patients with non-metastatic castration resistant prostate cancer (nmCRPC).
+
+Source: [NUBEQA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00081400.PDF), section 1 INDICATIONS; DIN 02496348; product monograph date 2025-08-18; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-darolutamide-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-darolutamide-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for NUBEQA (DIN 02496348), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> NUBEQA (darolutamide) est indiqué pour :
+> • le traitement des patients atteints de cancer de la prostate résistant à la castration non métastatique (CPRCnm).
+
+Source: [NUBEQA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00081731.PDF), section 1 INDICATIONS (French product monograph); DIN 02496348; product monograph date 2025-08-18; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-darolutamide-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -160,6 +186,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Nubeqa (darolutamide) prescribing information, Bayer HealthCare Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1a7cb212-56e4-4b9d-a73d-bfee7fe4735e) |
 | 2026-12-01 | „Darolutamide is a non-steroidal androgen receptor antagonist marketed in Canada as NUBEQA.“ → „Darolutamide is a non-steroidal androgen receptor antagonist listed in the Health Canada …“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for NUBEQA added as a quotation | Added a sourced section | [NUBEQA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00081400.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for NUBEQA added as a quotation | Added a sourced section | [NUBEQA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00081731.PDF) |
 
 <!-- review:end log -->
 

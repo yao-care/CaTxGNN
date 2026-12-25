@@ -99,6 +99,30 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- review:end ca-lic-20261201s-pegfilgrastim-1 -->
 
+<!-- review:begin ca-lsmpc-20261225-pegfilgrastim-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for NEULASTA (DIN 02249790), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Neulasta® (pegfilgrastim) is indicated to decrease the incidence of infection, as manifested by febrile neutropenia, in patients with non-myeloid malignancies receiving myelosuppressive anti-neoplastic drugs.
+
+Source: [NEULASTA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086874.PDF), section 1 INDICATIONS; DIN 02249790; product monograph date 2026-12-02; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-pegfilgrastim-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-pegfilgrastim-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for NEULASTA (DIN 02249790), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> NeulastaMD (pegfilgrastim) est indiqué pour réduire la fréquence des infections qui se manifestent par une neutropénie fébrile chez les patients atteints d’un cancer non myéloïde et traités par des agents antinéoplasiques myélosuppresseurs.
+
+Source: [NEULASTA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00087057.PDF), section 1 INDICATIONS (French product monograph); DIN 02249790; product monograph date 2026-12-02; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-pegfilgrastim-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: The interaction query returned 100 records. All of the entries reviewed are rated Moderate (source: DDInter). Examples include:
@@ -135,6 +159,8 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Armlupeg (pegfilgrastim-unne) prescribing information, Lupin Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c48fe1a7-63d7-4dce-bb53-a913cb0ade83) |
 | 2026-11-24 | Removed: "Three more valid single-ingredient licenses are on record: NYVEPRIA (02506238), NIOPEG (02546973) and PEXEGRA (02553945)." | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 | 2026-12-01 | „There are no cancelled licenses.“ → removed | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for NEULASTA added as a quotation | Added a sourced section | [NEULASTA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086874.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for NEULASTA added as a quotation | Added a sourced section | [NEULASTA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00087057.PDF) |
 
 <!-- review:end log -->
 

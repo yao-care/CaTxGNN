@@ -122,6 +122,32 @@ The data contain only part of the DINs for this ingredient; the list may be inco
 
 They include generic tenofovir products and emtricitabine/tenofovir products.
 
+<!-- review:begin ca-lsmpc-20261225-tenofovir_disoproxil-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for VIREAD (DIN 02247128), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> HIV-1 Infection
+> VIREAD (tenofovir disoproxil fumarate \[TDF\]) is indicated for the treatment of HIV-1 infection in combination with other antiretroviral agents in patients 12 years of age and older.
+
+Source: [VIREAD — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00045932.PDF), section 1 INDICATIONS; DIN 02247128; product monograph date 2018-06-13; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-tenofovir_disoproxil-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-tenofovir_disoproxil-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for VIREAD (DIN 02247128), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Infection par VIH-1
+> VIREADMD (fumarate de ténofovir disoproxil \[TDF\]) est indiqué pour le traitement de l’infection par VIH-1 en association avec d’autres agents antirétroviraux chez les patients âgés de 12 ans et plus.
+
+Source: [VIREAD — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00046062.PDF), section 1 INDICATIONS (French product monograph); DIN 02247128; product monograph date 2018-06-13; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-tenofovir_disoproxil-1 -->
+
 ## Safety Considerations
 
 The knowledge graph lists the following drug-disease contraindication associations. They are not taken from label text and should be verified against the package insert:
@@ -152,11 +178,13 @@ The predicted indications (feline AIDS and SIV infection) are animal diseases. T
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Viread (tenofovir disoproxil fumarate) prescribing information, Gilead Sciences, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=33fd6418-fbdc-42ca-a50d-ce2a476a5418) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for VIREAD added as a quotation | Added a sourced section | [VIREAD — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00045932.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for VIREAD added as a quotation | Added a sourced section | [VIREAD — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00046062.PDF) |
 
 <!-- review:end log -->
 

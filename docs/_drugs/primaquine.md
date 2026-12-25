@@ -103,6 +103,32 @@ The DINs in the table above are single-ingredient products; the table shows the 
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-primaquine-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for PRIMAQUINE (DIN 02017776), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> PRIMAQUINE (primaquine phosphate) is indicated for the radical cure (prevention of relapse) of Plasmodium vivax and Plasmodium ovale malaria.
+> Consideration should be given to official guidance on the appropriate use of antimalarial medicinal products.
+
+Source: [PRIMAQUINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00083348.PDF), section 1 INDICATIONS; DIN 02017776; product monograph date 2026-01-09; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-primaquine-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-primaquine-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for PRIMAQUINE (DIN 02017776), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> PRIMAQUINE (phosphate de primaquine) est indiquée dans la cure radicale (prévention de la rechute) du paludisme à Plasmodium vivax ou à Plasmodium ovale.
+> Il faut tenir compte des lignes directrices officielles sur l’utilisation appropriée des antipaludéens.
+
+Source: [PRIMAQUINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00084241.PDF), section 1 INDICATIONS (French product monograph); DIN 02017776; product monograph date 2026-01-09; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-primaquine-1 -->
+
 ## Safety Considerations
 
 - **Contraindication-related conditions (from the TxGNN knowledge graph, not label text):** neutropenia, agranulocytosis, G6PD deficiency, hemolytic anemia, glycogen storage disease, cystinuria, galactosemia, pyruvate dehydrogenase E3 deficiency, and methemoglobinemia due to methemoglobin reductase deficiency.
@@ -142,6 +168,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: primaquine phosphate prescribing information, Sanofi-Aventis U.S. LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1bfbf4ae-81b8-4160-a00d-6322aadd4b59) |
 | 2026-12-01 | „Primaquine has one valid single-ingredient authorization in Canada.“ → „The DINs in the table above are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for PRIMAQUINE added as a quotation | Added a sourced section | [PRIMAQUINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00083348.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for PRIMAQUINE added as a quotation | Added a sourced section | [PRIMAQUINE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00084241.PDF) |
 
 <!-- review:end log -->
 

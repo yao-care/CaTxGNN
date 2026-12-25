@@ -127,6 +127,33 @@ The table above lists each DIN with its current status in the DPD.
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-niraparib-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for ZEJULA (DIN 02530031), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> ZEJULA (niraparib capsules and tablets) is indicated:
+> • as monotherapy for the maintenance treatment of female adult patients with advanced epithelial ovarian, fallopian tube, or primary peritoneal cancer who are in a complete or partial response to first-line platinum-based chemotherapy.
+> • as monotherapy for the maintenance treatment of female adult patients with recurrent epithelial ovarian, fallopian tube, or primary peritoneal cancer who are in a complete or partial response to platinum-based chemotherapy.
+
+Source: [ZEJULA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00084423.PDF), section 1 INDICATIONS; DIN 02530031; product monograph date 2026-04-21; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-niraparib-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-niraparib-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for ZEJULA (DIN 02530031), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> ZEJULA (gélules et comprimés de niraparib) est indiqué :
+>  en monothérapie pour le traitement d’entretien des patientes adultes atteintes d’un cancer épithélial de l’ovaire, d’un cancer des trompes de Fallope ou d’un cancer péritonéal primaire parvenu à un stade avancé, qui présentent une réponse complète ou partielle à une chimiothérapie de première intention à base de platine.
+
+Source: [ZEJULA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00084702.PDF), section 1 INDICATIONS (French product monograph); DIN 02530031; product monograph date 2026-04-21; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-niraparib-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -171,6 +198,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-24 | Removed: "single-ingredient"; revised 2026-11-24 to remove the DIN count and the reference to the earlier licence table | Corrected (revised 2026-11-24; earlier version kept in the record) | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Zejula (niraparib) prescribing information, GlaxoSmithKline LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b7f675e2-159c-490c-b6f4-3f16d9492b7d) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for ZEJULA added as a quotation | Added a sourced section | [ZEJULA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00084423.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for ZEJULA added as a quotation | Added a sourced section | [ZEJULA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00084702.PDF) |
 
 <!-- review:end log -->
 

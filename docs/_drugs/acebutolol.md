@@ -118,6 +118,33 @@ The DINs in the table above are single-ingredient products; the table shows the 
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-acebutolol-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for APO-ACEBUTOLOL (DIN 02147602), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> APO-ACEBUTOLOL is indicated for the following:
+>  Treatment of mild to moderate hypertension.
+
+Source: [APO-ACEBUTOLOL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00047998.PDF), section 1 INDICATIONS; DIN 02147602; product monograph date 2018-10-24; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-acebutolol-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-acebutolol-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for APO-ACEBUTOLOL (DIN 02147602), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> APO-ACEBUTOLOL est indiqué pour :
+> • le traitement de l’hypertension légère ou modérée;
+> • le traitement à long terme des patients qui présentent une angine de poitrine due à une cardiopathie ischémique.
+
+Source: [APO-ACEBUTOLOL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00048743.PDF), section 1 INDICATIONS (French product monograph); DIN 02147602; product monograph date 2018-10-24; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-acebutolol-1 -->
+
 ## Safety Considerations
 
 Contraindications drawn from the knowledge graph (not from label text) cover the following disease areas:
@@ -166,6 +193,8 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: acebutolol hydrochloride prescribing information, AvKARE](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=fa40a564-a579-15c1-e053-6294a90ad8e9) |
 | 2026-11-24 | Removed: "Only the first five are listed here; the sixth is APO-ACEBUTOLOL (DIN 02147602)." | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 | 2026-12-01 | „Six valid single-ingredient licences are held in total. No cancelled licences.“ → „The DINs in the table above are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for APO-ACEBUTOLOL added as a quotation | Added a sourced section | [APO-ACEBUTOLOL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00047998.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for APO-ACEBUTOLOL added as a quotation | Added a sourced section | [APO-ACEBUTOLOL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00048743.PDF) |
 
 <!-- review:end log -->
 

@@ -93,6 +93,32 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-ranitidine-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for MAXIMUM STRENGTH ACID REDUCER WITHOUT PRESCRIPTION (DIN 02293471), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> MAXIMUM STRENGTH ACID REDUCER WITHOUT PRESCRIPTION (ranitidine hydrochloride) Tablets are:
+>  For fast and effective relief, treatment, and prevention, day or night, of the burning, pain and discomfort of acid indigestion (dyspepsia), heartburn, hyperacidity, sour stomach, and upset stomach associated with excess stomach acid.
+
+Source: [MAXIMUM STRENGTH ACID REDUCER WITHOUT PRESCRIPTION — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00065142.PDF), section 1 INDICATIONS; DIN 02293471; product monograph date 2022-02-15; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-ranitidine-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-ranitidine-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for MAXIMUM STRENGTH ACID REDUCER WITHOUT PRESCRIPTION (DIN 02293471), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Les comprimés RÉDUCTEUR D’ACIDE DOSE MAXIMUM SANS ORDONNANCE sont indiqué pour :
+> • le soulagement rapide et efficace, le traitement et la prévention, aussi bien le jour que la nuit, des sensations de brûlure, de douleur et de malaise associées à l’indigestion acide (dyspepsie), aux brûlures d’estomac, à l’hyperacidité, ainsi qu’aux aigreurs et aux dérangements d’estomac associés à une production excessive d’acide gastrique.
+
+Source: [MAXIMUM STRENGTH ACID REDUCER WITHOUT PRESCRIPTION — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00082515.PDF), section 1 INDICATIONS (French product monograph); DIN 02293471; product monograph date 2022-02-15; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-ranitidine-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 100 interactions are recorded in total. Examples include a major interaction with atazanavir, and moderate interactions with acalabrutinib, acetohexamide, aminophylline, bosutinib, brigatinib, cefuroxime, ceritinib and chlorpropamide.
@@ -116,11 +142,13 @@ The prediction score is high, but no study tests ranitidine as treatment of pept
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: ranitidine prescribing information, Atland Pharmaceuticals, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=fcf27c99-8bd4-41fb-bff8-38fed9de76d9) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for MAXIMUM STRENGTH ACID REDUCER WITHOUT PRESCRIPTION added as a quotation | Added a sourced section | [MAXIMUM STRENGTH ACID REDUCER WITHOUT PRESCRIPTION — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00065142.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for MAXIMUM STRENGTH ACID REDUCER WITHOUT PRESCRIPTION added as a quotation | Added a sourced section | [MAXIMUM STRENGTH ACID REDUCER WITHOUT PRESCRIPTION — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00082515.PDF) |
 
 <!-- review:end log -->
 

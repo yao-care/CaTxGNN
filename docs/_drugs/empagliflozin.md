@@ -109,6 +109,31 @@ The table above lists each DIN with its current status in the DPD.
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-empagliflozin-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for JARDIANCE (DIN 02443937), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Type 2 diabetes mellitus (T2DM)
+
+Source: [JARDIANCE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00081256.PDF), section 1 INDICATIONS; DIN 02443937; product monograph date 2025-07-31; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-empagliflozin-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-empagliflozin-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for JARDIANCE (DIN 02443937), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Diabète sucré de type 2 (DST2)
+> Monothérapie : JARDIANCE (empagliflozine) est indiqué comme traitement d’appoint à un régime alimentaire et à l’exercice pour améliorer l’équilibre glycémique chez les patients adultes atteints de DST2 à qui la metformine ne convient pas en raison d’une contre-indication ou d’une intolérance.
+
+Source: [JARDIANCE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00081480.PDF), section 1 INDICATIONS (French product monograph); DIN 02443937; product monograph date 2025-07-31; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-empagliflozin-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: The interaction screen returned 100 potential interactions; those shown in the data are mostly of Moderate severity, with a few Minor. Examples include:
@@ -142,6 +167,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism-of-action data for empagliflozin is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Jardiance (empagliflozin) prescribing information, Boehringer Ingelheim Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=faf3dd6a-9cd0-39c2-0d2e-232cb3f67565) |
 | 2026-12-01 | „Eight licences are listed in the data, all currently valid.“ → „The table above lists each DIN with its current status in the DPD.“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for JARDIANCE added as a quotation | Added a sourced section | [JARDIANCE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00081256.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for JARDIANCE added as a quotation | Added a sourced section | [JARDIANCE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00081480.PDF) |
 
 <!-- review:end log -->
 

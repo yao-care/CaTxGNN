@@ -109,6 +109,34 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-rotigotine-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for NEUPRO (DIN 02403897), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> NEUPRO (rotigotine) is indicated in adults (≥18 year of age) for:
+> • The treatment of the signs and symptoms of idiopathic Parkinson’s disease. NEUPRO may be used both as early therapy, without concomitant levodopa, and as an adjunct to levodopa.
+> • The symptomatic treatment of moderate to severe idiopathic Restless Legs Syndrome (RLS)
+
+Source: [NEUPRO — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00083389.PDF), section 1 INDICATIONS; DIN 02403897; product monograph date 2026-02-02; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-rotigotine-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-rotigotine-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for NEUPRO (DIN 02403897), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> NEUPRO (rotigotine) est indiqué chez les adultes (≥ 18 ans) pour :
+> • traiter les signes et les symptômes de la maladie de Parkinson idiopathique, soit seul lors des premiers stades de la maladie, sans lévodopa, ou comme traitement d’appoint à celle-ci;
+> • traiter les signes et les symptômes des cas modérés ou graves du syndrome des jambes sans repos (SJSR) idiopathique.
+
+Source: [NEUPRO — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00083681.PDF), section 1 INDICATIONS (French product monograph); DIN 02403897; product monograph date 2026-02-02; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-rotigotine-1 -->
+
 ## Safety Considerations
 
 **Contraindication-related conditions from the knowledge graph** (these come from drug-disease relationship data, not from label text):
@@ -154,6 +182,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Neupro (rotigotine) prescribing information, UCB, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=939e28c5-f3a9-42c0-9a2d-8d471d82a6e0) |
 | 2026-11-24 | Removed: "(5 of 6 valid single-ingredient authorizations shown; the sixth is DIN 02403935, also NEUPRO.)" | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for NEUPRO added as a quotation | Added a sourced section | [NEUPRO — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00083389.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for NEUPRO added as a quotation | Added a sourced section | [NEUPRO — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00083681.PDF) |
 
 <!-- review:end log -->
 

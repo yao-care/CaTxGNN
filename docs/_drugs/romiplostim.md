@@ -112,6 +112,33 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-romiplostim-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for NPLATE (DIN 02322854), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Nplate® (romiplostim for injection) is indicated to increase the platelet levels in adult patients with immune thrombocytopenia (ITP):
+> • who are nonsplenectomized and have had an inadequate response or are intolerant to corticosteroids and/or immunoglobulins
+> • who are splenectomized and have had an inadequate response to splenectomy.
+
+Source: [NPLATE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00081634.PDF), section 1 INDICATIONS; DIN 02322854; product monograph date 2025-09-05; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-romiplostim-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-romiplostim-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for NPLATE (DIN 02322854), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> NplateMD (romiplostim pour injection) est indiqué pour augmenter le nombre de plaquettes chez les adultes atteints de thrombocytopénie immunitaire (TPI) :
+>  n’ayant pas subi de splénectomie et présentant une réponse inadéquate ou une intolérance aux corticostéroïdes, aux immunoglobulines, ou aux deux;
+
+Source: [NPLATE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00081881.PDF), section 1 INDICATIONS (French product monograph); DIN 02322854; product monograph date 2025-09-05; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-romiplostim-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: A Major interaction with **carfilzomib** is recorded (DDInter). Romiplostim's pharmacology entry also confirms its target is the thrombopoietin receptor (MPL).
@@ -136,11 +163,13 @@ The top prediction rests on a computational score alone. There are no trials, an
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Nplate (romiplostim) prescribing information, Amgen, Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c45f9a58-37c1-4f76-8e36-97d38c577037) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for NPLATE added as a quotation | Added a sourced section | [NPLATE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00081634.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for NPLATE added as a quotation | Added a sourced section | [NPLATE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00081881.PDF) |
 
 <!-- review:end log -->
 

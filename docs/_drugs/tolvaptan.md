@@ -122,6 +122,32 @@ The DINs in the table above are single-ingredient products (JINARC, SAMSCA and L
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-tolvaptan-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for SAMSCA (DIN 02370468), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> SAMSCA (tolvaptan) is indicated for the treatment of clinically important, non-hypovolemic.
+> hyponatremia (e.g., serum sodium &lt; 130 mEq/L, or symptomatic hyponatremia).
+
+Source: [SAMSCA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00051954.PDF), section 1 INDICATIONS; DIN 02370468; product monograph date 2019-06-26; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-tolvaptan-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-tolvaptan-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for SAMSCA (DIN 02370468), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> SAMSCA (tolvaptan) est indiqué dans le traitement de l’hyponatrémie non hypovolémique cliniquement importante (taux de sodium sérique &lt; 130 mEq/L, ou hyponatrémie symptomatique).
+> Seuls les médecins ayant de l’expérience dans la prise en charge de l’hyponatrémie cliniquement importante doivent administrer SAMSCA.
+
+Source: [SAMSCA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00052326.PDF), section 1 INDICATIONS (French product monograph); DIN 02370468; product monograph date 2019-06-26; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-tolvaptan-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 100 interactions were identified. Among those listed, the one rated Major is **clarithromycin**. Moderate-level interactions include aprepitant, dexamethasone, empagliflozin, miconazole, naltrexone, rolapitant, and several potassium supplements (potassium chloride, citrate, bicarbonate, gluconate).
@@ -162,6 +188,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-20 | "(The data compiled for this report does not include a formal mechanism-of-action entry; this description comes from the repurposing rationale and the published literature.)" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Jynarque (tolvaptan) prescribing information, Otsuka America Pharmaceutical, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3febc0a1-9e5a-4ce0-843d-210f21d862c4) |
 | 2026-12-01 | „Twelve valid single-ingredient licences exist in total (JINARC, SAMSCA and LUPIN-TOLVAPTA…“ → „The DINs in the table above are single-ingredient products (JINARC, SAMSCA and LUPIN-TOLV…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for SAMSCA added as a quotation | Added a sourced section | [SAMSCA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00051954.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for SAMSCA added as a quotation | Added a sourced section | [SAMSCA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00052326.PDF) |
 
 <!-- review:end log -->
 

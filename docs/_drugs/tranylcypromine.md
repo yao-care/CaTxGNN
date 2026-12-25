@@ -132,6 +132,30 @@ The DINs in the table above are single-ingredient products; the table shows the 
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-tranylcypromine-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for PARNATE (DIN 01919598), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> PARNATE (tranylcypromine sulfate) is indicated for the treatment of major depressive disorder (MDD) in adult patients who have not responded adequately to other antidepressants. PARNATE is not indicated for the initial treatment of MDD due to the potential for serious adverse reactions and drug interactions, and the need for dietary restrictions.
+
+Source: [PARNATE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086288.PDF), section 1 INDICATIONS; DIN 01919598; product monograph date 2026-09-29; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-tranylcypromine-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-tranylcypromine-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for PARNATE (DIN 01919598), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> PARNATE (sulfate de tranylcypromine) est indiqué pour le traitement du trouble dépressif majeur (TDM) chez les adultes qui n’ont pas répondu adéquatement aux autres antidépresseurs. PARNATE n’est pas indiqué pour le traitement initial du TDM en raison du risque d’effets indésirables et d’interactions médicamenteuses graves et des restrictions alimentaires qu’il impose.
+
+Source: [PARNATE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086492.PDF), section 1 INDICATIONS (French product monograph); DIN 01919598; product monograph date 2026-09-29; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-tranylcypromine-1 -->
+
 ## Safety Considerations
 
 - **Contraindications suggested by the knowledge graph (not label text):** hypertension and other hypertensive disorders; cardiovascular, coronary artery and heart conduction disease; sudden cardiac arrest; orthostatic hypotension and other hypotensive disorders; postural orthostatic tachycardia syndrome; multiple system atrophy; epilepsy; kidney disease; liver disease; gallbladder disease; diabetes mellitus and diabetic ketoacidosis; bipolar disorder and major affective disorder; substance abuse/dependence; phaeochromocytoma and paraganglioma; hyperthyroidism and Graves disease; and several cancers (duodenum, small intestine, heart, adrenal gland).
@@ -167,6 +191,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Parnate (tranylcypromine sulfate) prescribing information, Advanz Pharma (US) Corp.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b72d8187-dfcc-4ea0-b5e9-c0be95b69a27) |
 | 2026-12-01 | „Both are valid single-ingredient authorisations.“ → „The DINs in the table above are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for PARNATE added as a quotation | Added a sourced section | [PARNATE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086288.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for PARNATE added as a quotation | Added a sourced section | [PARNATE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086492.PDF) |
 
 <!-- review:end log -->
 

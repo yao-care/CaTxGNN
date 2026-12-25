@@ -114,6 +114,36 @@ The data contain only part of the DINs for this ingredient; the list may be inco
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-losartan-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for COZAAR (DIN 02182815), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Hypertension:
+> COZAAR® (losartan potassium) is indicated for:
+> • the treatment of essential hypertension
+> • in patients with essential hypertension and left ventricular hypertrophy (see 14 Clinical Trials) COZAAR may be used alone or concomitantly with thiazide diuretics.
+
+Source: [COZAAR — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00080944.PDF), section 1 INDICATIONS; DIN 02182815; product monograph date 2025-06-19; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-losartan-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-losartan-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for COZAAR (DIN 02182815), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Hypertension :
+> COZAAR® (losartan potassique) est indiqué :
+> • pour le traitement de l’hypertension essentielle;
+> • chez les patients présentant une hypertension essentielle et une hypertrophie ventriculaire gauche (voir 14 Études cliniques).
+
+Source: [COZAAR — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00081098.PDF), section 1 INDICATIONS (French product monograph); DIN 02182815; product monograph date 2025-06-19; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-losartan-1 -->
+
 ## Safety Considerations
 
 - **Contraindications flagged in the knowledge graph** (these are graph-derived associations, not package insert text): pancreatitis, liver disease, gallbladder disease, systemic lupus erythematosus, potassium deficiency, diabetes mellitus, diabetic ketoacidosis, hypotensive disorder, hyperparathyroidism, hepatic coma and encephalopathy, neonatal jaundice, anuria, gout, hypercalcaemia, nephrocalcinosis, renal artery obstruction and impaired renal function. Several of these reflect contraindications of related drug classes, so they should be verified against the Canadian label.
@@ -160,6 +190,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Losartan Potassium 50 Mg (losartan potassium) prescribing information, PD-Rx Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=498f26a1-5030-4f9b-9599-07d50e912d41) |
 | 2026-12-01 | „Losartan has 20 valid single-ingredient authorisations in Canada, with no cancelled licen…“ → „The DINs in the table below are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for COZAAR added as a quotation | Added a sourced section | [COZAAR — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00080944.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for COZAAR added as a quotation | Added a sourced section | [COZAAR — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00081098.PDF) |
 
 <!-- review:end log -->
 

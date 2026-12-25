@@ -119,6 +119,34 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-clomipramine-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for ANAFRANIL (DIN 00324019), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> ANAFRANIL (clomipramine hydrochloride tablets) is indicated for:
+> • the treatment of depression. ANAFRANIL also appears to have a mild sedative effect which may be helpful in alleviating the anxiety component often accompanying depression.
+> • the treatment of obsessions and compulsions in patients with obsessive compulsive disorder (OCD). The obsessions and compulsions must cause marked distress, be time- consuming, or significantly interfere with social or occupational functioning.
+
+Source: [ANAFRANIL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00070452.PDF), section 1 INDICATIONS; DIN 00324019; product monograph date 2023-05-02; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-clomipramine-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-clomipramine-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for ANAFRANIL (DIN 00324019), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> ANAFRANIL (comprimés de chlorhydrate de clomipramine) est indiqué dans :
+> • Le traitement de la dépression. ANAFRANIL semble également doté d’un léger effet sédatif qui peut être utile dans le soulagement de l’anxiété qui accompagne souvent la dépression.
+> • Le traitement des obsessions et compulsions chez les patients qui souffrent de trouble obsessionnel-compulsif (TOC). Ces obsessions et compulsions doivent provoquer une détresse intense, occuper une grande partie du temps ou nuire à la vie professionnelle ou sociale.
+
+Source: [ANAFRANIL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00070732.PDF), section 1 INDICATIONS (French product monograph); DIN 00324019; product monograph date 2023-05-02; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-clomipramine-1 -->
+
 ## Safety Considerations
 
 - **Contraindications (from the knowledge graph, not label text):** epilepsy, manic bipolar affective disorder, liver disease, gallbladder disease, substance abuse/dependence, malignant hyperthermia, phaeochromocytoma and related adrenal or sympathetic tumours, glaucoma, hyperthyroidism (including Graves disease and thyrotoxicosis), neuroblastoma, and several cancers (duodenum, small intestine, heart, adrenal gland).
@@ -146,11 +174,13 @@ Clomipramine is already marketed in Canada, and its serotonergic mechanism is we
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Anafranil (clomipramine hydrochloride) prescribing information, SpecGx LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4074b555-7635-41a9-809d-fae3b3610059) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for ANAFRANIL added as a quotation | Added a sourced section | [ANAFRANIL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00070452.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for ANAFRANIL added as a quotation | Added a sourced section | [ANAFRANIL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00070732.PDF) |
 
 <!-- review:end log -->
 

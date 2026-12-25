@@ -85,6 +85,32 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-acarbose-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for MAR-ACARBOSE (DIN 02494078), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> • MAR-ACARBOSE (acarbose), as monotherapy, is indicated as an adjunct to prescribed diet for the management of blood glucose levels in patients with type 2 diabetes mellitus who are inadequately controlled by diet alone.
+> • MAR-ACARBOSE may also be used in combination with either a sulfonylurea, metformin or insulin to improve glycemic control in patients with type 2 diabetes mellitus, who are inadequately controlled on diet, exercise and either a sulfonylurea, metformin or insulin alone. The effect of MAR-ACARBOSE in enhancing glycemic control is additive to that of sulfonylureas, metformin or insulin when used in combination, because of its different mechanism of action.
+
+Source: [MAR-ACARBOSE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00053914.PDF), section 1 INDICATIONS; DIN 02494078; product monograph date 2019-11-12; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-acarbose-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-acarbose-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for MAR-ACARBOSE (DIN 02494078), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> • MAR-ACARBOSE (Acarbose), comme monothérapie, est indiqué comme un complément à l'alimentation prescrite pour la gestion des taux de glucose dans le sang chez les patients atteints de diabète de type 2 qui ne sont pas suffisamment contrôlés par le régime alimentaire seul.
+> • MAR-ACARBOSE peut aussi être utilisé en combinaison avec un sulfonylurée, une metformine ou une insuline pour améliorer le contrôle glycémique chez les patients diabétiques de type 2, qui ne sont pas suffisamment contrôlés sur l'alimentation, l'exercice et soit un sulfonylurée, la metformine ou l'insuline Seul.
+
+Source: [MAR-ACARBOSE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00058197.PDF), section 1 INDICATIONS (French product monograph); DIN 02494078; product monograph date 2019-11-12; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-acarbose-1 -->
+
 ## Safety Considerations
 
 **Contraindication-related conditions (from the TxGNN knowledge graph, not label text):** kidney disease, pyoureter, liver disease, gallbladder disease, cirrhosis of liver, inflammatory bowel disease, hypoglycemia, injury.
@@ -115,11 +141,13 @@ The prediction is supported only by the TxGNN score, with no clinical trials or 
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: acarbose prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1ba7a072-03b0-41f2-be7a-101145bdef3a) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for MAR-ACARBOSE added as a quotation | Added a sourced section | [MAR-ACARBOSE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00053914.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for MAR-ACARBOSE added as a quotation | Added a sourced section | [MAR-ACARBOSE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00058197.PDF) |
 
 <!-- review:end log -->
 

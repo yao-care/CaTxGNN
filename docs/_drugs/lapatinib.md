@@ -81,6 +81,32 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-lapatinib-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for TYKERB (DIN 02326442), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> TYKERB (lapatinib tablets) is indicated for:
+>  In combination with capecitabine, for the treatment of patients with metastatic breast cancer whose tumours overexpress ErbB2 (HER2). Patients should have progressed on taxanes and anthracycline before starting this therapy. In addition, patients should have progressed on prior trastuzumab therapy in the metastatic setting.
+
+Source: [TYKERB — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00064944.PDF), section 1 INDICATIONS; DIN 02326442; product monograph date 2022-03-02; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-lapatinib-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-lapatinib-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for TYKERB (DIN 02326442), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> TYKERB (comprimés de lapatinib) est indiqué :
+> • En association avec la capécitabine pour le traitement du cancer du sein métastatique surexprimant le récepteur ErbB2 (HER2). La maladie des patients doit être en progression après un traitement par des taxanes et l’anthracycline. En outre, la maladie doit être en progression malgré un traitement par le trastuzumab en situation métastatique.
+
+Source: [TYKERB — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00065163.PDF), section 1 INDICATIONS (French product monograph); DIN 02326442; product monograph date 2022-03-02; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-lapatinib-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -118,11 +144,13 @@ The prediction score is very high, but there are no clinical trials or publicati
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Tykerb (lapatinib) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=eee37f88-ec6a-4c30-b8aa-e2c71f93088c) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for TYKERB added as a quotation | Added a sourced section | [TYKERB — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00064944.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for TYKERB added as a quotation | Added a sourced section | [TYKERB — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00065163.PDF) |
 
 <!-- review:end log -->
 

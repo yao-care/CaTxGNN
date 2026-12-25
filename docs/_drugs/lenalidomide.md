@@ -153,6 +153,30 @@ Other products include generics from Reddy, Apotex (APO), Nat, and JAMP.
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-lenalidomide-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for REVLIMID (DIN 02304899), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> • REVLIMID® (lenalidomide) is indicated for the treatment of patients with transfusion- dependent anemia due to Low- or Intermediate-1-risk myelodysplastic syndromes associated with a deletion 5q cytogenetic abnormality with or without additional cytogenetic abnormalities. Approval for this indication is based on red blood cell transfusion independence response rates. Overall survival benefit has not been demonstrated (see 4 CLINICAL TRIALS, Myelodysplastic Syndromes)
+
+Source: [REVLIMID — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00074535.PDF), section 1 INDICATIONS; DIN 02304899; product monograph date 2024-02-09; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-lenalidomide-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-lenalidomide-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for REVLIMID (DIN 02304899), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> • REVLIMIDMD (lénalidomide) est indiqué pour le traitement de patients atteints d’anémie justiciable de transfusions causée par des syndromes myélodysplasiques de risque faible ou intermédiaire-1 associés à une anomalie cytogénétique 5q de suppression (del 5q), avec ou sans autres anomalies cytogénétiques. L’approbation pour cette indication se fonde sur les taux de réponse au plan de l’autonomie transfusionnelle (à l’égard des culots globulaires). Un avantage sur la survie globale n’a pas été démontré (voir 4 ESSAIS CLINIQUES, Syndromes myélodysplasiques).
+
+Source: [REVLIMID — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00074536.PDF), section 1 INDICATIONS (French product monograph); DIN 02304899; product monograph date 2024-02-09; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-lenalidomide-1 -->
+
 ## Cytotoxicity
 
 Lenalidomide is an immunomodulatory antineoplastic agent, not a conventional cytotoxic. It is used for haematological malignancies.
@@ -211,6 +235,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-20 | "Detailed mechanism-of-action data were not available in the data compiled for this report, so the above reflects established pharmacology" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-11-20; earlier version kept in the record) | [DailyMed: Revlimid (lenalidomide) prescribing information, Celgene Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5fa97bf5-28a2-48f1-8955-f56012d296be) |
 | 2026-12-01 | „20 licences are valid, all single-ingredient products.“ → „The DINs in the table below are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for REVLIMID added as a quotation | Added a sourced section | [REVLIMID — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00074535.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for REVLIMID added as a quotation | Added a sourced section | [REVLIMID — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00074536.PDF) |
 
 <!-- review:end log -->
 

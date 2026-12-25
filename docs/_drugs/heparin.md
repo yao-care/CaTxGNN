@@ -100,6 +100,30 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-heparin-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for HEPARIN SODIUM IN 0.9% SODIUM CHLORIDE INJECTION (DIN 01990748), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> HEPARIN SODIUM IN 0.9% SODIUM CHLORIDE INJECTION (2 USP Heparin Units/mL) is indicated as an anticoagulant in hemodialysis procedures.
+
+Source: [HEPARIN SODIUM IN 0.9% SODIUM CHLORIDE INJECTION — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00083882.PDF), section 1 INDICATIONS; DIN 01990748; product monograph date 2026-02-04; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-heparin-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-heparin-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for HEPARIN SODIUM IN 0.9% SODIUM CHLORIDE INJECTION (DIN 01990748), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> HÉPARINE SODIQUE AVEC CHLORURE DE SODIUM À 0,9 % INJECTABLE (2 unités d’héparine USP/mL) est indiqué comme anticoagulant au cours de l’hémodialyse.
+
+Source: [HEPARIN SODIUM IN 0.9% SODIUM CHLORIDE INJECTION — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00083883.PDF), section 1 INDICATIONS (French product monograph); DIN 01990748; product monograph date 2026-02-04; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-heparin-1 -->
+
 ## Safety Considerations
 
 Package insert warnings and contraindications were not available in the compiled data. Please refer to the package insert for authoritative safety information.
@@ -124,11 +148,13 @@ The prediction is mechanistically plausible and aligns with heparin's existing u
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the compiled data" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Heparin Sodium And Dextrose (heparin sodium) prescribing information, Hospira, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=eede8a0c-5ae6-4166-84b3-12081405f08e) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for HEPARIN SODIUM IN 0.9% SODIUM CHLORIDE INJECTION added as a quotation | Added a sourced section | [HEPARIN SODIUM IN 0.9% SODIUM CHLORIDE INJECTION — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00083882.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for HEPARIN SODIUM IN 0.9% SODIUM CHLORIDE INJECTION added as a quotation | Added a sourced section | [HEPARIN SODIUM IN 0.9% SODIUM CHLORIDE INJECTION — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00083883.PDF) |
 
 <!-- review:end log -->
 

@@ -115,6 +115,32 @@ Olmesartan medoxomil is marketed in Canada. At least 20 single-ingredient licenc
 
 ---
 
+<!-- review:begin ca-lsmpc-20261225-olmesartan_medoxomil-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for OLMETEC (DIN 02318660), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> OLMETEC® (olmesartan medoxomil) is indicated for the treatment of mild to moderate essential hypertension.
+> OLMETEC® may be used alone or in combination with thiazide diuretic.
+
+Source: [OLMETEC — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00060869.PDF), section 1 INDICATIONS; DIN 02318660; product monograph date 2021-04-28; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-olmesartan_medoxomil-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-olmesartan_medoxomil-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for OLMETEC (DIN 02318660), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> OLMETEC® (olmésartan médoxomil) est indiqué dans le traitement de l’hypertension essentielle légère ou modérée.
+> OLMETEC® peut être administré seul ou en association avec un diurétique thiazidique.
+
+Source: [OLMETEC — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00060870.PDF), section 1 INDICATIONS (French product monograph); DIN 02318660; product monograph date 2021-04-28; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-olmesartan_medoxomil-1 -->
+
 ## Safety Considerations
 
 Please refer to the package insert for safety information. Health Canada label warnings and contraindications were not available in the data compiled for this report, and no drug-interaction records were found. Note that this is a data gap and not evidence of safety.
@@ -138,11 +164,13 @@ The prediction score is high (0.9984), but no trials or publications address Pri
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-12-21 | "Detailed mechanism-of-action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | No longer present after the report was regenerated (2026-12-22: 報告 2026-12-22 重產，原句已不在頁面（checker 已確認新文字與事實層一致）; was: Statement that mechanism-of-action data were not available replaced with a sourced excerpt) | [DailyMed: Benicar (olmesartan medoxomil) prescribing information, Cosette Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5b6f8a18-8f8a-4521-81c3-3a39c73c6646) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for OLMETEC added as a quotation | Added a sourced section | [OLMETEC — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00060869.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for OLMETEC added as a quotation | Added a sourced section | [OLMETEC — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00060870.PDF) |
 
 <!-- review:end log -->
 

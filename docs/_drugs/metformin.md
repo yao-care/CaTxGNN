@@ -118,6 +118,32 @@ The data contain only part of the DINs for this ingredient; the list may be inco
 
 Other marketed products include several metformin generics and extended-release versions, such as MAR-METFORMIN XR, TARO-METFORMIN XR and RIVA-METFORMIN.
 
+<!-- review:begin ca-lsmpc-20261225-metformin-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for GLUCOPHAGE (DIN 02099233), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> GLUCOPHAGE® (metformin HCl) is indicated for:
+> • the improvement of glycemic control in adult patients with responsive, stable, mild, non- ketosis prone, type 2 diabetes mellitus as an adjunct to proper dietary management, exercise, and weight reduction, or when insulin therapy is not appropriate.
+> • use as monotherapy or in combination with other antidiabetic agents.
+
+Source: [GLUCOPHAGE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00087011.PDF), section 1 INDICATIONS; DIN 02099233; product monograph date 2026-12-14; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-metformin-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-metformin-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for RIVA-METFORMIN (DIN 02239081), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> L’emploi de RIVA-METFORMIN (chlorhydrate de metformine) est indiqué pour améliorer la maîtrise glycémique chez les patients adultes souffrant de diabète sucré de type 2 sensible au chlorhydrate de metformine, stable, léger et non susceptible d’entraîner une cétose, en complément à un régime alimentaire approprié, l’exercice et une perte pondérale, ou lorsqu’on ne peut avoir recours à l’insulinothérapie. RIVA-METFORMIN peut être utilisé en monothérapie ou en combinaison avec d’autres agents antidiabétiques. RIVA-METFORMIN peut être utilisé en monothérapie ou en combinaison avec d’autres agents antidiabétiques.
+
+Source: [RIVA-METFORMIN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086055.PDF), section 1 INDICATIONS (French product monograph); DIN 02239081; product monograph date 2026-09-08; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-metformin-1 -->
+
 ## Safety Considerations
 
 - **Contraindications (from the knowledge graph, not label text):** The model's knowledge graph links metformin with liver failure, liver disease, kidney disease, pancreatitis, gallbladder disease, congestive heart failure, adrenocortical insufficiency, thymus gland disease, pyoureter, and a large group of pituitary and hypogonadotropic disorders (such as hypopituitarism, growth hormone deficiencies, Kallmann syndrome, and Sheehan syndrome). These must be confirmed against the official package insert.
@@ -152,6 +178,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-05 | Removed: "Health Canada lists 20 valid single-ingredient licences, with no cancelled ones" | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Metformin Hydrochloride Er (metformin hydrochloride) prescribing information, Leading Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3dca884d-ec44-496f-9eeb-31fd8fa3f574) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for GLUCOPHAGE added as a quotation | Added a sourced section | [GLUCOPHAGE — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00087011.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for RIVA-METFORMIN added as a quotation | Added a sourced section | [RIVA-METFORMIN — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086055.PDF) |
 
 <!-- review:end log -->
 

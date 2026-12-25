@@ -132,6 +132,32 @@ The DINs in the table above are single-ingredient products; the table shows the 
 
 <!-- review:end ca-lic-20261201s-propranolol-1 -->
 
+<!-- review:begin ca-lsmpc-20261225-propranolol-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for TEVA-PROPRANOLOL (DIN 00496480), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> A) HYPERTENSION
+> TEVA-PROPRANOLOL (propranolol hydrochloride) is indicated in the treatment of mild to moderate hypertension. It is usually used in combination with other drugs, particularly a thiazide diuretic. TEVA-PROPRANOLOL may, however, in certain patients be used alone or as an initial agent in those patients in whom, in the judgment of the physician, treatment should be started with a beta-blocker rather than a diuretic.
+
+Source: [TEVA-PROPRANOLOL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00014382.PDF), section 1 INDICATIONS; DIN 00496480; product monograph date 2011-09-19; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-propranolol-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-propranolol-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for TEVA-PROPRANOLOL (DIN 00496480), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> A) HYPERTENSION
+> TEVA-PROPRANOLOL (chlorhydrate de propranolol) est indiqué dans le traitement de l’hypertension légère ou modérée. On l’administre généralement en association avec d’autres médicaments, en particulier des diurétiques thiazidiques. Il peut cependant être utilisé seul chez certains patients, ou encore être employé comme agent initial chez les patients chez qui, de l’avis du médecin, le traitement devrait être amorcé à l’aide d’un bêtabloquant plutôt que d’un diurétique.
+
+Source: [TEVA-PROPRANOLOL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00015115.PDF), section 1 INDICATIONS (French product monograph); DIN 00496480; product monograph date 2011-09-19; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-propranolol-1 -->
+
 ## Safety Considerations
 
 - **Knowledge-graph contraindications** (from drug-disease links, not label text): myopathy, muscular disease and skeletal muscle disease, familial periodic paralysis, myasthenia gravis, diabetes mellitus and diabetic ketoacidosis, kidney disease, liver disease and hepatic encephalopathy, pancreatitis, gallbladder disease, bronchitis, systemic lupus erythematosus, gout, hypercalcemia, hyperparathyroidism, anxiety and neurotic disorders, among others. The muscle disease entries are directly relevant to the top predictions.
@@ -164,6 +190,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Inderal Xl (propranolol hydrochloride) prescribing information, ANI Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ac196ff5-9215-402b-bc57-69aa87f8bade) |
 | 2026-12-01 | „All 17 licences are valid single-ingredient products.“ → „The DINs in the table above are single-ingredient products; the table shows the current s…“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for TEVA-PROPRANOLOL added as a quotation | Added a sourced section | [TEVA-PROPRANOLOL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00014382.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for TEVA-PROPRANOLOL added as a quotation | Added a sourced section | [TEVA-PROPRANOLOL — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00015115.PDF) |
 
 <!-- review:end log -->
 

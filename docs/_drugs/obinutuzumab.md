@@ -83,6 +83,32 @@ Source: Health Canada Drug Product Database (DPD); product names, active ingredi
 
 <!-- licenses:end -->
 
+<!-- review:begin ca-lsmpc-20261225-obinutuzumab-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for GAZYVA (DIN 02434806), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> GAZYVA (obinutuzumab for injection) is indicated for:
+> • Chronic Lymphocytic Leukaemia (CLL)
+
+Source: [GAZYVA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086370.PDF), section 1 INDICATIONS; DIN 02434806; product monograph date 2026-10-13; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-obinutuzumab-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-obinutuzumab-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for GAZYVA (DIN 02434806), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> GAZYVA (obinutuzumab pour injection) est indiqué pour le traitement :
+>  de la leucémie lymphoïde chronique (LLC)
+
+Source: [GAZYVA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086586.PDF), section 1 INDICATIONS (French product monograph); DIN 02434806; product monograph date 2026-10-13; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-obinutuzumab-1 -->
+
 ## Cytotoxicity
 
 | Item | Content |
@@ -107,6 +133,19 @@ Package-insert warnings and contraindications were not compiled for this report.
 Many of these are immunosuppressive or myelosuppressive agents, or vaccines. This points to additive immunosuppression, additive myelosuppression, and vaccine-response concerns.
 
 ---
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against official Health Canada data (the Drug Product Database, DPD). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for GAZYVA added as a quotation | Added a sourced section | [GAZYVA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086370.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for GAZYVA added as a quotation | Added a sourced section | [GAZYVA — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086586.PDF) |
+
+<!-- review:end log -->
 
 ## Disclaimer
 

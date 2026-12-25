@@ -102,6 +102,34 @@ The table above lists each DIN with its current status in the DPD.
 
 <!-- review:end ca-lic-20261201s-salbutamol-1 -->
 
+<!-- review:begin ca-lsmpc-20261225-salbutamol-1 -->
+
+## Approved Indications in Canada
+
+The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for TEVA-SALBUTAMOL STERINEBS P.F. (DIN 01926934), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
+
+> Adults and Children (5 years and older):
+> TEVA-SALBUTAMOL STERINEBS P.F. (salbutamol sulphate solution) is indicated for:
+> • the treatment of severe bronchospasm associated with exacerbations of chronic bronchitis and bronchial asthma.
+
+Source: [TEVA-SALBUTAMOL STERINEBS P.F. — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086685.PDF), section 1 INDICATIONS; DIN 01926934; product monograph date 2026-11-10; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpc-20261225-salbutamol-1 -->
+
+<!-- review:begin ca-lsmpcfr-20261225-salbutamol-1 -->
+
+## Approved Indications in Canada (French product monograph)
+
+The text below is quoted verbatim, in French, from section 1 INDICATIONS of the French-language Health Canada product monograph for TEVA-SALBUTAMOL STERINEBS P.F. (DIN 01926934), as published by Health Canada (Drug Product Database). Health Canada publishes an English and a French product monograph separately; this is the French one. It is the indication approved in Canada for that product itself — not a prediction on this page, and not a translation made for this site.
+
+> Adultes et enfants (5 ans et plus) :
+> TEVA-SALBUTAMOL STERINEBS P.F. (solution de sulfate de salbutamol) est indiqué pour :
+> • le traitement d’un bronchospasme grave associé à une exacerbation de la bronchite chronique et de l’asthme bronchique.
+
+Source: [TEVA-SALBUTAMOL STERINEBS P.F. — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086851.PDF), section 1 INDICATIONS (French product monograph); DIN 01926934; product monograph date 2026-11-10; accessed 2026-12-25.
+
+<!-- review:end ca-lsmpcfr-20261225-salbutamol-1 -->
+
 ## Safety Considerations
 
 - **Drug Interactions**: 100 interactions were found in the interaction databases. Examples at moderate level include acarbose, epinephrine, famotidine, clarithromycin, cisapride, and several antidiabetic drugs (e.g., alogliptin, canagliflozin, dapagliflozin, chlorpropamide). Corticosteroids such as hydrocortisone, budesonide, and dexamethasone are listed at minor level.
@@ -131,6 +159,8 @@ Below is the review log for this page: statements checked against official Healt
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available for this drug" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Albuterol Sulfate Inhalation (albuterol sulfate) prescribing information, Amneal Pharmaceuticals NY LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2e449282-ee58-4e36-b983-85c4e6f0864d) |
 | 2026-12-01 | „All 15 licences in the local records are currently valid.“ → „The table above lists each DIN with its current status in the DPD.“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
+| 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for TEVA-SALBUTAMOL STERINEBS P.F. added as a quotation | Added a sourced section | [TEVA-SALBUTAMOL STERINEBS P.F. — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086685.PDF) |
+| 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for TEVA-SALBUTAMOL STERINEBS P.F. added as a quotation | Added a sourced section | [TEVA-SALBUTAMOL STERINEBS P.F. — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00086851.PDF) |
 
 <!-- review:end log -->
 
