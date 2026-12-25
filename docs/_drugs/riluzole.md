@@ -110,7 +110,7 @@ The DINs in the table above are single-ingredient products; the table shows the 
 The text below is quoted verbatim from section 1 INDICATIONS of the English Health Canada product monograph for RILUTEK (DIN 02242763), as published by Health Canada (Drug Product Database). It is the indication approved in Canada for that product itself — not a prediction on this page. Other products containing the same active ingredient may have different approved indications.
 
 > RILUTEK (riluzole):
->  may extend survival and/or time to tracheostomy in some patients with amyotrophic lateral sclerosis (ALS).
+> may extend survival and/or time to tracheostomy in some patients with amyotrophic lateral sclerosis (ALS).
 
 Source: [RILUTEK — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00010806.PDF), section 1 INDICATIONS; DIN 02242763; product monograph date 2010-05-11; accessed 2026-12-25.
 
