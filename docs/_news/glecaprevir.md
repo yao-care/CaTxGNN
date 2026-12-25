@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Glecaprevir. 10 predicted indications."
 permalink: /news/glecaprevir/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-25
 ---
 
 # Glecaprevir News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Glecaprevir?">
-<strong>Glecaprevir</strong> currently has <strong>37 news articles</strong>, with 10 predicted indications.
+<strong>Glecaprevir</strong> currently has <strong>38 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Glecaprevir with the latest 
 <p><a href="{{ '/drugs/glecaprevir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (37)
+## Related News (38)
+
+### [An Giang proactively prevents the risk of HIV infection.](https://news.google.com/rss/articles/CBMigAFBVV95cUxPaGhxVGs2clVfRjg2WkxMeUMydVBITkVlMW9MdUdoUEoxNF9mVzFINmlHU3B3T0dhMmNqWWJtbmdrZWloWjR0Mzh1a0tPMEpTOUVDMGNzSDJNd3BsS2ROOEp0SHBDMkVQX1ZYdXczbzJ0ckY1WW9vNXhsU2hRdjZ2OQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">hiv infection</span> <span class="news-indication-tag">HIV infection</span>
+
+<span class="news-basis">Link: “HIV infection” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMigAFBVV95cUxPaGhxVGs2clVfRjg2WkxMeUMydVBITkVlMW9MdUdoUEoxNF9mVzFINmlHU3B3T0dhMmNqWWJtbmdrZWloWjR0Mzh1a0tPMEpTOUVDMGNzSDJNd3BsS2ROOEp0SHBDMkVQX1ZYdXczbzJ0ckY1WW9vNXhsU2hRdjZ2OQ?oc=5)
+
+---
 
 ### [Sagara Monkey Fever Response Targets Five Villages - Urban Acres](https://news.google.com/rss/articles/CBMiekFVX3lxTFBlWDFOdWZ0UER1NkZpSEZyY1ZvMVFzYS02akFXTHp2THlJLWlwSkdQNVZkMEh6QkpEMVZ4WHZDTlU2Mkd5Q0hwNlRBM2E1djVIMUxOR2U0djlySVRPUDAwVEVBeFp2UlpuVXJnOGtZd3Qxcnh6UmZGMGV3?oc=5)
 

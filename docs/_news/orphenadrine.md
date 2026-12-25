@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Orphenadrine. 7 predicted indications."
 permalink: /news/orphenadrine/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-25
 ---
 
 # Orphenadrine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about Orphenadrine?">
-<strong>Orphenadrine</strong> currently has <strong>39 news articles</strong>, with 7 predicted indications.
+<strong>Orphenadrine</strong> currently has <strong>40 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ This page combines the AI-predicted indications for Orphenadrine with the latest
 <p><a href="{{ '/drugs/orphenadrine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (39)
+## Related News (40)
+
+### [Medication for ADHD and Risk of Psychosis and Mania: A Systematic Review and Meta-Analysis](https://news.google.com/rss/articles/CBMikgFBVV95cUxQMVZla2VJYzdPX2VrSTZGaEtvZFZCVGZ6N3VjUTdoN1RaOTFReW9fWkJMMUZFNVgxd3NsOS10NU5iNlZ6Vm9GeUNYSi1HOUV1UW5KcG1RZEUtUjFKTnJhSjY3S1VVYUdHWVJlQlRjc0pXbC14c1VzSDBKMVdPbVRUd3hzY3pkZzJRMnJsZ0hiQS1vZw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">psychosis</span> <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “psychosis” → predicted indication “schizophrenia” (L5)</span>
+
+Source: [Psychiatrist.com](https://news.google.com/rss/articles/CBMikgFBVV95cUxQMVZla2VJYzdPX2VrSTZGaEtvZFZCVGZ6N3VjUTdoN1RaOTFReW9fWkJMMUZFNVgxd3NsOS10NU5iNlZ6Vm9GeUNYSi1HOUV1UW5KcG1RZEUtUjFKTnJhSjY3S1VVYUdHWVJlQlRjc0pXbC14c1VzSDBKMVdPbVRUd3hzY3pkZzJRMnJsZ0hiQS1vZw?oc=5)
+
+---
 
 ### [Measuring Gene Expression in Parkinson's Patients With Depression](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSm9QNHZzOUJxR2hLOXNNd1RObTc1Sk1Kak1xdldoSzViQ3ozYmZiR2RfUlIyWEJuRVVVQlE5ZzJ4WHdrc2VYT3BUdUI2Ml84SUV0M2x1eThlMkRFMmhvX2o5RnRvNUR3S3E5ZlpmWU5pV2ZvN1VCQ3hRVDk5aTJNYjl1Q1dqUzJBZW9iYlRWNEdhemh3dWlvTTZWMkhVMGtFOU5OX2ZLTktkd9IBrwFBVV95cUxQdGhjUHo3QTNSNk5fNWVZMFRxYll5ZUNydUxYdklYbzd5QWg3UjFpY2Y1emEzdDZxNnhwV2w4S2ZJOWlrMkpYRjc4SmNESGlxNWgwOXltZ0tvTzdRUEg3enZBMXFLNkFjQTJ0alFGY3hIMnU3VWJKQ2NaRXJDblZLT0lyRHlVX2RFOTRscTBqQUJNZ1VCSjVHYl8xQUg4REc0RUV1U0lNTWtyUl91cWlZ?oc=5)
 

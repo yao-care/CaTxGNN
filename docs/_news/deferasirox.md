@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Deferasirox. 5 predicted indications."
 permalink: /news/deferasirox/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-25
 ---
 
 # Deferasirox News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Deferasirox?">
-<strong>Deferasirox</strong> currently has <strong>1 news articles</strong>, with 5 predicted indications.
+<strong>Deferasirox</strong> currently has <strong>2 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ This page combines the AI-predicted indications for Deferasirox with the latest 
 <p><a href="{{ '/drugs/deferasirox/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [An Giang proactively prevents the risk of HIV infection.](https://news.google.com/rss/articles/CBMigAFBVV95cUxPaGhxVGs2clVfRjg2WkxMeUMydVBITkVlMW9MdUdoUEoxNF9mVzFINmlHU3B3T0dhMmNqWWJtbmdrZWloWjR0Mzh1a0tPMEpTOUVDMGNzSDJNd3BsS2ROOEp0SHBDMkVQX1ZYdXczbzJ0ckY1WW9vNXhsU2hRdjZ2OQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">hiv infection</span> <span class="news-indication-tag">HIV infection</span>
+
+<span class="news-basis">Link: “HIV infection” → predicted indication “HIV infectious disease” (L4)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMigAFBVV95cUxPaGhxVGs2clVfRjg2WkxMeUMydVBITkVlMW9MdUdoUEoxNF9mVzFINmlHU3B3T0dhMmNqWWJtbmdrZWloWjR0Mzh1a0tPMEpTOUVDMGNzSDJNd3BsS2ROOEp0SHBDMkVQX1ZYdXczbzJ0ckY1WW9vNXhsU2hRdjZ2OQ?oc=5)
+
+---
 
 ### [﻿World AIDS Day: AHF raises concerns over rising HIV infection - Head Topics](https://news.google.com/rss/articles/CBMilAFBVV95cUxQY2p4VmEyUDFsYzcwM0EwMEkwc3Y4MDJ1OG42RnZrazRIVmhSdXMyMmVUbWRBWExkYVQzbEZkU1RJVmhYZDZfaFdsRkYyUWxrckVsRnlyNGtDYmhzeHNUU1RaYkdBamhkazB3cTE4SXdKLUtBZngxU2l2dDhwc0hJMWR4Mm40OWE3WGlXYWM1MXdjRkY3?oc=5)
 

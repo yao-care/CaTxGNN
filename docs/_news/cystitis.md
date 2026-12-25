@@ -3,9 +3,9 @@ layout: default
 title: "cystitis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about cystitis. 8 articles, 1 related drugs."
+description: "Health news about cystitis. 9 articles, 1 related drugs."
 permalink: /news/cystitis/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 ---
 
 # cystitis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about cystitis?">
-<strong>cystitis</strong> currently has <strong>8 news articles</strong> and 1 related drugs.
+<strong>cystitis</strong> currently has <strong>9 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “cystitis” and lists 
 </ul>
 </div>
 
-## Related News (8)
+## Related News (9)
+
+### [Rare Case Reports Bladder Amyloidosis Coexisting With Eosinophilic Cystitis Mimicking Bladder Cancer - Medical Dialogues](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNOG9peDFfX1B4dGVJd3dXZVIxYjhaVTZLOVFmb25neXN4Z2ZLbFRWY29OZFdNNHRfUGNwQkdLS3J3NWdTNkpSZWJoNlZzNWR6SlhBUWI4djlLb2ItNUItVS1PeUk5RlhqdDAzTG14b2E0RXpmNHBNT1V0TmpjdUx5dG9KR28yMHJzTS12dG9fdkFfQWpIYWxlMmpNbWRLS0NGa19OanZaY1BoYzdCa0xNR0tBQ2s0NVhtQ1VuZXF6eDN2SndhTlZtQmJQSDhsT09EVVp3QmhGSjBMdVhIM0ZhSnJjS3BpUEXSAewBQVVfeXFMUFF0YjZxNG5pY3d3WXhnMHl2X3NnaWZGdF9WanNKUnR3aVNzRnVOT21STHpmQVJUN3I5bGhLOTdqOE9sTXVqWW9SVmJMVlA0WkotYWtsWkxNQnhoQkV4dXgtbWpNa0podDZrV1ZpeVRGRkpOSmdocEhTdmtnODhJbzhVbmlqSU9YTk1nTmFNMVRhdUZKMzQxai11bmhzN0RUc0ZjRE5nc1NENVcxdEs0VHZrWkVpdjhET3lHY19IQi02WkpwVnczTG80dERPdUhVLVN0NFNoa3pUU1loRDdoRExfYlJycjFmUlBrZ3k?oc=5)
+
+2026-12-25
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNOG9peDFfX1B4dGVJd3dXZVIxYjhaVTZLOVFmb25neXN4Z2ZLbFRWY29OZFdNNHRfUGNwQkdLS3J3NWdTNkpSZWJoNlZzNWR6SlhBUWI4djlLb2ItNUItVS1PeUk5RlhqdDAzTG14b2E0RXpmNHBNT1V0TmpjdUx5dG9KR28yMHJzTS12dG9fdkFfQWpIYWxlMmpNbWRLS0NGa19OanZaY1BoYzdCa0xNR0tBQ2s0NVhtQ1VuZXF6eDN2SndhTlZtQmJQSDhsT09EVVp3QmhGSjBMdVhIM0ZhSnJjS3BpUEXSAewBQVVfeXFMUFF0YjZxNG5pY3d3WXhnMHl2X3NnaWZGdF9WanNKUnR3aVNzRnVOT21STHpmQVJUN3I5bGhLOTdqOE9sTXVqWW9SVmJMVlA0WkotYWtsWkxNQnhoQkV4dXgtbWpNa0podDZrV1ZpeVRGRkpOSmdocEhTdmtnODhJbzhVbmlqSU9YTk1nTmFNMVRhdUZKMzQxai11bmhzN0RUc0ZjRE5nc1NENVcxdEs0VHZrWkVpdjhET3lHY19IQi02WkpwVnczTG80dERPdUhVLVN0NFNoa3pUU1loRDdoRExfYlJycjFmUlBrZ3k?oc=5)
+
+---
 
 ### [Rachel treated cystitis with over-the-counter remedies but nearly died - Daily Mail](https://news.google.com/rss/articles/CBMipgFBVV95cUxPYVFyclFuWjRHTHpvUXY0U1dwci1TS3V6dVlhUkp3bDQ0N2k5MGNFVjgtWGJQdm14WWc3eFdFdDJXOUItN1pvZWF3VHF1NUczbG9XcG4xTTRsakp1T0daTXJXUkl5eDJIYmNNR2QtNDhQUE9keklrb0t4Nnp1QnQtTTN2VXh0TUU0QU03VGFwV0xiMUMtdFNYTUVabG42MGEwWUdaeDFR?oc=5)
 

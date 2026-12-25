@@ -3,9 +3,9 @@ layout: default
 title: "FIRES (febrile infection-related epilepsy syndrome) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about FIRES (febrile infection-related epilepsy syndrome). 9 articles, 1 related drugs."
+description: "Health news about FIRES (febrile infection-related epilepsy syndrome). 19 articles, 1 related drugs."
 permalink: /news/febrile-infection-related-epilepsy-syndrome/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # FIRES (febrile infection-related epilepsy syndrome) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about FIRES (febrile infection-related epilepsy syndrome)?">
-<strong>FIRES (febrile infection-related epilepsy syndrome)</strong> currently has <strong>9 news articles</strong> and 1 related drugs.
+<strong>FIRES (febrile infection-related epilepsy syndrome)</strong> currently has <strong>19 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,87 @@ This page brings together the latest health news about “FIRES” and lists the
 </ul>
 </div>
 
-## Related News (9)
+## Related News (19)
+
+### [Donald Trump fires off 28 Truth Social posts in 34 minutes as Christmas Eve deadline for Epstein records looms - Idaho Statesman](https://news.google.com/rss/articles/CBMihgFBVV95cUxNc2piVm1VVG5IM215U0xnLVN5ekJOTHpGSFE5R2doMVFvUlhtSUdRMmU0bEZqZVZlRGhuVzJ6bURFdjVRZlVRQTRWZTUwaDh5UV9ucVd4eU10SC15eHlnQVVhdHNOT216ampfUnNNR3lvOWhDSG45cG1ZaWhVTm1BLUpuc3dKQQ?oc=5)
+
+2026-12-25
+
+Source: [Idaho Statesman](https://news.google.com/rss/articles/CBMihgFBVV95cUxNc2piVm1VVG5IM215U0xnLVN5ekJOTHpGSFE5R2doMVFvUlhtSUdRMmU0bEZqZVZlRGhuVzJ6bURFdjVRZlVRQTRWZTUwaDh5UV9ucVd4eU10SC15eHlnQVVhdHNOT216ampfUnNNR3lvOWhDSG45cG1ZaWhVTm1BLUpuc3dKQQ?oc=5)
+
+---
+
+### [Two devastating fires in Ottawa just before Christmas - CTV News](https://news.google.com/rss/articles/CBMiowFBVV95cUxOeU5jMllhNmkxT2pOSVR6dFpBTlZLVTBlUTdBNWhYNHlxZld6cDBJRkN4dXlnWEk4bHRHQmhXellTTUNzTGJTelNkdmxSaFNYcEhHNGNFQ01maEUzZzBPcjNUUUVhMUxac1Zoc2dNcURPV2J0NWNwYUo5cmtYSTFfVEp5ckVnaGdCTWtCeG9sR1dDT1hzb1FYYzA2eVY1R0ZZRjdR?oc=5)
+
+2026-12-24
+
+Source: [CTV News](https://news.google.com/rss/articles/CBMiowFBVV95cUxOeU5jMllhNmkxT2pOSVR6dFpBTlZLVTBlUTdBNWhYNHlxZld6cDBJRkN4dXlnWEk4bHRHQmhXellTTUNzTGJTelNkdmxSaFNYcEhHNGNFQ01maEUzZzBPcjNUUUVhMUxac1Zoc2dNcURPV2J0NWNwYUo5cmtYSTFfVEp5ckVnaGdCTWtCeG9sR1dDT1hzb1FYYzA2eVY1R0ZZRjdR?oc=5)
+
+---
+
+### [Could the Amazon drought accelerate forest fires and global climate change? - Latest news from Azerbaijan](https://news.google.com/rss/articles/CBMimwFBVV95cUxQZWhiVHJEblBjVWJNOFdBQld6MG9JMFlPM2E0N0xsZ3VONklWemVwR25EV3lBb1V6OUdna0wzTTE1VnVIWUE2T2UtLW5kM3JoX2t6RFVnUGx1a0VKMngxLTBGNkV0dlRBdGpJbEhUNVBOTGlEQlBGdXVFRkk4WUc4YzQ5YVJ4MzVxZFVJcEF4WnlySm83OFhZaTQxYw?oc=5)
+
+2026-12-24
+
+Source: [Latest news from Azerbaijan](https://news.google.com/rss/articles/CBMimwFBVV95cUxQZWhiVHJEblBjVWJNOFdBQld6MG9JMFlPM2E0N0xsZ3VONklWemVwR25EV3lBb1V6OUdna0wzTTE1VnVIWUE2T2UtLW5kM3JoX2t6RFVnUGx1a0VKMngxLTBGNkV0dlRBdGpJbEhUNVBOTGlEQlBGdXVFRkk4WUc4YzQ5YVJ4MzVxZFVJcEF4WnlySm83OFhZaTQxYw?oc=5)
+
+---
+
+### [Right-wing protesters block multiple roads to Jerusalem, set fires and throw stones at cops - The Times of Israel](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQV1RabnB4UGxMeHhTRWxWenpiNTV3bTI1VG9SNWlPUWVBSkpUaU5WWnBKaTM0VHAxbl8zaVI0VGpHZjFoLWUxd3RzeWpSX1VLRkl5NU9XNEZiejNoWjRzY1RwNF85Z1BjaXpRVm93bjhoVF9NWkZZNGRqSWhGRlRocHp1UEM3dWVQck1YNzRhSGNwQzJlUFZlM1FSV2lMOU40dmxyRDBXZ3BBRUxDOEp4V01hV2tjZWliMWVtV2lxUFR2VkxBa2k3YUpNMUlRMTVyLUE?oc=5)
+
+2026-12-24
+
+Source: [The Times of Israel](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQV1RabnB4UGxMeHhTRWxWenpiNTV3bTI1VG9SNWlPUWVBSkpUaU5WWnBKaTM0VHAxbl8zaVI0VGpHZjFoLWUxd3RzeWpSX1VLRkl5NU9XNEZiejNoWjRzY1RwNF85Z1BjaXpRVm93bjhoVF9NWkZZNGRqSWhGRlRocHp1UEM3dWVQck1YNzRhSGNwQzJlUFZlM1FSV2lMOU40dmxyRDBXZ3BBRUxDOEp4V01hV2tjZWliMWVtV2lxUFR2VkxBa2k3YUpNMUlRMTVyLUE?oc=5)
+
+---
+
+### [Arson suspected in two incidents of car fires across Montreal - Montreal Gazette](https://news.google.com/rss/articles/CBMiekFVX3lxTFAyal9FYkFZOU1McDV6UE1QX3p5Q3VodzZmM2FzdVltWHEzUmI5NWpEQVRiczVJN2NMR0hsamphbElDQzZ2TnhIMmFFQkMtcVI5Nk83cDJUdXJIeTVCX1FlNDNpLXhFYkJ3QmttWExibnRjbzdqai11eC1R?oc=5)
+
+2026-12-24
+
+Source: [Montreal Gazette](https://news.google.com/rss/articles/CBMiekFVX3lxTFAyal9FYkFZOU1McDV6UE1QX3p5Q3VodzZmM2FzdVltWHEzUmI5NWpEQVRiczVJN2NMR0hsamphbElDQzZ2TnhIMmFFQkMtcVI5Nk83cDJUdXJIeTVCX1FlNDNpLXhFYkJ3QmttWExibnRjbzdqai11eC1R?oc=5)
+
+---
+
+### [Information Sought in Investigation into Latest Fires at Cochrane Pond Park](https://news.google.com/rss/articles/CBMib0FVX3lxTE9XcENQeEdhMUVIMDZ0N1hUdktTR1pPV3ZYN3lyaC1aaTU4ajRrSHhqX0lhNmlTeVJCdUliOXpSR1lpS3B0bmZOd2VSSkFRWmFOLXl5M1NwVVR5OGpCMzg4WU1FX0I3TjMyTkJGdklrcw?oc=5)
+
+2026-12-24
+
+Source: [VOCM](https://news.google.com/rss/articles/CBMib0FVX3lxTE9XcENQeEdhMUVIMDZ0N1hUdktTR1pPV3ZYN3lyaC1aaTU4ajRrSHhqX0lhNmlTeVJCdUliOXpSR1lpS3B0bmZOd2VSSkFRWmFOLXl5M1NwVVR5OGpCMzg4WU1FX0I3TjMyTkJGdklrcw?oc=5)
+
+---
+
+### [Ben Sasse Fires Back in Long Holiday Message After Trump Puts Him in Graveyard Post: ‘Not Dead Yet’](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPcW5hWktJTVZ2aU9CaXZ6SERnWWlUZUNlODg3Q2EtYWlJa1BmMkZVYXJSaHhHck9HZmxBdy12WndDNUw4cVVPLWktSGJQdEJqSkc3cGxWMHZZOVpuNDMwejRwV1V1RThqWnNMX0FWRzYzN3ItYmM2RUo1aldRX1RXTWJtcmt3ZG9TcVVyR2dMS25mRFV2TUFJcmswYVF6YW44bWdfTlB3MWxvdnBsTnRFTGI0cHJlRTNWYnI2UGczeE5ydFF1NmF1Qw?oc=5)
+
+2026-12-24
+
+Source: [Mediaite](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPcW5hWktJTVZ2aU9CaXZ6SERnWWlUZUNlODg3Q2EtYWlJa1BmMkZVYXJSaHhHck9HZmxBdy12WndDNUw4cVVPLWktSGJQdEJqSkc3cGxWMHZZOVpuNDMwejRwV1V1RThqWnNMX0FWRzYzN3ItYmM2RUo1aldRX1RXTWJtcmt3ZG9TcVVyR2dMS25mRFV2TUFJcmswYVF6YW44bWdfTlB3MWxvdnBsTnRFTGI0cHJlRTNWYnI2UGczeE5ydFF1NmF1Qw?oc=5)
+
+---
+
+### [Fire Experts Say Candle Fires Peak on Christmas —& Start in an Unexpected Room](https://news.google.com/rss/articles/CBMimgFBVV95cUxOQVZWRXhrWjJJTGc2UmxqN19JRFpvaWtUUFNKZHRFaWJITUo5bFUtWHNTM2tWdnAtYS1PeHRJTTZtUU1pSXJoNWtDazlwV1U5RXkzSDZCdVZMdHYzV0RrNjZrSnlEVTJGcThVbUk4ZXYxVEpZQWpCcVNNZGJhcXZzOUJoQk54UjU2VGFJS0p2OWxwc1NZTUc3aXN3?oc=5)
+
+2026-12-24
+
+Source: [SheKnows](https://news.google.com/rss/articles/CBMimgFBVV95cUxOQVZWRXhrWjJJTGc2UmxqN19JRFpvaWtUUFNKZHRFaWJITUo5bFUtWHNTM2tWdnAtYS1PeHRJTTZtUU1pSXJoNWtDazlwV1U5RXkzSDZCdVZMdHYzV0RrNjZrSnlEVTJGcThVbUk4ZXYxVEpZQWpCcVNNZGJhcXZzOUJoQk54UjU2VGFJS0p2OWxwc1NZTUc3aXN3?oc=5)
+
+---
+
+### [Uzbek President Fires State Oil And Gas Chief As Energy Crisis Deepens - Radio Free Europe/Radio Liberty](https://news.google.com/rss/articles/CBMimgFBVV95cUxQeWhlZDlYcnpuTjJsT0lDbEJJcTZVeFYtT0tLdkxUeHFlQ2QtX1hPcDYxUHM1QVJVbGpUR0NpRXBSRTg0M1NrTFNKTVJrUl8zZGpJUndONFF3WUh6Z21fU1hVSlFmY29JdzF4NFdyQjJmdmIwRHBFNndCb0p2NFRsbWNwLXZYQ3pIazVqaUN3dEFsZEg3Vl83Q0hB0gGcAUFVX3lxTFB5bEtPcWhvdlFycEQ1OHBGTWF1a1RTN1Vrbm1rTm83UVoxUnAtVUo1OTBEdU9Kb3g5d2dYdHVWaVZjbHR0aDFTS3JBa2U0TWlRb0Z0Q1VPeXJsbzdCYWFub3ZCa01KdU5CdktLNjVlM2VaSUhaSE4xdnF3a0xXYUxYdGNQM0NyWmpnZUN6bXFRazRpNjlwLVpILVUyRw?oc=5)
+
+2026-12-24
+
+Source: [Radio Free Europe/Radio Liberty](https://news.google.com/rss/articles/CBMimgFBVV95cUxQeWhlZDlYcnpuTjJsT0lDbEJJcTZVeFYtT0tLdkxUeHFlQ2QtX1hPcDYxUHM1QVJVbGpUR0NpRXBSRTg0M1NrTFNKTVJrUl8zZGpJUndONFF3WUh6Z21fU1hVSlFmY29JdzF4NFdyQjJmdmIwRHBFNndCb0p2NFRsbWNwLXZYQ3pIazVqaUN3dEFsZEg3Vl83Q0hB0gGcAUFVX3lxTFB5bEtPcWhvdlFycEQ1OHBGTWF1a1RTN1Vrbm1rTm83UVoxUnAtVUo1OTBEdU9Kb3g5d2dYdHVWaVZjbHR0aDFTS3JBa2U0TWlRb0Z0Q1VPeXJsbzdCYWFub3ZCa01KdU5CdktLNjVlM2VaSUhaSE4xdnF3a0xXYUxYdGNQM0NyWmpnZUN6bXFRazRpNjlwLVpILVUyRw?oc=5)
+
+---
+
+### [Iran: IRGC says sea mines cause fires on tankers in Hormuz Strait - Prensa Latina - Latin American News Agency](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNT0poT0QwQmJ6cF9nYXF5ZzJCN2Q5c0E4U2NwNEdrNWlBUVRWdWVUZVRCeTFRN19mcWhKdFZhck1EVHBwZ3RNNXoyVWZTRzN6UVhuQjNxNmkyTXJ6Sl83YlZLV1RSQm9IamJsQ3ZCaFphNVliNjRTVXBBOXItelo5dHlPQm5qanFxNTZJZXZFWlpLcG8wZ05rblBjX2x4MmhfQThaNHpnMlhqUTg?oc=5)
+
+2026-12-24
+
+Source: [Prensa Latina - Latin American News Agency](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNT0poT0QwQmJ6cF9nYXF5ZzJCN2Q5c0E4U2NwNEdrNWlBUVRWdWVUZVRCeTFRN19mcWhKdFZhck1EVHBwZ3RNNXoyVWZTRzN6UVhuQjNxNmkyTXJ6Sl83YlZLV1RSQm9IamJsQ3ZCaFphNVliNjRTVXBBOXItelo5dHlPQm5qanFxNTZJZXZFWlpLcG8wZ05rblBjX2x4MmhfQThaNHpnMlhqUTg?oc=5)
+
+---
 
 ### [ICE fires officer who fatally shot man in Maine, citing misuse of database - CBS News](https://news.google.com/rss/articles/CBMid0FVX3lxTE9fVnB0SzVrUEpSNWphdGZ3dW1famtLUFh6MXd1M3FmWFNJTTVIMDQ1blZwa1FyV052X1Z6X0pTQ2wtSE1CMzJIY2tBR0FtT3MxVDdVdmNyTHBvanNpb2Q0NVZXQ2xlVnl1V0V0SFhyNHQ3SkpULUNF?oc=5)
 

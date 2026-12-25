@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Desvenlafaxine. 8 predicted indications."
 permalink: /news/desvenlafaxine/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-25
 ---
 
 # Desvenlafaxine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about Desvenlafaxine?">
-<strong>Desvenlafaxine</strong> currently has <strong>18 news articles</strong>, with 8 predicted indications.
+<strong>Desvenlafaxine</strong> currently has <strong>19 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ This page combines the AI-predicted indications for Desvenlafaxine with the late
 <p><a href="{{ '/drugs/desvenlafaxine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (18)
+## Related News (19)
 
 ### [Measuring Gene Expression in Parkinson's Patients With Depression](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSm9QNHZzOUJxR2hLOXNNd1RObTc1Sk1Kak1xdldoSzViQ3ozYmZiR2RfUlIyWEJuRVVVQlE5ZzJ4WHdrc2VYT3BUdUI2Ml84SUV0M2x1eThlMkRFMmhvX2o5RnRvNUR3S3E5ZlpmWU5pV2ZvN1VCQ3hRVDk5aTJNYjl1Q1dqUzJBZW9iYlRWNEdhemh3dWlvTTZWMkhVMGtFOU5OX2ZLTktkd9IBrwFBVV95cUxQdGhjUHo3QTNSNk5fNWVZMFRxYll5ZUNydUxYdklYbzd5QWg3UjFpY2Y1emEzdDZxNnhwV2w4S2ZJOWlrMkpYRjc4SmNESGlxNWgwOXltZ0tvTzdRUEg3enZBMXFLNkFjQTJ0alFGY3hIMnU3VWJKQ2NaRXJDblZLT0lyRHlVX2RFOTRscTBqQUJNZ1VCSjVHYl8xQUg4REc0RUV1U0lNTWtyUl91cWlZ?oc=5)
 
@@ -69,6 +69,16 @@ Source: [News9live](https://news.google.com/rss/articles/CBMiygFBVV95cUxNWlFrUEY
 <span class="news-basis">Link: “agoraphobia” → predicted indication “agoraphobia” (L5)</span>
 
 Source: [Glasgow Live](https://news.google.com/rss/articles/CBMilwFBVV95cUxNV21EVndVbHJmSU5xMEh6b0N4SjZGVmtLYTZuTUlrV2FFQk5GUmJFSVU0dm5jX1Y3SnluRkNYNHc0bTFFM1lJMzRjaWJjd3gtMDhYMXFLMVppcnpobG5LeHJiM3JiOEI2bmQ0TkNPZHdzbkM5Vk96dmpTa0k1S2pfTlg4TnVuaEV2cHFZcDhUZDQwNmtPcXZR0gGcAUFVX3lxTFBBRVQxVlBQQzhGdkRVMFhiYUlrZ3hHaVE3QWh1eVlMWHZ6LWg0dFc0QnpGUDgwa3dXTTdZLTRlRGE0UGRiVkxBSThQN0FSSF9JTExkc2UxMkpUMjR4TlFrMERBZzJ4dGpDalc1WjU1cjJxZjFQelR5RWhrdHVQY3VoUVFZeDdMWDhic25QTFBkLXo4TzBSUXd3enZYZQ?oc=5)
+
+---
+
+### [Indian Study Links Old-Age Pensions to Higher Depression Symptoms](https://news.google.com/rss/articles/CBMilAFBVV95cUxOazdDUTNhaDhxeXdrYzl2alNYbGctNjNVRExiUjRQYnRXTWhuU3E1b0g3aXNGYWdXeUdkNGMxSnREWUEweEd4WVctbEp2clpZVk5WREpBSWluNVBuZUxHOTJLZ3hrVENNTkVfWTZVbXI1X3RSek9kM3RyajM2aTRDZVppQVBvbGlNb1FjUkNGNmVNZDJf?oc=5)
+
+2026-12-18 <span class="news-indication-tag">depression</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilAFBVV95cUxOazdDUTNhaDhxeXdrYzl2alNYbGctNjNVRExiUjRQYnRXTWhuU3E1b0g3aXNGYWdXeUdkNGMxSnREWUEweEd4WVctbEp2clpZVk5WREpBSWluNVBuZUxHOTJLZ3hrVENNTkVfWTZVbXI1X3RSek9kM3RyajM2aTRDZVppQVBvbGlNb1FjUkNGNmVNZDJf?oc=5)
 
 ---
 

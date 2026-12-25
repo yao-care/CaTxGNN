@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ofatumumab. 4 predicted indications."
 permalink: /news/ofatumumab/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-25
 ---
 
 # Ofatumumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Ofatumumab?">
-<strong>Ofatumumab</strong> currently has <strong>3 news articles</strong>, with 4 predicted indications.
+<strong>Ofatumumab</strong> currently has <strong>4 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -27,7 +27,7 @@ This page combines the AI-predicted indications for Ofatumumab with the latest h
 <ul>
 <li><strong>Evidence level</strong>: L2</li>
 <li><strong>Predicted indications (4)</strong>:<ul>
-<li>follicular lymphoma</li>
+<li class="indication-matched">follicular lymphoma<span class="indication-tag">📰 follicular lymphoma</span></li>
 <li class="indication-matched">metastatic neoplasm<span class="indication-tag">📰 metastatic cancer</span></li>
 <li>malignant spiradenoma</li>
 <li>Langerhans cell histiocytosis</li>
@@ -36,7 +36,17 @@ This page combines the AI-predicted indications for Ofatumumab with the latest h
 <p><a href="{{ '/drugs/ofatumumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Follicular Lymphoma Market 2026: Chemotherapy-Free Options Gain Ground as Competition Moves Earlier | Thelansis](https://news.google.com/rss/articles/CBMimAFBVV95cUxOM2hXdFRRdG5adDVTUU9udEgtOGd0ZnRQUkdJVTFnTmN3ZWNUdFV6TE02XzF1V19Na2N1a0FrR3gxMXlVOWxuLU1SZUFCWDFLdVhwa2gzM2xyR2NTNDhfcnhmcjRYUk9sSFN6a291eWFiOFdaNWlEdktGbmNmUEJ1LWtWN05RbWJHQkxKS0MwMlFOTWJuR1p6ag?oc=5)
+
+2026-12-24 <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">follicular lymphoma</span>
+
+<span class="news-basis">Link: “follicular lymphoma” → predicted indication “follicular lymphoma” (L2)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxOM2hXdFRRdG5adDVTUU9udEgtOGd0ZnRQUkdJVTFnTmN3ZWNUdFV6TE02XzF1V19Na2N1a0FrR3gxMXlVOWxuLU1SZUFCWDFLdVhwa2gzM2xyR2NTNDhfcnhmcjRYUk9sSFN6a291eWFiOFdaNWlEdktGbmNmUEJ1LWtWN05RbWJHQkxKS0MwMlFOTWJuR1p6ag?oc=5)
+
+---
 
 ### [Metastatic Cancer Treatment Market - SNS Insider](https://news.google.com/rss/articles/CBMiigFBVV95cUxPbk5aZlNNNHYtZzJObk9IWTJwU3RQQ0JYRTFYSnI2cjhHRFNZVm9jbk8tb3dRTExQYzRaVXBHR0hKSm1IaEdWMWNLNmlHRWV1aE8yQ21oOTdxdWVvZFRCcmo2YkhQcW9kUXRvVVdDYUpjWlRhN1pTcXp4WDlXeWxRTGtrR2RCSnR6Qnc?oc=5)
 

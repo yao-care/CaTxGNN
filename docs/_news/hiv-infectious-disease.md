@@ -3,9 +3,9 @@ layout: default
 title: "HIV infection (hiv infectious disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about HIV infection (hiv infectious disease). 1 articles, 48 related drugs."
+description: "Health news about HIV infection (hiv infectious disease). 2 articles, 48 related drugs."
 permalink: /news/hiv-infectious-disease/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 ---
 
 # HIV infection (hiv infectious disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about HIV infection (hiv infectious disease)?">
-<strong>HIV infection (hiv infectious disease)</strong> currently has <strong>1 news articles</strong> and 48 related drugs.
+<strong>HIV infection (hiv infectious disease)</strong> currently has <strong>2 news articles</strong> and 48 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -81,7 +81,15 @@ This page brings together the latest health news about “HIV infection” and l
 </ul>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [An Giang proactively prevents the risk of HIV infection.](https://news.google.com/rss/articles/CBMigAFBVV95cUxPaGhxVGs2clVfRjg2WkxMeUMydVBITkVlMW9MdUdoUEoxNF9mVzFINmlHU3B3T0dhMmNqWWJtbmdrZWloWjR0Mzh1a0tPMEpTOUVDMGNzSDJNd3BsS2ROOEp0SHBDMkVQX1ZYdXczbzJ0ckY1WW9vNXhsU2hRdjZ2OQ?oc=5)
+
+2026-12-24
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMigAFBVV95cUxPaGhxVGs2clVfRjg2WkxMeUMydVBITkVlMW9MdUdoUEoxNF9mVzFINmlHU3B3T0dhMmNqWWJtbmdrZWloWjR0Mzh1a0tPMEpTOUVDMGNzSDJNd3BsS2ROOEp0SHBDMkVQX1ZYdXczbzJ0ckY1WW9vNXhsU2hRdjZ2OQ?oc=5)
+
+---
 
 ### [﻿World AIDS Day: AHF raises concerns over rising HIV infection - Head Topics](https://news.google.com/rss/articles/CBMilAFBVV95cUxQY2p4VmEyUDFsYzcwM0EwMEkwc3Y4MDJ1OG42RnZrazRIVmhSdXMyMmVUbWRBWExkYVQzbEZkU1RJVmhYZDZfaFdsRkYyUWxrckVsRnlyNGtDYmhzeHNUU1RaYkdBamhkazB3cTE4SXdKLUtBZngxU2l2dDhwc0hJMWR4Mm40OWE3WGlXYWM1MXdjRkY3?oc=5)
 

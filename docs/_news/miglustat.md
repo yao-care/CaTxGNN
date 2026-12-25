@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Miglustat. 10 predicted indications."
 permalink: /news/miglustat/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Miglustat News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about Miglustat?">
-<strong>Miglustat</strong> currently has <strong>6 news articles</strong>, with 10 predicted indications.
+<strong>Miglustat</strong> currently has <strong>7 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Miglustat with the latest he
 <p><a href="{{ '/drugs/miglustat/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (7)
+
+### [CESD La Djiri](https://news.google.com/rss/articles/CBMidEFVX3lxTE5wUmd3bGFyMzNFcG1pckJFbGI0VURsYWhuUUl1TDQ0QXlDOU9WUjBmZXRZX3pvSmVKU3VrN2d0WTlsZ3VJYUV6eVVldllDQ0oydjk4WEtPa0drQ2NwNFlvbl9GclZsTnJzMWNQV0tya3VqOEZB?oc=5)
+
+2026-12-24 <span class="news-indication-tag">CESD</span>
+
+<span class="news-basis">Link: “CESD” → predicted indication “cholesteryl ester storage disease” (L5)</span>
+
+Source: [Transfermarkt](https://news.google.com/rss/articles/CBMidEFVX3lxTE5wUmd3bGFyMzNFcG1pckJFbGI0VURsYWhuUUl1TDQ0QXlDOU9WUjBmZXRZX3pvSmVKU3VrN2d0WTlsZ3VJYUV6eVVldllDQ0oydjk4WEtPa0drQ2NwNFlvbl9GclZsTnJzMWNQV0tya3VqOEZB?oc=5)
+
+---
 
 ### [CESD, Red Deer Catholic seek permission to display Treaty, Métis, world flags - The Albertan](https://news.google.com/rss/articles/CBMixAFBVV95cUxNaFh2NTNuQy1NcGg3cWg4TGdYTXdDTGstUUlCS0h4LUkySDZ2MkxYRGxtUUs5eGtYeHViUndSNHlOeFRIU3MyTWxha0tTVXM0aWdiMXpoZVhmaXFpSGctN1laVlo0SkJRb0VySnlEdHVWRFh1Wm4tODFKTkxpOWpNcW85TkgxZ2hTZmZVZVEtUmVRRV9reG8ycWpndjM4MC1iU3JEQm4zNlU3bmpmaEd2eDlrY1d5cUlfa3ZCWWU1Rlp3VjQ4?oc=5)
 

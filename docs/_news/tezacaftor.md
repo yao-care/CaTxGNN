@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Tezacaftor. 3 predicted indications."
 permalink: /news/tezacaftor/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Tezacaftor News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about Tezacaftor?">
-<strong>Tezacaftor</strong> currently has <strong>23 news articles</strong>, with 3 predicted indications.
+<strong>Tezacaftor</strong> currently has <strong>24 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ This page combines the AI-predicted indications for Tezacaftor with the latest h
 <p><a href="{{ '/drugs/tezacaftor/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (23)
+## Related News (24)
+
+### [An Giang proactively prevents the risk of HIV infection.](https://news.google.com/rss/articles/CBMigAFBVV95cUxPaGhxVGs2clVfRjg2WkxMeUMydVBITkVlMW9MdUdoUEoxNF9mVzFINmlHU3B3T0dhMmNqWWJtbmdrZWloWjR0Mzh1a0tPMEpTOUVDMGNzSDJNd3BsS2ROOEp0SHBDMkVQX1ZYdXczbzJ0ckY1WW9vNXhsU2hRdjZ2OQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">hiv infection</span> <span class="news-indication-tag">HIV infection</span>
+
+<span class="news-basis">Link: “HIV infection” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMigAFBVV95cUxPaGhxVGs2clVfRjg2WkxMeUMydVBITkVlMW9MdUdoUEoxNF9mVzFINmlHU3B3T0dhMmNqWWJtbmdrZWloWjR0Mzh1a0tPMEpTOUVDMGNzSDJNd3BsS2ROOEp0SHBDMkVQX1ZYdXczbzJ0ckY1WW9vNXhsU2hRdjZ2OQ?oc=5)
+
+---
 
 ### [Volta Regional Minister supports cured leprosy patients with Christmas donation](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTEVyMmZTUXNkRkdBazdJN2ViNmFHTlhKNVg0elJSaWNBQnhwejJXZEQ3cy16U05mcGV0UndsWDlwZGZyaFF1TlozOE14bk5xV3BhdlI3ZjV3U2YzSHdhTldMbTVyVXNNUGNabEZDWkVoX2Z3Rm9yMVJCY0RSYkJWZFFPWm15VEN5QWdkNVNGZm5SS2lZQ2VVXzJBaFhUbXZfU2hab0VUX19rdzg?oc=5)
 

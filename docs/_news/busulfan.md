@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Busulfan. 10 predicted indications."
 permalink: /news/busulfan/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-25
 ---
 
 # Busulfan News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Busulfan?">
-<strong>Busulfan</strong> currently has <strong>4 news articles</strong>, with 10 predicted indications.
+<strong>Busulfan</strong> currently has <strong>5 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Busulfan with the latest hea
 <p><a href="{{ '/drugs/busulfan/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (5)
+
+### [An Giang proactively prevents the risk of HIV infection.](https://news.google.com/rss/articles/CBMigAFBVV95cUxPaGhxVGs2clVfRjg2WkxMeUMydVBITkVlMW9MdUdoUEoxNF9mVzFINmlHU3B3T0dhMmNqWWJtbmdrZWloWjR0Mzh1a0tPMEpTOUVDMGNzSDJNd3BsS2ROOEp0SHBDMkVQX1ZYdXczbzJ0ckY1WW9vNXhsU2hRdjZ2OQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">hiv infection</span> <span class="news-indication-tag">HIV infection</span>
+
+<span class="news-basis">Link: “HIV infection” → predicted indication “HIV infectious disease” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMigAFBVV95cUxPaGhxVGs2clVfRjg2WkxMeUMydVBITkVlMW9MdUdoUEoxNF9mVzFINmlHU3B3T0dhMmNqWWJtbmdrZWloWjR0Mzh1a0tPMEpTOUVDMGNzSDJNd3BsS2ROOEp0SHBDMkVQX1ZYdXczbzJ0ckY1WW9vNXhsU2hRdjZ2OQ?oc=5)
+
+---
 
 ### [When Seborrheic Keratoses Run Wild: A Florid Pseudo-Sign of Leser-Trélat With Pubic and Inguinal Involvement](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPWHdSRmFRLV8xSFBUdi1Kd1hOelV5YTRlOFhOZmZJeDdzdWJlTUo0ZmVZN1kySGpUQXlZWlQwUW1rWVp0Yk9SSVcxekZhRzFTc3UwbjNsNWJXeEt3SlUzVjctZmdIVV9acjRRT3NmX3dBZFF6SVNFSGNqSFMzSDI5LVJzQ3NkbHdFSWczRU1JbjZ5OTFZYU1xN0dPaXN4dXlXTkxxS1Y3TU85M0xSMl9nT1prUWRaRjB6NnB2LTZRaVIxWjl3TjVwcnZ0Qjk2b2x2MU1EMnBjZGota0RNOFE?oc=5)
 

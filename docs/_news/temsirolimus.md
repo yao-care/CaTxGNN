@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Temsirolimus. 3 predicted indications."
 permalink: /news/temsirolimus/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Temsirolimus News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about Temsirolimus?">
-<strong>Temsirolimus</strong> currently has <strong>32 news articles</strong>, with 3 predicted indications.
+<strong>Temsirolimus</strong> currently has <strong>34 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,27 @@ This page combines the AI-predicted indications for Temsirolimus with the latest
 <p><a href="{{ '/drugs/temsirolimus/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (32)
+## Related News (34)
+
+### [Follicular Lymphoma Market 2026: Chemotherapy-Free Options Gain Ground as Competition Moves Earlier | Thelansis](https://news.google.com/rss/articles/CBMimAFBVV95cUxOM2hXdFRRdG5adDVTUU9udEgtOGd0ZnRQUkdJVTFnTmN3ZWNUdFV6TE02XzF1V19Na2N1a0FrR3gxMXlVOWxuLU1SZUFCWDFLdVhwa2gzM2xyR2NTNDhfcnhmcjRYUk9sSFN6a291eWFiOFdaNWlEdktGbmNmUEJ1LWtWN05RbWJHQkxKS0MwMlFOTWJuR1p6ag?oc=5)
+
+2026-12-24 <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">follicular lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxOM2hXdFRRdG5adDVTUU9udEgtOGd0ZnRQUkdJVTFnTmN3ZWNUdFV6TE02XzF1V19Na2N1a0FrR3gxMXlVOWxuLU1SZUFCWDFLdVhwa2gzM2xyR2NTNDhfcnhmcjRYUk9sSFN6a291eWFiOFdaNWlEdktGbmNmUEJ1LWtWN05RbWJHQkxKS0MwMlFOTWJuR1p6ag?oc=5)
+
+---
+
+### [CRISPR-Engineered CAR T Cells Show Promise Against Lymphoma - The Medicine Maker](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSjlIUlE2SDlZX1FkdU9FcTVLd3dXeWZ0Y3AwNFBLZEVidWdOMkhrd1lmQ1E2Wmc0dGJuODNSRVU3cXVkbVhoS2k3ajI3QTA5Y25sWTVOaWY2VlNJZ2JURDktUFplRm1tUFBRTDRzM09CZHpDakZVeTM4ZzZQY3BFN0drTmpfRHBrZmZRSmdpVERFWDVRTVZKaUlwWEZsRThxMnJVRi1yVXY0WkNRbjVBaXB3VFVtdmFiQjJB?oc=5)
+
+2026-12-24 <span class="news-indication-tag">lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
+
+Source: [The Medicine Maker](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSjlIUlE2SDlZX1FkdU9FcTVLd3dXeWZ0Y3AwNFBLZEVidWdOMkhrd1lmQ1E2Wmc0dGJuODNSRVU3cXVkbVhoS2k3ajI3QTA5Y25sWTVOaWY2VlNJZ2JURDktUFplRm1tUFBRTDRzM09CZHpDakZVeTM4ZzZQY3BFN0drTmpfRHBrZmZRSmdpVERFWDVRTVZKaUlwWEZsRThxMnJVRi1yVXY0WkNRbjVBaXB3VFVtdmFiQjJB?oc=5)
+
+---
 
 ### [Antoine Italiano: Important Advances and Unresolved Challenges in Liposarcoma Treatment](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBJN1R4azZ4QV9FU1c2aG5RZnZWeUdkN3lMS1VIVXZ4Y3ZPQVI5YzZxbG1lc3QtVWZzV0JOR3cwSkJscDFZVW5CWm5XV3lvMlFyYUk1RmItcS1kN2JUZXJTcVFkdnVJUQ?oc=5)
 

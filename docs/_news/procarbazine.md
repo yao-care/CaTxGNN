@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Procarbazine. 5 predicted indications."
 permalink: /news/procarbazine/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-25
 ---
 
 # Procarbazine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about Procarbazine?">
-<strong>Procarbazine</strong> currently has <strong>31 news articles</strong>, with 5 predicted indications.
+<strong>Procarbazine</strong> currently has <strong>33 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -27,7 +27,7 @@ This page combines the AI-predicted indications for Procarbazine with the latest
 <ul>
 <li><strong>Evidence level</strong>: L3</li>
 <li><strong>Predicted indications (5)</strong>:<ul>
-<li>follicular lymphoma</li>
+<li class="indication-matched">follicular lymphoma<span class="indication-tag">📰 follicular lymphoma</span></li>
 <li class="indication-matched">neuroblastoma<span class="indication-tag">📰 neuroblastoma</span></li>
 <li>ganglioneuroblastoma (disease)</li>
 <li>retroperitoneal neoplasm</li>
@@ -37,7 +37,27 @@ This page combines the AI-predicted indications for Procarbazine with the latest
 <p><a href="{{ '/drugs/procarbazine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (31)
+## Related News (33)
+
+### [Follicular Lymphoma Market 2026: Chemotherapy-Free Options Gain Ground as Competition Moves Earlier | Thelansis](https://news.google.com/rss/articles/CBMimAFBVV95cUxOM2hXdFRRdG5adDVTUU9udEgtOGd0ZnRQUkdJVTFnTmN3ZWNUdFV6TE02XzF1V19Na2N1a0FrR3gxMXlVOWxuLU1SZUFCWDFLdVhwa2gzM2xyR2NTNDhfcnhmcjRYUk9sSFN6a291eWFiOFdaNWlEdktGbmNmUEJ1LWtWN05RbWJHQkxKS0MwMlFOTWJuR1p6ag?oc=5)
+
+2026-12-24 <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">follicular lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → original (approved) indication; “follicular lymphoma” → predicted indication “follicular lymphoma” (L3)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxOM2hXdFRRdG5adDVTUU9udEgtOGd0ZnRQUkdJVTFnTmN3ZWNUdFV6TE02XzF1V19Na2N1a0FrR3gxMXlVOWxuLU1SZUFCWDFLdVhwa2gzM2xyR2NTNDhfcnhmcjRYUk9sSFN6a291eWFiOFdaNWlEdktGbmNmUEJ1LWtWN05RbWJHQkxKS0MwMlFOTWJuR1p6ag?oc=5)
+
+---
+
+### [CRISPR-Engineered CAR T Cells Show Promise Against Lymphoma - The Medicine Maker](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSjlIUlE2SDlZX1FkdU9FcTVLd3dXeWZ0Y3AwNFBLZEVidWdOMkhrd1lmQ1E2Wmc0dGJuODNSRVU3cXVkbVhoS2k3ajI3QTA5Y25sWTVOaWY2VlNJZ2JURDktUFplRm1tUFBRTDRzM09CZHpDakZVeTM4ZzZQY3BFN0drTmpfRHBrZmZRSmdpVERFWDVRTVZKaUlwWEZsRThxMnJVRi1yVXY0WkNRbjVBaXB3VFVtdmFiQjJB?oc=5)
+
+2026-12-24 <span class="news-indication-tag">lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
+
+Source: [The Medicine Maker](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSjlIUlE2SDlZX1FkdU9FcTVLd3dXeWZ0Y3AwNFBLZEVidWdOMkhrd1lmQ1E2Wmc0dGJuODNSRVU3cXVkbVhoS2k3ajI3QTA5Y25sWTVOaWY2VlNJZ2JURDktUFplRm1tUFBRTDRzM09CZHpDakZVeTM4ZzZQY3BFN0drTmpfRHBrZmZRSmdpVERFWDVRTVZKaUlwWEZsRThxMnJVRi1yVXY0WkNRbjVBaXB3VFVtdmFiQjJB?oc=5)
+
+---
 
 ### [Deciphera and Ono Pharma Announce Tirabrutinib (VELEXBRU™) Added to NCCN Guidelines® as Category 2A Recommendation for Patients with Relapsed/Refractory Primary Central Nervous System Lymphoma](https://news.google.com/rss/articles/CBMizAJBVV95cUxQeGRwNGcwb2pjQ1BlaUJ3eVFNekhNNE9UY0FDVHlCaXBkblI5MFJSMjEyU2NiY0loVzAtcnYwZXo4a1ZKcUt0b2xUQWNyOW1MMUdjQmZPM1VteTZRMDdTUllTWmltdGRqMzk2azVnV0dSakNqU294VEptZEpmY1NubThVbDROUkNqUDFzTFBBanVlN1NoWmRMVVpCWW00MnY3V0RtZDBQVlhFR3FfbmVvSXEyTVZuS2UxNS1DcHk1RDhmZE9idkdOX1VwUHFydXZjQlZUZW5uVEVGeEFlQl9fZExfcWs1Y0lhRVE3RWZpVVlxakNHb1kzY0NoMW01TFJiWm0wU3BHQm9GTkVYLVFIekR1X3dEYmJPeW85UXliempBN0F2S3J3QlBoc1pXeGY4RGRDUHVWQ3p4TTBFLXVGVWZ5ZEZnY2dvT3JQaA?oc=5)
 
