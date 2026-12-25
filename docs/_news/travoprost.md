@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Travoprost. 10 predicted indications."
 permalink: /news/travoprost/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Travoprost News
@@ -51,6 +51,16 @@ This page combines the AI-predicted indications for Travoprost with the latest h
 <span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNa0Z4UnRWRF94UlJXSHY4MjNUWDhQSzlCUFRzY1RKczZEbUhibDZ0TlA0VE9iMTRiWjF3YjhRdFpFQzBGYlJHeU1MR1VuMHZJOUUzMW9abEl3MFh0MjlramNfRHFjamFjU0RGalh6YTh4UWR5OVhwV0h0QjIzVkszcTM3T0M1QkhrOFpZNnJrVjlfcHJKZm02UGFTcGg2MmVzWi1zb0lkVzJuNE1BVFRXSG1UdnQxeUR5UmtjS3hWZmZRdw?oc=5)
+
+---
+
+### [YCEE Announces Passing Of Elder Brother Following Kidney Infection, High Blood Pressure - LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMirgFBVV95cUxPTTF1S25lTE5ZdGIyc2lkaTQ1Tmh2YUNSUjNaakRjLTI0ejQteXplQ0QwYWdoZmNqMlY5ZW9HcmMwTGNTR3VnNmN3S1ZkRVg2TF93dEY4NkZ5QWRNbzNKd2tTWWFRdjNYbS1FemI1VWxTYXJUNGpSX2ZteVhyZm9LdkxlNEwzT2VxQ2VFc3lmSGFXWjVrNzlGRExQSS1HUGNpcC1yWUV1MllCNUgySUE?oc=5)
+
+2026-12-24 <span class="news-indication-tag">high blood pressure</span> <span class="news-indication-tag">kidney infection</span>
+
+<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
+
+Source: [LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMirgFBVV95cUxPTTF1S25lTE5ZdGIyc2lkaTQ1Tmh2YUNSUjNaakRjLTI0ejQteXplQ0QwYWdoZmNqMlY5ZW9HcmMwTGNTR3VnNmN3S1ZkRVg2TF93dEY4NkZ5QWRNbzNKd2tTWWFRdjNYbS1FemI1VWxTYXJUNGpSX2ZteVhyZm9LdkxlNEwzT2VxQ2VFc3lmSGFXWjVrNzlGRExQSS1HUGNpcC1yWUV1MllCNUgySUE?oc=5)
 
 ---
 
@@ -121,6 +131,16 @@ Source: [Qatar Tribune](https://news.google.com/rss/articles/CBMipAFBVV95cUxOdXV
 <span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiigFBVV95cUxNY09rSlhtWmgzTFRKS3Znc2t2ZFJnclV6LVpISE43M2E4YlpkNFVlczRJOTF5WVNCWXRsVTRCeGFaVHFraHZsWms1VG5DLTRrTGx4WFhYVkZscVhFTHpfTVdyZ0x1TXdYa294OGRNaEc2cEtLLU5xUkRQbHlkckJ1OGJiOEwzZ2FNS2c?oc=5)
+
+---
+
+### [Winter, blood pressure and lifestyle: Why stroke risk demands attention now](https://news.google.com/rss/articles/CBMikwFBVV95cUxPYllNVzBaVXJERFRrYnJwUWlXWlZNUVNHSWduMm1HTEthU2pBZk0tcUltYmVhcjJ6TDQ4bWN4UGs5VHh2cWp0dndobWVuVlZlc1ljR0VsdnFuYkdjRkF3VDJRYkpQWW8xQUhxMmJDX2tfenV4bHAyZTJFQjh6WFltWHp4YUE0MHJwNVYwdmhPX1FqLWfSAZcBQVVfeXFMTXlPc1IzcEpqQ0Rmajd6b0JnOVZ4cjl6bi1Kc2F4bHdQakp0eVB0SUFIWFoxRmx1RVhud2lJT1k5RExGWWhxbnJmWHJ2czZ5MnFYNFZEM1BzRmxOOFNzSWtQQ2JZMjlnUUFSOVdBbnhDMEVEcmpxSXUyNS1XLVI0VlBBcjBCZHFKdEE4QXFCbWJMZW1DUWpJcw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">blood pressure</span>
+
+<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
+
+Source: [Healthshots](https://news.google.com/rss/articles/CBMikwFBVV95cUxPYllNVzBaVXJERFRrYnJwUWlXWlZNUVNHSWduMm1HTEthU2pBZk0tcUltYmVhcjJ6TDQ4bWN4UGs5VHh2cWp0dndobWVuVlZlc1ljR0VsdnFuYkdjRkF3VDJRYkpQWW8xQUhxMmJDX2tfenV4bHAyZTJFQjh6WFltWHp4YUE0MHJwNVYwdmhPX1FqLWfSAZcBQVVfeXFMTXlPc1IzcEpqQ0Rmajd6b0JnOVZ4cjl6bi1Kc2F4bHdQakp0eVB0SUFIWFoxRmx1RVhud2lJT1k5RExGWWhxbnJmWHJ2czZ5MnFYNFZEM1BzRmxOOFNzSWtQQ2JZMjlnUUFSOVdBbnhDMEVEcmpxSXUyNS1XLVI0VlBBcjBCZHFKdEE4QXFCbWJMZW1DUWpJcw?oc=5)
 
 ---
 
@@ -521,26 +541,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxOS
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [News-Medical](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZFd3VC1EYzMxRjVwa0FRbTY2X3hpSnZfbV81MUZyN1NfMVZqSUVxUGg3OVdoQmEtYlUtbkgyd1NHQnRJMmxBaWh0MnJvYkVVNS1abllmVWQ4RUxKY0lRYzBHbEtsYlNObDg2ZWttNXI4d0FxRVpjWUxycEVIajM5NEoxUmRPRXpWVjJwSVFnaU9pZk9lSnl2eW9VdlBEQmFwNmxiM1g1WGZwMl9qTjBDdlNxUE5yRzFa?oc=5)
-
----
-
-### [Singapore study finds that adequate potassium intake reduces sodium levels in the body and lowers blood pressure](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9FYkhYV2ZJY1VoaWQxajk1NG5FS1BBaFhXdVNJSFpWVVc4U0RqSjM1S1owWHp3cUNfbkVBcGlDdkoxbUNBcV9NLXV4eDFmUnJMQ3h6Y2ZnOTFZUEpP?oc=5)
-
-2026-12-07 <span class="news-indication-tag">blood pressure</span>
-
-<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
-
-Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9FYkhYV2ZJY1VoaWQxajk1NG5FS1BBaFhXdVNJSFpWVVc4U0RqSjM1S1owWHp3cUNfbkVBcGlDdkoxbUNBcV9NLXV4eDFmUnJMQ3h6Y2ZnOTFZUEpP?oc=5)
-
----
-
-### [Higher Prevalence of Glaucoma in Adults with Sjögren’s Disease](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZVRlYnRYV0tLMmFONWl1MGRabXNhUHg2dEZ2ZlN0RGtFVWJIR2Zmc0ZiU1RFN3QzVVI2WVY4VWhkNmplRk9CcjVETXAtZjZzNEk0VjJ1amJJa2dDTk1xQUR1UW9RZG1VM1dSZzNpR2M2UEdUYURlQldHNVlFYzVVOVYydjRHY096d1NvQjduMVVBeFhmSnVSSlB0Yy1EbE84X0FOamxDRnRKQ2s?oc=5)
-
-2026-12-07 <span class="news-indication-tag">glaucoma</span>
-
-<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
-
-Source: [EMJ](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZVRlYnRYV0tLMmFONWl1MGRabXNhUHg2dEZ2ZlN0RGtFVWJIR2Zmc0ZiU1RFN3QzVVI2WVY4VWhkNmplRk9CcjVETXAtZjZzNEk0VjJ1amJJa2dDTk1xQUR1UW9RZG1VM1dSZzNpR2M2UEdUYURlQldHNVlFYzVVOVYydjRHY096d1NvQjduMVVBeFhmSnVSSlB0Yy1EbE84X0FOamxDRnRKQ2s?oc=5)
 
 ---
 

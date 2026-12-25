@@ -176,6 +176,16 @@ Source: [SMH.com.au](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNUHhxWV
 
 ---
 
+### [Experimental treatment linked to 87% drop in Parkinson’s biomarker - Parkinson's News Today](https://news.google.com/rss/articles/CBMimgFBVV95cUxOYlV1OHZvWjM1RFRHNWd1OVRscENYeFM3RHY2V21oMkRYVER6VjRJSmlJZHNXNWt4Y1RhWjAxUFlkdTVQNXhfYU52VlNVd252MVBCQzRDa0g3cEJkd3ozbmlqRk9fSjV0cjJrMDZ1QTNOZm9fOFZ0QmNjTWw2ZHV6Z1lzWEZ4YXZwWnFuNHBlYV9XWXphaVJHT0xR?oc=5)
+
+2026-12-23 <span class="news-indication-tag">Parkinson's</span>
+
+<span class="news-basis">Link: “Parkinson's” → original (approved) indication</span>
+
+Source: [Parkinson's News Today](https://news.google.com/rss/articles/CBMimgFBVV95cUxOYlV1OHZvWjM1RFRHNWd1OVRscENYeFM3RHY2V21oMkRYVER6VjRJSmlJZHNXNWt4Y1RhWjAxUFlkdTVQNXhfYU52VlNVd252MVBCQzRDa0g3cEJkd3ozbmlqRk9fSjV0cjJrMDZ1QTNOZm9fOFZ0QmNjTWw2ZHV6Z1lzWEZ4YXZwWnFuNHBlYV9XWXphaVJHT0xR?oc=5)
+
+---
+
 ### [Experts say that a common speech pattern can be a sign of ADHD](https://news.google.com/rss/articles/CBMikgFBVV95cUxPREZxTFFfR1BTVXcwaUpOR1pWQl9GcGM4dUlfVE41T1pOY2tNcHNmYnJiTE9JNTVDc0Y5eXFoSEpleUk1UlNkSm9EVGc5X3RVSThaOGZucV9RUDhuLWtoSTVQbUNvbDNVVS14dFg1SlRWTVF2WVNlZ3R5ZFpiZUNxMzY1RmgtUUhKdURLLVVjZ0kzQQ?oc=5)
 
 2026-12-23 <span class="news-indication-tag">ADHD</span>
@@ -256,6 +266,16 @@ Source: [EIN Presswire](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYnk
 
 ---
 
+### [Brain models aid search for rare juvenile parkinsonism treatment - Parkinson's News Today](https://news.google.com/rss/articles/CBMinwFBVV95cUxNZGNkeFQxbDBLa2JvZTdVRm44UG1XS1pHWWZlN0dWcEtPR2c1TUZPZDRxYXkzblVLZjJiQi1oUE9EN1BvM01ici1PZ0VRVGZQRzUyMGhRTS1FTUp5WWlXdktjNUJudG4xMzZ3MlNjSlNkaTQwU01md1hmNHpKb3Nmb2xmR19IbDVFN2NPZ2gwcmlrUVE5YWE5Y0JiVk9HaTA?oc=5)
+
+2026-12-22 <span class="news-indication-tag">Parkinson's</span> <span class="news-indication-tag">juvenile parkinsonism</span>
+
+<span class="news-basis">Link: “Parkinson's” → original (approved) indication</span>
+
+Source: [Parkinson's News Today](https://news.google.com/rss/articles/CBMinwFBVV95cUxNZGNkeFQxbDBLa2JvZTdVRm44UG1XS1pHWWZlN0dWcEtPR2c1TUZPZDRxYXkzblVLZjJiQi1oUE9EN1BvM01ici1PZ0VRVGZQRzUyMGhRTS1FTUp5WWlXdktjNUJudG4xMzZ3MlNjSlNkaTQwU01md1hmNHpKb3Nmb2xmR19IbDVFN2NPZ2gwcmlrUVE5YWE5Y0JiVk9HaTA?oc=5)
+
+---
+
 ### [One diagnosis, two developmental routes: Brain charts reveal hidden diversity in ADHD - Medical Xpress](https://news.google.com/rss/articles/CBMikAFBVV95cUxPR0U0UDl2R0ZmZzcyYTY5MVQ4VGdIdldwNnpqTWZiOXVEMno5QUpQNUNSNEN3NjZmbEd0Z3NmenljbnlNNlR2enhpZzNvbXp6dFo0blZRQmw0OU5QUUFpY1QtMmR1ZWRmam0wRERhakxCWDZOcVFwY3d3dVJBSlB5Q0FaV09fOEtjVnRSVS1ZZjc?oc=5)
 
 2026-12-22 <span class="news-indication-tag">ADHD</span>
@@ -313,6 +333,16 @@ Source: [EMJ](https://news.google.com/rss/articles/CBMingFBVV95cUxNclhCTVhLeG1HO
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
 
 Source: [GreaterGood](https://news.google.com/rss/articles/CBMiowFBVV95cUxQbF9GWW0wOEotNXJuT20zYlUtaDRwOVlOUHNtM3V3WHVhVEwtbDR2ZENkbFVRSEczTlFzVzh2SDJGQ29tWS0tWDdRakh3QmxxM0xoSDRwSlFrSlBQZmlMem9MOHFSa3RXbEtJOFZfWXhSSFhULWJUeFFVQ3p0OGMxcGZPNUxpWHhabmNJeWcwUFdfbkxONjVxUXVSRlp6QTRhVnpz?oc=5)
+
+---
+
+### [Parkinson’s treatment tied to slower decline for some in clinical trial - Parkinson's News Today](https://news.google.com/rss/articles/CBMinwFBVV95cUxQNjZmcHg1Z3JDalBJMWhQakFuOGNJZlp4S0E4X3FiZllyWjBiYlNVN0QwVnA5MGExNWFGc00zamZZUFgybzBWMTNtWEFUd0owbVE1M2twRm50WEpWMk5ZSnJycXUzUkk5Zk9qaUphZ0VsQVczY01wQ0p3MC1XY1YtQzNyb28wXzQ5b21TelZIaHJYa1pBcW5VS08wMTVCczA?oc=5)
+
+2026-12-21 <span class="news-indication-tag">Parkinson's</span>
+
+<span class="news-basis">Link: “Parkinson's” → original (approved) indication</span>
+
+Source: [Parkinson's News Today](https://news.google.com/rss/articles/CBMinwFBVV95cUxQNjZmcHg1Z3JDalBJMWhQakFuOGNJZlp4S0E4X3FiZllyWjBiYlNVN0QwVnA5MGExNWFGc00zamZZUFgybzBWMTNtWEFUd0owbVE1M2twRm50WEpWMk5ZSnJycXUzUkk5Zk9qaUphZ0VsQVczY01wQ0p3MC1XY1YtQzNyb28wXzQ5b21TelZIaHJYa1pBcW5VS08wMTVCczA?oc=5)
 
 ---
 
@@ -503,36 +533,6 @@ Source: [The University of Hong Kong (HKU)](https://news.google.com/rss/articles
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
 
 Source: [The Blast](https://news.google.com/rss/articles/CBMihAFBVV95cUxQR0Eya2FWWWFndmdmRzZZS0ZxN3hQLVljVFp2YVk5bVJZbEZrSE94cG9CRlB2bXFKdEZKbkJyT1JzNXA4NmJYbHp6MTRyN25LeU5YYVNPREdTTmpIS0tqb0N3V2dMQTFFZ09XRmZ5TmVEUmZOTWUyOWR2dTU2dGVRQlJueFk?oc=5)
-
----
-
-### [Nicky Hilton Told ‘ADHD Is No Excuse’ After Her ‘Painful And Embarrassing’ Admission Amid Lobster Salad Scandal](https://news.google.com/rss/articles/CBMimwFBVV95cUxOLWEzelhVaVNsdS1ZcGItOWtFMnlzbWJ2TnJfNkt6RXQ4X0hrdWFUbXZfZGRVRjk2MXdkYmJJTUtyZi0wR2RRQTZUbm81YTM2d0FFU3pWVTlDOG9nNE1jOVI0Q0VSdHN5S0J6OG5mZjFEUU5yeXVWNzJXVFpkSlhMX0FweFdzVDZsSDZ3Vm9KcWlILXRuMjJld3Z6MA?oc=5)
-
-2026-12-10 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
-
-Source: [Yahoo](https://news.google.com/rss/articles/CBMimwFBVV95cUxOLWEzelhVaVNsdS1ZcGItOWtFMnlzbWJ2TnJfNkt6RXQ4X0hrdWFUbXZfZGRVRjk2MXdkYmJJTUtyZi0wR2RRQTZUbm81YTM2d0FFU3pWVTlDOG9nNE1jOVI0Q0VSdHN5S0J6OG5mZjFEUU5yeXVWNzJXVFpkSlhMX0FweFdzVDZsSDZ3Vm9KcWlILXRuMjJld3Z6MA?oc=5)
-
----
-
-### [ADHD medication during pregnancy: found no increased risk of neurodevelopmental disorders in the child - Folkehelseinstituttet](https://news.google.com/rss/articles/CBMizwFBVV95cUxNN1g0Z25rYVZyVGlqbUQ2cjRQNmJNMmZoSl96VUhQMmhHUjVpTDIxZnVidVNQZmZfR2RSRjJKZTZmSC1HVGNONkU5NVlQUW9TZk9DbGN5OTJBUm51emJJd0JLVTJzTVM0MGlGSnBGQ1U5ZjRVUHNOclhpb2FBSXlHdE12ZGVqQ2tiSi02Y1JsekdvSFNFLVhBWDNfalVDdl9nTERRS0t0RVRsLU1oZXN1WXU5cjB2Nnc3Y1p1ZGFyZnh4OVRPN2NBckVYcThtY00?oc=5)
-
-2026-12-10 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
-
-Source: [Folkehelseinstituttet - FHI](https://news.google.com/rss/articles/CBMizwFBVV95cUxNN1g0Z25rYVZyVGlqbUQ2cjRQNmJNMmZoSl96VUhQMmhHUjVpTDIxZnVidVNQZmZfR2RSRjJKZTZmSC1HVGNONkU5NVlQUW9TZk9DbGN5OTJBUm51emJJd0JLVTJzTVM0MGlGSnBGQ1U5ZjRVUHNOclhpb2FBSXlHdE12ZGVqQ2tiSi02Y1JsekdvSFNFLVhBWDNfalVDdl9nTERRS0t0RVRsLU1oZXN1WXU5cjB2Nnc3Y1p1ZGFyZnh4OVRPN2NBckVYcThtY00?oc=5)
-
----
-
-### [HKU study finds little link between pregnancy antidepressants and autism or ADHD - The Standard (HK)](https://news.google.com/rss/articles/CBMiywFBVV95cUxPOVdleU9TcWtvcWNwdHR5d2xvX3VoMS1FZ2p4SVY5d2VYQUg2UmoyeUdwUXFWcHZHenEtbzIxTG04bHdIWEdRM0dqdXRsYU8xSVQwdTBMcVpHN3otSW50bGMxM0x0U1ctTThWYVd4dTluaXYyVFpncXZVdngzTWJseV9IMUlyREF6aXpDYWJNWkVrVjZIVnVtZmI3V3laZnlIVjg4VEtfOThlMV9FWEpnQWxVY0paLWdncjAwdkNUZm5aVWFiOHNYS01BZw?oc=5)
-
-2026-12-10 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
-
-Source: [The Standard (HK)](https://news.google.com/rss/articles/CBMiywFBVV95cUxPOVdleU9TcWtvcWNwdHR5d2xvX3VoMS1FZ2p4SVY5d2VYQUg2UmoyeUdwUXFWcHZHenEtbzIxTG04bHdIWEdRM0dqdXRsYU8xSVQwdTBMcVpHN3otSW50bGMxM0x0U1ctTThWYVd4dTluaXYyVFpncXZVdngzTWJseV9IMUlyREF6aXpDYWJNWkVrVjZIVnVtZmI3V3laZnlIVjg4VEtfOThlMV9FWEpnQWxVY0paLWdncjAwdkNUZm5aVWFiOHNYS01BZw?oc=5)
 
 ---
 

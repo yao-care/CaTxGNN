@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Daptomycin. 9 predicted indications."
 permalink: /news/daptomycin/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-25
 ---
 
 # Daptomycin News
@@ -240,6 +240,16 @@ Source: [ScienceAlert](https://news.google.com/rss/articles/CBMipwFBVV95cUxOMkpP
 <span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipwFBVV95cUxQckd6aVhBNjF0OWJTZk1KRFNWUkFEUHdxVVQtaTk2SlhzUm9pdVQ1WDVrS1JDZ1NESm5EN3hCMnpIalloTk0zcEdsVjAyMzRZZEJ2Rjk0OG5KWEw5akN3Z05aeFN5RVo4NmdkSU5BR3hYWlpWdWx2bFpiaEpIbTVFVGRmQzVLVkxNeDZSbHRQeG5iQmJSUlZscTZTLWljTmIzM1dmdVNUOA?oc=5)
+
+---
+
+### [Dr. Reddy's Shares Fall Over 4% After USFDA Delays Approval For Arthritis Drug - NDTV Profit](https://news.google.com/rss/articles/CBMivAFBVV95cUxPZU1UWGZhRzZVMllTNHdtZnVlSEZTa3V4bmZ3UllEdnhQTl9WczJ3LWlLUUJER0J5ZTZIa3A4blBfNXZWTlhkOVhoNWpBcmE5WnRlN0FuUDBGenRRdUlBU2VNTkIwYU9PNDhmVHRXS19qTU5uUWlKUTd0QUs1amlwZlpPdm9oZ0JCRXRfZHFHbnVyYm1ORm44RzZFRzRERG02TGdyaVBPVDdLR3ZEYVQ5aGdSbVNzNjVYLXhSX9IBxAFBVV95cUxOeTRNdWFVVUZnQmptLU9oS0l1VFlwRG5waXJGaGozVkdFLV96anJfVllIWlkwb3NpTldrT2tuc05nY2d6T0ZoSW1ZRmZTNTkwRFE3NnZ1NURvc0Jxb1hPSEdUbDhMVHJHTHdXQmk0SzFJVTVKbGR0Y3l0RWEwZXNlcXQ1eUhiaXp3STBVTjdQN2c1YzV4cXh6RjUtYkNmc05oa3NvMmxnXzJSRVBZZGxpTDlhSkRjaEZjV1JCQjN2Rm1FeFVU?oc=5)
+
+2026-12-21 <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [NDTV Profit](https://news.google.com/rss/articles/CBMivAFBVV95cUxPZU1UWGZhRzZVMllTNHdtZnVlSEZTa3V4bmZ3UllEdnhQTl9WczJ3LWlLUUJER0J5ZTZIa3A4blBfNXZWTlhkOVhoNWpBcmE5WnRlN0FuUDBGenRRdUlBU2VNTkIwYU9PNDhmVHRXS19qTU5uUWlKUTd0QUs1amlwZlpPdm9oZ0JCRXRfZHFHbnVyYm1ORm44RzZFRzRERG02TGdyaVBPVDdLR3ZEYVQ5aGdSbVNzNjVYLXhSX9IBxAFBVV95cUxOeTRNdWFVVUZnQmptLU9oS0l1VFlwRG5waXJGaGozVkdFLV96anJfVllIWlkwb3NpTldrT2tuc05nY2d6T0ZoSW1ZRmZTNTkwRFE3NnZ1NURvc0Jxb1hPSEdUbDhMVHJHTHdXQmk0SzFJVTVKbGR0Y3l0RWEwZXNlcXQ1eUhiaXp3STBVTjdQN2c1YzV4cXh6RjUtYkNmc05oa3NvMmxnXzJSRVBZZGxpTDlhSkRjaEZjV1JCQjN2Rm1FeFVU?oc=5)
 
 ---
 
@@ -530,16 +540,6 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMilAFBVV95cUxQYndrc3
 <span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
 
 Source: [John A. Burns School of Medicine](https://news.google.com/rss/articles/CBMigwFBVV95cUxNdGktMm9VNWs2aE5zemVpNlFQUTl4Y1hKWEs2bHpPN2ozY0lFNVR5X1RjS0F3dXFKWnpmRnFkN2dSVjVaTHRtUkRYT0YtSGVqaUkweFQ0UWJsOWZkNUNuSnBIajFjeEtzaW5ObmVMMVlkcEctZVlabXM3MlJxMWJVQ2RFQQ?oc=5)
-
----
-
-### [Athletics fans rocked as 15yo Aussie sprint star joins Gout Gout after record feat - Yahoo News Australia](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNREV0dkdQNzl3TzNydFlJSVh3cmo0REpQbnEyaGtlbHZfeGN3UUNENTdYMDYtZUJMUHpoeHh4MWZTUm5DVFFEeklBdHhYMmM3ZW1lV2wwdHRaMEZGM21uN19NQUQxQi14NThySUhRLTJQUS0zUm4tS1VKVmtDS3YtS1NPLWVNT01hcWlfVmlEdkg0eTZxX0hDb3p0a2FhbHQtLXppZ1g5NHVMR2tmdXdJbnpFYk1PZHQwQzl2TVIxeG5VQzVNQ1hpSkczLXRmclFBMEtuM3ZNMkxrM1U?oc=5)
-
-2026-12-04 <span class="news-indication-tag">gout</span>
-
-<span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
-
-Source: [Yahoo News Australia](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNREV0dkdQNzl3TzNydFlJSVh3cmo0REpQbnEyaGtlbHZfeGN3UUNENTdYMDYtZUJMUHpoeHh4MWZTUm5DVFFEeklBdHhYMmM3ZW1lV2wwdHRaMEZGM21uN19NQUQxQi14NThySUhRLTJQUS0zUm4tS1VKVmtDS3YtS1NPLWVNT01hcWlfVmlEdkg0eTZxX0hDb3p0a2FhbHQtLXppZ1g5NHVMR2tmdXdJbnpFYk1PZHQwQzl2TVIxeG5VQzVNQ1hpSkczLXRmclFBMEtuM3ZNMkxrM1U?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "arthritis (rheumatoid arthritis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about arthritis (rheumatoid arthritis). 30 articles, 47 related drugs."
+description: "Health news about arthritis (rheumatoid arthritis). 31 articles, 47 related drugs."
 permalink: /news/rheumatoid-arthritis/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-25
 ---
 
 # arthritis (rheumatoid arthritis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about arthritis (rheumatoid arthritis)?">
-<strong>arthritis (rheumatoid arthritis)</strong> currently has <strong>30 news articles</strong> and 47 related drugs.
+<strong>arthritis (rheumatoid arthritis)</strong> currently has <strong>31 news articles</strong> and 47 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -79,7 +79,7 @@ This page brings together the latest health news about “arthritis” and lists
 </ul>
 </div>
 
-## Related News (30)
+## Related News (31)
 
 ### [PRP Reduces Recurrent Knee Arthritis Pain 48% Six Months After BMAC Treatment, Study Finds](https://news.google.com/rss/articles/CBMiigFBVV95cUxQRVVRWnlvSXdpbXI4NTFFTDJyek1OdTR6UnppUy15RUc4V2hjaDdncENEaDJJNHlPUVBNcTdBVDdral8yX24tcjRjUENSSFNtYlZZbVQwQ2tlOEFuLWo3blZidkx3SVdFNGo2aXpMb1JCUEZveGI0aHBsZldsYzM0bEQ1dnc2WkJ1QkE?oc=5)
 
@@ -126,6 +126,14 @@ Source: [Men's Journal](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPODN
 2026-12-21
 
 Source: [조선일보](https://news.google.com/rss/articles/CBMijgFBVV95cUxPWERnOVpmZXQwdHdueTdoY2dyRFVPb1oyR2t0Rk91aF96dktZRllwSXdWbjRUVi1EUnVraVdSQkR4OTBpLUhpbnNTbU45NE9yVDZnaFFrVFNXLVh3bi1hRVpfeFc2dFhSTTYtOHBDc3BydzBjSVVSWDc2ek9ESm1mVjBLRU1oUkRrVU1KSlFn?oc=5)
+
+---
+
+### [Dr. Reddy's Shares Fall Over 4% After USFDA Delays Approval For Arthritis Drug - NDTV Profit](https://news.google.com/rss/articles/CBMivAFBVV95cUxPZU1UWGZhRzZVMllTNHdtZnVlSEZTa3V4bmZ3UllEdnhQTl9WczJ3LWlLUUJER0J5ZTZIa3A4blBfNXZWTlhkOVhoNWpBcmE5WnRlN0FuUDBGenRRdUlBU2VNTkIwYU9PNDhmVHRXS19qTU5uUWlKUTd0QUs1amlwZlpPdm9oZ0JCRXRfZHFHbnVyYm1ORm44RzZFRzRERG02TGdyaVBPVDdLR3ZEYVQ5aGdSbVNzNjVYLXhSX9IBxAFBVV95cUxOeTRNdWFVVUZnQmptLU9oS0l1VFlwRG5waXJGaGozVkdFLV96anJfVllIWlkwb3NpTldrT2tuc05nY2d6T0ZoSW1ZRmZTNTkwRFE3NnZ1NURvc0Jxb1hPSEdUbDhMVHJHTHdXQmk0SzFJVTVKbGR0Y3l0RWEwZXNlcXQ1eUhiaXp3STBVTjdQN2c1YzV4cXh6RjUtYkNmc05oa3NvMmxnXzJSRVBZZGxpTDlhSkRjaEZjV1JCQjN2Rm1FeFVU?oc=5)
+
+2026-12-21
+
+Source: [NDTV Profit](https://news.google.com/rss/articles/CBMivAFBVV95cUxPZU1UWGZhRzZVMllTNHdtZnVlSEZTa3V4bmZ3UllEdnhQTl9WczJ3LWlLUUJER0J5ZTZIa3A4blBfNXZWTlhkOVhoNWpBcmE5WnRlN0FuUDBGenRRdUlBU2VNTkIwYU9PNDhmVHRXS19qTU5uUWlKUTd0QUs1amlwZlpPdm9oZ0JCRXRfZHFHbnVyYm1ORm44RzZFRzRERG02TGdyaVBPVDdLR3ZEYVQ5aGdSbVNzNjVYLXhSX9IBxAFBVV95cUxOeTRNdWFVVUZnQmptLU9oS0l1VFlwRG5waXJGaGozVkdFLV96anJfVllIWlkwb3NpTldrT2tuc05nY2d6T0ZoSW1ZRmZTNTkwRFE3NnZ1NURvc0Jxb1hPSEdUbDhMVHJHTHdXQmk0SzFJVTVKbGR0Y3l0RWEwZXNlcXQ1eUhiaXp3STBVTjdQN2c1YzV4cXh6RjUtYkNmc05oa3NvMmxnXzJSRVBZZGxpTDlhSkRjaEZjV1JCQjN2Rm1FeFVU?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "obesity News"
 parent: Health News
 nav_exclude: true
-description: "Health news about obesity. 19 articles, 1 related drugs."
+description: "Health news about obesity. 20 articles, 1 related drugs."
 permalink: /news/obesity/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-25
 ---
 
 # obesity News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about obesity?">
-<strong>obesity</strong> currently has <strong>19 news articles</strong> and 1 related drugs.
+<strong>obesity</strong> currently has <strong>20 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “obesity” and lists t
 </ul>
 </div>
 
-## Related News (19)
+## Related News (20)
 
 ### [GLP-1 obesity drugs not linked to higher risk of major eye complications](https://news.google.com/rss/articles/CBMipAFBVV95cUxObnVuN2k4ZHRmNjhGYVhVeVF1ZUhNaHJTaGlDOHpFY2hxT0licEMtYml3enBSbldzekE4UTFNcnZWcHZwT3RLMzZrXzNQclNqcHFhOVZMMENtZFNBaXdRWDBOcVJ2V1pGVkVYN0xteTVrNGs5N1FtZnMteHNSczd0eDRSRGx4U0d5d0l0aGZKQzhhNGdMUGlLaVhsakwzcVBsVHEtMQ?oc=5)
 
@@ -101,6 +101,14 @@ Source: [Investing.com Canada](https://news.google.com/rss/articles/CBMi2AFBVV95
 2026-12-22
 
 Source: [Korea JoongAng Daily](https://news.google.com/rss/articles/CBMiugFBVV95cUxNSzlNejU3LXhZbWtqU3V5Z1YxVHhvSTRKNjlFLWRlenlkR09vSTllM1c3OXdMVjVzTjJJYUZGMFVWdmxwVUc5ZmJ5cm9pUWtVTnJSV2hRVE5tdW1xZXVMR3AzanQ5M2tNYUhaRmU0YnNLaEVJTC1TZDl6MnlYT1ZLbjhvZ0V0RktEQXRENE54LWlMWngzNUNMS01tNk5VT2FGV3l6dWp4V0FQVUpjN0JCUk9Vd3JnTE9SX2c?oc=5)
+
+---
+
+### [AbbVie (NYSE:ABBV) Signs $150M Raynovent Obesity Deal](https://news.google.com/rss/articles/CBMingFBVV95cUxORUtkYmhTLTNwUWc4MW8tbjFOWXdodGMxVjFUREIweEljOE9YRW9sUTJvczdxY2VJVHNRRlNGdEVZOHA2cTkyNWNPYWtoZGE4SXlITU1mWS1HUDZrS2RNWDI5ejBqZF83bnpSN1htc21UMzNZeDJWRnFEU0d6OFc3WDdPN3M0bFU1WVlFMkoyRzhSNmh4a2VYbWlxeTczZw?oc=5)
+
+2026-12-21
+
+Source: [grafa.com](https://news.google.com/rss/articles/CBMingFBVV95cUxORUtkYmhTLTNwUWc4MW8tbjFOWXdodGMxVjFUREIweEljOE9YRW9sUTJvczdxY2VJVHNRRlNGdEVZOHA2cTkyNWNPYWtoZGE4SXlITU1mWS1HUDZrS2RNWDI5ejBqZF83bnpSN1htc21UMzNZeDJWRnFEU0d6OFc3WDdPN3M0bFU1WVlFMkoyRzhSNmh4a2VYbWlxeTczZw?oc=5)
 
 ---
 

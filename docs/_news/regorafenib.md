@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Regorafenib. 8 predicted indications."
 permalink: /news/regorafenib/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Regorafenib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about Regorafenib?">
-<strong>Regorafenib</strong> currently has <strong>6 news articles</strong>, with 8 predicted indications.
+<strong>Regorafenib</strong> currently has <strong>7 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -29,7 +29,7 @@ This page combines the AI-predicted indications for Regorafenib with the latest 
 <li><strong>Predicted indications (8)</strong>:<ul>
 <li class="indication-matched">liposarcoma<span class="indication-tag">📰 liposarcoma</span></li>
 <li>ovarian myxoid liposarcoma</li>
-<li>clear cell renal carcinoma</li>
+<li class="indication-matched">clear cell renal carcinoma<span class="indication-tag">📰 clear cell kidney cancer</span></li>
 <li>unclassified renal cell carcinoma</li>
 <li>renal cell carcinoma associated with Xp11.2 translocations/TFE3 gene fusions</li>
 <li>renal cell carcinoma associated with neuroblastoma</li>
@@ -40,7 +40,17 @@ This page combines the AI-predicted indications for Regorafenib with the latest 
 <p><a href="{{ '/drugs/regorafenib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (7)
+
+### [SHMT2 Expression Linked to Clear Cell Kidney Cancer Risk](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNV2hWN2YzMnJRWkEyYlc2RmRwcDd4Vm9fc3hqMFp1ZXYtenBELVJ6NXlpVHd2TXNYRWFiNlVzS0c0ckpRMDE1ajRMTXpGV05QTlVDcUpiRnV1NkRVS240dXlEM1Z4LWNHZlZMTlU3bWNNaU1YdHVpRTgyY0tGRUQ5czdyYjk2WUZ0?oc=5)
+
+2026-12-23 <span class="news-indication-tag">clear cell kidney cancer</span> <span class="news-indication-tag">kidney cancer</span>
+
+<span class="news-basis">Link: “clear cell kidney cancer” → predicted indication “clear cell renal carcinoma” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNV2hWN2YzMnJRWkEyYlc2RmRwcDd4Vm9fc3hqMFp1ZXYtenBELVJ6NXlpVHd2TXNYRWFiNlVzS0c0ckpRMDE1ajRMTXpGV05QTlVDcUpiRnV1NkRVS240dXlEM1Z4LWNHZlZMTlU3bWNNaU1YdHVpRTgyY0tGRUQ5czdyYjk2WUZ0?oc=5)
+
+---
 
 ### [Antoine Italiano: Important Advances and Unresolved Challenges in Liposarcoma Treatment](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBJN1R4azZ4QV9FU1c2aG5RZnZWeUdkN3lMS1VIVXZ4Y3ZPQVI5YzZxbG1lc3QtVWZzV0JOR3cwSkJscDFZVW5CWm5XV3lvMlFyYUk1RmItcS1kN2JUZXJTcVFkdnVJUQ?oc=5)
 

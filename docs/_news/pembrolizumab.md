@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Pembrolizumab. 9 predicted indications."
 permalink: /news/pembrolizumab/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Pembrolizumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about Pembrolizumab?">
-<strong>Pembrolizumab</strong> currently has <strong>40 news articles</strong>, with 9 predicted indications.
+<strong>Pembrolizumab</strong> currently has <strong>41 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Pembrolizumab with the lates
 <p><a href="{{ '/drugs/pembrolizumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (40)
+## Related News (41)
+
+### [Francesco Massari։ Exploring Adjuvant Pembrolizumab in Papillary Renal Cell Carcinoma](https://news.google.com/rss/articles/CBMid0FVX3lxTE1DdnJ6bUNPeF9YWVQyUVhqM2c4d09GVnlGeGlLOVozMXEtN3Fjd2VxLWVhbjF6Q2NQaGlPTXc2Z2NBSklqUkUzTWhSVVdjZ1ZQRkVMY3FZVmdKakVzY081VC14a0FjanJreUVlOW01QnUwWmhsNUtR?oc=5)
+
+2026-12-24 <span class="news-drug-tag">Pembrolizumab</span>
+
+<span class="news-basis">Link: “pembrolizumab” → the news mentions this drug</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMid0FVX3lxTE1DdnJ6bUNPeF9YWVQyUVhqM2c4d09GVnlGeGlLOVozMXEtN3Fjd2VxLWVhbjF6Q2NQaGlPTXc2Z2NBSklqUkUzTWhSVVdjZ1ZQRkVMY3FZVmdKakVzY081VC14a0FjanJreUVlOW01QnUwWmhsNUtR?oc=5)
+
+---
 
 ### [Navigating TROP2-Directed ADCs in EGFR-Mutated NSCLC and Metastatic TNBC](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWHdXbE5fSTFDSFpja0h2a3Ezcl9HTnR4a2xSM25US1g2YUx5YmxfT3lfUVdsa0tITTdhRTlKU1VmZ09vMHNHTWkybk1UVHZrbktRMDNHRndHeUJyTnhibVRLSVVjbTNrUUJvRE12T01qWnV1a2wwQXRZeF9QaXhhVXNkNVNOYVlocHVwandsTTdrcjJna0RHWUQyLUhYeTRIajh5RGhJdlgzSlU?oc=5)
 

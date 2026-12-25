@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Mesalazine. 6 predicted indications."
 permalink: /news/mesalazine/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-25
 ---
 
 # Mesalazine News
@@ -247,6 +247,16 @@ Source: [www.elsevier.com](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQ
 <span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipwFBVV95cUxQckd6aVhBNjF0OWJTZk1KRFNWUkFEUHdxVVQtaTk2SlhzUm9pdVQ1WDVrS1JDZ1NESm5EN3hCMnpIalloTk0zcEdsVjAyMzRZZEJ2Rjk0OG5KWEw5akN3Z05aeFN5RVo4NmdkSU5BR3hYWlpWdWx2bFpiaEpIbTVFVGRmQzVLVkxNeDZSbHRQeG5iQmJSUlZscTZTLWljTmIzM1dmdVNUOA?oc=5)
+
+---
+
+### [Dr. Reddy's Shares Fall Over 4% After USFDA Delays Approval For Arthritis Drug - NDTV Profit](https://news.google.com/rss/articles/CBMivAFBVV95cUxPZU1UWGZhRzZVMllTNHdtZnVlSEZTa3V4bmZ3UllEdnhQTl9WczJ3LWlLUUJER0J5ZTZIa3A4blBfNXZWTlhkOVhoNWpBcmE5WnRlN0FuUDBGenRRdUlBU2VNTkIwYU9PNDhmVHRXS19qTU5uUWlKUTd0QUs1amlwZlpPdm9oZ0JCRXRfZHFHbnVyYm1ORm44RzZFRzRERG02TGdyaVBPVDdLR3ZEYVQ5aGdSbVNzNjVYLXhSX9IBxAFBVV95cUxOeTRNdWFVVUZnQmptLU9oS0l1VFlwRG5waXJGaGozVkdFLV96anJfVllIWlkwb3NpTldrT2tuc05nY2d6T0ZoSW1ZRmZTNTkwRFE3NnZ1NURvc0Jxb1hPSEdUbDhMVHJHTHdXQmk0SzFJVTVKbGR0Y3l0RWEwZXNlcXQ1eUhiaXp3STBVTjdQN2c1YzV4cXh6RjUtYkNmc05oa3NvMmxnXzJSRVBZZGxpTDlhSkRjaEZjV1JCQjN2Rm1FeFVU?oc=5)
+
+2026-12-21 <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [NDTV Profit](https://news.google.com/rss/articles/CBMivAFBVV95cUxPZU1UWGZhRzZVMllTNHdtZnVlSEZTa3V4bmZ3UllEdnhQTl9WczJ3LWlLUUJER0J5ZTZIa3A4blBfNXZWTlhkOVhoNWpBcmE5WnRlN0FuUDBGenRRdUlBU2VNTkIwYU9PNDhmVHRXS19qTU5uUWlKUTd0QUs1amlwZlpPdm9oZ0JCRXRfZHFHbnVyYm1ORm44RzZFRzRERG02TGdyaVBPVDdLR3ZEYVQ5aGdSbVNzNjVYLXhSX9IBxAFBVV95cUxOeTRNdWFVVUZnQmptLU9oS0l1VFlwRG5waXJGaGozVkdFLV96anJfVllIWlkwb3NpTldrT2tuc05nY2d6T0ZoSW1ZRmZTNTkwRFE3NnZ1NURvc0Jxb1hPSEdUbDhMVHJHTHdXQmk0SzFJVTVKbGR0Y3l0RWEwZXNlcXQ1eUhiaXp3STBVTjdQN2c1YzV4cXh6RjUtYkNmc05oa3NvMmxnXzJSRVBZZGxpTDlhSkRjaEZjV1JCQjN2Rm1FeFVU?oc=5)
 
 ---
 
@@ -527,16 +537,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZ
 <span class="news-basis">Link: “arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
 
 Source: [GlobeNewswire](https://news.google.com/rss/articles/CBMiyAJBVV95cUxQSHR4WVI1bUEwQkNnQWtaVS1OZFFWSklCZmpfbXRua1F5Y2xzN0N3cjlZT3RIYW16MWgxWVJaMUp5VW1Fci10XzF5TUJ0SXhnU1gtNHE1aTlHQlh3QllVWmpzQUQ3OHIwYkNtSVdBZDEwWlE0SWNReGZwY3dXSkJqRFN3N1hTYWdacncycXlIa3RvWmhBanJVUmRFNkdNaXRSSDl0NFdHeDM0NXM1M0xnTVU3TWdycUhsUWZnemxZTW5aMzUxUFl0VnBQaXR2cDJ5NU00RHB4WUNtVWxJOHhUQU1JQ0FKa2hPQ3RuWmZFLXRnM2l4dWdCUkVUQjJIc2thWTlpLVhfN1dFWlVIU2VOQ01NV1FNLW1qaS1aVDVYSEEzcmJBRTVqSG5EUk1ab0V2RC1HSHRUQlNwNkxYc09vci1vLTdzU1RO?oc=5)
-
----
-
-### [As IBD Reaches 4.1 Million U.S. Adults, Allsup Shares Four Ways to Strengthen Crohn’s and Colitis SSDI Claims - Business Insider](https://news.google.com/rss/articles/CBMilgJBVV95cUxNVGlwcmxhR2pRdXI3aWxvWk9zbzcxM2RHTXkxdW9veVBjMXNtUzN3QlUxdFhfQ21VZlFTOVhxdHZ5QjBOZS0zOFJuQmpBSXR0a3hJXzRMbUg2bktDYW5IYUVKYXU0WndIRF91Ni1DY1p4aUpET1Bsd2lqaHRCY0JjUG5DVDNydF9EVDNScXQtNG5Pa3VKQ3dXT0RURkJPZGF2UDZ6dlhGOVR6bzU2TUJJaDU0eHlyTEQtUHhFOENXSWMySHVVY19TVWRMMTNTVUgtakFrNmh3MWFSaUlWSm9pdENaOU9MTlQzcUpsaHVCNDR1THhnN0tBdjVPdmVaRVhpNTVKcEtxT0Zaai1zcWdYLV9JRVBYdw?oc=5)
-
-2026-12-09 <span class="news-indication-tag">colitis</span>
-
-<span class="news-basis">Link: “colitis” → original (approved) indication</span>
-
-Source: [Business Insider](https://news.google.com/rss/articles/CBMilgJBVV95cUxNVGlwcmxhR2pRdXI3aWxvWk9zbzcxM2RHTXkxdW9veVBjMXNtUzN3QlUxdFhfQ21VZlFTOVhxdHZ5QjBOZS0zOFJuQmpBSXR0a3hJXzRMbUg2bktDYW5IYUVKYXU0WndIRF91Ni1DY1p4aUpET1Bsd2lqaHRCY0JjUG5DVDNydF9EVDNScXQtNG5Pa3VKQ3dXT0RURkJPZGF2UDZ6dlhGOVR6bzU2TUJJaDU0eHlyTEQtUHhFOENXSWMySHVVY19TVWRMMTNTVUgtakFrNmh3MWFSaUlWSm9pdENaOU9MTlQzcUpsaHVCNDR1THhnN0tBdjVPdmVaRVhpNTVKcEtxT0Zaai1zcWdYLV9JRVBYdw?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ustekinumab. 10 predicted indications."
 permalink: /news/ustekinumab/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-25
 ---
 
 # Ustekinumab News
@@ -221,6 +221,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxOa
 <span class="news-basis">Link: “dermatitis” → predicted indication “dermatitis” (L2)</span>
 
 Source: [EMJ](https://news.google.com/rss/articles/CBMisAFBVV95cUxOcEd0T1oyRWJpZFJCSWs5WGRLSnZFMVhQMFVhZVg0aThtTjVRQUlYaEZRMW5fQXRlTVNMYW1QYnFhbU1zNHRDbFRLc0x0elJZTnVpTmxVXy0tZ0xUTk1TckNoVjdHQWtQa21WbzBfaTVtUTNqWXpkQ3JSLU83N1lkb2VVYmw0c2NYOHhFalFSd1lpTUxkeGdaUTFyTEdwWmh0c05FZlozUUVkc3ZFOF94UA?oc=5)
+
+---
+
+### [Dr. Reddy's Shares Fall Over 4% After USFDA Delays Approval For Arthritis Drug - NDTV Profit](https://news.google.com/rss/articles/CBMivAFBVV95cUxPZU1UWGZhRzZVMllTNHdtZnVlSEZTa3V4bmZ3UllEdnhQTl9WczJ3LWlLUUJER0J5ZTZIa3A4blBfNXZWTlhkOVhoNWpBcmE5WnRlN0FuUDBGenRRdUlBU2VNTkIwYU9PNDhmVHRXS19qTU5uUWlKUTd0QUs1amlwZlpPdm9oZ0JCRXRfZHFHbnVyYm1ORm44RzZFRzRERG02TGdyaVBPVDdLR3ZEYVQ5aGdSbVNzNjVYLXhSX9IBxAFBVV95cUxOeTRNdWFVVUZnQmptLU9oS0l1VFlwRG5waXJGaGozVkdFLV96anJfVllIWlkwb3NpTldrT2tuc05nY2d6T0ZoSW1ZRmZTNTkwRFE3NnZ1NURvc0Jxb1hPSEdUbDhMVHJHTHdXQmk0SzFJVTVKbGR0Y3l0RWEwZXNlcXQ1eUhiaXp3STBVTjdQN2c1YzV4cXh6RjUtYkNmc05oa3NvMmxnXzJSRVBZZGxpTDlhSkRjaEZjV1JCQjN2Rm1FeFVU?oc=5)
+
+2026-12-21 <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → original (approved) indication</span>
+
+Source: [NDTV Profit](https://news.google.com/rss/articles/CBMivAFBVV95cUxPZU1UWGZhRzZVMllTNHdtZnVlSEZTa3V4bmZ3UllEdnhQTl9WczJ3LWlLUUJER0J5ZTZIa3A4blBfNXZWTlhkOVhoNWpBcmE5WnRlN0FuUDBGenRRdUlBU2VNTkIwYU9PNDhmVHRXS19qTU5uUWlKUTd0QUs1amlwZlpPdm9oZ0JCRXRfZHFHbnVyYm1ORm44RzZFRzRERG02TGdyaVBPVDdLR3ZEYVQ5aGdSbVNzNjVYLXhSX9IBxAFBVV95cUxOeTRNdWFVVUZnQmptLU9oS0l1VFlwRG5waXJGaGozVkdFLV96anJfVllIWlkwb3NpTldrT2tuc05nY2d6T0ZoSW1ZRmZTNTkwRFE3NnZ1NURvc0Jxb1hPSEdUbDhMVHJHTHdXQmk0SzFJVTVKbGR0Y3l0RWEwZXNlcXQ1eUhiaXp3STBVTjdQN2c1YzV4cXh6RjUtYkNmc05oa3NvMmxnXzJSRVBZZGxpTDlhSkRjaEZjV1JCQjN2Rm1FeFVU?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ Source: [Quiver Quantitative](https://news.google.com/rss/articles/CBMi_gFBVV95c
 <span class="news-basis">Link: “psoriasis” → original (approved) indication</span>
 
 Source: [kalkine.ca](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOZFBYTEZVY0pHUENVMkszTHhfREIzSWYtRDhzY0lFUURJdVROQk52dkIzU1lxQVRkNG1OX0RYVkd4aWY5TTEwVmJxczYyTEdjbG9sWS1rbkNXR0tkdWt1Y3ljRmJRQWpCZko5Ni1INDNzNm9XRlRNd3RVU1ZvQU1YVjExME1WaGg5WXdpUXkwMUwtUTBiWktpcHJQSHF1aTRxeEMxUTFDckpVcmdvcHg2X3JfNVJWcHdYWjhLbFFINUsxTDAwOU9DdVdzejVlcDVF?oc=5)
-
----
-
-### [Innovent, Rani Therapeutics Partner on Oral Psoriasis Biologic - Contract Pharma](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOElZZV9xN2RHT1otQ0xGMndsWDV5NG1vOUF0VE1lS2MxMDUtRFM3cFZEUERLeGR4UlJxVnI3eWhZc19yTnlsUFRjY2gwYmZ2TlFOb2VIRV9RdU1NMHcxaWtIUnFkd0RqenJ6dXo0WE1mTUZrOWpkb0N1TWlkVVNiWU1iQzBsS1ltbF9falNSRGRtcXR3NzNRdG9wX3E5dDFLUnF2dFJEMnM5OGM?oc=5)
-
-2026-12-11 <span class="news-indication-tag">psoriasis</span>
-
-<span class="news-basis">Link: “psoriasis” → original (approved) indication</span>
-
-Source: [Contract Pharma](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOElZZV9xN2RHT1otQ0xGMndsWDV5NG1vOUF0VE1lS2MxMDUtRFM3cFZEUERLeGR4UlJxVnI3eWhZc19yTnlsUFRjY2gwYmZ2TlFOb2VIRV9RdU1NMHcxaWtIUnFkd0RqenJ6dXo0WE1mTUZrOWpkb0N1TWlkVVNiWU1iQzBsS1ltbF9falNSRGRtcXR3NzNRdG9wX3E5dDFLUnF2dFJEMnM5OGM?oc=5)
 
 ---
 

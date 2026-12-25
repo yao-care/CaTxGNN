@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cabozantinib. 5 predicted indications."
 permalink: /news/cabozantinib/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Cabozantinib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about Cabozantinib?">
-<strong>Cabozantinib</strong> currently has <strong>8 news articles</strong>, with 5 predicted indications.
+<strong>Cabozantinib</strong> currently has <strong>9 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ This page combines the AI-predicted indications for Cabozantinib with the latest
 <p><a href="{{ '/drugs/cabozantinib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (8)
+## Related News (9)
 
 ### [Antoine Italiano: Important Advances and Unresolved Challenges in Liposarcoma Treatment](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBJN1R4azZ4QV9FU1c2aG5RZnZWeUdkN3lMS1VIVXZ4Y3ZPQVI5YzZxbG1lc3QtVWZzV0JOR3cwSkJscDFZVW5CWm5XV3lvMlFyYUk1RmItcS1kN2JUZXJTcVFkdnVJUQ?oc=5)
 
@@ -46,6 +46,16 @@ This page combines the AI-predicted indications for Cabozantinib with the latest
 <span class="news-basis">Link: “liposarcoma” → predicted indication “liposarcoma” (L5)</span>
 
 Source: [Oncodaily](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBJN1R4azZ4QV9FU1c2aG5RZnZWeUdkN3lMS1VIVXZ4Y3ZPQVI5YzZxbG1lc3QtVWZzV0JOR3cwSkJscDFZVW5CWm5XV3lvMlFyYUk1RmItcS1kN2JUZXJTcVFkdnVJUQ?oc=5)
+
+---
+
+### [Lotus Pharmaceutical Secures First U.S. 505(b)(2) Drug Approval; Cabozantinib Targets $2 Billion Annual Market - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE1XNUpJVmF1Q2xxQ0RWMUE3c2ZsVkV3ZnM3bGtDNFRSNF84LS1lVXZxWUVoVXRpYlJieDlZWUJDaS1vaFZQRVNPYVhVSjdGS1FJdWg2eWtCYnBsSTY1THNldlczOTZwNUxDbzRHNGNyTUNlQzhiMGc?oc=5)
+
+2026-12-23 <span class="news-drug-tag">Cabozantinib</span>
+
+<span class="news-basis">Link: “cabozantinib” → the news mentions this drug</span>
+
+Source: [BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE1XNUpJVmF1Q2xxQ0RWMUE3c2ZsVkV3ZnM3bGtDNFRSNF84LS1lVXZxWUVoVXRpYlJieDlZWUJDaS1vaFZQRVNPYVhVSjdGS1FJdWg2eWtCYnBsSTY1THNldlczOTZwNUxDbzRHNGNyTUNlQzhiMGc?oc=5)
 
 ---
 
