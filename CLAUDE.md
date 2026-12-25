@@ -682,3 +682,46 @@ python3 scripts/check_seo_docs.py              # 必須 exit 0
 - 量測（2026-12-02 本機：搜尋跑一輪 60 詞＋既有來源）：新聞 154 則、對到 56 則；新聞頁 藥物 128、適應症 16；關鍵字 1201 個（有預測藥物 1174、有原適應症藥物 129；太寬的詞 6 個）。新聞頁由每小時排程產生，本機產生的頁沒有提交。gate exit 0。
 - 異常追蹤（2026-12-03 用戶決定「每個 repo 固定一個 issue」）：news-monitor.yml 最後一步 `scripts/news_health.py`（`if: always()`，不論前面成敗都跑）。異常＝本次有步驟失敗，或某個新聞來源（data/news/*.json 裡有 fetched_at 與筆數的檔，例如 google_rss、google_search、本站 *_news）連續 3 次排程收 0 則或沒更新（google_search 全部查詢失敗也算 0 則；單次 0 則可能剛好沒新聞，不算）。異常時重開本 repo 唯一的 `news-health` issue（標題「新聞排程異常追蹤（自動）」）並留言，同樣的異常不重複留言；恢復時留言並關閉。issue 不另開，歷次重開與留言就是反覆發生的紀錄；各來源連續次數存在 issue 內文的隱藏註解，不寫進 repo。google_search.py 連線失敗或回錯誤頁（feedparser 不丟例外）改算查詢失敗。
 - 來源修正（2026-12-03，用戶要求檢查 CH、FR 的 google_rss 0 則與 Tw 的慈濟嘉義來源）：`scripts/process_news.py`（30 站同一份）以前只讀來源檔的 `news` 欄，存在 `articles`／`items`（Ca／Hk／Sg 是 `{"articles": {"all": [...]}}`）的來源（多站的 google_rss.json、Ca／Hk／Sg／Eu／Th 的在地新聞）一直沒被讀到；改由 `source_items()` 轉成統一格式（日期解析不了用來源檔 fetched_at），已是統一格式的不動。`scripts/news_health.py` 來源檔從 repo 移除後不再追蹤。
+
+## 在地仿單（Health Canada 產品專論第 1 節）區塊（2026-12-25）
+
+用戶 2026-12-25 決定：藥物頁差異化改做**在地資料**。本站原有的作用機轉區塊（2026-11-19）取自**美國仿單**，
+英文 10 站之間逐字相同、反而加重跨站重複；產品專論第 1 節「INDICATIONS（AND CLINICAL USE）」是加拿大自己
+核准的適應症原文，頁面上原本沒有任何地方講（快速總覽的原適應症格寫「Not recorded in the local data」，
+DPD 只有 DIN、品名與狀態）。**英文版與法文版兩份都收**：Health Canada 的產品專論英、法各自發布，法文原文是
+30 站其他站完全沒有的在地素材。兩邊都照原文引用、不翻譯，頁面上各自寫明是哪一份、哪個語言、哪個網址。
+
+| 層 | 檔案 | 內容 |
+|----|------|------|
+| 共用 | 母 repo `.claude/local_smpc_lib.py`＋`.claude/local_smpc_hcpm.py` → `tools/txgnn/.claude/`（sync_site_tools.py 同步） | 索引與文件抓取、切段、節錄、區塊產生、紀錄寫入、gate、CLI |
+| 薄殼 | `scripts/build_local_smpc_reviews.py` | 英、法各一份 CFG（語言、段落標題字樣、鍵、頁面文字）；跑一次兩種語言依序各做一輪 |
+
+- 來源與兩跳：DPD API `drugproduct`（DIN → drug_code、品名、持證商、class、活性成分數）→ DPD 產品頁
+  `dpd-bdpp/info?code=<drug_code>&lang=eng|fra`（才有產品專論 PDF 的網址與日期）→ `pdf.hres.ca` 的 PDF（有文字層）。
+  抓取間隔由環境變數 `SMPC_SLEEP` 控（預設 1.5 秒；同一容器常有好幾條線在抓外部來源）。
+- 鍵：`snapshots/ca_licenses.json.gz` 的 own（DIN）→ DPD API 的 drug_identification_number **完全比對**，
+  對不到就列待查、**不做名稱比對**。只用 class=Human、單一活性成分的 DIN（複方的第 1 節講的是複方的適應症）。
+  法文版盡量跟英文版引用同一個 DIN 的產品（CFG_FR 的 `prefer_prefix`），那個 DIN 沒有法文專論時才往下試。
+- 節錄照原文 1～4 句、不改寫、不跳句；紀錄走既有的 `action: section`（id `ca-lsmpc-*`＝英、`ca-lsmpcfr-*`＝法），
+  由 `scripts/apply_drug_reviews.py` 套用；切段結果（整段原文＋來源 PDF 的 sha256）存 `config/local_smpc_sections.json`。
+  查不到的進 `docs/_data/drug_reviews_uncertain.json`（source＝`local smpc`／`local smpc (fr)`，searched 逐筆寫明試過哪個 DIN、
+  哪個網址、回什麼）。
+- gate（`scripts/check_seo_docs.py` 第 24 項，英、法各四條）：DIN 不在本藥快照、區塊不等於依紀錄來源重算的結果、
+  公開頁沒有區塊也沒列待查、同頁兩個同名標題——都擋；`--verify` 會重新下載原始 PDF、重切一次段。
+- 2026-12-25 結果：公開頁 993 ＝ 英文 **新區塊 829** ＋ 列待查 164；法文 **新區塊 802** ＋ 列待查 191。
+  鍵命中率：993 頁裡 870 頁（87.6%）在 DPD 查得到 Human 單一成分的 DIN。
+- 複查時修掉的三件事（都在母 repo 改共用程式，再同步）：
+  1. 第 1 節標題還有「INDICATIONS AND CLINICAL USES」「INDICATIONS AND USAGE」與法文的「ET USAGES／UTILISATIONS
+     CLINIQUES」「ET EMPLOI CLINIQUE」等寫法（英 3 頁、法 6 頁被誤列待查）。原條件原樣保留、只多加這幾種結尾，
+     行尾仍不准有別的字（目錄那種「…....... 4」不算標題）；400 份已切段文件比對，原規則抓到的位置只有 1 份改變。
+  2. 法文 DPD 產品頁的日期寫成「<strong >Date&nbsp;:</strong>」，adapter 讀不到，796 筆法文紀錄的出處句都寫
+     「product monograph date —」；adapter 已修，全部補上日期。
+  3. riluzole 的英文專論文字層有一個 U+0083 控制碼，進了 `docs/_data/drug_reviews.json` 之後 Jekyll 的 Psych 報
+     「control characters are not allowed」、**整個 Pages 部署失敗**；共用程式的 `normalize_section()` 已改成切段時去掉
+     C0／C1 控制碼。之後有同類問題，先用 python 掃 `docs/_data/*.json` 與 `docs/_drugs/*.md` 的 Cc 類字元。
+- 驗證：`--verify` 對原始 PDF 重新切段 英 829／法 802 筆不符 0（另清 15 份快取真的重新下載，也是 0）；另寫一支規則不同的
+  獨立偵測全量掃英、法兩輪（引文逐字在 PDF 原文、取自第 1 節區間、DIN 屬本頁快照與頁面程式許可證表、區塊在頁面上、有日期）
+  六項都 0；待查頁逐頁複查「其實有可用第 1 節」英 0、法 1（disopyramide，逐字讀過是誤中：那份法文專論的內文沒有章節標題，
+  只有目錄行與交互參照）；`scripts/check_seo_docs.py` exit 0；`bash .claude/full_check.sh CaTxGNN` checker 0、skipped 0、row-status 0。
+- 資料更新後要跑：`SMPC_SLEEP=1.5 python3 scripts/build_local_smpc_reviews.py --cache <目錄>`（英、法各一輪，只補還沒有區塊、
+  也還沒列待查的頁）→ `python3 scripts/apply_drug_reviews.py` → `python3 scripts/check_seo_docs.py`。
