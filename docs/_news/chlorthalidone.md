@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Chlorthalidone. 9 predicted indications."
 permalink: /news/chlorthalidone/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Chlorthalidone News
@@ -160,6 +160,26 @@ Source: [Healthshots](https://news.google.com/rss/articles/CBMikwFBVV95cUxPYllNV
 <span class="news-basis">Link: “heart failure” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWHZmUHBwZVRUTlNDcHRvWmltM1YwOWFzSnprVGVqVkN2RWdiREp4ZGNrU3NlM1R0NGJxQ0xjMUdxODR2U2tqejdsMlZLcXM2UnNjSUwyR1U4ajFWR2xQSTM2THY1Mlc2ckt6czlxbVhnZlh2V2VxVEI1c3VKS2k5M0hsdkxvLTdYazhLa1pmRFVjLUhoNXl1YUdIMEVOUXNTN0lQenBRdG0?oc=5)
+
+---
+
+### [Improvement in Gas Exchange in Mild Pulmonary Hypertension Associated With Chronic Obstructive Pulmonary Disease Following Transition From Macitentan to Tadalafil: A Case Report](https://news.google.com/rss/articles/CBMiuwJBVV95cUxOWEsxbjgxbS1VN1VhTm9RalBCdHRXaTBwVnV5ZDdpQlF1NElFVGdJal9jdVJ5NERUNHNKT3RBejNQZFY1RUtMcjZ4QzdNU21Ed2ljMi16NjlNZnNXcDc4R3VhRmtfVXpBSGR5Q3pwcWhoZHJOLU4tNXNMeUt5UW5UUzZ0SzRWVy1ZZE9tZzlFdmQ5cWc4R1lDWlVHc0hsMTF6YXotSGZEMjVyNEo3TnVfTVRpZmJQNEpBWWtyV2VFTmcxbkNXek9aSGl5LTF2WmF3NUFGeVU2TDQ1VnJ2WnFCcmtJcEZ6RlpXNDhPZTdXcWJ3dm90ZkFNcVRUVWwwNkZ5OXUxSHl5SC1MbXZNRmNvS3poZzlkOVpEVG9LMGFpR1NFRGVnbThubV9Gd0wxQWdwbnF0ZVoyVW5YRUE?oc=5)
+
+2026-12-22 <span class="news-drug-tag">Tadalafil</span> <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">chronic obstructive pulmonary disease</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMiuwJBVV95cUxOWEsxbjgxbS1VN1VhTm9RalBCdHRXaTBwVnV5ZDdpQlF1NElFVGdJal9jdVJ5NERUNHNKT3RBejNQZFY1RUtMcjZ4QzdNU21Ed2ljMi16NjlNZnNXcDc4R3VhRmtfVXpBSGR5Q3pwcWhoZHJOLU4tNXNMeUt5UW5UUzZ0SzRWVy1ZZE9tZzlFdmQ5cWc4R1lDWlVHc0hsMTF6YXotSGZEMjVyNEo3TnVfTVRpZmJQNEpBWWtyV2VFTmcxbkNXek9aSGl5LTF2WmF3NUFGeVU2TDQ1VnJ2WnFCcmtJcEZ6RlpXNDhPZTdXcWJ3dm90ZkFNcVRUVWwwNkZ5OXUxSHl5SC1MbXZNRmNvS3poZzlkOVpEVG9LMGFpR1NFRGVnbThubV9Gd0wxQWdwbnF0ZVoyVW5YRUE?oc=5)
+
+---
+
+### [Inhaled treatment approved for pulmonary hypertension in lung disease - The Pharmacist](https://news.google.com/rss/articles/CBMisAFBVV95cUxQZDZ2dGo4UDNYMDZfdmlIcFF0Qy13ZmJxQnM1cnIyczktZ29aRW05SlMzdFFnbTVxU2w5SzQ5dFhIaFpCSWJYMy1rNnlnYXBOZ2NSUnloU1MxVEtJSGVOdDNKRXAzUkJyd1hNbjZzVkZ5MHZLNDJ0ZXdsRWVhS04zbG1MVl9JZzhVYnA2VDJTVUZuaFlaaFprNFdVZEFzeW80VXFTWEZBcUwtNnZpVHc0eQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [The Pharmacist](https://news.google.com/rss/articles/CBMisAFBVV95cUxQZDZ2dGo4UDNYMDZfdmlIcFF0Qy13ZmJxQnM1cnIyczktZ29aRW05SlMzdFFnbTVxU2w5SzQ5dFhIaFpCSWJYMy1rNnlnYXBOZ2NSUnloU1MxVEtJSGVOdDNKRXAzUkJyd1hNbjZzVkZ5MHZLNDJ0ZXdsRWVhS04zbG1MVl9JZzhVYnA2VDJTVUZuaFlaaFprNFdVZEFzeW80VXFTWEZBcUwtNnZpVHc0eQ?oc=5)
 
 ---
 
@@ -520,26 +540,6 @@ Source: [News-Medical](https://news.google.com/rss/articles/CBMixgFBVV95cUxNN2pi
 <span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
 
 Source: [SSBCrack](https://news.google.com/rss/articles/CBMipAFBVV95cUxPcXhfMkRPbTNzNUtwVER0Y1c0OVVtb0tZcERNeW1DRjhqdXE2NXNuZE5YeE9penR2WlBTbllISndxZDlpQXROejZVNVhMNXJoWkY2VFI1MDNXOUN0Uk9WRHhzTmgzNF92NGZuaGhycUU5RnRIdTlycE1RNURaYWdaaWdJbGlBdW5LRHdNclJESDRPOVlFTDRoRGwyei0yQmRRQ3pTZA?oc=5)
-
----
-
-### [Chronic hypertension and leptomeningeal collateral circulation in acute ischemic stroke](https://news.google.com/rss/articles/CBMiX0FVX3lxTE01amF3ck9SRklsWEEyR3BmSUYtdTRuWGgtOHpVaEVoUXpWRlNqYk02RENoeUhpcTR5WUtmSVk4ak1qOXhPdlNPVGJuNEwtZ2RUdUJvMkFoend0VldwaWtj?oc=5)
-
-2026-12-08 <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE01amF3ck9SRklsWEEyR3BmSUYtdTRuWGgtOHpVaEVoUXpWRlNqYk02RENoeUhpcTR5WUtmSVk4ak1qOXhPdlNPVGJuNEwtZ2RUdUJvMkFoend0VldwaWtj?oc=5)
-
----
-
-### [A double-edged defect: Ventricular septal defect as a cause of severe pulmonary hypertension and a gate for left ventricular ablation | Skrzyńska-Kowalczyk | Polish Heart Journal (Kardiologia Polska) - Via Medica Journals](https://news.google.com/rss/articles/CBMiekFVX3lxTE43b1ZibHVfRlIxSjl2UnBocnJOLWVBd21NS0xfYU96d2dvVk16aDdBb3pUTGQ2OXdlZk1uemdiWnd2NVJVN2w5NjVKaFNVSFliY1ZUSS1FenJraVVNNU5EOVBScHVXMGMxbExGMWtUNXVTMDB3bTM4OWlB?oc=5)
-
-2026-12-08 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Via Medica Journals](https://news.google.com/rss/articles/CBMiekFVX3lxTE43b1ZibHVfRlIxSjl2UnBocnJOLWVBd21NS0xfYU96d2dvVk16aDdBb3pUTGQ2OXdlZk1uemdiWnd2NVJVN2w5NjVKaFNVSFliY1ZUSS1FenJraVVNNU5EOVBScHVXMGMxbExGMWtUNXVTMDB3bTM4OWlB?oc=5)
 
 ---
 

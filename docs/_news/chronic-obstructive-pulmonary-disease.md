@@ -3,9 +3,9 @@ layout: default
 title: "COPD (chronic obstructive pulmonary disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about COPD (chronic obstructive pulmonary disease). 14 articles, 1 related drugs."
+description: "Health news about COPD (chronic obstructive pulmonary disease). 15 articles, 1 related drugs."
 permalink: /news/chronic-obstructive-pulmonary-disease/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-26
 ---
 
 # COPD (chronic obstructive pulmonary disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about COPD (chronic obstructive pulmonary disease)?">
-<strong>COPD (chronic obstructive pulmonary disease)</strong> currently has <strong>14 news articles</strong> and 1 related drugs.
+<strong>COPD (chronic obstructive pulmonary disease)</strong> currently has <strong>15 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “COPD” and lists the 
 </ul>
 </div>
 
-## Related News (14)
+## Related News (15)
 
 ### [Integrated Clinic Finds Hidden Heart Disease in Selected COPD Patients](https://news.google.com/rss/articles/CBMimwFBVV95cUxQdXpGa1ltaTR5TWpMSjRWa3QxbmtTOFNNQUVMSGhIT2MxYmZEZ3hPRERwbHYtT2pjVkVXNXJJUTJJSF84czRaMkRTWHhzQ1ZxamFFbFdQdHpuVlBLZ2dMeG5mQWE5S3FPZlAxSnZJYjN2Um9yZTk0S3lxdk4zZENKTDRFc3JMU0dGYS1rY2ZuTDVid29sMjJGSEFBZw?oc=5)
 
@@ -45,6 +45,14 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxQd
 2026-12-22
 
 Source: [EMJ](https://news.google.com/rss/articles/CBMipgFBVV95cUxNREQ2ckh3c042Q1dKSGkxckdrYTlSamNUZ2VRRUtORU1Bem1hbFY1NlhJdVBzaTlFN0QtaFl5Q3IwZF85alRidFdIclVTR1dya2NJQndONm5uLXhiQlJCTVlCNWNoX1V0QW96Qmw4RktIenJvVHBSYXZObUpwQ2c5OWxtMDAtdlBobUQyOVhndnNscGt2eHd0SUs4emRHQU50OVQtd1RR?oc=5)
+
+---
+
+### [Improvement in Gas Exchange in Mild Pulmonary Hypertension Associated With Chronic Obstructive Pulmonary Disease Following Transition From Macitentan to Tadalafil: A Case Report](https://news.google.com/rss/articles/CBMiuwJBVV95cUxOWEsxbjgxbS1VN1VhTm9RalBCdHRXaTBwVnV5ZDdpQlF1NElFVGdJal9jdVJ5NERUNHNKT3RBejNQZFY1RUtMcjZ4QzdNU21Ed2ljMi16NjlNZnNXcDc4R3VhRmtfVXpBSGR5Q3pwcWhoZHJOLU4tNXNMeUt5UW5UUzZ0SzRWVy1ZZE9tZzlFdmQ5cWc4R1lDWlVHc0hsMTF6YXotSGZEMjVyNEo3TnVfTVRpZmJQNEpBWWtyV2VFTmcxbkNXek9aSGl5LTF2WmF3NUFGeVU2TDQ1VnJ2WnFCcmtJcEZ6RlpXNDhPZTdXcWJ3dm90ZkFNcVRUVWwwNkZ5OXUxSHl5SC1MbXZNRmNvS3poZzlkOVpEVG9LMGFpR1NFRGVnbThubV9Gd0wxQWdwbnF0ZVoyVW5YRUE?oc=5)
+
+2026-12-22
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMiuwJBVV95cUxOWEsxbjgxbS1VN1VhTm9RalBCdHRXaTBwVnV5ZDdpQlF1NElFVGdJal9jdVJ5NERUNHNKT3RBejNQZFY1RUtMcjZ4QzdNU21Ed2ljMi16NjlNZnNXcDc4R3VhRmtfVXpBSGR5Q3pwcWhoZHJOLU4tNXNMeUt5UW5UUzZ0SzRWVy1ZZE9tZzlFdmQ5cWc4R1lDWlVHc0hsMTF6YXotSGZEMjVyNEo3TnVfTVRpZmJQNEpBWWtyV2VFTmcxbkNXek9aSGl5LTF2WmF3NUFGeVU2TDQ1VnJ2WnFCcmtJcEZ6RlpXNDhPZTdXcWJ3dm90ZkFNcVRUVWwwNkZ5OXUxSHl5SC1MbXZNRmNvS3poZzlkOVpEVG9LMGFpR1NFRGVnbThubV9Gd0wxQWdwbnF0ZVoyVW5YRUE?oc=5)
 
 ---
 

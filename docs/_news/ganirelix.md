@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ganirelix. 10 predicted indications."
 permalink: /news/ganirelix/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-26
 ---
 
 # Ganirelix News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about Ganirelix?">
-<strong>Ganirelix</strong> currently has <strong>1 news articles</strong>, with 10 predicted indications.
+<strong>Ganirelix</strong> currently has <strong>2 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Ganirelix with the latest he
 <li>syndrome with a Dandy-Walker malformation as major feature</li>
 <li>isolated genetic hair shaft abnormality</li>
 <li>familial male-limited precocious puberty</li>
-<li>persistent fetal circulation syndrome</li>
+<li class="indication-matched">persistent fetal circulation syndrome<span class="indication-tag">📰 PPHN</span></li>
 <li>aromatase excess syndrome</li>
 <li>centra precocious puberty 1</li>
 <li>familial isolated trichomegaly</li>
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Ganirelix with the latest he
 <p><a href="{{ '/drugs/ganirelix/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [MPR Reviews Limited Amendment to the 1945 Constitution for PPHN, Other Issues Yet to be Discussed](https://news.google.com/rss/articles/CBMixwFBVV95cUxOYmZDRXZpMWE4UmFYemZNTEF0RDUxUHpxZV9sLTJuTlBZeXZoWDlaclFYOVh1WDlSX2lfWjNXQS02enB4V0dQT1NXX2hCRWE0QVFQanBkRlpPeXc1RlBhVmF2STk4dVRUcG1vUnRWaU9QSTAyeHBOQ05xVUkwZ2wxU3dqNXk1Yl9Tb3c3dDJzSVRQaDNBdW9ZRUh6Q3h1am11eElia0JsMzJFbXZIRGxqd0FGYXloRzRPMHRhS1YxaV9ES0Zjam9N?oc=5)
+
+2026-12-22 <span class="news-indication-tag">PPHN</span>
+
+<span class="news-basis">Link: “PPHN” → predicted indication “persistent fetal circulation syndrome” (L5)</span>
+
+Source: [Kompas.com](https://news.google.com/rss/articles/CBMixwFBVV95cUxOYmZDRXZpMWE4UmFYemZNTEF0RDUxUHpxZV9sLTJuTlBZeXZoWDlaclFYOVh1WDlSX2lfWjNXQS02enB4V0dQT1NXX2hCRWE0QVFQanBkRlpPeXc1RlBhVmF2STk4dVRUcG1vUnRWaU9QSTAyeHBOQ05xVUkwZ2wxU3dqNXk1Yl9Tb3c3dDJzSVRQaDNBdW9ZRUh6Q3h1am11eElia0JsMzJFbXZIRGxqd0FGYXloRzRPMHRhS1YxaV9ES0Zjam9N?oc=5)
+
+---
 
 ### ['World's hairiest man' shares heartbreaking story of living with 'werewolf syndrome' - The Mirror](https://news.google.com/rss/articles/CBMijgFBVV95cUxPelJrYjJJNUg4dXl2M0xySnVPYUlVZXJMcjhYVkZKZy00RklFYS1YNWdlVzNyc3hEemZtZXNNTXdNbEM2VjAydU1CYnRVaG1OdUZPeldmbUp0OXVwS0VSamZibTlSdVN6dEZveGhaeUxDMG9odkNqOTBsaFRFdDEzUWN3RlBmNkk2dzZxdE530gGTAUFVX3lxTE1GamZ0RnlhbXE4NTY4elp0aDRUSi1qWk1Ja2J1WWZpZmVGUmo3eEdDWllTWHRmWkxPYzdRaEpMY0RZS2tjRlZEa01hZGU2QjkyTWRubmdrVzRHSGpIM002X3ZZYzYweHNzTm4zZ1hHa2pOMm13MzNlbUg0dG1ydVZWNlRNSmY4SXA4R2xXLVNGbnlDQQ?oc=5)
 

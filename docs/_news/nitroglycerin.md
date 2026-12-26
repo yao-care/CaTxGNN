@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Nitroglycerin. 4 predicted indications."
 permalink: /news/nitroglycerin/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-26
 ---
 
 # Nitroglycerin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about Nitroglycerin?">
-<strong>Nitroglycerin</strong> currently has <strong>6 news articles</strong>, with 4 predicted indications.
+<strong>Nitroglycerin</strong> currently has <strong>8 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,27 @@ This page combines the AI-predicted indications for Nitroglycerin with the lates
 <p><a href="{{ '/drugs/nitroglycerin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (8)
+
+### [Improvement in Gas Exchange in Mild Pulmonary Hypertension Associated With Chronic Obstructive Pulmonary Disease Following Transition From Macitentan to Tadalafil: A Case Report](https://news.google.com/rss/articles/CBMiuwJBVV95cUxOWEsxbjgxbS1VN1VhTm9RalBCdHRXaTBwVnV5ZDdpQlF1NElFVGdJal9jdVJ5NERUNHNKT3RBejNQZFY1RUtMcjZ4QzdNU21Ed2ljMi16NjlNZnNXcDc4R3VhRmtfVXpBSGR5Q3pwcWhoZHJOLU4tNXNMeUt5UW5UUzZ0SzRWVy1ZZE9tZzlFdmQ5cWc4R1lDWlVHc0hsMTF6YXotSGZEMjVyNEo3TnVfTVRpZmJQNEpBWWtyV2VFTmcxbkNXek9aSGl5LTF2WmF3NUFGeVU2TDQ1VnJ2WnFCcmtJcEZ6RlpXNDhPZTdXcWJ3dm90ZkFNcVRUVWwwNkZ5OXUxSHl5SC1MbXZNRmNvS3poZzlkOVpEVG9LMGFpR1NFRGVnbThubV9Gd0wxQWdwbnF0ZVoyVW5YRUE?oc=5)
+
+2026-12-22 <span class="news-drug-tag">Tadalafil</span> <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">chronic obstructive pulmonary disease</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “pulmonary hypertension” → predicted indication “pulmonary hypertension” (L3)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMiuwJBVV95cUxOWEsxbjgxbS1VN1VhTm9RalBCdHRXaTBwVnV5ZDdpQlF1NElFVGdJal9jdVJ5NERUNHNKT3RBejNQZFY1RUtMcjZ4QzdNU21Ed2ljMi16NjlNZnNXcDc4R3VhRmtfVXpBSGR5Q3pwcWhoZHJOLU4tNXNMeUt5UW5UUzZ0SzRWVy1ZZE9tZzlFdmQ5cWc4R1lDWlVHc0hsMTF6YXotSGZEMjVyNEo3TnVfTVRpZmJQNEpBWWtyV2VFTmcxbkNXek9aSGl5LTF2WmF3NUFGeVU2TDQ1VnJ2WnFCcmtJcEZ6RlpXNDhPZTdXcWJ3dm90ZkFNcVRUVWwwNkZ5OXUxSHl5SC1MbXZNRmNvS3poZzlkOVpEVG9LMGFpR1NFRGVnbThubV9Gd0wxQWdwbnF0ZVoyVW5YRUE?oc=5)
+
+---
+
+### [Inhaled treatment approved for pulmonary hypertension in lung disease - The Pharmacist](https://news.google.com/rss/articles/CBMisAFBVV95cUxQZDZ2dGo4UDNYMDZfdmlIcFF0Qy13ZmJxQnM1cnIyczktZ29aRW05SlMzdFFnbTVxU2w5SzQ5dFhIaFpCSWJYMy1rNnlnYXBOZ2NSUnloU1MxVEtJSGVOdDNKRXAzUkJyd1hNbjZzVkZ5MHZLNDJ0ZXdsRWVhS04zbG1MVl9JZzhVYnA2VDJTVUZuaFlaaFprNFdVZEFzeW80VXFTWEZBcUwtNnZpVHc0eQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “pulmonary hypertension” → predicted indication “pulmonary hypertension” (L3)</span>
+
+Source: [The Pharmacist](https://news.google.com/rss/articles/CBMisAFBVV95cUxQZDZ2dGo4UDNYMDZfdmlIcFF0Qy13ZmJxQnM1cnIyczktZ29aRW05SlMzdFFnbTVxU2w5SzQ5dFhIaFpCSWJYMy1rNnlnYXBOZ2NSUnloU1MxVEtJSGVOdDNKRXAzUkJyd1hNbjZzVkZ5MHZLNDJ0ZXdsRWVhS04zbG1MVl9JZzhVYnA2VDJTVUZuaFlaaFprNFdVZEFzeW80VXFTWEZBcUwtNnZpVHc0eQ?oc=5)
+
+---
 
 ### [A double-edged defect: Ventricular septal defect as a cause of severe pulmonary hypertension and a gate for left ventricular ablation | Skrzyńska-Kowalczyk | Polish Heart Journal (Kardiologia Polska) - Via Medica Journals](https://news.google.com/rss/articles/CBMiekFVX3lxTE43b1ZibHVfRlIxSjl2UnBocnJOLWVBd21NS0xfYU96d2dvVk16aDdBb3pUTGQ2OXdlZk1uemdiWnd2NVJVN2w5NjVKaFNVSFliY1ZUSS1FenJraVVNNU5EOVBScHVXMGMxbExGMWtUNXVTMDB3bTM4OWlB?oc=5)
 

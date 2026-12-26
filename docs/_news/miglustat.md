@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Miglustat. 10 predicted indications."
 permalink: /news/miglustat/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Miglustat News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="What news is there about Miglustat?">
-<strong>Miglustat</strong> currently has <strong>7 news articles</strong>, with 10 predicted indications.
+<strong>Miglustat</strong> currently has <strong>8 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,13 +36,13 @@ This page combines the AI-predicted indications for Miglustat with the latest he
 <li>Tay-Sachs disease</li>
 <li>benign neoplasm of adrenal gland</li>
 <li>recessive X-linked ichthyosis</li>
-<li>fatty acid hydroxylase-associated neurodegeneration</li>
+<li class="indication-matched">fatty acid hydroxylase-associated neurodegeneration<span class="indication-tag">📰 FAHN</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/miglustat/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (7)
+## Related News (8)
 
 ### [CESD La Djiri](https://news.google.com/rss/articles/CBMidEFVX3lxTE5wUmd3bGFyMzNFcG1pckJFbGI0VURsYWhuUUl1TDQ0QXlDOU9WUjBmZXRZX3pvSmVKU3VrN2d0WTlsZ3VJYUV6eVVldllDQ0oydjk4WEtPa0drQ2NwNFlvbl9GclZsTnJzMWNQV0tya3VqOEZB?oc=5)
 
@@ -61,6 +61,16 @@ Source: [Transfermarkt](https://news.google.com/rss/articles/CBMidEFVX3lxTE5wUmd
 <span class="news-basis">Link: “CESD” → predicted indication “cholesteryl ester storage disease” (L5)</span>
 
 Source: [The Albertan](https://news.google.com/rss/articles/CBMixAFBVV95cUxNaFh2NTNuQy1NcGg3cWg4TGdYTXdDTGstUUlCS0h4LUkySDZ2MkxYRGxtUUs5eGtYeHViUndSNHlOeFRIU3MyTWxha0tTVXM0aWdiMXpoZVhmaXFpSGctN1laVlo0SkJRb0VySnlEdHVWRFh1Wm4tODFKTkxpOWpNcW85TkgxZ2hTZmZVZVEtUmVRRV9reG8ycWpndjM4MC1iU3JEQm4zNlU3bmpmaEd2eDlrY1d5cUlfa3ZCWWU1Rlp3VjQ4?oc=5)
+
+---
+
+### [130 lbs 3rd Place Match - Sophia Garcia, Orange Lutheran vs Sierra Fahn, Santana](https://news.google.com/rss/articles/CBMinAFBVV95cUxOMUR3YlI2bVZwZjU3VDVJRTQ4Y0FoSE1BSlppa2JmMmNURFNIbjdjYnc5aV9TMndZZnhoMWtBS3A4MkxxR1pGeVh1eTc4eWxNXzdxY1VaaFNTWURqcG9HdDVkVVJNUDZGSFFzREFOWU9RejFVa1NPdl9jNGc4M1FISWQzS2lnOGZTaDJJWllvZHBHZTAwWjltZjhtWm0?oc=5)
+
+2026-12-20 <span class="news-indication-tag">FAHN</span>
+
+<span class="news-basis">Link: “FAHN” → predicted indication “fatty acid hydroxylase-associated neurodegeneration” (L5)</span>
+
+Source: [FloWrestling](https://news.google.com/rss/articles/CBMinAFBVV95cUxOMUR3YlI2bVZwZjU3VDVJRTQ4Y0FoSE1BSlppa2JmMmNURFNIbjdjYnc5aV9TMndZZnhoMWtBS3A4MkxxR1pGeVh1eTc4eWxNXzdxY1VaaFNTWURqcG9HdDVkVVJNUDZGSFFzREFOWU9RejFVa1NPdl9jNGc4M1FISWQzS2lnOGZTaDJJWllvZHBHZTAwWjltZjhtWm0?oc=5)
 
 ---
 

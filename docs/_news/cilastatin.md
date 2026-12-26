@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cilastatin. 9 predicted indications."
 permalink: /news/cilastatin/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-26
 ---
 
 # Cilastatin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="What news is there about Cilastatin?">
-<strong>Cilastatin</strong> currently has <strong>19 news articles</strong>, with 9 predicted indications.
+<strong>Cilastatin</strong> currently has <strong>22 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,37 @@ This page combines the AI-predicted indications for Cilastatin with the latest h
 <p><a href="{{ '/drugs/cilastatin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (19)
+## Related News (22)
+
+### [A Boy's Painful Back Lump Was Pus Escaping His Chest, and Tests Found TB and MRSA - Medical Daily](https://news.google.com/rss/articles/CBMifkFVX3lxTFBsa1FVT1ZvZ3pvYk0zclJaNHotb21lUmlJdnJ5VXhCcnhpM05mUlM1QkhPcW9xNEtxWE5xSllKS0pZTkI4b1E0bnVMSmZ0OF8zY21ZejJrb1hhWnhUMEhUbFJRbmpjVTJTV1o2OW1OUENOOGVlSGRSck1LYmwtZw?oc=5)
+
+2026-12-25 <span class="news-indication-tag">MRSA</span>
+
+<span class="news-basis">Link: “MRSA” → predicted indication “staphylococcus aureus infection” (L3)</span>
+
+Source: [Medical Daily](https://news.google.com/rss/articles/CBMifkFVX3lxTFBsa1FVT1ZvZ3pvYk0zclJaNHotb21lUmlJdnJ5VXhCcnhpM05mUlM1QkhPcW9xNEtxWE5xSllKS0pZTkI4b1E0bnVMSmZ0OF8zY21ZejJrb1hhWnhUMEhUbFJRbmpjVTJTV1o2OW1OUENOOGVlSGRSck1LYmwtZw?oc=5)
+
+---
+
+### [Man with mrsa finger infection transported for treatment, Gainesville FL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizgFBVV95cUxQWUJXT1ZhQWFEcTI2S0w3Ry1OSjl5ZXFqX0twQi1jNlNXbktPb0ZCQ0M1RFVfa0xmNXZfWFdpTXpUVFFfVWwwTUsxb3ZXOU9pTk5WZi1ENXJPa3pZNzVoSV9iREdvdm9NcHBTSVRySk9KclRwY2pSclBQZV9KMkJhVXRWNlE3RjU5NzJsblJrYjl3RDM2dE9CWHN1RUdSdjVTZzVycnVWNHRDWDdYTjdKTXBna0hWcTBWbU1YNmh5SlViYnk2RjZ2aEtvaUNaUQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">MRSA</span>
+
+<span class="news-basis">Link: “MRSA” → predicted indication “staphylococcus aureus infection” (L3)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizgFBVV95cUxQWUJXT1ZhQWFEcTI2S0w3Ry1OSjl5ZXFqX0twQi1jNlNXbktPb0ZCQ0M1RFVfa0xmNXZfWFdpTXpUVFFfVWwwTUsxb3ZXOU9pTk5WZi1ENXJPa3pZNzVoSV9iREdvdm9NcHBTSVRySk9KclRwY2pSclBQZV9KMkJhVXRWNlE3RjU5NzJsblJrYjl3RDM2dE9CWHN1RUdSdjVTZzVycnVWNHRDWDdYTjdKTXBna0hWcTBWbU1YNmh5SlViYnk2RjZ2aEtvaUNaUQ?oc=5)
+
+---
+
+### [Outbreak of deadly antibiotic-resistant superbug MRSA confirmed at UK hospital’s intensive care unit - The Sun](https://news.google.com/rss/articles/CBMifkFVX3lxTFBKTHJqVzJJa1F3Q253MjlwNG1yZWI1Z2VYNDc3cGp0VE1zTDA2aVFiNmloNzM4OXdUeE56MU10Z016TGltR1ZkU2hHc3JMUmpEZ1FFZkgtZ24yZnB4LWkwWVJkZ3hJYzB4elhkYmhZaHhCVk1wZkEwSFdMTWFnZw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">MRSA</span>
+
+<span class="news-basis">Link: “MRSA” → predicted indication “staphylococcus aureus infection” (L3)</span>
+
+Source: [The Sun](https://news.google.com/rss/articles/CBMifkFVX3lxTFBKTHJqVzJJa1F3Q253MjlwNG1yZWI1Z2VYNDc3cGp0VE1zTDA2aVFiNmloNzM4OXdUeE56MU10Z016TGltR1ZkU2hHc3JMUmpEZ1FFZkgtZ24yZnB4LWkwWVJkZ3hJYzB4elhkYmhZaHhCVk1wZkEwSFdMTWFnZw?oc=5)
+
+---
 
 ### [Doctors warn of the risk of antibiotic abuse when treating sinusitis](https://news.google.com/rss/articles/CBMitwFBVV95cUxPUmhfVUN1MnZfWjBJVkh1OEdiSDE1UktoN2VkT3YwUllvN2NXZkg2UndOUllsOUpPRjBpc3Zfbjl5Vm9kWUstWGwtM2Y2YzdjdDZHWkFoUXMwUkFULWFlV1BHdzBqcjdIRDdVeTFYVHNtQW82UVo4bVR2Z3pUbHI1aEp1UUoxOHF6TlNaVGRvVndYUmRJR0dtUmlRYlZLR21nSEc3cUJrWHVySmxLWUdwdmZGNTdXMkU?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "FIRES (febrile infection-related epilepsy syndrome) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about FIRES (febrile infection-related epilepsy syndrome). 19 articles, 1 related drugs."
+description: "Health news about FIRES (febrile infection-related epilepsy syndrome). 27 articles, 1 related drugs."
 permalink: /news/febrile-infection-related-epilepsy-syndrome/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # FIRES (febrile infection-related epilepsy syndrome) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="What news is there about FIRES (febrile infection-related epilepsy syndrome)?">
-<strong>FIRES (febrile infection-related epilepsy syndrome)</strong> currently has <strong>19 news articles</strong> and 1 related drugs.
+<strong>FIRES (febrile infection-related epilepsy syndrome)</strong> currently has <strong>27 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,71 @@ This page brings together the latest health news about “FIRES” and lists the
 </ul>
 </div>
 
-## Related News (19)
+## Related News (27)
+
+### [New Zealand Fires Raze Homes, Displace Hundreds in South Island](https://news.google.com/rss/articles/CBMiswFBVV95cUxOSnFYNVBEYkpLZ2oxbEVGR29zVGtWRUlrWXNmOGt1Z3p2eS1hMGNjVGhKa0VrQ2VIN0NFM1hTUjMyTXpFRzNZdDdVM2hhTlc2X2h3cU43YkFNeGM4b2tOaHhWWXB4M2VmY2MxVi10SGIxbGxLSXM3UUpCTkFGZkhIdTJmXzR1a3Q1QzRvU1NWc2xTZzBqaWZ1NjIzQkRSd0VaMkNaQndXcUlmVTI2VFVuZkdzSQ?oc=5)
+
+2026-12-26
+
+Source: [Bloomberg.com](https://news.google.com/rss/articles/CBMiswFBVV95cUxOSnFYNVBEYkpLZ2oxbEVGR29zVGtWRUlrWXNmOGt1Z3p2eS1hMGNjVGhKa0VrQ2VIN0NFM1hTUjMyTXpFRzNZdDdVM2hhTlc2X2h3cU43YkFNeGM4b2tOaHhWWXB4M2VmY2MxVi10SGIxbGxLSXM3UUpCTkFGZkhIdTJmXzR1a3Q1QzRvU1NWc2xTZzBqaWZ1NjIzQkRSd0VaMkNaQndXcUlmVTI2VFVuZkdzSQ?oc=5)
+
+---
+
+### [Two small fires break out on BC ferry Christmas morning - Global News](https://news.google.com/rss/articles/CBMimAFBVV95cUxPbTRNU3RELU1Hd3RLY3dzcHVUVTJ0Tk1qaWtZSTFVd2hlNXdRNnNxcFhEcHNkWWt5Njg4X1JZTXBHMWpuVlg5WW5jZzVqNDE3Q2wwZFFVelFxaVc4ZlVyY21ScnFhQlNfb1YyME1kSkFyODE3NVJuYVAyMFQ1WFpMUFR4ODNRWXI2RFlBRFhIeVB1VEJLZ1pmNg?oc=5)
+
+2026-12-26
+
+Source: [Global News](https://news.google.com/rss/articles/CBMimAFBVV95cUxPbTRNU3RELU1Hd3RLY3dzcHVUVTJ0Tk1qaWtZSTFVd2hlNXdRNnNxcFhEcHNkWWt5Njg4X1JZTXBHMWpuVlg5WW5jZzVqNDE3Q2wwZFFVelFxaVc4ZlVyY21ScnFhQlNfb1YyME1kSkFyODE3NVJuYVAyMFQ1WFpMUFR4ODNRWXI2RFlBRFhIeVB1VEJLZ1pmNg?oc=5)
+
+---
+
+### [Multiple Christmas Day fires break out, at least one dead - FOX 2 Detroit](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9YV1VOYUZDUHNTb1lpd0NCaGp3M2huZTNfUDhlak1fcjltOFhna0RHdU9ObEc5TjF0c053ZEZzUHluMTV2QzJicHp1R2FOSTVjdGNaUUNENnlKU0ZicGFsXzB1R0TSAWpBVV95cUxQRFBOTUF3MGpNWU9MNE55LUxwVzFBaVIzTDJBODdDaVFLVndtaGluN2JETHUzblc5M1ZZaTA2a0hZU3JjbHJnTldRdklFWHVGNUNkTng0U2ktdUo0TmV1SHZEM1hQc2lSZ2l3?oc=5)
+
+2026-12-26
+
+Source: [FOX 2 Detroit](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9YV1VOYUZDUHNTb1lpd0NCaGp3M2huZTNfUDhlak1fcjltOFhna0RHdU9ObEc5TjF0c053ZEZzUHluMTV2QzJicHp1R2FOSTVjdGNaUUNENnlKU0ZicGFsXzB1R0TSAWpBVV95cUxQRFBOTUF3MGpNWU9MNE55LUxwVzFBaVIzTDJBODdDaVFLVndtaGluN2JETHUzblc5M1ZZaTA2a0hZU3JjbHJnTldRdklFWHVGNUNkTng0U2ktdUo0TmV1SHZEM1hQc2lSZ2l3?oc=5)
+
+---
+
+### [Shafaq News..Iran reports fires on two oil tankers near Hormuz - شفق نيوز](https://news.google.com/rss/articles/CBMigwFBVV95cUxQZ2xveDl3SFVRcnNiQS1yd1Z0NnJ6eDk0MHpTS3dMa3hfSmNkQnhrTjFfWjFJUFA1TGJrMUFGSGhzWXhoc1cxNkZkS1NyUWR4a043TUpGZWpKNXk5LWFRYXpkLXhfTlFycGl5dEpmX3lTV3NhaW1LdElRTkl0MzFvUWt5TQ?oc=5)
+
+2026-12-25
+
+Source: [شفق نيوز](https://news.google.com/rss/articles/CBMigwFBVV95cUxQZ2xveDl3SFVRcnNiQS1yd1Z0NnJ6eDk0MHpTS3dMa3hfSmNkQnhrTjFfWjFJUFA1TGJrMUFGSGhzWXhoc1cxNkZkS1NyUWR4a043TUpGZWpKNXk5LWFRYXpkLXhfTlFycGl5dEpmX3lTV3NhaW1LdElRTkl0MzFvUWt5TQ?oc=5)
+
+---
+
+### [QB Bo Nix fires 21-yard pass to WR Pat Bryant | Broncos vs. Bills - Denver Broncos](https://news.google.com/rss/articles/CBMinwFBVV95cUxPSmwwMXYyTXJjWGJIWlJzSUNKYTNIUXBnajJza1c5bG5iTF81YmRwcGdpTUdQRVlyTHdZNTRMcFhvUGc0bkd6emk2c2xfdklXaUp6cU9WdnlrVTIwTU53bHZKQnZXdWlIVDFHZjhFSGdTeU5KMFpjWExwdEFtWE43Q1ZzQ2RDN25UaFVzekdMNHBOYkpMdVNzcnpweTgyamc?oc=5)
+
+2026-12-25
+
+Source: [Denver Broncos](https://news.google.com/rss/articles/CBMinwFBVV95cUxPSmwwMXYyTXJjWGJIWlJzSUNKYTNIUXBnajJza1c5bG5iTF81YmRwcGdpTUdQRVlyTHdZNTRMcFhvUGc0bkd6emk2c2xfdklXaUp6cU9WdnlrVTIwTU53bHZKQnZXdWlIVDFHZjhFSGdTeU5KMFpjWExwdEFtWE43Q1ZzQ2RDN25UaFVzekdMNHBOYkpMdVNzcnpweTgyamc?oc=5)
+
+---
+
+### [Fires ignite across Kansas City early Christmas morning](https://news.google.com/rss/articles/CBMihwFBVV95cUxQaTcwa2lnaXhVYjhVZ21LUExjdDIzREEwSEZ0WS1lemdQdmNUWGp1OFNvakhKVDJXcjJLT0JiWWJRdGt2LVVJeHlqdDR2VWhza2hjOFRYbVFNQzJNSWR4WENldzJiSmFNSjkweDNjZW9zaGdGRnZ1RjNNTFFnQUJDWmw1QTdSVHPSAYwBQVVfeXFMTjVYWC1KNWZtTGVBUEkySjNlUzJvNEE0djlTVXpDS3ZpSGJyZE5oNktCQWFWRGhtaGtjQlk3V3pLSkgxREtEaVhRT3pXYVFvX3dfckFOX2lEQ3YtRVZfaUR4SmJoR2VtVno4MjRUSndrdW8tX2ZZc3BIZkZVdTNqdTNRN1c2a01FbHJBTW0?oc=5)
+
+2026-12-25
+
+Source: [FOX4KC.com](https://news.google.com/rss/articles/CBMihwFBVV95cUxQaTcwa2lnaXhVYjhVZ21LUExjdDIzREEwSEZ0WS1lemdQdmNUWGp1OFNvakhKVDJXcjJLT0JiWWJRdGt2LVVJeHlqdDR2VWhza2hjOFRYbVFNQzJNSWR4WENldzJiSmFNSjkweDNjZW9zaGdGRnZ1RjNNTFFnQUJDWmw1QTdSVHPSAYwBQVVfeXFMTjVYWC1KNWZtTGVBUEkySjNlUzJvNEE0djlTVXpDS3ZpSGJyZE5oNktCQWFWRGhtaGtjQlk3V3pLSkgxREtEaVhRT3pXYVFvX3dfckFOX2lEQ3YtRVZfaUR4SmJoR2VtVno4MjRUSndrdW8tX2ZZc3BIZkZVdTNqdTNRN1c2a01FbHJBTW0?oc=5)
+
+---
+
+### [Iran Reports Three Tanker Fires in Hormuz as Qatar Turns to US Gas amid Mounting Losses - Palestine Chronicle](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOMXFfTUFvdmhuMEt4aDNzM1YtQmVBRXZNVFRVTndnSWhRZmlXb0VYb3FUNXRfYWs1eTB2TnprZlpUZXI4Z1dQemFzZFZsS05KVnBMSTQ2eDlGdHdZMDFvWmItdEVUeEljLWY5QWZnZEFaUk42dWx6QjhYN3RZZ2k4OGVmUVh1UkhUYmI4N2VOOHJzdUk3LUNNR1FIMHh5V0ZTeUZRa2lWZ3ZXZzV0Wms4YnFCQ2YtcXQybUtSRmlvSEY?oc=5)
+
+2026-12-25
+
+Source: [Palestine Chronicle](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOMXFfTUFvdmhuMEt4aDNzM1YtQmVBRXZNVFRVTndnSWhRZmlXb0VYb3FUNXRfYWs1eTB2TnprZlpUZXI4Z1dQemFzZFZsS05KVnBMSTQ2eDlGdHdZMDFvWmItdEVUeEljLWY5QWZnZEFaUk42dWx6QjhYN3RZZ2k4OGVmUVh1UkhUYmI4N2VOOHJzdUk3LUNNR1FIMHh5V0ZTeUZRa2lWZ3ZXZzV0Wms4YnFCQ2YtcXQybUtSRmlvSEY?oc=5)
+
+---
+
+### [Action against those lighting fires around St. Hilarion: Fire warning issued for Beşparmaklar. - Bugün Kıbrıs](https://news.google.com/rss/articles/CBMipwFBVV95cUxOYkxfNEtYdnpUMk5SQVNQRDhUd0x4RE1tSXVnUXlTX1RqdFlsZG5Yd2NUWEZlbVpvLWhPN0g2Szl5S0MyMWhMUkRNN2RSNkxoMWhTY0VtMkdyN20wbHhNU0tqdzBfX2RrdzUyTTZnT2pjeDdxS3JJd0NPNHowMzZrS2JzMTBGMkY0Uld2ZEllZ2RpdWdINUxxUmxMXzJxVGFNRXpQcEtBbw?oc=5)
+
+2026-12-25
+
+Source: [Bugün Kıbrıs](https://news.google.com/rss/articles/CBMipwFBVV95cUxOYkxfNEtYdnpUMk5SQVNQRDhUd0x4RE1tSXVnUXlTX1RqdFlsZG5Yd2NUWEZlbVpvLWhPN0g2Szl5S0MyMWhMUkRNN2RSNkxoMWhTY0VtMkdyN20wbHhNU0tqdzBfX2RrdzUyTTZnT2pjeDdxS3JJd0NPNHowMzZrS2JzMTBGMkY0Uld2ZEllZ2RpdWdINUxxUmxMXzJxVGFNRXpQcEtBbw?oc=5)
+
+---
 
 ### [Donald Trump fires off 28 Truth Social posts in 34 minutes as Christmas Eve deadline for Epstein records looms - Idaho Statesman](https://news.google.com/rss/articles/CBMihgFBVV95cUxNc2piVm1VVG5IM215U0xnLVN5ekJOTHpGSFE5R2doMVFvUlhtSUdRMmU0bEZqZVZlRGhuVzJ6bURFdjVRZlVRQTRWZTUwaDh5UV9ucVd4eU10SC15eHlnQVVhdHNOT216ampfUnNNR3lvOWhDSG45cG1ZaWhVTm1BLUpuc3dKQQ?oc=5)
 

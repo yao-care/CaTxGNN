@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Treprostinil. 5 predicted indications."
 permalink: /news/treprostinil/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-26
 ---
 
 # Treprostinil News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about Treprostinil?">
-<strong>Treprostinil</strong> currently has <strong>1 news articles</strong>, with 5 predicted indications.
+<strong>Treprostinil</strong> currently has <strong>2 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ This page combines the AI-predicted indications for Treprostinil with the latest
 <p><a href="{{ '/drugs/treprostinil/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Ferrer announces MHRA approval of nebulized treprostinil - The Pharma Letter](https://news.google.com/rss/articles/CBMiogFBVV95cUxOTUNINlhwbTg5OXcyaDU3R2ExMDVDVVA1RzNEYTFXa2cybHBTSjVzcnhqaWo3WXZFeExZaThxU1M2YVJNNkZIdHZIbHFCeGFMZ0xpemxDLWtfUFlIeVBrOWJJd0RTa3FXSWw4SHRiWWs2ckRXUXhUbURZRGJuQ0N3QUJBcXlQYk5wZE9aWWVuX0tJM0tjaE51cUpQX3g0VlExMUE?oc=5)
+
+2026-12-20 <span class="news-drug-tag">Treprostinil</span>
+
+<span class="news-basis">Link: “treprostinil” → the news mentions this drug</span>
+
+Source: [The Pharma Letter](https://news.google.com/rss/articles/CBMiogFBVV95cUxOTUNINlhwbTg5OXcyaDU3R2ExMDVDVVA1RzNEYTFXa2cybHBTSjVzcnhqaWo3WXZFeExZaThxU1M2YVJNNkZIdHZIbHFCeGFMZ0xpemxDLWtfUFlIeVBrOWJJd0RTa3FXSWw4SHRiWWs2ckRXUXhUbURZRGJuQ0N3QUJBcXlQYk5wZE9aWWVuX0tJM0tjaE51cUpQX3g0VlExMUE?oc=5)
+
+---
 
 ### ['World's hairiest man' shares heartbreaking story of living with 'werewolf syndrome' - The Mirror](https://news.google.com/rss/articles/CBMijgFBVV95cUxPelJrYjJJNUg4dXl2M0xySnVPYUlVZXJMcjhYVkZKZy00RklFYS1YNWdlVzNyc3hEemZtZXNNTXdNbEM2VjAydU1CYnRVaG1OdUZPeldmbUp0OXVwS0VSamZibTlSdVN6dEZveGhaeUxDMG9odkNqOTBsaFRFdDEzUWN3RlBmNkk2dzZxdE530gGTAUFVX3lxTE1GamZ0RnlhbXE4NTY4elp0aDRUSi1qWk1Ja2J1WWZpZmVGUmo3eEdDWllTWHRmWkxPYzdRaEpMY0RZS2tjRlZEa01hZGU2QjkyTWRubmdrVzRHSGpIM002X3ZZYzYweHNzTm4zZ1hHa2pOMm13MzNlbUg0dG1ydVZWNlRNSmY4SXA4R2xXLVNGbnlDQQ?oc=5)
 

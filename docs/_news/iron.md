@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Iron. 5 predicted indications."
 permalink: /news/iron/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Iron News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="What news is there about Iron?">
-<strong>Iron</strong> currently has <strong>8 news articles</strong>, with 5 predicted indications.
+<strong>Iron</strong> currently has <strong>9 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ This page combines the AI-predicted indications for Iron with the latest health 
 <p><a href="{{ '/drugs/iron/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (8)
+## Related News (9)
+
+### [I’m Testing Pots and Pans by Material — Stainless vs. Teflon vs. Ceramic vs. Cast Iron vs. Carbon Steel - Totally The Bomb](https://news.google.com/rss/articles/CBMickFVX3lxTFBtWk9tMXR0UWpQQjc4UGE4ajJteU15MjVFd2E0NDdzcWdIVFlnZjZxVzdLV2ZxUWtpZVAwXzlwNVEzXzBJNFpnOXlpNWlvcWtnLVlXcG85Z3lvc1FiMzFwdWxxM2UxNzc2cjBTbGU3dzZCZw?oc=5)
+
+2026-12-25 <span class="news-drug-tag">Iron</span> <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Link: “iron” → the news mentions this drug</span>
+
+Source: [Totally The Bomb](https://news.google.com/rss/articles/CBMickFVX3lxTFBtWk9tMXR0UWpQQjc4UGE4ajJteU15MjVFd2E0NDdzcWdIVFlnZjZxVzdLV2ZxUWtpZVAwXzlwNVEzXzBJNFpnOXlpNWlvcWtnLVlXcG85Z3lvc1FiMzFwdWxxM2UxNzc2cjBTbGU3dzZCZw?oc=5)
+
+---
 
 ### [Gimhae National Museum: Why the iron changes](https://news.google.com/rss/articles/CBMickFVX3lxTE0xUFFxeXUxSWFfdWxpcEV2aXhoT00yU1FCdi1Dam5pVkVabjB1ajhrc19hbFZOcEQzdzZ3emJaSGpoSDYyR3hFYmRTOVFXaklfOGVHWDJYWXJ1d2ZDci1rZTZaS3cxT214YlVZUXRmZVdtdw?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to L-Tyrosine. 10 predicted indications."
 permalink: /news/l-tyrosine/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-26
 ---
 
 # L-Tyrosine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about L-Tyrosine?">
-<strong>L-Tyrosine</strong> currently has <strong>17 news articles</strong>, with 10 predicted indications.
+<strong>L-Tyrosine</strong> currently has <strong>26 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,97 @@ This page combines the AI-predicted indications for L-Tyrosine with the latest h
 <p><a href="{{ '/drugs/l-tyrosine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (17)
+## Related News (26)
+
+### [Trio pulls up in car, steals flower pots from Greater Noida home in late-night heist - India Today](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOaVNwcjdtLXdLejBmT2tNdVdRb0JidEtEQkNnYW9zd3NyV09Kb0dKMTZfOGhzeXBVSXJHMU5vQm1SNl83dWJjcldiOFNmQnM1dl9QYnZUV1cxamdCdDItUUM2dndIYjZRLXZhRUVfRWlxbXd5cWJnQUljZWJOMUd3ckNjTVI3NjRPQlJpYi1mQ055UlBZcy1CbG1NVVl0M2FlMGtXZm16aWM3ZWVmc3ZvbXZvWXJZc25SLUFxR19IRGtTQkJwSGRiRW45eFJoOHFXeU0tV3NxS3lBZFlTS3JtT1930gHnAUFVX3lxTFBGUnV1OHhZNFRfWmRuNG9tSnNmODFSWEhKdFJST3UwOUlFbzMxRU5iY1VPMVRJZDlpZWRpT0pKdjFLUzNKYkdXOUhoQWdHR0RObElvcVlLX3RJd21Qc3hDVEZMSTVTS2FNZFg1VEVZd2VWYzFHdUdpR0Q4QnVXc2ljTWVNVjNYSmVhYWJMdDdnOW9sQkVVd2xHM1d0VWtvOXdsd1cwRlFFcFdIMGtMa05NRnJySlRmVmdRcUNzdHhZV3lvU1ZVNTQ3VjNjUENyNjRVNnY2bzdoeTlOS0FneVIwSVR3Y2h4OA?oc=5)
+
+2026-12-26 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
+
+Source: [India Today](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOaVNwcjdtLXdLejBmT2tNdVdRb0JidEtEQkNnYW9zd3NyV09Kb0dKMTZfOGhzeXBVSXJHMU5vQm1SNl83dWJjcldiOFNmQnM1dl9QYnZUV1cxamdCdDItUUM2dndIYjZRLXZhRUVfRWlxbXd5cWJnQUljZWJOMUd3ckNjTVI3NjRPQlJpYi1mQ055UlBZcy1CbG1NVVl0M2FlMGtXZm16aWM3ZWVmc3ZvbXZvWXJZc25SLUFxR19IRGtTQkJwSGRiRW45eFJoOHFXeU0tV3NxS3lBZFlTS3JtT1930gHnAUFVX3lxTFBGUnV1OHhZNFRfWmRuNG9tSnNmODFSWEhKdFJST3UwOUlFbzMxRU5iY1VPMVRJZDlpZWRpT0pKdjFLUzNKYkdXOUhoQWdHR0RObElvcVlLX3RJd21Qc3hDVEZMSTVTS2FNZFg1VEVZd2VWYzFHdUdpR0Q4QnVXc2ljTWVNVjNYSmVhYWJMdDdnOW9sQkVVd2xHM1d0VWtvOXdsd1cwRlFFcFdIMGtMa05NRnJySlRmVmdRcUNzdHhZV3lvU1ZVNTQ3VjNjUENyNjRVNnY2bzdoeTlOS0FneVIwSVR3Y2h4OA?oc=5)
+
+---
+
+### [Over 1,000 pots of phalaenopsis orchids from Lam Dong province were sent as gifts to the soldiers and people of Truong Sa.](https://news.google.com/rss/articles/CBMimwFBVV95cUxPRmd6RFRJcVBaU2RHSWdYdE9jQVMxV1lLSWJMZ3RwdFplR0dUaFcxWVFCN2NsTDUwcVJVWEl2T1QySWU2YWwwWTFBQTAyNnpIcE5zNVNNcjVGSHhGel9CN3BjNEt5bW5LMXpDM1NCTVlMQXlpbDVENEhSaW54ZkdzTDhVNHdObmRyZXRxWjNaSDNXYmhGd2VfLVdVaw?oc=5)
+
+2026-12-26 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxPRmd6RFRJcVBaU2RHSWdYdE9jQVMxV1lLSWJMZ3RwdFplR0dUaFcxWVFCN2NsTDUwcVJVWEl2T1QySWU2YWwwWTFBQTAyNnpIcE5zNVNNcjVGSHhGel9CN3BjNEt5bW5LMXpDM1NCTVlMQXlpbDVENEhSaW54ZkdzTDhVNHdObmRyZXRxWjNaSDNXYmhGd2VfLVdVaw?oc=5)
+
+---
+
+### [Zelda Movie Confirmed To Be Two Hours Of Link Breaking Into People’s Homes And Breaking All Their Pots - The Babylon Bee](https://news.google.com/rss/articles/CBMiyAFBVV95cUxORm5IeFVKWlNMTkJ1WC16Zk5yNXg4Ym9nZDgybEt0dko2V1UwLVp0YXhsMFVFel9COHNHam80TTJWSDkzYTItS2NTeU5PVEJOai1zcHo4QTNCR3h0bUo2Y29UdkV0cXplUXlaQUl5aktXaVpnMS1jZ01KTFV4UjBGdUx0SE5hUnJmbXQyd1pialBKaWxtYVFjSWltOWhxN1hpaXdfWDd6a2U4WU9rZUk5ZFdWS3o2WFRqZXF0ZEEzMkF2cURMZnBHNg?oc=5)
+
+2026-12-26 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
+
+Source: [The Babylon Bee](https://news.google.com/rss/articles/CBMiyAFBVV95cUxORm5IeFVKWlNMTkJ1WC16Zk5yNXg4Ym9nZDgybEt0dko2V1UwLVp0YXhsMFVFel9COHNHam80TTJWSDkzYTItS2NTeU5PVEJOai1zcHo4QTNCR3h0bUo2Y29UdkV0cXplUXlaQUl5aktXaVpnMS1jZ01KTFV4UjBGdUx0SE5hUnJmbXQyd1pialBKaWxtYVFjSWltOWhxN1hpaXdfWDd6a2U4WU9rZUk5ZFdWS3o2WFRqZXF0ZEEzMkF2cURMZnBHNg?oc=5)
+
+---
+
+### [Ready.gov Lists 4 Ways to Cook Indoors Without Power, From Fondue Pots to the Fireplace, and Keeps Charcoal Grills and Camp Stoves Outside - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiqgJBVV95cUxNOVdZZHlzcmdCdkVwTF81OGJodFR0Vmd5aVdYYUczU2tEN2pVQzZCUDM2cHZ1blA0WHdIdmkyQjF2UVFLLXVBWHhoaDg3b19vYXNmbGFNcTdqbms1dVhGaXZZQlQ2SzJKT0xaQ1Z5T3BhVnZfM2gyMmE0ell6dHFYRlR6NDJxelc4UjVVMmFza2U3X0JQRGREZmtXeDJ1WjZsbXhULUdhbDVYQng5YWxSRXU1dEMyeTNjQ0xsRUtsUEVOb1FNd3B4QWIxV1ktR21NWlUyYXFZNUtKZEQwZ3o0WDl1a0JJLXROdWdGTEY4MDFSZmI3VURtTFVDUldTQk8yYW52UHh5UnMyaFJ0TWppUG52MkoxWEFiNWp2eUZBcDhpclJHQlBId2dn?oc=5)
+
+2026-12-25 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiqgJBVV95cUxNOVdZZHlzcmdCdkVwTF81OGJodFR0Vmd5aVdYYUczU2tEN2pVQzZCUDM2cHZ1blA0WHdIdmkyQjF2UVFLLXVBWHhoaDg3b19vYXNmbGFNcTdqbms1dVhGaXZZQlQ2SzJKT0xaQ1Z5T3BhVnZfM2gyMmE0ell6dHFYRlR6NDJxelc4UjVVMmFza2U3X0JQRGREZmtXeDJ1WjZsbXhULUdhbDVYQng5YWxSRXU1dEMyeTNjQ0xsRUtsUEVOb1FNd3B4QWIxV1ktR21NWlUyYXFZNUtKZEQwZ3o0WDl1a0JJLXROdWdGTEY4MDFSZmI3VURtTFVDUldTQk8yYW52UHh5UnMyaFJ0TWppUG52MkoxWEFiNWp2eUZBcDhpclJHQlBId2dn?oc=5)
+
+---
+
+### [Yellowstone's Chocolate Pots Are So Alien, NASA Used Them To Search For Life On Mars - Cowboy State Daily](https://news.google.com/rss/articles/CBMiswFBVV95cUxOeWc5ZmpuemM1d1hpaFNhWlprSG1FTXh0S0pRanFzVy1nQUd0STZkVml1RUc0cFRTSl84dV81Mno0YTQ1a1VFckZ0ZWI4QUNwNjU1bUY1cnZXclZ4azROUDk4WEZBSzFaS1NlS0doM2RvV3VZejhaOWRNSmFjaUJnZ3R0ZFJXczFTNFYwX3o1em9HYUFfVzkyWl9WWjYtbFQxaThFbV83OGh5VjFfb1Nvbm90RQ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
+
+Source: [Cowboy State Daily](https://news.google.com/rss/articles/CBMiswFBVV95cUxOeWc5ZmpuemM1d1hpaFNhWlprSG1FTXh0S0pRanFzVy1nQUd0STZkVml1RUc0cFRTSl84dV81Mno0YTQ1a1VFckZ0ZWI4QUNwNjU1bUY1cnZXclZ4azROUDk4WEZBSzFaS1NlS0doM2RvV3VZejhaOWRNSmFjaUJnZ3R0ZFJXczFTNFYwX3o1em9HYUFfVzkyWl9WWjYtbFQxaThFbV83OGh5VjFfb1Nvbm90RQ?oc=5)
+
+---
+
+### [AT&T (T) Is Retiring Copper Lines And Resetting The POTS Replacement Market - Yahoo Finance](https://news.google.com/rss/articles/CBMijwFBVV95cUxPYzY1OEdGT1ZzdGtNRGFobkxEZVhfbFZycVJzbmt6YVNlOV9ncjRNaEk3SjVnWElzVzM1amthM1pOT3UySDJJZTg5cUFOcTBpMnR2ZWtTVENvRmxGSFlYTWkxWkFKT1lLMVZBZnlNbmxhaXFrTm5GOVBSS3JfUFkzNW8zU2p3bmZ2TkNOUjk4TQ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
+
+Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMijwFBVV95cUxPYzY1OEdGT1ZzdGtNRGFobkxEZVhfbFZycVJzbmt6YVNlOV9ncjRNaEk3SjVnWElzVzM1amthM1pOT3UySDJJZTg5cUFOcTBpMnR2ZWtTVENvRmxGSFlYTWkxWkFKT1lLMVZBZnlNbmxhaXFrTm5GOVBSS3JfUFkzNW8zU2p3bmZ2TkNOUjk4TQ?oc=5)
+
+---
+
+### [Gale-force gusts trigger yellow alert: “Secure pots on balconies” - la Repubblica](https://news.google.com/rss/articles/CBMirwFBVV95cUxNb1ZzSGNZbjZ5UU01SXE2XzhJQ0NOdG1mUnA5dWU1RVIxSl8zN0F2RTdyTjZMaWxUem9hbGxyRGcwTXpROTZYQ2xxWG5QODdhaUsxbGdZNS1XS1hUMkZkTGIwdDR2bTNwbWQxU2tYRW4tZ3Q3djZjNldfdjhlSElmOVJLUjlRLWQ2ZUYxbDJ2NThSaThsYlg1ZUhGTk9xbXNvWjVEZERiU01pN0VKWmQ4?oc=5)
+
+2026-12-25 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
+
+Source: [la Repubblica](https://news.google.com/rss/articles/CBMirwFBVV95cUxNb1ZzSGNZbjZ5UU01SXE2XzhJQ0NOdG1mUnA5dWU1RVIxSl8zN0F2RTdyTjZMaWxUem9hbGxyRGcwTXpROTZYQ2xxWG5QODdhaUsxbGdZNS1XS1hUMkZkTGIwdDR2bTNwbWQxU2tYRW4tZ3Q3djZjNldfdjhlSElmOVJLUjlRLWQ2ZUYxbDJ2NThSaThsYlg1ZUhGTk9xbXNvWjVEZERiU01pN0VKWmQ4?oc=5)
+
+---
+
+### [Vintage flower pots are champleve, not cloisonne - The Detroit News](https://news.google.com/rss/articles/CBMivAFBVV95cUxPbnBlamV1OC1iWUFJTmcyb2ZRR3FEd0FNZnNDVkxvWmhtQXhwVWZYTlNIOTNqV3N1TndJd3BzZGYxbEQ5Um55OTRSUTZ1SUlwbFdFcTl4dG9TU1hBMEU1N2RWRkg1RHdNTzhRbURlSU1ScHNzeGVTSUlJTldWMGFaZkVrNDFlMzI5ODNKUHY1VDhRTmp2SjRLVUNIWEdZQjlyU19iTE1EazlPbmlXaDNuR3M3SGo1b29kcjh4dg?oc=5)
+
+2026-12-25 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
+
+Source: [The Detroit News](https://news.google.com/rss/articles/CBMivAFBVV95cUxPbnBlamV1OC1iWUFJTmcyb2ZRR3FEd0FNZnNDVkxvWmhtQXhwVWZYTlNIOTNqV3N1TndJd3BzZGYxbEQ5Um55OTRSUTZ1SUlwbFdFcTl4dG9TU1hBMEU1N2RWRkg1RHdNTzhRbURlSU1ScHNzeGVTSUlJTldWMGFaZkVrNDFlMzI5ODNKUHY1VDhRTmp2SjRLVUNIWEdZQjlyU19iTE1EazlPbmlXaDNuR3M3SGo1b29kcjh4dg?oc=5)
+
+---
+
+### [I’m Testing Pots and Pans by Material — Stainless vs. Teflon vs. Ceramic vs. Cast Iron vs. Carbon Steel - Totally The Bomb](https://news.google.com/rss/articles/CBMickFVX3lxTFBtWk9tMXR0UWpQQjc4UGE4ajJteU15MjVFd2E0NDdzcWdIVFlnZjZxVzdLV2ZxUWtpZVAwXzlwNVEzXzBJNFpnOXlpNWlvcWtnLVlXcG85Z3lvc1FiMzFwdWxxM2UxNzc2cjBTbGU3dzZCZw?oc=5)
+
+2026-12-25 <span class="news-drug-tag">Iron</span> <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
+
+Source: [Totally The Bomb](https://news.google.com/rss/articles/CBMickFVX3lxTFBtWk9tMXR0UWpQQjc4UGE4ajJteU15MjVFd2E0NDdzcWdIVFlnZjZxVzdLV2ZxUWtpZVAwXzlwNVEzXzBJNFpnOXlpNWlvcWtnLVlXcG85Z3lvc1FiMzFwdWxxM2UxNzc2cjBTbGU3dzZCZw?oc=5)
+
+---
 
 ### [Spanish Study Reports Cognitive Differences in Long COVID and POTS](https://news.google.com/rss/articles/CBMilgFBVV95cUxNNDBQclpPUU9hTG1OXzdCSkFXVGdGdUtyV09lbVh4Um1LaGJIZDkwNktsS01yQ0RfMFB3dWZhaDcyM091bUdZWjhienp6Y0hDb2dRV2dpaXVlbm5vOHB0VWRjYUdBdV9mMUNGMDJYNUk3aWhkX194REc1RHdidFlpU0Y4NzVSSHF3N0pFN0NVWHdBT3lrbHc?oc=5)
 

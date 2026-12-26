@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Progesterone. 6 predicted indications."
 permalink: /news/progesterone/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-26
 ---
 
 # Progesterone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Progesterone?">
-<strong>Progesterone</strong> currently has <strong>3 news articles</strong>, with 6 predicted indications.
+<strong>Progesterone</strong> currently has <strong>4 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ This page combines the AI-predicted indications for Progesterone with the latest
 <p><a href="{{ '/drugs/progesterone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (4)
 
 ### [Health Canada investigates progesterone pill Prometrium after thousands of complaints](https://news.google.com/rss/articles/CBMinAFBVV95cUxNTU5UeVdrekYyVnNET096cko0WloxY1IxWk5SeG4wUlJBVnNvWWducHg5TTVkRE5PNko5VWptVUdOYmphTVpCOUJwSmVDV2FCTm1zNzdIRzc2ZXBfTk1wM2NiREh0bFF6U1dYekxYWVZGaHlnNEhKaGEzSnhmN254c3RQZjVDaXdySEduRDAtTlZiWHpic0VMWlVIRk0?oc=5)
 
@@ -47,6 +47,16 @@ This page combines the AI-predicted indications for Progesterone with the latest
 <span class="news-basis">Link: “progesterone” → the news mentions this drug</span>
 
 Source: [CBC](https://news.google.com/rss/articles/CBMinAFBVV95cUxNTU5UeVdrekYyVnNET096cko0WloxY1IxWk5SeG4wUlJBVnNvWWducHg5TTVkRE5PNko5VWptVUdOYmphTVpCOUJwSmVDV2FCTm1zNzdIRzc2ZXBfTk1wM2NiREh0bFF6U1dYekxYWVZGaHlnNEhKaGEzSnhmN254c3RQZjVDaXdySEduRDAtTlZiWHpic0VMWlVIRk0?oc=5)
+
+---
+
+### [Health Canada investigates progesterone pill Prometrium after thousands of complaints - Yahoo News Canada](https://news.google.com/rss/articles/CBMijgFBVV95cUxNVTBmRDlPV0x6T0NhRVBvdmROT3hIRzdjcUxCZW80QmpuQ3dzRW1vOWwwR2VzZEkxako4TE1qZXpWbHJ3amloSDJMWmFUTzhDaUdrNldxRmwwc3Jxbl9IMlV5UzdNdFptUmszQ1llbWtJQnB5YnY5WG9qYV8xQjlWY0FBTElwb21MOG9oY1B3?oc=5)
+
+2026-12-22 <span class="news-drug-tag">Progesterone</span>
+
+<span class="news-basis">Link: “progesterone” → the news mentions this drug</span>
+
+Source: [Yahoo News Canada](https://news.google.com/rss/articles/CBMijgFBVV95cUxNVTBmRDlPV0x6T0NhRVBvdmROT3hIRzdjcUxCZW80QmpuQ3dzRW1vOWwwR2VzZEkxako4TE1qZXpWbHJ3amloSDJMWmFUTzhDaUdrNldxRmwwc3Jxbl9IMlV5UzdNdFptUmszQ1llbWtJQnB5YnY5WG9qYV8xQjlWY0FBTElwb21MOG9oY1B3?oc=5)
 
 ---
 

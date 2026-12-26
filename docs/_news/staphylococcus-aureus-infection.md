@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "staph infection (staphylococcus aureus infection) News"
+title: "MRSA (staphylococcus aureus infection) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about staph infection (staphylococcus aureus infection). 6 articles, 1 related drugs."
+description: "Health news about MRSA (staphylococcus aureus infection). 9 articles, 1 related drugs."
 permalink: /news/staphylococcus-aureus-infection/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-26
 ---
 
-# staph infection (staphylococcus aureus infection) News
+# MRSA (staphylococcus aureus infection) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about staph infection (staphylococcus aureus infection)?">
-<strong>staph infection (staphylococcus aureus infection)</strong> currently has <strong>6 news articles</strong> and 1 related drugs.
+<p class="key-answer" data-question="What news is there about MRSA (staphylococcus aureus infection)?">
+<strong>MRSA (staphylococcus aureus infection)</strong> currently has <strong>9 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “staph infection” and lists the drugs in the CaTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “MRSA” and lists the drugs in the CaTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,31 @@ This page brings together the latest health news about “staph infection” and
 </ul>
 </div>
 
-## Related News (6)
+## Related News (9)
+
+### [A Boy's Painful Back Lump Was Pus Escaping His Chest, and Tests Found TB and MRSA - Medical Daily](https://news.google.com/rss/articles/CBMifkFVX3lxTFBsa1FVT1ZvZ3pvYk0zclJaNHotb21lUmlJdnJ5VXhCcnhpM05mUlM1QkhPcW9xNEtxWE5xSllKS0pZTkI4b1E0bnVMSmZ0OF8zY21ZejJrb1hhWnhUMEhUbFJRbmpjVTJTV1o2OW1OUENOOGVlSGRSck1LYmwtZw?oc=5)
+
+2026-12-25
+
+Source: [Medical Daily](https://news.google.com/rss/articles/CBMifkFVX3lxTFBsa1FVT1ZvZ3pvYk0zclJaNHotb21lUmlJdnJ5VXhCcnhpM05mUlM1QkhPcW9xNEtxWE5xSllKS0pZTkI4b1E0bnVMSmZ0OF8zY21ZejJrb1hhWnhUMEhUbFJRbmpjVTJTV1o2OW1OUENOOGVlSGRSck1LYmwtZw?oc=5)
+
+---
+
+### [Man with mrsa finger infection transported for treatment, Gainesville FL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizgFBVV95cUxQWUJXT1ZhQWFEcTI2S0w3Ry1OSjl5ZXFqX0twQi1jNlNXbktPb0ZCQ0M1RFVfa0xmNXZfWFdpTXpUVFFfVWwwTUsxb3ZXOU9pTk5WZi1ENXJPa3pZNzVoSV9iREdvdm9NcHBTSVRySk9KclRwY2pSclBQZV9KMkJhVXRWNlE3RjU5NzJsblJrYjl3RDM2dE9CWHN1RUdSdjVTZzVycnVWNHRDWDdYTjdKTXBna0hWcTBWbU1YNmh5SlViYnk2RjZ2aEtvaUNaUQ?oc=5)
+
+2026-12-21
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizgFBVV95cUxQWUJXT1ZhQWFEcTI2S0w3Ry1OSjl5ZXFqX0twQi1jNlNXbktPb0ZCQ0M1RFVfa0xmNXZfWFdpTXpUVFFfVWwwTUsxb3ZXOU9pTk5WZi1ENXJPa3pZNzVoSV9iREdvdm9NcHBTSVRySk9KclRwY2pSclBQZV9KMkJhVXRWNlE3RjU5NzJsblJrYjl3RDM2dE9CWHN1RUdSdjVTZzVycnVWNHRDWDdYTjdKTXBna0hWcTBWbU1YNmh5SlViYnk2RjZ2aEtvaUNaUQ?oc=5)
+
+---
+
+### [Outbreak of deadly antibiotic-resistant superbug MRSA confirmed at UK hospital’s intensive care unit - The Sun](https://news.google.com/rss/articles/CBMifkFVX3lxTFBKTHJqVzJJa1F3Q253MjlwNG1yZWI1Z2VYNDc3cGp0VE1zTDA2aVFiNmloNzM4OXdUeE56MU10Z016TGltR1ZkU2hHc3JMUmpEZ1FFZkgtZ24yZnB4LWkwWVJkZ3hJYzB4elhkYmhZaHhCVk1wZkEwSFdMTWFnZw?oc=5)
+
+2026-12-21
+
+Source: [The Sun](https://news.google.com/rss/articles/CBMifkFVX3lxTFBKTHJqVzJJa1F3Q253MjlwNG1yZWI1Z2VYNDc3cGp0VE1zTDA2aVFiNmloNzM4OXdUeE56MU10Z016TGltR1ZkU2hHc3JMUmpEZ1FFZkgtZ24yZnB4LWkwWVJkZ3hJYzB4elhkYmhZaHhCVk1wZkEwSFdMTWFnZw?oc=5)
+
+---
 
 ### [‘Ghostbusters’ Star Dan Aykroyd Undergoes Major Surgery After Staph Infection Destroys Ankle Cartilage](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNaUFpc1YtWGlfcnhKd04wYzdLVHBsanl0cjM5bUd6YlR0aFdvb2xoTWlNSzhxUS1uaDAzMGVVWE0wWHlBZnBQaVMxbnYyWDJ3MzJDb01VSWJlT1FqTF9DTnV6MC1yTnUxWGtJbXQ0Y2lJMjg2ZWVKZGQ2b3dvR0FNbGs4OG0yLUw4WHp0MDlINF9naHk2U09MZ3g2YkYzRmNlS2dtTlc1NXVQaUZfTXY4RTJXZDdtYV9vU0J0ZDBKbHFISURSS2VlSXlueUh5X2Z1aDJ6OVlyMkxaNERyR3g4Rmo5dTNFOWZmeG9tag?oc=5)
 

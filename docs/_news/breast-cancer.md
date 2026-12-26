@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about breast cancer. 50 articles, 2 related drugs."
 permalink: /news/breast-cancer/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # breast cancer News
@@ -35,7 +35,7 @@ This page brings together the latest health news about “breast cancer” and l
 
 ### [Recapping Breast Cancer at ESMO 2026: Standout Data From Phase 1 to Phase 3](https://news.google.com/rss/articles/CBMirgFBVV95cUxNTnpuTm92Wm5Jak5kRGs0OUd0bU1RM0dnUV9VYWJ4b1JkREI1WGVKc2ZEVEE5TUdWX1RJdXZpM0tGN0pSVkVacXZiZFktTjlyZHJTRzRyTHk1eHNHWHVXZHlDYjNkS0FjVzM2UzU2d1BhNlhMcGFveURMdzBhUGxxcTFIMzdNanNLUVphc04yaVJYT2pxaVVIenY1WXJ3OE5ibW9fRDJ5TGlPVDREZnc?oc=5)
 
-2026-12-24
+2026-12-25
 
 Source: [CancerNetwork](https://news.google.com/rss/articles/CBMirgFBVV95cUxNTnpuTm92Wm5Jak5kRGs0OUd0bU1RM0dnUV9VYWJ4b1JkREI1WGVKc2ZEVEE5TUdWX1RJdXZpM0tGN0pSVkVacXZiZFktTjlyZHJTRzRyTHk1eHNHWHVXZHlDYjNkS0FjVzM2UzU2d1BhNlhMcGFveURMdzBhUGxxcTFIMzdNanNLUVphc04yaVJYT2pxaVVIenY1WXJ3OE5ibW9fRDJ5TGlPVDREZnc?oc=5)
 
@@ -54,6 +54,14 @@ Source: [Targeted Oncology](https://news.google.com/rss/articles/CBMibEFVX3lxTE8
 2026-12-24
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxPOTNHcXdnTWdtOVcyZ0U3NHBzd3ZXV3JsVVQwLWw2M21pZ3c2c3MxRXFLRENrazducmxSTDNmSTFRMUZsLWM4a1lVbDRIMUgzUi1uc084cm9iX2tUa1h3YjA0SnRtRXZJMHdTSnBkb0xnMlYzNTJXSDBJWWJvRkFwalhfd3VNQ1JkMGlhOFFEcFBYYzExUGFDRzk4OXJoVmdw?oc=5)
+
+---
+
+### [Breast Cancer Research Highlights From ESMO 2026 - Breast Cancer.org](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1zVGZnajBhdTBhazk3MmNOcGRQRDIzZHJPZ2VSZXB5Rm14VDJfN0RVYnFpd1QyVFhiLUJKd2lMV24zWl8tSS1WYU9wRE90VGdIN2J6Qmt2Rk5fc1RhaWc3Mnh3UmM?oc=5)
+
+2026-12-24
+
+Source: [Breast Cancer.org](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1zVGZnajBhdTBhazk3MmNOcGRQRDIzZHJPZ2VSZXB5Rm14VDJfN0RVYnFpd1QyVFhiLUJKd2lMV24zWl8tSS1WYU9wRE90VGdIN2J6Qmt2Rk5fc1RhaWc3Mnh3UmM?oc=5)
 
 ---
 
@@ -150,6 +158,14 @@ Source: [Oncodaily](https://news.google.com/rss/articles/CBMieEFVX3lxTE5tOGYyeGN
 2026-12-22
 
 Source: [Cure Today](https://news.google.com/rss/articles/CBMipAFBVV95cUxPX2RFVzdYOWVENU9PV2hEcVg1b3ctYXpwd3BOV25YRC1XdnNtMVJjS1BLRGNBOVoxRWpHSE14Vkh5UXE3aHpnc2RvSlpuT1NPZFcwUmdQNUpRay01Uk5xdG9NVEFmQXpHY2VhWTNtaEpkMXNTV1NwbVFwYjc4V0o1cEJ2S1QtZmVpV3FfY0xOakRMbkl0OTBPQXJMV1p6MHE4X19HUg?oc=5)
+
+---
+
+### [Giredestrant Approved for All Stages of ER+ HER2- Breast Cancer - Breast Cancer.org](https://news.google.com/rss/articles/CBMid0FVX3lxTE1pSVlDZXBUYmRfTG1tSGJnQ3JnWVJsaFpxcVVOX1dDWkEtX3hWTjFTY0hGaWNCdlJtZGhORDlJc3ludk9tOWg1dlBzU0dzSU1iMGFQcV9Yc1E0bDFSamlQb0w3aVlLbk9MVWJid043Tkgzb085aERN?oc=5)
+
+2026-12-22
+
+Source: [Breast Cancer.org](https://news.google.com/rss/articles/CBMid0FVX3lxTE1pSVlDZXBUYmRfTG1tSGJnQ3JnWVJsaFpxcVVOX1dDWkEtX3hWTjFTY0hGaWNCdlJtZGhORDlJc3ludk9tOWg1dlBzU0dzSU1iMGFQcV9Yc1E0bDFSamlQb0w3aVlLbk9MVWJid043Tkgzb085aERN?oc=5)
 
 ---
 
@@ -414,22 +430,6 @@ Source: [Breast Cancer Research Foundation | BCRF](https://news.google.com/rss/a
 2026-12-15
 
 Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9FeU5TaGFlNzRYNmR0eWFpaU5GdXdWTEcxQ2dJbGdtSGtDNHRzTm51SWFVekdQMk5ONUNmcDFIVjZ2TmlNMFpQbms3cVZ2c3huMmFEdFZ4cGk?oc=5)
-
----
-
-### [WGS-Based Version of Haystack MRD Test Shows Ability to Predict Distant Relapse in Breast Cancer ‘Edge Cases’](https://news.google.com/rss/articles/CBMiugFBVV95cUxNNVlfUFZYX1VZYTlseWcwYkFXc3gxeTlQWC1TSHpmNFpTeFFkQV9odDN5YURYQTVrUmtlRGRaeThRWEMyWW1DdlBIUTEzQVJIUGI0WHNPUEVjeGRvNUp5M1hNQ01GMnJtS3hhdzJlNE03NGhqSU9qZmR1QXd5dlV2bGQtTjlLN3FDYTlGdWZ6S2FIU2h5M01iQkpHbHdDTjBWbmZkWnltNzBqeFpEci1VdEV5QW00OHZfZkE?oc=5)
-
-2026-12-14
-
-Source: [GenomeWeb](https://news.google.com/rss/articles/CBMiugFBVV95cUxNNVlfUFZYX1VZYTlseWcwYkFXc3gxeTlQWC1TSHpmNFpTeFFkQV9odDN5YURYQTVrUmtlRGRaeThRWEMyWW1DdlBIUTEzQVJIUGI0WHNPUEVjeGRvNUp5M1hNQ01GMnJtS3hhdzJlNE03NGhqSU9qZmR1QXd5dlV2bGQtTjlLN3FDYTlGdWZ6S2FIU2h5M01iQkpHbHdDTjBWbmZkWnltNzBqeFpEci1VdEV5QW00OHZfZkE?oc=5)
-
----
-
-### [Abirami Sivapiragasam: Rethinking Chemotherapy in Older Patients With Breast Cancer](https://news.google.com/rss/articles/CBMifEFVX3lxTE5FWldjQlc5Y0h3eXFTRmpnTGpuYTNSMHZ3TVB2ZDVoMFREcHQ4Mm90bFEzZE9sUHNfWlBGV3plU3Jydk9wcjdrb0JhMUlZNUE1TTZCZTVwcE9RQUs1THh0YkN2MkplQTk2dEcxOTZRNl95VXNDR1Y2a2hsZXU?oc=5)
-
-2026-12-14
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMifEFVX3lxTE5FWldjQlc5Y0h3eXFTRmpnTGpuYTNSMHZ3TVB2ZDVoMFREcHQ4Mm90bFEzZE9sUHNfWlBGV3plU3Jydk9wcjdrb0JhMUlZNUE1TTZCZTVwcE9RQUs1THh0YkN2MkplQTk2dEcxOTZRNl95VXNDR1Y2a2hsZXU?oc=5)
 
 ---
 

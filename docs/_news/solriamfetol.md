@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Solriamfetol. 10 predicted indications."
 permalink: /news/solriamfetol/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Solriamfetol News
@@ -43,6 +43,96 @@ This page combines the AI-predicted indications for Solriamfetol with the latest
 </div>
 
 ## Related News (50)
+
+### [Trio pulls up in car, steals flower pots from Greater Noida home in late-night heist - India Today](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOaVNwcjdtLXdLejBmT2tNdVdRb0JidEtEQkNnYW9zd3NyV09Kb0dKMTZfOGhzeXBVSXJHMU5vQm1SNl83dWJjcldiOFNmQnM1dl9QYnZUV1cxamdCdDItUUM2dndIYjZRLXZhRUVfRWlxbXd5cWJnQUljZWJOMUd3ckNjTVI3NjRPQlJpYi1mQ055UlBZcy1CbG1NVVl0M2FlMGtXZm16aWM3ZWVmc3ZvbXZvWXJZc25SLUFxR19IRGtTQkJwSGRiRW45eFJoOHFXeU0tV3NxS3lBZFlTS3JtT1930gHnAUFVX3lxTFBGUnV1OHhZNFRfWmRuNG9tSnNmODFSWEhKdFJST3UwOUlFbzMxRU5iY1VPMVRJZDlpZWRpT0pKdjFLUzNKYkdXOUhoQWdHR0RObElvcVlLX3RJd21Qc3hDVEZMSTVTS2FNZFg1VEVZd2VWYzFHdUdpR0Q4QnVXc2ljTWVNVjNYSmVhYWJMdDdnOW9sQkVVd2xHM1d0VWtvOXdsd1cwRlFFcFdIMGtMa05NRnJySlRmVmdRcUNzdHhZV3lvU1ZVNTQ3VjNjUENyNjRVNnY2bzdoeTlOS0FneVIwSVR3Y2h4OA?oc=5)
+
+2026-12-26 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
+
+Source: [India Today](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOaVNwcjdtLXdLejBmT2tNdVdRb0JidEtEQkNnYW9zd3NyV09Kb0dKMTZfOGhzeXBVSXJHMU5vQm1SNl83dWJjcldiOFNmQnM1dl9QYnZUV1cxamdCdDItUUM2dndIYjZRLXZhRUVfRWlxbXd5cWJnQUljZWJOMUd3ckNjTVI3NjRPQlJpYi1mQ055UlBZcy1CbG1NVVl0M2FlMGtXZm16aWM3ZWVmc3ZvbXZvWXJZc25SLUFxR19IRGtTQkJwSGRiRW45eFJoOHFXeU0tV3NxS3lBZFlTS3JtT1930gHnAUFVX3lxTFBGUnV1OHhZNFRfWmRuNG9tSnNmODFSWEhKdFJST3UwOUlFbzMxRU5iY1VPMVRJZDlpZWRpT0pKdjFLUzNKYkdXOUhoQWdHR0RObElvcVlLX3RJd21Qc3hDVEZMSTVTS2FNZFg1VEVZd2VWYzFHdUdpR0Q4QnVXc2ljTWVNVjNYSmVhYWJMdDdnOW9sQkVVd2xHM1d0VWtvOXdsd1cwRlFFcFdIMGtMa05NRnJySlRmVmdRcUNzdHhZV3lvU1ZVNTQ3VjNjUENyNjRVNnY2bzdoeTlOS0FneVIwSVR3Y2h4OA?oc=5)
+
+---
+
+### [Over 1,000 pots of phalaenopsis orchids from Lam Dong province were sent as gifts to the soldiers and people of Truong Sa.](https://news.google.com/rss/articles/CBMimwFBVV95cUxPRmd6RFRJcVBaU2RHSWdYdE9jQVMxV1lLSWJMZ3RwdFplR0dUaFcxWVFCN2NsTDUwcVJVWEl2T1QySWU2YWwwWTFBQTAyNnpIcE5zNVNNcjVGSHhGel9CN3BjNEt5bW5LMXpDM1NCTVlMQXlpbDVENEhSaW54ZkdzTDhVNHdObmRyZXRxWjNaSDNXYmhGd2VfLVdVaw?oc=5)
+
+2026-12-26 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxPRmd6RFRJcVBaU2RHSWdYdE9jQVMxV1lLSWJMZ3RwdFplR0dUaFcxWVFCN2NsTDUwcVJVWEl2T1QySWU2YWwwWTFBQTAyNnpIcE5zNVNNcjVGSHhGel9CN3BjNEt5bW5LMXpDM1NCTVlMQXlpbDVENEhSaW54ZkdzTDhVNHdObmRyZXRxWjNaSDNXYmhGd2VfLVdVaw?oc=5)
+
+---
+
+### [Zelda Movie Confirmed To Be Two Hours Of Link Breaking Into People’s Homes And Breaking All Their Pots - The Babylon Bee](https://news.google.com/rss/articles/CBMiyAFBVV95cUxORm5IeFVKWlNMTkJ1WC16Zk5yNXg4Ym9nZDgybEt0dko2V1UwLVp0YXhsMFVFel9COHNHam80TTJWSDkzYTItS2NTeU5PVEJOai1zcHo4QTNCR3h0bUo2Y29UdkV0cXplUXlaQUl5aktXaVpnMS1jZ01KTFV4UjBGdUx0SE5hUnJmbXQyd1pialBKaWxtYVFjSWltOWhxN1hpaXdfWDd6a2U4WU9rZUk5ZFdWS3o2WFRqZXF0ZEEzMkF2cURMZnBHNg?oc=5)
+
+2026-12-26 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
+
+Source: [The Babylon Bee](https://news.google.com/rss/articles/CBMiyAFBVV95cUxORm5IeFVKWlNMTkJ1WC16Zk5yNXg4Ym9nZDgybEt0dko2V1UwLVp0YXhsMFVFel9COHNHam80TTJWSDkzYTItS2NTeU5PVEJOai1zcHo4QTNCR3h0bUo2Y29UdkV0cXplUXlaQUl5aktXaVpnMS1jZ01KTFV4UjBGdUx0SE5hUnJmbXQyd1pialBKaWxtYVFjSWltOWhxN1hpaXdfWDd6a2U4WU9rZUk5ZFdWS3o2WFRqZXF0ZEEzMkF2cURMZnBHNg?oc=5)
+
+---
+
+### [Ready.gov Lists 4 Ways to Cook Indoors Without Power, From Fondue Pots to the Fireplace, and Keeps Charcoal Grills and Camp Stoves Outside - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiqgJBVV95cUxNOVdZZHlzcmdCdkVwTF81OGJodFR0Vmd5aVdYYUczU2tEN2pVQzZCUDM2cHZ1blA0WHdIdmkyQjF2UVFLLXVBWHhoaDg3b19vYXNmbGFNcTdqbms1dVhGaXZZQlQ2SzJKT0xaQ1Z5T3BhVnZfM2gyMmE0ell6dHFYRlR6NDJxelc4UjVVMmFza2U3X0JQRGREZmtXeDJ1WjZsbXhULUdhbDVYQng5YWxSRXU1dEMyeTNjQ0xsRUtsUEVOb1FNd3B4QWIxV1ktR21NWlUyYXFZNUtKZEQwZ3o0WDl1a0JJLXROdWdGTEY4MDFSZmI3VURtTFVDUldTQk8yYW52UHh5UnMyaFJ0TWppUG52MkoxWEFiNWp2eUZBcDhpclJHQlBId2dn?oc=5)
+
+2026-12-25 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiqgJBVV95cUxNOVdZZHlzcmdCdkVwTF81OGJodFR0Vmd5aVdYYUczU2tEN2pVQzZCUDM2cHZ1blA0WHdIdmkyQjF2UVFLLXVBWHhoaDg3b19vYXNmbGFNcTdqbms1dVhGaXZZQlQ2SzJKT0xaQ1Z5T3BhVnZfM2gyMmE0ell6dHFYRlR6NDJxelc4UjVVMmFza2U3X0JQRGREZmtXeDJ1WjZsbXhULUdhbDVYQng5YWxSRXU1dEMyeTNjQ0xsRUtsUEVOb1FNd3B4QWIxV1ktR21NWlUyYXFZNUtKZEQwZ3o0WDl1a0JJLXROdWdGTEY4MDFSZmI3VURtTFVDUldTQk8yYW52UHh5UnMyaFJ0TWppUG52MkoxWEFiNWp2eUZBcDhpclJHQlBId2dn?oc=5)
+
+---
+
+### [Yellowstone's Chocolate Pots Are So Alien, NASA Used Them To Search For Life On Mars - Cowboy State Daily](https://news.google.com/rss/articles/CBMiswFBVV95cUxOeWc5ZmpuemM1d1hpaFNhWlprSG1FTXh0S0pRanFzVy1nQUd0STZkVml1RUc0cFRTSl84dV81Mno0YTQ1a1VFckZ0ZWI4QUNwNjU1bUY1cnZXclZ4azROUDk4WEZBSzFaS1NlS0doM2RvV3VZejhaOWRNSmFjaUJnZ3R0ZFJXczFTNFYwX3o1em9HYUFfVzkyWl9WWjYtbFQxaThFbV83OGh5VjFfb1Nvbm90RQ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
+
+Source: [Cowboy State Daily](https://news.google.com/rss/articles/CBMiswFBVV95cUxOeWc5ZmpuemM1d1hpaFNhWlprSG1FTXh0S0pRanFzVy1nQUd0STZkVml1RUc0cFRTSl84dV81Mno0YTQ1a1VFckZ0ZWI4QUNwNjU1bUY1cnZXclZ4azROUDk4WEZBSzFaS1NlS0doM2RvV3VZejhaOWRNSmFjaUJnZ3R0ZFJXczFTNFYwX3o1em9HYUFfVzkyWl9WWjYtbFQxaThFbV83OGh5VjFfb1Nvbm90RQ?oc=5)
+
+---
+
+### [AT&T (T) Is Retiring Copper Lines And Resetting The POTS Replacement Market - Yahoo Finance](https://news.google.com/rss/articles/CBMijwFBVV95cUxPYzY1OEdGT1ZzdGtNRGFobkxEZVhfbFZycVJzbmt6YVNlOV9ncjRNaEk3SjVnWElzVzM1amthM1pOT3UySDJJZTg5cUFOcTBpMnR2ZWtTVENvRmxGSFlYTWkxWkFKT1lLMVZBZnlNbmxhaXFrTm5GOVBSS3JfUFkzNW8zU2p3bmZ2TkNOUjk4TQ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
+
+Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMijwFBVV95cUxPYzY1OEdGT1ZzdGtNRGFobkxEZVhfbFZycVJzbmt6YVNlOV9ncjRNaEk3SjVnWElzVzM1amthM1pOT3UySDJJZTg5cUFOcTBpMnR2ZWtTVENvRmxGSFlYTWkxWkFKT1lLMVZBZnlNbmxhaXFrTm5GOVBSS3JfUFkzNW8zU2p3bmZ2TkNOUjk4TQ?oc=5)
+
+---
+
+### [Gale-force gusts trigger yellow alert: “Secure pots on balconies” - la Repubblica](https://news.google.com/rss/articles/CBMirwFBVV95cUxNb1ZzSGNZbjZ5UU01SXE2XzhJQ0NOdG1mUnA5dWU1RVIxSl8zN0F2RTdyTjZMaWxUem9hbGxyRGcwTXpROTZYQ2xxWG5QODdhaUsxbGdZNS1XS1hUMkZkTGIwdDR2bTNwbWQxU2tYRW4tZ3Q3djZjNldfdjhlSElmOVJLUjlRLWQ2ZUYxbDJ2NThSaThsYlg1ZUhGTk9xbXNvWjVEZERiU01pN0VKWmQ4?oc=5)
+
+2026-12-25 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
+
+Source: [la Repubblica](https://news.google.com/rss/articles/CBMirwFBVV95cUxNb1ZzSGNZbjZ5UU01SXE2XzhJQ0NOdG1mUnA5dWU1RVIxSl8zN0F2RTdyTjZMaWxUem9hbGxyRGcwTXpROTZYQ2xxWG5QODdhaUsxbGdZNS1XS1hUMkZkTGIwdDR2bTNwbWQxU2tYRW4tZ3Q3djZjNldfdjhlSElmOVJLUjlRLWQ2ZUYxbDJ2NThSaThsYlg1ZUhGTk9xbXNvWjVEZERiU01pN0VKWmQ4?oc=5)
+
+---
+
+### [Vintage flower pots are champleve, not cloisonne - The Detroit News](https://news.google.com/rss/articles/CBMivAFBVV95cUxPbnBlamV1OC1iWUFJTmcyb2ZRR3FEd0FNZnNDVkxvWmhtQXhwVWZYTlNIOTNqV3N1TndJd3BzZGYxbEQ5Um55OTRSUTZ1SUlwbFdFcTl4dG9TU1hBMEU1N2RWRkg1RHdNTzhRbURlSU1ScHNzeGVTSUlJTldWMGFaZkVrNDFlMzI5ODNKUHY1VDhRTmp2SjRLVUNIWEdZQjlyU19iTE1EazlPbmlXaDNuR3M3SGo1b29kcjh4dg?oc=5)
+
+2026-12-25 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
+
+Source: [The Detroit News](https://news.google.com/rss/articles/CBMivAFBVV95cUxPbnBlamV1OC1iWUFJTmcyb2ZRR3FEd0FNZnNDVkxvWmhtQXhwVWZYTlNIOTNqV3N1TndJd3BzZGYxbEQ5Um55OTRSUTZ1SUlwbFdFcTl4dG9TU1hBMEU1N2RWRkg1RHdNTzhRbURlSU1ScHNzeGVTSUlJTldWMGFaZkVrNDFlMzI5ODNKUHY1VDhRTmp2SjRLVUNIWEdZQjlyU19iTE1EazlPbmlXaDNuR3M3SGo1b29kcjh4dg?oc=5)
+
+---
+
+### [I’m Testing Pots and Pans by Material — Stainless vs. Teflon vs. Ceramic vs. Cast Iron vs. Carbon Steel - Totally The Bomb](https://news.google.com/rss/articles/CBMickFVX3lxTFBtWk9tMXR0UWpQQjc4UGE4ajJteU15MjVFd2E0NDdzcWdIVFlnZjZxVzdLV2ZxUWtpZVAwXzlwNVEzXzBJNFpnOXlpNWlvcWtnLVlXcG85Z3lvc1FiMzFwdWxxM2UxNzc2cjBTbGU3dzZCZw?oc=5)
+
+2026-12-25 <span class="news-drug-tag">Iron</span> <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
+
+Source: [Totally The Bomb](https://news.google.com/rss/articles/CBMickFVX3lxTFBtWk9tMXR0UWpQQjc4UGE4ajJteU15MjVFd2E0NDdzcWdIVFlnZjZxVzdLV2ZxUWtpZVAwXzlwNVEzXzBJNFpnOXlpNWlvcWtnLVlXcG85Z3lvc1FiMzFwdWxxM2UxNzc2cjBTbGU3dzZCZw?oc=5)
+
+---
 
 ### [Jessica McCabe makes 'How to ADHD' with the help of these digital organization tools](https://news.google.com/rss/articles/CBMigwFBVV95cUxOS1RPQXJYT0pMeWFDY0VvQkZzbjdQaWlBRTdoQnBoeEFDR2RsMWtZRHQyS3M0ZTJYNzBCdUtMN3BjbUdIVjhMSTh2U2tTUG9UcWZaeFhXdU5Xb3FkX3VxaWI3RTN6YUQ4SzhBVUhVRUZrUDdFa1J6WjNzVzNPdWEyQUljNA?oc=5)
 
@@ -451,96 +541,6 @@ Source: [NZ Herald](https://news.google.com/rss/articles/CBMiiwJBVV95cUxNQmN4Umt
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L2)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimgFBVV95cUxNZW1aSy1vYzNvckJiNkd3aF93VmVJSF9yQVlPYXVadFh2clppVnk2UXlfR05Nc3hjWVV1c1JZcUZGRzJMcXdFZ1BIX2lyaGV3TjNpWjI2TkxSVDdMSUdtMEpSNTFVRk9tbEc5X0l2TFYxTmh1YWVSeFNGWkpYVjJOYkQzTmlIcFdReXZPeno2Wmpfa2R4N3lac05B?oc=5)
-
----
-
-### [Spanish Study Reports Cognitive Differences in Long COVID and POTS](https://news.google.com/rss/articles/CBMilgFBVV95cUxNNDBQclpPUU9hTG1OXzdCSkFXVGdGdUtyV09lbVh4Um1LaGJIZDkwNktsS01yQ0RfMFB3dWZhaDcyM091bUdZWjhienp6Y0hDb2dRV2dpaXVlbm5vOHB0VWRjYUdBdV9mMUNGMDJYNUk3aWhkX194REc1RHdidFlpU0Y4NzVSSHF3N0pFN0NVWHdBT3lrbHc?oc=5)
-
-2026-12-12 <span class="news-indication-tag">POTS</span>
-
-<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilgFBVV95cUxNNDBQclpPUU9hTG1OXzdCSkFXVGdGdUtyV09lbVh4Um1LaGJIZDkwNktsS01yQ0RfMFB3dWZhaDcyM091bUdZWjhienp6Y0hDb2dRV2dpaXVlbm5vOHB0VWRjYUdBdV9mMUNGMDJYNUk3aWhkX194REc1RHdidFlpU0Y4NzVSSHF3N0pFN0NVWHdBT3lrbHc?oc=5)
-
----
-
-### [Column: Understanding my ADHD helped me come into my own - The Channels](https://news.google.com/rss/articles/CBMipgFBVV95cUxQd1ZJalhzYS1ZUnZfUkFicGZtV1F5T0tQVU1ONVplTHg4RTVVWDBuN2U5UVdEWHhOVmMtVndUdEpaTG91eGpQWGJkaVpFMGNKd0J3X01mMXJuQldHb05od2pGTkE4X3F6V0dZdDBTUURFMVJEOXlTdzRkNzBpcFQ1dmtVYy1OUzltU0I1VjdtT3N4bnRNbUFWTl9xS3AzT2wxcjBLWmFB?oc=5)
-
-2026-12-12 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L2)</span>
-
-Source: [The Channels](https://news.google.com/rss/articles/CBMipgFBVV95cUxQd1ZJalhzYS1ZUnZfUkFicGZtV1F5T0tQVU1ONVplTHg4RTVVWDBuN2U5UVdEWHhOVmMtVndUdEpaTG91eGpQWGJkaVpFMGNKd0J3X01mMXJuQldHb05od2pGTkE4X3F6V0dZdDBTUURFMVJEOXlTdzRkNzBpcFQ1dmtVYy1OUzltU0I1VjdtT3N4bnRNbUFWTl9xS3AzT2wxcjBLWmFB?oc=5)
-
----
-
-### [JJ McCarthy Blames ADHD for Insane Behavior, Maturity Issues with Vikings - Yahoo Sports](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQaUlBUTliY0VGenZRZkZOVno4ZVRfelpVb1ZJbXZ1NXB5dWw3X1k2c0gxU09iUm9vLWd2XzNCcmFiUzhWZ2ktbm02bEpPem5rMC1BT1Y2aE1RbVNWeTZVMzhfdVRzVVRSSEZTcEU5cTZjakRLTEI3RnZDWE5MeHphZnNVM0hQZGFRemZZ?oc=5)
-
-2026-12-11 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L2)</span>
-
-Source: [Yahoo Sports](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQaUlBUTliY0VGenZRZkZOVno4ZVRfelpVb1ZJbXZ1NXB5dWw3X1k2c0gxU09iUm9vLWd2XzNCcmFiUzhWZ2ktbm02bEpPem5rMC1BT1Y2aE1RbVNWeTZVMzhfdVRzVVRSSEZTcEU5cTZjakRLTEI3RnZDWE5MeHphZnNVM0hQZGFRemZZ?oc=5)
-
----
-
-### [HKUMed-Led Study Finds Little Added ADHD or Autism Risk From Antidepressants in Pregnancy - The University of Hong Kong (HKU)](https://news.google.com/rss/articles/CBMipgFBVV95cUxPQlFJUmVpMDR4bEhtc2hQSi16OThBTWEweVV3VVhuMzhkVVFqaGwwbmhtMllUcG9GZmU0VW9ZeHBQeFgwVVhxZlMxaEtEOEFUWHN6TE5RblBIeU56SnBLMlVGaGtvN3IxWU03UHQyRUh1eHc0Vzk5N0lwVy1lSUF2QjBmcjJEYk1OeVB4eHpxUzBIQ0hTODYyM2NKd2txWXptUkFVSzVR?oc=5)
-
-2026-12-11 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L2)</span>
-
-Source: [The University of Hong Kong (HKU)](https://news.google.com/rss/articles/CBMipgFBVV95cUxPQlFJUmVpMDR4bEhtc2hQSi16OThBTWEweVV3VVhuMzhkVVFqaGwwbmhtMllUcG9GZmU0VW9ZeHBQeFgwVVhxZlMxaEtEOEFUWHN6TE5RblBIeU56SnBLMlVGaGtvN3IxWU03UHQyRUh1eHc0Vzk5N0lwVy1lSUF2QjBmcjJEYk1OeVB4eHpxUzBIQ0hTODYyM2NKd2txWXptUkFVSzVR?oc=5)
-
----
-
-### [Nicky Hilton Told 'ADHD Is No Excuse' After Her 'Painful And Embarrassing' Admission Amid Lobster Salad Scandal - The Blast](https://news.google.com/rss/articles/CBMihAFBVV95cUxQR0Eya2FWWWFndmdmRzZZS0ZxN3hQLVljVFp2YVk5bVJZbEZrSE94cG9CRlB2bXFKdEZKbkJyT1JzNXA4NmJYbHp6MTRyN25LeU5YYVNPREdTTmpIS0tqb0N3V2dMQTFFZ09XRmZ5TmVEUmZOTWUyOWR2dTU2dGVRQlJueFk?oc=5)
-
-2026-12-10 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L2)</span>
-
-Source: [The Blast](https://news.google.com/rss/articles/CBMihAFBVV95cUxQR0Eya2FWWWFndmdmRzZZS0ZxN3hQLVljVFp2YVk5bVJZbEZrSE94cG9CRlB2bXFKdEZKbkJyT1JzNXA4NmJYbHp6MTRyN25LeU5YYVNPREdTTmpIS0tqb0N3V2dMQTFFZ09XRmZ5TmVEUmZOTWUyOWR2dTU2dGVRQlJueFk?oc=5)
-
----
-
-### [Nicky Hilton Told ‘ADHD Is No Excuse’ After Her ‘Painful And Embarrassing’ Admission Amid Lobster Salad Scandal](https://news.google.com/rss/articles/CBMimwFBVV95cUxOLWEzelhVaVNsdS1ZcGItOWtFMnlzbWJ2TnJfNkt6RXQ4X0hrdWFUbXZfZGRVRjk2MXdkYmJJTUtyZi0wR2RRQTZUbm81YTM2d0FFU3pWVTlDOG9nNE1jOVI0Q0VSdHN5S0J6OG5mZjFEUU5yeXVWNzJXVFpkSlhMX0FweFdzVDZsSDZ3Vm9KcWlILXRuMjJld3Z6MA?oc=5)
-
-2026-12-10 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L2)</span>
-
-Source: [Yahoo](https://news.google.com/rss/articles/CBMimwFBVV95cUxOLWEzelhVaVNsdS1ZcGItOWtFMnlzbWJ2TnJfNkt6RXQ4X0hrdWFUbXZfZGRVRjk2MXdkYmJJTUtyZi0wR2RRQTZUbm81YTM2d0FFU3pWVTlDOG9nNE1jOVI0Q0VSdHN5S0J6OG5mZjFEUU5yeXVWNzJXVFpkSlhMX0FweFdzVDZsSDZ3Vm9KcWlILXRuMjJld3Z6MA?oc=5)
-
----
-
-### [ADHD medication during pregnancy: found no increased risk of neurodevelopmental disorders in the child - Folkehelseinstituttet](https://news.google.com/rss/articles/CBMizwFBVV95cUxNN1g0Z25rYVZyVGlqbUQ2cjRQNmJNMmZoSl96VUhQMmhHUjVpTDIxZnVidVNQZmZfR2RSRjJKZTZmSC1HVGNONkU5NVlQUW9TZk9DbGN5OTJBUm51emJJd0JLVTJzTVM0MGlGSnBGQ1U5ZjRVUHNOclhpb2FBSXlHdE12ZGVqQ2tiSi02Y1JsekdvSFNFLVhBWDNfalVDdl9nTERRS0t0RVRsLU1oZXN1WXU5cjB2Nnc3Y1p1ZGFyZnh4OVRPN2NBckVYcThtY00?oc=5)
-
-2026-12-10 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L2)</span>
-
-Source: [Folkehelseinstituttet - FHI](https://news.google.com/rss/articles/CBMizwFBVV95cUxNN1g0Z25rYVZyVGlqbUQ2cjRQNmJNMmZoSl96VUhQMmhHUjVpTDIxZnVidVNQZmZfR2RSRjJKZTZmSC1HVGNONkU5NVlQUW9TZk9DbGN5OTJBUm51emJJd0JLVTJzTVM0MGlGSnBGQ1U5ZjRVUHNOclhpb2FBSXlHdE12ZGVqQ2tiSi02Y1JsekdvSFNFLVhBWDNfalVDdl9nTERRS0t0RVRsLU1oZXN1WXU5cjB2Nnc3Y1p1ZGFyZnh4OVRPN2NBckVYcThtY00?oc=5)
-
----
-
-### [HKU study finds little link between pregnancy antidepressants and autism or ADHD - The Standard (HK)](https://news.google.com/rss/articles/CBMiywFBVV95cUxPOVdleU9TcWtvcWNwdHR5d2xvX3VoMS1FZ2p4SVY5d2VYQUg2UmoyeUdwUXFWcHZHenEtbzIxTG04bHdIWEdRM0dqdXRsYU8xSVQwdTBMcVpHN3otSW50bGMxM0x0U1ctTThWYVd4dTluaXYyVFpncXZVdngzTWJseV9IMUlyREF6aXpDYWJNWkVrVjZIVnVtZmI3V3laZnlIVjg4VEtfOThlMV9FWEpnQWxVY0paLWdncjAwdkNUZm5aVWFiOHNYS01BZw?oc=5)
-
-2026-12-10 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L2)</span>
-
-Source: [The Standard (HK)](https://news.google.com/rss/articles/CBMiywFBVV95cUxPOVdleU9TcWtvcWNwdHR5d2xvX3VoMS1FZ2p4SVY5d2VYQUg2UmoyeUdwUXFWcHZHenEtbzIxTG04bHdIWEdRM0dqdXRsYU8xSVQwdTBMcVpHN3otSW50bGMxM0x0U1ctTThWYVd4dTluaXYyVFpncXZVdngzTWJseV9IMUlyREF6aXpDYWJNWkVrVjZIVnVtZmI3V3laZnlIVjg4VEtfOThlMV9FWEpnQWxVY0paLWdncjAwdkNUZm5aVWFiOHNYS01BZw?oc=5)
-
----
-
-### [9 'Widespread' ADHD Misconceptions Experts Just Debunked - HuffPost UK](https://news.google.com/rss/articles/CBMijwFBVV95cUxQVFYwQ3dYUk0xeHNiTklQZE5pSnRwT0hTcDduS1FwUVhlSmh4Z0ZnWTJkREFPODNBOHZrc2drR19PYVNYVWM1OXBmYlpMNVVSNWFsbF9lU1dZTWJIYkxQcHl0Zzh5UUtaZEVlWUF1Rzg5ckNIel9UQkg2ajZxVGkwMTJ3bXJPVW1BdjQzYlhHVQ?oc=5)
-
-2026-12-10 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L2)</span>
-
-Source: [HuffPost UK](https://news.google.com/rss/articles/CBMijwFBVV95cUxQVFYwQ3dYUk0xeHNiTklQZE5pSnRwT0hTcDduS1FwUVhlSmh4Z0ZnWTJkREFPODNBOHZrc2drR19PYVNYVWM1OXBmYlpMNVVSNWFsbF9lU1dZTWJIYkxQcHl0Zzh5UUtaZEVlWUF1Rzg5ckNIel9UQkg2ajZxVGkwMTJ3bXJPVW1BdjQzYlhHVQ?oc=5)
 
 ---
 
