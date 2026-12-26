@@ -104,6 +104,16 @@ Source: [LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMirgFBVV9
 
 ---
 
+### [We'll check your blood pressure here - Santé publique France](https://news.google.com/rss/articles/CBMixgFBVV95cUxPYkRpRFdCVUduZWI0aVY2N0F4eW5SUnhxUnhLOTluWFBOV05NckhFNFJZQnlaLVZtU21tXzIzRFEyNjdjQTBUczU5THBQMTA5TnI3S1FiZjJZc3hScTFUeVgzNnFHWjl4SVRqeHJzem9nS3lnSGZBWXJzSGVwTUFudk5LQS1RVjdWb05heG52X211R2dZdklfNFF0aG14UVhmYTJnaXhTWHp5NWVDYkV6WnpTV2doWkxDZlVuVHltaEpWQV9sOXc?oc=5)
+
+2026-12-24 <span class="news-indication-tag">blood pressure</span>
+
+<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
+
+Source: [Santé publique France](https://news.google.com/rss/articles/CBMixgFBVV95cUxPYkRpRFdCVUduZWI0aVY2N0F4eW5SUnhxUnhLOTluWFBOV05NckhFNFJZQnlaLVZtU21tXzIzRFEyNjdjQTBUczU5THBQMTA5TnI3S1FiZjJZc3hScTFUeVgzNnFHWjl4SVRqeHJzem9nS3lnSGZBWXJzSGVwTUFudk5LQS1RVjdWb05heG52X211R2dZdklfNFF0aG14UVhmYTJnaXhTWHp5NWVDYkV6WnpTV2doWkxDZlVuVHltaEpWQV9sOXc?oc=5)
+
+---
+
 ### [EEG Study Finds No Clear Accuracy Edge for GraphODE ADHD Classifier](https://news.google.com/rss/articles/CBMilwFBVV95cUxNaWxlbGV4M1ZraHBVX2s1S2N5N3drWGRnbzJ0RXdQbGxCNVVZRkxFd3laVEttQTZUSzhTX3J6cllHNFAxY1dmTE14T1M0cEp0MXpUeWdhRjQwRHRLOFVXdGZwbXFPUEtzUnBITVZuenNfTVgwbTNUalZEN2pEeGk2YUtBNzVRWlZMaHVhbFlQUmlrdUlPeVBR?oc=5)
 
 2026-12-24 <span class="news-indication-tag">ADHD</span>
@@ -531,16 +541,6 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixAFBVV95cUxPaFp6VmVLbDZ0NzhPeXdrRTZiQmhUR1NQaUNIZE9sc09ja1N2VXNRamZIS2xFRzZqM1JqX2RiOUs5Z1lSQnZMUnExcmFMdFc3bmZ0aVYyb2R2RUFuRFl0ZWE1WVZFVS11aU1DUzFhQVpfZUQ3YXE5ODFlUk9hUDhDdERwMDZBYnJvdmdocERJaHZSLWVSbWg4cTFmbEh6a0kyYm1vOExzNjk5MnI5YngyZUh4VEd3dk5hRzQ5czkyU2t3eUtq?oc=5)
-
----
-
-### [Person transferred for low blood pressure at Country Hills, Antioch CA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiywFBVV95cUxQQkRUYkxmNDJBeE5hVVZHOTBhS1NLZHA1M1lfa3FKUGhqLXhiTFYyNmc0WHM3LVZrWlU0blFmQlNIdkZmZkpzbGtQN25wNEM4MEhLbXJ3SU4wY3VrbUZUcjRnc01wVi1tWjZvQjhxYlRxaWw3T2VtWEF5T2N6TmdjaHNuQU54OUVsTnZqZHVfWTJJek5kMXB6SU1HN2tvbjI3c0wzTy1SaU41Z0xBNDYyYUhXWjJkQkRiRWNISEtEdXdEZFI0cjYwcHdycw?oc=5)
-
-2026-12-18 <span class="news-indication-tag">blood pressure</span> <span class="news-indication-tag">low blood pressure</span>
-
-<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiywFBVV95cUxQQkRUYkxmNDJBeE5hVVZHOTBhS1NLZHA1M1lfa3FKUGhqLXhiTFYyNmc0WHM3LVZrWlU0blFmQlNIdkZmZkpzbGtQN25wNEM4MEhLbXJ3SU4wY3VrbUZUcjRnc01wVi1tWjZvQjhxYlRxaWw3T2VtWEF5T2N6TmdjaHNuQU54OUVsTnZqZHVfWTJJek5kMXB6SU1HN2tvbjI3c0wzTy1SaU41Z0xBNDYyYUhXWjJkQkRiRWNISEtEdXdEZFI0cjYwcHdycw?oc=5)
 
 ---
 

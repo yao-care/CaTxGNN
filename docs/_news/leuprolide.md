@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Leuprolide. 2 predicted indications."
 permalink: /news/leuprolide/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-26
 ---
 
 # Leuprolide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about Leuprolide?">
-<strong>Leuprolide</strong> currently has <strong>21 news articles</strong>, with 2 predicted indications.
+<strong>Leuprolide</strong> currently has <strong>26 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,57 @@ This page combines the AI-predicted indications for Leuprolide with the latest h
 <p><a href="{{ '/drugs/leuprolide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (21)
+## Related News (26)
+
+### [Regenerative Therapies for Canine Osteoarthritis](https://news.google.com/rss/articles/CBMikgFBVV95cUxQQTR2WktaZHNTMHYwaks2c2M4V0VUTFdlUEswLTFYTGh5ZUJPX3VWR2Z1dV95dGV2czA3MjJLLTVsMnkzYk9Bc1MtUUowSXFGU3Z2T2hLSVdIMmVTMHN1QmV2OGJwa1BMNXVEbVRhREVGTGN0dm9MQnNLMmZILThjWU1DUklUTnVsbUNraDRCNmEzUQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [AOL.com](https://news.google.com/rss/articles/CBMikgFBVV95cUxQQTR2WktaZHNTMHYwaks2c2M4V0VUTFdlUEswLTFYTGh5ZUJPX3VWR2Z1dV95dGV2czA3MjJLLTVsMnkzYk9Bc1MtUUowSXFGU3Z2T2hLSVdIMmVTMHN1QmV2OGJwa1BMNXVEbVRhREVGTGN0dm9MQnNLMmZILThjWU1DUklUTnVsbUNraDRCNmEzUQ?oc=5)
+
+---
+
+### [Exercise Linked to Better Function in Knee Osteoarthritis Review](https://news.google.com/rss/articles/CBMikwFBVV95cUxPOUtSY0stRzh3U1lUb0t2ZkRpei00ODhodnA0Wk9lM2lhZm1Bcmx5TmtibnlqTUZCQjV0RnZyMjRfNU5EVU54enFYTVdmWTZ0U2RkbEo0dEU4NXB3SDg5bzRDQ3dqMjVRdVhzS0FFVWZNRGdPdzVnVWhoUmNFRWFuRDlSVXZVOEJyTWFMZ3k0b2JwQmc?oc=5)
+
+2026-12-25 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikwFBVV95cUxPOUtSY0stRzh3U1lUb0t2ZkRpei00ODhodnA0Wk9lM2lhZm1Bcmx5TmtibnlqTUZCQjV0RnZyMjRfNU5EVU54enFYTVdmWTZ0U2RkbEo0dEU4NXB3SDg5bzRDQ3dqMjVRdVhzS0FFVWZNRGdPdzVnVWhoUmNFRWFuRDlSVXZVOEJyTWFMZ3k0b2JwQmc?oc=5)
+
+---
+
+### [osteoarthritis drug pipeline 2026 - Startup Fortune](https://news.google.com/rss/articles/CBMic0FVX3lxTE44NzhFUnFVMVk0a0lFWURiUklsN0lNOFFkV2g5RzJJaGU1ajg5bXNsM1lRNnBaZUw1SC1EUWhQOWpSWEdkVy0tanFidG5rVm9COVBUSUxJOF9hOFJWdm9XRWt2ajJkX2ZCU1oxbldqY2xQM0U?oc=5)
+
+2026-12-25 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [Startup Fortune](https://news.google.com/rss/articles/CBMic0FVX3lxTE44NzhFUnFVMVk0a0lFWURiUklsN0lNOFFkV2g5RzJJaGU1ajg5bXNsM1lRNnBaZUw1SC1EUWhQOWpSWEdkVy0tanFidG5rVm9COVBUSUxJOF9hOFJWdm9XRWt2ajJkX2ZCU1oxbldqY2xQM0U?oc=5)
+
+---
+
+### [Arch Support Insoles Cost More but Do Not Improve Midfoot Osteoarthritis Pain and May Increase Hip Pain](https://news.google.com/rss/articles/CBMiigFBVV95cUxPNHNaQlcwVWZ1S0pVQ0JSNURQU1RRQU9YdTdmQUlfSnU4djJ2WGtBZmNTbGNTc3lBNmlxem5UZUl5NUxUWFVudlVJaW9FblBLd2I1OGhHSW9UUFc5VEpFRk8zNWV0cVdJV2dua25WdXFyY2pJWDBrYzNnd2MtWUNXLWg5SFJEQmNua2c?oc=5)
+
+2026-12-25 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxPNHNaQlcwVWZ1S0pVQ0JSNURQU1RRQU9YdTdmQUlfSnU4djJ2WGtBZmNTbGNTc3lBNmlxem5UZUl5NUxUWFVudlVJaW9FblBLd2I1OGhHSW9UUFc5VEpFRk8zNWV0cVdJV2dua25WdXFyY2pJWDBrYzNnd2MtWUNXLWg5SFJEQmNua2c?oc=5)
+
+---
+
+### [Russia’s Sechenov University unveils intra-articular drug delivery system for osteoarthritis - Новости GxP](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNLXcxWW1LUXZ3cXhsenBYUWlpUGpQV3VrMWFRUUFVQ1ZBcUJLaE5EcWhobFVLSW94MzFwZ3lSSlFiZURJc1VfdVlRaEJvOXpycW96XzB6SFNNS3BoVHV0UE8wWXZOa1I2eS1vNzNjVkhtR0ZwblRLMHk3WXN3VkJuSEgzOVM4Z2VUUXFPVlVBd1VtNng4aENrYnhNSk01LWZlQTZVd0JJVlNWbkJsMHBoQ1lpV1dxQjVscDN5UmZmUXTSAcABQVVfeXFMTS13MVltS1F2d3F4bHpwWFFpaVBqUFd1azFhUVFBVUNWQXFCS2hORHFoaGxVS0lveDMxcGd5UkpRYmVESXNVX3VZUWhCbzl6cnFvel8wekhTTUtwaFR1dFBPMFl2TmtSNnktbzczY1ZIbUdGcG5USzB5N1lzd1ZCbkhIMzlTOGdlVFFxT1ZVQXdVbTZ4OGhDa2J4TUpNNS1mZUE2VXdCSVZTVm5CbDBwaENZaVdXcUI1bHAzeVJmZlF0?oc=5)
+
+2026-12-24 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [Новости GxP](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNLXcxWW1LUXZ3cXhsenBYUWlpUGpQV3VrMWFRUUFVQ1ZBcUJLaE5EcWhobFVLSW94MzFwZ3lSSlFiZURJc1VfdVlRaEJvOXpycW96XzB6SFNNS3BoVHV0UE8wWXZOa1I2eS1vNzNjVkhtR0ZwblRLMHk3WXN3VkJuSEgzOVM4Z2VUUXFPVlVBd1VtNng4aENrYnhNSk01LWZlQTZVd0JJVlNWbkJsMHBoQ1lpV1dxQjVscDN5UmZmUXTSAcABQVVfeXFMTS13MVltS1F2d3F4bHpwWFFpaVBqUFd1azFhUVFBVUNWQXFCS2hORHFoaGxVS0lveDMxcGd5UkpRYmVESXNVX3VZUWhCbzl6cnFvel8wekhTTUtwaFR1dFBPMFl2TmtSNnktbzczY1ZIbUdGcG5USzB5N1lzd1ZCbkhIMzlTOGdlVFFxT1ZVQXdVbTZ4OGhDa2J4TUpNNS1mZUE2VXdCSVZTVm5CbDBwaENZaVdXcUI1bHAzeVJmZlF0?oc=5)
+
+---
 
 ### [Exercise May Be the Best First-Line Treatment for Osteoarthritis, Experts Say](https://news.google.com/rss/articles/CBMipgFBVV95cUxNYkpQVFZ1S1hWY0VjZVRaVm95cTdsSEZEUE9JUjZuUjV1eHZmcU9kSVhPWXdmcWdKRG5Dcm5EaVBUM0dfa3dvTE9hSURvNTJmaTVacGp5V210OG9rOG1UY3diWGJQVC1MNEZ6b05jRkFsV0lpWkoyeGdYdWNUajRkMHpMaV80VlRubTc2emIyYkpvUEtTSzN6SEIyQ21fV25aLXVFUmV3?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Daptomycin. 9 predicted indications."
 permalink: /news/daptomycin/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Daptomycin News
@@ -29,7 +29,7 @@ This page combines the AI-predicted indications for Daptomycin with the latest h
 <li><strong>Predicted indications (9)</strong>:<ul>
 <li class="indication-matched">osteoarthritis<span class="indication-tag">📰 osteoarthritis</span></li>
 <li class="indication-matched">rheumatoid arthritis<span class="indication-tag">📰 arthritis</span></li>
-<li class="indication-matched">gout<span class="indication-tag">📰 gout</span></li>
+<li>gout</li>
 <li>pseudoachondroplasia</li>
 <li>acromesomelic dysplasia, Hunter-Thompson type</li>
 <li>brachyolmia</li>
@@ -42,6 +42,56 @@ This page combines the AI-predicted indications for Daptomycin with the latest h
 </div>
 
 ## Related News (50)
+
+### [Regenerative Therapies for Canine Osteoarthritis](https://news.google.com/rss/articles/CBMikgFBVV95cUxQQTR2WktaZHNTMHYwaks2c2M4V0VUTFdlUEswLTFYTGh5ZUJPX3VWR2Z1dV95dGV2czA3MjJLLTVsMnkzYk9Bc1MtUUowSXFGU3Z2T2hLSVdIMmVTMHN1QmV2OGJwa1BMNXVEbVRhREVGTGN0dm9MQnNLMmZILThjWU1DUklUTnVsbUNraDRCNmEzUQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [AOL.com](https://news.google.com/rss/articles/CBMikgFBVV95cUxQQTR2WktaZHNTMHYwaks2c2M4V0VUTFdlUEswLTFYTGh5ZUJPX3VWR2Z1dV95dGV2czA3MjJLLTVsMnkzYk9Bc1MtUUowSXFGU3Z2T2hLSVdIMmVTMHN1QmV2OGJwa1BMNXVEbVRhREVGTGN0dm9MQnNLMmZILThjWU1DUklUTnVsbUNraDRCNmEzUQ?oc=5)
+
+---
+
+### [Exercise Linked to Better Function in Knee Osteoarthritis Review](https://news.google.com/rss/articles/CBMikwFBVV95cUxPOUtSY0stRzh3U1lUb0t2ZkRpei00ODhodnA0Wk9lM2lhZm1Bcmx5TmtibnlqTUZCQjV0RnZyMjRfNU5EVU54enFYTVdmWTZ0U2RkbEo0dEU4NXB3SDg5bzRDQ3dqMjVRdVhzS0FFVWZNRGdPdzVnVWhoUmNFRWFuRDlSVXZVOEJyTWFMZ3k0b2JwQmc?oc=5)
+
+2026-12-25 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikwFBVV95cUxPOUtSY0stRzh3U1lUb0t2ZkRpei00ODhodnA0Wk9lM2lhZm1Bcmx5TmtibnlqTUZCQjV0RnZyMjRfNU5EVU54enFYTVdmWTZ0U2RkbEo0dEU4NXB3SDg5bzRDQ3dqMjVRdVhzS0FFVWZNRGdPdzVnVWhoUmNFRWFuRDlSVXZVOEJyTWFMZ3k0b2JwQmc?oc=5)
+
+---
+
+### [osteoarthritis drug pipeline 2026 - Startup Fortune](https://news.google.com/rss/articles/CBMic0FVX3lxTE44NzhFUnFVMVk0a0lFWURiUklsN0lNOFFkV2g5RzJJaGU1ajg5bXNsM1lRNnBaZUw1SC1EUWhQOWpSWEdkVy0tanFidG5rVm9COVBUSUxJOF9hOFJWdm9XRWt2ajJkX2ZCU1oxbldqY2xQM0U?oc=5)
+
+2026-12-25 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [Startup Fortune](https://news.google.com/rss/articles/CBMic0FVX3lxTE44NzhFUnFVMVk0a0lFWURiUklsN0lNOFFkV2g5RzJJaGU1ajg5bXNsM1lRNnBaZUw1SC1EUWhQOWpSWEdkVy0tanFidG5rVm9COVBUSUxJOF9hOFJWdm9XRWt2ajJkX2ZCU1oxbldqY2xQM0U?oc=5)
+
+---
+
+### [Arch Support Insoles Cost More but Do Not Improve Midfoot Osteoarthritis Pain and May Increase Hip Pain](https://news.google.com/rss/articles/CBMiigFBVV95cUxPNHNaQlcwVWZ1S0pVQ0JSNURQU1RRQU9YdTdmQUlfSnU4djJ2WGtBZmNTbGNTc3lBNmlxem5UZUl5NUxUWFVudlVJaW9FblBLd2I1OGhHSW9UUFc5VEpFRk8zNWV0cVdJV2dua25WdXFyY2pJWDBrYzNnd2MtWUNXLWg5SFJEQmNua2c?oc=5)
+
+2026-12-25 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxPNHNaQlcwVWZ1S0pVQ0JSNURQU1RRQU9YdTdmQUlfSnU4djJ2WGtBZmNTbGNTc3lBNmlxem5UZUl5NUxUWFVudlVJaW9FblBLd2I1OGhHSW9UUFc5VEpFRk8zNWV0cVdJV2dua25WdXFyY2pJWDBrYzNnd2MtWUNXLWg5SFJEQmNua2c?oc=5)
+
+---
+
+### [Russia’s Sechenov University unveils intra-articular drug delivery system for osteoarthritis - Новости GxP](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNLXcxWW1LUXZ3cXhsenBYUWlpUGpQV3VrMWFRUUFVQ1ZBcUJLaE5EcWhobFVLSW94MzFwZ3lSSlFiZURJc1VfdVlRaEJvOXpycW96XzB6SFNNS3BoVHV0UE8wWXZOa1I2eS1vNzNjVkhtR0ZwblRLMHk3WXN3VkJuSEgzOVM4Z2VUUXFPVlVBd1VtNng4aENrYnhNSk01LWZlQTZVd0JJVlNWbkJsMHBoQ1lpV1dxQjVscDN5UmZmUXTSAcABQVVfeXFMTS13MVltS1F2d3F4bHpwWFFpaVBqUFd1azFhUVFBVUNWQXFCS2hORHFoaGxVS0lveDMxcGd5UkpRYmVESXNVX3VZUWhCbzl6cnFvel8wekhTTUtwaFR1dFBPMFl2TmtSNnktbzczY1ZIbUdGcG5USzB5N1lzd1ZCbkhIMzlTOGdlVFFxT1ZVQXdVbTZ4OGhDa2J4TUpNNS1mZUE2VXdCSVZTVm5CbDBwaENZaVdXcUI1bHAzeVJmZlF0?oc=5)
+
+2026-12-24 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [Новости GxP](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNLXcxWW1LUXZ3cXhsenBYUWlpUGpQV3VrMWFRUUFVQ1ZBcUJLaE5EcWhobFVLSW94MzFwZ3lSSlFiZURJc1VfdVlRaEJvOXpycW96XzB6SFNNS3BoVHV0UE8wWXZOa1I2eS1vNzNjVkhtR0ZwblRLMHk3WXN3VkJuSEgzOVM4Z2VUUXFPVlVBd1VtNng4aENrYnhNSk01LWZlQTZVd0JJVlNWbkJsMHBoQ1lpV1dxQjVscDN5UmZmUXTSAcABQVVfeXFMTS13MVltS1F2d3F4bHpwWFFpaVBqUFd1azFhUVFBVUNWQXFCS2hORHFoaGxVS0lveDMxcGd5UkpRYmVESXNVX3VZUWhCbzl6cnFvel8wekhTTUtwaFR1dFBPMFl2TmtSNnktbzczY1ZIbUdGcG5USzB5N1lzd1ZCbkhIMzlTOGdlVFFxT1ZVQXdVbTZ4OGhDa2J4TUpNNS1mZUE2VXdCSVZTVm5CbDBwaENZaVdXcUI1bHAzeVJmZlF0?oc=5)
+
+---
 
 ### [Exercise May Be the Best First-Line Treatment for Osteoarthritis, Experts Say](https://news.google.com/rss/articles/CBMipgFBVV95cUxNYkpQVFZ1S1hWY0VjZVRaVm95cTdsSEZEUE9JUjZuUjV1eHZmcU9kSVhPWXdmcWdKRG5Dcm5EaVBUM0dfa3dvTE9hSURvNTJmaTVacGp5V210OG9rOG1UY3diWGJQVC1MNEZ6b05jRkFsV0lpWkoyeGdYdWNUajRkMHpMaV80VlRubTc2emIyYkpvUEtTSzN6SEIyQ21fV25aLXVFUmV3?oc=5)
 
@@ -490,56 +540,6 @@ Source: [Medical Republic](https://news.google.com/rss/articles/CBMigwFBVV95cUxQ
 <span class="news-basis">Link: “arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZUZsdFUycHNpeHl1Q1BTdTVGOEVZZ2huTVgzUjBSSXplR2VpVDM5YkxYdk5YN1RjV1dBNW9vdTdtRU51MVB6M015Q0t0X0ZKdnJiTzlQb1NKWTlZMWlTZFJ4VDNKanowNzA0WkctVEJoYVI5UWs0dEIyUzBTNkthSXo0WTJUbmxfbGZZOTVTMzdHZXd0UUhzTUs2T1pfaHA4S3hhaHNVV0dsUQ?oc=5)
-
----
-
-### [Sotyktu’s Psoriatic Arthritis Launch Gains Traction Among](https://news.google.com/rss/articles/CBMiyAJBVV95cUxQSHR4WVI1bUEwQkNnQWtaVS1OZFFWSklCZmpfbXRua1F5Y2xzN0N3cjlZT3RIYW16MWgxWVJaMUp5VW1Fci10XzF5TUJ0SXhnU1gtNHE1aTlHQlh3QllVWmpzQUQ3OHIwYkNtSVdBZDEwWlE0SWNReGZwY3dXSkJqRFN3N1hTYWdacncycXlIa3RvWmhBanJVUmRFNkdNaXRSSDl0NFdHeDM0NXM1M0xnTVU3TWdycUhsUWZnemxZTW5aMzUxUFl0VnBQaXR2cDJ5NU00RHB4WUNtVWxJOHhUQU1JQ0FKa2hPQ3RuWmZFLXRnM2l4dWdCUkVUQjJIc2thWTlpLVhfN1dFWlVIU2VOQ01NV1FNLW1qaS1aVDVYSEEzcmJBRTVqSG5EUk1ab0V2RC1HSHRUQlNwNkxYc09vci1vLTdzU1RO?oc=5)
-
-2026-12-10 <span class="news-indication-tag">arthritis</span>
-
-<span class="news-basis">Link: “arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
-
-Source: [GlobeNewswire](https://news.google.com/rss/articles/CBMiyAJBVV95cUxQSHR4WVI1bUEwQkNnQWtaVS1OZFFWSklCZmpfbXRua1F5Y2xzN0N3cjlZT3RIYW16MWgxWVJaMUp5VW1Fci10XzF5TUJ0SXhnU1gtNHE1aTlHQlh3QllVWmpzQUQ3OHIwYkNtSVdBZDEwWlE0SWNReGZwY3dXSkJqRFN3N1hTYWdacncycXlIa3RvWmhBanJVUmRFNkdNaXRSSDl0NFdHeDM0NXM1M0xnTVU3TWdycUhsUWZnemxZTW5aMzUxUFl0VnBQaXR2cDJ5NU00RHB4WUNtVWxJOHhUQU1JQ0FKa2hPQ3RuWmZFLXRnM2l4dWdCUkVUQjJIc2thWTlpLVhfN1dFWlVIU2VOQ01NV1FNLW1qaS1aVDVYSEEzcmJBRTVqSG5EUk1ab0V2RC1HSHRUQlNwNkxYc09vci1vLTdzU1RO?oc=5)
-
----
-
-### [The inspiring teenager helping young arthritis patients through a tough winter](https://news.google.com/rss/articles/CBMiswFBVV95cUxNU1Q3WEp2Nl9HU2lvbFZvVE5tdUJGSVBwd1lLVlU3Y3otRDg0OWJmejdnU3FQMlVFM09KbzFaTVU5VGQ0SklucTVBdjZJYTkyX05oNDBkVHRkSW0yb3o2NUVKeER3SWZxLVhXSnpRdlZoQkhING1kNXNKT3FjVVktVGJQM24zT0ZtZlNnbnNqX0txM0huYXNDX0lHNHBlV3FjOXdITlUyeWRzeWZ6a3k4cUE2OA?oc=5)
-
-2026-12-08 <span class="news-indication-tag">arthritis</span>
-
-<span class="news-basis">Link: “arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
-
-Source: [InYourArea](https://news.google.com/rss/articles/CBMiswFBVV95cUxNU1Q3WEp2Nl9HU2lvbFZvVE5tdUJGSVBwd1lLVlU3Y3otRDg0OWJmejdnU3FQMlVFM09KbzFaTVU5VGQ0SklucTVBdjZJYTkyX05oNDBkVHRkSW0yb3o2NUVKeER3SWZxLVhXSnpRdlZoQkhING1kNXNKT3FjVVktVGJQM24zT0ZtZlNnbnNqX0txM0huYXNDX0lHNHBlV3FjOXdITlUyeWRzeWZ6a3k4cUE2OA?oc=5)
-
----
-
-### [Conditional TERT Expression Reduces Cartilage Degradation in a Mouse Osteoarthritis Model](https://news.google.com/rss/articles/CBMitAFBVV95cUxPSVJySllIejZzQTRlR2MzYVlCZy1pb2owNjZPQ093NTI4eHR6ZnIwX3lrM0VUemR3a3g3RXJQRklHU2swYTVxN2xHRVZxa3BJdDFtVW94bDVkMGVGb0VSeXJ3SG5SMkJrbW9mTkdEMHo5VTVOLXJkUUhyQkFaR2h2akw0Ukw2S3dqck12WW95OW50QlZCUWh4NDdURGk1T3ZXbEJneXgwTUllMHRxVkcwM0c5Z3I?oc=5)
-
-2026-12-05 <span class="news-indication-tag">osteoarthritis</span>
-
-<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMitAFBVV95cUxPSVJySllIejZzQTRlR2MzYVlCZy1pb2owNjZPQ093NTI4eHR6ZnIwX3lrM0VUemR3a3g3RXJQRklHU2swYTVxN2xHRVZxa3BJdDFtVW94bDVkMGVGb0VSeXJ3SG5SMkJrbW9mTkdEMHo5VTVOLXJkUUhyQkFaR2h2akw0Ukw2S3dqck12WW95OW50QlZCUWh4NDdURGk1T3ZXbEJneXgwTUllMHRxVkcwM0c5Z3I?oc=5)
-
----
-
-### [Even if gout patients only eat vegetables in hot pot broth, they still risk a relapse.](https://news.google.com/rss/articles/CBMilAFBVV95cUxQYndrc3ZlbnBnOTYwanZFNXVpUWZaNFR0aHM0TG9nRElHa0VjbkhDbGVXV2M1NU9hSnNRRHRDdlVXTmQ4S0dZZHlRU0VvdC1mRTFMdHpZVW1ncWVTanEyVGZrOTZKUjlwWlpRY1pkdHhMTkJWbkdFZDJZS1FxbEdiS05rUWdsdnVUT3padmFCMGFVWkpB?oc=5)
-
-2026-12-05 <span class="news-indication-tag">gout</span>
-
-<span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMilAFBVV95cUxQYndrc3ZlbnBnOTYwanZFNXVpUWZaNFR0aHM0TG9nRElHa0VjbkhDbGVXV2M1NU9hSnNRRHRDdlVXTmQ4S0dZZHlRU0VvdC1mRTFMdHpZVW1ncWVTanEyVGZrOTZKUjlwWlpRY1pkdHhMTkJWbkdFZDJZS1FxbEdiS05rUWdsdnVUT3padmFCMGFVWkpB?oc=5)
-
----
-
-### [Gout research leads to uncovering of Hawaiʻi’s health disparities - John A. Burns School of Medicine](https://news.google.com/rss/articles/CBMigwFBVV95cUxNdGktMm9VNWs2aE5zemVpNlFQUTl4Y1hKWEs2bHpPN2ozY0lFNVR5X1RjS0F3dXFKWnpmRnFkN2dSVjVaTHRtUkRYT0YtSGVqaUkweFQ0UWJsOWZkNUNuSnBIajFjeEtzaW5ObmVMMVlkcEctZVlabXM3MlJxMWJVQ2RFQQ?oc=5)
-
-2026-12-05 <span class="news-indication-tag">gout</span>
-
-<span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
-
-Source: [John A. Burns School of Medicine](https://news.google.com/rss/articles/CBMigwFBVV95cUxNdGktMm9VNWs2aE5zemVpNlFQUTl4Y1hKWEs2bHpPN2ozY0lFNVR5X1RjS0F3dXFKWnpmRnFkN2dSVjVaTHRtUkRYT0YtSGVqaUkweFQ0UWJsOWZkNUNuSnBIajFjeEtzaW5ObmVMMVlkcEctZVlabXM3MlJxMWJVQ2RFQQ?oc=5)
 
 ---
 

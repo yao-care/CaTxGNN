@@ -34,7 +34,7 @@ This page combines the AI-predicted indications for Telmisartan with the latest 
 <li>pulmonary hypertension owing to lung disease and/or hypoxia</li>
 <li>pulmonary hypertension with unclear multifactorial mechanism</li>
 <li>malignant hypertensive renal disease</li>
-<li class="indication-matched">intracerebral hemorrhage<span class="indication-tag">📰 brain bleed</span></li>
+<li class="indication-matched">intracerebral hemorrhage<span class="indication-tag">📰 bleed on the brain</span></li>
 <li>Braddock syndrome</li>
 </ul></li>
 </ul>
@@ -60,6 +60,16 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
 
 Source: [LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMirgFBVV95cUxPTTF1S25lTE5ZdGIyc2lkaTQ1Tmh2YUNSUjNaakRjLTI0ejQteXplQ0QwYWdoZmNqMlY5ZW9HcmMwTGNTR3VnNmN3S1ZkRVg2TF93dEY4NkZ5QWRNbzNKd2tTWWFRdjNYbS1FemI1VWxTYXJUNGpSX2ZteVhyZm9LdkxlNEwzT2VxQ2VFc3lmSGFXWjVrNzlGRExQSS1HUGNpcC1yWUV1MllCNUgySUE?oc=5)
+
+---
+
+### [We'll check your blood pressure here - Santé publique France](https://news.google.com/rss/articles/CBMixgFBVV95cUxPYkRpRFdCVUduZWI0aVY2N0F4eW5SUnhxUnhLOTluWFBOV05NckhFNFJZQnlaLVZtU21tXzIzRFEyNjdjQTBUczU5THBQMTA5TnI3S1FiZjJZc3hScTFUeVgzNnFHWjl4SVRqeHJzem9nS3lnSGZBWXJzSGVwTUFudk5LQS1RVjdWb05heG52X211R2dZdklfNFF0aG14UVhmYTJnaXhTWHp5NWVDYkV6WnpTV2doWkxDZlVuVHltaEpWQV9sOXc?oc=5)
+
+2026-12-24 <span class="news-indication-tag">blood pressure</span>
+
+<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
+
+Source: [Santé publique France](https://news.google.com/rss/articles/CBMixgFBVV95cUxPYkRpRFdCVUduZWI0aVY2N0F4eW5SUnhxUnhLOTluWFBOV05NckhFNFJZQnlaLVZtU21tXzIzRFEyNjdjQTBUczU5THBQMTA5TnI3S1FiZjJZc3hScTFUeVgzNnFHWjl4SVRqeHJzem9nS3lnSGZBWXJzSGVwTUFudk5LQS1RVjdWb05heG52X211R2dZdklfNFF0aG14UVhmYTJnaXhTWHp5NWVDYkV6WnpTV2doWkxDZlVuVHltaEpWQV9sOXc?oc=5)
 
 ---
 
@@ -546,16 +556,6 @@ Source: [Great Yarmouth Mercury](https://news.google.com/rss/articles/CBMiowFBVV
 <span class="news-basis">Link: “bleed on the brain” → predicted indication “intracerebral hemorrhage” (L5)</span>
 
 Source: [EDP24](https://news.google.com/rss/articles/CBMijwFBVV95cUxOWTlwZFU2YzdRNjVOMjBmY3hucERBc29DUnJMa210SjVSSExETkxSMzROM2NNbUVyajdHeEFtSzhEN21zZ0JkN0tSdHpHREVjX1NXR0JhVGl2MUJXWTU4Rkl1X0xGWDZUT0tSSE5CdXhpYm03UGJodkFXTENkYjNaZGRVRDdDUk5iY2R5c3VjVQ?oc=5)
-
----
-
-### [im in the black and the guy in blue is a women beater. he now has a major concussion broken nose and a brain bleed - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiiAJBVV95cUxQNDVGYkRwUU9zcld5Nzl5T19LYS01WUpGZDBuRTd2c0NBNV82QUhicG9wVjAwU0hSQm5VdEs2cU1LX3V3OG9ZT3kwcVN5cmtNU0tYN180QkprZ3ZBNnNwdE9DTFQ5cEJ3RE9XZXVTOEJJTnRlT0pzb0k1M3JCUHE4MmJsR1dhZWtuNl8wX1hFWTBCeGRld0lycGE1REJ5aTAyaFlXUTJPNmZSMTRBak5mR1JLdEkyYXU3WWN3dDdRVnhqSU9QUEZBaWdwUTZXMElTaVZtUDA2eG5HekhZWWVEczFfcXBHWEVGT2JsdzVVZ0FWN1lYTnR4YXBaNFhUZmEteWpyM1N3THA?oc=5)
-
-2026-12-15 <span class="news-indication-tag">brain bleed</span>
-
-<span class="news-basis">Link: “brain bleed” → predicted indication “intracerebral hemorrhage” (L5)</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiiAJBVV95cUxQNDVGYkRwUU9zcld5Nzl5T19LYS01WUpGZDBuRTd2c0NBNV82QUhicG9wVjAwU0hSQm5VdEs2cU1LX3V3OG9ZT3kwcVN5cmtNU0tYN180QkprZ3ZBNnNwdE9DTFQ5cEJ3RE9XZXVTOEJJTnRlT0pzb0k1M3JCUHE4MmJsR1dhZWtuNl8wX1hFWTBCeGRld0lycGE1REJ5aTAyaFlXUTJPNmZSMTRBak5mR1JLdEkyYXU3WWN3dDdRVnhqSU9QUEZBaWdwUTZXMElTaVZtUDA2eG5HekhZWWVEczFfcXBHWEVGT2JsdzVVZ0FWN1lYTnR4YXBaNFhUZmEteWpyM1N3THA?oc=5)
 
 ---
 

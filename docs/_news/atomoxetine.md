@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Atomoxetine. 10 predicted indications."
 permalink: /news/atomoxetine/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-26
 ---
 
 # Atomoxetine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Atomoxetine?">
-<strong>Atomoxetine</strong> currently has <strong>19 news articles</strong>, with 10 predicted indications.
+<strong>Atomoxetine</strong> currently has <strong>20 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Atomoxetine with the latest 
 <p><a href="{{ '/drugs/atomoxetine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (19)
+## Related News (20)
+
+### [Equine Juvenile Spinocerebellar Ataxia - The Horse – Your Guide to Equine Health Care](https://news.google.com/rss/articles/CBMid0FVX3lxTE5wWC1hZjhRNjRleGxJVll6TGRYRWFUODlkblF2QjRhQ2l1cDZFZHVNMGZxUXJfNW5HZ2dIZjhZb1ZBeEU0QjVQc3p3dzZBN2pjWW5rVjJuWEhvMWlCOXdrMENGQmJwT3dqUkhGVDU1cGpORzVHMmlj?oc=5)
+
+2026-12-24 <span class="news-indication-tag">spinocerebellar ataxia</span>
+
+<span class="news-basis">Link: “spinocerebellar ataxia” → predicted indication “autosomal dominant cerebellar ataxia” (L5)</span>
+
+Source: [The Horse – Your Guide to Equine Health Care](https://news.google.com/rss/articles/CBMid0FVX3lxTE5wWC1hZjhRNjRleGxJVll6TGRYRWFUODlkblF2QjRhQ2l1cDZFZHVNMGZxUXJfNW5HZ2dIZjhZb1ZBeEU0QjVQc3p3dzZBN2pjWW5rVjJuWEhvMWlCOXdrMENGQmJwT3dqUkhGVDU1cGpORzVHMmlj?oc=5)
+
+---
 
 ### [Spinocerebellar Ataxia Market Gains Momentum in 2026 as](https://news.google.com/rss/articles/CBMilgFBVV95cUxObUdDOWdvSndBa2hxaTZhQ2puckw4VWljM1BlRVlUZVZyVjFsdTZqVWd6U29YYlBrdWZIdXJOMnZhdjFnQUhRQ2R1QmtDNkxYcUJvMDdhWDZpSXZhQmN3clp2S1pYUmZfQm9IcmE1TUxiWS0yTXZ6UmxGa24xUWNlMHJzT0s5NkpVMlpfNEtHN0tXbDlWMUE?oc=5)
 

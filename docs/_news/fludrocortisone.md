@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about Fludrocortisone?">
-<strong>Fludrocortisone</strong> currently has <strong>15 news articles</strong>, with 8 predicted indications.
+<strong>Fludrocortisone</strong> currently has <strong>16 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ This page combines the AI-predicted indications for Fludrocortisone with the lat
 <p><a href="{{ '/drugs/fludrocortisone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (15)
+## Related News (16)
+
+### [Anesthetic Management Using Remimazolam Without Flumazenil Combined With Abdominal Wall Blocks for the Resection of an Ovarian Teratoma in a Patient With Active Anti-N-Methyl-D-Aspartate (NMDA) Receptor Encephalitis: A Case Report](https://news.google.com/rss/articles/CBMi_wJBVV95cUxNUWhtaVFlbGR2MjVFRWowRERRRU01R3ZQNDVmdC1ycnU4OUlDaElOZGpwMG85WGIyUmFpVWlfaVhVakRoTzZ1RHN1by1hQnhiSEVfaXRoNUp4dG9rcV9VRGlwZ0xLMVBTdWpPTmoxY2hMSmRDM2Z5dnlQclJBblBsYl9Yb1FNYkpWZmJHVnFUaFlvRkdGMW41Y3AtRTFQMWJPZ2ZUNk90bVROVFBhRFdWTjVxaV9Hdnk1b2lSbTRiWnpWVk1lRW0yVmFleE9VYlRINl9ESzJQYm84NS1EN0JYeDFjanZmTmlkeU1FTUxCdHJTdnlEQUFOZjdLV0FmQTJRckNzNE9qZnU5Rzl2dHZlNXRBcXdlemtGVTlMcTVibkJTMTNGSk1nbE90MHdzTDJkQXBUU0tUYWJUa1llUVNDd25IMzh6dmpnQm50VVdSQnhnYmpGMFFvMEZHUkpzenE3clYzckl5ajBIdWNONnV4VFNuUWU2T1poMHJ4SmRvQQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">ovarian teratoma</span>
+
+<span class="news-basis">Link: “ovarian teratoma” → predicted indication “dermoid cyst of ovary” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi_wJBVV95cUxNUWhtaVFlbGR2MjVFRWowRERRRU01R3ZQNDVmdC1ycnU4OUlDaElOZGpwMG85WGIyUmFpVWlfaVhVakRoTzZ1RHN1by1hQnhiSEVfaXRoNUp4dG9rcV9VRGlwZ0xLMVBTdWpPTmoxY2hMSmRDM2Z5dnlQclJBblBsYl9Yb1FNYkpWZmJHVnFUaFlvRkdGMW41Y3AtRTFQMWJPZ2ZUNk90bVROVFBhRFdWTjVxaV9Hdnk1b2lSbTRiWnpWVk1lRW0yVmFleE9VYlRINl9ESzJQYm84NS1EN0JYeDFjanZmTmlkeU1FTUxCdHJTdnlEQUFOZjdLV0FmQTJRckNzNE9qZnU5Rzl2dHZlNXRBcXdlemtGVTlMcTVibkJTMTNGSk1nbE90MHdzTDJkQXBUU0tUYWJUa1llUVNDd25IMzh6dmpnQm50VVdSQnhnYmpGMFFvMEZHUkpzenE3clYzckl5ajBIdWNONnV4VFNuUWU2T1poMHJ4SmRvQQ?oc=5)
+
+---
 
 ### [Doctor explains symptom that could be common eye condition - Wales Online](https://news.google.com/rss/articles/CBMikAFBVV95cUxQWWhGMklMUGpodDYxTEpxWnJIMi16X2JGQmVkTVRGSVBOWS1iQjVKV3NxZU1SdDdETlU0Vk91TFE1Y0JJdmd2dVktV0ViU2lBZ2psRVVSSGJFbk1WUVFDS2lfWUUwMmVOVDlOU0pDcHY4azRkeHJXQ0FMUHp2UERqNWhsbVUtQ3pXT1V2ZkFCclfSAZYBQVVfeXFMTnhtZG5hbWJIYUliTzIxemdaYXpZUFhkd0haVTZjdThOUEZWRmtLU3JjU2cyU21WWXRvU0FzNXc5ODhNejYwRk1fZnZNczZaZjRuVFY2LWFHZjlZOWVIYWdIQy1uV2FYb1FwR1ZRNzg2QmNkbUJHY0R5ZU9JSG5MT0dRdnRzeE92MTZVUEgwY3dWVkc4bFdR?oc=5)
 

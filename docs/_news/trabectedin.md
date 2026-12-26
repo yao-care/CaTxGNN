@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Trabectedin. 1 predicted indications."
 permalink: /news/trabectedin/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-26
 ---
 
 # Trabectedin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about Trabectedin?">
-<strong>Trabectedin</strong> currently has <strong>21 news articles</strong>, with 1 predicted indications.
+<strong>Trabectedin</strong> currently has <strong>22 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,37 @@ This page combines the AI-predicted indications for Trabectedin with the latest 
 <p><a href="{{ '/drugs/trabectedin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (21)
+## Related News (22)
+
+### [Ovarian Cancer Slide Model Predicts Outcomes in Small Patient Cohorts](https://news.google.com/rss/articles/CBMimgFBVV95cUxQZDI4bnh6QW9DbUk3NGRQaVNMU0lOX2IyT05GbEJSN3ducG00MkppQUo4U0luWHdGREdVcEJkVjRBTV9VN1FkRXdNNVUyUWdETlJuN2NNbjRYT3QzZkhwYmpMeFdyd1BxMHFvU2pHcXUxYVAwWjZoNDRQcFpjY1o4eEZ1TVJOcmZlMmcweklDeTJ3VGpXQVR2T1Zn?oc=5)
+
+2026-12-26 <span class="news-indication-tag">ovarian cancer</span>
+
+<span class="news-basis">Link: “ovarian cancer” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimgFBVV95cUxQZDI4bnh6QW9DbUk3NGRQaVNMU0lOX2IyT05GbEJSN3ducG00MkppQUo4U0luWHdGREdVcEJkVjRBTV9VN1FkRXdNNVUyUWdETlJuN2NNbjRYT3QzZkhwYmpMeFdyd1BxMHFvU2pHcXUxYVAwWjZoNDRQcFpjY1o4eEZ1TVJOcmZlMmcweklDeTJ3VGpXQVR2T1Zn?oc=5)
+
+---
+
+### [Majority of ovarian cancer cases in Malaysia detected at stage 3 or above - NST Online](https://news.google.com/rss/articles/CBMi6wFBVV95cUxPdXZwaTQ2bWJVa1gzS2pmX2pkQ0V6VVZ4Y3F4T0dGTWlOcjc5bDVVRGpBeWFpVGczZDdNbnduaGZfSW9KOTM3YmtITDl4SDBWWjdmbE84YlVGMlRwWXFHSEp0RGlCY2dSemxkdGVWUWJfaWFjZlhhclBYMVFkX3Q2T2QwalQ2c2pNQzZyTXlsNUZkSWRpdVd2Y2NJQklPMXg5SWFVekZKUUhDcl95bjRYdnZfWkRwTEdVNFVoSjdQS1RQRnJ0SkNTWUU0RmdsT2hscjdiVWtESTBmT1c5eVpvdzJwNVAyQmtQREdJ0gG6AUFVX3lxTE9yZTRJWC11X2RsdkJ2S24tNzdxem95V0N1U2l4bFNXdlZTZUFxQy1GRHN0UXZ3NmVTcEhWMEFTbW5Cd2Z3dF94My1CVVF5U2czRE9lWWNwMU9Zbkd5bXdaeHJhT0h6UXg0SGdidnhrMy04REphVVhpZll3eFNjMVJfX2ZOdTBkNE9zZkcyTHFnRjRZWVNvMm1mU0FkNVhCLW9sNWk0czVpaGRTY2RNVndpa1lQWVBzLWwyUQ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">ovarian cancer</span>
+
+<span class="news-basis">Link: “ovarian cancer” → original (approved) indication</span>
+
+Source: [NST Online](https://news.google.com/rss/articles/CBMi6wFBVV95cUxPdXZwaTQ2bWJVa1gzS2pmX2pkQ0V6VVZ4Y3F4T0dGTWlOcjc5bDVVRGpBeWFpVGczZDdNbnduaGZfSW9KOTM3YmtITDl4SDBWWjdmbE84YlVGMlRwWXFHSEp0RGlCY2dSemxkdGVWUWJfaWFjZlhhclBYMVFkX3Q2T2QwalQ2c2pNQzZyTXlsNUZkSWRpdVd2Y2NJQklPMXg5SWFVekZKUUhDcl95bjRYdnZfWkRwTEdVNFVoSjdQS1RQRnJ0SkNTWUU0RmdsT2hscjdiVWtESTBmT1c5eVpvdzJwNVAyQmtQREdJ0gG6AUFVX3lxTE9yZTRJWC11X2RsdkJ2S24tNzdxem95V0N1U2l4bFNXdlZTZUFxQy1GRHN0UXZ3NmVTcEhWMEFTbW5Cd2Z3dF94My1CVVF5U2czRE9lWWNwMU9Zbkd5bXdaeHJhT0h6UXg0SGdidnhrMy04REphVVhpZll3eFNjMVJfX2ZOdTBkNE9zZkcyTHFnRjRZWVNvMm1mU0FkNVhCLW9sNWk0czVpaGRTY2RNVndpa1lQWVBzLWwyUQ?oc=5)
+
+---
+
+### [UK Markey Cancer Center Expands Free Ovarian Cancer Screening Program to Ashland](https://news.google.com/rss/articles/CBMic0FVX3lxTE5pZXFqTk1lb0ZsVm01WHlXM0ZHdDBtYUFCYnl6aFBRNWZ4X25XWVFBY1JKdDc4VHh3WXBjRmlCajFtVFlDdjZsUnA2NFdzOG92eTk0QllnczFKWEZwSGp5d0JFZGdGOUxmR1NzNGZfRGJFVDA?oc=5)
+
+2026-12-23 <span class="news-indication-tag">ovarian cancer</span>
+
+<span class="news-basis">Link: “ovarian cancer” → original (approved) indication</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMic0FVX3lxTE5pZXFqTk1lb0ZsVm01WHlXM0ZHdDBtYUFCYnl6aFBRNWZ4X25XWVFBY1JKdDc4VHh3WXBjRmlCajFtVFlDdjZsUnA2NFdzOG92eTk0QllnczFKWEZwSGp5d0JFZGdGOUxmR1NzNGZfRGJFVDA?oc=5)
+
+---
 
 ### [UNCW Freshman Guard Jazlyn Bowman Opens Up About Stage 3 Ovarian Cancer Battle](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQVDdDQVB3cW9PMERDdlBfVkdXSkhNbHQ0YzVsaFZ6SHR4a0txaUJSRUpUX21NZlVyWUVmY3h6UW5NTHpzQ1R1ZkNWZkhRby0taXkySVMydE5HOVAzR09HNk5vRF82X1NxSU42RTJGR1djTmlmZEM0LWYyMEJUbjdLbk9ZQzBCZzZqbHYxR1VWZy1VbEtwMElJTjNjeFdESDBiU19pdG9wQ3BLUW9tZFllUHNUQXVDRVNjbXVuNFJXOWpqU3h2U3MxRGJkdkRXUUJuUGNFSFBjVmcwdw?oc=5)
 
@@ -65,16 +95,6 @@ Source: [London Daily News](https://news.google.com/rss/articles/CBMirwFBVV95cUx
 
 ---
 
-### [UK Markey Cancer Center Expands Free Ovarian Cancer Screening Program to Ashland](https://news.google.com/rss/articles/CBMic0FVX3lxTE5pZXFqTk1lb0ZsVm01WHlXM0ZHdDBtYUFCYnl6aFBRNWZ4X25XWVFBY1JKdDc4VHh3WXBjRmlCajFtVFlDdjZsUnA2NFdzOG92eTk0QllnczFKWEZwSGp5d0JFZGdGOUxmR1NzNGZfRGJFVDA?oc=5)
-
-2026-12-23 <span class="news-indication-tag">ovarian cancer</span>
-
-<span class="news-basis">Link: “ovarian cancer” → original (approved) indication</span>
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMic0FVX3lxTE5pZXFqTk1lb0ZsVm01WHlXM0ZHdDBtYUFCYnl6aFBRNWZ4X25XWVFBY1JKdDc4VHh3WXBjRmlCajFtVFlDdjZsUnA2NFdzOG92eTk0QllnczFKWEZwSGp5d0JFZGdGOUxmR1NzNGZfRGJFVDA?oc=5) · [UKNow](https://news.google.com/rss/articles/CBMiswFBVV95cUxOTzVwRUhXaW1oRjBGeXNtWWczcGEwSUg4RFNKWGl6NGlRcjBLOHJPZFhnRk5VcnJ4TEpNTTlfMGM5UU02TVlLWXhrM3dPRXZsX01VTEdGUmZvamRVMl9MM3NJNWdVV1llZXFqNlM2d2d0d1ktbUxVNE9vWXI4RzVEY0V5dGVocDBwMTRSYmpnUDFvLXFJaXJBQzZLQ0xUZVNWMU5PWmR0X2V3clRUSjZrVEZNUQ?oc=5)
-
----
-
 ### [Dr. Mitch Shulman: Ovarian cancer](https://news.google.com/rss/articles/CBMi5gFBVV95cUxOVVZzRFBXV3ktS1FNWENYM3UzM3FEb1dRSFVubzR6ZF93UWlSR1ZKVlB1ZDdVRDJscnBhLWlWNE5FMVpnTjdySTRrX0hrZ0V3NVhJZFp1cDhZRUkwcFhpQWVOSkZCZHNodkc5Z1M3TFJQSVg1UzZqbkhwTEpRSEM5d0tUZDd0Tk1mODkyTlViMUxCbzNuUl9xemRNcm1HS2Y1YWNjRGllSVlFZndqVDhEeFQyOTA4ZjN2MFAzVUlMeElKY2dMNDlWczQzOTV1SUFfUUdCQUM5dHBzV0ZkZ3FoeUc0Yk8tdw?oc=5)
 
 2026-12-23 <span class="news-indication-tag">ovarian cancer</span>
@@ -82,16 +102,6 @@ Source: [Oncodaily](https://news.google.com/rss/articles/CBMic0FVX3lxTE5pZXFqTk1
 <span class="news-basis">Link: “ovarian cancer” → original (approved) indication</span>
 
 Source: [TheSuburban.com](https://news.google.com/rss/articles/CBMi5gFBVV95cUxOVVZzRFBXV3ktS1FNWENYM3UzM3FEb1dRSFVubzR6ZF93UWlSR1ZKVlB1ZDdVRDJscnBhLWlWNE5FMVpnTjdySTRrX0hrZ0V3NVhJZFp1cDhZRUkwcFhpQWVOSkZCZHNodkc5Z1M3TFJQSVg1UzZqbkhwTEpRSEM5d0tUZDd0Tk1mODkyTlViMUxCbzNuUl9xemRNcm1HS2Y1YWNjRGllSVlFZndqVDhEeFQyOTA4ZjN2MFAzVUlMeElKY2dMNDlWczQzOTV1SUFfUUdCQUM5dHBzV0ZkZ3FoeUc0Yk8tdw?oc=5)
-
----
-
-### [Majority of ovarian cancer cases in Malaysia detected at stage 3 or above - NST Online](https://news.google.com/rss/articles/CBMi6wFBVV95cUxPdXZwaTQ2bWJVa1gzS2pmX2pkQ0V6VVZ4Y3F4T0dGTWlOcjc5bDVVRGpBeWFpVGczZDdNbnduaGZfSW9KOTM3YmtITDl4SDBWWjdmbE84YlVGMlRwWXFHSEp0RGlCY2dSemxkdGVWUWJfaWFjZlhhclBYMVFkX3Q2T2QwalQ2c2pNQzZyTXlsNUZkSWRpdVd2Y2NJQklPMXg5SWFVekZKUUhDcl95bjRYdnZfWkRwTEdVNFVoSjdQS1RQRnJ0SkNTWUU0RmdsT2hscjdiVWtESTBmT1c5eVpvdzJwNVAyQmtQREdJ0gG6AUFVX3lxTE9yZTRJWC11X2RsdkJ2S24tNzdxem95V0N1U2l4bFNXdlZTZUFxQy1GRHN0UXZ3NmVTcEhWMEFTbW5Cd2Z3dF94My1CVVF5U2czRE9lWWNwMU9Zbkd5bXdaeHJhT0h6UXg0SGdidnhrMy04REphVVhpZll3eFNjMVJfX2ZOdTBkNE9zZkcyTHFnRjRZWVNvMm1mU0FkNVhCLW9sNWk0czVpaGRTY2RNVndpa1lQWVBzLWwyUQ?oc=5)
-
-2026-12-23 <span class="news-indication-tag">ovarian cancer</span>
-
-<span class="news-basis">Link: “ovarian cancer” → original (approved) indication</span>
-
-Source: [NST Online](https://news.google.com/rss/articles/CBMi6wFBVV95cUxPdXZwaTQ2bWJVa1gzS2pmX2pkQ0V6VVZ4Y3F4T0dGTWlOcjc5bDVVRGpBeWFpVGczZDdNbnduaGZfSW9KOTM3YmtITDl4SDBWWjdmbE84YlVGMlRwWXFHSEp0RGlCY2dSemxkdGVWUWJfaWFjZlhhclBYMVFkX3Q2T2QwalQ2c2pNQzZyTXlsNUZkSWRpdVd2Y2NJQklPMXg5SWFVekZKUUhDcl95bjRYdnZfWkRwTEdVNFVoSjdQS1RQRnJ0SkNTWUU0RmdsT2hscjdiVWtESTBmT1c5eVpvdzJwNVAyQmtQREdJ0gG6AUFVX3lxTE9yZTRJWC11X2RsdkJ2S24tNzdxem95V0N1U2l4bFNXdlZTZUFxQy1GRHN0UXZ3NmVTcEhWMEFTbW5Cd2Z3dF94My1CVVF5U2czRE9lWWNwMU9Zbkd5bXdaeHJhT0h6UXg0SGdidnhrMy04REphVVhpZll3eFNjMVJfX2ZOdTBkNE9zZkcyTHFnRjRZWVNvMm1mU0FkNVhCLW9sNWk0czVpaGRTY2RNVndpa1lQWVBzLWwyUQ?oc=5)
 
 ---
 

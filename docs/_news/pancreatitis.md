@@ -3,9 +3,9 @@ layout: default
 title: "pancreatitis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about pancreatitis. 12 articles, 1 related drugs."
+description: "Health news about pancreatitis. 20 articles, 1 related drugs."
 permalink: /news/pancreatitis/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-26
 ---
 
 # pancreatitis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about pancreatitis?">
-<strong>pancreatitis</strong> currently has <strong>12 news articles</strong> and 1 related drugs.
+<strong>pancreatitis</strong> currently has <strong>20 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,71 @@ This page brings together the latest health news about “pancreatitis” and li
 </ul>
 </div>
 
-## Related News (12)
+## Related News (20)
+
+### [Diabetic Ketoacidosis With Severe Hypertriglyceridemia, Acute Pancreatitis, and Catheter-Associated Thrombosis in a Three-Year-Old Girl](https://news.google.com/rss/articles/CBMiggJBVV95cUxPSkFBYjRJQnhCY0NnOXV4bDNEbm5YRjBOUWRwOWZUU0NkbG1UNGY4MER0b245Z1BjMUF6QkF1bW55Q19rV3lmajloVVpRcE1kd29WVTJ6QXQ1TVpqX1hGUzNwQjVEem1YVjQ3RDhVUEtuUlFwSDM1NzhieUtSeXZnSnJac2VhWVdYZHZHWHEwNzY1dl9FVDFlN0NEYWZaWDR0bkdRNHllNW9uU1NHUDRNZkRoRzliLTRlX3R1RjFNeWs0bzh0LXlUdmJQNGlSNmFFZFVKN0w3YjNUYkV6OG9tbVdidUZRUVIxQm9UVUNWU3NnclRyOUdNS1ZDVU1SMkV0NEE?oc=5)
+
+2026-12-26
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMiggJBVV95cUxPSkFBYjRJQnhCY0NnOXV4bDNEbm5YRjBOUWRwOWZUU0NkbG1UNGY4MER0b245Z1BjMUF6QkF1bW55Q19rV3lmajloVVpRcE1kd29WVTJ6QXQ1TVpqX1hGUzNwQjVEem1YVjQ3RDhVUEtuUlFwSDM1NzhieUtSeXZnSnJac2VhWVdYZHZHWHEwNzY1dl9FVDFlN0NEYWZaWDR0bkdRNHllNW9uU1NHUDRNZkRoRzliLTRlX3R1RjFNeWs0bzh0LXlUdmJQNGlSNmFFZFVKN0w3YjNUYkV6OG9tbVdidUZRUVIxQm9UVUNWU3NnclRyOUdNS1ZDVU1SMkV0NEE?oc=5)
+
+---
+
+### [68 deaths reported among GLP-1 users with pancreatitis, analysis finds](https://news.google.com/rss/articles/CBMijwFBVV95cUxNRm5LTnZLVS1fUVMwVUxpeGt4VExuV0ItbEU1VG1lRUxaSTEzYXF6SFlrOWtXdG5vN3FFbXB5M2hxemNoNUY3S2gyeTRPSWJVNFk0Sy1EU2pUOFBjOWViTGx6RWVuTHpuMl9WSWxKSHVEbW1FNE1hM2lTWmtuZ2xaRWZuNXJ4czAzMHJpdTYtTdIBlAFBVV95cUxQMWxtTTVnbEVwU0NiSnZkNDg1RndNLUxUTXV0ek9OOUlqNk9iellIOW5NUVIwX2tUejV4MjQ2OHVZalhyT0VWMDJxRWNZOWVBODRsWEV1aHFrMVhON3IxcDc3N0x3VHJiLTVVcVgxYmtsSmlRUnk3RjRvNF92Vl8teVc2WXh6STAwVW9YcWtzcTliekxK?oc=5)
+
+2026-12-26
+
+Source: [NewsNation](https://news.google.com/rss/articles/CBMijwFBVV95cUxNRm5LTnZLVS1fUVMwVUxpeGt4VExuV0ItbEU1VG1lRUxaSTEzYXF6SFlrOWtXdG5vN3FFbXB5M2hxemNoNUY3S2gyeTRPSWJVNFk0Sy1EU2pUOFBjOWViTGx6RWVuTHpuMl9WSWxKSHVEbW1FNE1hM2lTWmtuZ2xaRWZuNXJ4czAzMHJpdTYtTdIBlAFBVV95cUxQMWxtTTVnbEVwU0NiSnZkNDg1RndNLUxUTXV0ek9OOUlqNk9iellIOW5NUVIwX2tUejV4MjQ2OHVZalhyT0VWMDJxRWNZOWVBODRsWEV1aHFrMVhON3IxcDc3N0x3VHJiLTVVcVgxYmtsSmlRUnk3RjRvNF92Vl8teVc2WXh6STAwVW9YcWtzcTliekxK?oc=5)
+
+---
+
+### [Beyond Triglyceride Reduction: Severe Hypertriglyceridemic Pancreatitis Complicated by Acute Respiratory Distress Syndrome and Recurrent Seizures](https://news.google.com/rss/articles/CBMikAJBVV95cUxQdXZJMXBVbF95WXRYd0JtOXhSYk1GNEJQRzFFeFlhLTU0SFAwcWlXQTFITDBpQWY0X1ZvQUpqTnktZ0xoNExmRzd2UmJLNzZ6OEd4cGJERlZaNF9QUzI4RTU1NWRuaFBDbDdGMXZISm9GdnF5emstMU8zclhFN2Y0ckNsUmg2eTBDLTVRQk85ZXRCU1dHMG9lYnFuQUZFVGlhMmRtTGJoSmtvR3lWQXBVNGpUczZzSm4tU09jQmhIMW4tQXY2cU9KaWM4blhkUmtzZnRJaVlpR1l5QnRtanBkWmNydEVWM2hneG5jVTlpNTVILXVSbzBhNHpXQm90QkU5WnVRcUdJblNpdG9oQzBwaw?oc=5)
+
+2026-12-26
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMikAJBVV95cUxQdXZJMXBVbF95WXRYd0JtOXhSYk1GNEJQRzFFeFlhLTU0SFAwcWlXQTFITDBpQWY0X1ZvQUpqTnktZ0xoNExmRzd2UmJLNzZ6OEd4cGJERlZaNF9QUzI4RTU1NWRuaFBDbDdGMXZISm9GdnF5emstMU8zclhFN2Y0ckNsUmg2eTBDLTVRQk85ZXRCU1dHMG9lYnFuQUZFVGlhMmRtTGJoSmtvR3lWQXBVNGpUczZzSm4tU09jQmhIMW4tQXY2cU9KaWM4blhkUmtzZnRJaVlpR1l5QnRtanBkWmNydEVWM2hneG5jVTlpNTVILXVSbzBhNHpXQm90QkU5WnVRcUdJblNpdG9oQzBwaw?oc=5)
+
+---
+
+### [Twin-Pregnancy Chemotherapy Case Mimicked Pancreatitis, Report Finds](https://news.google.com/rss/articles/CBMilwFBVV95cUxNNEtHRTJVM0RVS0lqdTJIY3pGWFEzUWNDRF9Sek1HVHloODBtVXNxQlNrVm51eEYzWkp2UkhwbzgzLVZuN0RMVnhld0pKRkNDZEhUdmNFTEtfeWI1YVRhS2ctVjVlMWZYbUhXa0xpcHRLdFRNQXFkYzA4anZ1cGRtdXlfRFNybklaUFVRa0ZTTGc4YUh6d2ZJ?oc=5)
+
+2026-12-26
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxNNEtHRTJVM0RVS0lqdTJIY3pGWFEzUWNDRF9Sek1HVHloODBtVXNxQlNrVm51eEYzWkp2UkhwbzgzLVZuN0RMVnhld0pKRkNDZEhUdmNFTEtfeWI1YVRhS2ctVjVlMWZYbUhXa0xpcHRLdFRNQXFkYzA4anZ1cGRtdXlfRFNybklaUFVRa0ZTTGc4YUh6d2ZJ?oc=5)
+
+---
+
+### [Review Maps Five Possible Liver Injury States in Pancreatitis](https://news.google.com/rss/articles/CBMijwFBVV95cUxPdEVJQ0xmUTg1Y1NvQXFBalBLWkpRcWp0Q3Rsb0tsMy1hZHhhVDkxaEFQX1k4R1ROejE0UjVUbW5QQXpjdkw2Y25Md2praHdSTUlVbUR5OUNQOTB3dWg4TkV6bjhESG5IM05zM1lvXzBfWmQ5eUd4Q0JrSk1ER1BueWM2Y1c0dkpNTkQ2cmhHdw?oc=5)
+
+2026-12-26
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijwFBVV95cUxPdEVJQ0xmUTg1Y1NvQXFBalBLWkpRcWp0Q3Rsb0tsMy1hZHhhVDkxaEFQX1k4R1ROejE0UjVUbW5QQXpjdkw2Y25Md2praHdSTUlVbUR5OUNQOTB3dWg4TkV6bjhESG5IM05zM1lvXzBfWmQ5eUd4Q0JrSk1ER1BueWM2Y1c0dkpNTkQ2cmhHdw?oc=5)
+
+---
+
+### [58-year-old male vomiting with pancreatitis in Westland, Westland MI - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWTFJeHNGZ3REcDBRMWdmbkZrX1BqV2U5RWZMaHJrRWVhZlRUUXdJN1BkLWJweWlWNXYyUVdlWFhGVDhHcmlxak4xN0JSb0hxZzJXU0NmUHM1cnpoMEpFWmtwWGEyU0tXbExnd1JEY2JROEtQejMwWkp4TnJBRVBNWkhBVlJBZld2Wnc1SFg2elJjcVlzSjlSODFCMnNRNnFsSkF4bDh0LXUwTktrWXpNTHZEeFZuMy1OVjFrOEs2OTRHT3BhMU9ocg?oc=5)
+
+2026-12-26
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWTFJeHNGZ3REcDBRMWdmbkZrX1BqV2U5RWZMaHJrRWVhZlRUUXdJN1BkLWJweWlWNXYyUVdlWFhGVDhHcmlxak4xN0JSb0hxZzJXU0NmUHM1cnpoMEpFWmtwWGEyU0tXbExnd1JEY2JROEtQejMwWkp4TnJBRVBNWkhBVlJBZld2Wnc1SFg2elJjcVlzSjlSODFCMnNRNnFsSkF4bDh0LXUwTktrWXpNTHZEeFZuMy1OVjFrOEs2OTRHT3BhMU9ocg?oc=5)
+
+---
+
+### [Man with pancreatitis and abdominal pain en route to hospital, Delray Beach FL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPakNRWk9BaFNuWE9sekZRWGJ2MGRDQWU0WWswYWlBYTUxUXIzRU1WbGxYZVpWRzFYd1VrMzRlTklCUE1VVkZqdlB1RGd4Y3N6RTNfVUN2OFNMZVNnNEEyVHZRUmQ4cU5TTnBhamhMUWtWY2kwLXpFQlplaUxvaDJqUXZfOFZKTWNJbERBcXo1MVBHa2dqNGV6azljci1NdTNpRFdjVEZ6SFZ4eUhKRm1rcERXcmpqZkdYTFB1ZlhKMEs3eE1XWlh3X2RHMU8tUUs0bDQwVEl3?oc=5)
+
+2026-12-25
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPakNRWk9BaFNuWE9sekZRWGJ2MGRDQWU0WWswYWlBYTUxUXIzRU1WbGxYZVpWRzFYd1VrMzRlTklCUE1VVkZqdlB1RGd4Y3N6RTNfVUN2OFNMZVNnNEEyVHZRUmQ4cU5TTnBhamhMUWtWY2kwLXpFQlplaUxvaDJqUXZfOFZKTWNJbERBcXo1MVBHa2dqNGV6azljci1NdTNpRFdjVEZ6SFZ4eUhKRm1rcERXcmpqZkdYTFB1ZlhKMEs3eE1XWlh3X2RHMU8tUUs0bDQwVEl3?oc=5)
+
+---
+
+### [Chronic Pancreatitis Pain Therapies Show Promise, but Evidence Is Limited](https://news.google.com/rss/articles/CBMingFBVV95cUxQalZocWx6b0dSOEdHNE0wb2Y5TjlxZzh5dE1MWHNtdHUyaFhaTnV2WXVHUVFjM2EyZmkydlgyMU90QUUxZXBDdDFnb1h4S1NkcjA3d21CNjZKT0pqMTI1dzJVb2NRX3lrVEFKWUMydEpDZ21STkJuSVdSa2pnOVF6SHQwTjcwbVFkdHRCUVhPOVFQT2lUVktvWkVDN2plUQ?oc=5)
+
+2026-12-25
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMingFBVV95cUxQalZocWx6b0dSOEdHNE0wb2Y5TjlxZzh5dE1MWHNtdHUyaFhaTnV2WXVHUVFjM2EyZmkydlgyMU90QUUxZXBDdDFnb1h4S1NkcjA3d21CNjZKT0pqMTI1dzJVb2NRX3lrVEFKWUMydEpDZ21STkJuSVdSa2pnOVF6SHQwTjcwbVFkdHRCUVhPOVFQT2lUVktvWkVDN2plUQ?oc=5)
+
+---
 
 ### [Christmas feasting: Could your pet’s festive treats cause pancreatitis?](https://news.google.com/rss/articles/CBMingFBVV95cUxNbXZUTUdtM3YyMUc0M2FnVjBaX0RQUkJ4ZmMtVHVqREJOeEsyM0RpVUVCQ3I3NE5vMFRnSDVtV0FoY0JzclIyaHEwdmlSbkV2ZG5ySkNuWnRhRlBZSm9mQm56RnA0eDhxMkkwSjN0T0RsRHQ5ZlktMWF6Y0laTWtqcllqZ1U0dnFKcTU4MTcyUWpRemgya0xIR3ZQbUw0dw?oc=5)
 

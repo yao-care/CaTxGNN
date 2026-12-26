@@ -162,12 +162,12 @@
     {
       "url": "/news/alectinib/",
       "title": "Alectinib News",
-      "count": 34
+      "count": 35
     },
     {
       "url": "/news/lung-cancer/",
       "title": "NSCLC (lung cancer) News",
-      "count": 33
+      "count": 34
     },
     {
       "url": "/news/small-cell-lung-carcinoma/",
@@ -576,7 +576,7 @@
     {
       "url": "/news/atomoxetine/",
       "title": "Atomoxetine News",
-      "count": 19
+      "count": 20
     },
     {
       "url": "/news/tourette-syndrome/",
@@ -589,14 +589,14 @@
       "count": 4
     },
     {
-      "url": "/news/trichotillomania/",
-      "title": "trichotillomania News",
+      "url": "/news/autosomal-dominant-cerebellar-ataxia/",
+      "title": "spinocerebellar ataxia (autosomal dominant cerebellar ataxia) News",
       "count": 2
     },
     {
-      "url": "/news/autosomal-dominant-cerebellar-ataxia/",
-      "title": "spinocerebellar ataxia (autosomal dominant cerebellar ataxia) News",
-      "count": 1
+      "url": "/news/trichotillomania/",
+      "title": "trichotillomania News",
+      "count": 2
     }
   ],
   "/drugs/atorvastatin/": [
@@ -685,7 +685,7 @@
     {
       "url": "/news/osteoarthritis/",
       "title": "osteoarthritis News",
-      "count": 21
+      "count": 26
     }
   ],
   "/drugs/azithromycin/": [
@@ -1618,12 +1618,12 @@
     {
       "url": "/news/ceritinib/",
       "title": "Ceritinib News",
-      "count": 34
+      "count": 35
     },
     {
       "url": "/news/lung-cancer/",
       "title": "NSCLC (lung cancer) News",
-      "count": 33
+      "count": 34
     },
     {
       "url": "/news/small-cell-lung-carcinoma/",
@@ -2088,7 +2088,7 @@
     {
       "url": "/news/osteoarthritis/",
       "title": "osteoarthritis News",
-      "count": 21
+      "count": 26
     },
     {
       "url": "/news/tendinitis/",
@@ -2232,12 +2232,12 @@
     {
       "url": "/news/crizotinib/",
       "title": "Crizotinib News",
-      "count": 34
+      "count": 35
     },
     {
       "url": "/news/lung-cancer/",
       "title": "NSCLC (lung cancer) News",
-      "count": 33
+      "count": 34
     },
     {
       "url": "/news/small-cell-lung-carcinoma/",
@@ -2470,7 +2470,7 @@
     {
       "url": "/news/osteoarthritis/",
       "title": "osteoarthritis News",
-      "count": 21
+      "count": 26
     },
     {
       "url": "/news/gout/",
@@ -3704,7 +3704,7 @@
     {
       "url": "/news/fludrocortisone/",
       "title": "Fludrocortisone News",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/eye-disease/",
@@ -3719,7 +3719,7 @@
     {
       "url": "/news/dermoid-cyst-of-ovary/",
       "title": "ovarian teratoma (dermoid cyst of ovary) News",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/flumethasone/": [
@@ -4512,6 +4512,13 @@
       "count": 1
     }
   ],
+  "/drugs/ibuprofen/": [
+    {
+      "url": "/news/ibuprofen/",
+      "title": "Ibuprofen News",
+      "count": 1
+    }
+  ],
   "/drugs/ibutilide/": [
     {
       "url": "/news/ibutilide/",
@@ -4769,7 +4776,7 @@
     {
       "url": "/news/osteoarthritis/",
       "title": "osteoarthritis News",
-      "count": 21
+      "count": 26
     }
   ],
   "/drugs/iohexol/": [
@@ -4796,14 +4803,14 @@
       "count": 31
     },
     {
+      "url": "/news/osteoarthritis/",
+      "title": "osteoarthritis News",
+      "count": 26
+    },
+    {
       "url": "/news/alopecia/",
       "title": "hair loss (alopecia) News",
       "count": 25
-    },
-    {
-      "url": "/news/osteoarthritis/",
-      "title": "osteoarthritis News",
-      "count": 21
     }
   ],
   "/drugs/ioversol/": [
@@ -4818,14 +4825,14 @@
       "count": 31
     },
     {
+      "url": "/news/osteoarthritis/",
+      "title": "osteoarthritis News",
+      "count": 26
+    },
+    {
       "url": "/news/alopecia/",
       "title": "hair loss (alopecia) News",
       "count": 25
-    },
-    {
-      "url": "/news/osteoarthritis/",
-      "title": "osteoarthritis News",
-      "count": 21
     }
   ],
   "/drugs/ipilimumab/": [
@@ -5198,17 +5205,17 @@
     {
       "url": "/news/lanadelumab/",
       "title": "Lanadelumab News",
-      "count": 26
+      "count": 34
+    },
+    {
+      "url": "/news/pancreatitis/",
+      "title": "pancreatitis News",
+      "count": 20
     },
     {
       "url": "/news/immune-mediated-necrotizing-myopathy/",
       "title": "IMNM (immune-mediated necrotizing myopathy) News",
       "count": 14
-    },
-    {
-      "url": "/news/pancreatitis/",
-      "title": "pancreatitis News",
-      "count": 12
     }
   ],
   "/drugs/landiolol/": [
@@ -5348,12 +5355,12 @@
     {
       "url": "/news/leuprolide/",
       "title": "Leuprolide News",
-      "count": 21
+      "count": 26
     },
     {
       "url": "/news/osteoarthritis/",
       "title": "osteoarthritis News",
-      "count": 21
+      "count": 26
     }
   ],
   "/drugs/levocarnitine/": [
@@ -5654,6 +5661,13 @@
       "count": 1
     }
   ],
+  "/drugs/meloxicam/": [
+    {
+      "url": "/news/meloxicam/",
+      "title": "Meloxicam News",
+      "count": 1
+    }
+  ],
   "/drugs/memantine/": [
     {
       "url": "/news/memantine/",
@@ -5687,12 +5701,12 @@
     {
       "url": "/news/mepivacaine/",
       "title": "Mepivacaine News",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/peptic-ulcer-disease/",
       "title": "peptic ulcer (peptic ulcer disease) News",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/mercaptopurine/": [
@@ -5758,7 +5772,7 @@
     {
       "url": "/news/osteoarthritis/",
       "title": "osteoarthritis News",
-      "count": 21
+      "count": 26
     },
     {
       "url": "/news/inflammatory-bowel-disease/",
@@ -6720,12 +6734,12 @@
     {
       "url": "/news/oxybutynin/",
       "title": "Oxybutynin News",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/peptic-ulcer-disease/",
       "title": "peptic ulcer (peptic ulcer disease) News",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/palbociclib/": [
@@ -6826,12 +6840,12 @@
     {
       "url": "/news/pembrolizumab/",
       "title": "Pembrolizumab News",
-      "count": 41
+      "count": 42
     },
     {
       "url": "/news/lung-cancer/",
       "title": "NSCLC (lung cancer) News",
-      "count": 33
+      "count": 34
     },
     {
       "url": "/news/small-cell-lung-carcinoma/",
@@ -8502,12 +8516,12 @@
     {
       "url": "/news/sulfasalazine/",
       "title": "Sulfasalazine News",
-      "count": 21
+      "count": 26
     },
     {
       "url": "/news/osteoarthritis/",
       "title": "osteoarthritis News",
-      "count": 21
+      "count": 26
     }
   ],
   "/drugs/sunitinib/": [
@@ -8808,7 +8822,7 @@
     {
       "url": "/news/thyroid/",
       "title": "Thyroid News",
-      "count": 4
+      "count": 8
     },
     {
       "url": "/news/raynaud-disease/",
@@ -8919,24 +8933,24 @@
     {
       "url": "/news/topotecan/",
       "title": "Topotecan News",
-      "count": 21
+      "count": 22
     },
     {
       "url": "/news/ovarian-cancer/",
       "title": "ovarian cancer News",
-      "count": 21
+      "count": 22
     }
   ],
   "/drugs/trabectedin/": [
     {
       "url": "/news/trabectedin/",
       "title": "Trabectedin News",
-      "count": 21
+      "count": 22
     },
     {
       "url": "/news/ovarian-cancer/",
       "title": "ovarian cancer News",
-      "count": 21
+      "count": 22
     }
   ],
   "/drugs/tramadol/": [
@@ -9079,7 +9093,7 @@
     {
       "url": "/news/osteoarthritis/",
       "title": "osteoarthritis News",
-      "count": 21
+      "count": 26
     },
     {
       "url": "/news/juvenile-idiopathic-arthritis/",

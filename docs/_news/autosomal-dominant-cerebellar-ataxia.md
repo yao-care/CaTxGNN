@@ -3,9 +3,9 @@ layout: default
 title: "spinocerebellar ataxia (autosomal dominant cerebellar ataxia) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about spinocerebellar ataxia (autosomal dominant cerebellar ataxia). 1 articles, 1 related drugs."
+description: "Health news about spinocerebellar ataxia (autosomal dominant cerebellar ataxia). 2 articles, 1 related drugs."
 permalink: /news/autosomal-dominant-cerebellar-ataxia/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-26
 ---
 
 # spinocerebellar ataxia (autosomal dominant cerebellar ataxia) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about spinocerebellar ataxia (autosomal dominant cerebellar ataxia)?">
-<strong>spinocerebellar ataxia (autosomal dominant cerebellar ataxia)</strong> currently has <strong>1 news articles</strong> and 1 related drugs.
+<strong>spinocerebellar ataxia (autosomal dominant cerebellar ataxia)</strong> currently has <strong>2 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “spinocerebellar ataxia
 </ul>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Equine Juvenile Spinocerebellar Ataxia - The Horse – Your Guide to Equine Health Care](https://news.google.com/rss/articles/CBMid0FVX3lxTE5wWC1hZjhRNjRleGxJVll6TGRYRWFUODlkblF2QjRhQ2l1cDZFZHVNMGZxUXJfNW5HZ2dIZjhZb1ZBeEU0QjVQc3p3dzZBN2pjWW5rVjJuWEhvMWlCOXdrMENGQmJwT3dqUkhGVDU1cGpORzVHMmlj?oc=5)
+
+2026-12-24
+
+Source: [The Horse – Your Guide to Equine Health Care](https://news.google.com/rss/articles/CBMid0FVX3lxTE5wWC1hZjhRNjRleGxJVll6TGRYRWFUODlkblF2QjRhQ2l1cDZFZHVNMGZxUXJfNW5HZ2dIZjhZb1ZBeEU0QjVQc3p3dzZBN2pjWW5rVjJuWEhvMWlCOXdrMENGQmJwT3dqUkhGVDU1cGpORzVHMmlj?oc=5)
+
+---
 
 ### [Spinocerebellar Ataxia Market Gains Momentum in 2026 as](https://news.google.com/rss/articles/CBMilgFBVV95cUxObUdDOWdvSndBa2hxaTZhQ2puckw4VWljM1BlRVlUZVZyVjFsdTZqVWd6U29YYlBrdWZIdXJOMnZhdjFnQUhRQ2R1QmtDNkxYcUJvMDdhWDZpSXZhQmN3clp2S1pYUmZfQm9IcmE1TUxiWS0yTXZ6UmxGa24xUWNlMHJzT0s5NkpVMlpfNEtHN0tXbDlWMUE?oc=5)
 
