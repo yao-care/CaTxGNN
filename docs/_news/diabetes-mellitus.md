@@ -3,9 +3,9 @@ layout: default
 title: "diabetes (diabetes mellitus) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about diabetes (diabetes mellitus). 23 articles, 4 related drugs."
+description: "Health news about diabetes (diabetes mellitus). 25 articles, 4 related drugs."
 permalink: /news/diabetes-mellitus/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-26
 ---
 
 # diabetes (diabetes mellitus) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about diabetes (diabetes mellitus)?">
-<strong>diabetes (diabetes mellitus)</strong> currently has <strong>23 news articles</strong> and 4 related drugs.
+<strong>diabetes (diabetes mellitus)</strong> currently has <strong>25 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “diabetes” and lists 
 </ul>
 </div>
 
-## Related News (23)
+## Related News (25)
+
+### [Review Links Kidney Disease Features With Carotid Plaque in Diabetes](https://news.google.com/rss/articles/CBMimAFBVV95cUxQM2J2NDlnVk16NWxFel9qbG5sZ05PMUk2dS1CZGtKNFJidDBsU01nb25MWkxFMDItNVhKd3VYQl96QlJ0QlFYRzhWc0t3VWlwbzRWbF9aQlgyNV9mQ21vdzRzaDZ5T19wb2kxVEZUV1BWV2ZUdmxsaTNpcmNxaGlEeEI3N2o1czU1LXVFRnA3dUtLam5kQ2h6Mw?oc=5)
+
+2026-12-23
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimAFBVV95cUxQM2J2NDlnVk16NWxFel9qbG5sZ05PMUk2dS1CZGtKNFJidDBsU01nb25MWkxFMDItNVhKd3VYQl96QlJ0QlFYRzhWc0t3VWlwbzRWbF9aQlgyNV9mQ21vdzRzaDZ5T19wb2kxVEZUV1BWV2ZUdmxsaTNpcmNxaGlEeEI3N2o1czU1LXVFRnA3dUtLam5kQ2h6Mw?oc=5)
+
+---
 
 ### [Diabetes-Associated Ophthalmic Treatment Market to Reach USD](https://news.google.com/rss/articles/CBMinAFBVV95cUxNQWVjczNuVGlqZ0o1VkFjTzBfT19DSTZpcWpxYThJVDBLUVl5QUY1QXlsU1REZU5JOW1xUXpnZi1haUVSaWEyMFJBRnZlQkxnOGYyMUpQdVNNZS1hSE80RWdpQlB3QUl3cFhDUElJNnVSYkJpVVprRVRxQ0ZocHRHSTBNLVdoeWVFRG5vdHltakNHRDBVdC1kU2p1QXI?oc=5)
 
@@ -57,19 +65,19 @@ Source: [openPR.com](https://news.google.com/rss/articles/CBMiogFBVV95cUxQc1J6d2
 
 ---
 
-### ['Diabetes causes kidney failure — but only half the time': Seoul researchers call for precision medicine approach](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1LR0JHMmFPZ2t3cjNFalNObHRPaURhdjBpT0wzcmJZN2hncXBMYmYxZDgyNVpVdGVyT3BGc2k0SjFiYTh6Tng2LWI0WlluWmpaSTJwTTN3?oc=5)
-
-2026-12-22
-
-Source: [헤럴드경제](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1LR0JHMmFPZ2t3cjNFalNObHRPaURhdjBpT0wzcmJZN2hncXBMYmYxZDgyNVpVdGVyT3BGc2k0SjFiYTh6Tng2LWI0WlluWmpaSTJwTTN3?oc=5)
-
----
-
 ### ['Diabetes causes kidney failure — but only half the time': Seoul researchers call for precision medicine approach](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1CYzQxeEszUk1UakE4bzk5SWhlRnRrSXpXS1dmR3dtN3ZOMVFucENfWnJJSjAyRnVnQTU4TENYdWEzTFJqQTdLajNxS3BCZUtLemRIOUFnMA?oc=5)
 
 2026-12-22
 
 Source: [헤럴드경제](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1CYzQxeEszUk1UakE4bzk5SWhlRnRrSXpXS1dmR3dtN3ZOMVFucENfWnJJSjAyRnVnQTU4TENYdWEzTFJqQTdLajNxS3BCZUtLemRIOUFnMA?oc=5)
+
+---
+
+### ['Diabetes causes kidney failure — but only half the time': Seoul researchers call for precision medicine approach](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1LR0JHMmFPZ2t3cjNFalNObHRPaURhdjBpT0wzcmJZN2hncXBMYmYxZDgyNVpVdGVyT3BGc2k0SjFiYTh6Tng2LWI0WlluWmpaSTJwTTN3?oc=5)
+
+2026-12-22
+
+Source: [헤럴드경제](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1LR0JHMmFPZ2t3cjNFalNObHRPaURhdjBpT0wzcmJZN2hncXBMYmYxZDgyNVpVdGVyT3BGc2k0SjFiYTh6Tng2LWI0WlluWmpaSTJwTTN3?oc=5)
 
 ---
 
@@ -94,6 +102,14 @@ Source: [Bangladesh Sangbad Sangstha (BSS)](https://news.google.com/rss/articles
 2026-12-21
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1mYURzOTdYelVVYTBmUlVIbC1ZbW40aTg2cnhWSEU4TXNmWm1SYWhEd0ZXa0h2RjJUaVZJMUR4NTlMbjl5dDVWYWxvN0RyNGw0Zmt5YWREWWoyT1NpTmM0?oc=5)
+
+---
+
+### [Metformin Downgraded In New US Guidelines For Type 2 Diabetes](https://news.google.com/rss/articles/CBMipgFBVV95cUxOQWJHVWRLX1dNbzRucGRZZGxkLXFydnVCbl9zRUw2RjBNdjIxMDg3TV9ZYUNnTmwyT0oyQWY0WTQ4ZjdIWW5QQkIxVkl1UHhJb3V5dm9rUEZCWTVYSjY4QTlwVzNSSGR6VFVRMmRKSURsMFg5bERyUGFhZlFoMURJN3Bhd2M0cnRUcHhlMTdWQXk2QTVoWDNjcFFudEhxcVQ5bWppZkpn?oc=5)
+
+2026-12-21
+
+Source: [CodeBlue](https://news.google.com/rss/articles/CBMipgFBVV95cUxOQWJHVWRLX1dNbzRucGRZZGxkLXFydnVCbl9zRUw2RjBNdjIxMDg3TV9ZYUNnTmwyT0oyQWY0WTQ4ZjdIWW5QQkIxVkl1UHhJb3V5dm9rUEZCWTVYSjY4QTlwVzNSSGR6VFVRMmRKSURsMFg5bERyUGFhZlFoMURJN3Bhd2M0cnRUcHhlMTdWQXk2QTVoWDNjcFFudEhxcVQ5bWppZkpn?oc=5)
 
 ---
 

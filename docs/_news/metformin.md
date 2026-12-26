@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Metformin. 5 predicted indications."
 permalink: /news/metformin/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-26
 ---
 
 # Metformin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="What news is there about Metformin?">
-<strong>Metformin</strong> currently has <strong>6 news articles</strong>, with 5 predicted indications.
+<strong>Metformin</strong> currently has <strong>7 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ This page combines the AI-predicted indications for Metformin with the latest he
 <p><a href="{{ '/drugs/metformin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (7)
+
+### [Metformin Downgraded In New US Guidelines For Type 2 Diabetes](https://news.google.com/rss/articles/CBMipgFBVV95cUxOQWJHVWRLX1dNbzRucGRZZGxkLXFydnVCbl9zRUw2RjBNdjIxMDg3TV9ZYUNnTmwyT0oyQWY0WTQ4ZjdIWW5QQkIxVkl1UHhJb3V5dm9rUEZCWTVYSjY4QTlwVzNSSGR6VFVRMmRKSURsMFg5bERyUGFhZlFoMURJN3Bhd2M0cnRUcHhlMTdWQXk2QTVoWDNjcFFudEhxcVQ5bWppZkpn?oc=5)
+
+2026-12-21 <span class="news-drug-tag">Metformin</span> <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “metformin” → the news mentions this drug</span>
+
+Source: [CodeBlue](https://news.google.com/rss/articles/CBMipgFBVV95cUxOQWJHVWRLX1dNbzRucGRZZGxkLXFydnVCbl9zRUw2RjBNdjIxMDg3TV9ZYUNnTmwyT0oyQWY0WTQ4ZjdIWW5QQkIxVkl1UHhJb3V5dm9rUEZCWTVYSjY4QTlwVzNSSGR6VFVRMmRKSURsMFg5bERyUGFhZlFoMURJN3Bhd2M0cnRUcHhlMTdWQXk2QTVoWDNjcFFudEhxcVQ5bWppZkpn?oc=5)
+
+---
 
 ### [Kyverna Shares Jump 25% as FDA Grants Priority Review to First CAR T-Cell Candidate for Stiff Person Syndrome - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE90cWZNblJoSFNtdmxxSGlmX1pMSGtnVi1uN0hCcE9XakxmaEdxLTktNENQZnlYMkd0Y3oyWXNKUmR5X09lNXBaS1otWVFVeklZWXFyR2xZQlRqc0JfaUk3Z3ZrRi1RaTBTMTJfQllOblRRYTVmeHc?oc=5)
 

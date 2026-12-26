@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Epinephrine. 3 predicted indications."
 permalink: /news/epinephrine/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-26
 ---
 
 # Epinephrine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Epinephrine?">
-<strong>Epinephrine</strong> currently has <strong>10 news articles</strong>, with 3 predicted indications.
+<strong>Epinephrine</strong> currently has <strong>11 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ This page combines the AI-predicted indications for Epinephrine with the latest 
 <p><a href="{{ '/drugs/epinephrine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (10)
+## Related News (11)
+
+### [Taking a cold shower can trigger an anaphylactic reaction in people with cold urticaria.](https://news.google.com/rss/articles/CBMilwFBVV95cUxOa2pTZUVqMlpyRy13emFUelJUaVBOcUc0TFN2cUlHQVcteGhIVDctRnRjVUhUc0JjTzNsS0lMUWVfcDJNNDVGZFdVQ2RLUDMxYTlvaC1CQWtjeHJSVGc4NVViZW9lX0plLWMtWUNsRFdwTHQ4dmdlME9QMHNYZ0lkWTJvYUNwSGNGbERLME5CQjhZZ2d3S2Z3?oc=5)
+
+2026-12-25 <span class="news-indication-tag">cold urticaria</span> <span class="news-indication-tag">anaphylactic reaction</span>
+
+<span class="news-basis">Link: “anaphylactic reaction” → original (approved) indication</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxOa2pTZUVqMlpyRy13emFUelJUaVBOcUc0TFN2cUlHQVcteGhIVDctRnRjVUhUc0JjTzNsS0lMUWVfcDJNNDVGZFdVQ2RLUDMxYTlvaC1CQWtjeHJSVGc4NVViZW9lX0plLWMtWUNsRFdwTHQ4dmdlME9QMHNYZ0lkWTJvYUNwSGNGbERLME5CQjhZZ2d3S2Z3?oc=5)
+
+---
 
 ### [Asthma drug linked to sleeplessness and nightmares in children - The Times](https://news.google.com/rss/articles/CBMirgFBVV95cUxPSmlEU2YxY1B0dk90eVRXVGtjLXMzZjF6LUJ2UVA1R0c0SUltbEttdlRSTHhyOTNLZlRSdnZISFBhZk1DZ28wa2x2OENiNHhCN3k4R0FQWGlIRkNndUNESVFkMDhWcS14MFJpd05BSHVXUzRfR2VoTURmQ29vbFh4OXdvb19Zam05cjUzcEZwTkstNmxFVHR6QUYyZ3loZTVocW1PWHF6d2steEZiQWc?oc=5)
 

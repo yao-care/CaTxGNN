@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Methotrimeprazine. 6 predicted indications."
 permalink: /news/methotrimeprazine/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-26
 ---
 
 # Methotrimeprazine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Methotrimeprazine?">
-<strong>Methotrimeprazine</strong> currently has <strong>18 news articles</strong>, with 6 predicted indications.
+<strong>Methotrimeprazine</strong> currently has <strong>19 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ This page combines the AI-predicted indications for Methotrimeprazine with the l
 <p><a href="{{ '/drugs/methotrimeprazine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (18)
+## Related News (19)
+
+### [Taking a cold shower can trigger an anaphylactic reaction in people with cold urticaria.](https://news.google.com/rss/articles/CBMilwFBVV95cUxOa2pTZUVqMlpyRy13emFUelJUaVBOcUc0TFN2cUlHQVcteGhIVDctRnRjVUhUc0JjTzNsS0lMUWVfcDJNNDVGZFdVQ2RLUDMxYTlvaC1CQWtjeHJSVGc4NVViZW9lX0plLWMtWUNsRFdwTHQ4dmdlME9QMHNYZ0lkWTJvYUNwSGNGbERLME5CQjhZZ2d3S2Z3?oc=5)
+
+2026-12-25 <span class="news-indication-tag">cold urticaria</span> <span class="news-indication-tag">anaphylactic reaction</span>
+
+<span class="news-basis">Link: “anaphylactic reaction” → predicted indication “anaphylaxis” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxOa2pTZUVqMlpyRy13emFUelJUaVBOcUc0TFN2cUlHQVcteGhIVDctRnRjVUhUc0JjTzNsS0lMUWVfcDJNNDVGZFdVQ2RLUDMxYTlvaC1CQWtjeHJSVGc4NVViZW9lX0plLWMtWUNsRFdwTHQ4dmdlME9QMHNYZ0lkWTJvYUNwSGNGbERLME5CQjhZZ2d3S2Z3?oc=5)
+
+---
 
 ### [Person having severe allergic reaction in Burlington Township, Willingboro NJ - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPRHBwbVpMN0RfeGhRRnJsUXhZaXp1VEh3NVVfc29NUW1wRVFEcWphMklOUnNoTnU3bmJnb0VSbno5R19QaWVZWUpDRzcwdUtSYlFLMXBiRlRoVWExMHFTb0pndnhlR25LLXowdWZfNDhmVUhLSDEtQmt3bEJjUC1vZ2hMN0t5QTh6RTlBZWd5akQ4OGFxSW9PNHo5UGJ4T0N3Vlc4a2dvQTRqRTFCbzdzM0o4ZkZ2NkE1NkZIb0ZZaDlBSm5PMm5xRmJsZlpXdVJESHR5Zg?oc=5)
 

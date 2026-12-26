@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Orphenadrine. 7 predicted indications."
 permalink: /news/orphenadrine/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Orphenadrine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="What news is there about Orphenadrine?">
-<strong>Orphenadrine</strong> currently has <strong>43 news articles</strong>, with 7 predicted indications.
+<strong>Orphenadrine</strong> currently has <strong>44 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ This page combines the AI-predicted indications for Orphenadrine with the latest
 <p><a href="{{ '/drugs/orphenadrine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (43)
+## Related News (44)
+
+### [Why Every First-Onset Psychosis Needs a Full Workup - Psychiatric Times](https://news.google.com/rss/articles/CBMilgFBVV95cUxNejBFMUVEMFpvVWJNbE42MEVSZ1hRWUMtZTBqbHI4TVRzWUxjbkRhaEMyZGxvQ25wTEJKQkRFRUhVN3B0Y252QjU4eW9UX3BPcUtkU1pnbjZLRE9aQk82YXZZUk5LTTUyODB3MXlVUVNqTk9MQ2lITXNZUE5uMUNEX0pjcmQtTktTcmhmdElYV2lHemJ2X1E?oc=5)
+
+2026-12-25 <span class="news-indication-tag">psychosis</span>
+
+<span class="news-basis">Link: “psychosis” → predicted indication “schizophrenia” (L5)</span>
+
+Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMilgFBVV95cUxNejBFMUVEMFpvVWJNbE42MEVSZ1hRWUMtZTBqbHI4TVRzWUxjbkRhaEMyZGxvQ25wTEJKQkRFRUhVN3B0Y252QjU4eW9UX3BPcUtkU1pnbjZLRE9aQk82YXZZUk5LTTUyODB3MXlVUVNqTk9MQ2lITXNZUE5uMUNEX0pjcmQtTktTcmhmdElYV2lHemJ2X1E?oc=5)
+
+---
 
 ### [Medication for ADHD and Risk of Psychosis and Mania: A Systematic Review and Meta-Analysis](https://news.google.com/rss/articles/CBMikgFBVV95cUxQMVZla2VJYzdPX2VrSTZGaEtvZFZCVGZ6N3VjUTdoN1RaOTFReW9fWkJMMUZFNVgxd3NsOS10NU5iNlZ6Vm9GeUNYSi1HOUV1UW5KcG1RZEUtUjFKTnJhSjY3S1VVYUdHWVJlQlRjc0pXbC14c1VzSDBKMVdPbVRUd3hzY3pkZzJRMnJsZ0hiQS1vZw?oc=5)
 

@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "severe allergic reaction (anaphylaxis) News"
+title: "anaphylactic reaction (anaphylaxis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about severe allergic reaction (anaphylaxis). 3 articles, 7 related drugs."
+description: "Health news about anaphylactic reaction (anaphylaxis). 4 articles, 7 related drugs."
 permalink: /news/anaphylaxis/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-26
 ---
 
-# severe allergic reaction (anaphylaxis) News
+# anaphylactic reaction (anaphylaxis) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about severe allergic reaction (anaphylaxis)?">
-<strong>severe allergic reaction (anaphylaxis)</strong> currently has <strong>3 news articles</strong> and 7 related drugs.
+<p class="key-answer" data-question="What news is there about anaphylactic reaction (anaphylaxis)?">
+<strong>anaphylactic reaction (anaphylaxis)</strong> currently has <strong>4 news articles</strong> and 7 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “severe allergic reaction” and lists the drugs in the CaTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “anaphylactic reaction” and lists the drugs in the CaTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -42,7 +42,15 @@ This page brings together the latest health news about “severe allergic reacti
 </ul>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Taking a cold shower can trigger an anaphylactic reaction in people with cold urticaria.](https://news.google.com/rss/articles/CBMilwFBVV95cUxOa2pTZUVqMlpyRy13emFUelJUaVBOcUc0TFN2cUlHQVcteGhIVDctRnRjVUhUc0JjTzNsS0lMUWVfcDJNNDVGZFdVQ2RLUDMxYTlvaC1CQWtjeHJSVGc4NVViZW9lX0plLWMtWUNsRFdwTHQ4dmdlME9QMHNYZ0lkWTJvYUNwSGNGbERLME5CQjhZZ2d3S2Z3?oc=5)
+
+2026-12-25
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxOa2pTZUVqMlpyRy13emFUelJUaVBOcUc0TFN2cUlHQVcteGhIVDctRnRjVUhUc0JjTzNsS0lMUWVfcDJNNDVGZFdVQ2RLUDMxYTlvaC1CQWtjeHJSVGc4NVViZW9lX0plLWMtWUNsRFdwTHQ4dmdlME9QMHNYZ0lkWTJvYUNwSGNGbERLME5CQjhZZ2d3S2Z3?oc=5)
+
+---
 
 ### [Person having severe allergic reaction in Burlington Township, Willingboro NJ - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPRHBwbVpMN0RfeGhRRnJsUXhZaXp1VEh3NVVfc29NUW1wRVFEcWphMklOUnNoTnU3bmJnb0VSbno5R19QaWVZWUpDRzcwdUtSYlFLMXBiRlRoVWExMHFTb0pndnhlR25LLXowdWZfNDhmVUhLSDEtQmt3bEJjUC1vZ2hMN0t5QTh6RTlBZWd5akQ4OGFxSW9PNHo5UGJ4T0N3Vlc4a2dvQTRqRTFCbzdzM0o4ZkZ2NkE1NkZIb0ZZaDlBSm5PMm5xRmJsZlpXdVJESHR5Zg?oc=5)
 

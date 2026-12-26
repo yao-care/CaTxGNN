@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Rotigotine. 10 predicted indications."
 permalink: /news/rotigotine/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Rotigotine News
@@ -28,7 +28,7 @@ This page combines the AI-predicted indications for Rotigotine with the latest h
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (10)</strong>:<ul>
 <li class="indication-matched">attention deficit-hyperactivity disorder<span class="indication-tag">📰 ADHD</span></li>
-<li class="indication-matched">schizophrenia<span class="indication-tag">📰 schizophrenic</span></li>
+<li class="indication-matched">schizophrenia<span class="indication-tag">📰 schizophrenia</span></li>
 <li>polymicrogyria, perisylvian, with cerebellar hypoplasia and arthrogryposis</li>
 <li>faciodigitogenital syndrome</li>
 <li>congenital disorder of glycosylation with defective fucosylation</li>
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Rotigotine with the latest h
 </div>
 
 ## Related News (50)
+
+### [Why Every First-Onset Psychosis Needs a Full Workup - Psychiatric Times](https://news.google.com/rss/articles/CBMilgFBVV95cUxNejBFMUVEMFpvVWJNbE42MEVSZ1hRWUMtZTBqbHI4TVRzWUxjbkRhaEMyZGxvQ25wTEJKQkRFRUhVN3B0Y252QjU4eW9UX3BPcUtkU1pnbjZLRE9aQk82YXZZUk5LTTUyODB3MXlVUVNqTk9MQ2lITXNZUE5uMUNEX0pjcmQtTktTcmhmdElYV2lHemJ2X1E?oc=5)
+
+2026-12-25 <span class="news-indication-tag">psychosis</span>
+
+<span class="news-basis">Link: “psychosis” → predicted indication “schizophrenia” (L5)</span>
+
+Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMilgFBVV95cUxNejBFMUVEMFpvVWJNbE42MEVSZ1hRWUMtZTBqbHI4TVRzWUxjbkRhaEMyZGxvQ25wTEJKQkRFRUhVN3B0Y252QjU4eW9UX3BPcUtkU1pnbjZLRE9aQk82YXZZUk5LTTUyODB3MXlVUVNqTk9MQ2lITXNZUE5uMUNEX0pjcmQtTktTcmhmdElYV2lHemJ2X1E?oc=5)
+
+---
 
 ### [Jessica McCabe makes 'How to ADHD' with the help of these digital organization tools](https://news.google.com/rss/articles/CBMigwFBVV95cUxOS1RPQXJYT0pMeWFDY0VvQkZzbjdQaWlBRTdoQnBoeEFDR2RsMWtZRHQyS3M0ZTJYNzBCdUtMN3BjbUdIVjhMSTh2U2tTUG9UcWZaeFhXdU5Xb3FkX3VxaWI3RTN6YUQ4SzhBVUhVRUZrUDdFa1J6WjNzVzNPdWEyQUljNA?oc=5)
 
@@ -531,16 +541,6 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirgFBVV95cUxQN0xLUjNlRnozTjRlMlJWNi0xQVp1LWJZQVQwWHhiRDdWaDFxdnEzS01wTWptR2k1TG1LSWlzem9Gdjg4SGlVSndySXF6eFItMzRJS1JGRE9vNnhsOXBzLUwyS05wWWxQVS1yblo2bV9SeXZrOTFVQzRSUWZxUXNVTjhnTllUUk5WYTAyOUo4bGMzUF81di1pTE1QZm1JMWFRRk1PczRha3JjdWFpRmc?oc=5)
-
----
-
-### [Man stabbed stepfather to death during schizophrenic episode, court told - Irish Mirror](https://news.google.com/rss/articles/CBMikAFBVV95cUxQYUdXalVMc3ZrcGhwaGUtWjIyQzd0d0ltYWtLTkI5YklnWXBaazcxQS1fMjVTbkdibXNYWC1vWTJtdEJoYXJsV05GalFJLTdQSFFwSGtMNTd3aWFvTW82UER0aGo4ZFhUYUprRHU4LVlhLW1Ia1J3Z1dxVGZyV1psX3oxeWdVWW85ekRvV3FKQWnSAZYBQVVfeXFMT3RjVHNQMFlrRlRSVUdtenExZFlkdTVRWWoyVEdNQ3ptOHhYTDVlVmx2RVRMX3FRWnZHMHpEajhaWGQ2a053V3NZZ2k4V05sREstZVVybGEtbXQyTkt5UjdWYmlvdGR5ZTE0Y2FweG51RjEtQ1hBMXJaSWs3QVBWeGxnTnl6YTFTZXhIR0M2NEtxSlRGbWxR?oc=5)
-
-2026-12-15 <span class="news-indication-tag">schizophrenic</span>
-
-<span class="news-basis">Link: “schizophrenic” → predicted indication “schizophrenia” (L5)</span>
-
-Source: [Irish Mirror](https://news.google.com/rss/articles/CBMikAFBVV95cUxQYUdXalVMc3ZrcGhwaGUtWjIyQzd0d0ltYWtLTkI5YklnWXBaazcxQS1fMjVTbkdibXNYWC1vWTJtdEJoYXJsV05GalFJLTdQSFFwSGtMNTd3aWFvTW82UER0aGo4ZFhUYUprRHU4LVlhLW1Ia1J3Z1dxVGZyV1psX3oxeWdVWW85ekRvV3FKQWnSAZYBQVVfeXFMT3RjVHNQMFlrRlRSVUdtenExZFlkdTVRWWoyVEdNQ3ptOHhYTDVlVmx2RVRMX3FRWnZHMHpEajhaWGQ2a053V3NZZ2k4V05sREstZVVybGEtbXQyTkt5UjdWYmlvdGR5ZTE0Y2FweG51RjEtQ1hBMXJaSWs3QVBWeGxnTnl6YTFTZXhIR0M2NEtxSlRGbWxR?oc=5)
 
 ---
 

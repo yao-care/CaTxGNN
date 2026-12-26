@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Bromfenac. 10 predicted indications."
 permalink: /news/bromfenac/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-26
 ---
 
 # Bromfenac News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Bromfenac?">
-<strong>Bromfenac</strong> currently has <strong>9 news articles</strong>, with 10 predicted indications.
+<strong>Bromfenac</strong> currently has <strong>11 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ This page combines the AI-predicted indications for Bromfenac with the latest he
 <p><a href="{{ '/drugs/bromfenac/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (9)
+## Related News (11)
+
+### [Doctor explains symptom that could be common eye condition - Wales Online](https://news.google.com/rss/articles/CBMikAFBVV95cUxQWWhGMklMUGpodDYxTEpxWnJIMi16X2JGQmVkTVRGSVBOWS1iQjVKV3NxZU1SdDdETlU0Vk91TFE1Y0JJdmd2dVktV0ViU2lBZ2psRVVSSGJFbk1WUVFDS2lfWUUwMmVOVDlOU0pDcHY4azRkeHJXQ0FMUHp2UERqNWhsbVUtQ3pXT1V2ZkFCclfSAZYBQVVfeXFMTnhtZG5hbWJIYUliTzIxemdaYXpZUFhkd0haVTZjdThOUEZWRmtLU3JjU2cyU21WWXRvU0FzNXc5ODhNejYwRk1fZnZNczZaZjRuVFY2LWFHZjlZOWVIYWdIQy1uV2FYb1FwR1ZRNzg2QmNkbUJHY0R5ZU9JSG5MT0dRdnRzeE92MTZVUEgwY3dWVkc4bFdR?oc=5)
+
+2026-12-26 <span class="news-indication-tag">eye condition</span>
+
+<span class="news-basis">Link: “eye condition” → predicted indication “eye disease” (L1)</span>
+
+Source: [Wales Online](https://news.google.com/rss/articles/CBMikAFBVV95cUxQWWhGMklMUGpodDYxTEpxWnJIMi16X2JGQmVkTVRGSVBOWS1iQjVKV3NxZU1SdDdETlU0Vk91TFE1Y0JJdmd2dVktV0ViU2lBZ2psRVVSSGJFbk1WUVFDS2lfWUUwMmVOVDlOU0pDcHY4azRkeHJXQ0FMUHp2UERqNWhsbVUtQ3pXT1V2ZkFCclfSAZYBQVVfeXFMTnhtZG5hbWJIYUliTzIxemdaYXpZUFhkd0haVTZjdThOUEZWRmtLU3JjU2cyU21WWXRvU0FzNXc5ODhNejYwRk1fZnZNczZaZjRuVFY2LWFHZjlZOWVIYWdIQy1uV2FYb1FwR1ZRNzg2QmNkbUJHY0R5ZU9JSG5MT0dRdnRzeE92MTZVUEgwY3dWVkc4bFdR?oc=5)
+
+---
+
+### [Shaperon Receives Japanese Patent Grant Decision for Drug Candidates Targeting Atopic Dermatitis and Dry Eye Disease](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1oQWFjamltQkxjMFR1NnI1ZjRzN2tTYkNVQVJjOFRmeVltZHZBZFJtR1hxU0ZLZEhaWmdqUEtOUmVkODg1N1F6TnozTmxSSFFoall4U053?oc=5)
+
+2026-12-24 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dry eye</span> <span class="news-indication-tag">dermatitis</span> <span class="news-indication-tag">eye disease</span>
+
+<span class="news-basis">Link: “eye disease” → predicted indication “eye disease” (L1)</span>
+
+Source: [뉴스1](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1oQWFjamltQkxjMFR1NnI1ZjRzN2tTYkNVQVJjOFRmeVltZHZBZFJtR1hxU0ZLZEhaWmdqUEtOUmVkODg1N1F6TnozTmxSSFFoall4U053?oc=5)
+
+---
 
 ### [The FDA is fast-tracking an Italian drug for a rare eye condition - Il Sole 24 ORE](https://news.google.com/rss/articles/CBMiogFBVV95cUxNalJ5MVNlN3Z0WVBaR3Bza09ZT2s0eVZuNUpFR0tXdndtYlpGZDhOblNyckEySTQ3eXcxaEs3czhzS2tGbFdLLUJvVVdkMzVGeFZJMURTZE9IcHVXQWJTTml5N0RxcWI0UXE2RXlWZXdUQ3NCdG80VUNHaUhkTWNUZlhObXpKYWhObU5ZYnBPMEFCbU1VME5sNVhXRUtNOTlFWGc?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Perphenazine. 9 predicted indications."
 permalink: /news/perphenazine/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Perphenazine News
@@ -42,6 +42,16 @@ This page combines the AI-predicted indications for Perphenazine with the latest
 </div>
 
 ## Related News (50)
+
+### [Why Every First-Onset Psychosis Needs a Full Workup - Psychiatric Times](https://news.google.com/rss/articles/CBMilgFBVV95cUxNejBFMUVEMFpvVWJNbE42MEVSZ1hRWUMtZTBqbHI4TVRzWUxjbkRhaEMyZGxvQ25wTEJKQkRFRUhVN3B0Y252QjU4eW9UX3BPcUtkU1pnbjZLRE9aQk82YXZZUk5LTTUyODB3MXlVUVNqTk9MQ2lITXNZUE5uMUNEX0pjcmQtTktTcmhmdElYV2lHemJ2X1E?oc=5)
+
+2026-12-25 <span class="news-indication-tag">psychosis</span>
+
+<span class="news-basis">Link: “psychosis” → original (approved) indication</span>
+
+Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMilgFBVV95cUxNejBFMUVEMFpvVWJNbE42MEVSZ1hRWUMtZTBqbHI4TVRzWUxjbkRhaEMyZGxvQ25wTEJKQkRFRUhVN3B0Y252QjU4eW9UX3BPcUtkU1pnbjZLRE9aQk82YXZZUk5LTTUyODB3MXlVUVNqTk9MQ2lITXNZUE5uMUNEX0pjcmQtTktTcmhmdElYV2lHemJ2X1E?oc=5)
+
+---
 
 ### [Medication for ADHD and Risk of Psychosis and Mania: A Systematic Review and Meta-Analysis](https://news.google.com/rss/articles/CBMikgFBVV95cUxQMVZla2VJYzdPX2VrSTZGaEtvZFZCVGZ6N3VjUTdoN1RaOTFReW9fWkJMMUZFNVgxd3NsOS10NU5iNlZ6Vm9GeUNYSi1HOUV1UW5KcG1RZEUtUjFKTnJhSjY3S1VVYUdHWVJlQlRjc0pXbC14c1VzSDBKMVdPbVRUd3hzY3pkZzJRMnJsZ0hiQS1vZw?oc=5)
 
@@ -530,16 +540,6 @@ Source: [조선일보](https://news.google.com/rss/articles/CBMijgFBVV95cUxPWnRh
 <span class="news-basis">Link: “panic disorder” → original (approved) indication</span>
 
 Source: [Chosunbiz](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVGJLS29qV1I1T2lVU3MyYzA5bEVrTExTYVItOUd3RUlNT3JTVjNUWHZYdEtZandWTjZWd2JlZlpoRXJMRzVqbFlqNk83aTBSd3VWQl9oUlNZMW41OFp4dk5YTzI5NlEyRk5uZ0dmNF9lajN0ZlhvbmNtMGM4NWZlWEN4NkczZnJ40gGcAUFVX3lxTE5sUzhNeC01X0JiZmczSVRobzl3WXFBMGhMOFJWYTg4eDB1YjlQQXo5WHg0SkZpWlhKZWVXYnBWWTNHb0NDelY4UXhCQ0tKeHpsRVhJVTk2N3J1OUc1NG9WZW1FUWRNTTg2eG1DSE5yRmNfd3hpZ2FrdXhiMDQxeXVLQUJxRWN4Qy1hNVlRRDVJM095c0RWNmhyWk8xOA?oc=5)
-
----
-
-### [Scott Parker felt 'anxiety' in stadium as West Ham's Championship woes deepened](https://news.google.com/rss/articles/CBMipwFBVV95cUxPZ3h4ZnVYcE5XamdSb0hRZzZoS0dzWlQzSlZkdy1oZTF5UFJBREZOR2xfSXVrZXZBY2ZyNkNtYTdXeUtBTGdsNVMyM2pKWUhrNzI4cnphSFRYV2czZW9XZkwtaERYb0tWbk96VDV3cWpyakhyb1RaaE9USE9GNXVyWWhPV24wVmpEaUwzVzF2N1M5dGdVbXQyUGx6WVZheTB1c3pEMVJNZw?oc=5)
-
-2026-12-08 <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
-
-Source: [ESPN](https://news.google.com/rss/articles/CBMipwFBVV95cUxPZ3h4ZnVYcE5XamdSb0hRZzZoS0dzWlQzSlZkdy1oZTF5UFJBREZOR2xfSXVrZXZBY2ZyNkNtYTdXeUtBTGdsNVMyM2pKWUhrNzI4cnphSFRYV2czZW9XZkwtaERYb0tWbk96VDV3cWpyakhyb1RaaE9USE9GNXVyWWhPV24wVmpEaUwzVzF2N1M5dGdVbXQyUGx6WVZheTB1c3pEMVJNZw?oc=5)
 
 ---
 

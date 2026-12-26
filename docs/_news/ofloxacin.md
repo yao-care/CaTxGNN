@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ofloxacin. 10 predicted indications."
 permalink: /news/ofloxacin/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-26
 ---
 
 # Ofloxacin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="What news is there about Ofloxacin?">
-<strong>Ofloxacin</strong> currently has <strong>33 news articles</strong>, with 10 predicted indications.
+<strong>Ofloxacin</strong> currently has <strong>34 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Ofloxacin with the latest he
 <p><a href="{{ '/drugs/ofloxacin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (33)
+## Related News (34)
+
+### [Suspected Enteric Fever Presenting As Acute Emphysematous Cholangitis and Pneumobilia: A Rare Case](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNXlnbGZMbWNfMnZIVXYyTi1fTEpKZHRYWjU5U1d4aENMeWNycEY2VlY0U1hKNzZsMzZ6OE9hNFY3cXBWTVNjaXNvbHhrQUJkSjFLV2d4UlU2OEZjSnlTUy1zNlVZeFh0bEhiMDBuZTU5X2QxX3B2R1poNWhTUWZ1YzhJcmFta2l2RFYwVmpjZFJSTzJmMmY0RW5Tb0h6SkNCUG0xc0NwdzZfV2YzbzlWc3AtTmFlZ2tDa2ZMdUsySjdWQUNvelBlbW5QS2t3OVBjUVE?oc=5)
+
+2026-12-26 <span class="news-indication-tag">enteric fever</span>
+
+<span class="news-basis">Link: “enteric fever” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNXlnbGZMbWNfMnZIVXYyTi1fTEpKZHRYWjU5U1d4aENMeWNycEY2VlY0U1hKNzZsMzZ6OE9hNFY3cXBWTVNjaXNvbHhrQUJkSjFLV2d4UlU2OEZjSnlTUy1zNlVZeFh0bEhiMDBuZTU5X2QxX3B2R1poNWhTUWZ1YzhJcmFta2l2RFYwVmpjZFJSTzJmMmY0RW5Tb0h6SkNCUG0xc0NwdzZfV2YzbzlWc3AtTmFlZ2tDa2ZMdUsySjdWQUNvelBlbW5QS2t3OVBjUVE?oc=5)
+
+---
 
 ### [Five crore children to get typhoid vaccine - New Age BD](https://news.google.com/rss/articles/CBMikgFBVV95cUxPVWpVRWFTS0o4Qm4zc3BHWm00Wng5NDhTZ0FLQ1pTaFNpUlRmTU50d1p5anVaOUNTdExaZ0NRVjJaR3ZuTUZtQkl2Smpvamk2dGhDTGxDYkJtdmVpTUVyaUQ5cF9ZdC1jSU9Yd0hXRnltWTR0Y2JQOE85aTJFYk1BbVFSOGotNU5fdFNJNTJzVkZTUQ?oc=5)
 

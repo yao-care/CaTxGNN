@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Beta Carotene. 10 predicted indications."
 permalink: /news/beta-carotene/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-26
 ---
 
 # Beta Carotene News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about Beta Carotene?">
-<strong>Beta Carotene</strong> currently has <strong>6 news articles</strong>, with 10 predicted indications.
+<strong>Beta Carotene</strong> currently has <strong>7 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Beta Carotene with the lates
 <p><a href="{{ '/drugs/beta_carotene/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (7)
+
+### [Recent Advances in the Management of Diabetic Retinopathy: A Comprehensive Review](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOSXptM3hETTlsMFg0N0VxOWZZWFJwa1BDV3I5V0JtRV9NTGpDWHU0akFlYkZoZFhrU3hNZzRPWXpJbmo1NDEzNC1BVzJmNW9UTHdDTGl1TjlTZlJyb1JhaFdwSnBvSngzdjVLX2x4WnFCRm51emVWMVNhbHVyeHpsSzNQVHItbmJlQm5LUEdVMFZjZkVyckdXSG00WjdEdm01bGxSY1lqbUhSLXBXVUNiRHNaU2xLUzhEOW9mZUJyeHJHZkNpU1JzRU9Bb2I1RXkwSmdxbQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">diabetic retinopathy</span>
+
+<span class="news-basis">Link: “diabetic retinopathy” → predicted indication “diabetic retinopathy” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOSXptM3hETTlsMFg0N0VxOWZZWFJwa1BDV3I5V0JtRV9NTGpDWHU0akFlYkZoZFhrU3hNZzRPWXpJbmo1NDEzNC1BVzJmNW9UTHdDTGl1TjlTZlJyb1JhaFdwSnBvSngzdjVLX2x4WnFCRm51emVWMVNhbHVyeHpsSzNQVHItbmJlQm5LUEdVMFZjZkVyckdXSG00WjdEdm01bGxSY1lqbUhSLXBXVUNiRHNaU2xLUzhEOW9mZUJyeHJHZkNpU1JzRU9Bb2I1RXkwSmdxbQ?oc=5)
+
+---
 
 ### [Diabetic Retinopathy Drugs in Development 2026: Pipeline](https://news.google.com/rss/articles/CBMilgFBVV95cUxQUUNGcmdnQ2Q3Nk5vVXdZNWtKaURSQ3AzbDRzaEFVS0o3OHRtcmw4anBjNnRqcU1uY0FnYTdkUkV6cHE4UHh5XzF0QU44dTZIa0NxN3N1WVY0NTRaMC0zMExsMnU4LTB3S05YSm9ZMl8zWGdPNjJuRUR6bklST2tFQVNtVUVtZkt2WkxzMDktRDlmUlRJUFE?oc=5)
 

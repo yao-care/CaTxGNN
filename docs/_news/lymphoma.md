@@ -3,7 +3,7 @@ layout: default
 title: "lymphoma News"
 parent: Health News
 nav_exclude: true
-description: "Health news about lymphoma. 30 articles, 5 related drugs."
+description: "Health news about lymphoma. 31 articles, 5 related drugs."
 permalink: /news/lymphoma/
 last_modified_at: 2026-12-26
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about lymphoma?">
-<strong>lymphoma</strong> currently has <strong>30 news articles</strong> and 5 related drugs.
+<strong>lymphoma</strong> currently has <strong>31 news articles</strong> and 5 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page brings together the latest health news about “lymphoma” and lists 
 </ul>
 </div>
 
-## Related News (30)
+## Related News (31)
 
 ### [OncLive Weekly News Quiz (12/25/2026): Did You Miss Crucial Myeloma, Melanoma, CNS Lymphoma, and Head and Neck Cancer Updates?](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQaTJiZXJyR3hQNjFNZGJzeVNfaDJsakwyTTRHOWd6UEMyVThOZGwtbGExM1Nub0E1cjJPWThSWnZ1OHZFMDYyNzlzaDNuc2hsYkt5TDM0a3pZdnRNRHF3aTZpRVBXVERZdk9mbjJyanQ0M24tVDQ3Z2JlM21lMEd3cWhlX1BqUUhLZ3FQZklUVnh3VC1UbDYxMmk2eU43MjEzWlRabmsyeXphZjZmelRkZFZBWUM4djl5VUlSbVpFaXd5UXFNOFFWbVBWbFY5Q1MxNUc1cC1tcG4zS3lpanBpbEhR?oc=5)
 
@@ -64,6 +64,14 @@ Source: [The Medicine Maker](https://news.google.com/rss/articles/CBMiuwFBVV95cU
 2026-12-23
 
 Source: [BioSpace](https://news.google.com/rss/articles/CBMizAJBVV95cUxQeGRwNGcwb2pjQ1BlaUJ3eVFNekhNNE9UY0FDVHlCaXBkblI5MFJSMjEyU2NiY0loVzAtcnYwZXo4a1ZKcUt0b2xUQWNyOW1MMUdjQmZPM1VteTZRMDdTUllTWmltdGRqMzk2azVnV0dSakNqU294VEptZEpmY1NubThVbDROUkNqUDFzTFBBanVlN1NoWmRMVVpCWW00MnY3V0RtZDBQVlhFR3FfbmVvSXEyTVZuS2UxNS1DcHk1RDhmZE9idkdOX1VwUHFydXZjQlZUZW5uVEVGeEFlQl9fZExfcWs1Y0lhRVE3RWZpVVlxakNHb1kzY0NoMW01TFJiWm0wU3BHQm9GTkVYLVFIekR1X3dEYmJPeW85UXliempBN0F2S3J3QlBoc1pXeGY4RGRDUHVWQ3p4TTBFLXVGVWZ5ZEZnY2dvT3JQaA?oc=5)
+
+---
+
+### [as Category 2A Recommendation for Patients with Relapsed/Refractory Primary Central Nervous System Lymphoma - Business Wire](https://news.google.com/rss/articles/CBMi4gJBVV95cUxPNjBYajU5bmwyN1ZsLWdoUmRXQlpwZjBLM0p3MmtyTWFIVExnbVhGbEdOX3ZHZEd4VVp4VjR1N19SdHo0VkYtYmNIdFdwQ2RjcjBmd0JCX0Q3YmNXZkNuS3FPQjh6THpRVDJMVWdReVNlaElzcHJ0cUszLXVteU1DbkMyWUJqNFNzX3lxWTFjSWFKNVZZQ2VvWUJoLVBFOUNLc0h5RXUxUXctNHFFWlg4VUJxeGtTOGRIckNyQTJRNFBBbDRXd2NIY1hMZFlTd1pLUVFmeUNmblh3WFdqeU5USmRRRGdWVkZ0Ym45cEQxOW9xV1RxbUtxXzNYR1Rib2psRXhJVEhxLTZLOXZyeU1ZazFHSDB3Mm5rUTY2VmNXdGY2bkt3VUsxbzQ0UHY3OThtai1hTy1ESEcwWG4xa3gxTk5nN21aYWRTUFBLdTc3cUxWVGlobjUwRVdpRF9NeEI0cXc?oc=5)
+
+2026-12-22
+
+Source: [Business Wire](https://news.google.com/rss/articles/CBMi4gJBVV95cUxPNjBYajU5bmwyN1ZsLWdoUmRXQlpwZjBLM0p3MmtyTWFIVExnbVhGbEdOX3ZHZEd4VVp4VjR1N19SdHo0VkYtYmNIdFdwQ2RjcjBmd0JCX0Q3YmNXZkNuS3FPQjh6THpRVDJMVWdReVNlaElzcHJ0cUszLXVteU1DbkMyWUJqNFNzX3lxWTFjSWFKNVZZQ2VvWUJoLVBFOUNLc0h5RXUxUXctNHFFWlg4VUJxeGtTOGRIckNyQTJRNFBBbDRXd2NIY1hMZFlTd1pLUVFmeUNmblh3WFdqeU5USmRRRGdWVkZ0Ym45cEQxOW9xV1RxbUtxXzNYR1Rib2psRXhJVEhxLTZLOXZyeU1ZazFHSDB3Mm5rUTY2VmNXdGY2bkt3VUsxbzQ0UHY3OThtai1hTy1ESEcwWG4xa3gxTk5nN21aYWRTUFBLdTc3cUxWVGlobjUwRVdpRF9NeEI0cXc?oc=5)
 
 ---
 
