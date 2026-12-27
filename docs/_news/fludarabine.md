@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Fludarabine. 10 predicted indications."
 permalink: /news/fludarabine/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Fludarabine News
@@ -46,7 +46,7 @@ This page combines the AI-predicted indications for Fludarabine with the latest 
 
 ### [OncLive Weekly News Quiz (12/25/2026): Did You Miss Crucial Myeloma, Melanoma, CNS Lymphoma, and Head and Neck Cancer Updates?](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQaTJiZXJyR3hQNjFNZGJzeVNfaDJsakwyTTRHOWd6UEMyVThOZGwtbGExM1Nub0E1cjJPWThSWnZ1OHZFMDYyNzlzaDNuc2hsYkt5TDM0a3pZdnRNRHF3aTZpRVBXVERZdk9mbjJyanQ0M24tVDQ3Z2JlM21lMEd3cWhlX1BqUUhLZ3FQZklUVnh3VC1UbDYxMmk2eU43MjEzWlRabmsyeXphZjZmelRkZFZBWUM4djl5VUlSbVpFaXd5UXFNOFFWbVBWbFY5Q1MxNUc1cC1tcG4zS3lpanBpbEhR?oc=5)
 
-2026-12-25 <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">melanoma</span> <span class="news-indication-tag">head and neck cancer</span> <span class="news-indication-tag">myeloma</span>
+2026-12-26 <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">melanoma</span> <span class="news-indication-tag">head and neck cancer</span> <span class="news-indication-tag">myeloma</span>
 
 <span class="news-basis">Link: “myeloma” → predicted indication “plasma cell myeloma” (L2)</span>
 

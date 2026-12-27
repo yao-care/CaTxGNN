@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Brolucizumab. 4 predicted indications."
 permalink: /news/brolucizumab/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-27
 ---
 
 # Brolucizumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Brolucizumab?">
-<strong>Brolucizumab</strong> currently has <strong>2 news articles</strong>, with 4 predicted indications.
+<strong>Brolucizumab</strong> currently has <strong>3 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ This page combines the AI-predicted indications for Brolucizumab with the latest
 <p><a href="{{ '/drugs/brolucizumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [Association Between Cumulative Hydroxychloroquine Exposure and Dry Age-Related Macular Degeneration Progression](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNc2ljRkVUYnd4UjJzUEw2TVcxS01PRXJtWXRSMV9MMzlnQVM1SmtyazZkZ0h4SjQzai1IYjJRU3VWb21kSFdMdFZTNEN5c0lycVB6dFJCaG1KRWhKWlJxVHZ2aE9jYTU0b0ZxZE9LRThLWGVpeDk4ZEFEZkVLUGZ4WFM2STFkVUI3U2tLOTNULTBlQm5KWVZqbHk2b0NKSUNqYVZxdHcwbWoxNjhBWDNINi02aXpHSmdkdXhnTXp1c3ljUW1QNy14N2IyMEE2RGVac2d3WkJQQUxnaHMxRlN4aXRSTmU?oc=5)
+
+2026-12-21 <span class="news-indication-tag">macular degeneration</span>
+
+<span class="news-basis">Link: “macular degeneration” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNc2ljRkVUYnd4UjJzUEw2TVcxS01PRXJtWXRSMV9MMzlnQVM1SmtyazZkZ0h4SjQzai1IYjJRU3VWb21kSFdMdFZTNEN5c0lycVB6dFJCaG1KRWhKWlJxVHZ2aE9jYTU0b0ZxZE9LRThLWGVpeDk4ZEFEZkVLUGZ4WFM2STFkVUI3U2tLOTNULTBlQm5KWVZqbHk2b0NKSUNqYVZxdHcwbWoxNjhBWDNINi02aXpHSmdkdXhnTXp1c3ljUW1QNy14N2IyMEE2RGVac2d3WkJQQUxnaHMxRlN4aXRSTmU?oc=5)
+
+---
 
 ### [Pancreatic Insufficiency Linked to Severe Edema in One Case](https://news.google.com/rss/articles/CBMijAFBVV95cUxPSW1aYXJKTXlXU3RvZ2t5MllmQS1PUGsxQktuMWNNeXRXTF9Yeldhc1M5THljaDNrcWlxSjNrZk00QUZQLVZHSXItcU9Cd1hzQUM5eWVrM01qSFpSR2p5UUFmRlQ1Y21IM0JiOExmSFF5aGtwWkVoaXd0NG1ZSm9sMjl5SHlwdzRhVWpOZw?oc=5)
 

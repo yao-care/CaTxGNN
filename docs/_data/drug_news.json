@@ -68,7 +68,7 @@
     {
       "url": "/news/acetazolamide/",
       "title": "Acetazolamide News",
-      "count": 27
+      "count": 29
     },
     {
       "url": "/news/intestinal-obstruction/",
@@ -81,14 +81,14 @@
       "count": 12
     },
     {
-      "url": "/news/hypertrophic-cardiomyopathy/",
-      "title": "hypertrophic cardiomyopathy News",
+      "url": "/news/glycogen-storage-disease-due-to-acid-maltase-deficiency-late-onset/",
+      "title": "Pompe disease (glycogen storage disease due to acid maltase deficiency, late-onset) News",
       "count": 4
     },
     {
-      "url": "/news/glycogen-storage-disease-due-to-acid-maltase-deficiency-late-onset/",
-      "title": "Pompe disease (glycogen storage disease due to acid maltase deficiency, late-onset) News",
-      "count": 2
+      "url": "/news/hypertrophic-cardiomyopathy/",
+      "title": "hypertrophic cardiomyopathy News",
+      "count": 4
     }
   ],
   "/drugs/acetylcysteine/": [
@@ -218,12 +218,12 @@
     {
       "url": "/news/allopurinol/",
       "title": "Allopurinol News",
-      "count": 14
+      "count": 16
     },
     {
       "url": "/news/immune-mediated-necrotizing-myopathy/",
       "title": "IMNM (immune-mediated necrotizing myopathy) News",
-      "count": 14
+      "count": 16
     }
   ],
   "/drugs/alpelisib/": [
@@ -501,17 +501,17 @@
     {
       "url": "/news/aripiprazole/",
       "title": "Aripiprazole News",
-      "count": 3
+      "count": 4
+    },
+    {
+      "url": "/news/phelan-mcdermid-syndrome/",
+      "title": "phelan-mcdermid syndrome News",
+      "count": 2
     },
     {
       "url": "/news/trichotillomania/",
       "title": "trichotillomania News",
       "count": 2
-    },
-    {
-      "url": "/news/phelan-mcdermid-syndrome/",
-      "title": "phelan-mcdermid syndrome News",
-      "count": 1
     }
   ],
   "/drugs/articaine/": [
@@ -779,12 +779,17 @@
     {
       "url": "/news/bendamustine/",
       "title": "Bendamustine News",
-      "count": 15
+      "count": 18
     },
     {
       "url": "/news/mantle-cell-lymphoma/",
       "title": "mantle cell lymphoma News",
-      "count": 8
+      "count": 9
+    },
+    {
+      "url": "/news/hodgkins-lymphoma/",
+      "title": "Hodgkin lymphoma (hodgkins lymphoma) News",
+      "count": 4
     },
     {
       "url": "/news/chronic-myelogenous-leukemia-bcr-abl1-positive/",
@@ -792,14 +797,9 @@
       "count": 3
     },
     {
-      "url": "/news/hodgkins-lymphoma/",
-      "title": "Hodgkin's lymphoma (hodgkins lymphoma) News",
-      "count": 3
-    },
-    {
       "url": "/news/relapsing-remitting-multiple-sclerosis/",
-      "title": "relapsing-remitting multiple sclerosis News",
-      "count": 1
+      "title": "RRMS (relapsing-remitting multiple sclerosis) News",
+      "count": 2
     }
   ],
   "/drugs/benralizumab/": [
@@ -1094,12 +1094,17 @@
     {
       "url": "/news/brolucizumab/",
       "title": "Brolucizumab News",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/exocrine-pancreatic-insufficiency/",
       "title": "pancreatic insufficiency (exocrine pancreatic insufficiency) News",
       "count": 2
+    },
+    {
+      "url": "/news/macular-degeneration/",
+      "title": "macular degeneration News",
+      "count": 1
     }
   ],
   "/drugs/bromfenac/": [
@@ -1376,7 +1381,7 @@
     {
       "url": "/news/raynaud-disease/",
       "title": "Raynaud's (raynaud disease) News",
-      "count": 3
+      "count": 5
     }
   ],
   "/drugs/canakinumab/": [
@@ -1710,16 +1715,16 @@
     {
       "url": "/news/chlormethine/",
       "title": "Chlormethine News",
+      "count": 3
+    },
+    {
+      "url": "/news/relapsing-remitting-multiple-sclerosis/",
+      "title": "RRMS (relapsing-remitting multiple sclerosis) News",
       "count": 2
     },
     {
       "url": "/news/follicular-lymphoma/",
       "title": "follicular lymphoma News",
-      "count": 1
-    },
-    {
-      "url": "/news/relapsing-remitting-multiple-sclerosis/",
-      "title": "relapsing-remitting multiple sclerosis News",
       "count": 1
     }
   ],
@@ -1900,12 +1905,12 @@
     {
       "url": "/news/cladribine/",
       "title": "Cladribine News",
-      "count": 31
+      "count": 30
     },
     {
       "url": "/news/leukemia/",
       "title": "blood cancer (leukemia) News",
-      "count": 30
+      "count": 29
     },
     {
       "url": "/news/hairy-cell-leukemia/",
@@ -2019,7 +2024,7 @@
     {
       "url": "/news/anxiety-disorder/",
       "title": "anxiety (anxiety disorder) News",
-      "count": 32
+      "count": 33
     },
     {
       "url": "/news/agoraphobia/",
@@ -2331,12 +2336,12 @@
     {
       "url": "/news/cytarabine/",
       "title": "Cytarabine News",
-      "count": 42
+      "count": 41
     },
     {
       "url": "/news/leukemia/",
       "title": "blood cancer (leukemia) News",
-      "count": 30
+      "count": 29
     },
     {
       "url": "/news/small-cell-lung-carcinoma/",
@@ -2353,12 +2358,12 @@
     {
       "url": "/news/dacarbazine/",
       "title": "Dacarbazine News",
-      "count": 36
+      "count": 39
     },
     {
       "url": "/news/lymphoma/",
       "title": "lymphoma News",
-      "count": 31
+      "count": 34
     },
     {
       "url": "/news/melanoma/",
@@ -2367,15 +2372,15 @@
     },
     {
       "url": "/news/hodgkins-lymphoma/",
-      "title": "Hodgkin's lymphoma (hodgkins lymphoma) News",
-      "count": 3
+      "title": "Hodgkin lymphoma (hodgkins lymphoma) News",
+      "count": 4
     }
   ],
   "/drugs/dactinomycin/": [
     {
       "url": "/news/dactinomycin/",
       "title": "Dactinomycin News",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/head-and-neck-cancer/",
@@ -2384,8 +2389,8 @@
     },
     {
       "url": "/news/relapsing-remitting-multiple-sclerosis/",
-      "title": "relapsing-remitting multiple sclerosis News",
-      "count": 1
+      "title": "RRMS (relapsing-remitting multiple sclerosis) News",
+      "count": 2
     }
   ],
   "/drugs/dalbavancin/": [
@@ -2499,12 +2504,12 @@
     {
       "url": "/news/dasatinib/",
       "title": "Dasatinib News",
-      "count": 37
+      "count": 36
     },
     {
       "url": "/news/leukemia/",
       "title": "blood cancer (leukemia) News",
-      "count": 30
+      "count": 29
     },
     {
       "url": "/news/liposarcoma/",
@@ -2526,7 +2531,7 @@
     {
       "url": "/news/daunorubicin/",
       "title": "Daunorubicin News",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/small-cell-lung-carcinoma/",
@@ -2534,14 +2539,14 @@
       "count": 8
     },
     {
-      "url": "/news/neuroblastoma/",
-      "title": "neuroblastoma News",
+      "url": "/news/hodgkins-lymphoma/",
+      "title": "Hodgkin lymphoma (hodgkins lymphoma) News",
       "count": 4
     },
     {
-      "url": "/news/hodgkins-lymphoma/",
-      "title": "Hodgkin's lymphoma (hodgkins lymphoma) News",
-      "count": 3
+      "url": "/news/neuroblastoma/",
+      "title": "neuroblastoma News",
+      "count": 4
     }
   ],
   "/drugs/deferasirox/": [
@@ -2723,12 +2728,12 @@
     {
       "url": "/news/dextroamphetamine/",
       "title": "Dextroamphetamine News",
-      "count": 33
+      "count": 41
     },
     {
       "url": "/news/postural-orthostatic-tachycardia-syndrome/",
       "title": "POTS (postural orthostatic tachycardia syndrome) News",
-      "count": 26
+      "count": 34
     },
     {
       "url": "/news/multiple-system-atrophy/",
@@ -2968,7 +2973,7 @@
     {
       "url": "/news/raynaud-disease/",
       "title": "Raynaud's (raynaud disease) News",
-      "count": 3
+      "count": 5
     }
   ],
   "/drugs/docetaxel/": [
@@ -3323,7 +3328,7 @@
     {
       "url": "/news/epinephrine/",
       "title": "Epinephrine News",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/asthma/",
@@ -3333,7 +3338,7 @@
     {
       "url": "/news/anaphylaxis/",
       "title": "anaphylactic reaction (anaphylaxis) News",
-      "count": 4
+      "count": 5
     }
   ],
   "/drugs/epirubicin/": [
@@ -3814,12 +3819,12 @@
     {
       "url": "/news/fluoxetine/",
       "title": "Fluoxetine News",
-      "count": 39
+      "count": 40
     },
     {
       "url": "/news/anxiety-disorder/",
       "title": "anxiety (anxiety disorder) News",
-      "count": 32
+      "count": 33
     },
     {
       "url": "/news/manic-bipolar-affective-disorder/",
@@ -3894,12 +3899,12 @@
     {
       "url": "/news/fluvoxamine/",
       "title": "Fluvoxamine News",
-      "count": 35
+      "count": 36
     },
     {
       "url": "/news/anxiety-disorder/",
       "title": "anxiety (anxiety disorder) News",
-      "count": 32
+      "count": 33
     },
     {
       "url": "/news/agoraphobia/",
@@ -4181,12 +4186,12 @@
     {
       "url": "/news/gilteritinib/",
       "title": "Gilteritinib News",
-      "count": 30
+      "count": 29
     },
     {
       "url": "/news/leukemia/",
       "title": "blood cancer (leukemia) News",
-      "count": 30
+      "count": 29
     },
     {
       "url": "/news/myeloid-leukemia/",
@@ -4535,12 +4540,12 @@
     {
       "url": "/news/icatibant/",
       "title": "Icatibant News",
-      "count": 14
+      "count": 16
     },
     {
       "url": "/news/immune-mediated-necrotizing-myopathy/",
       "title": "IMNM (immune-mediated necrotizing myopathy) News",
-      "count": 14
+      "count": 16
     }
   ],
   "/drugs/idarucizumab/": [
@@ -4554,12 +4559,12 @@
     {
       "url": "/news/idelalisib/",
       "title": "Idelalisib News",
-      "count": 20
+      "count": 22
     },
     {
       "url": "/news/mantle-cell-lymphoma/",
       "title": "mantle cell lymphoma News",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/myeloid-leukemia/",
@@ -4567,13 +4572,13 @@
       "count": 8
     },
     {
-      "url": "/news/chronic-myelogenous-leukemia-bcr-abl1-positive/",
-      "title": "chronic myeloid leukemia (chronic myelogenous leukemia, bcr-abl1 positive) News",
-      "count": 3
+      "url": "/news/hodgkins-lymphoma/",
+      "title": "Hodgkin lymphoma (hodgkins lymphoma) News",
+      "count": 4
     },
     {
-      "url": "/news/hodgkins-lymphoma/",
-      "title": "Hodgkin's lymphoma (hodgkins lymphoma) News",
+      "url": "/news/chronic-myelogenous-leukemia-bcr-abl1-positive/",
+      "title": "chronic myeloid leukemia (chronic myelogenous leukemia, bcr-abl1 positive) News",
       "count": 3
     },
     {
@@ -4664,7 +4669,7 @@
     {
       "url": "/news/anxiety-disorder/",
       "title": "anxiety (anxiety disorder) News",
-      "count": 32
+      "count": 33
     },
     {
       "url": "/news/anxiety/",
@@ -4686,6 +4691,11 @@
   ],
   "/drugs/inclisiran/": [
     {
+      "url": "/news/raynaud-disease/",
+      "title": "Raynaud's (raynaud disease) News",
+      "count": 5
+    },
+    {
       "url": "/news/inclisiran/",
       "title": "Inclisiran News",
       "count": 3
@@ -4694,18 +4704,13 @@
       "url": "/news/potassium-deficiency-disease/",
       "title": "low potassium (potassium deficiency disease) News",
       "count": 3
-    },
-    {
-      "url": "/news/raynaud-disease/",
-      "title": "Raynaud's (raynaud disease) News",
-      "count": 3
     }
   ],
   "/drugs/indacaterol/": [
     {
       "url": "/news/indacaterol/",
       "title": "Indacaterol News",
-      "count": 36
+      "count": 37
     },
     {
       "url": "/news/chronic-obstructive-pulmonary-disease/",
@@ -4725,7 +4730,7 @@
     {
       "url": "/news/anaphylaxis/",
       "title": "anaphylactic reaction (anaphylaxis) News",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/ambras-type-hypertrichosis-universalis-congenita/",
@@ -4851,7 +4856,7 @@
     {
       "url": "/news/ipratropium/",
       "title": "Ipratropium News",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/pharyngitis/",
@@ -4861,7 +4866,7 @@
     {
       "url": "/news/anaphylaxis/",
       "title": "anaphylactic reaction (anaphylaxis) News",
-      "count": 4
+      "count": 5
     }
   ],
   "/drugs/irbesartan/": [
@@ -5011,12 +5016,12 @@
     {
       "url": "/news/ivosidenib/",
       "title": "Ivosidenib News",
-      "count": 30
+      "count": 29
     },
     {
       "url": "/news/leukemia/",
       "title": "blood cancer (leukemia) News",
-      "count": 30
+      "count": 29
     },
     {
       "url": "/news/myeloid-leukemia/",
@@ -5076,12 +5081,12 @@
     {
       "url": "/news/l-tyrosine/",
       "title": "L-Tyrosine News",
-      "count": 26
+      "count": 34
     },
     {
       "url": "/news/postural-orthostatic-tachycardia-syndrome/",
       "title": "POTS (postural orthostatic tachycardia syndrome) News",
-      "count": 26
+      "count": 34
     }
   ],
   "/drugs/l-valine/": [
@@ -5205,7 +5210,7 @@
     {
       "url": "/news/lanadelumab/",
       "title": "Lanadelumab News",
-      "count": 34
+      "count": 36
     },
     {
       "url": "/news/pancreatitis/",
@@ -5215,7 +5220,7 @@
     {
       "url": "/news/immune-mediated-necrotizing-myopathy/",
       "title": "IMNM (immune-mediated necrotizing myopathy) News",
-      "count": 14
+      "count": 16
     }
   ],
   "/drugs/landiolol/": [
@@ -5648,16 +5653,16 @@
     {
       "url": "/news/mechlorethamine/",
       "title": "Mechlorethamine News",
+      "count": 3
+    },
+    {
+      "url": "/news/relapsing-remitting-multiple-sclerosis/",
+      "title": "RRMS (relapsing-remitting multiple sclerosis) News",
       "count": 2
     },
     {
       "url": "/news/follicular-lymphoma/",
       "title": "follicular lymphoma News",
-      "count": 1
-    },
-    {
-      "url": "/news/relapsing-remitting-multiple-sclerosis/",
-      "title": "relapsing-remitting multiple sclerosis News",
       "count": 1
     }
   ],
@@ -5713,7 +5718,7 @@
     {
       "url": "/news/mercaptopurine/",
       "title": "Mercaptopurine News",
-      "count": 19
+      "count": 20
     },
     {
       "url": "/news/small-cell-lung-carcinoma/",
@@ -5727,8 +5732,8 @@
     },
     {
       "url": "/news/hodgkins-lymphoma/",
-      "title": "Hodgkin's lymphoma (hodgkins lymphoma) News",
-      "count": 3
+      "title": "Hodgkin lymphoma (hodgkins lymphoma) News",
+      "count": 4
     }
   ],
   "/drugs/meropenem/": [
@@ -5840,7 +5845,7 @@
     {
       "url": "/news/methocarbamol/",
       "title": "Methocarbamol News",
-      "count": 25
+      "count": 26
     },
     {
       "url": "/news/uveitis/",
@@ -5848,14 +5853,14 @@
       "count": 14
     },
     {
-      "url": "/news/ventricular-tachycardia/",
-      "title": "ventricular tachycardia News",
+      "url": "/news/anaphylaxis/",
+      "title": "anaphylactic reaction (anaphylaxis) News",
       "count": 5
     },
     {
-      "url": "/news/anaphylaxis/",
-      "title": "anaphylactic reaction (anaphylaxis) News",
-      "count": 4
+      "url": "/news/ventricular-tachycardia/",
+      "title": "ventricular tachycardia News",
+      "count": 5
     },
     {
       "url": "/news/irritable-bowel-syndrome/",
@@ -5872,19 +5877,19 @@
     {
       "url": "/news/leukemia/",
       "title": "blood cancer (leukemia) News",
-      "count": 30
+      "count": 29
     },
     {
       "url": "/news/hodgkins-lymphoma/",
-      "title": "Hodgkin's lymphoma (hodgkins lymphoma) News",
-      "count": 3
+      "title": "Hodgkin lymphoma (hodgkins lymphoma) News",
+      "count": 4
     }
   ],
   "/drugs/methotrimeprazine/": [
     {
       "url": "/news/methotrimeprazine/",
       "title": "Methotrimeprazine News",
-      "count": 19
+      "count": 20
     },
     {
       "url": "/news/tourette-syndrome/",
@@ -5894,7 +5899,7 @@
     {
       "url": "/news/anaphylaxis/",
       "title": "anaphylactic reaction (anaphylaxis) News",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/manic-bipolar-affective-disorder/",
@@ -6015,12 +6020,12 @@
     {
       "url": "/news/midazolam/",
       "title": "Midazolam News",
-      "count": 32
+      "count": 33
     },
     {
       "url": "/news/anxiety-disorder/",
       "title": "anxiety (anxiety disorder) News",
-      "count": 32
+      "count": 33
     },
     {
       "url": "/news/anxiety/",
@@ -6129,12 +6134,12 @@
     {
       "url": "/news/moclobemide/",
       "title": "Moclobemide News",
-      "count": 33
+      "count": 34
     },
     {
       "url": "/news/anxiety-disorder/",
       "title": "anxiety (anxiety disorder) News",
-      "count": 32
+      "count": 33
     },
     {
       "url": "/news/agoraphobia/",
@@ -6294,12 +6299,12 @@
     {
       "url": "/news/nelarabine/",
       "title": "Nelarabine News",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/relapsing-remitting-multiple-sclerosis/",
-      "title": "relapsing-remitting multiple sclerosis News",
-      "count": 1
+      "title": "RRMS (relapsing-remitting multiple sclerosis) News",
+      "count": 2
     }
   ],
   "/drugs/nepafenac/": [
@@ -6345,12 +6350,12 @@
     {
       "url": "/news/nilotinib/",
       "title": "Nilotinib News",
-      "count": 30
+      "count": 29
     },
     {
       "url": "/news/leukemia/",
       "title": "blood cancer (leukemia) News",
-      "count": 30
+      "count": 29
     },
     {
       "url": "/news/chronic-myelogenous-leukemia-bcr-abl1-positive/",
@@ -6717,12 +6722,12 @@
     {
       "url": "/news/oxazepam/",
       "title": "Oxazepam News",
-      "count": 32
+      "count": 33
     },
     {
       "url": "/news/anxiety-disorder/",
       "title": "anxiety (anxiety disorder) News",
-      "count": 32
+      "count": 33
     },
     {
       "url": "/news/anxiety/",
@@ -6773,14 +6778,14 @@
       "count": 10
     },
     {
+      "url": "/news/raynaud-disease/",
+      "title": "Raynaud's (raynaud disease) News",
+      "count": 5
+    },
+    {
       "url": "/news/vascular-disease/",
       "title": "vascular disease News",
       "count": 4
-    },
-    {
-      "url": "/news/raynaud-disease/",
-      "title": "Raynaud's (raynaud disease) News",
-      "count": 3
     }
   ],
   "/drugs/pazopanib/": [
@@ -6799,12 +6804,12 @@
     {
       "url": "/news/pegaspargase/",
       "title": "Pegaspargase News",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/hodgkins-lymphoma/",
-      "title": "Hodgkin's lymphoma (hodgkins lymphoma) News",
-      "count": 3
+      "title": "Hodgkin lymphoma (hodgkins lymphoma) News",
+      "count": 4
     },
     {
       "url": "/news/follicular-lymphoma/",
@@ -6903,7 +6908,7 @@
     {
       "url": "/news/anxiety-disorder/",
       "title": "anxiety (anxiety disorder) News",
-      "count": 32
+      "count": 33
     },
     {
       "url": "/news/anxiety/",
@@ -7197,12 +7202,12 @@
     {
       "url": "/news/ponatinib/",
       "title": "Ponatinib News",
-      "count": 35
+      "count": 34
     },
     {
       "url": "/news/leukemia/",
       "title": "blood cancer (leukemia) News",
-      "count": 30
+      "count": 29
     },
     {
       "url": "/news/liposarcoma/",
@@ -7243,7 +7248,7 @@
     {
       "url": "/news/pralatrexate/",
       "title": "Pralatrexate News",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/pleural-mesothelioma/",
@@ -7251,13 +7256,13 @@
       "count": 12
     },
     {
-      "url": "/news/pericardium-cancer/",
-      "title": "pericardial mesothelioma (pericardium cancer) News",
-      "count": 1
+      "url": "/news/relapsing-remitting-multiple-sclerosis/",
+      "title": "RRMS (relapsing-remitting multiple sclerosis) News",
+      "count": 2
     },
     {
-      "url": "/news/relapsing-remitting-multiple-sclerosis/",
-      "title": "relapsing-remitting multiple sclerosis News",
+      "url": "/news/pericardium-cancer/",
+      "title": "pericardial mesothelioma (pericardium cancer) News",
       "count": 1
     }
   ],
@@ -7430,22 +7435,22 @@
     {
       "url": "/news/procarbazine/",
       "title": "Procarbazine News",
-      "count": 35
+      "count": 38
     },
     {
       "url": "/news/lymphoma/",
       "title": "lymphoma News",
-      "count": 31
+      "count": 34
+    },
+    {
+      "url": "/news/hodgkins-lymphoma/",
+      "title": "Hodgkin lymphoma (hodgkins lymphoma) News",
+      "count": 4
     },
     {
       "url": "/news/neuroblastoma/",
       "title": "neuroblastoma News",
       "count": 4
-    },
-    {
-      "url": "/news/hodgkins-lymphoma/",
-      "title": "Hodgkin's lymphoma (hodgkins lymphoma) News",
-      "count": 3
     },
     {
       "url": "/news/follicular-lymphoma/",
@@ -7939,17 +7944,17 @@
     {
       "url": "/news/risperidone/",
       "title": "Risperidone News",
-      "count": 3
+      "count": 4
+    },
+    {
+      "url": "/news/phelan-mcdermid-syndrome/",
+      "title": "phelan-mcdermid syndrome News",
+      "count": 2
     },
     {
       "url": "/news/trichotillomania/",
       "title": "trichotillomania News",
       "count": 2
-    },
-    {
-      "url": "/news/phelan-mcdermid-syndrome/",
-      "title": "phelan-mcdermid syndrome News",
-      "count": 1
     }
   ],
   "/drugs/ritonavir/": [
@@ -8145,7 +8150,7 @@
     {
       "url": "/news/salbutamol/",
       "title": "Salbutamol News",
-      "count": 19
+      "count": 20
     },
     {
       "url": "/news/pharyngitis/",
@@ -8155,7 +8160,7 @@
     {
       "url": "/news/anaphylaxis/",
       "title": "anaphylactic reaction (anaphylaxis) News",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/common-cold/",
@@ -8424,7 +8429,7 @@
     {
       "url": "/news/postural-orthostatic-tachycardia-syndrome/",
       "title": "POTS (postural orthostatic tachycardia syndrome) News",
-      "count": 26
+      "count": 34
     },
     {
       "url": "/news/multiple-system-atrophy/",
@@ -8652,17 +8657,17 @@
     {
       "url": "/news/temsirolimus/",
       "title": "Temsirolimus News",
-      "count": 36
+      "count": 39
     },
     {
       "url": "/news/lymphoma/",
       "title": "lymphoma News",
-      "count": 31
+      "count": 34
     },
     {
       "url": "/news/mantle-cell-lymphoma/",
       "title": "mantle cell lymphoma News",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/liposarcoma/",
@@ -8708,7 +8713,7 @@
     {
       "url": "/news/terazosin/",
       "title": "Terazosin News",
-      "count": 33
+      "count": 35
     },
     {
       "url": "/news/alopecia/",
@@ -8716,14 +8721,14 @@
       "count": 25
     },
     {
+      "url": "/news/raynaud-disease/",
+      "title": "Raynaud's (raynaud disease) News",
+      "count": 5
+    },
+    {
       "url": "/news/manic-bipolar-affective-disorder/",
       "title": "manic episode (manic bipolar affective disorder) News",
       "count": 4
-    },
-    {
-      "url": "/news/raynaud-disease/",
-      "title": "Raynaud's (raynaud disease) News",
-      "count": 3
     },
     {
       "url": "/news/ambras-type-hypertrichosis-universalis-congenita/",
@@ -8827,7 +8832,7 @@
     {
       "url": "/news/raynaud-disease/",
       "title": "Raynaud's (raynaud disease) News",
-      "count": 3
+      "count": 5
     },
     {
       "url": "/news/prinzmetal-angina/",
@@ -9088,7 +9093,7 @@
     {
       "url": "/news/leukemia/",
       "title": "blood cancer (leukemia) News",
-      "count": 30
+      "count": 29
     },
     {
       "url": "/news/osteoarthritis/",
@@ -9170,12 +9175,12 @@
     {
       "url": "/news/tyrosine/",
       "title": "Tyrosine News",
-      "count": 26
+      "count": 34
     },
     {
       "url": "/news/postural-orthostatic-tachycardia-syndrome/",
       "title": "POTS (postural orthostatic tachycardia syndrome) News",
-      "count": 26
+      "count": 34
     }
   ],
   "/drugs/ubrogepant/": [
@@ -9352,16 +9357,16 @@
     {
       "url": "/news/leukemia/",
       "title": "blood cancer (leukemia) News",
-      "count": 30
+      "count": 29
+    },
+    {
+      "url": "/news/hodgkins-lymphoma/",
+      "title": "Hodgkin lymphoma (hodgkins lymphoma) News",
+      "count": 4
     },
     {
       "url": "/news/chronic-myelogenous-leukemia-bcr-abl1-positive/",
       "title": "chronic myeloid leukemia (chronic myelogenous leukemia, bcr-abl1 positive) News",
-      "count": 3
-    },
-    {
-      "url": "/news/hodgkins-lymphoma/",
-      "title": "Hodgkin's lymphoma (hodgkins lymphoma) News",
       "count": 3
     },
     {
@@ -9389,6 +9394,18 @@
     {
       "url": "/news/pulmonary-hypertension-owing-to-lung-disease-andor-hypoxia/",
       "title": "PH-ILD (pulmonary hypertension owing to lung disease and/or hypoxia) News",
+      "count": 1
+    }
+  ],
+  "/drugs/verteporfin/": [
+    {
+      "url": "/news/verteporfin/",
+      "title": "Verteporfin News",
+      "count": 1
+    },
+    {
+      "url": "/news/macular-degeneration/",
+      "title": "macular degeneration News",
       "count": 1
     }
   ],
@@ -9534,17 +9551,17 @@
     {
       "url": "/news/zanubrutinib/",
       "title": "Zanubrutinib News",
-      "count": 46
+      "count": 49
     },
     {
       "url": "/news/lymphoma/",
       "title": "lymphoma News",
-      "count": 31
+      "count": 34
     },
     {
       "url": "/news/mantle-cell-lymphoma/",
       "title": "mantle cell lymphoma News",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/myeloid-leukemia/",

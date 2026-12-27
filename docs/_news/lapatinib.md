@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lapatinib. 1 predicted indications."
 permalink: /news/lapatinib/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Lapatinib News
@@ -122,6 +122,16 @@ Source: [OncLive](https://news.google.com/rss/articles/CBMixgFBVV95cUxQOW45N3hoU
 <span class="news-basis">Link: “breast cancer” → original (approved) indication</span>
 
 Source: [Oncodaily](https://news.google.com/rss/articles/CBMicEFVX3lxTE8yWklXN2l5SFBod0RzUUpHZ1V5OWVmbVRlVXRPN1VIa01zSUNKeVE2eExlVmYwbnV2NklBaE5DLWlXWGpRX19WN3B6VjZRd1BkRWhPSVRpLUtuYXMwWlM4RHdVWmJKM2pwa09fazVfNzE?oc=5)
+
+---
+
+### [Turning a Breast Cancer Diagnosis Into a Mission to Save Lives - Cure Today](https://news.google.com/rss/articles/CBMimAFBVV95cUxPOUdRWHJIWUlOWTNCLWliTXZJN29fMHptTTBKamJBSExhMEJFWWg0eWlzR2FQLVozYkp1Vl9odXRCQ043NkUwQzlSbkhQb0tCZE9ldERsU0E0bUc4b2xENnBtM0kxcEVqV3MxekliMmRLZzlwaVlsTjZ5THNQajBUb2dWQlMxVWVXMjFZMEthRk9PZXRUc3R6NQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → original (approved) indication</span>
+
+Source: [Cure Today](https://news.google.com/rss/articles/CBMimAFBVV95cUxPOUdRWHJIWUlOWTNCLWliTXZJN29fMHptTTBKamJBSExhMEJFWWg0eWlzR2FQLVozYkp1Vl9odXRCQ043NkUwQzlSbkhQb0tCZE9ldERsU0E0bUc4b2xENnBtM0kxcEVqV3MxekliMmRLZzlwaVlsTjZ5THNQajBUb2dWQlMxVWVXMjFZMEthRk9PZXRUc3R6NQ?oc=5)
 
 ---
 
@@ -522,16 +532,6 @@ Source: [Techno-Science](https://news.google.com/rss/articles/CBMikAFBVV95cUxPRD
 <span class="news-basis">Link: “breast cancer” → original (approved) indication</span>
 
 Source: [Breast Cancer Research Foundation | BCRF](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5OVVVUdXlWRlVFSDc0c0JMeDZCOE1KbjRNWXM1WUlCWmY0MU8xRmZCYksxZWEzeEVIUjVNallJUDVBWjIzTDFHLVpjMmthNjNGTllHLV83VkdFbURLbEs0TUJZNmNSb2tM?oc=5)
-
----
-
-### [Redefining fractionation paradigms in breast cancer radiotherapy with hypofractionation: A narrative review](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9FeU5TaGFlNzRYNmR0eWFpaU5GdXdWTEcxQ2dJbGdtSGtDNHRzTm51SWFVekdQMk5ONUNmcDFIVjZ2TmlNMFpQbms3cVZ2c3huMmFEdFZ4cGk?oc=5)
-
-2026-12-15 <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → original (approved) indication</span>
-
-Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9FeU5TaGFlNzRYNmR0eWFpaU5GdXdWTEcxQ2dJbGdtSGtDNHRzTm51SWFVekdQMk5ONUNmcDFIVjZ2TmlNMFpQbms3cVZ2c3huMmFEdFZ4cGk?oc=5)
 
 ---
 

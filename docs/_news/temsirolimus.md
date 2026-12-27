@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Temsirolimus. 3 predicted indications."
 permalink: /news/temsirolimus/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Temsirolimus News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about Temsirolimus?">
-<strong>Temsirolimus</strong> currently has <strong>36 news articles</strong>, with 3 predicted indications.
+<strong>Temsirolimus</strong> currently has <strong>39 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,15 +35,45 @@ This page combines the AI-predicted indications for Temsirolimus with the latest
 <p><a href="{{ '/drugs/temsirolimus/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (36)
+## Related News (39)
+
+### [Top 5 Lymphoma Articles of 2026 - Cure Today](https://news.google.com/rss/articles/CBMib0FVX3lxTE9lejlfQ0dTMWpfYmFXUEUzSnRFQ2tsTDJhdlBVbkltWVVhZ3h4d2hLX2dkaGFaUnhNNkt5ckFLc2JyTzh6bEUzbWRUZVRMRDhUN0kxWmswSGswSUhpMGtTQk9PMmRRcWJZZ2hkVjdGTQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
+
+Source: [Cure Today](https://news.google.com/rss/articles/CBMib0FVX3lxTE9lejlfQ0dTMWpfYmFXUEUzSnRFQ2tsTDJhdlBVbkltWVVhZ3h4d2hLX2dkaGFaUnhNNkt5ckFLc2JyTzh6bEUzbWRUZVRMRDhUN0kxWmswSGswSUhpMGtTQk9PMmRRcWJZZ2hkVjdGTQ?oc=5)
+
+---
 
 ### [OncLive Weekly News Quiz (12/25/2026): Did You Miss Crucial Myeloma, Melanoma, CNS Lymphoma, and Head and Neck Cancer Updates?](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQaTJiZXJyR3hQNjFNZGJzeVNfaDJsakwyTTRHOWd6UEMyVThOZGwtbGExM1Nub0E1cjJPWThSWnZ1OHZFMDYyNzlzaDNuc2hsYkt5TDM0a3pZdnRNRHF3aTZpRVBXVERZdk9mbjJyanQ0M24tVDQ3Z2JlM21lMEd3cWhlX1BqUUhLZ3FQZklUVnh3VC1UbDYxMmk2eU43MjEzWlRabmsyeXphZjZmelRkZFZBWUM4djl5VUlSbVpFaXd5UXFNOFFWbVBWbFY5Q1MxNUc1cC1tcG4zS3lpanBpbEhR?oc=5)
 
-2026-12-25 <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">melanoma</span> <span class="news-indication-tag">head and neck cancer</span> <span class="news-indication-tag">myeloma</span>
+2026-12-26 <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">melanoma</span> <span class="news-indication-tag">head and neck cancer</span> <span class="news-indication-tag">myeloma</span>
 
 <span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
 
 Source: [OncLive](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQaTJiZXJyR3hQNjFNZGJzeVNfaDJsakwyTTRHOWd6UEMyVThOZGwtbGExM1Nub0E1cjJPWThSWnZ1OHZFMDYyNzlzaDNuc2hsYkt5TDM0a3pZdnRNRHF3aTZpRVBXVERZdk9mbjJyanQ0M24tVDQ3Z2JlM21lMEd3cWhlX1BqUUhLZ3FQZklUVnh3VC1UbDYxMmk2eU43MjEzWlRabmsyeXphZjZmelRkZFZBWUM4djl5VUlSbVpFaXd5UXFNOFFWbVBWbFY5Q1MxNUc1cC1tcG4zS3lpanBpbEhR?oc=5)
+
+---
+
+### [Excess Mortality Persists Among Adults Surviving Hodgkin Lymphoma - Pharmacy Practice News](https://news.google.com/rss/articles/CBMizgFBVV95cUxPOUs3WDBuWWYxdVFyd0ZZS3F1Z0FoaGVhVDJ2YzN3UG9oS0JKdldoZXNJcndsUnRFR1NZY19hTW5tdTBleEI3NWVHVktWcS1QUWVDQ0RqZEljLXBaSWdySzRaSVpQOEk5RHM2X3RZYkV6TW0tUTFIeDBWaWp4ai1zYjNGckhqWDZKUG1CaDhFUWdlaTRpaFdKbGJLX2JoTklocWFaVXlOaHhOVkwxTWZpMnlSVnh3SEs3YlNRV1ljSzRwSmQtT2JUOHNjUzdrQQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">Hodgkin lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
+
+Source: [Pharmacy Practice News](https://news.google.com/rss/articles/CBMizgFBVV95cUxPOUs3WDBuWWYxdVFyd0ZZS3F1Z0FoaGVhVDJ2YzN3UG9oS0JKdldoZXNJcndsUnRFR1NZY19hTW5tdTBleEI3NWVHVktWcS1QUWVDQ0RqZEljLXBaSWdySzRaSVpQOEk5RHM2X3RZYkV6TW0tUTFIeDBWaWp4ai1zYjNGckhqWDZKUG1CaDhFUWdlaTRpaFdKbGJLX2JoTklocWFaVXlOaHhOVkwxTWZpMnlSVnh3SEs3YlNRV1ljSzRwSmQtT2JUOHNjUzdrQQ?oc=5)
+
+---
+
+### [Early Mantle Cell Lymphoma Patients Given Chemotherapy…](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNSDJfLVJLZVhEYXU1dmtDSUc4c2hjbFJzc3NtV1EwNkdtMlFRZXF2MTJBTmdKN241c2w3WmRYSHFVODAwd2VBOTJkNTRDS1lGUElldEdoOVdmeFpBTjhuZ2NzR3ZkLUxNTnBXdlZOc0VrOUJhVHhzTWlZdkxQMUI1OUZ4MVdCZ3N5TzBHdGg5a0VjX1BuR1hhX1ZmQkJjRUxXb1JpV2dhc1lxcVgxeUJFMDZhaEdDVktBN0ZWX3ptQ0JaNjdpMlZtUmc0Q05rajduMG9JRHR3?oc=5)
+
+2026-12-26 <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">mantle cell lymphoma</span>
+
+<span class="news-basis">Link: “lymphoma” → original (approved) indication; “mantle cell lymphoma” → original (approved) indication</span>
+
+Source: [inkl](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNSDJfLVJLZVhEYXU1dmtDSUc4c2hjbFJzc3NtV1EwNkdtMlFRZXF2MTJBTmdKN241c2w3WmRYSHFVODAwd2VBOTJkNTRDS1lGUElldEdoOVdmeFpBTjhuZ2NzR3ZkLUxNTnBXdlZOc0VrOUJhVHhzTWlZdkxQMUI1OUZ4MVdCZ3N5TzBHdGg5a0VjX1BuR1hhX1ZmQkJjRUxXb1JpV2dhc1lxcVgxeUJFMDZhaEdDVktBN0ZWX3ptQ0JaNjdpMlZtUmc0Q05rajduMG9JRHR3?oc=5)
 
 ---
 

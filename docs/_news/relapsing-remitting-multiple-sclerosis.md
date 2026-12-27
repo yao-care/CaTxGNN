@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "relapsing-remitting multiple sclerosis News"
+title: "RRMS (relapsing-remitting multiple sclerosis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about relapsing-remitting multiple sclerosis. 1 articles, 6 related drugs."
+description: "Health news about RRMS (relapsing-remitting multiple sclerosis). 2 articles, 6 related drugs."
 permalink: /news/relapsing-remitting-multiple-sclerosis/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-27
 ---
 
-# relapsing-remitting multiple sclerosis News
+# RRMS (relapsing-remitting multiple sclerosis) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about relapsing-remitting multiple sclerosis?">
-<strong>relapsing-remitting multiple sclerosis</strong> currently has <strong>1 news articles</strong> and 6 related drugs.
+<p class="key-answer" data-question="What news is there about RRMS (relapsing-remitting multiple sclerosis)?">
+<strong>RRMS (relapsing-remitting multiple sclerosis)</strong> currently has <strong>2 news articles</strong> and 6 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “relapsing-remitting multiple sclerosis” and lists the drugs in the CaTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “RRMS” and lists the drugs in the CaTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -35,7 +35,15 @@ This page brings together the latest health news about “relapsing-remitting mu
 </ul>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Untreated RRMS Linked to More Hospitalizations, Lower Total Costs - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMilAFBVV95cUxNbGtWZExyMXh4QVl3OFhsYlYzME13dnRHaE1zWjdqOG5zNTZrU1hQSFp1NFpsaXVrMW5ZYjV6cFo0RTRSbzNtTTl5clZLWGdpY3hhREtDanpUbnExME9taDBETjdqWGEtb2wyNFd2OFRxVmJkRzdzc0ZTN3ZwNU1UdzJsVE1UemxYYmhRV2FLellTWEJ2?oc=5)
+
+2026-12-23
+
+Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMilAFBVV95cUxNbGtWZExyMXh4QVl3OFhsYlYzME13dnRHaE1zWjdqOG5zNTZrU1hQSFp1NFpsaXVrMW5ZYjV6cFo0RTRSbzNtTTl5clZLWGdpY3hhREtDanpUbnExME9taDBETjdqWGEtb2wyNFd2OFRxVmJkRzdzc0ZTN3ZwNU1UdzJsVE1UemxYYmhRV2FLellTWEJ2?oc=5)
+
+---
 
 ### [Sciatic nerve microstructural alterations in relapsing-remitting multiple sclerosis assessed using a unified-readout multi-parametric quantitative MRI protocol: A pilot study](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbVMzakctTjF4MklQbS1QZ3lSMWUtS3lYVWNkN0VkTklFOHdzRFdSbERNQldoaUlmWV9HMXA4QXVEYkpfeHpGemtBb3BxVnYwZ19kWFJZNW50NElmVERSYzJKQVczOTM0ZldWSGFCQlJjdjdpakozOFVaZldvNEU0UU02SE9NczJC?oc=5)
 

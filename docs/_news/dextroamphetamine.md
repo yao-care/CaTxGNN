@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dextroamphetamine. 7 predicted indications."
 permalink: /news/dextroamphetamine/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Dextroamphetamine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about Dextroamphetamine?">
-<strong>Dextroamphetamine</strong> currently has <strong>33 news articles</strong>, with 7 predicted indications.
+<strong>Dextroamphetamine</strong> currently has <strong>41 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,97 @@ This page combines the AI-predicted indications for Dextroamphetamine with the l
 <p><a href="{{ '/drugs/dextroamphetamine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (33)
+## Related News (41)
+
+### [Caught On CCTV | Not Jewellery Or Cash! Trio Steals Flower Pots From Greater Noida Home In Midnight Heist (WATCH) - Asianet Newsable](https://news.google.com/rss/articles/CBMi-wFBVV95cUxQelZwX0NUS1JGR3BCYlZrV0FVVXJDNi1TbGFmcThYU0dYVHFCQndsTzVNYzlPX3c3bFBwRUo4bUNyX2NBeFpGZVdkbXlsMnVlR0lBR0ZNNFZtdDJBaTdFZXJESVMtWndyU3lrb3JiU0Zmbnp2VVRlQnZGOHBpUmZPM29EcUJITzNjTGt1SjFIQ3A5VUhqOGpycEkxMkUyYVRyQ1gtT2IwYlQwT2Y5N0U1Qm5CTnU1T3VCUWs0UlZrYWRLcEplVldQRFhiM3JiVjg4V3FVNldCSDlieUVMSkNOUDA4RGRic0FwZDVvOGR6cnF3MUMzSjBrdDJHY9IBgAJBVV95cUxQYURYMDQxLU5IWlMzX3BwckJMVFJ1QXp2Y3RGUmU3Y0YtM3lvMm9hZFR5WHFrYVVmWUZ4MjhZV0c0RklESnJrZEQ5enFRdFR6SmtxdnpIZ0RFeW1TOW9kQUFGZHJTeWRFZ01KVE1FTEtPVTRBa1V4VjFpVGR6dUl6cWpzZXpsNjZZSmlSVm1tZzBJaDA0LXJRWVJJd1VoUTk3MW44UUZyclJyRmRBclR3YndtT1ItOEhHSGRHZE9NQ0pkckc3VXhWcFgzRlp3ZUVrSnVVRWwyX3FfRlFVNk1NMFJGX0lTREh5Tkl3M2dXMlFSeFFFc3hjRTg2WjZiOEdM?oc=5)
+
+2026-12-27 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
+
+Source: [Asianet Newsable](https://news.google.com/rss/articles/CBMi-wFBVV95cUxQelZwX0NUS1JGR3BCYlZrV0FVVXJDNi1TbGFmcThYU0dYVHFCQndsTzVNYzlPX3c3bFBwRUo4bUNyX2NBeFpGZVdkbXlsMnVlR0lBR0ZNNFZtdDJBaTdFZXJESVMtWndyU3lrb3JiU0Zmbnp2VVRlQnZGOHBpUmZPM29EcUJITzNjTGt1SjFIQ3A5VUhqOGpycEkxMkUyYVRyQ1gtT2IwYlQwT2Y5N0U1Qm5CTnU1T3VCUWs0UlZrYWRLcEplVldQRFhiM3JiVjg4V3FVNldCSDlieUVMSkNOUDA4RGRic0FwZDVvOGR6cnF3MUMzSjBrdDJHY9IBgAJBVV95cUxQYURYMDQxLU5IWlMzX3BwckJMVFJ1QXp2Y3RGUmU3Y0YtM3lvMm9hZFR5WHFrYVVmWUZ4MjhZV0c0RklESnJrZEQ5enFRdFR6SmtxdnpIZ0RFeW1TOW9kQUFGZHJTeWRFZ01KVE1FTEtPVTRBa1V4VjFpVGR6dUl6cWpzZXpsNjZZSmlSVm1tZzBJaDA0LXJRWVJJd1VoUTk3MW44UUZyclJyRmRBclR3YndtT1ItOEhHSGRHZE9NQ0pkckc3VXhWcFgzRlp3ZUVrSnVVRWwyX3FfRlFVNk1NMFJGX0lTREh5Tkl3M2dXMlFSeFFFc3hjRTg2WjZiOEdM?oc=5)
+
+---
+
+### [Zelda Movie Confirmed To Be Two Hours Of Link Breaking Into People’s Homes And Breaking All Their Pots - The Babylon Bee](https://news.google.com/rss/articles/CBMiyAFBVV95cUxORm5IeFVKWlNMTkJ1WC16Zk5yNXg4Ym9nZDgybEt0dko2V1UwLVp0YXhsMFVFel9COHNHam80TTJWSDkzYTItS2NTeU5PVEJOai1zcHo4QTNCR3h0bUo2Y29UdkV0cXplUXlaQUl5aktXaVpnMS1jZ01KTFV4UjBGdUx0SE5hUnJmbXQyd1pialBKaWxtYVFjSWltOWhxN1hpaXdfWDd6a2U4WU9rZUk5ZFdWS3o2WFRqZXF0ZEEzMkF2cURMZnBHNg?oc=5)
+
+2026-12-27 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
+
+Source: [The Babylon Bee](https://news.google.com/rss/articles/CBMiyAFBVV95cUxORm5IeFVKWlNMTkJ1WC16Zk5yNXg4Ym9nZDgybEt0dko2V1UwLVp0YXhsMFVFel9COHNHam80TTJWSDkzYTItS2NTeU5PVEJOai1zcHo4QTNCR3h0bUo2Y29UdkV0cXplUXlaQUl5aktXaVpnMS1jZ01KTFV4UjBGdUx0SE5hUnJmbXQyd1pialBKaWxtYVFjSWltOWhxN1hpaXdfWDd6a2U4WU9rZUk5ZFdWS3o2WFRqZXF0ZEEzMkF2cURMZnBHNg?oc=5)
+
+---
+
+### [Zacha Pots PPG](https://news.google.com/rss/articles/CBMimwFBVV95cUxQck04a3dRRjR4S2sxb2YxN1AzUGlmb0gtSURWYXZLTE1EQ2k4a3FqRVBwQmVXdEMxdzFSbzhXY05kUWpQM3gtQ015RnFWUDltbGIwMGwyRnlnS0NqalN0UHA2Y0s4bk52QzRjTXdvTERIVXBMTUk2QTg1MGVueHZvSUt4NlFjblNMbXBYY09iZ3RxNzVwNjdySFFxSQ?oc=5)
+
+2026-12-27 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
+
+Source: [NHL.com](https://news.google.com/rss/articles/CBMimwFBVV95cUxQck04a3dRRjR4S2sxb2YxN1AzUGlmb0gtSURWYXZLTE1EQ2k4a3FqRVBwQmVXdEMxdzFSbzhXY05kUWpQM3gtQ015RnFWUDltbGIwMGwyRnlnS0NqalN0UHA2Y0s4bk52QzRjTXdvTERIVXBMTUk2QTg1MGVueHZvSUt4NlFjblNMbXBYY09iZ3RxNzVwNjdySFFxSQ?oc=5)
+
+---
+
+### [Copa Libertadores 2027 pots: Boca and River in Pot 1, Palmeiras defend title](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9aRXBqUVpJUlVCZFRqbHQ2Vnh1WUhrVVhJX1hNQkFSUTdjWHRvLTY1RnFrbk5tbGdKbXBiQU5icXRLTUdxcGtXU2lLeE1MejA?oc=5)
+
+2026-12-26 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
+
+Source: [懂球帝](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9aRXBqUVpJUlVCZFRqbHQ2Vnh1WUhrVVhJX1hNQkFSUTdjWHRvLTY1RnFrbk5tbGdKbXBiQU5icXRLTUdxcGtXU2lLeE1MejA?oc=5)
+
+---
+
+### [Pots, pans and family pride: Cooking contest adds flavour to Joy FM's Family Party in the Park](https://news.google.com/rss/articles/CBMivAFBVV95cUxPMlg0X3lwRExsbDg0VEF1dGlJTnByUjl2N3R0MG1mTXd1UE00SUNYV2N4Tjh4cTVQTEg5ZHBhWWVZVTN5YkNSWUdsUE9QVmNGUURQWW9pUURkejhMVEJGUXZHcktmdEtHb2d6TEg5TjhJRnFTVjhqNm5JbDdXYm9ac2tSRGtQbEVmdlUta2hBbE5zSW9wOGM2cnFpMmNMcmRqUUNPajh0T19rZVhGaHl2S1NRRlNpWk51UEg5Qg?oc=5)
+
+2026-12-26 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
+
+Source: [MyJoyOnline](https://news.google.com/rss/articles/CBMivAFBVV95cUxPMlg0X3lwRExsbDg0VEF1dGlJTnByUjl2N3R0MG1mTXd1UE00SUNYV2N4Tjh4cTVQTEg5ZHBhWWVZVTN5YkNSWUdsUE9QVmNGUURQWW9pUURkejhMVEJGUXZHcktmdEtHb2d6TEg5TjhJRnFTVjhqNm5JbDdXYm9ac2tSRGtQbEVmdlUta2hBbE5zSW9wOGM2cnFpMmNMcmRqUUNPajh0T19rZVhGaHl2S1NRRlNpWk51UEg5Qg?oc=5)
+
+---
+
+### [Appropriately Sized Pots (2014)](https://news.google.com/rss/articles/CBMiggFBVV95cUxNTmZmX2hxVkJUbzZfUkZXbU1Xby1OSnFJX2dOVXNqQUY4RFFBTmtxX0VwdkNmOGV4VDltcElnc0pVZlFkbFlQYnVYLWNEY0hEU2ZMb2R3N1dEcUVvZkJJQ3pWOFNLZ1gzQWJaMURrT084VUd0Y2dQOFMzUkE4YmgzYVd3?oc=5)
+
+2026-12-26 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
+
+Source: [IMDb](https://news.google.com/rss/articles/CBMiggFBVV95cUxNTmZmX2hxVkJUbzZfUkZXbU1Xby1OSnFJX2dOVXNqQUY4RFFBTmtxX0VwdkNmOGV4VDltcElnc0pVZlFkbFlQYnVYLWNEY0hEU2ZMb2R3N1dEcUVvZkJJQ3pWOFNLZ1gzQWJaMURrT084VUd0Y2dQOFMzUkE4YmgzYVd3?oc=5)
+
+---
+
+### [LEGO Lovely Plants (11518) Is Two Smiling Plant Pots Holding Hands, and It Launches January 1 for $22.99 - Totally The Bomb](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5DWXZFbVE0ZEk2YzNnUHdmYUFMc2ZiMzhjdHRHcHZCVmRxQ2x3SEJyamR2QUcyYmtDYmpkMlNlYURfTlBsS3gyb1hpQk8waWphdnpFLVczUUFCclhJeGxSbTJ3?oc=5)
+
+2026-12-26 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
+
+Source: [Totally The Bomb](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5DWXZFbVE0ZEk2YzNnUHdmYUFMc2ZiMzhjdHRHcHZCVmRxQ2x3SEJyamR2QUcyYmtDYmpkMlNlYURfTlBsS3gyb1hpQk8waWphdnpFLVczUUFCclhJeGxSbTJ3?oc=5)
+
+---
+
+### [Greyhound Ladbrokes Hosted Pots 600m Sat 26 Dec 2026 - Racing Queensland](https://news.google.com/rss/articles/CBMisgFBVV95cUxOVjk5LWFjTFFMbUlXVzV1LWxnWXRCRWdVY0h2YmJXMllKbGJlM0IwWTd4Z2tjMDhPNnBCS2ktZGdIS2RHSTZDcW10STB3Rzh2TmFxZ1Q2RTdMeDJYc25ZN040TGRialp4Mmc5WnR5aHU0cmwtQmphTTVoQWRQenM3SHFwZmxENHFveDN5a3pDWVBhY2hrcm5fOUdmdFBiczR4bFhjazB4U3pSME1fcUJOUE1n?oc=5)
+
+2026-12-26 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
+
+Source: [Racing Queensland](https://news.google.com/rss/articles/CBMisgFBVV95cUxOVjk5LWFjTFFMbUlXVzV1LWxnWXRCRWdVY0h2YmJXMllKbGJlM0IwWTd4Z2tjMDhPNnBCS2ktZGdIS2RHSTZDcW10STB3Rzh2TmFxZ1Q2RTdMeDJYc25ZN040TGRialp4Mmc5WnR5aHU0cmwtQmphTTVoQWRQenM3SHFwZmxENHFveDN5a3pDWVBhY2hrcm5fOUdmdFBiczR4bFhjazB4U3pSME1fcUJOUE1n?oc=5)
+
+---
+
+### [Gone In 60 Seconds, With Flower Pots! CCTV Of Theft From Doctor’s Greater Noida House Goes Viral - Free Press Journal](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPUDlWTHZUZENuUExtSUlHdVMxUjRvbF9qcWY3Wk1yZmhubFdiLWExQVdIT3NTUFBjZllQODhEYy1QUFJkcVdyV1dYQV9VazNFX3dtS29ib0pJa3VBVHYzeVNORE45alpNQTR0b0F0NjBxLVFCaHVlN0t5THZ1RERLNl9WOGwyVklJaWUyLXlCRFQxMVA1ajFJNkE0SEExX01HTVNBb3Y3TGxkNnlXVVZhQ2M1Sk9CX2V4LTRTalhpNEFWVzdUNHd3ODZ6akRoM2h3VFR3TVJwNmJYMXZ0MndZ0gHkAUFVX3lxTE9NRG90akpjSE9HVkM4YncxSlpjWDVUOF83OTh1UURNVGNtMlpsUDJCOGUwY2FiM09nbUJrcnA2c1VMdlVYTlFzUjlCT0d3RmJHWjhBMWVhX3l4VWtQTGJzUXd0cnprUWVyTk1zWU4xNTREci1pUmtJSXEtQXBOV3UwcnF4Wkl3OFlpY0VaOVpZSENaWGxSOUFkRUMya0kzakVBMGVjTE9aZUg2aWUteEU5bzI1c0R1a3lIX0Z3bTJ6RnBGR3FzQXJIeFNzR25JSS02R3RJMlR5UWNnS0Z5OGpzVVFyWg?oc=5)
+
+2026-12-26 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
+
+Source: [Free Press Journal](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPUDlWTHZUZENuUExtSUlHdVMxUjRvbF9qcWY3Wk1yZmhubFdiLWExQVdIT3NTUFBjZllQODhEYy1QUFJkcVdyV1dYQV9VazNFX3dtS29ib0pJa3VBVHYzeVNORE45alpNQTR0b0F0NjBxLVFCaHVlN0t5THZ1RERLNl9WOGwyVklJaWUyLXlCRFQxMVA1ajFJNkE0SEExX01HTVNBb3Y3TGxkNnlXVVZhQ2M1Sk9CX2V4LTRTalhpNEFWVzdUNHd3ODZ6akRoM2h3VFR3TVJwNmJYMXZ0MndZ0gHkAUFVX3lxTE9NRG90akpjSE9HVkM4YncxSlpjWDVUOF83OTh1UURNVGNtMlpsUDJCOGUwY2FiM09nbUJrcnA2c1VMdlVYTlFzUjlCT0d3RmJHWjhBMWVhX3l4VWtQTGJzUXd0cnprUWVyTk1zWU4xNTREci1pUmtJSXEtQXBOV3UwcnF4Wkl3OFlpY0VaOVpZSENaWGxSOUFkRUMya0kzakVBMGVjTE9aZUg2aWUteEU5bzI1c0R1a3lIX0Z3bTJ6RnBGR3FzQXJIeFNzR25JSS02R3RJMlR5UWNnS0Z5OGpzVVFyWg?oc=5)
+
+---
 
 ### [Trio pulls up in car, steals flower pots from Greater Noida home in late-night heist - India Today](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOaVNwcjdtLXdLejBmT2tNdVdRb0JidEtEQkNnYW9zd3NyV09Kb0dKMTZfOGhzeXBVSXJHMU5vQm1SNl83dWJjcldiOFNmQnM1dl9QYnZUV1cxamdCdDItUUM2dndIYjZRLXZhRUVfRWlxbXd5cWJnQUljZWJOMUd3ckNjTVI3NjRPQlJpYi1mQ055UlBZcy1CbG1NVVl0M2FlMGtXZm16aWM3ZWVmc3ZvbXZvWXJZc25SLUFxR19IRGtTQkJwSGRiRW45eFJoOHFXeU0tV3NxS3lBZFlTS3JtT1930gHnAUFVX3lxTFBGUnV1OHhZNFRfWmRuNG9tSnNmODFSWEhKdFJST3UwOUlFbzMxRU5iY1VPMVRJZDlpZWRpT0pKdjFLUzNKYkdXOUhoQWdHR0RObElvcVlLX3RJd21Qc3hDVEZMSTVTS2FNZFg1VEVZd2VWYzFHdUdpR0Q4QnVXc2ljTWVNVjNYSmVhYWJMdDdnOW9sQkVVd2xHM1d0VWtvOXdsd1cwRlFFcFdIMGtMa05NRnJySlRmVmdRcUNzdHhZV3lvU1ZVNTQ3VjNjUENyNjRVNnY2bzdoeTlOS0FneVIwSVR3Y2h4OA?oc=5)
 
@@ -58,16 +148,6 @@ Source: [India Today](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOaVNwc
 <span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxPRmd6RFRJcVBaU2RHSWdYdE9jQVMxV1lLSWJMZ3RwdFplR0dUaFcxWVFCN2NsTDUwcVJVWEl2T1QySWU2YWwwWTFBQTAyNnpIcE5zNVNNcjVGSHhGel9CN3BjNEt5bW5LMXpDM1NCTVlMQXlpbDVENEhSaW54ZkdzTDhVNHdObmRyZXRxWjNaSDNXYmhGd2VfLVdVaw?oc=5)
-
----
-
-### [Zelda Movie Confirmed To Be Two Hours Of Link Breaking Into People’s Homes And Breaking All Their Pots - The Babylon Bee](https://news.google.com/rss/articles/CBMiyAFBVV95cUxORm5IeFVKWlNMTkJ1WC16Zk5yNXg4Ym9nZDgybEt0dko2V1UwLVp0YXhsMFVFel9COHNHam80TTJWSDkzYTItS2NTeU5PVEJOai1zcHo4QTNCR3h0bUo2Y29UdkV0cXplUXlaQUl5aktXaVpnMS1jZ01KTFV4UjBGdUx0SE5hUnJmbXQyd1pialBKaWxtYVFjSWltOWhxN1hpaXdfWDd6a2U4WU9rZUk5ZFdWS3o2WFRqZXF0ZEEzMkF2cURMZnBHNg?oc=5)
-
-2026-12-26 <span class="news-indication-tag">POTS</span>
-
-<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
-
-Source: [The Babylon Bee](https://news.google.com/rss/articles/CBMiyAFBVV95cUxORm5IeFVKWlNMTkJ1WC16Zk5yNXg4Ym9nZDgybEt0dko2V1UwLVp0YXhsMFVFel9COHNHam80TTJWSDkzYTItS2NTeU5PVEJOai1zcHo4QTNCR3h0bUo2Y29UdkV0cXplUXlaQUl5aktXaVpnMS1jZ01KTFV4UjBGdUx0SE5hUnJmbXQyd1pialBKaWxtYVFjSWltOWhxN1hpaXdfWDd6a2U4WU9rZUk5ZFdWS3o2WFRqZXF0ZEEzMkF2cURMZnBHNg?oc=5)
 
 ---
 
