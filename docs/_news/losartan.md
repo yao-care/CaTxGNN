@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Losartan. 7 predicted indications."
 permalink: /news/losartan/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-27
 ---
 
 # Losartan News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Losartan?">
-<strong>Losartan</strong> currently has <strong>3 news articles</strong>, with 7 predicted indications.
+<strong>Losartan</strong> currently has <strong>4 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ This page combines the AI-predicted indications for Losartan with the latest hea
 <p><a href="{{ '/drugs/losartan/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Doctor gives 'issue' statement to anyone on Amlodipine, Ramipril or Losartan - Wales Online](https://news.google.com/rss/articles/CBMimwFBVV95cUxObHlCc3dQU1o0Q18wTFpOSVJ6RXo1RXJDbUZvTTNrRGluTlpZS1NEWkRLM0VCWEhIb2hTSWpJeUFWR0ltRHpIbi1pTWxocDNoZzAySFBtQjhNa2xka3EtY0NqT2x0WE1CVHdHNjhQcHY1RHJfV2NqejBLWURwSHlyd2htZkQxUnlZWXhNOXlrSEtyanNtU2JIUFlhONIBoAFBVV95cUxPSk9TUy1YcUtjclpXRHk4cHBhYkpGRHVTRmFfZExyMnZCcUNEWjZ3N3Vxc25TZVN0RnBDbFhqbU0yazVXOTQ1blEtNHAzMmlNZ1l3czhnaXJzSDNsd09DX09CX2xOSEVRcGx6WE92WWdsWU5jQWZGRTdONC1pd1h1SUkyYnFaMnZhejAzNkpJNUQtZUlZUnI3bm5yOUl5ZE1z?oc=5)
+
+2026-12-27 <span class="news-drug-tag">Amlodipine</span> <span class="news-drug-tag">Losartan</span> <span class="news-drug-tag">Ramipril</span>
+
+<span class="news-basis">Link: “losartan” → the news mentions this drug</span>
+
+Source: [Wales Online](https://news.google.com/rss/articles/CBMimwFBVV95cUxObHlCc3dQU1o0Q18wTFpOSVJ6RXo1RXJDbUZvTTNrRGluTlpZS1NEWkRLM0VCWEhIb2hTSWpJeUFWR0ltRHpIbi1pTWxocDNoZzAySFBtQjhNa2xka3EtY0NqT2x0WE1CVHdHNjhQcHY1RHJfV2NqejBLWURwSHlyd2htZkQxUnlZWXhNOXlrSEtyanNtU2JIUFlhONIBoAFBVV95cUxPSk9TUy1YcUtjclpXRHk4cHBhYkpGRHVTRmFfZExyMnZCcUNEWjZ3N3Vxc25TZVN0RnBDbFhqbU0yazVXOTQ1blEtNHAzMmlNZ1l3czhnaXJzSDNsd09DX09CX2xOSEVRcGx6WE92WWdsWU5jQWZGRTdONC1pd1h1SUkyYnFaMnZhejAzNkpJNUQtZUlZUnI3bm5yOUl5ZE1z?oc=5)
+
+---
 
 ### [Heart Strain Improved After Vasospastic Angina Treatment in Pilot Study](https://news.google.com/rss/articles/CBMinAFBVV95cUxObzQySGh0RjIyMVpFd1FXOTBnVFVwQk1LSWJnbl9TMlhwVUFieXh1X2tOUDdoRWYya3B5T05MRlNhWHR3aWZRSlVubUlLSWJrZDBtLW1rTW9LWldobVQxY1hNQWMtc2VqMjBFQ1RIa3A2dDVHek9FcjduNGlCc2hWT2VpV2IzMklRN3VhTEhVa0FKUHA2RmhOb1FVdDA?oc=5)
 

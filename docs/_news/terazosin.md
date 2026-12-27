@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about Terazosin?">
-<strong>Terazosin</strong> currently has <strong>35 news articles</strong>, with 10 predicted indications.
+<strong>Terazosin</strong> currently has <strong>34 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Terazosin with the latest he
 <p><a href="{{ '/drugs/terazosin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (35)
+## Related News (34)
 
 ### [Hands that turn purple in cold weather should raise suspicion of Raynaud's syndrome, which can cause necrosis.](https://news.google.com/rss/articles/CBMioAFBVV95cUxPNC1FbnZVaVVzcHFRVEdRQjY2SS1ZR1ZCSDYyeThZWkVkZXllXzk3REU0WkIteUhTWFRsS0tvdUdzZGFBRVhRNnZoU21vdUtMZS1iNmdzMHBOa0txdjBsTWNZdDRjaFRkOUNfME5QTDd3WVMtamJ5VmtlYzJqeDREN21JTElYVHljN1lEUUFPcWVmSDVyR3JUZGFMSEY2V3pN?oc=5)
 
@@ -381,16 +381,6 @@ Source: [TAG24 NEWS USA INC](https://news.google.com/rss/articles/CBMi9wFBVV95cU
 <span class="news-basis">Link: “Raynaud's” → predicted indication “Raynaud disease” (L3)</span>
 
 Source: [Yahoo News UK](https://news.google.com/rss/articles/CBMigAFBVV95cUxNU3hGRDdhNUhQeXkwRW1DYUhmWHRhaVhQSWIxc3lTdmZKbEFESWJ2VzVNMjNDeXE2Z0dqRmpnT2tzNXJmNzhOcHNKN2JXUTFVWmY2OEJkbEFxMjVrdnpOU1RkdTVjTTBsZi1zN1cwalpvMnE0VUo0YWwxOUZnMmVrSw?oc=5)
-
----
-
-### ['World's hairiest man' shares heartbreaking story of living with 'werewolf syndrome' - The Mirror](https://news.google.com/rss/articles/CBMijgFBVV95cUxPelJrYjJJNUg4dXl2M0xySnVPYUlVZXJMcjhYVkZKZy00RklFYS1YNWdlVzNyc3hEemZtZXNNTXdNbEM2VjAydU1CYnRVaG1OdUZPeldmbUp0OXVwS0VSamZibTlSdVN6dEZveGhaeUxDMG9odkNqOTBsaFRFdDEzUWN3RlBmNkk2dzZxdE530gGTAUFVX3lxTE1GamZ0RnlhbXE4NTY4elp0aDRUSi1qWk1Ja2J1WWZpZmVGUmo3eEdDWllTWHRmWkxPYzdRaEpMY0RZS2tjRlZEa01hZGU2QjkyTWRubmdrVzRHSGpIM002X3ZZYzYweHNzTm4zZ1hHa2pOMm13MzNlbUg0dG1ydVZWNlRNSmY4SXA4R2xXLVNGbnlDQQ?oc=5)
-
-2026-11-27 <span class="news-indication-tag">werewolf syndrome</span>
-
-<span class="news-basis">Link: “werewolf syndrome” → predicted indication “Ambras type hypertrichosis universalis congenita” (L5)</span>
-
-Source: [The Mirror](https://news.google.com/rss/articles/CBMijgFBVV95cUxPelJrYjJJNUg4dXl2M0xySnVPYUlVZXJMcjhYVkZKZy00RklFYS1YNWdlVzNyc3hEemZtZXNNTXdNbEM2VjAydU1CYnRVaG1OdUZPeldmbUp0OXVwS0VSamZibTlSdVN6dEZveGhaeUxDMG9odkNqOTBsaFRFdDEzUWN3RlBmNkk2dzZxdE530gGTAUFVX3lxTE1GamZ0RnlhbXE4NTY4elp0aDRUSi1qWk1Ja2J1WWZpZmVGUmo3eEdDWllTWHRmWkxPYzdRaEpMY0RZS2tjRlZEa01hZGU2QjkyTWRubmdrVzRHSGpIM002X3ZZYzYweHNzTm4zZ1hHa2pOMm13MzNlbUg0dG1ydVZWNlRNSmY4SXA4R2xXLVNGbnlDQQ?oc=5)
 
 ---
 

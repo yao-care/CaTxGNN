@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ramipril. 9 predicted indications."
 permalink: /news/ramipril/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-27
 ---
 
 # Ramipril News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="What news is there about Ramipril?">
-<strong>Ramipril</strong> currently has <strong>30 news articles</strong>, with 9 predicted indications.
+<strong>Ramipril</strong> currently has <strong>31 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Ramipril with the latest hea
 <p><a href="{{ '/drugs/ramipril/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (30)
+## Related News (31)
+
+### [Doctor gives 'issue' statement to anyone on Amlodipine, Ramipril or Losartan - Wales Online](https://news.google.com/rss/articles/CBMimwFBVV95cUxObHlCc3dQU1o0Q18wTFpOSVJ6RXo1RXJDbUZvTTNrRGluTlpZS1NEWkRLM0VCWEhIb2hTSWpJeUFWR0ltRHpIbi1pTWxocDNoZzAySFBtQjhNa2xka3EtY0NqT2x0WE1CVHdHNjhQcHY1RHJfV2NqejBLWURwSHlyd2htZkQxUnlZWXhNOXlrSEtyanNtU2JIUFlhONIBoAFBVV95cUxPSk9TUy1YcUtjclpXRHk4cHBhYkpGRHVTRmFfZExyMnZCcUNEWjZ3N3Vxc25TZVN0RnBDbFhqbU0yazVXOTQ1blEtNHAzMmlNZ1l3czhnaXJzSDNsd09DX09CX2xOSEVRcGx6WE92WWdsWU5jQWZGRTdONC1pd1h1SUkyYnFaMnZhejAzNkpJNUQtZUlZUnI3bm5yOUl5ZE1z?oc=5)
+
+2026-12-27 <span class="news-drug-tag">Amlodipine</span> <span class="news-drug-tag">Losartan</span> <span class="news-drug-tag">Ramipril</span>
+
+<span class="news-basis">Link: “ramipril” → the news mentions this drug</span>
+
+Source: [Wales Online](https://news.google.com/rss/articles/CBMimwFBVV95cUxObHlCc3dQU1o0Q18wTFpOSVJ6RXo1RXJDbUZvTTNrRGluTlpZS1NEWkRLM0VCWEhIb2hTSWpJeUFWR0ltRHpIbi1pTWxocDNoZzAySFBtQjhNa2xka3EtY0NqT2x0WE1CVHdHNjhQcHY1RHJfV2NqejBLWURwSHlyd2htZkQxUnlZWXhNOXlrSEtyanNtU2JIUFlhONIBoAFBVV95cUxPSk9TUy1YcUtjclpXRHk4cHBhYkpGRHVTRmFfZExyMnZCcUNEWjZ3N3Vxc25TZVN0RnBDbFhqbU0yazVXOTQ1blEtNHAzMmlNZ1l3czhnaXJzSDNsd09DX09CX2xOSEVRcGx6WE92WWdsWU5jQWZGRTdONC1pd1h1SUkyYnFaMnZhejAzNkpJNUQtZUlZUnI3bm5yOUl5ZE1z?oc=5)
+
+---
 
 ### [Guidelines Developed for Managing Intracerebral Hemorrhage](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcFZoNjN6eU5xMnRMQzl5MnhET0ZDWmpMT1NlMkp0LXVaNU1kZDE1ODdzZ1hXYk10WGxvSGVZLWowclJsZHpVQ0pEa1FKcHl3RXk3V1BHbGVJdkFiSnJmU0JKSy0wOW1reHpUV041MTFrWGhGVzM5LWEyc3pIcEtrb1pmZWpWU1RaRHA2NWNhRzlyNDRHTWJDbnRvRUg4czNDQ09jcnVBWXg?oc=5)
 

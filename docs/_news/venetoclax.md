@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about Venetoclax?">
-<strong>Venetoclax</strong> currently has <strong>38 news articles</strong>, with 6 predicted indications.
+<strong>Venetoclax</strong> currently has <strong>42 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ This page combines the AI-predicted indications for Venetoclax with the latest h
 <p><a href="{{ '/drugs/venetoclax/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (38)
+## Related News (42)
+
+### [California Confirms Ladera Ranch Ewing Sarcoma Cancer Cluster](https://news.google.com/rss/articles/CBMioAFBVV95cUxQOTJuY2VLa3Vwd2ZvaUN6UWsxdUU3SF9vZDdaYi1SMC1iTHllM2dtcXVSc09wT2NiS2VpSnJ6aDJrR3lLd3JwT1dxMFE0dWhoNTNhNXVZRjVxOW5yYXR3ZTR2aG1vUEx2SkxiWEU5VmFUZTRMTTAtQVREcWlLZkE4Y2lncHVmZGNrRkJETjdlRjlwb2h0eEdtMjBJMGU2RUNa?oc=5)
+
+2026-12-26 <span class="news-indication-tag">ewing sarcoma</span>
+
+<span class="news-basis">Link: “ewing sarcoma” → predicted indication “Ewing sarcoma” (L5)</span>
+
+Source: [gadget.qoo10.co.id](https://news.google.com/rss/articles/CBMioAFBVV95cUxQOTJuY2VLa3Vwd2ZvaUN6UWsxdUU3SF9vZDdaYi1SMC1iTHllM2dtcXVSc09wT2NiS2VpSnJ6aDJrR3lLd3JwT1dxMFE0dWhoNTNhNXVZRjVxOW5yYXR3ZTR2aG1vUEx2SkxiWEU5VmFUZTRMTTAtQVREcWlLZkE4Y2lncHVmZGNrRkJETjdlRjlwb2h0eEdtMjBJMGU2RUNa?oc=5)
+
+---
 
 ### [Excess Mortality Persists Among Adults Surviving Hodgkin Lymphoma - Pharmacy Practice News](https://news.google.com/rss/articles/CBMizgFBVV95cUxPOUs3WDBuWWYxdVFyd0ZZS3F1Z0FoaGVhVDJ2YzN3UG9oS0JKdldoZXNJcndsUnRFR1NZY19hTW5tdTBleEI3NWVHVktWcS1QUWVDQ0RqZEljLXBaSWdySzRaSVpQOEk5RHM2X3RZYkV6TW0tUTFIeDBWaWp4ai1zYjNGckhqWDZKUG1CaDhFUWdlaTRpaFdKbGJLX2JoTklocWFaVXlOaHhOVkwxTWZpMnlSVnh3SEs3YlNRV1ljSzRwSmQtT2JUOHNjUzdrQQ?oc=5)
 
@@ -50,6 +60,26 @@ Source: [Pharmacy Practice News](https://news.google.com/rss/articles/CBMizgFBVV
 
 ---
 
+### [Officials call for state investigation into Riverside County Ewing sarcoma cases - San Gabriel Valley Tribune](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZmhZcG1XWUhLUkhwek11SVFLbE1FeE1TX1JaUFN4bHV0MjFRQmhuRi1vanRjQXZkWS10eGhQTWtrSDg4bmRjaGoxVHR2YWVhLVhPanZnQU9JSDNoSVZjbWRNRjc2SFlOZ3Ayek1hdllGUTlRZm9Qa1NpY2UwWmVVQ2xtdWhaLWtlenZqUjhTNFNhSF9qaGs2Q0llLUJfZmg1LXRyMDExT3dqajRrMDQ2WEs3UElvd29ickJz?oc=5)
+
+2026-12-24 <span class="news-indication-tag">ewing sarcoma</span>
+
+<span class="news-basis">Link: “ewing sarcoma” → predicted indication “Ewing sarcoma” (L5)</span>
+
+Source: [San Gabriel Valley Tribune](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZmhZcG1XWUhLUkhwek11SVFLbE1FeE1TX1JaUFN4bHV0MjFRQmhuRi1vanRjQXZkWS10eGhQTWtrSDg4bmRjaGoxVHR2YWVhLVhPanZnQU9JSDNoSVZjbWRNRjc2SFlOZ3Ayek1hdllGUTlRZm9Qa1NpY2UwWmVVQ2xtdWhaLWtlenZqUjhTNFNhSF9qaGs2Q0llLUJfZmg1LXRyMDExT3dqajRrMDQ2WEs3UElvd29ickJz?oc=5) · [San Bernardino Sun](https://news.google.com/rss/articles/CBMitAFBVV95cUxQNTdVZk9HazRpVm9UbFRFR2xFN21rb3lZLTVEc2Nzbm0xU1ZJcTd0VFI5d003WTdKWV9haERFZ1dMRFdicTA4c2VEZW0xWHhmazNuTHNsR1JLYjEybFRod2ZjYkNCNnhZYXc2aHU2WGpOeEpIQWJpeFF0ME5KWkJNQmZ6MS1CdDlnTHFKRTVhS2VQRUtQaERVS1RwbE94Uzg3eUpGOTZoWGZDb2pQNDdzWnUwb20?oc=5)
+
+---
+
+### [California identifies an Ewing sarcoma cluster in Ladera Ranch - Azat TV](https://news.google.com/rss/articles/CBMid0FVX3lxTE5oQlYwbjNCSXRDTE9XX0dXZkhXXzloaERUbUhXcklxcTFBZmZIRXRGTVJ2YUJpWlRFaFRUX1Q2Q0RpQnliN0llbXVsM2VqUkJqbndXVmlmTUFfWmpxRkdqR0pSNkNnd3FXU0F5VGRhOW9mRWxlR244?oc=5)
+
+2026-12-24 <span class="news-indication-tag">ewing sarcoma</span>
+
+<span class="news-basis">Link: “ewing sarcoma” → predicted indication “Ewing sarcoma” (L5)</span>
+
+Source: [Azat TV](https://news.google.com/rss/articles/CBMid0FVX3lxTE5oQlYwbjNCSXRDTE9XX0dXZkhXXzloaERUbUhXcklxcTFBZmZIRXRGTVJ2YUJpWlRFaFRUX1Q2Q0RpQnliN0llbXVsM2VqUkJqbndXVmlmTUFfWmpxRkdqR0pSNkNnd3FXU0F5VGRhOW9mRWxlR244?oc=5)
+
+---
+
 ### [Follicular Lymphoma Market 2026: Chemotherapy-Free Options Gain Ground as Competition Moves Earlier | Thelansis](https://news.google.com/rss/articles/CBMimAFBVV95cUxOM2hXdFRRdG5adDVTUU9udEgtOGd0ZnRQUkdJVTFnTmN3ZWNUdFV6TE02XzF1V19Na2N1a0FrR3gxMXlVOWxuLU1SZUFCWDFLdVhwa2gzM2xyR2NTNDhfcnhmcjRYUk9sSFN6a291eWFiOFdaNWlEdktGbmNmUEJ1LWtWN05RbWJHQkxKS0MwMlFOTWJuR1p6ag?oc=5)
 
 2026-12-24 <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">follicular lymphoma</span>
@@ -57,6 +87,16 @@ Source: [Pharmacy Practice News](https://news.google.com/rss/articles/CBMizgFBVV
 <span class="news-basis">Link: “follicular lymphoma” → predicted indication “follicular lymphoma” (L5)</span>
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxOM2hXdFRRdG5adDVTUU9udEgtOGd0ZnRQUkdJVTFnTmN3ZWNUdFV6TE02XzF1V19Na2N1a0FrR3gxMXlVOWxuLU1SZUFCWDFLdVhwa2gzM2xyR2NTNDhfcnhmcjRYUk9sSFN6a291eWFiOFdaNWlEdktGbmNmUEJ1LWtWN05RbWJHQkxKS0MwMlFOTWJuR1p6ag?oc=5)
+
+---
+
+### [Families raise concerns over Ewing sarcoma cases in Riverside County - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPN1VTWkhvWThTRDZvWDBuQzkwWFl3cnNSUmdEaDJpbFowZFViVjR6Nzlhc1BMeDRMd3F2MmFXWU9VUFhSMnc3SG5KY2VrQ1lZVDVydm1qWm92Tmk2bzFMb2FEdThhV0pqeXNfS21uSl82ZUpNcC1XdU9Od3I3Qkt5ZDk1cGljVzhVYTFLZFpieThkY0dMazQ1LVA2ODRoLUktRTU0OUZxTTNjSF9SaFkzaXN4dW1tX0llTUx0bnRSU05WNlJoUnVqTmZlYTBaUTc2a1NB?oc=5)
+
+2026-12-24 <span class="news-indication-tag">ewing sarcoma</span>
+
+<span class="news-basis">Link: “ewing sarcoma” → predicted indication “Ewing sarcoma” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPN1VTWkhvWThTRDZvWDBuQzkwWFl3cnNSUmdEaDJpbFowZFViVjR6Nzlhc1BMeDRMd3F2MmFXWU9VUFhSMnc3SG5KY2VrQ1lZVDVydm1qWm92Tmk2bzFMb2FEdThhV0pqeXNfS21uSl82ZUpNcC1XdU9Od3I3Qkt5ZDk1cGljVzhVYTFLZFpieThkY0dMazQ1LVA2ODRoLUktRTU0OUZxTTNjSF9SaFkzaXN4dW1tX0llTUx0bnRSU05WNlJoUnVqTmZlYTBaUTc2a1NB?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Mexiletine. 10 predicted indications."
 permalink: /news/mexiletine/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Mexiletine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about Mexiletine?">
-<strong>Mexiletine</strong> currently has <strong>9 news articles</strong>, with 10 predicted indications.
+<strong>Mexiletine</strong> currently has <strong>8 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Mexiletine with the latest h
 <p><a href="{{ '/drugs/mexiletine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (9)
+## Related News (8)
 
 ### [Improvement in Gas Exchange in Mild Pulmonary Hypertension Associated With Chronic Obstructive Pulmonary Disease Following Transition From Macitentan to Tadalafil: A Case Report](https://news.google.com/rss/articles/CBMiuwJBVV95cUxOWEsxbjgxbS1VN1VhTm9RalBCdHRXaTBwVnV5ZDdpQlF1NElFVGdJal9jdVJ5NERUNHNKT3RBejNQZFY1RUtMcjZ4QzdNU21Ed2ljMi16NjlNZnNXcDc4R3VhRmtfVXpBSGR5Q3pwcWhoZHJOLU4tNXNMeUt5UW5UUzZ0SzRWVy1ZZE9tZzlFdmQ5cWc4R1lDWlVHc0hsMTF6YXotSGZEMjVyNEo3TnVfTVRpZmJQNEpBWWtyV2VFTmcxbkNXek9aSGl5LTF2WmF3NUFGeVU2TDQ1VnJ2WnFCcmtJcEZ6RlpXNDhPZTdXcWJ3dm90ZkFNcVRUVWwwNkZ5OXUxSHl5SC1MbXZNRmNvS3poZzlkOVpEVG9LMGFpR1NFRGVnbThubV9Gd0wxQWdwbnF0ZVoyVW5YRUE?oc=5)
 
@@ -121,16 +121,6 @@ Source: [GuruFocus](https://news.google.com/rss/articles/CBMiswFBVV95cUxQc1dLXzE
 <span class="news-basis">Link: “pulmonary hypertension” → predicted indication “pulmonary hypertension” (L5)</span>
 
 Source: [The Manila Times](https://news.google.com/rss/articles/CBMikgJBVV95cUxQTzFTeFhTRElLaFk5cWtBbVdFMzJLdV9BWkpLQTNpNzFLV01qNFJGZUhaTTZuSXBNY3dKaE85eHhwQllEWEIwOUNGTVBPS1k3RXotcUdvV0ZnU0NCS1JiVGRGNUVIT1ZWU1NqTjg2dGZIaEJ5RFpCdml3ZW83OWthQ1VzUld1LUhxY0d3Y3VObDRsTm1nVVpaeHlBWHBmb0t2RzNQaVNmM0ZOYlhCTDdpZkEzbVAtQWVyOXNhX2lsWGNLR25HQmczN1NGOW5hcXFXcHM1ZnFlSFlnQmJNeUhXcER6VkdpdUJHRTJia18wZU0wcVROSWZPWUIyWmY5Zi10TDJEN2hqSElqZktfWlV1akZR0gGXAkFVX3lxTE90dFFvTEs4X2VDWU1SdVNNZ19FdlE4YXpGaWNzNXRnZzJsYWpIX2g0dmdrZGhwUHlpMFRsM29LU2Rxc1pycGdtZ1hOSXpEd3R5aV9HZ0RWaGo5QWhSRU41M3RBMThSZlZFTnczQUNXOFY2LVdJMzRmZ1NBaGtFLXc0WXd2eGZHb0czTWd1ZVcyS28yMlJudGpHcTh2aVUzWmQzcXltMWc2dVNmVTZtNG9EdXd1YmF3aHB2TTFjYjV4akUydjFIWkczOTB5ek1QYVc1Z3JWR1ZDN1RGbDE3UkNFRXY1OEFUcTZsSnUzaHBLSUZ6c0RmSXU3NkVTcG5nUnN1X0h5cDAxZXFRMGN1WU5YT3Rvb0E0bw?oc=5)
-
----
-
-### ['World's hairiest man' shares heartbreaking story of living with 'werewolf syndrome' - The Mirror](https://news.google.com/rss/articles/CBMijgFBVV95cUxPelJrYjJJNUg4dXl2M0xySnVPYUlVZXJMcjhYVkZKZy00RklFYS1YNWdlVzNyc3hEemZtZXNNTXdNbEM2VjAydU1CYnRVaG1OdUZPeldmbUp0OXVwS0VSamZibTlSdVN6dEZveGhaeUxDMG9odkNqOTBsaFRFdDEzUWN3RlBmNkk2dzZxdE530gGTAUFVX3lxTE1GamZ0RnlhbXE4NTY4elp0aDRUSi1qWk1Ja2J1WWZpZmVGUmo3eEdDWllTWHRmWkxPYzdRaEpMY0RZS2tjRlZEa01hZGU2QjkyTWRubmdrVzRHSGpIM002X3ZZYzYweHNzTm4zZ1hHa2pOMm13MzNlbUg0dG1ydVZWNlRNSmY4SXA4R2xXLVNGbnlDQQ?oc=5)
-
-2026-11-27 <span class="news-indication-tag">werewolf syndrome</span>
-
-<span class="news-basis">Link: “werewolf syndrome” → predicted indication “Ambras type hypertrichosis universalis congenita” (L5)</span>
-
-Source: [The Mirror](https://news.google.com/rss/articles/CBMijgFBVV95cUxPelJrYjJJNUg4dXl2M0xySnVPYUlVZXJMcjhYVkZKZy00RklFYS1YNWdlVzNyc3hEemZtZXNNTXdNbEM2VjAydU1CYnRVaG1OdUZPeldmbUp0OXVwS0VSamZibTlSdVN6dEZveGhaeUxDMG9odkNqOTBsaFRFdDEzUWN3RlBmNkk2dzZxdE530gGTAUFVX3lxTE1GamZ0RnlhbXE4NTY4elp0aDRUSi1qWk1Ja2J1WWZpZmVGUmo3eEdDWllTWHRmWkxPYzdRaEpMY0RZS2tjRlZEa01hZGU2QjkyTWRubmdrVzRHSGpIM002X3ZZYzYweHNzTm4zZ1hHa2pOMm13MzNlbUg0dG1ydVZWNlRNSmY4SXA4R2xXLVNGbnlDQQ?oc=5)
 
 ---
 

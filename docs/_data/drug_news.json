@@ -184,16 +184,11 @@
     {
       "url": "/news/alfuzosin/",
       "title": "Alfuzosin News",
-      "count": 2
+      "count": 1
     },
     {
       "url": "/news/persistent-fetal-circulation-syndrome/",
       "title": "PPHN (persistent fetal circulation syndrome) News",
-      "count": 1
-    },
-    {
-      "url": "/news/ambras-type-hypertrichosis-universalis-congenita/",
-      "title": "werewolf syndrome (ambras type hypertrichosis universalis congenita) News",
       "count": 1
     }
   ],
@@ -380,7 +375,7 @@
     {
       "url": "/news/amlodipine/",
       "title": "Amlodipine News",
-      "count": 31
+      "count": 32
     },
     {
       "url": "/news/intracerebral-hemorrhage/",
@@ -472,7 +467,7 @@
     {
       "url": "/news/aprepitant/",
       "title": "Aprepitant News",
-      "count": 33
+      "count": 32
     },
     {
       "url": "/news/leprosy/",
@@ -483,11 +478,6 @@
       "url": "/news/pulmonary-hypertension/",
       "title": "pulmonary hypertension News",
       "count": 8
-    },
-    {
-      "url": "/news/ambras-type-hypertrichosis-universalis-congenita/",
-      "title": "werewolf syndrome (ambras type hypertrichosis universalis congenita) News",
-      "count": 1
     }
   ],
   "/drugs/arginine/": [
@@ -938,7 +928,7 @@
     {
       "url": "/news/bicalutamide/",
       "title": "Bicalutamide News",
-      "count": 33
+      "count": 32
     },
     {
       "url": "/news/leprosy/",
@@ -949,11 +939,6 @@
       "url": "/news/pulmonary-hypertension/",
       "title": "pulmonary hypertension News",
       "count": 8
-    },
-    {
-      "url": "/news/ambras-type-hypertrichosis-universalis-congenita/",
-      "title": "werewolf syndrome (ambras type hypertrichosis universalis congenita) News",
-      "count": 1
     }
   ],
   "/drugs/bictegravir/": [
@@ -998,23 +983,18 @@
       "url": "/news/genetic-alopecia/",
       "title": "male pattern baldness (genetic alopecia) News",
       "count": 2
-    },
-    {
-      "url": "/news/ambras-type-hypertrichosis-universalis-congenita/",
-      "title": "werewolf syndrome (ambras type hypertrichosis universalis congenita) News",
-      "count": 1
     }
   ],
   "/drugs/biotin/": [
     {
       "url": "/news/biotin/",
       "title": "Biotin News",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/dyspepsia/",
       "title": "indigestion (dyspepsia) News",
-      "count": 8
+      "count": 9
     }
   ],
   "/drugs/bisoprolol/": [
@@ -1072,17 +1052,17 @@
     {
       "url": "/news/brodalumab/",
       "title": "Brodalumab News",
-      "count": 15
+      "count": 18
     },
     {
       "url": "/news/eye-disease/",
       "title": "eye condition (eye disease) News",
-      "count": 10
+      "count": 14
     },
     {
       "url": "/news/vitamin-deficiency-disorder/",
       "title": "vitamin deficiency (vitamin deficiency disorder) News",
-      "count": 4
+      "count": 3
     },
     {
       "url": "/news/isolated-optic-neuritis/",
@@ -1111,12 +1091,12 @@
     {
       "url": "/news/bromfenac/",
       "title": "Bromfenac News",
-      "count": 11
+      "count": 15
     },
     {
       "url": "/news/eye-disease/",
       "title": "eye condition (eye disease) News",
-      "count": 10
+      "count": 14
     },
     {
       "url": "/news/seborrheic-keratosis/",
@@ -1200,18 +1180,6 @@
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "ADHD (attention deficit-hyperactivity disorder) News",
       "count": 50
-    }
-  ],
-  "/drugs/buserelin/": [
-    {
-      "url": "/news/buserelin/",
-      "title": "Buserelin News",
-      "count": 1
-    },
-    {
-      "url": "/news/ambras-type-hypertrichosis-universalis-congenita/",
-      "title": "werewolf syndrome (ambras type hypertrichosis universalis congenita) News",
-      "count": 1
     }
   ],
   "/drugs/busulfan/": [
@@ -1645,16 +1613,11 @@
     {
       "url": "/news/cetrorelix/",
       "title": "Cetrorelix News",
-      "count": 2
+      "count": 1
     },
     {
       "url": "/news/persistent-fetal-circulation-syndrome/",
       "title": "PPHN (persistent fetal circulation syndrome) News",
-      "count": 1
-    },
-    {
-      "url": "/news/ambras-type-hypertrichosis-universalis-congenita/",
-      "title": "werewolf syndrome (ambras type hypertrichosis universalis congenita) News",
       "count": 1
     }
   ],
@@ -2504,12 +2467,17 @@
     {
       "url": "/news/dasatinib/",
       "title": "Dasatinib News",
-      "count": 36
+      "count": 40
     },
     {
       "url": "/news/leukemia/",
       "title": "blood cancer (leukemia) News",
       "count": 29
+    },
+    {
+      "url": "/news/ewing-sarcoma/",
+      "title": "Ewing's sarcoma (ewing sarcoma) News",
+      "count": 6
     },
     {
       "url": "/news/liposarcoma/",
@@ -2520,11 +2488,6 @@
       "url": "/news/chronic-myelogenous-leukemia-bcr-abl1-positive/",
       "title": "chronic myeloid leukemia (chronic myelogenous leukemia, bcr-abl1 positive) News",
       "count": 3
-    },
-    {
-      "url": "/news/ewing-sarcoma/",
-      "title": "Ewing's sarcoma (ewing sarcoma) News",
-      "count": 2
     }
   ],
   "/drugs/daunorubicin/": [
@@ -2582,16 +2545,11 @@
     {
       "url": "/news/degarelix/",
       "title": "Degarelix News",
-      "count": 2
+      "count": 1
     },
     {
       "url": "/news/cold-urticaria/",
       "title": "cold urticaria News",
-      "count": 1
-    },
-    {
-      "url": "/news/ambras-type-hypertrichosis-universalis-congenita/",
-      "title": "werewolf syndrome (ambras type hypertrichosis universalis congenita) News",
       "count": 1
     }
   ],
@@ -2791,17 +2749,12 @@
     {
       "url": "/news/diazoxide/",
       "title": "Diazoxide News",
-      "count": 26
+      "count": 25
     },
     {
       "url": "/news/alopecia/",
       "title": "hair loss (alopecia) News",
       "count": 25
-    },
-    {
-      "url": "/news/ambras-type-hypertrichosis-universalis-congenita/",
-      "title": "werewolf syndrome (ambras type hypertrichosis universalis congenita) News",
-      "count": 1
     }
   ],
   "/drugs/diclofenac/": [
@@ -2980,12 +2933,12 @@
     {
       "url": "/news/docetaxel/",
       "title": "Docetaxel News",
-      "count": 2
+      "count": 6
     },
     {
       "url": "/news/ewing-sarcoma/",
       "title": "Ewing's sarcoma (ewing sarcoma) News",
-      "count": 2
+      "count": 6
     }
   ],
   "/drugs/dolutegravir/": [
@@ -3009,12 +2962,12 @@
     {
       "url": "/news/domperidone/",
       "title": "Domperidone News",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/dyspepsia/",
       "title": "indigestion (dyspepsia) News",
-      "count": 8
+      "count": 9
     }
   ],
   "/drugs/donepezil/": [
@@ -3077,12 +3030,12 @@
     {
       "url": "/news/doxorubicin/",
       "title": "Doxorubicin News",
-      "count": 2
+      "count": 6
     },
     {
       "url": "/news/ewing-sarcoma/",
       "title": "Ewing's sarcoma (ewing sarcoma) News",
-      "count": 2
+      "count": 6
     }
   ],
   "/drugs/doxycycline/": [
@@ -3169,11 +3122,6 @@
     {
       "url": "/news/dutasteride/",
       "title": "Dutasteride News",
-      "count": 2
-    },
-    {
-      "url": "/news/ambras-type-hypertrichosis-universalis-congenita/",
-      "title": "werewolf syndrome (ambras type hypertrichosis universalis congenita) News",
       "count": 1
     }
   ],
@@ -3413,7 +3361,7 @@
     {
       "url": "/news/ergometrine/",
       "title": "Ergometrine News",
-      "count": 33
+      "count": 32
     },
     {
       "url": "/news/leprosy/",
@@ -3424,11 +3372,6 @@
       "url": "/news/pulmonary-hypertension/",
       "title": "pulmonary hypertension News",
       "count": 8
-    },
-    {
-      "url": "/news/ambras-type-hypertrichosis-universalis-congenita/",
-      "title": "werewolf syndrome (ambras type hypertrichosis universalis congenita) News",
-      "count": 1
     }
   ],
   "/drugs/eribulin/": [
@@ -3498,12 +3441,12 @@
     {
       "url": "/news/etoposide/",
       "title": "Etoposide News",
-      "count": 2
+      "count": 6
     },
     {
       "url": "/news/ewing-sarcoma/",
       "title": "Ewing's sarcoma (ewing sarcoma) News",
-      "count": 2
+      "count": 6
     }
   ],
   "/drugs/etravirine/": [
@@ -3641,12 +3584,7 @@
     {
       "url": "/news/finasteride/",
       "title": "Finasteride News",
-      "count": 3
-    },
-    {
-      "url": "/news/ambras-type-hypertrichosis-universalis-congenita/",
-      "title": "werewolf syndrome (ambras type hypertrichosis universalis congenita) News",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/flecainide/": [
@@ -3709,12 +3647,12 @@
     {
       "url": "/news/fludrocortisone/",
       "title": "Fludrocortisone News",
-      "count": 16
+      "count": 20
     },
     {
       "url": "/news/eye-disease/",
       "title": "eye condition (eye disease) News",
-      "count": 10
+      "count": 14
     },
     {
       "url": "/news/primary-cutaneous-t-cell-lymphoma/",
@@ -4135,16 +4073,11 @@
     {
       "url": "/news/ganirelix/",
       "title": "Ganirelix News",
-      "count": 2
+      "count": 1
     },
     {
       "url": "/news/persistent-fetal-circulation-syndrome/",
       "title": "PPHN (persistent fetal circulation syndrome) News",
-      "count": 1
-    },
-    {
-      "url": "/news/ambras-type-hypertrichosis-universalis-congenita/",
-      "title": "werewolf syndrome (ambras type hypertrichosis universalis congenita) News",
       "count": 1
     }
   ],
@@ -4710,7 +4643,7 @@
     {
       "url": "/news/indacaterol/",
       "title": "Indacaterol News",
-      "count": 37
+      "count": 36
     },
     {
       "url": "/news/chronic-obstructive-pulmonary-disease/",
@@ -4731,11 +4664,6 @@
       "url": "/news/anaphylaxis/",
       "title": "anaphylactic reaction (anaphylaxis) News",
       "count": 5
-    },
-    {
-      "url": "/news/ambras-type-hypertrichosis-universalis-congenita/",
-      "title": "werewolf syndrome (ambras type hypertrichosis universalis congenita) News",
-      "count": 1
     }
   ],
   "/drugs/indomethacin/": [
@@ -4895,12 +4823,12 @@
     {
       "url": "/news/iron/",
       "title": "Iron News",
-      "count": 9
+      "count": 8
     },
     {
       "url": "/news/vitamin-deficiency-disorder/",
       "title": "vitamin deficiency (vitamin deficiency disorder) News",
-      "count": 4
+      "count": 3
     }
   ],
   "/drugs/isoflurane/": [
@@ -4958,17 +4886,12 @@
     {
       "url": "/news/isosorbide-5-mononitrate/",
       "title": "Isosorbide-5-Mononitrate News",
-      "count": 26
+      "count": 25
     },
     {
       "url": "/news/alopecia/",
       "title": "hair loss (alopecia) News",
       "count": 25
-    },
-    {
-      "url": "/news/ambras-type-hypertrichosis-universalis-congenita/",
-      "title": "werewolf syndrome (ambras type hypertrichosis universalis congenita) News",
-      "count": 1
     }
   ],
   "/drugs/itraconazole/": [
@@ -4985,18 +4908,6 @@
     {
       "url": "/news/pneumocystosis/",
       "title": "pneumocystis pneumonia (pneumocystosis) News",
-      "count": 1
-    }
-  ],
-  "/drugs/ivabradine/": [
-    {
-      "url": "/news/ivabradine/",
-      "title": "Ivabradine News",
-      "count": 1
-    },
-    {
-      "url": "/news/ambras-type-hypertrichosis-universalis-congenita/",
-      "title": "werewolf syndrome (ambras type hypertrichosis universalis congenita) News",
       "count": 1
     }
   ],
@@ -5242,18 +5153,6 @@
     {
       "url": "/news/extrapyramidal-and-movement-disease/",
       "title": "movement disorders (extrapyramidal and movement disease) News",
-      "count": 1
-    }
-  ],
-  "/drugs/lanreotide/": [
-    {
-      "url": "/news/lanreotide/",
-      "title": "Lanreotide News",
-      "count": 1
-    },
-    {
-      "url": "/news/ambras-type-hypertrichosis-universalis-congenita/",
-      "title": "werewolf syndrome (ambras type hypertrichosis universalis congenita) News",
       "count": 1
     }
   ],
@@ -5561,7 +5460,7 @@
     {
       "url": "/news/losartan/",
       "title": "Losartan News",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/prinzmetal-angina/",
@@ -5991,17 +5890,12 @@
     {
       "url": "/news/mexiletine/",
       "title": "Mexiletine News",
-      "count": 9
+      "count": 8
     },
     {
       "url": "/news/pulmonary-hypertension/",
       "title": "pulmonary hypertension News",
       "count": 8
-    },
-    {
-      "url": "/news/ambras-type-hypertrichosis-universalis-congenita/",
-      "title": "werewolf syndrome (ambras type hypertrichosis universalis congenita) News",
-      "count": 1
     }
   ],
   "/drugs/micafungin/": [
@@ -6236,34 +6130,24 @@
     {
       "url": "/news/nafarelin/",
       "title": "Nafarelin News",
-      "count": 4
+      "count": 3
     },
     {
       "url": "/news/pelvic-organ-prolapse/",
       "title": "pelvic organ prolapse News",
       "count": 3
-    },
-    {
-      "url": "/news/ambras-type-hypertrichosis-universalis-congenita/",
-      "title": "werewolf syndrome (ambras type hypertrichosis universalis congenita) News",
-      "count": 1
     }
   ],
   "/drugs/naphazoline/": [
     {
       "url": "/news/naphazoline/",
       "title": "Naphazoline News",
-      "count": 26
+      "count": 25
     },
     {
       "url": "/news/alopecia/",
       "title": "hair loss (alopecia) News",
       "count": 25
-    },
-    {
-      "url": "/news/ambras-type-hypertrichosis-universalis-congenita/",
-      "title": "werewolf syndrome (ambras type hypertrichosis universalis congenita) News",
-      "count": 1
     }
   ],
   "/drugs/natalizumab/": [
@@ -6311,12 +6195,12 @@
     {
       "url": "/news/nepafenac/",
       "title": "Nepafenac News",
-      "count": 12
+      "count": 16
     },
     {
       "url": "/news/eye-disease/",
       "title": "eye condition (eye disease) News",
-      "count": 10
+      "count": 14
     },
     {
       "url": "/news/seborrheic-keratosis/",
@@ -7163,7 +7047,7 @@
     {
       "url": "/news/plecanatide/",
       "title": "Plecanatide News",
-      "count": 9
+      "count": 8
     },
     {
       "url": "/news/vascular-disease/",
@@ -7178,11 +7062,6 @@
     {
       "url": "/news/phaeochromocytoma/",
       "title": "pheochromocytoma (phaeochromocytoma) News",
-      "count": 1
-    },
-    {
-      "url": "/news/ambras-type-hypertrichosis-universalis-congenita/",
-      "title": "werewolf syndrome (ambras type hypertrichosis universalis congenita) News",
       "count": 1
     }
   ],
@@ -7698,7 +7577,7 @@
     {
       "url": "/news/ramipril/",
       "title": "Ramipril News",
-      "count": 30
+      "count": 31
     },
     {
       "url": "/news/intracerebral-hemorrhage/",
@@ -8306,18 +8185,6 @@
       "count": 1
     }
   ],
-  "/drugs/silodosin/": [
-    {
-      "url": "/news/silodosin/",
-      "title": "Silodosin News",
-      "count": 1
-    },
-    {
-      "url": "/news/ambras-type-hypertrichosis-universalis-congenita/",
-      "title": "werewolf syndrome (ambras type hypertrichosis universalis congenita) News",
-      "count": 1
-    }
-  ],
   "/drugs/siltuximab/": [
     {
       "url": "/news/siltuximab/",
@@ -8567,11 +8434,6 @@
     {
       "url": "/news/tadalafil/",
       "title": "Tadalafil News",
-      "count": 2
-    },
-    {
-      "url": "/news/ambras-type-hypertrichosis-universalis-congenita/",
-      "title": "werewolf syndrome (ambras type hypertrichosis universalis congenita) News",
       "count": 1
     }
   ],
@@ -8591,17 +8453,12 @@
     {
       "url": "/news/tamsulosin/",
       "title": "Tamsulosin News",
-      "count": 28
+      "count": 27
     },
     {
       "url": "/news/alopecia/",
       "title": "hair loss (alopecia) News",
       "count": 25
-    },
-    {
-      "url": "/news/ambras-type-hypertrichosis-universalis-congenita/",
-      "title": "werewolf syndrome (ambras type hypertrichosis universalis congenita) News",
-      "count": 1
     }
   ],
   "/drugs/tazarotene/": [
@@ -8691,12 +8548,12 @@
     {
       "url": "/news/teprotumumab/",
       "title": "Teprotumumab News",
-      "count": 17
+      "count": 21
     },
     {
       "url": "/news/eye-disease/",
       "title": "eye condition (eye disease) News",
-      "count": 10
+      "count": 14
     },
     {
       "url": "/news/varicose-disease/",
@@ -8713,7 +8570,7 @@
     {
       "url": "/news/terazosin/",
       "title": "Terazosin News",
-      "count": 35
+      "count": 34
     },
     {
       "url": "/news/alopecia/",
@@ -8729,11 +8586,6 @@
       "url": "/news/manic-bipolar-affective-disorder/",
       "title": "manic episode (manic bipolar affective disorder) News",
       "count": 4
-    },
-    {
-      "url": "/news/ambras-type-hypertrichosis-universalis-congenita/",
-      "title": "werewolf syndrome (ambras type hypertrichosis universalis congenita) News",
-      "count": 1
     }
   ],
   "/drugs/terconazole/": [
@@ -8910,18 +8762,6 @@
       "count": 3
     }
   ],
-  "/drugs/tolvaptan/": [
-    {
-      "url": "/news/tolvaptan/",
-      "title": "Tolvaptan News",
-      "count": 1
-    },
-    {
-      "url": "/news/ambras-type-hypertrichosis-universalis-congenita/",
-      "title": "werewolf syndrome (ambras type hypertrichosis universalis congenita) News",
-      "count": 1
-    }
-  ],
   "/drugs/topiramate/": [
     {
       "url": "/news/topiramate/",
@@ -9076,11 +8916,6 @@
     {
       "url": "/news/treprostinil/",
       "title": "Treprostinil News",
-      "count": 2
-    },
-    {
-      "url": "/news/ambras-type-hypertrichosis-universalis-congenita/",
-      "title": "werewolf syndrome (ambras type hypertrichosis universalis congenita) News",
       "count": 1
     }
   ],
@@ -9145,18 +8980,6 @@
       "url": "/news/pharyngitis/",
       "title": "sore throat (pharyngitis) News",
       "count": 11
-    }
-  ],
-  "/drugs/triptorelin/": [
-    {
-      "url": "/news/triptorelin/",
-      "title": "Triptorelin News",
-      "count": 1
-    },
-    {
-      "url": "/news/ambras-type-hypertrichosis-universalis-congenita/",
-      "title": "werewolf syndrome (ambras type hypertrichosis universalis congenita) News",
-      "count": 1
     }
   ],
   "/drugs/tropicamide/": [
@@ -9352,12 +9175,17 @@
     {
       "url": "/news/venetoclax/",
       "title": "Venetoclax News",
-      "count": 38
+      "count": 42
     },
     {
       "url": "/news/leukemia/",
       "title": "blood cancer (leukemia) News",
       "count": 29
+    },
+    {
+      "url": "/news/ewing-sarcoma/",
+      "title": "Ewing's sarcoma (ewing sarcoma) News",
+      "count": 6
     },
     {
       "url": "/news/hodgkins-lymphoma/",
@@ -9368,11 +9196,6 @@
       "url": "/news/chronic-myelogenous-leukemia-bcr-abl1-positive/",
       "title": "chronic myeloid leukemia (chronic myelogenous leukemia, bcr-abl1 positive) News",
       "count": 3
-    },
-    {
-      "url": "/news/ewing-sarcoma/",
-      "title": "Ewing's sarcoma (ewing sarcoma) News",
-      "count": 2
     },
     {
       "url": "/news/metastatic-neoplasm/",
@@ -9454,12 +9277,12 @@
     {
       "url": "/news/vinorelbine/",
       "title": "Vinorelbine News",
-      "count": 2
+      "count": 6
     },
     {
       "url": "/news/ewing-sarcoma/",
       "title": "Ewing's sarcoma (ewing sarcoma) News",
-      "count": 2
+      "count": 6
     }
   ],
   "/drugs/vortioxetine/": [
@@ -9551,7 +9374,7 @@
     {
       "url": "/news/zanubrutinib/",
       "title": "Zanubrutinib News",
-      "count": 49
+      "count": 50
     },
     {
       "url": "/news/lymphoma/",
@@ -9569,14 +9392,14 @@
       "count": 8
     },
     {
+      "url": "/news/ewing-sarcoma/",
+      "title": "Ewing's sarcoma (ewing sarcoma) News",
+      "count": 6
+    },
+    {
       "url": "/news/neuroblastoma/",
       "title": "neuroblastoma News",
       "count": 4
-    },
-    {
-      "url": "/news/ewing-sarcoma/",
-      "title": "Ewing's sarcoma (ewing sarcoma) News",
-      "count": 2
     }
   ],
   "/drugs/zidovudine/": [

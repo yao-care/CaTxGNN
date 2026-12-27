@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Nafarelin. 9 predicted indications."
 permalink: /news/nafarelin/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-27
 ---
 
 # Nafarelin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Nafarelin?">
-<strong>Nafarelin</strong> currently has <strong>4 news articles</strong>, with 9 predicted indications.
+<strong>Nafarelin</strong> currently has <strong>3 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Nafarelin with the latest he
 <p><a href="{{ '/drugs/nafarelin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (3)
 
 ### [Bladder, Uterus, and Rectum Can Sag With ‘Pelvic Organ Prolapse’... Women ‘Like This’ Should Be Especially Careful](https://news.google.com/rss/articles/CBMigAFBVV95cUxNU0Rodm5mLVYtYTN0SnhyMlg0NFZSNDJ2QlRWSi1hMUZIWmRyUlF5N2wzZ2ZIN0NkaGpYTE1mWV9LbDlzM1JmelV0S0h1WUdPUVNzbXptU0czUXA2SmlXZ2lXekJZMjBlSmtVdVFyZ1lxNXNrUy1tb0pNdHBkcFFQcw?oc=5)
 
@@ -70,16 +70,6 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQeThNUl
 <span class="news-basis">Link: “pelvic organ prolapse” → predicted indication “pelvic organ prolapse” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMisgFBVV95cUxQMmtaR2U0VVJrdm00NU1aZHNsT3U3dmxiR3lmU0U5aF9lR09iaEN0ZmFSdERHc2x2c2xGYmNhM0xySHFLRjl1SXpEZzZlRURqZGt0VU9famFaRFRIeUdOeFc5YXdZZ21kUUZrQS1xMnV4REJKNzM1UjZFdHFWanpPajVjdEczWG16RkVIelA0RThSdXNvVnczN1lpR3dFbE8yMmtGbmpLS1lvRGdWNmttQlp3?oc=5)
-
----
-
-### ['World's hairiest man' shares heartbreaking story of living with 'werewolf syndrome' - The Mirror](https://news.google.com/rss/articles/CBMijgFBVV95cUxPelJrYjJJNUg4dXl2M0xySnVPYUlVZXJMcjhYVkZKZy00RklFYS1YNWdlVzNyc3hEemZtZXNNTXdNbEM2VjAydU1CYnRVaG1OdUZPeldmbUp0OXVwS0VSamZibTlSdVN6dEZveGhaeUxDMG9odkNqOTBsaFRFdDEzUWN3RlBmNkk2dzZxdE530gGTAUFVX3lxTE1GamZ0RnlhbXE4NTY4elp0aDRUSi1qWk1Ja2J1WWZpZmVGUmo3eEdDWllTWHRmWkxPYzdRaEpMY0RZS2tjRlZEa01hZGU2QjkyTWRubmdrVzRHSGpIM002X3ZZYzYweHNzTm4zZ1hHa2pOMm13MzNlbUg0dG1ydVZWNlRNSmY4SXA4R2xXLVNGbnlDQQ?oc=5)
-
-2026-11-27 <span class="news-indication-tag">werewolf syndrome</span>
-
-<span class="news-basis">Link: “werewolf syndrome” → predicted indication “Ambras type hypertrichosis universalis congenita” (L5)</span>
-
-Source: [The Mirror](https://news.google.com/rss/articles/CBMijgFBVV95cUxPelJrYjJJNUg4dXl2M0xySnVPYUlVZXJMcjhYVkZKZy00RklFYS1YNWdlVzNyc3hEemZtZXNNTXdNbEM2VjAydU1CYnRVaG1OdUZPeldmbUp0OXVwS0VSamZibTlSdVN6dEZveGhaeUxDMG9odkNqOTBsaFRFdDEzUWN3RlBmNkk2dzZxdE530gGTAUFVX3lxTE1GamZ0RnlhbXE4NTY4elp0aDRUSi1qWk1Ja2J1WWZpZmVGUmo3eEdDWllTWHRmWkxPYzdRaEpMY0RZS2tjRlZEa01hZGU2QjkyTWRubmdrVzRHSGpIM002X3ZZYzYweHNzTm4zZ1hHa2pOMm13MzNlbUg0dG1ydVZWNlRNSmY4SXA4R2xXLVNGbnlDQQ?oc=5)
 
 ---
 

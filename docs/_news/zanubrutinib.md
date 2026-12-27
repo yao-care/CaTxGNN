@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about Zanubrutinib?">
-<strong>Zanubrutinib</strong> currently has <strong>49 news articles</strong>, with 6 predicted indications.
+<strong>Zanubrutinib</strong> currently has <strong>50 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ This page combines the AI-predicted indications for Zanubrutinib with the latest
 <p><a href="{{ '/drugs/zanubrutinib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (49)
+## Related News (50)
 
 ### [Top 5 Lymphoma Articles of 2026 - Cure Today](https://news.google.com/rss/articles/CBMib0FVX3lxTE9lejlfQ0dTMWpfYmFXUEUzSnRFQ2tsTDJhdlBVbkltWVVhZ3h4d2hLX2dkaGFaUnhNNkt5ckFLc2JyTzh6bEUzbWRUZVRMRDhUN0kxWmswSGswSUhpMGtTQk9PMmRRcWJZZ2hkVjdGTQ?oc=5)
 
@@ -47,6 +47,16 @@ This page combines the AI-predicted indications for Zanubrutinib with the latest
 <span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
 
 Source: [Cure Today](https://news.google.com/rss/articles/CBMib0FVX3lxTE9lejlfQ0dTMWpfYmFXUEUzSnRFQ2tsTDJhdlBVbkltWVVhZ3h4d2hLX2dkaGFaUnhNNkt5ckFLc2JyTzh6bEUzbWRUZVRMRDhUN0kxWmswSGswSUhpMGtTQk9PMmRRcWJZZ2hkVjdGTQ?oc=5)
+
+---
+
+### [California Confirms Ladera Ranch Ewing Sarcoma Cancer Cluster](https://news.google.com/rss/articles/CBMioAFBVV95cUxQOTJuY2VLa3Vwd2ZvaUN6UWsxdUU3SF9vZDdaYi1SMC1iTHllM2dtcXVSc09wT2NiS2VpSnJ6aDJrR3lLd3JwT1dxMFE0dWhoNTNhNXVZRjVxOW5yYXR3ZTR2aG1vUEx2SkxiWEU5VmFUZTRMTTAtQVREcWlLZkE4Y2lncHVmZGNrRkJETjdlRjlwb2h0eEdtMjBJMGU2RUNa?oc=5)
+
+2026-12-26 <span class="news-indication-tag">ewing sarcoma</span>
+
+<span class="news-basis">Link: “ewing sarcoma” → predicted indication “Ewing sarcoma” (L5)</span>
+
+Source: [gadget.qoo10.co.id](https://news.google.com/rss/articles/CBMioAFBVV95cUxQOTJuY2VLa3Vwd2ZvaUN6UWsxdUU3SF9vZDdaYi1SMC1iTHllM2dtcXVSc09wT2NiS2VpSnJ6aDJrR3lLd3JwT1dxMFE0dWhoNTNhNXVZRjVxOW5yYXR3ZTR2aG1vUEx2SkxiWEU5VmFUZTRMTTAtQVREcWlLZkE4Y2lncHVmZGNrRkJETjdlRjlwb2h0eEdtMjBJMGU2RUNa?oc=5)
 
 ---
 
@@ -80,6 +90,26 @@ Source: [inkl](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNSDJfLVJLZVhE
 
 ---
 
+### [Officials call for state investigation into Riverside County Ewing sarcoma cases - San Gabriel Valley Tribune](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZmhZcG1XWUhLUkhwek11SVFLbE1FeE1TX1JaUFN4bHV0MjFRQmhuRi1vanRjQXZkWS10eGhQTWtrSDg4bmRjaGoxVHR2YWVhLVhPanZnQU9JSDNoSVZjbWRNRjc2SFlOZ3Ayek1hdllGUTlRZm9Qa1NpY2UwWmVVQ2xtdWhaLWtlenZqUjhTNFNhSF9qaGs2Q0llLUJfZmg1LXRyMDExT3dqajRrMDQ2WEs3UElvd29ickJz?oc=5)
+
+2026-12-24 <span class="news-indication-tag">ewing sarcoma</span>
+
+<span class="news-basis">Link: “ewing sarcoma” → predicted indication “Ewing sarcoma” (L5)</span>
+
+Source: [San Gabriel Valley Tribune](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZmhZcG1XWUhLUkhwek11SVFLbE1FeE1TX1JaUFN4bHV0MjFRQmhuRi1vanRjQXZkWS10eGhQTWtrSDg4bmRjaGoxVHR2YWVhLVhPanZnQU9JSDNoSVZjbWRNRjc2SFlOZ3Ayek1hdllGUTlRZm9Qa1NpY2UwWmVVQ2xtdWhaLWtlenZqUjhTNFNhSF9qaGs2Q0llLUJfZmg1LXRyMDExT3dqajRrMDQ2WEs3UElvd29ickJz?oc=5) · [San Bernardino Sun](https://news.google.com/rss/articles/CBMitAFBVV95cUxQNTdVZk9HazRpVm9UbFRFR2xFN21rb3lZLTVEc2Nzbm0xU1ZJcTd0VFI5d003WTdKWV9haERFZ1dMRFdicTA4c2VEZW0xWHhmazNuTHNsR1JLYjEybFRod2ZjYkNCNnhZYXc2aHU2WGpOeEpIQWJpeFF0ME5KWkJNQmZ6MS1CdDlnTHFKRTVhS2VQRUtQaERVS1RwbE94Uzg3eUpGOTZoWGZDb2pQNDdzWnUwb20?oc=5)
+
+---
+
+### [California identifies an Ewing sarcoma cluster in Ladera Ranch - Azat TV](https://news.google.com/rss/articles/CBMid0FVX3lxTE5oQlYwbjNCSXRDTE9XX0dXZkhXXzloaERUbUhXcklxcTFBZmZIRXRGTVJ2YUJpWlRFaFRUX1Q2Q0RpQnliN0llbXVsM2VqUkJqbndXVmlmTUFfWmpxRkdqR0pSNkNnd3FXU0F5VGRhOW9mRWxlR244?oc=5)
+
+2026-12-24 <span class="news-indication-tag">ewing sarcoma</span>
+
+<span class="news-basis">Link: “ewing sarcoma” → predicted indication “Ewing sarcoma” (L5)</span>
+
+Source: [Azat TV](https://news.google.com/rss/articles/CBMid0FVX3lxTE5oQlYwbjNCSXRDTE9XX0dXZkhXXzloaERUbUhXcklxcTFBZmZIRXRGTVJ2YUJpWlRFaFRUX1Q2Q0RpQnliN0llbXVsM2VqUkJqbndXVmlmTUFfWmpxRkdqR0pSNkNnd3FXU0F5VGRhOW9mRWxlR244?oc=5)
+
+---
+
 ### [Follicular Lymphoma Market 2026: Chemotherapy-Free Options Gain Ground as Competition Moves Earlier | Thelansis](https://news.google.com/rss/articles/CBMimAFBVV95cUxOM2hXdFRRdG5adDVTUU9udEgtOGd0ZnRQUkdJVTFnTmN3ZWNUdFV6TE02XzF1V19Na2N1a0FrR3gxMXlVOWxuLU1SZUFCWDFLdVhwa2gzM2xyR2NTNDhfcnhmcjRYUk9sSFN6a291eWFiOFdaNWlEdktGbmNmUEJ1LWtWN05RbWJHQkxKS0MwMlFOTWJuR1p6ag?oc=5)
 
 2026-12-24 <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">follicular lymphoma</span>
@@ -97,6 +127,16 @@ Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxOM2hXdF
 <span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
 
 Source: [The Medicine Maker](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSjlIUlE2SDlZX1FkdU9FcTVLd3dXeWZ0Y3AwNFBLZEVidWdOMkhrd1lmQ1E2Wmc0dGJuODNSRVU3cXVkbVhoS2k3ajI3QTA5Y25sWTVOaWY2VlNJZ2JURDktUFplRm1tUFBRTDRzM09CZHpDakZVeTM4ZzZQY3BFN0drTmpfRHBrZmZRSmdpVERFWDVRTVZKaUlwWEZsRThxMnJVRi1yVXY0WkNRbjVBaXB3VFVtdmFiQjJB?oc=5)
+
+---
+
+### [Families raise concerns over Ewing sarcoma cases in Riverside County - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPN1VTWkhvWThTRDZvWDBuQzkwWFl3cnNSUmdEaDJpbFowZFViVjR6Nzlhc1BMeDRMd3F2MmFXWU9VUFhSMnc3SG5KY2VrQ1lZVDVydm1qWm92Tmk2bzFMb2FEdThhV0pqeXNfS21uSl82ZUpNcC1XdU9Od3I3Qkt5ZDk1cGljVzhVYTFLZFpieThkY0dMazQ1LVA2ODRoLUktRTU0OUZxTTNjSF9SaFkzaXN4dW1tX0llTUx0bnRSU05WNlJoUnVqTmZlYTBaUTc2a1NB?oc=5)
+
+2026-12-24 <span class="news-indication-tag">ewing sarcoma</span>
+
+<span class="news-basis">Link: “ewing sarcoma” → predicted indication “Ewing sarcoma” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPN1VTWkhvWThTRDZvWDBuQzkwWFl3cnNSUmdEaDJpbFowZFViVjR6Nzlhc1BMeDRMd3F2MmFXWU9VUFhSMnc3SG5KY2VrQ1lZVDVydm1qWm92Tmk2bzFMb2FEdThhV0pqeXNfS21uSl82ZUpNcC1XdU9Od3I3Qkt5ZDk1cGljVzhVYTFLZFpieThkY0dMazQ1LVA2ODRoLUktRTU0OUZxTTNjSF9SaFkzaXN4dW1tX0llTUx0bnRSU05WNlJoUnVqTmZlYTBaUTc2a1NB?oc=5)
 
 ---
 
@@ -497,36 +537,6 @@ Source: [MLQ.ai](https://news.google.com/rss/articles/CBMijAFBVV95cUxOb3lfb0V1RE
 <span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
 
 Source: [pharmaphorum](https://news.google.com/rss/articles/CBMihgFBVV95cUxQTHVBbGpVeFNFbDhNVTMzaklWNHJIUEJheVgxODJhZzl2ek9xLTdxcEZxTHAzLURTaU9aWFRCd3dwX3ZLNC1nVjI2RUtvaERhR3JBamdDT0E5MERhVDhVaERTNmVMS0c4a3M2VUJ2MFlZcUNRckh3aEF4Z2JEdDR3c0tQLUw5UQ?oc=5)
-
----
-
-### [Growth of the Burkitt Lymphoma Therapeutics Market Fueled by Increasing Industry Demand Through 2030](https://news.google.com/rss/articles/CBMimAFBVV95cUxNOVR6dEpidnZ5aWVHQUxnTmx2cy1rc0t3MVJ4YnMzTXNvdTdnY1JJUGJjU003V2ZRdXd3eGRHTlZtLXRabUxGQTlSU3NaeHdnQW9VMmpJTHVPNEtxbXU0SUdYeDBpSTdnTG9kTmN5bUxMSFlNcy05ZVYxd1V5NUY3VWh6bm1nT3FMUW9sMldzZ2ZUV00wbFJFYw?oc=5)
-
-2026-12-02 <span class="news-indication-tag">lymphoma</span>
-
-<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
-
-Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxNOVR6dEpidnZ5aWVHQUxnTmx2cy1rc0t3MVJ4YnMzTXNvdTdnY1JJUGJjU003V2ZRdXd3eGRHTlZtLXRabUxGQTlSU3NaeHdnQW9VMmpJTHVPNEtxbXU0SUdYeDBpSTdnTG9kTmN5bUxMSFlNcy05ZVYxd1V5NUY3VWh6bm1nT3FMUW9sMldzZ2ZUV00wbFJFYw?oc=5)
-
----
-
-### [‘It feels like a second chance’: Delta Goodrem on surviving Hodgkin's lymphoma – and the 7 symptoms to know - Women's Health](https://news.google.com/rss/articles/CBMimwFBVV95cUxOSklyWGpHVWpJWlNjd0Njdi1aZEg3V3U2MUtkMDl5VFlmaF9mWmxEYnU0R3RMeGUyZGRSVGNVU08teXNZOXp3SHBDcWFtMWNQZDhOekUxaUMxMmxBU1FwTEszSFVodlhfX3hZRm5Wd0tOYmVxOElxLTJsellsRC1VOUt5YmpvOGJxWWx2S21GZXNCWUhXVnBSZjY5OA?oc=5)
-
-2026-11-30 <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">Hodgkin's lymphoma</span>
-
-<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
-
-Source: [Women's Health](https://news.google.com/rss/articles/CBMimwFBVV95cUxOSklyWGpHVWpJWlNjd0Njdi1aZEg3V3U2MUtkMDl5VFlmaF9mWmxEYnU0R3RMeGUyZGRSVGNVU08teXNZOXp3SHBDcWFtMWNQZDhOekUxaUMxMmxBU1FwTEszSFVodlhfX3hZRm5Wd0tOYmVxOElxLTJsellsRC1VOUt5YmpvOGJxWWx2S21GZXNCWUhXVnBSZjY5OA?oc=5)
-
----
-
-### [‘It feels like a second chance’: Delta Goodrem on surviving Hodgkin's lymphoma – and the 7 symptoms to know - Yahoo Life UK](https://news.google.com/rss/articles/CBMigAFBVV95cUxOekZTZDc1RllrY1NHQjZmVWV3Nk54WkJhOFV3ZkEtTXB3Vk5nVUdpQ3puTTF0bFhYSTFmQ1Y2bmFYVEJLOWNrekRYOFRMdC1oV29xeGx0X3lGVHRuR3phQU5CZ0VuS2QyMnZNYkdYVllFRzJFVEJWd0VVNTR1Rm04Vg?oc=5)
-
-2026-11-30 <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">Hodgkin's lymphoma</span>
-
-<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
-
-Source: [Yahoo Life UK](https://news.google.com/rss/articles/CBMigAFBVV95cUxOekZTZDc1RllrY1NHQjZmVWV3Nk54WkJhOFV3ZkEtTXB3Vk5nVUdpQ3puTTF0bFhYSTFmQ1Y2bmFYVEJLOWNrekRYOFRMdC1oV29xeGx0X3lGVHRuR3phQU5CZ0VuS2QyMnZNYkdYVllFRzJFVEJWd0VVNTR1Rm04Vg?oc=5)
 
 ---
 

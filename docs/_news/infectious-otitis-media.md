@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about ear infection (infectious otitis media). 7 articles, 7 related drugs."
 permalink: /news/infectious-otitis-media/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # ear infection (infectious otitis media) News
@@ -44,19 +44,19 @@ This page brings together the latest health news about “ear infection” and l
 
 ## Related News (7)
 
+### [Parents Thought Their Crying Baby Had an Ear Infection Until an X Ray Led to Charges Against a Tazewell County Illinois Daycare Worker - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiiwJBVV95cUxNZXpLNW9ZNHpDblk5cDZUeDNUZGViM2RIUXpDS0hPb3J2TmQ0ZlRGYlNPYjVxM0s2ZnhoeXlidllsRkpIUVdSLWp3Z05rbHdmRmNqQXd2UTEwd25pNGxhYTlUaW5WZjdBVnhLaGE1QXJhVTNWMVlyczhkTUpfdWlQWFdWdzBRb0JUVW9HQ3U5dmZRanV6b052bUxXMWNCTjJSRDV3NTF4Y3ZZNmFONnZxVW9WYUhVY21qZHlHaFRIV3lrMGhhZGJYb1dhVmt0YkZlTUl0RWtYa1ZMeGxWb1hQdDh3YXF6aFJKcHlIdmFjWGJLX0dFeUdobnFGZnJUeW9kWlhLcGtYWjJWaHM?oc=5)
+
+2026-12-26
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiiwJBVV95cUxNZXpLNW9ZNHpDblk5cDZUeDNUZGViM2RIUXpDS0hPb3J2TmQ0ZlRGYlNPYjVxM0s2ZnhoeXlidllsRkpIUVdSLWp3Z05rbHdmRmNqQXd2UTEwd25pNGxhYTlUaW5WZjdBVnhLaGE1QXJhVTNWMVlyczhkTUpfdWlQWFdWdzBRb0JUVW9HQ3U5dmZRanV6b052bUxXMWNCTjJSRDV3NTF4Y3ZZNmFONnZxVW9WYUhVY21qZHlHaFRIV3lrMGhhZGJYb1dhVmt0YkZlTUl0RWtYa1ZMeGxWb1hQdDh3YXF6aFJKcHlIdmFjWGJLX0dFeUdobnFGZnJUeW9kWlhLcGtYWjJWaHM?oc=5)
+
+---
+
 ### [Illinois Parents Suspected An Ear Infection In Crying Baby. X-Rays Led To Daycare Worker’s Arrest - Tampa Free Press](https://news.google.com/rss/articles/CBMivAFBVV95cUxPSTMzUEVuY0Q0OWxCMWNUMFhyNm40RjFoUWx6R20tT29xLWIxV3pkREtpM3VwWWxzTjF2VHdaUUxKa3Z2SjdrekRVMnBSTWVPdXI1LVNaM3FXY01TV2k1ckVuempEcGF4eDFUTmtnR05DUWlHQ09GTk1PTG9OQmtEWjk1WHkyT2ZLRTgxekY4WjdwZmJ4N0N5dFNFSVBZQUI3cjBxYzJxMjJjN1JjLUF6el83ZUFuX05IOFpULQ?oc=5)
 
 2026-12-25
 
 Source: [Tampa Free Press](https://news.google.com/rss/articles/CBMivAFBVV95cUxPSTMzUEVuY0Q0OWxCMWNUMFhyNm40RjFoUWx6R20tT29xLWIxV3pkREtpM3VwWWxzTjF2VHdaUUxKa3Z2SjdrekRVMnBSTWVPdXI1LVNaM3FXY01TV2k1ckVuempEcGF4eDFUTmtnR05DUWlHQ09GTk1PTG9OQmtEWjk1WHkyT2ZLRTgxekY4WjdwZmJ4N0N5dFNFSVBZQUI3cjBxYzJxMjJjN1JjLUF6el83ZUFuX05IOFpULQ?oc=5)
-
----
-
-### [Parents Thought Their Crying Baby Had an Ear Infection Until an X Ray Led to Charges Against a Tazewell County Illinois Daycare Worker - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiiwJBVV95cUxNZXpLNW9ZNHpDblk5cDZUeDNUZGViM2RIUXpDS0hPb3J2TmQ0ZlRGYlNPYjVxM0s2ZnhoeXlidllsRkpIUVdSLWp3Z05rbHdmRmNqQXd2UTEwd25pNGxhYTlUaW5WZjdBVnhLaGE1QXJhVTNWMVlyczhkTUpfdWlQWFdWdzBRb0JUVW9HQ3U5dmZRanV6b052bUxXMWNCTjJSRDV3NTF4Y3ZZNmFONnZxVW9WYUhVY21qZHlHaFRIV3lrMGhhZGJYb1dhVmt0YkZlTUl0RWtYa1ZMeGxWb1hQdDh3YXF6aFJKcHlIdmFjWGJLX0dFeUdobnFGZnJUeW9kWlhLcGtYWjJWaHM?oc=5)
-
-2026-12-25
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiiwJBVV95cUxNZXpLNW9ZNHpDblk5cDZUeDNUZGViM2RIUXpDS0hPb3J2TmQ0ZlRGYlNPYjVxM0s2ZnhoeXlidllsRkpIUVdSLWp3Z05rbHdmRmNqQXd2UTEwd25pNGxhYTlUaW5WZjdBVnhLaGE1QXJhVTNWMVlyczhkTUpfdWlQWFdWdzBRb0JUVW9HQ3U5dmZRanV6b052bUxXMWNCTjJSRDV3NTF4Y3ZZNmFONnZxVW9WYUhVY21qZHlHaFRIV3lrMGhhZGJYb1dhVmt0YkZlTUl0RWtYa1ZMeGxWb1hQdDh3YXF6aFJKcHlIdmFjWGJLX0dFeUdobnFGZnJUeW9kWlhLcGtYWjJWaHM?oc=5)
 
 ---
 
