@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Pegvaliase. 3 predicted indications."
 permalink: /news/pegvaliase/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Pegvaliase News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about Pegvaliase?">
-<strong>Pegvaliase</strong> currently has <strong>7 news articles</strong>, with 3 predicted indications.
+<strong>Pegvaliase</strong> currently has <strong>8 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ This page combines the AI-predicted indications for Pegvaliase with the latest h
 <p><a href="{{ '/drugs/pegvaliase/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (7)
+## Related News (8)
 
 ### [Recent Advances in the Management of Diabetic Retinopathy: A Comprehensive Review](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOSXptM3hETTlsMFg0N0VxOWZZWFJwa1BDV3I5V0JtRV9NTGpDWHU0akFlYkZoZFhrU3hNZzRPWXpJbmo1NDEzNC1BVzJmNW9UTHdDTGl1TjlTZlJyb1JhaFdwSnBvSngzdjVLX2x4WnFCRm51emVWMVNhbHVyeHpsSzNQVHItbmJlQm5LUEdVMFZjZkVyckdXSG00WjdEdm01bGxSY1lqbUhSLXBXVUNiRHNaU2xLUzhEOW9mZUJyeHJHZkNpU1JzRU9Bb2I1RXkwSmdxbQ?oc=5)
 
@@ -44,6 +44,16 @@ This page combines the AI-predicted indications for Pegvaliase with the latest h
 <span class="news-basis">Link: “diabetic retinopathy” → predicted indication “diabetic retinopathy” (L5)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOSXptM3hETTlsMFg0N0VxOWZZWFJwa1BDV3I5V0JtRV9NTGpDWHU0akFlYkZoZFhrU3hNZzRPWXpJbmo1NDEzNC1BVzJmNW9UTHdDTGl1TjlTZlJyb1JhaFdwSnBvSngzdjVLX2x4WnFCRm51emVWMVNhbHVyeHpsSzNQVHItbmJlQm5LUEdVMFZjZkVyckdXSG00WjdEdm01bGxSY1lqbUhSLXBXVUNiRHNaU2xLUzhEOW9mZUJyeHJHZkNpU1JzRU9Bb2I1RXkwSmdxbQ?oc=5)
+
+---
+
+### [UTMB's Erin Cooney: More Than Half of Her PKU Patients Are on Pegvaliase — and Not One Has Quit Over the Slow Start - BigGo Finance](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ENkFpc2dDd0Nkdll6X2x0TEprRGVjaF9seGJDa1BLbXNUSWlkbHkxUmhoZ3dIZ3kwMEdTUF8yajNqMm04R3FQREtwcGpBRWlFUXRkcERUTzFKTkE?oc=5)
+
+2026-12-24 <span class="news-drug-tag">Pegvaliase</span>
+
+<span class="news-basis">Link: “pegvaliase” → the news mentions this drug</span>
+
+Source: [BigGo Finance](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ENkFpc2dDd0Nkdll6X2x0TEprRGVjaF9seGJDa1BLbXNUSWlkbHkxUmhoZ3dIZ3kwMEdTUF8yajNqMm04R3FQREtwcGpBRWlFUXRkcERUTzFKTkE?oc=5)
 
 ---
 

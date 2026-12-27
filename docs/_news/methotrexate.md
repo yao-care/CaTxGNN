@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about Methotrexate?">
-<strong>Methotrexate</strong> currently has <strong>33 news articles</strong>, with 7 predicted indications.
+<strong>Methotrexate</strong> currently has <strong>34 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ This page combines the AI-predicted indications for Methotrexate with the latest
 <p><a href="{{ '/drugs/methotrexate/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (33)
+## Related News (34)
 
 ### [Excess Mortality Persists Among Adults Surviving Hodgkin Lymphoma - Pharmacy Practice News](https://news.google.com/rss/articles/CBMizgFBVV95cUxPOUs3WDBuWWYxdVFyd0ZZS3F1Z0FoaGVhVDJ2YzN3UG9oS0JKdldoZXNJcndsUnRFR1NZY19hTW5tdTBleEI3NWVHVktWcS1QUWVDQ0RqZEljLXBaSWdySzRaSVpQOEk5RHM2X3RZYkV6TW0tUTFIeDBWaWp4ai1zYjNGckhqWDZKUG1CaDhFUWdlaTRpaFdKbGJLX2JoTklocWFaVXlOaHhOVkwxTWZpMnlSVnh3SEs3YlNRV1ljSzRwSmQtT2JUOHNjUzdrQQ?oc=5)
 
@@ -48,6 +48,16 @@ This page combines the AI-predicted indications for Methotrexate with the latest
 <span class="news-basis">Link: “Hodgkin lymphoma” → predicted indication “Hodgkins lymphoma” (L5)</span>
 
 Source: [Pharmacy Practice News](https://news.google.com/rss/articles/CBMizgFBVV95cUxPOUs3WDBuWWYxdVFyd0ZZS3F1Z0FoaGVhVDJ2YzN3UG9oS0JKdldoZXNJcndsUnRFR1NZY19hTW5tdTBleEI3NWVHVktWcS1QUWVDQ0RqZEljLXBaSWdySzRaSVpQOEk5RHM2X3RZYkV6TW0tUTFIeDBWaWp4ai1zYjNGckhqWDZKUG1CaDhFUWdlaTRpaFdKbGJLX2JoTklocWFaVXlOaHhOVkwxTWZpMnlSVnh3SEs3YlNRV1ljSzRwSmQtT2JUOHNjUzdrQQ?oc=5)
+
+---
+
+### [US FDA approves Gilead’s blood cancer therapy: what to know - The News International](https://news.google.com/rss/articles/CBMioAFBVV95cUxNcW1FdDdPMHdaWlRSeEFKUzl0ejhra1cwU09LczU4MG1TTG9rU09KQmpBei1kcnREQWstWHFRR2FXV2R2SWt4cUxpV1Z6V0RsZDZDRDQ1bEZOR05ReGVWZzU0cGtNT2wtalNscDctbXNhbEIwcVA5aERWTjNOY2xVb0JSRTNLVkJSdUpfZFBHTnR1X09zNUZ4YVlSYTh1cFVW0gGcAUFVX3lxTE93TTltaVpPNXZieW1UeXVwQmNWeWg5WGtyUTd3R1lWZFNaRTJ2a1h5Y08yVE51LWpjWXFHYlhNdkVWZzJ0SUM3dkRodnJEMXB3RDNvR3B1YlBlMGVsLXhIZ0pTaWdqR1RPclhLSG1FX2EzWFNKeFo0WXB2TGJYUlZ5RW1lYTV4cmc2Si1fRmNLbnFsYW4xTXhtYm1tRA?oc=5)
+
+2026-12-22 <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → original (approved) indication</span>
+
+Source: [The News International](https://news.google.com/rss/articles/CBMioAFBVV95cUxNcW1FdDdPMHdaWlRSeEFKUzl0ejhra1cwU09LczU4MG1TTG9rU09KQmpBei1kcnREQWstWHFRR2FXV2R2SWt4cUxpV1Z6V0RsZDZDRDQ1bEZOR05ReGVWZzU0cGtNT2wtalNscDctbXNhbEIwcVA5aERWTjNOY2xVb0JSRTNLVkJSdUpfZFBHTnR1X09zNUZ4YVlSYTh1cFVW0gGcAUFVX3lxTE93TTltaVpPNXZieW1UeXVwQmNWeWg5WGtyUTd3R1lWZFNaRTJ2a1h5Y08yVE51LWpjWXFHYlhNdkVWZzJ0SUM3dkRodnJEMXB3RDNvR3B1YlBlMGVsLXhIZ0pTaWdqR1RPclhLSG1FX2EzWFNKeFo0WXB2TGJYUlZ5RW1lYTV4cmc2Si1fRmNLbnFsYW4xTXhtYm1tRA?oc=5)
 
 ---
 

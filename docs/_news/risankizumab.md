@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Risankizumab. 10 predicted indications."
 permalink: /news/risankizumab/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Risankizumab News
@@ -43,6 +43,36 @@ This page combines the AI-predicted indications for Risankizumab with the latest
 </div>
 
 ## Related News (50)
+
+### [Psoriasis Dosing and Drug Access: What to Watch in 2027 Dermatology - Dermatology Times](https://news.google.com/rss/articles/CBMingFBVV95cUxOS29UdXhqRWxfY0RfbDZoVkRlWkNKTVZ0OExEZVVZZEJlZk13MzltdU5GMGxVTzVha3FoVE55QUFEOG5iRWgzTVZxdmE1Ylo5dWdEYVZwN3pubWNNak02cDlyNFVJUll2eU5HVVNXZTNmTmpvaFVNQ3M1UjBUUEx2RWpXdjdrNlBzRnFMcUpUc3NFOC1ZWEhQaFo0cUQ4Zw?oc=5)
+
+2026-12-27 <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Link: “psoriasis” → original (approved) indication</span>
+
+Source: [Dermatology Times](https://news.google.com/rss/articles/CBMingFBVV95cUxOS29UdXhqRWxfY0RfbDZoVkRlWkNKTVZ0OExEZVVZZEJlZk13MzltdU5GMGxVTzVha3FoVE55QUFEOG5iRWgzTVZxdmE1Ylo5dWdEYVZwN3pubWNNak02cDlyNFVJUll2eU5HVVNXZTNmTmpvaFVNQ3M1UjBUUEx2RWpXdjdrNlBzRnFMcUpUc3NFOC1ZWEhQaFo0cUQ4Zw?oc=5)
+
+---
+
+### [Top 5 Psoriasis Content of 2026 - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1iV2JkMmNGejlOcXJsbS1Mb0p4RXZINmcteXVtdl9ndGhVZGViN2N1YzBKZ0ZwWFJYczh2UHlnWkJXRGV1LUw2Q1ZmUUNEY0JuS21pUG41azZTdmRxdEl6enVOVnpnOVlj?oc=5)
+
+2026-12-27 <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Link: “psoriasis” → original (approved) indication</span>
+
+Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1iV2JkMmNGejlOcXJsbS1Mb0p4RXZINmcteXVtdl9ndGhVZGViN2N1YzBKZ0ZwWFJYczh2UHlnWkJXRGV1LUw2Q1ZmUUNEY0JuS21pUG41azZTdmRxdEl6enVOVnpnOVlj?oc=5)
+
+---
+
+### [A Tale of Two Plaques: Cardiovascular Risk and Clinical Implications of Psoriasis in Myocardial Infarction](https://news.google.com/rss/articles/CBMi9gFBVV95cUxOQWQ0TmI3RG1iaEVoc3lkbHlzS1J2Ykw5VDNSRHZxSzlsSmszRV9TUjlOMWRQc2pxcVJScmk4VVpwelRfdXFzb01MYklWM21DcHNyZVhFSl85OXA0OWlIS2p5dnJuVEREOGpnMTNSY3BzaVFONFVRTV9nV1dNWEdpeElpZnpleDEtZDl3RVZpWFZBVERjb2l0eTZreE9POHpiQlBEelVwTC16SXhSVGFGQS1CSWs4cGUzZVpvcjVGb3hmOWVKN1ktSTJ3THl2NUU1czdZQUs3bFpsTzczS1diNUJMZGtnaTBUMkx3bGF3Tjk1eWlYN1E?oc=5)
+
+2026-12-26 <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Link: “psoriasis” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi9gFBVV95cUxOQWQ0TmI3RG1iaEVoc3lkbHlzS1J2Ykw5VDNSRHZxSzlsSmszRV9TUjlOMWRQc2pxcVJScmk4VVpwelRfdXFzb01MYklWM21DcHNyZVhFSl85OXA0OWlIS2p5dnJuVEREOGpnMTNSY3BzaVFONFVRTV9nV1dNWEdpeElpZnpleDEtZDl3RVZpWFZBVERjb2l0eTZreE9POHpiQlBEelVwTC16SXhSVGFGQS1CSWs4cGUzZVpvcjVGb3hmOWVKN1ktSTJ3THl2NUU1czdZQUs3bFpsTzczS1diNUJMZGtnaTBUMkx3bGF3Tjk1eWlYN1E?oc=5)
+
+---
 
 ### [Top 5 pediatric atopic dermatitis videos of 2026: Diagnosis, topicals, and escalation - Contemporary Pediatrics](https://news.google.com/rss/articles/CBMilwFBVV95cUxOOEwzNHFJcndjTjVIdEhrTUR3S0o4MjYxWHNENzR2MDlCUVNLV3YtZGxQZFhNU1BvbWgzVWlkM0xqbVotX3Bsd2JYVk50djUtU1Y1M29GNGFleFptVUdzZnlfNEJxNGtOOVlxU25na1dldXZPUEVJNjVESVdyZ3NVWEs4MHc0eXAzQ3ByYkltUDlYRVl4RU40?oc=5)
 
@@ -84,6 +114,46 @@ Source: [Laodong.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxQSVhMVF
 
 ---
 
+### [Why Topicals Aren't Enough for Moderate-to-Severe Plaque Psoriasis, with Omar Noor, MD - Dermatology Times](https://news.google.com/rss/articles/CBMipwFBVV95cUxNVkRIclg3eUtsZ3hfQjluWHNKcU5vOWVyYlpNX3gxcENhbzBuNmZBcXNGVzJvLUFSMmdPVWI5ZE1TU3RaSUttSzgtVVZ4S2t0Z0ZvSDVFU2d1c3ZwY2xfWTUtZjAyYld4Nk1HZmFTOWZuWWtJTlQxNXEtUTVjbE83amlrTHJRdkppNGh1OVRVT1Z2Tkt3QWg4LVdiaGFvTldXX21Zc2FaQQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Link: “psoriasis” → original (approved) indication</span>
+
+Source: [Dermatology Times](https://news.google.com/rss/articles/CBMipwFBVV95cUxNVkRIclg3eUtsZ3hfQjluWHNKcU5vOWVyYlpNX3gxcENhbzBuNmZBcXNGVzJvLUFSMmdPVWI5ZE1TU3RaSUttSzgtVVZ4S2t0Z0ZvSDVFU2d1c3ZwY2xfWTUtZjAyYld4Nk1HZmFTOWZuWWtJTlQxNXEtUTVjbE83amlrTHJRdkppNGh1OVRVT1Z2Tkt3QWg4LVdiaGFvTldXX21Zc2FaQQ?oc=5)
+
+---
+
+### [Leg psoriasis improves with topical lotion - Dermatology Times](https://news.google.com/rss/articles/CBMigAFBVV95cUxNVlFnenZFTHpnODltTk1hX2xsOEZmTHBoaG9KQW9lendKdDljSlRadXI4TGpaOGxqaTlOUE5TUjVJOGVNd2N6clVTZzFIVmJiMXZ0N1Z5R1ZWVkJzWklaYy1IeS1xQXpRZG5lcU1ULWhWYlZGVUN5OFBqR3pOT1RYUQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Link: “psoriasis” → original (approved) indication</span>
+
+Source: [Dermatology Times](https://news.google.com/rss/articles/CBMigAFBVV95cUxNVlFnenZFTHpnODltTk1hX2xsOEZmTHBoaG9KQW9lendKdDljSlRadXI4TGpaOGxqaTlOUE5TUjVJOGVNd2N6clVTZzFIVmJiMXZ0N1Z5R1ZWVkJzWklaYy1IeS1xQXpRZG5lcU1ULWhWYlZGVUN5OFBqR3pOT1RYUQ?oc=5)
+
+---
+
+### [Apremilast appears safe for children with psoriasis - Dermatology Times](https://news.google.com/rss/articles/CBMihwFBVV95cUxOSWMtTnhvMXFqMkxEM3FYdURBUnZrVEhRLUJXQ09HeUxGbVg5VGd0N2JJN0xGQ2dFeGhaSnRhTGs3c2w2SE5mMnRvS1VmQkEtOUM3VWFFUFdiRVVBQ3lBWnhqWFZuNThZUTJZWW9qN2lvVnRBTGFuZmxkTmxRU0xyM1UyUXlMemc?oc=5)
+
+2026-12-23 <span class="news-drug-tag">Apremilast</span> <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Link: “psoriasis” → original (approved) indication</span>
+
+Source: [Dermatology Times](https://news.google.com/rss/articles/CBMihwFBVV95cUxOSWMtTnhvMXFqMkxEM3FYdURBUnZrVEhRLUJXQ09HeUxGbVg5VGd0N2JJN0xGQ2dFeGhaSnRhTGs3c2w2SE5mMnRvS1VmQkEtOUM3VWFFUFdiRVVBQ3lBWnhqWFZuNThZUTJZWW9qN2lvVnRBTGFuZmxkTmxRU0xyM1UyUXlMemc?oc=5)
+
+---
+
+### [Sleep problems common in psoriasis - Dermatology Times](https://news.google.com/rss/articles/CBMieEFVX3lxTFB2RkVJOWJlQ29KOHpNR0pxQ2JncG93S0Vld1h2LVhjbmUxckhXZy10MGh5MXVNV0J1WXY3cFZpV1gzMkdFNnFqZWN1MmE0QWk1S3F6ck50MFJmMGs5cG1FMG9DR2pIcHo3d25HWC1aQ3MzZGQwWlJZUA?oc=5)
+
+2026-12-23 <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Link: “psoriasis” → original (approved) indication</span>
+
+Source: [Dermatology Times](https://news.google.com/rss/articles/CBMieEFVX3lxTFB2RkVJOWJlQ29KOHpNR0pxQ2JncG93S0Vld1h2LVhjbmUxckhXZy10MGh5MXVNV0J1WXY3cFZpV1gzMkdFNnFqZWN1MmE0QWk1S3F6ck50MFJmMGs5cG1FMG9DR2pIcHo3d25HWC1aQ3MzZGQwWlJZUA?oc=5)
+
+---
+
 ### [Adults With Atopic Dermatitis Had More Positive Patch Reactions in Study](https://news.google.com/rss/articles/CBMingFBVV95cUxOLVlxNWwzLUl6dnduX1JrNUtIV3NaZ0g2ekZzWjRQU3AxblFyY3UxUDhXRVl2dXlwVlJGNzBQbURPaFpCd2VRTXhwWXU2bWV2Y0F1VENJejh5YTVLOEJTUGZZQ2xlemRRSTBQS2NCMzZWdGhwcUlXZzRSckFuelFwVHZCb0JGTHRYTDU0YWxrdjVUc0xYdWxEbnI0dFF1dw?oc=5)
 
 2026-12-23 <span class="news-indication-tag">atopic dermatitis</span> <span class="news-indication-tag">dermatitis</span>
@@ -121,6 +191,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxNS
 <span class="news-basis">Link: “dermatitis” → predicted indication “dermatitis” (L2)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxPVkZvSHVRbWdtaWFQY01KZW9Mdk02ZG4ySmZ0UGI5dGVNRUhObGlpR05sdkFmSHdvZWpzQnRpaEE2elp6cW5yVlJKd0EwVGFYVnkzMDhfZlhjTzlNRVBUdWhEQWNsZmZ4OWVBMFZsWlQ1WUpNWFFyM005V1FIck5pWlRNTFJJcnhsODNLWkxFYWQzRlpfMmFB?oc=5)
+
+---
+
+### [sNDA filed for roflumilast foam in psoriasis for children aged 2-11 - Contemporary Pediatrics](https://news.google.com/rss/articles/CBMisAFBVV95cUxPbUJWM2RkMFFScVBEQmxhYzlyRHI5cHRpOF91dmItRVVCTldabjRuRlV5ZDRTSVlpQmdaZEZ3T1hONjhvd2hMbV8zLXIyc2JBZVBSemhmcFNUaGJIbjM4THBhRmtucVF2MTBucXY1MERjNnVCVm1iTEVValhYR0hnbUgwWm9FREIwSUVwTENSMUxPaXJicGYwX2M1M09pbllqdjl2dk5RbkprZFZsWlRBeg?oc=5)
+
+2026-12-21 <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Link: “psoriasis” → original (approved) indication</span>
+
+Source: [Contemporary Pediatrics](https://news.google.com/rss/articles/CBMisAFBVV95cUxPbUJWM2RkMFFScVBEQmxhYzlyRHI5cHRpOF91dmItRVVCTldabjRuRlV5ZDRTSVlpQmdaZEZ3T1hONjhvd2hMbV8zLXIyc2JBZVBSemhmcFNUaGJIbjM4THBhRmtucVF2MTBucXY1MERjNnVCVm1iTEVValhYR0hnbUgwWm9FREIwSUVwTENSMUxPaXJicGYwX2M1M09pbllqdjl2dk5RbkprZFZsWlRBeg?oc=5)
 
 ---
 
@@ -461,86 +541,6 @@ Source: [PR Newswire Canada](https://news.google.com/rss/articles/CBMi8wFBVV95cU
 <span class="news-basis">Link: “psoriasis” → original (approved) indication</span>
 
 Source: [The Manila Times](https://news.google.com/rss/articles/CBMikAJBVV95cUxPaWpBbGx2Q3h1aEI3WUJvemo4VW56TXNEWWpiZm9EX0F4RmZpVVhwV0ExeE5RN29fVE5zQ3NYcGdIMVJUN0dNamcxR1Z0UXUydGVNODRnRTRRX3NuTV9fUVhSTUZyU18zNkFJYW5qbnNXUnZHaXVfX3lSeXBWRl9BMHVwbF9OX2RZSUxUNVl4dEVEQ0M1cDF3eWRaZm9kOGIwbjFrbHZMdGpVclFHNC1URk1fRWROTnNjN3JFemVhNXZsRy1KdU9UcW8xeXk0XzJZbTNoUDRNY1R1Nl9TSWFDU1NsVkZINmE4b052QS1NaVJJRkV6eWtqdnZKRk5wcVpSbWY4c09vc0VnTGdfWkpwa9IBlgJBVV95cUxOYTJlOXhzYmdLMi0zV3lBQ0pDSElncG1YUWR4RmRWTGJmQkl0bklHNTVKaHo1bkJ1SVFLdWRnLUV2bTFVQzBnRmFvMlJQZUZER1NwaHFtQmNsZFBXZEpFQTRoSXVMQ3o1M04yUzZNUjVsbU1PMEl1SWtjTG84TnZkb1dLSzVudmdpMUNZRThmelVJUFFxQV9wdnRLSU95dG9FUUJfU1U3Yl9jSXREcDAtT3ZzWkZ3VDVBbzB6Yk8xS2o4cmFjUERRdnhQSUxwNjF1WG95dXdlQjB3cXAwdHNLLV93dGVrVWZWMVFtNFk5OUNRZU5KRjF1YnlUX0Y0dUVEakdqQy1XX3RRUzJKTjZORXEwZ0hxQQ?oc=5)
-
----
-
-### [Indirect Comparison Suggests Higher 52-Week Psoriasis Maintenance With Xeligekimab Versus Vunakizumab](https://news.google.com/rss/articles/CBMixAFBVV95cUxPdDJ0NDFpZGdXV1lVMXBBR3BzY3FSZzVBdGg1LS1abEN5REtMdGhVUGxfTklaRzF6RlZhbjE4dDRob2RWXzdqNktmM2twaGZ1VVBvYXBmR2dqNUp0RnU0UDdvQmprNlBYVE4tVUhqZnM2clRrclhvVEJ0cU9VbC00cFZCcEhwejJkMGhEckE3MWZpWG8weXpYX0pyLWJleEtKazZvYlNYdFBIdy1ZTzJiSWdiQkpuM0IzMlFGdlJJbHg1cWFt?oc=5)
-
-2026-12-07 <span class="news-indication-tag">psoriasis</span>
-
-<span class="news-basis">Link: “psoriasis” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMixAFBVV95cUxPdDJ0NDFpZGdXV1lVMXBBR3BzY3FSZzVBdGg1LS1abEN5REtMdGhVUGxfTklaRzF6RlZhbjE4dDRob2RWXzdqNktmM2twaGZ1VVBvYXBmR2dqNUp0RnU0UDdvQmprNlBYVE4tVUhqZnM2clRrclhvVEJ0cU9VbC00cFZCcEhwejJkMGhEckE3MWZpWG8weXpYX0pyLWJleEtKazZvYlNYdFBIdy1ZTzJiSWdiQkpuM0IzMlFGdlJJbHg1cWFt?oc=5)
-
----
-
-### [A man with psoriasis was mobilized 13 days after enrolling at university: he went to court but lost - Судово-юридична газета](https://news.google.com/rss/articles/CBMi7AFBVV95cUxOcEIzTDVEWi1IUXJ1X01MdDN5QThMbjNYUUNJZTBXV1NEUnZ2TGR1bjRrU1hjZGhfbjVuYkd6WDNVRUlneXE5Umw5NTRMcWdWd2ZnUEFjY0NpeXVIYlZhUDFsNDc4ZV9JMDJZUV9zWmFZendxa2FtN2s4Ul9VTFVwcmdRRDllLW9zNkdLYmdkRGlDbmRLeHY1alprZmp0Qzk4bWktVUFTTkh6d1ZSVjBCZ3RBV3J5WTdLT2Z2Y0dqdHNzNy00dFBvOE5LbE11Z0pERG9vbTlfZjVNSS1nUWVYVEZEaXJjY1ZjQnpvRg?oc=5)
-
-2026-12-06 <span class="news-indication-tag">psoriasis</span>
-
-<span class="news-basis">Link: “psoriasis” → original (approved) indication</span>
-
-Source: [Судово-юридична газета](https://news.google.com/rss/articles/CBMi7AFBVV95cUxOcEIzTDVEWi1IUXJ1X01MdDN5QThMbjNYUUNJZTBXV1NEUnZ2TGR1bjRrU1hjZGhfbjVuYkd6WDNVRUlneXE5Umw5NTRMcWdWd2ZnUEFjY0NpeXVIYlZhUDFsNDc4ZV9JMDJZUV9zWmFZendxa2FtN2s4Ul9VTFVwcmdRRDllLW9zNkdLYmdkRGlDbmRLeHY1alprZmp0Qzk4bWktVUFTTkh6d1ZSVjBCZ3RBV3J5WTdLT2Z2Y0dqdHNzNy00dFBvOE5LbE11Z0pERG9vbTlfZjVNSS1nUWVYVEZEaXJjY1ZjQnpvRg?oc=5)
-
----
-
-### [Study Links Itch in Psoriasis to GPR35 Receptor](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUHNqdEoyd2R6a2ZBMWNHVzhHVU5PZ3UybVczOHdIYWdkekZKb19TM2o1S2daY1RycWd5WVM4WG10U0xpZk5GT19TdFdLZ2JiQjRLdTMtRHM4UGlZRHlVM2ZZdTU4T2ZFY2cyc0dyVUcwNm5Fbmh6Qk1XSDY2bE9sX2ZTWkhKUGZBcG5r?oc=5)
-
-2026-12-05 <span class="news-indication-tag">psoriasis</span>
-
-<span class="news-basis">Link: “psoriasis” → original (approved) indication</span>
-
-Source: [Wisevoter](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUHNqdEoyd2R6a2ZBMWNHVzhHVU5PZ3UybVczOHdIYWdkekZKb19TM2o1S2daY1RycWd5WVM4WG10U0xpZk5GT19TdFdLZ2JiQjRLdTMtRHM4UGlZRHlVM2ZZdTU4T2ZFY2cyc0dyVUcwNm5Fbmh6Qk1XSDY2bE9sX2ZTWkhKUGZBcG5r?oc=5)
-
----
-
-### [Why Is Alumis (NASDAQ:ALMS) Penny Stock Down 7% as the Envudeucitinib Psoriasis NDA Filing Nears?](https://news.google.com/rss/articles/CBMixgFBVV95cUxQUGRfTWVma3J0eENIOThRX2luSnFZcF81YWkwTWVBSUEyNG9pZGRPOUtKTGtGd1E3bnhaNFVBd2hYSkxXc0MzaWxPSjBVclBwMktzeXBxMU9GRkU5cjFZTExDVjMtM01TTkhFWjZ4SF9QX28wdXdZbFpES3VWeHowOXdrcmJtMkpoZmtYNVZtYlFnRExsLXdWWUdIbV96NlVKYUc0TjJMVmpOQV9HVW5nMnZpLWE2R2N4djNrUVJ4a1dTVFJkOXc?oc=5)
-
-2026-12-04 <span class="news-indication-tag">psoriasis</span>
-
-<span class="news-basis">Link: “psoriasis” → original (approved) indication</span>
-
-Source: [kalkine.ca](https://news.google.com/rss/articles/CBMixgFBVV95cUxQUGRfTWVma3J0eENIOThRX2luSnFZcF81YWkwTWVBSUEyNG9pZGRPOUtKTGtGd1E3bnhaNFVBd2hYSkxXc0MzaWxPSjBVclBwMktzeXBxMU9GRkU5cjFZTExDVjMtM01TTkhFWjZ4SF9QX28wdXdZbFpES3VWeHowOXdrcmJtMkpoZmtYNVZtYlFnRExsLXdWWUdIbV96NlVKYUc0TjJMVmpOQV9HVW5nMnZpLWE2R2N4djNrUVJ4a1dTVFJkOXc?oc=5)
-
----
-
-### [Faes Farma Secures Exclusive Commercial Deal for Leo Pharma's Psoriasis Drug in Spain](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQT2VtYmppUzBSZml2Zkl4MzNPempfZkNKb1htX1lhRnNJUTF6d1c5VFdDR09leFQwMUVEMDlxSTlHZ0p2QzM0N082Z19Ca0swSmVWRHpOa2dLWTczcFp6TU1ORWpVWE5yTmlhVGZEeTlnXzBYOHJDQ3l3eVFxN0tYWjB1TGF1ZVVsbXRpdXpTamJNRWM0bnlpSHZHRE5nai1xOVpiV1FfLU11ZWhTSXlLQlY4MDhzSGM0M1BNNVIxd05TSExYMS16ZHpRQXNoazdteXY0Mw?oc=5)
-
-2026-12-04 <span class="news-indication-tag">psoriasis</span>
-
-<span class="news-basis">Link: “psoriasis” → original (approved) indication</span>
-
-Source: [www.marketscreener.com](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQT2VtYmppUzBSZml2Zkl4MzNPempfZkNKb1htX1lhRnNJUTF6d1c5VFdDR09leFQwMUVEMDlxSTlHZ0p2QzM0N082Z19Ca0swSmVWRHpOa2dLWTczcFp6TU1ORWpVWE5yTmlhVGZEeTlnXzBYOHJDQ3l3eVFxN0tYWjB1TGF1ZVVsbXRpdXpTamJNRWM0bnlpSHZHRE5nai1xOVpiV1FfLU11ZWhTSXlLQlY4MDhzSGM0M1BNNVIxd05TSExYMS16ZHpRQXNoazdteXY0Mw?oc=5)
-
----
-
-### [Exploratory Study Links REV3L Variant to 12-Month Guselkumab Response in Psoriasis](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeXdTcDBMdldHZTJzNk5HLWRJTG5KWWxhX29ZRWk2YTZ5YkJkelFmdDVjLWgwckFuTDBJS2UwQ2o0VnJnRi1hVE5CR3d4XzRxTldJR0I0b0JwVV9xZ1QxOV90ZC1BbGljVU9uNjYwYlI4cWczVTFWcEdVZWJxNXR4S1loSG9jZ3lRMXdLMjl3c0gyUWExamhJQTViSG5ybmFmN1JMSVFVWUtUUEU?oc=5)
-
-2026-12-04 <span class="news-drug-tag">Guselkumab</span> <span class="news-indication-tag">psoriasis</span>
-
-<span class="news-basis">Link: “psoriasis” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeXdTcDBMdldHZTJzNk5HLWRJTG5KWWxhX29ZRWk2YTZ5YkJkelFmdDVjLWgwckFuTDBJS2UwQ2o0VnJnRi1hVE5CR3d4XzRxTldJR0I0b0JwVV9xZ1QxOV90ZC1BbGljVU9uNjYwYlI4cWczVTFWcEdVZWJxNXR4S1loSG9jZ3lRMXdLMjl3c0gyUWExamhJQTViSG5ybmFmN1JMSVFVWUtUUEU?oc=5)
-
----
-
-### [Mistaking it for common dermatitis, the man contracted leprosy for two years.](https://news.google.com/rss/articles/CBMimgFBVV95cUxNd2ZnQWxfNUxXcjMybTFlRUhrdHMwMzF1TlR1dENkQzlQSktuMFFPenpicW9NSlREcEptX3RMME5hWU9yTXB0SER1b09uZ0JBMUxCdkdlaTRCWEVFYm9mSXZVSE1YMzlVX3ctUFAzRUItZ1dnQlhUdWl6eVgzTGVmaEZvRHVYYkpQcXNWbWlZX0lFZGRMXzcwVl9n?oc=5)
-
-2026-12-03 <span class="news-indication-tag">leprosy</span> <span class="news-indication-tag">dermatitis</span>
-
-<span class="news-basis">Link: “dermatitis” → predicted indication “dermatitis” (L2)</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxNd2ZnQWxfNUxXcjMybTFlRUhrdHMwMzF1TlR1dENkQzlQSktuMFFPenpicW9NSlREcEptX3RMME5hWU9yTXB0SER1b09uZ0JBMUxCdkdlaTRCWEVFYm9mSXZVSE1YMzlVX3ctUFAzRUItZ1dnQlhUdWl6eVgzTGVmaEZvRHVYYkpQcXNWbWlZX0lFZGRMXzcwVl9n?oc=5)
-
----
-
-### [Leprosy has not completely "disappeared" and is easily mistaken for dermatitis.](https://news.google.com/rss/articles/CBMihwFBVV95cUxPWHZyQkF4SzNUcnp1bHlHbTNmYW4wODdkeGxkU2FtN1p3cVJDREpqbFZmSDJxMDRFRWZKU2M4TUMwcUl6cGFIRXRac1V6cDQ2cTBzTEppd0E3djE5X2hidmxFVHpLTzNPUjQ3Skt5U3FmNEJGMUY1OGpEdkR2YmVZMzF6NGZIZ0k?oc=5)
-
-2026-12-03 <span class="news-indication-tag">leprosy</span> <span class="news-indication-tag">dermatitis</span>
-
-<span class="news-basis">Link: “dermatitis” → predicted indication “dermatitis” (L2)</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxPWHZyQkF4SzNUcnp1bHlHbTNmYW4wODdkeGxkU2FtN1p3cVJDREpqbFZmSDJxMDRFRWZKU2M4TUMwcUl6cGFIRXRac1V6cDQ2cTBzTEppd0E3djE5X2hidmxFVHpLTzNPUjQ3Skt5U3FmNEJGMUY1OGpEdkR2YmVZMzF6NGZIZ0k?oc=5)
 
 ---
 

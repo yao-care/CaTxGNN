@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dexrazoxane. 10 predicted indications."
 permalink: /news/dexrazoxane/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-27
 ---
 
 # Dexrazoxane News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="What news is there about Dexrazoxane?">
-<strong>Dexrazoxane</strong> currently has <strong>20 news articles</strong>, with 10 predicted indications.
+<strong>Dexrazoxane</strong> currently has <strong>21 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ This page combines the AI-predicted indications for Dexrazoxane with the latest 
 <li class="indication-matched">paratyphoid fever<span class="indication-tag">📰 paratyphoid fever</span></li>
 <li>conjunctivitis</li>
 <li>epiglottitis</li>
-<li>peritonitis</li>
+<li class="indication-matched">peritonitis<span class="indication-tag">📰 peritonitis</span></li>
 <li class="indication-matched">laryngitis<span class="indication-tag">📰 laryngitis</span></li>
 <li>urinary tract infection (disease)</li>
 <li class="indication-matched">pyelonephritis<span class="indication-tag">📰 pyelonephritis</span></li>
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Dexrazoxane with the latest 
 <p><a href="{{ '/drugs/dexrazoxane/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (20)
+## Related News (21)
+
+### [Pseudomyxoma Peritonei Presenting With Ascites and Bacterial Peritonitis: A Diagnostic Challenge](https://news.google.com/rss/articles/CBMizwFBVV95cUxPbjVyMTJ3YUZSdjBHclpVODhsVGlsMUVDVm5BcENQd3BleEQ0LS1uRzdxVDRSeHJfRnVVOVJCdE1tX25pYkxocXJKVTlySU84MmFJSU5kSWxfY25ianJ5cjl6RXU2XzQxalJGOTlUV0p6bk5BekpqQXZBU3otQ0F5TTBpdm5jOGVHdjV2NnV4WV9BcGlhbG9SMVFtTkt3WUlOaEZsb1FES2hoOE1uaHRiclhyODFzbVhRdnZoeDdpRERIVlZUQVM3eHNVU2FnWXM?oc=5)
+
+2026-12-27 <span class="news-indication-tag">peritonitis</span>
+
+<span class="news-basis">Link: “peritonitis” → predicted indication “peritonitis” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMizwFBVV95cUxPbjVyMTJ3YUZSdjBHclpVODhsVGlsMUVDVm5BcENQd3BleEQ0LS1uRzdxVDRSeHJfRnVVOVJCdE1tX25pYkxocXJKVTlySU84MmFJSU5kSWxfY25ianJ5cjl6RXU2XzQxalJGOTlUV0p6bk5BekpqQXZBU3otQ0F5TTBpdm5jOGVHdjV2NnV4WV9BcGlhbG9SMVFtTkt3WUlOaEZsb1FES2hoOE1uaHRiclhyODFzbVhRdnZoeDdpRERIVlZUQVM3eHNVU2FnWXM?oc=5)
+
+---
 
 ### [Rare Case Reports Bladder Amyloidosis Coexisting With Eosinophilic Cystitis Mimicking Bladder Cancer - Medical Dialogues](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNOG9peDFfX1B4dGVJd3dXZVIxYjhaVTZLOVFmb25neXN4Z2ZLbFRWY29OZFdNNHRfUGNwQkdLS3J3NWdTNkpSZWJoNlZzNWR6SlhBUWI4djlLb2ItNUItVS1PeUk5RlhqdDAzTG14b2E0RXpmNHBNT1V0TmpjdUx5dG9KR28yMHJzTS12dG9fdkFfQWpIYWxlMmpNbWRLS0NGa19OanZaY1BoYzdCa0xNR0tBQ2s0NVhtQ1VuZXF6eDN2SndhTlZtQmJQSDhsT09EVVp3QmhGSjBMdVhIM0ZhSnJjS3BpUEXSAewBQVVfeXFMUFF0YjZxNG5pY3d3WXhnMHl2X3NnaWZGdF9WanNKUnR3aVNzRnVOT21STHpmQVJUN3I5bGhLOTdqOE9sTXVqWW9SVmJMVlA0WkotYWtsWkxNQnhoQkV4dXgtbWpNa0podDZrV1ZpeVRGRkpOSmdocEhTdmtnODhJbzhVbmlqSU9YTk1nTmFNMVRhdUZKMzQxai11bmhzN0RUc0ZjRE5nc1NENVcxdEs0VHZrWkVpdjhET3lHY19IQi02WkpwVnczTG80dERPdUhVLVN0NFNoa3pUU1loRDdoRExfYlJycjFmUlBrZ3k?oc=5)
 

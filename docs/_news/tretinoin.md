@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Tretinoin. 9 predicted indications."
 permalink: /news/tretinoin/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Tretinoin News
@@ -140,6 +140,16 @@ Source: [2 Minute Medicine](https://news.google.com/rss/articles/CBMi3AFBVV95cUx
 <span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxQWWs4X25ubVoyYmFvRVBOQXNqdVRPYjd5QjlUUVlhRVNrZUdQUWtEbDdNazFFamlERW5fVXZLazR3S3Vta0NoMmdnTE1KOHp2Ym9LaDdhcWZzNkszeVU4VmtmcXFPbHJ3TWFuQU9kc01JeE9uaVBWRVU0Rl9WTEZZd192M0thelY1al9DMnlscG5rVmZMSTNSN3ZWRlFvSEk?oc=5)
+
+---
+
+### [US FDA approves Gilead’s blood cancer therapy: what to know - The News International](https://news.google.com/rss/articles/CBMioAFBVV95cUxNcW1FdDdPMHdaWlRSeEFKUzl0ejhra1cwU09LczU4MG1TTG9rU09KQmpBei1kcnREQWstWHFRR2FXV2R2SWt4cUxpV1Z6V0RsZDZDRDQ1bEZOR05ReGVWZzU0cGtNT2wtalNscDctbXNhbEIwcVA5aERWTjNOY2xVb0JSRTNLVkJSdUpfZFBHTnR1X09zNUZ4YVlSYTh1cFVW0gGcAUFVX3lxTE93TTltaVpPNXZieW1UeXVwQmNWeWg5WGtyUTd3R1lWZFNaRTJ2a1h5Y08yVE51LWpjWXFHYlhNdkVWZzJ0SUM3dkRodnJEMXB3RDNvR3B1YlBlMGVsLXhIZ0pTaWdqR1RPclhLSG1FX2EzWFNKeFo0WXB2TGJYUlZ5RW1lYTV4cmc2Si1fRmNLbnFsYW4xTXhtYm1tRA?oc=5)
+
+2026-12-22 <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → original (approved) indication</span>
+
+Source: [The News International](https://news.google.com/rss/articles/CBMioAFBVV95cUxNcW1FdDdPMHdaWlRSeEFKUzl0ejhra1cwU09LczU4MG1TTG9rU09KQmpBei1kcnREQWstWHFRR2FXV2R2SWt4cUxpV1Z6V0RsZDZDRDQ1bEZOR05ReGVWZzU0cGtNT2wtalNscDctbXNhbEIwcVA5aERWTjNOY2xVb0JSRTNLVkJSdUpfZFBHTnR1X09zNUZ4YVlSYTh1cFVW0gGcAUFVX3lxTE93TTltaVpPNXZieW1UeXVwQmNWeWg5WGtyUTd3R1lWZFNaRTJ2a1h5Y08yVE51LWpjWXFHYlhNdkVWZzJ0SUM3dkRodnJEMXB3RDNvR3B1YlBlMGVsLXhIZ0pTaWdqR1RPclhLSG1FX2EzWFNKeFo0WXB2TGJYUlZ5RW1lYTV4cmc2Si1fRmNLbnFsYW4xTXhtYm1tRA?oc=5)
 
 ---
 
@@ -530,16 +540,6 @@ Source: [Medical Xpress](https://news.google.com/rss/articles/CBMijwFBVV95cUxQOU
 <span class="news-basis">Link: “leukemia” → original (approved) indication</span>
 
 Source: [Wisevoter](https://news.google.com/rss/articles/CBMihwFBVV95cUxOY000a1BiSlZwTGdYUFI0dkFKY3JJVnpLUVREUHktMERQSkh0QVVDVXZNZXJlLVpLaThxZnQ0ZzQ3bkd1VWVzblB5N3FBcHNWeWdPUFhKZ2NGRmN5c1NOcTVUN0xUcVpYYnRkODg5SWxGMWFCS3BQUE91dXdXeGxvLUdfZFczWlk?oc=5)
-
----
-
-### ['I was diagnosed with leukemia 18 years ago, and now I have a wonderful new life.'](https://news.google.com/rss/articles/CBMilwFBVV95cUxPYlQzUmE0bF8wcVlVV1F0V1ppUW5zVVpWdGxiYjRVUnF4eHozYVJxVUxnblFpTjRsUGVfemZPQUI2NXhWMjRkRXE0Y2twME1ySndrQmVrdUZIY1pvcGh0ZkhpQ24wYTNjZmxGQ3c2Z0YxMUpVblNQakdUYlBHbDJ6QlhhemZJRm9FUGFJanJHQmd1eTdDSUdz?oc=5)
-
-2026-12-08 <span class="news-indication-tag">leukemia</span>
-
-<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxPYlQzUmE0bF8wcVlVV1F0V1ppUW5zVVpWdGxiYjRVUnF4eHozYVJxVUxnblFpTjRsUGVfemZPQUI2NXhWMjRkRXE0Y2twME1ySndrQmVrdUZIY1pvcGh0ZkhpQ24wYTNjZmxGQ3c2Z0YxMUpVblNQakdUYlBHbDJ6QlhhemZJRm9FUGFJanJHQmd1eTdDSUdz?oc=5)
 
 ---
 

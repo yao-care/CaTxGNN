@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about Lanadelumab?">
-<strong>Lanadelumab</strong> currently has <strong>36 news articles</strong>, with 9 predicted indications.
+<strong>Lanadelumab</strong> currently has <strong>38 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,15 +41,25 @@ This page combines the AI-predicted indications for Lanadelumab with the latest 
 <p><a href="{{ '/drugs/lanadelumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (36)
+## Related News (38)
 
-### [Diabetic Ketoacidosis With Severe Hypertriglyceridemia, Acute Pancreatitis, and Catheter-Associated Thrombosis in a Three-Year-Old Girl](https://news.google.com/rss/articles/CBMiggJBVV95cUxPSkFBYjRJQnhCY0NnOXV4bDNEbm5YRjBOUWRwOWZUU0NkbG1UNGY4MER0b245Z1BjMUF6QkF1bW55Q19rV3lmajloVVpRcE1kd29WVTJ6QXQ1TVpqX1hGUzNwQjVEem1YVjQ3RDhVUEtuUlFwSDM1NzhieUtSeXZnSnJac2VhWVdYZHZHWHEwNzY1dl9FVDFlN0NEYWZaWDR0bkdRNHllNW9uU1NHUDRNZkRoRzliLTRlX3R1RjFNeWs0bzh0LXlUdmJQNGlSNmFFZFVKN0w3YjNUYkV6OG9tbVdidUZRUVIxQm9UVUNWU3NnclRyOUdNS1ZDVU1SMkV0NEE?oc=5)
+### [Dad, 53, died 17 days after 'sharp stabbing pain' in stomach turned out to be pancreatitis - Birmingham Live](https://news.google.com/rss/articles/CBMihwFBVV95cUxOajVZQWpfVVE1WHhKOHpyRkJ5QTdMemVtTkhxM0VRT29MWV9FbV9ja1ItUS11N2g4VUhOeVU1UFQ5RF9Tc1ZzRkdfS3VBZkd6ZHRrV2FiS01qYXpWdWZNYVR1TDNHY2FIMU0zcXprNkFJMW9pN2JpSFVSQndpdURtODJXMzR2TW_SAYwBQVVfeXFMT3N6OGdlbW13aWRWNHpfZXJmd0tGU3YteVBGbUUzSWdRWk5uenYtM01aMEpJNERWN09ScVR4SUZuem4tYVVxMzNLQzJVRWZBNEtoNzZDYXVVOVlneS1qQlFEX3h3TDg1Qng3WHNSRmVhcG0yTG0xUFAtMnlzMzJtVlhyQWZVVmh6NmhuU2o?oc=5)
 
-2026-12-26 <span class="news-indication-tag">pancreatitis</span>
+2026-12-27 <span class="news-indication-tag">pancreatitis</span>
 
 <span class="news-basis">Link: “pancreatitis” → predicted indication “pancreatitis” (L5)</span>
 
-Source: [Cureus](https://news.google.com/rss/articles/CBMiggJBVV95cUxPSkFBYjRJQnhCY0NnOXV4bDNEbm5YRjBOUWRwOWZUU0NkbG1UNGY4MER0b245Z1BjMUF6QkF1bW55Q19rV3lmajloVVpRcE1kd29WVTJ6QXQ1TVpqX1hGUzNwQjVEem1YVjQ3RDhVUEtuUlFwSDM1NzhieUtSeXZnSnJac2VhWVdYZHZHWHEwNzY1dl9FVDFlN0NEYWZaWDR0bkdRNHllNW9uU1NHUDRNZkRoRzliLTRlX3R1RjFNeWs0bzh0LXlUdmJQNGlSNmFFZFVKN0w3YjNUYkV6OG9tbVdidUZRUVIxQm9UVUNWU3NnclRyOUdNS1ZDVU1SMkV0NEE?oc=5)
+Source: [Birmingham Live](https://news.google.com/rss/articles/CBMihwFBVV95cUxOajVZQWpfVVE1WHhKOHpyRkJ5QTdMemVtTkhxM0VRT29MWV9FbV9ja1ItUS11N2g4VUhOeVU1UFQ5RF9Tc1ZzRkdfS3VBZkd6ZHRrV2FiS01qYXpWdWZNYVR1TDNHY2FIMU0zcXprNkFJMW9pN2JpSFVSQndpdURtODJXMzR2TW_SAYwBQVVfeXFMT3N6OGdlbW13aWRWNHpfZXJmd0tGU3YteVBGbUUzSWdRWk5uenYtM01aMEpJNERWN09ScVR4SUZuem4tYVVxMzNLQzJVRWZBNEtoNzZDYXVVOVlneS1qQlFEX3h3TDg1Qng3WHNSRmVhcG0yTG0xUFAtMnlzMzJtVlhyQWZVVmh6NmhuU2o?oc=5)
+
+---
+
+### [Man with pancreatitis experiences abdominal pain after drinking, West Palm Beach FL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQZDNMVGpETW5EVDdIdjZCQncxbXkzZUZYMWZtc0JkRWszaGZ4X3JCZ24zbVRTeWQ4VTVEbDZ5X3ZfSlF5R0tUV1ZsNjdJSVVYYzh0dTdDaTB4aXFSb0FZMDAxMzNrZ24wSE5HZHN0N2c1alpsZnJ4eXJRdEZ0bzVRQy0xSVltX0dCRmc3WmJpZVpGQmpid0RacmZGRUpQVU5fM1p5OUdtR3RtQXJaYXBnaWYxZnNUWWE0bjk4TVl6VnpjODN2dDVpNWMwc1hrRWRpa19kUzA4cU5xNTJS?oc=5)
+
+2026-12-27 <span class="news-indication-tag">pancreatitis</span>
+
+<span class="news-basis">Link: “pancreatitis” → predicted indication “pancreatitis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQZDNMVGpETW5EVDdIdjZCQncxbXkzZUZYMWZtc0JkRWszaGZ4X3JCZ24zbVRTeWQ4VTVEbDZ5X3ZfSlF5R0tUV1ZsNjdJSVVYYzh0dTdDaTB4aXFSb0FZMDAxMzNrZ24wSE5HZHN0N2c1alpsZnJ4eXJRdEZ0bzVRQy0xSVltX0dCRmc3WmJpZVpGQmpid0RacmZGRUpQVU5fM1p5OUdtR3RtQXJaYXBnaWYxZnNUWWE0bjk4TVl6VnpjODN2dDVpNWMwc1hrRWRpa19kUzA4cU5xNTJS?oc=5)
 
 ---
 
@@ -60,6 +70,16 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMiggJBVV95cUxPSkFBYjRJQn
 <span class="news-basis">Link: “pancreatitis” → predicted indication “pancreatitis” (L5)</span>
 
 Source: [NewsNation](https://news.google.com/rss/articles/CBMijwFBVV95cUxNRm5LTnZLVS1fUVMwVUxpeGt4VExuV0ItbEU1VG1lRUxaSTEzYXF6SFlrOWtXdG5vN3FFbXB5M2hxemNoNUY3S2gyeTRPSWJVNFk0Sy1EU2pUOFBjOWViTGx6RWVuTHpuMl9WSWxKSHVEbW1FNE1hM2lTWmtuZ2xaRWZuNXJ4czAzMHJpdTYtTdIBlAFBVV95cUxQMWxtTTVnbEVwU0NiSnZkNDg1RndNLUxUTXV0ek9OOUlqNk9iellIOW5NUVIwX2tUejV4MjQ2OHVZalhyT0VWMDJxRWNZOWVBODRsWEV1aHFrMVhON3IxcDc3N0x3VHJiLTVVcVgxYmtsSmlRUnk3RjRvNF92Vl8teVc2WXh6STAwVW9YcWtzcTliekxK?oc=5)
+
+---
+
+### [Diabetic Ketoacidosis With Severe Hypertriglyceridemia, Acute Pancreatitis, and Catheter-Associated Thrombosis in a Three-Year-Old Girl](https://news.google.com/rss/articles/CBMiggJBVV95cUxPSkFBYjRJQnhCY0NnOXV4bDNEbm5YRjBOUWRwOWZUU0NkbG1UNGY4MER0b245Z1BjMUF6QkF1bW55Q19rV3lmajloVVpRcE1kd29WVTJ6QXQ1TVpqX1hGUzNwQjVEem1YVjQ3RDhVUEtuUlFwSDM1NzhieUtSeXZnSnJac2VhWVdYZHZHWHEwNzY1dl9FVDFlN0NEYWZaWDR0bkdRNHllNW9uU1NHUDRNZkRoRzliLTRlX3R1RjFNeWs0bzh0LXlUdmJQNGlSNmFFZFVKN0w3YjNUYkV6OG9tbVdidUZRUVIxQm9UVUNWU3NnclRyOUdNS1ZDVU1SMkV0NEE?oc=5)
+
+2026-12-26 <span class="news-indication-tag">pancreatitis</span>
+
+<span class="news-basis">Link: “pancreatitis” → predicted indication “pancreatitis” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMiggJBVV95cUxPSkFBYjRJQnhCY0NnOXV4bDNEbm5YRjBOUWRwOWZUU0NkbG1UNGY4MER0b245Z1BjMUF6QkF1bW55Q19rV3lmajloVVpRcE1kd29WVTJ6QXQ1TVpqX1hGUzNwQjVEem1YVjQ3RDhVUEtuUlFwSDM1NzhieUtSeXZnSnJac2VhWVdYZHZHWHEwNzY1dl9FVDFlN0NEYWZaWDR0bkdRNHllNW9uU1NHUDRNZkRoRzliLTRlX3R1RjFNeWs0bzh0LXlUdmJQNGlSNmFFZFVKN0w3YjNUYkV6OG9tbVdidUZRUVIxQm9UVUNWU3NnclRyOUdNS1ZDVU1SMkV0NEE?oc=5)
 
 ---
 
