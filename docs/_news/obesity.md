@@ -3,9 +3,9 @@ layout: default
 title: "obesity News"
 parent: Health News
 nav_exclude: true
-description: "Health news about obesity. 20 articles, 1 related drugs."
+description: "Health news about obesity. 21 articles, 1 related drugs."
 permalink: /news/obesity/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-28
 ---
 
 # obesity News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="What news is there about obesity?">
-<strong>obesity</strong> currently has <strong>20 news articles</strong> and 1 related drugs.
+<strong>obesity</strong> currently has <strong>21 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “obesity” and lists t
 </ul>
 </div>
 
-## Related News (20)
+## Related News (21)
+
+### [️Crystal❤️overcoming obesity, OCD, agoraphobia 🤝❤️ you are kicking ass keep it up #SpreadTheLove #TooFunnyToScroll - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPZjBwT2lEbmllNWJfTUtEYTN1UEdDUzlCTFBjYUJQMFlDcTBlMG84UG1ROW1lZ2FSV1BQZnRUanhqYWg3dGgtRDg1RkhyMG9GRk02SUVSb3dYRzVCZ2tyNXpJV3hxYnFxbWZWX28xbVdId05LeEpPNVZzejUyU2FlMVBBcFFMYzA1TFVRNS1fZ24ydk90TWlqN1ZmVUtWU0VYMC1sQzg2R2RTOTBsRFRsbjRFUFJSdVB0eC1KQm9KcE1oVDN0eXBZRGRhdGZFNUprSEFFTWFMVmpsa09yNV9DZGxmNXUwMlY3LU4yZWlRTDdidklWOWlRTk9PRQ?oc=5)
+
+2026-12-24
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPZjBwT2lEbmllNWJfTUtEYTN1UEdDUzlCTFBjYUJQMFlDcTBlMG84UG1ROW1lZ2FSV1BQZnRUanhqYWg3dGgtRDg1RkhyMG9GRk02SUVSb3dYRzVCZ2tyNXpJV3hxYnFxbWZWX28xbVdId05LeEpPNVZzejUyU2FlMVBBcFFMYzA1TFVRNS1fZ24ydk90TWlqN1ZmVUtWU0VYMC1sQzg2R2RTOTBsRFRsbjRFUFJSdVB0eC1KQm9KcE1oVDN0eXBZRGRhdGZFNUprSEFFTWFMVmpsa09yNV9DZGxmNXUwMlY3LU4yZWlRTDdidklWOWlRTk9PRQ?oc=5)
+
+---
 
 ### [GLP-1 obesity drugs not linked to higher risk of major eye complications](https://news.google.com/rss/articles/CBMipAFBVV95cUxObnVuN2k4ZHRmNjhGYVhVeVF1ZUhNaHJTaGlDOHpFY2hxT0licEMtYml3enBSbldzekE4UTFNcnZWcHZwT3RLMzZrXzNQclNqcHFhOVZMMENtZFNBaXdRWDBOcVJ2V1pGVkVYN0xteTVrNGs5N1FtZnMteHNSczd0eDRSRGx4U0d5d0l0aGZKQzhhNGdMUGlLaVhsakwzcVBsVHEtMQ?oc=5)
 

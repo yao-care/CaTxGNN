@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Carfilzomib. 5 predicted indications."
 permalink: /news/carfilzomib/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Carfilzomib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about Carfilzomib?">
-<strong>Carfilzomib</strong> currently has <strong>7 news articles</strong>, with 5 predicted indications.
+<strong>Carfilzomib</strong> currently has <strong>8 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ This page combines the AI-predicted indications for Carfilzomib with the latest 
 <p><a href="{{ '/drugs/carfilzomib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (7)
+## Related News (8)
 
 ### [OncLive Weekly News Quiz (12/25/2026): Did You Miss Crucial Myeloma, Melanoma, CNS Lymphoma, and Head and Neck Cancer Updates?](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQaTJiZXJyR3hQNjFNZGJzeVNfaDJsakwyTTRHOWd6UEMyVThOZGwtbGExM1Nub0E1cjJPWThSWnZ1OHZFMDYyNzlzaDNuc2hsYkt5TDM0a3pZdnRNRHF3aTZpRVBXVERZdk9mbjJyanQ0M24tVDQ3Z2JlM21lMEd3cWhlX1BqUUhLZ3FQZklUVnh3VC1UbDYxMmk2eU43MjEzWlRabmsyeXphZjZmelRkZFZBWUM4djl5VUlSbVpFaXd5UXFNOFFWbVBWbFY5Q1MxNUc1cC1tcG4zS3lpanBpbEhR?oc=5)
 
@@ -46,6 +46,16 @@ This page combines the AI-predicted indications for Carfilzomib with the latest 
 <span class="news-basis">Link: “melanoma” → predicted indication “melanoma” (L5)</span>
 
 Source: [OncLive](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQaTJiZXJyR3hQNjFNZGJzeVNfaDJsakwyTTRHOWd6UEMyVThOZGwtbGExM1Nub0E1cjJPWThSWnZ1OHZFMDYyNzlzaDNuc2hsYkt5TDM0a3pZdnRNRHF3aTZpRVBXVERZdk9mbjJyanQ0M24tVDQ3Z2JlM21lMEd3cWhlX1BqUUhLZ3FQZklUVnh3VC1UbDYxMmk2eU43MjEzWlRabmsyeXphZjZmelRkZFZBWUM4djl5VUlSbVpFaXd5UXFNOFFWbVBWbFY5Q1MxNUc1cC1tcG4zS3lpanBpbEhR?oc=5)
+
+---
+
+### [Merck and Moderna Receive U.S. FDA Priority Review for Intismeran Autogene Plus KEYTRUDA® (pembrolizumab) as Adjuvant Therapy for Completely Resected Stage IIB-IV Melanoma](https://news.google.com/rss/articles/CBMisAJBVV95cUxNU2x6WTdyQzExM2VMLTRJOUVCZkxZYVlsZklrT2VsTjE1MzB2SmtXMGFrRl9peF9qYVdXam9fZWYtSmxNazhUZ2t2S1pTY2RHVlFFcmljUFF2TzlSYkVtWmc5S01DUHJiaTBIRldpWWJDSlp3VFNxcFNaMDFWTVNqZGRsQWtaN1RiV2pvSHdMY2M1a3MxdXppdF9HQ2RpUVUtX1lwVnozYUM3NktXZU01SXpLd1lJVk1LV2NUTXFzdTR2cC01dlQ2MEhDTVlFNEFXX1hzYUg4cXhsZEtnSnhYUVpFVktlOGVpNF9hempiMEwyRXlrRy1IQjFSRnkyLVd5ZjNCMFNiUVlKNUp6WFVCQ0dRZDd2ZzRrZkNZYjAzcGVSS0hXSkFMQnNSbUpOakQ1?oc=5)
+
+2026-12-22 <span class="news-drug-tag">Pembrolizumab</span> <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Link: “melanoma” → predicted indication “melanoma” (L5)</span>
+
+Source: [BioSpace](https://news.google.com/rss/articles/CBMisAJBVV95cUxNU2x6WTdyQzExM2VMLTRJOUVCZkxZYVlsZklrT2VsTjE1MzB2SmtXMGFrRl9peF9qYVdXam9fZWYtSmxNazhUZ2t2S1pTY2RHVlFFcmljUFF2TzlSYkVtWmc5S01DUHJiaTBIRldpWWJDSlp3VFNxcFNaMDFWTVNqZGRsQWtaN1RiV2pvSHdMY2M1a3MxdXppdF9HQ2RpUVUtX1lwVnozYUM3NktXZU01SXpLd1lJVk1LV2NUTXFzdTR2cC01dlQ2MEhDTVlFNEFXX1hzYUg4cXhsZEtnSnhYUVpFVktlOGVpNF9hempiMEwyRXlrRy1IQjFSRnkyLVd5ZjNCMFNiUVlKNUp6WFVCQ0dRZDd2ZzRrZkNZYjAzcGVSS0hXSkFMQnNSbUpOakQ1?oc=5)
 
 ---
 

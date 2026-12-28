@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Theophylline. 6 predicted indications."
 permalink: /news/theophylline/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Theophylline News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about Theophylline?">
-<strong>Theophylline</strong> currently has <strong>20 news articles</strong>, with 6 predicted indications.
+<strong>Theophylline</strong> currently has <strong>23 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ This page combines the AI-predicted indications for Theophylline with the latest
 <p><a href="{{ '/drugs/theophylline/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (20)
+## Related News (23)
+
+### [Pollen arning for Ireland's asthma and hay fever sufferers](https://news.google.com/rss/articles/CBMilgFBVV95cUxOQkx6emFhalU1dEtUalVablVaeEJibXdmSl9LRzNJVkpRa2NWNFZvVkVtOXdzbWRieEhvUVg5aElXQVNMa3o4U2dBMVZOaEptUmRxaHB4TTZTTU04ckJxVVZpS1VzM1pMamI2dWp0ZVItMVJkZVY5UW1PdXFENjNfeVJ3a1hZRkNubk9qa1lsZlVSdjV3Tmc?oc=5)
+
+2026-12-24 <span class="news-indication-tag">asthma</span>
+
+<span class="news-basis">Link: “asthma” → original (approved) indication</span>
+
+Source: [rollercoaster.ie](https://news.google.com/rss/articles/CBMilgFBVV95cUxOQkx6emFhalU1dEtUalVablVaeEJibXdmSl9LRzNJVkpRa2NWNFZvVkVtOXdzbWRieEhvUVg5aElXQVNMa3o4U2dBMVZOaEptUmRxaHB4TTZTTU04ckJxVVZpS1VzM1pMamI2dWp0ZVItMVJkZVY5UW1PdXFENjNfeVJ3a1hZRkNubk9qa1lsZlVSdjV3Tmc?oc=5)
+
+---
 
 ### [10 Foods To Eat for a Sore Throat and What To Avoid](https://news.google.com/rss/articles/CBMihwFBVV95cUxPSzByQUZrdFpSX2Z0RS1XSVpnR1daYVVqZnF0MEFuOUwyYWFqTGhSbXlIQjdyUnZHZUFUVHlLWEFGOVBBLUxWRTNpQndsSFNPbm0weHR6SGhsRVRPSHdtNmRFdWZjYm9leFVUampiZkI2QlB6TW1jQmc3T0dLNFFtOFZlU1Yzbnc?oc=5)
 
@@ -47,6 +57,26 @@ This page combines the AI-predicted indications for Theophylline with the latest
 <span class="news-basis">Link: “sore throat” → predicted indication “pharyngitis” (L5)</span>
 
 Source: [Health.com](https://news.google.com/rss/articles/CBMihwFBVV95cUxPSzByQUZrdFpSX2Z0RS1XSVpnR1daYVVqZnF0MEFuOUwyYWFqTGhSbXlIQjdyUnZHZUFUVHlLWEFGOVBBLUxWRTNpQndsSFNPbm0weHR6SGhsRVRPSHdtNmRFdWZjYm9leFVUampiZkI2QlB6TW1jQmc3T0dLNFFtOFZlU1Yzbnc?oc=5)
+
+---
+
+### [Animal Review Finds Luteolin Effects Vary Across Asthma Measures](https://news.google.com/rss/articles/CBMikwFBVV95cUxOVkR6Q1BGTFA2SjhPTzFPYTRNWUxFNURyYkc4UGRob0FIVjNZc1V4UXFFNlplN0JYZi1Pc1VZRnZGOHZCdXZzOVFWY2VxQ0p4Mm91MU1kcHlCWkpTbk1Hc0t4Rk5hcGN6UXVMNlVlcmRjQUU2eGVMYWVnOTRYSXVFSm1PV3d5VGR4U3NaQTJBWjZ3b28?oc=5)
+
+2026-12-24 <span class="news-indication-tag">asthma</span>
+
+<span class="news-basis">Link: “asthma” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikwFBVV95cUxOVkR6Q1BGTFA2SjhPTzFPYTRNWUxFNURyYkc4UGRob0FIVjNZc1V4UXFFNlplN0JYZi1Pc1VZRnZGOHZCdXZzOVFWY2VxQ0p4Mm91MU1kcHlCWkpTbk1Hc0t4Rk5hcGN6UXVMNlVlcmRjQUU2eGVMYWVnOTRYSXVFSm1PV3d5VGR4U3NaQTJBWjZ3b28?oc=5)
+
+---
+
+### [Colon-to-lung migration of IgA plasma cells drives a mucosal immune trade-off in allergic asthma](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5oU3lfaWF0LV9iLTZQY0FidkdfN0otV1Z1Vll0MndZNlFlMDd0eFpnc21Zbk0wT3FvRmdpaFJFVmJ3cmNNMUF1cklSY3hLdGpmZ2plY0JtNjdnMmtWdGxz?oc=5)
+
+2026-12-21 <span class="news-indication-tag">asthma</span> <span class="news-indication-tag">allergic asthma</span>
+
+<span class="news-basis">Link: “asthma” → original (approved) indication</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5oU3lfaWF0LV9iLTZQY0FidkdfN0otV1Z1Vll0MndZNlFlMDd0eFpnc21Zbk0wT3FvRmdpaFJFVmJ3cmNNMUF1cklSY3hLdGpmZ2plY0JtNjdnMmtWdGxz?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Thyroid. 6 predicted indications."
 permalink: /news/thyroid/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-28
 ---
 
 # Thyroid News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about Thyroid?">
-<strong>Thyroid</strong> currently has <strong>8 news articles</strong>, with 6 predicted indications.
+<strong>Thyroid</strong> currently has <strong>9 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ This page combines the AI-predicted indications for Thyroid with the latest heal
 <p><a href="{{ '/drugs/thyroid/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (8)
+## Related News (9)
+
+### [The Clínic Barcelona named a new national referral centre for the most complex cases of thyroid cancer - Hospital Clínic Barcelona](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQMkN3RU5LaUJuOGc5a3lWc2k0bk1IZ2xwckt0bVVsbm14VXFjRkw0S1ZrZlk4bmdCVFBBejUzSkQ0YWs4STZxeFNsQXk2MlljWmFkcG1nM2Rsc3VxcGdCWVdFeThOZlB4LVFsWUpibGRkNFJKWVBtUG5YWXBCQmhVYU9Kdkczejl4TXJDUjB5X3V1eXM1X3hfUFJyZGR1VnpyajZ4djBfdFV4ZjRxOHhHZHJqajRCVktaYmNiWXFRa2preFE3MkprLVlNeldyUGtkWU1XN2Z1a0xpQQ?oc=5)
+
+2026-12-24 <span class="news-drug-tag">Thyroid</span>
+
+<span class="news-basis">Link: “thyroid” → the news mentions this drug</span>
+
+Source: [Hospital Clínic Barcelona](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQMkN3RU5LaUJuOGc5a3lWc2k0bk1IZ2xwckt0bVVsbm14VXFjRkw0S1ZrZlk4bmdCVFBBejUzSkQ0YWs4STZxeFNsQXk2MlljWmFkcG1nM2Rsc3VxcGdCWVdFeThOZlB4LVFsWUpibGRkNFJKWVBtUG5YWXBCQmhVYU9Kdkczejl4TXJDUjB5X3V1eXM1X3hfUFJyZGR1VnpyajZ4djBfdFV4ZjRxOHhHZHJqajRCVktaYmNiWXFRa2preFE3MkprLVlNeldyUGtkWU1XN2Z1a0xpQQ?oc=5)
+
+---
 
 ### [Thyroid tests decoded: What do TSH, T3 and T4 levels mean to you? - The Indian Express](https://news.google.com/rss/articles/CBMirAFBVV95cUxQX3NkcDdEMmdoOS1kRFI0RnNESEJHMTlTZm5UZXFmMzdkTC0zaVR3RG0wVU9VVDFTbzl2VEtGMXd1Xy1wdnF4djhycGxyVzhHWlR6OWJvUzlmWGdwTFE1UVFMTVRPWnJWcjJpWlZ6T1ZhaW1JRmZNVG9xY3gwdFR6NVBFZW8zajNPS3dIVHM5TzRTT3pMVU4wTVBsUUZCNnBRM2pLVWFFekIyYWJQ0gGzAUFVX3lxTFA5VkVyX2pyQXhKWjE3ak1xYXlLbmMyNzI4S0k4SkJ5UUFudWVtdTlIWGdBZ0dMZ25BVGJBN0xhcngzZXNVWUd5dGpHN0did2t5UUJZRnZPcTRxbjduWTE2SjIySW43c1FjUkpmUXkzVURGZURCek5IUWF6Z2ZoOGd6bWI3TnlyUGhCVFRZV3RrcjAtV01vZV9TQWFGWTVrRUFmQjZjWmFubGtlU3R4c21IZmpv?oc=5)
 

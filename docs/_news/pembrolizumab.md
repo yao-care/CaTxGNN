@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Pembrolizumab. 9 predicted indications."
 permalink: /news/pembrolizumab/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-28
 ---
 
 # Pembrolizumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about Pembrolizumab?">
-<strong>Pembrolizumab</strong> currently has <strong>42 news articles</strong>, with 9 predicted indications.
+<strong>Pembrolizumab</strong> currently has <strong>43 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Pembrolizumab with the lates
 <p><a href="{{ '/drugs/pembrolizumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (42)
+## Related News (43)
 
 ### [Francesco Massari։ Exploring Adjuvant Pembrolizumab in Papillary Renal Cell Carcinoma](https://news.google.com/rss/articles/CBMid0FVX3lxTE1DdnJ6bUNPeF9YWVQyUVhqM2c4d09GVnlGeGlLOVozMXEtN3Fjd2VxLWVhbjF6Q2NQaGlPTXc2Z2NBSklqUkUzTWhSVVdjZ1ZQRkVMY3FZVmdKakVzY081VC14a0FjanJreUVlOW01QnUwWmhsNUtR?oc=5)
 
@@ -60,6 +60,16 @@ Source: [Oncodaily](https://news.google.com/rss/articles/CBMid0FVX3lxTE1DdnJ6bUN
 <span class="news-basis">Link: “NSCLC” → original (approved) indication</span>
 
 Source: [CancerNetwork](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWHdXbE5fSTFDSFpja0h2a3Ezcl9HTnR4a2xSM25US1g2YUx5YmxfT3lfUVdsa0tITTdhRTlKU1VmZ09vMHNHTWkybk1UVHZrbktRMDNHRndHeUJyTnhibVRLSVVjbTNrUUJvRE12T01qWnV1a2wwQXRZeF9QaXhhVXNkNVNOYVlocHVwandsTTdrcjJna0RHWUQyLUhYeTRIajh5RGhJdlgzSlU?oc=5)
+
+---
+
+### [Merck and Moderna Receive U.S. FDA Priority Review for Intismeran Autogene Plus KEYTRUDA® (pembrolizumab) as Adjuvant Therapy for Completely Resected Stage IIB-IV Melanoma](https://news.google.com/rss/articles/CBMisAJBVV95cUxNU2x6WTdyQzExM2VMLTRJOUVCZkxZYVlsZklrT2VsTjE1MzB2SmtXMGFrRl9peF9qYVdXam9fZWYtSmxNazhUZ2t2S1pTY2RHVlFFcmljUFF2TzlSYkVtWmc5S01DUHJiaTBIRldpWWJDSlp3VFNxcFNaMDFWTVNqZGRsQWtaN1RiV2pvSHdMY2M1a3MxdXppdF9HQ2RpUVUtX1lwVnozYUM3NktXZU01SXpLd1lJVk1LV2NUTXFzdTR2cC01dlQ2MEhDTVlFNEFXX1hzYUg4cXhsZEtnSnhYUVpFVktlOGVpNF9hempiMEwyRXlrRy1IQjFSRnkyLVd5ZjNCMFNiUVlKNUp6WFVCQ0dRZDd2ZzRrZkNZYjAzcGVSS0hXSkFMQnNSbUpOakQ1?oc=5)
+
+2026-12-22 <span class="news-drug-tag">Pembrolizumab</span> <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Link: “pembrolizumab” → the news mentions this drug</span>
+
+Source: [BioSpace](https://news.google.com/rss/articles/CBMisAJBVV95cUxNU2x6WTdyQzExM2VMLTRJOUVCZkxZYVlsZklrT2VsTjE1MzB2SmtXMGFrRl9peF9qYVdXam9fZWYtSmxNazhUZ2t2S1pTY2RHVlFFcmljUFF2TzlSYkVtWmc5S01DUHJiaTBIRldpWWJDSlp3VFNxcFNaMDFWTVNqZGRsQWtaN1RiV2pvSHdMY2M1a3MxdXppdF9HQ2RpUVUtX1lwVnozYUM3NktXZU01SXpLd1lJVk1LV2NUTXFzdTR2cC01dlQ2MEhDTVlFNEFXX1hzYUg4cXhsZEtnSnhYUVpFVktlOGVpNF9hempiMEwyRXlrRy1IQjFSRnkyLVd5ZjNCMFNiUVlKNUp6WFVCQ0dRZDd2ZzRrZkNZYjAzcGVSS0hXSkFMQnNSbUpOakQ1?oc=5)
 
 ---
 

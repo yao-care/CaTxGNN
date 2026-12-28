@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dacarbazine. 1 predicted indications."
 permalink: /news/dacarbazine/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Dacarbazine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about Dacarbazine?">
-<strong>Dacarbazine</strong> currently has <strong>39 news articles</strong>, with 1 predicted indications.
+<strong>Dacarbazine</strong> currently has <strong>40 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Dacarbazine with the latest 
 <p><a href="{{ '/drugs/dacarbazine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (39)
+## Related News (40)
 
 ### [Top 5 Lymphoma Articles of 2026 - Cure Today](https://news.google.com/rss/articles/CBMib0FVX3lxTE9lejlfQ0dTMWpfYmFXUEUzSnRFQ2tsTDJhdlBVbkltWVVhZ3h4d2hLX2dkaGFaUnhNNkt5ckFLc2JyTzh6bEUzbWRUZVRMRDhUN0kxWmswSGswSUhpMGtTQk9PMmRRcWJZZ2hkVjdGTQ?oc=5)
 
@@ -112,6 +112,16 @@ Source: [BioSpace](https://news.google.com/rss/articles/CBMizAJBVV95cUxQeGRwNGcw
 <span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
 
 Source: [Business Wire](https://news.google.com/rss/articles/CBMi4gJBVV95cUxPNjBYajU5bmwyN1ZsLWdoUmRXQlpwZjBLM0p3MmtyTWFIVExnbVhGbEdOX3ZHZEd4VVp4VjR1N19SdHo0VkYtYmNIdFdwQ2RjcjBmd0JCX0Q3YmNXZkNuS3FPQjh6THpRVDJMVWdReVNlaElzcHJ0cUszLXVteU1DbkMyWUJqNFNzX3lxWTFjSWFKNVZZQ2VvWUJoLVBFOUNLc0h5RXUxUXctNHFFWlg4VUJxeGtTOGRIckNyQTJRNFBBbDRXd2NIY1hMZFlTd1pLUVFmeUNmblh3WFdqeU5USmRRRGdWVkZ0Ym45cEQxOW9xV1RxbUtxXzNYR1Rib2psRXhJVEhxLTZLOXZyeU1ZazFHSDB3Mm5rUTY2VmNXdGY2bkt3VUsxbzQ0UHY3OThtai1hTy1ESEcwWG4xa3gxTk5nN21aYWRTUFBLdTc3cUxWVGlobjUwRVdpRF9NeEI0cXc?oc=5)
+
+---
+
+### [Merck and Moderna Receive U.S. FDA Priority Review for Intismeran Autogene Plus KEYTRUDA® (pembrolizumab) as Adjuvant Therapy for Completely Resected Stage IIB-IV Melanoma](https://news.google.com/rss/articles/CBMisAJBVV95cUxNU2x6WTdyQzExM2VMLTRJOUVCZkxZYVlsZklrT2VsTjE1MzB2SmtXMGFrRl9peF9qYVdXam9fZWYtSmxNazhUZ2t2S1pTY2RHVlFFcmljUFF2TzlSYkVtWmc5S01DUHJiaTBIRldpWWJDSlp3VFNxcFNaMDFWTVNqZGRsQWtaN1RiV2pvSHdMY2M1a3MxdXppdF9HQ2RpUVUtX1lwVnozYUM3NktXZU01SXpLd1lJVk1LV2NUTXFzdTR2cC01dlQ2MEhDTVlFNEFXX1hzYUg4cXhsZEtnSnhYUVpFVktlOGVpNF9hempiMEwyRXlrRy1IQjFSRnkyLVd5ZjNCMFNiUVlKNUp6WFVCQ0dRZDd2ZzRrZkNZYjAzcGVSS0hXSkFMQnNSbUpOakQ1?oc=5)
+
+2026-12-22 <span class="news-drug-tag">Pembrolizumab</span> <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Link: “melanoma” → original (approved) indication</span>
+
+Source: [BioSpace](https://news.google.com/rss/articles/CBMisAJBVV95cUxNU2x6WTdyQzExM2VMLTRJOUVCZkxZYVlsZklrT2VsTjE1MzB2SmtXMGFrRl9peF9qYVdXam9fZWYtSmxNazhUZ2t2S1pTY2RHVlFFcmljUFF2TzlSYkVtWmc5S01DUHJiaTBIRldpWWJDSlp3VFNxcFNaMDFWTVNqZGRsQWtaN1RiV2pvSHdMY2M1a3MxdXppdF9HQ2RpUVUtX1lwVnozYUM3NktXZU01SXpLd1lJVk1LV2NUTXFzdTR2cC01dlQ2MEhDTVlFNEFXX1hzYUg4cXhsZEtnSnhYUVpFVktlOGVpNF9hempiMEwyRXlrRy1IQjFSRnkyLVd5ZjNCMFNiUVlKNUp6WFVCQ0dRZDd2ZzRrZkNZYjAzcGVSS0hXSkFMQnNSbUpOakQ1?oc=5)
 
 ---
 
