@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Nitrofurantoin. 10 predicted indications."
 permalink: /news/nitrofurantoin/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-28
 ---
 
 # Nitrofurantoin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="What news is there about Nitrofurantoin?">
-<strong>Nitrofurantoin</strong> currently has <strong>44 news articles</strong>, with 10 predicted indications.
+<strong>Nitrofurantoin</strong> currently has <strong>47 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,13 +36,33 @@ This page combines the AI-predicted indications for Nitrofurantoin with the late
 <li class="indication-matched">sclerosing cholangitis<span class="indication-tag">📰 sclerosing cholangitis</span></li>
 <li>methemoglobinemia, alpha type</li>
 <li class="indication-matched">gout<span class="indication-tag">📰 gout</span></li>
-<li>methemoglobinemia</li>
+<li class="indication-matched">methemoglobinemia<span class="indication-tag">📰 methemoglobinemia</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/nitrofurantoin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (44)
+## Related News (47)
+
+### [Thinking his gout had relapsed, the man was shocked to discover he had leukemia.](https://news.google.com/rss/articles/CBMinwFBVV95cUxQRXE2bWlWVGFrMWdwWmRNUEFRYkJyeWh0anlXZlFlOUdNMkJwamx4ZUtlNVFHMGRzamE4ZHB5N0Jtbi1nSGVlWlhfb21OVGQ2TzRfczBqbTV1X1QxeVV0MjZPOFhONTVnZEJMRWJKY0lXa1dzWHVOQ0lkYm5XcS1xZUREZjVZVWI2M3g3VlZMMnFWOHdhWVJrQTlGOVdZWDg?oc=5)
+
+2026-12-27 <span class="news-indication-tag">leukemia</span> <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxQRXE2bWlWVGFrMWdwWmRNUEFRYkJyeWh0anlXZlFlOUdNMkJwamx4ZUtlNVFHMGRzamE4ZHB5N0Jtbi1nSGVlWlhfb21OVGQ2TzRfczBqbTV1X1QxeVV0MjZPOFhONTVnZEJMRWJKY0lXa1dzWHVOQ0lkYm5XcS1xZUREZjVZVWI2M3g3VlZMMnFWOHdhWVJrQTlGOVdZWDg?oc=5)
+
+---
+
+### [Surviving 95.5% Methemoglobinemia: A Case Report of Severe Sodium Nitrite Poisoning](https://news.google.com/rss/articles/CBMiuwFBVV95cUxObENpSDZkb0pMR3Jra2s4dlBnWGxQa0REWGMwWDJqMFV1bHh5eWFjM0psRUoxT2dnQk1mWjl4X2hsekp6RnFwMWtweksweE94cGZYdWN5NU10XzU5eVgtVm9ONXBUajE0X3RKNjZLSkJyLVgzMjNCZzdnMENKVF91czBaUThkNElGWHZMM19NMkpBcWRMTHM2YkgtZjdrNEp4S193M2hTX01KUTZtN3Bqd296blk3QWJSbW1R?oc=5)
+
+2026-12-26 <span class="news-indication-tag">methemoglobinemia</span>
+
+<span class="news-basis">Link: “methemoglobinemia” → predicted indication “methemoglobinemia” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMiuwFBVV95cUxObENpSDZkb0pMR3Jra2s4dlBnWGxQa0REWGMwWDJqMFV1bHh5eWFjM0psRUoxT2dnQk1mWjl4X2hsekp6RnFwMWtweksweE94cGZYdWN5NU10XzU5eVgtVm9ONXBUajE0X3RKNjZLSkJyLVgzMjNCZzdnMENKVF91czBaUThkNElGWHZMM19NMkpBcWRMTHM2YkgtZjdrNEp4S193M2hTX01KUTZtN3Bqd296blk3QWJSbW1R?oc=5)
+
+---
 
 ### [PRP Reduces Recurrent Knee Arthritis Pain 48% Six Months After BMAC Treatment, Study Finds](https://news.google.com/rss/articles/CBMiigFBVV95cUxQRVVRWnlvSXdpbXI4NTFFTDJyek1OdTR6UnppUy15RUc4V2hjaDdncENEaDJJNHlPUVBNcTdBVDdral8yX24tcjRjUENSSFNtYlZZbVQwQ2tlOEFuLWo3blZidkx3SVdFNGo2aXpMb1JCUEZveGI0aHBsZldsYzM0bEQ1dnc2WkJ1QkE?oc=5)
 
@@ -71,6 +91,16 @@ Source: [Woman's World](https://news.google.com/rss/articles/CBMirgFBVV95cUxNVHJ
 <span class="news-basis">Link: “arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
 
 Source: [Medscape](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdm1JSUFsQ3hNOWU0dnRaRFdISTctSmNic2Z1Zkx5WnpHSkljX2M5VjFwaUtaWEI1am5nUFl2YUdJRWUxVVJzenM0dGJEOGwtMXZza3AzUExfR1E5WXEwRmZFMVV0aGlPU20yQS1KV1J1eExVZzliTWU1dFRpb3pCOHVsOXFUUGJ5T2VvMkZtZGtfZTdRU3FrZkdzcmRhejBTOGZCN2ZsNVVNaTg?oc=5)
+
+---
+
+### [Dapsone-Induced Methemoglobinemia: A Case Report](https://news.google.com/rss/articles/CBMijwFBVV95cUxOWUxqdDVlaUpYT1gyQ3RYY2VnM29aZklHdW9PdUpYbVBwSHZCc1B5YnVuUmZlTHZTRHVLRmpKUnpmTzAwakIxdW96VkxmdEwyVjJFaTBEcUZhckxsXzdxM3ZtM1E4TXF3aDF1ODdENE52WkRUbGNObnZmclNtMzYwU3FaVkx2ZWRESUNsLTlBaw?oc=5)
+
+2026-12-22 <span class="news-drug-tag">Dapsone</span> <span class="news-indication-tag">methemoglobinemia</span>
+
+<span class="news-basis">Link: “methemoglobinemia” → predicted indication “methemoglobinemia” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMijwFBVV95cUxOWUxqdDVlaUpYT1gyQ3RYY2VnM29aZklHdW9PdUpYbVBwSHZCc1B5YnVuUmZlTHZTRHVLRmpKUnpmTzAwakIxdW96VkxmdEwyVjJFaTBEcUZhckxsXzdxM3ZtM1E4TXF3aDF1ODdENE52WkRUbGNObnZmclNtMzYwU3FaVkx2ZWRESUNsLTlBaw?oc=5)
 
 ---
 

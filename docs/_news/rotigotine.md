@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Rotigotine. 10 predicted indications."
 permalink: /news/rotigotine/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-28
 ---
 
 # Rotigotine News
@@ -28,7 +28,7 @@ This page combines the AI-predicted indications for Rotigotine with the latest h
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (10)</strong>:<ul>
 <li class="indication-matched">attention deficit-hyperactivity disorder<span class="indication-tag">📰 ADHD</span></li>
-<li class="indication-matched">schizophrenia<span class="indication-tag">📰 schizophrenia</span></li>
+<li class="indication-matched">schizophrenia<span class="indication-tag">📰 schizophrenic</span></li>
 <li>polymicrogyria, perisylvian, with cerebellar hypoplasia and arthrogryposis</li>
 <li>faciodigitogenital syndrome</li>
 <li>congenital disorder of glycosylation with defective fucosylation</li>
@@ -43,6 +43,28 @@ This page combines the AI-predicted indications for Rotigotine with the latest h
 </div>
 
 ## Related News (50)
+
+### [Evie-Rose Birch is spending her 13th birthday and Christmas in hospital this year after a devastating diagnosis just 10 days after a GP told her she only had a virus. 💔😢 Now she is only able to wave at two of her sisters only from a walkway 10 metres away.
+
+Evie-Rose Birch, from St Helens, started experiencing fatigue, dizziness, leg pain, weight loss and nausea.
+
+Because she had previously been diagnosed with autism and ADHD, her dad Paul initially thought it could just be anxiety about moving from primary to high school.
+
+But when her symptoms lasted two months and she developed a temperature, her mum Emma took her to a GP.
+
+The doctor believed it was a viral infection and told her parents to monitor her condition with paracetamol.
+
+Emma said: "But I didn't think it was just viral. The doctor just said she's fine and we should give her paracetamol to bring her temperature down."
+
+Just 10 days after the first GP visit, Evie's temperature spiked and her parents took her straight to Whi](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOR1hSRTloTVJUcnFtRHo4TUVkUWM0b3B0cThFZzF0WU5DM3FmN1dmZzdZTEQ2VGUtaHhtc2pOWEVZSkFnM2VBdnRpZXJpSFF5WUEtUDZCVGR4N1ZFekpJYnlPVDl5LW0tQWhwVFhNcm1GSlYtZksxdkZ2M3p5WWF6ZVduR0tpWm5wYkliQzFrZmFrZW0xeEMwaERpNXltRW9HN2wwU2tDNGVMc2ZKckhZUjJUQl9UQTZHN29nZXQzRF9acU50R01sanl2WXNYOFdENWs0azJMd1hCeEJ3NUJ6YQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">anxiety</span> <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
+
+Source: [Facebook](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOR1hSRTloTVJUcnFtRHo4TUVkUWM0b3B0cThFZzF0WU5DM3FmN1dmZzdZTEQ2VGUtaHhtc2pOWEVZSkFnM2VBdnRpZXJpSFF5WUEtUDZCVGR4N1ZFekpJYnlPVDl5LW0tQWhwVFhNcm1GSlYtZksxdkZ2M3p5WWF6ZVduR0tpWm5wYkliQzFrZmFrZW0xeEMwaERpNXltRW9HN2wwU2tDNGVMc2ZKckhZUjJUQl9UQTZHN29nZXQzRF9acU50R01sanl2WXNYOFdENWs0azJMd1hCeEJ3NUJ6YQ?oc=5)
+
+---
 
 ### [Why Every First-Onset Psychosis Needs a Full Workup - Psychiatric Times](https://news.google.com/rss/articles/CBMilgFBVV95cUxNejBFMUVEMFpvVWJNbE42MEVSZ1hRWUMtZTBqbHI4TVRzWUxjbkRhaEMyZGxvQ25wTEJKQkRFRUhVN3B0Y252QjU4eW9UX3BPcUtkU1pnbjZLRE9aQk82YXZZUk5LTTUyODB3MXlVUVNqTk9MQ2lITXNZUE5uMUNEX0pjcmQtTktTcmhmdElYV2lHemJ2X1E?oc=5)
 
@@ -531,16 +553,6 @@ Source: [Irish Mirror](https://news.google.com/rss/articles/CBMihgFBVV95cUxNWDVf
 <span class="news-basis">Link: “schizophrenic” → predicted indication “schizophrenia” (L5)</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizAFBVV95cUxNZ2JBanpHc0ZuVTBiOVFWV2g0cWY1TE1lUmhhSHhjR01ZS3ZiVEtFQ05Xd2pjMkZMcjJMMHp1MXpNa2oyanFNNzc4Z2J6SVI3TmdxWGFYZTlBUWJQU3d4WHNISGRuTTNQZkpycldDaVpZN2dYRkhhRjhqeHFiNnRZZU5OZ0xqbnZlRm5lTG9TMnF6VjZhdTZPRnlUZEJpeWlwdDJKX3ZDYTVrLXRUMXI5Ty1DWjF2UTlPREpYUklQQmlQbTBSdXFWTFY2SS0?oc=5)
-
----
-
-### [Study Finds More Negative Gray Matter Deviations in Schizophrenia Spectrum Disorders](https://news.google.com/rss/articles/CBMirgFBVV95cUxQN0xLUjNlRnozTjRlMlJWNi0xQVp1LWJZQVQwWHhiRDdWaDFxdnEzS01wTWptR2k1TG1LSWlzem9Gdjg4SGlVSndySXF6eFItMzRJS1JGRE9vNnhsOXBzLUwyS05wWWxQVS1yblo2bV9SeXZrOTFVQzRSUWZxUXNVTjhnTllUUk5WYTAyOUo4bGMzUF81di1pTE1QZm1JMWFRRk1PczRha3JjdWFpRmc?oc=5)
-
-2026-12-15 <span class="news-indication-tag">schizophrenia</span>
-
-<span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirgFBVV95cUxQN0xLUjNlRnozTjRlMlJWNi0xQVp1LWJZQVQwWHhiRDdWaDFxdnEzS01wTWptR2k1TG1LSWlzem9Gdjg4SGlVSndySXF6eFItMzRJS1JGRE9vNnhsOXBzLUwyS05wWWxQVS1yblo2bV9SeXZrOTFVQzRSUWZxUXNVTjhnTllUUk5WYTAyOUo4bGMzUF81di1pTE1QZm1JMWFRRk1PczRha3JjdWFpRmc?oc=5)
 
 ---
 

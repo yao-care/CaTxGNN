@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Canakinumab. 9 predicted indications."
 permalink: /news/canakinumab/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-28
 ---
 
 # Canakinumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="What news is there about Canakinumab?">
-<strong>Canakinumab</strong> currently has <strong>8 news articles</strong>, with 9 predicted indications.
+<strong>Canakinumab</strong> currently has <strong>9 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Canakinumab with the latest 
 <p><a href="{{ '/drugs/canakinumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (8)
+## Related News (9)
+
+### [Thinking his gout had relapsed, the man was shocked to discover he had leukemia.](https://news.google.com/rss/articles/CBMinwFBVV95cUxQRXE2bWlWVGFrMWdwWmRNUEFRYkJyeWh0anlXZlFlOUdNMkJwamx4ZUtlNVFHMGRzamE4ZHB5N0Jtbi1nSGVlWlhfb21OVGQ2TzRfczBqbTV1X1QxeVV0MjZPOFhONTVnZEJMRWJKY0lXa1dzWHVOQ0lkYm5XcS1xZUREZjVZVWI2M3g3VlZMMnFWOHdhWVJrQTlGOVdZWDg?oc=5)
+
+2026-12-27 <span class="news-indication-tag">leukemia</span> <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → original (approved) indication</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxQRXE2bWlWVGFrMWdwWmRNUEFRYkJyeWh0anlXZlFlOUdNMkJwamx4ZUtlNVFHMGRzamE4ZHB5N0Jtbi1nSGVlWlhfb21OVGQ2TzRfczBqbTV1X1QxeVV0MjZPOFhONTVnZEJMRWJKY0lXa1dzWHVOQ0lkYm5XcS1xZUREZjVZVWI2M3g3VlZMMnFWOHdhWVJrQTlGOVdZWDg?oc=5)
+
+---
 
 ### [Hepatic Angiosarcoma Initially Suspected to Be Hepatocellular Carcinoma in Decompensated Cirrhosis](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNVmRnTkZaUzMyc1JudzQ0ckFMTkRDajJ2bWItZGx6NUFPOXUzNzhHMEIyYkVGOHdjd1ducUwtZS02djFNV0lMcUFYQm83Y2s0SjJxZDNBaHBSYkQ4T0dZOFFVNmMzVWUxLXJTZDU0QkFwSGR6SUZMNWJrWXZYWjN3dllVZkFINmdyM0NndHczcmVrTnc1dlh0ZmxZUHZ3WFVYOWo5ZzVHWkxfZnB3UGxjMTgyOUtpVEMzc3daTW1EaTJXUWJaQnA2aGFhTWxVa3lyRlJhQ2d5ZGh0ZXZLNHZCZmJLOHF1YXVMNk1Qaw?oc=5)
 

@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "panic disorder (anxiety disorder) News"
+title: "anxiety (anxiety disorder) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about panic disorder (anxiety disorder). 35 articles, 8 related drugs."
+description: "Health news about anxiety (anxiety disorder). 36 articles, 8 related drugs."
 permalink: /news/anxiety-disorder/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
-# panic disorder (anxiety disorder) News
+# anxiety (anxiety disorder) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about panic disorder (anxiety disorder)?">
-<strong>panic disorder (anxiety disorder)</strong> currently has <strong>35 news articles</strong> and 8 related drugs.
+<p class="key-answer" data-question="What news is there about anxiety (anxiety disorder)?">
+<strong>anxiety (anxiety disorder)</strong> currently has <strong>36 news articles</strong> and 8 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “panic disorder” and lists the drugs in the CaTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “anxiety” and lists the drugs in the CaTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -44,7 +44,27 @@ This page brings together the latest health news about “panic disorder” and 
 </ul>
 </div>
 
-## Related News (35)
+## Related News (36)
+
+### [Evie-Rose Birch is spending her 13th birthday and Christmas in hospital this year after a devastating diagnosis just 10 days after a GP told her she only had a virus. 💔😢 Now she is only able to wave at two of her sisters only from a walkway 10 metres away.
+
+Evie-Rose Birch, from St Helens, started experiencing fatigue, dizziness, leg pain, weight loss and nausea.
+
+Because she had previously been diagnosed with autism and ADHD, her dad Paul initially thought it could just be anxiety about moving from primary to high school.
+
+But when her symptoms lasted two months and she developed a temperature, her mum Emma took her to a GP.
+
+The doctor believed it was a viral infection and told her parents to monitor her condition with paracetamol.
+
+Emma said: "But I didn't think it was just viral. The doctor just said she's fine and we should give her paracetamol to bring her temperature down."
+
+Just 10 days after the first GP visit, Evie's temperature spiked and her parents took her straight to Whi](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOR1hSRTloTVJUcnFtRHo4TUVkUWM0b3B0cThFZzF0WU5DM3FmN1dmZzdZTEQ2VGUtaHhtc2pOWEVZSkFnM2VBdnRpZXJpSFF5WUEtUDZCVGR4N1ZFekpJYnlPVDl5LW0tQWhwVFhNcm1GSlYtZksxdkZ2M3p5WWF6ZVduR0tpWm5wYkliQzFrZmFrZW0xeEMwaERpNXltRW9HN2wwU2tDNGVMc2ZKckhZUjJUQl9UQTZHN29nZXQzRF9acU50R01sanl2WXNYOFdENWs0azJMd1hCeEJ3NUJ6YQ?oc=5)
+
+2026-12-26
+
+Source: [Facebook](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOR1hSRTloTVJUcnFtRHo4TUVkUWM0b3B0cThFZzF0WU5DM3FmN1dmZzdZTEQ2VGUtaHhtc2pOWEVZSkFnM2VBdnRpZXJpSFF5WUEtUDZCVGR4N1ZFekpJYnlPVDl5LW0tQWhwVFhNcm1GSlYtZksxdkZ2M3p5WWF6ZVduR0tpWm5wYkliQzFrZmFrZW0xeEMwaERpNXltRW9HN2wwU2tDNGVMc2ZKckhZUjJUQl9UQTZHN29nZXQzRF9acU50R01sanl2WXNYOFdENWs0azJMd1hCeEJ3NUJ6YQ?oc=5)
+
+---
 
 ### [Woman treated for possible panic disorder at Riverside, Minneapolis MN - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiywFBVV95cUxNc0toSmx0MVJVd1B6V3paMS15Ny1PdlNySWZ4TDFLdEU3X3Jndy1Ob241SFdtNW5GZGVQRzU3WGNnX3c5N3ZlVGZNcVM1bURqSUp1aDZSUTBpb3p4ZUt1Ym15bHRNOFhLaE1MUVA3TUNEMGs4T2pxTG5PQnYxcENfMFRlSkpZTm1JVzNmTXFtdFBsVGhMdVg4QVhFTnVZb0VPM2QtaVdNaU13LXdQWnZCc3lXWHNPdXdSb3FPYXNrSC1nRUFIWmtLd2pjRQ?oc=5)
 

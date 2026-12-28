@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "myeloma (plasma cell myeloma) News"
+title: "multiple myeloma (plasma cell myeloma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about myeloma (plasma cell myeloma). 31 articles, 1 related drugs."
+description: "Health news about multiple myeloma (plasma cell myeloma). 41 articles, 1 related drugs."
 permalink: /news/plasma-cell-myeloma/
 last_modified_at: 2026-12-28
 ---
 
-# myeloma (plasma cell myeloma) News
+# multiple myeloma (plasma cell myeloma) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about myeloma (plasma cell myeloma)?">
-<strong>myeloma (plasma cell myeloma)</strong> currently has <strong>31 news articles</strong> and 1 related drugs.
+<p class="key-answer" data-question="What news is there about multiple myeloma (plasma cell myeloma)?">
+<strong>multiple myeloma (plasma cell myeloma)</strong> currently has <strong>41 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “myeloma” and lists the drugs in the CaTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “multiple myeloma” and lists the drugs in the CaTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -30,13 +30,93 @@ This page brings together the latest health news about “myeloma” and lists t
 </ul>
 </div>
 
-## Related News (31)
+## Related News (41)
+
+### [IMMUNOPLANT: MRD-Directed Immunoconsolidation in Newly Diagnosed Multiple Myeloma](https://news.google.com/rss/articles/CBMic0FVX3lxTE5RRTgtYmNYUHY1eHFRNVItU0w5R0FqcEptZ2U4bjdZTlFCc29FQy1nTENQMlVOR2RoMC1MQWhGWWpDcVAzWnBNanIzTUtvUGpPVlhUZ1lUR3A4d0NGT0piOFNlVWxJVTFERmJFRGdRR1hySlE?oc=5)
+
+2026-12-28
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMic0FVX3lxTE5RRTgtYmNYUHY1eHFRNVItU0w5R0FqcEptZ2U4bjdZTlFCc29FQy1nTENQMlVOR2RoMC1MQWhGWWpDcVAzWnBNanIzTUtvUGpPVlhUZ1lUR3A4d0NGT0piOFNlVWxJVTFERmJFRGdRR1hySlE?oc=5)
+
+---
+
+### [FDA approves Zenddmya for certain myeloma patients](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVHhpQ0JUc0VWMWVGWTlQQ3RkdXRwYnRDQTNzbFhmV0FBWEw4cFpYd1c0MHZkLUR0NjdSSnc0a3hSa0Fjc0lJaUpvTFNlWExhOVNkQkxsbDVaazJoTGE5cGNQOUJxTjQ4YUV6UnNwVGpHTlM3MjBqaGZpOHZ0ektLTkxqcXMtVXli?oc=5)
+
+2026-12-28
+
+Source: [Denkstrom](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVHhpQ0JUc0VWMWVGWTlQQ3RkdXRwYnRDQTNzbFhmV0FBWEw4cFpYd1c0MHZkLUR0NjdSSnc0a3hSa0Fjc0lJaUpvTFNlWExhOVNkQkxsbDVaazJoTGE5cGNQOUJxTjQ4YUV6UnNwVGpHTlM3MjBqaGZpOHZ0ektLTkxqcXMtVXli?oc=5)
+
+---
+
+### [How Is Cure Defined in Multiple Myeloma? - MedPage Today](https://news.google.com/rss/articles/CBMib0FVX3lxTE5KNFoxQWF1TmU5cnpLTEVXaEdpRDJreEJuOWpZNW05NGJ2UnVycTlnXzBKVkFHVks1eGJXaDI2QUxzUGdxTG5HSHZ3RVNILVViQW5GVlZMUlh2VjdCTXFUTnJjajJ5SmU5dXNrbHVPTQ?oc=5)
+
+2026-12-28
+
+Source: [MedPage Today](https://news.google.com/rss/articles/CBMib0FVX3lxTE5KNFoxQWF1TmU5cnpLTEVXaEdpRDJreEJuOWpZNW05NGJ2UnVycTlnXzBKVkFHVks1eGJXaDI2QUxzUGdxTG5HSHZ3RVNILVViQW5GVlZMUlh2VjdCTXFUTnJjajJ5SmU5dXNrbHVPTQ?oc=5)
+
+---
+
+### [Al-Ola Abdallah: The Changing Landscape of Cellular Therapy in Multiple Myeloma](https://news.google.com/rss/articles/CBMid0FVX3lxTE1wWkNsWGpiU200M0tTWVRlMzlxSzR5M3JpNWxsU0x4alMzUnNNVnEtallsWERjUXR5aC1Oa2lESXNtcnBhLUxDOVhocVBwSzFNbDdHNnd1NTNYTFFZUE43N2dzMHctcURZdnpaX0Nkd0VoUFpKY2Zn?oc=5)
+
+2026-12-28
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMid0FVX3lxTE1wWkNsWGpiU200M0tTWVRlMzlxSzR5M3JpNWxsU0x4alMzUnNNVnEtallsWERjUXR5aC1Oa2lESXNtcnBhLUxDOVhocVBwSzFNbDdHNnd1NTNYTFFZUE43N2dzMHctcURZdnpaX0Nkd0VoUFpKY2Zn?oc=5)
+
+---
+
+### [Dog’s Myeloma Diagnosed Seven Years After Immunosuppressive Therapy](https://news.google.com/rss/articles/CBMilgFBVV95cUxNMzlieEFrUFp1ZDUwWmJGNVRHYkhoamlHQ2M3V3pQT1pGdWZidDBGTjBpNFpZa1ZmcDRYZXlDczM3MHEzMUMyNnJ1QzJtSGVnc09TNXRqLWdtUzV0QlZVM1h5Y0Y1dElZWTAxVlNpMmtTemRlVG9VaTNUSFNieUt3aTJTdDZFeE1rU1loTV9TNEZOcGdZeUE?oc=5)
+
+2026-12-28
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilgFBVV95cUxNMzlieEFrUFp1ZDUwWmJGNVRHYkhoamlHQ2M3V3pQT1pGdWZidDBGTjBpNFpZa1ZmcDRYZXlDczM3MHEzMUMyNnJ1QzJtSGVnc09TNXRqLWdtUzV0QlZVM1h5Y0Y1dElZWTAxVlNpMmtTemRlVG9VaTNUSFNieUt3aTJTdDZFeE1rU1loTV9TNEZOcGdZeUE?oc=5)
+
+---
+
+### [Beth Faiman: The Importance of Early Palliative Care in Multiple Myeloma](https://news.google.com/rss/articles/CBMickFVX3lxTFA4MmxJeGNBQ0JLSGt4OGVjb3hnYjlWODhpZk5qQjM4S040c2JnQTJ0NVlsWlZ4eWt0MEUwVks0ZUhpUmpfOVlLcGhWTXF5cXMtV3dpclZtTHZ0RjlYUVZROUZCRElfOU9fcXg3TzFZZXdvQQ?oc=5)
+
+2026-12-28
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMickFVX3lxTFA4MmxJeGNBQ0JLSGt4OGVjb3hnYjlWODhpZk5qQjM4S040c2JnQTJ0NVlsWlZ4eWt0MEUwVks0ZUhpUmpfOVlLcGhWTXF5cXMtV3dpclZtTHZ0RjlYUVZROUZCRElfOU9fcXg3TzFZZXdvQQ?oc=5)
+
+---
+
+### [Al-Ola Abdallah: 30 Years of Evolution in Multiple Myeloma](https://news.google.com/rss/articles/CBMid0FVX3lxTE51T3FLckt4RVMxc1NBTGw1d0s4b2FELVZ0d1VNSnVMRzhEaXpVOGZxemNvTUJ1SGRfcFpXTm1uc2FHVGFzZ3pxbUhjSG9GYXFMcEh5RHF2M2l3dkFaYXF5ejVWdUV2ZE54Y3JkcDZFNkZXMWw5c1Nn?oc=5)
+
+2026-12-27
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMid0FVX3lxTE51T3FLckt4RVMxc1NBTGw1d0s4b2FELVZ0d1VNSnVMRzhEaXpVOGZxemNvTUJ1SGRfcFpXTm1uc2FHVGFzZ3pxbUhjSG9GYXFMcEh5RHF2M2l3dkFaYXF5ejVWdUV2ZE54Y3JkcDZFNkZXMWw5c1Nn?oc=5)
+
+---
+
+### [Myeloma Paper of the Day, December 27th, Suggested by Robert Orlowski](https://news.google.com/rss/articles/CBMibkFVX3lxTFBUVUlhNlJXdm9FZS1MNnlrNnlwNWxUQUp3UnRMaTFsX0VQQlhFZlpScFhkQVBfMnVLdUkxS0NfQlFXanNyaEJOOUkxOGltb2VjZXItUDdKZ0E2dy1MT1pGbGlkS1JFYzk1NS0wTGh3?oc=5)
+
+2026-12-27
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMibkFVX3lxTFBUVUlhNlJXdm9FZS1MNnlrNnlwNWxUQUp3UnRMaTFsX0VQQlhFZlpScFhkQVBfMnVLdUkxS0NfQlFXanNyaEJOOUkxOGltb2VjZXItUDdKZ0E2dy1MT1pGbGlkS1JFYzk1NS0wTGh3?oc=5)
+
+---
+
+### [Non-ICANS Neurotoxicity Is Rare but Severe After Ide-Cel in Relapsed/Refractory Multiple Myeloma](https://news.google.com/rss/articles/CBMirgFBVV95cUxPSHBJS3NaZklPdkJxcUw0Y2QyWGwtQndIQ1JSSEgybkR6QnloWldtUXlmTDVhYjNfWE5BS3lyekhwSUlEVWRhSFVFbkhIcGJyS0ZmcXJkMjhac0VoelhpWDFfUDdkTHY0dlFwQll3Y2ljN3A1anVkVEJydGRXZ2FaVzVsRzQyX2tBUGh3OXJ3dXdLd3lKckhZaVJDLTQzM3RIWHgxV2VkZl9yQVpBQXc?oc=5)
+
+2026-12-27
+
+Source: [OncLive](https://news.google.com/rss/articles/CBMirgFBVV95cUxPSHBJS3NaZklPdkJxcUw0Y2QyWGwtQndIQ1JSSEgybkR6QnloWldtUXlmTDVhYjNfWE5BS3lyekhwSUlEVWRhSFVFbkhIcGJyS0ZmcXJkMjhac0VoelhpWDFfUDdkTHY0dlFwQll3Y2ljN3A1anVkVEJydGRXZ2FaVzVsRzQyX2tBUGh3OXJ3dXdLd3lKckhZaVJDLTQzM3RIWHgxV2VkZl9yQVpBQXc?oc=5)
+
+---
 
 ### [OncLive Weekly News Quiz (12/25/2026): Did You Miss Crucial Myeloma, Melanoma, CNS Lymphoma, and Head and Neck Cancer Updates?](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQaTJiZXJyR3hQNjFNZGJzeVNfaDJsakwyTTRHOWd6UEMyVThOZGwtbGExM1Nub0E1cjJPWThSWnZ1OHZFMDYyNzlzaDNuc2hsYkt5TDM0a3pZdnRNRHF3aTZpRVBXVERZdk9mbjJyanQ0M24tVDQ3Z2JlM21lMEd3cWhlX1BqUUhLZ3FQZklUVnh3VC1UbDYxMmk2eU43MjEzWlRabmsyeXphZjZmelRkZFZBWUM4djl5VUlSbVpFaXd5UXFNOFFWbVBWbFY5Q1MxNUc1cC1tcG4zS3lpanBpbEhR?oc=5)
 
 2026-12-26
 
 Source: [OncLive](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQaTJiZXJyR3hQNjFNZGJzeVNfaDJsakwyTTRHOWd6UEMyVThOZGwtbGExM1Nub0E1cjJPWThSWnZ1OHZFMDYyNzlzaDNuc2hsYkt5TDM0a3pZdnRNRHF3aTZpRVBXVERZdk9mbjJyanQ0M24tVDQ3Z2JlM21lMEd3cWhlX1BqUUhLZ3FQZklUVnh3VC1UbDYxMmk2eU43MjEzWlRabmsyeXphZjZmelRkZFZBWUM4djl5VUlSbVpFaXd5UXFNOFFWbVBWbFY5Q1MxNUc1cC1tcG4zS3lpanBpbEhR?oc=5)
+
+---
+
+### [Myeloma Paper of the Day, December 22nd, Suggested by Robert Orlowski](https://news.google.com/rss/articles/CBMibkFVX3lxTFAzb3JBS1YybUpWdWVQeXVYSGQ1NzJxRVg5NWx6OElhbDIzbE81cWlDRHI1OXlVOUhMWjBqNTJrZmpkeTRwbGhuRTBvZDhuV2NJUVFUU01tTTVTX2NTNjVwRW5LVU5xWTluRXBYazB3?oc=5)
+
+2026-12-22
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMibkFVX3lxTFAzb3JBS1YybUpWdWVQeXVYSGQ1NzJxRVg5NWx6OElhbDIzbE81cWlDRHI1OXlVOUhMWjBqNTJrZmpkeTRwbGhuRTBvZDhuV2NJUVFUU01tTTVTX2NTNjVwRW5LVU5xWTluRXBYazB3?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Bosentan. 8 predicted indications."
 permalink: /news/bosentan/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-28
 ---
 
 # Bosentan News
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Bosentan with the latest hea
 <li>pseudoxanthoma elasticum, forme fruste</li>
 <li>kyphoscoliotic heart disease</li>
 <li>elastoma</li>
-<li>gout</li>
+<li class="indication-matched">gout<span class="indication-tag">📰 gout</span></li>
 <li>hypertrichosis (disease)</li>
 </ul></li>
 </ul>
@@ -41,6 +41,16 @@ This page combines the AI-predicted indications for Bosentan with the latest hea
 </div>
 
 ## Related News (50)
+
+### [Thinking his gout had relapsed, the man was shocked to discover he had leukemia.](https://news.google.com/rss/articles/CBMinwFBVV95cUxQRXE2bWlWVGFrMWdwWmRNUEFRYkJyeWh0anlXZlFlOUdNMkJwamx4ZUtlNVFHMGRzamE4ZHB5N0Jtbi1nSGVlWlhfb21OVGQ2TzRfczBqbTV1X1QxeVV0MjZPOFhONTVnZEJMRWJKY0lXa1dzWHVOQ0lkYm5XcS1xZUREZjVZVWI2M3g3VlZMMnFWOHdhWVJrQTlGOVdZWDg?oc=5)
+
+2026-12-27 <span class="news-indication-tag">leukemia</span> <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxQRXE2bWlWVGFrMWdwWmRNUEFRYkJyeWh0anlXZlFlOUdNMkJwamx4ZUtlNVFHMGRzamE4ZHB5N0Jtbi1nSGVlWlhfb21OVGQ2TzRfczBqbTV1X1QxeVV0MjZPOFhONTVnZEJMRWJKY0lXa1dzWHVOQ0lkYm5XcS1xZUREZjVZVWI2M3g3VlZMMnFWOHdhWVJrQTlGOVdZWDg?oc=5)
+
+---
 
 ### [Patient with low blood pressure on Upper East Side, New York NY - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNa0Z4UnRWRF94UlJXSHY4MjNUWDhQSzlCUFRzY1RKczZEbUhibDZ0TlA0VE9iMTRiWjF3YjhRdFpFQzBGYlJHeU1MR1VuMHZJOUUzMW9abEl3MFh0MjlramNfRHFjamFjU0RGalh6YTh4UWR5OVhwV0h0QjIzVkszcTM3T0M1QkhrOFpZNnJrVjlfcHJKZm02UGFTcGg2MmVzWi1zb0lkVzJuNE1BVFRXSG1UdnQxeUR5UmtjS3hWZmZRdw?oc=5)
 
@@ -129,6 +139,16 @@ Source: [Medical Daily](https://news.google.com/rss/articles/CBMikwFBVV95cUxPSTl
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [Qatar Tribune](https://news.google.com/rss/articles/CBMipAFBVV95cUxOdXVWNzdjZFcyenJDWmdSZWZGZDRDcmNKdUltWUNUTFhFVjZENmdZZDUzc2U3ZWNfRUh5YnFnd3g2eWQ1RjhIdzd1ZmZIZzJ5ZjR1VmNWUGZ6S0ZlNVg2ZmVaanJobmltbXlZNVM0eFZ1OG00Mk1PelZPaWlsa19uSXg4eTQ4M0VxQlNmTi1ZVjlVclBZTURrWV9UNTRPRTJRMDJrUQ?oc=5)
+
+---
+
+### [Locus Coeruleus Volumes Link to Blood Pressure in Parkinsonism](https://news.google.com/rss/articles/CBMikAFBVV95cUxNRGp1MVlKdElLZkRYdlJiU2FSYnVqTjM4NnJ5aTdkZkhvSkNFRERVZy1CckxuZ0otYUR5U0tsVk9zeS1odXoyanZKb0w2VWJfSU9JNU50N3V1UGhQeE15UWpkeXFFM3phaGoyc2kwYmlpVTRsUmNrWElUSkpPUllVWFZCc0tEVm5ISzVlRXl6ZTM?oc=5)
+
+2026-12-23 <span class="news-indication-tag">blood pressure</span>
+
+<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikAFBVV95cUxNRGp1MVlKdElLZkRYdlJiU2FSYnVqTjM4NnJ5aTdkZkhvSkNFRERVZy1CckxuZ0otYUR5U0tsVk9zeS1odXoyanZKb0w2VWJfSU9JNU50N3V1UGhQeE15UWpkeXFFM3phaGoyc2kwYmlpVTRsUmNrWElUSkpPUllVWFZCc0tEVm5ISzVlRXl6ZTM?oc=5)
 
 ---
 
@@ -519,26 +539,6 @@ Source: [ThePrint](https://news.google.com/rss/articles/CBMioAFBVV95cUxOY3ZPUGpD
 <span class="news-basis">Link: “arthritis” → predicted indication “rheumatoid arthritis” (L4)</span>
 
 Source: [EMJ](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWVFtV3VBOG9wMWp2NF9RdDRXS0VxWFowckV1TkRBeXZ6ZXJiVG5BcUxCbXFqMUNFeHpQbVIyb2kwSzZNWUlrUFBCZlR1X1RVNmd2UU9YZ2dwWkNxdzhkVzlwazR6Y3pxUlYzbFRZaE1HcWk3ZXQ5dTlobkJfWm1jMjlTcGVTUWFTRzhRdXktY0hWVXYxV0tCd3lHaV8xQ3VyQkRvNkJIbU5KOUtiRXo0TW9YS0YzM05J?oc=5)
-
----
-
-### [Drivers of the Arthritis Monoclonal Antibodies Market:](https://news.google.com/rss/articles/CBMikwFBVV95cUxPbWg4UVNCYUpRYjk1V1lfOHFNcXVzUWZJWTU0Q3hWX3loeG1IM0F4b3BpYzRJaTlfYk0tLTZDYnJyYkg5TXFtdi0xMzlmRmlaSWt6aDJHOS0xU0V5MXlPVV9Od0RNOXdVbE1VbmFiUTVXNFNUMVJpbGZzMU04YlhWR2s2NzVqVHU3TnB4enFWcHhBcHM?oc=5)
-
-2026-12-14 <span class="news-indication-tag">arthritis</span>
-
-<span class="news-basis">Link: “arthritis” → predicted indication “rheumatoid arthritis” (L4)</span>
-
-Source: [openPR.com](https://news.google.com/rss/articles/CBMikwFBVV95cUxPbWg4UVNCYUpRYjk1V1lfOHFNcXVzUWZJWTU0Q3hWX3loeG1IM0F4b3BpYzRJaTlfYk0tLTZDYnJyYkg5TXFtdi0xMzlmRmlaSWt6aDJHOS0xU0V5MXlPVV9Od0RNOXdVbE1VbmFiUTVXNFNUMVJpbGZzMU04YlhWR2s2NzVqVHU3TnB4enFWcHhBcHM?oc=5)
-
----
-
-### [The Viscosupplementation Treatment for Arthritis Market](https://news.google.com/rss/articles/CBMilgFBVV95cUxOSExKYTZOS1BtRFp6cXlwUnZObnpfLUstXzhCbnpsdzFGTEgzMUdtZXFJcjlVSWZ6V2JkaW1wR0xxT3B3SVhpd1lZTFhvYk54WkZRM3M0aGFzZ3lNSVAwOWMwMlZzRjhJTnJiT1pIVEZDX1ZvejRQazI1ZXRqQ2VsMXE1TTFSMVBxdnFyZTdteFlSek9CUWc?oc=5)
-
-2026-12-14 <span class="news-indication-tag">arthritis</span>
-
-<span class="news-basis">Link: “arthritis” → predicted indication “rheumatoid arthritis” (L4)</span>
-
-Source: [openPR.com](https://news.google.com/rss/articles/CBMilgFBVV95cUxOSExKYTZOS1BtRFp6cXlwUnZObnpfLUstXzhCbnpsdzFGTEgzMUdtZXFJcjlVSWZ6V2JkaW1wR0xxT3B3SVhpd1lZTFhvYk54WkZRM3M0aGFzZ3lNSVAwOWMwMlZzRjhJTnJiT1pIVEZDX1ZvejRQazI1ZXRqQ2VsMXE1TTFSMVBxdnFyZTdteFlSek9CUWc?oc=5)
 
 ---
 

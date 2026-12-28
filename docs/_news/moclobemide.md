@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about Moclobemide?">
-<strong>Moclobemide</strong> currently has <strong>38 news articles</strong>, with 2 predicted indications.
+<strong>Moclobemide</strong> currently has <strong>39 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ This page combines the AI-predicted indications for Moclobemide with the latest 
 <p><a href="{{ '/drugs/moclobemide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (38)
+## Related News (39)
 
 ### [Agoraphobia: Learning to leave the house by drumming to my own beat](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5HQlVFdlFENmZwRFhSTGxPT2otYjlzeVJnWGNSanNZV2RsQnUxSDZlUUx1OWM1eHNvRy1CNTYtbzJOMm1NR3NBRk02a1cwNUsyZm1LV243U0pKQ3FYNVE?oc=5)
 
@@ -43,6 +43,28 @@ This page combines the AI-predicted indications for Moclobemide with the latest 
 <span class="news-basis">Link: “agoraphobia” → predicted indication “agoraphobia” (L2)</span>
 
 Source: [BBC](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5HQlVFdlFENmZwRFhSTGxPT2otYjlzeVJnWGNSanNZV2RsQnUxSDZlUUx1OWM1eHNvRy1CNTYtbzJOMm1NR3NBRk02a1cwNUsyZm1LV243U0pKQ3FYNVE?oc=5)
+
+---
+
+### [Evie-Rose Birch is spending her 13th birthday and Christmas in hospital this year after a devastating diagnosis just 10 days after a GP told her she only had a virus. 💔😢 Now she is only able to wave at two of her sisters only from a walkway 10 metres away.
+
+Evie-Rose Birch, from St Helens, started experiencing fatigue, dizziness, leg pain, weight loss and nausea.
+
+Because she had previously been diagnosed with autism and ADHD, her dad Paul initially thought it could just be anxiety about moving from primary to high school.
+
+But when her symptoms lasted two months and she developed a temperature, her mum Emma took her to a GP.
+
+The doctor believed it was a viral infection and told her parents to monitor her condition with paracetamol.
+
+Emma said: "But I didn't think it was just viral. The doctor just said she's fine and we should give her paracetamol to bring her temperature down."
+
+Just 10 days after the first GP visit, Evie's temperature spiked and her parents took her straight to Whi](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOR1hSRTloTVJUcnFtRHo4TUVkUWM0b3B0cThFZzF0WU5DM3FmN1dmZzdZTEQ2VGUtaHhtc2pOWEVZSkFnM2VBdnRpZXJpSFF5WUEtUDZCVGR4N1ZFekpJYnlPVDl5LW0tQWhwVFhNcm1GSlYtZksxdkZ2M3p5WWF6ZVduR0tpWm5wYkliQzFrZmFrZW0xeEMwaERpNXltRW9HN2wwU2tDNGVMc2ZKckhZUjJUQl9UQTZHN29nZXQzRF9acU50R01sanl2WXNYOFdENWs0azJMd1hCeEJ3NUJ6YQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">anxiety</span> <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [Facebook](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOR1hSRTloTVJUcnFtRHo4TUVkUWM0b3B0cThFZzF0WU5DM3FmN1dmZzdZTEQ2VGUtaHhtc2pOWEVZSkFnM2VBdnRpZXJpSFF5WUEtUDZCVGR4N1ZFekpJYnlPVDl5LW0tQWhwVFhNcm1GSlYtZksxdkZ2M3p5WWF6ZVduR0tpWm5wYkliQzFrZmFrZW0xeEMwaERpNXltRW9HN2wwU2tDNGVMc2ZKckhZUjJUQl9UQTZHN29nZXQzRF9acU50R01sanl2WXNYOFdENWs0azJMd1hCeEJ3NUJ6YQ?oc=5)
 
 ---
 

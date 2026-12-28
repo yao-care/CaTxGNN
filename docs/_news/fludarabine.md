@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about Fludarabine?">
-<strong>Fludarabine</strong> currently has <strong>40 news articles</strong>, with 10 predicted indications.
+<strong>Fludarabine</strong> currently has <strong>50 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,97 @@ This page combines the AI-predicted indications for Fludarabine with the latest 
 <p><a href="{{ '/drugs/fludarabine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (40)
+## Related News (50)
+
+### [IMMUNOPLANT: MRD-Directed Immunoconsolidation in Newly Diagnosed Multiple Myeloma](https://news.google.com/rss/articles/CBMic0FVX3lxTE5RRTgtYmNYUHY1eHFRNVItU0w5R0FqcEptZ2U4bjdZTlFCc29FQy1nTENQMlVOR2RoMC1MQWhGWWpDcVAzWnBNanIzTUtvUGpPVlhUZ1lUR3A4d0NGT0piOFNlVWxJVTFERmJFRGdRR1hySlE?oc=5)
+
+2026-12-28 <span class="news-indication-tag">multiple myeloma</span>
+
+<span class="news-basis">Link: “multiple myeloma” → predicted indication “plasma cell myeloma” (L2)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMic0FVX3lxTE5RRTgtYmNYUHY1eHFRNVItU0w5R0FqcEptZ2U4bjdZTlFCc29FQy1nTENQMlVOR2RoMC1MQWhGWWpDcVAzWnBNanIzTUtvUGpPVlhUZ1lUR3A4d0NGT0piOFNlVWxJVTFERmJFRGdRR1hySlE?oc=5)
+
+---
+
+### [FDA approves Zenddmya for certain myeloma patients](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVHhpQ0JUc0VWMWVGWTlQQ3RkdXRwYnRDQTNzbFhmV0FBWEw4cFpYd1c0MHZkLUR0NjdSSnc0a3hSa0Fjc0lJaUpvTFNlWExhOVNkQkxsbDVaazJoTGE5cGNQOUJxTjQ4YUV6UnNwVGpHTlM3MjBqaGZpOHZ0ektLTkxqcXMtVXli?oc=5)
+
+2026-12-28 <span class="news-indication-tag">myeloma</span>
+
+<span class="news-basis">Link: “myeloma” → predicted indication “plasma cell myeloma” (L2)</span>
+
+Source: [Denkstrom](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVHhpQ0JUc0VWMWVGWTlQQ3RkdXRwYnRDQTNzbFhmV0FBWEw4cFpYd1c0MHZkLUR0NjdSSnc0a3hSa0Fjc0lJaUpvTFNlWExhOVNkQkxsbDVaazJoTGE5cGNQOUJxTjQ4YUV6UnNwVGpHTlM3MjBqaGZpOHZ0ektLTkxqcXMtVXli?oc=5)
+
+---
+
+### [How Is Cure Defined in Multiple Myeloma? - MedPage Today](https://news.google.com/rss/articles/CBMib0FVX3lxTE5KNFoxQWF1TmU5cnpLTEVXaEdpRDJreEJuOWpZNW05NGJ2UnVycTlnXzBKVkFHVks1eGJXaDI2QUxzUGdxTG5HSHZ3RVNILVViQW5GVlZMUlh2VjdCTXFUTnJjajJ5SmU5dXNrbHVPTQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">multiple myeloma</span>
+
+<span class="news-basis">Link: “multiple myeloma” → predicted indication “plasma cell myeloma” (L2)</span>
+
+Source: [MedPage Today](https://news.google.com/rss/articles/CBMib0FVX3lxTE5KNFoxQWF1TmU5cnpLTEVXaEdpRDJreEJuOWpZNW05NGJ2UnVycTlnXzBKVkFHVks1eGJXaDI2QUxzUGdxTG5HSHZ3RVNILVViQW5GVlZMUlh2VjdCTXFUTnJjajJ5SmU5dXNrbHVPTQ?oc=5)
+
+---
+
+### [Al-Ola Abdallah: The Changing Landscape of Cellular Therapy in Multiple Myeloma](https://news.google.com/rss/articles/CBMid0FVX3lxTE1wWkNsWGpiU200M0tTWVRlMzlxSzR5M3JpNWxsU0x4alMzUnNNVnEtallsWERjUXR5aC1Oa2lESXNtcnBhLUxDOVhocVBwSzFNbDdHNnd1NTNYTFFZUE43N2dzMHctcURZdnpaX0Nkd0VoUFpKY2Zn?oc=5)
+
+2026-12-28 <span class="news-indication-tag">multiple myeloma</span>
+
+<span class="news-basis">Link: “multiple myeloma” → predicted indication “plasma cell myeloma” (L2)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMid0FVX3lxTE1wWkNsWGpiU200M0tTWVRlMzlxSzR5M3JpNWxsU0x4alMzUnNNVnEtallsWERjUXR5aC1Oa2lESXNtcnBhLUxDOVhocVBwSzFNbDdHNnd1NTNYTFFZUE43N2dzMHctcURZdnpaX0Nkd0VoUFpKY2Zn?oc=5)
+
+---
+
+### [Dog’s Myeloma Diagnosed Seven Years After Immunosuppressive Therapy](https://news.google.com/rss/articles/CBMilgFBVV95cUxNMzlieEFrUFp1ZDUwWmJGNVRHYkhoamlHQ2M3V3pQT1pGdWZidDBGTjBpNFpZa1ZmcDRYZXlDczM3MHEzMUMyNnJ1QzJtSGVnc09TNXRqLWdtUzV0QlZVM1h5Y0Y1dElZWTAxVlNpMmtTemRlVG9VaTNUSFNieUt3aTJTdDZFeE1rU1loTV9TNEZOcGdZeUE?oc=5)
+
+2026-12-28 <span class="news-indication-tag">myeloma</span>
+
+<span class="news-basis">Link: “myeloma” → predicted indication “plasma cell myeloma” (L2)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilgFBVV95cUxNMzlieEFrUFp1ZDUwWmJGNVRHYkhoamlHQ2M3V3pQT1pGdWZidDBGTjBpNFpZa1ZmcDRYZXlDczM3MHEzMUMyNnJ1QzJtSGVnc09TNXRqLWdtUzV0QlZVM1h5Y0Y1dElZWTAxVlNpMmtTemRlVG9VaTNUSFNieUt3aTJTdDZFeE1rU1loTV9TNEZOcGdZeUE?oc=5)
+
+---
+
+### [Beth Faiman: The Importance of Early Palliative Care in Multiple Myeloma](https://news.google.com/rss/articles/CBMickFVX3lxTFA4MmxJeGNBQ0JLSGt4OGVjb3hnYjlWODhpZk5qQjM4S040c2JnQTJ0NVlsWlZ4eWt0MEUwVks0ZUhpUmpfOVlLcGhWTXF5cXMtV3dpclZtTHZ0RjlYUVZROUZCRElfOU9fcXg3TzFZZXdvQQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">multiple myeloma</span>
+
+<span class="news-basis">Link: “multiple myeloma” → predicted indication “plasma cell myeloma” (L2)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMickFVX3lxTFA4MmxJeGNBQ0JLSGt4OGVjb3hnYjlWODhpZk5qQjM4S040c2JnQTJ0NVlsWlZ4eWt0MEUwVks0ZUhpUmpfOVlLcGhWTXF5cXMtV3dpclZtTHZ0RjlYUVZROUZCRElfOU9fcXg3TzFZZXdvQQ?oc=5)
+
+---
+
+### [Al-Ola Abdallah: 30 Years of Evolution in Multiple Myeloma](https://news.google.com/rss/articles/CBMid0FVX3lxTE51T3FLckt4RVMxc1NBTGw1d0s4b2FELVZ0d1VNSnVMRzhEaXpVOGZxemNvTUJ1SGRfcFpXTm1uc2FHVGFzZ3pxbUhjSG9GYXFMcEh5RHF2M2l3dkFaYXF5ejVWdUV2ZE54Y3JkcDZFNkZXMWw5c1Nn?oc=5)
+
+2026-12-27 <span class="news-indication-tag">multiple myeloma</span>
+
+<span class="news-basis">Link: “multiple myeloma” → predicted indication “plasma cell myeloma” (L2)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMid0FVX3lxTE51T3FLckt4RVMxc1NBTGw1d0s4b2FELVZ0d1VNSnVMRzhEaXpVOGZxemNvTUJ1SGRfcFpXTm1uc2FHVGFzZ3pxbUhjSG9GYXFMcEh5RHF2M2l3dkFaYXF5ejVWdUV2ZE54Y3JkcDZFNkZXMWw5c1Nn?oc=5)
+
+---
+
+### [Myeloma Paper of the Day, December 27th, Suggested by Robert Orlowski](https://news.google.com/rss/articles/CBMibkFVX3lxTFBUVUlhNlJXdm9FZS1MNnlrNnlwNWxUQUp3UnRMaTFsX0VQQlhFZlpScFhkQVBfMnVLdUkxS0NfQlFXanNyaEJOOUkxOGltb2VjZXItUDdKZ0E2dy1MT1pGbGlkS1JFYzk1NS0wTGh3?oc=5)
+
+2026-12-27 <span class="news-indication-tag">myeloma</span>
+
+<span class="news-basis">Link: “myeloma” → predicted indication “plasma cell myeloma” (L2)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMibkFVX3lxTFBUVUlhNlJXdm9FZS1MNnlrNnlwNWxUQUp3UnRMaTFsX0VQQlhFZlpScFhkQVBfMnVLdUkxS0NfQlFXanNyaEJOOUkxOGltb2VjZXItUDdKZ0E2dy1MT1pGbGlkS1JFYzk1NS0wTGh3?oc=5)
+
+---
+
+### [Non-ICANS Neurotoxicity Is Rare but Severe After Ide-Cel in Relapsed/Refractory Multiple Myeloma](https://news.google.com/rss/articles/CBMirgFBVV95cUxPSHBJS3NaZklPdkJxcUw0Y2QyWGwtQndIQ1JSSEgybkR6QnloWldtUXlmTDVhYjNfWE5BS3lyekhwSUlEVWRhSFVFbkhIcGJyS0ZmcXJkMjhac0VoelhpWDFfUDdkTHY0dlFwQll3Y2ljN3A1anVkVEJydGRXZ2FaVzVsRzQyX2tBUGh3OXJ3dXdLd3lKckhZaVJDLTQzM3RIWHgxV2VkZl9yQVpBQXc?oc=5)
+
+2026-12-27 <span class="news-indication-tag">multiple myeloma</span>
+
+<span class="news-basis">Link: “multiple myeloma” → predicted indication “plasma cell myeloma” (L2)</span>
+
+Source: [OncLive](https://news.google.com/rss/articles/CBMirgFBVV95cUxPSHBJS3NaZklPdkJxcUw0Y2QyWGwtQndIQ1JSSEgybkR6QnloWldtUXlmTDVhYjNfWE5BS3lyekhwSUlEVWRhSFVFbkhIcGJyS0ZmcXJkMjhac0VoelhpWDFfUDdkTHY0dlFwQll3Y2ljN3A1anVkVEJydGRXZ2FaVzVsRzQyX2tBUGh3OXJ3dXdLd3lKckhZaVJDLTQzM3RIWHgxV2VkZl9yQVpBQXc?oc=5)
+
+---
 
 ### [OncLive Weekly News Quiz (12/25/2026): Did You Miss Crucial Myeloma, Melanoma, CNS Lymphoma, and Head and Neck Cancer Updates?](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQaTJiZXJyR3hQNjFNZGJzeVNfaDJsakwyTTRHOWd6UEMyVThOZGwtbGExM1Nub0E1cjJPWThSWnZ1OHZFMDYyNzlzaDNuc2hsYkt5TDM0a3pZdnRNRHF3aTZpRVBXVERZdk9mbjJyanQ0M24tVDQ3Z2JlM21lMEd3cWhlX1BqUUhLZ3FQZklUVnh3VC1UbDYxMmk2eU43MjEzWlRabmsyeXphZjZmelRkZFZBWUM4djl5VUlSbVpFaXd5UXFNOFFWbVBWbFY5Q1MxNUc1cC1tcG4zS3lpanBpbEhR?oc=5)
 
@@ -51,6 +141,16 @@ This page combines the AI-predicted indications for Fludarabine with the latest 
 <span class="news-basis">Link: “myeloma” → predicted indication “plasma cell myeloma” (L2)</span>
 
 Source: [OncLive](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQaTJiZXJyR3hQNjFNZGJzeVNfaDJsakwyTTRHOWd6UEMyVThOZGwtbGExM1Nub0E1cjJPWThSWnZ1OHZFMDYyNzlzaDNuc2hsYkt5TDM0a3pZdnRNRHF3aTZpRVBXVERZdk9mbjJyanQ0M24tVDQ3Z2JlM21lMEd3cWhlX1BqUUhLZ3FQZklUVnh3VC1UbDYxMmk2eU43MjEzWlRabmsyeXphZjZmelRkZFZBWUM4djl5VUlSbVpFaXd5UXFNOFFWbVBWbFY5Q1MxNUc1cC1tcG4zS3lpanBpbEhR?oc=5)
+
+---
+
+### [Myeloma Paper of the Day, December 22nd, Suggested by Robert Orlowski](https://news.google.com/rss/articles/CBMibkFVX3lxTFAzb3JBS1YybUpWdWVQeXVYSGQ1NzJxRVg5NWx6OElhbDIzbE81cWlDRHI1OXlVOUhMWjBqNTJrZmpkeTRwbGhuRTBvZDhuV2NJUVFUU01tTTVTX2NTNjVwRW5LVU5xWTluRXBYazB3?oc=5)
+
+2026-12-22 <span class="news-indication-tag">myeloma</span>
+
+<span class="news-basis">Link: “myeloma” → predicted indication “plasma cell myeloma” (L2)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMibkFVX3lxTFAzb3JBS1YybUpWdWVQeXVYSGQ1NzJxRVg5NWx6OElhbDIzbE81cWlDRHI1OXlVOUhMWjBqNTJrZmpkeTRwbGhuRTBvZDhuV2NJUVFUU01tTTVTX2NTNjVwRW5LVU5xWTluRXBYazB3?oc=5)
 
 ---
 

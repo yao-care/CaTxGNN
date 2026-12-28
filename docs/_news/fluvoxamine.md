@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about Fluvoxamine?">
-<strong>Fluvoxamine</strong> currently has <strong>40 news articles</strong>, with 9 predicted indications.
+<strong>Fluvoxamine</strong> currently has <strong>43 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Fluvoxamine with the latest 
 <p><a href="{{ '/drugs/fluvoxamine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (40)
+## Related News (43)
 
 ### [Agoraphobia: Learning to leave the house by drumming to my own beat](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5HQlVFdlFENmZwRFhSTGxPT2otYjlzeVJnWGNSanNZV2RsQnUxSDZlUUx1OWM1eHNvRy1CNTYtbzJOMm1NR3NBRk02a1cwNUsyZm1LV243U0pKQ3FYNVE?oc=5)
 
@@ -53,6 +53,28 @@ Source: [BBC](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5HQlVFdlFENmZwR
 
 ---
 
+### [Evie-Rose Birch is spending her 13th birthday and Christmas in hospital this year after a devastating diagnosis just 10 days after a GP told her she only had a virus. 💔😢 Now she is only able to wave at two of her sisters only from a walkway 10 metres away.
+
+Evie-Rose Birch, from St Helens, started experiencing fatigue, dizziness, leg pain, weight loss and nausea.
+
+Because she had previously been diagnosed with autism and ADHD, her dad Paul initially thought it could just be anxiety about moving from primary to high school.
+
+But when her symptoms lasted two months and she developed a temperature, her mum Emma took her to a GP.
+
+The doctor believed it was a viral infection and told her parents to monitor her condition with paracetamol.
+
+Emma said: "But I didn't think it was just viral. The doctor just said she's fine and we should give her paracetamol to bring her temperature down."
+
+Just 10 days after the first GP visit, Evie's temperature spiked and her parents took her straight to Whi](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOR1hSRTloTVJUcnFtRHo4TUVkUWM0b3B0cThFZzF0WU5DM3FmN1dmZzdZTEQ2VGUtaHhtc2pOWEVZSkFnM2VBdnRpZXJpSFF5WUEtUDZCVGR4N1ZFekpJYnlPVDl5LW0tQWhwVFhNcm1GSlYtZksxdkZ2M3p5WWF6ZVduR0tpWm5wYkliQzFrZmFrZW0xeEMwaERpNXltRW9HN2wwU2tDNGVMc2ZKckhZUjJUQl9UQTZHN29nZXQzRF9acU50R01sanl2WXNYOFdENWs0azJMd1hCeEJ3NUJ6YQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">anxiety</span> <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L5)</span>
+
+Source: [Facebook](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOR1hSRTloTVJUcnFtRHo4TUVkUWM0b3B0cThFZzF0WU5DM3FmN1dmZzdZTEQ2VGUtaHhtc2pOWEVZSkFnM2VBdnRpZXJpSFF5WUEtUDZCVGR4N1ZFekpJYnlPVDl5LW0tQWhwVFhNcm1GSlYtZksxdkZ2M3p5WWF6ZVduR0tpWm5wYkliQzFrZmFrZW0xeEMwaERpNXltRW9HN2wwU2tDNGVMc2ZKckhZUjJUQl9UQTZHN29nZXQzRF9acU50R01sanl2WXNYOFdENWs0azJMd1hCeEJ3NUJ6YQ?oc=5)
+
+---
+
 ### [Woman treated for possible panic disorder at Riverside, Minneapolis MN - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiywFBVV95cUxNc0toSmx0MVJVd1B6V3paMS15Ny1PdlNySWZ4TDFLdEU3X3Jndy1Ob241SFdtNW5GZGVQRzU3WGNnX3c5N3ZlVGZNcVM1bURqSUp1aDZSUTBpb3p4ZUt1Ym15bHRNOFhLaE1MUVA3TUNEMGs4T2pxTG5PQnYxcENfMFRlSkpZTm1JVzNmTXFtdFBsVGhMdVg4QVhFTnVZb0VPM2QtaVdNaU13LXdQWnZCc3lXWHNPdXdSb3FPYXNrSC1nRUFIWmtLd2pjRQ?oc=5)
 
 2026-12-26 <span class="news-indication-tag">panic disorder</span>
@@ -60,6 +82,26 @@ Source: [BBC](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5HQlVFdlFENmZwR
 <span class="news-basis">Link: “panic disorder” → predicted indication “anxiety disorder” (L5)</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiywFBVV95cUxNc0toSmx0MVJVd1B6V3paMS15Ny1PdlNySWZ4TDFLdEU3X3Jndy1Ob241SFdtNW5GZGVQRzU3WGNnX3c5N3ZlVGZNcVM1bURqSUp1aDZSUTBpb3p4ZUt1Ym15bHRNOFhLaE1MUVA3TUNEMGs4T2pxTG5PQnYxcENfMFRlSkpZTm1JVzNmTXFtdFBsVGhMdVg4QVhFTnVZb0VPM2QtaVdNaU13LXdQWnZCc3lXWHNPdXdSb3FPYXNrSC1nRUFIWmtLd2pjRQ?oc=5)
+
+---
+
+### [Nick Cannon Addresses Biggest Misconceptions About His Narcissistic Personality Disorder - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOQjZITDJ4QlBUQTBfYVN0S0tKV2d1RG5Fa0o1bkJiWVhHR2dVSGI5NHlZQTBqWkhCWUlZTEw0NkduXzFIV2FCWkY4TENmWGxKRUpQYUY3ekYwS2otdk1CN01sN3lzajlOLUZDd0J0eU90N1JpSVBkUEU5MklEYm5oMmtDVkd3cEczSkZYNHB6VEd4dWwySE9MTU8yWEZwMjZKdVlrdjZ1Smt2aUR0UG5LX2VfT0tyRDFYVDF4YlNyeFRCWWgzcFhzT3lHVGRTbzdDZU9mU21Fdmx2QQ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">narcissistic personality disorder</span>
+
+<span class="news-basis">Link: “narcissistic personality disorder” → predicted indication “narcissistic personality disorder” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOQjZITDJ4QlBUQTBfYVN0S0tKV2d1RG5Fa0o1bkJiWVhHR2dVSGI5NHlZQTBqWkhCWUlZTEw0NkduXzFIV2FCWkY4TENmWGxKRUpQYUY3ekYwS2otdk1CN01sN3lzajlOLUZDd0J0eU90N1JpSVBkUEU5MklEYm5oMmtDVkd3cEczSkZYNHB6VEd4dWwySE9MTU8yWEZwMjZKdVlrdjZ1Smt2aUR0UG5LX2VfT0tyRDFYVDF4YlNyeFRCWWgzcFhzT3lHVGRTbzdDZU9mU21Fdmx2QQ?oc=5)
+
+---
+
+### [Nick Cannon talks narcissistic personality disorder diagnosis - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPa3FsLW51Q3N6d0pPc2pOUllDZXZmWnF2MVZJdEdBTWswdnQwekV5ZTRiLXVkbzQ4VDN3bGZHQ2ZJSUdUUXF5STZjdzBDb1ctQVUtM2tJMkgtYkNTX0tKZ3VGMnBIU2hKU2htRjZDcTFNd1d0aG9JaXQ3MTFsMW5JTWJVWFFYNVAyemw3bHVsM0dISWptTHlKTWlZRHhpSEh1NHl4WHBYX1BaaXFWM0E5b2hyMkVvRlY5Y2lj?oc=5)
+
+2026-12-25 <span class="news-indication-tag">narcissistic personality disorder</span>
+
+<span class="news-basis">Link: “narcissistic personality disorder” → predicted indication “narcissistic personality disorder” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPa3FsLW51Q3N6d0pPc2pOUllDZXZmWnF2MVZJdEdBTWswdnQwekV5ZTRiLXVkbzQ4VDN3bGZHQ2ZJSUdUUXF5STZjdzBDb1ctQVUtM2tJMkgtYkNTX0tKZ3VGMnBIU2hKU2htRjZDcTFNd1d0aG9JaXQ3MTFsMW5JTWJVWFFYNVAyemw3bHVsM0dISWptTHlKTWlZRHhpSEh1NHl4WHBYX1BaaXFWM0E5b2hyMkVvRlY5Y2lj?oc=5) · [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNMWZrRXkyaGZWVDRLemxybDZsYmJsTWtLWjdsUVhTLW0xenJYUDh5ZnFlVTlSX2s3YlFNRVFzbjZHTWsza3VMQ0NBSEpRTllGTFJxcldTaVR2Unhzd3BWMkYxRUIwNWpacF9HcFkzTU91QXdpSXdNSVpKenRqYzcxUHduZG10LV9uQmdhUXBYTkxjVThzUXBHekprWlJTT2hhb3psQWpGa0o2clhmaUtUQkpEZkdHSHh5a0FWX3RPSnpMWkZRZF91V3NSb2xrUGRGVXBwOE4wcEthVkE?oc=5)
 
 ---
 

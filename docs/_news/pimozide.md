@@ -54,6 +54,28 @@ Source: [BBC](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5HQlVFdlFENmZwR
 
 ---
 
+### [Evie-Rose Birch is spending her 13th birthday and Christmas in hospital this year after a devastating diagnosis just 10 days after a GP told her she only had a virus. 💔😢 Now she is only able to wave at two of her sisters only from a walkway 10 metres away.
+
+Evie-Rose Birch, from St Helens, started experiencing fatigue, dizziness, leg pain, weight loss and nausea.
+
+Because she had previously been diagnosed with autism and ADHD, her dad Paul initially thought it could just be anxiety about moving from primary to high school.
+
+But when her symptoms lasted two months and she developed a temperature, her mum Emma took her to a GP.
+
+The doctor believed it was a viral infection and told her parents to monitor her condition with paracetamol.
+
+Emma said: "But I didn't think it was just viral. The doctor just said she's fine and we should give her paracetamol to bring her temperature down."
+
+Just 10 days after the first GP visit, Evie's temperature spiked and her parents took her straight to Whi](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOR1hSRTloTVJUcnFtRHo4TUVkUWM0b3B0cThFZzF0WU5DM3FmN1dmZzdZTEQ2VGUtaHhtc2pOWEVZSkFnM2VBdnRpZXJpSFF5WUEtUDZCVGR4N1ZFekpJYnlPVDl5LW0tQWhwVFhNcm1GSlYtZksxdkZ2M3p5WWF6ZVduR0tpWm5wYkliQzFrZmFrZW0xeEMwaERpNXltRW9HN2wwU2tDNGVMc2ZKckhZUjJUQl9UQTZHN29nZXQzRF9acU50R01sanl2WXNYOFdENWs0azJMd1hCeEJ3NUJ6YQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">anxiety</span> <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
+
+Source: [Facebook](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOR1hSRTloTVJUcnFtRHo4TUVkUWM0b3B0cThFZzF0WU5DM3FmN1dmZzdZTEQ2VGUtaHhtc2pOWEVZSkFnM2VBdnRpZXJpSFF5WUEtUDZCVGR4N1ZFekpJYnlPVDl5LW0tQWhwVFhNcm1GSlYtZksxdkZ2M3p5WWF6ZVduR0tpWm5wYkliQzFrZmFrZW0xeEMwaERpNXltRW9HN2wwU2tDNGVMc2ZKckhZUjJUQl9UQTZHN29nZXQzRF9acU50R01sanl2WXNYOFdENWs0azJMd1hCeEJ3NUJ6YQ?oc=5)
+
+---
+
 ### [Jessica McCabe makes 'How to ADHD' with the help of these digital organization tools](https://news.google.com/rss/articles/CBMigwFBVV95cUxOS1RPQXJYT0pMeWFDY0VvQkZzbjdQaWlBRTdoQnBoeEFDR2RsMWtZRHQyS3M0ZTJYNzBCdUtMN3BjbUdIVjhMSTh2U2tTUG9UcWZaeFhXdU5Xb3FkX3VxaWI3RTN6YUQ4SzhBVUhVRUZrUDdFa1J6WjNzVzNPdWEyQUljNA?oc=5)
 
 2026-12-25 <span class="news-indication-tag">ADHD</span>
@@ -531,16 +553,6 @@ Source: [The Bolton News](https://news.google.com/rss/articles/CBMinwFBVV95cUxNV
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
 
 Source: [The Channels](https://news.google.com/rss/articles/CBMipgFBVV95cUxQd1ZJalhzYS1ZUnZfUkFicGZtV1F5T0tQVU1ONVplTHg4RTVVWDBuN2U5UVdEWHhOVmMtVndUdEpaTG91eGpQWGJkaVpFMGNKd0J3X01mMXJuQldHb05od2pGTkE4X3F6V0dZdDBTUURFMVJEOXlTdzRkNzBpcFQ1dmtVYy1OUzltU0I1VjdtT3N4bnRNbUFWTl9xS3AzT2wxcjBLWmFB?oc=5)
-
----
-
-### [A 31-Year-Old Illinois Man With Severe Tourette Syndrome Says Humana Denied Deep Brain Stimulation as Experimental, and a Judge Upheld the Denial After 30 Medications Failed - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2AJBVV95cUxQUnRxWEtrQl9WckQ5YVJnMV9PQWpGT2l0YmZSMWl5Rkh4NVdNWFR1cVI0UEwteXpRdEp5T0NTVzR3Y19IeTB4RkNEUU1WblZFclhHTEJXdURzX1ZTX0VnYThfUDBvTTZSVk1aRkFLT2Zwa2w1ZTBKbkU4Ukg5QkpxbkZYd3ZKaUdyZzc0eWlxb2FQVjVQWkZDVDNDRkZpdHZMUnlPdDBTcmlNaWREWmE1X0pwdkI4M0tKYVdibVJJb2FDbDhidWRzUXN1S3l1aUxUc0lRWGZ0QkhoWGYwY1NTLUxIRVNoUlpFeGlwOFZRMEFwY1ZWY01aM1l1ZHB6MjZTWEJwM0dOTlN0ek9mVkxQd2wyTXB5LWUtNFhfWE1lWVJlbGFldVRidlY0T3VSeFYtdlc1TThZeHBWVWcySXdRX21Ya2d0TzhxTE9JVFlFN1ZldkFBQmppYg?oc=5)
-
-2026-12-11 <span class="news-indication-tag">tourette syndrome</span>
-
-<span class="news-basis">Link: “tourette syndrome” → original (approved) indication</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2AJBVV95cUxQUnRxWEtrQl9WckQ5YVJnMV9PQWpGT2l0YmZSMWl5Rkh4NVdNWFR1cVI0UEwteXpRdEp5T0NTVzR3Y19IeTB4RkNEUU1WblZFclhHTEJXdURzX1ZTX0VnYThfUDBvTTZSVk1aRkFLT2Zwa2w1ZTBKbkU4Ukg5QkpxbkZYd3ZKaUdyZzc0eWlxb2FQVjVQWkZDVDNDRkZpdHZMUnlPdDBTcmlNaWREWmE1X0pwdkI4M0tKYVdibVJJb2FDbDhidWRzUXN1S3l1aUxUc0lRWGZ0QkhoWGYwY1NTLUxIRVNoUlpFeGlwOFZRMEFwY1ZWY01aM1l1ZHB6MjZTWEJwM0dOTlN0ek9mVkxQd2wyTXB5LWUtNFhfWE1lWVJlbGFldVRidlY0T3VSeFYtdlc1TThZeHBWVWcySXdRX21Ya2d0TzhxTE9JVFlFN1ZldkFBQmppYg?oc=5)
 
 ---
 

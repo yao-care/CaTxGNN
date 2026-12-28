@@ -3,9 +3,9 @@ layout: default
 title: "multiple sclerosis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about multiple sclerosis. 15 articles, 2 related drugs."
+description: "Health news about multiple sclerosis. 17 articles, 2 related drugs."
 permalink: /news/multiple-sclerosis/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-28
 ---
 
 # multiple sclerosis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about multiple sclerosis?">
-<strong>multiple sclerosis</strong> currently has <strong>15 news articles</strong> and 2 related drugs.
+<strong>multiple sclerosis</strong> currently has <strong>17 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ This page brings together the latest health news about “multiple sclerosis” 
 </ul>
 </div>
 
-## Related News (15)
+## Related News (17)
+
+### [Efficacy and Safety Profiles of Disease-Modifying Therapies in Pediatric-Onset Multiple Sclerosis: A Narrative Review](https://news.google.com/rss/articles/CBMihAJBVV95cUxOQWNSZnp4Vy04ZUhRSVRSbGdZSllJRzBjc0hGdzJOUFhUMHNlMGUwVi1VUWZwMkFCb0lLNkRtQ3lCd1VqQkZ4cHVVVG1hQWtfaXRMS1ZIYXdIMEI3eW9LTmlfZWtXQjVFZ2duRzZQcmtRakNHbm9iZ2tNMXRIR0U2X19KSnU5aUIxQ0hlVTlCVlhWRjVwdjVIVHhEd2NvMUJObTZZdHZlcEZnOERfdlBNWU16bTR0X041SF9kOVJJamZSeU1RUnNqQXVMemdGdXVlOGVuTzlTZmxNQTlOcHBxc3FwRmFRMDZQRWRXQTludEJaY3FJaU9tZ3QzaUNEcWNNZGpuQQ?oc=5)
+
+2026-12-28
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMihAJBVV95cUxOQWNSZnp4Vy04ZUhRSVRSbGdZSllJRzBjc0hGdzJOUFhUMHNlMGUwVi1VUWZwMkFCb0lLNkRtQ3lCd1VqQkZ4cHVVVG1hQWtfaXRMS1ZIYXdIMEI3eW9LTmlfZWtXQjVFZ2duRzZQcmtRakNHbm9iZ2tNMXRIR0U2X19KSnU5aUIxQ0hlVTlCVlhWRjVwdjVIVHhEd2NvMUJObTZZdHZlcEZnOERfdlBNWU16bTR0X041SF9kOVJJamZSeU1RUnNqQXVMemdGdXVlOGVuTzlTZmxNQTlOcHBxc3FwRmFRMDZQRWRXQTludEJaY3FJaU9tZ3QzaUNEcWNNZGpuQQ?oc=5)
+
+---
+
+### [Full text: Cell lineage-specific changes and cortical neuron vulnerability revealed by single-nucleus RNA sequencing in multiple sclerosis, Arshad Mehmood - Folia Neuropathologica 1/2026](https://news.google.com/rss/articles/CBMi_gFBVV95cUxQSWZXdEUtUkZ1eDhad3BpRm5yY3hwWkw0azIzNWhJaFBGZmJRMURORXJ2RXpHOHY2bWlNZzBfWDNuay1fVzktTTFGWHlYMHBoVjIxLUNxV3Y4Z1BZQ3NhMElZTWhMOGIzNExqOVhwNjVfLTBTNzVhWjlFdW56Smd0OV8tR0pRYXMzMnFOWWVUZ3RvRFhMTHVON09rM0ZYX2VMb0MyNUJuUHRueHJvcHdhWFRhRnFod0t0bzIwNF95NFUtTFYtZENxSktrMVItT0oyRUFzcXdUMFFDa3Q1eUpka2Y5eFQ4NkpEd1NRemU3V1RCal8xWkpQSkNvaVZvZw?oc=5)
+
+2026-12-28
+
+Source: [Termedia](https://news.google.com/rss/articles/CBMi_gFBVV95cUxQSWZXdEUtUkZ1eDhad3BpRm5yY3hwWkw0azIzNWhJaFBGZmJRMURORXJ2RXpHOHY2bWlNZzBfWDNuay1fVzktTTFGWHlYMHBoVjIxLUNxV3Y4Z1BZQ3NhMElZTWhMOGIzNExqOVhwNjVfLTBTNzVhWjlFdW56Smd0OV8tR0pRYXMzMnFOWWVUZ3RvRFhMTHVON09rM0ZYX2VMb0MyNUJuUHRueHJvcHdhWFRhRnFod0t0bzIwNF95NFUtTFYtZENxSktrMVItT0oyRUFzcXdUMFFDa3Q1eUpka2Y5eFQ4NkpEd1NRemU3V1RCal8xWkpQSkNvaVZvZw?oc=5) · [Termedia](https://news.google.com/rss/articles/CBMi_gFBVV95cUxONkROcmdnbWJxdkVjMm5oWjNsOGZMLXpYSXdxRXpfNWNoeGw1QU0xc1YyLWtxQXNxQzg5SWdsZDBEU05ndlhXeHJISEJ3ZTRsZzZfcTNfM0lRZWt6aFMwbTB2TkxSSmgtdlRib3NxUks5anhTYm9yLU1SR25KMy1mdUg2cWVPR3owR2dTM3dxUWNycVB6Qi1xel85LTNzOThRbmptc3FFbThhZ2RaQ1E5MmhmT3VjNERZYkVwbDhfQllqc3d1bW5LTUNSejM0MmJUdEhwckg1cnROSzFieFBlb2M2ZU1vZ3FQdlMzbHNMdHpBODItLVBqWEFqRmFxUQ?oc=5)
+
+---
 
 ### [Hidden in plain sight: can targeting a common virus help treat multiple sclerosis? - Innovation News Network](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSWlMR3JQcVlDZUcwdGhSZWtkZ0I3eVdIY1NVZjh2OFVpLVMxX1NEbWdnYTF3ajItM3RSVHBHS29IenFwb1hfTGkzQ2JLMHhBclJaRE9CUHNDY1FFNDdjTTVVcDRrNFFPM1FuSFEwQk83OHVOakg5WjkxSHZkU0FXV2VmMXVjSThVV3ZQdl9xckdqdXdCVnRTaG1ZTnhMNXBEMWwwc2lTTzNDWERaMkpxUWFXMnVtMmtVZ3JTZXNNMEtFa28?oc=5)
 

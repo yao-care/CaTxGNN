@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Clobetasone. 10 predicted indications."
 permalink: /news/clobetasone/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-28
 ---
 
 # Clobetasone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Clobetasone?">
-<strong>Clobetasone</strong> currently has <strong>6 news articles</strong>, with 10 predicted indications.
+<strong>Clobetasone</strong> currently has <strong>7 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Clobetasone with the latest 
 <p><a href="{{ '/drugs/clobetasone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (7)
+
+### [Mycosis Fungoides Lawsuit Claims Dupixent Caused or Accelerated Rare Form of Lymphoma](https://news.google.com/rss/articles/CBMirwFBVV95cUxOcWoyTWthZ0kxUW50UVJBMGxDQXZUYTNzdzdLYUF3Ukl2UWZWMEltMGF6UEducUdiYkxFcTN0SEd2MkpLMVFtMm1TT2tQaXJoeV83M2hoN1daNjcxMUpMR1dqamlhSWRMLTVWOW5sVDNCd0o5RmFvWFpfNnUycU5YbG0taExFeUFZT3pfeGdMcmkzYXFZZU0zRmZjbnBBVFJXQ1pwVm9SQkNCNDBtN3Zn?oc=5)
+
+2026-12-22 <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">mycosis fungoides</span>
+
+<span class="news-basis">Link: “mycosis fungoides” → predicted indication “primary cutaneous T-cell lymphoma” (L5)</span>
+
+Source: [AboutLawsuits.com](https://news.google.com/rss/articles/CBMirwFBVV95cUxOcWoyTWthZ0kxUW50UVJBMGxDQXZUYTNzdzdLYUF3Ukl2UWZWMEltMGF6UEducUdiYkxFcTN0SEd2MkpLMVFtMm1TT2tQaXJoeV83M2hoN1daNjcxMUpMR1dqamlhSWRMLTVWOW5sVDNCd0o5RmFvWFpfNnUycU5YbG0taExFeUFZT3pfeGdMcmkzYXFZZU0zRmZjbnBBVFJXQ1pwVm9SQkNCNDBtN3Zn?oc=5)
+
+---
 
 ### [Nephrotic Syndrome Market: How Innovative Formulations Are Fueling Industry Growth](https://news.google.com/rss/articles/CBMikwFBVV95cUxPTUIzTktwUHNMamxjUV81c3Q4eHNhVG5kbjlUOEJxSXVOdjhSV1pKamo3YUNPZ1Naa2MwOGRMSWNIUXdQMVU4RHNBUDJueTg0bzhuTUJ6TG5FY2RNRUM4VGcwWXdBcjA3cF9CTVQtdGV2U1BtelFXWGVGVExyZFQxS2N6cVNfWnpkc0NDZHhtb09wQWc?oc=5)
 

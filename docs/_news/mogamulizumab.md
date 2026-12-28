@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Mogamulizumab. 7 predicted indications."
 permalink: /news/mogamulizumab/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-28
 ---
 
 # Mogamulizumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Mogamulizumab?">
-<strong>Mogamulizumab</strong> currently has <strong>5 news articles</strong>, with 7 predicted indications.
+<strong>Mogamulizumab</strong> currently has <strong>6 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ This page combines the AI-predicted indications for Mogamulizumab with the lates
 <p><a href="{{ '/drugs/mogamulizumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (6)
+
+### [Mycosis Fungoides Lawsuit Claims Dupixent Caused or Accelerated Rare Form of Lymphoma](https://news.google.com/rss/articles/CBMirwFBVV95cUxOcWoyTWthZ0kxUW50UVJBMGxDQXZUYTNzdzdLYUF3Ukl2UWZWMEltMGF6UEducUdiYkxFcTN0SEd2MkpLMVFtMm1TT2tQaXJoeV83M2hoN1daNjcxMUpMR1dqamlhSWRMLTVWOW5sVDNCd0o5RmFvWFpfNnUycU5YbG0taExFeUFZT3pfeGdMcmkzYXFZZU0zRmZjbnBBVFJXQ1pwVm9SQkNCNDBtN3Zn?oc=5)
+
+2026-12-22 <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">mycosis fungoides</span>
+
+<span class="news-basis">Link: “mycosis fungoides” → original (approved) indication</span>
+
+Source: [AboutLawsuits.com](https://news.google.com/rss/articles/CBMirwFBVV95cUxOcWoyTWthZ0kxUW50UVJBMGxDQXZUYTNzdzdLYUF3Ukl2UWZWMEltMGF6UEducUdiYkxFcTN0SEd2MkpLMVFtMm1TT2tQaXJoeV83M2hoN1daNjcxMUpMR1dqamlhSWRMLTVWOW5sVDNCd0o5RmFvWFpfNnUycU5YbG0taExFeUFZT3pfeGdMcmkzYXFZZU0zRmZjbnBBVFJXQ1pwVm9SQkNCNDBtN3Zn?oc=5)
+
+---
 
 ### [Growth in the Mycosis Fungoides Treatment Market Driven by Increasing Applications and Rising Demand](https://news.google.com/rss/articles/CBMilgFBVV95cUxOYXBKN1JBRGxpd2NodDVydjFra2llaDNqUkptak8wSndvTWlySzRRV1JUV3puRFdyQnh5UTlad2MtNU94ZUJaZFBmb3ZVNzhUeW91MlZXOVIyUFBfZlNPdVJKMVRYb1BqcXNkb0l1ZTRRSzRtOEVsMWxGSjlGZTB3TkI1RlFOV0tWYUR1V0Q4SWZ5S0VJblE?oc=5)
 

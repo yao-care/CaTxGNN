@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Zanubrutinib. 6 predicted indications."
 permalink: /news/zanubrutinib/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Zanubrutinib News
@@ -39,6 +39,36 @@ This page combines the AI-predicted indications for Zanubrutinib with the latest
 </div>
 
 ## Related News (50)
+
+### [Decitabine and cedazuridine combination therapy in the treatment of acute myeloid leukemia: an evaluation of current evidence - Oncology Central](https://news.google.com/rss/articles/CBMi7wFBVV95cUxQNGZJT2tnTThWTU5jeGRvRXVjcHR2Wk40VDQ2RHE3M0VNNDUybVBuRkoyQnJGSDg0bEEydnRPeUR5anZ6ZlZDN0hqdTZKdUVQOEtDMW1Cb1pHTl83Qkc5QlNFUnFKdlFZM0l5eGl6clB6VlM4NEp2SUtPTGFOeWdqcmFPYU1zb00tMjl1Qi1jNkxHbldfYXZudTZlR3Z4UjFmTVk4UmpJMTVaZ3lDbDhKZ3U5a3k3UElGM1dmeHpqLXhOVmlpZXl2TkxSek54bU92UkwzNWVrVVAyUElfdjBWMjdoYkNvckI5V2VFVDExOA?oc=5)
+
+2026-12-28 <span class="news-drug-tag">Decitabine</span> <span class="news-indication-tag">leukemia</span> <span class="news-indication-tag">myeloid leukemia</span>
+
+<span class="news-basis">Link: “myeloid leukemia” → predicted indication “myeloid leukemia” (L5)</span>
+
+Source: [Oncology Central](https://news.google.com/rss/articles/CBMi7wFBVV95cUxQNGZJT2tnTThWTU5jeGRvRXVjcHR2Wk40VDQ2RHE3M0VNNDUybVBuRkoyQnJGSDg0bEEydnRPeUR5anZ6ZlZDN0hqdTZKdUVQOEtDMW1Cb1pHTl83Qkc5QlNFUnFKdlFZM0l5eGl6clB6VlM4NEp2SUtPTGFOeWdqcmFPYU1zb00tMjl1Qi1jNkxHbldfYXZudTZlR3Z4UjFmTVk4UmpJMTVaZ3lDbDhKZ3U5a3k3UElGM1dmeHpqLXhOVmlpZXl2TkxSek54bU92UkwzNWVrVVAyUElfdjBWMjdoYkNvckI5V2VFVDExOA?oc=5)
+
+---
+
+### [Brock Bowers Urges Napa Community to Support Teen With Acute Myeloid Leukemia](https://news.google.com/rss/articles/CBMiggFBVV95cUxQRXROQ2NWdmhqQ0lHOWw1RFpPNGo0ODlBZFdjaGI5cHFoS0otRXlyUG1zQ3dQRENnekliMDBFTHFZckY0LVZKeFBzb0h5bzNmWFBLZzR2NVMxYmp5dUVlUGNzMzE1V3ZKYlROcnlFczZIVzFqXzVOckZiWFllUXFFVm1B?oc=5)
+
+2026-12-28 <span class="news-indication-tag">leukemia</span> <span class="news-indication-tag">myeloid leukemia</span>
+
+<span class="news-basis">Link: “myeloid leukemia” → predicted indication “myeloid leukemia” (L5)</span>
+
+Source: [gadget.qoo10.co.id](https://news.google.com/rss/articles/CBMiggFBVV95cUxQRXROQ2NWdmhqQ0lHOWw1RFpPNGo0ODlBZFdjaGI5cHFoS0otRXlyUG1zQ3dQRENnekliMDBFTHFZckY0LVZKeFBzb0h5bzNmWFBLZzR2NVMxYmp5dUVlUGNzMzE1V3ZKYlROcnlFczZIVzFqXzVOckZiWFllUXFFVm1B?oc=5)
+
+---
+
+### [Brock Bowers Backs Napa Teen Battling Acute Myeloid Leukemia](https://news.google.com/rss/articles/CBMiZkFVX3lxTFB2VTNIUnM4elljTTBjbXZPLWprd21mRkgwRURJOUZhNHM1dWxJWU5iUWZCV1dtMzUtTjBlZGNTQjBvZEUxdko5MGVTWXZsN3dmYTVDcThoQTNFN3kzazRCVzgxUXoydw?oc=5)
+
+2026-12-28 <span class="news-indication-tag">leukemia</span> <span class="news-indication-tag">myeloid leukemia</span>
+
+<span class="news-basis">Link: “myeloid leukemia” → predicted indication “myeloid leukemia” (L5)</span>
+
+Source: [Peradaban.id](https://news.google.com/rss/articles/CBMiZkFVX3lxTFB2VTNIUnM4elljTTBjbXZPLWprd21mRkgwRURJOUZhNHM1dWxJWU5iUWZCV1dtMzUtTjBlZGNTQjBvZEUxdko5MGVTWXZsN3dmYTVDcThoQTNFN3kzazRCVzgxUXoydw?oc=5)
+
+---
 
 ### [Top 5 Lymphoma Articles of 2026 - Cure Today](https://news.google.com/rss/articles/CBMib0FVX3lxTE9lejlfQ0dTMWpfYmFXUEUzSnRFQ2tsTDJhdlBVbkltWVVhZ3h4d2hLX2dkaGFaUnhNNkt5ckFLc2JyTzh6bEUzbWRUZVRMRDhUN0kxWmswSGswSUhpMGtTQk9PMmRRcWJZZ2hkVjdGTQ?oc=5)
 
@@ -157,6 +187,16 @@ Source: [BioSpace](https://news.google.com/rss/articles/CBMizAJBVV95cUxQeGRwNGcw
 <span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
 
 Source: [Business Wire](https://news.google.com/rss/articles/CBMi4gJBVV95cUxPNjBYajU5bmwyN1ZsLWdoUmRXQlpwZjBLM0p3MmtyTWFIVExnbVhGbEdOX3ZHZEd4VVp4VjR1N19SdHo0VkYtYmNIdFdwQ2RjcjBmd0JCX0Q3YmNXZkNuS3FPQjh6THpRVDJMVWdReVNlaElzcHJ0cUszLXVteU1DbkMyWUJqNFNzX3lxWTFjSWFKNVZZQ2VvWUJoLVBFOUNLc0h5RXUxUXctNHFFWlg4VUJxeGtTOGRIckNyQTJRNFBBbDRXd2NIY1hMZFlTd1pLUVFmeUNmblh3WFdqeU5USmRRRGdWVkZ0Ym45cEQxOW9xV1RxbUtxXzNYR1Rib2psRXhJVEhxLTZLOXZyeU1ZazFHSDB3Mm5rUTY2VmNXdGY2bkt3VUsxbzQ0UHY3OThtai1hTy1ESEcwWG4xa3gxTk5nN21aYWRTUFBLdTc3cUxWVGlobjUwRVdpRF9NeEI0cXc?oc=5)
+
+---
+
+### [Mycosis Fungoides Lawsuit Claims Dupixent Caused or Accelerated Rare Form of Lymphoma](https://news.google.com/rss/articles/CBMirwFBVV95cUxOcWoyTWthZ0kxUW50UVJBMGxDQXZUYTNzdzdLYUF3Ukl2UWZWMEltMGF6UEducUdiYkxFcTN0SEd2MkpLMVFtMm1TT2tQaXJoeV83M2hoN1daNjcxMUpMR1dqamlhSWRMLTVWOW5sVDNCd0o5RmFvWFpfNnUycU5YbG0taExFeUFZT3pfeGdMcmkzYXFZZU0zRmZjbnBBVFJXQ1pwVm9SQkNCNDBtN3Zn?oc=5)
+
+2026-12-22 <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">mycosis fungoides</span>
+
+<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
+
+Source: [AboutLawsuits.com](https://news.google.com/rss/articles/CBMirwFBVV95cUxOcWoyTWthZ0kxUW50UVJBMGxDQXZUYTNzdzdLYUF3Ukl2UWZWMEltMGF6UEducUdiYkxFcTN0SEd2MkpLMVFtMm1TT2tQaXJoeV83M2hoN1daNjcxMUpMR1dqamlhSWRMLTVWOW5sVDNCd0o5RmFvWFpfNnUycU5YbG0taExFeUFZT3pfeGdMcmkzYXFZZU0zRmZjbnBBVFJXQ1pwVm9SQkNCNDBtN3Zn?oc=5)
 
 ---
 
@@ -497,46 +537,6 @@ Source: [AJMC](https://news.google.com/rss/articles/CBMimAFBVV95cUxQbFFrS1NZRTJ3
 <span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
 
 Source: [Mirage News](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOc1JOOEt0VVpJeVBrYzBFWDhxbkRGbU9nQjQtSUt6S3d0ajFCNGQ0RG5JVHh3c3ZtUGEzczRiTXhpcko4UGFVTktKV3hHQ0RsNjVibDMyMlk3NzVSSWJ0ZUNUYlRzUzZmY05ucjZnc01nX0pkNlVZYTBRTDlFU25sQ2dOdG1yWW9a?oc=5)
-
----
-
-### [FDA approves Velexbru, first drug for relapsed primary CNS lymphoma](https://news.google.com/rss/articles/CBMikAFBVV95cUxNNW1RWjJwOHhyeGwwR0ZoN3ZkdzdMN0ZOSUhaVmFIZEVJNGNyZVhJVFpHd0UwajVIX3NhMV96MlNiZTNJSmdLMjdxMjRvNkpyY1p1WWNwa2JrU2szdWNTNE9tcUJqc0RVM2tJdFNnb3llRWozWlk2dWxQOGZvTUhhdjQ5ZzZVQzN4OXpnUWFENnA?oc=5)
-
-2026-12-03 <span class="news-indication-tag">lymphoma</span>
-
-<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
-
-Source: [MLQ.ai](https://news.google.com/rss/articles/CBMikAFBVV95cUxNNW1RWjJwOHhyeGwwR0ZoN3ZkdzdMN0ZOSUhaVmFIZEVJNGNyZVhJVFpHd0UwajVIX3NhMV96MlNiZTNJSmdLMjdxMjRvNkpyY1p1WWNwa2JrU2szdWNTNE9tcUJqc0RVM2tJdFNnb3llRWozWlk2dWxQOGZvTUhhdjQ5ZzZVQzN4OXpnUWFENnA?oc=5)
-
----
-
-### [FDA Approves First Therapy for Primary CNS Lymphoma - Oncology News Central](https://news.google.com/rss/articles/CBMinwFBVV95cUxQRVlkSHhOaHRQMWFkMnJ4MUFUeUJqRUhzR2tJNGdDT05aNlk3aE1CY0VLUXh6VEpPWEhGTVFLN0tISUlCR0xCVktVd3k2Mlg0Y1FBVmFkeTRraFJiSmZfTEZUYmV0Snp2R0xna1NLeEhHSmxINHF5R1lrR2luTUVfLUFlck5PYm5CNjJwUDUya1J5MHBFaEFhLVNJS3drNU0?oc=5)
-
-2026-12-03 <span class="news-indication-tag">lymphoma</span>
-
-<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
-
-Source: [Oncology News Central](https://news.google.com/rss/articles/CBMinwFBVV95cUxQRVlkSHhOaHRQMWFkMnJ4MUFUeUJqRUhzR2tJNGdDT05aNlk3aE1CY0VLUXh6VEpPWEhGTVFLN0tISUlCR0xCVktVd3k2Mlg0Y1FBVmFkeTRraFJiSmZfTEZUYmV0Snp2R0xna1NLeEhHSmxINHF5R1lrR2luTUVfLUFlck5PYm5CNjJwUDUya1J5MHBFaEFhLVNJS3drNU0?oc=5)
-
----
-
-### [US regulators clear Velexbru (tirabrutinib) for rare CNS lymphoma](https://news.google.com/rss/articles/CBMijAFBVV95cUxOb3lfb0V1REwyTFZlbzFUWW0zQmtCWXJOSDdUOHRqVUlYV1pMblJ5Rjl6RVhaVnNvOE9RZDlvVGl5SWd5Y19NZFZYRXVLUk1pcjU5V2RiTHNYZnZVQ3JEQW5rVTdfTW1nRTZoQW1WTmNPOFZXOEdLbnZfRlRVbHp5Ql9JOWphcy1aLWhYeA?oc=5)
-
-2026-12-03 <span class="news-indication-tag">lymphoma</span>
-
-<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
-
-Source: [MLQ.ai](https://news.google.com/rss/articles/CBMijAFBVV95cUxOb3lfb0V1REwyTFZlbzFUWW0zQmtCWXJOSDdUOHRqVUlYV1pMblJ5Rjl6RVhaVnNvOE9RZDlvVGl5SWd5Y19NZFZYRXVLUk1pcjU5V2RiTHNYZnZVQ3JEQW5rVTdfTW1nRTZoQW1WTmNPOFZXOEdLbnZfRlRVbHp5Ql9JOWphcy1aLWhYeA?oc=5)
-
----
-
-### [Deciphera takeover delivers lymphoma approval for Ono](https://news.google.com/rss/articles/CBMihgFBVV95cUxQTHVBbGpVeFNFbDhNVTMzaklWNHJIUEJheVgxODJhZzl2ek9xLTdxcEZxTHAzLURTaU9aWFRCd3dwX3ZLNC1nVjI2RUtvaERhR3JBamdDT0E5MERhVDhVaERTNmVMS0c4a3M2VUJ2MFlZcUNRckh3aEF4Z2JEdDR3c0tQLUw5UQ?oc=5)
-
-2026-12-03 <span class="news-indication-tag">lymphoma</span>
-
-<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
-
-Source: [pharmaphorum](https://news.google.com/rss/articles/CBMihgFBVV95cUxQTHVBbGpVeFNFbDhNVTMzaklWNHJIUEJheVgxODJhZzl2ek9xLTdxcEZxTHAzLURTaU9aWFRCd3dwX3ZLNC1nVjI2RUtvaERhR3JBamdDT0E5MERhVDhVaERTNmVMS0c4a3M2VUJ2MFlZcUNRckh3aEF4Z2JEdDR3c0tQLUw5UQ?oc=5)
 
 ---
 

@@ -1,7 +1,2017 @@
 {
-  "generated": "2026-12-28T07:15:17.749941+00:00",
-  "count": 1798,
+  "generated": "2026-12-28T19:32:48.981509+00:00",
+  "count": 1854,
   "news": [
+    {
+      "id": "1e19ca61e096",
+      "title": "IMMUNOPLANT: MRD-Directed Immunoconsolidation in Newly Diagnosed Multiple Myeloma",
+      "published": "2026-12-28T19:00:06+00:00",
+      "sources": [
+        {
+          "name": "Oncodaily",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5RRTgtYmNYUHY1eHFRNVItU0w5R0FqcEptZ2U4bjdZTlFCc29FQy1nTENQMlVOR2RoMC1MQWhGWWpDcVAzWnBNanIzTUtvUGpPVlhUZ1lUR3A4d0NGT0piOFNlVWxJVTFERmJFRGdRR1hySlE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "plasma cell myeloma",
+          "keyword": "multiple myeloma",
+          "related_drugs": [
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04d20e7e323f",
+      "title": "Blizzard warning affecting Mono County from Tuesday to Saturday - gusts up to 65 mph - Sacramento Bee",
+      "published": "2026-12-28T18:38:09+00:00",
+      "sources": [
+        {
+          "name": "Sacramento Bee",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBIWDVSZWRzaGRFZnNha2habE91ZnVraUpLcVpBUG9hREgzNEUwU0Fzd2xSTF9hUVhsYTc4enVoSzBHVkhpV0xWbDRVS3doQlpYNzB1ZG16WTZXNG5rUHlZTmtlc0lXalA4QXhOWG9TVQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "infectious mononucleosis",
+          "keyword": "mono",
+          "related_drugs": [
+            {
+              "slug": "dalbavancin",
+              "name": "Dalbavancin",
+              "url": "/drugs/dalbavancin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e49a9464c5a9",
+      "title": "Blizzard warning issued for Mono, California",
+      "published": "2026-12-28T18:14:02+00:00",
+      "sources": [
+        {
+          "name": "cedarnews.net",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOeGIzVDZKSlQ0bk9KdmpNZmNZUjZtQ2w0WnlSQklHRFF5b29hUUJmZ0ZNcFBXZGpaa1dXWG0wcS1mV3RMTlh5RHRrWlZIdEhvRllOX3RHUUM0TzlqSVlrS1kzbFNTUHBhOHRsY2ItZGEySDVQNXl5OU8xWXlwY2tpanEtX1I3V0dLdnhHSA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "infectious mononucleosis",
+          "keyword": "mono",
+          "related_drugs": [
+            {
+              "slug": "dalbavancin",
+              "name": "Dalbavancin",
+              "url": "/drugs/dalbavancin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c4b50ea817f6",
+      "title": "FDA approves Zenddmya for certain myeloma patients",
+      "published": "2026-12-28T17:28:09+00:00",
+      "sources": [
+        {
+          "name": "Denkstrom",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVHhpQ0JUc0VWMWVGWTlQQ3RkdXRwYnRDQTNzbFhmV0FBWEw4cFpYd1c0MHZkLUR0NjdSSnc0a3hSa0Fjc0lJaUpvTFNlWExhOVNkQkxsbDVaazJoTGE5cGNQOUJxTjQ4YUV6UnNwVGpHTlM3MjBqaGZpOHZ0ektLTkxqcXMtVXli?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "plasma cell myeloma",
+          "keyword": "myeloma",
+          "related_drugs": [
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c14771010716",
+      "title": "Efficacy and Safety Profiles of Disease-Modifying Therapies in Pediatric-Onset Multiple Sclerosis: A Narrative Review",
+      "published": "2026-12-28T16:59:23+00:00",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOQWNSZnp4Vy04ZUhRSVRSbGdZSllJRzBjc0hGdzJOUFhUMHNlMGUwVi1VUWZwMkFCb0lLNkRtQ3lCd1VqQkZ4cHVVVG1hQWtfaXRMS1ZIYXdIMEI3eW9LTmlfZWtXQjVFZ2duRzZQcmtRakNHbm9iZ2tNMXRIR0U2X19KSnU5aUIxQ0hlVTlCVlhWRjVwdjVIVHhEd2NvMUJObTZZdHZlcEZnOERfdlBNWU16bTR0X041SF9kOVJJamZSeU1RUnNqQXVMemdGdXVlOGVuTzlTZmxNQTlOcHBxc3FwRmFRMDZQRWRXQTludEJaY3FJaU9tZ3QzaUNEcWNNZGpuQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "multiple sclerosis",
+          "keyword": "multiple sclerosis",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "d53b727297ee",
+      "title": "New prescribed fire started in Mono County on Dec. 28 - Sacramento Bee",
+      "published": "2026-12-28T16:50:07+00:00",
+      "sources": [
+        {
+          "name": "Sacramento Bee",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE80SkJheGMwbElmQUZGOVBUeDBHNnhsOUVNTWxqQzBRTHhrR3ZlcENoakZTQnhydXRqYmE3ZF85djJwZ0F0bnVpbFgyNmpMbmwtNk5UbUpZc3NBY09DZVV4UXpMRm1pT01ySVZuaGNqOG9hbFRv?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "infectious mononucleosis",
+          "keyword": "mono",
+          "related_drugs": [
+            {
+              "slug": "dalbavancin",
+              "name": "Dalbavancin",
+              "url": "/drugs/dalbavancin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0dadc2ec6b94",
+      "title": "How Is Cure Defined in Multiple Myeloma? - MedPage Today",
+      "published": "2026-12-28T16:25:46+00:00",
+      "sources": [
+        {
+          "name": "MedPage Today",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5KNFoxQWF1TmU5cnpLTEVXaEdpRDJreEJuOWpZNW05NGJ2UnVycTlnXzBKVkFHVks1eGJXaDI2QUxzUGdxTG5HSHZ3RVNILVViQW5GVlZMUlh2VjdCTXFUTnJjajJ5SmU5dXNrbHVPTQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "plasma cell myeloma",
+          "keyword": "multiple myeloma",
+          "related_drugs": [
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1f31ff985d1f",
+      "title": "Frontiers | Distinguishing migraine with aura from migraine without aura using a single-qubit radius–angle encoding of clinical features: external validation and comparison with classical models",
+      "published": "2026-12-28T14:30:51+00:00",
+      "sources": [
+        {
+          "name": "Howl.Link",
+          "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1wT2R0dHpkTmMxMFVOSFNrcmZyRktIeHNyaHZ5OWx0bk5uY0xYOUwyNkhXaHVhNTcySGFB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "migraine",
+          "keyword": "migraine",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "2d27322793de",
+      "title": "Mono Fellowship 2027: Paid Six-Month Lagos Programme With No Degree Requirement - The Voice of Africa",
+      "published": "2026-12-28T13:01:15+00:00",
+      "sources": [
+        {
+          "name": "The Voice of Africa",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMXptQ0FBRkVQYXh3WVc4ZkVQY3U5bENkUkZURmNtQmR1dUxIQ0gtRTlqTEtFaGZoMzZXMXJWcmhfV3hNX1JtX01MalBNSVFNdVpqQVp2QzhnMzRsQklMeldZS2JJSzF5eHJjYmh6MU9lRXdySWxXd1JYZGdhMno2VnFTdzVwcGhwekJwR250Z0xkUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "infectious mononucleosis",
+          "keyword": "mono",
+          "related_drugs": [
+            {
+              "slug": "dalbavancin",
+              "name": "Dalbavancin",
+              "url": "/drugs/dalbavancin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "22dba10f0c83",
+      "title": "Decitabine and cedazuridine combination therapy in the treatment of acute myeloid leukemia: an evaluation of current evidence - Oncology Central",
+      "published": "2026-12-28T10:44:58+00:00",
+      "sources": [
+        {
+          "name": "Oncology Central",
+          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQNGZJT2tnTThWTU5jeGRvRXVjcHR2Wk40VDQ2RHE3M0VNNDUybVBuRkoyQnJGSDg0bEEydnRPeUR5anZ6ZlZDN0hqdTZKdUVQOEtDMW1Cb1pHTl83Qkc5QlNFUnFKdlFZM0l5eGl6clB6VlM4NEp2SUtPTGFOeWdqcmFPYU1zb00tMjl1Qi1jNkxHbldfYXZudTZlR3Z4UjFmTVk4UmpJMTVaZ3lDbDhKZ3U5a3k3UElGM1dmeHpqLXhOVmlpZXl2TkxSek54bU92UkwzNWVrVVAyUElfdjBWMjdoYkNvckI5V2VFVDExOA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "decitabine",
+          "name": "Decitabine",
+          "slug": "decitabine",
+          "url": "/drugs/decitabine/"
+        },
+        {
+          "type": "indication",
+          "name": "leukemia",
+          "keyword": "leukemia",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "myeloid leukemia",
+          "keyword": "myeloid leukemia",
+          "related_drugs": [
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "epirubicin",
+              "name": "Epirubicin",
+              "url": "/drugs/epirubicin/"
+            },
+            {
+              "slug": "idelalisib",
+              "name": "Idelalisib",
+              "url": "/drugs/idelalisib/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "plerixafor",
+              "name": "Plerixafor",
+              "url": "/drugs/plerixafor/"
+            },
+            {
+              "slug": "ribociclib",
+              "name": "Ribociclib",
+              "url": "/drugs/ribociclib/"
+            },
+            {
+              "slug": "zanubrutinib",
+              "name": "Zanubrutinib",
+              "url": "/drugs/zanubrutinib/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ba5c6d28f3b4",
+      "title": "Cerebral Inflammation Presenting as a Change in Headache Pattern in a Patient With Migraine: A Case Report",
+      "published": "2026-12-28T10:24:01+00:00",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOU0hRSnRWNmRNX2RkN3N3WmNtSjlaS0xFQlF2cDQwQjU3NXpDX2dfaDlKUXhjVUo3dFc2QmRvREdXTlNQV2ZXUkZhcjVIc0lSdWc2X0lCb1lERzBJbDhxUEh3RjNHWjVpdWpLX3pXSmJ4dU1sVzhZY04tNkdKQ1RpNVpUUHVLc25Ic3J2b2Y3UElUTk1qd0F5aVpuRTZmbXFQWTloY2RZV1FsUmRNTkwyTVNhV25tdmFNVDdNOFRCTGRDWU9uMzBQNWVVZ3l4SldtaGJ3QUhDTXRaSUd2?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "migraine",
+          "keyword": "migraine",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "b74c6f18b7c0",
+      "title": "Full text: Cell lineage-specific changes and cortical neuron vulnerability revealed by single-nucleus RNA sequencing in multiple sclerosis, Arshad Mehmood - Folia Neuropathologica 1/2026",
+      "published": "2026-12-28T07:11:35+00:00",
+      "sources": [
+        {
+          "name": "Termedia",
+          "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQSWZXdEUtUkZ1eDhad3BpRm5yY3hwWkw0azIzNWhJaFBGZmJRMURORXJ2RXpHOHY2bWlNZzBfWDNuay1fVzktTTFGWHlYMHBoVjIxLUNxV3Y4Z1BZQ3NhMElZTWhMOGIzNExqOVhwNjVfLTBTNzVhWjlFdW56Smd0OV8tR0pRYXMzMnFOWWVUZ3RvRFhMTHVON09rM0ZYX2VMb0MyNUJuUHRueHJvcHdhWFRhRnFod0t0bzIwNF95NFUtTFYtZENxSktrMVItT0oyRUFzcXdUMFFDa3Q1eUpka2Y5eFQ4NkpEd1NRemU3V1RCal8xWkpQSkNvaVZvZw?oc=5"
+        },
+        {
+          "name": "Termedia",
+          "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxONkROcmdnbWJxdkVjMm5oWjNsOGZMLXpYSXdxRXpfNWNoeGw1QU0xc1YyLWtxQXNxQzg5SWdsZDBEU05ndlhXeHJISEJ3ZTRsZzZfcTNfM0lRZWt6aFMwbTB2TkxSSmgtdlRib3NxUks5anhTYm9yLU1SR25KMy1mdUg2cWVPR3owR2dTM3dxUWNycVB6Qi1xel85LTNzOThRbmptc3FFbThhZ2RaQ1E5MmhmT3VjNERZYkVwbDhfQllqc3d1bW5LTUNSejM0MmJUdEhwckg1cnROSzFieFBlb2M2ZU1vZ3FQdlMzbHNMdHpBODItLVBqWEFqRmFxUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "multiple sclerosis",
+          "keyword": "multiple sclerosis",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "864fd6406ed8",
+      "title": "Weak mag. 2.1 earthquake - 31 mi northeast of Mammoth Lakes, Mono County, California, United States, on Monday, Dec 28, 2026, at 12:31 am (GMT -8) - Volcano Discovery",
+      "published": "2026-12-28T09:47:21+00:00",
+      "sources": [
+        {
+          "name": "Volcano Discovery",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPemNzM0hwTUE1MllpWE5RNmlld3g3dFRBWm9vX0EwbnZuTEJYZlJfTFhyamptbzFpVlB1Z2RJelEwMTlVX0lsdjdZUFBwVEVXLVo1R2NGa3RJbDZvRUtlMWpkN2NaV011MjF2a0trbUFzM3ZVMDNlVV9ORzRlM1cwRmJta3lOc29qVFV6ek1RRS1HdTdiam1KZWV4MVR5a2c5NFBtVGFGcW1VYzdzTmxn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "infectious mononucleosis",
+          "keyword": "mono",
+          "related_drugs": [
+            {
+              "slug": "dalbavancin",
+              "name": "Dalbavancin",
+              "url": "/drugs/dalbavancin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f4c6042e8295",
+      "title": "Mono portrait 117 - Edie by nellacphoto",
+      "published": "2026-12-28T09:33:17+00:00",
+      "sources": [
+        {
+          "name": "ePHOTOzine",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9MSmpwMVpqSkZhbnNsTFZGdl9fb1JlX1VuRkdMODBxTktDT1BJTGd1RTRUNzlGbzJGYzYwODk3NTRYUk9NcWczeTFvdWo2WFpoT1l5dkw2YmJuRFZySmZTbHBXNUZCSkE3UXhINzVSYkgyVzlI?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "infectious mononucleosis",
+          "keyword": "mono",
+          "related_drugs": [
+            {
+              "slug": "dalbavancin",
+              "name": "Dalbavancin",
+              "url": "/drugs/dalbavancin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "55a544774cbc",
+      "title": "Jack's life changed in a matter of hours after he started to suffer from a headache while travelling with his girlfriend in Vietnam",
+      "published": "2026-12-28T08:53:05+00:00",
+      "sources": [
+        {
+          "name": "Facebook",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPSjRSeGJZZ3FiS044bzUzZ0NUWUJPNmVnbDRqQVRRYmRhaXF6bnktNDJwQjVxWkxCa0IxYkp0THlZdEtMYUQxaXhhalpHQUROY3lOVUN5UXhSd2d6dGpZcjFLbHE2UTVqNXpLTmtoRzFaY0JtUEVwSW9BWU9VR0o1aFU3TzByRlN5OUlWZTlxV0IxblI4ejN1TEFKWmFOcFpldXFhNjZKU1AyT2l3MjJyYjBsNkMyel92N29zempyeTNLbWpVSi1TbV9rb0hHRFVaN19rUEtJVHlpTFNPa2Zj?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "migraine",
+          "keyword": "headache",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "17d0448be530",
+      "title": "Will Riley exits early due to migraine Sunday",
+      "published": "2026-12-28T08:12:16+00:00",
+      "sources": [
+        {
+          "name": "FantasyPros",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNOEFMMXJsRXJJUE5MakZpRDhKbjRvNUJKX2tJWkJIZHNQRW9rQ1g5WXdTeUEyMVVXNW1fWHloVnhDcWJ2ZWhKT1g4bFowWmhOb1hWUkNoQ2JTblpWWVlhcUZsUkNSVVROR09hT1hoX19Cd0xQMGFWVXNpcGw5WlcxQUVlTnQ3LTFrbmdSVGs1b3BYcUFoWDFVN9IBngFBVV95cUxPU3JObHpjTUhjWmFrZGR2MEduNENuaGtYVGcwa0hKNWZ3RkIyZFNheWJ3QjlvZzJpNHRsdFIyYWhMOVg3ZlY0VTZHdmNXekRpeTBGY3pET2JiZlBHQ0c2X1pUcmxUekVfZnRhaUtBM3JCalJySzdRd3dKWHF2NFdYakdhc1pzZV9QTUEwWVp5YTBDczNXVDFKTW5zbFNyQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "migraine",
+          "keyword": "migraine",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "edd0b31c2a61",
+      "title": "Al-Ola Abdallah: The Changing Landscape of Cellular Therapy in Multiple Myeloma",
+      "published": "2026-12-28T07:45:52+00:00",
+      "sources": [
+        {
+          "name": "Oncodaily",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1wWkNsWGpiU200M0tTWVRlMzlxSzR5M3JpNWxsU0x4alMzUnNNVnEtallsWERjUXR5aC1Oa2lESXNtcnBhLUxDOVhocVBwSzFNbDdHNnd1NTNYTFFZUE43N2dzMHctcURZdnpaX0Nkd0VoUFpKY2Zn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "plasma cell myeloma",
+          "keyword": "multiple myeloma",
+          "related_drugs": [
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0a8229c7beba",
+      "title": "65-year-old man with severe migraine near South Main, Lima OH - NewsBreak: Local News & Alerts",
+      "published": "2026-12-28T06:45:46+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOU0V3ZnFlZHlMZGh4TFFMRkhkQTc0dlNPOWJRb1hEZUtGOF9PNk1OQXJyM2ZRMVZrdHNmUzNNWGllNWVZSFZpSWxkdlRBQW54cUJFelpxNDMxNDNYbnhZQkVla0tYWGxjYk1FQUZyY2RTbV9TMFpyYnc1R3MtQ3hGTXhLbWZDM1c1alFQQkplUEVSTm5zMmc2NnJVd01PWVpBRnhPdEZ2M1dLLXVvZTNDTUZ1Q2p2OXRxaFl2ZlpmSQ?oc=5"
+        },
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZVIyczlDMXhsRXlQSWU0X0JXLUIzTnpqdklVX1JvWmlOT1NndTljbVdQS3pvOWxtQUFNdnZlR0xCeUxEWUtjT0dEWmRhM2x3U0EtMjM5a2RIUnd5TGtZS2ZHWmpEVk9BV0FZdVhaX1BfRFNaa0Z1dnZpZFlJc1RZMDVTUHh0eElHSGhsMi01dW1WS1RDTFNsek1fTDFJVE1RZm1mbGt5eG11c0hMSWdxMEZETjAzWVNDTmc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "migraine",
+          "keyword": "migraine",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "eeb4d0dc9d93",
+      "title": "Dog’s Myeloma Diagnosed Seven Years After Immunosuppressive Therapy",
+      "published": "2026-12-28T05:46:10+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMzlieEFrUFp1ZDUwWmJGNVRHYkhoamlHQ2M3V3pQT1pGdWZidDBGTjBpNFpZa1ZmcDRYZXlDczM3MHEzMUMyNnJ1QzJtSGVnc09TNXRqLWdtUzV0QlZVM1h5Y0Y1dElZWTAxVlNpMmtTemRlVG9VaTNUSFNieUt3aTJTdDZFeE1rU1loTV9TNEZOcGdZeUE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "plasma cell myeloma",
+          "keyword": "myeloma",
+          "related_drugs": [
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c123c8b486b6",
+      "title": "Vestibular Migraine Clusters Show Weak Separation in 90-Patient Study",
+      "published": "2026-12-28T05:41:10+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTlNGTkdHSGJQNmRsU0hiQmhmZmdCV24yZG1JZHZlTTNwc1JyenhEU2wwS2lTbUlwRjQwU3k0ZnVkX2dMXzFqMGVjZko5UlRUS0xvTkFqbk4wUGdHYWlCX1N6TW5LRHZSREdTb1NqMHdxRmFRaGJOXzUwWHNxRXFsV2MxZzE0UUJrNkliSFkzODBha19KSjNEU2dR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "migraine",
+          "keyword": "migraine",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "15a8c4ce3260",
+      "title": "Monkey Fever in Karnataka: 26 Cases Reported, Woman Dies",
+      "published": "2026-12-28T05:40:31+00:00",
+      "sources": [
+        {
+          "name": "NewsBricks",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNaHh3akxaRFNldVE5eklfUVBCNVowdTNlSXh6NjUzOE5UbUJ2SmFxRnd1blFzUlRhaVgtSTJYblR6WlBuZ3FGRWtYTXZpbEZmNmNncUxCanBkdnBiVzJlbUU5TGx4WDdSeG1lQl9WdHBYUVdEM01lemZIb09fOWRVV0JfM3BtelQ0X0dJ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "kyasanur forest disease",
+          "keyword": "monkey fever",
+          "related_drugs": [
+            {
+              "slug": "glecaprevir",
+              "name": "Glecaprevir",
+              "url": "/drugs/glecaprevir/"
+            },
+            {
+              "slug": "ledipasvir",
+              "name": "Ledipasvir",
+              "url": "/drugs/ledipasvir/"
+            },
+            {
+              "slug": "pibrentasvir",
+              "name": "Pibrentasvir",
+              "url": "/drugs/pibrentasvir/"
+            },
+            {
+              "slug": "sofosbuvir",
+              "name": "Sofosbuvir",
+              "url": "/drugs/sofosbuvir/"
+            },
+            {
+              "slug": "velpatasvir",
+              "name": "Velpatasvir",
+              "url": "/drugs/velpatasvir/"
+            },
+            {
+              "slug": "voxilaprevir",
+              "name": "Voxilaprevir",
+              "url": "/drugs/voxilaprevir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bc73167a496d",
+      "title": "Monkey fever symptoms: What infectious disease specialist says about signs that resemble dengue",
+      "published": "2026-12-28T05:06:48+00:00",
+      "sources": [
+        {
+          "name": "News9live",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNcHVBdndWNDAtTHlucXpheTU2WUYzWTl1alRiWUdJVVZIUzJYak5kSDM2VzJGbTVkdmlLUjFhN0wzTkVUVWlOQjhpMjg3V2lxNWstZGRndTZLeWJrN1RBSVlrWHA5WS1LWUZGdXRsaGVIMEFtemNBWGVnRDc4NjBwbUJZVkRiQUtkVTlPUmQtNEpUUzNKRXN2TmxUTVpoWTZmcWpWX00wa2RMSG5TajJNRmFqX2ttdlB3RWl4TkNHNWFiaVJwX2dHSkFiemE2ZDgy0gHWAUFVX3lxTE9WZHlMTXpzbEN4aEp3cDFyYTNtMWQtTF9laUNkLTE2VHVMRTQ1TVFqSE9QWHBwR3dWMDAyY1RRazlORkNPQTlSeUNQTDNXTFJ5dy05VlFLczJtNWJ5SVFSYWw1WTV3UnlFTzZ6YXFmVVQ5OUhwd3p6a3kxSnpMSVgtTHg1N2g2aWJ4WkNMdmVwdEZIdklRbTlIRUxHS1VtNS1ualhnSG9hNS10QVVlTmpQS3lQeHNOcFpGcXdFUFhtdHhKWVBHRGRXZ3dyVHRCSWJFemxGLWc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "kyasanur forest disease",
+          "keyword": "monkey fever",
+          "related_drugs": [
+            {
+              "slug": "glecaprevir",
+              "name": "Glecaprevir",
+              "url": "/drugs/glecaprevir/"
+            },
+            {
+              "slug": "ledipasvir",
+              "name": "Ledipasvir",
+              "url": "/drugs/ledipasvir/"
+            },
+            {
+              "slug": "pibrentasvir",
+              "name": "Pibrentasvir",
+              "url": "/drugs/pibrentasvir/"
+            },
+            {
+              "slug": "sofosbuvir",
+              "name": "Sofosbuvir",
+              "url": "/drugs/sofosbuvir/"
+            },
+            {
+              "slug": "velpatasvir",
+              "name": "Velpatasvir",
+              "url": "/drugs/velpatasvir/"
+            },
+            {
+              "slug": "voxilaprevir",
+              "name": "Voxilaprevir",
+              "url": "/drugs/voxilaprevir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8f1c0e0ac06b",
+      "title": "Will Riley DTD For Dec. 30 Against Raptors Due To Migraine Injury",
+      "published": "2026-12-28T03:12:42+00:00",
+      "sources": [
+        {
+          "name": "FanDuel",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWHVpeUNOM3hNVWd2WXB1cXA1eXlCVURlcDNrcTFPMXo4d1V0OXVIRk9sOFBLMXEwRi1ZVXZhNjVvZGVwcG95bFNPTWpNaTY3VXVBZm95eTlYbjZHMDZ0Y0J1R3BYUlZPTm5Oci00UDgzZkxpYzRlc1prV0VJVlVmNmpockowUG5Udklqa3lYcUVId3l5U1pOY29ENG9tZmdVU251VHR2RFNGVTVxVlRlR1FfWHg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "migraine",
+          "keyword": "migraine",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "ae257c722ce6",
+      "title": "Will Riley (migraine) available vs. Cleveland - NBC Sports",
+      "published": "2026-12-28T01:15:47+00:00",
+      "sources": [
+        {
+          "name": "NBC Sports",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNV3JYelRoNXBIMFBDUUd5andGWTZGRDlZZkI1dkRFVHY2dGxLWGl4U0RKSjlENjYteDFCamwtUHBHTGI0ZmhheHdJSktzdUVLcFdVeGh5el9vcTVzZGtBZ0NHU010M0FKU3ZuT0xtWTB2VHc0U0RXajNNNHFIalM0TnJiS3VaOWdJSkxWNzQxdUtnTDZJQVo2M1dxVVVmMTV0cXZOYnMtZHR0c1YxUDZJ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "migraine",
+          "keyword": "migraine",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "fa4552fe78fd",
+      "title": "Beth Faiman: The Importance of Early Palliative Care in Multiple Myeloma",
+      "published": "2026-12-28T00:30:59+00:00",
+      "sources": [
+        {
+          "name": "Oncodaily",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFA4MmxJeGNBQ0JLSGt4OGVjb3hnYjlWODhpZk5qQjM4S040c2JnQTJ0NVlsWlZ4eWt0MEUwVks0ZUhpUmpfOVlLcGhWTXF5cXMtV3dpclZtTHZ0RjlYUVZROUZCRElfOU9fcXg3TzFZZXdvQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "plasma cell myeloma",
+          "keyword": "multiple myeloma",
+          "related_drugs": [
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "78400d64b6ec",
+      "title": "Brock Bowers Urges Napa Community to Support Teen With Acute Myeloid Leukemia",
+      "published": "2026-12-28T00:17:33+00:00",
+      "sources": [
+        {
+          "name": "gadget.qoo10.co.id",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQRXROQ2NWdmhqQ0lHOWw1RFpPNGo0ODlBZFdjaGI5cHFoS0otRXlyUG1zQ3dQRENnekliMDBFTHFZckY0LVZKeFBzb0h5bzNmWFBLZzR2NVMxYmp5dUVlUGNzMzE1V3ZKYlROcnlFczZIVzFqXzVOckZiWFllUXFFVm1B?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "leukemia",
+          "keyword": "leukemia",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "myeloid leukemia",
+          "keyword": "myeloid leukemia",
+          "related_drugs": [
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "epirubicin",
+              "name": "Epirubicin",
+              "url": "/drugs/epirubicin/"
+            },
+            {
+              "slug": "idelalisib",
+              "name": "Idelalisib",
+              "url": "/drugs/idelalisib/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "plerixafor",
+              "name": "Plerixafor",
+              "url": "/drugs/plerixafor/"
+            },
+            {
+              "slug": "ribociclib",
+              "name": "Ribociclib",
+              "url": "/drugs/ribociclib/"
+            },
+            {
+              "slug": "zanubrutinib",
+              "name": "Zanubrutinib",
+              "url": "/drugs/zanubrutinib/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8b97332732da",
+      "title": "Brock Bowers Supports Napa Teen Battling Leukemia",
+      "published": "2026-12-28T00:05:59+00:00",
+      "sources": [
+        {
+          "name": "cwibc.co.id",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBCX2xkYVlGWFVTM05UdWpiSlZtaWFxeko4NU9EWkhtZW1sRFFET29qUVdwQ2Q3NUVpZjZOMGd4NzcyWDkxcUQ4TXNBS1BjUVNCSFpZZ3hNTVdkYWpQVzFNX1ZTUnpDM0Ra?oc=5"
+        },
+        {
+          "name": "Limapagi",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5WWk1OQUxtN2lZWFJQcm54RElKYllGOU1leFhVcHkzNGd3QTV0ODBnUHJJS09sdllKY0k0MjRSbk1xTklQQ1owaWpWUXF3S0hvcTg1ZkxjaVhZQmRUT3pXQS1yY25ORGpkUnZZVVB1MGhGZw?oc=5"
+        },
+        {
+          "name": "Demokratis.co.id",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9qOUxBbGplSUNjakNEbUNTTERMZktjR1pxbkw5ZVlJcjAwaW1TVkZqd1ljbDdPdmI5dS15V1FUeFhBZkRWYmdWWjBDaTBscU1Xd0xBVEZ5YlhOeXU4bjFqOHRsV1ZqSHdJQjRN?oc=5"
+        },
+        {
+          "name": "BeritaJejaring.co.id",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE01MktJMTNTYkJtOWRvdHJRanRScUF3TEZCRTF2UUZESEthcnVaN3RQbnBOTkxqMVdHcDVINkJIMDRhQ3B3MXFvRG9ISjd0TU4xNzB1YTNoZHVWaFBRNmxReDMxR3lnSGlxd2tIQ2ltN0c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "leukemia",
+          "keyword": "leukemia",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "0752eef36e8e",
+      "title": "Brock Bowers Backs Napa Teen Battling Acute Myeloid Leukemia",
+      "published": "2026-12-28T00:14:16+00:00",
+      "sources": [
+        {
+          "name": "Peradaban.id",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB2VTNIUnM4elljTTBjbXZPLWprd21mRkgwRURJOUZhNHM1dWxJWU5iUWZCV1dtMzUtTjBlZGNTQjBvZEUxdko5MGVTWXZsN3dmYTVDcThoQTNFN3kzazRCVzgxUXoydw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "leukemia",
+          "keyword": "leukemia",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "myeloid leukemia",
+          "keyword": "myeloid leukemia",
+          "related_drugs": [
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "epirubicin",
+              "name": "Epirubicin",
+              "url": "/drugs/epirubicin/"
+            },
+            {
+              "slug": "idelalisib",
+              "name": "Idelalisib",
+              "url": "/drugs/idelalisib/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "plerixafor",
+              "name": "Plerixafor",
+              "url": "/drugs/plerixafor/"
+            },
+            {
+              "slug": "ribociclib",
+              "name": "Ribociclib",
+              "url": "/drugs/ribociclib/"
+            },
+            {
+              "slug": "zanubrutinib",
+              "name": "Zanubrutinib",
+              "url": "/drugs/zanubrutinib/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a488d5271ed7",
+      "title": "Weak mag. 2.7 earthquake - Mono County, California, 48 mi south of Carson City, Carson City County, Nevada, United States, on Sunday, Dec 27, 2026, at 01:52 pm (GMT -8) - Volcano Discovery",
+      "published": "2026-12-27T21:59:54+00:00",
+      "sources": [
+        {
+          "name": "Volcano Discovery",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPYVFIZ0VHT1Q1YjlFNFowVXJLRVRDTEJ1NkprcHBPYUdsSVlKWFl3SHUxNDI4aHFFcnRsX2ctNkkyWEdFZXBidEx2YUZXcTNzd0ZLYTJEcmRlUzg2VTRJeDYyLXoxMGtBaHNUSi1kOW5fOHk5dlhzcmM1RkhxekM1VU11ZThBZFpuZWRsYmNhQnZCZ2gtUU5UVGo3VUdiTFBNU3MwaERqSXNxMl9fc1pB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "infectious mononucleosis",
+          "keyword": "mono",
+          "related_drugs": [
+            {
+              "slug": "dalbavancin",
+              "name": "Dalbavancin",
+              "url": "/drugs/dalbavancin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ac28e94d831c",
+      "title": "Al-Ola Abdallah: 30 Years of Evolution in Multiple Myeloma",
+      "published": "2026-12-27T21:57:06+00:00",
+      "sources": [
+        {
+          "name": "Oncodaily",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE51T3FLckt4RVMxc1NBTGw1d0s4b2FELVZ0d1VNSnVMRzhEaXpVOGZxemNvTUJ1SGRfcFpXTm1uc2FHVGFzZ3pxbUhjSG9GYXFMcEh5RHF2M2l3dkFaYXF5ejVWdUV2ZE54Y3JkcDZFNkZXMWw5c1Nn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "plasma cell myeloma",
+          "keyword": "multiple myeloma",
+          "related_drugs": [
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a7f35a934b80",
+      "title": "Mono County under a winter storm watch from Tuesday to Saturday, says the NWS - Sacramento Bee",
+      "published": "2026-12-27T20:12:10+00:00",
+      "sources": [
+        {
+          "name": "Sacramento Bee",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1UWmlvZVZrRDgtY0ZtN05OS3dXTl9Yd3l4X3B6clp0MFV1WF9nMzQ2UWV5MHJQUmhpa1lVLWpSdndzMnBCM19yX2t4TnhMalpSbWNTUG5uSC1tdThMakhRbDJUYWNHc0J2WU9SSUZtOA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "infectious mononucleosis",
+          "keyword": "mono",
+          "related_drugs": [
+            {
+              "slug": "dalbavancin",
+              "name": "Dalbavancin",
+              "url": "/drugs/dalbavancin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ec84b9b03442",
+      "title": "Wizards Needs to Support Mono-Colored Aggro Decks More - MTG Rocks",
+      "published": "2026-12-27T17:58:48+00:00",
+      "sources": [
+        {
+          "name": "MTG Rocks",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNOXh0bGtmSjF6NEZHa3ItRHZqTzQzR3BySVFFdFVKV0FsZHFsTDJFeWZJU0g2bHY3QkZXWWNZSExRYllWX2ZpdlJIeFZMdW1vcTJVLTFNX05lYWNVMkd1ZWFZQnAzVk95STlMcklyczNfUWl1dEpHOFZTeVlBa2kxX0tn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "infectious mononucleosis",
+          "keyword": "mono",
+          "related_drugs": [
+            {
+              "slug": "dalbavancin",
+              "name": "Dalbavancin",
+              "url": "/drugs/dalbavancin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2a09878bf177",
+      "title": "Karnataka reports suspected KFD death as monkey fever cases reach 30 in Shivamogga - The Pioneer",
+      "published": "2026-12-27T16:59:47+00:00",
+      "sources": [
+        {
+          "name": "The Pioneer",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPYWprS0F6NWJkZ3ViM2ZGY055OVlZcnd2dEpKR3R5ZzNzaTJjQXlZUGk0TEF0TTJlc2FyMWk5UWptdGhtT0RvLURrRDYyTVZ5TWdRSDN1UTRlSDVTNjBYbzNZaF9FWk0yaEUwWk00aDJjQkZBQ3dJX08wUmFhbldPUDRTbjY1MDJFWWNXd2tzOXpUMGcwMFBJbGxQQzliTHB0YXdfRzlEUjBodllwdi14V29URdIBwAFBVV95cUxOeWQxdE5XQldOODhScHk0S0lxMWsyaFd0ak9Qd1d3MHNMaEVqVkhnbTl2Z09qQ0R0UGQxWl9kUDAyQ1lzcVJvSnk2MFVLUWhaRDRsVm1FS3p0bk9EUE5wUWlrZG5xV2o5SHQtYXR4VEx1VHBQbGFmRjlYbW5UZ2RYWmZyVVNwN3BtWHNub3ZUQkE5eGZTYXVISDN1M3RtSGswOWlzMnFYd3liRHlsM1BsRTVURnpEUW1UTmEwbV9qZWs?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "kyasanur forest disease",
+          "keyword": "monkey fever",
+          "related_drugs": [
+            {
+              "slug": "glecaprevir",
+              "name": "Glecaprevir",
+              "url": "/drugs/glecaprevir/"
+            },
+            {
+              "slug": "ledipasvir",
+              "name": "Ledipasvir",
+              "url": "/drugs/ledipasvir/"
+            },
+            {
+              "slug": "pibrentasvir",
+              "name": "Pibrentasvir",
+              "url": "/drugs/pibrentasvir/"
+            },
+            {
+              "slug": "sofosbuvir",
+              "name": "Sofosbuvir",
+              "url": "/drugs/sofosbuvir/"
+            },
+            {
+              "slug": "velpatasvir",
+              "name": "Velpatasvir",
+              "url": "/drugs/velpatasvir/"
+            },
+            {
+              "slug": "voxilaprevir",
+              "name": "Voxilaprevir",
+              "url": "/drugs/voxilaprevir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "608204c13ed5",
+      "title": "Myeloma Paper of the Day, December 27th, Suggested by Robert Orlowski",
+      "published": "2026-12-27T16:35:58+00:00",
+      "sources": [
+        {
+          "name": "Oncodaily",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBUVUlhNlJXdm9FZS1MNnlrNnlwNWxUQUp3UnRMaTFsX0VQQlhFZlpScFhkQVBfMnVLdUkxS0NfQlFXanNyaEJOOUkxOGltb2VjZXItUDdKZ0E2dy1MT1pGbGlkS1JFYzk1NS0wTGh3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "plasma cell myeloma",
+          "keyword": "myeloma",
+          "related_drugs": [
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f33abee100fb",
+      "title": "More Than a Kiss: The Hidden Risk Behind Glandular Fever - POLITIS - To the point",
+      "published": "2026-12-27T15:51:00+00:00",
+      "sources": [
+        {
+          "name": "POLITIS - To the point",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdW5XSWFoSEtBbE5hTXoxUDBRSC15Q0xQZ0hwU0pPQTdZcFVleFJKbkVhbVN5eVI3cmlFWGZoUzdORGhVTEZjeElFV0Z2VFFLd2syWGt6d2ZFMkZwSFBCcVd2U0NMeC02b0xuaTAwRFMtWGRJWWVVdEN2XzFLT2xfRWx1Rm1BRm1oNUdsZ2Zrb1ZCS0FhaVRKV2Nn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "infectious mononucleosis",
+          "keyword": "glandular fever",
+          "related_drugs": [
+            {
+              "slug": "dalbavancin",
+              "name": "Dalbavancin",
+              "url": "/drugs/dalbavancin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2cce65073091",
+      "title": "Thinking his gout had relapsed, the man was shocked to discover he had leukemia.",
+      "published": "2026-12-27T15:41:01+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRXE2bWlWVGFrMWdwWmRNUEFRYkJyeWh0anlXZlFlOUdNMkJwamx4ZUtlNVFHMGRzamE4ZHB5N0Jtbi1nSGVlWlhfb21OVGQ2TzRfczBqbTV1X1QxeVV0MjZPOFhONTVnZEJMRWJKY0lXa1dzWHVOQ0lkYm5XcS1xZUREZjVZVWI2M3g3VlZMMnFWOHdhWVJrQTlGOVdZWDg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "leukemia",
+          "keyword": "leukemia",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "gout",
+          "keyword": "gout",
+          "related_drugs": [
+            {
+              "slug": "amiodarone",
+              "name": "Amiodarone",
+              "url": "/drugs/amiodarone/"
+            },
+            {
+              "slug": "articaine",
+              "name": "Articaine",
+              "url": "/drugs/articaine/"
+            },
+            {
+              "slug": "bosentan",
+              "name": "Bosentan",
+              "url": "/drugs/bosentan/"
+            },
+            {
+              "slug": "daptomycin",
+              "name": "Daptomycin",
+              "url": "/drugs/daptomycin/"
+            },
+            {
+              "slug": "levocarnitine",
+              "name": "Levocarnitine",
+              "url": "/drugs/levocarnitine/"
+            },
+            {
+              "slug": "nitrofurantoin",
+              "name": "Nitrofurantoin",
+              "url": "/drugs/nitrofurantoin/"
+            },
+            {
+              "slug": "rivaroxaban",
+              "name": "Rivaroxaban",
+              "url": "/drugs/rivaroxaban/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7cc312cfb594",
+      "title": "AR Black Mono Small Hang Box (2025) by Damilola Odusote - For Sale",
+      "published": "2026-12-27T14:58:55+00:00",
+      "sources": [
+        {
+          "name": "Artsy",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZlVnZm5VRDA3d1Z6ZG1oSXUyZzF0UnR2UzBPZlM4M19GcU04VkhmbllXWWd1YndmdWZzbUN0RWh5QU5vdGN2ODc5cmFFWWFkVXJ5S2R2Z1p3WGxfOGE5TWRRNk9LTnJ6NWZESU05cFQyVEEyT05YVjZXVHNWYW1uWG82RQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "infectious mononucleosis",
+          "keyword": "mono",
+          "related_drugs": [
+            {
+              "slug": "dalbavancin",
+              "name": "Dalbavancin",
+              "url": "/drugs/dalbavancin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f17a2467f6b1",
+      "title": "Karnataka records first Monkey fever death in Malenadu, 54-Year-Old woman dead - India's News.Net",
+      "published": "2026-12-27T13:31:00+00:00",
+      "sources": [
+        {
+          "name": "India's News.Net",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUnZ4QnJ0X1pfVnJ2LU10Q3JNY01teUdET19mUEM5eF85S1V4U0JIS0tOREE4c1B5djRMdUp1R3VQRWsxOWVRR3haMzVJaUZtZHRtMmxEQzhpQnVRaEgxRkRuQ1Z0ZEs0cHRwc01yczlObFpNenJBNGxZS1ZfQU1qR0RHWnFIVzdaRFR0X3pDQlJfWnlScWt0Z2w2eTIzZjgteWpaU3hmSV9iMklvcGFiS1pXVGhBT3lWR3RZ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "kyasanur forest disease",
+          "keyword": "monkey fever",
+          "related_drugs": [
+            {
+              "slug": "glecaprevir",
+              "name": "Glecaprevir",
+              "url": "/drugs/glecaprevir/"
+            },
+            {
+              "slug": "ledipasvir",
+              "name": "Ledipasvir",
+              "url": "/drugs/ledipasvir/"
+            },
+            {
+              "slug": "pibrentasvir",
+              "name": "Pibrentasvir",
+              "url": "/drugs/pibrentasvir/"
+            },
+            {
+              "slug": "sofosbuvir",
+              "name": "Sofosbuvir",
+              "url": "/drugs/sofosbuvir/"
+            },
+            {
+              "slug": "velpatasvir",
+              "name": "Velpatasvir",
+              "url": "/drugs/velpatasvir/"
+            },
+            {
+              "slug": "voxilaprevir",
+              "name": "Voxilaprevir",
+              "url": "/drugs/voxilaprevir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0ce4889289cf",
+      "title": "Non-ICANS Neurotoxicity Is Rare but Severe After Ide-Cel in Relapsed/Refractory Multiple Myeloma",
+      "published": "2026-12-27T11:12:57+00:00",
+      "sources": [
+        {
+          "name": "OncLive",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSHBJS3NaZklPdkJxcUw0Y2QyWGwtQndIQ1JSSEgybkR6QnloWldtUXlmTDVhYjNfWE5BS3lyekhwSUlEVWRhSFVFbkhIcGJyS0ZmcXJkMjhac0VoelhpWDFfUDdkTHY0dlFwQll3Y2ljN3A1anVkVEJydGRXZ2FaVzVsRzQyX2tBUGh3OXJ3dXdLd3lKckhZaVJDLTQzM3RIWHgxV2VkZl9yQVpBQXc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "plasma cell myeloma",
+          "keyword": "multiple myeloma",
+          "related_drugs": [
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "19939428b927",
+      "title": "What is monkey fever? Karnataka reports first death in Malenadu, 26 cases - The Financial Express",
+      "published": "2026-12-27T11:11:59+00:00",
+      "sources": [
+        {
+          "name": "The Financial Express",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOY1JnbVdHVkhFRHE2NUtlaTR5QW5MdmNfRXJDZENjaGQ1S1ZubndsWHVfY3NWQldYbnZQR1RrS1hOYVZBR0dVWnVtQnRpQlVWdlFoOTViWlFocXUyVFpITUpQU3hlXzh6Z2JCSHgwQS1xeGRwRUdCVmxSaVhkc3hLM1BEUVpoRWczVDFyR3pzVVdFcWxpdHZiS2h4QnFjeFRvTEJ6OWFBR1dSRHJIWXI0X2ZVVEJDTmtvZy1RLXBOcXNqZ9IByAFBVV95cUxPZ1hVYS1kb19CSHV0UENjTDZNc0pEZVpxS0x5a2hvdFdYekkxdmVBaWtqNWJiXzhtUGJ4aDk4dTBnaW01UHVWbmJTNWFsTFF2cWJjWmtNZ0Z5VGpLU3dfZ1dtQXFYV0xhQ0FjdHhDajRCdVh5VWtYRVhpdXRMejVhX3ZjcnBrNkhPY2k5YVVWTjdQTzZSR0Y2YnZDbUpjZUVPRlNDbGoyYWpSanJSYmlwMEVwdXp3Z0JSQ3FkOU1TVlBreV9lc2NHbg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "kyasanur forest disease",
+          "keyword": "monkey fever",
+          "related_drugs": [
+            {
+              "slug": "glecaprevir",
+              "name": "Glecaprevir",
+              "url": "/drugs/glecaprevir/"
+            },
+            {
+              "slug": "ledipasvir",
+              "name": "Ledipasvir",
+              "url": "/drugs/ledipasvir/"
+            },
+            {
+              "slug": "pibrentasvir",
+              "name": "Pibrentasvir",
+              "url": "/drugs/pibrentasvir/"
+            },
+            {
+              "slug": "sofosbuvir",
+              "name": "Sofosbuvir",
+              "url": "/drugs/sofosbuvir/"
+            },
+            {
+              "slug": "velpatasvir",
+              "name": "Velpatasvir",
+              "url": "/drugs/velpatasvir/"
+            },
+            {
+              "slug": "voxilaprevir",
+              "name": "Voxilaprevir",
+              "url": "/drugs/voxilaprevir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "69d0ad0a99d5",
+      "title": "Suspected Monkey Fever Death Reported In India's Karnataka State - Sarawak Tribune",
+      "published": "2026-12-27T11:11:53+00:00",
+      "sources": [
+        {
+          "name": "Sarawak Tribune",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNaURBZXdadVItM1JDTnRQTmJkVDdocHZmbzRRbC1vb2c1X05TdmZvV2cwTTh2Sms0S09UZkJQNkxqR0NUVjRCaGZSbkQzTHVqdFJMeW02MmZYNGRRaGtjb1lIQnFQVGdhWXVqdlR1czhtV2tyOWpUbHdRRjF0SFFQb2pacXB2aVFYS1BzT3BLVjdwbFZRVHJyZHo0Yw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "kyasanur forest disease",
+          "keyword": "monkey fever",
+          "related_drugs": [
+            {
+              "slug": "glecaprevir",
+              "name": "Glecaprevir",
+              "url": "/drugs/glecaprevir/"
+            },
+            {
+              "slug": "ledipasvir",
+              "name": "Ledipasvir",
+              "url": "/drugs/ledipasvir/"
+            },
+            {
+              "slug": "pibrentasvir",
+              "name": "Pibrentasvir",
+              "url": "/drugs/pibrentasvir/"
+            },
+            {
+              "slug": "sofosbuvir",
+              "name": "Sofosbuvir",
+              "url": "/drugs/sofosbuvir/"
+            },
+            {
+              "slug": "velpatasvir",
+              "name": "Velpatasvir",
+              "url": "/drugs/velpatasvir/"
+            },
+            {
+              "slug": "voxilaprevir",
+              "name": "Voxilaprevir",
+              "url": "/drugs/voxilaprevir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "57e6f9f73012",
+      "title": "First suspected death from Kyasanur Forest Disease in Karnataka. - Atlas Global de Riesgo",
+      "published": "2026-12-27T11:06:49+00:00",
+      "sources": [
+        {
+          "name": "Atlas Global de Riesgo",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUHgxbEVYQ0dNNS0xTGZlT19EWmxBX09iOXd0TTk3UTc3a0M1OW14djYxU2s0OVBnbU45RjluTUp2cEJNTjI5bjl2dy1kWVVCWnZ1cnhUd0FhTGpHalItTUQwVU5BNm5femNyeGJWdThwMjZWUTZIZ2M2RW0tOGZHbFQ3QjE3d0wwcjJxcjN6Rk9hS2M0aHladWNESQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "kyasanur forest disease",
+          "keyword": "kyasanur forest disease",
+          "related_drugs": [
+            {
+              "slug": "glecaprevir",
+              "name": "Glecaprevir",
+              "url": "/drugs/glecaprevir/"
+            },
+            {
+              "slug": "ledipasvir",
+              "name": "Ledipasvir",
+              "url": "/drugs/ledipasvir/"
+            },
+            {
+              "slug": "pibrentasvir",
+              "name": "Pibrentasvir",
+              "url": "/drugs/pibrentasvir/"
+            },
+            {
+              "slug": "sofosbuvir",
+              "name": "Sofosbuvir",
+              "url": "/drugs/sofosbuvir/"
+            },
+            {
+              "slug": "velpatasvir",
+              "name": "Velpatasvir",
+              "url": "/drugs/velpatasvir/"
+            },
+            {
+              "slug": "voxilaprevir",
+              "name": "Voxilaprevir",
+              "url": "/drugs/voxilaprevir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a70cb737fe2a",
+      "title": "Surviving 95.5% Methemoglobinemia: A Case Report of Severe Sodium Nitrite Poisoning",
+      "published": "2026-12-26T23:13:56+00:00",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObENpSDZkb0pMR3Jra2s4dlBnWGxQa0REWGMwWDJqMFV1bHh5eWFjM0psRUoxT2dnQk1mWjl4X2hsekp6RnFwMWtweksweE94cGZYdWN5NU10XzU5eVgtVm9ONXBUajE0X3RKNjZLSkJyLVgzMjNCZzdnMENKVF91czBaUThkNElGWHZMM19NMkpBcWRMTHM2YkgtZjdrNEp4S193M2hTX01KUTZtN3Bqd296blk3QWJSbW1R?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "methemoglobinemia",
+          "keyword": "methemoglobinemia",
+          "related_drugs": [
+            {
+              "slug": "morphine",
+              "name": "Morphine",
+              "url": "/drugs/morphine/"
+            },
+            {
+              "slug": "nitrofurantoin",
+              "name": "Nitrofurantoin",
+              "url": "/drugs/nitrofurantoin/"
+            },
+            {
+              "slug": "procainamide",
+              "name": "Procainamide",
+              "url": "/drugs/procainamide/"
+            },
+            {
+              "slug": "tryptophan",
+              "name": "Tryptophan",
+              "url": "/drugs/tryptophan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f151dbc539d0",
+      "title": "Evie-Rose Birch is spending her 13th birthday and Christmas in hospital this year after a devastating diagnosis just 10 days after a GP told her she only had a virus. 💔😢 Now she is only able to wave at two of her sisters only from a walkway 10 metres away.\n\nEvie-Rose Birch, from St Helens, started experiencing fatigue, dizziness, leg pain, weight loss and nausea.\n\nBecause she had previously been diagnosed with autism and ADHD, her dad Paul initially thought it could just be anxiety about moving from primary to high school.\n\nBut when her symptoms lasted two months and she developed a temperature, her mum Emma took her to a GP.\n\nThe doctor believed it was a viral infection and told her parents to monitor her condition with paracetamol.\n\nEmma said: \"But I didn't think it was just viral. The doctor just said she's fine and we should give her paracetamol to bring her temperature down.\"\n\nJust 10 days after the first GP visit, Evie's temperature spiked and her parents took her straight to Whi",
+      "published": "2026-12-26T19:13:22+00:00",
+      "sources": [
+        {
+          "name": "Facebook",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOR1hSRTloTVJUcnFtRHo4TUVkUWM0b3B0cThFZzF0WU5DM3FmN1dmZzdZTEQ2VGUtaHhtc2pOWEVZSkFnM2VBdnRpZXJpSFF5WUEtUDZCVGR4N1ZFekpJYnlPVDl5LW0tQWhwVFhNcm1GSlYtZksxdkZ2M3p5WWF6ZVduR0tpWm5wYkliQzFrZmFrZW0xeEMwaERpNXltRW9HN2wwU2tDNGVMc2ZKckhZUjJUQl9UQTZHN29nZXQzRF9acU50R01sanl2WXNYOFdENWs0azJMd1hCeEJ3NUJ6YQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "anxiety",
+          "related_drugs": [
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "fluvoxamine",
+              "name": "Fluvoxamine",
+              "url": "/drugs/fluvoxamine/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD",
+          "related_drugs": [
+            {
+              "slug": "baclofen",
+              "name": "Baclofen",
+              "url": "/drugs/baclofen/"
+            },
+            {
+              "slug": "benzatropine",
+              "name": "Benzatropine",
+              "url": "/drugs/benzatropine/"
+            },
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            },
+            {
+              "slug": "desipramine",
+              "name": "Desipramine",
+              "url": "/drugs/desipramine/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            },
+            {
+              "slug": "disopyramide",
+              "name": "Disopyramide",
+              "url": "/drugs/disopyramide/"
+            },
+            {
+              "slug": "imipramine",
+              "name": "Imipramine",
+              "url": "/drugs/imipramine/"
+            },
+            {
+              "slug": "midodrine",
+              "name": "Midodrine",
+              "url": "/drugs/midodrine/"
+            },
+            {
+              "slug": "nortriptyline",
+              "name": "Nortriptyline",
+              "url": "/drugs/nortriptyline/"
+            },
+            {
+              "slug": "pimozide",
+              "name": "Pimozide",
+              "url": "/drugs/pimozide/"
+            },
+            {
+              "slug": "pitolisant",
+              "name": "Pitolisant",
+              "url": "/drugs/pitolisant/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "solriamfetol",
+              "name": "Solriamfetol",
+              "url": "/drugs/solriamfetol/"
+            },
+            {
+              "slug": "trihexyphenidyl",
+              "name": "Trihexyphenidyl",
+              "url": "/drugs/trihexyphenidyl/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b41d5fe49501",
+      "title": "What do we know about infectious mononucleosis and COVID-19 vaccines - Κουρδιστό Πορτοκάλι",
+      "published": "2026-12-26T11:38:53+00:00",
+      "sources": [
+        {
+          "name": "Κουρδιστό Πορτοκάλι",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNb1dJaXlCU2FGd1EzdUF3WXdwOUxoQmlaRllKRkpRaG1mTG1aMDlaRTVaQTRIUzh3TlJRdnQ1VEVfX1U4RVp4Wnlqbkt2aVhTa2ZLZGVnWGVPMVBoeVlPUlM0TXVpYXZpemloYUNXdGZ5Y2ZJaElBa193UWF2WEZELXZzNUVSOW9tYlhQZ0NaME1oNm91UUhOS1l1aHo5LXJGMVZ6SktlSUVpMFdmNUxz?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "infectious mononucleosis",
+          "keyword": "infectious mononucleosis",
+          "related_drugs": [
+            {
+              "slug": "dalbavancin",
+              "name": "Dalbavancin",
+              "url": "/drugs/dalbavancin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "972f73cae217",
+      "title": "Nick Cannon talks narcissistic personality disorder diagnosis - NewsBreak: Local News & Alerts",
+      "published": "2026-12-25T06:05:48+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPa3FsLW51Q3N6d0pPc2pOUllDZXZmWnF2MVZJdEdBTWswdnQwekV5ZTRiLXVkbzQ4VDN3bGZHQ2ZJSUdUUXF5STZjdzBDb1ctQVUtM2tJMkgtYkNTX0tKZ3VGMnBIU2hKU2htRjZDcTFNd1d0aG9JaXQ3MTFsMW5JTWJVWFFYNVAyemw3bHVsM0dISWptTHlKTWlZRHhpSEh1NHl4WHBYX1BaaXFWM0E5b2hyMkVvRlY5Y2lj?oc=5"
+        },
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNMWZrRXkyaGZWVDRLemxybDZsYmJsTWtLWjdsUVhTLW0xenJYUDh5ZnFlVTlSX2s3YlFNRVFzbjZHTWsza3VMQ0NBSEpRTllGTFJxcldTaVR2Unhzd3BWMkYxRUIwNWpacF9HcFkzTU91QXdpSXdNSVpKenRqYzcxUHduZG10LV9uQmdhUXBYTkxjVThzUXBHekprWlJTT2hhb3psQWpGa0o2clhmaUtUQkpEZkdHSHh5a0FWX3RPSnpMWkZRZF91V3NSb2xrUGRGVXBwOE4wcEthVkE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "narcissistic personality disorder",
+          "keyword": "narcissistic personality disorder",
+          "related_drugs": [
+            {
+              "slug": "fluvoxamine",
+              "name": "Fluvoxamine",
+              "url": "/drugs/fluvoxamine/"
+            },
+            {
+              "slug": "sertraline",
+              "name": "Sertraline",
+              "url": "/drugs/sertraline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "72d67cd73d78",
+      "title": "Girl, 16, dies of mononucleosis complications",
+      "published": "2026-12-25T16:07:02+00:00",
+      "sources": [
+        {
+          "name": "eKathimerini.com",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNcHBjclVKX004eHdnc2w4V3ZpOEZtdXFCSTAwTF9KQUpmZXB3UzhMQjRJNUotMHY3SnBkQWhfc1o3anBFcWh2d1dPdFdIQ1JJaXNIaEJkcmNCVFRWREMzNS1ydlFka29VM2w2YWlteG1fdlBrYUVQY3o2OXVjc2lLRGp1NjI3bnlydXlzRDVn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "infectious mononucleosis",
+          "keyword": "mononucleosis",
+          "related_drugs": [
+            {
+              "slug": "dalbavancin",
+              "name": "Dalbavancin",
+              "url": "/drugs/dalbavancin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e4992aca8a8a",
+      "title": "Nick Cannon Addresses Biggest Misconceptions About His Narcissistic Personality Disorder - NewsBreak: Local News & Alerts",
+      "published": "2026-12-25T06:25:19+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOQjZITDJ4QlBUQTBfYVN0S0tKV2d1RG5Fa0o1bkJiWVhHR2dVSGI5NHlZQTBqWkhCWUlZTEw0NkduXzFIV2FCWkY4TENmWGxKRUpQYUY3ekYwS2otdk1CN01sN3lzajlOLUZDd0J0eU90N1JpSVBkUEU5MklEYm5oMmtDVkd3cEczSkZYNHB6VEd4dWwySE9MTU8yWEZwMjZKdVlrdjZ1Smt2aUR0UG5LX2VfT0tyRDFYVDF4YlNyeFRCWWgzcFhzT3lHVGRTbzdDZU9mU21Fdmx2QQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "narcissistic personality disorder",
+          "keyword": "narcissistic personality disorder",
+          "related_drugs": [
+            {
+              "slug": "fluvoxamine",
+              "name": "Fluvoxamine",
+              "url": "/drugs/fluvoxamine/"
+            },
+            {
+              "slug": "sertraline",
+              "name": "Sertraline",
+              "url": "/drugs/sertraline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1ef2744c85d3",
+      "title": "Oral Isotretinoin-Associated Repigmentation in Progressive Macular Hypomelanosis: A Case Report",
+      "published": "2026-12-24T12:51:37+00:00",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOdTBGVV9vSjBoNTF2UHJ3cWdOX3VBWTdQUnBtNXJMTHNXNy1fcTQ3OHhMZkJzQ0xuTHRwSEtCMVpvUjFIT3N4alZPbk5aU1NERVVDbmZKbTNpSng4RUxaQnJJQS1qX0dKbzNyTEtsWDZtY3FsMWh3MFBFRVJpcldjekRJbjNTQ2NKazI4cTROMm5VaEZqS3c3bFRLODNpd2VJaFo0Rms3SHBhNmdneTdJN28yWThma0ZQemJxazBzSUJsNzE0cFhtSmhINl9PZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "isotretinoin",
+          "name": "Isotretinoin",
+          "slug": "isotretinoin",
+          "url": "/drugs/isotretinoin/"
+        }
+      ]
+    },
+    {
+      "id": "1b95cb48b9c4",
+      "title": "A Review Tracks Seven Decades of Tardive Movement Disorder Research",
+      "published": "2026-12-24T08:29:01+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZ3hTNjk1RVZpM1FxSFEtb0Iwa1o0ZTFWcTdYVWFCRkQ1V2VUU0x1bUhBaDJHbjJJOUE5UkZrc3BPb3dhbzVyVW80aDh2Y0lQUThlazJnZUpVWkctcmF6QlY4elN6VF9UUGdoa0V3ck1Zazk1Rnp5WWJYWEdBN253X3hDekF4Nk0tamZqSG9MUU4tOGVTd1pN?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "extrapyramidal and movement disease",
+          "keyword": "movement disorder",
+          "related_drugs": [
+            {
+              "slug": "buprenorphine",
+              "name": "Buprenorphine",
+              "url": "/drugs/buprenorphine/"
+            },
+            {
+              "slug": "donepezil",
+              "name": "Donepezil",
+              "url": "/drugs/donepezil/"
+            },
+            {
+              "slug": "galantamine",
+              "name": "Galantamine",
+              "url": "/drugs/galantamine/"
+            },
+            {
+              "slug": "landiolol",
+              "name": "Landiolol",
+              "url": "/drugs/landiolol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fc324a630bc9",
+      "title": "A Current Affair: Parents who lost son to blood cancer fight to bring life-saving trials home",
+      "published": "2026-12-24T08:15:47+00:00",
+      "sources": [
+        {
+          "name": "Nine.com.au",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPVmw2T1ZrbzJGdFRhanBMTC1tMVVZUEZZcWxKeGp0UVNlUkJfeHE0T2xiTHRMLThxbFNMN19tOXA0Y1dhZExOMEZVa1dmTjFuSWt5RzNld0ViUy16QUZicVh0QTI5dDJnV3JoNUZ5RTdkTkpxLUpWU29zYnhzb3d6U1lMTUZ6dnJtb1V6YXdQaWRGSFYxM3Noa3gzMG1zWGJBVzZZTzFPSFFDMHFnN3l6Zmt0OUJXeHNrSkh2dXhNS0ZIT3h0cXNsZ1R1R1ZzOUFuaTAxUDB5ZWp1ZEU?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "leukemia",
+          "keyword": "blood cancer",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "b746bd9820c6",
+      "title": "Woman with complex migraine has seizure at Walmart, Minot ND - NewsBreak: Local News & Alerts",
+      "published": "2026-12-23T23:10:27+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTEQtLUNESWlFYUlMdFNEWWhPVlB6emlvRWw3T1BtRTZCUWE3ODlkM3lZZXdjTWMxQ1JSSjdiUE5zbEpZVWt3bWFVdm5VemhtNzl6WkJ2bzFwaVJ5blFUcDlYblpHVE03ZFEwQ1FxNUtVeFRxcFpGTl9OMUxxVGlybXcyb2dtS1JlaFhvcVBkZDN0UmNCdEZsSnJOUGdDSGxmaTZmWkxzdl8zOWptMU1pXzBrYzZRNmNm?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "migraine",
+          "keyword": "migraine",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "35eaf9cf9895",
+      "title": "Luye Pharma rises on US FDA's nod on trial of movement disorder drug",
+      "published": "2026-12-23T04:18:00+00:00",
+      "sources": [
+        {
+          "name": "TradingView",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPaUNJZXJfd1JaSWxGQ1ZoOTdRVUd0bjFtUzZoVHVuQzZQTXRSU0RTR3NpUHZlS0ZEWTR5eXpnZWdQMF8xbjZnMVhRMlBGZG1zMHdSRE0ya3Nwallnd3FRNW1yeGJyTVpDbk5NWEFNMGtna0lrSE03Vm1IdUxCamJWWl93bzZoN3d4T040azVJZXRzVHFDUlphNTAycXlTVElLcENmbFlBTmdHNWJzY2ZaQUVVWHhIMTNsaTh1Wk1lMk44MU9zUHJuZjU0N0xsNnFSU2t0MQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "extrapyramidal and movement disease",
+          "keyword": "movement disorder",
+          "related_drugs": [
+            {
+              "slug": "buprenorphine",
+              "name": "Buprenorphine",
+              "url": "/drugs/buprenorphine/"
+            },
+            {
+              "slug": "donepezil",
+              "name": "Donepezil",
+              "url": "/drugs/donepezil/"
+            },
+            {
+              "slug": "galantamine",
+              "name": "Galantamine",
+              "url": "/drugs/galantamine/"
+            },
+            {
+              "slug": "landiolol",
+              "name": "Landiolol",
+              "url": "/drugs/landiolol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dffbf8daea80",
+      "title": "Locus Coeruleus Volumes Link to Blood Pressure in Parkinsonism",
+      "published": "2026-12-23T02:53:24+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRGp1MVlKdElLZkRYdlJiU2FSYnVqTjM4NnJ5aTdkZkhvSkNFRERVZy1CckxuZ0otYUR5U0tsVk9zeS1odXoyanZKb0w2VWJfSU9JNU50N3V1UGhQeE15UWpkeXFFM3phaGoyc2kwYmlpVTRsUmNrWElUSkpPUllVWFZCc0tEVm5ISzVlRXl6ZTM?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "blood pressure",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "ac6d56a0c844",
+      "title": "Health Canada investigates progesterone pill Prometrium after thousands of complaints",
+      "published": "2026-12-22T20:49:39+00:00",
+      "sources": [
+        {
+          "name": "CBC",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTU5UeVdrekYyVnNET096cko0WloxY1IxWk5SeG4wUlJBVnNvWWducHg5TTVkRE5PNko5VWptVUdOYmphTVpCOUJwSmVDV2FCTm1zNzdIRzc2ZXBfTk1wM2NiREh0bFF6U1dYekxYWVZGaHlnNEhKaGEzSnhmN254c3RQZjVDaXdySEduRDAtTlZiWHpic0VMWlVIRk0?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "progesterone",
+          "name": "Progesterone",
+          "slug": "progesterone",
+          "url": "/drugs/progesterone/"
+        }
+      ]
+    },
+    {
+      "id": "09596379e5b2",
+      "title": "Myeloma Paper of the Day, December 22nd, Suggested by Robert Orlowski",
+      "published": "2026-12-22T18:03:21+00:00",
+      "sources": [
+        {
+          "name": "Oncodaily",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAzb3JBS1YybUpWdWVQeXVYSGQ1NzJxRVg5NWx6OElhbDIzbE81cWlDRHI1OXlVOUhMWjBqNTJrZmpkeTRwbGhuRTBvZDhuV2NJUVFUU01tTTVTX2NTNjVwRW5LVU5xWTluRXBYazB3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "plasma cell myeloma",
+          "keyword": "myeloma",
+          "related_drugs": [
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c5f34bc76a9b",
+      "title": "Mycosis Fungoides Lawsuit Claims Dupixent Caused or Accelerated Rare Form of Lymphoma",
+      "published": "2026-12-22T15:00:00+00:00",
+      "sources": [
+        {
+          "name": "AboutLawsuits.com",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcWoyTWthZ0kxUW50UVJBMGxDQXZUYTNzdzdLYUF3Ukl2UWZWMEltMGF6UEducUdiYkxFcTN0SEd2MkpLMVFtMm1TT2tQaXJoeV83M2hoN1daNjcxMUpMR1dqamlhSWRMLTVWOW5sVDNCd0o5RmFvWFpfNnUycU5YbG0taExFeUFZT3pfeGdMcmkzYXFZZU0zRmZjbnBBVFJXQ1pwVm9SQkNCNDBtN3Zn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "lymphoma",
+          "keyword": "lymphoma",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "primary cutaneous t-cell lymphoma",
+          "keyword": "mycosis fungoides",
+          "related_drugs": [
+            {
+              "slug": "clobetasone",
+              "name": "Clobetasone",
+              "url": "/drugs/clobetasone/"
+            },
+            {
+              "slug": "fludrocortisone",
+              "name": "Fludrocortisone",
+              "url": "/drugs/fludrocortisone/"
+            },
+            {
+              "slug": "maraviroc",
+              "name": "Maraviroc",
+              "url": "/drugs/maraviroc/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6fe973c83cf1",
+      "title": "Dapsone-Induced Methemoglobinemia: A Case Report",
+      "published": "2026-12-22T12:16:27+00:00",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWUxqdDVlaUpYT1gyQ3RYY2VnM29aZklHdW9PdUpYbVBwSHZCc1B5YnVuUmZlTHZTRHVLRmpKUnpmTzAwakIxdW96VkxmdEwyVjJFaTBEcUZhckxsXzdxM3ZtM1E4TXF3aDF1ODdENE52WkRUbGNObnZmclNtMzYwU3FaVkx2ZWRESUNsLTlBaw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "dapsone",
+          "name": "Dapsone",
+          "slug": "dapsone",
+          "url": "/drugs/dapsone/"
+        },
+        {
+          "type": "indication",
+          "name": "methemoglobinemia",
+          "keyword": "methemoglobinemia",
+          "related_drugs": [
+            {
+              "slug": "morphine",
+              "name": "Morphine",
+              "url": "/drugs/morphine/"
+            },
+            {
+              "slug": "nitrofurantoin",
+              "name": "Nitrofurantoin",
+              "url": "/drugs/nitrofurantoin/"
+            },
+            {
+              "slug": "procainamide",
+              "name": "Procainamide",
+              "url": "/drugs/procainamide/"
+            },
+            {
+              "slug": "tryptophan",
+              "name": "Tryptophan",
+              "url": "/drugs/tryptophan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "486dc0383443",
+      "title": "Tardive Dyskinesia and Psychiatric Care: What To Know - Cleveland Clinic Health Essentials",
+      "published": "2026-12-22T05:09:34+00:00",
+      "sources": [
+        {
+          "name": "Cleveland Clinic Health Essentials",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTjVmZDJ6ZlhBZkNaUlFJSjFNaUZVdHpNUld0TDNrQndNSTQyWlpZcDZDX0FQS2NrNGdBcGRQZUlLcko0ZGpzNGRPbU1rUG1xNDJoRUthTWRHV1RzNFoxYUwxWTNlcHVSb1VkeENvRGluQWtlU1F1MVNseVhJZnFrNlk5VzMxY1JIZ0FRNERGUWhyYlRJRDJBYk5n?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "lingual-facial-buccal dyskinesia",
+          "keyword": "tardive dyskinesia",
+          "related_drugs": [
+            {
+              "slug": "buprenorphine",
+              "name": "Buprenorphine",
+              "url": "/drugs/buprenorphine/"
+            },
+            {
+              "slug": "donepezil",
+              "name": "Donepezil",
+              "url": "/drugs/donepezil/"
+            },
+            {
+              "slug": "galantamine",
+              "name": "Galantamine",
+              "url": "/drugs/galantamine/"
+            },
+            {
+              "slug": "landiolol",
+              "name": "Landiolol",
+              "url": "/drugs/landiolol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "42d3f2136639",
+      "title": "Optimizing Treatment Options with Single-Day Movement Disorder Evaluations at Hackensack University Medical Center - Hackensack Meridian Health",
+      "published": "2026-12-22T01:40:13+00:00",
+      "sources": [
+        {
+          "name": "Hackensack Meridian Health",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSUZYZWxvQ0RRWmJCUnY4UFhaQWU1eUNkcllodnVQYnRZQkJIM1pEMEprY2Q4bjZlLTM2dTJLU0VDWHdvYlJzNzhkWEdWWEtFNGY5YUFLcXVhUW4zRVB0ZlA0bzd6OFVLT2pvaHFZSzZiZm1wc25mdWFCa2poSXJXUFNwdlRDVHFTUktUaDRYUHVXMmR4QjJpNA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "extrapyramidal and movement disease",
+          "keyword": "movement disorder",
+          "related_drugs": [
+            {
+              "slug": "buprenorphine",
+              "name": "Buprenorphine",
+              "url": "/drugs/buprenorphine/"
+            },
+            {
+              "slug": "donepezil",
+              "name": "Donepezil",
+              "url": "/drugs/donepezil/"
+            },
+            {
+              "slug": "galantamine",
+              "name": "Galantamine",
+              "url": "/drugs/galantamine/"
+            },
+            {
+              "slug": "landiolol",
+              "name": "Landiolol",
+              "url": "/drugs/landiolol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8f928dba7014",
+      "title": "Health Canada Approves Weight-Loss Drug For Sleep Apnea In Patients With Obesity",
+      "published": "2026-12-17T23:07:00+00:00",
+      "sources": [
+        {
+          "name": "Forbes",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxObnZlajdUVFFPdjFlUEF1ZjNQVmdDbjZYaHJpal9DVThTYUM1U3JhMm9WSXhDdEp3bW9Bc01aUVRYd0ZCMGtWWmtSdXVTNEVSNGNVTDVOOFZtUUY4ZWtFbmJDQzJpeUgweHBVeThPOWxmZUtIc2Q3UnI2MFhuZzJ4NkJQN1FOQlRESlFDS19PMl84UTRpSXJ6dGRrV250SUZyUGh3QUNRQU51TDU4eE9xcFc2Vll6akM3eFlwdjNjOA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obesity",
+          "keyword": "obesity",
+          "related_drugs": []
+        }
+      ]
+    },
     {
       "id": "d95f357c961c",
       "title": "Agoraphobia: Learning to leave the house by drumming to my own beat",
@@ -2180,26 +4190,6 @@
       ]
     },
     {
-      "id": "ac6d56a0c844",
-      "title": "Health Canada investigates progesterone pill Prometrium after thousands of complaints",
-      "published": "2026-12-22T20:49:39+00:00",
-      "sources": [
-        {
-          "name": "CBC",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTU5UeVdrekYyVnNET096cko0WloxY1IxWk5SeG4wUlJBVnNvWWducHg5TTVkRE5PNko5VWptVUdOYmphTVpCOUJwSmVDV2FCTm1zNzdIRzc2ZXBfTk1wM2NiREh0bFF6U1dYekxYWVZGaHlnNEhKaGEzSnhmN254c3RQZjVDaXdySEduRDAtTlZiWHpic0VMWlVIRk0?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "progesterone",
-          "name": "Progesterone",
-          "slug": "progesterone",
-          "url": "/drugs/progesterone/"
-        }
-      ]
-    },
-    {
       "id": "200a07399c1a",
       "title": "Nektar (NKTR) Initiates Phase 3 Study ZENITH AA For Rezpegaldesleukin In Alopecia Areata",
       "published": "2026-12-22T19:15:00+00:00",
@@ -3420,25 +5410,6 @@
               "url": "/drugs/fluvoxamine/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "8f928dba7014",
-      "title": "Health Canada Approves Weight-Loss Drug For Sleep Apnea In Patients With Obesity",
-      "published": "2026-12-17T23:07:00+00:00",
-      "sources": [
-        {
-          "name": "Forbes",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxObnZlajdUVFFPdjFlUEF1ZjNQVmdDbjZYaHJpal9DVThTYUM1U3JhMm9WSXhDdEp3bW9Bc01aUVRYd0ZCMGtWWmtSdXVTNEVSNGNVTDVOOFZtUUY4ZWtFbmJDQzJpeUgweHBVeThPOWxmZUtIc2Q3UnI2MFhuZzJ4NkJQN1FOQlRESlFDS19PMl84UTRpSXJ6dGRrV250SUZyUGh3QUNRQU51TDU4eE9xcFc2Vll6akM3eFlwdjNjOA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "obesity",
-          "keyword": "obesity",
-          "related_drugs": []
         }
       ]
     },
@@ -67320,26 +69291,6 @@
       ]
     },
     {
-      "id": "ebdbedce0c28",
-      "title": "Pharmacist issues 'call your pharmacist' alert for diltiazem users - Wales Online",
-      "published": "2026-11-28T16:23:38+00:00",
-      "sources": [
-        {
-          "name": "Wales Online",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdGttSjNuOUI4UEVDREtfYWJ1elZYQVZvSDdvSXV0dDRIOG05bDRmb2xkRnBWVXBmVERBNnhxcTI4aEthbkJMdFdXdzZ2ZWRmU3B4NWxiUHlXRkcxLV9aNzFIWm1SVjRRTUxEZEcwd2lyZ0V3b3dhRzF3WXJWOEpIN2M5YVAyMU50MXNfV0pQRDNjZ1HSAZgBQVVfeXFMTnV4emY4dFFTbUNMNjhkSE5kODVnZUJsb3pTbWttdEprM2lDRWxRRkMwek5JdjFRMjdZV3BYXzFtQjlQeldIVzdjeXAxRUhHdWw5WU1vYWt4OUhlTXFxN01SeS12YXU5ZFhJX2Ezb3FJMlduYi1FVWZyTW5PdHFpRlB5djBKMkxMeHFtZzJXWjlNMjRDMXo0bU4?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "diltiazem",
-          "name": "Diltiazem",
-          "slug": "diltiazem",
-          "url": "/drugs/diltiazem/"
-        }
-      ]
-    },
-    {
       "id": "a3ff8f2b14b9",
       "title": "Fighting breast cancer — personally and in the lab - Harvard Gazette",
       "published": "2026-12-04T21:16:12+00:00",
@@ -69303,30 +71254,6 @@
       ]
     },
     {
-      "id": "ba91abd659cc",
-      "title": "Fulvestrant (Faslodex): Mechanism of Action, Dosage, Clinical Uses, Trials, and Side Effects",
-      "published": "2026-11-28T14:16:27+00:00",
-      "sources": [
-        {
-          "name": "Oncodaily",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5jMUcxQ1FnblRWTnZjVXBtN2xiajF5c1lJREt1SWxPdDJoRHp2b3gxUnBzTjZYTnl4WTZrbXhIZll1S1BGVnlrMFN4U0VCS1FGTmlJOTkyUGZLNEZrbzJMOGx3?oc=5"
-        },
-        {
-          "name": "Oncodaily",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5YckYwUElVMFhuZzBIMElHWXRIZnFNRVUzYlBGZXVUSEZ1emhUR0tubEVXVjBxckFVUjItSkE4RDZsUkpQbTM3UW9TdUFPV21ZbC1HTUprRFBMak43YmNUYw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "fulvestrant",
-          "name": "Fulvestrant",
-          "slug": "fulvestrant",
-          "url": "/drugs/fulvestrant/"
-        }
-      ]
-    },
-    {
       "id": "d8d5b6fac536",
       "title": "Civil servant with 'undiagnosed ADHD' who was consistently late to meetings and missed deadlines sues Home Office for disability discrimination - Daily Mail",
       "published": "2026-12-03T13:17:30+00:00",
@@ -70590,25 +72517,6 @@
               "url": "/drugs/telmisartan/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "2be32f1cb7e0",
-      "title": "Christmas appeal backed by Basingstoke mum whose baby had heart failure",
-      "published": "2026-11-28T07:24:40+00:00",
-      "sources": [
-        {
-          "name": "BBC",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE90eTMwOGxyd3ZuVEFGd1UzcG5TSi1XN1NLalVKR3RnR3pLcGludEdtSGlLd2Etb2piOHNPSzQwMzVDWTNBWk5rU205YkZ2S0tfQ2VBTDYzZUNhbkk?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "heart failure",
-          "keyword": "heart failure",
-          "related_drugs": []
         }
       ]
     }

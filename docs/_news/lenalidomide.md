@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lenalidomide. 4 predicted indications."
 permalink: /news/lenalidomide/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-28
 ---
 
 # Lenalidomide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Lenalidomide?">
-<strong>Lenalidomide</strong> currently has <strong>8 news articles</strong>, with 4 predicted indications.
+<strong>Lenalidomide</strong> currently has <strong>11 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,37 @@ This page combines the AI-predicted indications for Lenalidomide with the latest
 <p><a href="{{ '/drugs/lenalidomide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (8)
+## Related News (11)
+
+### [Decitabine and cedazuridine combination therapy in the treatment of acute myeloid leukemia: an evaluation of current evidence - Oncology Central](https://news.google.com/rss/articles/CBMi7wFBVV95cUxQNGZJT2tnTThWTU5jeGRvRXVjcHR2Wk40VDQ2RHE3M0VNNDUybVBuRkoyQnJGSDg0bEEydnRPeUR5anZ6ZlZDN0hqdTZKdUVQOEtDMW1Cb1pHTl83Qkc5QlNFUnFKdlFZM0l5eGl6clB6VlM4NEp2SUtPTGFOeWdqcmFPYU1zb00tMjl1Qi1jNkxHbldfYXZudTZlR3Z4UjFmTVk4UmpJMTVaZ3lDbDhKZ3U5a3k3UElGM1dmeHpqLXhOVmlpZXl2TkxSek54bU92UkwzNWVrVVAyUElfdjBWMjdoYkNvckI5V2VFVDExOA?oc=5)
+
+2026-12-28 <span class="news-drug-tag">Decitabine</span> <span class="news-indication-tag">leukemia</span> <span class="news-indication-tag">myeloid leukemia</span>
+
+<span class="news-basis">Link: “myeloid leukemia” → predicted indication “myeloid leukemia” (L2)</span>
+
+Source: [Oncology Central](https://news.google.com/rss/articles/CBMi7wFBVV95cUxQNGZJT2tnTThWTU5jeGRvRXVjcHR2Wk40VDQ2RHE3M0VNNDUybVBuRkoyQnJGSDg0bEEydnRPeUR5anZ6ZlZDN0hqdTZKdUVQOEtDMW1Cb1pHTl83Qkc5QlNFUnFKdlFZM0l5eGl6clB6VlM4NEp2SUtPTGFOeWdqcmFPYU1zb00tMjl1Qi1jNkxHbldfYXZudTZlR3Z4UjFmTVk4UmpJMTVaZ3lDbDhKZ3U5a3k3UElGM1dmeHpqLXhOVmlpZXl2TkxSek54bU92UkwzNWVrVVAyUElfdjBWMjdoYkNvckI5V2VFVDExOA?oc=5)
+
+---
+
+### [Brock Bowers Urges Napa Community to Support Teen With Acute Myeloid Leukemia](https://news.google.com/rss/articles/CBMiggFBVV95cUxQRXROQ2NWdmhqQ0lHOWw1RFpPNGo0ODlBZFdjaGI5cHFoS0otRXlyUG1zQ3dQRENnekliMDBFTHFZckY0LVZKeFBzb0h5bzNmWFBLZzR2NVMxYmp5dUVlUGNzMzE1V3ZKYlROcnlFczZIVzFqXzVOckZiWFllUXFFVm1B?oc=5)
+
+2026-12-28 <span class="news-indication-tag">leukemia</span> <span class="news-indication-tag">myeloid leukemia</span>
+
+<span class="news-basis">Link: “myeloid leukemia” → predicted indication “myeloid leukemia” (L2)</span>
+
+Source: [gadget.qoo10.co.id](https://news.google.com/rss/articles/CBMiggFBVV95cUxQRXROQ2NWdmhqQ0lHOWw1RFpPNGo0ODlBZFdjaGI5cHFoS0otRXlyUG1zQ3dQRENnekliMDBFTHFZckY0LVZKeFBzb0h5bzNmWFBLZzR2NVMxYmp5dUVlUGNzMzE1V3ZKYlROcnlFczZIVzFqXzVOckZiWFllUXFFVm1B?oc=5)
+
+---
+
+### [Brock Bowers Backs Napa Teen Battling Acute Myeloid Leukemia](https://news.google.com/rss/articles/CBMiZkFVX3lxTFB2VTNIUnM4elljTTBjbXZPLWprd21mRkgwRURJOUZhNHM1dWxJWU5iUWZCV1dtMzUtTjBlZGNTQjBvZEUxdko5MGVTWXZsN3dmYTVDcThoQTNFN3kzazRCVzgxUXoydw?oc=5)
+
+2026-12-28 <span class="news-indication-tag">leukemia</span> <span class="news-indication-tag">myeloid leukemia</span>
+
+<span class="news-basis">Link: “myeloid leukemia” → predicted indication “myeloid leukemia” (L2)</span>
+
+Source: [Peradaban.id](https://news.google.com/rss/articles/CBMiZkFVX3lxTFB2VTNIUnM4elljTTBjbXZPLWprd21mRkgwRURJOUZhNHM1dWxJWU5iUWZCV1dtMzUtTjBlZGNTQjBvZEUxdko5MGVTWXZsN3dmYTVDcThoQTNFN3kzazRCVzgxUXoydw?oc=5)
+
+---
 
 ### [TuHURA Biosciences Initiates its Phase 1b Trial of TBS-2025, its VISTA- Inhibiting Antibody, for the Treatment of mutNPM1 relapsed/refractory (r/r) Acute Myeloid Leukemia (AML) - PR Newswire](https://news.google.com/rss/articles/CBMixwJBVV95cUxPNlh1ZTFwRUlzY0VnRlVXOVZpNW05RXJzbmlSZDNmblAwWnhkRHc3U3JZX0Q0eVR3NTFuTkY0YmVQc2pudl9VVm01Y2xubk9TUklob1JzMkRjX2VSb2pwOTJVamxpc1k4Q1BhS0tmQ2VnRjk5UVRnSU9jRjNjZjlKTUxHNElPYUc1RkNPLUo3YWZfZk15N2loQTVzN0N1dm9tT1lyYjR2a0xqNE5NUnZqODhhWGR0WmhmQ0JsQWhCZ2NOemd5NExrLVpoMUVFV1VjVVB0UlhRSUlDU2pGcXpzU0tBeHlSLTFtY3lZRUFUaFdWcGhKUVBCSFA2OGVwaU15c2xrWEtqZFFGS1dreU8zU1RZTElqVURBTlFqaUZNLUFyUmxzZTRad2VTUnNnOVZCdF9LUHQ2T2htY19pdTdVT05aelQ3NWM?oc=5)
 

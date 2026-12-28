@@ -3,9 +3,9 @@ layout: default
 title: "heart failure News"
 parent: Health News
 nav_exclude: true
-description: "Health news about heart failure. 25 articles, 1 related drugs."
+description: "Health news about heart failure. 24 articles, 1 related drugs."
 permalink: /news/heart-failure/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-28
 ---
 
 # heart failure News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about heart failure?">
-<strong>heart failure</strong> currently has <strong>25 news articles</strong> and 1 related drugs.
+<strong>heart failure</strong> currently has <strong>24 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “heart failure” and l
 </ul>
 </div>
 
-## Related News (25)
+## Related News (24)
 
 ### [Your Story, Your Why: From Postpartum Heart Failure to Rim-to-Rim Adventures with Rhonda Dean - Marathon Journal](https://news.google.com/rss/articles/CBMibEFVX3lxTE5DeENBcEtWWHZLNDJkT1N0RGduN3dnVEpVaUNKUEJabDIzRTNEeElveTZCM1BhSkloQmNKNG5hSlN2QXJLN2JnZElOc1U5U3N2bkJDTXhIcVQzZHRQUzhZTmVfRU9uXzBPTzhLQQ?oc=5)
 
@@ -221,14 +221,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirgFBVV95cUxPa
 2026-12-04
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcmRXX3RwVi01bWxFZmpwckxWb2l3SER2M2VzY3RDZ2ZXbkdnVmZEeUtLU0o1aUI5ZEJta25xeHdoRjUyRm1WazY1MnVYc2dFbG5kaGFOVTRPb1h6OEthRmJabHRjdEJBYjU4WXBKd2tqeVZ5cTVEOVltZVc2VW1PcFYtUGtmVG1NTmNrdkR3T0tMR1Rtd0NSTWlkVWpBUjBaVmNUZlRqQ2hXbGs?oc=5)
-
----
-
-### [Christmas appeal backed by Basingstoke mum whose baby had heart failure](https://news.google.com/rss/articles/CBMiW0FVX3lxTE90eTMwOGxyd3ZuVEFGd1UzcG5TSi1XN1NLalVKR3RnR3pLcGludEdtSGlLd2Etb2piOHNPSzQwMzVDWTNBWk5rU205YkZ2S0tfQ2VBTDYzZUNhbkk?oc=5)
-
-2026-11-28
-
-Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTE90eTMwOGxyd3ZuVEFGd1UzcG5TSi1XN1NLalVKR3RnR3pLcGludEdtSGlLd2Etb2piOHNPSzQwMzVDWTNBWk5rU205YkZ2S0tfQ2VBTDYzZUNhbkk?oc=5)
 
 ---
 

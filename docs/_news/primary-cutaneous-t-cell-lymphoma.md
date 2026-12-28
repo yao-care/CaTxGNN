@@ -3,9 +3,9 @@ layout: default
 title: "mycosis fungoides (primary cutaneous t-cell lymphoma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about mycosis fungoides (primary cutaneous t-cell lymphoma). 4 articles, 5 related drugs."
+description: "Health news about mycosis fungoides (primary cutaneous t-cell lymphoma). 5 articles, 5 related drugs."
 permalink: /news/primary-cutaneous-t-cell-lymphoma/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-28
 ---
 
 # mycosis fungoides (primary cutaneous t-cell lymphoma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about mycosis fungoides (primary cutaneous t-cell lymphoma)?">
-<strong>mycosis fungoides (primary cutaneous t-cell lymphoma)</strong> currently has <strong>4 news articles</strong> and 5 related drugs.
+<strong>mycosis fungoides (primary cutaneous t-cell lymphoma)</strong> currently has <strong>5 news articles</strong> and 5 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,15 @@ This page brings together the latest health news about “mycosis fungoides” a
 </ul>
 </div>
 
-## Related News (4)
+## Related News (5)
+
+### [Mycosis Fungoides Lawsuit Claims Dupixent Caused or Accelerated Rare Form of Lymphoma](https://news.google.com/rss/articles/CBMirwFBVV95cUxOcWoyTWthZ0kxUW50UVJBMGxDQXZUYTNzdzdLYUF3Ukl2UWZWMEltMGF6UEducUdiYkxFcTN0SEd2MkpLMVFtMm1TT2tQaXJoeV83M2hoN1daNjcxMUpMR1dqamlhSWRMLTVWOW5sVDNCd0o5RmFvWFpfNnUycU5YbG0taExFeUFZT3pfeGdMcmkzYXFZZU0zRmZjbnBBVFJXQ1pwVm9SQkNCNDBtN3Zn?oc=5)
+
+2026-12-22
+
+Source: [AboutLawsuits.com](https://news.google.com/rss/articles/CBMirwFBVV95cUxOcWoyTWthZ0kxUW50UVJBMGxDQXZUYTNzdzdLYUF3Ukl2UWZWMEltMGF6UEducUdiYkxFcTN0SEd2MkpLMVFtMm1TT2tQaXJoeV83M2hoN1daNjcxMUpMR1dqamlhSWRMLTVWOW5sVDNCd0o5RmFvWFpfNnUycU5YbG0taExFeUFZT3pfeGdMcmkzYXFZZU0zRmZjbnBBVFJXQ1pwVm9SQkNCNDBtN3Zn?oc=5)
+
+---
 
 ### [Growth in the Mycosis Fungoides Treatment Market Driven by Increasing Applications and Rising Demand](https://news.google.com/rss/articles/CBMilgFBVV95cUxOYXBKN1JBRGxpd2NodDVydjFra2llaDNqUkptak8wSndvTWlySzRRV1JUV3puRFdyQnh5UTlad2MtNU94ZUJaZFBmb3ZVNzhUeW91MlZXOVIyUFBfZlNPdVJKMVRYb1BqcXNkb0l1ZTRRSzRtOEVsMWxGSjlGZTB3TkI1RlFOV0tWYUR1V0Q4SWZ5S0VJblE?oc=5)
 
