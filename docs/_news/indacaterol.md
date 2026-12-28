@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about Indacaterol?">
-<strong>Indacaterol</strong> currently has <strong>49 news articles</strong>, with 10 predicted indications.
+<strong>Indacaterol</strong> currently has <strong>50 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Indacaterol with the latest 
 <p><a href="{{ '/drugs/indacaterol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (49)
+## Related News (50)
+
+### [COPD Nomogram Predicted Intubation, but Has Not Been Externally Validated](https://news.google.com/rss/articles/CBMingFBVV95cUxPbUtTaVZZY2p4Tjg3LXBHUmd4ZlhqQk4zUVdGQlRQczI4MU44WklPUnI1NmgxVGhRT0JhdC1oOXdDZ25sZU9xVlpSRFBTUjZLMWJqWDZBc3B5bTVMZnlSSmRwOUlVV0ZBb3liNGFmc0xvMkZTYXY2QVhsd1JRaUE0a2FScTNYS0xhSndkUkVIS1JKaHpvcGhpMnVQRXJyZw?oc=5)
+
+2026-12-28 <span class="news-indication-tag">COPD</span>
+
+<span class="news-basis">Link: “COPD” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMingFBVV95cUxPbUtTaVZZY2p4Tjg3LXBHUmd4ZlhqQk4zUVdGQlRQczI4MU44WklPUnI1NmgxVGhRT0JhdC1oOXdDZ25sZU9xVlpSRFBTUjZLMWJqWDZBc3B5bTVMZnlSSmRwOUlVV0ZBb3liNGFmc0xvMkZTYXY2QVhsd1JRaUE0a2FScTNYS0xhSndkUkVIS1JKaHpvcGhpMnVQRXJyZw?oc=5)
+
+---
 
 ### [Patient having anaphylactic reaction and seizures in Quakertown, Quakertown PA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxOY09zaGRTSTFQS1pONnVOZFpjd1dfLXN0OGdkeWJiSnlfVHdKTzJfemc1UDEzZV9ZWnl4U25ad3dfRWxqZDdNNW16NDhzMXpaR3FFUGF6YkV0NVNJdnpWY2xYVUNaVHZZZE5MdTV5eXRuc0FBcENrMXF5NF9rVWtNaW5FQXZ3UFJFS2swbUJxc2hYNEMxTGtGUzRlWVhIVUZSdGxkYm5MQVFPSTRaODd6N055b2tFUVdzdlN6TjZyM3ZhX3dIRXpxR2JNbnVYTHc?oc=5)
 

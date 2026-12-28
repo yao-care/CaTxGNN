@@ -44,6 +44,26 @@ This page combines the AI-predicted indications for Ustekinumab with the latest 
 
 ## Related News (50)
 
+### [Beyond Skin Clearance: Addressing Residual Inflammation in Psoriasis - Physicians Weekly](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaU8xZloyZFluRFNiemNLSEk2ZFV5YlJUR3BOUDlzVTFXSUV1Vzg0NnltOTk2UlM4b0xLdFh6a0dXbWktUUF3NWhxaHVybVpfUW50MWdBc2g3TmZLekNRUjNxSXg1NUR4ZlZhY19QRVRtY082WXRCeWVwTU1lcy0wUlZzVWdwOGhm?oc=5)
+
+2026-12-28 <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Link: “psoriasis” → original (approved) indication</span>
+
+Source: [Physicians Weekly](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaU8xZloyZFluRFNiemNLSEk2ZFV5YlJUR3BOUDlzVTFXSUV1Vzg0NnltOTk2UlM4b0xLdFh6a0dXbWktUUF3NWhxaHVybVpfUW50MWdBc2g3TmZLekNRUjNxSXg1NUR4ZlZhY19QRVRtY082WXRCeWVwTU1lcy0wUlZzVWdwOGhm?oc=5)
+
+---
+
+### [Top 5 Psoriasis Content of 2026 - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1iV2JkMmNGejlOcXJsbS1Mb0p4RXZINmcteXVtdl9ndGhVZGViN2N1YzBKZ0ZwWFJYczh2UHlnWkJXRGV1LUw2Q1ZmUUNEY0JuS21pUG41azZTdmRxdEl6enVOVnpnOVlj?oc=5)
+
+2026-12-28 <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Link: “psoriasis” → original (approved) indication</span>
+
+Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1iV2JkMmNGejlOcXJsbS1Mb0p4RXZINmcteXVtdl9ndGhVZGViN2N1YzBKZ0ZwWFJYczh2UHlnWkJXRGV1LUw2Q1ZmUUNEY0JuS21pUG41azZTdmRxdEl6enVOVnpnOVlj?oc=5)
+
+---
+
 ### [Psoriasis Dosing and Drug Access: What to Watch in 2027 Dermatology - Dermatology Times](https://news.google.com/rss/articles/CBMingFBVV95cUxOS29UdXhqRWxfY0RfbDZoVkRlWkNKTVZ0OExEZVVZZEJlZk13MzltdU5GMGxVTzVha3FoVE55QUFEOG5iRWgzTVZxdmE1Ylo5dWdEYVZwN3pubWNNak02cDlyNFVJUll2eU5HVVNXZTNmTmpvaFVNQ3M1UjBUUEx2RWpXdjdrNlBzRnFMcUpUc3NFOC1ZWEhQaFo0cUQ4Zw?oc=5)
 
 2026-12-27 <span class="news-indication-tag">psoriasis</span>
@@ -54,13 +74,13 @@ Source: [Dermatology Times](https://news.google.com/rss/articles/CBMingFBVV95cUx
 
 ---
 
-### [Top 5 Psoriasis Content of 2026 - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1iV2JkMmNGejlOcXJsbS1Mb0p4RXZINmcteXVtdl9ndGhVZGViN2N1YzBKZ0ZwWFJYczh2UHlnWkJXRGV1LUw2Q1ZmUUNEY0JuS21pUG41azZTdmRxdEl6enVOVnpnOVlj?oc=5)
+### [New treatments can bring relief to psoriasis sufferers — The Exponent Telegram - WV News](https://news.google.com/rss/articles/CBMikgFBVV95cUxNVlRkSnFfR3prUXZxM2V3d2s4OUtoMnhlbnZqbGk3ZTRXQkF5RHE4d3ZuLW1zT252NmJ6Rm9ORmQyaXEtLUxnQVhNRURxakF2TmlwdFc1MUVESUR2U1duTi1lYlVyNE5xdm03dWc4alJCRXpIWTFtbks1MGFMWHg0ZFVxZE9hVFdKejNDSVk2anVCQQ?oc=5)
 
 2026-12-27 <span class="news-indication-tag">psoriasis</span>
 
 <span class="news-basis">Link: “psoriasis” → original (approved) indication</span>
 
-Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1iV2JkMmNGejlOcXJsbS1Mb0p4RXZINmcteXVtdl9ndGhVZGViN2N1YzBKZ0ZwWFJYczh2UHlnWkJXRGV1LUw2Q1ZmUUNEY0JuS21pUG41azZTdmRxdEl6enVOVnpnOVlj?oc=5)
+Source: [WV News](https://news.google.com/rss/articles/CBMikgFBVV95cUxNVlRkSnFfR3prUXZxM2V3d2s4OUtoMnhlbnZqbGk3ZTRXQkF5RHE4d3ZuLW1zT252NmJ6Rm9ORmQyaXEtLUxnQVhNRURxakF2TmlwdFc1MUVESUR2U1duTi1lYlVyNE5xdm03dWc4alJCRXpIWTFtbks1MGFMWHg0ZFVxZE9hVFdKejNDSVk2anVCQQ?oc=5)
 
 ---
 
@@ -134,13 +154,13 @@ Source: [Dermatology Times](https://news.google.com/rss/articles/CBMipwFBVV95cUx
 
 ---
 
-### [Leg psoriasis improves with topical lotion - Dermatology Times](https://news.google.com/rss/articles/CBMigAFBVV95cUxNVlFnenZFTHpnODltTk1hX2xsOEZmTHBoaG9KQW9lendKdDljSlRadXI4TGpaOGxqaTlOUE5TUjVJOGVNd2N6clVTZzFIVmJiMXZ0N1Z5R1ZWVkJzWklaYy1IeS1xQXpRZG5lcU1ULWhWYlZGVUN5OFBqR3pOT1RYUQ?oc=5)
+### [Sleep problems common in psoriasis - Dermatology Times](https://news.google.com/rss/articles/CBMieEFVX3lxTFB2RkVJOWJlQ29KOHpNR0pxQ2JncG93S0Vld1h2LVhjbmUxckhXZy10MGh5MXVNV0J1WXY3cFZpV1gzMkdFNnFqZWN1MmE0QWk1S3F6ck50MFJmMGs5cG1FMG9DR2pIcHo3d25HWC1aQ3MzZGQwWlJZUA?oc=5)
 
 2026-12-23 <span class="news-indication-tag">psoriasis</span>
 
 <span class="news-basis">Link: “psoriasis” → original (approved) indication</span>
 
-Source: [Dermatology Times](https://news.google.com/rss/articles/CBMigAFBVV95cUxNVlFnenZFTHpnODltTk1hX2xsOEZmTHBoaG9KQW9lendKdDljSlRadXI4TGpaOGxqaTlOUE5TUjVJOGVNd2N6clVTZzFIVmJiMXZ0N1Z5R1ZWVkJzWklaYy1IeS1xQXpRZG5lcU1ULWhWYlZGVUN5OFBqR3pOT1RYUQ?oc=5)
+Source: [Dermatology Times](https://news.google.com/rss/articles/CBMieEFVX3lxTFB2RkVJOWJlQ29KOHpNR0pxQ2JncG93S0Vld1h2LVhjbmUxckhXZy10MGh5MXVNV0J1WXY3cFZpV1gzMkdFNnFqZWN1MmE0QWk1S3F6ck50MFJmMGs5cG1FMG9DR2pIcHo3d25HWC1aQ3MzZGQwWlJZUA?oc=5)
 
 ---
 
@@ -154,13 +174,13 @@ Source: [Dermatology Times](https://news.google.com/rss/articles/CBMihwFBVV95cUx
 
 ---
 
-### [Sleep problems common in psoriasis - Dermatology Times](https://news.google.com/rss/articles/CBMieEFVX3lxTFB2RkVJOWJlQ29KOHpNR0pxQ2JncG93S0Vld1h2LVhjbmUxckhXZy10MGh5MXVNV0J1WXY3cFZpV1gzMkdFNnFqZWN1MmE0QWk1S3F6ck50MFJmMGs5cG1FMG9DR2pIcHo3d25HWC1aQ3MzZGQwWlJZUA?oc=5)
+### [Leg psoriasis improves with topical lotion - Dermatology Times](https://news.google.com/rss/articles/CBMigAFBVV95cUxNVlFnenZFTHpnODltTk1hX2xsOEZmTHBoaG9KQW9lendKdDljSlRadXI4TGpaOGxqaTlOUE5TUjVJOGVNd2N6clVTZzFIVmJiMXZ0N1Z5R1ZWVkJzWklaYy1IeS1xQXpRZG5lcU1ULWhWYlZGVUN5OFBqR3pOT1RYUQ?oc=5)
 
 2026-12-23 <span class="news-indication-tag">psoriasis</span>
 
 <span class="news-basis">Link: “psoriasis” → original (approved) indication</span>
 
-Source: [Dermatology Times](https://news.google.com/rss/articles/CBMieEFVX3lxTFB2RkVJOWJlQ29KOHpNR0pxQ2JncG93S0Vld1h2LVhjbmUxckhXZy10MGh5MXVNV0J1WXY3cFZpV1gzMkdFNnFqZWN1MmE0QWk1S3F6ck50MFJmMGs5cG1FMG9DR2pIcHo3d25HWC1aQ3MzZGQwWlJZUA?oc=5)
+Source: [Dermatology Times](https://news.google.com/rss/articles/CBMigAFBVV95cUxNVlFnenZFTHpnODltTk1hX2xsOEZmTHBoaG9KQW9lendKdDljSlRadXI4TGpaOGxqaTlOUE5TUjVJOGVNd2N6clVTZzFIVmJiMXZ0N1Z5R1ZWVkJzWklaYy1IeS1xQXpRZG5lcU1ULWhWYlZGVUN5OFBqR3pOT1RYUQ?oc=5)
 
 ---
 
@@ -521,26 +541,6 @@ Source: [U.S. News & World Report](https://news.google.com/rss/articles/CBMi4AFB
 <span class="news-basis">Link: “dermatitis” → predicted indication “dermatitis” (L2)</span>
 
 Source: [Vademecum](https://news.google.com/rss/articles/CBMi8wFBVV95cUxOU2V1VHQwelQxc1BmRnpTeXctMTVTLVRQYnItdkU0M3VnQkIwSkE5M1hwVzJWdkRhWU16T2QyeDdrSlVzYkY4aXc1OVNoaE9lQmZrWFlNTkRGOVNqQTA4Y1F1T2Vnc3lTZHRYb0tGQTZXR3IyOG9TdUVFRVYtVW1CRXU2RThPTUFRSW1XZVRTN3pfTkJPTGdnclR5WVo0Q2RiZjRnSWc1eGsxTkZEUHo2UndCQ04zS1RMS1o2SEFIM2FoTkR4bHI0TERBdDlKOFl1UmlOZHhWTloxdWplZHdxS3NNNHo2aUpySWlHTlNsUFd1bjg?oc=5)
-
----
-
-### [Eric Omondi steps in to aid 23-year-old Nairobi man battling severe lifelong skin condition - Pulse Kenya](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPUGEyT3BSbU5uVGt3NE1mMlVhZ1AwQmJkX3ZzNVo4TUlMV2JUYjRuQ0R6bUVBVDVrSUpoTTZla01iVFcybFhmcmpPb2trYlNGaHhiVEYyb193ODl1NERzeFRLcGFQMkJPQklpcW1qNUtXMU5zeGFKZFFNMXJjRzJrQzRmR2lqaGV4QnBrdURaSnZwVjJka3FnTGpra1FlWFFUV2ZPck5TbDVnMVVoeEk4V3RfQ0lZemNabEZqRWMyN0k2dlRaa1FqZG1rRFJiMVVmNGpSZ0J2Z1Q?oc=5)
-
-2026-12-16 <span class="news-indication-tag">skin condition</span>
-
-<span class="news-basis">Link: “skin condition” → original (approved) indication</span>
-
-Source: [Pulse Kenya](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPUGEyT3BSbU5uVGt3NE1mMlVhZ1AwQmJkX3ZzNVo4TUlMV2JUYjRuQ0R6bUVBVDVrSUpoTTZla01iVFcybFhmcmpPb2trYlNGaHhiVEYyb193ODl1NERzeFRLcGFQMkJPQklpcW1qNUtXMU5zeGFKZFFNMXJjRzJrQzRmR2lqaGV4QnBrdURaSnZwVjJka3FnTGpra1FlWFFUV2ZPck5TbDVnMVVoeEk4V3RfQ0lZemNabEZqRWMyN0k2dlRaa1FqZG1rRFJiMVVmNGpSZ0J2Z1Q?oc=5)
-
----
-
-### ["We leave no one": Eric admits 23-year-old battling skin condition to hospital - Tuko News](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZmZkMGRJNlZzZDdna0dCclFWY3ByazdNVlBnRUhwQkZ4NURGUTNQZTA2OVhEMHgteGtMZEkzUXYyRk5SOUR4bWU1a2NtTXFDMzZYcERwTjZFN2pqQ0d2eGhEOWhWTWszaEp2eFBPa3huU1ExekFwU0Zfc3U3QmNVSFNpNkdjcXdaZ3Jmb1NZTUZjTkpoNklvZ0FkYVE0T0tOSHhSRENBaEYtTkpDNENaRmxOMkhhbnphUGZn?oc=5)
-
-2026-12-16 <span class="news-indication-tag">skin condition</span>
-
-<span class="news-basis">Link: “skin condition” → original (approved) indication</span>
-
-Source: [Tuko News](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZmZkMGRJNlZzZDdna0dCclFWY3ByazdNVlBnRUhwQkZ4NURGUTNQZTA2OVhEMHgteGtMZEkzUXYyRk5SOUR4bWU1a2NtTXFDMzZYcERwTjZFN2pqQ0d2eGhEOWhWTWszaEp2eFBPa3huU1ExekFwU0Zfc3U3QmNVSFNpNkdjcXdaZ3Jmb1NZTUZjTkpoNklvZ0FkYVE0T0tOSHhSRENBaEYtTkpDNENaRmxOMkhhbnphUGZn?oc=5)
 
 ---
 

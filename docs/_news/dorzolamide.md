@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about Dorzolamide?">
-<strong>Dorzolamide</strong> currently has <strong>41 news articles</strong>, with 7 predicted indications.
+<strong>Dorzolamide</strong> currently has <strong>42 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ This page combines the AI-predicted indications for Dorzolamide with the latest 
 <p><a href="{{ '/drugs/dorzolamide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (41)
+## Related News (42)
+
+### [Frankie Valli died of ‘pneumonia due to respiratory failure,’ representative says](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1xcGtxQWdOS2VMNllsZkkybG4zbndJTUxZcVVtbXhhcG4zWnZyMGV4anVEemtWSmhobkZTbXB1WXczaHp5eGFJMFhZYTZaSkg0?oc=5)
+
+2026-12-28 <span class="news-indication-tag">pneumonia</span> <span class="news-indication-tag">respiratory failure</span>
+
+<span class="news-basis">Link: “respiratory failure” → predicted indication “respiratory failure” (L5)</span>
+
+Source: [Digg](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1xcGtxQWdOS2VMNllsZkkybG4zbndJTUxZcVVtbXhhcG4zWnZyMGV4anVEemtWSmhobkZTbXB1WXczaHp5eGFJMFhZYTZaSkg0?oc=5)
+
+---
 
 ### [Lizzo Got A Hair Transplant After Struggling With Traction Alopecia, And The Before-And-After Pics Need To Be Seen](https://news.google.com/rss/articles/CBMinwFBVV95cUxPOWlsVWxob1JnaDRzSGlfMlh0d21oOGsxNENlQ25RQ0UzczQ3Nnd3eHozQjcwWVFNVUQwMzhDX0tDYzNUM19WRkQwdzI3MDJWRjNldTM4RW01VWxSd0t2MWw0UFRUMXBhUEpQel9tcnZGUWM5aUFIaWJQQk94M0Z1cDhJSzJRSE02Ym5LNEhjemw5clllR1FjWFc4Tk1NYVU?oc=5)
 

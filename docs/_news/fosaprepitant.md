@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Fosaprepitant. 10 predicted indications."
 permalink: /news/fosaprepitant/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Fosaprepitant News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about Fosaprepitant?">
-<strong>Fosaprepitant</strong> currently has <strong>28 news articles</strong>, with 10 predicted indications.
+<strong>Fosaprepitant</strong> currently has <strong>29 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Fosaprepitant with the lates
 <p><a href="{{ '/drugs/fosaprepitant/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (28)
+## Related News (29)
 
 ### [Makana Eyre: A Christmas Letter And A Family Torn Apart By Leprosy - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizAFBVV95cUxPaWRlWHMwUzZTQ2ltNHNMVW9xNHp2QkQ3bDdBMU5kbzFTVHpZZmIyTnoza1I0UmR5ZUlkbklzcnhLSW5PN2hSdmpWS3V4elhHMlJTWjRjenJFeG93M05MQXI1Y0MwcmxYX0QxV1l4Tl80cVc2STA1d0VheU9UOFNqelVNU1J5cGhiazg3WFBHNXk3eGJXOGpUTVNSenBVUWk0UFNXWGVuMHdtWDlMTU5nX3FabTFnTUIxbW9sbHdEWEd0aU5YUlRobVN6WkY?oc=5)
 
@@ -81,6 +81,16 @@ Source: [fundsforNGOs](https://news.google.com/rss/articles/CBMipwFBVV95cUxNNEtC
 <span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L5)</span>
 
 Source: [Adomonline.com](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTEVyMmZTUXNkRkdBazdJN2ViNmFHTlhKNVg0elJSaWNBQnhwejJXZEQ3cy16U05mcGV0UndsWDlwZGZyaFF1TlozOE14bk5xV3BhdlI3ZjV3U2YzSHdhTldMbTVyVXNNUGNabEZDWkVoX2Z3Rm9yMVJCY0RSYkJWZFFPWm15VEN5QWdkNVNGZm5SS2lZQ2VVXzJBaFhUbXZfU2hab0VUX19rdzg?oc=5)
+
+---
+
+### [Good Syndrome Diagnosed Following Probable Pneumocystis Pneumonia Two Years After Thymectomy During Maintenance Prednisolone Therapy for Pure Red Cell Aplasia: A Case Report](https://news.google.com/rss/articles/CBMitgJBVV95cUxNX0JOY04zaGw0eGZpeWxtcUV2RV9UNTFZazZtdnlGU3doLUIxN3Z5WElXcDN4TVJiS2xrZGg1c0wzSGVkQXV5T0hPUE1Dd2MzdlhRWWFLY1p5VFRNODNEbUpQT1JvcjEyd3ZtWWM4OFJnN3FKWV96VFczSTBCdkJKMExPZ1paX19TN3pGdEFRZmhWUWlIaUhGQjBDdEtZblBfa2JQa0xyaDZEb21jN2pNTzdEOWU4YjRlX09fUWxaal9XUVB1NUtHSDdBQzhqai1kM1QwYXlVRE4xeDRtTnFjVmpyU3VLQ0g5bWVoellJY0dMcV9ZWndIZ0RMa2tVNUt6ZnJxLWJreUJrVTJnR2pFc1hGeFhyRHdHUWlaTV9oUGhqcHdLMFpGYzd2ODhWdnp0NUI0YUJB?oc=5)
+
+2026-12-23 <span class="news-drug-tag">Prednisolone</span> <span class="news-indication-tag">pneumonia</span> <span class="news-indication-tag">pneumocystis pneumonia</span>
+
+<span class="news-basis">Link: “pneumocystis pneumonia” → predicted indication “pneumocystosis” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMitgJBVV95cUxNX0JOY04zaGw0eGZpeWxtcUV2RV9UNTFZazZtdnlGU3doLUIxN3Z5WElXcDN4TVJiS2xrZGg1c0wzSGVkQXV5T0hPUE1Dd2MzdlhRWWFLY1p5VFRNODNEbUpQT1JvcjEyd3ZtWWM4OFJnN3FKWV96VFczSTBCdkJKMExPZ1paX19TN3pGdEFRZmhWUWlIaUhGQjBDdEtZblBfa2JQa0xyaDZEb21jN2pNTzdEOWU4YjRlX09fUWxaal9XUVB1NUtHSDdBQzhqai1kM1QwYXlVRE4xeDRtTnFjVmpyU3VLQ0g5bWVoellJY0dMcV9ZWndIZ0RMa2tVNUt6ZnJxLWJreUJrVTJnR2pFc1hGeFhyRHdHUWlaTV9oUGhqcHdLMFpGYzd2ODhWdnp0NUI0YUJB?oc=5)
 
 ---
 

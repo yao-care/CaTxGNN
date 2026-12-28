@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lamivudine. 5 predicted indications."
 permalink: /news/lamivudine/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-28
 ---
 
 # Lamivudine News
@@ -279,16 +279,6 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9QdDlIcWFkOW
 
 ---
 
-### [Hepatitis B breakthrough offers hope of reducing liver cancer risk - CTV News](https://news.google.com/rss/articles/CBMingFBVV95cUxQRkM5TUZ6OFpRcUlhUDY0Y0VlaDNaTlNuNldaTWpPaV9rQUVqSUJYdktiQk12NFU2MS1kM2FJckpmd1g2c1NGTzktMW01cTZDX3B3cXA5TENIVDJMTEg1VDBKbDhWbGFrV2huSVZ3RmM3OUJhSzVNOFBtSWE4bDdKUk5VZkJaV3BkRFRwUW1xNXItWEQ3eEZ6R2tmQXg3Zw?oc=5)
-
-2026-12-05 <span class="news-indication-tag">hepatitis</span>
-
-<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
-
-Source: [CTV News](https://news.google.com/rss/articles/CBMingFBVV95cUxQRkM5TUZ6OFpRcUlhUDY0Y0VlaDNaTlNuNldaTWpPaV9rQUVqSUJYdktiQk12NFU2MS1kM2FJckpmd1g2c1NGTzktMW01cTZDX3B3cXA5TENIVDJMTEg1VDBKbDhWbGFrV2huSVZ3RmM3OUJhSzVNOFBtSWE4bDdKUk5VZkJaV3BkRFRwUW1xNXItWEQ3eEZ6R2tmQXg3Zw?oc=5)
-
----
-
 ### [Elixir Trust Foundation leads Integrated Medical Outreach on hepatitis, HIV, others](https://news.google.com/rss/articles/CBMivAFBVV95cUxQSE5xVEc5TGxjTzlOUURMUWFQMlY1dHFYLUIxeVRzRlFodWwtY3Z1YTJ0cVZfazdqU0FXdml6VHh5V1RCN3VLVU5mUkhIUG43Tk9PSlBkQ1B5T0N5OWFDZGtTMHBZSWQtYUZBRW9SLWxZeEstMUxVWmlqSDhNaFQwMXpyejlnRTJneDB1OXZvTlpLYVFBemhSN0wwZWFYaFBQM2w2QkdhbEFZWXNDUXZkd3NTS3hCYnEtb2xqcg?oc=5)
 
 2026-12-05 <span class="news-indication-tag">hepatitis</span>
@@ -376,6 +366,16 @@ Source: [The Kenya Times](https://news.google.com/rss/articles/CBMizwFBVV95cUxOZ
 <span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
 
 Source: [Nairobi Leo](https://news.google.com/rss/articles/CBMirgFBVV95cUxNWHlxdTAyX1VnUGFrcnRELVMzcEZENnZyT0tySTMzWXpHc1E0TUJpNHlGSVVhdUU1MWlUOUlaX3p2MDh6ZzRkS2tDNHhNLTZlSkpSb3BtaFNuZG0td1lyaDJKR3ZYTVRqTzM5Ulk2VGcyNVliMERLaTJYVTY5b2N0X0xRQzFKQ3pfLWpmWEJFS0ZGcmk2aGN0d0tITkxfVTY0UE1TRi1acW9DX2hXdVE?oc=5)
+
+---
+
+### [Hepatitis B breakthrough offers hope of reducing liver cancer risk - CTV News](https://news.google.com/rss/articles/CBMingFBVV95cUxQRkM5TUZ6OFpRcUlhUDY0Y0VlaDNaTlNuNldaTWpPaV9rQUVqSUJYdktiQk12NFU2MS1kM2FJckpmd1g2c1NGTzktMW01cTZDX3B3cXA5TENIVDJMTEg1VDBKbDhWbGFrV2huSVZ3RmM3OUJhSzVNOFBtSWE4bDdKUk5VZkJaV3BkRFRwUW1xNXItWEQ3eEZ6R2tmQXg3Zw?oc=5)
+
+2026-12-05 <span class="news-indication-tag">hepatitis</span>
+
+<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
+
+Source: [CTV News](https://news.google.com/rss/articles/CBMingFBVV95cUxQRkM5TUZ6OFpRcUlhUDY0Y0VlaDNaTlNuNldaTWpPaV9rQUVqSUJYdktiQk12NFU2MS1kM2FJckpmd1g2c1NGTzktMW01cTZDX3B3cXA5TENIVDJMTEg1VDBKbDhWbGFrV2huSVZ3RmM3OUJhSzVNOFBtSWE4bDdKUk5VZkJaV3BkRFRwUW1xNXItWEQ3eEZ6R2tmQXg3Zw?oc=5)
 
 ---
 

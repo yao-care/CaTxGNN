@@ -3,9 +3,9 @@ layout: default
 title: "respiratory failure News"
 parent: Health News
 nav_exclude: true
-description: "Health news about respiratory failure. 3 articles, 1 related drugs."
+description: "Health news about respiratory failure. 4 articles, 1 related drugs."
 permalink: /news/respiratory-failure/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-28
 ---
 
 # respiratory failure News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about respiratory failure?">
-<strong>respiratory failure</strong> currently has <strong>3 news articles</strong> and 1 related drugs.
+<strong>respiratory failure</strong> currently has <strong>4 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “respiratory failure”
 </ul>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Frankie Valli died of ‘pneumonia due to respiratory failure,’ representative says](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1xcGtxQWdOS2VMNllsZkkybG4zbndJTUxZcVVtbXhhcG4zWnZyMGV4anVEemtWSmhobkZTbXB1WXczaHp5eGFJMFhZYTZaSkg0?oc=5)
+
+2026-12-28
+
+Source: [Digg](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1xcGtxQWdOS2VMNllsZkkybG4zbndJTUxZcVVtbXhhcG4zWnZyMGV4anVEemtWSmhobkZTbXB1WXczaHp5eGFJMFhZYTZaSkg0?oc=5)
+
+---
 
 ### [Looking Beyond the Lungs: A Case Report of Bedside Echocardiography in an 18-Year-Old Athlete With Hypoxemic Respiratory Failure and Acute Severe Mitral Regurgitation](https://news.google.com/rss/articles/CBMirAJBVV95cUxNek1pYjVxNFlxd0s5dGdxTEgyM0xPVkZIS1FUU0I3UWVqWTlfNVdqa1Y5bmxtTDJQOVNrX21VdWJFZE91RERtdEFNY201enhYaGpqc05MYWdSQTRHRE1aZklJNmZ0Sm5rWlh4bVBmUWVpWDBtdldSSVRmZ21NOVJ3d3FmcnB1Y3c2RS1QNDJsOHZRbDNEOFUtcVNDa0JORTdiSDQxMUc0b2t0SGtxaUYyZUVRQkwzMXktb0FIUXdvWVpORVRxblIyZFhCUVpneWpWMl9WVDNQSFJqTjVKMnJNdEdLdzlKVmxUb19Hc01aSHMxZWVvakdEMkx0T2ppUFZlTXNQRE9QUXBqS3JJS0QzS2IxeVRYV3J2ckxnb3MxU09sRVRFcnpheTlhQ2I?oc=5)
 

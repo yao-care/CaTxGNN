@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Doxycycline. 10 predicted indications."
 permalink: /news/doxycycline/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-28
 ---
 
 # Doxycycline News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about Doxycycline?">
-<strong>Doxycycline</strong> currently has <strong>22 news articles</strong>, with 10 predicted indications.
+<strong>Doxycycline</strong> currently has <strong>30 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,87 @@ This page combines the AI-predicted indications for Doxycycline with the latest 
 <p><a href="{{ '/drugs/doxycycline/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (22)
+## Related News (30)
+
+### [Amaia Montero returns after pneumonia and hospitalization](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNGsxbkJpbEs1Sk1hS1ZaaFU1SDFfZUpoSUVsUDI4eVVsQmg5Vy1LUE9mY2NpYXdYZ1BheDNzT29tMDgxZU9uMjd3R1RCaFpVbVY2ZUNkdzBYWTVuZUhtQ3NWZjJHUnNiemFvZEp0Q0NnSmpmSUZCaUprakxlVms0WHF4ZGRGWUVoX2I2Z3FxQ25Uel80bnBoVTJ5bjc5Znh4ZFc4Y09FcXFyWG9qMmpwekowY1ljQjZ1blhCOG9sNzFKZw?oc=5)
+
+2026-12-28 <span class="news-indication-tag">pneumonia</span>
+
+<span class="news-basis">Link: “pneumonia” → original (approved) indication</span>
+
+Source: [KarloBag.eu](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNGsxbkJpbEs1Sk1hS1ZaaFU1SDFfZUpoSUVsUDI4eVVsQmg5Vy1LUE9mY2NpYXdYZ1BheDNzT29tMDgxZU9uMjd3R1RCaFpVbVY2ZUNkdzBYWTVuZUhtQ3NWZjJHUnNiemFvZEp0Q0NnSmpmSUZCaUprakxlVms0WHF4ZGRGWUVoX2I2Z3FxQ25Uel80bnBoVTJ5bjc5Znh4ZFc4Y09FcXFyWG9qMmpwekowY1ljQjZ1blhCOG9sNzFKZw?oc=5)
+
+---
+
+### [Frankie Valli died of ‘pneumonia due to respiratory failure,’ representative says](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1xcGtxQWdOS2VMNllsZkkybG4zbndJTUxZcVVtbXhhcG4zWnZyMGV4anVEemtWSmhobkZTbXB1WXczaHp5eGFJMFhZYTZaSkg0?oc=5)
+
+2026-12-28 <span class="news-indication-tag">pneumonia</span> <span class="news-indication-tag">respiratory failure</span>
+
+<span class="news-basis">Link: “pneumonia” → original (approved) indication</span>
+
+Source: [Digg](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1xcGtxQWdOS2VMNllsZkkybG4zbndJTUxZcVVtbXhhcG4zWnZyMGV4anVEemtWSmhobkZTbXB1WXczaHp5eGFJMFhZYTZaSkg0?oc=5)
+
+---
+
+### [Shelby County Jail inmate died of overdose, pneumonia autopsy says - The Commercial Appeal](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPaWtmZzBlTDlnMVZYQnktb0UtZXdMX3owY0hzRWwxYXY5M0VhN3ZYMlNiMktlcC1XSDlyRFZERDhENVpCaGVWWF9DcXBVZkxjZXY1bmtvakhtMzBWQkFOS3FoTXlDc0ZDcnFZYk9JaEc4YUs5SE1TWkY4S3hpeUVxWkYxX3FjUjdrQkZpUjR3N2l6d0xBR2RGaXQwRlBiZWwtTHNtZjQtWmVGRzNocHlDVkVQQVB6VkZRS21aeUJjV0N2dw?oc=5)
+
+2026-12-28 <span class="news-indication-tag">pneumonia</span>
+
+<span class="news-basis">Link: “pneumonia” → original (approved) indication</span>
+
+Source: [The Commercial Appeal](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPaWtmZzBlTDlnMVZYQnktb0UtZXdMX3owY0hzRWwxYXY5M0VhN3ZYMlNiMktlcC1XSDlyRFZERDhENVpCaGVWWF9DcXBVZkxjZXY1bmtvakhtMzBWQkFOS3FoTXlDc0ZDcnFZYk9JaEc4YUs5SE1TWkY4S3hpeUVxWkYxX3FjUjdrQkZpUjR3N2l6d0xBR2RGaXQwRlBiZWwtTHNtZjQtWmVGRzNocHlDVkVQQVB6VkZRS21aeUJjV0N2dw?oc=5)
+
+---
+
+### [Lingering winter cough? Doctor warns of five signs that could signal pneumonia - Bol News](https://news.google.com/rss/articles/CBMirAFBVV95cUxNQ3FoUnhVNEJ4TnAtUEJ0amx3MHI4LW5sOEFCQ3owY3ZwT29vUXFnTWlLbUNKU2ttdFBZeUtyWF9YcTZ3T0FteF8zOEdKRlhmYkRZdzZ5MWNoaDlrOWFLMHZZZm1maWllRUpIUXZqblBIZHVDQ0NicVh5d0gxSWlnS1FQeGZ0SFBESlVxd2dpSzR0U2RCakIxbzNiLXo5QlFBcDdMS0xsU3RxbEda?oc=5)
+
+2026-12-28 <span class="news-indication-tag">pneumonia</span>
+
+<span class="news-basis">Link: “pneumonia” → original (approved) indication</span>
+
+Source: [Bol News](https://news.google.com/rss/articles/CBMirAFBVV95cUxNQ3FoUnhVNEJ4TnAtUEJ0amx3MHI4LW5sOEFCQ3owY3ZwT29vUXFnTWlLbUNKU2ttdFBZeUtyWF9YcTZ3T0FteF8zOEdKRlhmYkRZdzZ5MWNoaDlrOWFLMHZZZm1maWllRUpIUXZqblBIZHVDQ0NicVh5d0gxSWlnS1FQeGZ0SFBESlVxd2dpSzR0U2RCakIxbzNiLXo5QlFBcDdMS0xsU3RxbEda?oc=5)
+
+---
+
+### [Pneumonia can become life-threatening in severe cases, Hyderabad paediatrician warns](https://news.google.com/rss/articles/CBMimgFBVV95cUxQUDBqcTg0eVJwdVdiQXZDYnJ4dUtkaDJVQjdsd19FdFVQblJ3MzRxMk1qYnVYTjFsRmo2aUNDdVBCcV9ONFB5cWxjR29yR05zeG92V2N5RkpjMjkzQ3VVSWc1R1l3MFF6Q0VvZWdwXzk1dUdWNjE4dnhDd3EyNFBfTjZ6UWlkNEJhTDNpNGt0ZDFnb0tDUFZ1VDRR?oc=5)
+
+2026-12-28 <span class="news-indication-tag">pneumonia</span>
+
+<span class="news-basis">Link: “pneumonia” → original (approved) indication</span>
+
+Source: [UrduPoint](https://news.google.com/rss/articles/CBMimgFBVV95cUxQUDBqcTg0eVJwdVdiQXZDYnJ4dUtkaDJVQjdsd19FdFVQblJ3MzRxMk1qYnVYTjFsRmo2aUNDdVBCcV9ONFB5cWxjR29yR05zeG92V2N5RkpjMjkzQ3VVSWc1R1l3MFF6Q0VvZWdwXzk1dUdWNjE4dnhDd3EyNFBfTjZ6UWlkNEJhTDNpNGt0ZDFnb0tDUFZ1VDRR?oc=5)
+
+---
+
+### [HKU1 Pneumonia Progressed Rapidly in a Stem Cell Transplant Recipient](https://news.google.com/rss/articles/CBMimgFBVV95cUxPb29MUjEzUnJqaXNJUEljUWhnZW9kc0JyZ0tucmM3RmFTLTVwT2UyOWJ6aEREQ1pkZHJxazdDQm1qVTRTVDBxdDdVUTdQOU1QN005YU1VWlJfNkI4cl9NaU11a3hldzNCOXpid0dVemUtbUNoclpiVUJZemszc3E0b29aT3A1c01LcUVLN0ZLcVhYV2hLOGktMGh3?oc=5)
+
+2026-12-28 <span class="news-indication-tag">pneumonia</span>
+
+<span class="news-basis">Link: “pneumonia” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimgFBVV95cUxPb29MUjEzUnJqaXNJUEljUWhnZW9kc0JyZ0tucmM3RmFTLTVwT2UyOWJ6aEREQ1pkZHJxazdDQm1qVTRTVDBxdDdVUTdQOU1QN005YU1VWlJfNkI4cl9NaU11a3hldzNCOXpid0dVemUtbUNoclpiVUJZemszc3E0b29aT3A1c01LcUVLN0ZLcVhYV2hLOGktMGh3?oc=5)
+
+---
+
+### [Vaccine for People Foundation joins hands with health partners to drive Pneumonia prevention - Bangkok Post](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQVjlzTUE5ZWc4b244elE3ZGw5RzV2Mnh3bmwyZEc5czJ1X2xqVk5FcXZzaHdoNk5RRTlMdzJOclJTWnlNX3lpUFBQRWloT3hUZzVNQkktcEFoeEhVWnozVWFtbzNGX1hpX1ZBNzNLckJTc3hGQldvZU5xRGRHUTBqQlR4bVdFRE9sUV9WUFRzREltS1lBdklBTktpY193OUx5czdDd2IwZGxVcWlJbHhOMzRKUl9VVzhjOVlJV0dBaG1kS0VWdnhsSnhEajhid0s0REYxVk1qYw?oc=5)
+
+2026-12-25 <span class="news-indication-tag">pneumonia</span>
+
+<span class="news-basis">Link: “pneumonia” → original (approved) indication</span>
+
+Source: [Bangkok Post](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQVjlzTUE5ZWc4b244elE3ZGw5RzV2Mnh3bmwyZEc5czJ1X2xqVk5FcXZzaHdoNk5RRTlMdzJOclJTWnlNX3lpUFBQRWloT3hUZzVNQkktcEFoeEhVWnozVWFtbzNGX1hpX1ZBNzNLckJTc3hGQldvZU5xRGRHUTBqQlR4bVdFRE9sUV9WUFRzREltS1lBdklBTktpY193OUx5czdDd2IwZGxVcWlJbHhOMzRKUl9VVzhjOVlJV0dBaG1kS0VWdnhsSnhEajhid0s0REYxVk1qYw?oc=5)
+
+---
+
+### [Good Syndrome Diagnosed Following Probable Pneumocystis Pneumonia Two Years After Thymectomy During Maintenance Prednisolone Therapy for Pure Red Cell Aplasia: A Case Report](https://news.google.com/rss/articles/CBMitgJBVV95cUxNX0JOY04zaGw0eGZpeWxtcUV2RV9UNTFZazZtdnlGU3doLUIxN3Z5WElXcDN4TVJiS2xrZGg1c0wzSGVkQXV5T0hPUE1Dd2MzdlhRWWFLY1p5VFRNODNEbUpQT1JvcjEyd3ZtWWM4OFJnN3FKWV96VFczSTBCdkJKMExPZ1paX19TN3pGdEFRZmhWUWlIaUhGQjBDdEtZblBfa2JQa0xyaDZEb21jN2pNTzdEOWU4YjRlX09fUWxaal9XUVB1NUtHSDdBQzhqai1kM1QwYXlVRE4xeDRtTnFjVmpyU3VLQ0g5bWVoellJY0dMcV9ZWndIZ0RMa2tVNUt6ZnJxLWJreUJrVTJnR2pFc1hGeFhyRHdHUWlaTV9oUGhqcHdLMFpGYzd2ODhWdnp0NUI0YUJB?oc=5)
+
+2026-12-23 <span class="news-drug-tag">Prednisolone</span> <span class="news-indication-tag">pneumonia</span> <span class="news-indication-tag">pneumocystis pneumonia</span>
+
+<span class="news-basis">Link: “pneumonia” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMitgJBVV95cUxNX0JOY04zaGw0eGZpeWxtcUV2RV9UNTFZazZtdnlGU3doLUIxN3Z5WElXcDN4TVJiS2xrZGg1c0wzSGVkQXV5T0hPUE1Dd2MzdlhRWWFLY1p5VFRNODNEbUpQT1JvcjEyd3ZtWWM4OFJnN3FKWV96VFczSTBCdkJKMExPZ1paX19TN3pGdEFRZmhWUWlIaUhGQjBDdEtZblBfa2JQa0xyaDZEb21jN2pNTzdEOWU4YjRlX09fUWxaal9XUVB1NUtHSDdBQzhqai1kM1QwYXlVRE4xeDRtTnFjVmpyU3VLQ0g5bWVoellJY0dMcV9ZWndIZ0RMa2tVNUt6ZnJxLWJreUJrVTJnR2pFc1hGeFhyRHdHUWlaTV9oUGhqcHdLMFpGYzd2ODhWdnp0NUI0YUJB?oc=5)
+
+---
 
 ### [Persistent Ear Itching Reveals Ear Mites in 63-Year-Old Man, Raising Otitis Externa Risk](https://news.google.com/rss/articles/CBMiigFBVV95cUxNcHFTWlBndlFvZjJobnF4NkQzaWl3Vmg0M1Vvc2tJRHM2UjdTTlA2eE9wSDRMYXFjaWJvb2MxcTFuTUlBTGF2Qjh3T3BJdlU4RmcyNTRydUVnSExrVVQtWWJfVUp6cGxLenV6WGw4ejR1dzE0N09pV3RmcjdULXdnWDFlS0ZqVzBid0E?oc=5)
 
