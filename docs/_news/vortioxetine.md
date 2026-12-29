@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Vortioxetine. 2 predicted indications."
 permalink: /news/vortioxetine/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-29
 ---
 
 # Vortioxetine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="What news is there about Vortioxetine?">
-<strong>Vortioxetine</strong> currently has <strong>17 news articles</strong>, with 2 predicted indications.
+<strong>Vortioxetine</strong> currently has <strong>18 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ This page combines the AI-predicted indications for Vortioxetine with the latest
 <p><a href="{{ '/drugs/vortioxetine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (17)
+## Related News (18)
+
+### [Trans teens with family support are less likely to face chronic anxiety and depression, study finds](https://news.google.com/rss/articles/CBMijwFBVV95cUxQTVR4MFFXeG84OVZVM0lRNEgtZEFPUmdvT3JVSTFocGROV0h0emZUSHlZZ3lxaE1rMk1MOC1vUUhXYWJvZjJjUVJiZXA5VG1VRmJ4T0NvSkxreUV4cjBwdG9TSm8zeG9Fckh5VXVkcjNjallQLWtqdXJEWWQ3Y3B1dUdKYXpNM2ZrYVYxWE1SUQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication</span>
+
+Source: [Advocate.com](https://news.google.com/rss/articles/CBMijwFBVV95cUxQTVR4MFFXeG84OVZVM0lRNEgtZEFPUmdvT3JVSTFocGROV0h0emZUSHlZZ3lxaE1rMk1MOC1vUUhXYWJvZjJjUVJiZXA5VG1VRmJ4T0NvSkxreUV4cjBwdG9TSm8zeG9Fckh5VXVkcjNjallQLWtqdXJEWWQ3Y3B1dUdKYXpNM2ZrYVYxWE1SUQ?oc=5)
+
+---
 
 ### [Measuring Gene Expression in Parkinson's Patients With Depression](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSm9QNHZzOUJxR2hLOXNNd1RObTc1Sk1Kak1xdldoSzViQ3ozYmZiR2RfUlIyWEJuRVVVQlE5ZzJ4WHdrc2VYT3BUdUI2Ml84SUV0M2x1eThlMkRFMmhvX2o5RnRvNUR3S3E5ZlpmWU5pV2ZvN1VCQ3hRVDk5aTJNYjl1Q1dqUzJBZW9iYlRWNEdhemh3dWlvTTZWMkhVMGtFOU5OX2ZLTktkd9IBrwFBVV95cUxQdGhjUHo3QTNSNk5fNWVZMFRxYll5ZUNydUxYdklYbzd5QWg3UjFpY2Y1emEzdDZxNnhwV2w4S2ZJOWlrMkpYRjc4SmNESGlxNWgwOXltZ0tvTzdRUEg3enZBMXFLNkFjQTJ0alFGY3hIMnU3VWJKQ2NaRXJDblZLT0lyRHlVX2RFOTRscTBqQUJNZ1VCSjVHYl8xQUg4REc0RUV1U0lNTWtyUl91cWlZ?oc=5)
 

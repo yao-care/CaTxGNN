@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Bimatoprost. 10 predicted indications."
 permalink: /news/bimatoprost/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Bimatoprost News
@@ -43,6 +43,66 @@ This page combines the AI-predicted indications for Bimatoprost with the latest 
 </div>
 
 ## Related News (50)
+
+### [Lizzo opens up about hair transplant after struggling with traction alopecia](https://news.google.com/rss/articles/CBMie0FVX3lxTE5RZmp5LThRN09EWlVaUFowZDE0Zm5ZR3pmM21nUWdLZU9HM0F2YW9ZSDJnVWZIRllMRzVLOTg3WkluOU1EN1o4YVFPNWlCY00ydUlIaC1RZGRjTm5zN1ZiY3BZZFBWRnlsOVY3S0ttZ1h6SzhPV0ZvaVN2bw?oc=5)
+
+2026-12-29 <span class="news-indication-tag">alopecia</span>
+
+<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
+
+Source: [TheGrio](https://news.google.com/rss/articles/CBMie0FVX3lxTE5RZmp5LThRN09EWlVaUFowZDE0Zm5ZR3pmM21nUWdLZU9HM0F2YW9ZSDJnVWZIRllMRzVLOTg3WkluOU1EN1o4YVFPNWlCY00ydUlIaC1RZGRjTm5zN1ZiY3BZZFBWRnlsOVY3S0ttZ1h6SzhPV0ZvaVN2bw?oc=5)
+
+---
+
+### [Lizzo Details Traction Alopecia, Gets Hair Transplant](https://news.google.com/rss/articles/CBMitAFBVV95cUxOd1BYUFlHbFZJYVpPRmpGUUIzTXUybWYyTUZDeUVMTzdoVXlGU1JSYlNoYWk2cFRNZ0xsXzhlbFR6Qkh2UHhwdWlsZ09IR0xMYVFONklSVHBnUnAyT3ZSdDJtZ25faFB6el9pTlVncUhQeWlnVmJnTGc2NHBMTlBySF9KY1V3STVOUDU3SEM1NUFWVEgyWC1PS2R0SUFXRUI2NjhvZC1ZVHJISzRMTWpJejk2LVc?oc=5)
+
+2026-12-28 <span class="news-indication-tag">alopecia</span>
+
+<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
+
+Source: [Yahoo](https://news.google.com/rss/articles/CBMitAFBVV95cUxOd1BYUFlHbFZJYVpPRmpGUUIzTXUybWYyTUZDeUVMTzdoVXlGU1JSYlNoYWk2cFRNZ0xsXzhlbFR6Qkh2UHhwdWlsZ09IR0xMYVFONklSVHBnUnAyT3ZSdDJtZ25faFB6el9pTlVncUhQeWlnVmJnTGc2NHBMTlBySF9KY1V3STVOUDU3SEM1NUFWVEgyWC1PS2R0SUFXRUI2NjhvZC1ZVHJISzRMTWpJejk2LVc?oc=5)
+
+---
+
+### [Lizzo Opens Up About Her Hair Transplant After Dealing With Traction Alopecia](https://news.google.com/rss/articles/CBMieEFVX3lxTE56THB0b3U4ZVpfczZidWpLVVVoSXI4R2RKNXRsZlo4X1B1bWJ4S0w1Z3o3dkFJeC1lQzFla0RGZ2N1amh1T1Z6a2w0ampDT1I1LU11ZktPUk9VeE1vR1JsTFZjUUtQTHhNOE5kbm5idm5rYmVmcHNvWg?oc=5)
+
+2026-12-28 <span class="news-indication-tag">alopecia</span>
+
+<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
+
+Source: [Essence](https://news.google.com/rss/articles/CBMieEFVX3lxTE56THB0b3U4ZVpfczZidWpLVVVoSXI4R2RKNXRsZlo4X1B1bWJ4S0w1Z3o3dkFJeC1lQzFla0RGZ2N1amh1T1Z6a2w0ampDT1I1LU11ZktPUk9VeE1vR1JsTFZjUUtQTHhNOE5kbm5idm5rYmVmcHNvWg?oc=5)
+
+---
+
+### [La Plata hair loss specialist provides free wigs to those in need - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0gFBVV95cUxON1EweEUzSzluWFNhd1ZYQ3NtbHJSZUFxUmFsM0FfV1NWaE56c0FnUjN2ZEJRTnh4eUV2NlFnRzhDLXc4cmIzTkQtcUttdmZhckNmNFlhV0tzZTJJc2pGVjByUEJEbFpaZzl6bWVyakZoekRkZ3Bma2szT3JaSDJtTHNSOWtlTi1NYU9JNVJtTTg2anF3N0ZvcFg5U0NYVFlHaEdMUDJFQlNxd1drQmJKVjZOT3ZqcHRjcUZ0RjhSWEhGUTRfanliOHdCUnBBTnd4OHc?oc=5)
+
+2026-12-28 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0gFBVV95cUxON1EweEUzSzluWFNhd1ZYQ3NtbHJSZUFxUmFsM0FfV1NWaE56c0FnUjN2ZEJRTnh4eUV2NlFnRzhDLXc4cmIzTkQtcUttdmZhckNmNFlhV0tzZTJJc2pGVjByUEJEbFpaZzl6bWVyakZoekRkZ3Bma2szT3JaSDJtTHNSOWtlTi1NYU9JNVJtTTg2anF3N0ZvcFg5U0NYVFlHaEdMUDJFQlNxd1drQmJKVjZOT3ZqcHRjcUZ0RjhSWEhGUTRfanliOHdCUnBBTnd4OHc?oc=5)
+
+---
+
+### [How this Georgia salon is restoring confidence through hair loss - The Atlanta Journal](https://news.google.com/rss/articles/CBMihgFBVV95cUxOVXBMbjUxS2t5aTY4bTd3Qi0xaFg5NV9OU0dHTVpnZWVBdjRORWR4Tnc1TnkzaW43RXpneHlqSXpmQ3E4dEpWUy02bkhiWnlkQUx1R3FyNWktWHV4X3lCdTRsN0h6VlIxb29jRXZTYWhuMVpidFJyV0w2Sk1iVENvMDJkODE4UQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [The Atlanta Journal-Constitution](https://news.google.com/rss/articles/CBMihgFBVV95cUxOVXBMbjUxS2t5aTY4bTd3Qi0xaFg5NV9OU0dHTVpnZWVBdjRORWR4Tnc1TnkzaW43RXpneHlqSXpmQ3E4dEpWUy02bkhiWnlkQUx1R3FyNWktWHV4X3lCdTRsN0h6VlIxb29jRXZTYWhuMVpidFJyV0w2Sk1iVENvMDJkODE4UQ?oc=5)
+
+---
+
+### [Longford teen’s heartwarming gesture for children experiencing hair loss - Ireland Live News](https://news.google.com/rss/articles/CBMiygFBVV95cUxNZU93VHRFQjFnME52RnpyYjBuTTBkT2Iya2IxaldPZWY3Nzk1T0RMTkhZYWJwWHA1eHBqSXRmbWZqbFRrTlFuUEU4YUd2bjVncVRPcXZ5SVllTllBaE1zd1JsY1JjMUw4RnFYWjdCb2F1YmhkbzZkSlNNTWJXZXY0NXNUN0Z6LTNnbmludmVOdUpSX1pVbjhsM1ExNnVwczBVQjFCUXk0QzhlcWl3RXRmeS1WeF9qNTJjOFd5Y19IU0hXbENSMktrRy1R?oc=5)
+
+2026-12-28 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [Ireland Live News](https://news.google.com/rss/articles/CBMiygFBVV95cUxNZU93VHRFQjFnME52RnpyYjBuTTBkT2Iya2IxaldPZWY3Nzk1T0RMTkhZYWJwWHA1eHBqSXRmbWZqbFRrTlFuUEU4YUd2bjVncVRPcXZ5SVllTllBaE1zd1JsY1JjMUw4RnFYWjdCb2F1YmhkbzZkSlNNTWJXZXY0NXNUN0Z6LTNnbmludmVOdUpSX1pVbjhsM1ExNnVwczBVQjFCUXk0QzhlcWl3RXRmeS1WeF9qNTJjOFd5Y19IU0hXbENSMktrRy1R?oc=5)
+
+---
 
 ### [Lizzo Got A Hair Transplant After Struggling With Traction Alopecia, And The Before-And-After Pics Need To Be Seen](https://news.google.com/rss/articles/CBMinwFBVV95cUxPOWlsVWxob1JnaDRzSGlfMlh0d21oOGsxNENlQ25RQ0UzczQ3Nnd3eHozQjcwWVFNVUQwMzhDX0tDYzNUM19WRkQwdzI3MDJWRjNldTM4RW01VWxSd0t2MWw0UFRUMXBhUEpQel9tcnZGUWM5aUFIaWJQQk94M0Z1cDhJSzJRSE02Ym5LNEhjemw5clllR1FjWFc4Tk1NYVU?oc=5)
 
@@ -254,6 +314,36 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiigFBVV95cUxNY
 
 ---
 
+### [Nektar Initiates Phase 3 Trial of REZPEG in Alopecia Areata - Dermatology Times](https://news.google.com/rss/articles/CBMingFBVV95cUxPNS1DTG56UmNPM18xcFFVY3NOUGtoeVNYVzU5bmpwbVNBY0JNcWotTXVQZVQ2ZXlmU0MzcFlDa216WDgtZ3B2YnZYQTk4QzZScG1BUTBSYXE1blhpMnY4a09qU2xWVUFkb04wRmpKVzRnbTJZOHV5clVIX3hUNGpKQWhjd0lLS1dweE5ZYUt0eGI2RUpBWk9hQkoxaE5IQQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
+
+<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
+
+Source: [Dermatology Times](https://news.google.com/rss/articles/CBMingFBVV95cUxPNS1DTG56UmNPM18xcFFVY3NOUGtoeVNYVzU5bmpwbVNBY0JNcWotTXVQZVQ2ZXlmU0MzcFlDa216WDgtZ3B2YnZYQTk4QzZScG1BUTBSYXE1blhpMnY4a09qU2xWVUFkb04wRmpKVzRnbTJZOHV5clVIX3hUNGpKQWhjd0lLS1dweE5ZYUt0eGI2RUpBWk9hQkoxaE5IQQ?oc=5)
+
+---
+
+### [Nektar Therapeutics Starts Phase 3 Trial of Alopecia Areata Drug Candidate](https://news.google.com/rss/articles/CBMixgFBVV95cUxQSTV5THZrV2hnclo1MXVLUFpBUWhGcl9YTmVVRW4wWEVaSnZYZ0dQRWI1S0lXSUkzYWJPN3I3dm5VZDhDdG11WlgwV1N5eDdxc1E1SEZrT2ZuV3pxT196UTllZk5iYUdnbzhwZzVVeFpHbm5laFNfMUNUSzFOM2djQkZ0NnVhaGcxTExEU0MyaElNQUNKUENXc3V4UkxBcTdvWDZwelhNSG1iOTVoSmxna3hod3ZNLTdzN1FKZ1AxTFk1V1pmaEE?oc=5)
+
+2026-12-22 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
+
+<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
+
+Source: [marketscreener.com](https://news.google.com/rss/articles/CBMixgFBVV95cUxQSTV5THZrV2hnclo1MXVLUFpBUWhGcl9YTmVVRW4wWEVaSnZYZ0dQRWI1S0lXSUkzYWJPN3I3dm5VZDhDdG11WlgwV1N5eDdxc1E1SEZrT2ZuV3pxT196UTllZk5iYUdnbzhwZzVVeFpHbm5laFNfMUNUSzFOM2djQkZ0NnVhaGcxTExEU0MyaElNQUNKUENXc3V4UkxBcTdvWDZwelhNSG1iOTVoSmxna3hod3ZNLTdzN1FKZ1AxTFk1V1pmaEE?oc=5)
+
+---
+
+### [Nektar Starts Phase 3 Rezpegaldesleukin Trial in Alopecia Areata](https://news.google.com/rss/articles/CBMilgFBVV95cUxQek0xVUtTS2ZGdmJZTUxMOFF6VkhBb2FQYnhmR1kyZkE2UGRUNkVfWmR2TmJ1NU9Tc1FqWTFHanBNeVdjZ1ZCMjRzY0lxSkpVd1J5NTBmV1ZqNnpuaEVnenJqVXZBbjVQUFQ0Z1VOdmF5VUxNS0dRRmlFQUQ4bXlJazlyRmtWX1B2azIwWG1lMXBLaWRxeVE?oc=5)
+
+2026-12-22 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
+
+<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
+
+Source: [Securities.io](https://news.google.com/rss/articles/CBMilgFBVV95cUxQek0xVUtTS2ZGdmJZTUxMOFF6VkhBb2FQYnhmR1kyZkE2UGRUNkVfWmR2TmJ1NU9Tc1FqWTFHanBNeVdjZ1ZCMjRzY0lxSkpVd1J5NTBmV1ZqNnpuaEVnenJqVXZBbjVQUFQ0Z1VOdmF5VUxNS0dRRmlFQUQ4bXlJazlyRmtWX1B2azIwWG1lMXBLaWRxeVE?oc=5)
+
+---
+
 ### [Winter, blood pressure and lifestyle: Why stroke risk demands attention now](https://news.google.com/rss/articles/CBMikwFBVV95cUxPYllNVzBaVXJERFRrYnJwUWlXWlZNUVNHSWduMm1HTEthU2pBZk0tcUltYmVhcjJ6TDQ4bWN4UGs5VHh2cWp0dndobWVuVlZlc1ljR0VsdnFuYkdjRkF3VDJRYkpQWW8xQUhxMmJDX2tfenV4bHAyZTJFQjh6WFltWHp4YUE0MHJwNVYwdmhPX1FqLWfSAZcBQVVfeXFMTXlPc1IzcEpqQ0Rmajd6b0JnOVZ4cjl6bi1Kc2F4bHdQakp0eVB0SUFIWFoxRmx1RVhud2lJT1k5RExGWWhxbnJmWHJ2czZ5MnFYNFZEM1BzRmxOOFNzSWtQQ2JZMjlnUUFSOVdBbnhDMEVEcmpxSXUyNS1XLVI0VlBBcjBCZHFKdEE4QXFCbWJMZW1DUWpJcw?oc=5)
 
 2026-12-22 <span class="news-indication-tag">blood pressure</span>
@@ -451,96 +541,6 @@ Source: [Verywell Health](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPT
 <span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOT09XeFBVcVRaZlRCZ0J4cklhbGw2b2lNb09EdFpJeERmMmg0SzNrV0Fmc1JkV1lDY2hVTW9FbXpCbVVFR09UcmZWVGg1LTFRTDNDNW8tS0RmU3AxRVE0WXFWMVpRU0pQb3d6d0lEc001QnFuTDU2UW9MLXA1c3NOX3hsUVNmSTNlNG5xMWNIaWpjaWdLbnNhTk1FUjY5MUdGcmRaNjFsRkRUcHItNHNLcVEwcTVKS2ZJdm0yclNFY1FsRHVTMmd4Rkc0OXhEWkgxYU5Ucg?oc=5)
-
----
-
-### [22-year-old woman with low blood pressure at hospital, Panama City FL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixAFBVV95cUxNQW9CN3d2WkcwS05JTld1NWxBcGkwWVQzT0t5ZWZSSTFQem1PVXYwNTRoT19yVWhJWWFJQjByTjNVc3lFU002aWpUQjc4SXNIcTVNUzVXYVFRNHNqRlBCZDZUbEpFLTZwd1hyQ2RqS1UxSW9vSGNkVUZGZ2ZxeVNIQ0ZSdXBNWGlqakEzeFJ6SmVrVERZTk9LNGhLZEhuTnpkblIwcDFudkVBbVZLdkU0LUNlNFpIWTFtUkJaclpOR0U2RWxk?oc=5)
-
-2026-12-18 <span class="news-indication-tag">blood pressure</span> <span class="news-indication-tag">low blood pressure</span>
-
-<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixAFBVV95cUxNQW9CN3d2WkcwS05JTld1NWxBcGkwWVQzT0t5ZWZSSTFQem1PVXYwNTRoT19yVWhJWWFJQjByTjNVc3lFU002aWpUQjc4SXNIcTVNUzVXYVFRNHNqRlBCZDZUbEpFLTZwd1hyQ2RqS1UxSW9vSGNkVUZGZ2ZxeVNIQ0ZSdXBNWGlqakEzeFJ6SmVrVERZTk9LNGhLZEhuTnpkblIwcDFudkVBbVZLdkU0LUNlNFpIWTFtUkJaclpOR0U2RWxk?oc=5)
-
----
-
-### [4 Best Teas for High Blood Pressure That Lower Your Numbers Naturally - Woman's World](https://news.google.com/rss/articles/CBMirgFBVV95cUxPX2ZOeWRHS2szcTJiV3FfTnU2S2hyMDVCbFFXeTRRZms3UlhhMW1lNE1Eanc1cUVoalZQb0tiNEJaWGNVUElpSFlZZ0U0X19qSFkzeXg2dzgtYTZMVU5aYnFoM2U0aE04Y3plbG9yVlRUeng0RVlqN3VBVy10S0h4NXowNjJkNFVxUWlaeWsxSXlZYWZuakw0dnFWell6SnZ2eGtYMDJlVzNISG40LXc?oc=5)
-
-2026-12-18 <span class="news-indication-tag">high blood pressure</span>
-
-<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
-
-Source: [Woman's World](https://news.google.com/rss/articles/CBMirgFBVV95cUxPX2ZOeWRHS2szcTJiV3FfTnU2S2hyMDVCbFFXeTRRZms3UlhhMW1lNE1Eanc1cUVoalZQb0tiNEJaWGNVUElpSFlZZ0U0X19qSFkzeXg2dzgtYTZMVU5aYnFoM2U0aE04Y3plbG9yVlRUeng0RVlqN3VBVy10S0h4NXowNjJkNFVxUWlaeWsxSXlZYWZuakw0dnFWell6SnZ2eGtYMDJlVzNISG40LXc?oc=5)
-
----
-
-### [Older male with dizziness and low blood pressure alert, Brookings SD - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZkRaUW1pekx0bXR0YkZJMG9BcHBfcF9qRmRuSlkzc3dIVWZLRXZhT3p2MUw2dFNkaE5UWEhETkJFRmZGcGJUZnV3NEVHZk8xN2pVRUJ2c2RFOVhsdlgzT1RWSE9XRER2S0NiVndCeUNyMzVRZ20wMTFadlo4MlFZNnQ2X0RyNVhJbFlLQmF4TGNhVmNRMGRPLXMtZzBGVTl3azZsOHljNEt5VG4wTWpONWNoU1k5VmZnZmxncnFlMmk2ck0?oc=5)
-
-2026-12-17 <span class="news-indication-tag">blood pressure</span> <span class="news-indication-tag">low blood pressure</span>
-
-<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZkRaUW1pekx0bXR0YkZJMG9BcHBfcF9qRmRuSlkzc3dIVWZLRXZhT3p2MUw2dFNkaE5UWEhETkJFRmZGcGJUZnV3NEVHZk8xN2pVRUJ2c2RFOVhsdlgzT1RWSE9XRER2S0NiVndCeUNyMzVRZ20wMTFadlo4MlFZNnQ2X0RyNVhJbFlLQmF4TGNhVmNRMGRPLXMtZzBGVTl3azZsOHljNEt5VG4wTWpONWNoU1k5VmZnZmxncnFlMmk2ck0?oc=5)
-
----
-
-### [In Classical Orthostatic Hypotension, Larger Blood Pressure Falls Tracked Recognized Complaints](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNjcycjNtcExPamxyLVJNQktMOGJLTV9VX3Jrb2tPTjYzeXZoWjNOTHlhNmJvUnh6MmtWajgtcjAtbWJUZEpXUnJsLTFodE5ETlBBWFloM2d1d1hoT04ya3QyU21WNVBaa0xyZG1CR195Z3psZlFJcldUWmRJcC1DemhNcGZtUGZKS29XODNsWjZPa3J2QUFRU2JlY3BibHNxNUFXenp5Zkw4YlliU3Q3NEJHZjAzU3NacDhR?oc=5)
-
-2026-12-17 <span class="news-indication-tag">blood pressure</span>
-
-<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNjcycjNtcExPamxyLVJNQktMOGJLTV9VX3Jrb2tPTjYzeXZoWjNOTHlhNmJvUnh6MmtWajgtcjAtbWJUZEpXUnJsLTFodE5ETlBBWFloM2d1d1hoT04ya3QyU21WNVBaa0xyZG1CR195Z3psZlFJcldUWmRJcC1DemhNcGZtUGZKS29XODNsWjZPa3J2QUFRU2JlY3BibHNxNUFXenp5Zkw4YlliU3Q3NEJHZjAzU3NacDhR?oc=5)
-
----
-
-### [Moorfields Performs First Open-Clinic Glaucoma Treatment With Lumibird’s Astral Laser](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOE1zSlBwZHBjaTNtZFd1bDZjMFgxNTgzci1xR0VCV2Y1bkhqX3JnUGVlbWd6N0RoeDZQZ2FwLUtrRkJXYk1RNTRkR2hDd05YcWZNQ1hxTkRpeEk4OTQ2ZFN2WmNwTktybC1tcTFpNF85OUJHbTFwUkxNX3Z0X1BKUkFXRzVqOGRrRWNTbnl2a3lGbnYwZ3JWazRaSGpIb0Z1ZWJYTGVKbi05YlhhWkMtRVo4aDRlYWNt?oc=5)
-
-2026-12-17 <span class="news-indication-tag">glaucoma</span>
-
-<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
-
-Source: [Eyewire+](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOE1zSlBwZHBjaTNtZFd1bDZjMFgxNTgzci1xR0VCV2Y1bkhqX3JnUGVlbWd6N0RoeDZQZ2FwLUtrRkJXYk1RNTRkR2hDd05YcWZNQ1hxTkRpeEk4OTQ2ZFN2WmNwTktybC1tcTFpNF85OUJHbTFwUkxNX3Z0X1BKUkFXRzVqOGRrRWNTbnl2a3lGbnYwZ3JWazRaSGpIb0Z1ZWJYTGVKbi05YlhhWkMtRVo4aDRlYWNt?oc=5)
-
----
-
-### [An Artificial Sweetener Could Be the Next Big Breakthrough Against Hair Loss - ZME Science](https://news.google.com/rss/articles/CBMiekFVX3lxTFBCbzh4ZGFDX0FzTUY5T291aGlKRkllR2lrTWlMUFlIQm10RTFMdXhpRG15N3FndElobi1nbGhIcElJVHhSOERWNWllM0dvcmpGTjFzaHJvclNubjRBbnhrUENfQlExTG50LXhJZXZNcFVFMWM2eWI0SE53?oc=5)
-
-2026-12-17 <span class="news-indication-tag">hair loss</span>
-
-<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
-
-Source: [ZME Science](https://news.google.com/rss/articles/CBMiekFVX3lxTFBCbzh4ZGFDX0FzTUY5T291aGlKRkllR2lrTWlMUFlIQm10RTFMdXhpRG15N3FndElobi1nbGhIcElJVHhSOERWNWllM0dvcmpGTjFzaHJvclNubjRBbnhrUENfQlExTG50LXhJZXZNcFVFMWM2eWI0SE53?oc=5)
-
----
-
-### [83-year-old woman with low blood pressure at Crownview Ct, Grand Rapids MI - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPeXlJUFF3aWVmaGxjVG15T0V3YUw3X0c2aGlianFCYkkzSmFXY2xHUXN3b25uTnhiTGh2YWdhTkVTMzdCaXVDWWxOcTdvQklOdjRpSnE1LWdGenFFVUxGOW1DWk5XTXdWM01PUmNmOXhQN0d6alVxdUNwN0xZRzZnYWdYYkZWUGZqQlJNRmxQekp4QXBZaGM2bHJMclg5V2YyX042eHUwYWJmSzRFM3dmNUJCX29JWEpSVFJGaXpibW9iV1dlS1paVHhydjdzZ3o5?oc=5)
-
-2026-12-17 <span class="news-indication-tag">blood pressure</span> <span class="news-indication-tag">low blood pressure</span>
-
-<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPeXlJUFF3aWVmaGxjVG15T0V3YUw3X0c2aGlianFCYkkzSmFXY2xHUXN3b25uTnhiTGh2YWdhTkVTMzdCaXVDWWxOcTdvQklOdjRpSnE1LWdGenFFVUxGOW1DWk5XTXdWM01PUmNmOXhQN0d6alVxdUNwN0xZRzZnYWdYYkZWUGZqQlJNRmxQekp4QXBZaGM2bHJMclg5V2YyX042eHUwYWJmSzRFM3dmNUJCX29JWEpSVFJGaXpibW9iV1dlS1paVHhydjdzZ3o5?oc=5) · [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizAFBVV95cUxNZDNzUTB4XzZqbEZpVW9ZS3lUcmNjeHFWdUsxTEtZNmpqUTVCQlVCdUdwdnNKSzNXeFJzb2xBUXpnSzY3TWIwU1pzYVFpcWxzTU54el9pdzZrdVk4b3QzSlZ1NjFtc2N0RTJuMDNQODFsNG5ENUdNaU9LZkp0TDBVc0c1MnNJemlUSGxOcWlrclNrMUozS0RpOFhVbUtvdy1tbDdVQVFkLWJRVGttNmlnZUFZWTdGVnRuLUx4aE5Ma2FheXZINGRTWF9fQzE?oc=5)
-
----
-
-### [Once Used For High BP, Experimental Pill Delivers More Than 80% Hair Growth In Men With Pattern Hair Loss - Health and Me](https://news.google.com/rss/articles/CBMi8wFBVV95cUxNR0M5ODhCQ3NoQXc1R0xqSFlzei1OUHpjYVc2ckdENU0taE1NNmtFZ2YwQ1FVUTVORFNwc2xPMlY5MGdsU3cyVUc3RktGbUNWeVZsMGR2QTB1Y3NmS3NrcnJLaXUtaDRtTkdoVnFKWFI5SU9zZUVLeVFlUklsZEJGNkZMWk9kSmItX01NUmo0Z0dvTVZzUnlwWXhLOFd5bXdUZmw4bU4xbkhicEpoZGdSdTRKSzQ2bU83WnNvMVo1MlY3bXg0TVhPRk13RVdpZjRUUHVJZWhtM3ZDWmxyR2F0dnRtbVlCaGhlR0ZCYkxQczNSQ0U?oc=5)
-
-2026-12-17 <span class="news-indication-tag">hair loss</span>
-
-<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
-
-Source: [Health and Me](https://news.google.com/rss/articles/CBMi8wFBVV95cUxNR0M5ODhCQ3NoQXc1R0xqSFlzei1OUHpjYVc2ckdENU0taE1NNmtFZ2YwQ1FVUTVORFNwc2xPMlY5MGdsU3cyVUc3RktGbUNWeVZsMGR2QTB1Y3NmS3NrcnJLaXUtaDRtTkdoVnFKWFI5SU9zZUVLeVFlUklsZEJGNkZMWk9kSmItX01NUmo0Z0dvTVZzUnlwWXhLOFd5bXdUZmw4bU4xbkhicEpoZGdSdTRKSzQ2bU83WnNvMVo1MlY3bXg0TVhPRk13RVdpZjRUUHVJZWhtM3ZDWmxyR2F0dnRtbVlCaGhlR0ZCYkxQczNSQ0U?oc=5)
-
----
-
-### [69-year-old man with low blood pressure and breathing trouble, Southington CT - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxQbGNLclRpWE5OMkt4eUZBdU1Oa2FLVThBQVhCcUFkV1J4bG1jMFBGcDA3aFZOQTFmQmhCd3JxSDYtX3EwMjFDUEtJeWhBOF9JTW9McUhHcUFDb1BJc1UzMm5kNVNVQ0luVDhXN3lSeWxNa1FYT0xBLUdUZ2FGNnlyTnlldEhnNWtfQi1Ia3JwR0FsZGtCU2ZBWHZJMm9sbzd0clBaNXJXVXBQd1Q4eE9CakxxSFo2M1NBRVhoM2xjWVZRelpndkthb0FfRUZaWHc?oc=5)
-
-2026-12-17 <span class="news-indication-tag">blood pressure</span> <span class="news-indication-tag">low blood pressure</span>
-
-<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxQbGNLclRpWE5OMkt4eUZBdU1Oa2FLVThBQVhCcUFkV1J4bG1jMFBGcDA3aFZOQTFmQmhCd3JxSDYtX3EwMjFDUEtJeWhBOF9JTW9McUhHcUFDb1BJc1UzMm5kNVNVQ0luVDhXN3lSeWxNa1FYT0xBLUdUZ2FGNnlyTnlldEhnNWtfQi1Ia3JwR0FsZGtCU2ZBWHZJMm9sbzd0clBaNXJXVXBQd1Q4eE9CakxxSFo2M1NBRVhoM2xjWVZRelpndkthb0FfRUZaWHc?oc=5)
 
 ---
 

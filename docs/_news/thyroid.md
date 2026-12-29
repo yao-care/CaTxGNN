@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Thyroid. 6 predicted indications."
 permalink: /news/thyroid/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Thyroid News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about Thyroid?">
-<strong>Thyroid</strong> currently has <strong>9 news articles</strong>, with 6 predicted indications.
+<strong>Thyroid</strong> currently has <strong>10 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ This page combines the AI-predicted indications for Thyroid with the latest heal
 <p><a href="{{ '/drugs/thyroid/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (9)
+## Related News (10)
 
 ### [The Clínic Barcelona named a new national referral centre for the most complex cases of thyroid cancer - Hospital Clínic Barcelona](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQMkN3RU5LaUJuOGc5a3lWc2k0bk1IZ2xwckt0bVVsbm14VXFjRkw0S1ZrZlk4bmdCVFBBejUzSkQ0YWs4STZxeFNsQXk2MlljWmFkcG1nM2Rsc3VxcGdCWVdFeThOZlB4LVFsWUpibGRkNFJKWVBtUG5YWXBCQmhVYU9Kdkczejl4TXJDUjB5X3V1eXM1X3hfUFJyZGR1VnpyajZ4djBfdFV4ZjRxOHhHZHJqajRCVktaYmNiWXFRa2preFE3MkprLVlNeldyUGtkWU1XN2Z1a0xpQQ?oc=5)
 
@@ -47,6 +47,16 @@ This page combines the AI-predicted indications for Thyroid with the latest heal
 <span class="news-basis">Link: “thyroid” → the news mentions this drug</span>
 
 Source: [Hospital Clínic Barcelona](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQMkN3RU5LaUJuOGc5a3lWc2k0bk1IZ2xwckt0bVVsbm14VXFjRkw0S1ZrZlk4bmdCVFBBejUzSkQ0YWs4STZxeFNsQXk2MlljWmFkcG1nM2Rsc3VxcGdCWVdFeThOZlB4LVFsWUpibGRkNFJKWVBtUG5YWXBCQmhVYU9Kdkczejl4TXJDUjB5X3V1eXM1X3hfUFJyZGR1VnpyajZ4djBfdFV4ZjRxOHhHZHJqajRCVktaYmNiWXFRa2preFE3MkprLVlNeldyUGtkWU1XN2Z1a0xpQQ?oc=5)
+
+---
+
+### [Sofía Vergara Dances in Miami 25 Years After Thyroid Cancer](https://news.google.com/rss/articles/CBMihAFBVV95cUxQaktPbUFsTmZ5ancwdmsxc2pnU25Xek1LajRPd2JveUhuaS04eXNsb1ZoZTZScnI5QkdFUVlHSk4tUDd2YXNDdHlHMFRfeVlpRmxKd2xVckZnWGtvMDRTazB0eE5KSmJSYjVrUWJ1Tnc3WVo0b0M3TEVSZU4xQVpQN2pKN0s?oc=5)
+
+2026-12-24 <span class="news-drug-tag">Thyroid</span>
+
+<span class="news-basis">Link: “thyroid” → the news mentions this drug</span>
+
+Source: [SurvivorNet](https://news.google.com/rss/articles/CBMihAFBVV95cUxQaktPbUFsTmZ5ancwdmsxc2pnU25Xek1LajRPd2JveUhuaS04eXNsb1ZoZTZScnI5QkdFUVlHSk4tUDd2YXNDdHlHMFRfeVlpRmxKd2xVckZnWGtvMDRTazB0eE5KSmJSYjVrUWJ1Tnc3WVo0b0M3TEVSZU4xQVpQN2pKN0s?oc=5)
 
 ---
 

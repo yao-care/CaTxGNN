@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Fluvoxamine. 9 predicted indications."
 permalink: /news/fluvoxamine/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Fluvoxamine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about Fluvoxamine?">
-<strong>Fluvoxamine</strong> currently has <strong>43 news articles</strong>, with 9 predicted indications.
+<strong>Fluvoxamine</strong> currently has <strong>50 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ This page combines the AI-predicted indications for Fluvoxamine with the latest 
 <li class="indication-matched">schizotypal personality disorder<span class="indication-tag">📰 schizotypal</span></li>
 <li>histrionic personality disorder (disease)</li>
 <li>paranoid personality disorder</li>
-<li class="indication-matched">anxiety disorder<span class="indication-tag">📰 anxiety</span></li>
+<li class="indication-matched">anxiety disorder<span class="indication-tag">📰 panic disorder</span></li>
 <li class="indication-matched">agoraphobia<span class="indication-tag">📰 agoraphobia</span></li>
 <li>benign paroxysmal torticollis of infancy</li>
 <li>dependent personality disorder</li>
@@ -41,7 +41,107 @@ This page combines the AI-predicted indications for Fluvoxamine with the latest 
 <p><a href="{{ '/drugs/fluvoxamine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (43)
+## Related News (50)
+
+### [Rangers' Kim Min-su Reveals Anxiety Over Scoring Drought](https://news.google.com/rss/articles/CBMihgFBVV95cUxNcV9CVXBLTWxBTkN4SjhlN2J0eXJxWTNNVmhIbWgwUmI3Tm4zdy0ySDJISkpFZHdVXzh5R3gteTlwcnhyYUpPcm41VlJUMEtmWi1MWHM4dllyQUd5VF90SUU4T2I4bm55eUIxWk1GY2Rwa2JjMnEzV25MaDE5VTM1clNNUDJ4QQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L5)</span>
+
+Source: [조선일보](https://news.google.com/rss/articles/CBMihgFBVV95cUxNcV9CVXBLTWxBTkN4SjhlN2J0eXJxWTNNVmhIbWgwUmI3Tm4zdy0ySDJISkpFZHdVXzh5R3gteTlwcnhyYUpPcm41VlJUMEtmWi1MWHM4dllyQUd5VF90SUU4T2I4bm55eUIxWk1GY2Rwa2JjMnEzV25MaDE5VTM1clNNUDJ4QQ?oc=5)
+
+---
+
+### [Fitness Trackers Can Help Build Healthy Habits, but They May Also Trigger Guilt and Anxiety in Some Users - Discover Magazine](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQeVJSZDU5a2ZXTmlSVksxUGlqQWpSUUJyc214anYwb21TbVkzem5EWXpMMGFadXItWUNzclgzU3JDZ2RQVGZka2N0RUJMb2p2U0xUbUo1eGtvbWZRMFJzaTlSRWxBTTB6Y0hlYWxQVURqSk5POHEyR0tZeGJJSUpzUTZSTllIdzFEeXhSQWZVZGlKUzd5UmJyRkNRTVVJSkhtMC1pNDlxN1ktM3JZVXVpeW1VakVMd3d2Ylladk1Zbk03MjY4R3NXS1RLTEphZlJFZXhiZE5SX1Q4VHc?oc=5)
+
+2026-12-28 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L5)</span>
+
+Source: [Discover Magazine](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQeVJSZDU5a2ZXTmlSVksxUGlqQWpSUUJyc214anYwb21TbVkzem5EWXpMMGFadXItWUNzclgzU3JDZ2RQVGZka2N0RUJMb2p2U0xUbUo1eGtvbWZRMFJzaTlSRWxBTTB6Y0hlYWxQVURqSk5POHEyR0tZeGJJSUpzUTZSTllIdzFEeXhSQWZVZGlKUzd5UmJyRkNRTVVJSkhtMC1pNDlxN1ktM3JZVXVpeW1VakVMd3d2Ylladk1Zbk03MjY4R3NXS1RLTEphZlJFZXhiZE5SX1Q4VHc?oc=5)
+
+---
+
+### [Digital sovereignty and anxiety about AI - Westmount Magazine](https://news.google.com/rss/articles/CBMieEFVX3lxTE40aS1ncjVzeExjalJVbzF4LWtIWGg0VUVlUFE1cUpRbFBRYWhrZ3hoeV8zZFUyV0M4eEpaUnI3elpVX2ROUjVhV19xa1NsZGh2ZkpPUjlKQkxZa1BfVXFHMEVqOS1wTVZOTTZReVVKTmVaMEpyalBrSg?oc=5)
+
+2026-12-28 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L5)</span>
+
+Source: [Westmount Magazine](https://news.google.com/rss/articles/CBMieEFVX3lxTE40aS1ncjVzeExjalJVbzF4LWtIWGg0VUVlUFE1cUpRbFBRYWhrZ3hoeV8zZFUyV0M4eEpaUnI3elpVX2ROUjVhV19xa1NsZGh2ZkpPUjlKQkxZa1BfVXFHMEVqOS1wTVZOTTZReVVKTmVaMEpyalBrSg?oc=5)
+
+---
+
+### [Trans teens with family support are less likely to face chronic anxiety and depression, study finds](https://news.google.com/rss/articles/CBMijwFBVV95cUxQTVR4MFFXeG84OVZVM0lRNEgtZEFPUmdvT3JVSTFocGROV0h0emZUSHlZZ3lxaE1rMk1MOC1vUUhXYWJvZjJjUVJiZXA5VG1VRmJ4T0NvSkxreUV4cjBwdG9TSm8zeG9Fckh5VXVkcjNjallQLWtqdXJEWWQ3Y3B1dUdKYXpNM2ZrYVYxWE1SUQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L5)</span>
+
+Source: [Advocate.com](https://news.google.com/rss/articles/CBMijwFBVV95cUxQTVR4MFFXeG84OVZVM0lRNEgtZEFPUmdvT3JVSTFocGROV0h0emZUSHlZZ3lxaE1rMk1MOC1vUUhXYWJvZjJjUVJiZXA5VG1VRmJ4T0NvSkxreUV4cjBwdG9TSm8zeG9Fckh5VXVkcjNjallQLWtqdXJEWWQ3Y3B1dUdKYXpNM2ZrYVYxWE1SUQ?oc=5)
+
+---
+
+### [Cuban Americans feeling hope, anxiety after US strikes on island - CBS News](https://news.google.com/rss/articles/CBMiowFBVV95cUxNNmR0VFB0dFR3dXI1bkJGWEFHUlFsUGZ6czJJN0RpN1FyY3dVaU4wTlR4WnJtUUVRYW5TLWRoRkQ4QW9UTGlVSWsyOUtWcnRFR1QxREVMWktKb2wwR01YVTZwM29zWHF6RksycmdTZ25KTU0teDQwTXRRcmhfbkUtSXZZdG9hNmxzTE5FNVV2Z1U3bi1CTVdfSjZGcm5vMkFFYktr?oc=5)
+
+2026-12-28 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L5)</span>
+
+Source: [CBS News](https://news.google.com/rss/articles/CBMiowFBVV95cUxNNmR0VFB0dFR3dXI1bkJGWEFHUlFsUGZ6czJJN0RpN1FyY3dVaU4wTlR4WnJtUUVRYW5TLWRoRkQ4QW9UTGlVSWsyOUtWcnRFR1QxREVMWktKb2wwR01YVTZwM29zWHF6RksycmdTZ25KTU0teDQwTXRRcmhfbkUtSXZZdG9hNmxzTE5FNVV2Z1U3bi1CTVdfSjZGcm5vMkFFYktr?oc=5)
+
+---
+
+### [How to cope with New Year anxiety](https://news.google.com/rss/articles/CBMikgFBVV95cUxPQV9uU0NMZVplZjVsVTRWZlotbGxmNEJfdHpDTldmWmhMbEl3MHF1NlNZSUJfQmRHelA1MGhITDBRYng5U0lCNE9vWFh5Wm9ySEVQajJ2SjNVcDh6NUR3NGJwek9pWDBPaEFEdVZtaXB3UzZ5ZDBaRUIzbGJmT0h6aWdUZ2Vza3NkdUozeTJXUHZaZw?oc=5)
+
+2026-12-28 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L5)</span>
+
+Source: [RTE.ie](https://news.google.com/rss/articles/CBMikgFBVV95cUxPQV9uU0NMZVplZjVsVTRWZlotbGxmNEJfdHpDTldmWmhMbEl3MHF1NlNZSUJfQmRHelA1MGhITDBRYng5U0lCNE9vWFh5Wm9ySEVQajJ2SjNVcDh6NUR3NGJwek9pWDBPaEFEdVZtaXB3UzZ5ZDBaRUIzbGJmT0h6aWdUZ2Vza3NkdUozeTJXUHZaZw?oc=5)
+
+---
+
+### [Japan’s Word of the Year Captures Anxiety About AI and Jobs](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9WdWNJM2FlUWN1ajRDVkNiMUVEUGNNV3V3M1hHbDVsVFZ2MU5hRUV6TUV1WVRzSXM1LXdReUgyN3NYRTFaZkltcFNCNzE5ODJEcWxHSVV3WFZkeWotRTFvdTdNYTBPQQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L5)</span>
+
+Source: [WeRSM](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9WdWNJM2FlUWN1ajRDVkNiMUVEUGNNV3V3M1hHbDVsVFZ2MU5hRUV6TUV1WVRzSXM1LXdReUgyN3NYRTFaZkltcFNCNzE5ODJEcWxHSVV3WFZkeWotRTFvdTdNYTBPQQ?oc=5)
+
+---
+
+### [Trauma therapist Esther Goldstein, LCSW, narrates audiobook of EMDR for Anxiety - USA Today](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWEJ3Z29tY2RRb29YUnp3NGx3REtfMW92Nm85Rjg1M2RfM2I2QUxud1pnNGJhR3VvcmFKeXNLU0J3TWc2TGNrVGZxdXRtaFFKV2tJQ25aY3dvRHNZM1J1YWRhNTB2SUhkN1VmUVM3aFd4aFBRV0s0eEpseEs2RVhZNmFNWnZuUFRacUNXYzk1UUhsM2NscjR3Q3VHanJJQ2FUYXVqTmdJZ0QxR1JWeGZEd3kxSnBBR1ZONnJMV19uZW9rM2hJOXVlbg?oc=5)
+
+2026-12-28 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L5)</span>
+
+Source: [USA Today](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWEJ3Z29tY2RRb29YUnp3NGx3REtfMW92Nm85Rjg1M2RfM2I2QUxud1pnNGJhR3VvcmFKeXNLU0J3TWc2TGNrVGZxdXRtaFFKV2tJQ25aY3dvRHNZM1J1YWRhNTB2SUhkN1VmUVM3aFd4aFBRV0s0eEpseEs2RVhZNmFNWnZuUFRacUNXYzk1UUhsM2NscjR3Q3VHanJJQ2FUYXVqTmdJZ0QxR1JWeGZEd3kxSnBBR1ZONnJMV19uZW9rM2hJOXVlbg?oc=5)
+
+---
+
+### [Anti-Migration Rhetoric Sparks Fear, Anxiety Among Youth Born in Spain - Morocco World News](https://news.google.com/rss/articles/CBMiugFBVV95cUxQb2NMM3dmRzhhWmZtUHh0aUJYY0pSTnA1UjNjQW5CZ2UyWTRRaFZOY0trT19pekhZRGVDSXZsR0hjNDV6VkQ1Nm5tSGQtQUNOM2hZSDVSLWNtUEhRQ3kyanpWdlBNTTI2WWxoLVU3M3RqOEIxQUF0ME1iYl90LUE1SWN3a1pyVmluVkdlUjhYamtlWmpmd2dpZF85YlFOQ29QOVB1NHFRbTVJdkF3QW1LelljMXZmRlpfS1E?oc=5)
+
+2026-12-28 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L5)</span>
+
+Source: [Morocco World News](https://news.google.com/rss/articles/CBMiugFBVV95cUxQb2NMM3dmRzhhWmZtUHh0aUJYY0pSTnA1UjNjQW5CZ2UyWTRRaFZOY0trT19pekhZRGVDSXZsR0hjNDV6VkQ1Nm5tSGQtQUNOM2hZSDVSLWNtUEhRQ3kyanpWdlBNTTI2WWxoLVU3M3RqOEIxQUF0ME1iYl90LUE1SWN3a1pyVmluVkdlUjhYamtlWmpmd2dpZF85YlFOQ29QOVB1NHFRbTVJdkF3QW1LelljMXZmRlpfS1E?oc=5)
+
+---
+
+### [Agoraphobia: Learning to leave the house by drumming to my own beat](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9WRzBYUmZ1U2pzYUc3UFI5Y25CVENfcDZUUWVYTFhrWnBmb0p0eDJ5OG1TVTA2bXRjN0tmcmpZa3dkVUFPa3FUeVZ5ZTAtN0EtXzZVRmg3TlRNX00?oc=5)
+
+2026-12-28 <span class="news-indication-tag">agoraphobia</span>
+
+<span class="news-basis">Link: “agoraphobia” → predicted indication “agoraphobia” (L5)</span>
+
+Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9WRzBYUmZ1U2pzYUc3UFI5Y25CVENfcDZUUWVYTFhrWnBmb0p0eDJ5OG1TVTA2bXRjN0tmcmpZa3dkVUFPa3FUeVZ5ZTAtN0EtXzZVRmg3TlRNX00?oc=5)
+
+---
 
 ### [Agoraphobia: Learning to leave the house by drumming to my own beat](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5HQlVFdlFENmZwRFhSTGxPT2otYjlzeVJnWGNSanNZV2RsQnUxSDZlUUx1OWM1eHNvRy1CNTYtbzJOMm1NR3NBRk02a1cwNUsyZm1LV243U0pKQ3FYNVE?oc=5)
 
@@ -452,36 +552,6 @@ Source: [ESPN](https://news.google.com/rss/articles/CBMipwFBVV95cUxPZ3h4ZnVYcE5X
 <span class="news-basis">Link: “panic disorder” → predicted indication “anxiety disorder” (L5)</span>
 
 Source: [스타뉴스](https://news.google.com/rss/articles/CBMid0FVX3lxTE5lRjNSTXRZMHl6SzYyT3RXLU53R1BXaFd5UmFjZGZSRXBweVRvRjNrNWpTOTF3SGplMVRyTmlETFlsOHBic2hfNWhSSFlfV2V0VUxwOWZiU1VzZWhXNkhDSlBlLWkzdEE4amRtME43Vm90SmdrX00w?oc=5)
-
----
-
-### [Can Inositol Relieve Panic and Anxiety? - Verywell Mind](https://news.google.com/rss/articles/CBMie0FVX3lxTE5jakhzcnpUSGhXeFpmenExMHkxdzZKemlWbWpSalRXRmo0bGpNWW4yRjZSRmZBamRuVTBSLW5mY0xvUmVMRkFTM3I3NXAyMEFEclBOZTg2RElBMFRYbFpfTzcyZzFIX2dPWkNBSjhMWEtITjh1aGNaM2tWaw?oc=5)
-
-2026-12-08 <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L5)</span>
-
-Source: [Verywell Mind](https://news.google.com/rss/articles/CBMie0FVX3lxTE5jakhzcnpUSGhXeFpmenExMHkxdzZKemlWbWpSalRXRmo0bGpNWW4yRjZSRmZBamRuVTBSLW5mY0xvUmVMRkFTM3I3NXAyMEFEclBOZTg2RElBMFRYbFpfTzcyZzFIX2dPWkNBSjhMWEtITjh1aGNaM2tWaw?oc=5)
-
----
-
-### [Narcissistic Personality Disorder (NPD)| Signs, Diagnosis & Treatment. @NarendraModi](https://news.google.com/rss/articles/CBMiXEFVX3lxTE94eUNkdkxhOVdCaHVJdm9Wc3JhUU1Lc19hSG9yMmgzbDlyYnRGR2VvWEwxVHFqaWFDZjNyVDkxUkJRVFhFRHlKbGVwU0d5ZXZZczNTclJEQVFNc1lu?oc=5)
-
-2026-12-08 <span class="news-indication-tag">narcissistic personality disorder</span>
-
-<span class="news-basis">Link: “narcissistic personality disorder” → predicted indication “narcissistic personality disorder” (L5)</span>
-
-Source: [YouTube](https://news.google.com/rss/articles/CBMiXEFVX3lxTE94eUNkdkxhOVdCaHVJdm9Wc3JhUU1Lc19hSG9yMmgzbDlyYnRGR2VvWEwxVHFqaWFDZjNyVDkxUkJRVFhFRHlKbGVwU0d5ZXZZczNTclJEQVFNc1lu?oc=5)
-
----
-
-### [Anxiety attack? No. She was having a heart attack at age 31](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9SYkc3dmR4MXBDc2dhZk9LdkVhcGFuWEotVkt3ZEdRaXp4QmFKM1puQU1SNkpBeDRnNmVWQmFDN0Q4enF4SXhGbm1FRWpXYWx0ZUVBY3NKNXF4M0RKZW1yNnRoV2pwUQ?oc=5)
-
-2026-12-04 <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L5)</span>
-
-Source: [www.heart.org](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9SYkc3dmR4MXBDc2dhZk9LdkVhcGFuWEotVkt3ZEdRaXp4QmFKM1puQU1SNkpBeDRnNmVWQmFDN0Q4enF4SXhGbm1FRWpXYWx0ZUVBY3NKNXF4M0RKZW1yNnRoV2pwUQ?oc=5)
 
 ---
 

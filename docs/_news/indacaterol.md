@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Indacaterol. 10 predicted indications."
 permalink: /news/indacaterol/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Indacaterol News
@@ -44,6 +44,26 @@ This page combines the AI-predicted indications for Indacaterol with the latest 
 
 ## Related News (50)
 
+### [Anaphylaxis emergency near Mayberry Street, Toledo OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitgFBVV95cUxONGtYQlZBcUxiZkVLbllYblFPTGtVbGVFM2NveFBobWxiMWhjVVFmOWdrc1VWU01vT2pyQnJpV3FuSHBrLWxuWEdZVlpwUXBraXV3aktyUWl5QVVJX1ZfSFM3LVl5RmdOUVY4YzZKdjc3dGZ2SzBBclRpdUpRUnB3STFiQW5Gam52YnpHeEVzWWVuSGFpOGY5aG5ZRHNXZTdOWGE5V0k1c2owcHVudjZ5ZXBRUFJTZw?oc=5)
+
+2026-12-28 <span class="news-indication-tag">anaphylaxis</span>
+
+<span class="news-basis">Link: “anaphylaxis” → predicted indication “anaphylaxis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitgFBVV95cUxONGtYQlZBcUxiZkVLbllYblFPTGtVbGVFM2NveFBobWxiMWhjVVFmOWdrc1VWU01vT2pyQnJpV3FuSHBrLWxuWEdZVlpwUXBraXV3aktyUWl5QVVJX1ZfSFM3LVl5RmdOUVY4YzZKdjc3dGZ2SzBBclRpdUpRUnB3STFiQW5Gam52YnpHeEVzWWVuSGFpOGY5aG5ZRHNXZTdOWGE5V0k1c2owcHVudjZ5ZXBRUFJTZw?oc=5)
+
+---
+
+### [Woman with anaphylaxis transported to hospital, Sacramento CA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivwFBVV95cUxNWEUwS2NkWDR2emdfc1loNTl2VmZPbWVtZ0N0MFRvNjF6MDEtc2ZpSGVrNnpaaHdJRjlVbUlDRlItd2pqdUc3M2ZwTWxfTWpuQVVsN2JWOGt0T3pjWFdjb3RRandmSU41Y2lucVlRWDd4ZnptWDgydk9WR093ZVQxTXF2NWpNNkpiMnpXcC1UalFKNlhTOWVjeUd3Q1ExdHU3QmJFRlRGSFNNVXZtT0pxaWh1RUt2NUkwU3YyT0lOMA?oc=5)
+
+2026-12-28 <span class="news-indication-tag">anaphylaxis</span>
+
+<span class="news-basis">Link: “anaphylaxis” → predicted indication “anaphylaxis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivwFBVV95cUxNWEUwS2NkWDR2emdfc1loNTl2VmZPbWVtZ0N0MFRvNjF6MDEtc2ZpSGVrNnpaaHdJRjlVbUlDRlItd2pqdUc3M2ZwTWxfTWpuQVVsN2JWOGt0T3pjWFdjb3RRandmSU41Y2lucVlRWDd4ZnptWDgydk9WR093ZVQxTXF2NWpNNkpiMnpXcC1UalFKNlhTOWVjeUd3Q1ExdHU3QmJFRlRGSFNNVXZtT0pxaWh1RUt2NUkwU3YyT0lOMA?oc=5)
+
+---
+
 ### [COPD Nomogram Predicted Intubation, but Has Not Been Externally Validated](https://news.google.com/rss/articles/CBMingFBVV95cUxPbUtTaVZZY2p4Tjg3LXBHUmd4ZlhqQk4zUVdGQlRQczI4MU44WklPUnI1NmgxVGhRT0JhdC1oOXdDZ25sZU9xVlpSRFBTUjZLMWJqWDZBc3B5bTVMZnlSSmRwOUlVV0ZBb3liNGFmc0xvMkZTYXY2QVhsd1JRaUE0a2FScTNYS0xhSndkUkVIS1JKaHpvcGhpMnVQRXJyZw?oc=5)
 
 2026-12-28 <span class="news-indication-tag">COPD</span>
@@ -51,6 +71,16 @@ This page combines the AI-predicted indications for Indacaterol with the latest 
 <span class="news-basis">Link: “COPD” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMingFBVV95cUxPbUtTaVZZY2p4Tjg3LXBHUmd4ZlhqQk4zUVdGQlRQczI4MU44WklPUnI1NmgxVGhRT0JhdC1oOXdDZ25sZU9xVlpSRFBTUjZLMWJqWDZBc3B5bTVMZnlSSmRwOUlVV0ZBb3liNGFmc0xvMkZTYXY2QVhsd1JRaUE0a2FScTNYS0xhSndkUkVIS1JKaHpvcGhpMnVQRXJyZw?oc=5)
+
+---
+
+### [Patient with labored breathing and possible anaphylaxis en route to hospital Wilkes Barre PA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi6wFBVV95cUxPRGM5Y0VNbVZuVFFwV0RIQVNmV1dOSkF4alFlR3JrU181bTM5eDdXVWdJMGI3SS1MMVduaGt3SDhyVjFLS0JmbkNvWHloSDdWb3pZQm52Nk9fbWhLZ29NcTB6ZU1mVjBRNTREWFJPY0E3S2tPZGFwLWRoOGZncFNIVXQ5WmhnTmJXMW9NZHRGb2Q2MnktNUE5VWttV1lmdkhITkFfWTBpOV9BTXpaTmJybWVYSDFPOFZFZ3I0MlhlUnB2bURCX3lhazVDZVQtWEY5NVpuaW9rb2ZJYzhvUi1JeUp0T1RweWJqblU4?oc=5)
+
+2026-12-27 <span class="news-indication-tag">anaphylaxis</span>
+
+<span class="news-basis">Link: “anaphylaxis” → predicted indication “anaphylaxis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi6wFBVV95cUxPRGM5Y0VNbVZuVFFwV0RIQVNmV1dOSkF4alFlR3JrU181bTM5eDdXVWdJMGI3SS1MMVduaGt3SDhyVjFLS0JmbkNvWHloSDdWb3pZQm52Nk9fbWhLZ29NcTB6ZU1mVjBRNTREWFJPY0E3S2tPZGFwLWRoOGZncFNIVXQ5WmhnTmJXMW9NZHRGb2Q2MnktNUE5VWttV1lmdkhITkFfWTBpOV9BTXpaTmJybWVYSDFPOFZFZ3I0MlhlUnB2bURCX3lhazVDZVQtWEY5NVpuaW9rb2ZJYzhvUi1JeUp0T1RweWJqblU4?oc=5)
 
 ---
 
@@ -130,7 +160,7 @@ Source: [Contemporary Pediatrics](https://news.google.com/rss/articles/CBMihwFBV
 
 <span class="news-basis">Link: “anaphylactic reaction” → predicted indication “anaphylaxis” (L5)</span>
 
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxOM0wyR2JCTjVoUHpyT2c1eVBPRk1aU2JVaFBxMzhCMHJPbDhMLWVPQURac1BIbVlfNHBsNHBTZHRKMXFtZXBOUGpXS3VBaThTRGVqSVNPN2FHcFdkb0lCVEFFVE5lWU5LNG9pSkluR3h2VzVMa05VWDRTWVZaMVhUY0l6dHJjMEpzVjdWYW03aFdmRjM3ZmhtUXp0R050ZjF2UEF4MUVtTVpLcWl0Y0ZtODN2YjV4NmppZGpLazkzdHM0SmFHZXJJ?oc=5) · [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxPeVRzLTRqTGRfNEFyTktCU0RKU0lVVWg1YUJDWVYxUS1rMTZVVXlJRDZzODhLTWJvNlAzZTNiaGIzVXlnZURIbUdPV1VhMEJxY3ZWR1h6OTVpM3FGWmJBTW5UMzloRDFzSWxaQXk0bFluT1Jxekt4RlNhZTBEVkVXbWNyQnpSbTk5YzhQdE82anlXbEJzY1ByakZGSEpOT2FPLXJhRDBJNUZOUzVVNjBKbUpILUxaQ25fY0JGSkpwR19mbEJIYzJKNHRn?oc=5) · [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivgFBVV95cUxNMm1kbDZKdm5UeVJwbmVCQmNsckpUNVl6UndHUU9teV9Wa0xTZkZMVXJMcW0tR01jUmVBZUpUUzZBT3dJcTZlRXdjZWxNSHd2SmZNYjhtMTBNYjZ2OGMzS2tqZmMxdHpJVU5scmlVRVNITW1nM0pZWWZTT0k3aGV3VUR4TmdKM3FaYXo5VGxieHdHajNMYUU3S1B1WktoVER1TXd3QXFtY21mQ1l5Y016TGFaNjRWNzN3MEtMWEF3?oc=5)
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxOM0wyR2JCTjVoUHpyT2c1eVBPRk1aU2JVaFBxMzhCMHJPbDhMLWVPQURac1BIbVlfNHBsNHBTZHRKMXFtZXBOUGpXS3VBaThTRGVqSVNPN2FHcFdkb0lCVEFFVE5lWU5LNG9pSkluR3h2VzVMa05VWDRTWVZaMVhUY0l6dHJjMEpzVjdWYW03aFdmRjM3ZmhtUXp0R050ZjF2UEF4MUVtTVpLcWl0Y0ZtODN2YjV4NmppZGpLazkzdHM0SmFHZXJJ?oc=5)
 
 ---
 
@@ -511,36 +541,6 @@ Source: [Institut Myologie](https://news.google.com/rss/articles/CBMizgFBVV95cUx
 <span class="news-basis">Link: “COPD” → original (approved) indication</span>
 
 Source: [European Lung Foundation | ELF](https://news.google.com/rss/articles/CBMikAFBVV95cUxOeFhkR0EzQU9fVXNLaE45MWFFTHZXbEhiRzZtVmFSX2FEWTJqekxONU5NYVJla1EzRjBUVmFyWHptNXA3d0pVN2h4Ujk1dWtPYjR6cnVGdDBNdG5sTVg2dW81WGtJWmhhWDF4Z1NvaWZ3eXVvRXJTSHdzSm51bkt3ZmhaazIwT1J6Y1I2NXc2MjY?oc=5)
-
----
-
-### [Exdensur (depemokimab injection) receives a positive reimbursement recommendation from CDA-AMC for adults and adolescents with severe eosinophilic asthma](https://news.google.com/rss/articles/CBMimwJBVV95cUxOajh4a2JPdVJtblNCRkZsc2F6WWNiUWhLOGxjVjhaaEtBakhJS1lIX2c0ZkdqMUVtQkxGSHdQbEVWUEVmc1k3OTNyLVBLbUVTY1RiX3JnaVJSRklCXzl3M2EyQ1NiR0pKZVFIRFg4cTFkeHV5Z3c3N1FIaWcxandmazh2VGwxMXFtUEdWWmE3UGR1Y1Nzc1JOMWpQX2w5TnRjMTM5YzRaLWJod3ZxeUFra0pDbHNlSmUyWFhwRUdUMFBlQmhKZmE1Y1U3dGtrNjc5MFg0aFAtemxnSXJMX0FXSmN1cEZ3OEVMTDRZdzRadERMakZ5TW1CR2drR3Fqb3A2M3hrR1NsVHhBRUUzUDJxQ2t4T1hVbml2SnBr?oc=5)
-
-2026-12-02 <span class="news-indication-tag">asthma</span>
-
-<span class="news-basis">Link: “asthma” → original (approved) indication</span>
-
-Source: [BioSpace](https://news.google.com/rss/articles/CBMimwJBVV95cUxOajh4a2JPdVJtblNCRkZsc2F6WWNiUWhLOGxjVjhaaEtBakhJS1lIX2c0ZkdqMUVtQkxGSHdQbEVWUEVmc1k3OTNyLVBLbUVTY1RiX3JnaVJSRklCXzl3M2EyQ1NiR0pKZVFIRFg4cTFkeHV5Z3c3N1FIaWcxandmazh2VGwxMXFtUEdWWmE3UGR1Y1Nzc1JOMWpQX2w5TnRjMTM5YzRaLWJod3ZxeUFra0pDbHNlSmUyWFhwRUdUMFBlQmhKZmE1Y1U3dGtrNjc5MFg0aFAtemxnSXJMX0FXSmN1cEZ3OEVMTDRZdzRadERMakZ5TW1CR2drR3Fqb3A2M3hrR1NsVHhBRUUzUDJxQ2t4T1hVbml2SnBr?oc=5)
-
----
-
-### [Efgartigimod Meets Primary Endpoint in Myositis Trial](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOcUxkSkNKamxkcXRNMWFZYTcwNmRkQi1YeFcwN1NpOU1BaS1uQVY0bFR3OUZuVkZCYmZJb0daRll6cUFJYkdlOVJmdm5UQmpGbUh0cmFmdmlBZGswbkRveGM4T3ZGc3VYekJMNmhCMnZnM2FjUzhPME1sR3YzWk9xTkdpeDNKSk5WbXRN?oc=5)
-
-2026-12-01 <span class="news-indication-tag">myositis</span>
-
-<span class="news-basis">Link: “myositis” → predicted indication “myositis” (L5)</span>
-
-Source: [Wisevoter](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOcUxkSkNKamxkcXRNMWFZYTcwNmRkQi1YeFcwN1NpOU1BaS1uQVY0bFR3OUZuVkZCYmZJb0daRll6cUFJYkdlOVJmdm5UQmpGbUh0cmFmdmlBZGswbkRveGM4T3ZGc3VYekJMNmhCMnZnM2FjUzhPME1sR3YzWk9xTkdpeDNKSk5WbXRN?oc=5)
-
----
-
-### [Myositis Subtypes Respond to Efgartigimod in Phase 3 Trial](https://news.google.com/rss/articles/CBMioAFBVV95cUxPN2V6V2JwdWZlRTZHdTVxOGQxQTZaZmZfcjVNNWoyZjRPbFZjWnJwV3hoQkJhNUM2eXJtOVh0cTZyVU1UTWJkWEVwMVExclV6UzJiUnlacW5HNkcyVmk1TEh3TGNuR013Vm13Q1V0bTJQYWRzVXVxaDhQTGo2V2JXYzlhc2I4MVJ3RXZnWDItUmRFenFYRHRyZGRnNTZvYXhx?oc=5)
-
-2026-12-01 <span class="news-indication-tag">myositis</span>
-
-<span class="news-basis">Link: “myositis” → predicted indication “myositis” (L5)</span>
-
-Source: [Medscape](https://news.google.com/rss/articles/CBMioAFBVV95cUxPN2V6V2JwdWZlRTZHdTVxOGQxQTZaZmZfcjVNNWoyZjRPbFZjWnJwV3hoQkJhNUM2eXJtOVh0cTZyVU1UTWJkWEVwMVExclV6UzJiUnlacW5HNkcyVmk1TEh3TGNuR013Vm13Q1V0bTJQYWRzVXVxaDhQTGo2V2JXYzlhc2I4MVJ3RXZnWDItUmRFenFYRHRyZGRnNTZvYXhx?oc=5)
 
 ---
 

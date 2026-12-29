@@ -3,9 +3,9 @@ layout: default
 title: "anaphylactic reaction (anaphylaxis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about anaphylactic reaction (anaphylaxis). 15 articles, 7 related drugs."
+description: "Health news about anaphylactic reaction (anaphylaxis). 18 articles, 7 related drugs."
 permalink: /news/anaphylaxis/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # anaphylactic reaction (anaphylaxis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about anaphylactic reaction (anaphylaxis)?">
-<strong>anaphylactic reaction (anaphylaxis)</strong> currently has <strong>15 news articles</strong> and 7 related drugs.
+<strong>anaphylactic reaction (anaphylaxis)</strong> currently has <strong>18 news articles</strong> and 7 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,31 @@ This page brings together the latest health news about “anaphylactic reaction�
 </ul>
 </div>
 
-## Related News (15)
+## Related News (18)
+
+### [Anaphylaxis emergency near Mayberry Street, Toledo OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitgFBVV95cUxONGtYQlZBcUxiZkVLbllYblFPTGtVbGVFM2NveFBobWxiMWhjVVFmOWdrc1VWU01vT2pyQnJpV3FuSHBrLWxuWEdZVlpwUXBraXV3aktyUWl5QVVJX1ZfSFM3LVl5RmdOUVY4YzZKdjc3dGZ2SzBBclRpdUpRUnB3STFiQW5Gam52YnpHeEVzWWVuSGFpOGY5aG5ZRHNXZTdOWGE5V0k1c2owcHVudjZ5ZXBRUFJTZw?oc=5)
+
+2026-12-28
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitgFBVV95cUxONGtYQlZBcUxiZkVLbllYblFPTGtVbGVFM2NveFBobWxiMWhjVVFmOWdrc1VWU01vT2pyQnJpV3FuSHBrLWxuWEdZVlpwUXBraXV3aktyUWl5QVVJX1ZfSFM3LVl5RmdOUVY4YzZKdjc3dGZ2SzBBclRpdUpRUnB3STFiQW5Gam52YnpHeEVzWWVuSGFpOGY5aG5ZRHNXZTdOWGE5V0k1c2owcHVudjZ5ZXBRUFJTZw?oc=5)
+
+---
+
+### [Woman with anaphylaxis transported to hospital, Sacramento CA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivwFBVV95cUxNWEUwS2NkWDR2emdfc1loNTl2VmZPbWVtZ0N0MFRvNjF6MDEtc2ZpSGVrNnpaaHdJRjlVbUlDRlItd2pqdUc3M2ZwTWxfTWpuQVVsN2JWOGt0T3pjWFdjb3RRandmSU41Y2lucVlRWDd4ZnptWDgydk9WR093ZVQxTXF2NWpNNkpiMnpXcC1UalFKNlhTOWVjeUd3Q1ExdHU3QmJFRlRGSFNNVXZtT0pxaWh1RUt2NUkwU3YyT0lOMA?oc=5)
+
+2026-12-28
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivwFBVV95cUxNWEUwS2NkWDR2emdfc1loNTl2VmZPbWVtZ0N0MFRvNjF6MDEtc2ZpSGVrNnpaaHdJRjlVbUlDRlItd2pqdUc3M2ZwTWxfTWpuQVVsN2JWOGt0T3pjWFdjb3RRandmSU41Y2lucVlRWDd4ZnptWDgydk9WR093ZVQxTXF2NWpNNkpiMnpXcC1UalFKNlhTOWVjeUd3Q1ExdHU3QmJFRlRGSFNNVXZtT0pxaWh1RUt2NUkwU3YyT0lOMA?oc=5)
+
+---
+
+### [Patient with labored breathing and possible anaphylaxis en route to hospital Wilkes Barre PA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi6wFBVV95cUxPRGM5Y0VNbVZuVFFwV0RIQVNmV1dOSkF4alFlR3JrU181bTM5eDdXVWdJMGI3SS1MMVduaGt3SDhyVjFLS0JmbkNvWHloSDdWb3pZQm52Nk9fbWhLZ29NcTB6ZU1mVjBRNTREWFJPY0E3S2tPZGFwLWRoOGZncFNIVXQ5WmhnTmJXMW9NZHRGb2Q2MnktNUE5VWttV1lmdkhITkFfWTBpOV9BTXpaTmJybWVYSDFPOFZFZ3I0MlhlUnB2bURCX3lhazVDZVQtWEY5NVpuaW9rb2ZJYzhvUi1JeUp0T1RweWJqblU4?oc=5)
+
+2026-12-27
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi6wFBVV95cUxPRGM5Y0VNbVZuVFFwV0RIQVNmV1dOSkF4alFlR3JrU181bTM5eDdXVWdJMGI3SS1MMVduaGt3SDhyVjFLS0JmbkNvWHloSDdWb3pZQm52Nk9fbWhLZ29NcTB6ZU1mVjBRNTREWFJPY0E3S2tPZGFwLWRoOGZncFNIVXQ5WmhnTmJXMW9NZHRGb2Q2MnktNUE5VWttV1lmdkhITkFfWTBpOV9BTXpaTmJybWVYSDFPOFZFZ3I0MlhlUnB2bURCX3lhazVDZVQtWEY5NVpuaW9rb2ZJYzhvUi1JeUp0T1RweWJqblU4?oc=5)
+
+---
 
 ### [Patient having anaphylactic reaction and seizures in Quakertown, Quakertown PA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxOY09zaGRTSTFQS1pONnVOZFpjd1dfLXN0OGdkeWJiSnlfVHdKTzJfemc1UDEzZV9ZWnl4U25ad3dfRWxqZDdNNW16NDhzMXpaR3FFUGF6YkV0NVNJdnpWY2xYVUNaVHZZZE5MdTV5eXRuc0FBcENrMXF5NF9rVWtNaW5FQXZ3UFJFS2swbUJxc2hYNEMxTGtGUzRlWVhIVUZSdGxkYm5MQVFPSTRaODd6N055b2tFUVdzdlN6TjZyM3ZhX3dIRXpxR2JNbnVYTHc?oc=5)
 
@@ -104,7 +128,7 @@ Source: [Contemporary Pediatrics](https://news.google.com/rss/articles/CBMihwFBV
 
 2026-12-24
 
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxOM0wyR2JCTjVoUHpyT2c1eVBPRk1aU2JVaFBxMzhCMHJPbDhMLWVPQURac1BIbVlfNHBsNHBTZHRKMXFtZXBOUGpXS3VBaThTRGVqSVNPN2FHcFdkb0lCVEFFVE5lWU5LNG9pSkluR3h2VzVMa05VWDRTWVZaMVhUY0l6dHJjMEpzVjdWYW03aFdmRjM3ZmhtUXp0R050ZjF2UEF4MUVtTVpLcWl0Y0ZtODN2YjV4NmppZGpLazkzdHM0SmFHZXJJ?oc=5) · [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxPeVRzLTRqTGRfNEFyTktCU0RKU0lVVWg1YUJDWVYxUS1rMTZVVXlJRDZzODhLTWJvNlAzZTNiaGIzVXlnZURIbUdPV1VhMEJxY3ZWR1h6OTVpM3FGWmJBTW5UMzloRDFzSWxaQXk0bFluT1Jxekt4RlNhZTBEVkVXbWNyQnpSbTk5YzhQdE82anlXbEJzY1ByakZGSEpOT2FPLXJhRDBJNUZOUzVVNjBKbUpILUxaQ25fY0JGSkpwR19mbEJIYzJKNHRn?oc=5) · [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivgFBVV95cUxNMm1kbDZKdm5UeVJwbmVCQmNsckpUNVl6UndHUU9teV9Wa0xTZkZMVXJMcW0tR01jUmVBZUpUUzZBT3dJcTZlRXdjZWxNSHd2SmZNYjhtMTBNYjZ2OGMzS2tqZmMxdHpJVU5scmlVRVNITW1nM0pZWWZTT0k3aGV3VUR4TmdKM3FaYXo5VGxieHdHajNMYUU3S1B1WktoVER1TXd3QXFtY21mQ1l5Y016TGFaNjRWNzN3MEtMWEF3?oc=5)
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxOM0wyR2JCTjVoUHpyT2c1eVBPRk1aU2JVaFBxMzhCMHJPbDhMLWVPQURac1BIbVlfNHBsNHBTZHRKMXFtZXBOUGpXS3VBaThTRGVqSVNPN2FHcFdkb0lCVEFFVE5lWU5LNG9pSkluR3h2VzVMa05VWDRTWVZaMVhUY0l6dHJjMEpzVjdWYW03aFdmRjM3ZmhtUXp0R050ZjF2UEF4MUVtTVpLcWl0Y0ZtODN2YjV4NmppZGpLazkzdHM0SmFHZXJJ?oc=5)
 
 ---
 
