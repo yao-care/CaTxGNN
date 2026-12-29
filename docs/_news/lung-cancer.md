@@ -3,9 +3,9 @@ layout: default
 title: "NSCLC (lung cancer) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about NSCLC (lung cancer). 34 articles, 4 related drugs."
+description: "Health news about NSCLC (lung cancer). 35 articles, 4 related drugs."
 permalink: /news/lung-cancer/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-29
 ---
 
 # NSCLC (lung cancer) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about NSCLC (lung cancer)?">
-<strong>NSCLC (lung cancer)</strong> currently has <strong>34 news articles</strong> and 4 related drugs.
+<strong>NSCLC (lung cancer)</strong> currently has <strong>35 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,15 @@ This page brings together the latest health news about “NSCLC” and lists the
 </ul>
 </div>
 
-## Related News (34)
+## Related News (35)
+
+### [Beyond Gastric Cancer: Signet's SIGX1094, First Clinical Candidate from Its Organoid+AI Collaboration with XtalPi, Shows Early Ovarian Cancer Activity as Lung Cancer Combination Trial Gains Phase 2/3 Clearance - PR Newswire](https://news.google.com/rss/articles/CBMi9gJBVV95cUxQT3ZCOW5zV3BQclBEYlQxZTZyY2w1YUpadmhpM2lYYmo5U1lfRXRmcjNSTWhPNjl0M2NRZDE3MG5ZSGl6UjEyMXdUVmQ3ZDRSLUw1U2w5VWFFUHladXdmTFEzbFdXa2tNbmRoZU9zanBJQ2JSU1I4dVdOTXZmcW9HSldBZFZuOHpwVUU2cnd1bFN5cHNoZVFQcmg1MlZoVUhKUEpvbC1qYWlJOXRiVEdielN1cFVrZjlQMENsc0pjYTYwVkdNNWE5RUEyaGd4aUJETlVyNVBTZWpRQVNNMEFBUDZDMExybXJQZUJqMVppb1I5dEpBUmhEYWFKcjNLaTVjUWJwWUNUeDN4a19tSF9Hc0NfVC1tUV9jdUZUdU5heUgtbXRjUUZmUDhMX1JzWmh0OWEtYWd1M0o4UjktNXlBRUl4dGtYbktTZmxtMlZvX1JaUGE0ZjZkNTl4QVNocTJPbzV3SklTbVh4QXUwN01fNjd6OFAtdw?oc=5)
+
+2026-12-29
+
+Source: [PR Newswire](https://news.google.com/rss/articles/CBMi9gJBVV95cUxQT3ZCOW5zV3BQclBEYlQxZTZyY2w1YUpadmhpM2lYYmo5U1lfRXRmcjNSTWhPNjl0M2NRZDE3MG5ZSGl6UjEyMXdUVmQ3ZDRSLUw1U2w5VWFFUHladXdmTFEzbFdXa2tNbmRoZU9zanBJQ2JSU1I4dVdOTXZmcW9HSldBZFZuOHpwVUU2cnd1bFN5cHNoZVFQcmg1MlZoVUhKUEpvbC1qYWlJOXRiVEdielN1cFVrZjlQMENsc0pjYTYwVkdNNWE5RUEyaGd4aUJETlVyNVBTZWpRQVNNMEFBUDZDMExybXJQZUJqMVppb1I5dEpBUmhEYWFKcjNLaTVjUWJwWUNUeDN4a19tSF9Hc0NfVC1tUV9jdUZUdU5heUgtbXRjUUZmUDhMX1JzWmh0OWEtYWd1M0o4UjktNXlBRUl4dGtYbktTZmxtMlZvX1JaUGE0ZjZkNTl4QVNocTJPbzV3SklTbVh4QXUwN01fNjd6OFAtdw?oc=5)
+
+---
 
 ### [Navigating TROP2-Directed ADCs in EGFR-Mutated NSCLC and Metastatic TNBC](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWHdXbE5fSTFDSFpja0h2a3Ezcl9HTnR4a2xSM25US1g2YUx5YmxfT3lfUVdsa0tITTdhRTlKU1VmZ09vMHNHTWkybk1UVHZrbktRMDNHRndHeUJyTnhibVRLSVVjbTNrUUJvRE12T01qWnV1a2wwQXRZeF9QaXhhVXNkNVNOYVlocHVwandsTTdrcjJna0RHWUQyLUhYeTRIajh5RGhJdlgzSlU?oc=5)
 

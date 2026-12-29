@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="What news is there about Levomilnacipran?">
-<strong>Levomilnacipran</strong> currently has <strong>4 news articles</strong>, with 3 predicted indications.
+<strong>Levomilnacipran</strong> currently has <strong>5 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -29,13 +29,13 @@ This page combines the AI-predicted indications for Levomilnacipran with the lat
 <li><strong>Predicted indications (3)</strong>:<ul>
 <li>benign paroxysmal torticollis of infancy</li>
 <li class="indication-matched">agoraphobia<span class="indication-tag">📰 agoraphobia</span></li>
-<li>neurotic disorder</li>
+<li class="indication-matched">neurotic disorder<span class="indication-tag">📰 neurosis</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/levomilnacipran/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (5)
 
 ### [Agoraphobia: Learning to leave the house by drumming to my own beat](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9WRzBYUmZ1U2pzYUc3UFI5Y25CVENfcDZUUWVYTFhrWnBmb0p0eDJ5OG1TVTA2bXRjN0tmcmpZa3dkVUFPa3FUeVZ5ZTAtN0EtXzZVRmg3TlRNX00?oc=5)
 
@@ -54,6 +54,16 @@ Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9WRzBYUmZ1U2pzY
 <span class="news-basis">Link: “agoraphobia” → predicted indication “agoraphobia” (L5)</span>
 
 Source: [BBC](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5HQlVFdlFENmZwRFhSTGxPT2otYjlzeVJnWGNSanNZV2RsQnUxSDZlUUx1OWM1eHNvRy1CNTYtbzJOMm1NR3NBRk02a1cwNUsyZm1LV243U0pKQ3FYNVE?oc=5)
+
+---
+
+### [NEUROSIS To Play Red Rocks Amphitheater](https://news.google.com/rss/articles/CBMid0FVX3lxTE9UVGR2ekVmU2ZZOUNZNzVKZko1clNCQ19vVy1ENkduQnlPa09aR1NpY0QwUkk4WVkzekw0dy1tXzJoLU1xNEdxUVBDTXRJSkNpSndselJpVmIyUUpnNk1udDJmWHMxSHp4UDdHQlFRTGxhN3BsSWJR?oc=5)
+
+2026-12-24 <span class="news-indication-tag">neurosis</span>
+
+<span class="news-basis">Link: “neurosis” → predicted indication “neurotic disorder” (L5)</span>
+
+Source: [KNAC.COM](https://news.google.com/rss/articles/CBMid0FVX3lxTE9UVGR2ekVmU2ZZOUNZNzVKZko1clNCQ19vVy1ENkduQnlPa09aR1NpY0QwUkk4WVkzekw0dy1tXzJoLU1xNEdxUVBDTXRJSkNpSndselJpVmIyUUpnNk1udDJmWHMxSHp4UDdHQlFRTGxhN3BsSWJR?oc=5)
 
 ---
 

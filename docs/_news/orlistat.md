@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Orlistat. 1 predicted indications."
 permalink: /news/orlistat/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Orlistat News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about Orlistat?">
-<strong>Orlistat</strong> currently has <strong>21 news articles</strong>, with 1 predicted indications.
+<strong>Orlistat</strong> currently has <strong>31 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,107 @@ This page combines the AI-predicted indications for Orlistat with the latest hea
 <p><a href="{{ '/drugs/orlistat/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (21)
+## Related News (31)
+
+### [The 30% Weight-Loss Era: Obesity Drugs Shift the Battlefield from "How Much You Lose" to "What You Keep" - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTFBadjZWNWlmVEVBdHc3SnVCdTliMU1UM1AyRlY3ZXloNVRoUXBicjhBZnh2ZFFHaGJ4a1hpMlIzM29DVzFuVkRTMkROd0tPSVE2VHNEWm1XRzVYZHhjR0c5NjVIa3VjdE5rZXVhOGwzQmpadzlLcnc?oc=5)
+
+2026-12-29 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTFBadjZWNWlmVEVBdHc3SnVCdTliMU1UM1AyRlY3ZXloNVRoUXBicjhBZnh2ZFFHaGJ4a1hpMlIzM29DVzFuVkRTMkROd0tPSVE2VHNEWm1XRzVYZHhjR0c5NjVIa3VjdE5rZXVhOGwzQmpadzlLcnc?oc=5)
+
+---
+
+### [Obesity crisis fuelled by food firms’ ‘addictive’ products, UK’s top children’s doctor says - The Guardian](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZzBaTkVnVnV2YVhlTUplUlZuQlhuS2tUMFlCcWdIcVVxSmZvT3ItckxfMWNqQ1B0WEhCZC1GNWlNc1hEdXlmMUlEU2cwNzVUUTNiZkwxdzdoT0RaZEF6cUF4THQ5bUpSX2NlaDU5dHpBZTFyb3JvbkYwY2ZTSU9uQ1JBejdhVGVLQzBGNkpqbEI4b3A3cnctNTVDSGM4QlloazRJVGJ1SU9nQQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [The Guardian](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZzBaTkVnVnV2YVhlTUplUlZuQlhuS2tUMFlCcWdIcVVxSmZvT3ItckxfMWNqQ1B0WEhCZC1GNWlNc1hEdXlmMUlEU2cwNzVUUTNiZkwxdzdoT0RaZEF6cUF4THQ5bUpSX2NlaDU5dHpBZTFyb3JvbkYwY2ZTSU9uQ1JBejdhVGVLQzBGNkpqbEI4b3A3cnctNTVDSGM4QlloazRJVGJ1SU9nQQ?oc=5)
+
+---
+
+### [Weight-Loss Jabs Alone Won’t Fix Obesity - Technology Org](https://news.google.com/rss/articles/CBMihwFBVV95cUxOLTZzN3Y5Z3poNnZTNmhNd2VzOUFCLU9ESG5PVi1iNVNIWjZQTXAyTkQwQUI0ZW1JQmhmZ3FYMG9FZXBKbUoxdnNuWTVScUp0cU9nSDlpd1dRTGFkZTB2djhfdTBtT1VoS1lTbV9RaGxpMHJBVTNOWlh4ZmZyT1NUN2NCdXBxdGM?oc=5)
+
+2026-12-29 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [Technology Org](https://news.google.com/rss/articles/CBMihwFBVV95cUxOLTZzN3Y5Z3poNnZTNmhNd2VzOUFCLU9ESG5PVi1iNVNIWjZQTXAyTkQwQUI0ZW1JQmhmZ3FYMG9FZXBKbUoxdnNuWTVScUp0cU9nSDlpd1dRTGFkZTB2djhfdTBtT1VoS1lTbV9RaGxpMHJBVTNOWlh4ZmZyT1NUN2NCdXBxdGM?oc=5)
+
+---
+
+### [The Obesity Medicine Association and Obesity Treatment Foundation Announce Quality Improvement Grant Recipients to Advance Obesity Care - TMX Newsfile](https://news.google.com/rss/articles/CBMiiwJBVV95cUxORkg4MGd0dE4zdkprVjZnM3N5bXdZSzJlcHVYb1JTOEcwYVVZTEYyOFU0NWlhT0hOcDZtcVdHa0FFYUtBRi1JdFhQM3hWSUpDYi1wYVIzelFxVUhJNm5rTk9pa1Y5VXQ3UTFlTjFseVN4S1liakdLNjhTWU9SSnZ4NE9hZHFSMUdBbGFtVmNUNEY5dGFWUFZKWFZ1aUtsZXhaR1htbWVvekJLa1hoVGpYdWJQSlIxejRYVXlsN1lESERTbXdfb2FlT1phanh3cE9DTkZORVpCenZGNnhfSlR3QUNxWnhJWC1KbkRlcDgwTlFwMk5Cd1hUQVNTVzdNbXN1eEdoTFU2UWdtWXc?oc=5)
+
+2026-12-29 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [TMX Newsfile](https://news.google.com/rss/articles/CBMiiwJBVV95cUxORkg4MGd0dE4zdkprVjZnM3N5bXdZSzJlcHVYb1JTOEcwYVVZTEYyOFU0NWlhT0hOcDZtcVdHa0FFYUtBRi1JdFhQM3hWSUpDYi1wYVIzelFxVUhJNm5rTk9pa1Y5VXQ3UTFlTjFseVN4S1liakdLNjhTWU9SSnZ4NE9hZHFSMUdBbGFtVmNUNEY5dGFWUFZKWFZ1aUtsZXhaR1htbWVvekJLa1hoVGpYdWJQSlIxejRYVXlsN1lESERTbXdfb2FlT1phanh3cE9DTkZORVpCenZGNnhfSlR3QUNxWnhJWC1KbkRlcDgwTlFwMk5Cd1hUQVNTVzdNbXN1eEdoTFU2UWdtWXc?oc=5)
+
+---
+
+### [Thinness and Overweight or Obesity Among Adolescents in Urban and Rural Schools in Raichur District, India: A Cross-Sectional Study](https://news.google.com/rss/articles/CBMi_AFBVV95cUxOYkFnUnJkZWdVRGhiMmxZTlNxSzJDTElXOGFZUnVjdm9Gb1lMTGxpUV9HbVJIdkYzMVJIaTRVY24wUllRY0xaazl6eGhpU3VkNDVwSlJPdmFzMU5vWFdXZTNpb1lmQlhMT3VWaHJOMjlRUmdQWGJUdGlnOHdRb18yUUtsd1ZVcHdOLUVQSlN5bXdwSFRHLWkwSldUblZ6dXJNendialpnN1JBM0p1WGlUSThEckdISFQ5cW1RTzkxUEJ1ZU9VSDFXZmN5Wk1DSGNXMnlZdUhyZXBDUjNtaDNPZ0ZWQmIyWTVXaFNGaXZMVDBEREVkbEFMSGlwSnU?oc=5)
+
+2026-12-29 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi_AFBVV95cUxOYkFnUnJkZWdVRGhiMmxZTlNxSzJDTElXOGFZUnVjdm9Gb1lMTGxpUV9HbVJIdkYzMVJIaTRVY24wUllRY0xaazl6eGhpU3VkNDVwSlJPdmFzMU5vWFdXZTNpb1lmQlhMT3VWaHJOMjlRUmdQWGJUdGlnOHdRb18yUUtsd1ZVcHdOLUVQSlN5bXdwSFRHLWkwSldUblZ6dXJNendialpnN1JBM0p1WGlUSThEckdISFQ5cW1RTzkxUEJ1ZU9VSDFXZmN5Wk1DSGNXMnlZdUhyZXBDUjNtaDNPZ0ZWQmIyWTVXaFNGaXZMVDBEREVkbEFMSGlwSnU?oc=5)
+
+---
+
+### [Obesity Drug Price War Expected to Heat Up in South Korea in 2027](https://news.google.com/rss/articles/CBMidEFVX3lxTE9tRjR1RFY3WmtNVWtxRUhJeXNrUEZHUnBvNWJNTl9Rc3JhYjRTS2h6ZzdFX1lXV3Z6dmVLbm9mLWVucVpRUFRLbWo0VFBQeC1CZ1pUaEJiWlpvanZQZjgzc1dFS2ZuUFpMbWxrMk91YnVjRGJT?oc=5)
+
+2026-12-29 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [Businesskorea](https://news.google.com/rss/articles/CBMidEFVX3lxTE9tRjR1RFY3WmtNVWtxRUhJeXNrUEZHUnBvNWJNTl9Rc3JhYjRTS2h6ZzdFX1lXV3Z6dmVLbm9mLWVucVpRUFRLbWo0VFBQeC1CZ1pUaEJiWlpvanZQZjgzc1dFS2ZuUFpMbWxrMk91YnVjRGJT?oc=5)
+
+---
+
+### [Preclinical study explores a drug target for obesity-related atrial fibrillation - Medical Xpress](https://news.google.com/rss/articles/CBMijAFBVV95cUxPSUQycmFrd1ViLW9LS0pyTDB3UnE1MktUSTZJTjU1TnYtRzBkTExGTzBHMnRMRkFqQWVXS2JJSS1fcjMtV2hfTExBbXRfVld0WFdJOUZSdlZzR3NoSmZHVHlhZzVBMWQyMjVPa3pNakJnRDlKMzFDT3pYdkFsOVpITllJUm14MlJyX0w3eA?oc=5)
+
+2026-12-29 <span class="news-indication-tag">atrial fibrillation</span> <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMijAFBVV95cUxPSUQycmFrd1ViLW9LS0pyTDB3UnE1MktUSTZJTjU1TnYtRzBkTExGTzBHMnRMRkFqQWVXS2JJSS1fcjMtV2hfTExBbXRfVld0WFdJOUZSdlZzR3NoSmZHVHlhZzVBMWQyMjVPa3pNakJnRDlKMzFDT3pYdkFsOVpITllJUm14MlJyX0w3eA?oc=5)
+
+---
+
+### ['Big Talk' examines obesity in the Mississippi Delta - The Clarion](https://news.google.com/rss/articles/CBMiugFBVV95cUxPUGRLd0R0V2xSZmRVdE9OXzV6SXpzMHNoNmZmV1FBcFZ4Y2Y2ZFFxcl9jRlJ1Z2ZjdnlKczVBeG5aenVIenlQRGV6VEVoMlJ0QXk4UG52UnI5TFFLa0ZqUnVKMmdfTHZjYkxpVnhTRWdmS2NTbGFBQml6UW0yNWdtMzFpVHF6SWRxUXpiOTJsbDFLZE5nMG9QMXBEcWtLMmQyR0RLVFhCWU9nNUZsMkJ5cmxyclAzNWtkRGc?oc=5)
+
+2026-12-29 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [The Clarion-Ledger](https://news.google.com/rss/articles/CBMiugFBVV95cUxPUGRLd0R0V2xSZmRVdE9OXzV6SXpzMHNoNmZmV1FBcFZ4Y2Y2ZFFxcl9jRlJ1Z2ZjdnlKczVBeG5aenVIenlQRGV6VEVoMlJ0QXk4UG52UnI5TFFLa0ZqUnVKMmdfTHZjYkxpVnhTRWdmS2NTbGFBQml6UW0yNWdtMzFpVHF6SWRxUXpiOTJsbDFLZE5nMG9QMXBEcWtLMmQyR0RLVFhCWU9nNUZsMkJ5cmxyclAzNWtkRGc?oc=5)
+
+---
+
+### [FDA flags NAION risk as GLP-1 obesity drugs pose higher danger for 1 in 10 patients - DongA Science](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBjSTcyeVRpVjltSmtqWEgwMEdWN281Z0JOMlg3VlBibS0xRFJXMlFwX3RWRXd4MzgyaEdmWEZucU9tTENTcWdaRUZBeTkxY203OEEwbg?oc=5)
+
+2026-12-29 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [DongA Science](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBjSTcyeVRpVjltSmtqWEgwMEdWN281Z0JOMlg3VlBibS0xRFJXMlFwX3RWRXd4MzgyaEdmWEZucU9tTENTcWdaRUZBeTkxY203OEEwbg?oc=5)
+
+---
+
+### [GLP-1 Receptor Agonists and Body Composition in Obesity: A Narrative Review of Lean Mass Preservation and Functional Capacity Beyond Glycemic Control](https://news.google.com/rss/articles/CBMirwJBVV95cUxQREdBOE1fQTZkTnlaX0ZDYXJ4REQ1bHlZSjR1WlRwN3JfNDVvMk9xM0RoUEhxc3ZBOHRJUzM2cFluM1F0QkhXVEw2RV93Yml3bEtmS2xIZ0VSQXB0STUwUVFfaHhBREd3UVcxVWpoUmFxNGtqQ2ZUNXhFX1dyMEZVX041UHM5Y3RYZzIxNWVoZTdFU3dMT0QtSjlqeUh3Qm5BcFNvU3daTlc0N3o3YjJQS0FSQWhPRnY2VF82V2NiWHRKOE8wTy1FTlNzZi1lRV94YUYwczFvaFhQTE5JYjFEMTlMSUVaZlNiM3NfZW5Hd0tEd0hBenNaMkJNYXdKTS1IU0RqTWcwdEg2aEZocUJ1VDdUSW5wdmlUYVhIQlE1NGUyNllKWFc2dFRCcmVsUUk?oc=5)
+
+2026-12-29 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMirwJBVV95cUxQREdBOE1fQTZkTnlaX0ZDYXJ4REQ1bHlZSjR1WlRwN3JfNDVvMk9xM0RoUEhxc3ZBOHRJUzM2cFluM1F0QkhXVEw2RV93Yml3bEtmS2xIZ0VSQXB0STUwUVFfaHhBREd3UVcxVWpoUmFxNGtqQ2ZUNXhFX1dyMEZVX041UHM5Y3RYZzIxNWVoZTdFU3dMT0QtSjlqeUh3Qm5BcFNvU3daTlc0N3o3YjJQS0FSQWhPRnY2VF82V2NiWHRKOE8wTy1FTlNzZi1lRV94YUYwczFvaFhQTE5JYjFEMTlMSUVaZlNiM3NfZW5Hd0tEd0hBenNaMkJNYXdKTS1IU0RqTWcwdEg2aEZocUJ1VDdUSW5wdmlUYVhIQlE1NGUyNllKWFc2dFRCcmVsUUk?oc=5)
+
+---
 
 ### [️Crystal❤️overcoming obesity, OCD, agoraphobia 🤝❤️ you are kicking ass keep it up #SpreadTheLove #TooFunnyToScroll - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPZjBwT2lEbmllNWJfTUtEYTN1UEdDUzlCTFBjYUJQMFlDcTBlMG84UG1ROW1lZ2FSV1BQZnRUanhqYWg3dGgtRDg1RkhyMG9GRk02SUVSb3dYRzVCZ2tyNXpJV3hxYnFxbWZWX28xbVdId05LeEpPNVZzejUyU2FlMVBBcFFMYzA1TFVRNS1fZ24ydk90TWlqN1ZmVUtWU0VYMC1sQzg2R2RTOTBsRFRsbjRFUFJSdVB0eC1KQm9KcE1oVDN0eXBZRGRhdGZFNUprSEFFTWFMVmpsa09yNV9DZGxmNXUwMlY3LU4yZWlRTDdidklWOWlRTk9PRQ?oc=5)
 

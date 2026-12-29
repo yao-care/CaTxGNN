@@ -42,6 +42,16 @@ This page combines the AI-predicted indications for Bosentan with the latest hea
 
 ## Related News (50)
 
+### [Shoulder arthritis is often found on X-rays even in adults without pain - Medical Xpress](https://news.google.com/rss/articles/CBMihgFBVV95cUxPc3JRcmNmOEJyNGFOeG1FbmprRDlIV3JzaGxxaEVnR0ZPTEVCT2t1RlJRZ1V0ejJ0cEZkYU5kQTZ6b25MS2tDaW44X0ZDdEhMSHBmOWxYT0o2dDZzLWJvSW8tSW9FdFZsRFBlN0ktcWNScUx0cl9BRjNFMjNlYlpobEdSYjAtUQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → predicted indication “rheumatoid arthritis” (L4)</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMihgFBVV95cUxPc3JRcmNmOEJyNGFOeG1FbmprRDlIV3JzaGxxaEVnR0ZPTEVCT2t1RlJRZ1V0ejJ0cEZkYU5kQTZ6b25MS2tDaW44X0ZDdEhMSHBmOWxYT0o2dDZzLWJvSW8tSW9FdFZsRFBlN0ktcWNScUx0cl9BRjNFMjNlYlpobEdSYjAtUQ?oc=5)
+
+---
+
 ### [Blood Signals Track Bone Resorption Scores in Rheumatoid Arthritis and AS](https://news.google.com/rss/articles/CBMinwFBVV95cUxQd1BjS05jSkpUYVFSSjliZmxWbWZ6WDdMUTdfWkFfZ09oOHV5dGJHQUkxek1TRVNZcmxGMkZXODRaN2s5QzE4Q3J0N0xjMnBQME81aUQ2RDhQdlRaQnpaSGw3cDViblFyTjY4LVZ5aGZVSlB3Mlh4a3FuNlFOdTBwNURyWGNnbkl1V2F1LVRQZUF1V0VQd1M1aXJQM1BQYzg?oc=5)
 
 2026-12-29 <span class="news-indication-tag">rheumatoid arthritis</span>
@@ -49,6 +59,16 @@ This page combines the AI-predicted indications for Bosentan with the latest hea
 <span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L4)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxQd1BjS05jSkpUYVFSSjliZmxWbWZ6WDdMUTdfWkFfZ09oOHV5dGJHQUkxek1TRVNZcmxGMkZXODRaN2s5QzE4Q3J0N0xjMnBQME81aUQ2RDhQdlRaQnpaSGw3cDViblFyTjY4LVZ5aGZVSlB3Mlh4a3FuNlFOdTBwNURyWGNnbkl1V2F1LVRQZUF1V0VQd1M1aXJQM1BQYzg?oc=5)
+
+---
+
+### [One Shot At Relief? Frisco Knee Arthritis Trial Ends Dosing - Dallas Express](https://news.google.com/rss/articles/CBMilwFBVV95cUxNdDUzZTFwSVNsaUVJOWwxY1pnVHI3VTU1WmFOSkV1UUVWVjNnb3QwN3l1U1JVQWxZTGM4cThycndlQXUwYk5MTTYyYVZVSy1ncDluOVhRWDBYWnVtbGlzZnc0ckYwaHN6dVF6UHZrazdjWVJPb01ZMVNRXzFXVnJ5bWpzVW5DNG1SY3BPbko5WHNIMFprR19v?oc=5)
+
+2026-12-28 <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → predicted indication “rheumatoid arthritis” (L4)</span>
+
+Source: [Dallas Express](https://news.google.com/rss/articles/CBMilwFBVV95cUxNdDUzZTFwSVNsaUVJOWwxY1pnVHI3VTU1WmFOSkV1UUVWVjNnb3QwN3l1U1JVQWxZTGM4cThycndlQXUwYk5MTTYyYVZVSy1ncDluOVhRWDBYWnVtbGlzZnc0ckYwaHN6dVF6UHZrazdjWVJPb01ZMVNRXzFXVnJ5bWpzVW5DNG1SY3BPbko5WHNIMFprR19v?oc=5)
 
 ---
 
@@ -519,26 +539,6 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L4)</span>
 
 Source: [U.S. News & World Report](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPaVZ2MWp0d3BXVm9aTnFpUHRTbkllR2dVUkFCeGNIZGhTb1g3aTFzT0pyZ21XMHUyd0l4WWJveE9UeGQxa0pNTm1fRW1Ba0RENGprdGdSWEl1VDNLWXNXMWFnRVZGSzluSkFyVFBFQmJsU1hHZWdORTVHZkNjMU1fREN4RnpHRGZ1UXl0RG9CNkppUVV3aEtmM1dVdkdJTUNyNVNReWRxeDFBNkV0MHNCTFlGaTdqLUNmNjBWVzM0RTRiU0c2Rkowd2hyM05ibjFTQWtTZkc2bXZGOVpJM2Zraw?oc=5)
-
----
-
-### [Man with extremely low blood pressure at care home, Conyers GA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPV3BhOTJ2dmxEem1sM0QtaFdoYmlUM2lCOWJfb0ZYMER6dFhiMHZUZnpNUTFZbzc5ZkJ3SDBLRTdsclFjVF9CTVhueUFXeVJHUmJWT2JXLUQycnZHVHNQWk5Kb3djU29pS0N4SGc0UFBVeGYyRjFnR1ZEdTZhcWk5QXFVRXcxQ2JHclFjaGQtaWVGdzZNS1AzTVpmd1JCdU11Uy1FVjFsWUFlMWxfT1JyTmJHbmdTYS0xSDBN?oc=5)
-
-2026-12-17 <span class="news-indication-tag">blood pressure</span> <span class="news-indication-tag">low blood pressure</span>
-
-<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPV3BhOTJ2dmxEem1sM0QtaFdoYmlUM2lCOWJfb0ZYMER6dFhiMHZUZnpNUTFZbzc5ZkJ3SDBLRTdsclFjVF9CTVhueUFXeVJHUmJWT2JXLUQycnZHVHNQWk5Kb3djU29pS0N4SGc0UFBVeGYyRjFnR1ZEdTZhcWk5QXFVRXcxQ2JHclFjaGQtaWVGdzZNS1AzTVpmd1JCdU11Uy1FVjFsWUFlMWxfT1JyTmJHbmdTYS0xSDBN?oc=5)
-
----
-
-### [Longer Fasting Linked to Low Blood Pressure in Surgical Children in Uganda](https://news.google.com/rss/articles/CBMioAFBVV95cUxNaTVvTkd5dG9vcS1EdTBBWlM1NnNXSjR2SXdzeTBlVmRDRnVpdThWSGlIZEw5eFlIbEVZajlfVkJfQ1ZIcGp5a21aOVh5eEFuOEpSWEtEbmNHM2RKZ2JCNFpELUVud2Y5S3FmQXRpR3IycE51REJtOW9vWW5QYVViNGpxX1pfSmpjX1lFOE85OE5BeldVREZDMmFMS2NtR2hR?oc=5)
-
-2026-12-17 <span class="news-indication-tag">blood pressure</span> <span class="news-indication-tag">low blood pressure</span>
-
-<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxNaTVvTkd5dG9vcS1EdTBBWlM1NnNXSjR2SXdzeTBlVmRDRnVpdThWSGlIZEw5eFlIbEVZajlfVkJfQ1ZIcGp5a21aOVh5eEFuOEpSWEtEbmNHM2RKZ2JCNFpELUVud2Y5S3FmQXRpR3IycE51REJtOW9vWW5QYVViNGpxX1pfSmpjX1lFOE85OE5BeldVREZDMmFMS2NtR2hR?oc=5)
 
 ---
 

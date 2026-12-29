@@ -64,6 +64,16 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 
 ---
 
+### [Outpatient NIV follow-up in stable COPD offers comparable outcomes and substantial cost savings - Hospital Healthcare Europe](https://news.google.com/rss/articles/CBMimAJBVV95cUxPdExPSWJ3T1lxYUwxcVp2b3VEZlphV3paaUZLWndjVUtrVEwwcW5TcWJBeTNWSnFZMTdDTk9ReDRPYl93dnVfLUVPYXcybXcxSkJDNzdvY2lsaXh6eEZIQU0wX1hldHlJNER2dGlLZnRqalNESDhZckw3WFZmSDd6NGxUQjVhUmptSzZybFR0cVBVTUs5QnB5S1hVbTM1cUx1cWVvZndDbmQ1NXc1VEx0NGtuVENLcmU2aV9vMEFNMldvZGc5b2lzVHNJVEV3SkRIU1ZJRjBuTHNJV2w5b0JfRmFpYVlyQ0ZocUZ1Z29fMmtYWTItZDZVT1gxcWVYSlVMR1FYdVFFR1pjN2dXbTdaQ2JManVmUWVh?oc=5)
+
+2026-12-28 <span class="news-indication-tag">COPD</span>
+
+<span class="news-basis">Link: “COPD” → original (approved) indication</span>
+
+Source: [Hospital Healthcare Europe](https://news.google.com/rss/articles/CBMimAJBVV95cUxPdExPSWJ3T1lxYUwxcVp2b3VEZlphV3paaUZLWndjVUtrVEwwcW5TcWJBeTNWSnFZMTdDTk9ReDRPYl93dnVfLUVPYXcybXcxSkJDNzdvY2lsaXh6eEZIQU0wX1hldHlJNER2dGlLZnRqalNESDhZckw3WFZmSDd6NGxUQjVhUmptSzZybFR0cVBVTUs5QnB5S1hVbTM1cUx1cWVvZndDbmQ1NXc1VEx0NGtuVENLcmU2aV9vMEFNMldvZGc5b2lzVHNJVEV3SkRIU1ZJRjBuTHNJV2w5b0JfRmFpYVlyQ0ZocUZ1Z29fMmtYWTItZDZVT1gxcWVYSlVMR1FYdVFFR1pjN2dXbTdaQ2JManVmUWVh?oc=5)
+
+---
+
 ### [COPD Nomogram Predicted Intubation, but Has Not Been Externally Validated](https://news.google.com/rss/articles/CBMingFBVV95cUxPbUtTaVZZY2p4Tjg3LXBHUmd4ZlhqQk4zUVdGQlRQczI4MU44WklPUnI1NmgxVGhRT0JhdC1oOXdDZ25sZU9xVlpSRFBTUjZLMWJqWDZBc3B5bTVMZnlSSmRwOUlVV0ZBb3liNGFmc0xvMkZTYXY2QVhsd1JRaUE0a2FScTNYS0xhSndkUkVIS1JKaHpvcGhpMnVQRXJyZw?oc=5)
 
 2026-12-28 <span class="news-indication-tag">COPD</span>
@@ -531,16 +541,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimgFBVV95cUxNW
 <span class="news-basis">Link: “myositis” → predicted indication “myositis” (L5)</span>
 
 Source: [Institut Myologie](https://news.google.com/rss/articles/CBMizgFBVV95cUxPMWJJNHNzVmotZTVEeWZhTkU0eEE5MWQxdjZxYmJncGlfUXRxczROeTNPNE94NF9EdHZ2VWNSUHFaQXg4TEhQVkVZb3V1ZjhCSGg4bUVVSEMyMEJ0c1FlSHRQNjVnSjAxZmNDZTJWUTk3VUNhR1FORDZMamtyazVqOFVRNmt3UVBvTTRHUFR3RHU5SzlCRUFPaFlmdTA5S3N6SHpRVnZfR2NEMk9hQ3o5NzNpMnR2VWt2eU5mQ1pwSjNtWGtwMUYyaUo2cjdSQQ?oc=5)
-
----
-
-### [THINK PH – From COPD to Pulmonary Hypertension - European Lung Foundation | ELF](https://news.google.com/rss/articles/CBMikAFBVV95cUxOeFhkR0EzQU9fVXNLaE45MWFFTHZXbEhiRzZtVmFSX2FEWTJqekxONU5NYVJla1EzRjBUVmFyWHptNXA3d0pVN2h4Ujk1dWtPYjR6cnVGdDBNdG5sTVg2dW81WGtJWmhhWDF4Z1NvaWZ3eXVvRXJTSHdzSm51bkt3ZmhaazIwT1J6Y1I2NXc2MjY?oc=5)
-
-2026-12-03 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">COPD</span> <span class="news-indication-tag">pulmonary hypertension</span>
-
-<span class="news-basis">Link: “COPD” → original (approved) indication</span>
-
-Source: [European Lung Foundation | ELF](https://news.google.com/rss/articles/CBMikAFBVV95cUxOeFhkR0EzQU9fVXNLaE45MWFFTHZXbEhiRzZtVmFSX2FEWTJqekxONU5NYVJla1EzRjBUVmFyWHptNXA3d0pVN2h4Ujk1dWtPYjR6cnVGdDBNdG5sTVg2dW81WGtJWmhhWDF4Z1NvaWZ3eXVvRXJTSHdzSm51bkt3ZmhaazIwT1J6Y1I2NXc2MjY?oc=5)
 
 ---
 

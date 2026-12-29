@@ -173,6 +173,16 @@ Source: [Mashable](https://news.google.com/rss/articles/CBMigwFBVV95cUxOS1RPQXJY
 
 ---
 
+### [NEUROSIS To Play Red Rocks Amphitheater](https://news.google.com/rss/articles/CBMid0FVX3lxTE9UVGR2ekVmU2ZZOUNZNzVKZko1clNCQ19vVy1ENkduQnlPa09aR1NpY0QwUkk4WVkzekw0dy1tXzJoLU1xNEdxUVBDTXRJSkNpSndselJpVmIyUUpnNk1udDJmWHMxSHp4UDdHQlFRTGxhN3BsSWJR?oc=5)
+
+2026-12-24 <span class="news-indication-tag">neurosis</span>
+
+<span class="news-basis">Link: “neurosis” → original (approved) indication</span>
+
+Source: [KNAC.COM](https://news.google.com/rss/articles/CBMid0FVX3lxTE9UVGR2ekVmU2ZZOUNZNzVKZko1clNCQ19vVy1ENkduQnlPa09aR1NpY0QwUkk4WVkzekw0dy1tXzJoLU1xNEdxUVBDTXRJSkNpSndselJpVmIyUUpnNk1udDJmWHMxSHp4UDdHQlFRTGxhN3BsSWJR?oc=5)
+
+---
+
 ### [Can a weekend workshop ease ADHD relationship strain? A new clinical trial suggests it takes more](https://news.google.com/rss/articles/CBMivgFBVV95cUxOVVpSZUM5MUh6SjZ2YWJOS1ZUdndPRno3YUZqUnk4UWMyX0IxeVUxb0J3M0hJUlZLQUFRM0hjWFNtbTdScHZkcUMzaDdSRjliSXVHd3U4NlBFOC1RVXNtZE5VaTlBekJRYlZyck9ENkk4TjlCTHZYVmNyTjR5MVpqSVQ4QVJtN2lvUFRjUkd3TG9EODdYS1VjYkF0Wkp5cVFrQ1NLMmJYbjl5S2xaenBRMnlENjZMaHVGd0UzOWtR?oc=5)
 
 2026-12-24 <span class="news-indication-tag">ADHD</span>
@@ -540,16 +550,6 @@ Source: [The Malta Independent Online](https://news.google.com/rss/articles/CBMi
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L3)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikwFBVV95cUxOeGlEaDd4aGJSU0Q4RGNucE5wM1FkQzBxRW5yZm1PZzZtQjRtV2c2dUZZSW94TEx5VVVvVVFnT2IyVV9YdkxkSzVEUXktRExRVTQ4cV93MFZHMTU4WnNhQ0hNRmNGTjQ4Tm1CU1dQTlU5YTd4Z1JLTmM2V05BLVlGendSV3ZscTk3YndNUHJZc0ZJRWs?oc=5)
-
----
-
-### [Korea tightens propofol dosing limits, ADHD drug prescribing rules - Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX3lxTE9Sdm9YeEd3bHdRY2VlMGlpNzN4SUE4UW1FM0FaTmhCU3RvRjFhNzlqOXdHUUFQVTFtT0hib2ZhYl9mRFBaVVJwS2tZTzlEbFRFQXR5enFDeU95Zl96QTVMNTVqa29BMDRGazBJMHJR0gFyQVVfeXFMTjBmWi0tZmFPNFB4em1NelZVdDdYeHE5ZTEwY0R5Vm4zR0w0SlFFUDU4aTkwT3lQcTdsNFlHMk5kNE9keklYUjlpT2VoSUZYTXhDQXFXQVpjSndfbFp4V1JCNE1PNWJjX2pFb3JLZUxSYWRR?oc=5)
-
-2026-12-17 <span class="news-drug-tag">Propofol</span> <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L3)</span>
-
-Source: [Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX3lxTE9Sdm9YeEd3bHdRY2VlMGlpNzN4SUE4UW1FM0FaTmhCU3RvRjFhNzlqOXdHUUFQVTFtT0hib2ZhYl9mRFBaVVJwS2tZTzlEbFRFQXR5enFDeU95Zl96QTVMNTVqa29BMDRGazBJMHJR0gFyQVVfeXFMTjBmWi0tZmFPNFB4em1NelZVdDdYeHE5ZTEwY0R5Vm4zR0w0SlFFUDU4aTkwT3lQcTdsNFlHMk5kNE9keklYUjlpT2VoSUZYTXhDQXFXQVpjSndfbFp4V1JCNE1PNWJjX2pFb3JLZUxSYWRR?oc=5)
 
 ---
 

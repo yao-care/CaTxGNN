@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Pioglitazone. 9 predicted indications."
 permalink: /news/pioglitazone/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-29
 ---
 
 # Pioglitazone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about Pioglitazone?">
-<strong>Pioglitazone</strong> currently has <strong>29 news articles</strong>, with 9 predicted indications.
+<strong>Pioglitazone</strong> currently has <strong>30 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Pioglitazone with the latest
 <p><a href="{{ '/drugs/pioglitazone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (29)
+## Related News (30)
 
 ### [Review Links Kidney Disease Features With Carotid Plaque in Diabetes](https://news.google.com/rss/articles/CBMimAFBVV95cUxQM2J2NDlnVk16NWxFel9qbG5sZ05PMUk2dS1CZGtKNFJidDBsU01nb25MWkxFMDItNVhKd3VYQl96QlJ0QlFYRzhWc0t3VWlwbzRWbF9aQlgyNV9mQ21vdzRzaDZ5T19wb2kxVEZUV1BWV2ZUdmxsaTNpcmNxaGlEeEI3N2o1czU1LXVFRnA3dUtLam5kQ2h6Mw?oc=5)
 
@@ -50,6 +50,16 @@ This page combines the AI-predicted indications for Pioglitazone with the latest
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimAFBVV95cUxQM2J2NDlnVk16NWxFel9qbG5sZ05PMUk2dS1CZGtKNFJidDBsU01nb25MWkxFMDItNVhKd3VYQl96QlJ0QlFYRzhWc0t3VWlwbzRWbF9aQlgyNV9mQ21vdzRzaDZ5T19wb2kxVEZUV1BWV2ZUdmxsaTNpcmNxaGlEeEI3N2o1czU1LXVFRnA3dUtLam5kQ2h6Mw?oc=5)
+
+---
+
+### [Clinical Insights Into Diabetes and Obstructive Airway Diseases: Exploring the Overlap](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPYXpFdGVrcnFBX1h3VjhUcVJvZXhReTQyTmtZTEpXdnVmT3VDX0s3X3c4SGxFN3lsS2JKektobzBKZV8xdHFadnBXbkpnLXl6U2tsWEl3WThCd1I5UkhhRWFXZHIxQ3ZVeEMwbzRxcVg3Rkx5TXN5S0o5bkJCeDlyQjhpVDJOaEhlSDAxRHVUR0JUdUFZN2NULVF6SHNDdnpaaUpIYnhkNkhaa1VZcGFRR3pzOWVIdVpDVFJxSERscVFvQQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPYXpFdGVrcnFBX1h3VjhUcVJvZXhReTQyTmtZTEpXdnVmT3VDX0s3X3c4SGxFN3lsS2JKektobzBKZV8xdHFadnBXbkpnLXl6U2tsWEl3WThCd1I5UkhhRWFXZHIxQ3ZVeEMwbzRxcVg3Rkx5TXN5S0o5bkJCeDlyQjhpVDJOaEhlSDAxRHVUR0JUdUFZN2NULVF6SHNDdnpaaUpIYnhkNkhaa1VZcGFRR3pzOWVIdVpDVFJxSERscVFvQQ?oc=5)
 
 ---
 

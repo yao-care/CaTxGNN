@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="What news is there about Moclobemide?">
-<strong>Moclobemide</strong> currently has <strong>49 news articles</strong>, with 2 predicted indications.
+<strong>Moclobemide</strong> currently has <strong>50 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ This page combines the AI-predicted indications for Moclobemide with the latest 
 <p><a href="{{ '/drugs/moclobemide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (49)
+## Related News (50)
 
 ### [Rangers' Kim Min-su Reveals Anxiety Over Scoring Drought](https://news.google.com/rss/articles/CBMihgFBVV95cUxNcV9CVXBLTWxBTkN4SjhlN2J0eXJxWTNNVmhIbWgwUmI3Tm4zdy0ySDJISkpFZHdVXzh5R3gteTlwcnhyYUpPcm41VlJUMEtmWi1MWHM4dllyQUd5VF90SUU4T2I4bm55eUIxWk1GY2Rwa2JjMnEzV25MaDE5VTM1clNNUDJ4QQ?oc=5)
 
@@ -175,6 +175,16 @@ Source: [Facebook](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOR1hSRTlo
 <span class="news-basis">Link: “panic disorder” → original (approved) indication</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiywFBVV95cUxNc0toSmx0MVJVd1B6V3paMS15Ny1PdlNySWZ4TDFLdEU3X3Jndy1Ob241SFdtNW5GZGVQRzU3WGNnX3c5N3ZlVGZNcVM1bURqSUp1aDZSUTBpb3p4ZUt1Ym15bHRNOFhLaE1MUVA3TUNEMGs4T2pxTG5PQnYxcENfMFRlSkpZTm1JVzNmTXFtdFBsVGhMdVg4QVhFTnVZb0VPM2QtaVdNaU13LXdQWnZCc3lXWHNPdXdSb3FPYXNrSC1nRUFIWmtLd2pjRQ?oc=5)
+
+---
+
+### [NEUROSIS To Play Red Rocks Amphitheater](https://news.google.com/rss/articles/CBMid0FVX3lxTE9UVGR2ekVmU2ZZOUNZNzVKZko1clNCQ19vVy1ENkduQnlPa09aR1NpY0QwUkk4WVkzekw0dy1tXzJoLU1xNEdxUVBDTXRJSkNpSndselJpVmIyUUpnNk1udDJmWHMxSHp4UDdHQlFRTGxhN3BsSWJR?oc=5)
+
+2026-12-24 <span class="news-indication-tag">neurosis</span>
+
+<span class="news-basis">Link: “neurosis” → original (approved) indication</span>
+
+Source: [KNAC.COM](https://news.google.com/rss/articles/CBMid0FVX3lxTE9UVGR2ekVmU2ZZOUNZNzVKZko1clNCQ19vVy1ENkduQnlPa09aR1NpY0QwUkk4WVkzekw0dy1tXzJoLU1xNEdxUVBDTXRJSkNpSndselJpVmIyUUpnNk1udDJmWHMxSHp4UDdHQlFRTGxhN3BsSWJR?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ritonavir. 3 predicted indications."
 permalink: /news/ritonavir/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Ritonavir News
@@ -437,6 +437,16 @@ Source: [Hindustan Times](https://news.google.com/rss/articles/CBMi_wFBVV95cUxOZ
 
 ---
 
+### [New hepatitis B treatment bepirovirsen (Hibsago), recently approved in Canada, can result in a functional cure](https://news.google.com/rss/articles/CBMivAFBVV95cUxNdDU1Nk5qVWpKcTkyWjdsdlBKM1d6MGl4dVlRS3M5cUhCVTF4eklad0dRdEtVOTlHS1ZQUUJObDFpeVJ3Vzhoc2JCb183TmR3cTVSQ1RYY3ROajZmLWVmTm1Wb3lXQmZvUmc1aFhQblRhbFpORENRNXQyakFZNzRDYnk2MU8wTW1OQlZka0ZaRFo4aThmME1LcXN1VzJ1N09xWHY0OE1Ud1dlNG5LTUw3UWJhNUpfWmdWcHhBVA?oc=5)
+
+2026-12-03 <span class="news-indication-tag">hepatitis</span>
+
+<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
+
+Source: [CATIE.ca](https://news.google.com/rss/articles/CBMivAFBVV95cUxNdDU1Nk5qVWpKcTkyWjdsdlBKM1d6MGl4dVlRS3M5cUhCVTF4eklad0dRdEtVOTlHS1ZQUUJObDFpeVJ3Vzhoc2JCb183TmR3cTVSQ1RYY3ROajZmLWVmTm1Wb3lXQmZvUmc1aFhQblRhbFpORENRNXQyakFZNzRDYnk2MU8wTW1OQlZka0ZaRFo4aThmME1LcXN1VzJ1N09xWHY0OE1Ud1dlNG5LTUw3UWJhNUpfWmdWcHhBVA?oc=5)
+
+---
+
 ### [On World AIDS Day, IAS-USA Updates HIV Treatment and Prevention Guidance](https://news.google.com/rss/articles/CBMilgFBVV95cUxNWjVIaHExVWpieWg0cHVId1UydE1hLUFsYW44Qk84LXBsWXhNWWVRUjhEU0VRUTgwY1JCUlZNdEVfVzNzXzZ6R3o5dnNCRkZoeERJUzNPc0pOclBqSXB3bVJTSHR1RmpId0MxcV85N3VBMkhJYXAyWlU1WEpTaUcxUlRoUkJ6U0hoZkFGUlg5WkdiQmlXS3c?oc=5)
 
 2026-12-02 <span class="news-indication-tag">AIDS</span>
@@ -524,16 +534,6 @@ Source: [Hep Treatment News](https://news.google.com/rss/articles/CBMilwFBVV95cU
 <span class="news-basis">Link: “AIDS” → original (approved) indication</span>
 
 Source: [American Council on Science and Health](https://news.google.com/rss/articles/CBMic0FVX3lxTFBUTGtucXJEUlIwU2haTVQwS0R4Z09ZN05nQ1lZbnBlNHk0MGpXajR4RllnZGROMXZkaDdoVkY5Q19IZTBmV0RrVll6YXJpRHFpTmtnTVc2OVJwQUxIWXIxdm9RWkJaQ3BaQmRBWWxsRkVHNlE?oc=5)
-
----
-
-### [Nobel-winning scientist launches hepatitis C vaccine research at HKBU - Hong Kong Baptist University](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQa2F6bkVDOUw4Y1V4aThrbXpjekdZenE4UGQ2bDh3dUhLdGxfX3lDNlRFbnJqTzliOWFnWXN2UjRtN1hOZHo3QnU1WFZPb2pMbnpvaTZVbUxnY1cxTnZTbWFjcmQya1lFdm5NUXNaQmV2M0JyX3hPRGFJSVNCal9VX0RDMWpockdfY1pJUHQzQnpxb0RaMjJNeTdpdXVZejBjMzZVaTVCRTRsRFd4cUxPMmw3dXpFc1d6Qm1zMTc5YzNpN0dxeDE5R2hMRC1SdXpBZ2NDVjNZa01GNWtN?oc=5)
-
-2026-12-01 <span class="news-indication-tag">hepatitis</span>
-
-<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
-
-Source: [Hong Kong Baptist University – HKBU](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQa2F6bkVDOUw4Y1V4aThrbXpjekdZenE4UGQ2bDh3dUhLdGxfX3lDNlRFbnJqTzliOWFnWXN2UjRtN1hOZHo3QnU1WFZPb2pMbnpvaTZVbUxnY1cxTnZTbWFjcmQya1lFdm5NUXNaQmV2M0JyX3hPRGFJSVNCal9VX0RDMWpockdfY1pJUHQzQnpxb0RaMjJNeTdpdXVZejBjMzZVaTVCRTRsRFd4cUxPMmw3dXpFc1d6Qm1zMTc5YzNpN0dxeDE5R2hMRC1SdXpBZ2NDVjNZa01GNWtN?oc=5)
 
 ---
 

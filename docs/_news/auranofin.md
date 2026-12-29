@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="What news is there about Auranofin?">
-<strong>Auranofin</strong> currently has <strong>33 news articles</strong>, with 2 predicted indications.
+<strong>Auranofin</strong> currently has <strong>35 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ This page combines the AI-predicted indications for Auranofin with the latest he
 <p><a href="{{ '/drugs/auranofin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (33)
+## Related News (35)
+
+### [Shoulder arthritis is often found on X-rays even in adults without pain - Medical Xpress](https://news.google.com/rss/articles/CBMihgFBVV95cUxPc3JRcmNmOEJyNGFOeG1FbmprRDlIV3JzaGxxaEVnR0ZPTEVCT2t1RlJRZ1V0ejJ0cEZkYU5kQTZ6b25MS2tDaW44X0ZDdEhMSHBmOWxYT0o2dDZzLWJvSW8tSW9FdFZsRFBlN0ktcWNScUx0cl9BRjNFMjNlYlpobEdSYjAtUQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → original (approved) indication</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMihgFBVV95cUxPc3JRcmNmOEJyNGFOeG1FbmprRDlIV3JzaGxxaEVnR0ZPTEVCT2t1RlJRZ1V0ejJ0cEZkYU5kQTZ6b25MS2tDaW44X0ZDdEhMSHBmOWxYT0o2dDZzLWJvSW8tSW9FdFZsRFBlN0ktcWNScUx0cl9BRjNFMjNlYlpobEdSYjAtUQ?oc=5)
+
+---
 
 ### [Blood Signals Track Bone Resorption Scores in Rheumatoid Arthritis and AS](https://news.google.com/rss/articles/CBMinwFBVV95cUxQd1BjS05jSkpUYVFSSjliZmxWbWZ6WDdMUTdfWkFfZ09oOHV5dGJHQUkxek1TRVNZcmxGMkZXODRaN2s5QzE4Q3J0N0xjMnBQME81aUQ2RDhQdlRaQnpaSGw3cDViblFyTjY4LVZ5aGZVSlB3Mlh4a3FuNlFOdTBwNURyWGNnbkl1V2F1LVRQZUF1V0VQd1M1aXJQM1BQYzg?oc=5)
 
@@ -43,6 +53,16 @@ This page combines the AI-predicted indications for Auranofin with the latest he
 <span class="news-basis">Link: “rheumatoid arthritis” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxQd1BjS05jSkpUYVFSSjliZmxWbWZ6WDdMUTdfWkFfZ09oOHV5dGJHQUkxek1TRVNZcmxGMkZXODRaN2s5QzE4Q3J0N0xjMnBQME81aUQ2RDhQdlRaQnpaSGw3cDViblFyTjY4LVZ5aGZVSlB3Mlh4a3FuNlFOdTBwNURyWGNnbkl1V2F1LVRQZUF1V0VQd1M1aXJQM1BQYzg?oc=5)
+
+---
+
+### [One Shot At Relief? Frisco Knee Arthritis Trial Ends Dosing - Dallas Express](https://news.google.com/rss/articles/CBMilwFBVV95cUxNdDUzZTFwSVNsaUVJOWwxY1pnVHI3VTU1WmFOSkV1UUVWVjNnb3QwN3l1U1JVQWxZTGM4cThycndlQXUwYk5MTTYyYVZVSy1ncDluOVhRWDBYWnVtbGlzZnc0ckYwaHN6dVF6UHZrazdjWVJPb01ZMVNRXzFXVnJ5bWpzVW5DNG1SY3BPbko5WHNIMFprR19v?oc=5)
+
+2026-12-28 <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → original (approved) indication</span>
+
+Source: [Dallas Express](https://news.google.com/rss/articles/CBMilwFBVV95cUxNdDUzZTFwSVNsaUVJOWwxY1pnVHI3VTU1WmFOSkV1UUVWVjNnb3QwN3l1U1JVQWxZTGM4cThycndlQXUwYk5MTTYyYVZVSy1ncDluOVhRWDBYWnVtbGlzZnc0ckYwaHN6dVF6UHZrazdjWVJPb01ZMVNRXzFXVnJ5bWpzVW5DNG1SY3BPbko5WHNIMFprR19v?oc=5)
 
 ---
 

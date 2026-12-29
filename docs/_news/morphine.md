@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Morphine. 10 predicted indications."
 permalink: /news/morphine/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Morphine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about Morphine?">
-<strong>Morphine</strong> currently has <strong>17 news articles</strong>, with 10 predicted indications.
+<strong>Morphine</strong> currently has <strong>18 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Morphine with the latest hea
 <p><a href="{{ '/drugs/morphine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (17)
+## Related News (18)
 
 ### [Surviving 95.5% Methemoglobinemia: A Case Report of Severe Sodium Nitrite Poisoning](https://news.google.com/rss/articles/CBMiuwFBVV95cUxObENpSDZkb0pMR3Jra2s4dlBnWGxQa0REWGMwWDJqMFV1bHh5eWFjM0psRUoxT2dnQk1mWjl4X2hsekp6RnFwMWtweksweE94cGZYdWN5NU10XzU5eVgtVm9ONXBUajE0X3RKNjZLSkJyLVgzMjNCZzdnMENKVF91czBaUThkNElGWHZMM19NMkpBcWRMTHM2YkgtZjdrNEp4S193M2hTX01KUTZtN3Bqd296blk3QWJSbW1R?oc=5)
 
@@ -51,6 +51,16 @@ This page combines the AI-predicted indications for Morphine with the latest hea
 <span class="news-basis">Link: “methemoglobinemia” → predicted indication “methemoglobinemia” (L5)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMiuwFBVV95cUxObENpSDZkb0pMR3Jra2s4dlBnWGxQa0REWGMwWDJqMFV1bHh5eWFjM0psRUoxT2dnQk1mWjl4X2hsekp6RnFwMWtweksweE94cGZYdWN5NU10XzU5eVgtVm9ONXBUajE0X3RKNjZLSkJyLVgzMjNCZzdnMENKVF91czBaUThkNElGWHZMM19NMkpBcWRMTHM2YkgtZjdrNEp4S193M2hTX01KUTZtN3Bqd296blk3QWJSbW1R?oc=5)
+
+---
+
+### [From Charli xcx to ‘new’ music by John Coltrane and Morphine, Globe critics pick the 30 best albums of 2026 - The Boston Globe](https://news.google.com/rss/articles/CBMickFVX3lxTFBQTmFrWUNzd3Y2djVpbExlQ2RrR3o5czRrd25sQU43WHJMSlUtUEQ2YlVDU05VUkZkZTRmTGtCZ1NpZHhtOUQ2WmVBNG1EeVR2TWk4NlZJS29LTnM1dzlEMk5oRFNScGVWV2NxamU3bTVadw?oc=5)
+
+2026-12-23 <span class="news-drug-tag">Morphine</span>
+
+<span class="news-basis">Link: “morphine” → the news mentions this drug</span>
+
+Source: [The Boston Globe](https://news.google.com/rss/articles/CBMickFVX3lxTFBQTmFrWUNzd3Y2djVpbExlQ2RrR3o5czRrd25sQU43WHJMSlUtUEQ2YlVDU05VUkZkZTRmTGtCZ1NpZHhtOUQ2WmVBNG1EeVR2TWk4NlZJS29LTnM1dzlEMk5oRFNScGVWV2NxamU3bTVadw?oc=5)
 
 ---
 

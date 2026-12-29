@@ -32,7 +32,7 @@ This page combines the AI-predicted indications for Prasugrel with the latest he
 <li>migraine with brainstem aura</li>
 <li>kyphoscoliotic heart disease</li>
 <li class="indication-matched">rheumatoid arthritis<span class="indication-tag">📰 arthritis</span></li>
-<li class="indication-matched">homozygous familial hypercholesterolemia<span class="indication-tag">📰 homozygous familial hypercholesterolemia</span></li>
+<li>homozygous familial hypercholesterolemia</li>
 <li>hypoalphalipoproteinemia</li>
 <li>brachydactyly-syndactyly syndrome</li>
 <li class="indication-matched">leprosy<span class="indication-tag">📰 leprosy</span></li>
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Prasugrel with the latest he
 
 ## Related News (50)
 
+### [Shoulder arthritis is often found on X-rays even in adults without pain - Medical Xpress](https://news.google.com/rss/articles/CBMihgFBVV95cUxPc3JRcmNmOEJyNGFOeG1FbmprRDlIV3JzaGxxaEVnR0ZPTEVCT2t1RlJRZ1V0ejJ0cEZkYU5kQTZ6b25MS2tDaW44X0ZDdEhMSHBmOWxYT0o2dDZzLWJvSW8tSW9FdFZsRFBlN0ktcWNScUx0cl9BRjNFMjNlYlpobEdSYjAtUQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMihgFBVV95cUxPc3JRcmNmOEJyNGFOeG1FbmprRDlIV3JzaGxxaEVnR0ZPTEVCT2t1RlJRZ1V0ejJ0cEZkYU5kQTZ6b25MS2tDaW44X0ZDdEhMSHBmOWxYT0o2dDZzLWJvSW8tSW9FdFZsRFBlN0ktcWNScUx0cl9BRjNFMjNlYlpobEdSYjAtUQ?oc=5)
+
+---
+
 ### [Blood Signals Track Bone Resorption Scores in Rheumatoid Arthritis and AS](https://news.google.com/rss/articles/CBMinwFBVV95cUxQd1BjS05jSkpUYVFSSjliZmxWbWZ6WDdMUTdfWkFfZ09oOHV5dGJHQUkxek1TRVNZcmxGMkZXODRaN2s5QzE4Q3J0N0xjMnBQME81aUQ2RDhQdlRaQnpaSGw3cDViblFyTjY4LVZ5aGZVSlB3Mlh4a3FuNlFOdTBwNURyWGNnbkl1V2F1LVRQZUF1V0VQd1M1aXJQM1BQYzg?oc=5)
 
 2026-12-29 <span class="news-indication-tag">rheumatoid arthritis</span>
@@ -50,6 +60,16 @@ This page combines the AI-predicted indications for Prasugrel with the latest he
 <span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxQd1BjS05jSkpUYVFSSjliZmxWbWZ6WDdMUTdfWkFfZ09oOHV5dGJHQUkxek1TRVNZcmxGMkZXODRaN2s5QzE4Q3J0N0xjMnBQME81aUQ2RDhQdlRaQnpaSGw3cDViblFyTjY4LVZ5aGZVSlB3Mlh4a3FuNlFOdTBwNURyWGNnbkl1V2F1LVRQZUF1V0VQd1M1aXJQM1BQYzg?oc=5)
+
+---
+
+### [One Shot At Relief? Frisco Knee Arthritis Trial Ends Dosing - Dallas Express](https://news.google.com/rss/articles/CBMilwFBVV95cUxNdDUzZTFwSVNsaUVJOWwxY1pnVHI3VTU1WmFOSkV1UUVWVjNnb3QwN3l1U1JVQWxZTGM4cThycndlQXUwYk5MTTYyYVZVSy1ncDluOVhRWDBYWnVtbGlzZnc0ckYwaHN6dVF6UHZrazdjWVJPb01ZMVNRXzFXVnJ5bWpzVW5DNG1SY3BPbko5WHNIMFprR19v?oc=5)
+
+2026-12-28 <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [Dallas Express](https://news.google.com/rss/articles/CBMilwFBVV95cUxNdDUzZTFwSVNsaUVJOWwxY1pnVHI3VTU1WmFOSkV1UUVWVjNnb3QwN3l1U1JVQWxZTGM4cThycndlQXUwYk5MTTYyYVZVSy1ncDluOVhRWDBYWnVtbGlzZnc0ckYwaHN6dVF6UHZrazdjWVJPb01ZMVNRXzFXVnJ5bWpzVW5DNG1SY3BPbko5WHNIMFprR19v?oc=5)
 
 ---
 
@@ -520,26 +540,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZ
 <span class="news-basis">Link: “arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
 
 Source: [GlobeNewswire](https://news.google.com/rss/articles/CBMiyAJBVV95cUxQSHR4WVI1bUEwQkNnQWtaVS1OZFFWSklCZmpfbXRua1F5Y2xzN0N3cjlZT3RIYW16MWgxWVJaMUp5VW1Fci10XzF5TUJ0SXhnU1gtNHE1aTlHQlh3QllVWmpzQUQ3OHIwYkNtSVdBZDEwWlE0SWNReGZwY3dXSkJqRFN3N1hTYWdacncycXlIa3RvWmhBanJVUmRFNkdNaXRSSDl0NFdHeDM0NXM1M0xnTVU3TWdycUhsUWZnemxZTW5aMzUxUFl0VnBQaXR2cDJ5NU00RHB4WUNtVWxJOHhUQU1JQ0FKa2hPQ3RuWmZFLXRnM2l4dWdCUkVUQjJIc2thWTlpLVhfN1dFWlVIU2VOQ01NV1FNLW1qaS1aVDVYSEEzcmJBRTVqSG5EUk1ab0V2RC1HSHRUQlNwNkxYc09vci1vLTdzU1RO?oc=5)
-
----
-
-### [Homozygous Familial Hypercholesterolemia Market Size,](https://news.google.com/rss/articles/CBMikgFBVV95cUxOLXY3QzY3NHhtSURLaVpqckhKZUp0UDFqVFRmQ3o3MFBWdzg0SUdKZHJWZnR3ZUxxckRVRkRJZVJINERLSk9FMHhyRG16b3gtRHdSbVNha3I5aHFWRzd3Vy1VOTRGMjJhWXBMNkZ0Y0xzUndiLVoxYUh2VWQtUzBGSUI2bXlUUWJRTjVYR1M2RjRydw?oc=5)
-
-2026-12-09 <span class="news-indication-tag">homozygous familial hypercholesterolemia</span>
-
-<span class="news-basis">Link: “homozygous familial hypercholesterolemia” → predicted indication “homozygous familial hypercholesterolemia” (L5)</span>
-
-Source: [openPR.com](https://news.google.com/rss/articles/CBMikgFBVV95cUxOLXY3QzY3NHhtSURLaVpqckhKZUp0UDFqVFRmQ3o3MFBWdzg0SUdKZHJWZnR3ZUxxckRVRkRJZVJINERLSk9FMHhyRG16b3gtRHdSbVNha3I5aHFWRzd3Vy1VOTRGMjJhWXBMNkZ0Y0xzUndiLVoxYUh2VWQtUzBGSUI2bXlUUWJRTjVYR1M2RjRydw?oc=5)
-
----
-
-### [The inspiring teenager helping young arthritis patients through a tough winter](https://news.google.com/rss/articles/CBMiswFBVV95cUxNU1Q3WEp2Nl9HU2lvbFZvVE5tdUJGSVBwd1lLVlU3Y3otRDg0OWJmejdnU3FQMlVFM09KbzFaTVU5VGQ0SklucTVBdjZJYTkyX05oNDBkVHRkSW0yb3o2NUVKeER3SWZxLVhXSnpRdlZoQkhING1kNXNKT3FjVVktVGJQM24zT0ZtZlNnbnNqX0txM0huYXNDX0lHNHBlV3FjOXdITlUyeWRzeWZ6a3k4cUE2OA?oc=5)
-
-2026-12-08 <span class="news-indication-tag">arthritis</span>
-
-<span class="news-basis">Link: “arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
-
-Source: [InYourArea](https://news.google.com/rss/articles/CBMiswFBVV95cUxNU1Q3WEp2Nl9HU2lvbFZvVE5tdUJGSVBwd1lLVlU3Y3otRDg0OWJmejdnU3FQMlVFM09KbzFaTVU5VGQ0SklucTVBdjZJYTkyX05oNDBkVHRkSW0yb3o2NUVKeER3SWZxLVhXSnpRdlZoQkhING1kNXNKT3FjVVktVGJQM24zT0ZtZlNnbnNqX0txM0huYXNDX0lHNHBlV3FjOXdITlUyeWRzeWZ6a3k4cUE2OA?oc=5)
 
 ---
 

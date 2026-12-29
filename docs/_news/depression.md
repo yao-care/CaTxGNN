@@ -3,7 +3,7 @@ layout: default
 title: "depression News"
 parent: Health News
 nav_exclude: true
-description: "Health news about depression. 18 articles, 2 related drugs."
+description: "Health news about depression. 19 articles, 2 related drugs."
 permalink: /news/depression/
 last_modified_at: 2026-12-29
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="What news is there about depression?">
-<strong>depression</strong> currently has <strong>18 news articles</strong> and 2 related drugs.
+<strong>depression</strong> currently has <strong>19 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,13 +31,21 @@ This page brings together the latest health news about “depression” and list
 </ul>
 </div>
 
-## Related News (18)
+## Related News (19)
 
 ### [Trans teens with family support are less likely to face chronic anxiety and depression, study finds](https://news.google.com/rss/articles/CBMijwFBVV95cUxQTVR4MFFXeG84OVZVM0lRNEgtZEFPUmdvT3JVSTFocGROV0h0emZUSHlZZ3lxaE1rMk1MOC1vUUhXYWJvZjJjUVJiZXA5VG1VRmJ4T0NvSkxreUV4cjBwdG9TSm8zeG9Fckh5VXVkcjNjallQLWtqdXJEWWQ3Y3B1dUdKYXpNM2ZrYVYxWE1SUQ?oc=5)
 
 2026-12-28
 
 Source: [Advocate.com](https://news.google.com/rss/articles/CBMijwFBVV95cUxQTVR4MFFXeG84OVZVM0lRNEgtZEFPUmdvT3JVSTFocGROV0h0emZUSHlZZ3lxaE1rMk1MOC1vUUhXYWJvZjJjUVJiZXA5VG1VRmJ4T0NvSkxreUV4cjBwdG9TSm8zeG9Fckh5VXVkcjNjallQLWtqdXJEWWQ3Y3B1dUdKYXpNM2ZrYVYxWE1SUQ?oc=5)
+
+---
+
+### [Brain scans uncover striking age difference between people with depression and those without - UNILAD Tech](https://news.google.com/rss/articles/CBMilwFBVV95cUxPa0xFS0I4UjNUME1sV0ZGMDlWNm5IQXlfS0RnR1ZBNVhrTTFCUWd2T2tCR0ZsWkhGbmVmcEh4c0RoSVdna21wN1hmQVVQcEE0QWNaYzd3R09hV0x4Yy1tRGQ1REktWENJNFFONF94Sl9XeXJGeXFObXNVVDJMNmFnX2xMb2J3NUtWTzBMX1VzdUpHMjJDNkdZ?oc=5)
+
+2026-12-24
+
+Source: [UNILAD Tech](https://news.google.com/rss/articles/CBMilwFBVV95cUxPa0xFS0I4UjNUME1sV0ZGMDlWNm5IQXlfS0RnR1ZBNVhrTTFCUWd2T2tCR0ZsWkhGbmVmcEh4c0RoSVdna21wN1hmQVVQcEE0QWNaYzd3R09hV0x4Yy1tRGQ1REktWENJNFFONF94Sl9XeXJGeXFObXNVVDJMNmFnX2xMb2J3NUtWTzBMX1VzdUpHMjJDNkdZ?oc=5)
 
 ---
 

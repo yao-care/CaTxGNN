@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lapatinib. 1 predicted indications."
 permalink: /news/lapatinib/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-29
 ---
 
 # Lapatinib News
@@ -34,6 +34,16 @@ This page combines the AI-predicted indications for Lapatinib with the latest he
 </div>
 
 ## Related News (50)
+
+### [Thriver, survivor, and pre-vivor: 3 sisters deal with a family history of breast cancer - 6abc Philadelphia](https://news.google.com/rss/articles/CBMipAFBVV95cUxPcGh2Z29VMGtmY1puQklNeXUyQzRwdVR0N3NEVS04VGdFSm5SRi1WdTI4UUZZdUoteTd3TW5lTy03UUY2UEljX24yTmlJeFljSFVIb0tGRzJGRVpvRkJmM1F6dnFYNTlUaEkyYVVLTEdsWGxxTXJKdFkxOVQ4XzVkazJOMWI3NFNFVnJDMnJJLXpzUHBHM0lvQ1ZWNmdxWTRYN0FuV9IBqgFBVV95cUxOQjlvbkQwMUYwNmdjd1ByOWVxdEF2cnF0X0lrOGR5cE1hQTdkcTE1RldpdUJiMjI5dldqZXJ4UFk0bzB4RzhqemNqSGpwQVJ5YmtfSUpfR3o0NmNyLUdjM3doQjFNNG5vQ2lWTDNuRWpxSndCN20wZFRjc1FPc05CRWtTbnhlZDRDYnBEanRhWEhTOEU0MUFraGsxeGJVUV9ZdGNjR0RqT3lTZw?oc=5)
+
+2026-12-29 <span class="news-indication-tag">breast cancer</span>
+
+<span class="news-basis">Link: “breast cancer” → original (approved) indication</span>
+
+Source: [6abc Philadelphia](https://news.google.com/rss/articles/CBMipAFBVV95cUxPcGh2Z29VMGtmY1puQklNeXUyQzRwdVR0N3NEVS04VGdFSm5SRi1WdTI4UUZZdUoteTd3TW5lTy03UUY2UEljX24yTmlJeFljSFVIb0tGRzJGRVpvRkJmM1F6dnFYNTlUaEkyYVVLTEdsWGxxTXJKdFkxOVQ4XzVkazJOMWI3NFNFVnJDMnJJLXpzUHBHM0lvQ1ZWNmdxWTRYN0FuV9IBqgFBVV95cUxOQjlvbkQwMUYwNmdjd1ByOWVxdEF2cnF0X0lrOGR5cE1hQTdkcTE1RldpdUJiMjI5dldqZXJ4UFk0bzB4RzhqemNqSGpwQVJ5YmtfSUpfR3o0NmNyLUdjM3doQjFNNG5vQ2lWTDNuRWpxSndCN20wZFRjc1FPc05CRWtTbnhlZDRDYnBEanRhWEhTOEU0MUFraGsxeGJVUV9ZdGNjR0RqT3lTZw?oc=5)
+
+---
 
 ### [Recapping Breast Cancer at ESMO 2026: Standout Data From Phase 1 to Phase 3](https://news.google.com/rss/articles/CBMirgFBVV95cUxNTnpuTm92Wm5Jak5kRGs0OUd0bU1RM0dnUV9VYWJ4b1JkREI1WGVKc2ZEVEE5TUdWX1RJdXZpM0tGN0pSVkVacXZiZFktTjlyZHJTRzRyTHk1eHNHWHVXZHlDYjNkS0FjVzM2UzU2d1BhNlhMcGFveURMdzBhUGxxcTFIMzdNanNLUVphc04yaVJYT2pxaVVIenY1WXJ3OE5ibW9fRDJ5TGlPVDREZnc?oc=5)
 
@@ -522,16 +532,6 @@ Source: [Technology Networks](https://news.google.com/rss/articles/CBMiuAFBVV95c
 <span class="news-basis">Link: “breast cancer” → original (approved) indication</span>
 
 Source: [Techno-Science](https://news.google.com/rss/articles/CBMikAFBVV95cUxPRDlBcHNBNjZETm53TnZleHJNNTQyb1NIZHZBZEJYZk9VbGViYmNuc2xJQXNUZUlYTXl0bzU0a21uZElvQU5VMGZSaDdlOVlrRkFhekZHbDRJSzRMSmp6cUZwc1JCZWI4a1FKZVBGR3pqdjRGaHdWb0J3MXdkdHllWWp1LTF2U1hGZTIxWGtsRjk?oc=5)
-
----
-
-### [6 Key Takeaways from SABCS 2026 - Breast Cancer Research Foundation | BCRF](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5OVVVUdXlWRlVFSDc0c0JMeDZCOE1KbjRNWXM1WUlCWmY0MU8xRmZCYksxZWEzeEVIUjVNallJUDVBWjIzTDFHLVpjMmthNjNGTllHLV83VkdFbURLbEs0TUJZNmNSb2tM?oc=5)
-
-2026-12-15 <span class="news-indication-tag">breast cancer</span>
-
-<span class="news-basis">Link: “breast cancer” → original (approved) indication</span>
-
-Source: [Breast Cancer Research Foundation | BCRF](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5OVVVUdXlWRlVFSDc0c0JMeDZCOE1KbjRNWXM1WUlCWmY0MU8xRmZCYksxZWEzeEVIUjVNallJUDVBWjIzTDFHLVpjMmthNjNGTllHLV83VkdFbURLbEs0TUJZNmNSb2tM?oc=5)
 
 ---
 

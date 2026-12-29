@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Voxilaprevir. 10 predicted indications."
 permalink: /news/voxilaprevir/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Voxilaprevir News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about Voxilaprevir?">
-<strong>Voxilaprevir</strong> currently has <strong>47 news articles</strong>, with 10 predicted indications.
+<strong>Voxilaprevir</strong> currently has <strong>48 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Voxilaprevir with the latest
 <p><a href="{{ '/drugs/voxilaprevir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (47)
+## Related News (48)
 
 ### [Monkey Fever in Karnataka: 26 Cases Reported, Woman Dies](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNaHh3akxaRFNldVE5eklfUVBCNVowdTNlSXh6NjUzOE5UbUJ2SmFxRnd1blFzUlRhaVgtSTJYblR6WlBuZ3FGRWtYTXZpbEZmNmNncUxCanBkdnBiVzJlbUU5TGx4WDdSeG1lQl9WdHBYUVdEM01lemZIb09fOWRVV0JfM3BtelQ0X0dJ?oc=5)
 
@@ -441,6 +441,16 @@ Source: [The Times of India](https://news.google.com/rss/articles/CBMi7gFBVV95cU
 <span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
 
 Source: [Hindustan Times](https://news.google.com/rss/articles/CBMi_wFBVV95cUxOZDNjSi1TaXpGUDlfaGNOR1NkZUNxYk5UOTRsREJHNm9lRTJtMlRxOUgwbTc1VXJhaUhCUWliY1FHYWM1MUx1Y1BnSnlkWHkxU0xDSm1ESmZza0RjUXlDX1V0U1lDUFk4S0Y3cmdBamViRmFZYUhpSTBrV2R6TWVSVnY0bG5KREs5Q0FsQjV6LXBWWGM1LUczM0tNcXhObFBrTC1DSUYxSlEtdTI0WEdvSHByaUtzZUlub3hSbFd5WWZNaDVsYXh2c3VBYTlCYm5ZTzFROVVWajhNSlN4dVUzeHR4Z2NIVVhoZ2pxYTVRTzM1a1RIV0VCTVdzdXRHb2fSAf8BQVVfeXFMTmQzY0otU2l6RlA5X2hjTkdTZGVDcWJOVDk0bERCRzZvZUUybTJUcTlIMG03NVVyYWlIQlFpYmNRR2FjNTFMdWNQZ0p5ZFh5MVNMQ0ptREpmc2tEY1F5Q19VdFNZQ1BZOEtGN3JnQWplYkZhWWFIaUkwa1dkek1lUlZ2NGxuSkRLOUNBbEI1ei1wVlhjNS1HMzNLTXF4TmxQa0wtQ0lGMUpRLXUyNFhHb0hwcmlLc2VJbm94UmxXeVlmTWg1bGF4dnN1QWE5QmJuWU8xUTlVVmo4TUpTeHVVM3h0eGdjSFVYaGdqcWE1UU8zNWtUSFdFQk1Xc3V0R29n?oc=5)
+
+---
+
+### [New hepatitis B treatment bepirovirsen (Hibsago), recently approved in Canada, can result in a functional cure](https://news.google.com/rss/articles/CBMivAFBVV95cUxNdDU1Nk5qVWpKcTkyWjdsdlBKM1d6MGl4dVlRS3M5cUhCVTF4eklad0dRdEtVOTlHS1ZQUUJObDFpeVJ3Vzhoc2JCb183TmR3cTVSQ1RYY3ROajZmLWVmTm1Wb3lXQmZvUmc1aFhQblRhbFpORENRNXQyakFZNzRDYnk2MU8wTW1OQlZka0ZaRFo4aThmME1LcXN1VzJ1N09xWHY0OE1Ud1dlNG5LTUw3UWJhNUpfWmdWcHhBVA?oc=5)
+
+2026-12-03 <span class="news-indication-tag">hepatitis</span>
+
+<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
+
+Source: [CATIE.ca](https://news.google.com/rss/articles/CBMivAFBVV95cUxNdDU1Nk5qVWpKcTkyWjdsdlBKM1d6MGl4dVlRS3M5cUhCVTF4eklad0dRdEtVOTlHS1ZQUUJObDFpeVJ3Vzhoc2JCb183TmR3cTVSQ1RYY3ROajZmLWVmTm1Wb3lXQmZvUmc1aFhQblRhbFpORENRNXQyakFZNzRDYnk2MU8wTW1OQlZka0ZaRFo4aThmME1LcXN1VzJ1N09xWHY0OE1Ud1dlNG5LTUw3UWJhNUpfWmdWcHhBVA?oc=5)
 
 ---
 

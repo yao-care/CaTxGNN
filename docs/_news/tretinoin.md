@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Tretinoin. 9 predicted indications."
 permalink: /news/tretinoin/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Tretinoin News
@@ -29,7 +29,7 @@ This page combines the AI-predicted indications for Tretinoin with the latest he
 <li><strong>Predicted indications (9)</strong>:<ul>
 <li>rheumatoid nodulosis</li>
 <li>rheumatoid factor-positive polyarticular juvenile idiopathic arthritis</li>
-<li class="indication-matched">juvenile idiopathic arthritis<span class="indication-tag">📰 juvenile idiopathic arthritis</span></li>
+<li class="indication-matched">juvenile idiopathic arthritis<span class="indication-tag">📰 juvenile arthritis</span></li>
 <li>juvenile chronic polyarthritis</li>
 <li>juvenile arthritis due to defect in LACC1</li>
 <li class="indication-matched">osteoarthritis<span class="indication-tag">📰 osteoarthritis</span></li>
@@ -42,6 +42,36 @@ This page combines the AI-predicted indications for Tretinoin with the latest he
 </div>
 
 ## Related News (50)
+
+### [A Bone-Building Signal Can Worsen Osteoarthritis as the Disease Advances - Florida Today](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdFpQOVJZcEJkX2NWbGdENWVnUVVvcWZteEx0X1dEY2gxRUJ6OWcwN0VtZmpYdlVzNlBQZ0FhclpOMk9KYjhZLVNORGdCdTcwUl90WWlnbklEdHJRclpHYmV4cTc3U3JsWHZiYm9GN3BfLXRsdzhlYndDMTRUcmk2ZzlCZ0lId1p3VG11NkRoWHd4dWtabU9aZnlwUzg4bGFLcW1Pd2VhQ2JaSkxlcUtpY2pZV3ZnWXU2eU96Wmk0VWowNGowWkZjRQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [Florida Today](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdFpQOVJZcEJkX2NWbGdENWVnUVVvcWZteEx0X1dEY2gxRUJ6OWcwN0VtZmpYdlVzNlBQZ0FhclpOMk9KYjhZLVNORGdCdTcwUl90WWlnbklEdHJRclpHYmV4cTc3U3JsWHZiYm9GN3BfLXRsdzhlYndDMTRUcmk2ZzlCZ0lId1p3VG11NkRoWHd4dWtabU9aZnlwUzg4bGFLcW1Pd2VhQ2JaSkxlcUtpY2pZV3ZnWXU2eU96Wmk0VWowNGowWkZjRQ?oc=5)
+
+---
+
+### [Osteoarthritis Treatment Market to Witness 7.5% CAGR Growth Through 2035 - Market.us Media](https://news.google.com/rss/articles/CBMibkFVX3lxTFBBU294elVoTXZDQXVFY0tEU0t1MEhGS0RucEFLZld6UC1pdHgwSnl0WHlOejRpRGNDeld0RktNUUY2UTZSekZHYU9CODFWVjBBOFJDTVU1ZGh2LXlMaS1ES1VTalN0RllJNUtjNEh3?oc=5)
+
+2026-12-29 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [Market.us Media](https://news.google.com/rss/articles/CBMibkFVX3lxTFBBU294elVoTXZDQXVFY0tEU0t1MEhGS0RucEFLZld6UC1pdHgwSnl0WHlOejRpRGNDeld0RktNUUY2UTZSekZHYU9CODFWVjBBOFJDTVU1ZGh2LXlMaS1ES1VTalN0RllJNUtjNEh3?oc=5)
+
+---
+
+### [TriCelX Completes Dosing in Phase 1/2 Knee Osteoarthritis Trial of XytriX - Ortho Spine News](https://news.google.com/rss/articles/CBMisAFBVV95cUxORFdiR1FlSDN0WWMzVjVTb0txaUhraWRha0RrZ1U3YXl5bkxKY2ljNmlER3VkR2FMWlgxMWZiYk5PLWh2eVlHN3F0SkZSMDYtbWJsbld6aC1mbXZSOW1ZN2Nvb1lJYmFYVTIyR2Nac1BGVFVZeTdPMV94U2xOeTU2Z01SSnluUU94Y1dndUtCeVlSSF85cWJiblZCMXhzNlJ1QXBScmE1M0wxbHdrTC1tMg?oc=5)
+
+2026-12-28 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [Ortho Spine News](https://news.google.com/rss/articles/CBMisAFBVV95cUxORFdiR1FlSDN0WWMzVjVTb0txaUhraWRha0RrZ1U3YXl5bkxKY2ljNmlER3VkR2FMWlgxMWZiYk5PLWh2eVlHN3F0SkZSMDYtbWJsbld6aC1mbXZSOW1ZN2Nvb1lJYmFYVTIyR2Nac1BGVFVZeTdPMV94U2xOeTU2Z01SSnluUU94Y1dndUtCeVlSSF85cWJiblZCMXhzNlJ1QXBScmE1M0wxbHdrTC1tMg?oc=5)
+
+---
 
 ### [Decitabine and cedazuridine combination therapy in the treatment of acute myeloid leukemia: an evaluation of current evidence - Oncology Central](https://news.google.com/rss/articles/CBMi7wFBVV95cUxQNGZJT2tnTThWTU5jeGRvRXVjcHR2Wk40VDQ2RHE3M0VNNDUybVBuRkoyQnJGSDg0bEEydnRPeUR5anZ6ZlZDN0hqdTZKdUVQOEtDMW1Cb1pHTl83Qkc5QlNFUnFKdlFZM0l5eGl6clB6VlM4NEp2SUtPTGFOeWdqcmFPYU1zb00tMjl1Qi1jNkxHbldfYXZudTZlR3Z4UjFmTVk4UmpJMTVaZ3lDbDhKZ3U5a3k3UElGM1dmeHpqLXhOVmlpZXl2TkxSek54bU92UkwzNWVrVVAyUElfdjBWMjdoYkNvckI5V2VFVDExOA?oc=5)
 
@@ -510,36 +540,6 @@ Source: [AOL.com](https://news.google.com/rss/articles/CBMifEFVX3lxTE5jdXJubjd6S
 <span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
 
 Source: [News-Medical](https://news.google.com/rss/articles/CBMixgFBVV95cUxNN2pidV84eUZEa2dhZk5TenJxamYwa0hFWHNCa09jeUZMcUNwTURJV3U1bGVzZVA5SUlhR2NIU1hHNll5em5fczBObm5XMTdIRDR5dld0c3ZselhzdTNIMXoydDFMWTFZUnd1anhQVHFXX053aVFzenU5ZnhjUUhfZUduTWxCRU9WUEdIQnhCZFFlVzRkR0xQM2VQOC1KN3lXWDNWbGVjU3U2TTAzOVc0R25XS1pYeEEwYVNrSXZvTDl2QVZIVVE?oc=5)
-
----
-
-### [Growth in the Systemic Juvenile Idiopathic Arthritis Market Driven by Increased Investment and Innovation](https://news.google.com/rss/articles/CBMimwFBVV95cUxNSndLbmExWkJ1NTV6dnhBT3FxSUU1cTFWeWlFRm1RSnlRY3dfS1g5dUtrZzF5UXV5eldsaFE0UDRRRnNHV3NWaXhFM3EwZGxIQWRYWm5IbWlTaWRxRUJ1Z0FUTDdnNnF2T0JFZm9lS0hoTjBVQW5nZVFFbW8zajJ2M04xME4yTml4X2g5X1k5bWRpY0FJQjZ0eGV4TQ?oc=5)
-
-2026-12-11 <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">juvenile idiopathic arthritis</span>
-
-<span class="news-basis">Link: “juvenile idiopathic arthritis” → predicted indication “juvenile idiopathic arthritis” (L5)</span>
-
-Source: [openPR.com](https://news.google.com/rss/articles/CBMimwFBVV95cUxNSndLbmExWkJ1NTV6dnhBT3FxSUU1cTFWeWlFRm1RSnlRY3dfS1g5dUtrZzF5UXV5eldsaFE0UDRRRnNHV3NWaXhFM3EwZGxIQWRYWm5IbWlTaWRxRUJ1Z0FUTDdnNnF2T0JFZm9lS0hoTjBVQW5nZVFFbW8zajJ2M04xME4yTml4X2g5X1k5bWRpY0FJQjZ0eGV4TQ?oc=5)
-
----
-
-### [ASH 2026: Sylvester researchers contribute to more than 150 presentations exploring advances in blood cancer care](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5PVGgtX0lqTlhycjFhYU8xVUsybTNTM3JIY0ZnZWVhelBTRjN0ckJROU45eHRfRjRrTmJDQnNnRC1KZkdlYjZxbF8zYlZuN3U1T19EQVU3dVg1YUlu?oc=5)
-
-2026-12-10 <span class="news-indication-tag">blood cancer</span>
-
-<span class="news-basis">Link: “blood cancer” → original (approved) indication</span>
-
-Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5PVGgtX0lqTlhycjFhYU8xVUsybTNTM3JIY0ZnZWVhelBTRjN0ckJROU45eHRfRjRrTmJDQnNnRC1KZkdlYjZxbF8zYlZuN3U1T19EQVU3dVg1YUlu?oc=5)
-
----
-
-### [Sylvester Researchers Contribute to 150+ Blood Cancer Presentations at ASH 2026 - Mirage News](https://news.google.com/rss/articles/CBMiiAFBVV95cUxON1NkemRIUWNXenVkTmtWOXRBdDhOMHJvN2NYaEo2QU02b3V5SThtdWlPX0NTcURaQjFpck9ldjZ1TkdOSzFObERPbWYxRG8tdzRybDg0M0s3Smw2anNqTVJwTHpGNnBKVWs4dDJ0UVhzMFRTam1jR3YzQlBZQnZIa0ZvWFo1ejBr?oc=5)
-
-2026-12-09 <span class="news-indication-tag">blood cancer</span>
-
-<span class="news-basis">Link: “blood cancer” → original (approved) indication</span>
-
-Source: [Mirage News](https://news.google.com/rss/articles/CBMiiAFBVV95cUxON1NkemRIUWNXenVkTmtWOXRBdDhOMHJvN2NYaEo2QU02b3V5SThtdWlPX0NTcURaQjFpck9ldjZ1TkdOSzFObERPbWYxRG8tdzRybDg0M0s3Smw2anNqTVJwTHpGNnBKVWs4dDJ0UVhzMFRTam1jR3YzQlBZQnZIa0ZvWFo1ejBr?oc=5)
 
 ---
 

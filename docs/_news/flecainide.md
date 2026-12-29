@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Flecainide. 9 predicted indications."
 permalink: /news/flecainide/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-29
 ---
 
 # Flecainide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about Flecainide?">
-<strong>Flecainide</strong> currently has <strong>6 news articles</strong>, with 9 predicted indications.
+<strong>Flecainide</strong> currently has <strong>7 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Flecainide with the latest h
 <p><a href="{{ '/drugs/flecainide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (7)
+
+### [Preclinical study explores a drug target for obesity-related atrial fibrillation - Medical Xpress](https://news.google.com/rss/articles/CBMijAFBVV95cUxPSUQycmFrd1ViLW9LS0pyTDB3UnE1MktUSTZJTjU1TnYtRzBkTExGTzBHMnRMRkFqQWVXS2JJSS1fcjMtV2hfTExBbXRfVld0WFdJOUZSdlZzR3NoSmZHVHlhZzVBMWQyMjVPa3pNakJnRDlKMzFDT3pYdkFsOVpITllJUm14MlJyX0w3eA?oc=5)
+
+2026-12-29 <span class="news-indication-tag">atrial fibrillation</span> <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “atrial fibrillation” → original (approved) indication</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMijAFBVV95cUxPSUQycmFrd1ViLW9LS0pyTDB3UnE1MktUSTZJTjU1TnYtRzBkTExGTzBHMnRMRkFqQWVXS2JJSS1fcjMtV2hfTExBbXRfVld0WFdJOUZSdlZzR3NoSmZHVHlhZzVBMWQyMjVPa3pNakJnRDlKMzFDT3pYdkFsOVpITllJUm14MlJyX0w3eA?oc=5)
+
+---
 
 ### [When Atrial Fibrillation Conceals an Infiltrative Substrate: Unveiling Clinically Silent Transthyretin Amyloid Cardiomyopathy](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQZFQ5WGp3R1hpNFR6VEpkVFBkTGN1Tk1SeW14WW9wWlZPSEJMYmpFcmMwNkFMQ1lQUlNraVh5YVRZYm5jaU9vYzlOUG1oT3VJRGVQQndud2J0QzIwblZrZXBCZy1kM2tZcENQRU01ekl2M0J3YlVocWpRSVMxRkZoUGV2Vml4YThIc3RIZDhxOTBIMW1DQ1V3UEw4S1lrRHhwbkJ4a2FrZGNIR1ZUZXRISHVYLVdTRElJbk9VdWFJR19uczZSNEdKTi1MQkozYWxfdWxDeGhmWEJjMERBWmZYZTJZLXFBdll6d2dsdGt3ek45c2ZndEE?oc=5)
 
