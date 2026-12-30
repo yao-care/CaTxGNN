@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Voxilaprevir. 10 predicted indications."
 permalink: /news/voxilaprevir/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Voxilaprevir News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="What news is there about Voxilaprevir?">
-<strong>Voxilaprevir</strong> currently has <strong>48 news articles</strong>, with 10 predicted indications.
+<strong>Voxilaprevir</strong> currently has <strong>46 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Voxilaprevir with the latest
 <p><a href="{{ '/drugs/voxilaprevir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (48)
+## Related News (46)
 
 ### [Monkey Fever in Karnataka: 26 Cases Reported, Woman Dies](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNaHh3akxaRFNldVE5eklfUVBCNVowdTNlSXh6NjUzOE5UbUJ2SmFxRnd1blFzUlRhaVgtSTJYblR6WlBuZ3FGRWtYTXZpbEZmNmNncUxCanBkdnBiVzJlbUU5TGx4WDdSeG1lQl9WdHBYUVdEM01lemZIb09fOWRVV0JfM3BtelQ0X0dJ?oc=5)
 
@@ -501,26 +501,6 @@ Source: [Hep Treatment News](https://news.google.com/rss/articles/CBMilwFBVV95cU
 <span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
 
 Source: [Hong Kong Baptist University – HKBU](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQa2F6bkVDOUw4Y1V4aThrbXpjekdZenE4UGQ2bDh3dUhLdGxfX3lDNlRFbnJqTzliOWFnWXN2UjRtN1hOZHo3QnU1WFZPb2pMbnpvaTZVbUxnY1cxTnZTbWFjcmQya1lFdm5NUXNaQmV2M0JyX3hPRGFJSVNCal9VX0RDMWpockdfY1pJUHQzQnpxb0RaMjJNeTdpdXVZejBjMzZVaTVCRTRsRFd4cUxPMmw3dXpFc1d6Qm1zMTc5YzNpN0dxeDE5R2hMRC1SdXpBZ2NDVjNZa01GNWtN?oc=5)
-
----
-
-### [Presence of a Kayser-Fleischer Ring in Acute Viral Hepatitis: An Unusual Presentation](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQ0hleDlsSm5tMkJidDNxMHZycnJlcU9jeUJTbmVRSzZoZlcwOGZkTHFtQlYySk1PZGhBY0p1UjR1VlFQT1h4NnFmS3hrbjlDYkg3T0NwRUxreG1ub21MWER2S2pfdnUyb1N6MlhWZ2pFX3BialY4eS1PX21rTWNTS2dWOUZ6RDVnN19GMmtMWUtZUDFvS2ZKdVItYTg4Y2ZVZmZsaUlEUjRCRWgxbzdBSTNBMDJVMXI4RFRGZUVyNTk?oc=5)
-
-2026-11-30 <span class="news-indication-tag">hepatitis</span>
-
-<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQ0hleDlsSm5tMkJidDNxMHZycnJlcU9jeUJTbmVRSzZoZlcwOGZkTHFtQlYySk1PZGhBY0p1UjR1VlFQT1h4NnFmS3hrbjlDYkg3T0NwRUxreG1ub21MWER2S2pfdnUyb1N6MlhWZ2pFX3BialY4eS1PX21rTWNTS2dWOUZ6RDVnN19GMmtMWUtZUDFvS2ZKdVItYTg4Y2ZVZmZsaUlEUjRCRWgxbzdBSTNBMDJVMXI4RFRGZUVyNTk?oc=5)
-
----
-
-### [How Long Does the HBV (Hepatitis B Virus) Vaccine Last? - Verywell Health](https://news.google.com/rss/articles/CBMid0FVX3lxTE1YVEI5blQyR0ZBZDFQYmFTWndDY0ZqTXM4UDlKY25heGFTX0gxRnlaT0xrUnlaR0l0M1N1QnlXOTZkMXVWaW02TFpILWc2YjlfdzAxWUk5TGR0NHdWbm1TNFRYYk9QMUc4UUJnZGdwSFJJS2FTUUIw?oc=5)
-
-2026-11-30 <span class="news-indication-tag">hepatitis</span>
-
-<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
-
-Source: [Verywell Health](https://news.google.com/rss/articles/CBMid0FVX3lxTE1YVEI5blQyR0ZBZDFQYmFTWndDY0ZqTXM4UDlKY25heGFTX0gxRnlaT0xrUnlaR0l0M1N1QnlXOTZkMXVWaW02TFpILWc2YjlfdzAxWUk5TGR0NHdWbm1TNFRYYk9QMUc4UUJnZGdwSFJJS2FTUUIw?oc=5)
 
 ---
 

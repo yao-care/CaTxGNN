@@ -3,9 +3,9 @@ layout: default
 title: "pulmonary embolism (venous thromboembolism) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about pulmonary embolism (venous thromboembolism). 10 articles, 4 related drugs."
+description: "Health news about pulmonary embolism (venous thromboembolism). 9 articles, 4 related drugs."
 permalink: /news/venous-thromboembolism/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-30
 ---
 
 # pulmonary embolism (venous thromboembolism) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about pulmonary embolism (venous thromboembolism)?">
-<strong>pulmonary embolism (venous thromboembolism)</strong> currently has <strong>10 news articles</strong> and 4 related drugs.
+<strong>pulmonary embolism (venous thromboembolism)</strong> currently has <strong>9 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ This page brings together the latest health news about “pulmonary embolism” 
 </ul>
 </div>
 
-## Related News (10)
+## Related News (9)
 
 ### [Bilateral Pulmonary Embolism in a Patient With Acute Brucellosis: A Diagnostic Challenge in the Emergency Department](https://news.google.com/rss/articles/CBMigwJBVV95cUxPVk5LaHVidmVjdFhheVRJY2xDZE1FTDdIMjFfdzRrZ09DQUNWcER4WE43am1mM1NxQU9wbTZSZlY2NVVDX01iUG5PWGFBZXdvZm9YMzdQQ0RxZmNQWGRZVklTOFpvVnNFVDJOM0VKNDZ3ZDFra2RMWnI4d2dpYUh2ZTV4N2VYSmFMal94NjloVTl6d2RmSlgxOEQtN19wcFd5OXZ2T2MyTFE3QUR2TjRkdkx0TkloLThOOERWQ2lTX2QwNlpVdFpwdHpuNndGMkRjZ2hVdjZDS2ZmVUZ2bmttem1xT25sb1NUOEQwamdkUnFoS3lzWHJlbjVMaG93dF9NY2ZN?oc=5)
 
@@ -111,14 +111,6 @@ Source: [Physicians Weekly](https://news.google.com/rss/articles/CBMizAFBVV95cUx
 2026-12-05
 
 Source: [mcgoo.com.au](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQYnJrT3BKMERGbTR2SEVUX0Q0cDlSWjZRTHJhZFdTUjJHUllqcUc4QlJBZE9jVzl2VG1INk11UWZ2NF9fcVBmU2RpSThCM1pTWjJkU3V5cVJ4NWNMWEpwcmFIV2k1UE9SM2VtUFE3eTUtMFJKcWFhZng3ZEpwZ1ZyTHJYeFdqTTcxMW9GOEFTZWZHSWhfTzJZcFF3NDlCYzdKb3MxTVc3WnhXSzFQUS1iUk00eEFhQ0U0ZHRtMFZGVE50bWxEZ3hYY1FJVDZGTlRZRTlqbUoyQQ?oc=5)
-
----
-
-### [Bilateral Segmental Pulmonary Embolism With Marked Troponin Elevation and Preserved Right Ventricular Function in a 19-Year-Old With Rhinovirus-Positive Illness](https://news.google.com/rss/articles/CBMipgJBVV95cUxPMXZOd0ttRDV3Z3UybkgyQ0RoeFltb2lKakV0RW44OVluRFF2QXRyUjJpNEx2M01PX0FkdmZ1akcwNzNVdk1rb1NyMXBNQ1FNR1M1MkhyVTE2REtUdWp3SGhsdTViaTBQanFnRllYSmRaYVoxNFRvemdBbkVVaGZOR0wzWkV2Zk50NjJ0YTRTZzVDZjVoWHdZX0c1TUdhZnRPVzdmMVVXbjk3MU1ZSjNPTUg1MURkTzRYWHQtTFdOdXpHeUNRZFhmYlMweXhmZ0VwMjBFRlVoclN4NHluSkNYd095V2NPYkhubGo4MUhhVkcxajBySUwwc1d1MDBLd0h3UVF3Y0o3TmFZR3RPcElmYWhFdXlKYVM0U0ZpMm9yNm9ZZkVEX0E?oc=5)
-
-2026-11-30
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMipgJBVV95cUxPMXZOd0ttRDV3Z3UybkgyQ0RoeFltb2lKakV0RW44OVluRFF2QXRyUjJpNEx2M01PX0FkdmZ1akcwNzNVdk1rb1NyMXBNQ1FNR1M1MkhyVTE2REtUdWp3SGhsdTViaTBQanFnRllYSmRaYVoxNFRvemdBbkVVaGZOR0wzWkV2Zk50NjJ0YTRTZzVDZjVoWHdZX0c1TUdhZnRPVzdmMVVXbjk3MU1ZSjNPTUg1MURkTzRYWHQtTFdOdXpHeUNRZFhmYlMweXhmZ0VwMjBFRlVoclN4NHluSkNYd095V2NPYkhubGo4MUhhVkcxajBySUwwc1d1MDBLd0h3UVF3Y0o3TmFZR3RPcElmYWhFdXlKYVM0U0ZpMm9yNm9ZZkVEX0E?oc=5)
 
 ---
 

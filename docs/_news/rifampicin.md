@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Rifampicin. 10 predicted indications."
 permalink: /news/rifampicin/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Rifampicin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="What news is there about Rifampicin?">
-<strong>Rifampicin</strong> currently has <strong>44 news articles</strong>, with 10 predicted indications.
+<strong>Rifampicin</strong> currently has <strong>42 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Rifampicin with the latest h
 <p><a href="{{ '/drugs/rifampicin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (44)
+## Related News (42)
 
 ### [Shoulder arthritis is often found on X-rays even in adults without pain - Medical Xpress](https://news.google.com/rss/articles/CBMihgFBVV95cUxPc3JRcmNmOEJyNGFOeG1FbmprRDlIV3JzaGxxaEVnR0ZPTEVCT2t1RlJRZ1V0ejJ0cEZkYU5kQTZ6b25MS2tDaW44X0ZDdEhMSHBmOWxYT0o2dDZzLWJvSW8tSW9FdFZsRFBlN0ktcWNScUx0cl9BRjNFMjNlYlpobEdSYjAtUQ?oc=5)
 
@@ -461,26 +461,6 @@ Source: [Head Topics](https://news.google.com/rss/articles/CBMilAFBVV95cUxQY2p4V
 <span class="news-basis">Link: “arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
 
 Source: [Wisevoter](https://news.google.com/rss/articles/CBMijAFBVV95cUxQVEVQYWxnaVpKNkZvbHFQc3ZNNkZTRHhOZnBiRlBHT1NBOTRjODFxUjFmeWhSLXA5MFJTdExWa29ZRS03XzNSWURfU0FxaktiRzNabVpyQ3FYSzU5NUNDZ3VjVG9zUnNQZTUyVXk1RDJ0M3Y4RWdBWENhU3NVZk03djk3M3VxQ0dkVWR2NQ?oc=5)
-
----
-
-### [A single shot could help stop arthritis from wrecking your joints and ease pain: study - New York Post](https://news.google.com/rss/articles/CBMingFBVV95cUxPR1VOY1o4N2hhYklNc0lScFAtQnBRdnFvLW5qaW9Pd05kcUU3TVltdWVHeGpkRkgyNW0yOWl2clJUYU41cXhQUENkeG92UmZZYThteUFtaGE2MHgxbER2OXRkSFZYNGo0NWQ1bzVtZjZkcHZFX3RiS3BxZHlsMlQ0QkZMX0RzUjlKMGtlOEJwR0FHN3plekk2ejhOb0xaZw?oc=5)
-
-2026-11-30 <span class="news-indication-tag">arthritis</span>
-
-<span class="news-basis">Link: “arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
-
-Source: [New York Post](https://news.google.com/rss/articles/CBMingFBVV95cUxPR1VOY1o4N2hhYklNc0lScFAtQnBRdnFvLW5qaW9Pd05kcUU3TVltdWVHeGpkRkgyNW0yOWl2clJUYU41cXhQUENkeG92UmZZYThteUFtaGE2MHgxbER2OXRkSFZYNGo0NWQ1bzVtZjZkcHZFX3RiS3BxZHlsMlQ0QkZMX0RzUjlKMGtlOEJwR0FHN3plekk2ejhOb0xaZw?oc=5)
-
----
-
-### [Notre Dame scholars collaborate to advance tuberculosis research - Notre Dame News](https://news.google.com/rss/articles/CBMilAFBVV95cUxNM2t3dWppSG8zSjNhWnl5SWJGUFhkbDJvRXJsTmE1OXdEcjFxc2EzUnlNR0V2eWxRUVYzQnNQUENHOHJtcEJYbzZyeVZhcEhxWVJobEtwc3pEaC1NQXV3amlOemRpMEZOZTFwcl9va3E3NUJ1UTdOdVUxRUtDZmRYR3dZWGt4UVkyN3EtUHlqTjdIbnBj?oc=5)
-
-2026-11-30 <span class="news-indication-tag">tuberculosis</span>
-
-<span class="news-basis">Link: “tuberculosis” → original (approved) indication</span>
-
-Source: [Notre Dame News](https://news.google.com/rss/articles/CBMilAFBVV95cUxNM2t3dWppSG8zSjNhWnl5SWJGUFhkbDJvRXJsTmE1OXdEcjFxc2EzUnlNR0V2eWxRUVYzQnNQUENHOHJtcEJYbzZyeVZhcEhxWVJobEtwc3pEaC1NQXV3amlOemRpMEZOZTFwcl9va3E3NUJ1UTdOdVUxRUtDZmRYR3dZWGt4UVkyN3EtUHlqTjdIbnBj?oc=5)
 
 ---
 

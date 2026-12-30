@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Pegvaliase. 3 predicted indications."
 permalink: /news/pegvaliase/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-30
 ---
 
 # Pegvaliase News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about Pegvaliase?">
-<strong>Pegvaliase</strong> currently has <strong>8 news articles</strong>, with 3 predicted indications.
+<strong>Pegvaliase</strong> currently has <strong>9 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ This page combines the AI-predicted indications for Pegvaliase with the latest h
 <p><a href="{{ '/drugs/pegvaliase/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (8)
+## Related News (9)
 
 ### [Recent Advances in the Management of Diabetic Retinopathy: A Comprehensive Review](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOSXptM3hETTlsMFg0N0VxOWZZWFJwa1BDV3I5V0JtRV9NTGpDWHU0akFlYkZoZFhrU3hNZzRPWXpJbmo1NDEzNC1BVzJmNW9UTHdDTGl1TjlTZlJyb1JhaFdwSnBvSngzdjVLX2x4WnFCRm51emVWMVNhbHVyeHpsSzNQVHItbmJlQm5LUEdVMFZjZkVyckdXSG00WjdEdm01bGxSY1lqbUhSLXBXVUNiRHNaU2xLUzhEOW9mZUJyeHJHZkNpU1JzRU9Bb2I1RXkwSmdxbQ?oc=5)
 
@@ -54,6 +54,16 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOSXptM3hETT
 <span class="news-basis">Link: “pegvaliase” → the news mentions this drug</span>
 
 Source: [BigGo Finance](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ENkFpc2dDd0Nkdll6X2x0TEprRGVjaF9seGJDa1BLbXNUSWlkbHkxUmhoZ3dIZ3kwMEdTUF8yajNqMm04R3FQREtwcGpBRWlFUXRkcERUTzFKTkE?oc=5)
+
+---
+
+### [Retinal Scan Features Linked to Conbercept Response in Diabetic Eye Disease](https://news.google.com/rss/articles/CBMiogFBVV95cUxOVW96MDFnVGh3WDU0N3dGRTM5MGF4Vlk3dU9fajhacUpFQmtQenJtZUJzTUtodlZpeXBsZ2FkcXNiS0VDQ3hrS29Ya2o4TzRxc3doWnYtOTZZcVFWWkI5RHplSi1id3RwWjlYSHN5YU5fU01WWXJPbE9la3BPTWM0VGpmV3Bhb2FlTUZqOC1IVnlQRUhBc1pBY2IxSldBRk5pNkE?oc=5)
+
+2026-12-24 <span class="news-indication-tag">diabetic eye disease</span> <span class="news-indication-tag">eye disease</span>
+
+<span class="news-basis">Link: “diabetic eye disease” → predicted indication “diabetic retinopathy” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiogFBVV95cUxOVW96MDFnVGh3WDU0N3dGRTM5MGF4Vlk3dU9fajhacUpFQmtQenJtZUJzTUtodlZpeXBsZ2FkcXNiS0VDQ3hrS29Ya2o4TzRxc3doWnYtOTZZcVFWWkI5RHplSi1id3RwWjlYSHN5YU5fU01WWXJPbE9la3BPTWM0VGpmV3Bhb2FlTUZqOC1IVnlQRUhBc1pBY2IxSldBRk5pNkE?oc=5)
 
 ---
 

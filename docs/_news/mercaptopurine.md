@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Mercaptopurine. 8 predicted indications."
 permalink: /news/mercaptopurine/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-30
 ---
 
 # Mercaptopurine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about Mercaptopurine?">
-<strong>Mercaptopurine</strong> currently has <strong>23 news articles</strong>, with 8 predicted indications.
+<strong>Mercaptopurine</strong> currently has <strong>21 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ This page combines the AI-predicted indications for Mercaptopurine with the late
 <p><a href="{{ '/drugs/mercaptopurine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (23)
+## Related News (21)
 
 ### [Decitabine and cedazuridine combination therapy in the treatment of acute myeloid leukemia: an evaluation of current evidence - Oncology Central](https://news.google.com/rss/articles/CBMi7wFBVV95cUxQNGZJT2tnTThWTU5jeGRvRXVjcHR2Wk40VDQ2RHE3M0VNNDUybVBuRkoyQnJGSDg0bEEydnRPeUR5anZ6ZlZDN0hqdTZKdUVQOEtDMW1Cb1pHTl83Qkc5QlNFUnFKdlFZM0l5eGl6clB6VlM4NEp2SUtPTGFOeWdqcmFPYU1zb00tMjl1Qi1jNkxHbldfYXZudTZlR3Z4UjFmTVk4UmpJMTVaZ3lDbDhKZ3U5a3k3UElGM1dmeHpqLXhOVmlpZXl2TkxSek54bU92UkwzNWVrVVAyUElfdjBWMjdoYkNvckI5V2VFVDExOA?oc=5)
 
@@ -249,26 +249,6 @@ Source: [InForum](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOaHhfT080c
 <span class="news-basis">Link: “myeloid leukemia” → predicted indication “myeloid leukemia” (L3)</span>
 
 Source: [Demócrata](https://news.google.com/rss/articles/CBMitwFBVV95cUxOR1N2VWNCaEkybGNqOTllZUNoc2FSbV9FYXpkbXF2OWpUeFFtUkNHOE52THFEclVXbnp5djhhczdoSFVnYnU1ZGREN1llSl9HelVNek52enoxOWtZdUFiRjFLd1RNYWJLbWFiZ0piZGxmQjFISWdzLUlzaDZhRTdXUFp1NTg3T2trMWdvRHhHSmVVMlFxdVpRZVRzcUtSQThQMjZaRmtFVG9qeDVOd0NQZFBSYnVNLVXSAbwBQVVfeXFMUFRvYmllSVN2elR1ZEhGX3hGQWtVZ0JJWTk4VkhWN3VFVklOZVBSckl2V0lTOE5jREY1VGtKUmFKc1RyMHBqM3YzU1pHQ0Uxb2ZhM05kREJXbHRGV0pKTE5sd2lWU2pXSThfVWF3NUJ2aDY2UC1lZlY0TDdSdVhRTFQzN09UQW1aLXNxb3U5dmV6UVBsOGtnRUlpUXRHS2ZrN0FzSFlGdlJEU2c5dDRMY2JTbGxRdGtYSXk2Q2o?oc=5)
-
----
-
-### [‘It feels like a second chance’: Delta Goodrem on surviving Hodgkin's lymphoma – and the 7 symptoms to know - Women's Health](https://news.google.com/rss/articles/CBMimwFBVV95cUxOSklyWGpHVWpJWlNjd0Njdi1aZEg3V3U2MUtkMDl5VFlmaF9mWmxEYnU0R3RMeGUyZGRSVGNVU08teXNZOXp3SHBDcWFtMWNQZDhOekUxaUMxMmxBU1FwTEszSFVodlhfX3hZRm5Wd0tOYmVxOElxLTJsellsRC1VOUt5YmpvOGJxWWx2S21GZXNCWUhXVnBSZjY5OA?oc=5)
-
-2026-11-30 <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">Hodgkin's lymphoma</span>
-
-<span class="news-basis">Link: “Hodgkin's lymphoma” → predicted indication “Hodgkins lymphoma” (L5)</span>
-
-Source: [Women's Health](https://news.google.com/rss/articles/CBMimwFBVV95cUxOSklyWGpHVWpJWlNjd0Njdi1aZEg3V3U2MUtkMDl5VFlmaF9mWmxEYnU0R3RMeGUyZGRSVGNVU08teXNZOXp3SHBDcWFtMWNQZDhOekUxaUMxMmxBU1FwTEszSFVodlhfX3hZRm5Wd0tOYmVxOElxLTJsellsRC1VOUt5YmpvOGJxWWx2S21GZXNCWUhXVnBSZjY5OA?oc=5)
-
----
-
-### [‘It feels like a second chance’: Delta Goodrem on surviving Hodgkin's lymphoma – and the 7 symptoms to know - Yahoo Life UK](https://news.google.com/rss/articles/CBMigAFBVV95cUxOekZTZDc1RllrY1NHQjZmVWV3Nk54WkJhOFV3ZkEtTXB3Vk5nVUdpQ3puTTF0bFhYSTFmQ1Y2bmFYVEJLOWNrekRYOFRMdC1oV29xeGx0X3lGVHRuR3phQU5CZ0VuS2QyMnZNYkdYVllFRzJFVEJWd0VVNTR1Rm04Vg?oc=5)
-
-2026-11-30 <span class="news-indication-tag">lymphoma</span> <span class="news-indication-tag">Hodgkin's lymphoma</span>
-
-<span class="news-basis">Link: “Hodgkin's lymphoma” → predicted indication “Hodgkins lymphoma” (L5)</span>
-
-Source: [Yahoo Life UK](https://news.google.com/rss/articles/CBMigAFBVV95cUxOekZTZDc1RllrY1NHQjZmVWV3Nk54WkJhOFV3ZkEtTXB3Vk5nVUdpQ3puTTF0bFhYSTFmQ1Y2bmFYVEJLOWNrekRYOFRMdC1oV29xeGx0X3lGVHRuR3phQU5CZ0VuS2QyMnZNYkdYVllFRzJFVEJWd0VVNTR1Rm04Vg?oc=5)
 
 ---
 

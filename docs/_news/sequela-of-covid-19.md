@@ -3,9 +3,9 @@ layout: default
 title: "long COVID (sequela of covid-19) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about long COVID (sequela of covid-19). 13 articles, 2 related drugs."
+description: "Health news about long COVID (sequela of covid-19). 12 articles, 2 related drugs."
 permalink: /news/sequela-of-covid-19/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-30
 ---
 
 # long COVID (sequela of covid-19) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about long COVID (sequela of covid-19)?">
-<strong>long COVID (sequela of covid-19)</strong> currently has <strong>13 news articles</strong> and 2 related drugs.
+<strong>long COVID (sequela of covid-19)</strong> currently has <strong>12 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ This page brings together the latest health news about “long COVID” and list
 </ul>
 </div>
 
-## Related News (13)
+## Related News (12)
 
 ### [NIH launches first large US trial to test long COVID treatment in kids](https://news.google.com/rss/articles/CBMigwFBVV95cUxNU2k0WUYzbzdmLW9sbDdadU9uTFVNbFVFZ3VUcWVBeTBkNzVfbFpBdzFOdG9WanRBek52Wi1RRXNRRk5PejRNdnlGZFpkUG4tdlA3Mk1kQjhncjlNYzEtOXpocTFCSmstczA4YzBuM0NfRnhTeTVqUnhCVHJ0bTJYcmZ6MNIBiAFBVV95cUxPd0VEOENoNzhRVVIyUExnaGs1cS05dU5pclVKLVBkSFg0RXA2bTR4X0Y1Ul9KMzM1WWZVTFI4c2k1YnBrSkZOOG9CVDI5dGFqU0E1blh6c3h3SzJuaUs3MVl2NmUtOU54N0wtNzJUYVlCYlp4ZExQS3RlYW1sRWRiU2VzUU9IZ2pt?oc=5)
 
@@ -126,14 +126,6 @@ Source: [CIDRAP](https://news.google.com/rss/articles/CBMitwFBVV95cUxOU2ZCak9tVU
 2026-12-07
 
 Source: [FOX 17 West Michigan News](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOczJxWWp2QXJ0Z1NMaFZwOEsxSUs4Z1RldHVFYmF3U0pSNmZBcThja25BQjV1ZDRnTXhSNFdrVGdlVFhramFRNEs5cEFCNzItOG02MW1zaWNEY1FpRjJPV1o5UWNEd09xWGVPa2RFUk1iaVRXOW8zSDJad1k5SnJ4aWI4LU1adk00OEhYb0lQNW9DWGcxeUtwZnVZODBxeUczWFIzaTJyUmNWbk03X2I1Y2d3NjhFRGxDa3d2QXhReW9hQjBndkIzT242a3pGeWRPWmc?oc=5) · [FOX 17 West Michigan News](https://news.google.com/rss/articles/CBMiswFBVV95cUxOU2xvak5pX3RRazNpbDJMcmpxeVNMSWQxSXRQTFRwbmRxSlNuQjRJdXpSM0VCRWg3N0pLNVBmQlRIckFlOF9nWnYwMC15MlZTc1Y1X01uWklwQWFzeVhNcHE4dGZDMWN4MEtRWHNtWUFjUTE2QjlNZVRkdU1wcmJPRWVNNHo0OVJocThfcnV0a0NDZWh3TlNqVmxuU1NUNnFNLWFOYkYxQ3c3Q210LU9fYThGVQ?oc=5)
-
----
-
-### [RSNA: 7T MRI reveals brain changes in long COVID](https://news.google.com/rss/articles/CBMinAFBVV95cUxNVWVrNGJRRG1SZXJIaHhTVlZGRlFyQkRSWW1YSGxkS3BfSVJ4b0E5aGdMNTJTZnR2NnJlYjRpNkgzY2hpN1ZwM3VYbkRVSi1kdzY3RGxuWXI0QW9KNVdvdmZyRGZVSUY1bnY2LW93TWFiR1FhR1AwNW9rT3ROdWI0SXBVanNSTHZKTkNjZU8xdURCSkkyem1FbENIVjI?oc=5)
-
-2026-11-30
-
-Source: [AuntMinnie](https://news.google.com/rss/articles/CBMinAFBVV95cUxNVWVrNGJRRG1SZXJIaHhTVlZGRlFyQkRSWW1YSGxkS3BfSVJ4b0E5aGdMNTJTZnR2NnJlYjRpNkgzY2hpN1ZwM3VYbkRVSi1kdzY3RGxuWXI0QW9KNVdvdmZyRGZVSUY1bnY2LW93TWFiR1FhR1AwNW9rT3ROdWI0SXBVanNSTHZKTkNjZU8xdURCSkkyem1FbENIVjI?oc=5)
 
 ---
 

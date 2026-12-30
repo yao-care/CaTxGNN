@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Losartan. 7 predicted indications."
 permalink: /news/losartan/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-30
 ---
 
 # Losartan News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about Losartan?">
-<strong>Losartan</strong> currently has <strong>4 news articles</strong>, with 7 predicted indications.
+<strong>Losartan</strong> currently has <strong>3 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -28,7 +28,7 @@ This page combines the AI-predicted indications for Losartan with the latest hea
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (7)</strong>:<ul>
 <li>malignant hypertensive renal disease</li>
-<li class="indication-matched">pulmonary hypertension owing to lung disease and/or hypoxia<span class="indication-tag">📰 PH-ILD</span></li>
+<li>pulmonary hypertension owing to lung disease and/or hypoxia</li>
 <li>pulmonary hypertension with unclear multifactorial mechanism</li>
 <li>Braddock syndrome</li>
 <li>Prinzmetal angina</li>
@@ -39,7 +39,7 @@ This page combines the AI-predicted indications for Losartan with the latest hea
 <p><a href="{{ '/drugs/losartan/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (3)
 
 ### [Doctor gives 'issue' statement to anyone on Amlodipine, Ramipril or Losartan - Wales Online](https://news.google.com/rss/articles/CBMimwFBVV95cUxObHlCc3dQU1o0Q18wTFpOSVJ6RXo1RXJDbUZvTTNrRGluTlpZS1NEWkRLM0VCWEhIb2hTSWpJeUFWR0ltRHpIbi1pTWxocDNoZzAySFBtQjhNa2xka3EtY0NqT2x0WE1CVHdHNjhQcHY1RHJfV2NqejBLWURwSHlyd2htZkQxUnlZWXhNOXlrSEtyanNtU2JIUFlhONIBoAFBVV95cUxPSk9TUy1YcUtjclpXRHk4cHBhYkpGRHVTRmFfZExyMnZCcUNEWjZ3N3Vxc25TZVN0RnBDbFhqbU0yazVXOTQ1blEtNHAzMmlNZ1l3czhnaXJzSDNsd09DX09CX2xOSEVRcGx6WE92WWdsWU5jQWZGRTdONC1pd1h1SUkyYnFaMnZhejAzNkpJNUQtZUlZUnI3bm5yOUl5ZE1z?oc=5)
 
@@ -68,16 +68,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxOb
 <span class="news-basis">Link: “losartan” → the news mentions this drug</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijwFBVV95cUxOMzVKQU1BR05uVWJUNDFfT3dic0JtZGd0LUpuenVDWjFFWXlLTUNjVU5MZm5JTjA3V0ZzWnFTTnY1bGF0Rk9LUEdGTll5Vnk3dTdNOWNkVlVNSXZQZFRMUG0wT3lpLXFlVDRGWGNxZlFWRXpDbGNlSnlxalF2ZzBMaTVLaWluenFIR2FsdmZxSQ?oc=5)
-
----
-
-### [IRLA: Q1 2027 BOS data will guide pivotal planning, while PH-ILD development advances on PVR results](https://news.google.com/rss/articles/CBMikwJBVV95cUxPb1Z0dWxuY1EzcHF0dllFU3FnWmhzWm5fWTl5YXZVcmdSNTNVYi02TWRodXFqenN6eTNEVF9tSWM0NjVVNUk2MC1HTFFTVkYzN2pnYlVJN1V4bEpLM1hTQXhhRnVVM2pOb1ZhVzFkUTZnLXdtaWRZcTFudmZFNFdkUHNfaWY3ZmdLdEhWRW40ZVVXektvWVNzOHF5VktJcXlnQWxCX1I4LWU0NkNBSkRjYjB6U01uUVctUDlCYmdaYllxckNtSXpxZ1RFWExobU4tQWNmSkJ5bzlYSzVOeUttSmo2R3FySDhWaXhFTW1oVUREVDNKejBRM1Y3Zy1Id2VjdUFEQVcwSVBjelAyM1dydko3OA?oc=5)
-
-2026-11-30 <span class="news-indication-tag">PH-ILD</span>
-
-<span class="news-basis">Link: “PH-ILD” → predicted indication “pulmonary hypertension owing to lung disease and/or hypoxia” (L5)</span>
-
-Source: [TradingView](https://news.google.com/rss/articles/CBMikwJBVV95cUxPb1Z0dWxuY1EzcHF0dllFU3FnWmhzWm5fWTl5YXZVcmdSNTNVYi02TWRodXFqenN6eTNEVF9tSWM0NjVVNUk2MC1HTFFTVkYzN2pnYlVJN1V4bEpLM1hTQXhhRnVVM2pOb1ZhVzFkUTZnLXdtaWRZcTFudmZFNFdkUHNfaWY3ZmdLdEhWRW40ZVVXektvWVNzOHF5VktJcXlnQWxCX1I4LWU0NkNBSkRjYjB6U01uUVctUDlCYmdaYllxckNtSXpxZ1RFWExobU4tQWNmSkJ5bzlYSzVOeUttSmo2R3FySDhWaXhFTW1oVUREVDNKejBRM1Y3Zy1Id2VjdUFEQVcwSVBjelAyM1dydko3OA?oc=5)
 
 ---
 

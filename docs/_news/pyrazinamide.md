@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Pyrazinamide. 10 predicted indications."
 permalink: /news/pyrazinamide/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-30
 ---
 
 # Pyrazinamide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about Pyrazinamide?">
-<strong>Pyrazinamide</strong> currently has <strong>25 news articles</strong>, with 10 predicted indications.
+<strong>Pyrazinamide</strong> currently has <strong>24 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Pyrazinamide with the latest
 <p><a href="{{ '/drugs/pyrazinamide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (25)
+## Related News (24)
 
 ### [Tuberculosis Cases Top 5,000 In Nasarawa As Drug, Testing Shortages Threaten Control Efforts - LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMiswFBVV95cUxNOG9tWDFjblhlSzhwUko2QngxT1hvVWRFcjlnV2hqOFNYSHRfLWxlM3E1TE94TzFTSloyam03R2FzTXU4MWh6NE5ZaGtrOUFvRFU0VUZWWnVwaEhwYldRZHZGUXVvWnVMSjRmdDBac0lqUHJES2FSUjlFbXZiWEFPaXowLS1adnFKMmExcDhNS1V6ZFg3ejVwTC13SnpvdWs4SEJ6d1dUelI0WHA4a3BSV0lpQQ?oc=5)
 
@@ -281,16 +281,6 @@ Source: [The South Shore Press](https://news.google.com/rss/articles/CBMiigFBVV9
 <span class="news-basis">Link: “tuberculosis” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMixAFBVV95cUxNVm00S0NTVGNGRDhPTGphZXBCZXRFanVWUVlDUDZPXzhIQ05pdnc5SWx3YkI0ekREVmt4dTRUdE5wNnNHMWV4REMzdHdxUWN2RmZLSmx0dTJKZDI4Tkc4TEdtV1F2MVVQdmxfdnJkMTVXdzNzc1dBZ0NfTDFORHc5YnlZYTZORXUtU2Jka2V0b1l4ZWtZZzhHMVNjNGpiWmk4Nlp1dTltYWlXcGs1UjlEMFBGaXZOUXRoZ2VzaDF5dWkyZ3p2?oc=5)
-
----
-
-### [Notre Dame scholars collaborate to advance tuberculosis research - Notre Dame News](https://news.google.com/rss/articles/CBMilAFBVV95cUxNM2t3dWppSG8zSjNhWnl5SWJGUFhkbDJvRXJsTmE1OXdEcjFxc2EzUnlNR0V2eWxRUVYzQnNQUENHOHJtcEJYbzZyeVZhcEhxWVJobEtwc3pEaC1NQXV3amlOemRpMEZOZTFwcl9va3E3NUJ1UTdOdVUxRUtDZmRYR3dZWGt4UVkyN3EtUHlqTjdIbnBj?oc=5)
-
-2026-11-30 <span class="news-indication-tag">tuberculosis</span>
-
-<span class="news-basis">Link: “tuberculosis” → original (approved) indication</span>
-
-Source: [Notre Dame News](https://news.google.com/rss/articles/CBMilAFBVV95cUxNM2t3dWppSG8zSjNhWnl5SWJGUFhkbDJvRXJsTmE1OXdEcjFxc2EzUnlNR0V2eWxRUVYzQnNQUENHOHJtcEJYbzZyeVZhcEhxWVJobEtwc3pEaC1NQXV3amlOemRpMEZOZTFwcl9va3E3NUJ1UTdOdVUxRUtDZmRYR3dZWGt4UVkyN3EtUHlqTjdIbnBj?oc=5)
 
 ---
 

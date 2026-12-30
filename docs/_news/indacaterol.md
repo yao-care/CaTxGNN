@@ -44,6 +44,26 @@ This page combines the AI-predicted indications for Indacaterol with the latest 
 
 ## Related News (50)
 
+### [Expert Insights on New Myositis Treatment Options | Rare Diseases Today](https://news.google.com/rss/articles/CBMiqgFBVV95cUxObHIzcFZIUWdiVTJPQ0s2d2pzaHl3VEpRRWZQSVFhbjhneGlmd3hSRlhFUl9NUDhONFdnM2ZQZ09tZVVBX3pQdHJ1bHRQeHdJYzdFQjdJVlZzMkhFZC0zbFgyZTQtdUVyVkt5T2pNTl8xSFotUFVVSUFfUVozdkVQcXA2dUYyNjkwWTBCNElYYWk1ZlV2WFNkcWgxRGpyNTlpc1FoX1lZT0pvZw?oc=5)
+
+2026-12-29 <span class="news-indication-tag">myositis</span>
+
+<span class="news-basis">Link: “myositis” → predicted indication “myositis” (L5)</span>
+
+Source: [DocWireNews](https://news.google.com/rss/articles/CBMiqgFBVV95cUxObHIzcFZIUWdiVTJPQ0s2d2pzaHl3VEpRRWZQSVFhbjhneGlmd3hSRlhFUl9NUDhONFdnM2ZQZ09tZVVBX3pQdHJ1bHRQeHdJYzdFQjdJVlZzMkhFZC0zbFgyZTQtdUVyVkt5T2pNTl8xSFotUFVVSUFfUVozdkVQcXA2dUYyNjkwWTBCNElYYWk1ZlV2WFNkcWgxRGpyNTlpc1FoX1lZT0pvZw?oc=5)
+
+---
+
+### [Autoimmune Myositis: Advances and Unmet Needs | Rare Diseases Today](https://news.google.com/rss/articles/CBMipwFBVV95cUxNWWFLU0tTdUFWY3djRERBZEtoU01VbklyZlJ6REltZlVEemw2WTVWN283T1NvSElnOHp3UmxIc1l4cldlTzZWT0tiUFRsVVB2MDVVclUtUERDYmhUX0FrMlpkczZNSDBBbmI4eEVnYUNxZFk1VzZCOGt0NzVySTNqSnRqY196d0N1NGx5MU1ONFJZXy1YbzVvSURHbWNKU2JoVVlidzFVUQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">myositis</span>
+
+<span class="news-basis">Link: “myositis” → predicted indication “myositis” (L5)</span>
+
+Source: [DocWireNews](https://news.google.com/rss/articles/CBMipwFBVV95cUxNWWFLU0tTdUFWY3djRERBZEtoU01VbklyZlJ6REltZlVEemw2WTVWN283T1NvSElnOHp3UmxIc1l4cldlTzZWT0tiUFRsVVB2MDVVclUtUERDYmhUX0FrMlpkczZNSDBBbmI4eEVnYUNxZFk1VzZCOGt0NzVySTNqSnRqY196d0N1NGx5MU1ONFJZXy1YbzVvSURHbWNKU2JoVVlidzFVUQ?oc=5)
+
+---
+
 ### [Amgen and AstraZeneca advance new TSLP antibody into first-in-human asthma trial](https://news.google.com/rss/articles/CBMimgFBVV95cUxPSXluei1NWHdnNkFFWVI4WVlLS1RhY055c2ppXzljM3BzZ1RZNWY4RGJTZWVYQWxnNGthekxwUmhYUTNCWkg0MmFUVmtWQVl1THFnMUVjOVo3cUtmRjlpd0hJelNQN1ZRTlQzYk9vLVFqT2t1LVY3bVhXNVhyLUFPeDFrMC05ZEF3TDNEY1VabURzcFQtRkJzNjBR?oc=5)
 
 2026-12-29 <span class="news-indication-tag">asthma</span>
@@ -521,26 +541,6 @@ Source: [Medscape](https://news.google.com/rss/articles/CBMiowFBVV95cUxNbXkzbEpk
 <span class="news-basis">Link: “COPD” → original (approved) indication</span>
 
 Source: [Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX3lxTE4zMjEzX0VvVkV0bXVXQzFKNTFReTJCNUdWS0Z2UElPSUxWSzJWTXpJNS1rbDhUc3MwdE1lcnh6b0pPeUFDWDBCaXVpV0czTmlRaFlMeUoxUVUtZW5hLUkxbEVLcnh6UHFSZGhoR2NR0gFyQVVfeXFMT3hHN1BXOG9HVnI2blB1MEllUjdwdmtnbnl1NzVhT2RSdGNNN3h0LVpYLXhINjRMN2RtSDNsVlZQRlZ5SEhwcVJ0aElOQ3NtNzYza2JCMU1RMlRVb205NVVhTWlqMW4yZlZLbUFscDFLVTF3?oc=5)
-
----
-
-### [Exagen stock sets December 15 webcast on myositis platform](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMTNNU25naGpvMjJCT0x4eXFsUmQxakVPWmI0U29SdUdoYzBRMnVKX1cwWDB5UFhyZkhwbl91b2FhdHV3cTdyS09rSnpRVVRkTU1WZFpodTg1MGhfeTI2QmY3dmcwTGJ3a2JfbmwwaThIR1dKRFpWeTV6OHR3azd6a19GaXplc2hSdjRxU2kwb2RLYm9mVng1YjhWcV91dWNVV1F2M05qY25BSnNlcmZ3M0tZZ3VVOEt6?oc=5)
-
-2026-12-08 <span class="news-indication-tag">myositis</span>
-
-<span class="news-basis">Link: “myositis” → predicted indication “myositis” (L5)</span>
-
-Source: [ad-hoc-news.de](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMTNNU25naGpvMjJCT0x4eXFsUmQxakVPWmI0U29SdUdoYzBRMnVKX1cwWDB5UFhyZkhwbl91b2FhdHV3cTdyS09rSnpRVVRkTU1WZFpodTg1MGhfeTI2QmY3dmcwTGJ3a2JfbmwwaThIR1dKRFpWeTV6OHR3azd6a19GaXplc2hSdjRxU2kwb2RLYm9mVng1YjhWcV91dWNVV1F2M05qY25BSnNlcmZ3M0tZZ3VVOEt6?oc=5)
-
----
-
-### [UK Cohort Links Once-Daily Triple Inhaler to Fewer COPD Exacerbations](https://news.google.com/rss/articles/CBMimgFBVV95cUxNWVlDelhKby1VU0kzeXE1RVlpRk52d3NDRGdBN09PNFFsaG1LRFZXQ3ZLTVV3RUtQWUtzRi04c2tPUmZ4bEgtZ1ZlTVFIdkM4UFppckRmb0VtR2g5ZmRIdnRSRUxSWmhjMnFEZFlUOW1RMjdETkZiWUUwRGpBS3g0Sm4wUzNRYkpwM3lLU2x1NTJ0V0IxeWRRZ3R3?oc=5)
-
-2026-12-07 <span class="news-indication-tag">COPD</span>
-
-<span class="news-basis">Link: “COPD” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimgFBVV95cUxNWVlDelhKby1VU0kzeXE1RVlpRk52d3NDRGdBN09PNFFsaG1LRFZXQ3ZLTVV3RUtQWUtzRi04c2tPUmZ4bEgtZ1ZlTVFIdkM4UFppckRmb0VtR2g5ZmRIdnRSRUxSWmhjMnFEZFlUOW1RMjdETkZiWUUwRGpBS3g0Sm4wUzNRYkpwM3lLU2x1NTJ0V0IxeWRRZ3R3?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "arthritis (rheumatoid arthritis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about arthritis (rheumatoid arthritis). 35 articles, 47 related drugs."
+description: "Health news about arthritis (rheumatoid arthritis). 34 articles, 47 related drugs."
 permalink: /news/rheumatoid-arthritis/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # arthritis (rheumatoid arthritis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="What news is there about arthritis (rheumatoid arthritis)?">
-<strong>arthritis (rheumatoid arthritis)</strong> currently has <strong>35 news articles</strong> and 47 related drugs.
+<strong>arthritis (rheumatoid arthritis)</strong> currently has <strong>34 news articles</strong> and 47 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -79,7 +79,7 @@ This page brings together the latest health news about “arthritis” and lists
 </ul>
 </div>
 
-## Related News (35)
+## Related News (34)
 
 ### [Shoulder arthritis is often found on X-rays even in adults without pain - Medical Xpress](https://news.google.com/rss/articles/CBMihgFBVV95cUxPc3JRcmNmOEJyNGFOeG1FbmprRDlIV3JzaGxxaEVnR0ZPTEVCT2t1RlJRZ1V0ejJ0cEZkYU5kQTZ6b25MS2tDaW44X0ZDdEhMSHBmOWxYT0o2dDZzLWJvSW8tSW9FdFZsRFBlN0ktcWNScUx0cl9BRjNFMjNlYlpobEdSYjAtUQ?oc=5)
 
@@ -350,14 +350,6 @@ Source: [InYourArea](https://news.google.com/rss/articles/CBMiswFBVV95cUxNU1Q3WE
 2026-11-30
 
 Source: [Wisevoter](https://news.google.com/rss/articles/CBMijAFBVV95cUxQVEVQYWxnaVpKNkZvbHFQc3ZNNkZTRHhOZnBiRlBHT1NBOTRjODFxUjFmeWhSLXA5MFJTdExWa29ZRS03XzNSWURfU0FxaktiRzNabVpyQ3FYSzU5NUNDZ3VjVG9zUnNQZTUyVXk1RDJ0M3Y4RWdBWENhU3NVZk03djk3M3VxQ0dkVWR2NQ?oc=5)
-
----
-
-### [A single shot could help stop arthritis from wrecking your joints and ease pain: study - New York Post](https://news.google.com/rss/articles/CBMingFBVV95cUxPR1VOY1o4N2hhYklNc0lScFAtQnBRdnFvLW5qaW9Pd05kcUU3TVltdWVHeGpkRkgyNW0yOWl2clJUYU41cXhQUENkeG92UmZZYThteUFtaGE2MHgxbER2OXRkSFZYNGo0NWQ1bzVtZjZkcHZFX3RiS3BxZHlsMlQ0QkZMX0RzUjlKMGtlOEJwR0FHN3plekk2ejhOb0xaZw?oc=5)
-
-2026-11-30
-
-Source: [New York Post](https://news.google.com/rss/articles/CBMingFBVV95cUxPR1VOY1o4N2hhYklNc0lScFAtQnBRdnFvLW5qaW9Pd05kcUU3TVltdWVHeGpkRkgyNW0yOWl2clJUYU41cXhQUENkeG92UmZZYThteUFtaGE2MHgxbER2OXRkSFZYNGo0NWQ1bzVtZjZkcHZFX3RiS3BxZHlsMlQ0QkZMX0RzUjlKMGtlOEJwR0FHN3plekk2ejhOb0xaZw?oc=5)
 
 ---
 

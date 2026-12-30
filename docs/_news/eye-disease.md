@@ -3,9 +3,9 @@ layout: default
 title: "eye condition (eye disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about eye condition (eye disease). 14 articles, 5 related drugs."
+description: "Health news about eye condition (eye disease). 15 articles, 5 related drugs."
 permalink: /news/eye-disease/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-30
 ---
 
 # eye condition (eye disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about eye condition (eye disease)?">
-<strong>eye condition (eye disease)</strong> currently has <strong>14 news articles</strong> and 5 related drugs.
+<strong>eye condition (eye disease)</strong> currently has <strong>15 news articles</strong> and 5 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page brings together the latest health news about “eye condition” and l
 </ul>
 </div>
 
-## Related News (14)
+## Related News (15)
 
 ### [Taiwan reviews five weight-loss drug ingredients over rare eye disease risk - International Business Times](https://news.google.com/rss/articles/CBMic0FVX3lxTE9OMTRuU2tCd3E3akExWkthQ1V3U2FyV2VUS3hKV0VPLUJ4TEZXWExMQnl1ZHpreTcxcld5a3o0TEpsVGlYTzFabGJZU2xRWFhfWmlFYjdpck1lTkVha2NNVFY1cWtSTnhyeUg0YTJLQ0NPakk?oc=5)
 
@@ -72,6 +72,14 @@ Source: [Focus Taiwan](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5kbmox
 2026-12-25
 
 Source: [NewVision.co.ug](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQWNUR05mOXJLNTRLUHZEWW1ZVEo0d29yLVJMZHhiUnRjd0FobDZtZWVMLWF5ZXN2MEhzbXp4UHFGejk0NnV0WWNTbjVtbmNZWk52dXpqcmVnZl9xVkZEbjJSNnhaUkFvcEd4QWFuN3BQOTdtaXBNZ01Nc3BEaUQ3LTFwbzN4S09FTFNSc2RPVHJ6dzg3V054emtyVUNOUzMySlpya2VoSlM?oc=5)
+
+---
+
+### [Retinal Scan Features Linked to Conbercept Response in Diabetic Eye Disease](https://news.google.com/rss/articles/CBMiogFBVV95cUxOVW96MDFnVGh3WDU0N3dGRTM5MGF4Vlk3dU9fajhacUpFQmtQenJtZUJzTUtodlZpeXBsZ2FkcXNiS0VDQ3hrS29Ya2o4TzRxc3doWnYtOTZZcVFWWkI5RHplSi1id3RwWjlYSHN5YU5fU01WWXJPbE9la3BPTWM0VGpmV3Bhb2FlTUZqOC1IVnlQRUhBc1pBY2IxSldBRk5pNkE?oc=5)
+
+2026-12-24
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiogFBVV95cUxOVW96MDFnVGh3WDU0N3dGRTM5MGF4Vlk3dU9fajhacUpFQmtQenJtZUJzTUtodlZpeXBsZ2FkcXNiS0VDQ3hrS29Ya2o4TzRxc3doWnYtOTZZcVFWWkI5RHplSi1id3RwWjlYSHN5YU5fU01WWXJPbE9la3BPTWM0VGpmV3Bhb2FlTUZqOC1IVnlQRUhBc1pBY2IxSldBRk5pNkE?oc=5)
 
 ---
 

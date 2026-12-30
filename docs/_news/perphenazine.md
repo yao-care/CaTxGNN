@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Perphenazine. 9 predicted indications."
 permalink: /news/perphenazine/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Perphenazine News
@@ -42,6 +42,26 @@ This page combines the AI-predicted indications for Perphenazine with the latest
 </div>
 
 ## Related News (50)
+
+### [Can Breast Implants Make You Ill? 1,500 Women Report Anxiety, Memory Loss as UK Watchdog Reviews Safety Concerns - Fashion Times UK](https://news.google.com/rss/articles/CBMikAFBVV95cUxQNHp6YUh1RzA5YjZJaUFKeGJPU09KWUNlN0kyMVVRQzZHVjItcE50bUotdVJSbm5QN3FVZ3ktZ3FmOXEzYzNBOWJMcGdEa1BVa25uVG8wR0Q1WHlCUU1HbGtqcHVhdWgzWXlKdm9vU2NtNXNFbGQyTEJmNmRseU5QVm1fdUJlY0tmNWRfUTJLVXI?oc=5)
+
+2026-12-30 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [Fashion Times UK](https://news.google.com/rss/articles/CBMikAFBVV95cUxQNHp6YUh1RzA5YjZJaUFKeGJPU09KWUNlN0kyMVVRQzZHVjItcE50bUotdVJSbm5QN3FVZ3ktZ3FmOXEzYzNBOWJMcGdEa1BVa25uVG8wR0Q1WHlCUU1HbGtqcHVhdWgzWXlKdm9vU2NtNXNFbGQyTEJmNmRseU5QVm1fdUJlY0tmNWRfUTJLVXI?oc=5)
+
+---
+
+### [Amanda Seyfried Discusses OCD Anxiety and Divorce Developments](https://news.google.com/rss/articles/CBMibkFVX3lxTE1TaERLbHRveWpVYmVkc2NuS0o3V2FkQnNfaWxxYjRkOGxPR05zbjRnZnUwcTU2SGJSeUxBcEM3ODBGM3hITTZtNWVMVy1ELW5IejlkcHdwbDVBN1NUYnd6RFphLTJ0S2MtbXFWcE93?oc=5)
+
+2026-12-30 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [cwibc.co.id](https://news.google.com/rss/articles/CBMibkFVX3lxTE1TaERLbHRveWpVYmVkc2NuS0o3V2FkQnNfaWxxYjRkOGxPR05zbjRnZnUwcTU2SGJSeUxBcEM3ODBGM3hITTZtNWVMVy1ELW5IejlkcHdwbDVBN1NUYnd6RFphLTJ0S2MtbXFWcE93?oc=5)
+
+---
 
 ### [Rangers' Kim Min-su Reveals Anxiety Over Scoring Drought](https://news.google.com/rss/articles/CBMihgFBVV95cUxNcV9CVXBLTWxBTkN4SjhlN2J0eXJxWTNNVmhIbWgwUmI3Tm4zdy0ySDJISkpFZHdVXzh5R3gteTlwcnhyYUpPcm41VlJUMEtmWi1MWHM4dllyQUd5VF90SUU4T2I4bm55eUIxWk1GY2Rwa2JjMnEzV25MaDE5VTM1clNNUDJ4QQ?oc=5)
 
@@ -532,26 +552,6 @@ Source: [Yahoo Finance Australia](https://news.google.com/rss/articles/CBMigwFBV
 <span class="news-basis">Link: “anxiety” → original (approved) indication</span>
 
 Source: [Times of Malta](https://news.google.com/rss/articles/CBMipgFBVV95cUxQRlR0Mzk0em5RMFJnOEh2dW5tb29KWnlEanc2ZHhQeUVfdGYzY3U3NjQyb2M3MVpkLVllOHJmVTRlUE1GYWlLbjgxaS1fYkdxN3k1ZDNWWHhXdUFFXzNJNEhUZzlKME8tX01LWUJnV0hCVzNKczM5aFFpWlRmVFhpWURReFJZSi02RnRHZEJDbGZselVNcWZGNVdjU0xYVFJmWFVET2dR?oc=5)
-
----
-
-### [Review Proposes BCI Standards for Depression and Anxiety Research](https://news.google.com/rss/articles/CBMilAFBVV95cUxNTHp2NFktRGhFdTdPQjcwOVlTck15QkQyb0ZTVU01YWFuZ21XV0lRdDhVS0ZsQUZrVHlrTEJzb1RLWHhIdy1lay03V3hPMnZzZ3pjZXFiQVRFSTI3QmRSVExIX1RYcE1DOXItbG1PWm9ZazhPYzhWV0ZmSUlkd3N3Q3RPSG1KMlI4X2JaWHNIc29fLXJ6?oc=5)
-
-2026-12-10 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilAFBVV95cUxNTHp2NFktRGhFdTdPQjcwOVlTck15QkQyb0ZTVU01YWFuZ21XV0lRdDhVS0ZsQUZrVHlrTEJzb1RLWHhIdy1lay03V3hPMnZzZ3pjZXFiQVRFSTI3QmRSVExIX1RYcE1DOXItbG1PWm9ZazhPYzhWV0ZmSUlkd3N3Q3RPSG1KMlI4X2JaWHNIc29fLXJ6?oc=5)
-
----
-
-### [Review Finds Venlafaxine and Duloxetine Effective First-Line Treatments for Generalised Anxiety Disorder](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdjkxNjY2dGVrTUltV3dDbm5iVmNwQ2FqZXhnXzVhQXk1UjRWdWgtTEtfblhGdHhmYi1FdWFUb3Z4VXJaUVdwVFRGcWtvTnRCYlBDaXBYWnVsdVJYRUlNVXhORi0wSjRDQzZSU0pmbzJiZmtHdGdTTUE3ZGUwNjZUOUc1b3Y5cGlqNWJGSlVrcE1tT1Uzd2czcG0wZGtVSkR3ZG5fOUh4OGt1NE02SXRuNVBkLWNCTmlETjl6dVpwcGdjV3VnV2EzeQ?oc=5)
-
-2026-12-10 <span class="news-drug-tag">Duloxetine</span> <span class="news-indication-tag">anxiety disorder</span> <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety disorder” → original (approved) indication; “anxiety” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdjkxNjY2dGVrTUltV3dDbm5iVmNwQ2FqZXhnXzVhQXk1UjRWdWgtTEtfblhGdHhmYi1FdWFUb3Z4VXJaUVdwVFRGcWtvTnRCYlBDaXBYWnVsdVJYRUlNVXhORi0wSjRDQzZSU0pmbzJiZmtHdGdTTUE3ZGUwNjZUOUc1b3Y5cGlqNWJGSlVrcE1tT1Uzd2czcG0wZGtVSkR3ZG5fOUh4OGt1NE02SXRuNVBkLWNCTmlETjl6dVpwcGdjV3VnV2EzeQ?oc=5)
 
 ---
 

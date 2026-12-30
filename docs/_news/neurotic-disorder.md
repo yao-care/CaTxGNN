@@ -3,9 +3,9 @@ layout: default
 title: "neurosis (neurotic disorder) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about neurosis (neurotic disorder). 1 articles, 7 related drugs."
+description: "Health news about neurosis (neurotic disorder). 2 articles, 7 related drugs."
 permalink: /news/neurotic-disorder/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # neurosis (neurotic disorder) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="What news is there about neurosis (neurotic disorder)?">
-<strong>neurosis (neurotic disorder)</strong> currently has <strong>1 news articles</strong> and 7 related drugs.
+<strong>neurosis (neurotic disorder)</strong> currently has <strong>2 news articles</strong> and 7 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,15 @@ This page brings together the latest health news about “neurosis” and lists 
 </ul>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [The Saddest Day 2026 Review Part 1 – Converge and Neurosis - Ghost Cult Magazine](https://news.google.com/rss/articles/CBMimwFBVV95cUxPMDh6bHp5TkYwanVHNjdPaFB3b1hwdGVKSTRqZ1NnQ1pmNGpxZ1hVdkI3MGJRX1duemZVdnllaWRQUEl0emZYaU5kYk9hOWNPaG5ROXRqXzJ1cEdQZ0VsZU9VdlRRV3IwT0JIWXZnR1hieWNWaERKX2ZwSWFtbFVyUVMxUlNPN0dpZjQ0Q0Q3d2RkNTNHNHE1eVdoZw?oc=5)
+
+2026-12-30
+
+Source: [Ghost Cult Magazine](https://news.google.com/rss/articles/CBMimwFBVV95cUxPMDh6bHp5TkYwanVHNjdPaFB3b1hwdGVKSTRqZ1NnQ1pmNGpxZ1hVdkI3MGJRX1duemZVdnllaWRQUEl0emZYaU5kYk9hOWNPaG5ROXRqXzJ1cEdQZ0VsZU9VdlRRV3IwT0JIWXZnR1hieWNWaERKX2ZwSWFtbFVyUVMxUlNPN0dpZjQ0Q0Q3d2RkNTNHNHE1eVdoZw?oc=5)
+
+---
 
 ### [NEUROSIS To Play Red Rocks Amphitheater](https://news.google.com/rss/articles/CBMid0FVX3lxTE9UVGR2ekVmU2ZZOUNZNzVKZko1clNCQ19vVy1ENkduQnlPa09aR1NpY0QwUkk4WVkzekw0dy1tXzJoLU1xNEdxUVBDTXRJSkNpSndselJpVmIyUUpnNk1udDJmWHMxSHp4UDdHQlFRTGxhN3BsSWJR?oc=5)
 

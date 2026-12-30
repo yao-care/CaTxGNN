@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Vortioxetine. 2 predicted indications."
 permalink: /news/vortioxetine/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Vortioxetine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="What news is there about Vortioxetine?">
-<strong>Vortioxetine</strong> currently has <strong>20 news articles</strong>, with 2 predicted indications.
+<strong>Vortioxetine</strong> currently has <strong>21 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ This page combines the AI-predicted indications for Vortioxetine with the latest
 <p><a href="{{ '/drugs/vortioxetine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (20)
+## Related News (21)
+
+### [The Saddest Day 2026 Review Part 1 – Converge and Neurosis - Ghost Cult Magazine](https://news.google.com/rss/articles/CBMimwFBVV95cUxPMDh6bHp5TkYwanVHNjdPaFB3b1hwdGVKSTRqZ1NnQ1pmNGpxZ1hVdkI3MGJRX1duemZVdnllaWRQUEl0emZYaU5kYk9hOWNPaG5ROXRqXzJ1cEdQZ0VsZU9VdlRRV3IwT0JIWXZnR1hieWNWaERKX2ZwSWFtbFVyUVMxUlNPN0dpZjQ0Q0Q3d2RkNTNHNHE1eVdoZw?oc=5)
+
+2026-12-30 <span class="news-indication-tag">neurosis</span>
+
+<span class="news-basis">Link: “neurosis” → predicted indication “neurotic disorder” (L5)</span>
+
+Source: [Ghost Cult Magazine](https://news.google.com/rss/articles/CBMimwFBVV95cUxPMDh6bHp5TkYwanVHNjdPaFB3b1hwdGVKSTRqZ1NnQ1pmNGpxZ1hVdkI3MGJRX1duemZVdnllaWRQUEl0emZYaU5kYk9hOWNPaG5ROXRqXzJ1cEdQZ0VsZU9VdlRRV3IwT0JIWXZnR1hieWNWaERKX2ZwSWFtbFVyUVMxUlNPN0dpZjQ0Q0Q3d2RkNTNHNHE1eVdoZw?oc=5)
+
+---
 
 ### [Trans teens with family support are less likely to face chronic anxiety and depression, study finds](https://news.google.com/rss/articles/CBMijwFBVV95cUxQTVR4MFFXeG84OVZVM0lRNEgtZEFPUmdvT3JVSTFocGROV0h0emZUSHlZZ3lxaE1rMk1MOC1vUUhXYWJvZjJjUVJiZXA5VG1VRmJ4T0NvSkxreUV4cjBwdG9TSm8zeG9Fckh5VXVkcjNjallQLWtqdXJEWWQ3Y3B1dUdKYXpNM2ZrYVYxWE1SUQ?oc=5)
 

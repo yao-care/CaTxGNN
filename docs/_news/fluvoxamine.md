@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Fluvoxamine. 9 predicted indications."
 permalink: /news/fluvoxamine/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Fluvoxamine News
@@ -31,7 +31,7 @@ This page combines the AI-predicted indications for Fluvoxamine with the latest 
 <li class="indication-matched">schizotypal personality disorder<span class="indication-tag">📰 schizotypal</span></li>
 <li>histrionic personality disorder (disease)</li>
 <li>paranoid personality disorder</li>
-<li class="indication-matched">anxiety disorder<span class="indication-tag">📰 panic disorder</span></li>
+<li class="indication-matched">anxiety disorder<span class="indication-tag">📰 anxiety</span></li>
 <li class="indication-matched">agoraphobia<span class="indication-tag">📰 agoraphobia</span></li>
 <li>benign paroxysmal torticollis of infancy</li>
 <li>dependent personality disorder</li>
@@ -42,6 +42,26 @@ This page combines the AI-predicted indications for Fluvoxamine with the latest 
 </div>
 
 ## Related News (50)
+
+### [Can Breast Implants Make You Ill? 1,500 Women Report Anxiety, Memory Loss as UK Watchdog Reviews Safety Concerns - Fashion Times UK](https://news.google.com/rss/articles/CBMikAFBVV95cUxQNHp6YUh1RzA5YjZJaUFKeGJPU09KWUNlN0kyMVVRQzZHVjItcE50bUotdVJSbm5QN3FVZ3ktZ3FmOXEzYzNBOWJMcGdEa1BVa25uVG8wR0Q1WHlCUU1HbGtqcHVhdWgzWXlKdm9vU2NtNXNFbGQyTEJmNmRseU5QVm1fdUJlY0tmNWRfUTJLVXI?oc=5)
+
+2026-12-30 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L5)</span>
+
+Source: [Fashion Times UK](https://news.google.com/rss/articles/CBMikAFBVV95cUxQNHp6YUh1RzA5YjZJaUFKeGJPU09KWUNlN0kyMVVRQzZHVjItcE50bUotdVJSbm5QN3FVZ3ktZ3FmOXEzYzNBOWJMcGdEa1BVa25uVG8wR0Q1WHlCUU1HbGtqcHVhdWgzWXlKdm9vU2NtNXNFbGQyTEJmNmRseU5QVm1fdUJlY0tmNWRfUTJLVXI?oc=5)
+
+---
+
+### [Amanda Seyfried Discusses OCD Anxiety and Divorce Developments](https://news.google.com/rss/articles/CBMibkFVX3lxTE1TaERLbHRveWpVYmVkc2NuS0o3V2FkQnNfaWxxYjRkOGxPR05zbjRnZnUwcTU2SGJSeUxBcEM3ODBGM3hITTZtNWVMVy1ELW5IejlkcHdwbDVBN1NUYnd6RFphLTJ0S2MtbXFWcE93?oc=5)
+
+2026-12-30 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L5)</span>
+
+Source: [cwibc.co.id](https://news.google.com/rss/articles/CBMibkFVX3lxTE1TaERLbHRveWpVYmVkc2NuS0o3V2FkQnNfaWxxYjRkOGxPR05zbjRnZnUwcTU2SGJSeUxBcEM3ODBGM3hITTZtNWVMVy1ELW5IejlkcHdwbDVBN1NUYnd6RFphLTJ0S2MtbXFWcE93?oc=5)
+
+---
 
 ### [Rangers' Kim Min-su Reveals Anxiety Over Scoring Drought](https://news.google.com/rss/articles/CBMihgFBVV95cUxNcV9CVXBLTWxBTkN4SjhlN2J0eXJxWTNNVmhIbWgwUmI3Tm4zdy0ySDJISkpFZHdVXzh5R3gteTlwcnhyYUpPcm41VlJUMEtmWi1MWHM4dllyQUd5VF90SUU4T2I4bm55eUIxWk1GY2Rwa2JjMnEzV25MaDE5VTM1clNNUDJ4QQ?oc=5)
 
@@ -90,6 +110,16 @@ Source: [Advocate.com](https://news.google.com/rss/articles/CBMijwFBVV95cUxQTVR4
 <span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L5)</span>
 
 Source: [CBS News](https://news.google.com/rss/articles/CBMiowFBVV95cUxNNmR0VFB0dFR3dXI1bkJGWEFHUlFsUGZ6czJJN0RpN1FyY3dVaU4wTlR4WnJtUUVRYW5TLWRoRkQ4QW9UTGlVSWsyOUtWcnRFR1QxREVMWktKb2wwR01YVTZwM29zWHF6RksycmdTZ25KTU0teDQwTXRRcmhfbkUtSXZZdG9hNmxzTE5FNVV2Z1U3bi1CTVdfSjZGcm5vMkFFYktr?oc=5)
+
+---
+
+### [Father of 12 Nick Cannon makes honest admission about narcissistic personality disorder diagnosis](https://news.google.com/rss/articles/CBMivAFBVV95cUxPcE5pZDl6ckVDbWUwYS00YUpKVG95NXhnOWhqNENHSk91d0EyRlpNWlpzM1E3YWJ1YkN6VDNjZzk1TVhiM0FOVnE5RUlCWnhQMjFzcHJ2VGZQU2R0OTVwaHZQMTI4R1BveXJ0UjRBRWRxTy1IUDRlRlF0VW1GdlVyR2U4LWY0SWlzenBNcGtvdV9iOWxieTk0QlV4X1ZoTUx1Mk10ckVXTVFuTjZXYVJKOTVTd2I2cWc2aHF5dg?oc=5)
+
+2026-12-28 <span class="news-indication-tag">narcissistic personality disorder</span>
+
+<span class="news-basis">Link: “narcissistic personality disorder” → predicted indication “narcissistic personality disorder” (L5)</span>
+
+Source: [LADbible](https://news.google.com/rss/articles/CBMivAFBVV95cUxPcE5pZDl6ckVDbWUwYS00YUpKVG95NXhnOWhqNENHSk91d0EyRlpNWlpzM1E3YWJ1YkN6VDNjZzk1TVhiM0FOVnE5RUlCWnhQMjFzcHJ2VGZQU2R0OTVwaHZQMTI4R1BveXJ0UjRBRWRxTy1IUDRlRlF0VW1GdlVyR2U4LWY0SWlzenBNcGtvdV9iOWxieTk0QlV4X1ZoTUx1Mk10ckVXTVFuTjZXYVJKOTVTd2I2cWc2aHF5dg?oc=5)
 
 ---
 
@@ -185,6 +215,16 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 
 ---
 
+### [Nick Cannon talks narcissistic personality disorder diagnosis - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPa3FsLW51Q3N6d0pPc2pOUllDZXZmWnF2MVZJdEdBTWswdnQwekV5ZTRiLXVkbzQ4VDN3bGZHQ2ZJSUdUUXF5STZjdzBDb1ctQVUtM2tJMkgtYkNTX0tKZ3VGMnBIU2hKU2htRjZDcTFNd1d0aG9JaXQ3MTFsMW5JTWJVWFFYNVAyemw3bHVsM0dISWptTHlKTWlZRHhpSEh1NHl4WHBYX1BaaXFWM0E5b2hyMkVvRlY5Y2lj?oc=5)
+
+2026-12-25 <span class="news-indication-tag">narcissistic personality disorder</span>
+
+<span class="news-basis">Link: “narcissistic personality disorder” → predicted indication “narcissistic personality disorder” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPa3FsLW51Q3N6d0pPc2pOUllDZXZmWnF2MVZJdEdBTWswdnQwekV5ZTRiLXVkbzQ4VDN3bGZHQ2ZJSUdUUXF5STZjdzBDb1ctQVUtM2tJMkgtYkNTX0tKZ3VGMnBIU2hKU2htRjZDcTFNd1d0aG9JaXQ3MTFsMW5JTWJVWFFYNVAyemw3bHVsM0dISWptTHlKTWlZRHhpSEh1NHl4WHBYX1BaaXFWM0E5b2hyMkVvRlY5Y2lj?oc=5)
+
+---
+
 ### [Nick Cannon Addresses Biggest Misconceptions About His Narcissistic Personality Disorder - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOQjZITDJ4QlBUQTBfYVN0S0tKV2d1RG5Fa0o1bkJiWVhHR2dVSGI5NHlZQTBqWkhCWUlZTEw0NkduXzFIV2FCWkY4TENmWGxKRUpQYUY3ekYwS2otdk1CN01sN3lzajlOLUZDd0J0eU90N1JpSVBkUEU5MklEYm5oMmtDVkd3cEczSkZYNHB6VEd4dWwySE9MTU8yWEZwMjZKdVlrdjZ1Smt2aUR0UG5LX2VfT0tyRDFYVDF4YlNyeFRCWWgzcFhzT3lHVGRTbzdDZU9mU21Fdmx2QQ?oc=5)
 
 2026-12-25 <span class="news-indication-tag">narcissistic personality disorder</span>
@@ -195,13 +235,23 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 
 ---
 
-### [Nick Cannon talks narcissistic personality disorder diagnosis - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPa3FsLW51Q3N6d0pPc2pOUllDZXZmWnF2MVZJdEdBTWswdnQwekV5ZTRiLXVkbzQ4VDN3bGZHQ2ZJSUdUUXF5STZjdzBDb1ctQVUtM2tJMkgtYkNTX0tKZ3VGMnBIU2hKU2htRjZDcTFNd1d0aG9JaXQ3MTFsMW5JTWJVWFFYNVAyemw3bHVsM0dISWptTHlKTWlZRHhpSEh1NHl4WHBYX1BaaXFWM0E5b2hyMkVvRlY5Y2lj?oc=5)
+### [Nick Cannon gets real about his narcissistic personality disorder: "I get a lot of s***" - TAG24 NEWS USA INC](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPb2N6cHNCRW1Xd0dVTnNfWmE3ZkRnblRaQS13b09oazRvZVloUVZORGFmZXdJNzdXeDJGYzlfbnM2VzA2QWIzdzFzMlJmQzhkOW85MFRNM2tDREZlWGhXbXRDUF93bDFnY0lXNGdON1NZTDNSR2hKbXhON25pbU95SFZiVndOWjMwYkFfSnZpTEVKWFFuZlhaVTdLbEtIN3RmdXM3ZEloV1VCMUxiOTFUT2MwOVFGV3FsQlRQaG5Dc3pyd9IBxwFBVV95cUxQMzV1TTFVYVFOMzJXOGpxQ2pLVkYySjducjJLUW9tVHhKUU4xaHJBV2h0UmxJQ05hWnBlNTZ4LTF0bV9haEhSTGN3SXpOaE80dDVhaG94TGxaeEJQYzY1RzVyUVkwV1RYZFFpaS0xTXNRRmR0eVVlY2JIVjhNQjRMVE9HYTJsUGY4VHVpaDVpMm1Qd1FuajlCTlg2blV5NDVlcFFRTVFybWtxRExnOFhubUlNdWZQT3M0WkJGMmRPSzh4NEVQc1JF?oc=5)
 
-2026-12-25 <span class="news-indication-tag">narcissistic personality disorder</span>
+2026-12-24 <span class="news-indication-tag">narcissistic personality disorder</span>
 
 <span class="news-basis">Link: “narcissistic personality disorder” → predicted indication “narcissistic personality disorder” (L5)</span>
 
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPa3FsLW51Q3N6d0pPc2pOUllDZXZmWnF2MVZJdEdBTWswdnQwekV5ZTRiLXVkbzQ4VDN3bGZHQ2ZJSUdUUXF5STZjdzBDb1ctQVUtM2tJMkgtYkNTX0tKZ3VGMnBIU2hKU2htRjZDcTFNd1d0aG9JaXQ3MTFsMW5JTWJVWFFYNVAyemw3bHVsM0dISWptTHlKTWlZRHhpSEh1NHl4WHBYX1BaaXFWM0E5b2hyMkVvRlY5Y2lj?oc=5) · [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNMWZrRXkyaGZWVDRLemxybDZsYmJsTWtLWjdsUVhTLW0xenJYUDh5ZnFlVTlSX2s3YlFNRVFzbjZHTWsza3VMQ0NBSEpRTllGTFJxcldTaVR2Unhzd3BWMkYxRUIwNWpacF9HcFkzTU91QXdpSXdNSVpKenRqYzcxUHduZG10LV9uQmdhUXBYTkxjVThzUXBHekprWlJTT2hhb3psQWpGa0o2clhmaUtUQkpEZkdHSHh5a0FWX3RPSnpMWkZRZF91V3NSb2xrUGRGVXBwOE4wcEthVkE?oc=5)
+Source: [TAG24 NEWS USA INC](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPb2N6cHNCRW1Xd0dVTnNfWmE3ZkRnblRaQS13b09oazRvZVloUVZORGFmZXdJNzdXeDJGYzlfbnM2VzA2QWIzdzFzMlJmQzhkOW85MFRNM2tDREZlWGhXbXRDUF93bDFnY0lXNGdON1NZTDNSR2hKbXhON25pbU95SFZiVndOWjMwYkFfSnZpTEVKWFFuZlhaVTdLbEtIN3RmdXM3ZEloV1VCMUxiOTFUT2MwOVFGV3FsQlRQaG5Dc3pyd9IBxwFBVV95cUxQMzV1TTFVYVFOMzJXOGpxQ2pLVkYySjducjJLUW9tVHhKUU4xaHJBV2h0UmxJQ05hWnBlNTZ4LTF0bV9haEhSTGN3SXpOaE80dDVhaG94TGxaeEJQYzY1RzVyUVkwV1RYZFFpaS0xTXNRRmR0eVVlY2JIVjhNQjRMVE9HYTJsUGY4VHVpaDVpMm1Qd1FuajlCTlg2blV5NDVlcFFRTVFybWtxRExnOFhubUlNdWZQT3M0WkJGMmRPSzh4NEVQc1JF?oc=5)
+
+---
+
+### [Nick Cannon Addresses Biggest Misconceptions About His Narcissistic Personality Disorder - E! News](https://news.google.com/rss/articles/CBMisgFBVV95cUxQX1RBOTlFYTQ0MzV3d3RYaHZjM3ZBb1o4VnZ0c21LYURRQklkLTM2T2NrZ1pYSG9KOGIzNEx0RlRNSjJ6X1EtbWdtMVJQY2I4ZDFtYVRET0ZSc2gwS3JYZ0VpNDdXNGdNbkNSWmxsRVZnUzJ4RG55X2ZDQ2MzeElhQVROWDVzeVo1RVRrZXpkX1lieWlzX202cHJSVDBrTkZyX1Z4Z2FINWlFc05ra3ZnMDBn?oc=5)
+
+2026-12-24 <span class="news-indication-tag">narcissistic personality disorder</span>
+
+<span class="news-basis">Link: “narcissistic personality disorder” → predicted indication “narcissistic personality disorder” (L5)</span>
+
+Source: [E! News](https://news.google.com/rss/articles/CBMisgFBVV95cUxQX1RBOTlFYTQ0MzV3d3RYaHZjM3ZBb1o4VnZ0c21LYURRQklkLTM2T2NrZ1pYSG9KOGIzNEx0RlRNSjJ6X1EtbWdtMVJQY2I4ZDFtYVRET0ZSc2gwS3JYZ0VpNDdXNGdNbkNSWmxsRVZnUzJ4RG55X2ZDQ2MzeElhQVROWDVzeVo1RVRrZXpkX1lieWlzX202cHJSVDBrTkZyX1Z4Z2FINWlFc05ra3ZnMDBn?oc=5)
 
 ---
 
@@ -502,56 +552,6 @@ Source: [SciTechDaily](https://news.google.com/rss/articles/CBMinAFBVV95cUxPcGRM
 <span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L5)</span>
 
 Source: [cbs19.tv](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQUV9WUmdsaURadGZXT2tmdi1DeXBhVjdVNnZhVlZWTGU1RXNEWU95b2c2MHJYVGJvUVhOUEpub3p3a25IWjlGUDlXUHBXYVk4V3FmMklfUVJHMnB1WDlySDFFckhYdG5rbGFpOGU0bzdFdWNlNmJVNzl3U05zRTlkaDBmb3NxdHpVQVBhbWZKQ295SG1ScGxOc29wR2paLVhDUEFpYWVGMV9XMkZHUFVXaHRJQlFvT0g4UlhVZU5MY3g4Q1NwVVhZLWxEX0FkX2pNMlE?oc=5)
-
----
-
-### [Kim Min-su retires after 13-year career, opens up about panic disorder](https://news.google.com/rss/articles/CBMif0FVX3lxTE9lS3lTTUxKanRiLTFZR1N1REFfYXBSbVJxTEM0YkJKNjBVaUJTTExRV2FkLUxlZzhYV1cxSGpGcU9FSUpCNW5aZ1VrNUxRd1d4V3prN1ZaZm5HcHlTY2JYRnZHZFJtOG5aQTU2ZktjM1lSNjFKdzFOTmdkMmR0cUHSAZMBQVVfeXFMTk9mWS1oemtpVTNBbFNaQnVNQ1hzUlZhSEhaRVhpYjJTQkRXbzNpU0FKTlZwRWpNRzk5LUZOUnJEWHROZWFiX2N2SGhBQ2FJOVEwMzg0Y3N3THVmbGstWk4zV1g3LTJHTDN3T3hOMzQ5VkVEeEFWS19qeEZibTZSYlFINlZwMkVmaGJTa3p5dmxRZ0lJ?oc=5)
-
-2026-12-09 <span class="news-indication-tag">panic disorder</span>
-
-<span class="news-basis">Link: “panic disorder” → predicted indication “anxiety disorder” (L5)</span>
-
-Source: [Chosunbiz](https://news.google.com/rss/articles/CBMif0FVX3lxTE9lS3lTTUxKanRiLTFZR1N1REFfYXBSbVJxTEM0YkJKNjBVaUJTTExRV2FkLUxlZzhYV1cxSGpGcU9FSUpCNW5aZ1VrNUxRd1d4V3prN1ZaZm5HcHlTY2JYRnZHZFJtOG5aQTU2ZktjM1lSNjFKdzFOTmdkMmR0cUHSAZMBQVVfeXFMTk9mWS1oemtpVTNBbFNaQnVNQ1hzUlZhSEhaRVhpYjJTQkRXbzNpU0FKTlZwRWpNRzk5LUZOUnJEWHROZWFiX2N2SGhBQ2FJOVEwMzg0Y3N3THVmbGstWk4zV1g3LTJHTDN3T3hOMzQ5VkVEeEFWS19qeEZibTZSYlFINlZwMkVmaGJTa3p5dmxRZ0lJ?oc=5)
-
----
-
-### [Gan Mi-yeon Opens Up About Panic Disorder and Depression](https://news.google.com/rss/articles/CBMijgFBVV95cUxPWnRhTGJITW81clhSVVFXN2dVSnFTRmpsSDNNU3NpZ2JHR2JpeFFsMXNlT1ZZaWtrZUlJMXZ6YnFReWY5eXpPTHZtYWtrYlFETVFnVnNKWFE5eGJpaENBNF8yZ01rVHJ4OFE0QW9RUG5GdHhsZUhac1pzWGREMFV4OHk4aXVnVkZJdXdlTk1R?oc=5)
-
-2026-12-09 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">panic disorder</span>
-
-<span class="news-basis">Link: “panic disorder” → predicted indication “anxiety disorder” (L5)</span>
-
-Source: [조선일보](https://news.google.com/rss/articles/CBMijgFBVV95cUxPWnRhTGJITW81clhSVVFXN2dVSnFTRmpsSDNNU3NpZ2JHR2JpeFFsMXNlT1ZZaWtrZUlJMXZ6YnFReWY5eXpPTHZtYWtrYlFETVFnVnNKWFE5eGJpaENBNF8yZ01rVHJ4OFE0QW9RUG5GdHhsZUhac1pzWGREMFV4OHk4aXVnVkZJdXdlTk1R?oc=5)
-
----
-
-### [Kan Miyoun and Hwang Baul share struggles with panic disorder and depression](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVGJLS29qV1I1T2lVU3MyYzA5bEVrTExTYVItOUd3RUlNT3JTVjNUWHZYdEtZandWTjZWd2JlZlpoRXJMRzVqbFlqNk83aTBSd3VWQl9oUlNZMW41OFp4dk5YTzI5NlEyRk5uZ0dmNF9lajN0ZlhvbmNtMGM4NWZlWEN4NkczZnJ40gGcAUFVX3lxTE5sUzhNeC01X0JiZmczSVRobzl3WXFBMGhMOFJWYTg4eDB1YjlQQXo5WHg0SkZpWlhKZWVXYnBWWTNHb0NDelY4UXhCQ0tKeHpsRVhJVTk2N3J1OUc1NG9WZW1FUWRNTTg2eG1DSE5yRmNfd3hpZ2FrdXhiMDQxeXVLQUJxRWN4Qy1hNVlRRDVJM095c0RWNmhyWk8xOA?oc=5)
-
-2026-12-08 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">panic disorder</span>
-
-<span class="news-basis">Link: “panic disorder” → predicted indication “anxiety disorder” (L5)</span>
-
-Source: [Chosunbiz](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVGJLS29qV1I1T2lVU3MyYzA5bEVrTExTYVItOUd3RUlNT3JTVjNUWHZYdEtZandWTjZWd2JlZlpoRXJMRzVqbFlqNk83aTBSd3VWQl9oUlNZMW41OFp4dk5YTzI5NlEyRk5uZ0dmNF9lajN0ZlhvbmNtMGM4NWZlWEN4NkczZnJ40gGcAUFVX3lxTE5sUzhNeC01X0JiZmczSVRobzl3WXFBMGhMOFJWYTg4eDB1YjlQQXo5WHg0SkZpWlhKZWVXYnBWWTNHb0NDelY4UXhCQ0tKeHpsRVhJVTk2N3J1OUc1NG9WZW1FUWRNTTg2eG1DSE5yRmNfd3hpZ2FrdXhiMDQxeXVLQUJxRWN4Qy1hNVlRRDVJM095c0RWNmhyWk8xOA?oc=5)
-
----
-
-### [Scott Parker felt 'anxiety' in stadium as West Ham's Championship woes deepened](https://news.google.com/rss/articles/CBMipwFBVV95cUxPZ3h4ZnVYcE5XamdSb0hRZzZoS0dzWlQzSlZkdy1oZTF5UFJBREZOR2xfSXVrZXZBY2ZyNkNtYTdXeUtBTGdsNVMyM2pKWUhrNzI4cnphSFRYV2czZW9XZkwtaERYb0tWbk96VDV3cWpyakhyb1RaaE9USE9GNXVyWWhPV24wVmpEaUwzVzF2N1M5dGdVbXQyUGx6WVZheTB1c3pEMVJNZw?oc=5)
-
-2026-12-08 <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L5)</span>
-
-Source: [ESPN](https://news.google.com/rss/articles/CBMipwFBVV95cUxPZ3h4ZnVYcE5XamdSb0hRZzZoS0dzWlQzSlZkdy1oZTF5UFJBREZOR2xfSXVrZXZBY2ZyNkNtYTdXeUtBTGdsNVMyM2pKWUhrNzI4cnphSFRYV2czZW9XZkwtaERYb0tWbk96VDV3cWpyakhyb1RaaE9USE9GNXVyWWhPV24wVmpEaUwzVzF2N1M5dGdVbXQyUGx6WVZheTB1c3pEMVJNZw?oc=5)
-
----
-
-### [Kang Mi-yeon and Hwang Ba-ul share their struggles with panic disorder and depression: "I was so anxious I couldn't even close my eyes"](https://news.google.com/rss/articles/CBMid0FVX3lxTE5lRjNSTXRZMHl6SzYyT3RXLU53R1BXaFd5UmFjZGZSRXBweVRvRjNrNWpTOTF3SGplMVRyTmlETFlsOHBic2hfNWhSSFlfV2V0VUxwOWZiU1VzZWhXNkhDSlBlLWkzdEE4amRtME43Vm90SmdrX00w?oc=5)
-
-2026-12-08 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">panic disorder</span>
-
-<span class="news-basis">Link: “panic disorder” → predicted indication “anxiety disorder” (L5)</span>
-
-Source: [스타뉴스](https://news.google.com/rss/articles/CBMid0FVX3lxTE5lRjNSTXRZMHl6SzYyT3RXLU53R1BXaFd5UmFjZGZSRXBweVRvRjNrNWpTOTF3SGplMVRyTmlETFlsOHBic2hfNWhSSFlfV2V0VUxwOWZiU1VzZWhXNkhDSlBlLWkzdEE4amRtME43Vm90SmdrX00w?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Zuclopenthixol. 9 predicted indications."
 permalink: /news/zuclopenthixol/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-30
 ---
 
 # Zuclopenthixol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about Zuclopenthixol?">
-<strong>Zuclopenthixol</strong> currently has <strong>35 news articles</strong>, with 9 predicted indications.
+<strong>Zuclopenthixol</strong> currently has <strong>34 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Zuclopenthixol with the late
 <p><a href="{{ '/drugs/zuclopenthixol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (35)
+## Related News (34)
 
 ### [Why Every First-Onset Psychosis Needs a Full Workup - Psychiatric Times](https://news.google.com/rss/articles/CBMilgFBVV95cUxNejBFMUVEMFpvVWJNbE42MEVSZ1hRWUMtZTBqbHI4TVRzWUxjbkRhaEMyZGxvQ25wTEJKQkRFRUhVN3B0Y252QjU4eW9UX3BPcUtkU1pnbjZLRE9aQk82YXZZUk5LTTUyODB3MXlVUVNqTk9MQ2lITXNZUE5uMUNEX0pjcmQtTktTcmhmdElYV2lHemJ2X1E?oc=5)
 
@@ -380,16 +380,6 @@ Source: [South China Morning Post](https://news.google.com/rss/articles/CBMi0gFB
 <span class="news-basis">Link: “psychosis” → original (approved) indication</span>
 
 Source: [Tech Times](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPbERodTZnNE9EMWhleDJqWWNneU16bUFVR1NUaWo3VV9VRDdSNnNaRE12NDVEV1pQZG1ILW9MYXVZb2g5NjdfUUZPQUh2TTI4Y2tJTkJ3WGRJdFRjM210N2tCUENMc0dBM1F1aGtYaHFqbDNOOWZaUWw2QTQ2bzhTNEdqZG5scUZ5b1RTcTQ2NG4wT3NlbU5nNUdXUUZjX0lLamotVjRlRlF0OFFqNlRBY3hCQnF6NUZ0blY2MmZZdDVpWFc3amZnQmJYaHFvNXVmdnlXbzRlSjVybzRZS3c?oc=5)
-
----
-
-### [Tobacco could link cannabis and psychosis](https://news.google.com/rss/articles/CBMifEFVX3lxTFA0OUJKb0NFVGdWSU9tLWtwVjZOUUx3OE9TeGotQXdfTWdCY1VXZW8xNl9CeDhZOW1VZVk1Sm5sSk01RnFFLTNfdW85c1NsbXluYkdjX21QbTZoR0c0M3lDeTJiMXBZY2h6V01XTHV0ZWo3Q1BqbEJqSi1DT2s?oc=5)
-
-2026-11-30 <span class="news-indication-tag">psychosis</span>
-
-<span class="news-basis">Link: “psychosis” → original (approved) indication</span>
-
-Source: [leafie](https://news.google.com/rss/articles/CBMifEFVX3lxTFA0OUJKb0NFVGdWSU9tLWtwVjZOUUx3OE9TeGotQXdfTWdCY1VXZW8xNl9CeDhZOW1VZVk1Sm5sSk01RnFFLTNfdW85c1NsbXluYkdjX21QbTZoR0c0M3lDeTJiMXBZY2h6V01XTHV0ZWo3Q1BqbEJqSi1DT2s?oc=5)
 
 ---
 

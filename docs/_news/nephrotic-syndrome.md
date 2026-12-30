@@ -3,9 +3,9 @@ layout: default
 title: "nephrotic syndrome News"
 parent: Health News
 nav_exclude: true
-description: "Health news about nephrotic syndrome. 2 articles, 4 related drugs."
+description: "Health news about nephrotic syndrome. 3 articles, 4 related drugs."
 permalink: /news/nephrotic-syndrome/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-30
 ---
 
 # nephrotic syndrome News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about nephrotic syndrome?">
-<strong>nephrotic syndrome</strong> currently has <strong>2 news articles</strong> and 4 related drugs.
+<strong>nephrotic syndrome</strong> currently has <strong>3 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ This page brings together the latest health news about “nephrotic syndrome” 
 </ul>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [How Variant-Level Insight Could Change Congenital Nephrotic Syndrome Care - UVA Health](https://news.google.com/rss/articles/CBMimAFBVV95cUxQVGxYcTFnc0pQSGM1MnR6Q0lRMXNqTnBJWHBud0lmcVlRUkUybGc1d1h5LVd4QmRBN2xEbmpwUWpuZHJNdkhTV1NxYjA4VmtsRzhidTBLMDNtWTBnZ0laeDl3c2tNaWNsLWtORXRNVk9lY2Vfa2JGUWZqQm1kbHJucDdqVWp0RXJ3LU1BUnZNeWNiVFVWa3BwUw?oc=5)
+
+2026-12-29
+
+Source: [UVA Health](https://news.google.com/rss/articles/CBMimAFBVV95cUxQVGxYcTFnc0pQSGM1MnR6Q0lRMXNqTnBJWHBud0lmcVlRUkUybGc1d1h5LVd4QmRBN2xEbmpwUWpuZHJNdkhTV1NxYjA4VmtsRzhidTBLMDNtWTBnZ0laeDl3c2tNaWNsLWtORXRNVk9lY2Vfa2JGUWZqQm1kbHJucDdqVWp0RXJ3LU1BUnZNeWNiVFVWa3BwUw?oc=5)
+
+---
 
 ### [Nephrotic Syndrome Market: How Innovative Formulations Are Fueling Industry Growth](https://news.google.com/rss/articles/CBMikwFBVV95cUxPTUIzTktwUHNMamxjUV81c3Q4eHNhVG5kbjlUOEJxSXVOdjhSV1pKamo3YUNPZ1Naa2MwOGRMSWNIUXdQMVU4RHNBUDJueTg0bzhuTUJ6TG5FY2RNRUM4VGcwWXdBcjA3cF9CTVQtdGV2U1BtelFXWGVGVExyZFQxS2N6cVNfWnpkc0NDZHhtb09wQWc?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Difluprednate. 10 predicted indications."
 permalink: /news/difluprednate/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-30
 ---
 
 # Difluprednate News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Difluprednate?">
-<strong>Difluprednate</strong> currently has <strong>8 news articles</strong>, with 10 predicted indications.
+<strong>Difluprednate</strong> currently has <strong>9 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Difluprednate with the lates
 <p><a href="{{ '/drugs/difluprednate/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (8)
+## Related News (9)
+
+### [How Variant-Level Insight Could Change Congenital Nephrotic Syndrome Care - UVA Health](https://news.google.com/rss/articles/CBMimAFBVV95cUxQVGxYcTFnc0pQSGM1MnR6Q0lRMXNqTnBJWHBud0lmcVlRUkUybGc1d1h5LVd4QmRBN2xEbmpwUWpuZHJNdkhTV1NxYjA4VmtsRzhidTBLMDNtWTBnZ0laeDl3c2tNaWNsLWtORXRNVk9lY2Vfa2JGUWZqQm1kbHJucDdqVWp0RXJ3LU1BUnZNeWNiVFVWa3BwUw?oc=5)
+
+2026-12-29 <span class="news-indication-tag">nephrotic syndrome</span>
+
+<span class="news-basis">Link: “nephrotic syndrome” → predicted indication “nephrotic syndrome” (L5)</span>
+
+Source: [UVA Health](https://news.google.com/rss/articles/CBMimAFBVV95cUxQVGxYcTFnc0pQSGM1MnR6Q0lRMXNqTnBJWHBud0lmcVlRUkUybGc1d1h5LVd4QmRBN2xEbmpwUWpuZHJNdkhTV1NxYjA4VmtsRzhidTBLMDNtWTBnZ0laeDl3c2tNaWNsLWtORXRNVk9lY2Vfa2JGUWZqQm1kbHJucDdqVWp0RXJ3LU1BUnZNeWNiVFVWa3BwUw?oc=5)
+
+---
 
 ### [Emerging Nonsteroidal Options for Seborrheic Dermatitis - Dermatology Times](https://news.google.com/rss/articles/CBMimAFBVV95cUxNcF9mNGZnSkZkTGR5U0xVNEhURTQxcUVKR05McnhCcldPajJKVE9IUWhCUXkwLXUzYjhWMVRBSW5yMC1MUjlnM1BZUGwwQkEyLTNSdWlfXy1iS1kwTEgtUmNwNGk4bmhMWEJWQ202clNtTmljV2hPcEZFS0pWQzF1N0NrcGpUcHBDeTVPYkpyRjNULWxEeGtRcQ?oc=5)
 

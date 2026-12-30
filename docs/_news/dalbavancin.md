@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dalbavancin. 10 predicted indications."
 permalink: /news/dalbavancin/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-30
 ---
 
 # Dalbavancin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about Dalbavancin?">
-<strong>Dalbavancin</strong> currently has <strong>21 news articles</strong>, with 10 predicted indications.
+<strong>Dalbavancin</strong> currently has <strong>20 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,14 +35,14 @@ This page combines the AI-predicted indications for Dalbavancin with the latest 
 <li class="indication-matched">infection-related hemolytic uremic syndrome<span class="indication-tag">📰 hemolytic uremic syndrome</span></li>
 <li class="indication-matched">otitis externa<span class="indication-tag">📰 swimmer's ear</span></li>
 <li>ophthalmic herpes zoster</li>
-<li class="indication-matched">infectious mononucleosis<span class="indication-tag">📰 kissing disease</span></li>
+<li class="indication-matched">infectious mononucleosis<span class="indication-tag">📰 mononucleosis</span></li>
 <li>orbital cellulitis</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/dalbavancin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (21)
+## Related News (20)
 
 ### [Blizzard warning affecting Mono County from Tuesday to Saturday - gusts up to 65 mph - Sacramento Bee](https://news.google.com/rss/articles/CBMib0FVX3lxTFBIWDVSZWRzaGRFZnNha2habE91ZnVraUpLcVpBUG9hREgzNEUwU0Fzd2xSTF9hUVhsYTc4enVoSzBHVkhpV0xWbDRVS3doQlpYNzB1ZG16WTZXNG5rUHlZTmtlc0lXalA4QXhOWG9TVQ?oc=5)
 
@@ -241,16 +241,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipAFBVV95cUxQd
 <span class="news-basis">Link: “mononucleosis” → predicted indication “infectious mononucleosis” (L5)</span>
 
 Source: [cwibc.co.id](https://news.google.com/rss/articles/CBMicEFVX3lxTE9zUTNYa3F3b29Cem1jRkQydldGTmdZaDRKclpaVWRWWGJTMmRGNU1xQmZ1VUp0SGRCUXZkUkw5R002RTRieFFLTHY1R2ZqcTR5NEtvY1U2YzhHQmd2eWFyZFprLW96ZS1QTlVBdkY4XzA?oc=5)
-
----
-
-### [‘Kissing disease’ virus among cancer-linked infections in Cyprus](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWGlZTkF5SVhUSnYycG9yRV96QkdGYWN3V2V4SVkxNlQ1Vm5YR29XNlBzUXl5NGNFd19iRE1vUG0yXzVWcGNEZDY1Ukl0OWpJTGV3MXZCem5RTnBqYlFud2xfOFNCNUFPWFlSTUY2MVk1LTZzb09sWkNqTWU5cnFteWJnZHhJbEtG?oc=5)
-
-2026-11-30 <span class="news-indication-tag">kissing disease</span>
-
-<span class="news-basis">Link: “kissing disease” → predicted indication “infectious mononucleosis” (L5)</span>
-
-Source: [Philenews](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWGlZTkF5SVhUSnYycG9yRV96QkdGYWN3V2V4SVkxNlQ1Vm5YR29XNlBzUXl5NGNFd19iRE1vUG0yXzVWcGNEZDY1Ukl0OWpJTGV3MXZCem5RTnBqYlFud2xfOFNCNUFPWFlSTUY2MVk1LTZzb09sWkNqTWU5cnFteWJnZHhJbEtG?oc=5)
 
 ---
 

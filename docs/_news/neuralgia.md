@@ -3,9 +3,9 @@ layout: default
 title: "nerve pain (neuralgia) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about nerve pain (neuralgia). 7 articles, 3 related drugs."
+description: "Health news about nerve pain (neuralgia). 11 articles, 3 related drugs."
 permalink: /news/neuralgia/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-30
 ---
 
 # nerve pain (neuralgia) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about nerve pain (neuralgia)?">
-<strong>nerve pain (neuralgia)</strong> currently has <strong>7 news articles</strong> and 3 related drugs.
+<strong>nerve pain (neuralgia)</strong> currently has <strong>11 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,39 @@ This page brings together the latest health news about “nerve pain” and list
 </ul>
 </div>
 
-## Related News (7)
+## Related News (11)
+
+### [PET Study Links Lower SV2A Binding to Drug-Refractory Classical Trigeminal Neuralgia](https://news.google.com/rss/articles/CBMirgFBVV95cUxNcDFjVks0c1ZNRERlclQ1VXRHMXJXUXN1d2R1dnN5azIxOWxQc3NoODhsR0NGSUtPX01SQW9mbnlzbmJHZXBiVnlEVVo4eTRvXzdFR21wTWMyZEcyYkNXRHVoemE2TUt4NmE4VU8xYnlsTzZvSGtNUlpTVmJMR0NDM0Z1TjBBYS1vQldDcWZiVUNzVF9xWmdySEx0RHNQMGhpYmpSTjhZTmE2ZGtkeVE?oc=5)
+
+2026-12-30
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirgFBVV95cUxNcDFjVks0c1ZNRERlclQ1VXRHMXJXUXN1d2R1dnN5azIxOWxQc3NoODhsR0NGSUtPX01SQW9mbnlzbmJHZXBiVnlEVVo4eTRvXzdFR21wTWMyZEcyYkNXRHVoemE2TUt4NmE4VU8xYnlsTzZvSGtNUlpTVmJMR0NDM0Z1TjBBYS1vQldDcWZiVUNzVF9xWmdySEx0RHNQMGhpYmpSTjhZTmE2ZGtkeVE?oc=5)
+
+---
+
+### [Refractory Postherpetic Neuralgia in an Immunocompromised Patient With Immune Thrombocytopenia: Treatment Response to Sequential Intravenous Neuromodulation and Dorsal Root Ganglion Intervention](https://news.google.com/rss/articles/CBMi0gJBVV95cUxQSXpvVXBRc2RmbndlZ3JoR1pJU1hGbVBBbXRDTUNCUjVOYVpra0k1allVaUxDdGl4bF9Vb185MnkwX2wyTFRlb0RsYUNKMzVUSE5vTDk0amI2Y0N2UXZ2QlhIbWpVaDRPWklUSUZRUWlOenI5SmNYUzdIWUJKbnJVWEtRMU9YSGJGaVdPUFVhVUFUdTUwdFhiNkcwMkpRcWo2ZkpTSGJrSlRSNzlFMlBxMzVrUS1YZ1A2a0dzRjMxRHVqUGRqUEF6alB2TnIxbVNDOW1sSHR1U2FFdDNCX1h4U2ZVdEdQVHUtZjEtWkotR29OOV9BR0Z0NHVSLU81ZUZuc3ZnLV9GbERJRXFKOXVzVkFEQUFuaU5UdEVSUTNELWNMM2h4U0NJZFY3cWtGWFlaeHBnc1dUTFFFOUUxRkV2Y3kybmQ1c3UxaFhZYUlEVlNuUQ?oc=5)
+
+2026-12-29
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi0gJBVV95cUxQSXpvVXBRc2RmbndlZ3JoR1pJU1hGbVBBbXRDTUNCUjVOYVpra0k1allVaUxDdGl4bF9Vb185MnkwX2wyTFRlb0RsYUNKMzVUSE5vTDk0amI2Y0N2UXZ2QlhIbWpVaDRPWklUSUZRUWlOenI5SmNYUzdIWUJKbnJVWEtRMU9YSGJGaVdPUFVhVUFUdTUwdFhiNkcwMkpRcWo2ZkpTSGJrSlRSNzlFMlBxMzVrUS1YZ1A2a0dzRjMxRHVqUGRqUEF6alB2TnIxbVNDOW1sSHR1U2FFdDNCX1h4U2ZVdEdQVHUtZjEtWkotR29OOV9BR0Z0NHVSLU81ZUZuc3ZnLV9GbERJRXFKOXVzVkFEQUFuaU5UdEVSUTNELWNMM2h4U0NJZFY3cWtGWFlaeHBnc1dUTFFFOUUxRkV2Y3kybmQ1c3UxaFhZYUlEVlNuUQ?oc=5)
+
+---
+
+### [71-year-old patient transported for nerve pain, Orlando FL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiugFBVV95cUxPUTFVbE1QLWtNSDdQeGpqdlBOWGZaNUhOVkVpR0ltcmNJbkI0UHV6cGk2V0x6bFBZeHVyRnBVM01HYnNEWFBnNmR1OUFWeEJiWU9fOG03SVhUX0Z0RThFNDVuQjI2NDdURk9ybW5yTF9qWnAyU2NocTBFckdUbk1YWGRMWWJDOGY3c0c5YjNfT2JzM3AwUzI1Ulkxam5idF92NzJFSG9KVWc5VDRhcEtpejZERmlMMVduYWc?oc=5)
+
+2026-12-29
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiugFBVV95cUxPUTFVbE1QLWtNSDdQeGpqdlBOWGZaNUhOVkVpR0ltcmNJbkI0UHV6cGk2V0x6bFBZeHVyRnBVM01HYnNEWFBnNmR1OUFWeEJiWU9fOG03SVhUX0Z0RThFNDVuQjI2NDdURk9ybW5yTF9qWnAyU2NocTBFckdUbk1YWGRMWWJDOGY3c0c5YjNfT2JzM3AwUzI1Ulkxam5idF92NzJFSG9KVWc5VDRhcEtpejZERmlMMVduYWc?oc=5)
+
+---
+
+### [How Will MIRA's Phase 2a Trial Test Ketamir-2 in Chemotherapy Nerve Pain?](https://news.google.com/rss/articles/CBMirwFBVV95cUxNTnltOExwQmlmYmEtRFJoLXhNbEpDTWtlUUhaMnljQlNjTmJPeGQ3RWlpUlVhdEZLQldlaVdtV3NuMWRtaWFfX2FBRi1RNjdLYUlYRFExOXBVRVRjb0RDblZmLURRdVAyYTVpR3VubXBmdmZoYnNRcWItb2Z4SU9xaGdGd2d4WG1sRVhmc0FOZVB0YU1uVzlBMll2Umd1MHczRTlaVEVvbllUWUlEa25V?oc=5)
+
+2026-12-29
+
+Source: [Kalkine](https://news.google.com/rss/articles/CBMirwFBVV95cUxNTnltOExwQmlmYmEtRFJoLXhNbEpDTWtlUUhaMnljQlNjTmJPeGQ3RWlpUlVhdEZLQldlaVdtV3NuMWRtaWFfX2FBRi1RNjdLYUlYRFExOXBVRVRjb0RDblZmLURRdVAyYTVpR3VubXBmdmZoYnNRcWItb2Z4SU9xaGdGd2d4WG1sRVhmc0FOZVB0YU1uVzlBMll2Umd1MHczRTlaVEVvbllUWUlEa25V?oc=5)
+
+---
 
 ### [Phoenix Woman Finds Relief From Trigeminal Neuralgia Pain](https://news.google.com/rss/articles/CBMilwFBVV95cUxQWFVDN3JRSG9BYVZIOGpqY0FKMERtS0ktd0NjTVJkdFJQbzBxcGJ3c0dQMXhha1FHcUdzRi1LelBZaHRfZXlpd3VlTmxJYjNUOXloSUhYQzE0Zk02NFJmSlZEbVV1eGJYUGtoVmVnVW40TG4tNmtMTEpsNkRkbThkcjJSV3BTWXpGaENDUllGZTF6a2xsclk4?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Zanubrutinib. 6 predicted indications."
 permalink: /news/zanubrutinib/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-30
 ---
 
 # Zanubrutinib News
@@ -117,6 +117,16 @@ Source: [Pharmacy Practice News](https://news.google.com/rss/articles/CBMizgFBVV
 <span class="news-basis">Link: “lymphoma” → original (approved) indication; “mantle cell lymphoma” → original (approved) indication</span>
 
 Source: [inkl](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNSDJfLVJLZVhEYXU1dmtDSUc4c2hjbFJzc3NtV1EwNkdtMlFRZXF2MTJBTmdKN241c2w3WmRYSHFVODAwd2VBOTJkNTRDS1lGUElldEdoOVdmeFpBTjhuZ2NzR3ZkLUxNTnBXdlZOc0VrOUJhVHhzTWlZdkxQMUI1OUZ4MVdCZ3N5TzBHdGg5a0VjX1BuR1hhX1ZmQkJjRUxXb1JpV2dhc1lxcVgxeUJFMDZhaEdDVktBN0ZWX3ptQ0JaNjdpMlZtUmc0Q05rajduMG9JRHR3?oc=5)
+
+---
+
+### [‘We are so grateful for the support of our church family’ - Concert raises over £6000 for Neuroblastoma UK - Inverness Courier](https://news.google.com/rss/articles/CBMipwFBVV95cUxQZ3pZb2c4eW00V1VTRWNzUktRSmUxdF9UNVFEMUFhSjg2X0hDVHBoaEthVWU0V0FzQVhTZkRoZm5ueUZLUHM4YjhSNFdGTld2enNkTEpOcDlHVlBFTFlUbTdBb3JkNERKenVjS2d4S1ZlU0RKVmFtSnE1RGNEUTJsMXFQR0JpTE9QNUgwX3luSnNPRVpwVzlDbXJOOVduNk9pMWNPNEVrcw?oc=5)
+
+2026-12-25 <span class="news-indication-tag">neuroblastoma</span>
+
+<span class="news-basis">Link: “neuroblastoma” → predicted indication “neuroblastoma” (L5)</span>
+
+Source: [Inverness Courier](https://news.google.com/rss/articles/CBMipwFBVV95cUxQZ3pZb2c4eW00V1VTRWNzUktRSmUxdF9UNVFEMUFhSjg2X0hDVHBoaEthVWU0V0FzQVhTZkRoZm5ueUZLUHM4YjhSNFdGTld2enNkTEpOcDlHVlBFTFlUbTdBb3JkNERKenVjS2d4S1ZlU0RKVmFtSnE1RGNEUTJsMXFQR0JpTE9QNUgwX3luSnNPRVpwVzlDbXJOOVduNk9pMWNPNEVrcw?oc=5)
 
 ---
 
@@ -527,16 +537,6 @@ Source: [FirstWord Pharma](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1s
 <span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
 
 Source: [AJMC](https://news.google.com/rss/articles/CBMimAFBVV95cUxQbFFrS1NZRTJ3MEZVRnliU0o1cG92dEtRbjBSMV96T2s4TllVQVFYMzludjdVd1MyQXM2Nk1INTdDaGpzQjlSU2JhT3BCMlVfbHc1SUpGN3dHbmE2ZXFKeXNqTC1LMzJYYTJLVWVOd2ZmVVg0YzV2YzlVZzZ5dVk3OHpaZ0JKUjBDRkdkWEI5Qm5FSFBOei04Zg?oc=5)
-
----
-
-### [Dana-Farber Research Supports FDA Approval of Tirabrutinib for CNS Lymphoma - Mirage News](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOc1JOOEt0VVpJeVBrYzBFWDhxbkRGbU9nQjQtSUt6S3d0ajFCNGQ0RG5JVHh3c3ZtUGEzczRiTXhpcko4UGFVTktKV3hHQ0RsNjVibDMyMlk3NzVSSWJ0ZUNUYlRzUzZmY05ucjZnc01nX0pkNlVZYTBRTDlFU25sQ2dOdG1yWW9a?oc=5)
-
-2026-12-03 <span class="news-indication-tag">lymphoma</span>
-
-<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
-
-Source: [Mirage News](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOc1JOOEt0VVpJeVBrYzBFWDhxbkRGbU9nQjQtSUt6S3d0ajFCNGQ0RG5JVHh3c3ZtUGEzczRiTXhpcko4UGFVTktKV3hHQ0RsNjVibDMyMlk3NzVSSWJ0ZUNUYlRzUzZmY05ucjZnc01nX0pkNlVZYTBRTDlFU25sQ2dOdG1yWW9a?oc=5)
 
 ---
 

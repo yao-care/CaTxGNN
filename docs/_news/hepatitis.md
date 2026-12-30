@@ -3,9 +3,9 @@ layout: default
 title: "hepatitis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about hepatitis. 35 articles, 7 related drugs."
+description: "Health news about hepatitis. 33 articles, 7 related drugs."
 permalink: /news/hepatitis/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # hepatitis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="What news is there about hepatitis?">
-<strong>hepatitis</strong> currently has <strong>35 news articles</strong> and 7 related drugs.
+<strong>hepatitis</strong> currently has <strong>33 news articles</strong> and 7 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,7 @@ This page brings together the latest health news about “hepatitis” and lists
 </ul>
 </div>
 
-## Related News (35)
+## Related News (33)
 
 ### [Gilead Concludes Pan-Canadian Negotiations for HEPCLUDEX® (bulevirtide), Advancing Public Access for Canadians with Hepatitis Delta - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMilgFBVV95cUxNT043SnJaNVVUeU05MFhHTFNmMnZWRTFNZWY5eTJRM2ZQZmNHNlJRa2JYdVFrZTRYb2JXT3BXMlJMNExDWkVEZDEtVTlUcWJ4alVNVUFHNUhmcHczWTZqdXFMdlpRaXV0NjBuaW5mWElydXVMdWNLNTN6Y3FMeFpuMEdOUEI3ak5zb0NhUHVLbFA3dm83d2c?oc=5)
 
@@ -299,22 +299,6 @@ Source: [Hep Treatment News](https://news.google.com/rss/articles/CBMilwFBVV95cU
 2026-12-01
 
 Source: [Hong Kong Baptist University – HKBU](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQa2F6bkVDOUw4Y1V4aThrbXpjekdZenE4UGQ2bDh3dUhLdGxfX3lDNlRFbnJqTzliOWFnWXN2UjRtN1hOZHo3QnU1WFZPb2pMbnpvaTZVbUxnY1cxTnZTbWFjcmQya1lFdm5NUXNaQmV2M0JyX3hPRGFJSVNCal9VX0RDMWpockdfY1pJUHQzQnpxb0RaMjJNeTdpdXVZejBjMzZVaTVCRTRsRFd4cUxPMmw3dXpFc1d6Qm1zMTc5YzNpN0dxeDE5R2hMRC1SdXpBZ2NDVjNZa01GNWtN?oc=5)
-
----
-
-### [Presence of a Kayser-Fleischer Ring in Acute Viral Hepatitis: An Unusual Presentation](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQ0hleDlsSm5tMkJidDNxMHZycnJlcU9jeUJTbmVRSzZoZlcwOGZkTHFtQlYySk1PZGhBY0p1UjR1VlFQT1h4NnFmS3hrbjlDYkg3T0NwRUxreG1ub21MWER2S2pfdnUyb1N6MlhWZ2pFX3BialY4eS1PX21rTWNTS2dWOUZ6RDVnN19GMmtMWUtZUDFvS2ZKdVItYTg4Y2ZVZmZsaUlEUjRCRWgxbzdBSTNBMDJVMXI4RFRGZUVyNTk?oc=5)
-
-2026-11-30
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQ0hleDlsSm5tMkJidDNxMHZycnJlcU9jeUJTbmVRSzZoZlcwOGZkTHFtQlYySk1PZGhBY0p1UjR1VlFQT1h4NnFmS3hrbjlDYkg3T0NwRUxreG1ub21MWER2S2pfdnUyb1N6MlhWZ2pFX3BialY4eS1PX21rTWNTS2dWOUZ6RDVnN19GMmtMWUtZUDFvS2ZKdVItYTg4Y2ZVZmZsaUlEUjRCRWgxbzdBSTNBMDJVMXI4RFRGZUVyNTk?oc=5)
-
----
-
-### [How Long Does the HBV (Hepatitis B Virus) Vaccine Last? - Verywell Health](https://news.google.com/rss/articles/CBMid0FVX3lxTE1YVEI5blQyR0ZBZDFQYmFTWndDY0ZqTXM4UDlKY25heGFTX0gxRnlaT0xrUnlaR0l0M1N1QnlXOTZkMXVWaW02TFpILWc2YjlfdzAxWUk5TGR0NHdWbm1TNFRYYk9QMUc4UUJnZGdwSFJJS2FTUUIw?oc=5)
-
-2026-11-30
-
-Source: [Verywell Health](https://news.google.com/rss/articles/CBMid0FVX3lxTE1YVEI5blQyR0ZBZDFQYmFTWndDY0ZqTXM4UDlKY25heGFTX0gxRnlaT0xrUnlaR0l0M1N1QnlXOTZkMXVWaW02TFpILWc2YjlfdzAxWUk5TGR0NHdWbm1TNFRYYk9QMUc4UUJnZGdwSFJJS2FTUUIw?oc=5)
 
 ---
 

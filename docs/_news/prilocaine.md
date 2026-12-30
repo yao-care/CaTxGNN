@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Prilocaine. 10 predicted indications."
 permalink: /news/prilocaine/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-30
 ---
 
 # Prilocaine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about Prilocaine?">
-<strong>Prilocaine</strong> currently has <strong>14 news articles</strong>, with 10 predicted indications.
+<strong>Prilocaine</strong> currently has <strong>18 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,47 @@ This page combines the AI-predicted indications for Prilocaine with the latest h
 <p><a href="{{ '/drugs/prilocaine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (14)
+## Related News (18)
+
+### [PET Study Links Lower SV2A Binding to Drug-Refractory Classical Trigeminal Neuralgia](https://news.google.com/rss/articles/CBMirgFBVV95cUxNcDFjVks0c1ZNRERlclQ1VXRHMXJXUXN1d2R1dnN5azIxOWxQc3NoODhsR0NGSUtPX01SQW9mbnlzbmJHZXBiVnlEVVo4eTRvXzdFR21wTWMyZEcyYkNXRHVoemE2TUt4NmE4VU8xYnlsTzZvSGtNUlpTVmJMR0NDM0Z1TjBBYS1vQldDcWZiVUNzVF9xWmdySEx0RHNQMGhpYmpSTjhZTmE2ZGtkeVE?oc=5)
+
+2026-12-30 <span class="news-indication-tag">neuralgia</span> <span class="news-indication-tag">trigeminal neuralgia</span>
+
+<span class="news-basis">Link: “neuralgia” → predicted indication “neuralgia” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirgFBVV95cUxNcDFjVks0c1ZNRERlclQ1VXRHMXJXUXN1d2R1dnN5azIxOWxQc3NoODhsR0NGSUtPX01SQW9mbnlzbmJHZXBiVnlEVVo4eTRvXzdFR21wTWMyZEcyYkNXRHVoemE2TUt4NmE4VU8xYnlsTzZvSGtNUlpTVmJMR0NDM0Z1TjBBYS1vQldDcWZiVUNzVF9xWmdySEx0RHNQMGhpYmpSTjhZTmE2ZGtkeVE?oc=5)
+
+---
+
+### [Refractory Postherpetic Neuralgia in an Immunocompromised Patient With Immune Thrombocytopenia: Treatment Response to Sequential Intravenous Neuromodulation and Dorsal Root Ganglion Intervention](https://news.google.com/rss/articles/CBMi0gJBVV95cUxQSXpvVXBRc2RmbndlZ3JoR1pJU1hGbVBBbXRDTUNCUjVOYVpra0k1allVaUxDdGl4bF9Vb185MnkwX2wyTFRlb0RsYUNKMzVUSE5vTDk0amI2Y0N2UXZ2QlhIbWpVaDRPWklUSUZRUWlOenI5SmNYUzdIWUJKbnJVWEtRMU9YSGJGaVdPUFVhVUFUdTUwdFhiNkcwMkpRcWo2ZkpTSGJrSlRSNzlFMlBxMzVrUS1YZ1A2a0dzRjMxRHVqUGRqUEF6alB2TnIxbVNDOW1sSHR1U2FFdDNCX1h4U2ZVdEdQVHUtZjEtWkotR29OOV9BR0Z0NHVSLU81ZUZuc3ZnLV9GbERJRXFKOXVzVkFEQUFuaU5UdEVSUTNELWNMM2h4U0NJZFY3cWtGWFlaeHBnc1dUTFFFOUUxRkV2Y3kybmQ1c3UxaFhZYUlEVlNuUQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">neuralgia</span> <span class="news-indication-tag">thrombocytopenia</span>
+
+<span class="news-basis">Link: “neuralgia” → predicted indication “neuralgia” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi0gJBVV95cUxQSXpvVXBRc2RmbndlZ3JoR1pJU1hGbVBBbXRDTUNCUjVOYVpra0k1allVaUxDdGl4bF9Vb185MnkwX2wyTFRlb0RsYUNKMzVUSE5vTDk0amI2Y0N2UXZ2QlhIbWpVaDRPWklUSUZRUWlOenI5SmNYUzdIWUJKbnJVWEtRMU9YSGJGaVdPUFVhVUFUdTUwdFhiNkcwMkpRcWo2ZkpTSGJrSlRSNzlFMlBxMzVrUS1YZ1A2a0dzRjMxRHVqUGRqUEF6alB2TnIxbVNDOW1sSHR1U2FFdDNCX1h4U2ZVdEdQVHUtZjEtWkotR29OOV9BR0Z0NHVSLU81ZUZuc3ZnLV9GbERJRXFKOXVzVkFEQUFuaU5UdEVSUTNELWNMM2h4U0NJZFY3cWtGWFlaeHBnc1dUTFFFOUUxRkV2Y3kybmQ1c3UxaFhZYUlEVlNuUQ?oc=5)
+
+---
+
+### [71-year-old patient transported for nerve pain, Orlando FL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiugFBVV95cUxPUTFVbE1QLWtNSDdQeGpqdlBOWGZaNUhOVkVpR0ltcmNJbkI0UHV6cGk2V0x6bFBZeHVyRnBVM01HYnNEWFBnNmR1OUFWeEJiWU9fOG03SVhUX0Z0RThFNDVuQjI2NDdURk9ybW5yTF9qWnAyU2NocTBFckdUbk1YWGRMWWJDOGY3c0c5YjNfT2JzM3AwUzI1Ulkxam5idF92NzJFSG9KVWc5VDRhcEtpejZERmlMMVduYWc?oc=5)
+
+2026-12-29 <span class="news-indication-tag">nerve pain</span>
+
+<span class="news-basis">Link: “nerve pain” → predicted indication “neuralgia” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiugFBVV95cUxPUTFVbE1QLWtNSDdQeGpqdlBOWGZaNUhOVkVpR0ltcmNJbkI0UHV6cGk2V0x6bFBZeHVyRnBVM01HYnNEWFBnNmR1OUFWeEJiWU9fOG03SVhUX0Z0RThFNDVuQjI2NDdURk9ybW5yTF9qWnAyU2NocTBFckdUbk1YWGRMWWJDOGY3c0c5YjNfT2JzM3AwUzI1Ulkxam5idF92NzJFSG9KVWc5VDRhcEtpejZERmlMMVduYWc?oc=5)
+
+---
+
+### [How Will MIRA's Phase 2a Trial Test Ketamir-2 in Chemotherapy Nerve Pain?](https://news.google.com/rss/articles/CBMirwFBVV95cUxNTnltOExwQmlmYmEtRFJoLXhNbEpDTWtlUUhaMnljQlNjTmJPeGQ3RWlpUlVhdEZLQldlaVdtV3NuMWRtaWFfX2FBRi1RNjdLYUlYRFExOXBVRVRjb0RDblZmLURRdVAyYTVpR3VubXBmdmZoYnNRcWItb2Z4SU9xaGdGd2d4WG1sRVhmc0FOZVB0YU1uVzlBMll2Umd1MHczRTlaVEVvbllUWUlEa25V?oc=5)
+
+2026-12-29 <span class="news-indication-tag">nerve pain</span>
+
+<span class="news-basis">Link: “nerve pain” → predicted indication “neuralgia” (L5)</span>
+
+Source: [Kalkine](https://news.google.com/rss/articles/CBMirwFBVV95cUxNTnltOExwQmlmYmEtRFJoLXhNbEpDTWtlUUhaMnljQlNjTmJPeGQ3RWlpUlVhdEZLQldlaVdtV3NuMWRtaWFfX2FBRi1RNjdLYUlYRFExOXBVRVRjb0RDblZmLURRdVAyYTVpR3VubXBmdmZoYnNRcWItb2Z4SU9xaGdGd2d4WG1sRVhmc0FOZVB0YU1uVzlBMll2Umd1MHczRTlaVEVvbllUWUlEa25V?oc=5)
+
+---
 
 ### [Colon-to-lung migration of IgA plasma cells drives a mucosal immune trade-off in allergic asthma](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5oU3lfaWF0LV9iLTZQY0FidkdfN0otV1Z1Vll0MndZNlFlMDd0eFpnc21Zbk0wT3FvRmdpaFJFVmJ3cmNNMUF1cklSY3hLdGpmZ2plY0JtNjdnMmtWdGxz?oc=5)
 

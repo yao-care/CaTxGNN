@@ -3,9 +3,9 @@ layout: default
 title: "multiple sclerosis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about multiple sclerosis. 17 articles, 2 related drugs."
+description: "Health news about multiple sclerosis. 16 articles, 2 related drugs."
 permalink: /news/multiple-sclerosis/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-30
 ---
 
 # multiple sclerosis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about multiple sclerosis?">
-<strong>multiple sclerosis</strong> currently has <strong>17 news articles</strong> and 2 related drugs.
+<strong>multiple sclerosis</strong> currently has <strong>16 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “multiple sclerosis” 
 </ul>
 </div>
 
-## Related News (17)
+## Related News (16)
 
 ### [Efficacy and Safety Profiles of Disease-Modifying Therapies in Pediatric-Onset Multiple Sclerosis: A Narrative Review](https://news.google.com/rss/articles/CBMihAJBVV95cUxOQWNSZnp4Vy04ZUhRSVRSbGdZSllJRzBjc0hGdzJOUFhUMHNlMGUwVi1VUWZwMkFCb0lLNkRtQ3lCd1VqQkZ4cHVVVG1hQWtfaXRMS1ZIYXdIMEI3eW9LTmlfZWtXQjVFZ2duRzZQcmtRakNHbm9iZ2tNMXRIR0U2X19KSnU5aUIxQ0hlVTlCVlhWRjVwdjVIVHhEd2NvMUJObTZZdHZlcEZnOERfdlBNWU16bTR0X041SF9kOVJJamZSeU1RUnNqQXVMemdGdXVlOGVuTzlTZmxNQTlOcHBxc3FwRmFRMDZQRWRXQTludEJaY3FJaU9tZ3QzaUNEcWNNZGpuQQ?oc=5)
 
@@ -157,14 +157,6 @@ Source: [Medscape](https://news.google.com/rss/articles/CBMipwFBVV95cUxNTlpvVnVp
 2026-12-02
 
 Source: [Multiple Sclerosis News Today](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSlN4Tk1hNG56OGtJZnRHSzMzNkRsVVdyeWFJSTlpWnZjWHZKN2xiT3BRcGlVc0xzdE1pRUpmUTF3dm9MZHVJQ1ZBajlUOUJRaWhiZW50YzNJb3R1dXFucnBkbUs4dEpTUjJDcTBLQkROTVRieUY0RTY0TmlOM1JDWURMZ05nUkpMNUtlMTlhVEJKWksyb25FR19LYm5OaFFiN3RIemJRR3laNkU?oc=5)
-
----
-
-### [Health Canada approves Ocrevus® SC, a twice-yearly subcutaneous injection, for treating adult relapsing-remitting and primary progressive multiple sclerosis - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMiigFBVV95cUxPbkZXNklrR0xlV2FBMUxOVkM1TkhGclJubVh5bDBDV0ZfamxycjlrcTJBdlFfZ3dHS1FXaE1hVElUdWlJRFN3OHBNeWJfLXZ3TmJGdUZYWU5qTUhFaW1LSXNkRkZNd1RaVmg2UGh2d2NNaEMwWENjN2JHLTlJb2NYMkpLWWhSN1k3RGc?oc=5)
-
-2026-11-30
-
-Source: [Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMiigFBVV95cUxPbkZXNklrR0xlV2FBMUxOVkM1TkhGclJubVh5bDBDV0ZfamxycjlrcTJBdlFfZ3dHS1FXaE1hVElUdWlJRFN3OHBNeWJfLXZ3TmJGdUZYWU5qTUhFaW1LSXNkRkZNd1RaVmg2UGh2d2NNaEMwWENjN2JHLTlJb2NYMkpLWWhSN1k3RGc?oc=5)
 
 ---
 

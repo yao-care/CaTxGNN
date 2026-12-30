@@ -3,9 +3,9 @@ layout: default
 title: "Raynaud's (raynaud disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about Raynaud's (raynaud disease). 5 articles, 8 related drugs."
+description: "Health news about Raynaud's (raynaud disease). 4 articles, 8 related drugs."
 permalink: /news/raynaud-disease/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-30
 ---
 
 # Raynaud's (raynaud disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about Raynaud's (raynaud disease)?">
-<strong>Raynaud's (raynaud disease)</strong> currently has <strong>5 news articles</strong> and 8 related drugs.
+<strong>Raynaud's (raynaud disease)</strong> currently has <strong>4 news articles</strong> and 8 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ This page brings together the latest health news about “Raynaud's” and lists
 </ul>
 </div>
 
-## Related News (5)
+## Related News (4)
 
 ### [Hands that turn purple in cold weather should raise suspicion of Raynaud's syndrome, which can cause necrosis.](https://news.google.com/rss/articles/CBMioAFBVV95cUxPNC1FbnZVaVVzcHFRVEdRQjY2SS1ZR1ZCSDYyeThZWkVkZXllXzk3REU0WkIteUhTWFRsS0tvdUdzZGFBRVhRNnZoU21vdUtMZS1iNmdzMHBOa0txdjBsTWNZdDRjaFRkOUNfME5QTDd3WVMtamJ5VmtlYzJqeDREN21JTElYVHljN1lEUUFPcWVmSDVyR3JUZGFMSEY2V3pN?oc=5)
 
@@ -66,14 +66,6 @@ Source: [Sactown Sports 1140 AM](https://news.google.com/rss/articles/CBMixAFBVV
 2026-12-02
 
 Source: [Sports Illustrated](https://news.google.com/rss/articles/CBMikwFBVV95cUxPMVVQU0k2aTM3Y05VdzFoNU16SzZWcGY5RXJLeW1OZThwa1hGYlNJMi1uY1JJTmlXWHR4MWp1Vno2cDFER29oZ3llc3VFMU81aGRHelgza3VDb2hFSWNXSGw5R2lUM0k4U1ZtWkVKWXpBbmtXYURxdEc3WEQwdFdNV2tnbUljV1ZWVk5mZURnbW4zM3c?oc=5)
-
----
-
-### [Louise Minchin reveals she suffers from Raynaud's - Yahoo News UK](https://news.google.com/rss/articles/CBMigAFBVV95cUxNU3hGRDdhNUhQeXkwRW1DYUhmWHRhaVhQSWIxc3lTdmZKbEFESWJ2VzVNMjNDeXE2Z0dqRmpnT2tzNXJmNzhOcHNKN2JXUTFVWmY2OEJkbEFxMjVrdnpOU1RkdTVjTTBsZi1zN1cwalpvMnE0VUo0YWwxOUZnMmVrSw?oc=5)
-
-2026-11-30
-
-Source: [Yahoo News UK](https://news.google.com/rss/articles/CBMigAFBVV95cUxNU3hGRDdhNUhQeXkwRW1DYUhmWHRhaVhQSWIxc3lTdmZKbEFESWJ2VzVNMjNDeXE2Z0dqRmpnT2tzNXJmNzhOcHNKN2JXUTFVWmY2OEJkbEFxMjVrdnpOU1RkdTVjTTBsZi1zN1cwalpvMnE0VUo0YWwxOUZnMmVrSw?oc=5)
 
 ---
 

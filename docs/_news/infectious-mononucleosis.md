@@ -3,9 +3,9 @@ layout: default
 title: "mono (infectious mononucleosis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about mono (infectious mononucleosis). 17 articles, 1 related drugs."
+description: "Health news about mono (infectious mononucleosis). 16 articles, 1 related drugs."
 permalink: /news/infectious-mononucleosis/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-30
 ---
 
 # mono (infectious mononucleosis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about mono (infectious mononucleosis)?">
-<strong>mono (infectious mononucleosis)</strong> currently has <strong>17 news articles</strong> and 1 related drugs.
+<strong>mono (infectious mononucleosis)</strong> currently has <strong>16 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “mono” and lists the 
 </ul>
 </div>
 
-## Related News (17)
+## Related News (16)
 
 ### [Blizzard warning affecting Mono County from Tuesday to Saturday - gusts up to 65 mph - Sacramento Bee](https://news.google.com/rss/articles/CBMib0FVX3lxTFBIWDVSZWRzaGRFZnNha2habE91ZnVraUpLcVpBUG9hREgzNEUwU0Fzd2xSTF9hUVhsYTc4enVoSzBHVkhpV0xWbDRVS3doQlpYNzB1ZG16WTZXNG5rUHlZTmtlc0lXalA4QXhOWG9TVQ?oc=5)
 
@@ -157,14 +157,6 @@ Source: [Neurology Advisor](https://news.google.com/rss/articles/CBMikAFBVV95cUx
 2026-12-03
 
 Source: [cwibc.co.id](https://news.google.com/rss/articles/CBMicEFVX3lxTE9zUTNYa3F3b29Cem1jRkQydldGTmdZaDRKclpaVWRWWGJTMmRGNU1xQmZ1VUp0SGRCUXZkUkw5R002RTRieFFLTHY1R2ZqcTR5NEtvY1U2YzhHQmd2eWFyZFprLW96ZS1QTlVBdkY4XzA?oc=5)
-
----
-
-### [‘Kissing disease’ virus among cancer-linked infections in Cyprus](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWGlZTkF5SVhUSnYycG9yRV96QkdGYWN3V2V4SVkxNlQ1Vm5YR29XNlBzUXl5NGNFd19iRE1vUG0yXzVWcGNEZDY1Ukl0OWpJTGV3MXZCem5RTnBqYlFud2xfOFNCNUFPWFlSTUY2MVk1LTZzb09sWkNqTWU5cnFteWJnZHhJbEtG?oc=5)
-
-2026-11-30
-
-Source: [Philenews](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWGlZTkF5SVhUSnYycG9yRV96QkdGYWN3V2V4SVkxNlQ1Vm5YR29XNlBzUXl5NGNFd19iRE1vUG0yXzVWcGNEZDY1Ukl0OWpJTGV3MXZCem5RTnBqYlFud2xfOFNCNUFPWFlSTUY2MVk1LTZzb09sWkNqTWU5cnFteWJnZHhJbEtG?oc=5)
 
 ---
 

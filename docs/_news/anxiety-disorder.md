@@ -3,9 +3,9 @@ layout: default
 title: "anxiety (anxiety disorder) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about anxiety (anxiety disorder). 45 articles, 8 related drugs."
+description: "Health news about anxiety (anxiety disorder). 47 articles, 8 related drugs."
 permalink: /news/anxiety-disorder/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # anxiety (anxiety disorder) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="What news is there about anxiety (anxiety disorder)?">
-<strong>anxiety (anxiety disorder)</strong> currently has <strong>45 news articles</strong> and 8 related drugs.
+<strong>anxiety (anxiety disorder)</strong> currently has <strong>47 news articles</strong> and 8 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -44,7 +44,23 @@ This page brings together the latest health news about “anxiety” and lists t
 </ul>
 </div>
 
-## Related News (45)
+## Related News (47)
+
+### [Can Breast Implants Make You Ill? 1,500 Women Report Anxiety, Memory Loss as UK Watchdog Reviews Safety Concerns - Fashion Times UK](https://news.google.com/rss/articles/CBMikAFBVV95cUxQNHp6YUh1RzA5YjZJaUFKeGJPU09KWUNlN0kyMVVRQzZHVjItcE50bUotdVJSbm5QN3FVZ3ktZ3FmOXEzYzNBOWJMcGdEa1BVa25uVG8wR0Q1WHlCUU1HbGtqcHVhdWgzWXlKdm9vU2NtNXNFbGQyTEJmNmRseU5QVm1fdUJlY0tmNWRfUTJLVXI?oc=5)
+
+2026-12-30
+
+Source: [Fashion Times UK](https://news.google.com/rss/articles/CBMikAFBVV95cUxQNHp6YUh1RzA5YjZJaUFKeGJPU09KWUNlN0kyMVVRQzZHVjItcE50bUotdVJSbm5QN3FVZ3ktZ3FmOXEzYzNBOWJMcGdEa1BVa25uVG8wR0Q1WHlCUU1HbGtqcHVhdWgzWXlKdm9vU2NtNXNFbGQyTEJmNmRseU5QVm1fdUJlY0tmNWRfUTJLVXI?oc=5)
+
+---
+
+### [Amanda Seyfried Discusses OCD Anxiety and Divorce Developments](https://news.google.com/rss/articles/CBMibkFVX3lxTE1TaERLbHRveWpVYmVkc2NuS0o3V2FkQnNfaWxxYjRkOGxPR05zbjRnZnUwcTU2SGJSeUxBcEM3ODBGM3hITTZtNWVMVy1ELW5IejlkcHdwbDVBN1NUYnd6RFphLTJ0S2MtbXFWcE93?oc=5)
+
+2026-12-30
+
+Source: [cwibc.co.id](https://news.google.com/rss/articles/CBMibkFVX3lxTE1TaERLbHRveWpVYmVkc2NuS0o3V2FkQnNfaWxxYjRkOGxPR05zbjRnZnUwcTU2SGJSeUxBcEM3ODBGM3hITTZtNWVMVy1ELW5IejlkcHdwbDVBN1NUYnd6RFphLTJ0S2MtbXFWcE93?oc=5)
+
+---
 
 ### [Rangers' Kim Min-su Reveals Anxiety Over Scoring Drought](https://news.google.com/rss/articles/CBMihgFBVV95cUxNcV9CVXBLTWxBTkN4SjhlN2J0eXJxWTNNVmhIbWgwUmI3Tm4zdy0ySDJISkpFZHdVXzh5R3gteTlwcnhyYUpPcm41VlJUMEtmWi1MWHM4dllyQUd5VF90SUU4T2I4bm55eUIxWk1GY2Rwa2JjMnEzV25MaDE5VTM1clNNUDJ4QQ?oc=5)
 
