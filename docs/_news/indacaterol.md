@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Indacaterol. 10 predicted indications."
 permalink: /news/indacaterol/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Indacaterol News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Indacaterol with the latest 
 </div>
 
 ## Related News (50)
+
+### [Amgen and AstraZeneca advance new TSLP antibody into first-in-human asthma trial](https://news.google.com/rss/articles/CBMimgFBVV95cUxPSXluei1NWHdnNkFFWVI4WVlLS1RhY055c2ppXzljM3BzZ1RZNWY4RGJTZWVYQWxnNGthekxwUmhYUTNCWkg0MmFUVmtWQVl1THFnMUVjOVo3cUtmRjlpd0hJelNQN1ZRTlQzYk9vLVFqT2t1LVY3bVhXNVhyLUFPeDFrMC05ZEF3TDNEY1VabURzcFQtRkJzNjBR?oc=5)
+
+2026-12-29 <span class="news-indication-tag">asthma</span>
+
+<span class="news-basis">Link: “asthma” → original (approved) indication</span>
+
+Source: [AllSci](https://news.google.com/rss/articles/CBMimgFBVV95cUxPSXluei1NWHdnNkFFWVI4WVlLS1RhY055c2ppXzljM3BzZ1RZNWY4RGJTZWVYQWxnNGthekxwUmhYUTNCWkg0MmFUVmtWQVl1THFnMUVjOVo3cUtmRjlpd0hJelNQN1ZRTlQzYk9vLVFqT2t1LVY3bVhXNVhyLUFPeDFrMC05ZEF3TDNEY1VabURzcFQtRkJzNjBR?oc=5)
+
+---
 
 ### [Anaphylaxis emergency near Mayberry Street, Toledo OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitgFBVV95cUxONGtYQlZBcUxiZkVLbllYblFPTGtVbGVFM2NveFBobWxiMWhjVVFmOWdrc1VWU01vT2pyQnJpV3FuSHBrLWxuWEdZVlpwUXBraXV3aktyUWl5QVVJX1ZfSFM3LVl5RmdOUVY4YzZKdjc3dGZ2SzBBclRpdUpRUnB3STFiQW5Gam52YnpHeEVzWWVuSGFpOGY5aG5ZRHNXZTdOWGE5V0k1c2owcHVudjZ5ZXBRUFJTZw?oc=5)
 
@@ -531,16 +541,6 @@ Source: [ad-hoc-news.de](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMT
 <span class="news-basis">Link: “COPD” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimgFBVV95cUxNWVlDelhKby1VU0kzeXE1RVlpRk52d3NDRGdBN09PNFFsaG1LRFZXQ3ZLTVV3RUtQWUtzRi04c2tPUmZ4bEgtZ1ZlTVFIdkM4UFppckRmb0VtR2g5ZmRIdnRSRUxSWmhjMnFEZFlUOW1RMjdETkZiWUUwRGpBS3g0Sm4wUzNRYkpwM3lLU2x1NTJ0V0IxeWRRZ3R3?oc=5)
-
----
-
-### [Autoimmune necrotising myositis is more severe in older people taking statins - Institut Myologie](https://news.google.com/rss/articles/CBMizgFBVV95cUxPMWJJNHNzVmotZTVEeWZhTkU0eEE5MWQxdjZxYmJncGlfUXRxczROeTNPNE94NF9EdHZ2VWNSUHFaQXg4TEhQVkVZb3V1ZjhCSGg4bUVVSEMyMEJ0c1FlSHRQNjVnSjAxZmNDZTJWUTk3VUNhR1FORDZMamtyazVqOFVRNmt3UVBvTTRHUFR3RHU5SzlCRUFPaFlmdTA5S3N6SHpRVnZfR2NEMk9hQ3o5NzNpMnR2VWt2eU5mQ1pwSjNtWGtwMUYyaUo2cjdSQQ?oc=5)
-
-2026-12-07 <span class="news-indication-tag">myositis</span>
-
-<span class="news-basis">Link: “myositis” → predicted indication “myositis” (L5)</span>
-
-Source: [Institut Myologie](https://news.google.com/rss/articles/CBMizgFBVV95cUxPMWJJNHNzVmotZTVEeWZhTkU0eEE5MWQxdjZxYmJncGlfUXRxczROeTNPNE94NF9EdHZ2VWNSUHFaQXg4TEhQVkVZb3V1ZjhCSGg4bUVVSEMyMEJ0c1FlSHRQNjVnSjAxZmNDZTJWUTk3VUNhR1FORDZMamtyazVqOFVRNmt3UVBvTTRHUFR3RHU5SzlCRUFPaFlmdTA5S3N6SHpRVnZfR2NEMk9hQ3o5NzNpMnR2VWt2eU5mQ1pwSjNtWGtwMUYyaUo2cjdSQQ?oc=5)
 
 ---
 

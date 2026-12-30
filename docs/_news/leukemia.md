@@ -3,9 +3,9 @@ layout: default
 title: "blood cancer (leukemia) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about blood cancer (leukemia). 42 articles, 10 related drugs."
+description: "Health news about blood cancer (leukemia). 43 articles, 10 related drugs."
 permalink: /news/leukemia/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-30
 ---
 
 # blood cancer (leukemia) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about blood cancer (leukemia)?">
-<strong>blood cancer (leukemia)</strong> currently has <strong>42 news articles</strong> and 10 related drugs.
+<strong>blood cancer (leukemia)</strong> currently has <strong>43 news articles</strong> and 10 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -39,13 +39,21 @@ This page brings together the latest health news about “blood cancer” and li
 </ul>
 </div>
 
-## Related News (42)
+## Related News (43)
 
 ### [Decitabine and cedazuridine combination therapy in the treatment of acute myeloid leukemia: an evaluation of current evidence - Oncology Central](https://news.google.com/rss/articles/CBMi7wFBVV95cUxQNGZJT2tnTThWTU5jeGRvRXVjcHR2Wk40VDQ2RHE3M0VNNDUybVBuRkoyQnJGSDg0bEEydnRPeUR5anZ6ZlZDN0hqdTZKdUVQOEtDMW1Cb1pHTl83Qkc5QlNFUnFKdlFZM0l5eGl6clB6VlM4NEp2SUtPTGFOeWdqcmFPYU1zb00tMjl1Qi1jNkxHbldfYXZudTZlR3Z4UjFmTVk4UmpJMTVaZ3lDbDhKZ3U5a3k3UElGM1dmeHpqLXhOVmlpZXl2TkxSek54bU92UkwzNWVrVVAyUElfdjBWMjdoYkNvckI5V2VFVDExOA?oc=5)
 
 2026-12-28
 
 Source: [Oncology Central](https://news.google.com/rss/articles/CBMi7wFBVV95cUxQNGZJT2tnTThWTU5jeGRvRXVjcHR2Wk40VDQ2RHE3M0VNNDUybVBuRkoyQnJGSDg0bEEydnRPeUR5anZ6ZlZDN0hqdTZKdUVQOEtDMW1Cb1pHTl83Qkc5QlNFUnFKdlFZM0l5eGl6clB6VlM4NEp2SUtPTGFOeWdqcmFPYU1zb00tMjl1Qi1jNkxHbldfYXZudTZlR3Z4UjFmTVk4UmpJMTVaZ3lDbDhKZ3U5a3k3UElGM1dmeHpqLXhOVmlpZXl2TkxSek54bU92UkwzNWVrVVAyUElfdjBWMjdoYkNvckI5V2VFVDExOA?oc=5)
+
+---
+
+### [Childhood Leukemia in Mexico: How Healthcare Access Shapes Survival](https://news.google.com/rss/articles/CBMib0FVX3lxTE5OVy1ocGRiMU1wMHItWGdFakE5NTZaVUVFR1pfNGpRTGZDNzdHTmFtanR6eGdKbWpucmJDczgzVDBBeVVoTFdqYUVvc055VEticzRPRHdSaDlnSGFIMHlhXzhNUkRDTWxkdU1IM0lDTQ?oc=5)
+
+2026-12-28
+
+Source: [TecScience](https://news.google.com/rss/articles/CBMib0FVX3lxTE5OVy1ocGRiMU1wMHItWGdFakE5NTZaVUVFR1pfNGpRTGZDNzdHTmFtanR6eGdKbWpucmJDczgzVDBBeVVoTFdqYUVvc055VEticzRPRHdSaDlnSGFIMHlhXzhNUkRDTWxkdU1IM0lDTQ?oc=5)
 
 ---
 

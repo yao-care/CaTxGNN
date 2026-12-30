@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ponatinib. 2 predicted indications."
 permalink: /news/ponatinib/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-30
 ---
 
 # Ponatinib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about Ponatinib?">
-<strong>Ponatinib</strong> currently has <strong>47 news articles</strong>, with 2 predicted indications.
+<strong>Ponatinib</strong> currently has <strong>48 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ This page combines the AI-predicted indications for Ponatinib with the latest he
 <p><a href="{{ '/drugs/ponatinib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (47)
+## Related News (48)
 
 ### [Decitabine and cedazuridine combination therapy in the treatment of acute myeloid leukemia: an evaluation of current evidence - Oncology Central](https://news.google.com/rss/articles/CBMi7wFBVV95cUxQNGZJT2tnTThWTU5jeGRvRXVjcHR2Wk40VDQ2RHE3M0VNNDUybVBuRkoyQnJGSDg0bEEydnRPeUR5anZ6ZlZDN0hqdTZKdUVQOEtDMW1Cb1pHTl83Qkc5QlNFUnFKdlFZM0l5eGl6clB6VlM4NEp2SUtPTGFOeWdqcmFPYU1zb00tMjl1Qi1jNkxHbldfYXZudTZlR3Z4UjFmTVk4UmpJMTVaZ3lDbDhKZ3U5a3k3UElGM1dmeHpqLXhOVmlpZXl2TkxSek54bU92UkwzNWVrVVAyUElfdjBWMjdoYkNvckI5V2VFVDExOA?oc=5)
 
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Ponatinib with the latest he
 <span class="news-basis">Link: “leukemia” → original (approved) indication</span>
 
 Source: [Oncology Central](https://news.google.com/rss/articles/CBMi7wFBVV95cUxQNGZJT2tnTThWTU5jeGRvRXVjcHR2Wk40VDQ2RHE3M0VNNDUybVBuRkoyQnJGSDg0bEEydnRPeUR5anZ6ZlZDN0hqdTZKdUVQOEtDMW1Cb1pHTl83Qkc5QlNFUnFKdlFZM0l5eGl6clB6VlM4NEp2SUtPTGFOeWdqcmFPYU1zb00tMjl1Qi1jNkxHbldfYXZudTZlR3Z4UjFmTVk4UmpJMTVaZ3lDbDhKZ3U5a3k3UElGM1dmeHpqLXhOVmlpZXl2TkxSek54bU92UkwzNWVrVVAyUElfdjBWMjdoYkNvckI5V2VFVDExOA?oc=5)
+
+---
+
+### [Childhood Leukemia in Mexico: How Healthcare Access Shapes Survival](https://news.google.com/rss/articles/CBMib0FVX3lxTE5OVy1ocGRiMU1wMHItWGdFakE5NTZaVUVFR1pfNGpRTGZDNzdHTmFtanR6eGdKbWpucmJDczgzVDBBeVVoTFdqYUVvc055VEticzRPRHdSaDlnSGFIMHlhXzhNUkRDTWxkdU1IM0lDTQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">leukemia</span>
+
+<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
+
+Source: [TecScience](https://news.google.com/rss/articles/CBMib0FVX3lxTE5OVy1ocGRiMU1wMHItWGdFakE5NTZaVUVFR1pfNGpRTGZDNzdHTmFtanR6eGdKbWpucmJDczgzVDBBeVVoTFdqYUVvc055VEticzRPRHdSaDlnSGFIMHlhXzhNUkRDTWxkdU1IM0lDTQ?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "cystitis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about cystitis. 9 articles, 1 related drugs."
+description: "Health news about cystitis. 8 articles, 1 related drugs."
 permalink: /news/cystitis/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-30
 ---
 
 # cystitis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="What news is there about cystitis?">
-<strong>cystitis</strong> currently has <strong>9 news articles</strong> and 1 related drugs.
+<strong>cystitis</strong> currently has <strong>8 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “cystitis” and lists 
 </ul>
 </div>
 
-## Related News (9)
+## Related News (8)
 
 ### [Rare Case Reports Bladder Amyloidosis Coexisting With Eosinophilic Cystitis Mimicking Bladder Cancer - Medical Dialogues](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNOG9peDFfX1B4dGVJd3dXZVIxYjhaVTZLOVFmb25neXN4Z2ZLbFRWY29OZFdNNHRfUGNwQkdLS3J3NWdTNkpSZWJoNlZzNWR6SlhBUWI4djlLb2ItNUItVS1PeUk5RlhqdDAzTG14b2E0RXpmNHBNT1V0TmpjdUx5dG9KR28yMHJzTS12dG9fdkFfQWpIYWxlMmpNbWRLS0NGa19OanZaY1BoYzdCa0xNR0tBQ2s0NVhtQ1VuZXF6eDN2SndhTlZtQmJQSDhsT09EVVp3QmhGSjBMdVhIM0ZhSnJjS3BpUEXSAewBQVVfeXFMUFF0YjZxNG5pY3d3WXhnMHl2X3NnaWZGdF9WanNKUnR3aVNzRnVOT21STHpmQVJUN3I5bGhLOTdqOE9sTXVqWW9SVmJMVlA0WkotYWtsWkxNQnhoQkV4dXgtbWpNa0podDZrV1ZpeVRGRkpOSmdocEhTdmtnODhJbzhVbmlqSU9YTk1nTmFNMVRhdUZKMzQxai11bmhzN0RUc0ZjRE5nc1NENVcxdEs0VHZrWkVpdjhET3lHY19IQi02WkpwVnczTG80dERPdUhVLVN0NFNoa3pUU1loRDdoRExfYlJycjFmUlBrZ3k?oc=5)
 
@@ -93,14 +93,6 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMitAFBVV95cUxQUnl4LWxjZG
 2026-12-01
 
 Source: [Sustain Health Magazine](https://news.google.com/rss/articles/CBMie0FVX3lxTE1BbmNpcEZCQzlUTnV4VVhjZjd0d2piYU90dS1XOHRPZjY3NURfenFjQUVKb3FMTWI3Y1RKLVNQcUljVWdhbjlIb2ZLVDZHUHFRQy1lUnQyQ2xoaUNGdlVNZkFwZGhMclY0UEd1MmU0UmVLV2RVZzBrQVBDWQ?oc=5)
-
----
-
-### [Lucas Bio's cystitis drug candidate receives orphan drug designation in Korea](https://news.google.com/rss/articles/CBMigAFBVV95cUxPNDZOMUNqT0NCeUlSdDlvMktMMWhPVmUtaEVsSjZkZ2RaczVzNXlnRlMxUE1sTTd6cFRVd05XUXB1YTdxUmhsR3dGT0tFMGZZVTdvOEIxM1RNd091TjhFWEFTWVBody1zc3BpV0RsWlNERjZRT0VzcHJQdXhpYWlPWNIBlAFBVV95cUxOWW1UUDZwNS14cVVjVjhLWi1Lelh2V2stcTJEamVmVEwxem5YQzFMbVhtOUk5aEdIUmlHSmN3YmJ4dlpmUVJER09tM3pGQVlpMGJULXJrSko4VlJVWU13akFXUHZXM0FZQVlUQnphWHNUT3V4S2Q5WjFjX0RRVF8tUXRyb19LanZuZ2Z0d1ZEY3FOeTU5?oc=5)
-
-2026-11-30
-
-Source: [Chosunbiz](https://news.google.com/rss/articles/CBMigAFBVV95cUxPNDZOMUNqT0NCeUlSdDlvMktMMWhPVmUtaEVsSjZkZ2RaczVzNXlnRlMxUE1sTTd6cFRVd05XUXB1YTdxUmhsR3dGT0tFMGZZVTdvOEIxM1RNd091TjhFWEFTWVBody1zc3BpV0RsWlNERjZRT0VzcHJQdXhpYWlPWNIBlAFBVV95cUxOWW1UUDZwNS14cVVjVjhLWi1Lelh2V2stcTJEamVmVEwxem5YQzFMbVhtOUk5aEdIUmlHSmN3YmJ4dlpmUVJER09tM3pGQVlpMGJULXJrSko4VlJVWU13akFXUHZXM0FZQVlUQnphWHNUT3V4S2Q5WjFjX0RRVF8tUXRyb19LanZuZ2Z0d1ZEY3FOeTU5?oc=5)
 
 ---
 
