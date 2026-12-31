@@ -292,6 +292,26 @@ Source: [Morocco World News](https://news.google.com/rss/articles/CBMiugFBVV95cU
 
 ---
 
+### [Composer Joo Young-hoon Says Online Abuse Led to Panic Disorder](https://news.google.com/rss/articles/CBMid0FVX3lxTE1rUWhneTRoSUU3MHlYRnZ2R21YS29RNm1ZaXM1WEFtVDNTUm1MamRPbm01NXk1LWVVZlRRMmQ3R0J6TlZzVldlXzNoTkR0bHFscUFlUlNVV2hrOU9PU216NWkzLWpsV3dKTThvZWtyX3hXYXhKM3Rv?oc=5)
+
+2026-12-28 <span class="news-indication-tag">panic disorder</span>
+
+<span class="news-basis">Link: “panic disorder” → original (approved) indication</span>
+
+Source: [스타뉴스](https://news.google.com/rss/articles/CBMid0FVX3lxTE1rUWhneTRoSUU3MHlYRnZ2R21YS29RNm1ZaXM1WEFtVDNTUm1MamRPbm01NXk1LWVVZlRRMmQ3R0J6TlZzVldlXzNoTkR0bHFscUFlUlNVV2hrOU9PU216NWkzLWpsV3dKTThvZWtyX3hXYXhKM3Rv?oc=5)
+
+---
+
+### [Ju Yeong-hun Recalls Panic Disorder and Depression Amid Malicious Comments](https://news.google.com/rss/articles/CBMijgFBVV95cUxONXBzZ2E3TzJSUzJxY01PZUpyeDY2c0phQWVJTl9EVnZsamV1enFwOWRGTnItTDJtOUx0UF93T0xDTlV6RDJuWnQtMFNJM0hmalNhakFSeEg4TDg3eEppdGN3a2hkdUFWU3lYbkh3X2dpU3BPVUZJQzVudEtpUGJGYlFnbzdhWkFETExodTJn?oc=5)
+
+2026-12-28 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">panic disorder</span>
+
+<span class="news-basis">Link: “panic disorder” → original (approved) indication</span>
+
+Source: [조선일보](https://news.google.com/rss/articles/CBMijgFBVV95cUxONXBzZ2E3TzJSUzJxY01PZUpyeDY2c0phQWVJTl9EVnZsamV1enFwOWRGTnItTDJtOUx0UF93T0xDTlV6RDJuWnQtMFNJM0hmalNhakFSeEg4TDg3eEppdGN3a2hkdUFWU3lYbkh3X2dpU3BPVUZJQzVudEtpUGJGYlFnbzdhWkFETExodTJn?oc=5)
+
+---
+
 ### [Leisure-time exercise linked to lower risk of depression, anxiety and PTSD - Medical Xpress](https://news.google.com/rss/articles/CBMiigFBVV95cUxNbmtRVG93UnBQY25zRVBNekZYTmZ0U1JsV1hOWF9Xb0RhWFVScm56QzVhZzI0T1FNbVB3THpsTXg1N1FvMVB2NXROZGZGR3MwbGY5UEVfUzZwQ2lVRmpwS1FYQ3RLM1lmR0p0TVB0dG56VG1XZGRPTDhCNkdvNTRPdWpYd0xPQ090eVE?oc=5)
 
 2026-12-27 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span>
@@ -531,26 +551,6 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “schizotypal” → predicted indication “schizotypal personality disorder” (L3)</span>
 
 Source: [Судово-юридична газета](https://news.google.com/rss/articles/CBMi8wFBVV95cUxOSVp0MHVWZ20tVU1veFlkZTRkTDZMRG80d1dGdWhSeHB6dFN1RTFYMkVHdFlPMXJzVkowMThxS2p2X1dua1pnMjJKUWFzbVZSeUpOTEVRZ1ZtZ05ZOUZTU0VCRkdCV2VYVmJ5amJpY2p6LXJEc1dRa2xYdGZuTVlySzVBSHlZMEZfWGd6bXNZYzhrVWhsWl9WMUpCaVVpNW1WcTE0cmhsX1IyT1o3a2E5azJuTGFqWERwSDhOQ1RLSVRBdGtYaDRUbU1yVk82bGdIXzlVNzVYQkVmQV9fRWE3Um1Hek5ucFZYMzdtOV9DQkRQOWc?oc=5)
-
----
-
-### [Evidence for Magnesium Supplements' Sleep, Anxiety Claims Doesn't Match the Hype - MedPage Today](https://news.google.com/rss/articles/CBMidkFVX3lxTE1sRUJBOW1jTE5NNXJXbElLN2luSlBhY3R6ZmhJR0RLcjZiaVhmQm5JRWZhOVBxeHA5dDRwcURpWUpIbmlPUWtjQUVwYndlbWpyZEtuZEVHejNmNENjU0FGRlZDcWI5eFROYlFIU3AtelQ2UzdwSVE?oc=5)
-
-2026-12-12 <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
-
-Source: [MedPage Today](https://news.google.com/rss/articles/CBMidkFVX3lxTE1sRUJBOW1jTE5NNXJXbElLN2luSlBhY3R6ZmhJR0RLcjZiaVhmQm5JRWZhOVBxeHA5dDRwcURpWUpIbmlPUWtjQUVwYndlbWpyZEtuZEVHejNmNENjU0FGRlZDcWI5eFROYlFIU3AtelQ2UzdwSVE?oc=5)
-
----
-
-### [Anxiety May Start In The Heart, Not Only The Mind](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5odVZZVldmLVA1b0ZLV1F4ZlV1RXdEYkEzMmQtdlVrazhqbEYxZnZmVUVpTUN0TTZGRE9YVlFpX2lrS0V6M3dWQ0hUTWI2RTdDdzZ6YWZkREtQdm5ZSDY0?oc=5)
-
-2026-12-11 <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
-
-Source: [StudyFinds](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5odVZZVldmLVA1b0ZLV1F4ZlV1RXdEYkEzMmQtdlVrazhqbEYxZnZmVUVpTUN0TTZGRE9YVlFpX2lrS0V6M3dWQ0hUTWI2RTdDdzZ6YWZkREtQdm5ZSDY0?oc=5)
 
 ---
 

@@ -3,7 +3,7 @@ layout: default
 title: "depression News"
 parent: Health News
 nav_exclude: true
-description: "Health news about depression. 25 articles, 2 related drugs."
+description: "Health news about depression. 26 articles, 2 related drugs."
 permalink: /news/depression/
 last_modified_at: 2026-12-31
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about depression?">
-<strong>depression</strong> currently has <strong>25 news articles</strong> and 2 related drugs.
+<strong>depression</strong> currently has <strong>26 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ This page brings together the latest health news about “depression” and list
 </ul>
 </div>
 
-## Related News (25)
+## Related News (26)
 
 ### [College Student Depression and Anxiety Fell Again in 2026, but One in Three Still Reports Depressive Symptoms - Medical Daily](https://news.google.com/rss/articles/CBMimwFBVV95cUxPdHkwQm5yLXo1LXlTblpVVkQ5Y3c0YlRMcGVzMEFoT1lOVm9NRGNRS1lxWGlIdEd4TjBoNEs4TWZ4REoyM1JsTWxVYkUxZXQ2WUppcmpCaE1idVRNQmRYR2U3andrLWRhNmNQbl9ndFNPYkVUUGU1c2haRFRkSi1pSGtraWFuSVhMdjIyakVHaXpQdnJBMHVwcW52SQ?oc=5)
 
@@ -62,6 +62,14 @@ Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBWSDViU
 2026-12-28
 
 Source: [Advocate.com](https://news.google.com/rss/articles/CBMijwFBVV95cUxQTVR4MFFXeG84OVZVM0lRNEgtZEFPUmdvT3JVSTFocGROV0h0emZUSHlZZ3lxaE1rMk1MOC1vUUhXYWJvZjJjUVJiZXA5VG1VRmJ4T0NvSkxreUV4cjBwdG9TSm8zeG9Fckh5VXVkcjNjallQLWtqdXJEWWQ3Y3B1dUdKYXpNM2ZrYVYxWE1SUQ?oc=5)
+
+---
+
+### [Ju Yeong-hun Recalls Panic Disorder and Depression Amid Malicious Comments](https://news.google.com/rss/articles/CBMijgFBVV95cUxONXBzZ2E3TzJSUzJxY01PZUpyeDY2c0phQWVJTl9EVnZsamV1enFwOWRGTnItTDJtOUx0UF93T0xDTlV6RDJuWnQtMFNJM0hmalNhakFSeEg4TDg3eEppdGN3a2hkdUFWU3lYbkh3X2dpU3BPVUZJQzVudEtpUGJGYlFnbzdhWkFETExodTJn?oc=5)
+
+2026-12-28
+
+Source: [조선일보](https://news.google.com/rss/articles/CBMijgFBVV95cUxONXBzZ2E3TzJSUzJxY01PZUpyeDY2c0phQWVJTl9EVnZsamV1enFwOWRGTnItTDJtOUx0UF93T0xDTlV6RDJuWnQtMFNJM0hmalNhakFSeEg4TDg3eEppdGN3a2hkdUFWU3lYbkh3X2dpU3BPVUZJQzVudEtpUGJGYlFnbzdhWkFETExodTJn?oc=5)
 
 ---
 

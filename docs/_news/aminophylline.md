@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Aminophylline. 9 predicted indications."
 permalink: /news/aminophylline/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-31
 ---
 
 # Aminophylline News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about Aminophylline?">
-<strong>Aminophylline</strong> currently has <strong>9 news articles</strong>, with 9 predicted indications.
+<strong>Aminophylline</strong> currently has <strong>10 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,14 +34,24 @@ This page combines the AI-predicted indications for Aminophylline with the lates
 <li>Prinzmetal angina</li>
 <li class="indication-matched">pulmonary hypertension<span class="indication-tag">📰 pulmonary hypertension</span></li>
 <li>sciatic neuropathy</li>
-<li>hyperthyroidism</li>
+<li class="indication-matched">hyperthyroidism<span class="indication-tag">📰 overactive thyroid</span></li>
 <li>kyphoscoliotic heart disease</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/aminophylline/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (9)
+## Related News (10)
+
+### [A 63-Year-Old Man Took Large Doses of Iodine Supplements and Developed an Overactive Thyroid and an Irregular Heartbeat - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMikwJBVV95cUxNZFRBRkFKanZ6VGdnN0FkTzZEMDc3MzlLN1MxVlduaGRkX2FUSFdvejlWUWJOclZQajBYQ0p6cjdGRDlZTk9HRVJtUTdnTHhZZUU4alRadk1JSTVMblkxR1ExdUV0SkxBOVNNbFpiTVdzWmZNN1VyVTlVTDE4SkljaEo4VUItb1EzSnE0MThFOGZVRjJkUnUxLUl6ejVMWEtIOWhaQTFKa3RmQWdlLVQ3MHZjdGdvVjJTWi1MM0ExNFlYNC1FLXlFUFNaWExQcjFqVkJFejhNZENuYi1oU0RHV3lnVXhwNzFhU3RqZXNXR09ORXNVaS1pWVRUS2lfcWJzdGl5ZVNxYnBibVNPY1ZmZmJnWQ?oc=5)
+
+2026-12-27 <span class="news-drug-tag">Thyroid</span> <span class="news-indication-tag">irregular heartbeat</span> <span class="news-indication-tag">overactive thyroid</span>
+
+<span class="news-basis">Link: “overactive thyroid” → predicted indication “hyperthyroidism” (L4)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMikwJBVV95cUxNZFRBRkFKanZ6VGdnN0FkTzZEMDc3MzlLN1MxVlduaGRkX2FUSFdvejlWUWJOclZQajBYQ0p6cjdGRDlZTk9HRVJtUTdnTHhZZUU4alRadk1JSTVMblkxR1ExdUV0SkxBOVNNbFpiTVdzWmZNN1VyVTlVTDE4SkljaEo4VUItb1EzSnE0MThFOGZVRjJkUnUxLUl6ejVMWEtIOWhaQTFKa3RmQWdlLVQ3MHZjdGdvVjJTWi1MM0ExNFlYNC1FLXlFUFNaWExQcjFqVkJFejhNZENuYi1oU0RHV3lnVXhwNzFhU3RqZXNXR09ORXNVaS1pWVRUS2lfcWJzdGl5ZVNxYnBibVNPY1ZmZmJnWQ?oc=5)
+
+---
 
 ### [Improvement in Gas Exchange in Mild Pulmonary Hypertension Associated With Chronic Obstructive Pulmonary Disease Following Transition From Macitentan to Tadalafil: A Case Report](https://news.google.com/rss/articles/CBMiuwJBVV95cUxOWEsxbjgxbS1VN1VhTm9RalBCdHRXaTBwVnV5ZDdpQlF1NElFVGdJal9jdVJ5NERUNHNKT3RBejNQZFY1RUtMcjZ4QzdNU21Ed2ljMi16NjlNZnNXcDc4R3VhRmtfVXpBSGR5Q3pwcWhoZHJOLU4tNXNMeUt5UW5UUzZ0SzRWVy1ZZE9tZzlFdmQ5cWc4R1lDWlVHc0hsMTF6YXotSGZEMjVyNEo3TnVfTVRpZmJQNEpBWWtyV2VFTmcxbkNXek9aSGl5LTF2WmF3NUFGeVU2TDQ1VnJ2WnFCcmtJcEZ6RlpXNDhPZTdXcWJ3dm90ZkFNcVRUVWwwNkZ5OXUxSHl5SC1MbXZNRmNvS3poZzlkOVpEVG9LMGFpR1NFRGVnbThubV9Gd0wxQWdwbnF0ZVoyVW5YRUE?oc=5)
 

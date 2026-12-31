@@ -3,9 +3,9 @@ layout: default
 title: "ovarian cancer News"
 parent: Health News
 nav_exclude: true
-description: "Health news about ovarian cancer. 27 articles, 3 related drugs."
+description: "Health news about ovarian cancer. 30 articles, 3 related drugs."
 permalink: /news/ovarian-cancer/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-31
 ---
 
 # ovarian cancer News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="What news is there about ovarian cancer?">
-<strong>ovarian cancer</strong> currently has <strong>27 news articles</strong> and 3 related drugs.
+<strong>ovarian cancer</strong> currently has <strong>30 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,31 @@ This page brings together the latest health news about “ovarian cancer” and 
 </ul>
 </div>
 
-## Related News (27)
+## Related News (30)
+
+### [Dermatomyositis Relapse Led to Detection of Ovarian Cancer in One Case](https://news.google.com/rss/articles/CBMimwFBVV95cUxQSWRoQWlucXFuWXRJdTRYNkU1VkhQTjJ6OXlza3RXNjh5YWdsdlY1QUZfMzBlZ2U0NVkxMWRkV0lOM3V1MERYSVR4MzRUX21JUnVHWE10aElyY3pySUE3WjAzVE9vUTVIVzRyaXkyVzRidWtIdzdFcFhjbzVGSE5ZbU15bmdYeWZaUWJzU19ucWV2UXlRempHaHppQQ?oc=5)
+
+2026-12-31
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxQSWRoQWlucXFuWXRJdTRYNkU1VkhQTjJ6OXlza3RXNjh5YWdsdlY1QUZfMzBlZ2U0NVkxMWRkV0lOM3V1MERYSVR4MzRUX21JUnVHWE10aElyY3pySUE3WjAzVE9vUTVIVzRyaXkyVzRidWtIdzdFcFhjbzVGSE5ZbU15bmdYeWZaUWJzU19ucWV2UXlRempHaHppQQ?oc=5)
+
+---
+
+### [INNOVENT BIO (01801.HK) NDA for IBI354 in Platinum-Resistant Ovarian Cancer Accepted by China's NMPA](https://news.google.com/rss/articles/CBMicEFVX3lxTE85NnBVdE94ZGFSWnRLVzU3aEYxM2hieVh0NmRFckE3b0VpUDdDSlM3V3FrWVRyaHlfTEVYMUdDaXNadUFSc1RnaEZINU43ZWtpT0pQYnluZUczYXRqY2xtalBoMXlyc2NqSmdyWFlXN1Q?oc=5)
+
+2026-12-31
+
+Source: [AASTOCKS.com](https://news.google.com/rss/articles/CBMicEFVX3lxTE85NnBVdE94ZGFSWnRLVzU3aEYxM2hieVh0NmRFckE3b0VpUDdDSlM3V3FrWVRyaHlfTEVYMUdDaXNadUFSc1RnaEZINU43ZWtpT0pQYnluZUczYXRqY2xtalBoMXlyc2NqSmdyWFlXN1Q?oc=5)
+
+---
+
+### [Genmab lists Celltrion's Avastin biosimilar in phase 3 ovarian cancer ADC trial - Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX3lxTE9nQlE2TE5RMXl0UUowSWI3MVUxRkxDQWN6SjVGRGlGWUxRWTNHSEZhYzVRU2lYYjFTWU9pMWJYVWRQMkprbFZDT2VvUG1TOERNS0ZTN193dnNMSFRGNlgydDBJVnYxaGp3cjJXX0Z30gFyQVVfeXFMTXhKN0tjV2hHZHViM2JzNHBUbV9wRml2TzFsUkNkWU5sTXVXeUVlUnprbWEzQ0lncVByREVNajQ1RE5WemxSWjZlTjQ4NFNpNUMwZFk5RFRBQVVfSU9qVEFtLUtRWEpuXzBTTXM1ckstVDd3?oc=5)
+
+2026-12-31
+
+Source: [Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX3lxTE9nQlE2TE5RMXl0UUowSWI3MVUxRkxDQWN6SjVGRGlGWUxRWTNHSEZhYzVRU2lYYjFTWU9pMWJYVWRQMkprbFZDT2VvUG1TOERNS0ZTN193dnNMSFRGNlgydDBJVnYxaGp3cjJXX0Z30gFyQVVfeXFMTXhKN0tjV2hHZHViM2JzNHBUbV9wRml2TzFsUkNkWU5sTXVXeUVlUnprbWEzQ0lncVByREVNajQ1RE5WemxSWjZlTjQ4NFNpNUMwZFk5RFRBQVVfSU9qVEFtLUtRWEpuXzBTTXM1ckstVDd3?oc=5)
+
+---
 
 ### [Utility of Multigene Panel Testing for Epithelial Ovarian Cancer Uncertain](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdGJNZWRfc3FaX215OVZwWmswM0lMUzU1M3huSmJmZ0J2TGRULTFvLUQ2UVVrZkhqd1lrcW5IbVhNc0VDOEI0MFZDWXktSHZzejJCRjBBbzlVS2NIeWpvMDF0bG9jeWY2SGZCeFZDZlRUcXhyYzFOUlpGRW1uN1REbjBSdGsyZV9UZnEtcEVpVm5XQXpEdWtIYU1IYkl6T01vVVNQYkdEeVVRdHc?oc=5)
 

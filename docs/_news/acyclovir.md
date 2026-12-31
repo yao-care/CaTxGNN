@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about Acyclovir?">
-<strong>Acyclovir</strong> currently has <strong>23 news articles</strong>, with 10 predicted indications.
+<strong>Acyclovir</strong> currently has <strong>22 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Acyclovir with the latest he
 <p><a href="{{ '/drugs/acyclovir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (23)
+## Related News (22)
 
 ### [How To Try to Treat a Wart on Your Own - Cleveland Clinic Health Essentials](https://news.google.com/rss/articles/CBMiakFVX3lxTE9fWmRrZEx6QTZZS0d6dWlPaGFYcnpadXl3eUZVNDVvUHdUd0FFZjIyZXliV2dRTjhBZFFOVjNiTzB1cFplcVFINEpYSGtfN285Vmg2MDFGYzQtZUFPVm54NkRIMzU3ZENISnc?oc=5)
 
@@ -261,16 +261,6 @@ Source: [The Spokesman-Review](https://news.google.com/rss/articles/CBMingFBVV95
 <span class="news-basis">Link: “warts” → predicted indication “common wart” (L5)</span>
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMioAFBVV95cUxQNmQxVlhuQ3pTNGFOQUNuVlNXQ2VlSEQ5ekNlY1lJTlBSWlg4bFdNWm1rQzRfQzh5VGxFbWJ2aG5ZOENxTnNGUHhxd013aThLRzBsR2l5S19DWl9yXzV4aFpUX1VwX1VaU2c3eHI3Y3FVb1QtYmxQbXhTUHIxOHNhWU9EQkxwUkRhRW1aYTB1eEtpZEZpZnBtQ1pqRk5ubUYx?oc=5)
-
----
-
-### [‘Wings Over America’ Remains a Pinnacle for Paul McCartney, Warts and All - Something Else! Reviews](https://news.google.com/rss/articles/CBMihAFBVV95cUxOMWZ6S2hOTTRZOEJvb0w5cFVwY3paVUllMW13RGVKalZsQ0phUDM0Ukx6UzNSc3VwbmxDUE9LZkhzQjFtTmt1OXYxNEtlMjFadms3WlRWbjBZci1uYWMyd3duSXo5bE91VmFNN0Z6WTFkdC1ubDdKYnREZDNxaTYzVFp2MWw?oc=5)
-
-2026-12-01 <span class="news-indication-tag">warts</span>
-
-<span class="news-basis">Link: “warts” → predicted indication “common wart” (L5)</span>
-
-Source: [Something Else! Reviews](https://news.google.com/rss/articles/CBMihAFBVV95cUxOMWZ6S2hOTTRZOEJvb0w5cFVwY3paVUllMW13RGVKalZsQ0phUDM0Ukx6UzNSc3VwbmxDUE9LZkhzQjFtTmt1OXYxNEtlMjFadms3WlRWbjBZci1uYWMyd3duSXo5bE91VmFNN0Z6WTFkdC1ubDdKYnREZDNxaTYzVFp2MWw?oc=5)
 
 ---
 

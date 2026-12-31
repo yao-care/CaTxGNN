@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about Dexrazoxane?">
-<strong>Dexrazoxane</strong> currently has <strong>24 news articles</strong>, with 10 predicted indications.
+<strong>Dexrazoxane</strong> currently has <strong>23 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Dexrazoxane with the latest 
 <p><a href="{{ '/drugs/dexrazoxane/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (24)
+## Related News (23)
 
 ### [Recurrent Pneumoperitoneum Without a Demonstrable Perforation: A Diagnostic Dilemma in Suspected Primary Peritonitis](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNV0dhUkJjSXpOY1NUTGctS0d3RnFkVTZhMm91Y3RpcGZnbEw4empaSllDUTRRM2VUZEdiNUxGVVktQ0prdmdURWNRV1ctVVdrcGFhNWFGSGotUkRRVk55NTBnclFWLTFqXzEwWndyT21mbFN4aWpySVpiWUpHa2M2ekVuZXhXdjFhWWZLTGlwUXBzVFl6em5iSWhjZnVPbHVvSUdTTGZJR0VDUGpiNEsycjNId0dSMlFsVVRkMF9Fb3ZpLW5veEJKcmZCR2I1bGhJekUxaXhxeDBOSmJkUl9rVERhWUx6NXZSYmc?oc=5)
 
@@ -271,16 +271,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipwFBVV95cUxNL
 <span class="news-basis">Link: “cystitis” → predicted indication “cystitis” (L5)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMitAFBVV95cUxQUnl4LWxjZG9sUEdPR0pBUFdPV3o5OTgzTm80aUJvQTlLRTlkRC1jOGlLTUJOUmdUVHJNWEtBaFpyMWQ3eVBiVWVsZmRvRjYwSmNGZTdNTlZVX25YR0lqcWw4WUlSWDNQb2xJRGdqd2FqR0JRajNWeEFER3pmVVVNLWtyMDVVdmRDZ2M4Q0NRVXREdGJuLTlUa2ZDOHBwOUJVTXBxM201bU03dm9rakZHeEZfZWM?oc=5)
-
----
-
-### [Christmas Party Season and Cystitis: Seven Ways to Look After Your Bladder - Sustain Health Magazine](https://news.google.com/rss/articles/CBMie0FVX3lxTE1BbmNpcEZCQzlUTnV4VVhjZjd0d2piYU90dS1XOHRPZjY3NURfenFjQUVKb3FMTWI3Y1RKLVNQcUljVWdhbjlIb2ZLVDZHUHFRQy1lUnQyQ2xoaUNGdlVNZkFwZGhMclY0UEd1MmU0UmVLV2RVZzBrQVBDWQ?oc=5)
-
-2026-12-01 <span class="news-indication-tag">cystitis</span>
-
-<span class="news-basis">Link: “cystitis” → predicted indication “cystitis” (L5)</span>
-
-Source: [Sustain Health Magazine](https://news.google.com/rss/articles/CBMie0FVX3lxTE1BbmNpcEZCQzlUTnV4VVhjZjd0d2piYU90dS1XOHRPZjY3NURfenFjQUVKb3FMTWI3Y1RKLVNQcUljVWdhbjlIb2ZLVDZHUHFRQy1lUnQyQ2xoaUNGdlVNZkFwZGhMclY0UEd1MmU0UmVLV2RVZzBrQVBDWQ?oc=5)
 
 ---
 

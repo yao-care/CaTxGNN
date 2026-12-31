@@ -29,7 +29,7 @@ This page combines the AI-predicted indications for Tretinoin with the latest he
 <li><strong>Predicted indications (9)</strong>:<ul>
 <li>rheumatoid nodulosis</li>
 <li>rheumatoid factor-positive polyarticular juvenile idiopathic arthritis</li>
-<li class="indication-matched">juvenile idiopathic arthritis<span class="indication-tag">📰 juvenile arthritis</span></li>
+<li>juvenile idiopathic arthritis</li>
 <li>juvenile chronic polyarthritis</li>
 <li>juvenile arthritis due to defect in LACC1</li>
 <li class="indication-matched">osteoarthritis<span class="indication-tag">📰 osteoarthritis</span></li>
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Tretinoin with the latest he
 
 ## Related News (50)
 
+### [WNT1’s Effects on Osteoarthritis Shift Across Disease Stages in Mice](https://news.google.com/rss/articles/CBMilwFBVV95cUxQN0F6dVlSYzQyX2hHN2dKV1ZaZDBaeDMtYU54TEZoSXlIa3YzZDNtQVJPd09STThfWG1BTldlSUdWN2ZURURMM2pRUkp2NGNBclNOSWUwZ1FMeDRlYmZpYmZRd0FNZnFrYWpTaDUydGViNl9VYUxBM3RtNXJPSFk0dEtDZXJoQzlvZkEwa3NZSjhsU3ZudWN3?oc=5)
+
+2026-12-31 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxQN0F6dVlSYzQyX2hHN2dKV1ZaZDBaeDMtYU54TEZoSXlIa3YzZDNtQVJPd09STThfWG1BTldlSUdWN2ZURURMM2pRUkp2NGNBclNOSWUwZ1FMeDRlYmZpYmZRd0FNZnFrYWpTaDUydGViNl9VYUxBM3RtNXJPSFk0dEtDZXJoQzlvZkEwa3NZSjhsU3ZudWN3?oc=5)
+
+---
+
 ### [Wnt1 Bone-Building Signal Worsened Osteoarthritis in Mice at Later Disease Stages](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSkdQMk5pQmxWZU1GWFNmU0N4U1R2eU5ybDdaRjBHalhDUnktVzdzd092RGRDc2Q5RWlvYVlUczVGZ3lERDRZaldYNWJxaFVxUFJiZWgwVmdkMnVxLUxyMEFyeHZVT25RRVlOODVJUllYX1cwNVBIcDkwdXFNeC1Ub0o3WmZvQ3JUS3NaVVRHQWxQdDhGOWdZLTdyQl93aWV3TWNVVnNuZjZWa1k?oc=5)
 
 2026-12-31 <span class="news-indication-tag">osteoarthritis</span>
@@ -50,6 +60,36 @@ This page combines the AI-predicted indications for Tretinoin with the latest he
 <span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
 
 Source: [inkl](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSkdQMk5pQmxWZU1GWFNmU0N4U1R2eU5ybDdaRjBHalhDUnktVzdzd092RGRDc2Q5RWlvYVlUczVGZ3lERDRZaldYNWJxaFVxUFJiZWgwVmdkMnVxLUxyMEFyeHZVT25RRVlOODVJUllYX1cwNVBIcDkwdXFNeC1Ub0o3WmZvQ3JUS3NaVVRHQWxQdDhGOWdZLTdyQl93aWV3TWNVVnNuZjZWa1k?oc=5)
+
+---
+
+### [Microbial and Immunological Signatures in Synovial Fluid: Next-Generation Sequencing Perspectives in Osteoarthritis](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOU3o4eDVnZF9RWGQtSkt2MXRBeW00WFF3ZGJJdWpNVXBYUHhqWkJ2ZF84blZGY05JUGw0dkV2LWY2WGFjaWo3QjNMX2tKMEs4b3cxOHY2Uk9iRFpMZjlrZ1FaWmxwaFBpaExsUEx6SnFiX0JIUUdRZ0tQYzJuQk45N3JZMFhuUDhMT2dYX1VyeWxXa0xfeE9STnJQeWlHRWozZlgyN2ZvRVRsYWtVaHNoN1d2QVhvdncxYzlDclZWVWpoRmU5ZmRHLTRmbDJhNlE5cWlUdkE5ZmlhNHlCMTFRb04xck9ObWFF?oc=5)
+
+2026-12-30 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOU3o4eDVnZF9RWGQtSkt2MXRBeW00WFF3ZGJJdWpNVXBYUHhqWkJ2ZF84blZGY05JUGw0dkV2LWY2WGFjaWo3QjNMX2tKMEs4b3cxOHY2Uk9iRFpMZjlrZ1FaWmxwaFBpaExsUEx6SnFiX0JIUUdRZ0tQYzJuQk45N3JZMFhuUDhMT2dYX1VyeWxXa0xfeE9STnJQeWlHRWozZlgyN2ZvRVRsYWtVaHNoN1d2QVhvdncxYzlDclZWVWpoRmU5ZmRHLTRmbDJhNlE5cWlUdkE5ZmlhNHlCMTFRb04xck9ObWFF?oc=5)
+
+---
+
+### [Many Finns have osteoarthritis in their shoulder – but it doesn't always hurt](https://news.google.com/rss/articles/CBMiswFBVV95cUxQc1VBTjJRakl5S1NnQUIzMXhiQV9BOTFVSkdfREZpYlo0TVE1MmxkOFBSQ1k3QnBneEJDM2V1VUpBVi1WWUtJSl9qekliWWMwUVBUb0FhUmV4WTkyRnNxQkktUUQ4T3FiYTltM1loczV4WHpDN0U2TGdYbnU3VktLcS02bTY5c0ZFOFBzMlRzajlqcXN1QXJSeXlrM1NXSU5kZXk1Umh4SXJZU25tY0dPaFpONA?oc=5)
+
+2026-12-30 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [Helsinki.fi](https://news.google.com/rss/articles/CBMiswFBVV95cUxQc1VBTjJRakl5S1NnQUIzMXhiQV9BOTFVSkdfREZpYlo0TVE1MmxkOFBSQ1k3QnBneEJDM2V1VUpBVi1WWUtJSl9qekliWWMwUVBUb0FhUmV4WTkyRnNxQkktUUQ4T3FiYTltM1loczV4WHpDN0U2TGdYbnU3VktLcS02bTY5c0ZFOFBzMlRzajlqcXN1QXJSeXlrM1NXSU5kZXk1Umh4SXJZU25tY0dPaFpONA?oc=5)
+
+---
+
+### [Iranian Company Develops Stem Cell Therapy for Osteoarthritis - خبرگزاری آنا](https://news.google.com/rss/articles/CBMilAFBVV95cUxNbzQ5RFpKWGhoRTg1RThsUXFwWnMyVGg3XzZRaEVFNUVXd1pWS3dBWnVaMmQxQUoxWEhmeFdrdmRVZWZ2N21QX2VVTWRQa3FmcUwyQ3o0U21Tanc3OThDMXZhSDltZWwwMkFmdFhjd2ZmMWotQ0d5VmhFSW1INWluT1RSRU1iV2JIZjJOeEFvSjdsYTly?oc=5)
+
+2026-12-30 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [خبرگزاری آنا](https://news.google.com/rss/articles/CBMilAFBVV95cUxNbzQ5RFpKWGhoRTg1RThsUXFwWnMyVGg3XzZRaEVFNUVXd1pWS3dBWnVaMmQxQUoxWEhmeFdrdmRVZWZ2N21QX2VVTWRQa3FmcUwyQ3o0U21Tanc3OThDMXZhSDltZWwwMkFmdFhjd2ZmMWotQ0d5VmhFSW1INWluT1RSRU1iV2JIZjJOeEFvSjdsYTly?oc=5)
 
 ---
 
@@ -500,46 +540,6 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxOY1NhaV
 <span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
 
 Source: [The Globe and Mail](https://news.google.com/rss/articles/CBMisAJBVV95cUxOQ19tWF9kOFVDdHhLd1lVRkxZWjA2Y2RPRXRIMXdoSkhybTdpY0JOYVAwcGNWRzVVd0pIbGROQzkzYks3SlVRZE5KcHlfeGFBVmhraVJoTWswQ1k3WEdzbVdMYTZwRTd0cHJOblNGUE9kT3ppOUhJOFBoY1VBNUZHNGt5Y18wdGR1dDhSdl8yRUUtaVRmUmNuMS0tdTA3THdKQ2YyZXJHZ19yNXpKdE13WWtKaUdYcTVHOVAxWjdkSnFNS0Npa3Q4NHQwOXRxdkNUQjlnS1Jydk5RLWxRQUNwcXZYZHItcTE1UzNxM0xPZ2gwRWJiNmRiVWhFTXBpdDYzOEx4NS1VX1VNY1pUR043N1BveFFKNm14Y3dNWnVTWWVXZDAydnpwNjdQMDFrRGVF?oc=5) · [TradingView](https://news.google.com/rss/articles/CBMimAJBVV95cUxNSnc5Mmo5WlZVWE1iLXpzXzU5dlNXLU5ueG83bndrZFZDVGxIU1BZZGFoUUgyQkxfNW52Ti0tR1k3Q0dmZXBVZ3ZyaFQ0RG90MWtjaTQ4WnRmaDVDSkVRRG92NkZjODlBZmdMNTlfeS1KU042cDcyZnRlWEs1TWpySWtPNnVwZzVoczVCM1ZCMktzWWJaMVk3MVlIZ0ZESHkwQ2J5QjZOZlpaOTZJYUNJTTVmSWZzVWlVOElmUjYzWFZWbXY4aFlfNUM5b1ZOcHJQWjdHUzh1Y1phdGM4OE9Cd2RXWjFiWFVzOWZmeDNYN3FkN0NuSmtPSWpxVEtEU3NMSnVaemljaHd5MlJOZGtuS3N1MVRBaC03?oc=5)
-
----
-
-### [Exercise Therapy for Juvenile Arthritis Shows Promising Evidence](https://news.google.com/rss/articles/CBMirwFBVV95cUxQQTI0RkFoZDJRekVZa182c1VLMzNlUXF4dUxrWFd1QnJlY0hQZG9PXzBHelExbkpfV3ZGWlZjdGZ0bl9fbEExTUQ5QU11UEh5eGdFbm53cW1uV0RhOGUwX2lVanpTVFhWR0VOTVpSZV9KLVN5ekM2MFZJdkk0Q19ESm1XMjR2OHVGa0V2UHpTQmJQd2VUSnZxWVpBOEtCWjBaRnNGSF9SRWEzblBOT3Bn?oc=5)
-
-2026-12-14 <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">juvenile arthritis</span>
-
-<span class="news-basis">Link: “juvenile arthritis” → predicted indication “juvenile idiopathic arthritis” (L5)</span>
-
-Source: [EMJ](https://news.google.com/rss/articles/CBMirwFBVV95cUxQQTI0RkFoZDJRekVZa182c1VLMzNlUXF4dUxrWFd1QnJlY0hQZG9PXzBHelExbkpfV3ZGWlZjdGZ0bl9fbEExTUQ5QU11UEh5eGdFbm53cW1uV0RhOGUwX2lVanpTVFhWR0VOTVpSZV9KLVN5ekM2MFZJdkk0Q19ESm1XMjR2OHVGa0V2UHpTQmJQd2VUSnZxWVpBOEtCWjBaRnNGSF9SRWEzblBOT3Bn?oc=5)
-
----
-
-### [An Experimental New Pill Protects Aging Joints From Osteoarthritis in Mice](https://news.google.com/rss/articles/CBMipgFBVV95cUxNZ2U3WWdEbG54V1N1OHU2YlZXWEFFRW5VbFJuaXlBVDNQLS1vaVdJdnhuRjZ2R01TdzZiR0xCUnhlel9qUmhVbFlDdUN6aW15dXRldDNkcjBSYjQ4ZVF0VGh0cTQ2VHpjWVBoR3hEdFBmbjlQSjYtTm41cERleDktVmZPTndDS0kxYkpCa09uQ2pJVy1UV21YTzg1UTRaVFpHVUpyOFN3?oc=5)
-
-2026-12-14 <span class="news-indication-tag">osteoarthritis</span>
-
-<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
-
-Source: [ScienceAlert](https://news.google.com/rss/articles/CBMipgFBVV95cUxNZ2U3WWdEbG54V1N1OHU2YlZXWEFFRW5VbFJuaXlBVDNQLS1vaVdJdnhuRjZ2R01TdzZiR0xCUnhlel9qUmhVbFlDdUN6aW15dXRldDNkcjBSYjQ4ZVF0VGh0cTQ2VHpjWVBoR3hEdFBmbjlQSjYtTm41cERleDktVmZPTndDS0kxYkpCa09uQ2pJVy1UV21YTzg1UTRaVFpHVUpyOFN3?oc=5)
-
----
-
-### [Incyte's Blood Cancer Drug Shows Early Promise as Phase 3 Trial Nears - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxOSFFlZWlSQmZROGhabm5RWnpIRG9haGI4QmVuZW5OVS1CLTJWVTZ1NzB3NWpSd29xM2NlMDFjUlhEMHhZa18zSlRNeWxCQm5Qd1lIMU5XeG9QaTNXdm9tbkkwUUZBZnpMb05wMWU5RnBJbGZBVlQyeERaanFxNHNhY09DWVZmVzNFV2lPUFMxcW5OWmUxWEdTMzdTSHh3WlYxZ0NSaWd5bHdOa2V5dXZXNW5JdF9LNnZ3QUEtcG5XbE9LckVucmJkR2dn?oc=5)
-
-2026-12-13 <span class="news-indication-tag">blood cancer</span>
-
-<span class="news-basis">Link: “blood cancer” → original (approved) indication</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxOSFFlZWlSQmZROGhabm5RWnpIRG9haGI4QmVuZW5OVS1CLTJWVTZ1NzB3NWpSd29xM2NlMDFjUlhEMHhZa18zSlRNeWxCQm5Qd1lIMU5XeG9QaTNXdm9tbkkwUUZBZnpMb05wMWU5RnBJbGZBVlQyeERaanFxNHNhY09DWVZmVzNFV2lPUFMxcW5OWmUxWEdTMzdTSHh3WlYxZ0NSaWd5bHdOa2V5dXZXNW5JdF9LNnZ3QUEtcG5XbE9LckVucmJkR2dn?oc=5)
-
----
-
-### [Incyte's Blood Cancer Drug Shows Early Promise as Phase 3 Trial Nears - Yahoo Finance](https://news.google.com/rss/articles/CBMilwFBVV95cUxQNzBScEN4bnhiY0hERllQZ09MZHk5WEtCRXNSYmtUeUJNNFRTRE5zRWNRUFJWbjZYSHZlbUJkdWtibnhHOS1aellaQ0g2MUlfQlhsRVNnR3VjRU5WeUtHa1MydUxDOGZzV1FwZTdHNUpaYzBFU0NpSGJhWXBqUDRIZUFxWVozYXdtbXdzMXFKTmNMZUpCWjYw?oc=5)
-
-2026-12-13 <span class="news-indication-tag">blood cancer</span>
-
-<span class="news-basis">Link: “blood cancer” → original (approved) indication</span>
-
-Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMilwFBVV95cUxQNzBScEN4bnhiY0hERllQZ09MZHk5WEtCRXNSYmtUeUJNNFRTRE5zRWNRUFJWbjZYSHZlbUJkdWtibnhHOS1aellaQ0g2MUlfQlhsRVNnR3VjRU5WeUtHa1MydUxDOGZzV1FwZTdHNUpaYzBFU0NpSGJhWXBqUDRIZUFxWVozYXdtbXdzMXFKTmNMZUpCWjYw?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Fludrocortisone. 8 predicted indications."
 permalink: /news/fludrocortisone/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Fludrocortisone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about Fludrocortisone?">
-<strong>Fludrocortisone</strong> currently has <strong>22 news articles</strong>, with 8 predicted indications.
+<strong>Fludrocortisone</strong> currently has <strong>23 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ This page combines the AI-predicted indications for Fludrocortisone with the lat
 <p><a href="{{ '/drugs/fludrocortisone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (22)
+## Related News (23)
+
+### [Surgical removal of a 2.5kg ovarian teratoma from a 14-week pregnant woman.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWGU5SjNrSXVJZVRfUkp0Y1BkMDBha3o2UjRaRWtqSFU0UElSUk81dFdiampFcHpaSG9nbXAySmZKWXFXVzFpR2lKamVhTzVIWVZIX2Y1N3hoMURxOUJON1BUTHJlbHEzdk1oaTNwMjBDc3Q3UmtUYmxoVHMyTkVLT3N2M3ZkdEZGS0hv?oc=5)
+
+2026-12-30 <span class="news-indication-tag">ovarian teratoma</span>
+
+<span class="news-basis">Link: “ovarian teratoma” → predicted indication “dermoid cyst of ovary” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWGU5SjNrSXVJZVRfUkp0Y1BkMDBha3o2UjRaRWtqSFU0UElSUk81dFdiampFcHpaSG9nbXAySmZKWXFXVzFpR2lKamVhTzVIWVZIX2Y1N3hoMURxOUJON1BUTHJlbHEzdk1oaTNwMjBDc3Q3UmtUYmxoVHMyTkVLT3N2M3ZkdEZGS0hv?oc=5)
+
+---
 
 ### [Taiwan reviews five weight-loss drug ingredients over rare eye disease risk - International Business Times](https://news.google.com/rss/articles/CBMic0FVX3lxTE9OMTRuU2tCd3E3akExWkthQ1V3U2FyV2VUS3hKV0VPLUJ4TEZXWExMQnl1ZHpreTcxcld5a3o0TEpsVGlYTzFabGJZU2xRWFhfWmlFYjdpck1lTkVha2NNVFY1cWtSTnhyeUg0YTJLQ0NPakk?oc=5)
 

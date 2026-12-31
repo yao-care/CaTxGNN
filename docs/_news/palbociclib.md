@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about Palbociclib?">
-<strong>Palbociclib</strong> currently has <strong>41 news articles</strong>, with 4 predicted indications.
+<strong>Palbociclib</strong> currently has <strong>42 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -27,7 +27,7 @@ This page combines the AI-predicted indications for Palbociclib with the latest 
 <ul>
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (4)</strong>:<ul>
-<li>hyperthyroidism</li>
+<li class="indication-matched">hyperthyroidism<span class="indication-tag">📰 overactive thyroid</span></li>
 <li class="indication-matched">rheumatoid arthritis<span class="indication-tag">📰 arthritis</span></li>
 <li>thrombotic disease</li>
 <li>resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta</li>
@@ -36,7 +36,7 @@ This page combines the AI-predicted indications for Palbociclib with the latest 
 <p><a href="{{ '/drugs/palbociclib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (41)
+## Related News (42)
 
 ### [More than a symptom: multisite chronic pain reveals neuro–immune–metabolic links between rheumatoid arthritis and depression](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBWSDViUF84NjF1ZmJyWVNMM1pMZnJWaW9xTG8zRjIzOWYtU3ZoSVBKNGZ3aHNkaktpaUdjaEN4V3dFT2R4UGRZNllGbF9ydlF0Q2tCNEdWRG1qUGZY?oc=5)
 
@@ -125,6 +125,16 @@ Source: [Dallas Express](https://news.google.com/rss/articles/CBMilwFBVV95cUxNdD
 <span class="news-basis">Link: “arthritis” → predicted indication “rheumatoid arthritis” (L4)</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitgJBVV95cUxQdXRQOHlFQnBabXJsMlA3QURzRTdVZEpPTWxOeGFjZHVhampGUDlXVmhUcHBrQWdkNmRJd1Y1cGkyS2RuT3h1WnhYWF8zdGhyQ0pFU3pwcWtyMDVFLWFrMll3M2RveVp1U21rWThzYngxWE90NnBfekt3U1JKSFM2bVJlMFF3TTNicnlDRzQtUW5RSGtnckN1T2RGOWQ1ZWxWSi0yaG9BRENjY3hYdUNkdEVJN01TclRFNnZKUTYtby1XU3dEYVV0dHpTeDF4bWUxOGQwR2lrT0VobEFSMWxnUkhRMG0tTTROdW9YbTNJckVKVy1KZk45dGlNQ2pwdXRqLXRwYWJ4dGVwNFpUcUFQUkxMcU9tZlZqU19yXy1HLXBxd3ZKcGd2X0ZGRXpQU043N3FldlVR?oc=5)
+
+---
+
+### [A 63-Year-Old Man Took Large Doses of Iodine Supplements and Developed an Overactive Thyroid and an Irregular Heartbeat - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMikwJBVV95cUxNZFRBRkFKanZ6VGdnN0FkTzZEMDc3MzlLN1MxVlduaGRkX2FUSFdvejlWUWJOclZQajBYQ0p6cjdGRDlZTk9HRVJtUTdnTHhZZUU4alRadk1JSTVMblkxR1ExdUV0SkxBOVNNbFpiTVdzWmZNN1VyVTlVTDE4SkljaEo4VUItb1EzSnE0MThFOGZVRjJkUnUxLUl6ejVMWEtIOWhaQTFKa3RmQWdlLVQ3MHZjdGdvVjJTWi1MM0ExNFlYNC1FLXlFUFNaWExQcjFqVkJFejhNZENuYi1oU0RHV3lnVXhwNzFhU3RqZXNXR09ORXNVaS1pWVRUS2lfcWJzdGl5ZVNxYnBibVNPY1ZmZmJnWQ?oc=5)
+
+2026-12-27 <span class="news-drug-tag">Thyroid</span> <span class="news-indication-tag">irregular heartbeat</span> <span class="news-indication-tag">overactive thyroid</span>
+
+<span class="news-basis">Link: “overactive thyroid” → predicted indication “hyperthyroidism” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMikwJBVV95cUxNZFRBRkFKanZ6VGdnN0FkTzZEMDc3MzlLN1MxVlduaGRkX2FUSFdvejlWUWJOclZQajBYQ0p6cjdGRDlZTk9HRVJtUTdnTHhZZUU4alRadk1JSTVMblkxR1ExdUV0SkxBOVNNbFpiTVdzWmZNN1VyVTlVTDE4SkljaEo4VUItb1EzSnE0MThFOGZVRjJkUnUxLUl6ejVMWEtIOWhaQTFKa3RmQWdlLVQ3MHZjdGdvVjJTWi1MM0ExNFlYNC1FLXlFUFNaWExQcjFqVkJFejhNZENuYi1oU0RHV3lnVXhwNzFhU3RqZXNXR09ORXNVaS1pWVRUS2lfcWJzdGl5ZVNxYnBibVNPY1ZmZmJnWQ?oc=5)
 
 ---
 

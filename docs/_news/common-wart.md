@@ -3,7 +3,7 @@ layout: default
 title: "wart (common wart) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about wart (common wart). 11 articles, 2 related drugs."
+description: "Health news about wart (common wart). 10 articles, 2 related drugs."
 permalink: /news/common-wart/
 last_modified_at: 2026-12-31
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about wart (common wart)?">
-<strong>wart (common wart)</strong> currently has <strong>11 news articles</strong> and 2 related drugs.
+<strong>wart (common wart)</strong> currently has <strong>10 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “wart” and lists the 
 </ul>
 </div>
 
-## Related News (11)
+## Related News (10)
 
 ### [How To Try to Treat a Wart on Your Own - Cleveland Clinic Health Essentials](https://news.google.com/rss/articles/CBMiakFVX3lxTE9fWmRrZEx6QTZZS0d6dWlPaGFYcnpadXl3eUZVNDVvUHdUd0FFZjIyZXliV2dRTjhBZFFOVjNiTzB1cFplcVFINEpYSGtfN285Vmg2MDFGYzQtZUFPVm54NkRIMzU3ZENISnc?oc=5)
 
@@ -109,14 +109,6 @@ Source: [The Spokesman-Review](https://news.google.com/rss/articles/CBMingFBVV95
 2026-12-03
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMioAFBVV95cUxQNmQxVlhuQ3pTNGFOQUNuVlNXQ2VlSEQ5ekNlY1lJTlBSWlg4bFdNWm1rQzRfQzh5VGxFbWJ2aG5ZOENxTnNGUHhxd013aThLRzBsR2l5S19DWl9yXzV4aFpUX1VwX1VaU2c3eHI3Y3FVb1QtYmxQbXhTUHIxOHNhWU9EQkxwUkRhRW1aYTB1eEtpZEZpZnBtQ1pqRk5ubUYx?oc=5)
-
----
-
-### [‘Wings Over America’ Remains a Pinnacle for Paul McCartney, Warts and All - Something Else! Reviews](https://news.google.com/rss/articles/CBMihAFBVV95cUxOMWZ6S2hOTTRZOEJvb0w5cFVwY3paVUllMW13RGVKalZsQ0phUDM0Ukx6UzNSc3VwbmxDUE9LZkhzQjFtTmt1OXYxNEtlMjFadms3WlRWbjBZci1uYWMyd3duSXo5bE91VmFNN0Z6WTFkdC1ubDdKYnREZDNxaTYzVFp2MWw?oc=5)
-
-2026-12-01
-
-Source: [Something Else! Reviews](https://news.google.com/rss/articles/CBMihAFBVV95cUxOMWZ6S2hOTTRZOEJvb0w5cFVwY3paVUllMW13RGVKalZsQ0phUDM0Ukx6UzNSc3VwbmxDUE9LZkhzQjFtTmt1OXYxNEtlMjFadms3WlRWbjBZci1uYWMyd3duSXo5bE91VmFNN0Z6WTFkdC1ubDdKYnREZDNxaTYzVFp2MWw?oc=5)
 
 ---
 

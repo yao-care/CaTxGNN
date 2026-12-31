@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Denosumab. 2 predicted indications."
 permalink: /news/denosumab/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Denosumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about Denosumab?">
-<strong>Denosumab</strong> currently has <strong>12 news articles</strong>, with 2 predicted indications.
+<strong>Denosumab</strong> currently has <strong>13 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ This page combines the AI-predicted indications for Denosumab with the latest he
 <p><a href="{{ '/drugs/denosumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (12)
+## Related News (13)
+
+### [Wnt1 limited early bone loss but later harmed mouse joints](https://news.google.com/rss/articles/CBMizwFBVV95cUxNZ3RUb1FfZzV5VjA4MWpMcU5hOHRwQTZPY2pVdk9NUk9DS3FYWnBGRXNZTEJWR3pQZTUwU3ZIa3RQaTJJc29PbWlVVjJzWnVoZnFUd1ZpWDFtVl9YUWVPb1NUcWZleDdHWXBhVUMtVzhXR05qM0lXWlpFdnkzeGNDc0p5cDNlS1hDdEFoODNGVmthaXlLWFlrTkxrR0xiMWRkdFpZRnZYdy1sbk5ZNU1PS3lrcHNLZzJfLVhXeHc3b3JLa1YySmNsSTZEVm1Mazg?oc=5)
+
+2026-12-30 <span class="news-indication-tag">bone loss</span>
+
+<span class="news-basis">Link: “bone loss” → original (approved) indication</span>
+
+Source: [UA.NEWS](https://news.google.com/rss/articles/CBMizwFBVV95cUxNZ3RUb1FfZzV5VjA4MWpMcU5hOHRwQTZPY2pVdk9NUk9DS3FYWnBGRXNZTEJWR3pQZTUwU3ZIa3RQaTJJc29PbWlVVjJzWnVoZnFUd1ZpWDFtVl9YUWVPb1NUcWZleDdHWXBhVUMtVzhXR05qM0lXWlpFdnkzeGNDc0p5cDNlS1hDdEFoODNGVmthaXlLWFlrTkxrR0xiMWRkdFpZRnZYdy1sbk5ZNU1PS3lrcHNLZzJfLVhXeHc3b3JLa1YySmNsSTZEVm1Mazg?oc=5)
+
+---
 
 ### [Recent Advances in the Management of Diabetic Retinopathy: A Comprehensive Review](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOSXptM3hETTlsMFg0N0VxOWZZWFJwa1BDV3I5V0JtRV9NTGpDWHU0akFlYkZoZFhrU3hNZzRPWXpJbmo1NDEzNC1BVzJmNW9UTHdDTGl1TjlTZlJyb1JhaFdwSnBvSngzdjVLX2x4WnFCRm51emVWMVNhbHVyeHpsSzNQVHItbmJlQm5LUEdVMFZjZkVyckdXSG00WjdEdm01bGxSY1lqbUhSLXBXVUNiRHNaU2xLUzhEOW9mZUJyeHJHZkNpU1JzRU9Bb2I1RXkwSmdxbQ?oc=5)
 

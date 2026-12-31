@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about Lanadelumab?">
-<strong>Lanadelumab</strong> currently has <strong>39 news articles</strong>, with 9 predicted indications.
+<strong>Lanadelumab</strong> currently has <strong>46 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,77 @@ This page combines the AI-predicted indications for Lanadelumab with the latest 
 <p><a href="{{ '/drugs/lanadelumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (39)
+## Related News (46)
+
+### [Multimodal Management of a Complex Open Abdomen After Necrotizing Pancreatitis With Botulinum Toxin A, Mesh-Mediated Fascial Traction, and Reinforced Tension Line Closure: A Case Report](https://news.google.com/rss/articles/CBMiwwJBVV95cUxNM1NRTWJFMkFOWml2ZkctdVZiVG1OM2tSSnNadkRQR2thOWNicThnaElWLVNaMUdqczhLMkw1alhSeGd1QlcxVldkWTJ3ak9hQzJIOU5VTEQyOUluVHRxdEVweV9EbmdHUkNwVFhFeTVkbENLclhmMElVRTNSU3hURURJQm0tSlhabzY4WXdkNE43bmlkU3RTNVVJVDl2UnRObHFOc2RBYzJNbWFpZmdxX05pMWUzMTJLZC1vb3gxbXNIdGo1SXBPajJxaDZtaE9wMXlZcWdNMS1KeHQwZ1hQZU5vQ1VvV2c3dmItVmc5Vmx2M3hMTFpWXzlab1VVQm9pTTFXZWpqcldfUnU0elEtaEhZOFFhTmRMZnVHcEkzZjJkV1pZTXRPRXF5WjMyQ1VxMHE3U1NqMUhjS20tdWFmMGV3SQ?oc=5)
+
+2026-12-31 <span class="news-indication-tag">pancreatitis</span>
+
+<span class="news-basis">Link: “pancreatitis” → predicted indication “pancreatitis” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMiwwJBVV95cUxNM1NRTWJFMkFOWml2ZkctdVZiVG1OM2tSSnNadkRQR2thOWNicThnaElWLVNaMUdqczhLMkw1alhSeGd1QlcxVldkWTJ3ak9hQzJIOU5VTEQyOUluVHRxdEVweV9EbmdHUkNwVFhFeTVkbENLclhmMElVRTNSU3hURURJQm0tSlhabzY4WXdkNE43bmlkU3RTNVVJVDl2UnRObHFOc2RBYzJNbWFpZmdxX05pMWUzMTJLZC1vb3gxbXNIdGo1SXBPajJxaDZtaE9wMXlZcWdNMS1KeHQwZ1hQZU5vQ1VvV2c3dmItVmc5Vmx2M3hMTFpWXzlab1VVQm9pTTFXZWpqcldfUnU0elEtaEhZOFFhTmRMZnVHcEkzZjJkV1pZTXRPRXF5WjMyQ1VxMHE3U1NqMUhjS20tdWFmMGV3SQ?oc=5)
+
+---
+
+### [Lipolysis-Induced Lipotoxicity Identified as a Primary Driver of Lung Injury in Hypertriglyceridemia-Associated Acute Pancreatitis](https://news.google.com/rss/articles/CBMi7wFBVV95cUxPWXZWUkxSc0trQlBpQjhHSXlvOWZQTlhOOWhnOVY5YWxQRGF5Z0VfRlZnaXFBaGtmR2tvYnRNSDk1c2oyTk1MZlZySVBwTWp2WnNuMlVGZVFOcVdxX2RabnNqU1lZM1VyekY5dzk1S1huWUZ5cXJOUERMV3lidTZla09USDFsWTc1M2FaYk8xQzNZdjlGQmI0X0d2WGtfWFpKTGRSdXY4OHFlMy0yNzhnR3lEQ0dfZmxxa0JmYjRwU2dReW5oZElpa3VKLUpCRGtwVVRjeGt3cV9rajlaaFc3dWc0SmpLY3Q5VXZRTWx6UQ?oc=5)
+
+2026-12-31 <span class="news-indication-tag">pancreatitis</span>
+
+<span class="news-basis">Link: “pancreatitis” → predicted indication “pancreatitis” (L5)</span>
+
+Source: [GeneOnline](https://news.google.com/rss/articles/CBMi7wFBVV95cUxPWXZWUkxSc0trQlBpQjhHSXlvOWZQTlhOOWhnOVY5YWxQRGF5Z0VfRlZnaXFBaGtmR2tvYnRNSDk1c2oyTk1MZlZySVBwTWp2WnNuMlVGZVFOcVdxX2RabnNqU1lZM1VyekY5dzk1S1huWUZ5cXJOUERMV3lidTZla09USDFsWTc1M2FaYk8xQzNZdjlGQmI0X0d2WGtfWFpKTGRSdXY4OHFlMy0yNzhnR3lEQ0dfZmxxa0JmYjRwU2dReW5oZElpa3VKLUpCRGtwVVRjeGt3cV9rajlaaFc3dWc0SmpLY3Q5VXZRTWx6UQ?oc=5)
+
+---
+
+### [Sweet Snacks Raise Chronic Pancreatitis Risk 87%, Study Finds - Seoul Economic Daily](https://news.google.com/rss/articles/CBMinwFBVV95cUxOOTRfNHZwekhmRm15X3cyWmVJS2haX0pRbXRMQWdoRnJmRThJWFhqU0RHTlpEUGU5M2lKZnFLajl4WTJqMHRhdnFqTjBpZVl4Mzg2M0dZdW1pcWZGbzk2OFpFYnBjQmNWcm1Sb1NSNGE3YmxhUDdaYVNZaGt3ZmlPUFZ4TWJBMHpVYU5xejdydGJTaWJSS2NmeU5hRlM1UDQ?oc=5)
+
+2026-12-31 <span class="news-indication-tag">pancreatitis</span>
+
+<span class="news-basis">Link: “pancreatitis” → predicted indication “pancreatitis” (L5)</span>
+
+Source: [Seoul Economic Daily](https://news.google.com/rss/articles/CBMinwFBVV95cUxOOTRfNHZwekhmRm15X3cyWmVJS2haX0pRbXRMQWdoRnJmRThJWFhqU0RHTlpEUGU5M2lKZnFLajl4WTJqMHRhdnFqTjBpZVl4Mzg2M0dZdW1pcWZGbzk2OFpFYnBjQmNWcm1Sb1NSNGE3YmxhUDdaYVNZaGt3ZmlPUFZ4TWJBMHpVYU5xejdydGJTaWJSS2NmeU5hRlM1UDQ?oc=5)
+
+---
+
+### [Severe Pancreatitis Leads Doctors to Unexpected Celiac Disease Diagnosis](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTGg2bnN0eTVJVlFkQzhNWTdFaTljalUyZk0yNDBqNmZ5VkJjU1Y4TWt1dUJBblR6djVLM0JIa09MQjZZZV80RGRSRVhaS3hxODZ0M29aT0l3TjN3QlRFOHRsT0tLWTNFZGg2UzdpU0xISTlQMFdiLU02NGk4SHZ3TV9FSkV5OWY3T0lJRWI1TkdYdjg4eDVKVVdkY1ZrOE1uZVlBc0NsUm1GZkpNYWROMVdKcW1aRFpF?oc=5)
+
+2026-12-30 <span class="news-indication-tag">pancreatitis</span>
+
+<span class="news-basis">Link: “pancreatitis” → predicted indication “pancreatitis” (L5)</span>
+
+Source: [Celiac.com](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTGg2bnN0eTVJVlFkQzhNWTdFaTljalUyZk0yNDBqNmZ5VkJjU1Y4TWt1dUJBblR6djVLM0JIa09MQjZZZV80RGRSRVhaS3hxODZ0M29aT0l3TjN3QlRFOHRsT0tLWTNFZGg2UzdpU0xISTlQMFdiLU02NGk4SHZ3TV9FSkV5OWY3T0lJRWI1TkdYdjg4eDVKVVdkY1ZrOE1uZVlBc0NsUm1GZkpNYWROMVdKcW1aRFpF?oc=5)
+
+---
+
+### [Review Links Triglyceride-Associated Pancreatitis to Lung Injury Pathways](https://news.google.com/rss/articles/CBMinwFBVV95cUxOMGpjT2h2SFlaWXlaeDNRdlJMS0pKMmdKYWtLQVVYRHVmM2lWMnppYzVTSUZCY3JWak5WWnNDNldrQWF0dFlhZEZrTXVYNXYyZUNiVE00aE9vdlpyTG9obzZIOWpGOG9lUVgwdGFmWUpzR0t5Q0wtd3NwTHJVN2dLVE1OcnVyUnNnZ1d4eFQ1NVlhX0MxXzJ5bFJIXzBKaWc?oc=5)
+
+2026-12-30 <span class="news-indication-tag">pancreatitis</span>
+
+<span class="news-basis">Link: “pancreatitis” → predicted indication “pancreatitis” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxOMGpjT2h2SFlaWXlaeDNRdlJMS0pKMmdKYWtLQVVYRHVmM2lWMnppYzVTSUZCY3JWak5WWnNDNldrQWF0dFlhZEZrTXVYNXYyZUNiVE00aE9vdlpyTG9obzZIOWpGOG9lUVgwdGFmWUpzR0t5Q0wtd3NwTHJVN2dLVE1OcnVyUnNnZ1d4eFQ1NVlhX0MxXzJ5bFJIXzBKaWc?oc=5)
+
+---
+
+### ['Mr. Trot 4' Ep. 3: Comedian Song Pil-geun Sings After Pancreatitis](https://news.google.com/rss/articles/CBMipAFBVV95cUxNRkIzbzhuYWNSR2RFVXBEVG1zXy1JSFdpcXBXc0xaSmJkbHpGdGFJSmhaNGhvRGttSU9KbV9RWnlkeFVfdXJWS1RucVBnT0V2ZEEteWhJbWZWVG50bTZKSGEwQktXeHFaS2QzaDlrVGRkZHVILVF4eEI3ZlBBci1udks4N0tSdWZOME9YeWpPWmNCVmJkZGxyY3h1WUk2Sk9RQy1XNg?oc=5)
+
+2026-12-30 <span class="news-indication-tag">pancreatitis</span>
+
+<span class="news-basis">Link: “pancreatitis” → predicted indication “pancreatitis” (L5)</span>
+
+Source: [www.diarypoint.com](https://news.google.com/rss/articles/CBMipAFBVV95cUxNRkIzbzhuYWNSR2RFVXBEVG1zXy1JSFdpcXBXc0xaSmJkbHpGdGFJSmhaNGhvRGttSU9KbV9RWnlkeFVfdXJWS1RucVBnT0V2ZEEteWhJbWZWVG50bTZKSGEwQktXeHFaS2QzaDlrVGRkZHVILVF4eEI3ZlBBci1udks4N0tSdWZOME9YeWpPWmNCVmJkZGxyY3h1WUk2Sk9RQy1XNg?oc=5) · [www.diarypoint.com](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMHF5bHA1bkJfcHZnVHpocmlSSGFGbzBwcHZwb05GMmNFUVFLbGhOY0pEQ2tRenNwbkM1UHRYWDMxanhMMmxUNi1iOU9OS1RZc2ctSnZHVDZacFlMUWs3VGU4eG1Gd2xiM0NDZW0tVk0zN040YkpEWkszX2tEd3N2NHczWnFMSlNsal91NEk1QjFLdGwyWi1SWkJWalhWbHd6QzJiMW9DY1QyUzQ?oc=5)
+
+---
+
+### [Severe Hypertriglyceridemia Turned a 25-Year-Old Man’s Blood Plasma Milky and Triggered Acute Pancreatitis](https://news.google.com/rss/articles/CBMiigFBVV95cUxQNFdwODlld0lqdUxhbDJiTC1FeEtlWDVjalE3MEw4MFNxZHY5OU5LNzUwZmRCeEdSUTBZbUl3ZUNIRHhKTjJyYk43M3ZmVFAwRWlBQ3E0MUcwa3RkT1NpMFc5cGdzNHBPZUNKSEFiT0gxVjBhQzdjS3RDTUFDc1BqR3pSMGI0YnJsNGc?oc=5)
+
+2026-12-30 <span class="news-indication-tag">pancreatitis</span>
+
+<span class="news-basis">Link: “pancreatitis” → predicted indication “pancreatitis” (L5)</span>
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxQNFdwODlld0lqdUxhbDJiTC1FeEtlWDVjalE3MEw4MFNxZHY5OU5LNzUwZmRCeEdSUTBZbUl3ZUNIRHhKTjJyYk43M3ZmVFAwRWlBQ3E0MUcwa3RkT1NpMFc5cGdzNHBPZUNKSEFiT0gxVjBhQzdjS3RDTUFDc1BqR3pSMGI0YnJsNGc?oc=5)
+
+---
 
 ### [Anti-Jo-1-Positive Antisynthetase Syndrome Coexisting With Palmoplantar Psoriasis: A Diagnostic Challenge](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQVGF1QVhTejljWWUxMmkySngxN3FKUG04ZktGaWJlSWs5WUJSUEJacUNlVzMtTjlLQjM1YWJnLWtLdXVvZWtITE5kRHFrVzVzNFhwOHBBM0lfZUZ3OFh0Zm5QX1Q4aC0wWDlyVFRhZlJ3RVpSamc4OGdmekhKTTdGcXpZZVNyb1lRTG91V09lZ1lwMUhiUHB1SW1CbmxRZVhkc2JTWGFHQ2tvVmdacGIzZDZYR2VfSEV2Zkhwb0g4LXFPZnZvNUdpTjRSanJBVnFOa0Uxa2lnM0k1Y0U?oc=5)
 

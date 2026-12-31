@@ -3,9 +3,9 @@ layout: default
 title: "irregular heartbeat (atrial fibrillation) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about irregular heartbeat (atrial fibrillation). 7 articles, 4 related drugs."
+description: "Health news about irregular heartbeat (atrial fibrillation). 8 articles, 4 related drugs."
 permalink: /news/atrial-fibrillation/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-31
 ---
 
 # irregular heartbeat (atrial fibrillation) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="What news is there about irregular heartbeat (atrial fibrillation)?">
-<strong>irregular heartbeat (atrial fibrillation)</strong> currently has <strong>7 news articles</strong> and 4 related drugs.
+<strong>irregular heartbeat (atrial fibrillation)</strong> currently has <strong>8 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -33,13 +33,21 @@ This page brings together the latest health news about “irregular heartbeat”
 </ul>
 </div>
 
-## Related News (7)
+## Related News (8)
 
 ### [Preclinical study explores a drug target for obesity-related atrial fibrillation - Medical Xpress](https://news.google.com/rss/articles/CBMijAFBVV95cUxPSUQycmFrd1ViLW9LS0pyTDB3UnE1MktUSTZJTjU1TnYtRzBkTExGTzBHMnRMRkFqQWVXS2JJSS1fcjMtV2hfTExBbXRfVld0WFdJOUZSdlZzR3NoSmZHVHlhZzVBMWQyMjVPa3pNakJnRDlKMzFDT3pYdkFsOVpITllJUm14MlJyX0w3eA?oc=5)
 
 2026-12-29
 
 Source: [Medical Xpress](https://news.google.com/rss/articles/CBMijAFBVV95cUxPSUQycmFrd1ViLW9LS0pyTDB3UnE1MktUSTZJTjU1TnYtRzBkTExGTzBHMnRMRkFqQWVXS2JJSS1fcjMtV2hfTExBbXRfVld0WFdJOUZSdlZzR3NoSmZHVHlhZzVBMWQyMjVPa3pNakJnRDlKMzFDT3pYdkFsOVpITllJUm14MlJyX0w3eA?oc=5)
+
+---
+
+### [A 63-Year-Old Man Took Large Doses of Iodine Supplements and Developed an Overactive Thyroid and an Irregular Heartbeat - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMikwJBVV95cUxNZFRBRkFKanZ6VGdnN0FkTzZEMDc3MzlLN1MxVlduaGRkX2FUSFdvejlWUWJOclZQajBYQ0p6cjdGRDlZTk9HRVJtUTdnTHhZZUU4alRadk1JSTVMblkxR1ExdUV0SkxBOVNNbFpiTVdzWmZNN1VyVTlVTDE4SkljaEo4VUItb1EzSnE0MThFOGZVRjJkUnUxLUl6ejVMWEtIOWhaQTFKa3RmQWdlLVQ3MHZjdGdvVjJTWi1MM0ExNFlYNC1FLXlFUFNaWExQcjFqVkJFejhNZENuYi1oU0RHV3lnVXhwNzFhU3RqZXNXR09ORXNVaS1pWVRUS2lfcWJzdGl5ZVNxYnBibVNPY1ZmZmJnWQ?oc=5)
+
+2026-12-27
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMikwJBVV95cUxNZFRBRkFKanZ6VGdnN0FkTzZEMDc3MzlLN1MxVlduaGRkX2FUSFdvejlWUWJOclZQajBYQ0p6cjdGRDlZTk9HRVJtUTdnTHhZZUU4alRadk1JSTVMblkxR1ExdUV0SkxBOVNNbFpiTVdzWmZNN1VyVTlVTDE4SkljaEo4VUItb1EzSnE0MThFOGZVRjJkUnUxLUl6ejVMWEtIOWhaQTFKa3RmQWdlLVQ3MHZjdGdvVjJTWi1MM0ExNFlYNC1FLXlFUFNaWExQcjFqVkJFejhNZENuYi1oU0RHV3lnVXhwNzFhU3RqZXNXR09ORXNVaS1pWVRUS2lfcWJzdGl5ZVNxYnBibVNPY1ZmZmJnWQ?oc=5)
 
 ---
 

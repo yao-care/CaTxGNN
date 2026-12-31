@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Pioglitazone. 9 predicted indications."
 permalink: /news/pioglitazone/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-31
 ---
 
 # Pioglitazone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="What news is there about Pioglitazone?">
-<strong>Pioglitazone</strong> currently has <strong>30 news articles</strong>, with 9 predicted indications.
+<strong>Pioglitazone</strong> currently has <strong>31 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Pioglitazone with the latest
 <p><a href="{{ '/drugs/pioglitazone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (30)
+## Related News (31)
+
+### [Glycemic Variability and Diabetic Nerve Pain: A New Link? - Diabetes In Control](https://news.google.com/rss/articles/CBMihgFBVV95cUxPWDAweXV1bnlpTnFSdGRrNlBmTk9nY0ZWM1A2SDVzS0Q4VmtaNThfNjNmSWZBWlE5REJhQW9lSE9ESGpwV1l0aTY4UkNKUzJZUXQyOVNWVjZ4ZmhKZVljMmZ0amRBOGt0SUVrTnJyN0NwX2ItUEhPeVVTVTU3WGl2cGhnbUg4UQ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">nerve pain</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Diabetes In Control](https://news.google.com/rss/articles/CBMihgFBVV95cUxPWDAweXV1bnlpTnFSdGRrNlBmTk9nY0ZWM1A2SDVzS0Q4VmtaNThfNjNmSWZBWlE5REJhQW9lSE9ESGpwV1l0aTY4UkNKUzJZUXQyOVNWVjZ4ZmhKZVljMmZ0amRBOGt0SUVrTnJyN0NwX2ItUEhPeVVTVTU3WGl2cGhnbUg4UQ?oc=5)
+
+---
 
 ### [Review Links Kidney Disease Features With Carotid Plaque in Diabetes](https://news.google.com/rss/articles/CBMimAFBVV95cUxQM2J2NDlnVk16NWxFel9qbG5sZ05PMUk2dS1CZGtKNFJidDBsU01nb25MWkxFMDItNVhKd3VYQl96QlJ0QlFYRzhWc0t3VWlwbzRWbF9aQlgyNV9mQ21vdzRzaDZ5T19wb2kxVEZUV1BWV2ZUdmxsaTNpcmNxaGlEeEI3N2o1czU1LXVFRnA3dUtLam5kQ2h6Mw?oc=5)
 

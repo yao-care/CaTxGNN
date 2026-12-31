@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about Prilocaine?">
-<strong>Prilocaine</strong> currently has <strong>19 news articles</strong>, with 10 predicted indications.
+<strong>Prilocaine</strong> currently has <strong>20 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Prilocaine with the latest h
 <p><a href="{{ '/drugs/prilocaine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (19)
+## Related News (20)
 
 ### ['Reacher' Star Alan Ritchson's Rune King Thor Instagram Post Sparks Online Speculation About a Manic Episode - International Business Times UK](https://news.google.com/rss/articles/CBMikwFBVV95cUxQS0RiUXhZTklrazAzMEZBdFB1cDE1TVc4MW1jM1pqWkNwZlg5RkduUDA5aG5ocGRkRkh5WkJPOTk0aDZacWpoTGpYQVZmSlZYOW9jN1ZaQ2RvanpJa1E2MV91SjMwdXFzanBNYzBwUW1yMHJjdm9od1NieUJTbGFLSGNGOXI5YTM2UGJ4azhncE13STQ?oc=5)
 
@@ -51,6 +51,16 @@ This page combines the AI-predicted indications for Prilocaine with the latest h
 <span class="news-basis">Link: “manic episode” → predicted indication “manic bipolar affective disorder” (L5)</span>
 
 Source: [International Business Times UK](https://news.google.com/rss/articles/CBMikwFBVV95cUxQS0RiUXhZTklrazAzMEZBdFB1cDE1TVc4MW1jM1pqWkNwZlg5RkduUDA5aG5ocGRkRkh5WkJPOTk0aDZacWpoTGpYQVZmSlZYOW9jN1ZaQ2RvanpJa1E2MV91SjMwdXFzanBNYzBwUW1yMHJjdm9od1NieUJTbGFLSGNGOXI5YTM2UGJ4azhncE13STQ?oc=5)
+
+---
+
+### [Glycemic Variability and Diabetic Nerve Pain: A New Link? - Diabetes In Control](https://news.google.com/rss/articles/CBMihgFBVV95cUxPWDAweXV1bnlpTnFSdGRrNlBmTk9nY0ZWM1A2SDVzS0Q4VmtaNThfNjNmSWZBWlE5REJhQW9lSE9ESGpwV1l0aTY4UkNKUzJZUXQyOVNWVjZ4ZmhKZVljMmZ0amRBOGt0SUVrTnJyN0NwX2ItUEhPeVVTVTU3WGl2cGhnbUg4UQ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">nerve pain</span>
+
+<span class="news-basis">Link: “nerve pain” → predicted indication “neuralgia” (L5)</span>
+
+Source: [Diabetes In Control](https://news.google.com/rss/articles/CBMihgFBVV95cUxPWDAweXV1bnlpTnFSdGRrNlBmTk9nY0ZWM1A2SDVzS0Q4VmtaNThfNjNmSWZBWlE5REJhQW9lSE9ESGpwV1l0aTY4UkNKUzJZUXQyOVNWVjZ4ZmhKZVljMmZ0amRBOGt0SUVrTnJyN0NwX2ItUEhPeVVTVTU3WGl2cGhnbUg4UQ?oc=5)
 
 ---
 

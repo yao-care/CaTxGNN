@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to L-Tyrosine. 10 predicted indications."
 permalink: /news/l-tyrosine/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-31
 ---
 
 # L-Tyrosine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about L-Tyrosine?">
-<strong>L-Tyrosine</strong> currently has <strong>34 news articles</strong>, with 10 predicted indications.
+<strong>L-Tyrosine</strong> currently has <strong>35 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page combines the AI-predicted indications for L-Tyrosine with the latest h
 <li>Cauda equina syndrome</li>
 <li>obsolete neurogenic bladder (disease)</li>
 <li>angle-closure glaucoma</li>
-<li>hyperthyroidism</li>
+<li class="indication-matched">hyperthyroidism<span class="indication-tag">📰 overactive thyroid</span></li>
 <li class="indication-matched">postural orthostatic tachycardia syndrome<span class="indication-tag">📰 POTS</span></li>
 <li>hyperthyroxinemia</li>
 <li>resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta</li>
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for L-Tyrosine with the latest h
 <p><a href="{{ '/drugs/l-tyrosine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (34)
+## Related News (35)
+
+### [A 63-Year-Old Man Took Large Doses of Iodine Supplements and Developed an Overactive Thyroid and an Irregular Heartbeat - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMikwJBVV95cUxNZFRBRkFKanZ6VGdnN0FkTzZEMDc3MzlLN1MxVlduaGRkX2FUSFdvejlWUWJOclZQajBYQ0p6cjdGRDlZTk9HRVJtUTdnTHhZZUU4alRadk1JSTVMblkxR1ExdUV0SkxBOVNNbFpiTVdzWmZNN1VyVTlVTDE4SkljaEo4VUItb1EzSnE0MThFOGZVRjJkUnUxLUl6ejVMWEtIOWhaQTFKa3RmQWdlLVQ3MHZjdGdvVjJTWi1MM0ExNFlYNC1FLXlFUFNaWExQcjFqVkJFejhNZENuYi1oU0RHV3lnVXhwNzFhU3RqZXNXR09ORXNVaS1pWVRUS2lfcWJzdGl5ZVNxYnBibVNPY1ZmZmJnWQ?oc=5)
+
+2026-12-27 <span class="news-drug-tag">Thyroid</span> <span class="news-indication-tag">irregular heartbeat</span> <span class="news-indication-tag">overactive thyroid</span>
+
+<span class="news-basis">Link: “overactive thyroid” → predicted indication “hyperthyroidism” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMikwJBVV95cUxNZFRBRkFKanZ6VGdnN0FkTzZEMDc3MzlLN1MxVlduaGRkX2FUSFdvejlWUWJOclZQajBYQ0p6cjdGRDlZTk9HRVJtUTdnTHhZZUU4alRadk1JSTVMblkxR1ExdUV0SkxBOVNNbFpiTVdzWmZNN1VyVTlVTDE4SkljaEo4VUItb1EzSnE0MThFOGZVRjJkUnUxLUl6ejVMWEtIOWhaQTFKa3RmQWdlLVQ3MHZjdGdvVjJTWi1MM0ExNFlYNC1FLXlFUFNaWExQcjFqVkJFejhNZENuYi1oU0RHV3lnVXhwNzFhU3RqZXNXR09ORXNVaS1pWVRUS2lfcWJzdGl5ZVNxYnBibVNPY1ZmZmJnWQ?oc=5)
+
+---
 
 ### [Caught On CCTV | Not Jewellery Or Cash! Trio Steals Flower Pots From Greater Noida Home In Midnight Heist (WATCH) - Asianet Newsable](https://news.google.com/rss/articles/CBMi-wFBVV95cUxQelZwX0NUS1JGR3BCYlZrV0FVVXJDNi1TbGFmcThYU0dYVHFCQndsTzVNYzlPX3c3bFBwRUo4bUNyX2NBeFpGZVdkbXlsMnVlR0lBR0ZNNFZtdDJBaTdFZXJESVMtWndyU3lrb3JiU0Zmbnp2VVRlQnZGOHBpUmZPM29EcUJITzNjTGt1SjFIQ3A5VUhqOGpycEkxMkUyYVRyQ1gtT2IwYlQwT2Y5N0U1Qm5CTnU1T3VCUWs0UlZrYWRLcEplVldQRFhiM3JiVjg4V3FVNldCSDlieUVMSkNOUDA4RGRic0FwZDVvOGR6cnF3MUMzSjBrdDJHY9IBgAJBVV95cUxQYURYMDQxLU5IWlMzX3BwckJMVFJ1QXp2Y3RGUmU3Y0YtM3lvMm9hZFR5WHFrYVVmWUZ4MjhZV0c0RklESnJrZEQ5enFRdFR6SmtxdnpIZ0RFeW1TOW9kQUFGZHJTeWRFZ01KVE1FTEtPVTRBa1V4VjFpVGR6dUl6cWpzZXpsNjZZSmlSVm1tZzBJaDA0LXJRWVJJd1VoUTk3MW44UUZyclJyRmRBclR3YndtT1ItOEhHSGRHZE9NQ0pkckc3VXhWcFgzRlp3ZUVrSnVVRWwyX3FfRlFVNk1NMFJGX0lTREh5Tkl3M2dXMlFSeFFFc3hjRTg2WjZiOEdM?oc=5)
 

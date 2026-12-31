@@ -3,7 +3,7 @@ layout: default
 title: "bladder infection (cystitis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about bladder infection (cystitis). 11 articles, 1 related drugs."
+description: "Health news about bladder infection (cystitis). 10 articles, 1 related drugs."
 permalink: /news/cystitis/
 last_modified_at: 2026-12-31
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about bladder infection (cystitis)?">
-<strong>bladder infection (cystitis)</strong> currently has <strong>11 news articles</strong> and 1 related drugs.
+<strong>bladder infection (cystitis)</strong> currently has <strong>10 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “bladder infection” a
 </ul>
 </div>
 
-## Related News (11)
+## Related News (10)
 
 ### [56-year-old female with kidney and bladder infection, Akron NY - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiugFBVV95cUxQUU01ZDdjSWhRUDUxY3lCVlMtbGpqWWJKd2lnaHJvNUpEeHpOQXJybzJNeVkyUEk5N3NyS0R2c2JYNzFyb21FeGxseGgtbmh5M3hrbE9mamVlQ0pBZXVYcXFORElwWG9nQ09CdFRKd0M0U1BveGtmMXhNNk90RHpIUWhkVGhLcmpTSGhGeGJVNW9tX2RIaU5OaDJTYUFxY2l1emJ2d2Z1cHRLaFlURlhDVkZ5RDh4YldROXc?oc=5)
 
@@ -109,14 +109,6 @@ Source: [The National Law Review](https://news.google.com/rss/articles/CBMitwFBV
 2026-12-03
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMitAFBVV95cUxQUnl4LWxjZG9sUEdPR0pBUFdPV3o5OTgzTm80aUJvQTlLRTlkRC1jOGlLTUJOUmdUVHJNWEtBaFpyMWQ3eVBiVWVsZmRvRjYwSmNGZTdNTlZVX25YR0lqcWw4WUlSWDNQb2xJRGdqd2FqR0JRajNWeEFER3pmVVVNLWtyMDVVdmRDZ2M4Q0NRVXREdGJuLTlUa2ZDOHBwOUJVTXBxM201bU03dm9rakZHeEZfZWM?oc=5)
-
----
-
-### [Christmas Party Season and Cystitis: Seven Ways to Look After Your Bladder - Sustain Health Magazine](https://news.google.com/rss/articles/CBMie0FVX3lxTE1BbmNpcEZCQzlUTnV4VVhjZjd0d2piYU90dS1XOHRPZjY3NURfenFjQUVKb3FMTWI3Y1RKLVNQcUljVWdhbjlIb2ZLVDZHUHFRQy1lUnQyQ2xoaUNGdlVNZkFwZGhMclY0UEd1MmU0UmVLV2RVZzBrQVBDWQ?oc=5)
-
-2026-12-01
-
-Source: [Sustain Health Magazine](https://news.google.com/rss/articles/CBMie0FVX3lxTE1BbmNpcEZCQzlUTnV4VVhjZjd0d2piYU90dS1XOHRPZjY3NURfenFjQUVKb3FMTWI3Y1RKLVNQcUljVWdhbjlIb2ZLVDZHUHFRQy1lUnQyQ2xoaUNGdlVNZkFwZGhMclY0UEd1MmU0UmVLV2RVZzBrQVBDWQ?oc=5)
 
 ---
 

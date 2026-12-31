@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Regorafenib. 8 predicted indications."
 permalink: /news/regorafenib/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-31
 ---
 
 # Regorafenib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="What news is there about Regorafenib?">
-<strong>Regorafenib</strong> currently has <strong>7 news articles</strong>, with 8 predicted indications.
+<strong>Regorafenib</strong> currently has <strong>8 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ This page combines the AI-predicted indications for Regorafenib with the latest 
 <p><a href="{{ '/drugs/regorafenib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (7)
+## Related News (8)
+
+### [Natco Pharma (Canada) Inc. Announces the Launch of [Pr]NAT-REGORAFENIB (regorafenib tablets) in Canada - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMiigFBVV95cUxNM2I3LUlMVklabi01YlN3ZWd2WkMzdGRWY2tRQlJ0X3JzV1oxSlVSQklmQzNRR2xSZjVBNFhibnU4MTUxaVF3ODlzQ3ZDMGxaSHpIVjNwbHBCM2VzY1dyVUQyWXZUc1NjaGFuLVJmX2hvNmpoZGFEZDhWUjRtdVF2THYxUWFYaUxxdWc?oc=5)
+
+2026-12-31 <span class="news-drug-tag">Regorafenib</span>
+
+<span class="news-basis">Link: “regorafenib” → the news mentions this drug</span>
+
+Source: [Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMiigFBVV95cUxNM2I3LUlMVklabi01YlN3ZWd2WkMzdGRWY2tRQlJ0X3JzV1oxSlVSQklmQzNRR2xSZjVBNFhibnU4MTUxaVF3ODlzQ3ZDMGxaSHpIVjNwbHBCM2VzY1dyVUQyWXZUc1NjaGFuLVJmX2hvNmpoZGFEZDhWUjRtdVF2THYxUWFYaUxxdWc?oc=5)
+
+---
 
 ### [SHMT2 Expression Linked to Clear Cell Kidney Cancer Risk](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNV2hWN2YzMnJRWkEyYlc2RmRwcDd4Vm9fc3hqMFp1ZXYtenBELVJ6NXlpVHd2TXNYRWFiNlVzS0c0ckpRMDE1ajRMTXpGV05QTlVDcUpiRnV1NkRVS240dXlEM1Z4LWNHZlZMTlU3bWNNaU1YdHVpRTgyY0tGRUQ5czdyYjk2WUZ0?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Caffeine. 8 predicted indications."
 permalink: /news/caffeine/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Caffeine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about Caffeine?">
-<strong>Caffeine</strong> currently has <strong>11 news articles</strong>, with 8 predicted indications.
+<strong>Caffeine</strong> currently has <strong>12 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ This page combines the AI-predicted indications for Caffeine with the latest hea
 <p><a href="{{ '/drugs/caffeine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (11)
+## Related News (12)
+
+### [Glycemic Variability and Diabetic Nerve Pain: A New Link? - Diabetes In Control](https://news.google.com/rss/articles/CBMihgFBVV95cUxPWDAweXV1bnlpTnFSdGRrNlBmTk9nY0ZWM1A2SDVzS0Q4VmtaNThfNjNmSWZBWlE5REJhQW9lSE9ESGpwV1l0aTY4UkNKUzJZUXQyOVNWVjZ4ZmhKZVljMmZ0amRBOGt0SUVrTnJyN0NwX2ItUEhPeVVTVTU3WGl2cGhnbUg4UQ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">nerve pain</span>
+
+<span class="news-basis">Link: “nerve pain” → predicted indication “neuralgia” (L5)</span>
+
+Source: [Diabetes In Control](https://news.google.com/rss/articles/CBMihgFBVV95cUxPWDAweXV1bnlpTnFSdGRrNlBmTk9nY0ZWM1A2SDVzS0Q4VmtaNThfNjNmSWZBWlE5REJhQW9lSE9ESGpwV1l0aTY4UkNKUzJZUXQyOVNWVjZ4ZmhKZVljMmZ0amRBOGt0SUVrTnJyN0NwX2ItUEhPeVVTVTU3WGl2cGhnbUg4UQ?oc=5)
+
+---
 
 ### [PET Study Links Lower SV2A Binding to Drug-Refractory Classical Trigeminal Neuralgia](https://news.google.com/rss/articles/CBMirgFBVV95cUxNcDFjVks0c1ZNRERlclQ1VXRHMXJXUXN1d2R1dnN5azIxOWxQc3NoODhsR0NGSUtPX01SQW9mbnlzbmJHZXBiVnlEVVo4eTRvXzdFR21wTWMyZEcyYkNXRHVoemE2TUt4NmE4VU8xYnlsTzZvSGtNUlpTVmJMR0NDM0Z1TjBBYS1vQldDcWZiVUNzVF9xWmdySEx0RHNQMGhpYmpSTjhZTmE2ZGtkeVE?oc=5)
 

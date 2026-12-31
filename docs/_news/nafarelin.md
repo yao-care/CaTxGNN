@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Nafarelin. 9 predicted indications."
 permalink: /news/nafarelin/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-31
 ---
 
 # Nafarelin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about Nafarelin?">
-<strong>Nafarelin</strong> currently has <strong>4 news articles</strong>, with 9 predicted indications.
+<strong>Nafarelin</strong> currently has <strong>8 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,47 @@ This page combines the AI-predicted indications for Nafarelin with the latest he
 <p><a href="{{ '/drugs/nafarelin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (8)
+
+### [Three-year outcomes of lightweight transvaginal mesh repair for pelvic organ prolapse in selected women in China](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBHcndVcmh4Y2NjM2pWcTVDYTZULXV2MW91WGdnUUNaZXAwWUdiUW9MX0xvaldtN0MwRzdNT1B4aG9NUUxaYUZqMjFKRVhnZmhfNFpSU2M0MVY?oc=5)
+
+2026-12-29 <span class="news-indication-tag">pelvic organ prolapse</span>
+
+<span class="news-basis">Link: “pelvic organ prolapse” → predicted indication “pelvic organ prolapse” (L5)</span>
+
+Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBHcndVcmh4Y2NjM2pWcTVDYTZULXV2MW91WGdnUUNaZXAwWUdiUW9MX0xvaldtN0MwRzdNT1B4aG9NUUxaYUZqMjFKRVhnZmhfNFpSU2M0MVY?oc=5)
+
+---
+
+### [China’s PRIMES registry study: Three-year prospective follow-up suggests that carefully selected patients may benefit from transvaginal mesh repair for pelvic organ prolapse](https://news.google.com/rss/articles/CBMiXEFVX3lxTFA1amVwU2VobUxfcFhRbHIwZlRpdXhPSXRSV2g4dG5jb3dHQ0pUaFFsRjRPVE5iQjVoX1ZmRzNVUDhENUlfRXdVc3F5UG9pVkFqYVRpS1lZaDNkSXdq?oc=5)
+
+2026-12-29 <span class="news-indication-tag">pelvic organ prolapse</span>
+
+<span class="news-basis">Link: “pelvic organ prolapse” → predicted indication “pelvic organ prolapse” (L5)</span>
+
+Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTFA1amVwU2VobUxfcFhRbHIwZlRpdXhPSXRSV2g4dG5jb3dHQ0pUaFFsRjRPVE5iQjVoX1ZmRzNVUDhENUlfRXdVc3F5UG9pVkFqYVRpS1lZaDNkSXdq?oc=5)
+
+---
+
+### [Don't view pelvic organ prolapse as an inevitable part of aging.](https://news.google.com/rss/articles/CBMihwFBVV95cUxQemdTRVZiMDA0TnJsTEZSOEthSFA2ZjEtNV8zLXg3UlNHSmNYT1p0TE1EZnlSeGpZZGllSFFBcThqYlhSdjg5LXpKbnNBcjZUZUZGeWJnRzVuYzJySnRYbHR0QUI2YmFmZlJwdEtmSHgxdWgzWkRoaVJXcVFQUURBLUZ3ZFphNEE?oc=5)
+
+2026-12-29 <span class="news-indication-tag">pelvic organ prolapse</span>
+
+<span class="news-basis">Link: “pelvic organ prolapse” → predicted indication “pelvic organ prolapse” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxQemdTRVZiMDA0TnJsTEZSOEthSFA2ZjEtNV8zLXg3UlNHSmNYT1p0TE1EZnlSeGpZZGllSFFBcThqYlhSdjg5LXpKbnNBcjZUZUZGeWJnRzVuYzJySnRYbHR0QUI2YmFmZlJwdEtmSHgxdWgzWkRoaVJXcVFQUURBLUZ3ZFphNEE?oc=5)
+
+---
+
+### [Women speak out to break stigma around pelvic organ prolapse and pelvic floor disorders](https://news.google.com/rss/articles/CBMitAFBVV95cUxOWUxnektNMzdJSmR2VUZkN00xaVZvTkxWdnNON1VPR1pzb3JlY2dIWWhYVXRhanBMR3o1YkNxX0RUbkduNzNZeDE4RUkxNjRuNEE0SFVCYWEtb0pMMDlIbDFBYUZIbUVYYklXTjdnclE2RzRIMXV4aEZHMnBNY3JMN3lqcmR4d2RwNkdaSzdWeUsyZ2MwTHUycklTNHhjZFhWaW9SNUdVSHUzWDNzQ2lCbzFRbnE?oc=5)
+
+2026-12-28 <span class="news-indication-tag">pelvic organ prolapse</span>
+
+<span class="news-basis">Link: “pelvic organ prolapse” → predicted indication “pelvic organ prolapse” (L5)</span>
+
+Source: [SSBCrack](https://news.google.com/rss/articles/CBMitAFBVV95cUxOWUxnektNMzdJSmR2VUZkN00xaVZvTkxWdnNON1VPR1pzb3JlY2dIWWhYVXRhanBMR3o1YkNxX0RUbkduNzNZeDE4RUkxNjRuNEE0SFVCYWEtb0pMMDlIbDFBYUZIbUVYYklXTjdnclE2RzRIMXV4aEZHMnBNY3JMN3lqcmR4d2RwNkdaSzdWeUsyZ2MwTHUycklTNHhjZFhWaW9SNUdVSHUzWDNzQ2lCbzFRbnE?oc=5)
+
+---
 
 ### [Pelvic organ prolapse: Why women should break the silence - Gulf News](https://news.google.com/rss/articles/CBMitAFBVV95cUxOV2N1M0RtMEZ1LU5JNkd6N1hrZm5hQmR1ZGJVNmw2Nk5wcFhZT1E1dUlJNjFuVGdTcTRjOUZsM2NrelF3VC1xQVptZ3RxeU5GMFpjeDdoejF1cmxYLWlBMGY4UXI0S01IOVNMTzBWTU5pTkFXcVRZZ1U3bTF1dk00S3pnUmlaZ01pR19oems3SkZGWDJhcVRZcm9Zd2FoQVFQcXR3YVpZV0gyS21OMGI3OHNvcUrSAccBQVVfeXFMTkExYnExcE9DQzNRR0dkaTEzdzlLY01Pb2lyOHVHaGh4MVJoTEkxd3BTUUxPV0ZmSTdtWXBsVWsyMHNpd0dLdWJFcU5RWUFwUGlKcWYtd0hGSGRZY2g3UVBoODkwRUpULVBKQjJYWk1kQVQzR2FCVFZIMGxldTVRVkhkVGw4M2Q4UHRadWRucWVMXzQ5Wm80ZTBVeW5qbHQta1ZTZjBFOXpFVTdGVmRKVF8wdk15VEhWaVBBQzFKeWtPRklXUEFXWQ?oc=5)
 

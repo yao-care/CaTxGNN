@@ -66,7 +66,7 @@ Source: [New Jersey Monitor](https://news.google.com/rss/articles/CBMifkFVX3lxTF
 
 ### [Equine Juvenile Spinocerebellar Ataxia - The Horse – Your Guide to Equine Health Care](https://news.google.com/rss/articles/CBMid0FVX3lxTE5wWC1hZjhRNjRleGxJVll6TGRYRWFUODlkblF2QjRhQ2l1cDZFZHVNMGZxUXJfNW5HZ2dIZjhZb1ZBeEU0QjVQc3p3dzZBN2pjWW5rVjJuWEhvMWlCOXdrMENGQmJwT3dqUkhGVDU1cGpORzVHMmlj?oc=5)
 
-2026-12-27 <span class="news-indication-tag">spinocerebellar ataxia</span>
+2026-12-29 <span class="news-indication-tag">spinocerebellar ataxia</span>
 
 <span class="news-basis">Link: “spinocerebellar ataxia” → predicted indication “autosomal dominant cerebellar ataxia” (L5)</span>
 
