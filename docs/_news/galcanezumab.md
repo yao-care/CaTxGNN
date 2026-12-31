@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Galcanezumab. 3 predicted indications."
 permalink: /news/galcanezumab/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-31
 ---
 
 # Galcanezumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about Galcanezumab?">
-<strong>Galcanezumab</strong> currently has <strong>15 news articles</strong>, with 3 predicted indications.
+<strong>Galcanezumab</strong> currently has <strong>17 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,27 @@ This page combines the AI-predicted indications for Galcanezumab with the latest
 <p><a href="{{ '/drugs/galcanezumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (15)
+## Related News (17)
+
+### [Migraine shares genetic risks with six mental disorders — News-Medical](https://news.google.com/rss/articles/CBMitwFBVV95cUxNaVNuN3RNbTJwaUFWcG1IUjdhVEVKUFFlbTBUSzRLSHA2UlItNUUxVHZGdHowTXNrLVBTTnJzYXY5TVZacklBRF9tWnFoY0FGX2ZlUWkzZjR3UTFhZlI1bjlSek5SVERwNnI2SW91ZHMwZVRDTjM2QlR5OVlXcmFTYy00ek1iUmNkWUlpTmllOGc4R0YtckU4aDV4aU1tUUludFJxZi13U0x0dTJsbE55X1p6blFsbGs?oc=5)
+
+2026-12-31 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → original (approved) indication</span>
+
+Source: [UA.NEWS](https://news.google.com/rss/articles/CBMitwFBVV95cUxNaVNuN3RNbTJwaUFWcG1IUjdhVEVKUFFlbTBUSzRLSHA2UlItNUUxVHZGdHowTXNrLVBTTnJzYXY5TVZacklBRF9tWnFoY0FGX2ZlUWkzZjR3UTFhZlI1bjlSek5SVERwNnI2SW91ZHMwZVRDTjM2QlR5OVlXcmFTYy00ek1iUmNkWUlpTmllOGc4R0YtckU4aDV4aU1tUUludFJxZi13U0x0dTJsbE55X1p6blFsbGs?oc=5)
+
+---
+
+### [Migraine shares genetic risk with six mental health conditions, including depression and PTSD](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNNXY5bmdpWERTbmlQSHlGZmV2a2loR3AxY1A5RjNBLWdPYkRFZW1rMnFDLVpuRzFndUY1djU4MHg2LThuLTR6T1VKLWxGWkVUTndWYzFQNUhkczViSXVRNWZscnpMYlI5VUhYbk15YXVqSXFfRkpScUZVT1RvY1JFVVRFdlFQdlhZdFdUcTI0S0xIV0pub1Z3RG9XM2M0RFg5QVc1MlZ6UkRPdUNmUlBuZmpCUkxhakJWZDY1STJxS1p6VHFmX2Y1d0pNOUk4Vm5Sc0ZiLXRDaw?oc=5)
+
+2026-12-31 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → original (approved) indication</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNNXY5bmdpWERTbmlQSHlGZmV2a2loR3AxY1A5RjNBLWdPYkRFZW1rMnFDLVpuRzFndUY1djU4MHg2LThuLTR6T1VKLWxGWkVUTndWYzFQNUhkczViSXVRNWZscnpMYlI5VUhYbk15YXVqSXFfRkpScUZVT1RvY1JFVVRFdlFQdlhZdFdUcTI0S0xIV0pub1Z3RG9XM2M0RFg5QVc1MlZ6UkRPdUNmUlBuZmpCUkxhakJWZDY1STJxS1p6VHFmX2Y1d0pNOUk4Vm5Sc0ZiLXRDaw?oc=5)
+
+---
 
 ### [Frontiers | Distinguishing migraine with aura from migraine without aura using a single-qubit radius–angle encoding of clinical features: external validation and comparison with classical models](https://news.google.com/rss/articles/CBMiO0FVX3lxTE1wT2R0dHpkTmMxMFVOSFNrcmZyRktIeHNyaHZ5OWx0bk5uY0xYOUwyNkhXaHVhNTcySGFB?oc=5)
 

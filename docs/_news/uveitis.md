@@ -3,9 +3,9 @@ layout: default
 title: "uveitis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about uveitis. 14 articles, 3 related drugs."
+description: "Health news about uveitis. 15 articles, 3 related drugs."
 permalink: /news/uveitis/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-31
 ---
 
 # uveitis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="What news is there about uveitis?">
-<strong>uveitis</strong> currently has <strong>14 news articles</strong> and 3 related drugs.
+<strong>uveitis</strong> currently has <strong>15 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,15 @@ This page brings together the latest health news about “uveitis” and lists t
 </ul>
 </div>
 
-## Related News (14)
+## Related News (15)
+
+### [Bimekizumab Tied to Lower Flare Rate in SpA-Related Uveitis](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOd2s4NVhLdUJHZzZVWGk1d3RrMWlZOXpXNXZ1UWwydFIwcTZmdDJzLTJfSTZBNlR3OHpaT2x5NWw2c1FIQ0JQeTNkaGtBLThfOElTQWJFZXhvR1JHREdXV3ZGWFgxbjBkT3hreEZPZmlfeC1rdnZZNm5HdzZZZUZYcVZWNlluOXRWNnA0MW0tZ09qOThoaU42eC05cUpVTUYtYkY4OEVDeVE?oc=5)
+
+2026-12-29
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOd2s4NVhLdUJHZzZVWGk1d3RrMWlZOXpXNXZ1UWwydFIwcTZmdDJzLTJfSTZBNlR3OHpaT2x5NWw2c1FIQ0JQeTNkaGtBLThfOElTQWJFZXhvR1JHREdXV3ZGWFgxbjBkT3hreEZPZmlfeC1rdnZZNm5HdzZZZUZYcVZWNlluOXRWNnA0MW0tZ09qOThoaU42eC05cUpVTUYtYkY4OEVDeVE?oc=5)
+
+---
 
 ### [Pediatric uveitis prevalence doubled since 2016, study finds - Glance by Eyes On Eyecare](https://news.google.com/rss/articles/CBMisgFBVV95cUxQemJOQnhlWTNwZHhpNWE1VWpwcmNDdzl2dEExWFhrUWJrSDFtckxUVFJWNlFoREdMNEV3bkJnS1c4cGpBY3FHUXk0dW1sZmJNaDhvWUQzU1NzX2ZPQWI3X0FJSzVsUkJiZHhKYzlKS1pGeGsxRi10aGpKeG9pSVBpcWpjb1B1U0RPclgyQnRqeXBoRTBXYnA2ZWF2aS1NMFFkLTVwTjFaV1V1SkJkUXVtU3pn?oc=5)
 

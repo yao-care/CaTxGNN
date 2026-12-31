@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Clonidine. 10 predicted indications."
 permalink: /news/clonidine/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-31
 ---
 
 # Clonidine News
@@ -36,13 +36,143 @@ This page combines the AI-predicted indications for Clonidine with the latest he
 <li>hypervitaminosis</li>
 <li>proximal 16p11.2 microdeletion syndrome</li>
 <li>migraine disorder</li>
-<li>manic bipolar affective disorder</li>
+<li class="indication-matched">manic bipolar affective disorder<span class="indication-tag">📰 manic episode</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/clonidine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
 ## Related News (50)
+
+### [Jewel Mary confirms she has been diagnosed with ADHD](https://news.google.com/rss/articles/CBMirwFBVV95cUxPR3FzenFZOUYwV1pRbXo5bHczVUZ1MmV2N0tlV0hwOHZFYXhmTm5RcklFSEtFSndidVpPc3hUTGdyclNIZ2Z4TVZsSUNtUXpkdkJKRlhEZDlpWnZjdnc0aTZsbFdwYlFHNUpMUFE2dkRXdGkwbS1fNHJLUHVSTHpjZDFyNjlzMDdORkl4Tzd0b29rSXh3N19uSjJUeWVKNWdCX3d1UzJzQTdqQzQ0ZkRn?oc=5)
+
+2026-12-31 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → original (approved) indication</span>
+
+Source: [Onmanorama](https://news.google.com/rss/articles/CBMirwFBVV95cUxPR3FzenFZOUYwV1pRbXo5bHczVUZ1MmV2N0tlV0hwOHZFYXhmTm5RcklFSEtFSndidVpPc3hUTGdyclNIZ2Z4TVZsSUNtUXpkdkJKRlhEZDlpWnZjdnc0aTZsbFdwYlFHNUpMUFE2dkRXdGkwbS1fNHJLUHVSTHpjZDFyNjlzMDdORkl4Tzd0b29rSXh3N19uSjJUeWVKNWdCX3d1UzJzQTdqQzQ0ZkRn?oc=5)
+
+---
+
+### ['Reacher' Star Alan Ritchson's Rune King Thor Instagram Post Sparks Online Speculation About a Manic Episode - International Business Times UK](https://news.google.com/rss/articles/CBMikwFBVV95cUxQS0RiUXhZTklrazAzMEZBdFB1cDE1TVc4MW1jM1pqWkNwZlg5RkduUDA5aG5ocGRkRkh5WkJPOTk0aDZacWpoTGpYQVZmSlZYOW9jN1ZaQ2RvanpJa1E2MV91SjMwdXFzanBNYzBwUW1yMHJjdm9od1NieUJTbGFLSGNGOXI5YTM2UGJ4azhncE13STQ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">manic episode</span>
+
+<span class="news-basis">Link: “manic episode” → predicted indication “manic bipolar affective disorder” (L5)</span>
+
+Source: [International Business Times UK](https://news.google.com/rss/articles/CBMikwFBVV95cUxQS0RiUXhZTklrazAzMEZBdFB1cDE1TVc4MW1jM1pqWkNwZlg5RkduUDA5aG5ocGRkRkh5WkJPOTk0aDZacWpoTGpYQVZmSlZYOW9jN1ZaQ2RvanpJa1E2MV91SjMwdXFzanBNYzBwUW1yMHJjdm9od1NieUJTbGFLSGNGOXI5YTM2UGJ4azhncE13STQ?oc=5)
+
+---
+
+### [Make ADHD education mandatory in schools, say campaigners as 30,000 sign petition - Yahoo News UK](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVVp4SUduSHNqYVFZTjJieXVhaDFld2oyS1NqTlI0SWVxcTZGVGREVXE3RlRjYnBZX1VFMG9xMXhXcnpCNzJxS3kxbTZQb2JrYUpXVW0yVUVVLVlUcldlMnF5QWpXcE9kV0dvM09QSjBTVzBsd2cxcW1pU0xnZldNMk8tWDRKb09u?oc=5)
+
+2026-12-30 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → original (approved) indication</span>
+
+Source: [Yahoo News UK](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVVp4SUduSHNqYVFZTjJieXVhaDFld2oyS1NqTlI0SWVxcTZGVGREVXE3RlRjYnBZX1VFMG9xMXhXcnpCNzJxS3kxbTZQb2JrYUpXVW0yVUVVLVlUcldlMnF5QWpXcE9kV0dvM09QSjBTVzBsd2cxcW1pU0xnZldNMk8tWDRKb09u?oc=5)
+
+---
+
+### [ADHD Education Petition Tops 30,000 Signatures in UK](https://news.google.com/rss/articles/CBMikwFBVV95cUxQTmx4U20tTjJXendfbWppTWtIOXI1eGd2ckNkaElZWnNZcjZlZGNyZnhiTFVwUmRlNEd2bkZZeXJmVm1Oc1hCa3A2amlReWdMblRXVmowazRBVHF0RE9HcGd0cjRIZ05WbHphOFlfQjNYRnNQMU1CQW9pazVSRS1xNm5jejlVMzk3TWcyel9XbDdsMzA?oc=5)
+
+2026-12-30 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → original (approved) indication</span>
+
+Source: [JournalArta](https://news.google.com/rss/articles/CBMikwFBVV95cUxQTmx4U20tTjJXendfbWppTWtIOXI1eGd2ckNkaElZWnNZcjZlZGNyZnhiTFVwUmRlNEd2bkZZeXJmVm1Oc1hCa3A2amlReWdMblRXVmowazRBVHF0RE9HcGd0cjRIZ05WbHphOFlfQjNYRnNQMU1CQW9pazVSRS1xNm5jejlVMzk3TWcyel9XbDdsMzA?oc=5)
+
+---
+
+### [‘Too many children are misunderstood’: Petition for ADHD education in schools reaches 30k signatures](https://news.google.com/rss/articles/CBMitgFBVV95cUxNVmZuOXI5Q3pWN2xxeTVxM2lfOWpFdGFGS3FjQ2ZMS2VsSEJZcEZTb0V1bDl5dHVkSnJXY0NubUlUSW1hUnlPZFlOMTEwVlBVM3N6bjVzTEU1V0YwWlU1b0hrZkJ5RzU2SlBjZ251eFRuZE5YbVdjeHlIb1MyTkFEelpSX1Ayc1FoTlFnZFU0bUE5aFJfaVJMU0dCSUFqX2paZE95VHY3UVc3bGIwWU1fbjhmN0FyUQ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → original (approved) indication</span>
+
+Source: [Newswav](https://news.google.com/rss/articles/CBMitgFBVV95cUxNVmZuOXI5Q3pWN2xxeTVxM2lfOWpFdGFGS3FjQ2ZMS2VsSEJZcEZTb0V1bDl5dHVkSnJXY0NubUlUSW1hUnlPZFlOMTEwVlBVM3N6bjVzTEU1V0YwWlU1b0hrZkJ5RzU2SlBjZ251eFRuZE5YbVdjeHlIb1MyTkFEelpSX1Ayc1FoTlFnZFU0bUE5aFJfaVJMU0dCSUFqX2paZE95VHY3UVc3bGIwWU1fbjhmN0FyUQ?oc=5)
+
+---
+
+### [Researcher from Montreal wins national award for a project supporting workers with ADHD disorder](https://news.google.com/rss/articles/CBMizgFBVV95cUxPS2FqTjBTNmtZNHhfbzlTcVVFOU8tSWcxeU41TWpFc2FYaWRiMzRETWlhbmQtQlBveGI2UDF5bWd3NWJ5M3FpZXQ2TTRSYjR1T2VBTDJWNFYxTDItc0N0X3MzX2VITnhudGlEbV9tSEF1Tm9wYTNHNkJUNUpQenNsNFJkbldpZkZFX1lzV0FhV1JOdldvNTBvbTM2VUN2MlBFakdaVndTWjdldXBLVWRoS1RsS0dFMkotb1pqN0xQc25qMzBKZVBIUW05Rm9aUQ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → original (approved) indication</span>
+
+Source: [arabcanadanews.ca](https://news.google.com/rss/articles/CBMizgFBVV95cUxPS2FqTjBTNmtZNHhfbzlTcVVFOU8tSWcxeU41TWpFc2FYaWRiMzRETWlhbmQtQlBveGI2UDF5bWd3NWJ5M3FpZXQ2TTRSYjR1T2VBTDJWNFYxTDItc0N0X3MzX2VITnhudGlEbV9tSEF1Tm9wYTNHNkJUNUpQenNsNFJkbldpZkZFX1lzV0FhV1JOdldvNTBvbTM2VUN2MlBFakdaVndTWjdldXBLVWRoS1RsS0dFMkotb1pqN0xQc25qMzBKZVBIUW05Rm9aUQ?oc=5)
+
+---
+
+### [Kids With the Same ADHD Symptoms Can Have Opposite Brain Patterns - Around Prague](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMGNZN1p5SDBYeHlCd25MRDJQRE5MT0hDLWlNOWRkd1JPVkIxX0txQ25HLUpoMS1pNVhaeGVEY0NDMGppTlJkZVRaaUZ3dWFHa1N5T3VCNUZTeHk3cm9ZMkx1X0dSNGJ1Tl9YZ3I1X1JZelhmTi05TWgyMXFPVFhyeFZlUzBoZEhqWkJsR3BYQmJ5YzdVYzVBNnN1bHM1RjF0NWdibS1LT2Y?oc=5)
+
+2026-12-30 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → original (approved) indication</span>
+
+Source: [Around Prague](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMGNZN1p5SDBYeHlCd25MRDJQRE5MT0hDLWlNOWRkd1JPVkIxX0txQ25HLUpoMS1pNVhaeGVEY0NDMGppTlJkZVRaaUZ3dWFHa1N5T3VCNUZTeHk3cm9ZMkx1X0dSNGJ1Tl9YZ3I1X1JZelhmTi05TWgyMXFPVFhyeFZlUzBoZEhqWkJsR3BYQmJ5YzdVYzVBNnN1bHM1RjF0NWdibS1LT2Y?oc=5)
+
+---
+
+### [Montreal researcher wins national award for helping adults with ADHD thrive at work - CityNews Montreal](https://news.google.com/rss/articles/CBMigAFBVV95cUxOSUZ4NjN6TE9aTlpQN3BobG1xVHJkTmZXR0lpOFpKWEIwa3Y2U0lLUzltbGRKYkUtUDRON25yQTlFelVvUWhSelNTbUxoVENvUEhhNDBtLV9XbVU0Y043Y194YW5DU203SUVCYUEzY19lWE9BbThEZDB4R2FnaEJtOA?oc=5)
+
+2026-12-30 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → original (approved) indication</span>
+
+Source: [CityNews Montreal](https://news.google.com/rss/articles/CBMigAFBVV95cUxOSUZ4NjN6TE9aTlpQN3BobG1xVHJkTmZXR0lpOFpKWEIwa3Y2U0lLUzltbGRKYkUtUDRON25yQTlFelVvUWhSelNTbUxoVENvUEhhNDBtLV9XbVU0Y043Y194YW5DU203SUVCYUEzY19lWE9BbThEZDB4R2FnaEJtOA?oc=5)
+
+---
+
+### [Brain scans point to two ADHD profiles in children — ScienceAlert](https://news.google.com/rss/articles/CBMioAFBVV95cUxNRFl3NWowaHZTZlpEZ3dqc0lHZGlSSFBKZXNvSXhWQ0xzWmhxUXpQYnVJMjZuaWliTlNxZUxCSnJiV2V4S0VrbTFMblNXdDJDdi1SVzB0Wjg2enN1SnR4ZkE2bHh4Zmd4cWFoQkhOdThvQTYydFRaa3VxTHJ0QlN2LWN2aGxxLVNNODR4dUJQQjhld2ZMcDEzQmdENmlTbjM0?oc=5)
+
+2026-12-30 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → original (approved) indication</span>
+
+Source: [UA.NEWS](https://news.google.com/rss/articles/CBMioAFBVV95cUxNRFl3NWowaHZTZlpEZ3dqc0lHZGlSSFBKZXNvSXhWQ0xzWmhxUXpQYnVJMjZuaWliTlNxZUxCSnJiV2V4S0VrbTFMblNXdDJDdi1SVzB0Wjg2enN1SnR4ZkE2bHh4Zmd4cWFoQkhOdThvQTYydFRaa3VxTHJ0QlN2LWN2aGxxLVNNODR4dUJQQjhld2ZMcDEzQmdENmlTbjM0?oc=5)
+
+---
+
+### [NJ bill aims to help drivers with autism, Tourettes during traffic stops - New Jersey Monitor](https://news.google.com/rss/articles/CBMifkFVX3lxTFBGdzFFYTBNUEdJVUxPRGJXVU9rSnRFc2VHd0FXM1NWVzFsTml2NkpRWE15SGV3WFN5dzZ0MTlXYXdfSVZzT09QTG9lTVZNLWRCSTNRdmdMa3lHbnllSE5XLWZGaWZyZlR1OUk1VTkzaUFjRGlfNUQ5Tk1WTmVYZw?oc=5)
+
+2026-12-30 <span class="news-indication-tag">Tourettes</span>
+
+<span class="news-basis">Link: “Tourettes” → predicted indication “Tourette syndrome” (L5)</span>
+
+Source: [New Jersey Monitor](https://news.google.com/rss/articles/CBMifkFVX3lxTFBGdzFFYTBNUEdJVUxPRGJXVU9rSnRFc2VHd0FXM1NWVzFsTml2NkpRWE15SGV3WFN5dzZ0MTlXYXdfSVZzT09QTG9lTVZNLWRCSTNRdmdMa3lHbnllSE5XLWZGaWZyZlR1OUk1VTkzaUFjRGlfNUQ5Tk1WTmVYZw?oc=5)
+
+---
+
+### [Two women treated for anxiety were later diagnosed with ADHD. The key clue was what their worries focused on. - Medical Daily](https://news.google.com/rss/articles/CBMikwFBVV95cUxNNFZuTktUa1k5QnZQRUt5QjU5N0FpNlllWjRNWFoydHJKOE8wQXVXR3FZTERITV9XdVh4ZDVLRTlaWENUMUtkOW5TMHFuSzJiWEZPZjExQ2cwMzAyMjdGTmlVLTdDVFhMTTZ1WkdyOFVpcTJ1cXVKZTRRcjNQWnl2MjZUMVFIeU55R0ZvM2hULTAyZVE?oc=5)
+
+2026-12-30 <span class="news-indication-tag">anxiety</span> <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → original (approved) indication</span>
+
+Source: [Medical Daily](https://news.google.com/rss/articles/CBMikwFBVV95cUxNNFZuTktUa1k5QnZQRUt5QjU5N0FpNlllWjRNWFoydHJKOE8wQXVXR3FZTERITV9XdVh4ZDVLRTlaWENUMUtkOW5TMHFuSzJiWEZPZjExQ2cwMzAyMjdGTmlVLTdDVFhMTTZ1WkdyOFVpcTJ1cXVKZTRRcjNQWnl2MjZUMVFIeU55R0ZvM2hULTAyZVE?oc=5)
+
+---
+
+### [Adult ADHD Went Unrecognized in Two Women Treated for Anxiety, and Their Worries Held a Missing Clue](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOY19NUEx3b2ZJMDVZR2pzUmliWnNJb3p2WTl1dTUtOWxUXzJZZWxlLXlySGl1b3RxQVpCakZGRDZDMExWNWZ0TC1ONlpWVFZ3LV9qSlhmclBKQnM4ZC1kQ01xelY2N18tOU01Q1RhRVJwWFk2ZGRXemYzZ1VRWFJXTFZ0Vi1GNmV3WVBfTC1OYVJHZ1dNbkRnRjNwazJpMFM2Q0p1eFFpWmxtZ2tMZWR5eFlLNWlEY09mbXQtZjNuVmVfZVE?oc=5)
+
+2026-12-30 <span class="news-indication-tag">anxiety</span> <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → original (approved) indication</span>
+
+Source: [inkl](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOY19NUEx3b2ZJMDVZR2pzUmliWnNJb3p2WTl1dTUtOWxUXzJZZWxlLXlySGl1b3RxQVpCakZGRDZDMExWNWZ0TC1ONlpWVFZ3LV9qSlhmclBKQnM4ZC1kQ01xelY2N18tOU01Q1RhRVJwWFk2ZGRXemYzZ1VRWFJXTFZ0Vi1GNmV3WVBfTC1OYVJHZ1dNbkRnRjNwazJpMFM2Q0p1eFFpWmxtZ2tMZWR5eFlLNWlEY09mbXQtZjNuVmVfZVE?oc=5)
+
+---
+
+### [Brain study identifies three possible ADHD subtypes, offering new clues for treatment - Hiru News](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYUVzYnFlelYyUkZERmNPcm85ekVuVEdaQTNWNGhyb0w1YjYyQktSSDljVzJLTTQ1WDNKZ0VPbEVuZHdCNG8xcEhLX1VUbjZ2eTVCOEZOS3JmVmFVR1o5VDRIMFRZeTFBeTh3UDE4STFKckJWTHNsSlRwM09SdnZ6OTRNa09wOTNvX2ZNaE1ndnc5QjZVdHpLaWtjVUgyVGNRaUlNa1k4VUtrSWt6VmNCY2hvZW5TbVY3dWdR?oc=5)
+
+2026-12-30 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → original (approved) indication</span>
+
+Source: [Hiru News](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYUVzYnFlelYyUkZERmNPcm85ekVuVEdaQTNWNGhyb0w1YjYyQktSSDljVzJLTTQ1WDNKZ0VPbEVuZHdCNG8xcEhLX1VUbjZ2eTVCOEZOS3JmVmFVR1o5VDRIMFRZeTFBeTh3UDE4STFKckJWTHNsSlRwM09SdnZ6OTRNa09wOTNvX2ZNaE1ndnc5QjZVdHpLaWtjVUgyVGNRaUlNa1k4VUtrSWt6VmNCY2hvZW5TbVY3dWdR?oc=5)
+
+---
 
 ### [Genetic Study Maps Glaucoma Risk Loci and Candidate Cell Types](https://news.google.com/rss/articles/CBMikAFBVV95cUxQaFhDSU9LTFVVY0U3LTB5UDFCZWVMX2FibWE2aXlsZVN1aXZfLTVOcEs0TlQwRXlzTTR4ZlhmRWpSTWZESThzOXdmdzZzMVdyNmJmbTBFdmxiaVJVYmlUTFZDWjM1MlJlbUNDODJSWnFRbFFob0NnZHQ4TVR5dDQ2WVoxSXZlaFVMU2xwV3VhT08?oc=5)
 
@@ -71,6 +201,16 @@ Source: [News-Medical](https://news.google.com/rss/articles/CBMixwFBVV95cUxQci1h
 <span class="news-basis">Link: “eye pressure” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxQS2R2WmkwRERiWlMwLXVVSjlCSVRGZWJlTXU2NXhhWF9UVGt5VS13Tlp2TkNDajZCUDBNQnRJX1gyVGVQbXJJY3FtaDdIdEgtOE1uRTJRWjBQYnNSSmkybnRWclZwczZKS3BFM29UcnQ0endGUHZaQ1l3SUZFN2twblVWYVZzTERlYkxhNEkyRC1jT3hEZmZKUkEyMnQ?oc=5)
+
+---
+
+### [Hardly anyone uses this surprisingly simple way to lower blood pressure - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTFBlb3NXRUE0SXpINEp2MGJOanFpWTIwOGhKLWFSaFlqZlB2Y29DSE45cXlhUXFnS21vZmFzdjZGQlBKMkhjTlNRTmJhUC1MbXpqdVJENkpFeV9mZGd2SndCOENHX2dHejJIMUVFdlF4MA?oc=5)
+
+2026-12-27 <span class="news-indication-tag">blood pressure</span>
+
+<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
+
+Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTFBlb3NXRUE0SXpINEp2MGJOanFpWTIwOGhKLWFSaFlqZlB2Y29DSE45cXlhUXFnS21vZmFzdjZGQlBKMkhjTlNRTmJhUC1MbXpqdVJENkpFeV9mZGd2SndCOENHX2dHejJIMUVFdlF4MA?oc=5)
 
 ---
 
@@ -163,6 +303,16 @@ Source: [LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMirgFBVV9
 <span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
 
 Source: [Santé publique France](https://news.google.com/rss/articles/CBMixgFBVV95cUxPYkRpRFdCVUduZWI0aVY2N0F4eW5SUnhxUnhLOTluWFBOV05NckhFNFJZQnlaLVZtU21tXzIzRFEyNjdjQTBUczU5THBQMTA5TnI3S1FiZjJZc3hScTFUeVgzNnFHWjl4SVRqeHJzem9nS3lnSGZBWXJzSGVwTUFudk5LQS1RVjdWb05heG52X211R2dZdklfNFF0aG14UVhmYTJnaXhTWHp5NWVDYkV6WnpTV2doWkxDZlVuVHltaEpWQV9sOXc?oc=5)
+
+---
+
+### [Gifted children with ADHD and the challenges their parents face - Study International](https://news.google.com/rss/articles/CBMieEFVX3lxTE9faWphaTVMOVVrX2JSQWpESmlMWDhnN3E4RnBWUkVfZzY4OEpvV1FSTzhoVW5tZ1h6UzBkVWxfOEZLMFNQa2tWV0I1elNvc1dyZG14Y21OYlhkU3R0TjBfTUl4aW91MEZCb04xdDZ1dHBrQ2ZCbWhwUg?oc=5)
+
+2026-12-24 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → original (approved) indication</span>
+
+Source: [Study International](https://news.google.com/rss/articles/CBMieEFVX3lxTE9faWphaTVMOVVrX2JSQWpESmlMWDhnN3E4RnBWUkVfZzY4OEpvV1FSTzhoVW5tZ1h6UzBkVWxfOEZLMFNQa2tWV0I1elNvc1dyZG14Y21OYlhkU3R0TjBfTUl4aW91MEZCb04xdDZ1dHBrQ2ZCbWhwUg?oc=5)
 
 ---
 
@@ -403,156 +553,6 @@ Source: [Medical Daily](https://news.google.com/rss/articles/CBMikwFBVV95cUxPSTl
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [Qatar Tribune](https://news.google.com/rss/articles/CBMipAFBVV95cUxOdXVWNzdjZFcyenJDWmdSZWZGZDRDcmNKdUltWUNUTFhFVjZENmdZZDUzc2U3ZWNfRUh5YnFnd3g2eWQ1RjhIdzd1ZmZIZzJ5ZjR1VmNWUGZ6S0ZlNVg2ZmVaanJobmltbXlZNVM0eFZ1OG00Mk1PelZPaWlsa19uSXg4eTQ4M0VxQlNmTi1ZVjlVclBZTURrWV9UNTRPRTJRMDJrUQ?oc=5)
-
----
-
-### [Schools Give Extra Time and Frequent Breaks to Children With ADHD. More and More Research Casts Doubt on Whether Accommodations Work - The Good Men Project](https://news.google.com/rss/articles/CBMihwJBVV95cUxPdi1RNGh4WFZfLWJ6UHdfMnV1NTV2RXFDT3RKVDhhTnNZZ0pRUUdBWXpTM1c1TjdnTkliak5xelg4enluMk5qLUg3TlpWaGVoR2VuSXJwU1BESnZWV0c1QTNaYU5wTFVHbjN1b1VCWDgwYm1LVWYtNEVTX0FPMC05WFhVWU9ncHVjZXFLZVZZT3pEeFZDamZVNDU1dlQxbVd3bjFDc0EyUmFaaGdtcldWYjJxdjZpZThrRHB3WC1nbmw1dEdoWFdzUVNWazdRT3hVb0NFcnllV25iV1pRYW1hNm1ERDhpWmtHWXlmNVVpMW9rXzlHRUR0Y3dEVHV5VW45Y2xOcEdCYw?oc=5)
-
-2026-12-23 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → original (approved) indication</span>
-
-Source: [The Good Men Project](https://news.google.com/rss/articles/CBMihwJBVV95cUxPdi1RNGh4WFZfLWJ6UHdfMnV1NTV2RXFDT3RKVDhhTnNZZ0pRUUdBWXpTM1c1TjdnTkliak5xelg4enluMk5qLUg3TlpWaGVoR2VuSXJwU1BESnZWV0c1QTNaYU5wTFVHbjN1b1VCWDgwYm1LVWYtNEVTX0FPMC05WFhVWU9ncHVjZXFLZVZZT3pEeFZDamZVNDU1dlQxbVd3bjFDc0EyUmFaaGdtcldWYjJxdjZpZThrRHB3WC1nbmw1dEdoWFdzUVNWazdRT3hVb0NFcnllV25iV1pRYW1hNm1ERDhpWmtHWXlmNVVpMW9rXzlHRUR0Y3dEVHV5VW45Y2xOcEdCYw?oc=5)
-
----
-
-### [Locus Coeruleus Volumes Link to Blood Pressure in Parkinsonism](https://news.google.com/rss/articles/CBMikAFBVV95cUxNRGp1MVlKdElLZkRYdlJiU2FSYnVqTjM4NnJ5aTdkZkhvSkNFRERVZy1CckxuZ0otYUR5U0tsVk9zeS1odXoyanZKb0w2VWJfSU9JNU50N3V1UGhQeE15UWpkeXFFM3phaGoyc2kwYmlpVTRsUmNrWElUSkpPUllVWFZCc0tEVm5ISzVlRXl6ZTM?oc=5)
-
-2026-12-23 <span class="news-indication-tag">blood pressure</span>
-
-<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikAFBVV95cUxNRGp1MVlKdElLZkRYdlJiU2FSYnVqTjM4NnJ5aTdkZkhvSkNFRERVZy1CckxuZ0otYUR5U0tsVk9zeS1odXoyanZKb0w2VWJfSU9JNU50N3V1UGhQeE15UWpkeXFFM3phaGoyc2kwYmlpVTRsUmNrWElUSkpPUllVWFZCc0tEVm5ISzVlRXl6ZTM?oc=5)
-
----
-
-### [Tynwald back plans for new ADHD and autism support service](https://news.google.com/rss/articles/CBMimAFBVV95cUxQSkhlNjBPMmR2aGJmdEZZYUZZeXJQUF8wZmU3SHBMQTY2NTJKOUNDc0NjMGhfS1hzdmhlbFNGal9Zck8zblZ1Nzg0YXJUNUJYOXhkd2hJYmEtMlNjMlBQU1lKS0xMTGI1UHFVVW5SZWpONzd0MjFDZUxyTHFUaElLclZhUXBDSXY1ZXNDaG1MMmNkanNDNS1GVw?oc=5)
-
-2026-12-22 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → original (approved) indication</span>
-
-Source: [Buttondown](https://news.google.com/rss/articles/CBMimAFBVV95cUxQSkhlNjBPMmR2aGJmdEZZYUZZeXJQUF8wZmU3SHBMQTY2NTJKOUNDc0NjMGhfS1hzdmhlbFNGal9Zck8zblZ1Nzg0YXJUNUJYOXhkd2hJYmEtMlNjMlBQU1lKS0xMTGI1UHFVVW5SZWpONzd0MjFDZUxyTHFUaElLclZhUXBDSXY1ZXNDaG1MMmNkanNDNS1GVw?oc=5)
-
----
-
-### [Live Webinar February 10: First-Ever U.S. Guidelines for Adults with ADHD: What You Need to Know](https://news.google.com/rss/articles/CBMihAFBVV95cUxPV2VKRHQ3bEg4aVkzMHFjRTZsY1R4VDl6VzFsTVFkRDY1WHh3cEpmLUhHd1F6QWMtbnpiT19QN3lIZ09aMWd0NWFDS05jbU9HQ1A5dU42ZHFOVXFNWlVpV2hORWc0SXNnNTl6bHlFM0UtcjZLSmFTS001eUp4Mzg4ZWJIZVM?oc=5)
-
-2026-12-22 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → original (approved) indication</span>
-
-Source: [ADDitude](https://news.google.com/rss/articles/CBMihAFBVV95cUxPV2VKRHQ3bEg4aVkzMHFjRTZsY1R4VDl6VzFsTVFkRDY1WHh3cEpmLUhHd1F6QWMtbnpiT19QN3lIZ09aMWd0NWFDS05jbU9HQ1A5dU42ZHFOVXFNWlVpV2hORWc0SXNnNTl6bHlFM0UtcjZLSmFTS001eUp4Mzg4ZWJIZVM?oc=5)
-
----
-
-### [ICPS Explains How In-Person ADHD Testing Differs From AI Screening Tools - EIN Presswire](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYnk4Z0FwcHRQem5zMDBuV2FXRVc0aEQ2UlRRLU9xNGtpRjh2MnBSenloa3ZyZTBuclBZSmtweW9ZUlctakRpX25ROEQ1ZGJsOWVaRTZFTkJJWHlMVnQzVkNlUThJSS11dUliWWw1eldUclY1UEZHVVB3NjFMRFpfcnM5d1BBcjRfNWRyVlZpdUdjOVlJb0F5VFl0a0lJeWhCT3ZLUGMxbWphQzRIZVFHNnNzbHlBaXNtWjdj?oc=5)
-
-2026-12-22 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → original (approved) indication</span>
-
-Source: [EIN Presswire](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYnk4Z0FwcHRQem5zMDBuV2FXRVc0aEQ2UlRRLU9xNGtpRjh2MnBSenloa3ZyZTBuclBZSmtweW9ZUlctakRpX25ROEQ1ZGJsOWVaRTZFTkJJWHlMVnQzVkNlUThJSS11dUliWWw1eldUclY1UEZHVVB3NjFMRFpfcnM5d1BBcjRfNWRyVlZpdUdjOVlJb0F5VFl0a0lJeWhCT3ZLUGMxbWphQzRIZVFHNnNzbHlBaXNtWjdj?oc=5)
-
----
-
-### [One diagnosis, two developmental routes: Brain charts reveal hidden diversity in ADHD - Medical Xpress](https://news.google.com/rss/articles/CBMikAFBVV95cUxPR0U0UDl2R0ZmZzcyYTY5MVQ4VGdIdldwNnpqTWZiOXVEMno5QUpQNUNSNEN3NjZmbEd0Z3NmenljbnlNNlR2enhpZzNvbXp6dFo0blZRQmw0OU5QUUFpY1QtMmR1ZWRmam0wRERhakxCWDZOcVFwY3d3dVJBSlB5Q0FaV09fOEtjVnRSVS1ZZjc?oc=5)
-
-2026-12-22 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → original (approved) indication</span>
-
-Source: [Medical Xpress](https://news.google.com/rss/articles/CBMikAFBVV95cUxPR0U0UDl2R0ZmZzcyYTY5MVQ4VGdIdldwNnpqTWZiOXVEMno5QUpQNUNSNEN3NjZmbEd0Z3NmenljbnlNNlR2enhpZzNvbXp6dFo0blZRQmw0OU5QUUFpY1QtMmR1ZWRmam0wRERhakxCWDZOcVFwY3d3dVJBSlB5Q0FaV09fOEtjVnRSVS1ZZjc?oc=5)
-
----
-
-### [Maple Tree Counselling Expands Psychology Services in Hong Kong for ADHD, Autism, Anxiety and Trauma With Registered Psychologist Poh Wong - The Manila Times](https://news.google.com/rss/articles/CBMitAJBVV95cUxPeWlqbFc0RUtSWVgzMkpLbUF5b3R1WU5oYjB6QTRsSXBZYnFZVkRhTVdoaC1XSk5MRFpCR3dQVGR5YU9ZdDlvSTdYLUROWnVlNVNxZWhEcXpkSFhSbi1iTjNIOEhqLWVqb0dDb2NqU2dROHQyVHdyTExFbElLWDdMc1BaeUd5V19qUS01RHFKWDF6LVF0T0NqVkxSZ0M5SlJrMXJ1R2l3Y3NVY1ZNRmhlc2NyMURMc0VmZVd1Q0FVd3FtLWZ1d3o5ZlBzRVNpV2xVdUxuNGdqNXoxdXQ5RkllVzhIeFBQUjFkTFBNbW9VTEJobUMwS2xMNmdINmNKX3daZzBkQWNldkRwMGhYY3RVbVc4MTM1VTlUbWxuZlo5WjBVNmlIdU01SkVMaDFDR2hlQ2ZYeNIBugJBVV95cUxNbFBNNTRyUVpOU1NRbEl4NWEyb1JERDhieEgxRGc1MWZjM3YyWU92RHVlTU5Rd0hLV25OOGtwTEhCa0FSNFJyR2VBMTJxV210a1JvMkdvR19ZY0hzd0JzampXeDF2dkl6TXk5Q0NqcmZsY2lRVHpDdnBzbHB3NEtqb1ZMNEN6bzRLNDdidlJyaEZLbkVXX2QxZUpuM1JJRURoNHFUdW9zV0hPRk04d3ZuemdOeElYRm1LSk9YNUlMc0t6N2w3QmpSOW9hV2ZUaFVDTUhXUWxJaDJTdGc0SFBsUU5fQkJfQU5mRXNzZmlRUWFSU3k5OWo5NnlYNWs1bzJiSkR5WnFaVlhGTk1jeE1pN1c2SDVxQ3cteVVnN3laSFNobHRmNWlwTFh2QTBTeF9USGgxTXBxNTRKUQ?oc=5)
-
-2026-12-22 <span class="news-indication-tag">anxiety</span> <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → original (approved) indication</span>
-
-Source: [The Manila Times](https://news.google.com/rss/articles/CBMitAJBVV95cUxPeWlqbFc0RUtSWVgzMkpLbUF5b3R1WU5oYjB6QTRsSXBZYnFZVkRhTVdoaC1XSk5MRFpCR3dQVGR5YU9ZdDlvSTdYLUROWnVlNVNxZWhEcXpkSFhSbi1iTjNIOEhqLWVqb0dDb2NqU2dROHQyVHdyTExFbElLWDdMc1BaeUd5V19qUS01RHFKWDF6LVF0T0NqVkxSZ0M5SlJrMXJ1R2l3Y3NVY1ZNRmhlc2NyMURMc0VmZVd1Q0FVd3FtLWZ1d3o5ZlBzRVNpV2xVdUxuNGdqNXoxdXQ5RkllVzhIeFBQUjFkTFBNbW9VTEJobUMwS2xMNmdINmNKX3daZzBkQWNldkRwMGhYY3RVbVc4MTM1VTlUbWxuZlo5WjBVNmlIdU01SkVMaDFDR2hlQ2ZYeNIBugJBVV95cUxNbFBNNTRyUVpOU1NRbEl4NWEyb1JERDhieEgxRGc1MWZjM3YyWU92RHVlTU5Rd0hLV25OOGtwTEhCa0FSNFJyR2VBMTJxV210a1JvMkdvR19ZY0hzd0JzampXeDF2dkl6TXk5Q0NqcmZsY2lRVHpDdnBzbHB3NEtqb1ZMNEN6bzRLNDdidlJyaEZLbkVXX2QxZUpuM1JJRURoNHFUdW9zV0hPRk04d3ZuemdOeElYRm1LSk9YNUlMc0t6N2w3QmpSOW9hV2ZUaFVDTUhXUWxJaDJTdGc0SFBsUU5fQkJfQU5mRXNzZmlRUWFSU3k5OWo5NnlYNWs1bzJiSkR5WnFaVlhGTk1jeE1pN1c2SDVxQ3cteVVnN3laSFNobHRmNWlwTFh2QTBTeF9USGgxTXBxNTRKUQ?oc=5)
-
----
-
-### [‘Significant weaknesses’ at GP clinic in gender and ADHD care, watchdog finds](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeG5waDVEbXpyYXVIZFdRQ29hdFBnckU0NGRZcF9wZjh5VF9uNkVxaGk0YmkxeUNZVVdRMFJRcUxPcTUwd0NmUXR0T2FCdmhTU09pblJuSlI3VEZZOVIxY1dkLWJodG9SZGJhakdJdmlCb210Z3NHSndYYzdORnZ5SDhHU2VETGVjVENPcHJHdFIyaVcyY0N4c3lSWGFJS1pkVkwzUGJXSkR5QQ?oc=5)
-
-2026-12-22 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → original (approved) indication</span>
-
-Source: [Doctors.net.uk](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeG5waDVEbXpyYXVIZFdRQ29hdFBnckU0NGRZcF9wZjh5VF9uNkVxaGk0YmkxeUNZVVdRMFJRcUxPcTUwd0NmUXR0T2FCdmhTU09pblJuSlI3VEZZOVIxY1dkLWJodG9SZGJhakdJdmlCb210Z3NHSndYYzdORnZ5SDhHU2VETGVjVENPcHJHdFIyaVcyY0N4c3lSWGFJS1pkVkwzUGJXSkR5QQ?oc=5)
-
----
-
-### [Glaucoma Severity Linked to Eye-Movement Pressure Changes](https://news.google.com/rss/articles/CBMiigFBVV95cUxNY09rSlhtWmgzTFRKS3Znc2t2ZFJnclV6LVpISE43M2E4YlpkNFVlczRJOTF5WVNCWXRsVTRCeGFaVHFraHZsWms1VG5DLTRrTGx4WFhYVkZscVhFTHpfTVdyZ0x1TXdYa294OGRNaEc2cEtLLU5xUkRQbHlkckJ1OGJiOEwzZ2FNS2c?oc=5)
-
-2026-12-22 <span class="news-indication-tag">glaucoma</span>
-
-<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiigFBVV95cUxNY09rSlhtWmgzTFRKS3Znc2t2ZFJnclV6LVpISE43M2E4YlpkNFVlczRJOTF5WVNCWXRsVTRCeGFaVHFraHZsWms1VG5DLTRrTGx4WFhYVkZscVhFTHpfTVdyZ0x1TXdYa294OGRNaEc2cEtLLU5xUkRQbHlkckJ1OGJiOEwzZ2FNS2c?oc=5)
-
----
-
-### [How ADHD Shapes Speech Patterns in Children and Adults](https://news.google.com/rss/articles/CBMingFBVV95cUxNclhCTVhLeG1HOUhoQ1VCcjVqb3ZYY1V4UjJzSG9saVowNWNTX0J2bzIzYzlaa253d0dEVG5pRDkycnJoVUszeXF5OGllLTA5YjFYX0VBV0xQXzk1MUNtdmFHaldDVXR6bERzb2U4b0lhZDRHM2QtR0MtUXg0MFBLcVhvWnVxc3BVNW51bVRPd05DUHFOS2d2anRrYXI3UQ?oc=5)
-
-2026-12-22 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → original (approved) indication</span>
-
-Source: [EMJ](https://news.google.com/rss/articles/CBMingFBVV95cUxNclhCTVhLeG1HOUhoQ1VCcjVqb3ZYY1V4UjJzSG9saVowNWNTX0J2bzIzYzlaa253d0dEVG5pRDkycnJoVUszeXF5OGllLTA5YjFYX0VBV0xQXzk1MUNtdmFHaldDVXR6bERzb2U4b0lhZDRHM2QtR0MtUXg0MFBLcVhvWnVxc3BVNW51bVRPd05DUHFOS2d2anRrYXI3UQ?oc=5)
-
----
-
-### [Autism and ADHD Often Occur Together and Can Hide Each Other](https://news.google.com/rss/articles/CBMiowFBVV95cUxQbF9GWW0wOEotNXJuT20zYlUtaDRwOVlOUHNtM3V3WHVhVEwtbDR2ZENkbFVRSEczTlFzVzh2SDJGQ29tWS0tWDdRakh3QmxxM0xoSDRwSlFrSlBQZmlMem9MOHFSa3RXbEtJOFZfWXhSSFhULWJUeFFVQ3p0OGMxcGZPNUxpWHhabmNJeWcwUFdfbkxONjVxUXVSRlp6QTRhVnpz?oc=5)
-
-2026-12-22 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → original (approved) indication</span>
-
-Source: [GreaterGood](https://news.google.com/rss/articles/CBMiowFBVV95cUxQbF9GWW0wOEotNXJuT20zYlUtaDRwOVlOUHNtM3V3WHVhVEwtbDR2ZENkbFVRSEczTlFzVzh2SDJGQ29tWS0tWDdRakh3QmxxM0xoSDRwSlFrSlBQZmlMem9MOHFSa3RXbEtJOFZfWXhSSFhULWJUeFFVQ3p0OGMxcGZPNUxpWHhabmNJeWcwUFdfbkxONjVxUXVSRlp6QTRhVnpz?oc=5)
-
----
-
-### [Winter, blood pressure and lifestyle: Why stroke risk demands attention now](https://news.google.com/rss/articles/CBMikwFBVV95cUxPYllNVzBaVXJERFRrYnJwUWlXWlZNUVNHSWduMm1HTEthU2pBZk0tcUltYmVhcjJ6TDQ4bWN4UGs5VHh2cWp0dndobWVuVlZlc1ljR0VsdnFuYkdjRkF3VDJRYkpQWW8xQUhxMmJDX2tfenV4bHAyZTJFQjh6WFltWHp4YUE0MHJwNVYwdmhPX1FqLWfSAZcBQVVfeXFMTXlPc1IzcEpqQ0Rmajd6b0JnOVZ4cjl6bi1Kc2F4bHdQakp0eVB0SUFIWFoxRmx1RVhud2lJT1k5RExGWWhxbnJmWHJ2czZ5MnFYNFZEM1BzRmxOOFNzSWtQQ2JZMjlnUUFSOVdBbnhDMEVEcmpxSXUyNS1XLVI0VlBBcjBCZHFKdEE4QXFCbWJMZW1DUWpJcw?oc=5)
-
-2026-12-22 <span class="news-indication-tag">blood pressure</span>
-
-<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
-
-Source: [Healthshots](https://news.google.com/rss/articles/CBMikwFBVV95cUxPYllNVzBaVXJERFRrYnJwUWlXWlZNUVNHSWduMm1HTEthU2pBZk0tcUltYmVhcjJ6TDQ4bWN4UGs5VHh2cWp0dndobWVuVlZlc1ljR0VsdnFuYkdjRkF3VDJRYkpQWW8xQUhxMmJDX2tfenV4bHAyZTJFQjh6WFltWHp4YUE0MHJwNVYwdmhPX1FqLWfSAZcBQVVfeXFMTXlPc1IzcEpqQ0Rmajd6b0JnOVZ4cjl6bi1Kc2F4bHdQakp0eVB0SUFIWFoxRmx1RVhud2lJT1k5RExGWWhxbnJmWHJ2czZ5MnFYNFZEM1BzRmxOOFNzSWtQQ2JZMjlnUUFSOVdBbnhDMEVEcmpxSXUyNS1XLVI0VlBBcjBCZHFKdEE4QXFCbWJMZW1DUWpJcw?oc=5)
-
----
-
-### [Bausch + Lomb Receives FDA Clearance for Elios System for Implant-Free Glaucoma Intervention](https://news.google.com/rss/articles/CBMitwFBVV95cUxOckUwTUNSelBTZGdNOXA0VFZLRnY0WmQya0lrUVhFTFY5dWhaRkFXU2kyREhiOFotUGJPZWFNWFdOdWE2WjRwZXlnS2U1N2ZRYU1ySzNHVGlScGZETGxJZXp5TkhsMU9KNnJQUFY2M3F0bHBZRHB0V1ZIcGRxTHJIcFJFTjBYdUR3WFZ4M3BQU0JHRkRuOU9EU3IteHBBYjBoVjJERmVBc2NucDF1ZHJtRjI1ams2eWc?oc=5)
-
-2026-12-22 <span class="news-indication-tag">glaucoma</span>
-
-<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
-
-Source: [Eyewire+](https://news.google.com/rss/articles/CBMitwFBVV95cUxOckUwTUNSelBTZGdNOXA0VFZLRnY0WmQya0lrUVhFTFY5dWhaRkFXU2kyREhiOFotUGJPZWFNWFdOdWE2WjRwZXlnS2U1N2ZRYU1ySzNHVGlScGZETGxJZXp5TkhsMU9KNnJQUFY2M3F0bHBZRHB0V1ZIcGRxTHJIcFJFTjBYdUR3WFZ4M3BQU0JHRkRuOU9EU3IteHBBYjBoVjJERmVBc2NucDF1ZHJtRjI1ams2eWc?oc=5)
-
----
-
-### [Improvement in Gas Exchange in Mild Pulmonary Hypertension Associated With Chronic Obstructive Pulmonary Disease Following Transition From Macitentan to Tadalafil: A Case Report](https://news.google.com/rss/articles/CBMiuwJBVV95cUxOWEsxbjgxbS1VN1VhTm9RalBCdHRXaTBwVnV5ZDdpQlF1NElFVGdJal9jdVJ5NERUNHNKT3RBejNQZFY1RUtMcjZ4QzdNU21Ed2ljMi16NjlNZnNXcDc4R3VhRmtfVXpBSGR5Q3pwcWhoZHJOLU4tNXNMeUt5UW5UUzZ0SzRWVy1ZZE9tZzlFdmQ5cWc4R1lDWlVHc0hsMTF6YXotSGZEMjVyNEo3TnVfTVRpZmJQNEpBWWtyV2VFTmcxbkNXek9aSGl5LTF2WmF3NUFGeVU2TDQ1VnJ2WnFCcmtJcEZ6RlpXNDhPZTdXcWJ3dm90ZkFNcVRUVWwwNkZ5OXUxSHl5SC1MbXZNRmNvS3poZzlkOVpEVG9LMGFpR1NFRGVnbThubV9Gd0wxQWdwbnF0ZVoyVW5YRUE?oc=5)
-
-2026-12-22 <span class="news-drug-tag">Tadalafil</span> <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">chronic obstructive pulmonary disease</span> <span class="news-indication-tag">pulmonary hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMiuwJBVV95cUxOWEsxbjgxbS1VN1VhTm9RalBCdHRXaTBwVnV5ZDdpQlF1NElFVGdJal9jdVJ5NERUNHNKT3RBejNQZFY1RUtMcjZ4QzdNU21Ed2ljMi16NjlNZnNXcDc4R3VhRmtfVXpBSGR5Q3pwcWhoZHJOLU4tNXNMeUt5UW5UUzZ0SzRWVy1ZZE9tZzlFdmQ5cWc4R1lDWlVHc0hsMTF6YXotSGZEMjVyNEo3TnVfTVRpZmJQNEpBWWtyV2VFTmcxbkNXek9aSGl5LTF2WmF3NUFGeVU2TDQ1VnJ2WnFCcmtJcEZ6RlpXNDhPZTdXcWJ3dm90ZkFNcVRUVWwwNkZ5OXUxSHl5SC1MbXZNRmNvS3poZzlkOVpEVG9LMGFpR1NFRGVnbThubV9Gd0wxQWdwbnF0ZVoyVW5YRUE?oc=5)
-
----
-
-### [FDA clears Bausch + Lomb’s ELIOS laser for glaucoma surgery - Ophthalmology Times](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQlJtck42aldyNy1sTEllOTljT1gzcnBudkZZWGxvbWQ3MTJhTDNEVXJzbS16LU1zbmpIN0p4dmF0TDBKZUZCbVk1Z1FnX25oWWJHb2N3TXdXOFNZUHhIcER3VWVhT2c3bFZQWEZaWDFiRGw3QVdvQm1aRng5SWxFM3JORXlHRVhRMExqNnZieW5VbUwyNVFUSTFpOTFlaENvVFZ2M1prSDQ?oc=5)
-
-2026-12-21 <span class="news-indication-tag">glaucoma</span>
-
-<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
-
-Source: [Ophthalmology Times](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQlJtck42aldyNy1sTEllOTljT1gzcnBudkZZWGxvbWQ3MTJhTDNEVXJzbS16LU1zbmpIN0p4dmF0TDBKZUZCbVk1Z1FnX25oWWJHb2N3TXdXOFNZUHhIcER3VWVhT2c3bFZQWEZaWDFiRGw3QVdvQm1aRng5SWxFM3JORXlHRVhRMExqNnZieW5VbUwyNVFUSTFpOTFlaENvVFZ2M1prSDQ?oc=5)
 
 ---
 

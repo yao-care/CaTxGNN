@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Fluorometholone. 9 predicted indications."
 permalink: /news/fluorometholone/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-31
 ---
 
 # Fluorometholone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="What news is there about Fluorometholone?">
-<strong>Fluorometholone</strong> currently has <strong>18 news articles</strong>, with 9 predicted indications.
+<strong>Fluorometholone</strong> currently has <strong>19 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Fluorometholone with the lat
 <p><a href="{{ '/drugs/fluorometholone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (18)
+## Related News (19)
+
+### [Bimekizumab Tied to Lower Flare Rate in SpA-Related Uveitis](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOd2s4NVhLdUJHZzZVWGk1d3RrMWlZOXpXNXZ1UWwydFIwcTZmdDJzLTJfSTZBNlR3OHpaT2x5NWw2c1FIQ0JQeTNkaGtBLThfOElTQWJFZXhvR1JHREdXV3ZGWFgxbjBkT3hreEZPZmlfeC1rdnZZNm5HdzZZZUZYcVZWNlluOXRWNnA0MW0tZ09qOThoaU42eC05cUpVTUYtYkY4OEVDeVE?oc=5)
+
+2026-12-29 <span class="news-indication-tag">uveitis</span>
+
+<span class="news-basis">Link: “uveitis” → original (approved) indication</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOd2s4NVhLdUJHZzZVWGk1d3RrMWlZOXpXNXZ1UWwydFIwcTZmdDJzLTJfSTZBNlR3OHpaT2x5NWw2c1FIQ0JQeTNkaGtBLThfOElTQWJFZXhvR1JHREdXV3ZGWFgxbjBkT3hreEZPZmlfeC1rdnZZNm5HdzZZZUZYcVZWNlluOXRWNnA0MW0tZ09qOThoaU42eC05cUpVTUYtYkY4OEVDeVE?oc=5)
+
+---
 
 ### [Persistent Ear Itching Reveals Ear Mites in 63-Year-Old Man, Raising Otitis Externa Risk](https://news.google.com/rss/articles/CBMiigFBVV95cUxNcHFTWlBndlFvZjJobnF4NkQzaWl3Vmg0M1Vvc2tJRHM2UjdTTlA2eE9wSDRMYXFjaWJvb2MxcTFuTUlBTGF2Qjh3T3BJdlU4RmcyNTRydUVnSExrVVQtWWJfVUp6cGxLenV6WGw4ejR1dzE0N09pV3RmcjdULXdnWDFlS0ZqVzBid0E?oc=5)
 

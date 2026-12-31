@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "hair loss (alopecia) News"
+title: "baldness (alopecia) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about hair loss (alopecia). 48 articles, 21 related drugs."
+description: "Health news about baldness (alopecia). 50 articles, 21 related drugs."
 permalink: /news/alopecia/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
-# hair loss (alopecia) News
+# baldness (alopecia) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about hair loss (alopecia)?">
-<strong>hair loss (alopecia)</strong> currently has <strong>48 news articles</strong> and 21 related drugs.
+<p class="key-answer" data-question="What news is there about baldness (alopecia)?">
+<strong>baldness (alopecia)</strong> currently has <strong>50 news articles</strong> and 21 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “hair loss” and lists the drugs in the CaTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “baldness” and lists the drugs in the CaTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -46,7 +46,15 @@ This page brings together the latest health news about “hair loss” and lists
 </ul>
 </div>
 
-## Related News (48)
+## Related News (50)
+
+### [S'pore Man Claims Hair Salon Tried Selling RM431 Treatment By Making Fun Of His Baldness](https://news.google.com/rss/articles/CBMirwFBVV95cUxQczkyMi1JcXhKVS11cndvY0Jyai1aNGFnblNLcVZ5S19wNDAtWWRmUFpiNlU3NjZSZEpjSG1NMWp4Y0YtNTRmSmRfLU5nNEdOQ080eHJtOWpBNnN5QUR6Q2I1WkhWaU9ISGdtc2J6Ymhqd0hDU0pNQThEdzFWaklBZXFjbTRyU1ZlV0Nsb3BvSnk1SUVxOU9Ga3lsbzZzUDJtY1E5RDBCZ2l2c0ZOcl9N?oc=5)
+
+2026-12-30
+
+Source: [WeirdKaya](https://news.google.com/rss/articles/CBMirwFBVV95cUxQczkyMi1JcXhKVS11cndvY0Jyai1aNGFnblNLcVZ5S19wNDAtWWRmUFpiNlU3NjZSZEpjSG1NMWp4Y0YtNTRmSmRfLU5nNEdOQ080eHJtOWpBNnN5QUR6Q2I1WkhWaU9ISGdtc2J6Ymhqd0hDU0pNQThEdzFWaklBZXFjbTRyU1ZlV0Nsb3BvSnk1SUVxOU9Ga3lsbzZzUDJtY1E5RDBCZ2l2c0ZOcl9N?oc=5)
+
+---
 
 ### [Influencer Mikayla Nogueira Breaks Down While Showing Followers Her Hair Loss, on Video](https://news.google.com/rss/articles/CBMiakFVX3lxTE5KYm5pcXIzS3FsejNzLW9Wc29pMFlJaEswdGJfTDlqRUhMZTFRZV9zNFJRVjJ4alh6cHZrN1RCSjFURThmVkhmNkU5MkRYN2VNNDZINDRnVDZQdDhGN05iX2xOTTZNbENZTGc?oc=5)
 
@@ -117,6 +125,14 @@ Source: [The Atlanta Journal-Constitution](https://news.google.com/rss/articles/
 2026-12-28
 
 Source: [Ireland Live News](https://news.google.com/rss/articles/CBMiygFBVV95cUxNZU93VHRFQjFnME52RnpyYjBuTTBkT2Iya2IxaldPZWY3Nzk1T0RMTkhZYWJwWHA1eHBqSXRmbWZqbFRrTlFuUEU4YUd2bjVncVRPcXZ5SVllTllBaE1zd1JsY1JjMUw4RnFYWjdCb2F1YmhkbzZkSlNNTWJXZXY0NXNUN0Z6LTNnbmludmVOdUpSX1pVbjhsM1ExNnVwczBVQjFCUXk0QzhlcWl3RXRmeS1WeF9qNTJjOFd5Y19IU0hXbENSMktrRy1R?oc=5)
+
+---
+
+### [Male pattern baldness and mental health: why hair loss can be more than a cosmetic concern - ATV Today](https://news.google.com/rss/articles/CBMiWkFVX3lxTE41bk55MjU1YlBBOXpVY1F5ZVU5RzVfY0Q5M1lSZWZRWkljWW0xV2VwMENZQVVWQXNYRUNTcFVJQ3FiWGxPMnlHMjQzY3ktT1pXNVltT1lFNWt1UQ?oc=5)
+
+2026-12-28
+
+Source: [ATV Today](https://news.google.com/rss/articles/CBMiWkFVX3lxTE41bk55MjU1YlBBOXpVY1F5ZVU5RzVfY0Q5M1lSZWZRWkljWW0xV2VwMENZQVVWQXNYRUNTcFVJQ3FiWGxPMnlHMjQzY3ktT1pXNVltT1lFNWt1UQ?oc=5)
 
 ---
 

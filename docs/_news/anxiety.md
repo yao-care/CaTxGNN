@@ -3,9 +3,9 @@ layout: default
 title: "anxiety News"
 parent: Health News
 nav_exclude: true
-description: "Health news about anxiety. 1 articles, 9 related drugs."
+description: "Health news about anxiety. 2 articles, 9 related drugs."
 permalink: /news/anxiety/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-31
 ---
 
 # anxiety News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about anxiety?">
-<strong>anxiety</strong> currently has <strong>1 news articles</strong> and 9 related drugs.
+<strong>anxiety</strong> currently has <strong>2 news articles</strong> and 9 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -45,7 +45,15 @@ This page brings together the latest health news about “anxiety” and lists t
 </ul>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [5 Tips for Better Sleep if You Have an Anxiety Disorder - Yahoo News Singapore](https://news.google.com/rss/articles/CBMid0FVX3lxTE9vZWUzQ3dSNjZRenBEcW1vakstZGoxUFU4Vk11MFFGbGxoYm9iQU5Rc3E0TGVOcS1iNW9Ib0JqbUNEeF9nZURCLUd3UzdqZjZha050dDRPeTBaOXZWUVBlUU1TTzB6bWFCZlVwNmNpeTJtdHJfT1Jr?oc=5)
+
+2026-12-30
+
+Source: [Yahoo News Singapore](https://news.google.com/rss/articles/CBMid0FVX3lxTE9vZWUzQ3dSNjZRenBEcW1vakstZGoxUFU4Vk11MFFGbGxoYm9iQU5Rc3E0TGVOcS1iNW9Ib0JqbUNEeF9nZURCLUd3UzdqZjZha050dDRPeTBaOXZWUVBlUU1TTzB6bWFCZlVwNmNpeTJtdHJfT1Jr?oc=5)
+
+---
 
 ### [Review Finds Venlafaxine and Duloxetine Effective First-Line Treatments for Generalised Anxiety Disorder](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdjkxNjY2dGVrTUltV3dDbm5iVmNwQ2FqZXhnXzVhQXk1UjRWdWgtTEtfblhGdHhmYi1FdWFUb3Z4VXJaUVdwVFRGcWtvTnRCYlBDaXBYWnVsdVJYRUlNVXhORi0wSjRDQzZSU0pmbzJiZmtHdGdTTUE3ZGUwNjZUOUc1b3Y5cGlqNWJGSlVrcE1tT1Uzd2czcG0wZGtVSkR3ZG5fOUh4OGt1NE02SXRuNVBkLWNCTmlETjl6dVpwcGdjV3VnV2EzeQ?oc=5)
 

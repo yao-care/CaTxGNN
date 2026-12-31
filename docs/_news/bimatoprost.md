@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Bimatoprost. 10 predicted indications."
 permalink: /news/bimatoprost/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Bimatoprost News
@@ -35,7 +35,7 @@ This page combines the AI-predicted indications for Bimatoprost with the latest 
 <li>congenital hypotrichosis milia</li>
 <li>diffuse alopecia areata</li>
 <li class="indication-matched">alopecia<span class="indication-tag">📰 hair loss</span></li>
-<li>genetic alopecia</li>
+<li class="indication-matched">genetic alopecia<span class="indication-tag">📰 male pattern baldness</span></li>
 <li>pulmonary arteriovenous malformation (disease)</li>
 </ul></li>
 </ul>
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Bimatoprost with the latest 
 </div>
 
 ## Related News (50)
+
+### [S'pore Man Claims Hair Salon Tried Selling RM431 Treatment By Making Fun Of His Baldness](https://news.google.com/rss/articles/CBMirwFBVV95cUxQczkyMi1JcXhKVS11cndvY0Jyai1aNGFnblNLcVZ5S19wNDAtWWRmUFpiNlU3NjZSZEpjSG1NMWp4Y0YtNTRmSmRfLU5nNEdOQ080eHJtOWpBNnN5QUR6Q2I1WkhWaU9ISGdtc2J6Ymhqd0hDU0pNQThEdzFWaklBZXFjbTRyU1ZlV0Nsb3BvSnk1SUVxOU9Ga3lsbzZzUDJtY1E5RDBCZ2l2c0ZOcl9N?oc=5)
+
+2026-12-30 <span class="news-indication-tag">baldness</span>
+
+<span class="news-basis">Link: “baldness” → predicted indication “alopecia” (L5)</span>
+
+Source: [WeirdKaya](https://news.google.com/rss/articles/CBMirwFBVV95cUxQczkyMi1JcXhKVS11cndvY0Jyai1aNGFnblNLcVZ5S19wNDAtWWRmUFpiNlU3NjZSZEpjSG1NMWp4Y0YtNTRmSmRfLU5nNEdOQ080eHJtOWpBNnN5QUR6Q2I1WkhWaU9ISGdtc2J6Ymhqd0hDU0pNQThEdzFWaklBZXFjbTRyU1ZlV0Nsb3BvSnk1SUVxOU9Ga3lsbzZzUDJtY1E5RDBCZ2l2c0ZOcl9N?oc=5)
+
+---
 
 ### [Genetic Study Maps Glaucoma Risk Loci and Candidate Cell Types](https://news.google.com/rss/articles/CBMikAFBVV95cUxQaFhDSU9LTFVVY0U3LTB5UDFCZWVMX2FibWE2aXlsZVN1aXZfLTVOcEs0TlQwRXlzTTR4ZlhmRWpSTWZESThzOXdmdzZzMVdyNmJmbTBFdmxiaVJVYmlUTFZDWjM1MlJlbUNDODJSWnFRbFFob0NnZHQ4TVR5dDQ2WVoxSXZlaFVMU2xwV3VhT08?oc=5)
 
@@ -161,6 +171,26 @@ Source: [The Atlanta Journal-Constitution](https://news.google.com/rss/articles/
 <span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
 
 Source: [Ireland Live News](https://news.google.com/rss/articles/CBMiygFBVV95cUxNZU93VHRFQjFnME52RnpyYjBuTTBkT2Iya2IxaldPZWY3Nzk1T0RMTkhZYWJwWHA1eHBqSXRmbWZqbFRrTlFuUEU4YUd2bjVncVRPcXZ5SVllTllBaE1zd1JsY1JjMUw4RnFYWjdCb2F1YmhkbzZkSlNNTWJXZXY0NXNUN0Z6LTNnbmludmVOdUpSX1pVbjhsM1ExNnVwczBVQjFCUXk0QzhlcWl3RXRmeS1WeF9qNTJjOFd5Y19IU0hXbENSMktrRy1R?oc=5)
+
+---
+
+### [Male pattern baldness and mental health: why hair loss can be more than a cosmetic concern - ATV Today](https://news.google.com/rss/articles/CBMiWkFVX3lxTE41bk55MjU1YlBBOXpVY1F5ZVU5RzVfY0Q5M1lSZWZRWkljWW0xV2VwMENZQVVWQXNYRUNTcFVJQ3FiWGxPMnlHMjQzY3ktT1pXNVltT1lFNWt1UQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">hair loss</span> <span class="news-indication-tag">male pattern baldness</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5); “male pattern baldness” → predicted indication “genetic alopecia” (L5)</span>
+
+Source: [ATV Today](https://news.google.com/rss/articles/CBMiWkFVX3lxTE41bk55MjU1YlBBOXpVY1F5ZVU5RzVfY0Q5M1lSZWZRWkljWW0xV2VwMENZQVVWQXNYRUNTcFVJQ3FiWGxPMnlHMjQzY3ktT1pXNVltT1lFNWt1UQ?oc=5)
+
+---
+
+### [Hardly anyone uses this surprisingly simple way to lower blood pressure - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTFBlb3NXRUE0SXpINEp2MGJOanFpWTIwOGhKLWFSaFlqZlB2Y29DSE45cXlhUXFnS21vZmFzdjZGQlBKMkhjTlNRTmJhUC1MbXpqdVJENkpFeV9mZGd2SndCOENHX2dHejJIMUVFdlF4MA?oc=5)
+
+2026-12-27 <span class="news-indication-tag">blood pressure</span>
+
+<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
+
+Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTFBlb3NXRUE0SXpINEp2MGJOanFpWTIwOGhKLWFSaFlqZlB2Y29DSE45cXlhUXFnS21vZmFzdjZGQlBKMkhjTlNRTmJhUC1MbXpqdVJENkpFeV9mZGd2SndCOENHX2dHejJIMUVFdlF4MA?oc=5)
 
 ---
 
@@ -511,36 +541,6 @@ Source: [Ophthalmology Times](https://news.google.com/rss/articles/CBMiqAFBVV95c
 <span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
 
 Source: [Business Wire](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOaktFN3c2Q3ViR2NxZWJGenoyN18tUU50N3ViWW9MYUVkTmExR0ZLMXF5a1VFWXRIQ1FYVUZ1ZnJDMXRuZEdqLTZFdk84WkYtTjhVQXhpMXZvZHp1SUIzVGI4SlVqTXFoRXZSczRmbUE3VmVSOFNlX1FieDAyMjA0UTJ1eGZDQzZaREp6TnlOa3VzMGZJcjdOUFNJa2dPZWcxSTdjV2tVTGVaekpJWHQ5ZFVvei0zX1UwQ3JLX3ZqR3FjcnpualgxbUdyNjBPYXpaOEpzVVpYNzcxXzVtb29hZ0Jn?oc=5)
-
----
-
-### [Inhaled treatment approved for pulmonary hypertension in lung disease - The Pharmacist](https://news.google.com/rss/articles/CBMisAFBVV95cUxQZDZ2dGo4UDNYMDZfdmlIcFF0Qy13ZmJxQnM1cnIyczktZ29aRW05SlMzdFFnbTVxU2w5SzQ5dFhIaFpCSWJYMy1rNnlnYXBOZ2NSUnloU1MxVEtJSGVOdDNKRXAzUkJyd1hNbjZzVkZ5MHZLNDJ0ZXdsRWVhS04zbG1MVl9JZzhVYnA2VDJTVUZuaFlaaFprNFdVZEFzeW80VXFTWEZBcUwtNnZpVHc0eQ?oc=5)
-
-2026-12-21 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [The Pharmacist](https://news.google.com/rss/articles/CBMisAFBVV95cUxQZDZ2dGo4UDNYMDZfdmlIcFF0Qy13ZmJxQnM1cnIyczktZ29aRW05SlMzdFFnbTVxU2w5SzQ5dFhIaFpCSWJYMy1rNnlnYXBOZ2NSUnloU1MxVEtJSGVOdDNKRXAzUkJyd1hNbjZzVkZ5MHZLNDJ0ZXdsRWVhS04zbG1MVl9JZzhVYnA2VDJTVUZuaFlaaFprNFdVZEFzeW80VXFTWEZBcUwtNnZpVHc0eQ?oc=5)
-
----
-
-### [Cleveland Clinic Names Drinks for Blood Pressure, From Beet Juice and Skim Milk to Hibiscus Tea, With a Cardiologist Weighing In - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMinAJBVV95cUxOMGE1ZkNJdTI4Yi13UmNZaDRSYk50bEtfemlldm92TW5qaWpDN0huYl9VeWMzbHZSeTlRVVQ2QjFHQ19HN2ltSjlEcVUxTmY3SmpqemkzY1d5WTRtMnRxTnVUb2hFNDhNdEIzYTk3LThSUzNXN0o2WW9adzh0NE9xQ1FoQ3AwOTJJVGdlbm1CU2o5LTRldTBlYjM1TElLNTZIdGdLazJOeTRGbnEwcUl1NHZJR3MwN18wSnRKR2RoaFA1UVdvamllX0pQcnFCUEI2bEw4bmkxNEVBcGFhV3dyd0ZqNG1rOFlwUWVlOXYyN3RwXzNZRXY1eTduTGNlVUxPZjkwSkZhZDFMb09pVWdzb2lzQ1cwcTVBMFhmQQ?oc=5)
-
-2026-12-21 <span class="news-indication-tag">blood pressure</span>
-
-<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMinAJBVV95cUxOMGE1ZkNJdTI4Yi13UmNZaDRSYk50bEtfemlldm92TW5qaWpDN0huYl9VeWMzbHZSeTlRVVQ2QjFHQ19HN2ltSjlEcVUxTmY3SmpqemkzY1d5WTRtMnRxTnVUb2hFNDhNdEIzYTk3LThSUzNXN0o2WW9adzh0NE9xQ1FoQ3AwOTJJVGdlbm1CU2o5LTRldTBlYjM1TElLNTZIdGdLazJOeTRGbnEwcUl1NHZJR3MwN18wSnRKR2RoaFA1UVdvamllX0pQcnFCUEI2bEw4bmkxNEVBcGFhV3dyd0ZqNG1rOFlwUWVlOXYyN3RwXzNZRXY1eTduTGNlVUxPZjkwSkZhZDFMb09pVWdzb2lzQ1cwcTVBMFhmQQ?oc=5)
-
----
-
-### [Diabetic man with chest pain and low blood pressure, La Mesa CA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOblRqelhfQXYxYUJCejAtajVZWVQ4RENabmZpN0hJX1BiSksycXduRjVrM0ZvOWlQV2g0SG9ZS05IcUJ6cGJEdkFnRjN6ZHJUS0RKY2FuUkszOVByTzZOT0pxZE5XNFBiUWctNVg4MkoydG9YYmVIaVR1Z1Z0SWxJcjBmN3NJbWJhcm1sT2F6T0hUdUdBRWY5dmYyMWZDeEgyQXluQlNTcEVRTW1NOFNBWllUaldoRVE1UExPX3ZWaERyZw?oc=5)
-
-2026-12-20 <span class="news-indication-tag">blood pressure</span> <span class="news-indication-tag">low blood pressure</span>
-
-<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOblRqelhfQXYxYUJCejAtajVZWVQ4RENabmZpN0hJX1BiSksycXduRjVrM0ZvOWlQV2g0SG9ZS05IcUJ6cGJEdkFnRjN6ZHJUS0RKY2FuUkszOVByTzZOT0pxZE5XNFBiUWctNVg4MkoydG9YYmVIaVR1Z1Z0SWxJcjBmN3NJbWJhcm1sT2F6T0hUdUdBRWY5dmYyMWZDeEgyQXluQlNTcEVRTW1NOFNBWllUaldoRVE1UExPX3ZWaERyZw?oc=5)
 
 ---
 

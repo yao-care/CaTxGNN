@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Meropenem. 7 predicted indications."
 permalink: /news/meropenem/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-31
 ---
 
 # Meropenem News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="What news is there about Meropenem?">
-<strong>Meropenem</strong> currently has <strong>26 news articles</strong>, with 7 predicted indications.
+<strong>Meropenem</strong> currently has <strong>25 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -32,14 +32,14 @@ This page combines the AI-predicted indications for Meropenem with the latest he
 <li class="indication-matched">laryngitis<span class="indication-tag">📰 laryngitis</span></li>
 <li class="indication-matched">paratyphoid fever<span class="indication-tag">📰 paratyphoid fever</span></li>
 <li>Lyme disease</li>
-<li class="indication-matched">gonococcal urethritis<span class="indication-tag">📰 gonorrhea</span></li>
+<li class="indication-matched">gonococcal urethritis<span class="indication-tag">📰 gonorrhoea</span></li>
 <li>Ureaplasma urethritis</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/meropenem/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (26)
+## Related News (25)
 
 ### [Woman's South Pole mission to support Lyme disease charity - Bournemouth Echo](https://news.google.com/rss/articles/CBMiowFBVV95cUxQMklYNUhTbnpNWmRXNFBka1lNdEp3M3RmNTBnaTk4dUQyaXBEVWt2SXhkaWp5OFozZGxFS1o3V0lTWHFCSTFvRkxGTHJYaEdCUk5QTDQ5NFltMjZkdFczVGtRSmEycERZb3RUZ1EyRGh3RlV6eFR5VC13Tk5DbWlxYWFKVWxZMlhGZzRRN1V1MnI0Wk5HQi1kelJYZExsdm4zY3JZ?oc=5)
 
@@ -288,16 +288,6 @@ Source: [Head Topics](https://news.google.com/rss/articles/CBMinAFBVV95cUxPSHYxa
 <span class="news-basis">Link: “meropenem” → the news mentions this drug</span>
 
 Source: [Contagion Live](https://news.google.com/rss/articles/CBMirgFBVV95cUxNd2ttUEV4SVJKeDZJRzFlWWgyTW12SV8yZDdoUUVwdEVUX3BXY1ZaNnZJdExHb3pUeWJtNWdLalVBWkpkREN5elh5YzN5MldsRzVhRE9ETlk2aHBBbW1wQk9nLVc5Xy16MnNtR01KTXhsN0Fxel9jYmZmZmhXdDVBSTBXLUNtTEtVM0NoQWxLcklnZVotSGVPRGhOdFZTeXBpWHY3cGhSREF6aHNHTlE?oc=5)
-
----
-
-### [EMA accepts zoliflodacin application for gonorrhea treatment](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZFJHbmZmYjJjZXRpS19oOWdud2RQMFV1OHp5ejBPenVkQmUxb0UtQ1RKSFdYNHdFOU5UU1RRME9ZQ0I1eXJMQktJX0pKS2VNSnNEUDNaSHlqMkJDU0hZNk9qaFlvTjVwVm1mS2tDejJWcnVERHhyTUxzQUdpaGo5MVlIRGFCT0tiTUZld21EcE1Va2dOc3hLUjVkOUdWa3JoVllseGRCVFNYMXpDWGlUVDdmbXVGSEZq?oc=5)
-
-2026-11-30 <span class="news-indication-tag">gonorrhea</span>
-
-<span class="news-basis">Link: “gonorrhea” → predicted indication “gonococcal urethritis” (L5)</span>
-
-Source: [Investing.com](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZFJHbmZmYjJjZXRpS19oOWdud2RQMFV1OHp5ejBPenVkQmUxb0UtQ1RKSFdYNHdFOU5UU1RRME9ZQ0I1eXJMQktJX0pKS2VNSnNEUDNaSHlqMkJDU0hZNk9qaFlvTjVwVm1mS2tDejJWcnVERHhyTUxzQUdpaGo5MVlIRGFCT0tiTUZld21EcE1Va2dOc3hLUjVkOUdWa3JoVllseGRCVFNYMXpDWGlUVDdmbXVGSEZq?oc=5) · [StreetInsider](https://news.google.com/rss/articles/CBMixwFBVV95cUxNZ3I4aWo3QlVNbE8zM19rTHZNTFFSZF9rNDFHYkc5d0pWV0ZLa2RQVDNxcXpEQjl3TUY2dGJ1QWdTNWpHeXR1R3ZOcmxuMTROOUh4b29LRjVnX09tbXE3S3NKaEJ6OUVRRG5XTFVGU1hzZ1JSMTVsUkxjaFJvcmMzS1dsMEtQRUU1eXVRY0tNRmNfcllobW1xTEZ2djNvOFBqc0R6Um9tTndRY0hGX3BBaXRZYlduc0pzLUhUd2Q0WlVwbnE5bHZj?oc=5)
 
 ---
 

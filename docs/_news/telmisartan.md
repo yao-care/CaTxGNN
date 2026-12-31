@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Telmisartan. 9 predicted indications."
 permalink: /news/telmisartan/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-31
 ---
 
 # Telmisartan News
@@ -34,7 +34,7 @@ This page combines the AI-predicted indications for Telmisartan with the latest 
 <li>pulmonary hypertension owing to lung disease and/or hypoxia</li>
 <li>pulmonary hypertension with unclear multifactorial mechanism</li>
 <li>malignant hypertensive renal disease</li>
-<li class="indication-matched">intracerebral hemorrhage<span class="indication-tag">📰 bleed on the brain</span></li>
+<li class="indication-matched">intracerebral hemorrhage<span class="indication-tag">📰 brain bleed</span></li>
 <li>Braddock syndrome</li>
 </ul></li>
 </ul>
@@ -42,6 +42,16 @@ This page combines the AI-predicted indications for Telmisartan with the latest 
 </div>
 
 ## Related News (50)
+
+### [Hardly anyone uses this surprisingly simple way to lower blood pressure - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTFBlb3NXRUE0SXpINEp2MGJOanFpWTIwOGhKLWFSaFlqZlB2Y29DSE45cXlhUXFnS21vZmFzdjZGQlBKMkhjTlNRTmJhUC1MbXpqdVJENkpFeV9mZGd2SndCOENHX2dHejJIMUVFdlF4MA?oc=5)
+
+2026-12-27 <span class="news-indication-tag">blood pressure</span>
+
+<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
+
+Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTFBlb3NXRUE0SXpINEp2MGJOanFpWTIwOGhKLWFSaFlqZlB2Y29DSE45cXlhUXFnS21vZmFzdjZGQlBKMkhjTlNRTmJhUC1MbXpqdVJENkpFeV9mZGd2SndCOENHX2dHejJIMUVFdlF4MA?oc=5)
+
+---
 
 ### [Patient with low blood pressure on Upper East Side, New York NY - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNa0Z4UnRWRF94UlJXSHY4MjNUWDhQSzlCUFRzY1RKczZEbUhibDZ0TlA0VE9iMTRiWjF3YjhRdFpFQzBGYlJHeU1MR1VuMHZJOUUzMW9abEl3MFh0MjlramNfRHFjamFjU0RGalh6YTh4UWR5OVhwV0h0QjIzVkszcTM3T0M1QkhrOFpZNnJrVjlfcHJKZm02UGFTcGg2MmVzWi1zb0lkVzJuNE1BVFRXSG1UdnQxeUR5UmtjS3hWZmZRdw?oc=5)
 
@@ -546,16 +556,6 @@ Source: [International Business Times UK](https://news.google.com/rss/articles/C
 <span class="news-basis">Link: “brain bleed” → predicted indication “intracerebral hemorrhage” (L5)</span>
 
 Source: [The Sporting Base](https://news.google.com/rss/articles/CBMieEFVX3lxTE9uZ0VuNGoxWnY3cEdGM3lvWnV3c0hfSG4xTXpkcTBObi0yUGVoUFFLdHR0SE03Z3JmcFhVQXc2UGRyYmZEMDA3VFhMcFhQbVB6UnNoQmU5MTZnMmpWQnhLandTanlPR2h6T05IanN5SHFkV2lUNWZzeA?oc=5)
-
----
-
-### [Man arrested after assault leaves victim with bleed on the brain - Great Yarmouth Mercury](https://news.google.com/rss/articles/CBMiowFBVV95cUxOZm9uOENTckJYY3RibGN4bFRuWGtJRmtuNnNaZFY4ekZUT010Z3ItSkFhaEZ3dWRQUlI5c1BYMkprbmliNWhCOE9fTnd3bHB3eFlRS3lRd1lId0dWLVhHVVNLQ2VuZnF0STFPYUpTajgtbEttcm96VlFLbWtoV1p1bWRBNlItSUNSXzdNZzdUclNWeHVwblNIamd3d2ZOdUtueUNr?oc=5)
-
-2026-12-15 <span class="news-indication-tag">bleed on the brain</span>
-
-<span class="news-basis">Link: “bleed on the brain” → predicted indication “intracerebral hemorrhage” (L5)</span>
-
-Source: [Great Yarmouth Mercury](https://news.google.com/rss/articles/CBMiowFBVV95cUxOZm9uOENTckJYY3RibGN4bFRuWGtJRmtuNnNaZFY4ekZUT010Z3ItSkFhaEZ3dWRQUlI5c1BYMkprbmliNWhCOE9fTnd3bHB3eFlRS3lRd1lId0dWLVhHVVNLQ2VuZnF0STFPYUpTajgtbEttcm96VlFLbWtoV1p1bWRBNlItSUNSXzdNZzdUclNWeHVwblNIamd3d2ZOdUtueUNr?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Tamsulosin. 10 predicted indications."
 permalink: /news/tamsulosin/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Tamsulosin News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Tamsulosin with the latest h
 </div>
 
 ## Related News (50)
+
+### [S'pore Man Claims Hair Salon Tried Selling RM431 Treatment By Making Fun Of His Baldness](https://news.google.com/rss/articles/CBMirwFBVV95cUxQczkyMi1JcXhKVS11cndvY0Jyai1aNGFnblNLcVZ5S19wNDAtWWRmUFpiNlU3NjZSZEpjSG1NMWp4Y0YtNTRmSmRfLU5nNEdOQ080eHJtOWpBNnN5QUR6Q2I1WkhWaU9ISGdtc2J6Ymhqd0hDU0pNQThEdzFWaklBZXFjbTRyU1ZlV0Nsb3BvSnk1SUVxOU9Ga3lsbzZzUDJtY1E5RDBCZ2l2c0ZOcl9N?oc=5)
+
+2026-12-30 <span class="news-indication-tag">baldness</span>
+
+<span class="news-basis">Link: “baldness” → predicted indication “alopecia” (L5)</span>
+
+Source: [WeirdKaya](https://news.google.com/rss/articles/CBMirwFBVV95cUxQczkyMi1JcXhKVS11cndvY0Jyai1aNGFnblNLcVZ5S19wNDAtWWRmUFpiNlU3NjZSZEpjSG1NMWp4Y0YtNTRmSmRfLU5nNEdOQ080eHJtOWpBNnN5QUR6Q2I1WkhWaU9ISGdtc2J6Ymhqd0hDU0pNQThEdzFWaklBZXFjbTRyU1ZlV0Nsb3BvSnk1SUVxOU9Ga3lsbzZzUDJtY1E5RDBCZ2l2c0ZOcl9N?oc=5)
+
+---
 
 ### [Influencer Mikayla Nogueira Breaks Down While Showing Followers Her Hair Loss, on Video](https://news.google.com/rss/articles/CBMiakFVX3lxTE5KYm5pcXIzS3FsejNzLW9Wc29pMFlJaEswdGJfTDlqRUhMZTFRZV9zNFJRVjJ4alh6cHZrN1RCSjFURThmVkhmNkU5MkRYN2VNNDZINDRnVDZQdDhGN05iX2xOTTZNbENZTGc?oc=5)
 
@@ -131,6 +141,16 @@ Source: [The Atlanta Journal-Constitution](https://news.google.com/rss/articles/
 <span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
 
 Source: [Ireland Live News](https://news.google.com/rss/articles/CBMiygFBVV95cUxNZU93VHRFQjFnME52RnpyYjBuTTBkT2Iya2IxaldPZWY3Nzk1T0RMTkhZYWJwWHA1eHBqSXRmbWZqbFRrTlFuUEU4YUd2bjVncVRPcXZ5SVllTllBaE1zd1JsY1JjMUw4RnFYWjdCb2F1YmhkbzZkSlNNTWJXZXY0NXNUN0Z6LTNnbmludmVOdUpSX1pVbjhsM1ExNnVwczBVQjFCUXk0QzhlcWl3RXRmeS1WeF9qNTJjOFd5Y19IU0hXbENSMktrRy1R?oc=5)
+
+---
+
+### [Male pattern baldness and mental health: why hair loss can be more than a cosmetic concern - ATV Today](https://news.google.com/rss/articles/CBMiWkFVX3lxTE41bk55MjU1YlBBOXpVY1F5ZVU5RzVfY0Q5M1lSZWZRWkljWW0xV2VwMENZQVVWQXNYRUNTcFVJQ3FiWGxPMnlHMjQzY3ktT1pXNVltT1lFNWt1UQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">hair loss</span> <span class="news-indication-tag">male pattern baldness</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [ATV Today](https://news.google.com/rss/articles/CBMiWkFVX3lxTE41bk55MjU1YlBBOXpVY1F5ZVU5RzVfY0Q5M1lSZWZRWkljWW0xV2VwMENZQVVWQXNYRUNTcFVJQ3FiWGxPMnlHMjQzY3ktT1pXNVltT1lFNWt1UQ?oc=5)
 
 ---
 
@@ -521,26 +541,6 @@ Source: [AusDoc](https://news.google.com/rss/articles/CBMingFBVV95cUxQSzFVVUFCOV
 <span class="news-basis">Link: “tamsulosin” → the news mentions this drug</span>
 
 Source: [Surrey Live](https://news.google.com/rss/articles/CBMilAFBVV95cUxPT0JaaVlEZlFlbVNrRXJOOEF4dHFKLUhTbWl6a1c5Wk5ISW9uMEZBcGxZUGVwSDIxVDBxb01tNlNud25VMmN6UVp5dDVILWJ0YUtKbXBJenBtazd4ckRfSktzcTdCaFBURjhDdUdBalljMG04OEtPb0FmME9IUnoyclVyQzh0QTRoOGxQODBzNTNtU3B10gGaAUFVX3lxTE81WEdRUTI0cUkzWFFvSkdlb2taeExNcklpMGd5OFJrMlZZb1ZKbUFtYjhxVmRTUEVpQ09hdnQ4ZVQxUXhCMy0zVGhtdWhmYUN0MmZUOXNYZGZzdEd6Ny1wLVpGS0N2VkphZ1hnLW1LT2c5elFQbnJjZDJ4ejZqY1VxN0d0dl9Vb3Q3YU5lN3BpZHpybjNULURQZHc?oc=5)
-
----
-
-### [Anyone on tamsulosin told ‘call NHS 111’ if they have 1 symptom](https://news.google.com/rss/articles/CBMigwFBVV95cUxNYllJbWN4X0FtZzdpOTRiaXh0OHFjQjhZVEFKcWtTaS0wT3E2UG42VFNXUzNqSVZoSjE0bGktTUMxQ1VpdkVCUTNLQzBTMWl3aVdpRVJFS0I5c3QzYjBjUnQ5XzlDcVFvZXRCX05ZaDdSZEgtVm5MVE9VOEE1NVRmWl9wTdIBiAFBVV95cUxPclZaUmRPV01mV2ttZkZ2VXRTSlF5VXdtWnRWa3BwLWI0MzB3THVZTDJWcURIbWxJNkFmd0UtM2lmVldna3JndnB0QWpPNVVXWlVrZ1dUSWdpTHVCNHRYQU90SklsUkNMTTI4RDFJcVd2RXFoNjJfVGVLbk9EYUVXaXdTb2JCWTNw?oc=5)
-
-2026-12-02 <span class="news-drug-tag">Tamsulosin</span>
-
-<span class="news-basis">Link: “tamsulosin” → the news mentions this drug</span>
-
-Source: [Mirror](https://news.google.com/rss/articles/CBMigwFBVV95cUxNYllJbWN4X0FtZzdpOTRiaXh0OHFjQjhZVEFKcWtTaS0wT3E2UG42VFNXUzNqSVZoSjE0bGktTUMxQ1VpdkVCUTNLQzBTMWl3aVdpRVJFS0I5c3QzYjBjUnQ5XzlDcVFvZXRCX05ZaDdSZEgtVm5MVE9VOEE1NVRmWl9wTdIBiAFBVV95cUxPclZaUmRPV01mV2ttZkZ2VXRTSlF5VXdtWnRWa3BwLWI0MzB3THVZTDJWcURIbWxJNkFmd0UtM2lmVldna3JndnB0QWpPNVVXWlVrZ1dUSWdpTHVCNHRYQU90SklsUkNMTTI4RDFJcVd2RXFoNjJfVGVLbk9EYUVXaXdTb2JCWTNw?oc=5)
-
----
-
-### [This convenient laser cap can help change your hair loss - TAG24 NEWS USA INC](https://news.google.com/rss/articles/CBMi9wFBVV95cUxOeUtpNDdiMXkyMTZEVTI2X01JOEtCc1ZFNTU5Q0hhN1R2MEIxNmVMN1R2RFhnaUZUSGZDZ1hZRTJ1TlYyU3JFQkNuTndlS0Zvazc5Mkh3YlNLZDZtRFgyMmc5NjlnNWdGX3JwYTRWckJCRkJ4dlQxWUdic2x2dFdNNVhheE5CNHQzNnFuSFRwSko0bS1zVFdQeFZzWko1bFdXUEF4cnVFTWZyVF9WQjFwVmRyQnp5OWZvcUVZTnlWOWQ4Nl9lRmhIZGpsTUFPSmROYUhTN0w4QzVKbGRVbHJhd3hRaWVMaDVpUExRME1WNGpRN25GMXVN0gH3AUFVX3lxTE55S2k0N2IxeTIxNkRVMjZfTUk4S0JzVkU1NTlDSGE3VHYwQjE2ZUw3VHZEWGdpRlRIZkNnWFlFMnVOVjJTckVCQ25Od2VLRm9rNzkySHdiU0tkNm1EWDIyZzk2OWc1Z0ZfcnBhNFZyQkJGQnh2VDFZR2JzbHZ0V001WGF4TkI0dDM2cW5IVHBKSjRtLXNUV1B4VnNaSjVsV1dQQXhydUVNZnJUX1ZCMXBWZHJCenk5Zm9xRVlOeVY5ZDg2X2VGaEhkamxNQU9KZE5hSFM3TDhDNUpsZFVscmF3eFFpZUxoNWlQTFEwTVY0alE3bkYxdU0?oc=5)
-
-2026-12-02 <span class="news-indication-tag">hair loss</span>
-
-<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
-
-Source: [TAG24 NEWS USA INC](https://news.google.com/rss/articles/CBMi9wFBVV95cUxOeUtpNDdiMXkyMTZEVTI2X01JOEtCc1ZFNTU5Q0hhN1R2MEIxNmVMN1R2RFhnaUZUSGZDZ1hZRTJ1TlYyU3JFQkNuTndlS0Zvazc5Mkh3YlNLZDZtRFgyMmc5NjlnNWdGX3JwYTRWckJCRkJ4dlQxWUdic2x2dFdNNVhheE5CNHQzNnFuSFRwSko0bS1zVFdQeFZzWko1bFdXUEF4cnVFTWZyVF9WQjFwVmRyQnp5OWZvcUVZTnlWOWQ4Nl9lRmhIZGpsTUFPSmROYUhTN0w4QzVKbGRVbHJhd3hRaWVMaDVpUExRME1WNGpRN25GMXVN0gH3AUFVX3lxTE55S2k0N2IxeTIxNkRVMjZfTUk4S0JzVkU1NTlDSGE3VHYwQjE2ZUw3VHZEWGdpRlRIZkNnWFlFMnVOVjJTckVCQ25Od2VLRm9rNzkySHdiU0tkNm1EWDIyZzk2OWc1Z0ZfcnBhNFZyQkJGQnh2VDFZR2JzbHZ0V001WGF4TkI0dDM2cW5IVHBKSjRtLXNUV1B4VnNaSjVsV1dQQXhydUVNZnJUX1ZCMXBWZHJCenk5Zm9xRVlOeVY5ZDg2X2VGaEhkamxNQU9KZE5hSFM3TDhDNUpsZFVscmF3eFFpZUxoNWlQTFEwTVY0alE3bkYxdU0?oc=5)
 
 ---
 

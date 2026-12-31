@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Midazolam. 1 predicted indications."
 permalink: /news/midazolam/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Midazolam News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about Midazolam?">
-<strong>Midazolam</strong> currently has <strong>47 news articles</strong>, with 1 predicted indications.
+<strong>Midazolam</strong> currently has <strong>50 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,107 @@ This page combines the AI-predicted indications for Midazolam with the latest he
 <p><a href="{{ '/drugs/midazolam/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (47)
+## Related News (50)
+
+### [College Student Depression and Anxiety Fell Again in 2026, but One in Three Still Reports Depressive Symptoms - Medical Daily](https://news.google.com/rss/articles/CBMimwFBVV95cUxPdHkwQm5yLXo1LXlTblpVVkQ5Y3c0YlRMcGVzMEFoT1lOVm9NRGNRS1lxWGlIdEd4TjBoNEs4TWZ4REoyM1JsTWxVYkUxZXQ2WUppcmpCaE1idVRNQmRYR2U3andrLWRhNmNQbl9ndFNPYkVUUGU1c2haRFRkSi1pSGtraWFuSVhMdjIyakVHaXpQdnJBMHVwcW52SQ?oc=5)
+
+2026-12-31 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [Medical Daily](https://news.google.com/rss/articles/CBMimwFBVV95cUxPdHkwQm5yLXo1LXlTblpVVkQ5Y3c0YlRMcGVzMEFoT1lOVm9NRGNRS1lxWGlIdEd4TjBoNEs4TWZ4REoyM1JsTWxVYkUxZXQ2WUppcmpCaE1idVRNQmRYR2U3andrLWRhNmNQbl9ndFNPYkVUUGU1c2haRFRkSi1pSGtraWFuSVhMdjIyakVHaXpQdnJBMHVwcW52SQ?oc=5)
+
+---
+
+### [Reddit’s founder has advice for college students with existential anxiety about their careers - Business Insider](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQlpKMnBiYXlWXzhnbjRKUTdENUs4UjNiOGMyeGM0UnlBSU1ERTdVLXJGYUNPNGZ5Z2xNblFQVE9sd3FQSHhTc05YTHlDUWxkOHBFYm05bnB2dWZsRm1nd2NWNXlJbEtjM0w4UGdiYW1ES29YclYyalRYSEVuTjBabVNpWGZXMDc2TVp1eE1zMmU1QXZZamNaU0NJVFhwUjJuWVpfR25vT0N5NUhfTHk2NE9md2d5emdEYWtB?oc=5)
+
+2026-12-31 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [Business Insider](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQlpKMnBiYXlWXzhnbjRKUTdENUs4UjNiOGMyeGM0UnlBSU1ERTdVLXJGYUNPNGZ5Z2xNblFQVE9sd3FQSHhTc05YTHlDUWxkOHBFYm05bnB2dWZsRm1nd2NWNXlJbEtjM0w4UGdiYW1ES29YclYyalRYSEVuTjBabVNpWGZXMDc2TVp1eE1zMmU1QXZZamNaU0NJVFhwUjJuWVpfR25vT0N5NUhfTHk2NE9md2d5emdEYWtB?oc=5)
+
+---
+
+### [QC vet dept calls for pet anti-anxiety wraps, empathy amid New Year - Manila Standard](https://news.google.com/rss/articles/CBMinwFBVV95cUxOWTQ3ZjlacW44ajlHMWdhaDcxVlFhYmdEcWlYUmFkRWZyUWJNQkM5czRVME42cXZVT1pOLXFYZXc4aGt5aTFWZV9meUZvNjd4TXBtREpRMGhpZzNJOVI5YnhPWW1YUG5pTXJVc0hEdWh6LU1YbW4wRzhCS3dHR1hzMFM4MXRiTHlmaUlnU3FLYmo2SE8zX0F4cTRRdEd5aHc?oc=5)
+
+2026-12-31 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [Manila Standard](https://news.google.com/rss/articles/CBMinwFBVV95cUxOWTQ3ZjlacW44ajlHMWdhaDcxVlFhYmdEcWlYUmFkRWZyUWJNQkM5czRVME42cXZVT1pOLXFYZXc4aGt5aTFWZV9meUZvNjd4TXBtREpRMGhpZzNJOVI5YnhPWW1YUG5pTXJVc0hEdWh6LU1YbW4wRzhCS3dHR1hzMFM4MXRiTHlmaUlnU3FLYmo2SE8zX0F4cTRRdEd5aHc?oc=5)
+
+---
+
+### [How to ease firework anxiety this New Year's Eve](https://news.google.com/rss/articles/CBMivwFBVV95cUxQVGVsTmEtQTVBX2xSaXVxNGRicUlsRFVMNzBqTUZPNjk0MUJ5cW5jR3k3WFZPcFhKakF6cnd0VDZneDRGRTR4dkNXQ1ZWNmNuTkRZUE1MVWF5NGEzZmZ5U0NLbzh5YzJLWmNySEFPOUd4RFN0VWFLaUdWWEVNN3FYdUdZbjIySEZ6QnJKNHFkSXkxS283T3pwRUdmUHhZa2MwdkZjeWdZOWN0Q2N3RDZ0XzhDRWxiMGVzTHNLZ1I0bw?oc=5)
+
+2026-12-30 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [WXOW](https://news.google.com/rss/articles/CBMivwFBVV95cUxQVGVsTmEtQTVBX2xSaXVxNGRicUlsRFVMNzBqTUZPNjk0MUJ5cW5jR3k3WFZPcFhKakF6cnd0VDZneDRGRTR4dkNXQ1ZWNmNuTkRZUE1MVWF5NGEzZmZ5U0NLbzh5YzJLWmNySEFPOUd4RFN0VWFLaUdWWEVNN3FYdUdZbjIySEZ6QnJKNHFkSXkxS283T3pwRUdmUHhZa2MwdkZjeWdZOWN0Q2N3RDZ0XzhDRWxiMGVzTHNLZ1I0bw?oc=5) · [WXOW](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOXzFGUWdrWUJXREdqMzBySGxYaDlLaGxiNjhKaXhhaGpnNVBxSHV4aks1Y0RNalNBRWtRa3B0UVl1TFRsNjl6bV82dHk4UTVlMWdpbENvRjBXSXQ1cndETUt5Y0VrbVRyUFNpazBPRzZGRnl4RmxYTUpFazY1Z1VjYjlneW9BUGZrekFfMGRZcXIzWnVJSlF4RGFJaWs1VEZfQ2xxRG1HU1N0VUZiTU55dko4SGVkREs5cU1Dd2I2Ri1sOTZoQ0Fnd2UyTEZwbXZF?oc=5)
+
+---
+
+### [Prosser ER plans VR care to ease pain and anxiety for kids - Nonstop Local News](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNOVdGblhKdXoxVGFhZjRZbmVqX3dZQUU5LTlPUlRQU3JrOEpMTzdhTmtJOTFiNVp4ejlsNXpEdHhqY1pYRnlVZllPMUpub2RsV0ZmajdMYXYyOHEzSW0yOFE0T05tX0duM1dQS2x4aXNmdzVxdTl4Ulk5Q053WGFua0o4LXhwMERUSnR5WGZvZ0xOT3NxUXFybFRHUmpSYjJ6SXZYa240RGNZdHJucEJlcGFGYk5UcFY0b0xlS29ENWo4LTV5ckFoVFBLY2tpT2ZRWVNxZ01hQ1dWMUg0Z1Qw?oc=5)
+
+2026-12-30 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [Nonstop Local News](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNOVdGblhKdXoxVGFhZjRZbmVqX3dZQUU5LTlPUlRQU3JrOEpMTzdhTmtJOTFiNVp4ejlsNXpEdHhqY1pYRnlVZllPMUpub2RsV0ZmajdMYXYyOHEzSW0yOFE0T05tX0duM1dQS2x4aXNmdzVxdTl4Ulk5Q053WGFua0o4LXhwMERUSnR5WGZvZ0xOT3NxUXFybFRHUmpSYjJ6SXZYa240RGNZdHJucEJlcGFGYk5UcFY0b0xlS29ENWo4LTV5ckFoVFBLY2tpT2ZRWVNxZ01hQ1dWMUg0Z1Qw?oc=5)
+
+---
+
+### [Gov’t orders takedown of posts fueling ‘anxiety’ over bank outages](https://news.google.com/rss/articles/CBMiowFBVV95cUxOcENaZjFFbUNhcUllbW9Qb3BDSDJITi1EWXhKd3NFNmJ6cS1UUEZpbWZ5YXU0MFhIQU1LZFluYmRvOXVJVzFlTC1zMFMxZ1JjZS1XMW9JQ19XU3BqNnBNeHZLWkx4Q3RaSmJtTVl4ai1HZ0Y3LWdxbjVXMGczbm93UDRsdUdWS1o1Q2ZNNFc2bGZfaGZuS3lMSXJzcXpVUVZhcFMw0gGoAUFVX3lxTE80VV9fdzFlY0lraWE3clNzeDVuRm9pVVJGWlA1Z2hGNjMzaGlpUXgxQkdwNEpHUktoOVJoVDlpM21JYzllUkdmamJoOHZ4OWhVbW1iSGR1Z2lYQzhMdGlsSnpZb2JaWEVTOG5YVUhKcmF1dDE2WThJZklvWHhVeHVsWHZleWRYQU9YOTRYa1dmQXlTU3pNaFNnemV5VDloTm5MLU9MSm0yag?oc=5)
+
+2026-12-30 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [Inquirer.net](https://news.google.com/rss/articles/CBMiowFBVV95cUxOcENaZjFFbUNhcUllbW9Qb3BDSDJITi1EWXhKd3NFNmJ6cS1UUEZpbWZ5YXU0MFhIQU1LZFluYmRvOXVJVzFlTC1zMFMxZ1JjZS1XMW9JQ19XU3BqNnBNeHZLWkx4Q3RaSmJtTVl4ai1HZ0Y3LWdxbjVXMGczbm93UDRsdUdWS1o1Q2ZNNFc2bGZfaGZuS3lMSXJzcXpVUVZhcFMw0gGoAUFVX3lxTE80VV9fdzFlY0lraWE3clNzeDVuRm9pVVJGWlA1Z2hGNjMzaGlpUXgxQkdwNEpHUktoOVJoVDlpM21JYzllUkdmamJoOHZ4OWhVbW1iSGR1Z2lYQzhMdGlsSnpZb2JaWEVTOG5YVUhKcmF1dDE2WThJZklvWHhVeHVsWHZleWRYQU9YOTRYa1dmQXlTU3pNaFNnemV5VDloTm5MLU9MSm0yag?oc=5)
+
+---
+
+### [Effect of Immersive Virtual Reality on Intraoperative Anxiety in Patients Undergoing Orthopedic Surgeries Under Regional Anesthesia: A Randomized Controlled Trial](https://news.google.com/rss/articles/CBMipwJBVV95cUxPVmpXUmJJUWZROHlXSGthbUhvNnJhdjA0T2c0WENFMjZRMlJtdjRiNUlzc2lIczViYlMtN00yeFZ1bG9lSDJrT2RZeS15X2FJeGpqUFV3TE9LMU5rbWRrajNZbEhNNnRSTGl3RHFBWVFic0V1OFFfdTZTUkdyUDVxRzFJc3NSUUthLXdYVkYyazdub2FxZGZJcTVEWkFkU19qNEJSalZHYU9FRUZWQW1SMUl0c3UybTdLYTdDbmQxWllnZkE1OFRzalR3U3YwUnBCdWFWQ19fYlVFeDJRS2NoUU54LW5IRjVNR2xtMnhPVDRDazJNS2g0VThPcmg0ODNBVnF1cjBMTF9TclZxb0FDbFdWM0s1X0xSSThsTWRPU2pnczdiMXZV?oc=5)
+
+2026-12-30 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMipwJBVV95cUxPVmpXUmJJUWZROHlXSGthbUhvNnJhdjA0T2c0WENFMjZRMlJtdjRiNUlzc2lIczViYlMtN00yeFZ1bG9lSDJrT2RZeS15X2FJeGpqUFV3TE9LMU5rbWRrajNZbEhNNnRSTGl3RHFBWVFic0V1OFFfdTZTUkdyUDVxRzFJc3NSUUthLXdYVkYyazdub2FxZGZJcTVEWkFkU19qNEJSalZHYU9FRUZWQW1SMUl0c3UybTdLYTdDbmQxWllnZkE1OFRzalR3U3YwUnBCdWFWQ19fYlVFeDJRS2NoUU54LW5IRjVNR2xtMnhPVDRDazJNS2g0VThPcmg0ODNBVnF1cjBMTF9TclZxb0FDbFdWM0s1X0xSSThsTWRPU2pnczdiMXZV?oc=5)
+
+---
+
+### [5 Tips for Better Sleep if You Have an Anxiety Disorder - Yahoo News Singapore](https://news.google.com/rss/articles/CBMid0FVX3lxTE9vZWUzQ3dSNjZRenBEcW1vakstZGoxUFU4Vk11MFFGbGxoYm9iQU5Rc3E0TGVOcS1iNW9Ib0JqbUNEeF9nZURCLUd3UzdqZjZha050dDRPeTBaOXZWUVBlUU1TTzB6bWFCZlVwNmNpeTJtdHJfT1Jr?oc=5)
+
+2026-12-30 <span class="news-indication-tag">anxiety disorder</span> <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety disorder” → original (approved) indication; “anxiety” → original (approved) indication</span>
+
+Source: [Yahoo News Singapore](https://news.google.com/rss/articles/CBMid0FVX3lxTE9vZWUzQ3dSNjZRenBEcW1vakstZGoxUFU4Vk11MFFGbGxoYm9iQU5Rc3E0TGVOcS1iNW9Ib0JqbUNEeF9nZURCLUd3UzdqZjZha050dDRPeTBaOXZWUVBlUU1TTzB6bWFCZlVwNmNpeTJtdHJfT1Jr?oc=5)
+
+---
+
+### [Scaramucci Says 40 Years of Outsourcing, Inflation and Wage Anxiety Fueled Trump's Rise: 'Most People See It as a Rigged System'](https://news.google.com/rss/articles/CBMinAFBVV95cUxOX29GZElMNERXZkRXbnJuQUlkaGFLT1BROVJTSzJERlpvUnlnVXhwTVY2SmtudUdjeFJwXzdfUjNoc0Z3UTJaUzVhZkNfYkJqaFg3cEF1ckppTUNlXzBLSVMxOGxnQktud3pVY2IyQzRwY0RrTkpDNG9mak15aHdEVUZOb3poMlFoVmljR3MtajZqVHF6QjNjUHZtREI?oc=5)
+
+2026-12-30 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [Yahoo](https://news.google.com/rss/articles/CBMinAFBVV95cUxOX29GZElMNERXZkRXbnJuQUlkaGFLT1BROVJTSzJERlpvUnlnVXhwTVY2SmtudUdjeFJwXzdfUjNoc0Z3UTJaUzVhZkNfYkJqaFg3cEF1ckppTUNlXzBLSVMxOGxnQktud3pVY2IyQzRwY0RrTkpDNG9mak15aHdEVUZOb3poMlFoVmljR3MtajZqVHF6QjNjUHZtREI?oc=5)
+
+---
+
+### [Kayla Arus Joins Feeling Good, Offering Online Anxiety Therapy in New York and Connecticut - Detroit Free Press](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNb0RFMy1RT1hZdDlfa096R3FsVmVTMUhNME9VQ3JjY05vVTdseHlQNW1Ec0dVby03THdxLXNrQXVacGJyNTVjdkhJWTk0dUh0WjhFZHJUaV9YRnBzOHdQdko5MWJwcU51SnpYSDBKZWxuQ0dRY1Y1MDVCaEsxQ05ZdmlVTkk3dVlDb0d6NXhqeE1SaEplSjVWSmN3UXRpbm9pM1hyd3Nxb0dSVWx5V2N6SWNQREYtV29iRmNfWmxleTF1djUwOXFWR0tVVzlYV1V2Z1YtSHRR?oc=5)
+
+2026-12-30 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [Detroit Free Press](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNb0RFMy1RT1hZdDlfa096R3FsVmVTMUhNME9VQ3JjY05vVTdseHlQNW1Ec0dVby03THdxLXNrQXVacGJyNTVjdkhJWTk0dUh0WjhFZHJUaV9YRnBzOHdQdko5MWJwcU51SnpYSDBKZWxuQ0dRY1Y1MDVCaEsxQ05ZdmlVTkk3dVlDb0d6NXhqeE1SaEplSjVWSmN3UXRpbm9pM1hyd3Nxb0dSVWx5V2N6SWNQREYtV29iRmNfWmxleTF1djUwOXFWR0tVVzlYV1V2Z1YtSHRR?oc=5)
+
+---
 
 ### [Can Breast Implants Make You Ill? 1,500 Women Report Anxiety, Memory Loss as UK Watchdog Reviews Safety Concerns - Fashion Times UK](https://news.google.com/rss/articles/CBMikAFBVV95cUxQNHp6YUh1RzA5YjZJaUFKeGJPU09KWUNlN0kyMVVRQzZHVjItcE50bUotdVJSbm5QN3FVZ3ktZ3FmOXEzYzNBOWJMcGdEa1BVa25uVG8wR0Q1WHlCUU1HbGtqcHVhdWgzWXlKdm9vU2NtNXNFbGQyTEJmNmRseU5QVm1fdUJlY0tmNWRfUTJLVXI?oc=5)
 
@@ -45,6 +145,26 @@ Source: [Fashion Times UK](https://news.google.com/rss/articles/CBMikAFBVV95cUxQ
 
 ---
 
+### [Two women treated for anxiety were later diagnosed with ADHD. The key clue was what their worries focused on. - Medical Daily](https://news.google.com/rss/articles/CBMikwFBVV95cUxNNFZuTktUa1k5QnZQRUt5QjU5N0FpNlllWjRNWFoydHJKOE8wQXVXR3FZTERITV9XdVh4ZDVLRTlaWENUMUtkOW5TMHFuSzJiWEZPZjExQ2cwMzAyMjdGTmlVLTdDVFhMTTZ1WkdyOFVpcTJ1cXVKZTRRcjNQWnl2MjZUMVFIeU55R0ZvM2hULTAyZVE?oc=5)
+
+2026-12-30 <span class="news-indication-tag">anxiety</span> <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [Medical Daily](https://news.google.com/rss/articles/CBMikwFBVV95cUxNNFZuTktUa1k5QnZQRUt5QjU5N0FpNlllWjRNWFoydHJKOE8wQXVXR3FZTERITV9XdVh4ZDVLRTlaWENUMUtkOW5TMHFuSzJiWEZPZjExQ2cwMzAyMjdGTmlVLTdDVFhMTTZ1WkdyOFVpcTJ1cXVKZTRRcjNQWnl2MjZUMVFIeU55R0ZvM2hULTAyZVE?oc=5)
+
+---
+
+### [Adult ADHD Went Unrecognized in Two Women Treated for Anxiety, and Their Worries Held a Missing Clue](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOY19NUEx3b2ZJMDVZR2pzUmliWnNJb3p2WTl1dTUtOWxUXzJZZWxlLXlySGl1b3RxQVpCakZGRDZDMExWNWZ0TC1ONlpWVFZ3LV9qSlhmclBKQnM4ZC1kQ01xelY2N18tOU01Q1RhRVJwWFk2ZGRXemYzZ1VRWFJXTFZ0Vi1GNmV3WVBfTC1OYVJHZ1dNbkRnRjNwazJpMFM2Q0p1eFFpWmxtZ2tMZWR5eFlLNWlEY09mbXQtZjNuVmVfZVE?oc=5)
+
+2026-12-30 <span class="news-indication-tag">anxiety</span> <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [inkl](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOY19NUEx3b2ZJMDVZR2pzUmliWnNJb3p2WTl1dTUtOWxUXzJZZWxlLXlySGl1b3RxQVpCakZGRDZDMExWNWZ0TC1ONlpWVFZ3LV9qSlhmclBKQnM4ZC1kQ01xelY2N18tOU01Q1RhRVJwWFk2ZGRXemYzZ1VRWFJXTFZ0Vi1GNmV3WVBfTC1OYVJHZ1dNbkRnRjNwazJpMFM2Q0p1eFFpWmxtZ2tMZWR5eFlLNWlEY09mbXQtZjNuVmVfZVE?oc=5)
+
+---
+
 ### [Amanda Seyfried Discusses OCD Anxiety and Divorce Developments](https://news.google.com/rss/articles/CBMibkFVX3lxTE1TaERLbHRveWpVYmVkc2NuS0o3V2FkQnNfaWxxYjRkOGxPR05zbjRnZnUwcTU2SGJSeUxBcEM3ODBGM3hITTZtNWVMVy1ELW5IejlkcHdwbDVBN1NUYnd6RFphLTJ0S2MtbXFWcE93?oc=5)
 
 2026-12-30 <span class="news-indication-tag">anxiety</span>
@@ -52,6 +172,16 @@ Source: [Fashion Times UK](https://news.google.com/rss/articles/CBMikAFBVV95cUxQ
 <span class="news-basis">Link: “anxiety” → original (approved) indication</span>
 
 Source: [cwibc.co.id](https://news.google.com/rss/articles/CBMibkFVX3lxTE1TaERLbHRveWpVYmVkc2NuS0o3V2FkQnNfaWxxYjRkOGxPR05zbjRnZnUwcTU2SGJSeUxBcEM3ODBGM3hITTZtNWVMVy1ELW5IejlkcHdwbDVBN1NUYnd6RFphLTJ0S2MtbXFWcE93?oc=5)
+
+---
+
+### [Youth Anxiety Linked to a Small Difference in Brain-Age Estimates](https://news.google.com/rss/articles/CBMilAFBVV95cUxOeEZSbHVuZ2czYkNqYjkyYUZEUl9YbDUwUHhaemNCWlpqaUoyV0tVQXZVTnJsaWF4ZWFUWGVhRVhRbC1YbUJFNXpaNmhPTTFsRUE4YU5DTzFNTS1SV0oyOVU3WEFORWZjQ1FtWlNHWUFhb1ZmNEM1cVBlMDNtNXVfLTNSUlpOSGxhQXVaX2YxbXF4cGox?oc=5)
+
+2026-12-30 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilAFBVV95cUxOeEZSbHVuZ2czYkNqYjkyYUZEUl9YbDUwUHhaemNCWlpqaUoyV0tVQXZVTnJsaWF4ZWFUWGVhRVhRbC1YbUJFNXpaNmhPTTFsRUE4YU5DTzFNTS1SV0oyOVU3WEFORWZjQ1FtWlNHWUFhb1ZmNEM1cVBlMDNtNXVfLTNSUlpOSGxhQXVaX2YxbXF4cGox?oc=5)
 
 ---
 
@@ -145,6 +275,16 @@ Source: [Morocco World News](https://news.google.com/rss/articles/CBMiugFBVV95cU
 
 ---
 
+### [Leisure-time exercise linked to lower risk of depression, anxiety and PTSD - Medical Xpress](https://news.google.com/rss/articles/CBMiigFBVV95cUxNbmtRVG93UnBQY25zRVBNekZYTmZ0U1JsV1hOWF9Xb0RhWFVScm56QzVhZzI0T1FNbVB3THpsTXg1N1FvMVB2NXROZGZGR3MwbGY5UEVfUzZwQ2lVRmpwS1FYQ3RLM1lmR0p0TVB0dG56VG1XZGRPTDhCNkdvNTRPdWpYd0xPQ090eVE?oc=5)
+
+2026-12-27 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMiigFBVV95cUxNbmtRVG93UnBQY25zRVBNekZYTmZ0U1JsV1hOWF9Xb0RhWFVScm56QzVhZzI0T1FNbVB3THpsTXg1N1FvMVB2NXROZGZGR3MwbGY5UEVfUzZwQ2lVRmpwS1FYQ3RLM1lmR0p0TVB0dG56VG1XZGRPTDhCNkdvNTRPdWpYd0xPQ090eVE?oc=5)
+
+---
+
 ### [Evie-Rose Birch is spending her 13th birthday and Christmas in hospital this year after a devastating diagnosis just 10 days after a GP told her she only had a virus. 💔😢 Now she is only able to wave at two of her sisters only from a walkway 10 metres away.
 
 Evie-Rose Birch, from St Helens, started experiencing fatigue, dizziness, leg pain, weight loss and nausea.
@@ -174,6 +314,16 @@ Source: [Facebook](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOR1hSRTlo
 <span class="news-basis">Link: “panic disorder” → original (approved) indication</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiywFBVV95cUxNc0toSmx0MVJVd1B6V3paMS15Ny1PdlNySWZ4TDFLdEU3X3Jndy1Ob241SFdtNW5GZGVQRzU3WGNnX3c5N3ZlVGZNcVM1bURqSUp1aDZSUTBpb3p4ZUt1Ym15bHRNOFhLaE1MUVA3TUNEMGs4T2pxTG5PQnYxcENfMFRlSkpZTm1JVzNmTXFtdFBsVGhMdVg4QVhFTnVZb0VPM2QtaVdNaU13LXdQWnZCc3lXWHNPdXdSb3FPYXNrSC1nRUFIWmtLd2pjRQ?oc=5)
+
+---
+
+### [5 Best Online Psychiatry Clinics for Anxiety and Depression](https://news.google.com/rss/articles/CBMilAFBVV95cUxObTVKemdzcnVMTGozZDVBUm13Y3ItUWRPZkRhWnBFM2NFR1MxS1p2bUJRNDhOWksyVW0waUZaejJEaGh4TUR3Q2RtX1B4YXNCQzFQQ2s0QUJ0SjZNbldnczQ2OTVfZ1dmZUF0RnBOb1Y1VXQzOUVUN0puMVlNNHlZMWtVTFEyY3dCZWxSVk5maU93c1BI?oc=5)
+
+2026-12-24 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [aboutboulder.com](https://news.google.com/rss/articles/CBMilAFBVV95cUxObTVKemdzcnVMTGozZDVBUm13Y3ItUWRPZkRhWnBFM2NFR1MxS1p2bUJRNDhOWksyVW0waUZaejJEaGh4TUR3Q2RtX1B4YXNCQzFQQ2s0QUJ0SjZNbldnczQ2OTVfZ1dmZUF0RnBOb1Y1VXQzOUVUN0puMVlNNHlZMWtVTFEyY3dCZWxSVk5maU93c1BI?oc=5)
 
 ---
 
@@ -394,126 +544,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilAFBVV95cUxNT
 <span class="news-basis">Link: “anxiety disorder” → original (approved) indication; “anxiety” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdjkxNjY2dGVrTUltV3dDbm5iVmNwQ2FqZXhnXzVhQXk1UjRWdWgtTEtfblhGdHhmYi1FdWFUb3Z4VXJaUVdwVFRGcWtvTnRCYlBDaXBYWnVsdVJYRUlNVXhORi0wSjRDQzZSU0pmbzJiZmtHdGdTTUE3ZGUwNjZUOUc1b3Y5cGlqNWJGSlVrcE1tT1Uzd2czcG0wZGtVSkR3ZG5fOUh4OGt1NE02SXRuNVBkLWNCTmlETjl6dVpwcGdjV3VnV2EzeQ?oc=5)
-
----
-
-### [India's Anxiety Crisis Is Growing. Are We Paying Attention?](https://news.google.com/rss/articles/CBMixwFBVV95cUxPVVd2a1VXTGFteWl3T29NdnhpNmIzbHZ4a2N0akl5Y3VGeDFKbzQxcFJ3Y05aOTN4WmdzREh4UDUzUWtzSkdCU3FNT3ZLSGtiVlBSa3o1Sm9lYVpuUlp0T3hVMzU1YnEwNmxsSFl4T1hoV2ZOZEdJNXJ0YWgwUHEyVlJDaDZCWE9PYlh3bnVmWFFTa3hQeFRoTmkzc2RFOHBfM244Qjd3Vld4SGdPbEFZZ3RESVFGaXVVLUhIMk0xbkhNOWxKT2lz?oc=5)
-
-2026-12-10 <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
-
-Source: [Hercircle](https://news.google.com/rss/articles/CBMixwFBVV95cUxPVVd2a1VXTGFteWl3T29NdnhpNmIzbHZ4a2N0akl5Y3VGeDFKbzQxcFJ3Y05aOTN4WmdzREh4UDUzUWtzSkdCU3FNT3ZLSGtiVlBSa3o1Sm9lYVpuUlp0T3hVMzU1YnEwNmxsSFl4T1hoV2ZOZEdJNXJ0YWgwUHEyVlJDaDZCWE9PYlh3bnVmWFFTa3hQeFRoTmkzc2RFOHBfM244Qjd3Vld4SGdPbEFZZ3RESVFGaXVVLUhIMk0xbkhNOWxKT2lz?oc=5)
-
----
-
-### [When Anxiety, Depression, and Substance Use Overlap: Understanding Co-Occurring Disorders and the Road to Healing](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVTJCLWV4dllqNnprWnU4M3JBVDZXU2s3QlMxcTZJamVJc3hadjU1dlQ0YUhKekp1OUhfMm8tYU5MWG1kV3hodGRzSENlc2xJZHNBX3IyNldqaGdpbE90U1FFVnFQS0REdlBOakJyRnZhd2o2dnNpZGVuOFlvYjNaRS1KS05zS3NZeldqdll6d0s3Nnlkc25lQ3lkbG9ETUxMYktqdjJxcXAyaTFhWkRRU1hrMjh4OG5NQUlqUXJ3cGVIOEZDOW9SRl9qSndpS3R2OUVac3RR?oc=5)
-
-2026-12-10 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
-
-Source: [MedicalResearch.com](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVTJCLWV4dllqNnprWnU4M3JBVDZXU2s3QlMxcTZJamVJc3hadjU1dlQ0YUhKekp1OUhfMm8tYU5MWG1kV3hodGRzSENlc2xJZHNBX3IyNldqaGdpbE90U1FFVnFQS0REdlBOakJyRnZhd2o2dnNpZGVuOFlvYjNaRS1KS05zS3NZeldqdll6d0s3Nnlkc25lQ3lkbG9ETUxMYktqdjJxcXAyaTFhWkRRU1hrMjh4OG5NQUlqUXJ3cGVIOEZDOW9SRl9qSndpS3R2OUVac3RR?oc=5)
-
----
-
-### [Ayurvedic Herb Fuels Health Anxiety](https://news.google.com/rss/articles/CBMipAFBVV95cUxOR1dudktZVDhTbWJuY1ZtWVNCLXI3SUZhRWlJNGRIQ0VMZ2JqTEZlUi04VWh2YVgyRk1faTVfT3JMRXR3U1lpeDhHS3QyX3M1dlVTWk1rdXo0R1FsNVZBaFVTVENxeERxQWsxT3JQeWptSnE3cjNnTlM0T1NXT1ZudVp3NlB6QnAtWFhCUTJpZHJsSU1kVWFOeFdPVnAyeXpPS1MwSg?oc=5)
-
-2026-12-10 <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
-
-Source: [Psychiatrist.com](https://news.google.com/rss/articles/CBMipAFBVV95cUxOR1dudktZVDhTbWJuY1ZtWVNCLXI3SUZhRWlJNGRIQ0VMZ2JqTEZlUi04VWh2YVgyRk1faTVfT3JMRXR3U1lpeDhHS3QyX3M1dlVTWk1rdXo0R1FsNVZBaFVTVENxeERxQWsxT3JQeWptSnE3cjNnTlM0T1NXT1ZudVp3NlB6QnAtWFhCUTJpZHJsSU1kVWFOeFdPVnAyeXpPS1MwSg?oc=5)
-
----
-
-### [A Newly Mapped Brain Region Could Explain Why Anxiety Makes Pain Worse](https://news.google.com/rss/articles/CBMinAFBVV95cUxPcGRMbUhrLTdKY2doaFp1T2dCdkxtbnl5TUhDRWVqcVJNNzNEcU9sajZwMWdqckw5MThzaExEd2Y0MlpNbkxTZnBWSlg0NTBKQl9aT3N3MThhQ0RZRHlSZnA5TFlHbmJNRHNLWmJwRmVFN2tsWHo2TUNWT0M3Z3BveWxDQzF3dTFtU0E4MS1Da3M0WHltdUlvdUUwVzQ?oc=5)
-
-2026-12-10 <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
-
-Source: [SciTechDaily](https://news.google.com/rss/articles/CBMinAFBVV95cUxPcGRMbUhrLTdKY2doaFp1T2dCdkxtbnl5TUhDRWVqcVJNNzNEcU9sajZwMWdqckw5MThzaExEd2Y0MlpNbkxTZnBWSlg0NTBKQl9aT3N3MThhQ0RZRHlSZnA5TFlHbmJNRHNLWmJwRmVFN2tsWHo2TUNWT0M3Z3BveWxDQzF3dTFtU0E4MS1Da3M0WHltdUlvdUUwVzQ?oc=5)
-
----
-
-### [Anxiety rates rise sharply among young adults, study finds](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQUV9WUmdsaURadGZXT2tmdi1DeXBhVjdVNnZhVlZWTGU1RXNEWU95b2c2MHJYVGJvUVhOUEpub3p3a25IWjlGUDlXUHBXYVk4V3FmMklfUVJHMnB1WDlySDFFckhYdG5rbGFpOGU0bzdFdWNlNmJVNzl3U05zRTlkaDBmb3NxdHpVQVBhbWZKQ295SG1ScGxOc29wR2paLVhDUEFpYWVGMV9XMkZHUFVXaHRJQlFvT0g4UlhVZU5MY3g4Q1NwVVhZLWxEX0FkX2pNMlE?oc=5)
-
-2026-12-10 <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
-
-Source: [cbs19.tv](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQUV9WUmdsaURadGZXT2tmdi1DeXBhVjdVNnZhVlZWTGU1RXNEWU95b2c2MHJYVGJvUVhOUEpub3p3a25IWjlGUDlXUHBXYVk4V3FmMklfUVJHMnB1WDlySDFFckhYdG5rbGFpOGU0bzdFdWNlNmJVNzl3U05zRTlkaDBmb3NxdHpVQVBhbWZKQ295SG1ScGxOc29wR2paLVhDUEFpYWVGMV9XMkZHUFVXaHRJQlFvT0g4UlhVZU5MY3g4Q1NwVVhZLWxEX0FkX2pNMlE?oc=5)
-
----
-
-### [Kim Min-su retires after 13-year career, opens up about panic disorder](https://news.google.com/rss/articles/CBMif0FVX3lxTE9lS3lTTUxKanRiLTFZR1N1REFfYXBSbVJxTEM0YkJKNjBVaUJTTExRV2FkLUxlZzhYV1cxSGpGcU9FSUpCNW5aZ1VrNUxRd1d4V3prN1ZaZm5HcHlTY2JYRnZHZFJtOG5aQTU2ZktjM1lSNjFKdzFOTmdkMmR0cUHSAZMBQVVfeXFMTk9mWS1oemtpVTNBbFNaQnVNQ1hzUlZhSEhaRVhpYjJTQkRXbzNpU0FKTlZwRWpNRzk5LUZOUnJEWHROZWFiX2N2SGhBQ2FJOVEwMzg0Y3N3THVmbGstWk4zV1g3LTJHTDN3T3hOMzQ5VkVEeEFWS19qeEZibTZSYlFINlZwMkVmaGJTa3p5dmxRZ0lJ?oc=5)
-
-2026-12-09 <span class="news-indication-tag">panic disorder</span>
-
-<span class="news-basis">Link: “panic disorder” → original (approved) indication</span>
-
-Source: [Chosunbiz](https://news.google.com/rss/articles/CBMif0FVX3lxTE9lS3lTTUxKanRiLTFZR1N1REFfYXBSbVJxTEM0YkJKNjBVaUJTTExRV2FkLUxlZzhYV1cxSGpGcU9FSUpCNW5aZ1VrNUxRd1d4V3prN1ZaZm5HcHlTY2JYRnZHZFJtOG5aQTU2ZktjM1lSNjFKdzFOTmdkMmR0cUHSAZMBQVVfeXFMTk9mWS1oemtpVTNBbFNaQnVNQ1hzUlZhSEhaRVhpYjJTQkRXbzNpU0FKTlZwRWpNRzk5LUZOUnJEWHROZWFiX2N2SGhBQ2FJOVEwMzg0Y3N3THVmbGstWk4zV1g3LTJHTDN3T3hOMzQ5VkVEeEFWS19qeEZibTZSYlFINlZwMkVmaGJTa3p5dmxRZ0lJ?oc=5)
-
----
-
-### [Gan Mi-yeon Opens Up About Panic Disorder and Depression](https://news.google.com/rss/articles/CBMijgFBVV95cUxPWnRhTGJITW81clhSVVFXN2dVSnFTRmpsSDNNU3NpZ2JHR2JpeFFsMXNlT1ZZaWtrZUlJMXZ6YnFReWY5eXpPTHZtYWtrYlFETVFnVnNKWFE5eGJpaENBNF8yZ01rVHJ4OFE0QW9RUG5GdHhsZUhac1pzWGREMFV4OHk4aXVnVkZJdXdlTk1R?oc=5)
-
-2026-12-09 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">panic disorder</span>
-
-<span class="news-basis">Link: “panic disorder” → original (approved) indication</span>
-
-Source: [조선일보](https://news.google.com/rss/articles/CBMijgFBVV95cUxPWnRhTGJITW81clhSVVFXN2dVSnFTRmpsSDNNU3NpZ2JHR2JpeFFsMXNlT1ZZaWtrZUlJMXZ6YnFReWY5eXpPTHZtYWtrYlFETVFnVnNKWFE5eGJpaENBNF8yZ01rVHJ4OFE0QW9RUG5GdHhsZUhac1pzWGREMFV4OHk4aXVnVkZJdXdlTk1R?oc=5)
-
----
-
-### [Kan Miyoun and Hwang Baul share struggles with panic disorder and depression](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVGJLS29qV1I1T2lVU3MyYzA5bEVrTExTYVItOUd3RUlNT3JTVjNUWHZYdEtZandWTjZWd2JlZlpoRXJMRzVqbFlqNk83aTBSd3VWQl9oUlNZMW41OFp4dk5YTzI5NlEyRk5uZ0dmNF9lajN0ZlhvbmNtMGM4NWZlWEN4NkczZnJ40gGcAUFVX3lxTE5sUzhNeC01X0JiZmczSVRobzl3WXFBMGhMOFJWYTg4eDB1YjlQQXo5WHg0SkZpWlhKZWVXYnBWWTNHb0NDelY4UXhCQ0tKeHpsRVhJVTk2N3J1OUc1NG9WZW1FUWRNTTg2eG1DSE5yRmNfd3hpZ2FrdXhiMDQxeXVLQUJxRWN4Qy1hNVlRRDVJM095c0RWNmhyWk8xOA?oc=5)
-
-2026-12-08 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">panic disorder</span>
-
-<span class="news-basis">Link: “panic disorder” → original (approved) indication</span>
-
-Source: [Chosunbiz](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVGJLS29qV1I1T2lVU3MyYzA5bEVrTExTYVItOUd3RUlNT3JTVjNUWHZYdEtZandWTjZWd2JlZlpoRXJMRzVqbFlqNk83aTBSd3VWQl9oUlNZMW41OFp4dk5YTzI5NlEyRk5uZ0dmNF9lajN0ZlhvbmNtMGM4NWZlWEN4NkczZnJ40gGcAUFVX3lxTE5sUzhNeC01X0JiZmczSVRobzl3WXFBMGhMOFJWYTg4eDB1YjlQQXo5WHg0SkZpWlhKZWVXYnBWWTNHb0NDelY4UXhCQ0tKeHpsRVhJVTk2N3J1OUc1NG9WZW1FUWRNTTg2eG1DSE5yRmNfd3hpZ2FrdXhiMDQxeXVLQUJxRWN4Qy1hNVlRRDVJM095c0RWNmhyWk8xOA?oc=5)
-
----
-
-### [Scott Parker felt 'anxiety' in stadium as West Ham's Championship woes deepened](https://news.google.com/rss/articles/CBMipwFBVV95cUxPZ3h4ZnVYcE5XamdSb0hRZzZoS0dzWlQzSlZkdy1oZTF5UFJBREZOR2xfSXVrZXZBY2ZyNkNtYTdXeUtBTGdsNVMyM2pKWUhrNzI4cnphSFRYV2czZW9XZkwtaERYb0tWbk96VDV3cWpyakhyb1RaaE9USE9GNXVyWWhPV24wVmpEaUwzVzF2N1M5dGdVbXQyUGx6WVZheTB1c3pEMVJNZw?oc=5)
-
-2026-12-08 <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
-
-Source: [ESPN](https://news.google.com/rss/articles/CBMipwFBVV95cUxPZ3h4ZnVYcE5XamdSb0hRZzZoS0dzWlQzSlZkdy1oZTF5UFJBREZOR2xfSXVrZXZBY2ZyNkNtYTdXeUtBTGdsNVMyM2pKWUhrNzI4cnphSFRYV2czZW9XZkwtaERYb0tWbk96VDV3cWpyakhyb1RaaE9USE9GNXVyWWhPV24wVmpEaUwzVzF2N1M5dGdVbXQyUGx6WVZheTB1c3pEMVJNZw?oc=5)
-
----
-
-### [Kang Mi-yeon and Hwang Ba-ul share their struggles with panic disorder and depression: "I was so anxious I couldn't even close my eyes"](https://news.google.com/rss/articles/CBMid0FVX3lxTE5lRjNSTXRZMHl6SzYyT3RXLU53R1BXaFd5UmFjZGZSRXBweVRvRjNrNWpTOTF3SGplMVRyTmlETFlsOHBic2hfNWhSSFlfV2V0VUxwOWZiU1VzZWhXNkhDSlBlLWkzdEE4amRtME43Vm90SmdrX00w?oc=5)
-
-2026-12-08 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">panic disorder</span>
-
-<span class="news-basis">Link: “panic disorder” → original (approved) indication</span>
-
-Source: [스타뉴스](https://news.google.com/rss/articles/CBMid0FVX3lxTE5lRjNSTXRZMHl6SzYyT3RXLU53R1BXaFd5UmFjZGZSRXBweVRvRjNrNWpTOTF3SGplMVRyTmlETFlsOHBic2hfNWhSSFlfV2V0VUxwOWZiU1VzZWhXNkhDSlBlLWkzdEE4amRtME43Vm90SmdrX00w?oc=5)
-
----
-
-### [Can Inositol Relieve Panic and Anxiety? - Verywell Mind](https://news.google.com/rss/articles/CBMie0FVX3lxTE5jakhzcnpUSGhXeFpmenExMHkxdzZKemlWbWpSalRXRmo0bGpNWW4yRjZSRmZBamRuVTBSLW5mY0xvUmVMRkFTM3I3NXAyMEFEclBOZTg2RElBMFRYbFpfTzcyZzFIX2dPWkNBSjhMWEtITjh1aGNaM2tWaw?oc=5)
-
-2026-12-08 <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
-
-Source: [Verywell Mind](https://news.google.com/rss/articles/CBMie0FVX3lxTE5jakhzcnpUSGhXeFpmenExMHkxdzZKemlWbWpSalRXRmo0bGpNWW4yRjZSRmZBamRuVTBSLW5mY0xvUmVMRkFTM3I3NXAyMEFEclBOZTg2RElBMFRYbFpfTzcyZzFIX2dPWkNBSjhMWEtITjh1aGNaM2tWaw?oc=5)
-
----
-
-### [Anxiety attack? No. She was having a heart attack at age 31](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9SYkc3dmR4MXBDc2dhZk9LdkVhcGFuWEotVkt3ZEdRaXp4QmFKM1puQU1SNkpBeDRnNmVWQmFDN0Q4enF4SXhGbm1FRWpXYWx0ZUVBY3NKNXF4M0RKZW1yNnRoV2pwUQ?oc=5)
-
-2026-12-04 <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
-
-Source: [www.heart.org](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9SYkc3dmR4MXBDc2dhZk9LdkVhcGFuWEotVkt3ZEdRaXp4QmFKM1puQU1SNkpBeDRnNmVWQmFDN0Q4enF4SXhGbm1FRWpXYWx0ZUVBY3NKNXF4M0RKZW1yNnRoV2pwUQ?oc=5)
 
 ---
 

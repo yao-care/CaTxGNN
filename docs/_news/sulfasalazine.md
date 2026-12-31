@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Sulfasalazine. 8 predicted indications."
 permalink: /news/sulfasalazine/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-31
 ---
 
 # Sulfasalazine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="What news is there about Sulfasalazine?">
-<strong>Sulfasalazine</strong> currently has <strong>29 news articles</strong>, with 8 predicted indications.
+<strong>Sulfasalazine</strong> currently has <strong>30 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ This page combines the AI-predicted indications for Sulfasalazine with the lates
 <p><a href="{{ '/drugs/sulfasalazine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (29)
+## Related News (30)
+
+### [Wnt1 Bone-Building Signal Worsened Osteoarthritis in Mice at Later Disease Stages](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSkdQMk5pQmxWZU1GWFNmU0N4U1R2eU5ybDdaRjBHalhDUnktVzdzd092RGRDc2Q5RWlvYVlUczVGZ3lERDRZaldYNWJxaFVxUFJiZWgwVmdkMnVxLUxyMEFyeHZVT25RRVlOODVJUllYX1cwNVBIcDkwdXFNeC1Ub0o3WmZvQ3JUS3NaVVRHQWxQdDhGOWdZLTdyQl93aWV3TWNVVnNuZjZWa1k?oc=5)
+
+2026-12-31 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [inkl](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSkdQMk5pQmxWZU1GWFNmU0N4U1R2eU5ybDdaRjBHalhDUnktVzdzd092RGRDc2Q5RWlvYVlUczVGZ3lERDRZaldYNWJxaFVxUFJiZWgwVmdkMnVxLUxyMEFyeHZVT25RRVlOODVJUllYX1cwNVBIcDkwdXFNeC1Ub0o3WmZvQ3JUS3NaVVRHQWxQdDhGOWdZLTdyQl93aWV3TWNVVnNuZjZWa1k?oc=5)
+
+---
 
 ### [A Bone-Building Signal Can Worsen Osteoarthritis as the Disease Advances - Florida Today](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdFpQOVJZcEJkX2NWbGdENWVnUVVvcWZteEx0X1dEY2gxRUJ6OWcwN0VtZmpYdlVzNlBQZ0FhclpOMk9KYjhZLVNORGdCdTcwUl90WWlnbklEdHJRclpHYmV4cTc3U3JsWHZiYm9GN3BfLXRsdzhlYndDMTRUcmk2ZzlCZ0lId1p3VG11NkRoWHd4dWtabU9aZnlwUzg4bGFLcW1Pd2VhQ2JaSkxlcUtpY2pZV3ZnWXU2eU96Wmk0VWowNGowWkZjRQ?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lanadelumab. 9 predicted indications."
 permalink: /news/lanadelumab/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-31
 ---
 
 # Lanadelumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about Lanadelumab?">
-<strong>Lanadelumab</strong> currently has <strong>38 news articles</strong>, with 9 predicted indications.
+<strong>Lanadelumab</strong> currently has <strong>39 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Lanadelumab with the latest 
 <li>primary release disorder of platelets</li>
 <li class="indication-matched">immune-mediated necrotizing myopathy<span class="indication-tag">📰 IMNM</span></li>
 <li>Glanzmann thrombasthenia</li>
-<li>antisynthetase syndrome</li>
+<li class="indication-matched">antisynthetase syndrome<span class="indication-tag">📰 antisynthetase syndrome</span></li>
 <li>focal myositis</li>
 <li>Scott syndrome</li>
 </ul></li>
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Lanadelumab with the latest 
 <p><a href="{{ '/drugs/lanadelumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (38)
+## Related News (39)
+
+### [Anti-Jo-1-Positive Antisynthetase Syndrome Coexisting With Palmoplantar Psoriasis: A Diagnostic Challenge](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQVGF1QVhTejljWWUxMmkySngxN3FKUG04ZktGaWJlSWs5WUJSUEJacUNlVzMtTjlLQjM1YWJnLWtLdXVvZWtITE5kRHFrVzVzNFhwOHBBM0lfZUZ3OFh0Zm5QX1Q4aC0wWDlyVFRhZlJ3RVpSamc4OGdmekhKTTdGcXpZZVNyb1lRTG91V09lZ1lwMUhiUHB1SW1CbmxRZVhkc2JTWGFHQ2tvVmdacGIzZDZYR2VfSEV2Zkhwb0g4LXFPZnZvNUdpTjRSanJBVnFOa0Uxa2lnM0k1Y0U?oc=5)
+
+2026-12-28 <span class="news-indication-tag">psoriasis</span> <span class="news-indication-tag">antisynthetase syndrome</span>
+
+<span class="news-basis">Link: “antisynthetase syndrome” → predicted indication “antisynthetase syndrome” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQVGF1QVhTejljWWUxMmkySngxN3FKUG04ZktGaWJlSWs5WUJSUEJacUNlVzMtTjlLQjM1YWJnLWtLdXVvZWtITE5kRHFrVzVzNFhwOHBBM0lfZUZ3OFh0Zm5QX1Q4aC0wWDlyVFRhZlJ3RVpSamc4OGdmekhKTTdGcXpZZVNyb1lRTG91V09lZ1lwMUhiUHB1SW1CbmxRZVhkc2JTWGFHQ2tvVmdacGIzZDZYR2VfSEV2Zkhwb0g4LXFPZnZvNUdpTjRSanJBVnFOa0Uxa2lnM0k1Y0U?oc=5)
+
+---
 
 ### [Dad, 53, died 17 days after 'sharp stabbing pain' in stomach turned out to be pancreatitis - Birmingham Live](https://news.google.com/rss/articles/CBMihwFBVV95cUxOajVZQWpfVVE1WHhKOHpyRkJ5QTdMemVtTkhxM0VRT29MWV9FbV9ja1ItUS11N2g4VUhOeVU1UFQ5RF9Tc1ZzRkdfS3VBZkd6ZHRrV2FiS01qYXpWdWZNYVR1TDNHY2FIMU0zcXprNkFJMW9pN2JpSFVSQndpdURtODJXMzR2TW_SAYwBQVVfeXFMT3N6OGdlbW13aWRWNHpfZXJmd0tGU3YteVBGbUUzSWdRWk5uenYtM01aMEpJNERWN09ScVR4SUZuem4tYVVxMzNLQzJVRWZBNEtoNzZDYXVVOVlneS1qQlFEX3h3TDg1Qng3WHNSRmVhcG0yTG0xUFAtMnlzMzJtVlhyQWZVVmh6NmhuU2o?oc=5)
 

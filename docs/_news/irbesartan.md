@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Irbesartan. 3 predicted indications."
 permalink: /news/irbesartan/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-31
 ---
 
 # Irbesartan News
@@ -36,6 +36,16 @@ This page combines the AI-predicted indications for Irbesartan with the latest h
 </div>
 
 ## Related News (50)
+
+### [Hardly anyone uses this surprisingly simple way to lower blood pressure - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTFBlb3NXRUE0SXpINEp2MGJOanFpWTIwOGhKLWFSaFlqZlB2Y29DSE45cXlhUXFnS21vZmFzdjZGQlBKMkhjTlNRTmJhUC1MbXpqdVJENkpFeV9mZGd2SndCOENHX2dHejJIMUVFdlF4MA?oc=5)
+
+2026-12-27 <span class="news-indication-tag">blood pressure</span>
+
+<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
+
+Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTFBlb3NXRUE0SXpINEp2MGJOanFpWTIwOGhKLWFSaFlqZlB2Y29DSE45cXlhUXFnS21vZmFzdjZGQlBKMkhjTlNRTmJhUC1MbXpqdVJENkpFeV9mZGd2SndCOENHX2dHejJIMUVFdlF4MA?oc=5)
+
+---
 
 ### [Patient with low blood pressure on Upper East Side, New York NY - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNa0Z4UnRWRF94UlJXSHY4MjNUWDhQSzlCUFRzY1RKczZEbUhibDZ0TlA0VE9iMTRiWjF3YjhRdFpFQzBGYlJHeU1MR1VuMHZJOUUzMW9abEl3MFh0MjlramNfRHFjamFjU0RGalh6YTh4UWR5OVhwV0h0QjIzVkszcTM3T0M1QkhrOFpZNnJrVjlfcHJKZm02UGFTcGg2MmVzWi1zb0lkVzJuNE1BVFRXSG1UdnQxeUR5UmtjS3hWZmZRdw?oc=5)
 
@@ -524,16 +534,6 @@ Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9FYkhYV
 <span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
 
 Source: [联合早报](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPaWtsa3BMblM0cjFBSGFsX2o4WEJBbzhMSXI0VWpGWndiNTdNbHU5dlAxTzVxaFZnbmttYXBoZGl6YnFIWXVkSXBQZmNGX0xCR3RxTTFEWjlkNThjYllmMUlfNHdyVmVZR01KUzZtSnFsTWtNMzZVd2lsTk5qNnJDNV9BT19ON01sYXBqV0FGLU9EM3MtUlNwMUk4V015VnRjbWxZNjVvRXlQUWU1MS1OQWV0NHJaN2VFLTV1Z3pfWnZHSGVnc2VqXy1GLW5uUFppY0E?oc=5)
-
----
-
-### [Blood Pressure Drugs Prevent More Cardiovascular Events Than Serious Falls Caused](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbHBxaktBeS01TTBfVDd1NUt1S2ZLeW1TTkZFZEhFaHRDSDRVcVlSX0M4dkxlNGswN0tBQXJGSjRjMzRLdFdmZ2lmQk5lY0JZc2FRbXdCX0VPZHhQeDlHMDFrTHRCZTgwbXRxLXcwNndwMkx1dEZtbUV0RUwxenJ3OVZfQW94WWtjMy01TDVTc1BJb2k5T25YSlFOdm90TkJMSkwwX1phcFdoZw?oc=5)
-
-2026-12-06 <span class="news-indication-tag">blood pressure</span>
-
-<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbHBxaktBeS01TTBfVDd1NUt1S2ZLeW1TTkZFZEhFaHRDSDRVcVlSX0M4dkxlNGswN0tBQXJGSjRjMzRLdFdmZ2lmQk5lY0JZc2FRbXdCX0VPZHhQeDlHMDFrTHRCZTgwbXRxLXcwNndwMkx1dEZtbUV0RUwxenJ3OVZfQW94WWtjMy01TDVTc1BJb2k5T25YSlFOdm90TkJMSkwwX1phcFdoZw?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Trastuzumab. 6 predicted indications."
 permalink: /news/trastuzumab/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-31
 ---
 
 # Trastuzumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Trastuzumab?">
-<strong>Trastuzumab</strong> currently has <strong>3 news articles</strong>, with 6 predicted indications.
+<strong>Trastuzumab</strong> currently has <strong>2 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -29,7 +29,7 @@ This page combines the AI-predicted indications for Trastuzumab with the latest 
 <li><strong>Predicted indications (6)</strong>:<ul>
 <li>malignant cutaneous granular cell skin tumor</li>
 <li>ectomesenchymoma</li>
-<li class="indication-matched">human herpesvirus 8-related tumor<span class="indication-tag">📰 Kaposi sarcoma</span></li>
+<li>human herpesvirus 8-related tumor</li>
 <li>middle ear neuroendocrine tumor</li>
 <li>kidney pelvis sarcomatoid transitional cell carcinoma</li>
 <li>prostatic urethra urothelial carcinoma</li>
@@ -38,7 +38,7 @@ This page combines the AI-predicted indications for Trastuzumab with the latest 
 <p><a href="{{ '/drugs/trastuzumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (2)
 
 ### [TUXEDO-4: Trastuzumab Deruxtecan Shows Intracranial Activity in HER2-Low Breast Cancer](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9jV2puLTc2S1MwTXg2aXZ2T1NNT2ZPS3FlTG1nYmZveTRIUDlvemJfSEpNLXRuV3pBU2c5ejZPNUZ6dWk5UmF5UUs2S3BCMHFrdFJ5a0hNQ1ludw?oc=5)
 
@@ -57,16 +57,6 @@ Source: [Oncodaily](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9jV2puLTc
 <span class="news-basis">Link: “trastuzumab” → the news mentions this drug</span>
 
 Source: [Oncodaily](https://news.google.com/rss/articles/CBMiXEFVX3lxTFB2OEdJU1VNYmRlOEdUcXNGWFFfTENJMVJUblhZYUVJOUMzTVJZb1NCU3V0a3dxQ095Wms1ZF9Fbkx6MVZTTmRod1RlVDVVa2ZPLVd4cXNYVmZkeGFM?oc=5)
-
----
-
-### [T Cells Infiltrating Kaposi Sarcoma Tumors Target Lytic Viral Antigens](https://news.google.com/rss/articles/CBMimwFBVV95cUxOaHg2cXZTNjZKYms0U20yeGVUSzBEblI5dTBiYnkxSzNsdlJVMDJNaElMTjFieXlGWWFWc081VWZnUFlzZWxpcWNWR0VQcFBzckFBLUlzX0xqR0FxN1ZXOVZhb2doNFZIWmk1NXZQTnJJOUxCTjVhODg5enRUX3ByVnM2UVRUdlE0TE9kMHZUaThBbTRfUWNuNlVuRQ?oc=5)
-
-2026-11-30 <span class="news-indication-tag">Kaposi sarcoma</span>
-
-<span class="news-basis">Link: “Kaposi sarcoma” → predicted indication “human herpesvirus 8-related tumor” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxOaHg2cXZTNjZKYms0U20yeGVUSzBEblI5dTBiYnkxSzNsdlJVMDJNaElMTjFieXlGWWFWc081VWZnUFlzZWxpcWNWR0VQcFBzckFBLUlzX0xqR0FxN1ZXOVZhb2doNFZIWmk1NXZQTnJJOUxCTjVhODg5enRUX3ByVnM2UVRUdlE0TE9kMHZUaThBbTRfUWNuNlVuRQ?oc=5)
 
 ---
 

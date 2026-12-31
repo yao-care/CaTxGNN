@@ -3,9 +3,9 @@ layout: default
 title: "gonorrhoea (gonococcal urethritis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about gonorrhoea (gonococcal urethritis). 2 articles, 11 related drugs."
+description: "Health news about gonorrhoea (gonococcal urethritis). 1 articles, 11 related drugs."
 permalink: /news/gonococcal-urethritis/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-31
 ---
 
 # gonorrhoea (gonococcal urethritis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about gonorrhoea (gonococcal urethritis)?">
-<strong>gonorrhoea (gonococcal urethritis)</strong> currently has <strong>2 news articles</strong> and 11 related drugs.
+<strong>gonorrhoea (gonococcal urethritis)</strong> currently has <strong>1 news articles</strong> and 11 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -35,21 +35,13 @@ This page brings together the latest health news about “gonorrhoea” and list
 </ul>
 </div>
 
-## Related News (2)
+## Related News (1)
 
 ### [Gonorrhoea: how it spreads, symptoms, testing, treatment and prevention - Head Topics](https://news.google.com/rss/articles/CBMinAFBVV95cUxPSHYxajVVbWdUTFpGV2FyVFR3WjhQV25VbDZaNVlsbHUxZURoX1pqUTJoM0xTd011UGFVckdaQnFHZWZrcV80aWNRV214cXkzZTZMSmp4TGFjVmFhT2V0ZU5xMEh1c1lzY1BtYnhDWFVjYXo3bk1DWktsclY4N3RsSFZzYjcxOVVXeGJEYTU4djdjNUVVQmIwV1FiSjc?oc=5)
 
 2026-12-04
 
 Source: [Head Topics](https://news.google.com/rss/articles/CBMinAFBVV95cUxPSHYxajVVbWdUTFpGV2FyVFR3WjhQV25VbDZaNVlsbHUxZURoX1pqUTJoM0xTd011UGFVckdaQnFHZWZrcV80aWNRV214cXkzZTZMSmp4TGFjVmFhT2V0ZU5xMEh1c1lzY1BtYnhDWFVjYXo3bk1DWktsclY4N3RsSFZzYjcxOVVXeGJEYTU4djdjNUVVQmIwV1FiSjc?oc=5)
-
----
-
-### [EMA accepts zoliflodacin application for gonorrhea treatment](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZFJHbmZmYjJjZXRpS19oOWdud2RQMFV1OHp5ejBPenVkQmUxb0UtQ1RKSFdYNHdFOU5UU1RRME9ZQ0I1eXJMQktJX0pKS2VNSnNEUDNaSHlqMkJDU0hZNk9qaFlvTjVwVm1mS2tDejJWcnVERHhyTUxzQUdpaGo5MVlIRGFCT0tiTUZld21EcE1Va2dOc3hLUjVkOUdWa3JoVllseGRCVFNYMXpDWGlUVDdmbXVGSEZq?oc=5)
-
-2026-11-30
-
-Source: [Investing.com](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZFJHbmZmYjJjZXRpS19oOWdud2RQMFV1OHp5ejBPenVkQmUxb0UtQ1RKSFdYNHdFOU5UU1RRME9ZQ0I1eXJMQktJX0pKS2VNSnNEUDNaSHlqMkJDU0hZNk9qaFlvTjVwVm1mS2tDejJWcnVERHhyTUxzQUdpaGo5MVlIRGFCT0tiTUZld21EcE1Va2dOc3hLUjVkOUdWa3JoVllseGRCVFNYMXpDWGlUVDdmbXVGSEZq?oc=5) · [StreetInsider](https://news.google.com/rss/articles/CBMixwFBVV95cUxNZ3I4aWo3QlVNbE8zM19rTHZNTFFSZF9rNDFHYkc5d0pWV0ZLa2RQVDNxcXpEQjl3TUY2dGJ1QWdTNWpHeXR1R3ZOcmxuMTROOUh4b29LRjVnX09tbXE3S3NKaEJ6OUVRRG5XTFVGU1hzZ1JSMTVsUkxjaFJvcmMzS1dsMEtQRUU1eXVRY0tNRmNfcllobW1xTEZ2djNvOFBqc0R6Um9tTndRY0hGX3BBaXRZYlduc0pzLUhUd2Q0WlVwbnE5bHZj?oc=5)
 
 ---
 

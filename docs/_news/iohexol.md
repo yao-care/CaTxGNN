@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Iohexol. 2 predicted indications."
 permalink: /news/iohexol/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-31
 ---
 
 # Iohexol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="What news is there about Iohexol?">
-<strong>Iohexol</strong> currently has <strong>1 news articles</strong>, with 2 predicted indications.
+<strong>Iohexol</strong> currently has <strong>2 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ This page combines the AI-predicted indications for Iohexol with the latest heal
 <p><a href="{{ '/drugs/iohexol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [5 Tips for Better Sleep if You Have an Anxiety Disorder - Yahoo News Singapore](https://news.google.com/rss/articles/CBMid0FVX3lxTE9vZWUzQ3dSNjZRenBEcW1vakstZGoxUFU4Vk11MFFGbGxoYm9iQU5Rc3E0TGVOcS1iNW9Ib0JqbUNEeF9nZURCLUd3UzdqZjZha050dDRPeTBaOXZWUVBlUU1TTzB6bWFCZlVwNmNpeTJtdHJfT1Jr?oc=5)
+
+2026-12-30 <span class="news-indication-tag">anxiety disorder</span> <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → predicted indication “anxiety” (L5)</span>
+
+Source: [Yahoo News Singapore](https://news.google.com/rss/articles/CBMid0FVX3lxTE9vZWUzQ3dSNjZRenBEcW1vakstZGoxUFU4Vk11MFFGbGxoYm9iQU5Rc3E0TGVOcS1iNW9Ib0JqbUNEeF9nZURCLUd3UzdqZjZha050dDRPeTBaOXZWUVBlUU1TTzB6bWFCZlVwNmNpeTJtdHJfT1Jr?oc=5)
+
+---
 
 ### [Review Finds Venlafaxine and Duloxetine Effective First-Line Treatments for Generalised Anxiety Disorder](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdjkxNjY2dGVrTUltV3dDbm5iVmNwQ2FqZXhnXzVhQXk1UjRWdWgtTEtfblhGdHhmYi1FdWFUb3Z4VXJaUVdwVFRGcWtvTnRCYlBDaXBYWnVsdVJYRUlNVXhORi0wSjRDQzZSU0pmbzJiZmtHdGdTTUE3ZGUwNjZUOUc1b3Y5cGlqNWJGSlVrcE1tT1Uzd2czcG0wZGtVSkR3ZG5fOUh4OGt1NE02SXRuNVBkLWNCTmlETjl6dVpwcGdjV3VnV2EzeQ?oc=5)
 

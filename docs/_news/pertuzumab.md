@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Pertuzumab. 6 predicted indications."
 permalink: /news/pertuzumab/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-31
 ---
 
 # Pertuzumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="What news is there about Pertuzumab?">
-<strong>Pertuzumab</strong> currently has <strong>4 news articles</strong>, with 6 predicted indications.
+<strong>Pertuzumab</strong> currently has <strong>3 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -29,7 +29,7 @@ This page combines the AI-predicted indications for Pertuzumab with the latest h
 <li><strong>Predicted indications (6)</strong>:<ul>
 <li>ectomesenchymoma</li>
 <li>malignant cutaneous granular cell skin tumor</li>
-<li class="indication-matched">human herpesvirus 8-related tumor<span class="indication-tag">📰 Kaposi sarcoma</span></li>
+<li>human herpesvirus 8-related tumor</li>
 <li>middle ear neuroendocrine tumor</li>
 <li>prostatic urethra urothelial carcinoma</li>
 <li>kidney pelvis sarcomatoid transitional cell carcinoma</li>
@@ -38,7 +38,7 @@ This page combines the AI-predicted indications for Pertuzumab with the latest h
 <p><a href="{{ '/drugs/pertuzumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (3)
 
 ### [The tumor lymphocytes help identify who benefits most from pertuzumab](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUXI3U3NWeEdac1NwcmlEdDA2LWlzNEc4SHNIU1pGcXlnYjZZYUVvRVJDdDl5djZZQnZRQlpyT1NJWHQ2dDNVb2NzeG5nOHl5bkpWSHY2TDZwYkFtNDlEcVpmZENqV1E3M2pUdG1HVXVaTWtDVlJRcTVTNWdnbjV5NzliX1FXRnJLSVFBaFBncVJ6NTVmOEdkSkN3LXo1S3VWNmNvbnZ5akbSAa4BQVVfeXFMUGVFSUxNU3RYMzlQQ2puaHpUcm5kT1NXaDJuMUMxNncxRXd1akdDY0ZITFdDS2xleW41WmpsMElwMHMtV0FTa1Q3MGlXc3RPVEdRQzdwS1dnU1NKc0kzNEtMZXRzRkRPV3FkbEVTVGlyYlFUVzNINkZCUU5CTFBfcDFOSWlISy15dTR0VmdvLUpOYlVvb1pmNkJ6LTJURjg0cUFRakhZUzlpNGNpZktn?oc=5)
 
@@ -67,16 +67,6 @@ Source: [Wisevoter](https://news.google.com/rss/articles/CBMilwFBVV95cUxOOXdSZXR
 <span class="news-basis">Link: “pertuzumab” → the news mentions this drug</span>
 
 Source: [Oncodaily](https://news.google.com/rss/articles/CBMiXEFVX3lxTFB2OEdJU1VNYmRlOEdUcXNGWFFfTENJMVJUblhZYUVJOUMzTVJZb1NCU3V0a3dxQ095Wms1ZF9Fbkx6MVZTTmRod1RlVDVVa2ZPLVd4cXNYVmZkeGFM?oc=5)
-
----
-
-### [T Cells Infiltrating Kaposi Sarcoma Tumors Target Lytic Viral Antigens](https://news.google.com/rss/articles/CBMimwFBVV95cUxOaHg2cXZTNjZKYms0U20yeGVUSzBEblI5dTBiYnkxSzNsdlJVMDJNaElMTjFieXlGWWFWc081VWZnUFlzZWxpcWNWR0VQcFBzckFBLUlzX0xqR0FxN1ZXOVZhb2doNFZIWmk1NXZQTnJJOUxCTjVhODg5enRUX3ByVnM2UVRUdlE0TE9kMHZUaThBbTRfUWNuNlVuRQ?oc=5)
-
-2026-11-30 <span class="news-indication-tag">Kaposi sarcoma</span>
-
-<span class="news-basis">Link: “Kaposi sarcoma” → predicted indication “human herpesvirus 8-related tumor” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxOaHg2cXZTNjZKYms0U20yeGVUSzBEblI5dTBiYnkxSzNsdlJVMDJNaElMTjFieXlGWWFWc081VWZnUFlzZWxpcWNWR0VQcFBzckFBLUlzX0xqR0FxN1ZXOVZhb2doNFZIWmk1NXZQTnJJOUxCTjVhODg5enRUX3ByVnM2UVRUdlE0TE9kMHZUaThBbTRfUWNuNlVuRQ?oc=5)
 
 ---
 

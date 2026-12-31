@@ -1,97 +1,71 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-30T19:49:16.850069+00:00",
-  "count": 95,
+  "fetched_at": "2026-12-31T07:00:37.428819+00:00",
+  "count": 124,
   "queries": [
-    "myofascial pain syndrome",
-    "myopathic intestinal pseudoobstruction",
-    "myopathy, centronuclear",
-    "myopia x-linked",
-    "myosclerosis",
-    "myositis",
-    "myositis fibrosa",
-    "myxoma",
-    "naevus of ito",
-    "narcissistic personality disorder",
-    "narrow-angle glaucoma",
-    "narrowed windpipe",
-    "nasal cavity disease",
-    "nasopharyngeal teratoma",
-    "navajo neurohepatopathy",
-    "neck arthritis",
-    "necrobiosis lipoidica",
-    "necrobiosis lipoidica diabeticorum",
-    "necrotising ulcerative gingivitis",
-    "necrotizing myopathy",
-    "necrotizing ulcerative gingivitis",
-    "neonatal candidiasis",
-    "neonatal dermatomyositis",
-    "neonatal haemochromatosis",
-    "neonatal hemochromatosis",
-    "neonatal myasthenia gravis",
-    "neonatal thrush",
-    "neoplastic polyp",
-    "neovascular glaucoma",
-    "nephrogenic diabetes insipidus",
-    "nephrolithiasis",
-    "nephrotic syndrome",
-    "nerve pain",
-    "nervousness",
-    "neuralgia",
-    "neuroblastoma",
-    "neurocirculatory asthenia",
-    "neuropathy, painful",
-    "neurosis",
-    "neurotic disorder",
-    "neurotrophic keratitis",
-    "neurotrophic keratopathy",
-    "nevus of ito",
-    "nicotine addiction",
-    "nicotine dependence",
-    "nipple carcinoma",
-    "nocardiosis",
-    "nodular episcleritis",
-    "non seminomatous germ cell tumour",
-    "non-allergic asthma",
-    "non-human animal disease",
-    "non-inflammatory vasculopathy",
-    "non-renal secondary hyperparathyroidism",
-    "non-seminomatous lesion",
-    "non-severe combined immunodeficiency",
-    "non-suppurative otitis media",
-    "non-syndromic esophageal malformation",
-    "nonregenerative anemia",
-    "normal-like breast cancer",
-    "nuclear senile cataract"
+    "antidepressant abuse",
+    "antidepressant misuse",
+    "antidepressant type abuse",
+    "antisynthetase syndrome",
+    "anxiety",
+    "anxiety disorder",
+    "anxiety disorders",
+    "anxiousness",
+    "anxiété",
+    "aortic malformation",
+    "aqueous misdirection",
+    "aregenerative anemia",
+    "aromatase excess syndrome",
+    "arrhythmogenic right ventricular dysplasia",
+    "arthritis",
+    "arthrose",
+    "atheroembolism of kidney",
+    "athlete's heart",
+    "atopic conjunctivitis",
+    "atopic eczema",
+    "atrophic vaginitis",
+    "atrophoderma vermiculata",
+    "attention deficit disorder",
+    "attention deficit-hyperactivity disorder",
+    "atypical glycine encephalopathy",
+    "audiogenic seizures",
+    "autoimmune oophoritis",
+    "autoimmune thrombocytopenic",
+    "autosomal dominant macrothrombocytopenia",
+    "axial spondyloarthritis",
+    "axial spondylometaphyseal dysplasia",
+    "b-cell neoplasm",
+    "bacterial arthritis",
+    "bacterial endocarditis",
+    "bacterial vaginosis",
+    "baldness",
+    "barbiturate abuse",
+    "barbiturate addiction",
+    "basilar migraine",
+    "bathing suit ichthyosis",
+    "behr syndrome",
+    "benign mammary dysplasia",
+    "benign occipital epilepsy",
+    "benign pecoma",
+    "benign shuddering attacks",
+    "beta-ketothiolase deficiency",
+    "bilateral renal agenesis",
+    "bile duct cancer",
+    "bile duct disease",
+    "bile duct neoplasm",
+    "bile reflux",
+    "biliary tract disease",
+    "bilirubin metabolism disease",
+    "biotin metabolic disease",
+    "bipolar",
+    "bipolar disorder",
+    "bipolar mania",
+    "bladder exstrophy",
+    "bladder infection",
+    "blau syndrome"
   ],
-  "failed": 0,
+  "failed": 5,
   "news": [
-    {
-      "id": "2029b13a64e0",
-      "title": "Aro Biotherapeutics - yespress.io",
-      "published": "2026-12-30T00:32:19+00:00",
-      "summary": "Aro Biotherapeutics&nbsp;&nbsp;yespress.io",
-      "sources": [
-        {
-          "name": "yespress.io",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9aTUhRX2xJT052U2ZjdEhacG5SS0tadkF2QkJoU0ZXZVNJTnhfVGd2RnR2MjJCY2dCRC1VWEFvck1zQ0VHbFVDTTNCdzN0TGVl?oc=5"
-        }
-      ],
-      "query": "myositis"
-    },
-    {
-      "id": "f2ac50594fdd",
-      "title": "Expert Insights on New Myositis Treatment Options | Rare Diseases Today - DocWireNews",
-      "published": "2026-12-29T20:36:27+00:00",
-      "summary": "Expert Insights on New Myositis Treatment Options | Rare Diseases Today&nbsp;&nbsp;DocWireNews",
-      "sources": [
-        {
-          "name": "DocWireNews",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObHIzcFZIUWdiVTJPQ0s2d2pzaHl3VEpRRWZQSVFhbjhneGlmd3hSRlhFUl9NUDhONFdnM2ZQZ09tZVVBX3pQdHJ1bHRQeHdJYzdFQjdJVlZzMkhFZC0zbFgyZTQtdUVyVkt5T2pNTl8xSFotUFVVSUFfUVozdkVQcXA2dUYyNjkwWTBCNElYYWk1ZlV2WFNkcWgxRGpyNTlpc1FoX1lZT0pvZw?oc=5"
-        }
-      ],
-      "query": "myositis"
-    },
     {
       "id": "1f8967e3c7c0",
       "title": "Autoimmune Myositis: Advances and Unmet Needs | Rare Diseases Today - DocWireNews",
@@ -103,7 +77,20 @@
           "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWWFLU0tTdUFWY3djRERBZEtoU01VbklyZlJ6REltZlVEemw2WTVWN283T1NvSElnOHp3UmxIc1l4cldlTzZWT0tiUFRsVVB2MDVVclUtUERDYmhUX0FrMlpkczZNSDBBbmI4eEVnYUNxZFk1VzZCOGt0NzVySTNqSnRqY196d0N1NGx5MU1ONFJZXy1YbzVvSURHbWNKU2JoVVlidzFVUQ?oc=5"
         }
       ],
-      "query": "myositis"
+      "query": "antisynthetase syndrome"
+    },
+    {
+      "id": "c89fe53c1256",
+      "title": "Anti-Jo-1-Positive Antisynthetase Syndrome Coexisting With Palmoplantar Psoriasis: A Diagnostic Challenge - Cureus",
+      "published": "2026-12-28T09:14:01+00:00",
+      "summary": "Anti-Jo-1-Positive Antisynthetase Syndrome Coexisting With Palmoplantar Psoriasis: A Diagnostic Challenge&nbsp;&nbsp;Cureus",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQVGF1QVhTejljWWUxMmkySngxN3FKUG04ZktGaWJlSWs5WUJSUEJacUNlVzMtTjlLQjM1YWJnLWtLdXVvZWtITE5kRHFrVzVzNFhwOHBBM0lfZUZ3OFh0Zm5QX1Q4aC0wWDlyVFRhZlJ3RVpSamc4OGdmekhKTTdGcXpZZVNyb1lRTG91V09lZ1lwMUhiUHB1SW1CbmxRZVhkc2JTWGFHQ2tvVmdacGIzZDZYR2VfSEV2Zkhwb0g4LXFPZnZvNUdpTjRSanJBVnFOa0Uxa2lnM0k1Y0U?oc=5"
+        }
+      ],
+      "query": "antisynthetase syndrome"
     },
     {
       "id": "e2dc2663b0ce",
@@ -116,306 +103,1008 @@
           "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTkhJLTNPLWdaUV9SNmlmVFJVS1B3OHE2VXNTUnZjMnB2WmJJTzRUMGVOX2JLcjFwckZoTlFselk1TFdBTjRWLTFMcVpOUTZNMUpyY09SeEg5ZnhiNVFKRlpfTUhzVHdzYXl6RFR1N0pDMzNBaVlieE5UcFZkWWt0ZGJtcHZienFkT0pFeHgwTGdudDZwVkpr?oc=5"
         }
       ],
-      "query": "myositis"
+      "query": "antisynthetase syndrome"
     },
     {
-      "id": "b393405b05d4",
-      "title": "Pharma Co. Faces FDA Clinical Hold Across Rese-cel Trials Following Patient Death - Streetwise Reports",
-      "published": "2026-12-25T08:11:53+00:00",
-      "summary": "Pharma Co. Faces FDA Clinical Hold Across Rese-cel Trials Following Patient Death&nbsp;&nbsp;Streetwise Reports",
+      "id": "74ae8d24a3f8",
+      "title": "College Student Depression and Anxiety Fell Again in 2026, but One in Three Still Reports Depressive Symptoms - Medical Daily",
+      "published": "2026-12-31T06:48:19+00:00",
+      "summary": "College Student Depression and Anxiety Fell Again in 2026, but One in Three Still Reports Depressive Symptoms&nbsp;&nbsp;Medical Daily",
       "sources": [
         {
-          "name": "Streetwise Reports",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPaGh2UmtyT2dKTHNESTF1YWR5NzZqWTVTblRiN2VXckxPbFNCVGVoellLd2VFVWdBU0t5ekZHZjhYYjBJSjZMRUJhU0M5clNwMmo2emhfVk5JZDNkZUlzOWNDREJQd1EzLXhWamZSaDF2Y01EX09adlFwZEVqZmtLRE5JRng2VjhZWXRLNEtKWFBNQ21ESTVsMDFKZ0RuTzFES2pYbWN0YXpKaGdmVi1MRVp1dEotUERkMFJ3Y3d1VGVTbW9lTGVXNkR4dmZqWWRHZUlNMg?oc=5"
+          "name": "Medical Daily",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdHkwQm5yLXo1LXlTblpVVkQ5Y3c0YlRMcGVzMEFoT1lOVm9NRGNRS1lxWGlIdEd4TjBoNEs4TWZ4REoyM1JsTWxVYkUxZXQ2WUppcmpCaE1idVRNQmRYR2U3andrLWRhNmNQbl9ndFNPYkVUUGU1c2haRFRkSi1pSGtraWFuSVhMdjIyakVHaXpQdnJBMHVwcW52SQ?oc=5"
         }
       ],
-      "query": "myositis"
+      "query": "anxiety"
     },
     {
-      "id": "ada441d4e26d",
-      "title": "Single-Center Study Maps Neuromuscular Disorders in 118 Children - Bioengineer.org",
-      "published": "2026-12-24T23:40:03+00:00",
-      "summary": "Single-Center Study Maps Neuromuscular Disorders in 118 Children&nbsp;&nbsp;Bioengineer.org",
+      "id": "b98bab6e5596",
+      "title": "Reddit’s founder has advice for college students with existential anxiety about their careers - Business Insider",
+      "published": "2026-12-31T06:48:00+00:00",
+      "summary": "Reddit’s founder has advice for college students with existential anxiety about their careers&nbsp;&nbsp;Business Insider",
       "sources": [
         {
-          "name": "Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMlRpbkl1bWh4Nms4RDUzVlVfR3JWcHFrR1l6ZWJJOFRoSkthZTJabWVJWS05QlZxR1lLWVRiMndhYVpqRWo1SFFNcmpKdEdmUzRyLUx5alk4ek5IeUh3M2hNU21TNHVPZnVFRXJBQ1BPUzNMd29SUWdUZEZJaHc1Y05BRlF0cDdpNVNaYnAtbWpjLTA?oc=5"
+          "name": "Business Insider",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQlpKMnBiYXlWXzhnbjRKUTdENUs4UjNiOGMyeGM0UnlBSU1ERTdVLXJGYUNPNGZ5Z2xNblFQVE9sd3FQSHhTc05YTHlDUWxkOHBFYm05bnB2dWZsRm1nd2NWNXlJbEtjM0w4UGdiYW1ES29YclYyalRYSEVuTjBabVNpWGZXMDc2TVp1eE1zMmU1QXZZamNaU0NJVFhwUjJuWVpfR25vT0N5NUhfTHk2NE9md2d5emdEYWtB?oc=5"
         }
       ],
-      "query": "myositis"
+      "query": "anxiety"
     },
     {
-      "id": "4fce7f56bcbc",
-      "title": "Case Report Links Klebsiella Endocarditis to Atrial Septal Occluder - Bioengineer.org",
-      "published": "2026-12-30T18:38:06+00:00",
-      "summary": "Case Report Links Klebsiella Endocarditis to Atrial Septal Occluder&nbsp;&nbsp;Bioengineer.org",
+      "id": "c0a38b8e96e7",
+      "title": "QC vet dept calls for pet anti-anxiety wraps, empathy amid New Year - Manila Standard",
+      "published": "2026-12-31T04:39:00+00:00",
+      "summary": "QC vet dept calls for pet anti-anxiety wraps, empathy amid New Year&nbsp;&nbsp;Manila Standard",
       "sources": [
         {
-          "name": "Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZ2twV3dHSkJrVVVhTmJvcE45cDk5X3pxMjV3ekJtTEpFY2FSMUlyQnpDU2R6R01fdU5mZmdKODV6MXVYZUdMaTZyWl96WTN2cmxSU1FOMHF0b3FtYWlKc0E2NVJfdEFOMXFLRGE1SjhiUnVUY09sZUtoZ05TOFVFS3VYanppM2ZxV0xUT2p4MTVodVZ4em9F?oc=5"
+          "name": "Manila Standard",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWTQ3ZjlacW44ajlHMWdhaDcxVlFhYmdEcWlYUmFkRWZyUWJNQkM5czRVME42cXZVT1pOLXFYZXc4aGt5aTFWZV9meUZvNjd4TXBtREpRMGhpZzNJOVI5YnhPWW1YUG5pTXJVc0hEdWh6LU1YbW4wRzhCS3dHR1hzMFM4MXRiTHlmaUlnU3FLYmo2SE8zX0F4cTRRdEd5aHc?oc=5"
         }
       ],
-      "query": "myxoma"
+      "query": "anxiety"
     },
     {
-      "id": "a1faf4a12a57",
-      "title": "The Armchair Diagnosis Epidemic: - Vocal",
-      "published": "2026-12-30T17:46:23+00:00",
-      "summary": "The Armchair Diagnosis Epidemic:&nbsp;&nbsp;Vocal",
+      "id": "da17cfcbfcd9",
+      "title": "How to ease firework anxiety this New Year's Eve - WXOW",
+      "published": "2026-12-30T23:38:00+00:00",
+      "summary": "How to ease firework anxiety this New Year's Eve&nbsp;&nbsp;WXOW",
       "sources": [
         {
-          "name": "Vocal",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9NOW9WdS1yVVhreTdaVF9pZzEwLXozbUpnUGNEZ0JVellGRzgtQm9tZXlPSVc2TGc3YUpkWTNOTklncVQ4OGV1THJidTB2T2o2VWxuc1dBN1l4OWY5QmRaTy1PZ1NPSFFReUE?oc=5"
+          "name": "WXOW",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVGVsTmEtQTVBX2xSaXVxNGRicUlsRFVMNzBqTUZPNjk0MUJ5cW5jR3k3WFZPcFhKakF6cnd0VDZneDRGRTR4dkNXQ1ZWNmNuTkRZUE1MVWF5NGEzZmZ5U0NLbzh5YzJLWmNySEFPOUd4RFN0VWFLaUdWWEVNN3FYdUdZbjIySEZ6QnJKNHFkSXkxS283T3pwRUdmUHhZa2MwdkZjeWdZOWN0Q2N3RDZ0XzhDRWxiMGVzTHNLZ1I0bw?oc=5"
         }
       ],
-      "query": "narcissistic personality disorder"
+      "query": "anxiety"
     },
     {
-      "id": "680850a78d01",
-      "title": "Father of 12 Nick Cannon makes honest admission about narcissistic personality disorder diagnosis - LADbible",
-      "published": "2026-12-28T20:47:11+00:00",
-      "summary": "Father of 12 Nick Cannon makes honest admission about narcissistic personality disorder diagnosis&nbsp;&nbsp;LADbible",
+      "id": "8767a10f98d1",
+      "title": "How to ease firework anxiety this New Year's Eve - WXOW",
+      "published": "2026-12-30T23:26:00+00:00",
+      "summary": "How to ease firework anxiety this New Year's Eve&nbsp;&nbsp;WXOW",
       "sources": [
         {
-          "name": "LADbible",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcE5pZDl6ckVDbWUwYS00YUpKVG95NXhnOWhqNENHSk91d0EyRlpNWlpzM1E3YWJ1YkN6VDNjZzk1TVhiM0FOVnE5RUlCWnhQMjFzcHJ2VGZQU2R0OTVwaHZQMTI4R1BveXJ0UjRBRWRxTy1IUDRlRlF0VW1GdlVyR2U4LWY0SWlzenBNcGtvdV9iOWxieTk0QlV4X1ZoTUx1Mk10ckVXTVFuTjZXYVJKOTVTd2I2cWc2aHF5dg?oc=5"
+          "name": "WXOW",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOXzFGUWdrWUJXREdqMzBySGxYaDlLaGxiNjhKaXhhaGpnNVBxSHV4aks1Y0RNalNBRWtRa3B0UVl1TFRsNjl6bV82dHk4UTVlMWdpbENvRjBXSXQ1cndETUt5Y0VrbVRyUFNpazBPRzZGRnl4RmxYTUpFazY1Z1VjYjlneW9BUGZrekFfMGRZcXIzWnVJSlF4RGFJaWs1VEZfQ2xxRG1HU1N0VUZiTU55dko4SGVkREs5cU1Dd2I2Ri1sOTZoQ0Fnd2UyTEZwbXZF?oc=5"
         }
       ],
-      "query": "narcissistic personality disorder"
+      "query": "anxiety"
     },
     {
-      "id": "04e5facf7baa",
-      "title": "\"The children's needs compete with his spotlight\": 'Supernanny' Jo Frost slams \"narcissistic\" Nick Cannon over new Netflix show - AOL.co.uk",
-      "published": "2026-12-27T01:56:00+00:00",
-      "summary": "\"The children's needs compete with his spotlight\": 'Supernanny' Jo Frost slams \"narcissistic\" Nick Cannon over new Netflix show&nbsp;&nbsp;AOL.co.uk",
+      "id": "4843ce5d8c77",
+      "title": "Prosser ER plans VR care to ease pain and anxiety for kids - Nonstop Local News",
+      "published": "2026-12-30T23:06:00+00:00",
+      "summary": "Prosser ER plans VR care to ease pain and anxiety for kids&nbsp;&nbsp;Nonstop Local News",
       "sources": [
         {
-          "name": "AOL.co.uk",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNXzVCaThWb0tHLWNvMDhqOWZIYVM5eXpCeEpHUnkzdU9HMVdyY1VwTFZtbk9XMkItRDdjb2N6bG51TzVlTkxNejRtODVuamNDNlN2LWpzWlFxZ21GcEN6MHFRMjdXSUpVSjU3Z1Z4eWlaMndhUVJCSmNqM1pERGF1Z09ZYzRfc1RVSjZGVTVRVm94VHFz?oc=5"
+          "name": "Nonstop Local News",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNOVdGblhKdXoxVGFhZjRZbmVqX3dZQUU5LTlPUlRQU3JrOEpMTzdhTmtJOTFiNVp4ejlsNXpEdHhqY1pYRnlVZllPMUpub2RsV0ZmajdMYXYyOHEzSW0yOFE0T05tX0duM1dQS2x4aXNmdzVxdTl4Ulk5Q053WGFua0o4LXhwMERUSnR5WGZvZ0xOT3NxUXFybFRHUmpSYjJ6SXZYa240RGNZdHJucEJlcGFGYk5UcFY0b0xlS29ENWo4LTV5ckFoVFBLY2tpT2ZRWVNxZ01hQ1dWMUg0Z1Qw?oc=5"
         }
       ],
-      "query": "narcissistic personality disorder"
+      "query": "anxiety"
     },
     {
-      "id": "8f714677e236",
-      "title": "6 Red Flag Phrases Narcissists Use To Manipulate You During An Argument - Yahoo News New Zealand",
-      "published": "2026-12-26T12:00:17+00:00",
-      "summary": "6 Red Flag Phrases Narcissists Use To Manipulate You During An Argument&nbsp;&nbsp;Yahoo News New Zealand",
+      "id": "e148ddee75ca",
+      "title": "Gov’t orders takedown of posts fueling ‘anxiety’ over bank outages - Inquirer.net",
+      "published": "2026-12-30T21:45:00+00:00",
+      "summary": "Gov’t orders takedown of posts fueling ‘anxiety’ over bank outages&nbsp;&nbsp;Inquirer.net",
       "sources": [
         {
-          "name": "Yahoo News New Zealand",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE45RUp0RGlza09PU2hfcm5feEhfU2lCQ21lYUY2YThBRkRVaWJXd0ZRLUN4N1BoZ2VoZWdSc0RaQUhnUjB6MHZJMndqWkpkWXl4VmJMR2h4S2taQlM5cDlUazFVMC1PcWVyZG91d2R5X2xJYnRqQjg0WF9vQQ?oc=5"
+          "name": "Inquirer.net",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcENaZjFFbUNhcUllbW9Qb3BDSDJITi1EWXhKd3NFNmJ6cS1UUEZpbWZ5YXU0MFhIQU1LZFluYmRvOXVJVzFlTC1zMFMxZ1JjZS1XMW9JQ19XU3BqNnBNeHZLWkx4Q3RaSmJtTVl4ai1HZ0Y3LWdxbjVXMGczbm93UDRsdUdWS1o1Q2ZNNFc2bGZfaGZuS3lMSXJzcXpVUVZhcFMw0gGoAUFVX3lxTE80VV9fdzFlY0lraWE3clNzeDVuRm9pVVJGWlA1Z2hGNjMzaGlpUXgxQkdwNEpHUktoOVJoVDlpM21JYzllUkdmamJoOHZ4OWhVbW1iSGR1Z2lYQzhMdGlsSnpZb2JaWEVTOG5YVUhKcmF1dDE2WThJZklvWHhVeHVsWHZleWRYQU9YOTRYa1dmQXlTU3pNaFNnemV5VDloTm5MLU9MSm0yag?oc=5"
         }
       ],
-      "query": "narcissistic personality disorder"
+      "query": "anxiety"
     },
     {
-      "id": "537c54e00121",
-      "title": "Nick Cannon Calls Himself a ‘Healthy Narcissist’ as He Addresses Criticism Over Having 12 Kids With 6 Women - NewsBreak: Local News & Alerts",
-      "published": "2026-12-25T17:36:43+00:00",
-      "summary": "Nick Cannon Calls Himself a ‘Healthy Narcissist’ as He Addresses Criticism Over Having 12 Kids With 6 Women&nbsp;&nbsp;NewsBreak: Local News & Alerts",
-      "sources": [
-        {
-          "name": "NewsBreak: Local News & Alerts",
-          "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQaW5FRlRxNXBPUklYLTd0T3NrVVNZR3dLUHlFd1J1NVlfTjlyVUQ1RzI1UHVCZXlXMkNyVklXcGhxSXh2TGlsN3U3aTZvZGZERTIzLUxSdEw4ZGZmMGRLemxOanBMT1Y5cTdLX04zN3RuZDFJR3NxekN3TzVhYkpEbHp1cUF2V05PM3B4NTNGaWxUQWhfcG5MR2F1UlNjRVBJcEVURjlCcHcwVmRSUE02a2w5eWVSSlZibHpXZWdOTTUwVWluNDllcWs3ZkwtZlk1cEhCUUVyX0l0aTkzbVB5X3B0R2szbndHVUw4OFlOeTlXRXpqUVd6bnhvcWJ2WUMy?oc=5"
-        }
-      ],
-      "query": "narcissistic personality disorder"
-    },
-    {
-      "id": "972f73cae217",
-      "title": "Nick Cannon talks narcissistic personality disorder diagnosis - NewsBreak: Local News & Alerts",
-      "published": "2026-12-25T17:30:47+00:00",
-      "summary": "Nick Cannon talks narcissistic personality disorder diagnosis&nbsp;&nbsp;NewsBreak: Local News & Alerts",
-      "sources": [
-        {
-          "name": "NewsBreak: Local News & Alerts",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPa3FsLW51Q3N6d0pPc2pOUllDZXZmWnF2MVZJdEdBTWswdnQwekV5ZTRiLXVkbzQ4VDN3bGZHQ2ZJSUdUUXF5STZjdzBDb1ctQVUtM2tJMkgtYkNTX0tKZ3VGMnBIU2hKU2htRjZDcTFNd1d0aG9JaXQ3MTFsMW5JTWJVWFFYNVAyemw3bHVsM0dISWptTHlKTWlZRHhpSEh1NHl4WHBYX1BaaXFWM0E5b2hyMkVvRlY5Y2lj?oc=5"
-        }
-      ],
-      "query": "narcissistic personality disorder"
-    },
-    {
-      "id": "29b0b3b28d7f",
-      "title": "Are you spending Christmas with a narcissist? Here are the red flags to look for - The Independent",
-      "published": "2026-12-25T06:00:00+00:00",
-      "summary": "Are you spending Christmas with a narcissist? Here are the red flags to look for&nbsp;&nbsp;The Independent",
-      "sources": [
-        {
-          "name": "The Independent",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVGlLMXJSeHdRc2V4Y1VNWkJDcjI3SDEzX29BT0xsOFpxa3FLX0dnejltTXphb2xhVmkxaG1hdE9PeVJ1Y21SaVdiSnltMUw2cjhKVmhNOWZCMFVHU1VUVGYzTTU5ZkdONGNzSDE5bDU5bUN0VkMwZnB3UUVTRlhBejY2ckR0VVlfalNQWmJpMlViZ0x5aVNz?oc=5"
-        }
-      ],
-      "query": "narcissistic personality disorder"
-    },
-    {
-      "id": "31e3bb84b827",
-      "title": "Nick Cannon gets real about his narcissistic personality disorder: \"I get a lot of s***\" - TAG24 NEWS USA INC",
-      "published": "2026-12-24T22:14:00+00:00",
-      "summary": "Nick Cannon gets real about his narcissistic personality disorder: \"I get a lot of s***\"&nbsp;&nbsp;TAG24 NEWS USA INC",
-      "sources": [
-        {
-          "name": "TAG24 NEWS USA INC",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPb2N6cHNCRW1Xd0dVTnNfWmE3ZkRnblRaQS13b09oazRvZVloUVZORGFmZXdJNzdXeDJGYzlfbnM2VzA2QWIzdzFzMlJmQzhkOW85MFRNM2tDREZlWGhXbXRDUF93bDFnY0lXNGdON1NZTDNSR2hKbXhON25pbU95SFZiVndOWjMwYkFfSnZpTEVKWFFuZlhaVTdLbEtIN3RmdXM3ZEloV1VCMUxiOTFUT2MwOVFGV3FsQlRQaG5Dc3pyd9IBxwFBVV95cUxQMzV1TTFVYVFOMzJXOGpxQ2pLVkYySjducjJLUW9tVHhKUU4xaHJBV2h0UmxJQ05hWnBlNTZ4LTF0bV9haEhSTGN3SXpOaE80dDVhaG94TGxaeEJQYzY1RzVyUVkwV1RYZFFpaS0xTXNRRmR0eVVlY2JIVjhNQjRMVE9HYTJsUGY4VHVpaDVpMm1Qd1FuajlCTlg2blV5NDVlcFFRTVFybWtxRExnOFhubUlNdWZQT3M0WkJGMmRPSzh4NEVQc1JF?oc=5"
-        }
-      ],
-      "query": "narcissistic personality disorder"
-    },
-    {
-      "id": "58af028b203a",
-      "title": "Nick Cannon Addresses Biggest Misconceptions About His Narcissistic Personality Disorder - E! News",
-      "published": "2026-12-24T18:28:00+00:00",
-      "summary": "Nick Cannon Addresses Biggest Misconceptions About His Narcissistic Personality Disorder&nbsp;&nbsp;E! News",
-      "sources": [
-        {
-          "name": "E! News",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQX1RBOTlFYTQ0MzV3d3RYaHZjM3ZBb1o4VnZ0c21LYURRQklkLTM2T2NrZ1pYSG9KOGIzNEx0RlRNSjJ6X1EtbWdtMVJQY2I4ZDFtYVRET0ZSc2gwS3JYZ0VpNDdXNGdNbkNSWmxsRVZnUzJ4RG55X2ZDQ2MzeElhQVROWDVzeVo1RVRrZXpkX1lieWlzX202cHJSVDBrTkZyX1Z4Z2FINWlFc05ra3ZnMDBn?oc=5"
-        }
-      ],
-      "query": "narcissistic personality disorder"
-    },
-    {
-      "id": "587905d0654c",
-      "title": "Nick Cannon Claims He’s a ‘Healthy Narcissist’: ‘I’ve Always Been That Way’ - People.com",
-      "published": "2026-12-24T17:08:38+00:00",
-      "summary": "Nick Cannon Claims He’s a ‘Healthy Narcissist’: ‘I’ve Always Been That Way’&nbsp;&nbsp;People.com",
-      "sources": [
-        {
-          "name": "People.com",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE11a0VELU5pRWgxbU53R0JZdTZvSFZlVmxtMHNMNlRtMlU4bkNHOEFFc2ZkWmdlUlhXMVJISmlwclFLcnkxbzBXSEItT3VWQmE0NXA0VkNha1BzcGNmMTFSLURYYzlLeGtrOTIxclllTzZESVZpdlY5bQ?oc=5"
-        }
-      ],
-      "query": "narcissistic personality disorder"
-    },
-    {
-      "id": "b3eb505e5ddb",
-      "title": "Parker Waichman LLP Announces Investigation into Serious Muscle Disorders Following Use of Ozempic, Wegovy, Mounjaro, Zepbound and Other GLP-1 Medications - PR Newswire",
-      "published": "2026-12-29T16:13:00+00:00",
-      "summary": "Parker Waichman LLP Announces Investigation into Serious Muscle Disorders Following Use of Ozempic, Wegovy, Mounjaro, Zepbound and Other GLP-1 Medications&nbsp;&nbsp;PR Newswire",
-      "sources": [
-        {
-          "name": "PR Newswire",
-          "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxOQVg2VHY1QWl6c0hBZE5jX3pTV3NIaDBnb0xqRmpuUmJoa3VzSmMyV1hJb3FmV2hKV1l2VUptaXVQNTB2NGNlVDlkdXhhWXJFcEw0T1Fvc0UzbGppcnpONXVSNlpYVWxURTdFUWswREw1WkdpUlRrSDgxbHlBWDBPOG5RWmhNanBqVnRZRzhseHFsNlJSczlEMVl3bGxHNjZtNDIyY1htdzJYaU5YU0hlNlR6d0tGc1pmd0ZGYVNIelFhVzZwWXNJbVBMZnJkZDlObEJHcFRrTW1zRnAtVHlocFFBV1Zqa05lUU0tQzNsTGdOdktveUJXamZVM1BqNXZweTA0VndWODV4R1R0Nk5mdWV0b2phZ2JXUnJnakJtZGZVV0pBNXhIQXRmTDdpYjhW?oc=5"
-        }
-      ],
-      "query": "necrotizing myopathy"
-    },
-    {
-      "id": "c424f7705ecf",
-      "title": "The CAR-T cell revolution: Remodeling immunity to conquer autoimmune disease - EurekAlert!",
-      "published": "2026-12-28T18:27:27+00:00",
-      "summary": "The CAR-T cell revolution: Remodeling immunity to conquer autoimmune disease&nbsp;&nbsp;EurekAlert!",
-      "sources": [
-        {
-          "name": "EurekAlert!",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAtbUJIZXNsQkdrTGpaQjVYenZWOTJHM19lNUlVRHFYaGxRU1dLMWpIUHRfeldraUQ5dzc2bnU1R21CcS1leGl4WTM2US03aHBlYm9HcFZkaGdaRXFO?oc=5"
-        }
-      ],
-      "query": "necrotizing myopathy"
-    },
-    {
-      "id": "98864caedc0d",
-      "title": "Retinal Scan Features Linked to Conbercept Response in Diabetic Eye Disease - Bioengineer.org",
-      "published": "2026-12-24T09:34:03+00:00",
-      "summary": "Retinal Scan Features Linked to Conbercept Response in Diabetic Eye Disease&nbsp;&nbsp;Bioengineer.org",
-      "sources": [
-        {
-          "name": "Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVW96MDFnVGh3WDU0N3dGRTM5MGF4Vlk3dU9fajhacUpFQmtQenJtZUJzTUtodlZpeXBsZ2FkcXNiS0VDQ3hrS29Ya2o4TzRxc3doWnYtOTZZcVFWWkI5RHplSi1id3RwWjlYSHN5YU5fU01WWXJPbE9la3BPTWM0VGpmV3Bhb2FlTUZqOC1IVnlQRUhBc1pBY2IxSldBRk5pNkE?oc=5"
-        }
-      ],
-      "query": "neovascular glaucoma"
-    },
-    {
-      "id": "c709ed554814",
-      "title": "Kidney Investigation Reveals Argininosuccinic Aciduria in a 74-Year-Old Woman - Bioengineer.org",
-      "published": "2026-12-29T23:09:47+00:00",
-      "summary": "Kidney Investigation Reveals Argininosuccinic Aciduria in a 74-Year-Old Woman&nbsp;&nbsp;Bioengineer.org",
-      "sources": [
-        {
-          "name": "Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVkVSMVdRLXBDRklaM3lFNUNyUlB5STl6aVFWUGtCUkpkUjFFaE56cU11eDBKUjlVaW1GeFEwaTctM1NWWW9WLVBJcnQ5YmsyZ1RnQkhmZjdmYVNHTkVSZ3BacVhralU0RmFCbWZLYWo2OVY3eUg5b0txN19YV0ZwM1N5YjlnRFdnSDhBRng0Yi11MXdJcFlDZ3cyOVJFR1ZicEMwcA?oc=5"
-        }
-      ],
-      "query": "nephrolithiasis"
-    },
-    {
-      "id": "a18d2a3d8d37",
-      "title": "Pediatric Kidney Consensus Positions ACTH as an Adjunct, With Evidence Gaps - Bioengineer.org",
-      "published": "2026-12-30T14:37:30+00:00",
-      "summary": "Pediatric Kidney Consensus Positions ACTH as an Adjunct, With Evidence Gaps&nbsp;&nbsp;Bioengineer.org",
-      "sources": [
-        {
-          "name": "Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVnJZc1hvMFYwTUt4V0dDYWc0dnNUOUxlcjc1NE10NUZtNlF1SU14R2VqV0J5VThBOExiY0VsY1lyT1JCNDFpR3JUMnZJbWN3ODhqYk91QW5DdERhaUZqVzlHN1lCb1A0YWxtU0IzWmljLWl6MjVMa0lma1paX3UydWtIcHI1S01kZ1hueHRIR3JTNm9Jdzc0UDVkOHIyOFNy?oc=5"
-        }
-      ],
-      "query": "nephrotic syndrome"
-    },
-    {
-      "id": "bfc3ce629208",
-      "title": "Recurrent Pneumoperitoneum Without a Demonstrable Perforation: A Diagnostic Dilemma in Suspected Primary Peritonitis - Cureus",
-      "published": "2026-12-30T09:59:06+00:00",
-      "summary": "Recurrent Pneumoperitoneum Without a Demonstrable Perforation: A Diagnostic Dilemma in Suspected Primary Peritonitis&nbsp;&nbsp;Cureus",
+      "id": "6eb1257b620f",
+      "title": "Effect of Immersive Virtual Reality on Intraoperative Anxiety in Patients Undergoing Orthopedic Surgeries Under Regional Anesthesia: A Randomized Controlled Trial - Cureus",
+      "published": "2026-12-30T20:09:31+00:00",
+      "summary": "Effect of Immersive Virtual Reality on Intraoperative Anxiety in Patients Undergoing Orthopedic Surgeries Under Regional Anesthesia: A Randomized Controlled Trial&nbsp;&nbsp;Cureus",
       "sources": [
         {
           "name": "Cureus",
-          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNV0dhUkJjSXpOY1NUTGctS0d3RnFkVTZhMm91Y3RpcGZnbEw4empaSllDUTRRM2VUZEdiNUxGVVktQ0prdmdURWNRV1ctVVdrcGFhNWFGSGotUkRRVk55NTBnclFWLTFqXzEwWndyT21mbFN4aWpySVpiWUpHa2M2ekVuZXhXdjFhWWZLTGlwUXBzVFl6em5iSWhjZnVPbHVvSUdTTGZJR0VDUGpiNEsycjNId0dSMlFsVVRkMF9Fb3ZpLW5veEJKcmZCR2I1bGhJekUxaXhxeDBOSmJkUl9rVERhWUx6NXZSYmc?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPVmpXUmJJUWZROHlXSGthbUhvNnJhdjA0T2c0WENFMjZRMlJtdjRiNUlzc2lIczViYlMtN00yeFZ1bG9lSDJrT2RZeS15X2FJeGpqUFV3TE9LMU5rbWRrajNZbEhNNnRSTGl3RHFBWVFic0V1OFFfdTZTUkdyUDVxRzFJc3NSUUthLXdYVkYyazdub2FxZGZJcTVEWkFkU19qNEJSalZHYU9FRUZWQW1SMUl0c3UybTdLYTdDbmQxWllnZkE1OFRzalR3U3YwUnBCdWFWQ19fYlVFeDJRS2NoUU54LW5IRjVNR2xtMnhPVDRDazJNS2g0VThPcmg0ODNBVnF1cjBMTF9TclZxb0FDbFdWM0s1X0xSSThsTWRPU2pnczdiMXZV?oc=5"
         }
       ],
-      "query": "nephrotic syndrome"
+      "query": "anxiety"
     },
     {
-      "id": "5393a6ea2ed9",
-      "title": "How Variant-Level Insight Could Change Congenital Nephrotic Syndrome Care - UVA Health",
-      "published": "2026-12-29T15:41:43+00:00",
-      "summary": "How Variant-Level Insight Could Change Congenital Nephrotic Syndrome Care&nbsp;&nbsp;UVA Health",
+      "id": "bae8efa200a4",
+      "title": "5 Tips for Better Sleep if You Have an Anxiety Disorder - Yahoo News Singapore",
+      "published": "2026-12-30T20:04:51+00:00",
+      "summary": "5 Tips for Better Sleep if You Have an Anxiety Disorder&nbsp;&nbsp;Yahoo News Singapore",
       "sources": [
         {
-          "name": "UVA Health",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVGxYcTFnc0pQSGM1MnR6Q0lRMXNqTnBJWHBud0lmcVlRUkUybGc1d1h5LVd4QmRBN2xEbmpwUWpuZHJNdkhTV1NxYjA4VmtsRzhidTBLMDNtWTBnZ0laeDl3c2tNaWNsLWtORXRNVk9lY2Vfa2JGUWZqQm1kbHJucDdqVWp0RXJ3LU1BUnZNeWNiVFVWa3BwUw?oc=5"
+          "name": "Yahoo News Singapore",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9vZWUzQ3dSNjZRenBEcW1vakstZGoxUFU4Vk11MFFGbGxoYm9iQU5Rc3E0TGVOcS1iNW9Ib0JqbUNEeF9nZURCLUd3UzdqZjZha050dDRPeTBaOXZWUVBlUU1TTzB6bWFCZlVwNmNpeTJtdHJfT1Jr?oc=5"
         }
       ],
-      "query": "nephrotic syndrome"
+      "query": "anxiety"
     },
     {
-      "id": "bcb7bd74b516",
-      "title": "Dyslipidemia is often asymptomatic but can lead to heart attack and stroke. - Vietnam.vn",
-      "published": "2026-12-29T14:59:06+00:00",
-      "summary": "Dyslipidemia is often asymptomatic but can lead to heart attack and stroke.&nbsp;&nbsp;Vietnam.vn",
+      "id": "e27b51e4ec36",
+      "title": "Scaramucci Says 40 Years of Outsourcing, Inflation and Wage Anxiety Fueled Trump's Rise: 'Most People See It as a Rigged System' - Yahoo",
+      "published": "2026-12-30T19:30:05+00:00",
+      "summary": "Scaramucci Says 40 Years of Outsourcing, Inflation and Wage Anxiety Fueled Trump's Rise: 'Most People See It as a Rigged System'&nbsp;&nbsp;Yahoo",
+      "sources": [
+        {
+          "name": "Yahoo",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOX29GZElMNERXZkRXbnJuQUlkaGFLT1BROVJTSzJERlpvUnlnVXhwTVY2SmtudUdjeFJwXzdfUjNoc0Z3UTJaUzVhZkNfYkJqaFg3cEF1ckppTUNlXzBLSVMxOGxnQktud3pVY2IyQzRwY0RrTkpDNG9mak15aHdEVUZOb3poMlFoVmljR3MtajZqVHF6QjNjUHZtREI?oc=5"
+        }
+      ],
+      "query": "anxiety"
+    },
+    {
+      "id": "de1298bcb588",
+      "title": "Psychedelic Therapies to Watch in 2027: Psilocybin, LSD and - GlobeNewswire",
+      "published": "2026-12-31T06:19:59+00:00",
+      "summary": "Psychedelic Therapies to Watch in 2027: Psilocybin, LSD and&nbsp;&nbsp;GlobeNewswire",
+      "sources": [
+        {
+          "name": "GlobeNewswire",
+          "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQT2tEcjhOa19WSmFUSU1LdzhybGlVQkNUclJXejJOcTU4dlNyRUZTNllqNXFfSGIxVTlkcmNUV2NKT0w2dVZFSUwzWEgzVHRDbnJpa2lOSGw2WVhaaWZDSUh5UE5kejVhU1dUd01HZ0Z6WW1DYU1odjBNMzFBYXp3Zk02bWNMTGtMU1lYcnRTc1I5VmVTZGpLY1F4RDdQR2xsQTJRanV0ZkxqWFAwTG9nbW92cWZRRVBjWHBxRVNIRVNCOWVsdU5udzF0WFB3NFpRMi12Vm5wdzRiRXREcmxKMm5NU3RFR3Rqbkk0Rlc5Y3RSOW1oNDZkRnNkbVNoZ1A5RW9lbFRkWUJXdS1BQlZTRzBuR244X2JxUXRZQg?oc=5"
+        }
+      ],
+      "query": "anxiety disorder"
+    },
+    {
+      "id": "e1a42a238d87",
+      "title": "Poor Sleep Linked to Cognitive Impairment in Older Chinese Adults - Bioengineer.org",
+      "published": "2026-12-31T02:11:58+00:00",
+      "summary": "Poor Sleep Linked to Cognitive Impairment in Older Chinese Adults&nbsp;&nbsp;Bioengineer.org",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdnNzMDkxRndvVlZqTjI3SXNucWxWWE1ETVhXS2pLQWFLU2lhN213Rlp4OThmRmR1ZF9HWU5rd1NPNWNNN2JkNHhBU2dNTVJGQ0dIaWtPeXRIQ2lmaUJHWktqYXA2c05ELVFrN0dhT1hZTjhxX2ItZzFmcjBGcDc3elpxQXFGWWtzMGZyemtkT0FHLUpa?oc=5"
+        }
+      ],
+      "query": "anxiety disorder"
+    },
+    {
+      "id": "98de93da7c28",
+      "title": "Migraine shares genetic risk with six mental health conditions, including depression and PTSD - News-Medical",
+      "published": "2026-12-31T00:30:00+00:00",
+      "summary": "Migraine shares genetic risk with six mental health conditions, including depression and PTSD&nbsp;&nbsp;News-Medical",
+      "sources": [
+        {
+          "name": "News-Medical",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNNXY5bmdpWERTbmlQSHlGZmV2a2loR3AxY1A5RjNBLWdPYkRFZW1rMnFDLVpuRzFndUY1djU4MHg2LThuLTR6T1VKLWxGWkVUTndWYzFQNUhkczViSXVRNWZscnpMYlI5VUhYbk15YXVqSXFfRkpScUZVT1RvY1JFVVRFdlFQdlhZdFdUcTI0S0xIV0pub1Z3RG9XM2M0RFg5QVc1MlZ6UkRPdUNmUlBuZmpCUkxhakJWZDY1STJxS1p6VHFmX2Y1d0pNOUk4Vm5Sc0ZiLXRDaw?oc=5"
+        }
+      ],
+      "query": "anxiety disorder"
+    },
+    {
+      "id": "74ec9b08b965",
+      "title": "Rural Kenyan Youth With HIV Had Frequent Mental Health Symptoms - Bioengineer.org",
+      "published": "2026-12-30T19:29:35+00:00",
+      "summary": "Rural Kenyan Youth With HIV Had Frequent Mental Health Symptoms&nbsp;&nbsp;Bioengineer.org",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWHgyTzFxMWZLT19rVzYxTExlMXVYaGtKU1B6OHlHTjNZeXpNXzlHekgwYkFERUE4U2s4VHdBV0xZbi01bG1vM1phM0VDWEE3ZmoteS10Vi1qaWYwR2QxeXpvdTB0Y09zOEdlQW14c0luSTlUd3pwc2I2dXhmUGUtaU5fZEUxNEVkb2lnZE9Hd2hoZw?oc=5"
+        }
+      ],
+      "query": "anxiety disorder"
+    },
+    {
+      "id": "d15a978ccc9f",
+      "title": "Kayla Arus Joins Feeling Good, Offering Online Anxiety Therapy in New York and Connecticut - Detroit Free Press",
+      "published": "2026-12-30T16:48:04+00:00",
+      "summary": "Kayla Arus Joins Feeling Good, Offering Online Anxiety Therapy in New York and Connecticut&nbsp;&nbsp;Detroit Free Press",
+      "sources": [
+        {
+          "name": "Detroit Free Press",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNb0RFMy1RT1hZdDlfa096R3FsVmVTMUhNME9VQ3JjY05vVTdseHlQNW1Ec0dVby03THdxLXNrQXVacGJyNTVjdkhJWTk0dUh0WjhFZHJUaV9YRnBzOHdQdko5MWJwcU51SnpYSDBKZWxuQ0dRY1Y1MDVCaEsxQ05ZdmlVTkk3dVlDb0d6NXhqeE1SaEplSjVWSmN3UXRpbm9pM1hyd3Nxb0dSVWx5V2N6SWNQREYtV29iRmNfWmxleTF1djUwOXFWR0tVVzlYV1V2Z1YtSHRR?oc=5"
+        }
+      ],
+      "query": "anxiety disorder"
+    },
+    {
+      "id": "83073bfb30b8",
+      "title": "The license status of Boca psychiatrist accused of fixating on patients’ breasts - Miami Herald",
+      "published": "2026-12-30T16:28:04+00:00",
+      "summary": "The license status of Boca psychiatrist accused of fixating on patients’ breasts&nbsp;&nbsp;Miami Herald",
+      "sources": [
+        {
+          "name": "Miami Herald",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5kQm5Kb0hwRU90aENhdlBYRU5LNnUyU0wza2xobERQbFNJVkFQaVFkWFFLNkdULUNQUnY3WG94RmlzMTlFV0xDVnZ3T293TW85akk2VUJNSVFFS2RjXzkwTko3VzJJWGdhTkRGNVlCdVBCRk440gF0QVVfeXFMTXdVeFVsSG1jQkg2Z3JOa3pRZzlBM0ptb2FkUkRIWk5qbW81d3Rib1pUUUM1OWF6dXlDQXpMQTRab01hem9UNTNyQjl1Q3Z4UHloNFBuOFpOZHp3YXNKdEdueGJWZGk3OV83LXhWMG03d1VpUDQ?oc=5"
+        }
+      ],
+      "query": "anxiety disorder"
+    },
+    {
+      "id": "85dc6781ef79",
+      "title": "Love dancing but feel awkward when people are watching? Psychology explains why - The Economic Times",
+      "published": "2026-12-30T16:05:00+00:00",
+      "summary": "Love dancing but feel awkward when people are watching? Psychology explains why&nbsp;&nbsp;The Economic Times",
+      "sources": [
+        {
+          "name": "The Economic Times",
+          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPNmJ3SkplNnBTY3MzbkljejNsQUdQSE9FWDh5WmNRTjNYOFRsM0JmTlRwTG1XM1FERlhfVjBjdU9lUTNVMV9UeFZFb29UUV83WmhUOUdfY3BLbEZBQ1owcm9SY3RQeUZELVFoMDhRc2R4aWxCQXlCR2pVZnZ3NHRFR0FKX0FKQ1huQ1JySnUybTdWQUJ5c0RQWERhLWR0a1c4VzNLNlJFTFR4czJDc1NlR3Z4TGY3eG14UUdlc1VVNTJ6NmdPRUVKWEZLdXZORjlaMXUtN3RDOXp1d2pLQzZaY2k0M3PSAeoBQVVfeXFMT0lHSVFFbmRfSFRlZWJ5WEZCdC1rdHNqZ05ka0hZcmJXYThNY3pxOU85a0hHWkV4MW50N2lxRkp4TURzMzhheFFOamhoQU1OeUNlcjJFYlNKeXR2NW1heXltcGRMY3BCVFpRUmxSaE8yWEFLQW9JaFBZeE5sS3Y2ZmNOUHRYZFc1dGI3QXJsYUdHNVNHbnZTUXlDeFBpdGpMWWN6eWZLYkJoT0E4ZHBrNlYtUmxmUWdUaWJYV05aZ2paMm1UaFB5NHhMWkJpaHlPSy13TTRoUTRqQmhVUTdzYUdLcXMxc2Z0MHFB?oc=5"
+        }
+      ],
+      "query": "anxiety disorder"
+    },
+    {
+      "id": "7ddf3a616847",
+      "title": "Laois teenager shares her story of life with autism - laois-nationalist.ie",
+      "published": "2026-12-30T13:57:46+00:00",
+      "summary": "Laois teenager shares her story of life with autism&nbsp;&nbsp;laois-nationalist.ie",
+      "sources": [
+        {
+          "name": "laois-nationalist.ie",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNQ1BnTVlCRkNCbEZ5V00xUzNxMi1LUHRwelpOZWhVVjRsVVZFamtXRHdZMy1ncXZ2cVE2MG4tYTdxZGRuaEQzQ1hsNzVCb2RSLTFmNWxTNXZvN0wzTE44d3dVd1E4eGNoVU83bFRQVzh4Qk5Bb094aWZCN1d2aVhLSk1mZnhlT05pZTVZU1dCU1Z4VXB0eU93WDN0OGlUSEZSV3JxYTZoSnJ2dWlB?oc=5"
+        }
+      ],
+      "query": "anxiety disorder"
+    },
+    {
+      "id": "ae2c6c74b28f",
+      "title": "Two women treated for anxiety were later diagnosed with ADHD. The key clue was what their worries focused on. - Medical Daily",
+      "published": "2026-12-30T11:00:12+00:00",
+      "summary": "Two women treated for anxiety were later diagnosed with ADHD. The key clue was what their worries focused on.&nbsp;&nbsp;Medical Daily",
+      "sources": [
+        {
+          "name": "Medical Daily",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNFZuTktUa1k5QnZQRUt5QjU5N0FpNlllWjRNWFoydHJKOE8wQXVXR3FZTERITV9XdVh4ZDVLRTlaWENUMUtkOW5TMHFuSzJiWEZPZjExQ2cwMzAyMjdGTmlVLTdDVFhMTTZ1WkdyOFVpcTJ1cXVKZTRRcjNQWnl2MjZUMVFIeU55R0ZvM2hULTAyZVE?oc=5"
+        }
+      ],
+      "query": "anxiety disorder"
+    },
+    {
+      "id": "2b635ba4f88a",
+      "title": "Migraine shares genetic risks with six mental disorders — News-Medical - UA.NEWS",
+      "published": "2026-12-31T00:47:43+00:00",
+      "summary": "Migraine shares genetic risks with six mental disorders — News-Medical&nbsp;&nbsp;UA.NEWS",
+      "sources": [
+        {
+          "name": "UA.NEWS",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNaVNuN3RNbTJwaUFWcG1IUjdhVEVKUFFlbTBUSzRLSHA2UlItNUUxVHZGdHowTXNrLVBTTnJzYXY5TVZacklBRF9tWnFoY0FGX2ZlUWkzZjR3UTFhZlI1bjlSek5SVERwNnI2SW91ZHMwZVRDTjM2QlR5OVlXcmFTYy00ek1iUmNkWUlpTmllOGc4R0YtckU4aDV4aU1tUUludFJxZi13U0x0dTJsbE55X1p6blFsbGs?oc=5"
+        }
+      ],
+      "query": "anxiety disorders"
+    },
+    {
+      "id": "76f3a85661ee",
+      "title": "Mental health care: Understanding it correctly to avoid stigma and judgment. - Vietnam.vn",
+      "published": "2026-12-30T06:57:07+00:00",
+      "summary": "Mental health care: Understanding it correctly to avoid stigma and judgment.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOamZvcTZUMmpQdDV0SE0yVWJJOVV1V2NwVks2WnZGbDRKWTZtUjVqTk5VWm92eXV0WUxoX3BIcXdsS085OEVmam9nc2JhZVZJU2pQbVE3dWltbXQyTXZfeElYd1FHbTJUMGNUN0xpSUpncEdpdTFhNy1lcWtxc1BHVlRqYTFLcXRpX3dDeFBkNnRrTUVva3FEU2diQjhSb0Q1Mk1VYXZqcEM?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZ0ZXWGdwTFRtbEtLN2ZSR2FPN2I2QXREc2pXUkJsWTZGbjJlbVVadVM0NHVvbUtSNnNQSWZ2cFNHTGI5MHFOeUUwTzdlZTduRnV4R2QybGF2OUszQVNTR1FPUkNsRUNhRTQ4aGlCcUJTUEFfLXhxd180OVV2RWVkV2FLT3hBYjNDV2sza3B5WTgxUQ?oc=5"
         }
       ],
-      "query": "nephrotic syndrome"
+      "query": "anxiety disorders"
     },
     {
-      "id": "dba033654568",
-      "title": "A journey of sharing the pain of Agent Orange victims. - Vietnam.vn",
-      "published": "2026-12-27T10:24:47+00:00",
-      "summary": "A journey of sharing the pain of Agent Orange victims.&nbsp;&nbsp;Vietnam.vn",
+      "id": "b6d5361bb446",
+      "title": "Youth Anxiety Linked to a Small Difference in Brain-Age Estimates - Bioengineer.org",
+      "published": "2026-12-30T00:34:51+00:00",
+      "summary": "Youth Anxiety Linked to a Small Difference in Brain-Age Estimates&nbsp;&nbsp;Bioengineer.org",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeEZSbHVuZ2czYkNqYjkyYUZEUl9YbDUwUHhaemNCWlpqaUoyV0tVQXZVTnJsaWF4ZWFUWGVhRVhRbC1YbUJFNXpaNmhPTTFsRUE4YU5DTzFNTS1SV0oyOVU3WEFORWZjQ1FtWlNHWUFhb1ZmNEM1cVBlMDNtNXVfLTNSUlpOSGxhQXVaX2YxbXF4cGox?oc=5"
+        }
+      ],
+      "query": "anxiety disorders"
+    },
+    {
+      "id": "eb3b2bded75e",
+      "title": "Fitness Perceptions Track Difficulties in Psychiatric Inpatients, Study Finds - Bioengineer.org",
+      "published": "2026-12-28T08:11:16+00:00",
+      "summary": "Fitness Perceptions Track Difficulties in Psychiatric Inpatients, Study Finds&nbsp;&nbsp;Bioengineer.org",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNDVSRWZTVmtLV2VEaENrb2dreU1rejNFQ0EtQnZxa2RtMjFETlYwcklMYmJkSlNpenhtbzFOVzRmY0VTSTVGRHJ5dDNpWlVBaXRSdE5oZHNyUlgtLVNHaWxmTzhoX0o0ZDZfajAwZWlHa2tUdldXUzhESTF4T0tKR0x1ZGFDUTFpQ25fN1BGRUJiUGtFc1dJdjFrZXp1ejNWRHV3?oc=5"
+        }
+      ],
+      "query": "anxiety disorders"
+    },
+    {
+      "id": "226e7984a58b",
+      "title": "Review Maps Mental Health Risks Facing Young Elite Athletes - Bioengineer.org",
+      "published": "2026-12-28T06:46:12+00:00",
+      "summary": "Review Maps Mental Health Risks Facing Young Elite Athletes&nbsp;&nbsp;Bioengineer.org",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUFJUNEZuSlF3aDdQQkhDX0tLaklIdzlHT2I5TEowWUNDZ0Rpa0x1OElOejNqd3RYd3doUmg3UEFENEFUR0pvQm1VRGpqc2ZZbVpENTR1OVlSaUV4VHVzSzlLTnpNWjJ3TjE0ZUFoTDBXc0FKNjlrclp1cFBnM0Z0cVM1Qlo2ZXU0NmZOdQ?oc=5"
+        }
+      ],
+      "query": "anxiety disorders"
+    },
+    {
+      "id": "30e38319912c",
+      "title": "Leisure-time exercise linked to lower risk of depression, anxiety and PTSD - Medical Xpress",
+      "published": "2026-12-27T13:00:02+00:00",
+      "summary": "Leisure-time exercise linked to lower risk of depression, anxiety and PTSD&nbsp;&nbsp;Medical Xpress",
+      "sources": [
+        {
+          "name": "Medical Xpress",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNbmtRVG93UnBQY25zRVBNekZYTmZ0U1JsV1hOWF9Xb0RhWFVScm56QzVhZzI0T1FNbVB3THpsTXg1N1FvMVB2NXROZGZGR3MwbGY5UEVfUzZwQ2lVRmpwS1FYQ3RLM1lmR0p0TVB0dG56VG1XZGRPTDhCNkdvNTRPdWpYd0xPQ090eVE?oc=5"
+        }
+      ],
+      "query": "anxiety disorders"
+    },
+    {
+      "id": "fea6ec0e7e0f",
+      "title": "How social media affects mental health and whether scrolling can lead to depression - Українські Національні Новини (УНН)",
+      "published": "2026-12-26T10:39:15+00:00",
+      "summary": "How social media affects mental health and whether scrolling can lead to depression&nbsp;&nbsp;Українські Національні Новини (УНН)",
+      "sources": [
+        {
+          "name": "Українські Національні Новини (УНН)",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQOENISjMxUnQyemF0YlF3RHlXVmFhTkVTeVlpNmxkYVl5V2FmY01CTkxQSDg2NHFlNVNQWEpuckRab19NRktScHR4TjRYbzkzVno5OUp4blUzbm82WjdPenNBTGx5ZlRHYmd4Uk93LWhneWptcGtGSE1Lbmx6Y2NoaHNLbjIzQlJWSFVCT3VKLXRfd0ZndzRCMVhhSnpJanJSZWRQT1k2UjUzQdIBqAFBVV95cUxObzVHUmI4YzRna3pxSEZUUEdRd0xfUVdVY1EzZGFjSE9XZmd0YnZmc3BGdXp3cDJfeFZ0T3dPVGUyRFNPcW1paFNfaWhWdXViY2E2dGVwbVNSdzlFT0xrc1JBUGRCMGwzcTQ3b01IWEc0MWVqV0szR2s5a1NZaUt2bDhneHRKZXVNVVdOUHJYOVJ5c2NLcFZpVFV3QUpPdUQ4N3B0QTZ0RnI?oc=5"
+        }
+      ],
+      "query": "anxiety disorders"
+    },
+    {
+      "id": "065eb48dd9ef",
+      "title": "Mental illness not necessarily a lifelong condition - Expert - Newswav",
+      "published": "2026-12-25T08:00:00+00:00",
+      "summary": "Mental illness not necessarily a lifelong condition - Expert&nbsp;&nbsp;Newswav",
+      "sources": [
+        {
+          "name": "Newswav",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWER0WDd5SUt5c0M2bkZvLWZGQVVUdFotc3RZcThOT2t4eVdoUXhJZldXU1ZkUWVOVXV5UG5qeXQ1X2NzRURWWlBRT3FMc05rVEhmM0cydWpqaGFsaVp3eTJ6dm0zcThqVW5pemdkWEF5TWx0NVhUUXkzX2ljUk5WdDBCWk4wWUNpcGRQV2R3ZHBieHA3Y3g3eFRlWXkwblp2?oc=5"
+        }
+      ],
+      "query": "anxiety disorders"
+    },
+    {
+      "id": "2b8371631b57",
+      "title": "5 Best Online Psychiatry Clinics for Anxiety and Depression - aboutboulder.com",
+      "published": "2026-12-24T22:45:30+00:00",
+      "summary": "5 Best Online Psychiatry Clinics for Anxiety and Depression&nbsp;&nbsp;aboutboulder.com",
+      "sources": [
+        {
+          "name": "aboutboulder.com",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObTVKemdzcnVMTGozZDVBUm13Y3ItUWRPZkRhWnBFM2NFR1MxS1p2bUJRNDhOWksyVW0waUZaejJEaGh4TUR3Q2RtX1B4YXNCQzFQQ2s0QUJ0SjZNbldnczQ2OTVfZ1dmZUF0RnBOb1Y1VXQzOUVUN0puMVlNNHlZMWtVTFEyY3dCZWxSVk5maU93c1BI?oc=5"
+        }
+      ],
+      "query": "anxiety disorders"
+    },
+    {
+      "id": "529e6a40ca9d",
+      "title": "Honor the Maryland 400’s sacrifice in the new year | COMMENTARY - Baltimore Sun",
+      "published": "2026-12-30T19:51:29+00:00",
+      "summary": "Honor the Maryland 400’s sacrifice in the new year | COMMENTARY&nbsp;&nbsp;Baltimore Sun",
+      "sources": [
+        {
+          "name": "Baltimore Sun",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1xQ1cyUnNIMG5ma2dxYTJFZlQ0VFh1Q000TEtHU3pNdVRvcUdQSDg3cC1mWndvSEFnVUtveUZVY3VzMDhCSVAxbzFoUUFqczh6dng3M2dSOUpCYmNnU3VvYktKbUZldVp6Qld0TUx2eW1TNXprWHNpQkVn?oc=5"
+        }
+      ],
+      "query": "anxiousness"
+    },
+    {
+      "id": "511223a7b17e",
+      "title": "Mother tongue-based bilingual education boosts in-class learning - UCT News",
+      "published": "2026-12-29T13:03:01+00:00",
+      "summary": "Mother tongue-based bilingual education boosts in-class learning&nbsp;&nbsp;UCT News",
+      "sources": [
+        {
+          "name": "UCT News",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQS2pabHJHd2dvaW95U2ozc0tsclh5TWtzclB4dmQ5UEwtcEJ2TjA5cENIZzdXR1JTZnZXZ0hyeHFrUXRyR2l2aUFvZ0I3dWlJOFFael9rcXFkek53Q1NhekV5SGQxRWI1ZjdrVVp4Z3EyYTNoblphaXRiNnZMRC0wM216R0YtN1JaX0M2V1E5aktTSlNiam1WM1ptNnRmTlN0RlQwS1BHSEtTT2kzQlRGeQ?oc=5"
+        }
+      ],
+      "query": "anxiousness"
+    },
+    {
+      "id": "fe3c182406fa",
+      "title": "Maple Leafs’ season was long gone before coach Jim Hiller was fired - The Globe and Mail",
+      "published": "2026-12-28T15:36:35+00:00",
+      "summary": "Maple Leafs’ season was long gone before coach Jim Hiller was fired&nbsp;&nbsp;The Globe and Mail",
+      "sources": [
+        {
+          "name": "The Globe and Mail",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbFNneDN5bzZ3NTlJYVk0cGFiVTZhbjFtQ1dER2oyc1VBT3hZdTlhZ24zdEM4YlVldmxQU3ExN1RkLWtkWWRjNEhTTVc5Y3Fkam9EOHFkQmpwa3V6U0RiVzU5MlE5eTB1d3Nib3pvdkZmNXNTYmtMVENJajJFLVhKaWc5SXk0Z0NfRmVSWXNyUGt6cTFmRHpKYmdqdVpSRFNhV19BdG5KVFhudw?oc=5"
+        }
+      ],
+      "query": "anxiousness"
+    },
+    {
+      "id": "f3d4f083939a",
+      "title": "Why It’s So Hard to Imagine AI Ending Well for Humanity - Bloomberg.com",
+      "published": "2026-12-28T07:00:00+00:00",
+      "summary": "Why It’s So Hard to Imagine AI Ending Well for Humanity&nbsp;&nbsp;Bloomberg.com",
+      "sources": [
+        {
+          "name": "Bloomberg.com",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbW1lU2JRYVgzcU4tQWRXMXR4bHQzUHRxMldVTG5TVUdYVndmWXhyNVl3b1BlZ0ppcW9KbkszbUJKdXQ2MGhSWE8xQld1MkJ2TmcwR3lkdkY4UGx3Z2VZd0VxU0poY2VacGFTUVU1UnV5dUpiX1lvQ0Rfb0xtamhHWEtVUW1hRGl4Nl94bFJJaGd5bnhQXy1kNzlJcDc4OVRJSEhj?oc=5"
+        }
+      ],
+      "query": "anxiousness"
+    },
+    {
+      "id": "0fdecd4b6712",
+      "title": "Stephen Curry hurts abdomen, heads for MRI with Warriors' concern level 'high' - ABC7 Bay Area",
+      "published": "2026-12-25T07:07:22+00:00",
+      "summary": "Stephen Curry hurts abdomen, heads for MRI with Warriors' concern level 'high'&nbsp;&nbsp;ABC7 Bay Area",
+      "sources": [
+        {
+          "name": "ABC7 Bay Area",
+          "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9DWkRjdnpvWXhJS2xwWEl0T3lleG05X3lDNk5oZ1RDYmtaN2FULWlXS2dVR3RSWTNkMWkwYlhOR2F6a0ly?oc=5"
+        }
+      ],
+      "query": "anxiousness"
+    },
+    {
+      "id": "9091c32d12ae",
+      "title": "Marcos Llorente explique pourquoi il ne pèse plus ses repas - BeFoot",
+      "published": "2026-12-28T20:30:42+00:00",
+      "summary": "Marcos Llorente explique pourquoi il ne pèse plus ses repas&nbsp;&nbsp;BeFoot",
+      "sources": [
+        {
+          "name": "BeFoot",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBGMXpYc0xGMDRQc2N5WWNCZ2xyTVhvUjVmcGhzZXh3b09vMmNLZlJJdDY2em1BcTJSWGpkVWVfWncyWG5ocmp4bGlweUlHaURhRnc2S3VTZFpYZVQyNGxlSkJRMGxUcWtIclJEYTQxeXlzd2dDNHBRWg?oc=5"
+        }
+      ],
+      "query": "anxiété"
+    },
+    {
+      "id": "f7d24ff15822",
+      "title": "Wnt1 Bone-Building Signal Worsened Osteoarthritis in Mice at Later Disease Stages - inkl",
+      "published": "2026-12-31T04:30:10+00:00",
+      "summary": "Wnt1 Bone-Building Signal Worsened Osteoarthritis in Mice at Later Disease Stages&nbsp;&nbsp;inkl",
+      "sources": [
+        {
+          "name": "inkl",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSkdQMk5pQmxWZU1GWFNmU0N4U1R2eU5ybDdaRjBHalhDUnktVzdzd092RGRDc2Q5RWlvYVlUczVGZ3lERDRZaldYNWJxaFVxUFJiZWgwVmdkMnVxLUxyMEFyeHZVT25RRVlOODVJUllYX1cwNVBIcDkwdXFNeC1Ub0o3WmZvQ3JUS3NaVVRHQWxQdDhGOWdZLTdyQl93aWV3TWNVVnNuZjZWa1k?oc=5"
+        }
+      ],
+      "query": "arthritis"
+    },
+    {
+      "id": "819e41a84419",
+      "title": "Menopause Joint Pain: Why Joints Ache in Perimenopause and When to See a Doctor - Totally The Bomb",
+      "published": "2026-12-31T01:14:31+00:00",
+      "summary": "Menopause Joint Pain: Why Joints Ache in Perimenopause and When to See a Doctor&nbsp;&nbsp;Totally The Bomb",
+      "sources": [
+        {
+          "name": "Totally The Bomb",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1zQ2tJNm43YnZCN0RUYnBnMXdGTzJuRXZ0WUJaSktaUkFuOWdnWms2djNJYmZZdHpTYmloOHo0QzlnQldtQmRrVks1d0pId2tNaGtFMFJsNUZpdVdm?oc=5"
+        }
+      ],
+      "query": "arthritis"
+    },
+    {
+      "id": "15f2b01ee6ee",
+      "title": "EXTENSION: Aches and Pains - somerset-kentucky.com",
+      "published": "2026-12-31T00:45:00+00:00",
+      "summary": "EXTENSION: Aches and Pains&nbsp;&nbsp;somerset-kentucky.com",
+      "sources": [
+        {
+          "name": "somerset-kentucky.com",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcUs0cXRLUUYtWlhYNks4OS1PMVlIZDd5SmRGYnVaVDIyLXV3X1R5RHd0MGlOWXJoTV9qQ25VTGhXRnpqMk9tTGhxSEhhX2FiNHM0T2toenVNMXB6bzhOOEkwNDFObkY5cUhrUFlEZDhhUHFaVDR2Mm1SU3QycENRU2JtcFhtZ0F0emdHNndaZDVzVFJPclM0N29jQWN1N1JxNTE3NXpZRWlKYTZac0Y2MHlEcFoyV1hpbWdj?oc=5"
+        }
+      ],
+      "query": "arthritis"
+    },
+    {
+      "id": "f842c2a813fa",
+      "title": "Disease Industrial Accident Applications Rise Fivefold in 10 Years - 조선일보",
+      "published": "2026-12-30T19:38:39+00:00",
+      "summary": "Disease Industrial Accident Applications Rise Fivefold in 10 Years&nbsp;&nbsp;조선일보",
+      "sources": [
+        {
+          "name": "조선일보",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWi1ZMnpDTUdCX3ZETVZ3U3pybE5vUGhONUJiRnJ0eGhKZE9WTXNtQ0doZDlUOU4wN3hic2JVSHMzZENxUk5xbEVnYWhVdVVjSjU4QzZZYU5pTFRVR3RCd0QzSUVIc196cGd0WmtXYmxUa0lPTklMX3haekZqNzV0MjBQa0tmY0tX?oc=5"
+        }
+      ],
+      "query": "arthritis"
+    },
+    {
+      "id": "0f40150faa6d",
+      "title": "More than a symptom: multisite chronic pain reveals neuro–immune–metabolic links between rheumatoid arthritis and depression - EurekAlert!",
+      "published": "2026-12-30T18:25:02+00:00",
+      "summary": "More than a symptom: multisite chronic pain reveals neuro–immune–metabolic links between rheumatoid arthritis and depression&nbsp;&nbsp;EurekAlert!",
+      "sources": [
+        {
+          "name": "EurekAlert!",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBWSDViUF84NjF1ZmJyWVNMM1pMZnJWaW9xTG8zRjIzOWYtU3ZoSVBKNGZ3aHNkaktpaUdjaEN4V3dFT2R4UGRZNllGbF9ydlF0Q2tCNEdWRG1qUGZY?oc=5"
+        }
+      ],
+      "query": "arthritis"
+    },
+    {
+      "id": "ef3f11ac5081",
+      "title": "Why Does Everything Hurt More in Winter? - Westchester Magazine",
+      "published": "2026-12-30T17:42:37+00:00",
+      "summary": "Why Does Everything Hurt More in Winter?&nbsp;&nbsp;Westchester Magazine",
+      "sources": [
+        {
+          "name": "Westchester Magazine",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWnc3aHFramNJOTRBSGUwZldMNFpuNEgxTEE2bkRXQ21ZVU1rUXc5NWVua0V2OTEtSEktZ3lUb0VobldOa1RuR2E0aTFRMDJ2VnhiZXJtdzVwZW9YeTdlNG9sNW4zcUl5cThQSkJYM2p6MVlBdUM1QjJXOGtpZTk2T1VB?oc=5"
+        }
+      ],
+      "query": "arthritis"
+    },
+    {
+      "id": "d4e1744205f4",
+      "title": "Childhood physical and sexual abuse linked to higher Arthritis risk - The News International",
+      "published": "2026-12-30T17:35:00+00:00",
+      "summary": "Childhood physical and sexual abuse linked to higher Arthritis risk&nbsp;&nbsp;The News International",
+      "sources": [
+        {
+          "name": "The News International",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTkdaM1Jud1QtWW1MY1lyZzdUc2RBTjV1Nmw5SzJtaURkVGp1N1lJMnB3dUFlNFhadlJZaDZwZXFsR255clZBYlFKOGpScHc4X2NPMVgwWTNEeUJkblVUSmNRNFZFUkZJaWp2cm4zZXg2Z0xRNXVsNzQ4a1hiS1kyUlcybEFoM3BuQS1yRkFfNXE1WGctc2JXVUZuamRrcXpkWnVzcUxZLW1iV1htVGfSAaoBQVVfeXFMUGFxMUhWam9kVlh0OGl2ZFZNbUhGN3E4Y1EwaEZsaDlGWWFQSGJSUGpNZWxHTWhUYXNjeVNJNVphM1VudktBRUlPMjdieUhJSmVEcDJyMl9fRXNPbUNCZS03eUw2QTBVNTl3UWxfLVJqd1pLVk5qYV9DZ2JoVlNsMzVTUEQ0N3VkalhZT1UxNmR5NmxxT0o0R2JUblVtOEJvNEVjVGNZTkZ4NXc?oc=5"
+        }
+      ],
+      "query": "arthritis"
+    },
+    {
+      "id": "537914a40eaa",
+      "title": "Arthritis Risk Higher For Childhood Abuse Victims - U.S. News & World Report",
+      "published": "2026-12-30T14:55:00+00:00",
+      "summary": "Arthritis Risk Higher For Childhood Abuse Victims&nbsp;&nbsp;U.S. News & World Report",
+      "sources": [
+        {
+          "name": "U.S. News & World Report",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbFAwSVdJUktaS21NWHBrbkZQaUR4OGlJOGpoYVJ6cEhUV2x2cWdRbTJ1dFMxb1RiVWFpcFJuSzlLSHM5TTg0VzJVZ0s1N1lOaTVOVnVLZElFYjVRMGlacUhKRmQxMmVEY3lKZjJpLVl3bG5uNlVoMHVLc0VBRnZXa1hQNFRaX3EyVTI2WWhzMVFmcno3bEVOYzZ5QVYwTDFXQ0pqdFhnRkRsSTFUckE?oc=5"
+        }
+      ],
+      "query": "arthritis"
+    },
+    {
+      "id": "47cce288414c",
+      "title": "Gut Bacteria Linked to Recorded Eye Involvement in Rheumatoid Arthritis - Bioengineer.org",
+      "published": "2026-12-30T13:17:37+00:00",
+      "summary": "Gut Bacteria Linked to Recorded Eye Involvement in Rheumatoid Arthritis&nbsp;&nbsp;Bioengineer.org",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWjhYVmJ6cmlTVDQxeTJxd1o2Y2xnMXhZd3BadFdhWnFfQUV4d2F1MFpCZExBR19mR094M081a1dwWVRudUEtSkR3OS1XcVF4Q3lpWWtvZjF5WjNsOExRV3BqUXFWSmhSRTYwTUNURkpTMmktR0RVcFRzTjVVemJjd2tmNHNnOFpoWjVjaHNxNmRQUUhnNmJPUDhuc28?oc=5"
+        }
+      ],
+      "query": "arthritis"
+    },
+    {
+      "id": "c7e47b928b40",
+      "title": "SAA Reduced Arthritis Signs in Mice and Enhanced CXCR4 Signaling in Cultured T Cells - Bioengineer.org",
+      "published": "2026-12-30T12:22:36+00:00",
+      "summary": "SAA Reduced Arthritis Signs in Mice and Enhanced CXCR4 Signaling in Cultured T Cells&nbsp;&nbsp;Bioengineer.org",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUkYyVjJETU05QzdaRnRMQzVXanltSm9hdU1CVVJrTWtOSmRBNGpHcGhwQm5MdXJHVWFXc0N3U3VWekVaamhBRGVWRnlCaUl5encwSVdFblEwTmg5R1lnWWVQZ0xuVzF4SXkzVGdFYXlwVzZBa0luNmNTZVRsdXpzcU85R0N3NDJIOHNxV0dCRlQ1WEx4bGNRb0ZOeDZFZ3M4eUpHMWNnUTdYcDZjdnc?oc=5"
+        }
+      ],
+      "query": "arthritis"
+    },
+    {
+      "id": "52c757640359",
+      "title": "Veteran U.S. ultrarunner discusses return to running after cardiac arrest at UTMB - Canadian Running Magazine",
+      "published": "2026-12-29T16:11:11+00:00",
+      "summary": "Veteran U.S. ultrarunner discusses return to running after cardiac arrest at UTMB&nbsp;&nbsp;Canadian Running Magazine",
+      "sources": [
+        {
+          "name": "Canadian Running Magazine",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQc1VQQ21qTV93VV9GTC13UTM5STN5WUpaQUUtUWdKOXB6QlNPejRiTS1HbGFLV3F4NThWN2R1blByLXZZNGNuUWFFaEpYSjZzaU5WZ201MG9ZbHVXVExNbXpFa0VnUG1CaVdDdElIbTVRdVpNZ3puRW1CSG9DajNjbFdueWlMOERVeVluY2hKSFpmY1pxLURyR1hEOTFoaHN2RFJ1V21sSHdwRnFaV1dHc2JjOHA0RVM3WFUyMEsyMA?oc=5"
+        }
+      ],
+      "query": "athlete's heart"
+    },
+    {
+      "id": "2e59922b6cb4",
+      "title": "TAPinto New Brunswick's People to Watch in 2027 - TAPinto",
+      "published": "2026-12-26T18:00:00+00:00",
+      "summary": "TAPinto New Brunswick's People to Watch in 2027&nbsp;&nbsp;TAPinto",
+      "sources": [
+        {
+          "name": "TAPinto",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdEZabFRidGRqa2RaY2tUQUtwS0c5RDdjcmZacDJVTUtmR2ljOVZPTTUyWkJSMlRub1VETVllT1BCa3JDQnlkdy1IaVhBRElBb2ExSVhwLWs3MmtlLUFFNkxtcjkwQnlQWEFsN2RFUE0zdWNVdFI1QkxUTmkxYmZVSEg1QWZTemRPLWd2N0RpeDM4ZGRvUExyU0hza0xZeE9mN3gyS0ZZRlBKRTNCX1N4ZVdpTUdIa0FiOHNr?oc=5"
+        }
+      ],
+      "query": "athlete's heart"
+    },
+    {
+      "id": "bed25f02394e",
+      "title": "Eye on Africa - South Africans voice solidarity after US strikes on Cuba - France 24",
+      "published": "2026-12-30T21:57:56+00:00",
+      "summary": "Eye on Africa - South Africans voice solidarity after US strikes on Cuba&nbsp;&nbsp;France 24",
+      "sources": [
+        {
+          "name": "France 24",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVnBfNjVkdGxfeDdwVjh1T1l1OW9vTzhaQkY4QzNiZEFVRENLRDhkYWZ1LUM5N2VqdG5nTkN0cEFnN3pFOGJYNnBxSUxRS2FweXpZaDAySXRGZWYzUTFxM2JqUXNiT1JQQjd6dlZoYkVOcU5NMjZWWm8tWjZQS2ZfSDBSdFlJRFViV3NnUlBHcVR5S2tONVJZUU5Lc3BZOG9fdkdHOFhkUk9oSG1oZmtTSzQ2emlQMWM?oc=5"
+        }
+      ],
+      "query": "attention deficit disorder"
+    },
+    {
+      "id": "1d932eb1ab58",
+      "title": "Make ADHD education mandatory in schools, say campaigners as 30,000 sign petition - Yahoo News UK",
+      "published": "2026-12-30T18:57:38+00:00",
+      "summary": "Make ADHD education mandatory in schools, say campaigners as 30,000 sign petition&nbsp;&nbsp;Yahoo News UK",
+      "sources": [
+        {
+          "name": "Yahoo News UK",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVVp4SUduSHNqYVFZTjJieXVhaDFld2oyS1NqTlI0SWVxcTZGVGREVXE3RlRjYnBZX1VFMG9xMXhXcnpCNzJxS3kxbTZQb2JrYUpXVW0yVUVVLVlUcldlMnF5QWpXcE9kV0dvM09QSjBTVzBsd2cxcW1pU0xnZldNMk8tWDRKb09u?oc=5"
+        }
+      ],
+      "query": "attention deficit disorder"
+    },
+    {
+      "id": "c7c5875de781",
+      "title": "ADHD Education Petition Tops 30,000 Signatures in UK - JournalArta",
+      "published": "2026-12-30T17:27:34+00:00",
+      "summary": "ADHD Education Petition Tops 30,000 Signatures in UK&nbsp;&nbsp;JournalArta",
+      "sources": [
+        {
+          "name": "JournalArta",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTmx4U20tTjJXendfbWppTWtIOXI1eGd2ckNkaElZWnNZcjZlZGNyZnhiTFVwUmRlNEd2bkZZeXJmVm1Oc1hCa3A2amlReWdMblRXVmowazRBVHF0RE9HcGd0cjRIZ05WbHphOFlfQjNYRnNQMU1CQW9pazVSRS1xNm5jejlVMzk3TWcyel9XbDdsMzA?oc=5"
+        }
+      ],
+      "query": "attention deficit disorder"
+    },
+    {
+      "id": "bc3d2ba3eee8",
+      "title": "Language - The Spectator Australia",
+      "published": "2026-12-30T17:05:59+00:00",
+      "summary": "Language&nbsp;&nbsp;The Spectator Australia",
+      "sources": [
+        {
+          "name": "The Spectator Australia",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5FQnJqT2ZCSWtzZDdsUnVhOVRxcDNWRXN6RngtX0hxS2NiQUNsYWZkMDhHYVdFTHUtRi10eTVtZkNSVkJMaHVkTU9sT2FzOUdxT0hQMkExdktJb1gza3lV?oc=5"
+        }
+      ],
+      "query": "attention deficit disorder"
+    },
+    {
+      "id": "013146c8cd50",
+      "title": "‘Too many children are misunderstood’: Petition for ADHD education in schools reaches 30k signatures - Newswav",
+      "published": "2026-12-30T16:59:10+00:00",
+      "summary": "‘Too many children are misunderstood’: Petition for ADHD education in schools reaches 30k signatures&nbsp;&nbsp;Newswav",
+      "sources": [
+        {
+          "name": "Newswav",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVmZuOXI5Q3pWN2xxeTVxM2lfOWpFdGFGS3FjQ2ZMS2VsSEJZcEZTb0V1bDl5dHVkSnJXY0NubUlUSW1hUnlPZFlOMTEwVlBVM3N6bjVzTEU1V0YwWlU1b0hrZkJ5RzU2SlBjZ251eFRuZE5YbVdjeHlIb1MyTkFEelpSX1Ayc1FoTlFnZFU0bUE5aFJfaVJMU0dCSUFqX2paZE95VHY3UVc3bGIwWU1fbjhmN0FyUQ?oc=5"
+        }
+      ],
+      "query": "attention deficit disorder"
+    },
+    {
+      "id": "af1775f01332",
+      "title": "Hardly anyone uses this surprisingly simple way to lower blood pressure - Science Daily",
+      "published": "2026-12-27T16:04:45+00:00",
+      "summary": "Hardly anyone uses this surprisingly simple way to lower blood pressure&nbsp;&nbsp;Science Daily",
+      "sources": [
+        {
+          "name": "Science Daily",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBlb3NXRUE0SXpINEp2MGJOanFpWTIwOGhKLWFSaFlqZlB2Y29DSE45cXlhUXFnS21vZmFzdjZGQlBKMkhjTlNRTmJhUC1MbXpqdVJENkpFeV9mZGd2SndCOENHX2dHejJIMUVFdlF4MA?oc=5"
+        }
+      ],
+      "query": "attention deficit disorder"
+    },
+    {
+      "id": "f74a425436b2",
+      "title": "Let’s enjoy the gifts of trees - Chicago Tribune",
+      "published": "2026-12-26T11:00:22+00:00",
+      "summary": "Let’s enjoy the gifts of trees&nbsp;&nbsp;Chicago Tribune",
+      "sources": [
+        {
+          "name": "Chicago Tribune",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5uNlNEcVlkV0l3bnp6amV2UlNRNk1FZVI5bTM5c3FDNGI1SklqcXp0SlViY0dkR2xNUW10Sy1vbFlJbWU3S0NYandEU2FDaVA5Vm1Kc0d2SGxQQVpxeGwzV25GRW8yT2dm?oc=5"
+        }
+      ],
+      "query": "attention deficit disorder"
+    },
+    {
+      "id": "882ab2766374",
+      "title": "Gifted children with ADHD and the challenges their parents face - Study International",
+      "published": "2026-12-24T08:00:00+00:00",
+      "summary": "Gifted children with ADHD and the challenges their parents face&nbsp;&nbsp;Study International",
+      "sources": [
+        {
+          "name": "Study International",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9faWphaTVMOVVrX2JSQWpESmlMWDhnN3E4RnBWUkVfZzY4OEpvV1FSTzhoVW5tZ1h6UzBkVWxfOEZLMFNQa2tWV0I1elNvc1dyZG14Y21OYlhkU3R0TjBfTUl4aW91MEZCb04xdDZ1dHBrQ2ZCbWhwUg?oc=5"
+        }
+      ],
+      "query": "attention deficit disorder"
+    },
+    {
+      "id": "4a881ff8be0e",
+      "title": "Jewel Mary confirms she has been diagnosed with ADHD - Onmanorama",
+      "published": "2026-12-31T04:57:00+00:00",
+      "summary": "Jewel Mary confirms she has been diagnosed with ADHD&nbsp;&nbsp;Onmanorama",
+      "sources": [
+        {
+          "name": "Onmanorama",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPR3FzenFZOUYwV1pRbXo5bHczVUZ1MmV2N0tlV0hwOHZFYXhmTm5RcklFSEtFSndidVpPc3hUTGdyclNIZ2Z4TVZsSUNtUXpkdkJKRlhEZDlpWnZjdnc0aTZsbFdwYlFHNUpMUFE2dkRXdGkwbS1fNHJLUHVSTHpjZDFyNjlzMDdORkl4Tzd0b29rSXh3N19uSjJUeWVKNWdCX3d1UzJzQTdqQzQ0ZkRn?oc=5"
+        }
+      ],
+      "query": "attention deficit-hyperactivity disorder"
+    },
+    {
+      "id": "8a8d58317661",
+      "title": "Researcher from Montreal wins national award for a project supporting workers with ADHD disorder - arabcanadanews.ca",
+      "published": "2026-12-30T15:23:50+00:00",
+      "summary": "Researcher from Montreal wins national award for a project supporting workers with ADHD disorder&nbsp;&nbsp;arabcanadanews.ca",
+      "sources": [
+        {
+          "name": "arabcanadanews.ca",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPS2FqTjBTNmtZNHhfbzlTcVVFOU8tSWcxeU41TWpFc2FYaWRiMzRETWlhbmQtQlBveGI2UDF5bWd3NWJ5M3FpZXQ2TTRSYjR1T2VBTDJWNFYxTDItc0N0X3MzX2VITnhudGlEbV9tSEF1Tm9wYTNHNkJUNUpQenNsNFJkbldpZkZFX1lzV0FhV1JOdldvNTBvbTM2VUN2MlBFakdaVndTWjdldXBLVWRoS1RsS0dFMkotb1pqN0xQc25qMzBKZVBIUW05Rm9aUQ?oc=5"
+        }
+      ],
+      "query": "attention deficit-hyperactivity disorder"
+    },
+    {
+      "id": "59499b430c0b",
+      "title": "Psychiatric Service Dogs May Ease PTSD Symptoms, Self-Harm Urges and Hospitalizations as Complementary Therapy - 헬스조선",
+      "published": "2026-12-30T15:01:00+00:00",
+      "summary": "Psychiatric Service Dogs May Ease PTSD Symptoms, Self-Harm Urges and Hospitalizations as Complementary Therapy&nbsp;&nbsp;헬스조선",
+      "sources": [
+        {
+          "name": "헬스조선",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSmJnX0JRSXE1S1lkMGRPbml0bVhCR3ota2lxNmN1SkkteXFkbUQyVXFTZS1FUHViZDBERHZLbkdTckwtbUh2djJjTkdTU0FlNTVlNHRxSUNnOE1FUERnVUhuUFJoTVV2d3FzTi1xcEZTMktZUUt5NUd1am5ZRlZIWGpjdmIxVkRjU3c?oc=5"
+        }
+      ],
+      "query": "attention deficit-hyperactivity disorder"
+    },
+    {
+      "id": "8695b4c1e5fb",
+      "title": "Kids With the Same ADHD Symptoms Can Have Opposite Brain Patterns - Around Prague",
+      "published": "2026-12-30T14:49:53+00:00",
+      "summary": "Kids With the Same ADHD Symptoms Can Have Opposite Brain Patterns&nbsp;&nbsp;Around Prague",
+      "sources": [
+        {
+          "name": "Around Prague",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMGNZN1p5SDBYeHlCd25MRDJQRE5MT0hDLWlNOWRkd1JPVkIxX0txQ25HLUpoMS1pNVhaeGVEY0NDMGppTlJkZVRaaUZ3dWFHa1N5T3VCNUZTeHk3cm9ZMkx1X0dSNGJ1Tl9YZ3I1X1JZelhmTi05TWgyMXFPVFhyeFZlUzBoZEhqWkJsR3BYQmJ5YzdVYzVBNnN1bHM1RjF0NWdibS1LT2Y?oc=5"
+        }
+      ],
+      "query": "attention deficit-hyperactivity disorder"
+    },
+    {
+      "id": "93ab808ce8a6",
+      "title": "Montreal researcher wins national award for helping adults with ADHD thrive at work - CityNews Montreal",
+      "published": "2026-12-30T14:47:57+00:00",
+      "summary": "Montreal researcher wins national award for helping adults with ADHD thrive at work&nbsp;&nbsp;CityNews Montreal",
+      "sources": [
+        {
+          "name": "CityNews Montreal",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSUZ4NjN6TE9aTlpQN3BobG1xVHJkTmZXR0lpOFpKWEIwa3Y2U0lLUzltbGRKYkUtUDRON25yQTlFelVvUWhSelNTbUxoVENvUEhhNDBtLV9XbVU0Y043Y194YW5DU203SUVCYUEzY19lWE9BbThEZDB4R2FnaEJtOA?oc=5"
+        }
+      ],
+      "query": "attention deficit-hyperactivity disorder"
+    },
+    {
+      "id": "110a6edea073",
+      "title": "Brain scans point to two ADHD profiles in children — ScienceAlert - UA.NEWS",
+      "published": "2026-12-30T14:18:40+00:00",
+      "summary": "Brain scans point to two ADHD profiles in children — ScienceAlert&nbsp;&nbsp;UA.NEWS",
+      "sources": [
+        {
+          "name": "UA.NEWS",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRFl3NWowaHZTZlpEZ3dqc0lHZGlSSFBKZXNvSXhWQ0xzWmhxUXpQYnVJMjZuaWliTlNxZUxCSnJiV2V4S0VrbTFMblNXdDJDdi1SVzB0Wjg2enN1SnR4ZkE2bHh4Zmd4cWFoQkhOdThvQTYydFRaa3VxTHJ0QlN2LWN2aGxxLVNNODR4dUJQQjhld2ZMcDEzQmdENmlTbjM0?oc=5"
+        }
+      ],
+      "query": "attention deficit-hyperactivity disorder"
+    },
+    {
+      "id": "7eb54d155aaf",
+      "title": "Adult ADHD Went Unrecognized in Two Women Treated for Anxiety, and Their Worries Held a Missing Clue - inkl",
+      "published": "2026-12-30T11:00:12+00:00",
+      "summary": "Adult ADHD Went Unrecognized in Two Women Treated for Anxiety, and Their Worries Held a Missing Clue&nbsp;&nbsp;inkl",
+      "sources": [
+        {
+          "name": "inkl",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOY19NUEx3b2ZJMDVZR2pzUmliWnNJb3p2WTl1dTUtOWxUXzJZZWxlLXlySGl1b3RxQVpCakZGRDZDMExWNWZ0TC1ONlpWVFZ3LV9qSlhmclBKQnM4ZC1kQ01xelY2N18tOU01Q1RhRVJwWFk2ZGRXemYzZ1VRWFJXTFZ0Vi1GNmV3WVBfTC1OYVJHZ1dNbkRnRjNwazJpMFM2Q0p1eFFpWmxtZ2tMZWR5eFlLNWlEY09mbXQtZjNuVmVfZVE?oc=5"
+        }
+      ],
+      "query": "attention deficit-hyperactivity disorder"
+    },
+    {
+      "id": "d714811b1ea1",
+      "title": "Brain study identifies three possible ADHD subtypes, offering new clues for treatment - Hiru News",
+      "published": "2026-12-30T09:46:04+00:00",
+      "summary": "Brain study identifies three possible ADHD subtypes, offering new clues for treatment&nbsp;&nbsp;Hiru News",
+      "sources": [
+        {
+          "name": "Hiru News",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYUVzYnFlelYyUkZERmNPcm85ekVuVEdaQTNWNGhyb0w1YjYyQktSSDljVzJLTTQ1WDNKZ0VPbEVuZHdCNG8xcEhLX1VUbjZ2eTVCOEZOS3JmVmFVR1o5VDRIMFRZeTFBeTh3UDE4STFKckJWTHNsSlRwM09SdnZ6OTRNa09wOTNvX2ZNaE1ndnc5QjZVdHpLaWtjVUgyVGNRaUlNa1k4VUtrSWt6VmNCY2hvZW5TbVY3dWdR?oc=5"
+        }
+      ],
+      "query": "attention deficit-hyperactivity disorder"
+    },
+    {
+      "id": "0fa19d3634d1",
+      "title": "Bimekizumab Tied to Lower Flare Rate in SpA-Related Uveitis - Medscape",
+      "published": "2026-12-29T13:49:40+00:00",
+      "summary": "Bimekizumab Tied to Lower Flare Rate in SpA-Related Uveitis&nbsp;&nbsp;Medscape",
+      "sources": [
+        {
+          "name": "Medscape",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOd2s4NVhLdUJHZzZVWGk1d3RrMWlZOXpXNXZ1UWwydFIwcTZmdDJzLTJfSTZBNlR3OHpaT2x5NWw2c1FIQ0JQeTNkaGtBLThfOElTQWJFZXhvR1JHREdXV3ZGWFgxbjBkT3hreEZPZmlfeC1rdnZZNm5HdzZZZUZYcVZWNlluOXRWNnA0MW0tZ09qOThoaU42eC05cUpVTUYtYkY4OEVDeVE?oc=5"
+        }
+      ],
+      "query": "axial spondyloarthritis"
+    },
+    {
+      "id": "2e7b8c7de724",
+      "title": "‘Long hours exacerbated his flares’: SpaceX faces lawsuit over allegedly forcing arthritis-stricken technician to work 80-hour weeks before his death by suicide - NewsBreak: Local News & Alerts",
+      "published": "2026-12-28T02:21:14+00:00",
+      "summary": "‘Long hours exacerbated his flares’: SpaceX faces lawsuit over allegedly forcing arthritis-stricken technician to work 80-hour weeks before his death by suicide&nbsp;&nbsp;NewsBreak: Local News & Alerts",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxQdXRQOHlFQnBabXJsMlA3QURzRTdVZEpPTWxOeGFjZHVhampGUDlXVmhUcHBrQWdkNmRJd1Y1cGkyS2RuT3h1WnhYWF8zdGhyQ0pFU3pwcWtyMDVFLWFrMll3M2RveVp1U21rWThzYngxWE90NnBfekt3U1JKSFM2bVJlMFF3TTNicnlDRzQtUW5RSGtnckN1T2RGOWQ1ZWxWSi0yaG9BRENjY3hYdUNkdEVJN01TclRFNnZKUTYtby1XU3dEYVV0dHpTeDF4bWUxOGQwR2lrT0VobEFSMWxnUkhRMG0tTTROdW9YbTNJckVKVy1KZk45dGlNQ2pwdXRqLXRwYWJ4dGVwNFpUcUFQUkxMcU9tZlZqU19yXy1HLXBxd3ZKcGd2X0ZGRXpQU043N3FldlVR?oc=5"
+        }
+      ],
+      "query": "axial spondyloarthritis"
+    },
+    {
+      "id": "317a0f1f4777",
+      "title": "Mother sues SpaceX after technician, 24, who worked 80-hour weeks dies by suicide - Ynetnews",
+      "published": "2026-12-26T20:06:00+00:00",
+      "summary": "Mother sues SpaceX after technician, 24, who worked 80-hour weeks dies by suicide&nbsp;&nbsp;Ynetnews",
+      "sources": [
+        {
+          "name": "Ynetnews",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBmNWJISkxjUlo4N0lkbFRLTk5oTk1BdnF0SGZna0NaYnZUYjRpS010OGlHelA3ZlBUZ2h4eWR1bFBuLU9qcm05VUJablRraUp6eWJUZUNKTER1Y0QyTks5TmlsWQ?oc=5"
+        }
+      ],
+      "query": "axial spondyloarthritis"
+    },
+    {
+      "id": "152328fb0fd7",
+      "title": "80-hr-weeks, no sick leave: SpaceX sued over worker's death - Dailyhunt",
+      "published": "2026-12-25T13:30:33+00:00",
+      "summary": "80-hr-weeks, no sick leave: SpaceX sued over worker's death&nbsp;&nbsp;Dailyhunt",
+      "sources": [
+        {
+          "name": "Dailyhunt",
+          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPb0lhTzBHMDF4RHdTc2ptMkdpdWFPR1hXMGFERDQtdmMzNkdlVnB0aDFBQ0M0M1RNQWxhbGRzNlo2LVRGYmFDR2h2OXh6eDRheUpITTVhVURNT21GZjVMUjBuQmRKTGtVTWE4RmFVa3VrQWhaVkRSMzVmZkJoODZEZVQwN3ZYVkFuVDZLMS0yRjQxNzBfbjh1WnF1bWdaSHVVT3lidWc1YmdDWlVXSGlIWGxjYjRhbjFoQVNNR3l6UkRfSDJSR2RFQVNUV3hGekFkOFlzX2tfZW50YzlUVFZXMXRR?oc=5"
+        }
+      ],
+      "query": "axial spondyloarthritis"
+    },
+    {
+      "id": "82cfe20f45ca",
+      "title": "Mom of ex-SpaceX worker who died by suicide sues, alleging he was pressured to work 80-hour weeks, denied medical leave - MoneyWise.com",
+      "published": "2026-12-25T10:15:04+00:00",
+      "summary": "Mom of ex-SpaceX worker who died by suicide sues, alleging he was pressured to work 80-hour weeks, denied medical leave&nbsp;&nbsp;MoneyWise.com",
+      "sources": [
+        {
+          "name": "MoneyWise.com",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOX3BVdVd2cW42ZkRaLTY0eFUySE5NN3ZwN0xPZzYwRm9oSWlpYWE5MDNNOUEtbWN3eEl2WmFUODVBTGZReThUZ3VKM3JhQTBHRkpqNno1bmwwZ1E2UHhyZm5jOExMVHlnekpCZmZvZGhWWHZsbzZ3NmlMYWVMNGZadHRTRnZGUm9ScUE?oc=5"
+        }
+      ],
+      "query": "axial spondyloarthritis"
+    },
+    {
+      "id": "82ef55e8fde0",
+      "title": "SpaceX sued by mother of technician who allegedly worked 80-hour weeks - People Matters - HR News",
+      "published": "2026-12-25T03:01:09+00:00",
+      "summary": "SpaceX sued by mother of technician who allegedly worked 80-hour weeks&nbsp;&nbsp;People Matters - HR News",
+      "sources": [
+        {
+          "name": "People Matters - HR News",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQeHR5aW42NlpkSjJ6YnlsNDhMU2cxWHE3eDQ2Z3FXNXRnQzloLTVjdXVlRDhsYkNKWDFnS3lFRDJkQWNxNTFSWHROVGJEbzRsZHlqVzE0ajlHWVBtOEI0bmlRYlJYQWJvX0wtbndUZDlKZWFkQW4wUTROSUpwdWZRaTZHc3BFUWtmS2Zzdk0tbW5fLWVVeF9MbWQzZk1EN3dFOVRZMTl6MmprbHVvOXRlNEl5YTY2WW9ETVRneHJ3d1RnZWwxcHR6SHk4OUtKZw?oc=5"
+        }
+      ],
+      "query": "axial spondyloarthritis"
+    },
+    {
+      "id": "90370709f157",
+      "title": "80-Hour Weeks, Missed Doctor Visits: SpaceX Faces Lawsuit After Techie's Death - Times Now",
+      "published": "2026-12-25T02:21:35+00:00",
+      "summary": "80-Hour Weeks, Missed Doctor Visits: SpaceX Faces Lawsuit After Techie's Death&nbsp;&nbsp;Times Now",
+      "sources": [
+        {
+          "name": "Times Now",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOLUlJTXZSb0FlNUxBOEpoQy1LakZOMTB0VGgtRkpyZ09qSDZCT2xQMUN6QUt4Y3paM1l3a0JMcjJVdEg0bmp5dF9Od0FJXzBGcjVkc3RraEdtbUtDNDRtazdvRDhNdE80TGhmeGpTYjZUUnpoV0RXdzBtTVU4SFlTNE1BVjQwNzNBTVI2MF9PMDZLRzN4blVmY2ZraW1menpsZ1BQTkRIajFCc3RyZm92VTVQdW84cTUxaWdIQ2hWbW1kMzlFWThGckZ0MmZqa0JkWEY4UXdNbjHSAd4BQVVfeXFMUC1JUlFCOVVkelRpZEN3bGR5WkpTbngyNXNWbXFZNjF3LTR6WXNaR0wxT0FfNkV6WFJYbV90VzlsYlVPMEV1MEtJLWMtb1poQy15UWVFV080YzU1WnprNlBkWGJaRGhoM3E5Zk5PZDlyT0RycUlBMWZTZWZkLVdXWDFFZ1FleGZVTzhkbkZFb2d3Um9QM3lzaG1Dbl9NSWEwY2VhTVZlSjZXanFadHA4VmdXcG1qQW95RVFlWGYwcm1qMGFHVzdqTWNEaWVZQzFDblpFVGNDaER4cVN6aTVn?oc=5"
+        }
+      ],
+      "query": "axial spondyloarthritis"
+    },
+    {
+      "id": "474f587c25ad",
+      "title": "Forced to work 80 hours a week, denied medical leave: SpaceX employee’s death becomes subject of lawsuit - India TV News",
+      "published": "2026-12-25T02:11:59+00:00",
+      "summary": "Forced to work 80 hours a week, denied medical leave: SpaceX employee’s death becomes subject of lawsuit&nbsp;&nbsp;India TV News",
+      "sources": [
+        {
+          "name": "India TV News",
+          "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOQklJU3E3NmVQWkdyRnk1OEU3RHhVUklhUXc3RG5reENDOERseFVrX0d2ME9iVGJhdFZxZWg2N1J0UDFfS0p3NnU1OXZraE5NdDdvZC1ZSkdhY3RFY2VQTG9hUUkzaHN5VUdfcDVpNmVQV210Z3MwNThCYUZwMGpTQmVheHpHdktMRmhFOGx6clJIVkZqdFhMVjJOR08wWVNObVh4VWhfQkRpWE5KMm9ndGtRY2NwYTlYM0FjRUFubzlyRU1ha1lFcDA4MmJ2cENoa1ROdC1PdWtOaVJqZVNISG5TdGNqV091dk41M0E3SnFjWFdtUUdGZmF2dTZLbjRITER1VWp2MXpiXzlQQlM0TDJ1MXg1d0pG0gGeAkFVX3lxTE9pTmtDSldjLTlJbE9xNzRZQlRuRkdJTllHUkhLX04wTERFNWZTSGlTektNRlB5T2FfREN4SzhGWko4ZXVFbWIxbTJ6Tzh2SGl5Qzh2Y0IxTmxDcGdtYmlJaENnbHRLMGlvaG9TMUNIaFFpc2xDNUhkbnhJM18wQlY2ZHYwMVlfeFlFSEJlZTlWbGZuV2ZxMDgyWXUwbm41U0lTRnBFTnNWUTB5QVZSaDdMeVI3d3lEbElDMHg4ZjhiYy05YXZGQnlNMWVnZHBkQ1BnMVJxNlVhc0UtRVozejlibENKS1BneDFIZ1VyTmpkTkVaLWo1SzNVYTBrcmpBU0FaZmlNcGRxamhfamdSTXA2Q2pyeW9CQ0xDY3VFRnc?oc=5"
+        }
+      ],
+      "query": "axial spondyloarthritis"
+    },
+    {
+      "id": "29e5f12b668a",
+      "title": "Denied Medical Leave Despite Incurable Disease, 24-Year-Old SpaceX Technician Forced To Work 80 Hours A Week; What Did His Mother Do Next? - Dailyhunt",
+      "published": "2026-12-25T02:00:05+00:00",
+      "summary": "Denied Medical Leave Despite Incurable Disease, 24-Year-Old SpaceX Technician Forced To Work 80 Hours A Week; What Did His Mother Do Next?&nbsp;&nbsp;Dailyhunt",
+      "sources": [
+        {
+          "name": "Dailyhunt",
+          "link": "https://news.google.com/rss/articles/CBMixAJBVV95cUxPQ09aa1VmQng3b0dWajJQTWdnNEVLWXAwUGJTMU5TZURvV1lLQmxxQmNFWWlRcWFISnhNeXM0LU11MFVSXy1McU1fU1o3SExySExkdUhlckxybEhmdUVwSjNGNnVOemVWa19KYkF0MUhVcFhjMzVYMU9hUHdLNmo5SnNqU2F0aDlWZkxmUnJ3Tk9YRWRNVVJucDNTSlRjd2NKdkNidDNQUEVNRTVpR3V6d3VkUnhycFlCbWMzU1ZuWEF1V0Z5SkdhaEdib2tBRUxPZjVMbk1TOGNscHdIdE5LLVBCOWRHSFl4eW8ydy1BWHY5N2NUeHJTRkJkbUV3ZW9wVmxpemU0QWMyVmdHSHJGejZpdUV6OF9jVG1ta0g2SDZyRHFMLUJ0bTBEUjZlMm5FVmR4WnJqMnVlTEVRR0lkMGN6QU0?oc=5"
+        }
+      ],
+      "query": "axial spondyloarthritis"
+    },
+    {
+      "id": "94c26365cfbd",
+      "title": "SpaceX Techie Made To Work 80 Hours A Week, Denied Medical Leave. He Kills Self - NDTV",
+      "published": "2026-12-25T01:18:00+00:00",
+      "summary": "SpaceX Techie Made To Work 80 Hours A Week, Denied Medical Leave. He Kills Self&nbsp;&nbsp;NDTV",
+      "sources": [
+        {
+          "name": "NDTV",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWnAwa1lsNE15NFBpLWJKRk8ycU1NTkFGWWVyZHRPZFM2aVFldUlMSEg5Q2Q1YU03ZHRYNUdEOEl6eS1TOHBleF9zVHVJVWNIcXcwRmw2WnRGTEVfRDFMMWluY1JJVGlCaDY1OGFqNkFCMGJ2Y000bHpwdGRUQWcya0p2QnZRdFpJVm10c2YyeDNFRlF4UVAtQUFuUlh1YmVmUXNYQUx3U0lHblJyTmQ2Y2dwbGTSAbwBQVVfeXFMT2JNUEZSa3lZNW1xWTlZZFNrcVR1d2w1YWRpVHJXOERtUzJDRWFGM0h4X1BrOEI5clR0LXhIbEJmM215ZHFZYWNlQkNhR2tGXzItVjVQU2F3d2RMZ0dtdzRSSFlmdDAzSEtvMmNkQ0F4MUoySWg5SEJFamw0bmN1ZnFUYzhVYV9adzVyRElFUGllYmZYTWYyU2VXUnMzRWplVnRNVUlETUFJdmVOeUFUQllzNi11WTIzaVBzOWc?oc=5"
+        }
+      ],
+      "query": "axial spondyloarthritis"
+    },
+    {
+      "id": "0a7064fc1b20",
+      "title": "Chest pain and shortness of breath at age 65 unexpectedly led to the discovery of a congenital ductus arteriosus. - Vietnam.vn",
+      "published": "2026-12-31T04:49:16+00:00",
+      "summary": "Chest pain and shortness of breath at age 65 unexpectedly led to the discovery of a congenital ductus arteriosus.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE44N21XTEx5WXdLRTVBRUpmVEJpR0NJRy1DZDAzWWs5emxoWTUyY0VCaUhSRmVCSmhZdW1TQTF2R1FiRVdqenBuTVllcEg4WU9DRFF6M1BrSXpYSEdlel91Y2JWc2sxMzdJMTRz?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQclFVWDBDdDBQUW1VZEZ4bVVNUVRjZ1JsbmNtSmU1QlNFZ0xLblF0Rk5uNzI4aEVqS1R6SXJtQVBFcV9JcXM1dE5kVzhIUi1yaDlWMnlsZnVIaEg0cDViUUJiSmwwaUF5UUlUblV4OUFicjhwVmpmSXl6MV8yT1JNN3NNMHhnRHZod3RmbGNmY0Q5X1hRZjAwei1zb1dITUtyMHF3?oc=5"
         }
       ],
-      "query": "nephrotic syndrome"
+      "query": "bacterial endocarditis"
     },
     {
-      "id": "948fbb221577",
-      "title": "ICYMI: Highlights From ASN Kidney Week 2026 - The American Journal of Managed Care",
-      "published": "2026-12-26T15:56:52+00:00",
-      "summary": "ICYMI: Highlights From ASN Kidney Week 2026&nbsp;&nbsp;The American Journal of Managed Care",
+      "id": "97b52e7e55e4",
+      "title": "Cellulosimicrobium Bacteremia in a Patient With Liver Transplantation and End-Stage Renal Disease: A Case Report - Cureus",
+      "published": "2026-12-28T10:49:01+00:00",
+      "summary": "Cellulosimicrobium Bacteremia in a Patient With Liver Transplantation and End-Stage Renal Disease: A Case Report&nbsp;&nbsp;Cureus",
       "sources": [
         {
-          "name": "The American Journal of Managed Care",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA1NWNBTWpUeGdySk9oZE96NlR0dE1rRl9kLTJaRmlTeVVuaFhobmVvX3YwTm5tNGc1ZFZuSGh3d001YjczR3RRQnpwTWYta3EtNFo4ZEMtb0xWWVNISkdTUmJBUFQ4U3N5ay1YVlAtVjZKajZ2SEJZ?oc=5"
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOQ3JsbTRBXzZvdVdmckFHdGVhYXlXeXRLVVpCUDczYWNWQk9KcjRNSFVWQlBTb3ctT0t5OEtuQVBYTGZGZWhrTFNDUThsYWdYTTlMZzBpSHFsNldUdVcwSFlEWlNxaGgwdERhLXVRX3ROLVlLRVNGVy1OaDdBZnpjcnJMdE5CVGhCeXIzeG1MN1FHcTVXYjYwbW94LXRBdEQwSFYwZVNqT1hfQ2o2Q3JEUUJmWndJLUpUVEk2QWpaZGdQU2lRS20tNm50RDFESEs4MDNKWjBnblI5ejJuT0lxUzZMN3A?oc=5"
         }
       ],
-      "query": "nephrotic syndrome"
+      "query": "bacterial endocarditis"
+    },
+    {
+      "id": "814674563837",
+      "title": "Aortic Regurgitation in 2026: Academic Satellite Program from TCT 2026 - EMJ",
+      "published": "2026-12-24T08:00:00+00:00",
+      "summary": "Aortic Regurgitation in 2026: Academic Satellite Program from TCT 2026&nbsp;&nbsp;EMJ",
+      "sources": [
+        {
+          "name": "EMJ",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRkZfQ3dVOTFKcjU5bnA1OWpzZWdVQk9VdVRZOUk0ZFhwNVg1VU9EakQ3NzdLMnRRRkhvcGlzMjZmQnhSd0EtQ3FERUhJMnhhV2lTeEhXc3dCN0tjQlBEWk1vMGY5eVRQQ0dZRDVMdGRQdVJjbVdMUUV2LS1uNVVKbVdhUnRCZjAwQ05KZFkwN2tBNGxrSDc5OTFPLURpWmxodU5zV25udXJPQUx2MGVKYWh0c3kwQU1Hd2VLMThLU1U3aWQ5YjVoaQ?oc=5"
+        }
+      ],
+      "query": "bacterial endocarditis"
+    },
+    {
+      "id": "5e99ac75a14e",
+      "title": "Outdoor Play for Young Children in Singapore: How Much? - theAsianparent Community",
+      "published": "2026-12-30T07:30:35+00:00",
+      "summary": "Outdoor Play for Young Children in Singapore: How Much?&nbsp;&nbsp;theAsianparent Community",
+      "sources": [
+        {
+          "name": "theAsianparent Community",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1mN2RQbFI5dWlORTU4LUluSkJNcnFCSWtaTHUzQ09PTVVCX1RJMm4tdGZ4TzdIMEQtcUhqSkpFTTZTYkhXZDlRTmpNaXBfZC1EMkF4dlZpLW1jUWxVMFo3N0lLa2ROWmhTQ0l0ZWxaRnAwV2pnOVHSAXtBVV95cUxOdzBpTVlPY1BRRVUxQUNEU2lVdXExLV9LWGVBeUJZNHJXdjBJb1kzMU91R2lvMjM0QVpHZkJJMDZfT3p4OTlDb0ZkZll1R0JOUlhqOW5rSXJQcnVpbUpDVXRqNjdNVkNrU2xEYUhndGx5U24xbC03ZjNwV0E?oc=5"
+        }
+      ],
+      "query": "bacterial vaginosis"
+    },
+    {
+      "id": "480cde24bd74",
+      "title": "Personal achievement, collective joy - UCT News",
+      "published": "2026-12-28T11:52:03+00:00",
+      "summary": "Personal achievement, collective joy&nbsp;&nbsp;UCT News",
+      "sources": [
+        {
+          "name": "UCT News",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOLW5pd3cwXy1qNmxDWnBTaW9CNmRVT1ZWdUpQSUJyT2djc1dVSFlIbGlJMFVFR2p1TGhyZGhEQlpPTnBTY2lLTHhjWFZBcUVHOUczY1FtVUdxbWI5a1VOM3JOU0hvMW5mc1haMVFyblZrSEhvUWxacWhhOVpQM2VtZGNTX3EtSVJVOURkRk5tbXJQSFRMbGhHTGItQklQeDJjRWw2V2trNzNEcTFGc2Nn?oc=5"
+        }
+      ],
+      "query": "bacterial vaginosis"
     },
     {
       "id": "c5227e9cc31d",
@@ -428,878 +1117,566 @@
           "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWkNQUFZjb1JUNTQ0d3ROb2tscVd4dXlKeGFpUDZXY3pxcDNYLVRLNHc4UkNxSUlsb2VJbnN5WmJfMlBWT0VnbEdwa2E3STZQUmpEWjdRTl9uWDdEYWdQREwwY3VpV2ZJdi05QjB1N2EtVW84R0hJaS1Fc2dXMEVwR00tcG5ONkFyZEE?oc=5"
         }
       ],
-      "query": "nephrotic syndrome"
+      "query": "bacterial vaginosis"
     },
     {
-      "id": "dad484fbea7c",
-      "title": "Livermore Valley Wine Community raises $296,000 for local nonprofits - Livermore Vine",
-      "published": "2026-12-24T22:32:19+00:00",
-      "summary": "Livermore Valley Wine Community raises $296,000 for local nonprofits&nbsp;&nbsp;Livermore Vine",
+      "id": "640fbba3e355",
+      "title": "From MIT pitch to $5.3 billion: How Veradermics’ pill could become next GLP-1 for hair - CNBC TV18",
+      "published": "2026-12-31T06:00:27+00:00",
+      "summary": "From MIT pitch to $5.3 billion: How Veradermics’ pill could become next GLP-1 for hair&nbsp;&nbsp;CNBC TV18",
       "sources": [
         {
-          "name": "Livermore Vine",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQR2dQaEhVd0szbVprUTQ1V1g5UnJORDloYWd3Q1FJZVRlcHNaM244dzVuU21sOEd5Z3V1amFjVVZJNnZYRmpsRVd3VmJIYTNFS3czTm1SYmtlU0d2X3VxNkJZLXBfNHdZT0RMTzc1WUFmS1hJR3BGUkZNUVVKaUNFZFh3NVNwUlFjRE9WMmNDM2dQMTZFTHhPMEFzWVlNYjJWRVc3ejJXQ1RhZjRJcjVLcTRqWUVRWGlvM3c?oc=5"
+          "name": "CNBC TV18",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNdnQ5c3IxaDlGc0NzU0hRWGxTbzZIdmhlemRSQUFjeWRPcXRKM0MtRkFFRDNuTG82LUpiU2hmeHNMQndEV1dqYmNrTTZKVFRxbWV1WXlTd056aEhDZWJxX1RMc0pyNy16SXFoSGdUSzNDOXZ4WVVjRzc3N3AtN3RESm0wSmlNOEkxN2FCdmlYaG9OZmRxMnFRZVRSWC01SmdVSjBlelRmYVR3VkRNUV9NMGtpODg1UWZPUzR5Rk1jT0NnRXRKamc0MzNfeFpLRFI1ZUdMY3E5d1lOd9IB3wFBVV95cUxPWEljdHpwTkhvYTJuUWVSTlJNaE1GcURHcHF4TEVLREZDVXZ6aFV6N3RlZlRpWGtVVGU1bVE1TFJCRm9WNVNFeExIbzRZTWRjVklBYnZGV2RkZUlwUkdsX1ZaTGF0Z05uN1V4N2MzWC13QnZxUWpsSVdyU25ObkVGc0xDdk1GMnVjVDAzNC1TZ2dqcldndkQ5UlpfbzQ2M2I3Xzgxc2EyOWtFREtWaEpfM2ZUb2tqMFRseF82OUxfb084UFc3bnl1MnZvaHZ5aFluRDhHaDFDZjRnX01kSWdN?oc=5"
         }
       ],
-      "query": "nephrotic syndrome"
+      "query": "baldness"
     },
     {
-      "id": "1fd7d33aedf6",
-      "title": "Jonah Lomu Net Worth - Celebrity Net Worth",
-      "published": "2026-12-24T08:00:00+00:00",
-      "summary": "Jonah Lomu Net Worth&nbsp;&nbsp;Celebrity Net Worth",
-      "sources": [
-        {
-          "name": "Celebrity Net Worth",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSFBPUXVVVlhZa3EyQTVXQVRlV2gwVnhtc2o0MWJ4Vm03T25xMGh4bThRcHRLZVlJN25HejdHajJCWGxtbFBnLUlyalJaVXZKbFZ2a18wVTc1Mm5SX3FfLUpCaGgyanNnN0JwdGJHcUNfdDY3UnRzZ20zQU80Sy1nNloxcFpVcjQ0TURMWDM4OGQ?oc=5"
-        }
-      ],
-      "query": "nephrotic syndrome"
-    },
-    {
-      "id": "a541298d9f14",
-      "title": "Never closing the door - Daily Tribune",
-      "published": "2026-12-30T14:25:00+00:00",
-      "summary": "Never closing the door&nbsp;&nbsp;Daily Tribune",
-      "sources": [
-        {
-          "name": "Daily Tribune",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9oMnhGVWV5dGRCbFQySjZUUlNkX21rN3lBTEJVRE5lMkFXak05T3N4S1FqUlhKNjIta1dEX0VKTmJqSlFZYVlhZmNBNjVNTGk1QWxsZmZEcHk2NkltNVRkTmFOQXpaU1VQRHdaOFB5ODlDTC1x?oc=5"
-        }
-      ],
-      "query": "nerve pain"
-    },
-    {
-      "id": "53ec44cae35c",
-      "title": "Can Breast Implants Make You Ill? 1,500 Women Report Anxiety, Memory Loss as UK Watchdog Reviews Safety Concerns - Fashion Times UK",
-      "published": "2026-12-30T13:19:26+00:00",
-      "summary": "Can Breast Implants Make You Ill? 1,500 Women Report Anxiety, Memory Loss as UK Watchdog Reviews Safety Concerns&nbsp;&nbsp;Fashion Times UK",
-      "sources": [
-        {
-          "name": "Fashion Times UK",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNHp6YUh1RzA5YjZJaUFKeGJPU09KWUNlN0kyMVVRQzZHVjItcE50bUotdVJSbm5QN3FVZ3ktZ3FmOXEzYzNBOWJMcGdEa1BVa25uVG8wR0Q1WHlCUU1HbGtqcHVhdWgzWXlKdm9vU2NtNXNFbGQyTEJmNmRseU5QVm1fdUJlY0tmNWRfUTJLVXI?oc=5"
-        }
-      ],
-      "query": "nerve pain"
-    },
-    {
-      "id": "d42bc87c195c",
-      "title": "Spinal Cord Stimulator Migration Lawsuit Claims Abbott Implant Caused Painful and Unwanted Stimulation - AboutLawsuits.com",
-      "published": "2026-12-30T13:15:00+00:00",
-      "summary": "Spinal Cord Stimulator Migration Lawsuit Claims Abbott Implant Caused Painful and Unwanted Stimulation&nbsp;&nbsp;AboutLawsuits.com",
-      "sources": [
-        {
-          "name": "AboutLawsuits.com",
-          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNOGRTWVZaOVdKY3o2STd4WU1lcUZWOUFHMjRVV25wODdEQzllX3Q1anVlTjRSZWNBd1hEajNMQXVxclRMZWFIQ3FtRTRsdW80SHBKTUpnRXFzZWlCMmd4alpiNG1MU1pIQk1Ja2M0MjNiUHlEOGItclQ2X0E0Vl83R0pRVE1FbEo3S1ppSUlUOXB6U1h1NTVNaEpSM001V2ZOMWVhV3dyeGhSSkdSZEh6dlZIX2RqdEhBNjZfNTN0RG4xSVg0ZnA4NzZLWWFLVFB3NmlDR1dTeWdEQUVNYXk4?oc=5"
-        }
-      ],
-      "query": "nerve pain"
-    },
-    {
-      "id": "1739e228b9a7",
-      "title": "Thousands of Connecticut power outages remain Tuesday after nor'easter - CTPost",
-      "published": "2026-12-29T21:28:35+00:00",
-      "summary": "Thousands of Connecticut power outages remain Tuesday after nor'easter&nbsp;&nbsp;CTPost",
-      "sources": [
-        {
-          "name": "CTPost",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbkJ5dzd6cEtUOWZHZDRjc1R4R1EyekpaM0UySjdRTnlnbUNhUHQwV2NnLS1wZl91Zk90bHBxc2ZCbGxTZ1hGczN2aHlFTlFxeVl2VURwc0hjRV9xVkJiWXZudk9fejdEdzk1S051aEtFY05hRU9jdEhnaWhyc1B5MGh6VTNaOUdnczY3UGwtU245N3FGb0VWaWRyMms4X3BvNmc?oc=5"
-        }
-      ],
-      "query": "nerve pain"
-    },
-    {
-      "id": "371a0934fd7a",
-      "title": "Magic notes: Isaac update, Sweeney’s challenges, Wagner nets All-Star votes - Orlando Sentinel",
-      "published": "2026-12-29T20:46:40+00:00",
-      "summary": "Magic notes: Isaac update, Sweeney’s challenges, Wagner nets All-Star votes&nbsp;&nbsp;Orlando Sentinel",
-      "sources": [
-        {
-          "name": "Orlando Sentinel",
-          "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNamZ4RDdab3JiQ2NtZTNTVUkyMDNtUjM4SUVJNkJCMkVhV1hIVTQwRk4zaHA5Ymx5ZGtpdFJ3QWNpNXZCMkp5cGdxZVpma3d1elRrcFNGall3Y240MWk2N2RXYlpvckh5eDFQWlM5OXpRUmdERVQ2MjhlOU50YnRjZDZrU0lSUk14X2RzdWVLOGI2YWxFVzlTZ1M4RnFoUUpnVVExUXR6cTRmY2wweXdkd21GLWVQSzR4ejVXY0tTVXRHaHZBZTREQ3NpZGxvaGtvOXItSTRxSktNaWJKTTMwY1FVRmdycjlSclJ1ZFJkWUE4LWQtQzdvMnBPYWotbnpkRVZaeks1WERpWFdINUFsdU1MZlRaN0ZBcEM5MEJVdlFXTnc?oc=5"
-        }
-      ],
-      "query": "nerve pain"
-    },
-    {
-      "id": "2c51d0686568",
-      "title": "71-year-old patient transported for nerve pain, Orlando FL - NewsBreak: Local News & Alerts",
-      "published": "2026-12-29T18:33:48+00:00",
-      "summary": "71-year-old patient transported for nerve pain, Orlando FL&nbsp;&nbsp;NewsBreak: Local News & Alerts",
-      "sources": [
-        {
-          "name": "NewsBreak: Local News & Alerts",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUTFVbE1QLWtNSDdQeGpqdlBOWGZaNUhOVkVpR0ltcmNJbkI0UHV6cGk2V0x6bFBZeHVyRnBVM01HYnNEWFBnNmR1OUFWeEJiWU9fOG03SVhUX0Z0RThFNDVuQjI2NDdURk9ybW5yTF9qWnAyU2NocTBFckdUbk1YWGRMWWJDOGY3c0c5YjNfT2JzM3AwUzI1Ulkxam5idF92NzJFSG9KVWc5VDRhcEtpejZERmlMMVduYWc?oc=5"
-        }
-      ],
-      "query": "nerve pain"
-    },
-    {
-      "id": "e4011648df78",
-      "title": "How Will MIRA's Phase 2a Trial Test Ketamir-2 in Chemotherapy Nerve Pain? - Kalkine",
-      "published": "2026-12-29T10:30:00+00:00",
-      "summary": "How Will MIRA's Phase 2a Trial Test Ketamir-2 in Chemotherapy Nerve Pain?&nbsp;&nbsp;Kalkine",
-      "sources": [
-        {
-          "name": "Kalkine",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTnltOExwQmlmYmEtRFJoLXhNbEpDTWtlUUhaMnljQlNjTmJPeGQ3RWlpUlVhdEZLQldlaVdtV3NuMWRtaWFfX2FBRi1RNjdLYUlYRFExOXBVRVRjb0RDblZmLURRdVAyYTVpR3VubXBmdmZoYnNRcWItb2Z4SU9xaGdGd2d4WG1sRVhmc0FOZVB0YU1uVzlBMll2Umd1MHczRTlaVEVvbllUWUlEa25V?oc=5"
-        }
-      ],
-      "query": "nerve pain"
-    },
-    {
-      "id": "c881aa5ff839",
-      "title": "Align Chiropractic Reveals 6 Ways to Relieve Sciatica Naturally - WBOC TV",
-      "published": "2026-12-29T09:30:00+00:00",
-      "summary": "Align Chiropractic Reveals 6 Ways to Relieve Sciatica Naturally&nbsp;&nbsp;WBOC TV",
-      "sources": [
-        {
-          "name": "WBOC TV",
-          "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNYUgtY3pocnVrLXhQalQ5bk10cENqNld6QjlxVXBnd2U2VGNYRXRCZVRTQXhsZjFFSkFud2laOWtYaHNsY3RJRGdVLWFZdktRR2Z6Qm5jRGpQLWRpdzlOaXNJQlZxM1I0TzV5ampKeGs3QzM4YVAxSVRGZjF2WThsdEZsV2Q0eVJJSzQ3VUtUS2gyZExWTXVIUTgtRmkwMVR0T3JVZld6UWpqSUs5LVBNTXJwSF81ZG9oVW5MdE9kOTRRVGJiVjNwY0ZQeGQ2bWxSZURpVm9QcVozRlRMQ0w4U29XT0ZyMUFKNHN1MVQxN09xOUdJbDZpZg?oc=5"
-        }
-      ],
-      "query": "nerve pain"
-    },
-    {
-      "id": "e85497cc92e7",
-      "title": "58-year-old man with worsening right-side numbness and pain, Indianapolis IN - NewsBreak: Local News & Alerts",
-      "published": "2026-12-28T13:44:19+00:00",
-      "summary": "58-year-old man with worsening right-side numbness and pain, Indianapolis IN&nbsp;&nbsp;NewsBreak: Local News & Alerts",
-      "sources": [
-        {
-          "name": "NewsBreak: Local News & Alerts",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQVno0Zmx6STBrS2ZTMmxrSHlKWngtVmphRE1Ddkl5R1F4Y0hfSGF5bG5SQW5qMzFTU1FHTXV3MHNyLVdhWENndHdiMzRETmRWWDVSZU9yRm85NEllZ1pNOHN1YW1TM1VDXzhubTFHdmZJWVJ6YW1oRWtJMzdpUW11ZTh5Y2dVRzdUTTU5aTVtM1dHelVpOF9Fem44ckNOMW9XZ1B3a1hzYlpkYS1nLWpVZ2ZiWDhnbDA3OFNUUFNTY2MzMnlpcmYtR2pxWDNNQnp3UU02YQ?oc=5"
-        }
-      ],
-      "query": "nerve pain"
-    },
-    {
-      "id": "cf45954c2660",
-      "title": "When Your Body Says Stop, She Listens - City Lifestyle",
-      "published": "2026-12-28T08:05:18+00:00",
-      "summary": "When Your Body Says Stop, She Listens&nbsp;&nbsp;City Lifestyle",
-      "sources": [
-        {
-          "name": "City Lifestyle",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBYS05ZSkRfSnVXMWdLWjdwRlNUTV9xeWh0d2xCMWRQaFdaZHRpQV9NdEpjV25BN2tyalZKeUtZLXpPeFRkWnc5YmdSVWhHeWRmYlJVbVdwRTZEWndNdFZaamFRV3lkdDJISGJJS2VvLTFDUQ?oc=5"
-        }
-      ],
-      "query": "nerve pain"
-    },
-    {
-      "id": "63a1467c0e5f",
-      "title": "Exclusive | New Kate Middleton video from Christmas walkabout sheds fresh light on Georgina Sperling ‘scolding’ - Page Six",
-      "published": "2026-12-30T17:16:00+00:00",
-      "summary": "Exclusive | New Kate Middleton video from Christmas walkabout sheds fresh light on Georgina Sperling ‘scolding’&nbsp;&nbsp;Page Six",
-      "sources": [
-        {
-          "name": "Page Six",
-          "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxQZU0yTk9OVWRPQ2hKRmI4ejdaMUVFMzRlNXNhbHdDYlVoNm1LXzRpQnFQYXVGYjFyQ0dxV0dYR3RvTXppVnBWWjJkQXktWDdmN3E1MkJBRGNqVmxCZ1lnWVBFM3VNTmw0MmE2TGdfQm9WYnBXNHZkWV9weWRFSTFVY0Jna0lFNUtEeUUzS2FXaUg5QW5DT3RYeEl5ajNQMTd5SFhadTZST0lRZWRrcGZ6VWZPX292VDFmeENTWDlzbUQtYS1RNVE1X3J4ZWRyQ2tGNW9aTFZ2NFA5em03MC1kUVBmYWJiWDhOVU5iUHlZM3ZpWDNPWmdBWE13V1VXWGh4LU9mUjRDR2xhUGQzQTFjQkZSWnF2M1ktc3liTTFVcW9WSXlJQWtyU1NLel8?oc=5"
-        }
-      ],
-      "query": "nervousness"
-    },
-    {
-      "id": "c865f1e2fb78",
-      "title": "King Charles has ‘come into his own’ as monarch, says body language expert following latest Sandringham outing - News Talk Florida",
-      "published": "2026-12-30T15:39:46+00:00",
-      "summary": "King Charles has ‘come into his own’ as monarch, says body language expert following latest Sandringham outing&nbsp;&nbsp;News Talk Florida",
-      "sources": [
-        {
-          "name": "News Talk Florida",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPM19QZWRrQTlGXzQwTEdmMlJ6VlpVNm11U2N4TjRqZ2dsR2RXMFRpT0dERzhWdVZZZVZWdW9hRlFuTlFKZG9pZ09pdUlVejZEUVphNnVWbjZubjlYdjZwSkVhUWt6OHZsQUREWEJMcGczVGprSmd4VWVEZlBubVBHVlRrU1lSRTE5ZXFlQzZKYkFlZkdTOThweXBfY0V0MnpBUlE?oc=5"
-        }
-      ],
-      "query": "nervousness"
-    },
-    {
-      "id": "0dac693c7740",
-      "title": "Madhuri wraps up ‘Kon Honar Crorepati’; contestant wins Rs1 cr. - Indian Broadcasting World",
-      "published": "2026-12-30T09:28:42+00:00",
-      "summary": "Madhuri wraps up ‘Kon Honar Crorepati’; contestant wins Rs1 cr.&nbsp;&nbsp;Indian Broadcasting World",
-      "sources": [
-        {
-          "name": "Indian Broadcasting World",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9CU2xKUkdEWVVtT0VKclZPcVdJRXE4a1VBN3ZUQVVFVExUWTBnNzR2SExOUVdmUHdrZ1lUendHSjdxa09JSU1rcUY3Nzk1X19HVnd5cDcwanJUYVZvOGxTNHl1MXo2V0lUSlV5Y0NMb3NOaVlPYjlyNjRDam1BVjQ?oc=5"
-        }
-      ],
-      "query": "nervousness"
-    },
-    {
-      "id": "b2b70775372b",
-      "title": "A 47-year-old Sardinian man disembarks at the port of Olbia with kilos of drugs in his rental car. - L'Unione Sarda",
-      "published": "2026-12-30T08:54:37+00:00",
-      "summary": "A 47-year-old Sardinian man disembarks at the port of Olbia with kilos of drugs in his rental car.&nbsp;&nbsp;L'Unione Sarda",
-      "sources": [
-        {
-          "name": "L'Unione Sarda",
-          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNY2F3TFY5Vmo2bS1hZUJZRmo3TnRBa19abllMZmFGTS1YMi1hdV9hMGNFdnJSS1doMWNJd3pra3J2Qml1b3NVZk5FMDhJcHdvSmlkQW9NS0dDN2RRNnVadnJIczdMZEVyM1pzSFMtN3dNMU03NVdYQXdVejNlajhsZ0F5TVUzLWpyd0RINUFsa1BucDdyOUtMLVlZb3c3QWJMRTJyeml4a3NVNzh6R25RTjQ1M21ObjR1RVRxdGtwWEdMVjAyNXdyVDExSHJIMUpTSm9lblE2Wms1Y19mV2fSAeYBQVVfeXFMTVUtbVZnbkJ6U1AxdFI4Mng5ZlBBQUtjSXB0cTZ1elNVS1l0a2xlMWItX3FEejU5bFFvT2lPeGlDeWQ2Q2ZPSGVtdzBUNjZRd3VUQTZUOFVTNjlFNWsxb3M3S1dHVVVRSWR0LWw5Y1lEbkFPdEZXVnBOQ0hvLVRpWl9uN09qVk9rNTdxYUo5QlFyLUlJTkhwUEZ5YUJFVHBMWmhJb2hvZVhWeG55NFpOcEVtRlA2Tzcxa2tSSWFYSUpHV09oRHBPbTBfNjZwYTVrYkRYQUswS1ZycTFiOTFOWl96elg4bUE?oc=5"
-        }
-      ],
-      "query": "nervousness"
-    },
-    {
-      "id": "3bc8fd42a12f",
-      "title": "Two arrested in Almuñécar after more than a kilo of hashish and cannabis found in car - Sur in English",
-      "published": "2026-12-30T08:47:53+00:00",
-      "summary": "Two arrested in Almuñécar after more than a kilo of hashish and cannabis found in car&nbsp;&nbsp;Sur in English",
-      "sources": [
-        {
-          "name": "Sur in English",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRnJjd1N0ZXBPbk85eWtpNkhnLUNQWUUyZll5RWpQWHRlRDVweE1xS0VHTDlTZWk3MUwxRHJyemRJQUZreG9aQllIcGUyQkM5dDdlY21aYjJSY241b0VYVFFyNzRBUnhtSnZOT2VBT2dWU0dKOXJ3c1M0QUJqQzQ3UzFhYnNiVTRJVjgxYlVkT25TTERiaHZ3bQ?oc=5"
-        }
-      ],
-      "query": "nervousness"
-    },
-    {
-      "id": "5cabce24f8e1",
-      "title": "Shreya Ghoshal sees a familiar ‘Indian Idol’ connection in contestant Riyanka Paul’s traditional look Mumbai, Dec 30 (IANS) Singer Shreya Ghoshal shared a nostalgic moment during the auditions of “Indian Idol 17” when contestant Riyanka Paul’s traditional - IANS LIVE",
-      "published": "2026-12-30T07:24:00+00:00",
-      "summary": "Shreya Ghoshal sees a familiar ‘Indian Idol’ connection in contestant Riyanka Paul’s traditional look Mumbai, Dec 30 (IANS) Singer Shreya Ghoshal shared a nostalgic moment during the auditions of “Indian Idol 17” when contestant Riyanka Paul’s traditional&nbsp;&nbsp;IANS LIVE",
-      "sources": [
-        {
-          "name": "IANS LIVE",
-          "link": "https://news.google.com/rss/articles/CBMilANBVV95cUxNVC1jcy1COFQ5bzF6OGNKUm1hbE1Fdnlrd2NHSnVicEVPajRYS05sNElNVG1kcVgzRkRIQUNFTFpaYTJMZzNoRmNBcElhRXQzUnBMNXBaRk9WLTZYNGROazR5cC1RV2NpVTRrRFFkUXJjZ1VESjVNcHEycVhQVlB3R1lTYkxseXZvbjVGYnFmMWl0QTNFUWpQTVZNS2UyUWRBeEtKcUJlSDhONW9FUGR1WWVVVWlNenFrZ1lNRmUyMS1zUEFFZTZZaDFxNmxxcUQ3aVBYaUtVSUtaWTB1dzVuX3c4OXVwN3BIX0JDc2hGaGxYN3pxWjJEemQycVFSeXo1Mm9zWU1ZQTQ4anBFSmpxeWZsdi1UTnFnNTEyN3ZueWhzNU00M3pvM0pQRWhqVDAzYlB3UnhVYnpXaHdLWWdwQW1pMGVBN0g3d0tRWHljYjlTT2VOdFpaMFRUU1ZhYm1aNDhYMlY5UGlWcGlCdjVSVUVUd0J1TmVjbmRVbkFqc2wxY3lVbURMaFVJa3hYdDcwczduUQ?oc=5"
-        }
-      ],
-      "query": "nervousness"
-    },
-    {
-      "id": "e3ba93a482b8",
-      "title": "ILLIT members share behind-the-scenes nerves ahead of South Korea encore performance - www.famtimes.co.kr",
-      "published": "2026-12-30T05:09:02+00:00",
-      "summary": "ILLIT members share behind-the-scenes nerves ahead of South Korea encore performance&nbsp;&nbsp;www.famtimes.co.kr",
-      "sources": [
-        {
-          "name": "www.famtimes.co.kr",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5MMDN4UzNFYlRsRlNFZXVsckF5TmJrLVh3OVFkang2TTlyODhJNFlfRHJLYnpST01kY1NnRFV4QVVKZ0laMFZsM3hhcG5JbTdjVE5iQ2tXSEhDTlJXem9MSVBKZGphZzhES1hQb3FEbGVlUQ?oc=5"
-        }
-      ],
-      "query": "nervousness"
-    },
-    {
-      "id": "afb06faaace3",
-      "title": "Amanda Seyfried Discusses OCD Anxiety and Divorce Developments - cwibc.co.id",
-      "published": "2026-12-30T04:59:40+00:00",
-      "summary": "Amanda Seyfried Discusses OCD Anxiety and Divorce Developments&nbsp;&nbsp;cwibc.co.id",
-      "sources": [
-        {
-          "name": "cwibc.co.id",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1TaERLbHRveWpVYmVkc2NuS0o3V2FkQnNfaWxxYjRkOGxPR05zbjRnZnUwcTU2SGJSeUxBcEM3ODBGM3hITTZtNWVMVy1ELW5IejlkcHdwbDVBN1NUYnd6RFphLTJ0S2MtbXFWcE93?oc=5"
-        }
-      ],
-      "query": "nervousness"
-    },
-    {
-      "id": "2387e787b452",
-      "title": "Meet Yoyo: The Tiny Dog Ready for a Better Hair Day & a Forever Home - NewsBreak: Local News & Alerts",
-      "published": "2026-12-30T04:54:41+00:00",
-      "summary": "Meet Yoyo: The Tiny Dog Ready for a Better Hair Day & a Forever Home&nbsp;&nbsp;NewsBreak: Local News & Alerts",
-      "sources": [
-        {
-          "name": "NewsBreak: Local News & Alerts",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNaFRCNlNMWVg3VzZzSlJwenNJeExEdmtDbmxESnF2cElZbG5XcHZsOGxoNUFPRjJQSDFBOHFiVm4xRDVRaTFscDVHeC1kS28xSFdoRjcySlN5RlR2a19YQ3o2TWJ1a3gyMHdVZlVXWm9FeGpDdklzZ0d2OWhfbDFDenpuLVdIZEVqX2RsUDIwU2dfSUJRMXMwU2lSdm1XZTlVQkEyaGg4VWx1TnNGb2R5My1xbENlOURuM1M2bHZQeU5Lc05EcEE?oc=5"
-        }
-      ],
-      "query": "nervousness"
-    },
-    {
-      "id": "665238ee0884",
-      "title": "‘Sorry, I Can’t Speak BM’ — M’sian Cosplayer Stuns IShowSpeed With Shocking Admission - WeirdKaya",
-      "published": "2026-12-30T02:56:01+00:00",
-      "summary": "‘Sorry, I Can’t Speak BM’ — M’sian Cosplayer Stuns IShowSpeed With Shocking Admission&nbsp;&nbsp;WeirdKaya",
+      "id": "77f4f78e2772",
+      "title": "S'pore Man Claims Hair Salon Tried Selling RM431 Treatment By Making Fun Of His Baldness - WeirdKaya",
+      "published": "2026-12-30T04:15:19+00:00",
+      "summary": "S'pore Man Claims Hair Salon Tried Selling RM431 Treatment By Making Fun Of His Baldness&nbsp;&nbsp;WeirdKaya",
       "sources": [
         {
           "name": "WeirdKaya",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBlNmozX081WU8wejBzWGVHbWtyUEN0LVN6UWRtM3pSeTFSaWJPOU5TbUtKZ0M3RFJzcGY2SVduMUxZZXQwNzdJc3ZVS2RFd05waUxIdENpZmtaS0psbmhrMFFCNzQ2UEMtLTMxaDRMNA?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQczkyMi1JcXhKVS11cndvY0Jyai1aNGFnblNLcVZ5S19wNDAtWWRmUFpiNlU3NjZSZEpjSG1NMWp4Y0YtNTRmSmRfLU5nNEdOQ080eHJtOWpBNnN5QUR6Q2I1WkhWaU9ISGdtc2J6Ymhqd0hDU0pNQThEdzFWaklBZXFjbTRyU1ZlV0Nsb3BvSnk1SUVxOU9Ga3lsbzZzUDJtY1E5RDBCZ2l2c0ZOcl9N?oc=5"
         }
       ],
-      "query": "nervousness"
+      "query": "baldness"
     },
     {
-      "id": "f84930c95af8",
-      "title": "PET Study Links Lower SV2A Binding to Drug-Refractory Classical Trigeminal Neuralgia - Bioengineer.org",
-      "published": "2026-12-30T09:00:14+00:00",
-      "summary": "PET Study Links Lower SV2A Binding to Drug-Refractory Classical Trigeminal Neuralgia&nbsp;&nbsp;Bioengineer.org",
+      "id": "48b8a70f73cc",
+      "title": "Bald Connect: Big Ghun hosts Accra’s first bald community meet up - MyJoyOnline",
+      "published": "2026-12-29T11:45:46+00:00",
+      "summary": "Bald Connect: Big Ghun hosts Accra’s first bald community meet up&nbsp;&nbsp;MyJoyOnline",
       "sources": [
         {
-          "name": "Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcDFjVks0c1ZNRERlclQ1VXRHMXJXUXN1d2R1dnN5azIxOWxQc3NoODhsR0NGSUtPX01SQW9mbnlzbmJHZXBiVnlEVVo4eTRvXzdFR21wTWMyZEcyYkNXRHVoemE2TUt4NmE4VU8xYnlsTzZvSGtNUlpTVmJMR0NDM0Z1TjBBYS1vQldDcWZiVUNzVF9xWmdySEx0RHNQMGhpYmpSTjhZTmE2ZGtkeVE?oc=5"
+          "name": "MyJoyOnline",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbkpEMjc1RHVJaXJVempvYndpNk9sc0xrQjluRDF5Q3NleFh5bXQ1NmFUa0EtelBLMzlsWWpQNmZUWmZ4blFzandZMHF2SXg0UkU5a000TGM5cHFSWlVBWVBUTnlhSGFiTV8tdEhUU3NiOWgzb0NkMDJkWFktaTMxTTZEejhINk0zTU1mTGlwcTlhRmVxNGx3?oc=5"
         }
       ],
-      "query": "neuralgia"
+      "query": "baldness"
     },
     {
-      "id": "a344ffe830bc",
-      "title": "Refractory Postherpetic Neuralgia in an Immunocompromised Patient With Immune Thrombocytopenia: Treatment Response to Sequential Intravenous Neuromodulation and Dorsal Root Ganglion Intervention - Cureus",
-      "published": "2026-12-29T22:44:06+00:00",
-      "summary": "Refractory Postherpetic Neuralgia in an Immunocompromised Patient With Immune Thrombocytopenia: Treatment Response to Sequential Intravenous Neuromodulation and Dorsal Root Ganglion Intervention&nbsp;&nbsp;Cureus",
+      "id": "70f2274de877",
+      "title": "Going bald in your 20s or 30s? You're not alone - here's what to do about it - LADbible",
+      "published": "2026-12-29T01:41:03+00:00",
+      "summary": "Going bald in your 20s or 30s? You're not alone - here's what to do about it&nbsp;&nbsp;LADbible",
+      "sources": [
+        {
+          "name": "LADbible",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWUtabDJlRzZDYzBNMFh5RUlDemJrcUR5Z3M1aGZJczVZY3A3OUdIOHZPTnduS2QtV1NJU2F2dF9fQlhPVTh0UDkxQlY0ajl3WDkzeHUxMkFnZ09ITnRIa3c0ek9xd3piOThlZksyc2cyOTVMaFI1YWlIb0tRdXA3a3BR?oc=5"
+        }
+      ],
+      "query": "baldness"
+    },
+    {
+      "id": "ba567e24cc58",
+      "title": "Genetic Expert Identifies Distinctive Traits in Polish DNA - Demokratis.co.id",
+      "published": "2026-12-28T09:25:49+00:00",
+      "summary": "Genetic Expert Identifies Distinctive Traits in Polish DNA&nbsp;&nbsp;Demokratis.co.id",
+      "sources": [
+        {
+          "name": "Demokratis.co.id",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5zQW5VZW9ZSVFraE5DR2o4Zld2ZktTeEJ3WDlJdUs3YmZZUmtxZ2l0aEItamwtVUhTMjJRVGZ4aDV2cU1WNnY1TVFGa3ZRTS1TQWpDQmNSd1J3TlZjdWZzbWtqakhVbGs?oc=5"
+        }
+      ],
+      "query": "baldness"
+    },
+    {
+      "id": "472691d76d73",
+      "title": "Male pattern baldness and mental health: why hair loss can be more than a cosmetic concern - ATV Today",
+      "published": "2026-12-28T06:21:29+00:00",
+      "summary": "Male pattern baldness and mental health: why hair loss can be more than a cosmetic concern&nbsp;&nbsp;ATV Today",
+      "sources": [
+        {
+          "name": "ATV Today",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE41bk55MjU1YlBBOXpVY1F5ZVU5RzVfY0Q5M1lSZWZRWkljWW0xV2VwMENZQVVWQXNYRUNTcFVJQ3FiWGxPMnlHMjQzY3ktT1pXNVltT1lFNWt1UQ?oc=5"
+        }
+      ],
+      "query": "baldness"
+    },
+    {
+      "id": "a56cfb8b39c0",
+      "title": "PP405, an experimental hair-loss treatment, has been hyped up online — here's what to know about the drug - Live Science",
+      "published": "2026-12-25T19:00:00+00:00",
+      "summary": "PP405, an experimental hair-loss treatment, has been hyped up online — here's what to know about the drug&nbsp;&nbsp;Live Science",
+      "sources": [
+        {
+          "name": "Live Science",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPV2lCZW5NS1o4ZDVGeXdIZ1NpOWlnUW1zU1g0TW9BbVFyelRzOWEyck8wVTdNdDEwaGx1NzR6ZWE0WUZnVEhmOW5YOWJhdEk4SXNKQ2RFOXNaQmc0VVFrTzZubGFMSk4xSmJwcEY5bERlQW4zVWVmNk53X25NdmVnUjNvU3YwaW44TUwzdlE4MG5QTGNuRlRqeXRPTjN2UmQtWmFlU2pKYVpOU2dWRms2Wkt0Mk4tbXBSeVZoaEM2NXVYZE02R1E?oc=5"
+        }
+      ],
+      "query": "baldness"
+    },
+    {
+      "id": "614fb4cc73d2",
+      "title": "Abortion in Brazil: A Cross-Sectional Study of Conscientious Objection and Ethical, Moral, and Religious Dilemmas Among Obstetricians With and Without Fetal Medicine Training - Cureus",
+      "published": "2026-12-28T14:02:35+00:00",
+      "summary": "Abortion in Brazil: A Cross-Sectional Study of Conscientious Objection and Ethical, Moral, and Religious Dilemmas Among Obstetricians With and Without Fetal Medicine Training&nbsp;&nbsp;Cureus",
       "sources": [
         {
           "name": "Cureus",
-          "link": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxQSXpvVXBRc2RmbndlZ3JoR1pJU1hGbVBBbXRDTUNCUjVOYVpra0k1allVaUxDdGl4bF9Vb185MnkwX2wyTFRlb0RsYUNKMzVUSE5vTDk0amI2Y0N2UXZ2QlhIbWpVaDRPWklUSUZRUWlOenI5SmNYUzdIWUJKbnJVWEtRMU9YSGJGaVdPUFVhVUFUdTUwdFhiNkcwMkpRcWo2ZkpTSGJrSlRSNzlFMlBxMzVrUS1YZ1A2a0dzRjMxRHVqUGRqUEF6alB2TnIxbVNDOW1sSHR1U2FFdDNCX1h4U2ZVdEdQVHUtZjEtWkotR29OOV9BR0Z0NHVSLU81ZUZuc3ZnLV9GbERJRXFKOXVzVkFEQUFuaU5UdEVSUTNELWNMM2h4U0NJZFY3cWtGWFlaeHBnc1dUTFFFOUUxRkV2Y3kybmQ1c3UxaFhZYUlEVlNuUQ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxOelFQdWRGTUZ5Q1pXaXJJUWdLbUFSX3pONklRd2dqUFhTNktoVjFXOW5UZUpzU3B0YXB2ZHVHSUFENERLSkw5OU5pTFgtYURUcVo1RjBCOUhRaHEtSW4xaFhOR3QxdlE4RXFsS2RpNTM4M0FnRjBPTDQxczU2eVFlNndZNE9ZdTIwVnZ5Z0lMUVp5ZWliTkczeVRQVXEweDBUX1NHMVN5VW41bnlpYnJJNFJGUXpyRkZyRVg5UTNzclpmSHVKNS1EdHgwZU40WUdaMVJMaHRabGhGVXRpVXd1clBfbmVlRFpsQUM0VlhqVkdraWo2ajRSMFlsLVNORlR6MXVWOS1mR2lFWVAzTVdPQ1Izd19FbzlyaGFsdVhaUHdKZy04X3ZiQnV6UnhGc29VdzZCNA?oc=5"
         }
       ],
-      "query": "neuralgia"
+      "query": "bilateral renal agenesis"
     },
     {
-      "id": "2650be1235d7",
-      "title": "Jordanian medical team treats 3 complex brain cases using Gamma Knife - وكالة الانباء الاردنية",
-      "published": "2026-12-28T17:56:46+00:00",
-      "summary": "Jordanian medical team treats 3 complex brain cases using Gamma Knife&nbsp;&nbsp;وكالة الانباء الاردنية",
+      "id": "a11db2c39df7",
+      "title": "Fat distribution linked to immunotherapy for bile duct cancer — News-Medical - UA.NEWS",
+      "published": "2026-12-31T06:36:36+00:00",
+      "summary": "Fat distribution linked to immunotherapy for bile duct cancer — News-Medical&nbsp;&nbsp;UA.NEWS",
       "sources": [
         {
-          "name": "وكالة الانباء الاردنية",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTklrOFZCQXRUXy1EelF0MWZIelJwdWxLQXBnbnBKeER6U3Y1b1FQay1qRnoxOHZaYWRueUwzbU1OZzR0b0M2VmZNeVJLS1RYRUIwd2NFSC1oM2VQU3QzcTJCQVRyV05sSmVKbG52b1F5WmhrbEdkMklOeEFtYnFGbVY1dkRCc0pwUk96Y2FJSzJ1RmI0VmxtSWxPTE1uX0RLZGlLcms4dXhjVnZkYm9xMEhDUERrNHp5c2c?oc=5"
+          "name": "UA.NEWS",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUnQ4Y1dkZ1J2QVNKY3g3b0tySkNVbHNBM1B2UWgxckdOTmhSdlF0MklkRGcyZGs2TDVaUThWY3ZGNnEwbnFHMXU1VW5RVlNtbC1HN0ZPMlJNS3N4V3NtSXBjUENIWWowZmItM2prUWtGRzJBZm13YmpJZHFwS1dpTjdPOTVQZDBlaXNuazYyemdUbGlwU1E4bHJYaTVxd21iLVRqbk9pVEUzOHpsaVlLbA?oc=5"
         }
       ],
-      "query": "neuralgia"
+      "query": "bile duct cancer"
     },
     {
-      "id": "7e6836e2a55b",
-      "title": "Salman Khan's long battle with a 'suicidal disease' and how he handled it - Onmanorama",
-      "published": "2026-12-27T08:59:50+00:00",
-      "summary": "Salman Khan's long battle with a 'suicidal disease' and how he handled it&nbsp;&nbsp;Onmanorama",
+      "id": "92503116fd6a",
+      "title": "Milind Javle, M.D. (IMAGE) - EurekAlert!",
+      "published": "2026-12-30T18:36:29+00:00",
+      "summary": "Milind Javle, M.D. (IMAGE)&nbsp;&nbsp;EurekAlert!",
       "sources": [
         {
-          "name": "Onmanorama",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNGFQREJUczVWTzZjWi04ejRRMlNBYklQWFlYd2xETi04amJ1VTZRTFRvSEo1THlaeVE1a1JxU1ZEUWJleFNmM0hfX3BlYzFITXp2MEo3TnlaVmRPNGQtZnZpUGtHS0FLNElmbnlieHRNYTdYYmdmSUwwbTRzVE1XSVQwQXZtZXNEVERzMXBKOWJCdTNDUnl2VTVIZThTSFRwWUlnZA?oc=5"
+          "name": "EurekAlert!",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE92cDBjeGtPLWhGWFlRVUpPdDJOVXE2OWdLdGxYTGN2Z1JKUVEwcXV4MkZlOG85QXRiX1Fna1c2RC1TUHQzQWp3Y1NnTjVmd2tTMHNNTXRoTkQ?oc=5"
         }
       ],
-      "query": "neuralgia"
+      "query": "bile duct cancer"
     },
     {
-      "id": "7cb8d478140e",
-      "title": "Early Nerve Block Linked to Better Outcomes in Shingles Cohort - Bioengineer.org",
-      "published": "2026-12-27T00:43:50+00:00",
-      "summary": "Early Nerve Block Linked to Better Outcomes in Shingles Cohort&nbsp;&nbsp;Bioengineer.org",
+      "id": "5666822c18f1",
+      "title": "Body fat distribution may help predict immunotherapy outcomes in patients with advanced bile duct cancer - EurekAlert!",
+      "published": "2026-12-30T18:25:05+00:00",
+      "summary": "Body fat distribution may help predict immunotherapy outcomes in patients with advanced bile duct cancer&nbsp;&nbsp;EurekAlert!",
       "sources": [
         {
-          "name": "Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNDJvX2FvYjlSTXFRV1ZFRkFoWWVjWjVueFZTY0JSWldrQjJha19pbGJWbzh6b0FIeV9VYTZEM0h3akhPdXRtSktGTkQ4amNjaFRWMGEwZ1pFaFczQkxTcUh2dG9DbDFMOEJKOG5IcXMyWUt5SVBRNDlCMThfV1dvMGNLMGRzZE5iOVY0SlhmSkU?oc=5"
+          "name": "EurekAlert!",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9Tb0tSRkd3R2QtV0FUX1Q5b2ZmZUVUNFdUdUZPU01pdDlMMTRrdml2eXVmZ1JuOFVoNTBTeTZ0MUV3UHRucTFYNDl2cjdWbDhzMkVkNTB0WGc3OHRS?oc=5"
         }
       ],
-      "query": "neuralgia"
+      "query": "bile duct cancer"
     },
     {
-      "id": "cb6deab543ca",
-      "title": "Senior Neurosurgeon Dr. Rajiv Jha Discusses Winter Neurological Issues - Ratopati",
-      "published": "2026-12-26T02:31:48+00:00",
-      "summary": "Senior Neurosurgeon Dr. Rajiv Jha Discusses Winter Neurological Issues&nbsp;&nbsp;Ratopati",
+      "id": "8296f92a8d4e",
+      "title": "97% vs 8%: Cancer Survival Rates Depend on Detection Stage - 조선일보",
+      "published": "2026-12-30T15:55:21+00:00",
+      "summary": "97% vs 8%: Cancer Survival Rates Depend on Detection Stage&nbsp;&nbsp;조선일보",
       "sources": [
         {
-          "name": "Ratopati",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWkxzdGtmOXAtem5iWTVPU0VqTzBpVmRCWjlVU21Odl9vcXltR28xZnRjTlNpRjVzNnQtNXNjR3pyMTJ0YjFIUUZST3VnVzNNLW43NzdwTUJtZlFpc0VhVGlzWlFJYWdhVGJUSlhFVURPMnhpYXdBZUhpSVpOeElsbUZhanE2ejg5YlJnNUsxNmQ5d2tLUnFBUmlmaWlLRnFVNm1IUlZ2UlRweU5jVHRYRElxRlFVMVd2NXNBbnR3?oc=5"
+          "name": "조선일보",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOb1YzTmMwZ2kybl9pSUdfNjNvSzdCUVQ1WmpmMnpJRVRxMU02cl8yNnhEQXhiWjNFRFhwQUsyclhuYnJ4YjRUaUE5Z2RpQzBoQy1NM0l1RzRQVWVMemhpZ2pBcXpnODNQSzVISjJpb2NfUnNKN05ZTUhuSzRxMVdmYTlLWlc4dXNSNWJlRA?oc=5"
         }
       ],
-      "query": "neuralgia"
+      "query": "bile duct cancer"
     },
     {
-      "id": "b6433d8ff88d",
-      "title": "Senior Neurosurgeon Dr. Rajiv Jha Discusses Winter Neurological Issues - Hamro Patro",
-      "published": "2026-12-26T02:15:00+00:00",
-      "summary": "Senior Neurosurgeon Dr. Rajiv Jha Discusses Winter Neurological Issues&nbsp;&nbsp;Hamro Patro",
-      "sources": [
-        {
-          "name": "Hamro Patro",
-          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxORlNrVV9zOU9kNEdRbU0ybXBRQkNydGNkbTVNY1VMMUhXY0djVDJ6Ry1NWXRCRlc5NGVUZ25SVU81U256QXhnbHd6UzFXajVySFVVRXpjWlppUnd3QjFNRFhjYVJtVXREZ29Bc0ZoNWZra2txMDEwVENDMmxiVUVnbnRwZHY2M3BwMHl3VmxOZzFkR0RJYkJSalRQemJXTVl4NlltUF9GWEJrY3FpX3BRRzhpeXpGaGgxWU1UVTBQNENXcTRMUkZ0X3p6VG5LTGVuUWc?oc=5"
-        }
-      ],
-      "query": "neuralgia"
-    },
-    {
-      "id": "e8a2346cb434",
-      "title": "Belarus ranks among top-10 countries worldwide in effectiveness of paediatric cancer treatment - СБ. Беларусь сегодня",
-      "published": "2026-12-30T11:08:00+00:00",
-      "summary": "Belarus ranks among top-10 countries worldwide in effectiveness of paediatric cancer treatment&nbsp;&nbsp;СБ. Беларусь сегодня",
-      "sources": [
-        {
-          "name": "СБ. Беларусь сегодня",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNYzZEeEFQY1ZDLXQxYkJFRm5MS2tHRFQ4QVNqNG04cHF5cGtoRm9MZUVKNlV5bmppS3dqdVV6YVFSQW1yY1VLMmJxbnAzZk5Qb0sxMXVqcVR6RWVUdFNHa0dSVEJVQ1lHOGFRRE42MHZxS2o4S1V1d2lyMUgyNWsxUVVkckluX0tINE5oSGRPdzdSQm1uZWUyZ09nZzNwY1ZuZDZoeTJuNkhyakRLUUswTl9XM05KUGVla3hKdmJVWG9TcnVJ?oc=5"
-        }
-      ],
-      "query": "neuroblastoma"
-    },
-    {
-      "id": "7758681a708e",
-      "title": "Plant Extracts Show Three Lab Signals Linked to Alzheimer’s Research - Bioengineer.org",
-      "published": "2026-12-29T19:51:51+00:00",
-      "summary": "Plant Extracts Show Three Lab Signals Linked to Alzheimer’s Research&nbsp;&nbsp;Bioengineer.org",
+      "id": "eb78414df87e",
+      "title": "Review Finds Survival Benefit of Preoperative Therapy in Perihilar Cancer Unresolved - Bioengineer.org",
+      "published": "2026-12-30T12:22:36+00:00",
+      "summary": "Review Finds Survival Benefit of Preoperative Therapy in Perihilar Cancer Unresolved&nbsp;&nbsp;Bioengineer.org",
       "sources": [
         {
           "name": "Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUFdmV0d2Mll4REllaUNRWjd4STl3THBDUTY1dC1aaHNiWk1aUEl0eHczdFhobzV4NVJZX3Q2ZS04RU1lSW80alJsM2U2MThMMGlLVFpCNjFzSnJjekVFLURjdlJ5eFF0S0NwTGVqUEloYXZWSlZaLUtrVTlDTGI3bUlQdmY0bE4yVFAwbXNtUnpEbUtpYld3?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMXhBalRQRDJIZWpDRHVjMUlWSmdwLXFGNnNYVkZlcFIwYWZxS2RfRGpyX0lyeVV5QS0zNF9RRTBYVDhFNFMyQVNvXzdPMC00NjJJSVE0NHNrcGtRT1JlQk45UE5pS3k0QVAzZEJxNFpKTi1ER2U4ZnBZTjBYUHA3STJDX19KQ3BYbzNYWXIxTHcwcTVGTmFvZlo4eDd6YzB0UzNLOTFyUnIySW5fU3c?oc=5"
         }
       ],
-      "query": "neuroblastoma"
+      "query": "bile duct cancer"
     },
     {
-      "id": "2f5089eb73a1",
-      "title": "FEEL-GOOD FLASHBACK #3: Fundraiser in memory of Georgetown teen surpasses all expectations - Halton Hills News",
-      "published": "2026-12-29T19:32:14+00:00",
-      "summary": "FEEL-GOOD FLASHBACK #3: Fundraiser in memory of Georgetown teen surpasses all expectations&nbsp;&nbsp;Halton Hills News",
+      "id": "0560a7d1340c",
+      "title": "Beloved TV reporter dies of rare cancer aged just 69 after decades on air - This is Money",
+      "published": "2026-12-29T19:24:43+00:00",
+      "summary": "Beloved TV reporter dies of rare cancer aged just 69 after decades on air&nbsp;&nbsp;This is Money",
       "sources": [
         {
-          "name": "Halton Hills News",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNVURMR1BRV3ppM2tRYjY3bUxRQ19oZGpaSGJpOTRhRHcyOTIwNVZtSW1KM1hCb2NNQkVJOU5hTWJqSjRzU1Z4RHRnSkJvUXV5RmxZVl9uUjMzQ3FHaFo0Q1BqeDQ3dVM1R09NS1JFZFczdmliVVJ6a1hOUjF1alE2eVlvLW9tNDRHRjVtWkd5N050M3Q0MmJWQlhxSE5CVmpqWWFoVm9yeC1pY0xHbHdFYUJpcVFMR1Q1Q0Q2Y3VkUEVfYUNtLXZONnF4WUsxRDlveEF0MDI5QQ?oc=5"
+          "name": "This is Money",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRWY5WFdsTUdqVlIyQ3A0NUc0MDVFcUFwUnh4czBwV2pQWFhfSFY3OXBZTG5kajROby01S0dMSHhXcHdBb2g1TlZvWFR4R3ZTVV8xMVBoYnBvVjhlV0QxbUlOUW0zcHZxeW9yRG1mdDducUFpOGVrMm1JTTRKbUt4UjI4X3A5Vl9BMjlYODhJYTNJdjRLbDAxSkhsUUZmcktHa0wwLWd3TERYSGdzVWs5TzZOZVJ4bjZDcDNWbUJqR1VfRkt2?oc=5"
         }
       ],
-      "query": "neuroblastoma"
+      "query": "bile duct cancer"
     },
     {
-      "id": "4827e9c3fe06",
-      "title": "German Study Finds Uneven Follow-Up After Childhood Cancer - Bioengineer.org",
-      "published": "2026-12-28T07:26:14+00:00",
-      "summary": "German Study Finds Uneven Follow-Up After Childhood Cancer&nbsp;&nbsp;Bioengineer.org",
+      "id": "37c3ea5c491a",
+      "title": "What is bile duct cancer, the illness behind Nora Muchanic's death? Symptoms and why it's found late - Nacionale",
+      "published": "2026-12-29T00:40:00+00:00",
+      "summary": "What is bile duct cancer, the illness behind Nora Muchanic's death? Symptoms and why it's found late&nbsp;&nbsp;Nacionale",
       "sources": [
         {
-          "name": "Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZ08zbzV5LURtNHp5aDJxenBBcE9KVnpQMEh3MGN4WlFkVHZ4eFhJelNWY25qN3BfMmZNVXBvZExCd01mQk9yTVBPTElsVHg0MDF0ckY5SzdIUm5RdlgtOXZYQlNZU1pVYjJuT3U2MVpIMGFEMnpsdVkyUHh3Z0N6cnhtY21keGgxRlRB?oc=5"
+          "name": "Nacionale",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWHpPVUk3RGJYVjFnZTVGOWxCbm9zdGh5VE4waUNSb21oengxaHcyR2hwcXZsNTllRC1HVThVV0hWTXpuVXU1Tk1vZDlZM2ZXMzc4US1fQWxEOWd6QXpZam9zNVItc3VuWHlJZ3p6V1M5ZUotRU9fa2p4ZXNjNUVXYlk2akFfZXNMSlRkX1ZKZTgwOG85VDVXdEdpLVI3bHJMekRlYnpFOA?oc=5"
         }
       ],
-      "query": "neuroblastoma"
+      "query": "bile duct cancer"
     },
     {
-      "id": "5204bc738750",
-      "title": "LD26294: Single mother with only one kidney, struggling to raise brain-damaged son - Laodong.vn",
-      "published": "2026-12-28T02:03:51+00:00",
-      "summary": "LD26294: Single mother with only one kidney, struggling to raise brain-damaged son&nbsp;&nbsp;Laodong.vn",
+      "id": "dcdb102a304b",
+      "title": "Nora Muchanic, Longtime TV News Reporter in New Jersey, Dies of Cancer at 69 - People.com",
+      "published": "2026-12-28T21:34:33+00:00",
+      "summary": "Nora Muchanic, Longtime TV News Reporter in New Jersey, Dies of Cancer at 69&nbsp;&nbsp;People.com",
       "sources": [
         {
-          "name": "Laodong.vn",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZnBRcXlOQ1FiVTdrV2xqNlFBQVpqcUpWSy1DeUpCLTBEZzBYd0wwR3QzN09pR1hOc1l3a2dYVGJ0YTdmd19NTmFBdjY0VENiUU16aE1fdm9yTnpDNkhhazN2Y0dGUVc1R1Y1d2l4RFhhWk90a3RCejhvNmpkTE1YZTdMSTY1ZGxqOG8wYm1GVVFZTmdzcEs1SlF3bURtckNONm14akpOaWUyRFFjdFVlR1MwaDhFb29nVVVEdnNTRko?oc=5"
+          "name": "People.com",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQcG5YMkFBU3BfUU10ek1IcVUyV3J3b1VmaXNhWVFJZWpWWXpWcHp0SldOS3VUNDRBaElZZE9ZbUpwX1I4cjR1YzI1T1BWdEdTalVsVk8yV19YQlRZTU94LTRYeWhIdndGR0huTVpNU1lCdVMtUjd0dVA5bzlTOXAwNldKQlQ?oc=5"
         }
       ],
-      "query": "neuroblastoma"
+      "query": "bile duct cancer"
     },
     {
-      "id": "7e2c7cd4a22f",
-      "title": "Bradley Lowery Foundation - Smiley Movement",
-      "published": "2026-12-26T17:53:41+00:00",
-      "summary": "Bradley Lowery Foundation&nbsp;&nbsp;Smiley Movement",
+      "id": "fdcaea80b54c",
+      "title": "How did Nora Muchanic die? The ex-6abc reporter had bile duct cancer; visitation is January 2 - Nacionale",
+      "published": "2026-12-28T19:59:08+00:00",
+      "summary": "How did Nora Muchanic die? The ex-6abc reporter had bile duct cancer; visitation is January 2&nbsp;&nbsp;Nacionale",
       "sources": [
         {
-          "name": "Smiley Movement",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUTlmVmFhMDd4WjJOZFE2cDZlQ1plYnBnc3ZFdHJ4UDJKV1cyb1J4YjR5N2xpYXMyeTVPeFFTclFrUE5zZ01tclhMM3ZEYTRJLUl2ZktXVjBUMFpROTNkczBzamJxR2MzcjlfSWF1d3VhY0QwcE9TelE0WjB5aDgtQXFHNThsMTYxOVdFUg?oc=5"
+          "name": "Nacionale",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNOFk5WHlpa00yak5oYXlVUkx3YjNzMHlablNqUF9nTnk0UnNLcGZsZlFvRVB5TmFLTnRtMTF1c1dCTzR3TEZZeUdNd0tiSFBybU9mU1I1Sk1xaEo0YjlNZDdNRjdaM1JpV3Z5U0ZMaG5QN01jTDlQNVo5NjhNSWh6emtLZTlfOXNoakZSU3NCRzJJbXpBSXN2Z2hlSEQ5MlE?oc=5"
         }
       ],
-      "query": "neuroblastoma"
+      "query": "bile duct cancer"
     },
     {
-      "id": "e806531bbada",
-      "title": "‘We are so grateful for the support of our church family’ - Concert raises over £6000 for Neuroblastoma UK - Inverness Courier",
-      "published": "2026-12-25T16:30:00+00:00",
-      "summary": "‘We are so grateful for the support of our church family’ - Concert raises over £6000 for Neuroblastoma UK&nbsp;&nbsp;Inverness Courier",
+      "id": "53f238bd9d63",
+      "title": "Who was Nora Muchanic? The longtime 6abc New Jersey reporter has died at 69 - Nacionale",
+      "published": "2026-12-28T18:58:21+00:00",
+      "summary": "Who was Nora Muchanic? The longtime 6abc New Jersey reporter has died at 69&nbsp;&nbsp;Nacionale",
       "sources": [
         {
-          "name": "Inverness Courier",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZ3pZb2c4eW00V1VTRWNzUktRSmUxdF9UNVFEMUFhSjg2X0hDVHBoaEthVWU0V0FzQVhTZkRoZm5ueUZLUHM4YjhSNFdGTld2enNkTEpOcDlHVlBFTFlUbTdBb3JkNERKenVjS2d4S1ZlU0RKVmFtSnE1RGNEUTJsMXFQR0JpTE9QNUgwX3luSnNPRVpwVzlDbXJOOVduNk9pMWNPNEVrcw?oc=5"
+          "name": "Nacionale",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVFJVazhnVDlLNnVDMmhWZ2E2S0JYVG1jaEhpT1o1ZGEyWkMtMk5VQ3lkWGs5VlpaZDhRNldrclJIdXZRYkFrOHBoc3YzY2ZmcHV2czBUMkxScEVVOEltdV8xZDJ2Q2wtZDJNOUtwOFNKeXltTFQ1N0o2XzJwYTBOM3BDV3VqZGIzUGlfWmpkTlFqeE05U3Y3eEVIUnUweFppN2JHSTdGOA?oc=5"
         }
       ],
-      "query": "neuroblastoma"
+      "query": "bile duct cancer"
     },
     {
-      "id": "d2b6ae90711c",
-      "title": "Surprise £150,000 donation gives new hope to toddler with cancer - Daily Echo",
-      "published": "2026-12-24T03:30:00+00:00",
-      "summary": "Surprise £150,000 donation gives new hope to toddler with cancer&nbsp;&nbsp;Daily Echo",
+      "id": "abd66f9127a6",
+      "title": "Frisco psychiatrist shares tips for healthy goal setting - Community Impact",
+      "published": "2026-12-31T03:00:00+00:00",
+      "summary": "Frisco psychiatrist shares tips for healthy goal setting&nbsp;&nbsp;Community Impact",
       "sources": [
         {
-          "name": "Daily Echo",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPOU5ycUVyV29fWmlTSWZ0eGlhMEIyekhGbmlBb2RWbUtzbUs1enI0WFNpX0ZiSFBZdkIyZEVtbXJCa2hjUW1aUGNUSXNiTjRmV0RZLU1NMjBWU3NQa0dQRl9mVzdPcDZNZ1ZtbTIzVmZhYU5TcGZZVHlaUzByMnFhVi1IX2hJelJZcDVYM0FzdjMyczdtQUZTSDhwa0JvbEVfWUV4Qg?oc=5"
+          "name": "Community Impact",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUkFJQU40RFgyVFpvMXNaaTJzVkhidUNNSjYtUGNjSjdmZVdnelQwWVVUSUt2SjZJdi1kdmhPcjFvX2tTNDl1NmZOY3M2cHB3b2xKaFRzR2g1VDlRdl9yb3NiUTF1Nm92WnBBSG5acUJhRjFhZVdxTVRoWm43NmNZV2cyLWlkOC1IV1ljd0JwOEV5RC1jb2I0UFdkQTd1TXhFYWtlZ1Zfd1g2Zw?oc=5"
         }
       ],
-      "query": "neuroblastoma"
+      "query": "bipolar"
     },
     {
-      "id": "dd0c580a0b33",
-      "title": "Doctors Told West Virginia Parents Their 2-Year-Old Would Come Off Life Support ‘No Matter What.’ Lilly Survived, Is in Remission From Stage 4 Cancer and Is Now Nearly 3 - AOL.com",
-      "published": "2026-12-23T21:30:00+00:00",
-      "summary": "Doctors Told West Virginia Parents Their 2-Year-Old Would Come Off Life Support ‘No Matter What.’ Lilly Survived, Is in Remission From Stage 4 Cancer and Is Now Nearly 3&nbsp;&nbsp;AOL.com",
+      "id": "cfea8a065f00",
+      "title": "𝘔𝘺 𝘚𝘵𝘰𝘳𝘺 💎 - Vocal",
+      "published": "2026-12-31T01:35:39+00:00",
+      "summary": "𝘔𝘺 𝘚𝘵𝘰𝘳𝘺 💎&nbsp;&nbsp;Vocal",
       "sources": [
         {
-          "name": "AOL.com",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRVZVNGNfdmN3bzRidGtrSWlrY3VKLUlvNGRVam5tQkR4emFvYXFxMjZOWllNYUR3OFBxME1LOU1fWDJvTktvNGJOTm1BTXAyaWZXVktsYVhvS0dCbWxidUJFcUVEcHhBUGxkZzZ1NF81aTJZSnl2N18zMFFRcUw1OExPUVI?oc=5"
+          "name": "Vocal",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBwSUhKVGV4eFFQZUY3WklabkJTZHFNalVaMFNTVm96M0tZeG9aX2tWbDQxQUh1bDhER3ZiVXFQZGUyaEdTVnFBbXd4UE5UTW5n?oc=5"
         }
       ],
-      "query": "neuroblastoma"
+      "query": "bipolar"
     },
     {
-      "id": "360bbbba5780",
-      "title": "Free of Term Debt and Rebranded, Reliance Global Picks Up an FDA Tailwind - TradingView",
-      "published": "2026-12-23T20:20:11+00:00",
-      "summary": "Free of Term Debt and Rebranded, Reliance Global Picks Up an FDA Tailwind&nbsp;&nbsp;TradingView",
+      "id": "b4123d31018b",
+      "title": "'Reacher' Star Alan Ritchson's Rune King Thor Instagram Post Sparks Online Speculation About a Manic Episode - International Business Times UK",
+      "published": "2026-12-30T21:41:06+00:00",
+      "summary": "'Reacher' Star Alan Ritchson's Rune King Thor Instagram Post Sparks Online Speculation About a Manic Episode&nbsp;&nbsp;International Business Times UK",
       "sources": [
         {
-          "name": "TradingView",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOR3RnckNSRGpJU19GWFEwZDVRWXp2ZmRmY183QWJ1SmN5UFdDRXZmUl8wUGxCVk9pVlJVZzI0LVVyLUhEZWoyVVNnd01zQ1E2bmd5OWN5VFRPa1JnbUdoN2NzQ1pWMVpDaU5XcV9oMmtLNkJxLWtnYmx5c0pfaWZHZXZPTmVLZk9ncVRrYkFFRF9MR2h6REhJT01tcndvTmJ6RzljUVRQNldSSHlTLUdNZEdXZkJWZnlsTFNEYWRRcHRnNmw0S0RhQW5KMA?oc=5"
+          "name": "International Business Times UK",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQS0RiUXhZTklrazAzMEZBdFB1cDE1TVc4MW1jM1pqWkNwZlg5RkduUDA5aG5ocGRkRkh5WkJPOTk0aDZacWpoTGpYQVZmSlZYOW9jN1ZaQ2RvanpJa1E2MV91SjMwdXFzanBNYzBwUW1yMHJjdm9od1NieUJTbGFLSGNGOXI5YTM2UGJ4azhncE13STQ?oc=5"
         }
       ],
-      "query": "neuroblastoma"
+      "query": "bipolar"
     },
     {
-      "id": "4c223e96dedf",
-      "title": "The Saddest Day 2026 Review Part 1 – Converge and Neurosis - Ghost Cult Magazine",
-      "published": "2026-12-30T12:46:31+00:00",
-      "summary": "The Saddest Day 2026 Review Part 1 – Converge and Neurosis&nbsp;&nbsp;Ghost Cult Magazine",
+      "id": "a02cb1d10ee8",
+      "title": "Ascension Illinois’ Center for Mental Health named a top mental health facility in the state - Healthcare | Ascension",
+      "published": "2026-12-30T19:31:13+00:00",
+      "summary": "Ascension Illinois’ Center for Mental Health named a top mental health facility in the state&nbsp;&nbsp;Healthcare | Ascension",
       "sources": [
         {
-          "name": "Ghost Cult Magazine",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMDh6bHp5TkYwanVHNjdPaFB3b1hwdGVKSTRqZ1NnQ1pmNGpxZ1hVdkI3MGJRX1duemZVdnllaWRQUEl0emZYaU5kYk9hOWNPaG5ROXRqXzJ1cEdQZ0VsZU9VdlRRV3IwT0JIWXZnR1hieWNWaERKX2ZwSWFtbFVyUVMxUlNPN0dpZjQ0Q0Q3d2RkNTNHNHE1eVdoZw?oc=5"
+          "name": "Healthcare | Ascension",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbklsblRaczZBU0VOa2VxV05laVg2QWY0Z011OTFaV0t0SlV6QzNISHo2UGh4VF80NnBPQURTM2hQNXVERU5LREVCbVZqODZkRzRwOEk3YjRqd08zckhGODM5dFJNMnBvWnMyU2ZFTUFwdXRONnl1UDRvRERocmpmTlJjcGt0UFJEWVFpZTVGbHI0R3BFM2FxNU1pUnpiZHNCQ3VyekRMTDZJaU0xY18yN09IVUpwQ29ka3VpWTBVQUJXOGZCUGFHaVp2OEluS2pndHZOdQ?oc=5"
         }
       ],
-      "query": "neurosis"
+      "query": "bipolar"
     },
     {
-      "id": "d44e2e940e09",
-      "title": "Ayra Starr Recalls Mother, Grandmother’s Fruit Trade Outside Fela’s Shrine - LEADERSHIP Newspapers",
-      "published": "2026-12-30T08:52:01+00:00",
-      "summary": "Ayra Starr Recalls Mother, Grandmother’s Fruit Trade Outside Fela’s Shrine&nbsp;&nbsp;LEADERSHIP Newspapers",
+      "id": "ce0a54cb4f57",
+      "title": "Hollywood Hunk’s Wild Social Media Activity Ignites Mental Health Concerns As Fans Remain Divided - Bored Panda",
+      "published": "2026-12-30T18:42:35+00:00",
+      "summary": "Hollywood Hunk’s Wild Social Media Activity Ignites Mental Health Concerns As Fans Remain Divided&nbsp;&nbsp;Bored Panda",
       "sources": [
         {
-          "name": "LEADERSHIP Newspapers",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQb0NXVFpjUG82WEpuSzNpc1A3eHdXaUpWQ3NXN2xJMGdoNk5vSTk3UXEtd09vQU9ZNHdKdnRyTU5TZTBOVENIRnZSdWZ2Mk1CUXRhNVd0ZmZWQkxvNDd2ZlpiVnZtN3MtMlZLYVQyTUZjbEdtVGVpbmk0eHVZNGdnVXg3MWhWckNvWGRYaF8yTTY0UWt0b0JCYmZB?oc=5"
+          "name": "Bored Panda",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdGRDalNzRV9Md0NJdzdxVDJiYUpoOC1ZYkEzYjQ0ZW5JQmVZdHdRV0RxUHJvR0RyT21yZlUxQVQ3c09ZQlhTV1ZWamhqN1JBazVldDV5TjVHek1WQ2FlYWhYN0Y1QmFXMFRoa3I4RlRNMDh1amFsMmtKWDZHeGVnQVJxODhOYWR0NUM5dl9VeG5GQi1pbzkzMDkxdw?oc=5"
         }
       ],
-      "query": "neurosis"
+      "query": "bipolar"
     },
     {
-      "id": "c48f37fd81f7",
-      "title": "URM Top 2026: la nostra classifica dell’anno - Universo Rock & Metal",
-      "published": "2026-12-29T12:49:46+00:00",
-      "summary": "URM Top 2026: la nostra classifica dell’anno&nbsp;&nbsp;Universo Rock & Metal",
+      "id": "32648b603a28",
+      "title": "Ministry of Mental Health: The Union of Faith and Psychology - www.omnesmag.com",
+      "published": "2026-12-30T14:45:35+00:00",
+      "summary": "Ministry of Mental Health: The Union of Faith and Psychology&nbsp;&nbsp;www.omnesmag.com",
       "sources": [
         {
-          "name": "Universo Rock & Metal",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQeEdVbkNGc0c1YmNmbVhyeGFnbE8zU1g0RTlQSnNqX2l4cG84MUFNY2NBMnhiUTdDQnVYaUlYRkNsYmcybnNFQXhNN2g2T1E1enJBQ1d2Y25OZnM1M25TT3FNeFFER3hLajJnYUN1aE9pUFBzd2xqWGFQc2RBenNSemJVNHZRalZUS1pWS2dKRi0?oc=5"
+          "name": "www.omnesmag.com",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZ0ZRQUdzcGljTmxVMTg2Mk9iM2k0SUsxc25WaXh0X3Nzb0ZQdG9RMk5JX29zY0NWMm9Pa25EaHZnT2ZaMmV2dEc0MHlUUU02S0VmVHJVelFJOWFoUlVIOWwxcVJ1NmplMlRvdUsxQUNKYmNxcVRVYjFUbjhVVEVPWWlIRzV3YUVtMkg1TTBLMHlhN3M3TjNUWDlJYTB6bmRZeVlEcTBtU08?oc=5"
         }
       ],
-      "query": "neurosis"
+      "query": "bipolar"
     },
     {
-      "id": "c72921df1847",
-      "title": "NØ MAN, HEDONIST and more join Netherland's Roadburn 2027 line up - Lambgoat",
-      "published": "2026-12-29T00:59:00+00:00",
-      "summary": "NØ MAN, HEDONIST and more join Netherland's Roadburn 2027 line up&nbsp;&nbsp;Lambgoat",
+      "id": "d9443d4c113d",
+      "title": "NJ bill aims to help drivers with autism, Tourettes during traffic stops - New Jersey Monitor",
+      "published": "2026-12-30T13:03:23+00:00",
+      "summary": "NJ bill aims to help drivers with autism, Tourettes during traffic stops&nbsp;&nbsp;New Jersey Monitor",
       "sources": [
         {
-          "name": "Lambgoat",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSnV4VEU2MXRrdE5qZXZ3ZnFyckJDcWFmWmlkdW1ZbXktLS11WmtrSERyd1VaQ1lWT3ZjQk1qM0RDZjRGbEgxcmRmSTRqVUE1b09MY3BISFdDSU9BZFVZYUtvWlFVMVRaZUI4QkhHWHpPX0stLU5mdXpKb1BtbjVoR1oyUzREcFozODdkSVRvYy1xcld4UFNCa1U1NHE?oc=5"
+          "name": "New Jersey Monitor",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBGdzFFYTBNUEdJVUxPRGJXVU9rSnRFc2VHd0FXM1NWVzFsTml2NkpRWE15SGV3WFN5dzZ0MTlXYXdfSVZzT09QTG9lTVZNLWRCSTNRdmdMa3lHbnllSE5XLWZGaWZyZlR1OUk1VTkzaUFjRGlfNUQ5Tk1WTmVYZw?oc=5"
         }
       ],
-      "query": "neurosis"
+      "query": "bipolar"
     },
     {
-      "id": "1a60db1ca16e",
-      "title": "Best Things to Do in Los Angeles This Weekend: Jan 1–3 - Ones To Watch",
-      "published": "2026-12-28T08:00:00+00:00",
-      "summary": "Best Things to Do in Los Angeles This Weekend: Jan 1–3&nbsp;&nbsp;Ones To Watch",
+      "id": "21ce520e8083",
+      "title": "Brendan Murray Obituary Dec 20, 2026 - Saskatoon Funeral Home",
+      "published": "2026-12-30T12:43:51+00:00",
+      "summary": "Brendan Murray Obituary Dec 20, 2026&nbsp;&nbsp;Saskatoon Funeral Home",
       "sources": [
         {
-          "name": "Ones To Watch",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9uRzdab3AxU0pCSm5hVjU4aUNWNzlxQWh3QUc4Nk4wM1FmNWJlRnF4WWlHVGp1MjlaMEdZZGpqVTU2Tkh3bGkzZFNQMWJwYnJfYlZiLXRYd1RjLWthMmJOTDF3QWpNbWJ6b1M0?oc=5"
+          "name": "Saskatoon Funeral Home",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5lOTJvMkdJd3BVN2NZWm96WDdJWmdIZThSZmptUjZCeDh5cFc2UXpZLUh1bEVNcllkR25pSVJtYkJnam05LXBVRWJNUHNYU29Wa2pmZlR3YUlwZ21URHFoMzVqanprWE12TER6ZWMyaw?oc=5"
         }
       ],
-      "query": "neurosis"
+      "query": "bipolar"
     },
     {
-      "id": "eb1f84e80de7",
-      "title": "Top 10 albums of 2026: Who's No. 1? - The Detroit News",
-      "published": "2026-12-27T05:01:00+00:00",
-      "summary": "Top 10 albums of 2026: Who's No. 1?&nbsp;&nbsp;The Detroit News",
+      "id": "2c368d91e0f9",
+      "title": "Jax Taylor & Brittany Cartwright Officially Divorced Nearly 3 Years After They Separated - Just Jared",
+      "published": "2026-12-31T04:29:23+00:00",
+      "summary": "Jax Taylor & Brittany Cartwright Officially Divorced Nearly 3 Years After They Separated&nbsp;&nbsp;Just Jared",
       "sources": [
         {
-          "name": "The Detroit News",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVWFSN2NMQkoxSVlqWXFxVUF2OUt6LTRZc2VpSmQySGE2N3FJUDVaOUo1RUhreDRPUTlhdGJZbG8wbXR4V0tFeWFPTmFoY1h5YmRuYUxSaTUtTW9SYU5HZS10R05sYlNLdVc3SkNKSlNsRFc0TTJGZENYUGJQd0x5R0JTOTZWTlZGZG5UaFM4T3VRSUNFTDRubDlNZVlNTGNTOW5hRXIzcmk0SDVGZVE?oc=5"
+          "name": "Just Jared",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVUkzN1VtaS0wcmZ0VTNjVTE5SzZxMFFjNjIwTUdCdExmTnVuOUZ1R0JiZjBGY3NiR3Z6UGp5WXZ2cy1HUnNwUHpqRmpPY3lMNGlhdkxtRFNfaGw2R2hPZkRWSlp3NVRaT3VZRG5xSzgtMTB0alcydkNjSE9TXzd3d3Q3UGJIZWJrNFcyLXd6VW5PdXQtMFppblJqSW80SG1zcXliS1ZIUzZnd1FzY255VU9JNGx0SVhqaXl6ekY0OHR0Zw?oc=5"
         }
       ],
-      "query": "neurosis"
+      "query": "bipolar disorder"
     },
     {
-      "id": "f16d234810f9",
-      "title": "New Trolls Same as the Olde Trolls: The AMG Staff Pick Their Top Ten(ish) of 2026 - Angry Metal Guy",
-      "published": "2026-12-26T14:25:14+00:00",
-      "summary": "New Trolls Same as the Olde Trolls: The AMG Staff Pick Their Top Ten(ish) of 2026&nbsp;&nbsp;Angry Metal Guy",
+      "id": "5d20a04d307d",
+      "title": "LTA says bus driver shot by police after CTE collisions held valid vocational licence - The Online Citizen",
+      "published": "2026-12-31T01:20:38+00:00",
+      "summary": "LTA says bus driver shot by police after CTE collisions held valid vocational licence&nbsp;&nbsp;The Online Citizen",
       "sources": [
         {
-          "name": "Angry Metal Guy",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdmoyTklaM01FbllhdXVpVmdqWjVSd282a0JQNUhRSDkwNms5U3JDdkNvVGh1UUlLeUQydEdsSjlrTFFnT3VIbElNRkw2cHQxOW9oTDlYM242LXgzcHIyRUdZOXdPRjdCSk5mN2dxZTZlcmlTWjBRVy1xaXIwN0JJY3ppdEhTaEFmQllIRFMxcWd1SUVCcEhDMWozQVZVZ25DbG1rUXFvTWtCM19HSVBRREVSSEw?oc=5"
+          "name": "The Online Citizen",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRFU2MERmRkVManEtVjhfcUJrVWJiY3VzaHpRZ2pOUnFrS0g4OHJuRDFrRWxXNGlTN0pPZEVlWE10SkFyTzNqY0ZQVXBNTUxxVzN4SjF4SHJRVDh5VkNvY0xwY3cxdHdCRTJBdUFpaUE5bldaMS1LZHNJamJTQkdteDEzdHBlZ1QzTGZTU29WUHNsY2xRV3k3VTlhaWxRclUxWXRLM2lxeWF6dFRKQjIwWF9VdXVTLVJ0SUpMLUlCYW9TLTA?oc=5"
         }
       ],
-      "query": "neurosis"
+      "query": "bipolar disorder"
     },
     {
-      "id": "c4c551c0212f",
-      "title": "AP’s top albums of 2026: Olivia Rodrigo, BTS, Tinashe, Jill Scott, Vince Staples and more - Griffin Daily News",
-      "published": "2026-12-26T05:00:00+00:00",
-      "summary": "AP’s top albums of 2026: Olivia Rodrigo, BTS, Tinashe, Jill Scott, Vince Staples and more&nbsp;&nbsp;Griffin Daily News",
+      "id": "a6368279fb32",
+      "title": "Can the food we eat boost our mood? - BBC",
+      "published": "2026-12-31T01:18:06+00:00",
+      "summary": "Can the food we eat boost our mood?&nbsp;&nbsp;BBC",
       "sources": [
         {
-          "name": "Griffin Daily News",
-          "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQeERQVEVKUlV1OUNEeDFLbklubTNqb19tZWdoSzRGbFVmUVNWZ0JjdVpSMlFWNzFBM0hQN0NaM2ROd1JiRzRvcHRlMVB4ZjFkSHl4b1BxalRIY2NxUjFZdVVQdzFRTXlRVmJveDhBd2tRLW9TQkFpNGp6ODJQUmJQZHJHYjlfQWhETHBiYXJXak00OTAwUTl0aWtrYktaSzRSMjJOQjZCN3VBZFRwekhTcmlLVEVldmJTNWVSLTNXSWhpYnpzU1VtejZfb0dIZFBTY2FXSDJuckszeEUzeXIybUFINGs3QVdYZXFqOFIydnZXOWt2UFAteGtiOA?oc=5"
+          "name": "BBC",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5HOTFvWnlQcHhCbk9kT2RacC0xeXUzTFdNczFONjdlVTdwLWRqakJDU1pJcjRMaDd2VzlnU19ZOG5CYjhieEpBcmFnY1JfdVRzbXFwY0ZWQkJMMl95MXc?oc=5"
         }
       ],
-      "query": "neurosis"
+      "query": "bipolar disorder"
     },
     {
-      "id": "b060993ed98f",
-      "title": "NEUROSIS To Play Red Rocks Amphitheater - KNAC.COM",
-      "published": "2026-12-24T20:34:03+00:00",
-      "summary": "NEUROSIS To Play Red Rocks Amphitheater&nbsp;&nbsp;KNAC.COM",
+      "id": "edcf34f8cbb9",
+      "title": "Psychotic Mania Associated With Tacrolimus Use Following Orthotopic Liver Transplantation Despite a Subtherapeutic Whole-Blood Trough Concentration: A Case Report and Narrative Literature Review - Cureus",
+      "published": "2026-12-31T00:54:31+00:00",
+      "summary": "Psychotic Mania Associated With Tacrolimus Use Following Orthotopic Liver Transplantation Despite a Subtherapeutic Whole-Blood Trough Concentration: A Case Report and Narrative Literature Review&nbsp;&nbsp;Cureus",
       "sources": [
         {
-          "name": "KNAC.COM",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9UVGR2ekVmU2ZZOUNZNzVKZko1clNCQ19vVy1ENkduQnlPa09aR1NpY0QwUkk4WVkzekw0dy1tXzJoLU1xNEdxUVBDTXRJSkNpSndselJpVmIyUUpnNk1udDJmWHMxSHp4UDdHQlFRTGxhN3BsSWJR?oc=5"
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxPUy1ZMFJQNnEwTkxXZHNnRjJ4WEFxVUpKU0huUlJQOGdCd01HNUFkbjFLNHZFaVBzMFRxOG4yR3dhNXlyOUVKX0hBNkZxWkFKaW1uWEl1ZWQ1WWZESzJ2aDBLb3RfWExxLWplVjJJS2xvZWk5SzRIUGVYSVpNR2k5Ym5OZHFWUUFOa3RxVXFXelVzSmdmSkwtZ01WWjRRelpoMTB4SWVDdDE4UHN0cnhmYW1nMVljekkyMFNpajdyaHFBNlMzaDktSWN3d05xc1gwaGR1QWFyYWhkVzZnLS1PbnJUb2VRLTE2TklHSG56Z2hyRWJaOHk5WG5HVV95dmU4eEtfaVQ4SU5uU2lNT2RGOHd1RTF3Ti1aZjRmdWhndnhLR09UbnlfNS1PMUVzMXI1U0tMdjFzR2hLX24ydmM3ajc3bDNuQm50U2t3UVE0WEt5UQ?oc=5"
         }
       ],
-      "query": "neurosis"
+      "query": "bipolar disorder"
     },
     {
-      "id": "6641e159ee1b",
-      "title": "Neurotic AI? - Daily Kos",
-      "published": "2026-12-24T05:47:25+00:00",
-      "summary": "Neurotic AI?&nbsp;&nbsp;Daily Kos",
+      "id": "3bf359a8a4d2",
+      "title": "Tameside charity founder Donna Thomas awarded British Empire Medal in King's New Year Honours - Roch Valley Radio",
+      "published": "2026-12-30T23:50:32+00:00",
+      "summary": "Tameside charity founder Donna Thomas awarded British Empire Medal in King's New Year Honours&nbsp;&nbsp;Roch Valley Radio",
       "sources": [
         {
-          "name": "Daily Kos",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxONXBoOUQ0ZGs2QTk5T0NMZlVaRWphMXN4bWZmSTFtVUJTcV9jemxSa0dHVi10blRtVU0wMlBvTjZWUWh1RWhrMEdSZlRtTHF5RGE1U0pXeFNuQjFCUDhxOWJvZnROX1o0UFlZTjJTcFBYeTdnMTFydTJtYmNVTFE2SURB?oc=5"
+          "name": "Roch Valley Radio",
+          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQamVja0NtS3MzMzRlVW9fVXhrVG9mWV96N2Z6YW11RFZmcjZZUnhQNFRTZXdiUVRGcFJSQkxMc1RZczhsaGxLYmFNdkdlalBtTWxtaVFpbHNabWtyYXBqZlJFWlNyYUY1Nk5BckxrV2h2RklRREVOQ2F0bTFWNi1jS0R1c1lGMXlaY1RZZmdTWVBEa3Z2SGFsNXh5T3BfSzM1SEw3WWNWYXI0elVPZ2JFbHR6RDJLSFBrTnA2WHUwX3Z4UTk0cGdBbnQ5RWZDcHBwc083NjhMOGtyQWdmZ0lrU09zYUVrVmJG?oc=5"
         }
       ],
-      "query": "neurosis"
+      "query": "bipolar disorder"
     },
     {
-      "id": "e5bfdced69b2",
-      "title": "A growing constellation of care for NK - EyeWorld",
-      "published": "2026-12-29T16:50:59+00:00",
-      "summary": "A growing constellation of care for NK&nbsp;&nbsp;EyeWorld",
+      "id": "abbc271d6b45",
+      "title": "Research Ties Risperdal and Gynecomastia Side Effects, Sparking Lawsuits - Top Class Actions",
+      "published": "2026-12-28T16:13:04+00:00",
+      "summary": "Research Ties Risperdal and Gynecomastia Side Effects, Sparking Lawsuits&nbsp;&nbsp;Top Class Actions",
       "sources": [
         {
-          "name": "EyeWorld",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9MQ3BWbGZvTjNGWUxiQU5xUkZSY0Jka0p6UjRNNmd1NTYzM1dsaTZteTlydEJTekNha2JId1hrS21xaG9TMzdDZjgtVVAzUGNRX1VhcElabVJGWkYyYnFiWmdfSTV5dDZ2TGZGdktPMlliRy0yTHBKQQ?oc=5"
+          "name": "Top Class Actions",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdDc5X0R3VFNvM0Y3SGkxX20xM2U5MTR2aXplNUpzUERlTEEtRXJiNHJKS01SZDVtSklkdV9UdmlIZWs1SHkxWEdFTUFLTHpfQzEtcXFKUnE2RFBpaXZWWXphV1NBY2dkSjBuYldBbnZJaDZMbTk1MndsNUNMR0VmcFI4X1BxTFUwY0FlcFhhbnd1TlFQVGVuVm5MUEFwZTZtYlVoZmR1NU5BcUt0NFdOSmxzamhUTTVVdmFPaFBLZHRhT1RBMWJPdg?oc=5"
         }
       ],
-      "query": "neurotrophic keratitis"
+      "query": "bipolar mania"
     },
     {
-      "id": "6ccfc9af20f9",
-      "title": "FDA Grants Breakthrough Therapy Designation to Isociclosporin for Atopic Keratoconjunctivitis - Medical Dialogues",
-      "published": "2026-12-26T02:30:06+00:00",
-      "summary": "FDA Grants Breakthrough Therapy Designation to Isociclosporin for Atopic Keratoconjunctivitis&nbsp;&nbsp;Medical Dialogues",
+      "id": "e8cc74434e60",
+      "title": "My worst Christmas (and my sons’) - The Catholic Observer",
+      "published": "2026-12-25T17:45:03+00:00",
+      "summary": "My worst Christmas (and my sons’)&nbsp;&nbsp;The Catholic Observer",
       "sources": [
         {
-          "name": "Medical Dialogues",
-          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNNUotXzkyZUxZaFhNMnc4MXpLNGQ1RWc3RTlpUGRCbkdtR3p2OVVyLVZLUm93SFZBbHZpaFNPY0dEV1hrRm5Gc0VBZ1FaQlpPSHZrRkpNaXRKY1ExN3NUcVhTNTdGRzBHdURoZVRZZGNmbEFzMzNfVGtmT0w0ZHo0c2FnRElWck54bktocEVaNWd1M3JQVEY5TllOS1NkZXp1OEl0OWFJOW5sX2hBNnZlQTZkXzhHNk81amVPYkllUVI4OGVRVkxDcnAtWXY0OEotMTdtUkpfX3VhTWo4a1IyaNIB5gFBVV95cUxQZm92LUk3WG52NXd5TUJGX2Rrb2pEQ3QwdkhHcXplbVBpV2lQOEtnYklUWXVfS0pBdUgzbUl5U25nYWNtZGlqMlpWeUlxVGlXMzRUOXpQMnRQaEdFdVJ6bGR3QWk1aU8yaFIzOWt2QzFIc01pRjVCNnh1S0lpWmJmTjl1cWFHNU1uZ2FRckt0am9IRGUwcldSeFRJeVFNMnExZmpvTFg3LVNSVC03emY3LXE5N2ptUlY2enpaNnFxTEYwQVdmM0xpUDNKQ2xVU2dYeS1rb0l1SmNDSEZVZC1JODZGVHBkdw?oc=5"
+          "name": "The Catholic Observer",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1DY2NoY184S0hRZEgxeC1VTlcweV9nS2tPa2tYNkphU2w4eFJIWWZfSHZ1VE9NRDI1RDNiSFYzNkFMMUpGY0dTeFRtNGpJSlNYSFBOcVUwemwtSzE3RzNfbTJoUmVnNDY3aGFkTzFkUzM1ZVVxY1NXMGhhUHA2Zw?oc=5"
         }
       ],
-      "query": "neurotrophic keratitis"
+      "query": "bipolar mania"
     },
     {
-      "id": "a7d00534abc2",
-      "title": "New York State Quitline offers free nicotine replacement medications and guidance to help residents quit - Mid Hudson News",
-      "published": "2026-12-30T17:48:04+00:00",
-      "summary": "New York State Quitline offers free nicotine replacement medications and guidance to help residents quit&nbsp;&nbsp;Mid Hudson News",
+      "id": "cb558d7857df",
+      "title": "Jamestown Writer contributes to national urological publication - beavercreeknewscurrent.com",
+      "published": "2026-12-24T14:06:00+00:00",
+      "summary": "Jamestown Writer contributes to national urological publication&nbsp;&nbsp;beavercreeknewscurrent.com",
       "sources": [
         {
-          "name": "Mid Hudson News",
-          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPdXpCQnhwTDVJc1dzS1Y4Mkk0Tk9iZUhoMDh1OXAzYXdIeFkybkd3emgxVWVNUFFxQWxMb1M5UGx4YjNmeVNkSW9fRENWZ0NZZVBSdldScThBdWd1amlEWnFyeldraGZzTWYtdkRWbDc3emhfQ0NDSnlCQlY2MEZ3NXZJZnFoenp4WWVTbGJlSFMyWHNmbHBXVFhFRFlIY0ktN0xfck1sX0hLalMzOGZ1VVFabjVhcmFCd0hBSHJudld0blR0cDVkU29hazY3bkRxNWREMDh6aXFTQQ?oc=5"
+          "name": "beavercreeknewscurrent.com",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNS3gzTzduWjdKcXF5QmZJeThfOUZyNWw4a3dGMllQc2I2WVR6NUsyalYwcm4wQ3UtM0R4TnJrM2NUc3g3U1NCakprM1ZOalZzelExNHRUR0tLd01sWXVMU3RtQ09KVld0SHJ0Unh4bU1UbWNvY0dFeEZTcEFJbUFuY1NHbGVSY1U2VzFOLTl6bmdOSkJMRFJkakRaUHRxZDVmY0xQWkdMXzdQd1hVWmcwRWxhOHM?oc=5"
         }
       ],
-      "query": "nicotine addiction"
+      "query": "bladder exstrophy"
     },
     {
-      "id": "3329a90ba30f",
-      "title": "The Sweet-Smelling Trap: Nicotine Pouches And Pakistan’s Youth - WE News English",
-      "published": "2026-12-29T15:32:58+00:00",
-      "summary": "The Sweet-Smelling Trap: Nicotine Pouches And Pakistan’s Youth&nbsp;&nbsp;WE News English",
+      "id": "233d228113f1",
+      "title": "Minivan blocking part of roadway on Main Street, Akron NY - NewsBreak: Local News & Alerts",
+      "published": "2026-12-29T23:54:11+00:00",
+      "summary": "Minivan blocking part of roadway on Main Street, Akron NY&nbsp;&nbsp;NewsBreak: Local News & Alerts",
       "sources": [
         {
-          "name": "WE News English",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQUR6cFE4U0w1dDVrWkx1LVZFWDVyb2xpU09FNy1Ga2I2UFAtczdKUEhBQ0t6MTV6bzE0RjVLNnU1TWJvTFZ1X09jLTViS0ZQeldYSUNfTmlHMzBwWDJTdVVZZWxGdEN1aGxNSjBzQ09heDBfbndiYk1IdXVJQnUwbUJGZi1EVm1nYWZXbUZpYUs?oc=5"
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdFZadU5jbnBtWE03SXFNQVVtR2pHYjV5ZndOYjNwUl9XTnJOV3JrTXlkVUJiQ3pNVU9GS25GQU1fYncwNXhLMkNQN280UkQ3NGNldTdpVWhkcVN5RlNQa3RLY25MVnVTaWJWeGR2cTQtRXhkSWZJMUN1ejV6VjdWTUhPZ1U5RFc3NUtKUU5FMDhUY0plMm5WZ0FUTXp6d215UV8wUGhmN1ZiXzJBRmw1cGtXUjM?oc=5"
         }
       ],
-      "query": "nicotine addiction"
+      "query": "bladder infection"
     },
     {
-      "id": "fffe67793d1d",
-      "title": "Why schools need to rethink their approach to fighting addiction - Fast Company",
-      "published": "2026-12-28T20:05:11+00:00",
-      "summary": "Why schools need to rethink their approach to fighting addiction&nbsp;&nbsp;Fast Company",
+      "id": "e62e9b36c21d",
+      "title": "56-year-old female with kidney and bladder infection, Akron NY - NewsBreak: Local News & Alerts",
+      "published": "2026-12-29T19:53:50+00:00",
+      "summary": "56-year-old female with kidney and bladder infection, Akron NY&nbsp;&nbsp;NewsBreak: Local News & Alerts",
       "sources": [
         {
-          "name": "Fast Company",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPd21LaTFJSjk2bnI5d0c4TlBoVlAtSzhQZUtkZnBHNjFPa1JkQ3V3UjUzU2xzLUs5R29UdTNIR1h6YkNVNUZza3U3d2w4RWo3RGxRblI4RmFQZ1ZrTVU1d3NjOEhIckloWHdYcDdMbG5MdDd6dFgySHZmd01IaXo0d2pCM2tlbTZXelhuX1c5dFpPU2hrUXNxNlVKT3RaOFBoU1o0?oc=5"
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUU01ZDdjSWhRUDUxY3lCVlMtbGpqWWJKd2lnaHJvNUpEeHpOQXJybzJNeVkyUEk5N3NyS0R2c2JYNzFyb21FeGxseGgtbmh5M3hrbE9mamVlQ0pBZXVYcXFORElwWG9nQ09CdFRKd0M0U1BveGtmMXhNNk90RHpIUWhkVGhLcmpTSGhGeGJVNW9tX2RIaU5OaDJTYUFxY2l1emJ2d2Z1cHRLaFlURlhDVkZ5RDh4YldROXc?oc=5"
         }
       ],
-      "query": "nicotine addiction"
+      "query": "bladder infection"
     },
     {
-      "id": "ab241fa62174",
-      "title": "Tobacco wars: Lives on the line as Kenya confronts the cost of nicotine addiction - The Standard",
-      "published": "2026-12-28T08:12:08+00:00",
-      "summary": "Tobacco wars: Lives on the line as Kenya confronts the cost of nicotine addiction&nbsp;&nbsp;The Standard",
+      "id": "c409c43144f6",
+      "title": "Woman with kidney and bladder infection near Buell St, Akron NY - NewsBreak: Local News & Alerts",
+      "published": "2026-12-29T19:53:49+00:00",
+      "summary": "Woman with kidney and bladder infection near Buell St, Akron NY&nbsp;&nbsp;NewsBreak: Local News & Alerts",
       "sources": [
         {
-          "name": "The Standard",
-          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOWWVSNVktWWlKMW1nZ3JoTzlub29salFzTlpPeGVjYmhvVmdWRnlCanFOV3RyVUJwS3RNM1JaaXZMbmgyMWhmdngtMzJrd3dKemhFNzBjVDlBeW1iMU5UbGt4N1h1OXp0UFpUY2JXMXVfZTBDQVZPajRxWHcxUmh6SFVwY0xDb1RGQUpRQ2VteC1fenVGOGx4Vjk3NVJ0LUZ5WmY3UFlzcFU2ekFVM1BqVmFvTEZtTU9iS1RRQnBTNDlfc3hTdWRGZF84cTVETHpOcHhlaHJiNWV0SS1FaFZZaGx0a2NWTnhP?oc=5"
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPWUdITmVSS3ZDX0UzSWJlMk4yRE94Rlh0Qy1UVVdlN01YdzFwdUFmWlV6ejNISXpBUVgxWHVNOWtXclVuOFB3YTRSNTZfaHlkOXFqeGRiY04xUVNtZENzUXh4dm9maTRXUFBWYUJiOURsdS1wVi1OMk9yUWVnQ1VIanhWd2hBUGpCcFU4TzhaZDBDQzloczVTdk5BdkZ6U3ZZZW5zX2otemZPV2VjcER6aGsyWVE3OGlWaG9RQQ?oc=5"
         }
       ],
-      "query": "nicotine addiction"
+      "query": "bladder infection"
     },
     {
-      "id": "eacabec78e7e",
-      "title": "Acop files bill raising minimum age for buying cigarettes, vape products to 25 - Manila Bulletin",
-      "published": "2026-12-26T04:38:01+00:00",
-      "summary": "Acop files bill raising minimum age for buying cigarettes, vape products to 25&nbsp;&nbsp;Manila Bulletin",
+      "id": "fab10ce501f4",
+      "title": "Male quadriplegic with pelvic pain and possible infection, West Palm Beach FL - NewsBreak: Local News & Alerts",
+      "published": "2026-12-29T13:17:31+00:00",
+      "summary": "Male quadriplegic with pelvic pain and possible infection, West Palm Beach FL&nbsp;&nbsp;NewsBreak: Local News & Alerts",
       "sources": [
         {
-          "name": "Manila Bulletin",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTk9GS3lxczRKa3R2Nk1JcHRZVTgwX2lIaDlaLTQzbVVXWFJVRG9ERHJDSHBhdkN0RS1xZHY1UzlpTUphR0N2eDZkZ2wzNm9xNkJEcFRya1VmNDhUVEFfcjRUSVVqeldoMktxRUJjMUJTak02T2I3OVFfZnhkMGVVUDlCb1VCVkhSZV9QUnFoR1RnWTJTd1YtNXVUajRDT1lvaTFJeU80RkNkUQ?oc=5"
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNcktWanJENnd3UzFaLTNZdzQyclVQWjFpMUYxZkZobmE4ZVBhRERHSllwcF9LOTFTelJQd2FqUWpZSlFwU245UXZQblRjdzZGck9YQ2dJcXN6N2wtenItOV8xa0FYbE1Sa2xTWU5HbDduaVNOWHJvRzBFa0NjU1Z5UjNpSWNRcF90ZFFHY1JVZERybkM1ZXNYbXROeGdfNVJjbjlralhVNzBlSk5RQmZvcUJUMkpIVHVFTE0wM05acWZlVFB0aVhyR0d4V1NSb2Y0M1RDQw?oc=5"
         }
       ],
-      "query": "nicotine addiction"
+      "query": "bladder infection"
     },
     {
-      "id": "8314e7ba00fc",
-      "title": "Health department warns of dangers of hubbly-bubbly and vaping among children - IOL",
-      "published": "2026-12-25T07:01:37+00:00",
-      "summary": "Health department warns of dangers of hubbly-bubbly and vaping among children&nbsp;&nbsp;IOL",
+      "id": "475a44db020e",
+      "title": "83-year-old woman with dizziness and bladder infection, Quincy IL - NewsBreak: Local News & Alerts",
+      "published": "2026-12-28T21:19:15+00:00",
+      "summary": "83-year-old woman with dizziness and bladder infection, Quincy IL&nbsp;&nbsp;NewsBreak: Local News & Alerts",
       "sources": [
         {
-          "name": "IOL",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdDZuaEdzNTBJLWpJdC1GR1FoNmxndk9KNHBmcmpKX0xNSWFXQjFlOU92QmR6UVN6Q1hDLUZZWE82cDMtN1AxMTVKSkhkelcwZnJNVXA5U2Z2S2pLUTB2eEpmQ1RIRjJfNXRRUC1yMEJZbTRtSzFHOWF0VHg3Y2xTWllUejJtcDJYUTBYMDR0dXlsd2ttTFNGa3dKWWc2RUlNZXZPVGwzaVQxYVdaYmt6YkhTQVVtTnJWTG9aQQ?oc=5"
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQ0plQlJaZl9MNzBNbFVvbHI2bmhROUhXOWcxS21tMGdJQjlFOVVyd1NST05pT0NEREp1UERqT0s0R08wbklIUDZpUVdBSnBpWlB4SEViUkk5SzhEOFVyM2M5ajV6OGE1a1VSbXRmc2lrQnVBb2hEcllVbzUxS2lXRTJwSWVBY1dpc1hKRy1hSUp3cXFBSF9KSkxORjAzM3c3QW5VSDc3Qk1xOFBSbV9NSGdzV3RFbTkydklqNHhn?oc=5"
         }
       ],
-      "query": "nicotine addiction"
+      "query": "bladder infection"
     },
     {
-      "id": "1961d08d8b93",
-      "title": "Health: Shisha's sweet appeal masks dangers of nicotine addi - NewVision.co.ug",
-      "published": "2026-12-24T10:27:03+00:00",
-      "summary": "Health: Shisha's sweet appeal masks dangers of nicotine addi&nbsp;&nbsp;NewVision.co.ug",
+      "id": "d22c91bce87e",
+      "title": "Woman, 37, overdoses near Greenwood Street, Jeannette PA - NewsBreak: Local News & Alerts",
+      "published": "2026-12-28T19:45:16+00:00",
+      "summary": "Woman, 37, overdoses near Greenwood Street, Jeannette PA&nbsp;&nbsp;NewsBreak: Local News & Alerts",
       "sources": [
         {
-          "name": "NewVision.co.ug",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbE1UNG4wWUdlc0VnZzNHbVFEWGJDUmtob0k2MVlhOXhvazdXWGtzY3l0a0hTMmlqZERJNGg5U1NLeHYtbFBvSkRINUxnYjBTZzlzUGhIREliUTIzNkQ1YkFyR2U2SDFEQnRxc2I5RHREdjBET0ZUem51ZDB1c1AxTHhFTUoyM3F5WkI2R2Y2TFNPOEJHUUduN2xPcHluVmZ3TW5pNVhpbFZ3Zw?oc=5"
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOckl5ZFRGVWQ4M1JLb3ZTTTcyT1Noc2hKRks2VFVPZVYzZ1hlZUxUbnl2ejViYW4teklxaHpLcVdFa3JWYWFBRUVRTzNlb0htbWJxcmQ0WFFGYlM2S1o0cHRWV3M5ZDBzR0I0cXh3Q3hKOG51dFpQVUxLSDZaNFNONWRNU1lzc2V4NlhvSUg3ZHdqN1FiNFRnZUxMVFpMbTM4OFJ0c2p3Ny1pX0Z6ekdFaFhMcTY?oc=5"
         }
       ],
-      "query": "nicotine addiction"
+      "query": "bladder infection"
     },
     {
-      "id": "bb565cfe182b",
-      "title": "Gauteng Health raises alarm over children using hubbly-bubbly and vapes - IOL",
-      "published": "2026-12-24T10:08:53+00:00",
-      "summary": "Gauteng Health raises alarm over children using hubbly-bubbly and vapes&nbsp;&nbsp;IOL",
+      "id": "dbf66fc3d9cf",
+      "title": "Female patient with bladder infection transported to hospital, Cedar Falls IA - NewsBreak: Local News & Alerts",
+      "published": "2026-12-27T05:50:19+00:00",
+      "summary": "Female patient with bladder infection transported to hospital, Cedar Falls IA&nbsp;&nbsp;NewsBreak: Local News & Alerts",
       "sources": [
         {
-          "name": "IOL",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMU0wWWYwclZPNTZiV2Q1em0zN0Zic1IybVJ0YlF5OFgxNDJzMGNrRnBicjByZUo2eGw3VFNvdEdONmduRjgtMW5leG9BVTVjc3B0bkVhM1F2cUZsUEI2QjNCZ3VZTUJ6d3p0R2M0VzVfdzZGQ2laU0JGWkdxajVtMGZXT3RUNzNDbU03YlpVMkxBZFgyZ3o2Rk0tWmpKQUNheVNkWWtiMFRvamRfVEEtLUU2eUV1UQ?oc=5"
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPLUdfS3BvWTNkUW52OVliYjhOR2w5NDlCUGlYYmVQMzhsRzN4bUVtOUNQa3BHUlhQSjluTFFLZ2h2NG9FMXE4MnhUWlFCMEh3bjV0VVI2bFliOXhSdjdzdGE1T2FWQXhnTmZHZUJSdHk2ZkJVNGZBX2hDeXBtbWVacEgxRDVZd3B1RktGMEVZa0NYaTF0dnNpc0dPUnprZ2lkM20xU3Byc1dNVko0MzdKejRtSTQzRk14TlA0NFRNVjNJWGpHMkVzSGFYWUYxQUU?oc=5"
         }
       ],
-      "query": "nicotine addiction"
+      "query": "bladder infection"
     },
     {
-      "id": "68f90bd2891a",
-      "title": "Working Toward a Vaccine to Stop Nicotine Addiction - Britannica",
-      "published": "2026-12-24T08:00:00+00:00",
-      "summary": "Working Toward a Vaccine to Stop Nicotine Addiction&nbsp;&nbsp;Britannica",
+      "id": "1136b9b0e663",
+      "title": "70-year-old male struggles to breathe at apartment, Dansville NY - NewsBreak: Local News & Alerts",
+      "published": "2026-12-26T08:54:49+00:00",
+      "summary": "70-year-old male struggles to breathe at apartment, Dansville NY&nbsp;&nbsp;NewsBreak: Local News & Alerts",
       "sources": [
         {
-          "name": "Britannica",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9aTHVZcnhFejk2NGJmR2JVSTVBSUZHMTNELWtuMGVzR2FOWnJzN3pHVEg3eXJndUl4M05wMTIzNFNYY21JXzF3Nnlwbmo5OGppRlBDdVZrTHFnem53ZWEzTnJMUnRJU2ZmaW43akhTOFBfaTM4U2c?oc=5"
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdjJkVVk3WjNYcGtULS1aX0lEaUFCRFZTT2FIUXNXc0R1TXlmYmVaNWRYRUwwcEVhNGRZSl9Db3Q5ZjBtcW9oQUNYLWZwTURGU043NDY4dDVUU2YwTS1IcHBfWlBoMTE1cS14UVB5ZmNBdG9QWHhnUFRIY3RZaTBGV2VxRFpDUmU0S2hoZEJuLVBFLXIyTGZTUVRPaWM5a2RabkpJSVE0Uk1QUG53dlExVTItM0d3eVFteW5VaQ?oc=5"
         }
       ],
-      "query": "nicotine addiction"
+      "query": "bladder infection"
     },
     {
-      "id": "ad2fe93f4a72",
-      "title": "New guidelines on cardiovascular health are out. Here are 5 big changes. — The Exponent Telegram - WV News",
-      "published": "2026-12-30T18:10:48+00:00",
-      "summary": "New guidelines on cardiovascular health are out. Here are 5 big changes. — The Exponent Telegram&nbsp;&nbsp;WV News",
+      "id": "9dfbd8aa5f4c",
+      "title": "Can Bladder Infection Cause Erectile Dysfunction? - View pI6kpiLPI - NTNU",
+      "published": "2026-12-25T07:42:59+00:00",
+      "summary": "Can Bladder Infection Cause Erectile Dysfunction? - View pI6kpiLPI&nbsp;&nbsp;NTNU",
       "sources": [
         {
-          "name": "WV News",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMUt3SHdXNU1iYWNXLVBGQ1JEbFNJWlJITllXTmprWV9sOE95dmZMLXZSZTFJNmtwMGVFNU11c1ZaR0FGWnFQTzlucmdxaWNhamNBVmVTckFjNDFFSDNBX0RRRG85WHBUVm11bkJkWVJRSTRCYnJhNGxVRTRabll2NUpkTUMwWktFaUpVNzVjVFBqV0V2SE83S056cURCS3NzS3BJ?oc=5"
+          "name": "NTNU",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOYXJDU2t6RTh5eThQLVpDYk5uMFhiM0VWMTdlYjczeDJQa1pVV2UtTEREQnU3SURxSEhyVlBjOGFRNUNzV3ZuaF8tLVgwak9QMDR6S2dmbXl5OEp2ZFdLSmhQYlllMkRTRDlKRDR0UUdSaXl6VEZIUVo2YkhmWjdiN1UzTDNtUnZFV3lEd3Npanl4VlkzWE5F?oc=5"
         }
       ],
-      "query": "nicotine dependence"
-    },
-    {
-      "id": "88eb79071d50",
-      "title": "More free tools to help quit smoking. - Vietnam.vn",
-      "published": "2026-12-30T11:20:13+00:00",
-      "summary": "More free tools to help quit smoking.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1hQy13SERud1VwcHNaaW9CY2dMMjloYjdWNjRDZTdzLVpEN1ZKV3B1N3hoeFZXdzJDak1qajZTbXRCSlJtSVRqQXFmcFhZQmV2c2swWTM2aV9WX1cyS3VxY0RqZC1FdTAwRWJLLTg3bW84Z1lCWFJqdmFvcGo?oc=5"
-        }
-      ],
-      "query": "nicotine dependence"
-    },
-    {
-      "id": "830edeb48f2d",
-      "title": "Leaders at Bach Mai Hospital are concerned about the 'culprits' causing cancer and cardiovascular diseases. - Vietnam.vn",
-      "published": "2026-12-30T10:28:01+00:00",
-      "summary": "Leaders at Bach Mai Hospital are concerned about the 'culprits' causing cancer and cardiovascular diseases.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPY2VWT2VxZGxTOFlmWDBOOGdzVzJrLWJzcmxvcEhoYjZTWXBUSWJyMkpFRWxDbzhZWklqZ210THJjWHo4LUZNbUhpWU9TZHNTVDBYd21tS3ZZNUhzeldVbFAxR3RIY3pqd0x3UG9DYTdVcTJlU3JvVzJlUG4wVjZHRUgzcEhheVlXX0xRR1Rrb2NDNUhXSXc0TGRpcw?oc=5"
-        }
-      ],
-      "query": "nicotine dependence"
-    },
-    {
-      "id": "de288f062f27",
-      "title": "Malaysia needs a vape ban that actually works - Free Malaysia Today",
-      "published": "2026-12-28T00:30:00+00:00",
-      "summary": "Malaysia needs a vape ban that actually works&nbsp;&nbsp;Free Malaysia Today",
-      "sources": [
-        {
-          "name": "Free Malaysia Today",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdXU2TmM1UzRfeU5pT2lkb0p2d01kT05Cc0JvWVYxS3VwMXppckNBdlNIei03c2gxdE40eVhZVlV5LWpBMVE3YlNQM1RwRFVEYUtMTlp6a29zWGdlbVFnZE95d0ZNX2VPQ19LXzR6YUV6eC1HMG1INzJHYVVxRXVnQlVBeFlpUUZEMldsYnlxeVNxeW9sRjNPb3ZqeUNOb0FKc0NEamlkejdWZ28?oc=5"
-        }
-      ],
-      "query": "nicotine dependence"
-    },
-    {
-      "id": "e6f870ed5153",
-      "title": "‘EU tobacco law changes a chance to recognise not all nicotine products carry same risk’: expert - The Malta Independent Online",
-      "published": "2026-12-27T07:30:00+00:00",
-      "summary": "‘EU tobacco law changes a chance to recognise not all nicotine products carry same risk’: expert&nbsp;&nbsp;The Malta Independent Online",
-      "sources": [
-        {
-          "name": "The Malta Independent Online",
-          "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQZTJWTFhFcDBzS0d6cVZVYWRYMUlsejluVGFFSC10ZFFYczM3RVBEcTFic05KTkU1REtxUDNLVGJyelAyRGlHWDNEMThIMm5sX3R1TkwtSVJTTmtPSjVQbHpJdi1WVm54OEg4XzVuZ3RqOVBfYWZqNk1CaE9yczRIM21QVk51aWZnUG9RcEllc2xXSVVhYS04ek1jb29ObnhKZUhpdE1JdlAzaDNfU3lCeVlTQk5KNl9VNEFObExVSm5vUjEwbTlVMmlMb1lyTkhXY3h2SEZiSkM1eWlTT3hLRVpGZ2VHai1iZmtJeG1nN0FUVG5TVndyZFRn?oc=5"
-        }
-      ],
-      "query": "nicotine dependence"
-    },
-    {
-      "id": "ccc746070128",
-      "title": "Enforcement drive conducted under tobacco-free youth campaign - The Arunachal Times",
-      "published": "2026-12-24T19:24:00+00:00",
-      "summary": "Enforcement drive conducted under tobacco-free youth campaign&nbsp;&nbsp;The Arunachal Times",
-      "sources": [
-        {
-          "name": "The Arunachal Times",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPR0w5WUg4MDVTWndtNHItRjBlbFR3VzhZc1Jua0FUZmNRZE1DcW9RR3JRU3RHR0toYnhiYUx0cjByS3ZUU2lXTGpvTENhWmdDcVdBZ1dha282Nk96UWJlWUNmRnF3SDZxTHVVdXBMT2ZOdzNjYlBlbHMzeDh2bnhvM2dyRktvRTNUZnNxOHNGeVNsOURTUWdiOW1aS3hTc0lM?oc=5"
-        }
-      ],
-      "query": "nicotine dependence"
-    },
-    {
-      "id": "1d792b018507",
-      "title": "Brain scans uncover striking age difference between people with depression and those without - UNILAD Tech",
-      "published": "2026-12-24T11:58:25+00:00",
-      "summary": "Brain scans uncover striking age difference between people with depression and those without&nbsp;&nbsp;UNILAD Tech",
-      "sources": [
-        {
-          "name": "UNILAD Tech",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPa0xFS0I4UjNUME1sV0ZGMDlWNm5IQXlfS0RnR1ZBNVhrTTFCUWd2T2tCR0ZsWkhGbmVmcEh4c0RoSVdna21wN1hmQVVQcEE0QWNaYzd3R09hV0x4Yy1tRGQ1REktWENJNFFONF94Sl9XeXJGeXFObXNVVDJMNmFnX2xMb2J3NUtWTzBMX1VzdUpHMjJDNkdZ?oc=5"
-        }
-      ],
-      "query": "nicotine dependence"
+      "query": "bladder infection"
     }
   ]
 }

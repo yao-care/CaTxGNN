@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Chlorthalidone. 9 predicted indications."
 permalink: /news/chlorthalidone/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-31
 ---
 
 # Chlorthalidone News
@@ -42,6 +42,16 @@ This page combines the AI-predicted indications for Chlorthalidone with the late
 </div>
 
 ## Related News (50)
+
+### [Hardly anyone uses this surprisingly simple way to lower blood pressure - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTFBlb3NXRUE0SXpINEp2MGJOanFpWTIwOGhKLWFSaFlqZlB2Y29DSE45cXlhUXFnS21vZmFzdjZGQlBKMkhjTlNRTmJhUC1MbXpqdVJENkpFeV9mZGd2SndCOENHX2dHejJIMUVFdlF4MA?oc=5)
+
+2026-12-27 <span class="news-indication-tag">blood pressure</span>
+
+<span class="news-basis">Link: “blood pressure” → original (approved) indication</span>
+
+Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTFBlb3NXRUE0SXpINEp2MGJOanFpWTIwOGhKLWFSaFlqZlB2Y29DSE45cXlhUXFnS21vZmFzdjZGQlBKMkhjTlNRTmJhUC1MbXpqdVJENkpFeV9mZGd2SndCOENHX2dHejJIMUVFdlF4MA?oc=5)
+
+---
 
 ### [Patient with low blood pressure on Upper East Side, New York NY - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNa0Z4UnRWRF94UlJXSHY4MjNUWDhQSzlCUFRzY1RKczZEbUhibDZ0TlA0VE9iMTRiWjF3YjhRdFpFQzBGYlJHeU1MR1VuMHZJOUUzMW9abEl3MFh0MjlramNfRHFjamFjU0RGalh6YTh4UWR5OVhwV0h0QjIzVkszcTM3T0M1QkhrOFpZNnJrVjlfcHJKZm02UGFTcGg2MmVzWi1zb0lkVzJuNE1BVFRXSG1UdnQxeUR5UmtjS3hWZmZRdw?oc=5)
 
@@ -530,16 +540,6 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMixgFBVV95cUxNOXlfZ3Rpel
 <span class="news-basis">Link: “heart failure” → original (approved) indication</span>
 
 Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOemRXVGRSTEp2MFFOUUU1Ti1HenBCZHNDTXdLemFubnBzZmVqUFlzbkZaWXQxMnRCYzBVLVo2d1RXaUM0YkpHMDlHMndZRnFqN1ZFT2ZGYXl2UmtWZGE5dXJIT3N2MkppVzVXWTZKd0dBYnF2Q3B4b3JfdURsc1NfdjZGbnhNNGw3VW9GeTB4VnBpZUlROUl4OUo1MlpZZnNBV3M4XzZGUWdJcFdwMXk5aVZCNnVmeXhwZl9YRjFjdzFEeG13b25RVHdzR0VwT1JoT2JzVmlPa0NKZ1dfRzhFY0tja1h3N3fSAewBQVVfeXFMTllLeWRKQVRndDlMMm9rT0pyOC00Wm9MTGhqTFctYkVhSXA1cjNZZERJeEJPcDdscWFYOE5SU1BBbjJNQWROdWc5M2laTlVhXzdDX0xmLUZlUnpfYkx0bVIzY3MtenZITjExa1ZkMG5yMWp5b0liQ3hBdlZZMEhyX1pxUk1xQVRKOFdVYlFuOUUwNHJpalBMaGxwWTlpTU5HeEt5M2Q1MHVnZDU5Nk95TXNrTTNUc3ZWVk9fY1JPUzVtZU9hZ043aEhsTWc4bzlfZFViR250MjFJaWdFQ3VFNmhfSjVoMDBHRGFuOW4?oc=5)
-
----
-
-### [Sleep medication may nearly double risk of heart failure - OnlineKhabar English News](https://news.google.com/rss/articles/CBMimgFBVV95cUxPTloxSF9tUFhFSGNBLURNTW9CWjVpR2JEbVRwaXVVcEtHSnd0Z29QVXpIbUs3QUVKaDU0Zl9DV1F2b21HMjE5YWpBVk1NVGlSSFh4SDdIVmpLZHVUNVV0LTNRd2w4aC1xZnIxZDlvb2dzSGFLSmp2dm1FSnBBNUZKU3pnMDFoRUNodUJyNmpueWNaVXdDakNYMEF3?oc=5)
-
-2026-12-13 <span class="news-indication-tag">heart failure</span>
-
-<span class="news-basis">Link: “heart failure” → original (approved) indication</span>
-
-Source: [OnlineKhabar English News](https://news.google.com/rss/articles/CBMimgFBVV95cUxPTloxSF9tUFhFSGNBLURNTW9CWjVpR2JEbVRwaXVVcEtHSnd0Z29QVXpIbUs3QUVKaDU0Zl9DV1F2b21HMjE5YWpBVk1NVGlSSFh4SDdIVmpLZHVUNVV0LTNRd2w4aC1xZnIxZDlvb2dzSGFLSmp2dm1FSnBBNUZKU3pnMDFoRUNodUJyNmpueWNaVXdDakNYMEF3?oc=5)
 
 ---
 

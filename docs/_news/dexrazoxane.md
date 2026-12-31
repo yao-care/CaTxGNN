@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dexrazoxane. 10 predicted indications."
 permalink: /news/dexrazoxane/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Dexrazoxane News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about Dexrazoxane?">
-<strong>Dexrazoxane</strong> currently has <strong>21 news articles</strong>, with 10 predicted indications.
+<strong>Dexrazoxane</strong> currently has <strong>24 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Dexrazoxane with the latest 
 <p><a href="{{ '/drugs/dexrazoxane/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (21)
+## Related News (24)
 
 ### [Recurrent Pneumoperitoneum Without a Demonstrable Perforation: A Diagnostic Dilemma in Suspected Primary Peritonitis](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNV0dhUkJjSXpOY1NUTGctS0d3RnFkVTZhMm91Y3RpcGZnbEw4empaSllDUTRRM2VUZEdiNUxGVVktQ0prdmdURWNRV1ctVVdrcGFhNWFGSGotUkRRVk55NTBnclFWLTFqXzEwWndyT21mbFN4aWpySVpiWUpHa2M2ekVuZXhXdjFhWWZLTGlwUXBzVFl6em5iSWhjZnVPbHVvSUdTTGZJR0VDUGpiNEsycjNId0dSMlFsVVRkMF9Fb3ZpLW5veEJKcmZCR2I1bGhJekUxaXhxeDBOSmJkUl9rVERhWUx6NXZSYmc?oc=5)
 
@@ -54,6 +54,16 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNV0dhUkJjSX
 
 ---
 
+### [56-year-old female with kidney and bladder infection, Akron NY - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiugFBVV95cUxQUU01ZDdjSWhRUDUxY3lCVlMtbGpqWWJKd2lnaHJvNUpEeHpOQXJybzJNeVkyUEk5N3NyS0R2c2JYNzFyb21FeGxseGgtbmh5M3hrbE9mamVlQ0pBZXVYcXFORElwWG9nQ09CdFRKd0M0U1BveGtmMXhNNk90RHpIUWhkVGhLcmpTSGhGeGJVNW9tX2RIaU5OaDJTYUFxY2l1emJ2d2Z1cHRLaFlURlhDVkZ5RDh4YldROXc?oc=5)
+
+2026-12-28 <span class="news-indication-tag">bladder infection</span>
+
+<span class="news-basis">Link: “bladder infection” → predicted indication “cystitis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiugFBVV95cUxQUU01ZDdjSWhRUDUxY3lCVlMtbGpqWWJKd2lnaHJvNUpEeHpOQXJybzJNeVkyUEk5N3NyS0R2c2JYNzFyb21FeGxseGgtbmh5M3hrbE9mamVlQ0pBZXVYcXFORElwWG9nQ09CdFRKd0M0U1BveGtmMXhNNk90RHpIUWhkVGhLcmpTSGhGeGJVNW9tX2RIaU5OaDJTYUFxY2l1emJ2d2Z1cHRLaFlURlhDVkZ5RDh4YldROXc?oc=5) · [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivAFBVV95cUxPWUdITmVSS3ZDX0UzSWJlMk4yRE94Rlh0Qy1UVVdlN01YdzFwdUFmWlV6ejNISXpBUVgxWHVNOWtXclVuOFB3YTRSNTZfaHlkOXFqeGRiY04xUVNtZENzUXh4dm9maTRXUFBWYUJiOURsdS1wVi1OMk9yUWVnQ1VIanhWd2hBUGpCcFU4TzhaZDBDQzloczVTdk5BdkZ6U3ZZZW5zX2otemZPV2VjcER6aGsyWVE3OGlWaG9RQQ?oc=5) · [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivgFBVV95cUxNQ0plQlJaZl9MNzBNbFVvbHI2bmhROUhXOWcxS21tMGdJQjlFOVVyd1NST05pT0NEREp1UERqT0s0R08wbklIUDZpUVdBSnBpWlB4SEViUkk5SzhEOFVyM2M5ajV6OGE1a1VSbXRmc2lrQnVBb2hEcllVbzUxS2lXRTJwSWVBY1dpc1hKRy1hSUp3cXFBSF9KSkxORjAzM3c3QW5VSDc3Qk1xOFBSbV9NSGdzV3RFbTkydklqNHhn?oc=5)
+
+---
+
 ### [Pseudomyxoma Peritonei Presenting With Ascites and Bacterial Peritonitis: A Diagnostic Challenge](https://news.google.com/rss/articles/CBMizwFBVV95cUxPbjVyMTJ3YUZSdjBHclpVODhsVGlsMUVDVm5BcENQd3BleEQ0LS1uRzdxVDRSeHJfRnVVOVJCdE1tX25pYkxocXJKVTlySU84MmFJSU5kSWxfY25ianJ5cjl6RXU2XzQxalJGOTlUV0p6bk5BekpqQXZBU3otQ0F5TTBpdm5jOGVHdjV2NnV4WV9BcGlhbG9SMVFtTkt3WUlOaEZsb1FES2hoOE1uaHRiclhyODFzbVhRdnZoeDdpRERIVlZUQVM3eHNVU2FnWXM?oc=5)
 
 2026-12-27 <span class="news-indication-tag">peritonitis</span>
@@ -61,6 +71,26 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNV0dhUkJjSX
 <span class="news-basis">Link: “peritonitis” → predicted indication “peritonitis” (L5)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMizwFBVV95cUxPbjVyMTJ3YUZSdjBHclpVODhsVGlsMUVDVm5BcENQd3BleEQ0LS1uRzdxVDRSeHJfRnVVOVJCdE1tX25pYkxocXJKVTlySU84MmFJSU5kSWxfY25ianJ5cjl6RXU2XzQxalJGOTlUV0p6bk5BekpqQXZBU3otQ0F5TTBpdm5jOGVHdjV2NnV4WV9BcGlhbG9SMVFtTkt3WUlOaEZsb1FES2hoOE1uaHRiclhyODFzbVhRdnZoeDdpRERIVlZUQVM3eHNVU2FnWXM?oc=5)
+
+---
+
+### [Female patient with bladder infection transported to hospital, Cedar Falls IA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxPLUdfS3BvWTNkUW52OVliYjhOR2w5NDlCUGlYYmVQMzhsRzN4bUVtOUNQa3BHUlhQSjluTFFLZ2h2NG9FMXE4MnhUWlFCMEh3bjV0VVI2bFliOXhSdjdzdGE1T2FWQXhnTmZHZUJSdHk2ZkJVNGZBX2hDeXBtbWVacEgxRDVZd3B1RktGMEVZa0NYaTF0dnNpc0dPUnprZ2lkM20xU3Byc1dNVko0MzdKejRtSTQzRk14TlA0NFRNVjNJWGpHMkVzSGFYWUYxQUU?oc=5)
+
+2026-12-27 <span class="news-indication-tag">bladder infection</span>
+
+<span class="news-basis">Link: “bladder infection” → predicted indication “cystitis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxPLUdfS3BvWTNkUW52OVliYjhOR2w5NDlCUGlYYmVQMzhsRzN4bUVtOUNQa3BHUlhQSjluTFFLZ2h2NG9FMXE4MnhUWlFCMEh3bjV0VVI2bFliOXhSdjdzdGE1T2FWQXhnTmZHZUJSdHk2ZkJVNGZBX2hDeXBtbWVacEgxRDVZd3B1RktGMEVZa0NYaTF0dnNpc0dPUnprZ2lkM20xU3Byc1dNVko0MzdKejRtSTQzRk14TlA0NFRNVjNJWGpHMkVzSGFYWUYxQUU?oc=5)
+
+---
+
+### [Can Bladder Infection Cause Erectile Dysfunction? - View pI6kpiLPI](https://news.google.com/rss/articles/CBMilwFBVV95cUxOYXJDU2t6RTh5eThQLVpDYk5uMFhiM0VWMTdlYjczeDJQa1pVV2UtTEREQnU3SURxSEhyVlBjOGFRNUNzV3ZuaF8tLVgwak9QMDR6S2dmbXl5OEp2ZFdLSmhQYlllMkRTRDlKRDR0UUdSaXl6VEZIUVo2YkhmWjdiN1UzTDNtUnZFV3lEd3Npanl4VlkzWE5F?oc=5)
+
+2026-12-25 <span class="news-indication-tag">bladder infection</span>
+
+<span class="news-basis">Link: “bladder infection” → predicted indication “cystitis” (L5)</span>
+
+Source: [NTNU](https://news.google.com/rss/articles/CBMilwFBVV95cUxOYXJDU2t6RTh5eThQLVpDYk5uMFhiM0VWMTdlYjczeDJQa1pVV2UtTEREQnU3SURxSEhyVlBjOGFRNUNzV3ZuaF8tLVgwak9QMDR6S2dmbXl5OEp2ZFdLSmhQYlllMkRTRDlKRDR0UUdSaXl6VEZIUVo2YkhmWjdiN1UzTDNtUnZFV3lEd3Npanl4VlkzWE5F?oc=5)
 
 ---
 
