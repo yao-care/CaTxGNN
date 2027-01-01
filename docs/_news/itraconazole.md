@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Itraconazole. 1 predicted indications."
 permalink: /news/itraconazole/
-last_modified_at: 2026-12-29
+last_modified_at: 2027-01-01
 ---
 
 # Itraconazole News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="What news is there about Itraconazole?">
-<strong>Itraconazole</strong> currently has <strong>8 news articles</strong>, with 1 predicted indications.
+<strong>Itraconazole</strong> currently has <strong>7 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Itraconazole with the latest
 <p><a href="{{ '/drugs/itraconazole/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (8)
+## Related News (7)
 
 ### [Can Thrush Cause Erectile Dysfunction - View bZS9sgQDT](https://news.google.com/rss/articles/CBMilwFBVV95cUxOOW9WeGZtUUVHcXBVSWJMaVRPRFR0dmlyaU9aTVB0NndycmhtTkM1dF9Sdk9UMDVQZTNaZVBZQzRIam5TcjFFNTdEd2FuTGJJWlZncG50aHlrREFuR2g0VExRTkg0a2JNV2FDZGRHNHNNTmtMbjdEMzdzclJfa1JfeFJQS2ctcXM1SThOS3F2clRlRjhWUDBr?oc=5)
 
@@ -102,16 +102,6 @@ Source: [Legacy](https://news.google.com/rss/articles/CBMigAFBVV95cUxNSFMxa0tKR1
 <span class="news-basis">Link: “thrush” → original (approved) indication</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxQaXJ1ZS1wSUVkRVVhTGFDMGFjTXJsOXRvTUZyVW9rTmc3ZElKOGw4OG9xNjRuR2VIeG14bXQ0ZlFJbXZtMnU1dGVONlN3LUFiWWpHazhaUWpORGY0NTloSzdIclowbWE0VW5MYTRyNkJIbTlGNzhzX0xDVlB1MWQ5b016UHRVM0ZTdGdENV9ZaVFraDFpdG00QTlRWGhEYlg5VkZQMTA5WVJORzloZEs3Q1REUFBsZlY0T1o1YmNHVWVBOHlaaEdDRzFn?oc=5)
-
----
-
-### [Pneumocystis Pneumonia and Infected Air Leak Complicate ECMO in Dermatomyositis Case](https://news.google.com/rss/articles/CBMirgFBVV95cUxNNUhGTHZiWUl2V1I5dmhESDRSM09oRmlLVmdHMEQ4Z1FnX1kwZVZneUFYOFVKdjZmcVl4cy1iN3pxNl93bzBBdTNLeHI1TU9XNnVFU29JNFFfckVLSExMdkZYZzRzRlY1Z2ltTDNVMG14TGpDX0Q3ZmR5WTVtek02TjQ5dHpsNHZFemFMUl9OdFE2U01QdTM2UlY4cTRlSkZ3R2w0VXMyZDE3STczckE?oc=5)
-
-2026-12-02 <span class="news-indication-tag">pneumonia</span> <span class="news-indication-tag">pneumocystis pneumonia</span>
-
-<span class="news-basis">Link: “pneumocystis pneumonia” → predicted indication “pneumocystosis” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirgFBVV95cUxNNUhGTHZiWUl2V1I5dmhESDRSM09oRmlLVmdHMEQ4Z1FnX1kwZVZneUFYOFVKdjZmcVl4cy1iN3pxNl93bzBBdTNLeHI1TU9XNnVFU29JNFFfckVLSExMdkZYZzRzRlY1Z2ltTDNVMG14TGpDX0Q3ZmR5WTVtek02TjQ5dHpsNHZFemFMUl9OdFE2U01QdTM2UlY4cTRlSkZ3R2w0VXMyZDE3STczckE?oc=5)
 
 ---
 

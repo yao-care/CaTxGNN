@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ropinirole. 10 predicted indications."
 permalink: /news/ropinirole/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Ropinirole News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Ropinirole with the latest h
 </div>
 
 ## Related News (50)
+
+### [Welfare check for woman with bipolar disorder and schizophrenia off medication Ypsilanti MI - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOWnZteWx2VkdOOVBVZ1VtQUJtNUVPZFlkdGc5ZUsxM2Z6NE50Qzc5MGdicDNtcUhYcHhXRkZKZUd1eUM4YjA4bVdJUnNIUVdfZG1QM05OV1hFTG9pU0hhLWM4TlhCM0JFMGN0dFAtNEoyMkZ5WTZHNWtMOFlWaU1faG03bzNraVlYNDFpdEhOVFVIaVJrX3ktV0RyblZFa25pbnczWTZpaC1fQkFoME03bW1qb1p6RF9pelRSV2tqbnNfY1VxWUdpNHQwRkpfdVVIZm1aZ0c0QjlRSHlHeHRLT29SRQ?oc=5)
+
+2026-12-31 <span class="news-indication-tag">schizophrenia</span> <span class="news-indication-tag">bipolar disorder</span>
+
+<span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOWnZteWx2VkdOOVBVZ1VtQUJtNUVPZFlkdGc5ZUsxM2Z6NE50Qzc5MGdicDNtcUhYcHhXRkZKZUd1eUM4YjA4bVdJUnNIUVdfZG1QM05OV1hFTG9pU0hhLWM4TlhCM0JFMGN0dFAtNEoyMkZ5WTZHNWtMOFlWaU1faG03bzNraVlYNDFpdEhOVFVIaVJrX3ktV0RyblZFa25pbnczWTZpaC1fQkFoME03bW1qb1p6RF9pelRSV2tqbnNfY1VxWUdpNHQwRkpfdVVIZm1aZ0c0QjlRSHlHeHRLT29SRQ?oc=5)
+
+---
 
 ### [Jewel Mary confirms she has been diagnosed with ADHD](https://news.google.com/rss/articles/CBMirwFBVV95cUxPR3FzenFZOUYwV1pRbXo5bHczVUZ1MmV2N0tlV0hwOHZFYXhmTm5RcklFSEtFSndidVpPc3hUTGdyclNIZ2Z4TVZsSUNtUXpkdkJKRlhEZDlpWnZjdnc0aTZsbFdwYlFHNUpMUFE2dkRXdGkwbS1fNHJLUHVSTHpjZDFyNjlzMDdORkl4Tzd0b29rSXh3N19uSjJUeWVKNWdCX3d1UzJzQTdqQzQ0ZkRn?oc=5)
 
@@ -543,16 +553,6 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L3)</span>
 
 Source: [Neurology Advisor](https://news.google.com/rss/articles/CBMilwFBVV95cUxQbWl1S21vVlFLTVRTRmZ0Y0llZy1lTGJfYmJRWEFwS3FzNGZmaG4xcm5LSDZReTI2QVBLUkdCR3ZfTGktTG9YX2o2ZDZzbWVHR3pqcDg1NVBqd1JaZjVieDhZZzhOM2gzdjlveU5WT24xUEVyVDJpYkgyWXVoakRKZWdxb2hnS3FjS21abWxCcDhoZGtwY0R3?oc=5)
-
----
-
-### [Arayhu Approval Offers New Liquid Atomoxetine Option for ADHD - Neurology Advisor](https://news.google.com/rss/articles/CBMikwFBVV95cUxNYkMwWnJZeTlfWXVRVGN2ajIwNGF3VjREenUwMzk4bElUMDFRamFMS0tFeFZGN3o1NjBsbkwwRW9QN2lKamZHS0pEd3MwVHNLbG4wZGxTUWZ2U1FJYzJWcGFfUy1PRnl3Z1J6RENJV0NFZUI1cmVxTUk2UnhlSW15ZGk5SUtnZG9QMy14UGpERVoyckU?oc=5)
-
-2026-12-18 <span class="news-drug-tag">Atomoxetine</span> <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L3)</span>
-
-Source: [Neurology Advisor](https://news.google.com/rss/articles/CBMikwFBVV95cUxNYkMwWnJZeTlfWXVRVGN2ajIwNGF3VjREenUwMzk4bElUMDFRamFMS0tFeFZGN3o1NjBsbkwwRW9QN2lKamZHS0pEd3MwVHNLbG4wZGxTUWZ2U1FJYzJWcGFfUy1PRnl3Z1J6RENJV0NFZUI1cmVxTUk2UnhlSW15ZGk5SUtnZG9QMy14UGpERVoyckU?oc=5)
 
 ---
 

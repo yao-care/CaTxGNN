@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Fidaxomicin. 9 predicted indications."
 permalink: /news/fidaxomicin/
-last_modified_at: 2026-12-20
+last_modified_at: 2027-01-01
 ---
 
 # Fidaxomicin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Fidaxomicin?">
-<strong>Fidaxomicin</strong> currently has <strong>26 news articles</strong>, with 9 predicted indications.
+<strong>Fidaxomicin</strong> currently has <strong>34 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,87 @@ This page combines the AI-predicted indications for Fidaxomicin with the latest 
 <p><a href="{{ '/drugs/fidaxomicin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (26)
+## Related News (34)
+
+### [Sea King Dry Suri Cut Fish Recalled For Botulism Risk - Food Poisoning Bulletin](https://news.google.com/rss/articles/CBMimAFBVV95cUxQNzc0Mk5qdUE5cFhRUUlpeHBKTndpbU9XME5DU1hUdUpnekZqUXhmTE1sSmpyckdBRDdaemd2eGF6Y0VkQlBsaVdEUFkwdHU4cjhsbWZDSjNkQnNaZ0VQMHFGR1FxcTZPVnZiNXJEUm4tOEV1M0hEOU9pMEJuQTJMaW5HZVVvaEhFbTdfYlJHYTBveTloYXJuSg?oc=5)
+
+2026-12-31 <span class="news-indication-tag">botulism</span>
+
+<span class="news-basis">Link: “botulism” → predicted indication “toxin-mediated infectious botulism” (L5)</span>
+
+Source: [Food Poisoning Bulletin](https://news.google.com/rss/articles/CBMimAFBVV95cUxQNzc0Mk5qdUE5cFhRUUlpeHBKTndpbU9XME5DU1hUdUpnekZqUXhmTE1sSmpyckdBRDdaemd2eGF6Y0VkQlBsaVdEUFkwdHU4cjhsbWZDSjNkQnNaZ0VQMHFGR1FxcTZPVnZiNXJEUm4tOEV1M0hEOU9pMEJuQTJMaW5HZVVvaEhFbTdfYlJHYTBveTloYXJuSg?oc=5)
+
+---
+
+### [Four jailed after deadly botulism outbreak in Russia - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOT1ZmeW1jaWJPUkhqS2RrU1JGdUs4azFtRzJPUXhSb2lISFF3OWxucW0yOVE1LXk0ZG1nUDV3b01ZTFp1RFZsdmkzbDJSa1Y5M1BvSk1zWURhRUloY3hRdjlKUGhMdUhObEk2aVJ5U2k1TGZGVFZmckkxeFh4TVA3ckVVREs2RnlXZ21KQmVCeHVpTTZuRm1HX3ZLbVE1aGRzNWYwcnY2TTdKMWYzYWs0bHA2NG9ZZ2JKdkRB?oc=5)
+
+2026-12-31 <span class="news-indication-tag">botulism</span>
+
+<span class="news-basis">Link: “botulism” → predicted indication “toxin-mediated infectious botulism” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOT1ZmeW1jaWJPUkhqS2RrU1JGdUs4azFtRzJPUXhSb2lISFF3OWxucW0yOVE1LXk0ZG1nUDV3b01ZTFp1RFZsdmkzbDJSa1Y5M1BvSk1zWURhRUloY3hRdjlKUGhMdUhObEk2aVJ5U2k1TGZGVFZmckkxeFh4TVA3ckVVREs2RnlXZ21KQmVCeHVpTTZuRm1HX3ZLbVE1aGRzNWYwcnY2TTdKMWYzYWs0bHA2NG9ZZ2JKdkRB?oc=5)
+
+---
+
+### [Four jailed after deadly botulism outbreak in Russia - Food Safety News](https://news.google.com/rss/articles/CBMilwFBVV95cUxOX0k0bXNUbEExXzdPaE9MVzdrbEl2dno1OGpaSHZrbFZ0UDNCcUl3YXRvY055bDNkX1JMM2FCOElvUGZnVlV4NEtxVFBFWEh4MnVpQjRJQVF3X2VXemIzT01lVnFjMWVyRTdaNHhiRXJaOGJMcFBlN3c0SWZTZ0VXczUzWVpBbU9QbEFDYzdmc3RvbUpZUUY4?oc=5)
+
+2026-12-31 <span class="news-indication-tag">botulism</span>
+
+<span class="news-basis">Link: “botulism” → predicted indication “toxin-mediated infectious botulism” (L5)</span>
+
+Source: [Food Safety News](https://news.google.com/rss/articles/CBMilwFBVV95cUxOX0k0bXNUbEExXzdPaE9MVzdrbEl2dno1OGpaSHZrbFZ0UDNCcUl3YXRvY055bDNkX1JMM2FCOElvUGZnVlV4NEtxVFBFWEh4MnVpQjRJQVF3X2VXemIzT01lVnFjMWVyRTdaNHhiRXJaOGJMcFBlN3c0SWZTZ0VXczUzWVpBbU9QbEFDYzdmc3RvbUpZUUY4?oc=5)
+
+---
+
+### [Trad wife influencer's Ballerina Farm recalls products due to botulism - Daily Mail](https://news.google.com/rss/articles/CBMisAFBVV95cUxPZlFuTVozNmxFblRVUmpQZE5NeFBENUFlOHkzSlpRemNXd1FzeVNoc05aZzFBVjBMMWpZejB0RDFHT0tLLWJMdVBQVWtWVTVTeXRBRjVVb2RyTWxsVGtlV3NKanhhT2JzYUlyR05xd1JwM090dVliaWphT0ZPTktkMVBwbDNUcER6ZjZaOUxHU2VFTXNvWUpUZ2E0OC15d1ZGYTJIbGRGLUNIRWc5a18tWA?oc=5)
+
+2026-12-30 <span class="news-indication-tag">botulism</span>
+
+<span class="news-basis">Link: “botulism” → predicted indication “toxin-mediated infectious botulism” (L5)</span>
+
+Source: [Daily Mail](https://news.google.com/rss/articles/CBMisAFBVV95cUxPZlFuTVozNmxFblRVUmpQZE5NeFBENUFlOHkzSlpRemNXd1FzeVNoc05aZzFBVjBMMWpZejB0RDFHT0tLLWJMdVBQVWtWVTVTeXRBRjVVb2RyTWxsVGtlV3NKanhhT2JzYUlyR05xd1JwM090dVliaWphT0ZPTktkMVBwbDNUcER6ZjZaOUxHU2VFTXNvWUpUZ2E0OC15d1ZGYTJIbGRGLUNIRWc5a18tWA?oc=5)
+
+---
+
+### [FDA flags botulism risk in South Asian Food Inc’s fish product - New India Abroad](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQmFmdE1nTkZhaTdTeGVkcU1BZ052TmVlMG5GYWlsNzFaS0FwS2J2cEpWd0dyLWQ0Z05lalhROGhlcHFiUWdYSGhKZjRwWEZUaEttWWM2cHNGNmZqQU9tRGVnMXRfT3hNSEx2UVZzN09pSndKRmxETHYwUEdFajlwZjdPZ3gxODhMbWdESWlsbUF6SVptb1U2WXprTVM3RUphTFU0aWlDRmo?oc=5)
+
+2026-12-30 <span class="news-indication-tag">botulism</span>
+
+<span class="news-basis">Link: “botulism” → predicted indication “toxin-mediated infectious botulism” (L5)</span>
+
+Source: [New India Abroad](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQmFmdE1nTkZhaTdTeGVkcU1BZ052TmVlMG5GYWlsNzFaS0FwS2J2cEpWd0dyLWQ0Z05lalhROGhlcHFiUWdYSGhKZjRwWEZUaEttWWM2cHNGNmZqQU9tRGVnMXRfT3hNSEx2UVZzN09pSndKRmxETHYwUEdFajlwZjdPZ3gxODhMbWdESWlsbUF6SVptb1U2WXprTVM3RUphTFU0aWlDRmo?oc=5)
+
+---
+
+### [Ballerina Farm Recalls Tomato Relish and Apple Sauce Due to Botulism Risk](https://news.google.com/rss/articles/CBMikAFBVV95cUxQMTE0S0FVZXRTRFZOTzRZN0N5N2llWVFZUzYxNlVWeVVySkxrcHpUeFRFaE11czluYnFGWElUeGdENENTSkhJWVJGZWhnS3pIZ3FpLUFnLU5Eb1BOMTJCc3N1cGJ1c3VSVy1hVTZxaTU1cEFoZEFSelFjTmxnS2lLeDJYbHVUOHNqZjU2ZHdwdE0?oc=5)
+
+2026-12-30 <span class="news-indication-tag">botulism</span>
+
+<span class="news-basis">Link: “botulism” → predicted indication “toxin-mediated infectious botulism” (L5)</span>
+
+Source: [Yahoo](https://news.google.com/rss/articles/CBMikAFBVV95cUxQMTE0S0FVZXRTRFZOTzRZN0N5N2llWVFZUzYxNlVWeVVySkxrcHpUeFRFaE11czluYnFGWElUeGdENENTSkhJWVJGZWhnS3pIZ3FpLUFnLU5Eb1BOMTJCc3N1cGJ1c3VSVy1hVTZxaTU1cEFoZEFSelFjTmxnS2lLeDJYbHVUOHNqZjU2ZHdwdE0?oc=5)
+
+---
+
+### [Ballerina Farm Recalls Two Utah Products Over Botulism Risk - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivgFBVV95cUxNOUk3QVI0LVhtenNYdzdEc0VOV2xobVdTMVdmNG1Bc2JRbWRkQ0l0aUFXdDI4WndwbnNSaHNwSFlLTDVIUXZQcWZtTlpaNFp0S18yeTVYLU53amhGdVgyZFBsaXVuRVFxcmNpbnVwbXRXZkdQTkZZaEFKS0ZodTkzVThBQTlQN0dWTG42M1VDQjhuZmtZNmQ0VHY0Y0ZPOVBvNzBKVmVUdWJzbXRieG1oVmxaUEVtZVVsaXFNbFFR?oc=5)
+
+2026-12-30 <span class="news-indication-tag">botulism</span>
+
+<span class="news-basis">Link: “botulism” → predicted indication “toxin-mediated infectious botulism” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivgFBVV95cUxNOUk3QVI0LVhtenNYdzdEc0VOV2xobVdTMVdmNG1Bc2JRbWRkQ0l0aUFXdDI4WndwbnNSaHNwSFlLTDVIUXZQcWZtTlpaNFp0S18yeTVYLU53amhGdVgyZFBsaXVuRVFxcmNpbnVwbXRXZkdQTkZZaEFKS0ZodTkzVThBQTlQN0dWTG42M1VDQjhuZmtZNmQ0VHY0Y0ZPOVBvNzBKVmVUdWJzbXRieG1oVmxaUEVtZVVsaXFNbFFR?oc=5)
+
+---
+
+### [Three children with botulism remain in critical condition in Osh](https://news.google.com/rss/articles/CBMikwFBVV95cUxQdi1ZQUlEX1VjUEFwZmY3S2dzZW9rNE5JOUdsUG5lRDBqRldfeWtmNF9NRUFzd1lMOEc3RVM1QkluaXFnbXRSS0RkSXJBR2hxa2xlNk1tNzJKMDNHOXRsNEw2TUJTNzhRUkZXSmp3cWVLRDQwcmJTWjZoZjFjd1laSGxWclVUVGxITl9CZWJUbUFuXzg?oc=5)
+
+2026-12-30 <span class="news-indication-tag">botulism</span>
+
+<span class="news-basis">Link: “botulism” → predicted indication “toxin-mediated infectious botulism” (L5)</span>
+
+Source: [24.KG](https://news.google.com/rss/articles/CBMikwFBVV95cUxQdi1ZQUlEX1VjUEFwZmY3S2dzZW9rNE5JOUdsUG5lRDBqRldfeWtmNF9NRUFzd1lMOEc3RVM1QkluaXFnbXRSS0RkSXJBR2hxa2xlNk1tNzJKMDNHOXRsNEw2TUJTNzhRUkZXSmp3cWVLRDQwcmJTWjZoZjFjd1laSGxWclVUVGxITl9CZWJUbUFuXzg?oc=5)
+
+---
 
 ### [A case of botulism was recorded in Gorenychy: a woman in serious condition was hospitalized in Boyarka](https://news.google.com/rss/articles/CBMitwFBVV95cUxPU0ExY3dKZjJLXzhfRGd0QmFJYUNEX1lLWWlnemc4N1FOQVBqWjFfLVhXazBISU5CMWIyU0J4N1ZETjhqWkh6YUQ2Yy1paUtrWVUzb3RSRkxpMEdSUEw3X3dTOW5abzdiZWtNSWh1YVdGR2wyVzNMcFJldmR2ZFFnR3hCdEpmOGoxSEZKdnplZDUtS2M0eFpRdEhpR1lia1lIVTBkNGRNa1ZIdnlEZS1fUk1zUEpyb2s?oc=5)
 

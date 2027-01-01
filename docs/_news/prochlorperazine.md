@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Prochlorperazine. 10 predicted indications."
 permalink: /news/prochlorperazine/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Prochlorperazine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about Prochlorperazine?">
-<strong>Prochlorperazine</strong> currently has <strong>39 news articles</strong>, with 10 predicted indications.
+<strong>Prochlorperazine</strong> currently has <strong>40 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Prochlorperazine with the la
 <p><a href="{{ '/drugs/prochlorperazine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (39)
+## Related News (40)
+
+### [Welfare check for woman with bipolar disorder and schizophrenia off medication Ypsilanti MI - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOWnZteWx2VkdOOVBVZ1VtQUJtNUVPZFlkdGc5ZUsxM2Z6NE50Qzc5MGdicDNtcUhYcHhXRkZKZUd1eUM4YjA4bVdJUnNIUVdfZG1QM05OV1hFTG9pU0hhLWM4TlhCM0JFMGN0dFAtNEoyMkZ5WTZHNWtMOFlWaU1faG03bzNraVlYNDFpdEhOVFVIaVJrX3ktV0RyblZFa25pbnczWTZpaC1fQkFoME03bW1qb1p6RF9pelRSV2tqbnNfY1VxWUdpNHQwRkpfdVVIZm1aZ0c0QjlRSHlHeHRLT29SRQ?oc=5)
+
+2026-12-31 <span class="news-indication-tag">schizophrenia</span> <span class="news-indication-tag">bipolar disorder</span>
+
+<span class="news-basis">Link: “schizophrenia” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOWnZteWx2VkdOOVBVZ1VtQUJtNUVPZFlkdGc5ZUsxM2Z6NE50Qzc5MGdicDNtcUhYcHhXRkZKZUd1eUM4YjA4bVdJUnNIUVdfZG1QM05OV1hFTG9pU0hhLWM4TlhCM0JFMGN0dFAtNEoyMkZ5WTZHNWtMOFlWaU1faG03bzNraVlYNDFpdEhOVFVIaVJrX3ktV0RyblZFa25pbnczWTZpaC1fQkFoME03bW1qb1p6RF9pelRSV2tqbnNfY1VxWUdpNHQwRkpfdVVIZm1aZ0c0QjlRSHlHeHRLT29SRQ?oc=5)
+
+---
 
 ### ['Reacher' Star Alan Ritchson's Rune King Thor Instagram Post Sparks Online Speculation About a Manic Episode - International Business Times UK](https://news.google.com/rss/articles/CBMikwFBVV95cUxQS0RiUXhZTklrazAzMEZBdFB1cDE1TVc4MW1jM1pqWkNwZlg5RkduUDA5aG5ocGRkRkh5WkJPOTk0aDZacWpoTGpYQVZmSlZYOW9jN1ZaQ2RvanpJa1E2MV91SjMwdXFzanBNYzBwUW1yMHJjdm9od1NieUJTbGFLSGNGOXI5YTM2UGJ4azhncE13STQ?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Fluvoxamine. 9 predicted indications."
 permalink: /news/fluvoxamine/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Fluvoxamine News
@@ -28,7 +28,7 @@ This page combines the AI-predicted indications for Fluvoxamine with the latest 
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (9)</strong>:<ul>
 <li>schizoid personality disorder</li>
-<li class="indication-matched">schizotypal personality disorder<span class="indication-tag">📰 schizotypal</span></li>
+<li>schizotypal personality disorder</li>
 <li>histrionic personality disorder (disease)</li>
 <li>paranoid personality disorder</li>
 <li class="indication-matched">anxiety disorder<span class="indication-tag">📰 anxiety</span></li>
@@ -42,6 +42,26 @@ This page combines the AI-predicted indications for Fluvoxamine with the latest 
 </div>
 
 ## Related News (50)
+
+### [Nervous New Year? Understanding Anxiety After Drinking - Cleveland Clinic Newsroom](https://news.google.com/rss/articles/CBMiowFBVV95cUxQU2VjZHpuSlZVZDVnSUE1aTVHMTV0ZEFFLXJqWWhqWkxSeDIyM2IyTVlWODc0OG5TcGViSnNhbnJrTnIxTTFfOFBwYkc3dHc1SF9ZMFFCRmtwUFpfZWVPS20tLWNLMmpJZGJTUUtnZWI3Q0lQZDlUdXhKOE1MSG5NS283eWRSVXhXS3dJZkxhQ3VHdHJQeWVadi1kNkRBdVhwdEdB?oc=5)
+
+2027-01-01 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L5)</span>
+
+Source: [Cleveland Clinic Newsroom](https://news.google.com/rss/articles/CBMiowFBVV95cUxQU2VjZHpuSlZVZDVnSUE1aTVHMTV0ZEFFLXJqWWhqWkxSeDIyM2IyTVlWODc0OG5TcGViSnNhbnJrTnIxTTFfOFBwYkc3dHc1SF9ZMFFCRmtwUFpfZWVPS20tLWNLMmpJZGJTUUtnZWI3Q0lQZDlUdXhKOE1MSG5NS283eWRSVXhXS3dJZkxhQ3VHdHJQeWVadi1kNkRBdVhwdEdB?oc=5)
+
+---
+
+### [Hours of anxiety for Maria Giovanna Piroddi, who vanished from Ilbono: her last phone signal was in Cagliari. - L'Unione Sarda](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQWEF0OWhsalhoZmNCMFJBajhDazA5X203RWdTVU92aTdvZm4tNTl6OWdkVEFobEdtSmF3TW9OM3NOR3k0ZTJzX1pYaUNpWktEcTd0dGxCRzVGcUlYZl9zVVFwNFZtNVV5RE04dFdURTJnbE1Mc0NqbVBKcVpLd0lMM0xaeDItekFUVnMwdkdoME0wX3cwY0M1RV9fNWRCazEzLXhUUUlqSXVRc3lGSnFhSTBSdV9GbjBJWmswUUpFQnA5Y0d5ZkFrWlVmNktlNzBJSjVaS2UxUnY3Mk40a0FPTWpBcDlUa2ZUWXfSAfIBQVVfeXFMT1JpR01DcUZjWExVNHlGdWhGWU1JTEowLTlYS0NpMmo2RThXLTB2a1NYXzA3Z3h3Sy1Qc0ZscnpUWThienZNR1Z0QkRUbWtXT1JfZW1xN0VTcmYxWGN5OV9xdGhfWVZVWGlBUUpBQnZqVjFjeXFrZGk1SzhhLVV6amFMWTBFckZOLVRabGt5SjdjYkdxdGJNR0k3X0hnZUVJUEwwVHV5RXI4OUxDUTlMZ3ZGSlNBWTJLRnlmOUNTcEp4ZVZ1VzllbXRrSEFoVE53N282MzJFV1RDRGVuR1FZT0g4dGgwT1hxVUdfMUVNVTQ4Qmc?oc=5)
+
+2026-12-31 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L5)</span>
+
+Source: [L'Unione Sarda](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQWEF0OWhsalhoZmNCMFJBajhDazA5X203RWdTVU92aTdvZm4tNTl6OWdkVEFobEdtSmF3TW9OM3NOR3k0ZTJzX1pYaUNpWktEcTd0dGxCRzVGcUlYZl9zVVFwNFZtNVV5RE04dFdURTJnbE1Mc0NqbVBKcVpLd0lMM0xaeDItekFUVnMwdkdoME0wX3cwY0M1RV9fNWRCazEzLXhUUUlqSXVRc3lGSnFhSTBSdV9GbjBJWmswUUpFQnA5Y0d5ZkFrWlVmNktlNzBJSjVaS2UxUnY3Mk40a0FPTWpBcDlUa2ZUWXfSAfIBQVVfeXFMT1JpR01DcUZjWExVNHlGdWhGWU1JTEowLTlYS0NpMmo2RThXLTB2a1NYXzA3Z3h3Sy1Qc0ZscnpUWThienZNR1Z0QkRUbWtXT1JfZW1xN0VTcmYxWGN5OV9xdGhfWVZVWGlBUUpBQnZqVjFjeXFrZGk1SzhhLVV6amFMWTBFckZOLVRabGt5SjdjYkdxdGJNR0k3X0hnZUVJUEwwVHV5RXI4OUxDUTlMZ3ZGSlNBWTJLRnlmOUNTcEp4ZVZ1VzllbXRrSEFoVE53N282MzJFV1RDRGVuR1FZT0g4dGgwT1hxVUdfMUVNVTQ4Qmc?oc=5)
+
+---
 
 ### [College Student Depression and Anxiety Fell Again in 2026, but One in Three Still Reports Depressive Symptoms - Medical Daily](https://news.google.com/rss/articles/CBMimwFBVV95cUxPdHkwQm5yLXo1LXlTblpVVkQ5Y3c0YlRMcGVzMEFoT1lOVm9NRGNRS1lxWGlIdEd4TjBoNEs4TWZ4REoyM1JsTWxVYkUxZXQ2WUppcmpCaE1idVRNQmRYR2U3andrLWRhNmNQbl9ndFNPYkVUUGU1c2haRFRkSi1pSGtraWFuSVhMdjIyakVHaXpQdnJBMHVwcW52SQ?oc=5)
 
@@ -532,26 +552,6 @@ Source: [The Mirror](https://news.google.com/rss/articles/CBMikwFBVV95cUxQcmFiRT
 <span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L5)</span>
 
 Source: [Yahoo Health](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNRy02Q3UzanREWHJmelpPMTBRWXlydmNjRnFlbmUydThxZW13b01QYW9aZmU1N0FMWTQxbjZySHZLUjhkUDhtYkxKaktvZlhVOFdSbk9hVWVuc2VydHJiOWh3VXM2YWtyVGN3Qml4eWZTekJXUC1IaUFldEdQOHRRcG80VjdoWS1JOUg0bVdaSTRiTnFmZUtFdVpKdEpFelptUS12cG9VenVfY3gtU1VuQ1NOcjRMVEUwb0EzS2ZJUGh0MEJHX3M0dw?oc=5)
-
----
-
-### [The Military Medical Commission Recognized a Man with Grade II Obesity and Schizotypal Disorder as Fit for Service: Why He Lost the Court Case - Судово-юридична газета](https://news.google.com/rss/articles/CBMi8wFBVV95cUxOSVp0MHVWZ20tVU1veFlkZTRkTDZMRG80d1dGdWhSeHB6dFN1RTFYMkVHdFlPMXJzVkowMThxS2p2X1dua1pnMjJKUWFzbVZSeUpOTEVRZ1ZtZ05ZOUZTU0VCRkdCV2VYVmJ5amJpY2p6LXJEc1dRa2xYdGZuTVlySzVBSHlZMEZfWGd6bXNZYzhrVWhsWl9WMUpCaVVpNW1WcTE0cmhsX1IyT1o3a2E5azJuTGFqWERwSDhOQ1RLSVRBdGtYaDRUbU1yVk82bGdIXzlVNzVYQkVmQV9fRWE3Um1Hek5ucFZYMzdtOV9DQkRQOWc?oc=5)
-
-2026-12-14 <span class="news-indication-tag">obesity</span> <span class="news-indication-tag">schizotypal</span>
-
-<span class="news-basis">Link: “schizotypal” → predicted indication “schizotypal personality disorder” (L5)</span>
-
-Source: [Судово-юридична газета](https://news.google.com/rss/articles/CBMi8wFBVV95cUxOSVp0MHVWZ20tVU1veFlkZTRkTDZMRG80d1dGdWhSeHB6dFN1RTFYMkVHdFlPMXJzVkowMThxS2p2X1dua1pnMjJKUWFzbVZSeUpOTEVRZ1ZtZ05ZOUZTU0VCRkdCV2VYVmJ5amJpY2p6LXJEc1dRa2xYdGZuTVlySzVBSHlZMEZfWGd6bXNZYzhrVWhsWl9WMUpCaVVpNW1WcTE0cmhsX1IyT1o3a2E5azJuTGFqWERwSDhOQ1RLSVRBdGtYaDRUbU1yVk82bGdIXzlVNzVYQkVmQV9fRWE3Um1Hek5ucFZYMzdtOV9DQkRQOWc?oc=5)
-
----
-
-### [Evidence for Magnesium Supplements' Sleep, Anxiety Claims Doesn't Match the Hype - MedPage Today](https://news.google.com/rss/articles/CBMidkFVX3lxTE1sRUJBOW1jTE5NNXJXbElLN2luSlBhY3R6ZmhJR0RLcjZiaVhmQm5JRWZhOVBxeHA5dDRwcURpWUpIbmlPUWtjQUVwYndlbWpyZEtuZEVHejNmNENjU0FGRlZDcWI5eFROYlFIU3AtelQ2UzdwSVE?oc=5)
-
-2026-12-12 <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L5)</span>
-
-Source: [MedPage Today](https://news.google.com/rss/articles/CBMidkFVX3lxTE1sRUJBOW1jTE5NNXJXbElLN2luSlBhY3R6ZmhJR0RLcjZiaVhmQm5JRWZhOVBxeHA5dDRwcURpWUpIbmlPUWtjQUVwYndlbWpyZEtuZEVHejNmNENjU0FGRlZDcWI5eFROYlFIU3AtelQ2UzdwSVE?oc=5)
 
 ---
 

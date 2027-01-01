@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Perphenazine. 9 predicted indications."
 permalink: /news/perphenazine/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Perphenazine News
@@ -42,6 +42,36 @@ This page combines the AI-predicted indications for Perphenazine with the latest
 </div>
 
 ## Related News (50)
+
+### [Nervous New Year? Understanding Anxiety After Drinking - Cleveland Clinic Newsroom](https://news.google.com/rss/articles/CBMiowFBVV95cUxQU2VjZHpuSlZVZDVnSUE1aTVHMTV0ZEFFLXJqWWhqWkxSeDIyM2IyTVlWODc0OG5TcGViSnNhbnJrTnIxTTFfOFBwYkc3dHc1SF9ZMFFCRmtwUFpfZWVPS20tLWNLMmpJZGJTUUtnZWI3Q0lQZDlUdXhKOE1MSG5NS283eWRSVXhXS3dJZkxhQ3VHdHJQeWVadi1kNkRBdVhwdEdB?oc=5)
+
+2027-01-01 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [Cleveland Clinic Newsroom](https://news.google.com/rss/articles/CBMiowFBVV95cUxQU2VjZHpuSlZVZDVnSUE1aTVHMTV0ZEFFLXJqWWhqWkxSeDIyM2IyTVlWODc0OG5TcGViSnNhbnJrTnIxTTFfOFBwYkc3dHc1SF9ZMFFCRmtwUFpfZWVPS20tLWNLMmpJZGJTUUtnZWI3Q0lQZDlUdXhKOE1MSG5NS283eWRSVXhXS3dJZkxhQ3VHdHJQeWVadi1kNkRBdVhwdEdB?oc=5)
+
+---
+
+### [Welfare check for woman with bipolar disorder and schizophrenia off medication Ypsilanti MI - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOWnZteWx2VkdOOVBVZ1VtQUJtNUVPZFlkdGc5ZUsxM2Z6NE50Qzc5MGdicDNtcUhYcHhXRkZKZUd1eUM4YjA4bVdJUnNIUVdfZG1QM05OV1hFTG9pU0hhLWM4TlhCM0JFMGN0dFAtNEoyMkZ5WTZHNWtMOFlWaU1faG03bzNraVlYNDFpdEhOVFVIaVJrX3ktV0RyblZFa25pbnczWTZpaC1fQkFoME03bW1qb1p6RF9pelRSV2tqbnNfY1VxWUdpNHQwRkpfdVVIZm1aZ0c0QjlRSHlHeHRLT29SRQ?oc=5)
+
+2026-12-31 <span class="news-indication-tag">schizophrenia</span> <span class="news-indication-tag">bipolar disorder</span>
+
+<span class="news-basis">Link: “schizophrenia” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOWnZteWx2VkdOOVBVZ1VtQUJtNUVPZFlkdGc5ZUsxM2Z6NE50Qzc5MGdicDNtcUhYcHhXRkZKZUd1eUM4YjA4bVdJUnNIUVdfZG1QM05OV1hFTG9pU0hhLWM4TlhCM0JFMGN0dFAtNEoyMkZ5WTZHNWtMOFlWaU1faG03bzNraVlYNDFpdEhOVFVIaVJrX3ktV0RyblZFa25pbnczWTZpaC1fQkFoME03bW1qb1p6RF9pelRSV2tqbnNfY1VxWUdpNHQwRkpfdVVIZm1aZ0c0QjlRSHlHeHRLT29SRQ?oc=5)
+
+---
+
+### [Hours of anxiety for Maria Giovanna Piroddi, who vanished from Ilbono: her last phone signal was in Cagliari. - L'Unione Sarda](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQWEF0OWhsalhoZmNCMFJBajhDazA5X203RWdTVU92aTdvZm4tNTl6OWdkVEFobEdtSmF3TW9OM3NOR3k0ZTJzX1pYaUNpWktEcTd0dGxCRzVGcUlYZl9zVVFwNFZtNVV5RE04dFdURTJnbE1Mc0NqbVBKcVpLd0lMM0xaeDItekFUVnMwdkdoME0wX3cwY0M1RV9fNWRCazEzLXhUUUlqSXVRc3lGSnFhSTBSdV9GbjBJWmswUUpFQnA5Y0d5ZkFrWlVmNktlNzBJSjVaS2UxUnY3Mk40a0FPTWpBcDlUa2ZUWXfSAfIBQVVfeXFMT1JpR01DcUZjWExVNHlGdWhGWU1JTEowLTlYS0NpMmo2RThXLTB2a1NYXzA3Z3h3Sy1Qc0ZscnpUWThienZNR1Z0QkRUbWtXT1JfZW1xN0VTcmYxWGN5OV9xdGhfWVZVWGlBUUpBQnZqVjFjeXFrZGk1SzhhLVV6amFMWTBFckZOLVRabGt5SjdjYkdxdGJNR0k3X0hnZUVJUEwwVHV5RXI4OUxDUTlMZ3ZGSlNBWTJLRnlmOUNTcEp4ZVZ1VzllbXRrSEFoVE53N282MzJFV1RDRGVuR1FZT0g4dGgwT1hxVUdfMUVNVTQ4Qmc?oc=5)
+
+2026-12-31 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [L'Unione Sarda](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQWEF0OWhsalhoZmNCMFJBajhDazA5X203RWdTVU92aTdvZm4tNTl6OWdkVEFobEdtSmF3TW9OM3NOR3k0ZTJzX1pYaUNpWktEcTd0dGxCRzVGcUlYZl9zVVFwNFZtNVV5RE04dFdURTJnbE1Mc0NqbVBKcVpLd0lMM0xaeDItekFUVnMwdkdoME0wX3cwY0M1RV9fNWRCazEzLXhUUUlqSXVRc3lGSnFhSTBSdV9GbjBJWmswUUpFQnA5Y0d5ZkFrWlVmNktlNzBJSjVaS2UxUnY3Mk40a0FPTWpBcDlUa2ZUWXfSAfIBQVVfeXFMT1JpR01DcUZjWExVNHlGdWhGWU1JTEowLTlYS0NpMmo2RThXLTB2a1NYXzA3Z3h3Sy1Qc0ZscnpUWThienZNR1Z0QkRUbWtXT1JfZW1xN0VTcmYxWGN5OV9xdGhfWVZVWGlBUUpBQnZqVjFjeXFrZGk1SzhhLVV6amFMWTBFckZOLVRabGt5SjdjYkdxdGJNR0k3X0hnZUVJUEwwVHV5RXI4OUxDUTlMZ3ZGSlNBWTJLRnlmOUNTcEp4ZVZ1VzllbXRrSEFoVE53N282MzJFV1RDRGVuR1FZT0g4dGgwT1hxVUdfMUVNVTQ4Qmc?oc=5)
+
+---
 
 ### [College Student Depression and Anxiety Fell Again in 2026, but One in Three Still Reports Depressive Symptoms - Medical Daily](https://news.google.com/rss/articles/CBMimwFBVV95cUxPdHkwQm5yLXo1LXlTblpVVkQ5Y3c0YlRMcGVzMEFoT1lOVm9NRGNRS1lxWGlIdEd4TjBoNEs4TWZ4REoyM1JsTWxVYkUxZXQ2WUppcmpCaE1idVRNQmRYR2U3andrLWRhNmNQbl9ndFNPYkVUUGU1c2haRFRkSi1pSGtraWFuSVhMdjIyakVHaXpQdnJBMHVwcW52SQ?oc=5)
 
@@ -522,36 +552,6 @@ Source: [HMP Global Learning Network](https://news.google.com/rss/articles/CBMiy
 <span class="news-basis">Link: “schizophrenic” → original (approved) indication</span>
 
 Source: [Irish Mirror](https://news.google.com/rss/articles/CBMihgFBVV95cUxNWDVfUnNMcDBxSWFXQmV6QXE3R3NEcjgtekJFVDdKRGdJZlc5cFRtVjNlaDUwN2UwM1I1ZU9BYy1fZGlSQzFxMmZzNU9PXy11OVhCMlBXdUxPSWxvMl9ScC0wRHRnYTB1VmJ0RGJYZ2t3dmtKVEJkQktrdWJMM0czMEJ6Z2lYd9IBiwFBVV95cUxPRFcwa2dPOHpfV2hxdTdYcGs5dl9PSlYzaVZuTW1RQmxVWFlXTXRVVnN0OEhOeTdUdm5ZaV9FSXBmQU8weU9fQm15bzdhQ1l2R1p3dDU5a2VEWHZIakxxbnB0Ymp4NGM2X1laQXBnVWhybW9MZ0lybkEtWER4N1V2aXBvR0twUUgxamZ3?oc=5)
-
----
-
-### [Mum given months to live after sore throat was dismissed as anxiety - Discover SWNS](https://news.google.com/rss/articles/CBMipAFBVV95cUxPM3NINGs4RVFMOV9jSjlKZmtTUV9aR1pmaFc3bEhkTEloRTljSDlGdFo4c3o0Z19KYVJTWkl3VTJDb2EzcUs4bWZfZTBiai1NZUlxY2thOUYzUlBiSnVadEhMWW9mc1h1YnByV04yR2gzc29JaHpmMnBmalF1NV9fODFlamJacXBlM3B1NWJKMS1KeDNqTzkyUURqS2FQcTdud2l5LQ?oc=5)
-
-2026-12-16 <span class="news-indication-tag">anxiety</span> <span class="news-indication-tag">sore throat</span>
-
-<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
-
-Source: [Discover SWNS](https://news.google.com/rss/articles/CBMipAFBVV95cUxPM3NINGs4RVFMOV9jSjlKZmtTUV9aR1pmaFc3bEhkTEloRTljSDlGdFo4c3o0Z19KYVJTWkl3VTJDb2EzcUs4bWZfZTBiai1NZUlxY2thOUYzUlBiSnVadEhMWW9mc1h1YnByV04yR2gzc29JaHpmMnBmalF1NV9fODFlamJacXBlM3B1NWJKMS1KeDNqTzkyUURqS2FQcTdud2l5LQ?oc=5)
-
----
-
-### [Magnesium supplements promise better sleep and less anxiety, but the evidence doesn't match the hype](https://news.google.com/rss/articles/CBMilAJBVV95cUxNVWEtY2JmUmlNemR2b2hsdTN4Mmh5MGMwOWFfNjRtaHBtMzIxekJaaWxOQ0Q1eUd2OUxTMFBib1JfRUktNU5lbFBGX2xJSml1cy1GWmtWd3lOV19DSDBsUGdIYzl6cFlFLTcySE5RTHFOdGRVczdFV1hKZHdCVk1nVTlXaDFhS1BXT1g2aU9YQ09iZDBBVFJ6clZmV2l5am80Vjh3MzM4Sk9tQ1FQTW1vRDhkMXk2SndfVVVoMnFxR0dCMHNZa1AzdTl1Q0diVS1aQ3RyRmh0TTV5TU9NaEZCUy14VWhQbXlva1B3UXVPY3lUeDhZZDg2YnBWdEk4VXNaV0wtM09wd05NdTJVbEh3NXRJWVg?oc=5)
-
-2026-12-16 <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
-
-Source: [GreenevilleSun.com](https://news.google.com/rss/articles/CBMilAJBVV95cUxNVWEtY2JmUmlNemR2b2hsdTN4Mmh5MGMwOWFfNjRtaHBtMzIxekJaaWxOQ0Q1eUd2OUxTMFBib1JfRUktNU5lbFBGX2xJSml1cy1GWmtWd3lOV19DSDBsUGdIYzl6cFlFLTcySE5RTHFOdGRVczdFV1hKZHdCVk1nVTlXaDFhS1BXT1g2aU9YQ09iZDBBVFJ6clZmV2l5am80Vjh3MzM4Sk9tQ1FQTW1vRDhkMXk2SndfVVVoMnFxR0dCMHNZa1AzdTl1Q0diVS1aQ3RyRmh0TTV5TU9NaEZCUy14VWhQbXlva1B3UXVPY3lUeDhZZDg2YnBWdEk4VXNaV0wtM09wd05NdTJVbEh3NXRJWVg?oc=5)
-
----
-
-### [Male with schizophrenic episode acts hostile on subway platform, New York NY - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizAFBVV95cUxNZ2JBanpHc0ZuVTBiOVFWV2g0cWY1TE1lUmhhSHhjR01ZS3ZiVEtFQ05Xd2pjMkZMcjJMMHp1MXpNa2oyanFNNzc4Z2J6SVI3TmdxWGFYZTlBUWJQU3d4WHNISGRuTTNQZkpycldDaVpZN2dYRkhhRjhqeHFiNnRZZU5OZ0xqbnZlRm5lTG9TMnF6VjZhdTZPRnlUZEJpeWlwdDJKX3ZDYTVrLXRUMXI5Ty1DWjF2UTlPREpYUklQQmlQbTBSdXFWTFY2SS0?oc=5)
-
-2026-12-15 <span class="news-indication-tag">schizophrenic</span>
-
-<span class="news-basis">Link: “schizophrenic” → original (approved) indication</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizAFBVV95cUxNZ2JBanpHc0ZuVTBiOVFWV2g0cWY1TE1lUmhhSHhjR01ZS3ZiVEtFQ05Xd2pjMkZMcjJMMHp1MXpNa2oyanFNNzc4Z2J6SVI3TmdxWGFYZTlBUWJQU3d4WHNISGRuTTNQZkpycldDaVpZN2dYRkhhRjhqeHFiNnRZZU5OZ0xqbnZlRm5lTG9TMnF6VjZhdTZPRnlUZEJpeWlwdDJKX3ZDYTVrLXRUMXI5Ty1DWjF2UTlPREpYUklQQmlQbTBSdXFWTFY2SS0?oc=5)
 
 ---
 

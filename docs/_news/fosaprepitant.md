@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Fosaprepitant. 10 predicted indications."
 permalink: /news/fosaprepitant/
-last_modified_at: 2026-12-28
+last_modified_at: 2027-01-01
 ---
 
 # Fosaprepitant News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about Fosaprepitant?">
-<strong>Fosaprepitant</strong> currently has <strong>29 news articles</strong>, with 10 predicted indications.
+<strong>Fosaprepitant</strong> currently has <strong>28 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Fosaprepitant with the lates
 <p><a href="{{ '/drugs/fosaprepitant/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (29)
+## Related News (28)
 
 ### [Makana Eyre: A Christmas Letter And A Family Torn Apart By Leprosy - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizAFBVV95cUxPaWRlWHMwUzZTQ2ltNHNMVW9xNHp2QkQ3bDdBMU5kbzFTVHpZZmIyTnoza1I0UmR5ZUlkbklzcnhLSW5PN2hSdmpWS3V4elhHMlJTWjRjenJFeG93M05MQXI1Y0MwcmxYX0QxV1l4Tl80cVc2STA1d0VheU9UOFNqelVNU1J5cGhiazg3WFBHNXk3eGJXOGpUTVNSenBVUWk0UFNXWGVuMHdtWDlMTU5nX3FabTFnTUIxbW9sbHdEWEd0aU5YUlRobVN6WkY?oc=5)
 
@@ -321,16 +321,6 @@ Source: [Education International](https://news.google.com/rss/articles/CBMi5wFBV
 <span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L5)</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxPWHZyQkF4SzNUcnp1bHlHbTNmYW4wODdkeGxkU2FtN1p3cVJDREpqbFZmSDJxMDRFRWZKU2M4TUMwcUl6cGFIRXRac1V6cDQ2cTBzTEppd0E3djE5X2hidmxFVHpLTzNPUjQ3Skt5U3FmNEJGMUY1OGpEdkR2YmVZMzF6NGZIZ0k?oc=5)
-
----
-
-### [Pneumocystis Pneumonia and Infected Air Leak Complicate ECMO in Dermatomyositis Case](https://news.google.com/rss/articles/CBMirgFBVV95cUxNNUhGTHZiWUl2V1I5dmhESDRSM09oRmlLVmdHMEQ4Z1FnX1kwZVZneUFYOFVKdjZmcVl4cy1iN3pxNl93bzBBdTNLeHI1TU9XNnVFU29JNFFfckVLSExMdkZYZzRzRlY1Z2ltTDNVMG14TGpDX0Q3ZmR5WTVtek02TjQ5dHpsNHZFemFMUl9OdFE2U01QdTM2UlY4cTRlSkZ3R2w0VXMyZDE3STczckE?oc=5)
-
-2026-12-02 <span class="news-indication-tag">pneumonia</span> <span class="news-indication-tag">pneumocystis pneumonia</span>
-
-<span class="news-basis">Link: “pneumocystis pneumonia” → predicted indication “pneumocystosis” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirgFBVV95cUxNNUhGTHZiWUl2V1I5dmhESDRSM09oRmlLVmdHMEQ4Z1FnX1kwZVZneUFYOFVKdjZmcVl4cy1iN3pxNl93bzBBdTNLeHI1TU9XNnVFU29JNFFfckVLSExMdkZYZzRzRlY1Z2ltTDNVMG14TGpDX0Q3ZmR5WTVtek02TjQ5dHpsNHZFemFMUl9OdFE2U01QdTM2UlY4cTRlSkZ3R2w0VXMyZDE3STczckE?oc=5)
 
 ---
 

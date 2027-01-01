@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Prucalopride. 10 predicted indications."
 permalink: /news/prucalopride/
-last_modified_at: 2026-12-25
+last_modified_at: 2027-01-01
 ---
 
 # Prucalopride News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="What news is there about Prucalopride?">
-<strong>Prucalopride</strong> currently has <strong>4 news articles</strong>, with 10 predicted indications.
+<strong>Prucalopride</strong> currently has <strong>3 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Prucalopride with the latest
 <p><a href="{{ '/drugs/prucalopride/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (3)
 
 ### [An Giang proactively prevents the risk of HIV infection.](https://news.google.com/rss/articles/CBMigAFBVV95cUxPaGhxVGs2clVfRjg2WkxMeUMydVBITkVlMW9MdUdoUEoxNF9mVzFINmlHU3B3T0dhMmNqWWJtbmdrZWloWjR0Mzh1a0tPMEpTOUVDMGNzSDJNd3BsS2ROOEp0SHBDMkVQX1ZYdXczbzJ0ckY1WW9vNXhsU2hRdjZ2OQ?oc=5)
 
@@ -71,16 +71,6 @@ Source: [The Indian Express](https://news.google.com/rss/articles/CBMi7wFBVV95cU
 <span class="news-basis">Link: “homozygous familial hypercholesterolemia” → predicted indication “homozygous familial hypercholesterolemia” (L5)</span>
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMikgFBVV95cUxOLXY3QzY3NHhtSURLaVpqckhKZUp0UDFqVFRmQ3o3MFBWdzg0SUdKZHJWZnR3ZUxxckRVRkRJZVJINERLSk9FMHhyRG16b3gtRHdSbVNha3I5aHFWRzd3Vy1VOTRGMjJhWXBMNkZ0Y0xzUndiLVoxYUh2VWQtUzBGSUI2bXlUUWJRTjVYR1M2RjRydw?oc=5)
-
----
-
-### [﻿World AIDS Day: AHF raises concerns over rising HIV infection - Head Topics](https://news.google.com/rss/articles/CBMilAFBVV95cUxQY2p4VmEyUDFsYzcwM0EwMEkwc3Y4MDJ1OG42RnZrazRIVmhSdXMyMmVUbWRBWExkYVQzbEZkU1RJVmhYZDZfaFdsRkYyUWxrckVsRnlyNGtDYmhzeHNUU1RaYkdBamhkazB3cTE4SXdKLUtBZngxU2l2dDhwc0hJMWR4Mm40OWE3WGlXYWM1MXdjRkY3?oc=5)
-
-2026-12-02 <span class="news-indication-tag">hiv infection</span> <span class="news-indication-tag">HIV infection</span>
-
-<span class="news-basis">Link: “HIV infection” → predicted indication “HIV infectious disease” (L5)</span>
-
-Source: [Head Topics](https://news.google.com/rss/articles/CBMilAFBVV95cUxQY2p4VmEyUDFsYzcwM0EwMEkwc3Y4MDJ1OG42RnZrazRIVmhSdXMyMmVUbWRBWExkYVQzbEZkU1RJVmhYZDZfaFdsRkYyUWxrckVsRnlyNGtDYmhzeHNUU1RaYkdBamhkazB3cTE4SXdKLUtBZngxU2l2dDhwc0hJMWR4Mm40OWE3WGlXYWM1MXdjRkY3?oc=5)
 
 ---
 

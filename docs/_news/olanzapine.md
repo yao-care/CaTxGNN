@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Olanzapine. 2 predicted indications."
 permalink: /news/olanzapine/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Olanzapine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about Olanzapine?">
-<strong>Olanzapine</strong> currently has <strong>37 news articles</strong>, with 2 predicted indications.
+<strong>Olanzapine</strong> currently has <strong>42 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,77 @@ This page combines the AI-predicted indications for Olanzapine with the latest h
 <p><a href="{{ '/drugs/olanzapine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (37)
+## Related News (42)
+
+### [Getting the Diagnosis Right: Confirming Major Depressive Disorder When Bipolar Disorder Is Suspected](https://news.google.com/rss/articles/CBMipgFBVV95cUxNWjBsQW1Lbk1xQmUwNWRVaktyZUYwa2hVQV8zTGw5M0F6RGpta05uLS0zR01LaE9IS3FmV3d6QnF6S3pXS2h6WlRmbEtfTDBUU2c4QWVSTVZKaFFmTXE4b0ZvczJGcXlIY0doOWdnd2RfWkhpYXFsWmxLdi1rdlZrVDZfNnVKTmZRb3hlb3pOQTFXcHBlNERKazVreUVrSWN0YVJvTGhR?oc=5)
+
+2026-12-31 <span class="news-indication-tag">bipolar disorder</span>
+
+<span class="news-basis">Link: “bipolar disorder” → original (approved) indication</span>
+
+Source: [Psychiatrist.com](https://news.google.com/rss/articles/CBMipgFBVV95cUxNWjBsQW1Lbk1xQmUwNWRVaktyZUYwa2hVQV8zTGw5M0F6RGpta05uLS0zR01LaE9IS3FmV3d6QnF6S3pXS2h6WlRmbEtfTDBUU2c4QWVSTVZKaFFmTXE4b0ZvczJGcXlIY0doOWdnd2RfWkhpYXFsWmxLdi1rdlZrVDZfNnVKTmZRb3hlb3pOQTFXcHBlNERKazVreUVrSWN0YVJvTGhR?oc=5)
+
+---
+
+### [Welfare check for woman with bipolar disorder and schizophrenia off medication Ypsilanti MI - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOWnZteWx2VkdOOVBVZ1VtQUJtNUVPZFlkdGc5ZUsxM2Z6NE50Qzc5MGdicDNtcUhYcHhXRkZKZUd1eUM4YjA4bVdJUnNIUVdfZG1QM05OV1hFTG9pU0hhLWM4TlhCM0JFMGN0dFAtNEoyMkZ5WTZHNWtMOFlWaU1faG03bzNraVlYNDFpdEhOVFVIaVJrX3ktV0RyblZFa25pbnczWTZpaC1fQkFoME03bW1qb1p6RF9pelRSV2tqbnNfY1VxWUdpNHQwRkpfdVVIZm1aZ0c0QjlRSHlHeHRLT29SRQ?oc=5)
+
+2026-12-31 <span class="news-indication-tag">schizophrenia</span> <span class="news-indication-tag">bipolar disorder</span>
+
+<span class="news-basis">Link: “bipolar disorder” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOWnZteWx2VkdOOVBVZ1VtQUJtNUVPZFlkdGc5ZUsxM2Z6NE50Qzc5MGdicDNtcUhYcHhXRkZKZUd1eUM4YjA4bVdJUnNIUVdfZG1QM05OV1hFTG9pU0hhLWM4TlhCM0JFMGN0dFAtNEoyMkZ5WTZHNWtMOFlWaU1faG03bzNraVlYNDFpdEhOVFVIaVJrX3ktV0RyblZFa25pbnczWTZpaC1fQkFoME03bW1qb1p6RF9pelRSV2tqbnNfY1VxWUdpNHQwRkpfdVVIZm1aZ0c0QjlRSHlHeHRLT29SRQ?oc=5)
+
+---
+
+### [Churchill had bipolar disorder, claims Stephen Fry - The Telegraph](https://news.google.com/rss/articles/CBMimgFBVV95cUxNUEJqUVotYlJlZHV4STlDdEo1eThEZ2FOMUNkTFd5Rk56dUtFS0kxRlNGeUFmNVI0d3dudjBvbWZrQ3RVMHlINWZrTzNXbUxLLW5jZEcxWW5aZ0tCOTVzaW9DSGgxNGVOVEhRMnpjVVlkM0hBTkZ0SGVuR1V0RnVNMmVuRU9aaGtEaVZIWXpBaWhXUHVscjZvNVR3?oc=5)
+
+2026-12-31 <span class="news-indication-tag">bipolar disorder</span>
+
+<span class="news-basis">Link: “bipolar disorder” → original (approved) indication</span>
+
+Source: [The Telegraph](https://news.google.com/rss/articles/CBMimgFBVV95cUxNUEJqUVotYlJlZHV4STlDdEo1eThEZ2FOMUNkTFd5Rk56dUtFS0kxRlNGeUFmNVI0d3dudjBvbWZrQ3RVMHlINWZrTzNXbUxLLW5jZEcxWW5aZ0tCOTVzaW9DSGgxNGVOVEhRMnpjVVlkM0hBTkZ0SGVuR1V0RnVNMmVuRU9aaGtEaVZIWXpBaWhXUHVscjZvNVR3?oc=5)
+
+---
+
+### [Male with bipolar crisis taken into custody in Glasco, Saugerties NY - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQU0pYTWhrYnpqSm5NX0N1OWJ0czdOTldFRVN6OXgxTlYwb3AxY2dxbHF4akxnOFI4ejN5aTd3X2d3NTE4a2twY0tLekFzSEZsVDMtVnVjeGN3UTRFRTRkdXBWdFFBVTV1UDdEclllaUlOcWtEUkJfTlJGNFBGYVEwUnpZbE9qamFtTVFJSENna3o0MWM5Z01DR0Q2c3RqVGdxMjA5MVNuMWJrdWZCNV90aDZqZmphbEMyZ1NPR1NtMml5NjA?oc=5)
+
+2026-12-31 <span class="news-indication-tag">bipolar</span>
+
+<span class="news-basis">Link: “bipolar” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQU0pYTWhrYnpqSm5NX0N1OWJ0czdOTldFRVN6OXgxTlYwb3AxY2dxbHF4akxnOFI4ejN5aTd3X2d3NTE4a2twY0tLekFzSEZsVDMtVnVjeGN3UTRFRTRkdXBWdFFBVTV1UDdEclllaUlOcWtEUkJfTlJGNFBGYVEwUnpZbE9qamFtTVFJSENna3o0MWM5Z01DR0Q2c3RqVGdxMjA5MVNuMWJrdWZCNV90aDZqZmphbEMyZ1NPR1NtMml5NjA?oc=5)
+
+---
+
+### [Male with bipolar off meds in emotional crisis at store, Saugerties NY - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxQa3pFdHNKanB0SnZFZkxyMmpCY2txSHNVejdkQzVVWDlTb1BwMTVJb2ZlN3I4UkpQSm9RSU5aZm5xVkpFSDluNzF1Mnc4Sm55aTFwUnBMOERGSlNWc29lNHowX0VNb3ktZ3E0UDFJYXhzUXhaNTIzdmpxc3RXTW1LQWNaX1YwdW9vU2JXSVRIajhNTnotelpTMVdDZU5ab3o1NlRpQWJ2d2JWd0VGdzBrWkRvaWFYakIxalhkYzhHTzk4MUhLbkE?oc=5)
+
+2026-12-31 <span class="news-indication-tag">bipolar</span>
+
+<span class="news-basis">Link: “bipolar” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxQa3pFdHNKanB0SnZFZkxyMmpCY2txSHNVejdkQzVVWDlTb1BwMTVJb2ZlN3I4UkpQSm9RSU5aZm5xVkpFSDluNzF1Mnc4Sm55aTFwUnBMOERGSlNWc29lNHowX0VNb3ktZ3E0UDFJYXhzUXhaNTIzdmpxc3RXTW1LQWNaX1YwdW9vU2JXSVRIajhNTnotelpTMVdDZU5ab3o1NlRpQWJ2d2JWd0VGdzBrWkRvaWFYakIxalhkYzhHTzk4MUhLbkE?oc=5)
+
+---
+
+### [GMA News. . Food as Medicine — Van Gogh is Bipolar founder Jetro Vin Rafael on choosing life 
+
+“Bipolar is no longer a curse for me—it’s a gift.” 
+
+Can the food on your plate actually help heal your mind? 
+
+Howie Severino speaks with artist and chef Jetro Vin Rafael, founder of Quezon City's iconic restaurant, Van Gogh is Bipolar. 
+
+Jetro opens up about his struggle with clinical depression, his decision to move away from conventional medication, and his exploration of what he calls “mood-healing nutrition.” 
+
+He recounts how his relationship with food, together with his journey alongside his late partner, Robert Alejandro, helped transform personal crisis into a sanctuary of healing for others.](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNX0hBMThiTko0eDkwWFZ6ckdpSDdTLWd5Y0V6bklUZTV1dWhPdW9YaVZYSTZVZjE2TnJOanVlMWVXc29xT3NUNlE2UzlfdUZVeWpCd3Z6akFaYWJ1emQ3RmRtRjJtUkpEaF8taGtOOWdyay1Zem5CNE9XQzM0eEd0LW1UbEFGWU10OC1IcVZaai1wbk5zaEN6OTlkYzdGM0lmWGZWTGt2WGthSVEtLW5QTERFbGVab1FDb0ZtNWNqdC12Sm85Y1FFaHdIb1VEVGFXT2tQQQ?oc=5)
+
+2026-12-31 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">bipolar</span>
+
+<span class="news-basis">Link: “bipolar” → original (approved) indication</span>
+
+Source: [Facebook](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNX0hBMThiTko0eDkwWFZ6ckdpSDdTLWd5Y0V6bklUZTV1dWhPdW9YaVZYSTZVZjE2TnJOanVlMWVXc29xT3NUNlE2UzlfdUZVeWpCd3Z6akFaYWJ1emQ3RmRtRjJtUkpEaF8taGtOOWdyay1Zem5CNE9XQzM0eEd0LW1UbEFGWU10OC1IcVZaai1wbk5zaEN6OTlkYzdGM0lmWGZWTGt2WGthSVEtLW5QTERFbGVab1FDb0ZtNWNqdC12Sm85Y1FFaHdIb1VEVGFXT2tQQQ?oc=5)
+
+---
 
 ### ['Reacher' Star Alan Ritchson's Rune King Thor Instagram Post Sparks Online Speculation About a Manic Episode - International Business Times UK](https://news.google.com/rss/articles/CBMikwFBVV95cUxQS0RiUXhZTklrazAzMEZBdFB1cDE1TVc4MW1jM1pqWkNwZlg5RkduUDA5aG5ocGRkRkh5WkJPOTk0aDZacWpoTGpYQVZmSlZYOW9jN1ZaQ2RvanpJa1E2MV91SjMwdXFzanBNYzBwUW1yMHJjdm9od1NieUJTbGFLSGNGOXI5YTM2UGJ4azhncE13STQ?oc=5)
 
@@ -393,16 +463,6 @@ Source: [kalkine.com](https://news.google.com/rss/articles/CBMizgFBVV95cUxNNHprb
 <span class="news-basis">Link: “bipolar” → original (approved) indication</span>
 
 Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMisgFBVV95cUxOWWxhbDV5bEE1MkhxeXR4dFc0c1hHaDRzS1RxTE5jR2VSNjVFM01SUEdNZENQdEZpaVhfNS1tbXg2c19wcmQ2N1JGNUxJNHY2RjNZNmJ4bHI0UzRPVUtkQWpLVWx0XzFLVFRiY3FxWVFZMEZxVXhyZXRfYXNqeHpvWWFNQnBkZVBpSHZNUjZvRGd0cnBXV3BYNFhmQXlCcEJCVWYzWUtnRzhGM2hmWjJueDdR?oc=5)
-
----
-
-### [Case report describes paraneoplastic encephalitis mimicking bipolar disorder after vulvar cancer](https://news.google.com/rss/articles/CBMivgFBVV95cUxQcmlpMVlBcEJxQmh0UkdVbGRUeWdZa2x5cHpDN21BRWpIY0l6VWNLTm5MRTFaTjlZeHdCVUV2a3lZeVgtMU9QV200ZWtQUEpDbXpkRU4xeFNBSElIRXM3WkNvb202X2Rnbmc4cG5fd2RRSVBvN0VLTk5ld0RRbzU3R3ZPQVV0cXRuZUxIV0thWHJPLXg4TGVSQmI2dEhobko4LVQ4QkN4WXRQRkN2b0pMMldib0V2N2dyeFdmbENR?oc=5)
-
-2026-12-02 <span class="news-indication-tag">vulvar cancer</span> <span class="news-indication-tag">bipolar disorder</span>
-
-<span class="news-basis">Link: “bipolar disorder” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMivgFBVV95cUxQcmlpMVlBcEJxQmh0UkdVbGRUeWdZa2x5cHpDN21BRWpIY0l6VWNLTm5MRTFaTjlZeHdCVUV2a3lZeVgtMU9QV200ZWtQUEpDbXpkRU4xeFNBSElIRXM3WkNvb202X2Rnbmc4cG5fd2RRSVBvN0VLTk5ld0RRbzU3R3ZPQVV0cXRuZUxIV0thWHJPLXg4TGVSQmI2dEhobko4LVQ4QkN4WXRQRkN2b0pMMldib0V2N2dyeFdmbENR?oc=5)
 
 ---
 

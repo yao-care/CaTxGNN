@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Sulfasalazine. 8 predicted indications."
 permalink: /news/sulfasalazine/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Sulfasalazine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about Sulfasalazine?">
-<strong>Sulfasalazine</strong> currently has <strong>34 news articles</strong>, with 8 predicted indications.
+<strong>Sulfasalazine</strong> currently has <strong>33 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ This page combines the AI-predicted indications for Sulfasalazine with the lates
 <p><a href="{{ '/drugs/sulfasalazine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (34)
+## Related News (33)
 
 ### [WNT1’s Effects on Osteoarthritis Shift Across Disease Stages in Mice](https://news.google.com/rss/articles/CBMilwFBVV95cUxQN0F6dVlSYzQyX2hHN2dKV1ZaZDBaeDMtYU54TEZoSXlIa3YzZDNtQVJPd09STThfWG1BTldlSUdWN2ZURURMM2pRUkp2NGNBclNOSWUwZ1FMeDRlYmZpYmZRd0FNZnFrYWpTaDUydGViNl9VYUxBM3RtNXJPSFk0dEtDZXJoQzlvZkEwa3NZSjhsU3ZudWN3?oc=5)
 
@@ -369,16 +369,6 @@ Source: [News-Medical](https://news.google.com/rss/articles/CBMixgFBVV95cUxNN2pi
 <span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMitAFBVV95cUxPSVJySllIejZzQTRlR2MzYVlCZy1pb2owNjZPQ093NTI4eHR6ZnIwX3lrM0VUemR3a3g3RXJQRklHU2swYTVxN2xHRVZxa3BJdDFtVW94bDVkMGVGb0VSeXJ3SG5SMkJrbW9mTkdEMHo5VTVOLXJkUUhyQkFaR2h2akw0Ukw2S3dqck12WW95OW50QlZCUWh4NDdURGk1T3ZXbEJneXgwTUllMHRxVkcwM0c5Z3I?oc=5)
-
----
-
-### [Computational Study Prioritizes Three Candidate Osteoarthritis Genes and Entinostat](https://news.google.com/rss/articles/CBMirAFBVV95cUxOaXhJUGo1a0pBd1NhZTFDRGVxUHZCOUFjUlV0bFdlWmlibVZvdmw2ZV96VTJsVEhSeGxQN1RoRmpzeklvQ3VwVGlvQ2ctSkRRWWxzZks5QVdkWmgtV2VobW9HWGVQMUxlaVVtbVBvMnl4cENqUzB2ZWxmbWExYTR0Z1l0SVBoc2xBOHQ5UFcyYlVVeERVS2VJcnRPaXJJd0w3QVU2NEhucHZ1UC00?oc=5)
-
-2026-12-02 <span class="news-indication-tag">osteoarthritis</span>
-
-<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirAFBVV95cUxOaXhJUGo1a0pBd1NhZTFDRGVxUHZCOUFjUlV0bFdlWmlibVZvdmw2ZV96VTJsVEhSeGxQN1RoRmpzeklvQ3VwVGlvQ2ctSkRRWWxzZks5QVdkWmgtV2VobW9HWGVQMUxlaVVtbVBvMnl4cENqUzB2ZWxmbWExYTR0Z1l0SVBoc2xBOHQ5UFcyYlVVeERVS2VJcnRPaXJJd0w3QVU2NEhucHZ1UC00?oc=5)
 
 ---
 

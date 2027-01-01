@@ -3,9 +3,9 @@ layout: default
 title: "Alzheimer's (Alzheimer disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about Alzheimer's (Alzheimer disease). 41 articles, 2 related drugs."
+description: "Health news about Alzheimer's (Alzheimer disease). 37 articles, 2 related drugs."
 permalink: /news/alzheimer-disease/
-last_modified_at: 2026-12-29
+last_modified_at: 2027-01-01
 ---
 
 # Alzheimer's (Alzheimer disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="What news is there about Alzheimer's (Alzheimer disease)?">
-<strong>Alzheimer's (Alzheimer disease)</strong> currently has <strong>41 news articles</strong> and 2 related drugs.
+<strong>Alzheimer's (Alzheimer disease)</strong> currently has <strong>37 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ This page brings together the latest health news about “Alzheimer's” and lis
 </ul>
 </div>
 
-## Related News (41)
+## Related News (37)
 
 ### [The protein cartographer who wants to anticipate Alzheimer's - Diari ARA](https://news.google.com/rss/articles/CBMiswFBVV95cUxOQmV3LWhjMXdTWWZNeGJfS2ZaYTlfbzdHZXBuTDZ2RGpyMFMxdFY4Tl9DeUVrbXVoZEVOY3QydHdmdkVoamlyUkNLUnlCOVJQd0Y3MXV2RVp4WXFtRjBtVWR3dmVwaE9Cb2YzNUd3SU95X0JWTnZSdUhvVmNqVjE2MW5BZkxQZnFnQTVDbjBBcG00OHplOHJQOGYwRjhxU2VjOXkxYVRhN1I3ZDNUaUQxcmF4VQ?oc=5)
 
@@ -326,38 +326,6 @@ Source: [The Mirror](https://news.google.com/rss/articles/CBMilwFBVV95cUxQQ0tkZm
 2026-12-02
 
 Source: [Daily Mail](https://news.google.com/rss/articles/CBMioAFBVV95cUxQaHo0NGV4R19KSGpjeUNhSUN1czlWYTFXZ1J4dnZnaFFBOFpzMzVEazVuOTdaNFdtbEV3bEpGaVFBRHI1ZVdqS1hRRi1KdVRtejdyTWVqYkNaTU93aWRiWFU0dnJSdnBUNVI0bGZ1VHFuZm56RnhHMnphcXJ3MUNPZnlXMzZPUkFzVExEbWxxeDdkQURGOUNRelczQ3ZVNlpK?oc=5)
-
----
-
-### [Digital games linked to reduced restlessness in people with dementia: Study - Medical Dialogues](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNcWUzWTd5TTY5QWhWNWE1MjdOTDhqOTdicEJneG9rRmZvQ1lFalQzZXQxZmp3c0ZOamFtYUZCWGJkdWc2NS1yRE1KeDJzeHdSQ1dlQk5jczFURWo2a1NBdHpnb2l6eUkxTGFWV0FZeTJ1a1pMU2lDOU8tZmlZaXhUcndFX194cjh0NXBPU2RMVm1UWS1GRnhsV0VFMEg3WnV3aU5NZENaNzRhTDFWdlpZelNkblBMYklYN1VGSGRJYTlKWmVMQmlDdWJWY3Z3R1ZzZ1JCdWdnTWnSAdgBQVVfeXFMTXFlM1k3eU02OUFoVjVhNTI3Tkw4ajk3YnBCZ3hva0Zmb0NZRWpUM2V0MWZqd3NGTmphbWFGQlhiZHVnNjUtckRNSngyc3h3UkNXZUJOY3MxVEVqNmtTQXR6Z29penlJMUxhVldBWXkydWtaTFNpQzlPLWZpWWl4VHJ3RV9feHI4dDVwT1NkTFZtVFktRkZ4bFdFRTBIN1p1d2lOTWRDWjc0YUwxVnZaWXpTZG5QTGJJWDdVRkhkSWE5SlplTEJpQ3ViVmN2d0dWc2dSQnVnZ01p?oc=5)
-
-2026-12-02
-
-Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNcWUzWTd5TTY5QWhWNWE1MjdOTDhqOTdicEJneG9rRmZvQ1lFalQzZXQxZmp3c0ZOamFtYUZCWGJkdWc2NS1yRE1KeDJzeHdSQ1dlQk5jczFURWo2a1NBdHpnb2l6eUkxTGFWV0FZeTJ1a1pMU2lDOU8tZmlZaXhUcndFX194cjh0NXBPU2RMVm1UWS1GRnhsV0VFMEg3WnV3aU5NZENaNzRhTDFWdlpZelNkblBMYklYN1VGSGRJYTlKWmVMQmlDdWJWY3Z3R1ZzZ1JCdWdnTWnSAdgBQVVfeXFMTXFlM1k3eU02OUFoVjVhNTI3Tkw4ajk3YnBCZ3hva0Zmb0NZRWpUM2V0MWZqd3NGTmphbWFGQlhiZHVnNjUtckRNSngyc3h3UkNXZUJOY3MxVEVqNmtTQXR6Z29penlJMUxhVldBWXkydWtaTFNpQzlPLWZpWWl4VHJ3RV9feHI4dDVwT1NkTFZtVFktRkZ4bFdFRTBIN1p1d2lOTWRDWjc0YUwxVnZaWXpTZG5QTGJJWDdVRkhkSWE5SlplTEJpQ3ViVmN2d0dWc2dSQnVnZ01p?oc=5)
-
----
-
-### [Vitamin D and Alzheimer's Disease: Researchers Explore Potential Brain Health Benefits - Medical Dialogues](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPdTA0SDZLVG9ETlVpRkdsUkRBTGQ1cEI2NGhnR3ozazhWajh2ZWtjYUN3X0JtcW9nWWl4X1Utd3B2U1ktblFoTEdxUllmQ3BhdmFUaUx5ZGpBUnE5UXpqQldWVWZnaVJuTUtJMmZUYm9XRGZ3TkxTRTV6bDItU2JtT1dfc0QzTlc3OFh2a2hhVGNwaWFwZGNyclE4X1FQQ01ZYjhxVDJoNGpxLUU0QUlNQnB2WTdUcHlzdzV1bUhSS0lKdERBcHZFM0Ryc2F0T25VNjA5WkJFMW0tcHRvQXF2dy1JQWlrV0E2dmfSAe8BQVVfeXFMTkNpeWYtdjdWbTh2M3BoZV9Kc3hSNnRBeVZYZkx4SmFVUEl0b2ZlYW5BN1RlR0FDUV9WVW8zNWpEa09fVHl1YWl3UDBrQ3Q5Z3V0VmMxMGlDcG5pV1FrX1ZGQjBvVFNDNG9vbXJ5Mjk1SUx2Zmo5V21EbkRQcEhScS0yN2h6VllHUWFhdDc3dDBwbFZXLUlZMm1nU0drSmFQSzNrcTZlY3pyd2psQml2ekNtTTIzMWxWVmU4LU9mQ3paWm5Dbmx1Y0RwS0pjbHdMXzBkS21HQWw4Ym81czVKRmQ2U2NGNlZURE9mZHFCNzA?oc=5)
-
-2026-12-02
-
-Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPdTA0SDZLVG9ETlVpRkdsUkRBTGQ1cEI2NGhnR3ozazhWajh2ZWtjYUN3X0JtcW9nWWl4X1Utd3B2U1ktblFoTEdxUllmQ3BhdmFUaUx5ZGpBUnE5UXpqQldWVWZnaVJuTUtJMmZUYm9XRGZ3TkxTRTV6bDItU2JtT1dfc0QzTlc3OFh2a2hhVGNwaWFwZGNyclE4X1FQQ01ZYjhxVDJoNGpxLUU0QUlNQnB2WTdUcHlzdzV1bUhSS0lKdERBcHZFM0Ryc2F0T25VNjA5WkJFMW0tcHRvQXF2dy1JQWlrV0E2dmfSAe8BQVVfeXFMTkNpeWYtdjdWbTh2M3BoZV9Kc3hSNnRBeVZYZkx4SmFVUEl0b2ZlYW5BN1RlR0FDUV9WVW8zNWpEa09fVHl1YWl3UDBrQ3Q5Z3V0VmMxMGlDcG5pV1FrX1ZGQjBvVFNDNG9vbXJ5Mjk1SUx2Zmo5V21EbkRQcEhScS0yN2h6VllHUWFhdDc3dDBwbFZXLUlZMm1nU0drSmFQSzNrcTZlY3pyd2psQml2ekNtTTIzMWxWVmU4LU9mQ3paWm5Dbmx1Y0RwS0pjbHdMXzBkS21HQWw4Ym81czVKRmQ2U2NGNlZURE9mZHFCNzA?oc=5)
-
----
-
-### [Uncertain Dementia Risk Evidence Should Not Drive Menopause Hormone Therapy Decisions](https://news.google.com/rss/articles/CBMirwFBVV95cUxQTWNnRVdSVDBCazl5NldEYzhKeGYyS2VDbWt0bF9iOTB2NEI0dVhLVjFSVTB4TU9CMmNjc0RfTFRxenU3RmVPbTY0TzFkVFhja1oxTlZ4WVNiTFF6Zkx2X3Q3VVhvQ2Z6eGZsR0d3YjBhaDY0cmlPMzloWmJfMWFNUGNVYUJSLWpkRHIxNzVtQ01CSk5DVGV2U2NUcWhtT3NLOVVEQ3lRVmNVNjQtbFZV?oc=5)
-
-2026-12-02
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirwFBVV95cUxQTWNnRVdSVDBCazl5NldEYzhKeGYyS2VDbWt0bF9iOTB2NEI0dVhLVjFSVTB4TU9CMmNjc0RfTFRxenU3RmVPbTY0TzFkVFhja1oxTlZ4WVNiTFF6Zkx2X3Q3VVhvQ2Z6eGZsR0d3YjBhaDY0cmlPMzloWmJfMWFNUGNVYUJSLWpkRHIxNzVtQ01CSk5DVGV2U2NUcWhtT3NLOVVEQ3lRVmNVNjQtbFZV?oc=5)
-
----
-
-### [What is childhood dementia? New treatments are giving families hope - USA Today](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVUtubWxZQnJLODVWRzNvazlBb2laeWRVdDVFUG5yMWxZeTM3Q1hHbVZHVW53VkRIMVJ0LWRyRlRPZVdGUmRpZ3ZZNHZXck9jcjVvSTBIS1dNUGVSVHdlU0Y4anNXTFJhTWpJUnNwTnFXdlQ1bTIyd1h3YjNCTE9PTWpnU21HYlZuNkpWNHptSm92Mnd5a0RjVWdfLS1tWGRqMEp2Q0NCS3Z0a3NCYXQxYWItdm9URmRiYjU4R25YMXo?oc=5)
-
-2026-12-01
-
-Source: [USA Today](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVUtubWxZQnJLODVWRzNvazlBb2laeWRVdDVFUG5yMWxZeTM3Q1hHbVZHVW53VkRIMVJ0LWRyRlRPZVdGUmRpZ3ZZNHZXck9jcjVvSTBIS1dNUGVSVHdlU0Y4anNXTFJhTWpJUnNwTnFXdlQ1bTIyd1h3YjNCTE9PTWpnU21HYlZuNkpWNHptSm92Mnd5a0RjVWdfLS1tWGRqMEp2Q0NCS3Z0a3NCYXQxYWItdm9URmRiYjU4R25YMXo?oc=5)
 
 ---
 

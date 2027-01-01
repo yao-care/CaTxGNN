@@ -3,9 +3,9 @@ layout: default
 title: "bladder infection (cystitis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about bladder infection (cystitis). 10 articles, 1 related drugs."
+description: "Health news about bladder infection (cystitis). 11 articles, 1 related drugs."
 permalink: /news/cystitis/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # bladder infection (cystitis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about bladder infection (cystitis)?">
-<strong>bladder infection (cystitis)</strong> currently has <strong>10 news articles</strong> and 1 related drugs.
+<strong>bladder infection (cystitis)</strong> currently has <strong>11 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “bladder infection” a
 </ul>
 </div>
 
-## Related News (10)
+## Related News (11)
+
+### [68-year-old woman with fall and bladder infection, The Dalles OR - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivgFBVV95cUxOTjZvcS1QOHJZMVROVmQ1ek1jRFM4NnNkaXdJc25UMkNRUnVpbVJzTmgzc2hiNG9xSm1BRms1T3k4d3pDSnpzenc1ZUFGS2p2aU9pVDZQcmVVUVBxcTctcU1ydjAtTHU0a3VLUnBEQXZaaG9hTU1SdkZITHlGc29qOERiQjJVeHYwNXl0VWdHYi16QVZ6cjZZUHVpRU5hT3huYWh2bkQ4WGhkWWJKZllpblVHbXo2NDZlMDRyUE93?oc=5)
+
+2026-12-31
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivgFBVV95cUxOTjZvcS1QOHJZMVROVmQ1ek1jRFM4NnNkaXdJc25UMkNRUnVpbVJzTmgzc2hiNG9xSm1BRms1T3k4d3pDSnpzenc1ZUFGS2p2aU9pVDZQcmVVUVBxcTctcU1ydjAtTHU0a3VLUnBEQXZaaG9hTU1SdkZITHlGc29qOERiQjJVeHYwNXl0VWdHYi16QVZ6cjZZUHVpRU5hT3huYWh2bkQ4WGhkWWJKZllpblVHbXo2NDZlMDRyUE93?oc=5)
+
+---
 
 ### [56-year-old female with kidney and bladder infection, Akron NY - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiugFBVV95cUxQUU01ZDdjSWhRUDUxY3lCVlMtbGpqWWJKd2lnaHJvNUpEeHpOQXJybzJNeVkyUEk5N3NyS0R2c2JYNzFyb21FeGxseGgtbmh5M3hrbE9mamVlQ0pBZXVYcXFORElwWG9nQ09CdFRKd0M0U1BveGtmMXhNNk90RHpIUWhkVGhLcmpTSGhGeGJVNW9tX2RIaU5OaDJTYUFxY2l1emJ2d2Z1cHRLaFlURlhDVkZ5RDh4YldROXc?oc=5)
 

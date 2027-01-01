@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cefprozil. 10 predicted indications."
 permalink: /news/cefprozil/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Cefprozil News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about Cefprozil?">
-<strong>Cefprozil</strong> currently has <strong>30 news articles</strong>, with 10 predicted indications.
+<strong>Cefprozil</strong> currently has <strong>29 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Cefprozil with the latest he
 <p><a href="{{ '/drugs/cefprozil/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (30)
+## Related News (29)
 
 ### [Amaia Montero returns after pneumonia and hospitalization](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNGsxbkJpbEs1Sk1hS1ZaaFU1SDFfZUpoSUVsUDI4eVVsQmg5Vy1LUE9mY2NpYXdYZ1BheDNzT29tMDgxZU9uMjd3R1RCaFpVbVY2ZUNkdzBYWTVuZUhtQ3NWZjJHUnNiemFvZEp0Q0NnSmpmSUZCaUprakxlVms0WHF4ZGRGWUVoX2I2Z3FxQ25Uel80bnBoVTJ5bjc5Znh4ZFc4Y09FcXFyWG9qMmpwekowY1ljQjZ1blhCOG9sNzFKZw?oc=5)
 
@@ -331,16 +331,6 @@ Source: [Hindustan Times](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQR
 <span class="news-basis">Link: “gonorrhoea” → predicted indication “gonococcal urethritis” (L5)</span>
 
 Source: [Head Topics](https://news.google.com/rss/articles/CBMinAFBVV95cUxPSHYxajVVbWdUTFpGV2FyVFR3WjhQV25VbDZaNVlsbHUxZURoX1pqUTJoM0xTd011UGFVckdaQnFHZWZrcV80aWNRV214cXkzZTZMSmp4TGFjVmFhT2V0ZU5xMEh1c1lzY1BtYnhDWFVjYXo3bk1DWktsclY4N3RsSFZzYjcxOVVXeGJEYTU4djdjNUVVQmIwV1FiSjc?oc=5)
-
----
-
-### [Pneumocystis Pneumonia and Infected Air Leak Complicate ECMO in Dermatomyositis Case](https://news.google.com/rss/articles/CBMirgFBVV95cUxNNUhGTHZiWUl2V1I5dmhESDRSM09oRmlLVmdHMEQ4Z1FnX1kwZVZneUFYOFVKdjZmcVl4cy1iN3pxNl93bzBBdTNLeHI1TU9XNnVFU29JNFFfckVLSExMdkZYZzRzRlY1Z2ltTDNVMG14TGpDX0Q3ZmR5WTVtek02TjQ5dHpsNHZFemFMUl9OdFE2U01QdTM2UlY4cTRlSkZ3R2w0VXMyZDE3STczckE?oc=5)
-
-2026-12-02 <span class="news-indication-tag">pneumonia</span> <span class="news-indication-tag">pneumocystis pneumonia</span>
-
-<span class="news-basis">Link: “pneumonia” → predicted indication “pneumonia” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirgFBVV95cUxNNUhGTHZiWUl2V1I5dmhESDRSM09oRmlLVmdHMEQ4Z1FnX1kwZVZneUFYOFVKdjZmcVl4cy1iN3pxNl93bzBBdTNLeHI1TU9XNnVFU29JNFFfckVLSExMdkZYZzRzRlY1Z2ltTDNVMG14TGpDX0Q3ZmR5WTVtek02TjQ5dHpsNHZFemFMUl9OdFE2U01QdTM2UlY4cTRlSkZ3R2w0VXMyZDE3STczckE?oc=5)
 
 ---
 

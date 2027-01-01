@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Desvenlafaxine. 8 predicted indications."
 permalink: /news/desvenlafaxine/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Desvenlafaxine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about Desvenlafaxine?">
-<strong>Desvenlafaxine</strong> currently has <strong>31 news articles</strong>, with 8 predicted indications.
+<strong>Desvenlafaxine</strong> currently has <strong>32 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,27 @@ This page combines the AI-predicted indications for Desvenlafaxine with the late
 <p><a href="{{ '/drugs/desvenlafaxine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (31)
+## Related News (32)
+
+### [GMA News. . Food as Medicine — Van Gogh is Bipolar founder Jetro Vin Rafael on choosing life 
+
+“Bipolar is no longer a curse for me—it’s a gift.” 
+
+Can the food on your plate actually help heal your mind? 
+
+Howie Severino speaks with artist and chef Jetro Vin Rafael, founder of Quezon City's iconic restaurant, Van Gogh is Bipolar. 
+
+Jetro opens up about his struggle with clinical depression, his decision to move away from conventional medication, and his exploration of what he calls “mood-healing nutrition.” 
+
+He recounts how his relationship with food, together with his journey alongside his late partner, Robert Alejandro, helped transform personal crisis into a sanctuary of healing for others.](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNX0hBMThiTko0eDkwWFZ6ckdpSDdTLWd5Y0V6bklUZTV1dWhPdW9YaVZYSTZVZjE2TnJOanVlMWVXc29xT3NUNlE2UzlfdUZVeWpCd3Z6akFaYWJ1emQ3RmRtRjJtUkpEaF8taGtOOWdyay1Zem5CNE9XQzM0eEd0LW1UbEFGWU10OC1IcVZaai1wbk5zaEN6OTlkYzdGM0lmWGZWTGt2WGthSVEtLW5QTERFbGVab1FDb0ZtNWNqdC12Sm85Y1FFaHdIb1VEVGFXT2tQQQ?oc=5)
+
+2026-12-31 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">bipolar</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication</span>
+
+Source: [Facebook](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNX0hBMThiTko0eDkwWFZ6ckdpSDdTLWd5Y0V6bklUZTV1dWhPdW9YaVZYSTZVZjE2TnJOanVlMWVXc29xT3NUNlE2UzlfdUZVeWpCd3Z6akFaYWJ1emQ3RmRtRjJtUkpEaF8taGtOOWdyay1Zem5CNE9XQzM0eEd0LW1UbEFGWU10OC1IcVZaai1wbk5zaEN6OTlkYzdGM0lmWGZWTGt2WGthSVEtLW5QTERFbGVab1FDb0ZtNWNqdC12Sm85Y1FFaHdIb1VEVGFXT2tQQQ?oc=5)
+
+---
 
 ### [College Student Depression and Anxiety Fell Again in 2026, but One in Three Still Reports Depressive Symptoms - Medical Daily](https://news.google.com/rss/articles/CBMimwFBVV95cUxPdHkwQm5yLXo1LXlTblpVVkQ5Y3c0YlRMcGVzMEFoT1lOVm9NRGNRS1lxWGlIdEd4TjBoNEs4TWZ4REoyM1JsTWxVYkUxZXQ2WUppcmpCaE1idVRNQmRYR2U3andrLWRhNmNQbl9ndFNPYkVUUGU1c2haRFRkSi1pSGtraWFuSVhMdjIyakVHaXpQdnJBMHVwcW52SQ?oc=5)
 

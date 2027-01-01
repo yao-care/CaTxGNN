@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Midazolam. 1 predicted indications."
 permalink: /news/midazolam/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Midazolam News
@@ -34,6 +34,26 @@ This page combines the AI-predicted indications for Midazolam with the latest he
 </div>
 
 ## Related News (50)
+
+### [Nervous New Year? Understanding Anxiety After Drinking - Cleveland Clinic Newsroom](https://news.google.com/rss/articles/CBMiowFBVV95cUxQU2VjZHpuSlZVZDVnSUE1aTVHMTV0ZEFFLXJqWWhqWkxSeDIyM2IyTVlWODc0OG5TcGViSnNhbnJrTnIxTTFfOFBwYkc3dHc1SF9ZMFFCRmtwUFpfZWVPS20tLWNLMmpJZGJTUUtnZWI3Q0lQZDlUdXhKOE1MSG5NS283eWRSVXhXS3dJZkxhQ3VHdHJQeWVadi1kNkRBdVhwdEdB?oc=5)
+
+2027-01-01 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [Cleveland Clinic Newsroom](https://news.google.com/rss/articles/CBMiowFBVV95cUxQU2VjZHpuSlZVZDVnSUE1aTVHMTV0ZEFFLXJqWWhqWkxSeDIyM2IyTVlWODc0OG5TcGViSnNhbnJrTnIxTTFfOFBwYkc3dHc1SF9ZMFFCRmtwUFpfZWVPS20tLWNLMmpJZGJTUUtnZWI3Q0lQZDlUdXhKOE1MSG5NS283eWRSVXhXS3dJZkxhQ3VHdHJQeWVadi1kNkRBdVhwdEdB?oc=5)
+
+---
+
+### [Hours of anxiety for Maria Giovanna Piroddi, who vanished from Ilbono: her last phone signal was in Cagliari. - L'Unione Sarda](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQWEF0OWhsalhoZmNCMFJBajhDazA5X203RWdTVU92aTdvZm4tNTl6OWdkVEFobEdtSmF3TW9OM3NOR3k0ZTJzX1pYaUNpWktEcTd0dGxCRzVGcUlYZl9zVVFwNFZtNVV5RE04dFdURTJnbE1Mc0NqbVBKcVpLd0lMM0xaeDItekFUVnMwdkdoME0wX3cwY0M1RV9fNWRCazEzLXhUUUlqSXVRc3lGSnFhSTBSdV9GbjBJWmswUUpFQnA5Y0d5ZkFrWlVmNktlNzBJSjVaS2UxUnY3Mk40a0FPTWpBcDlUa2ZUWXfSAfIBQVVfeXFMT1JpR01DcUZjWExVNHlGdWhGWU1JTEowLTlYS0NpMmo2RThXLTB2a1NYXzA3Z3h3Sy1Qc0ZscnpUWThienZNR1Z0QkRUbWtXT1JfZW1xN0VTcmYxWGN5OV9xdGhfWVZVWGlBUUpBQnZqVjFjeXFrZGk1SzhhLVV6amFMWTBFckZOLVRabGt5SjdjYkdxdGJNR0k3X0hnZUVJUEwwVHV5RXI4OUxDUTlMZ3ZGSlNBWTJLRnlmOUNTcEp4ZVZ1VzllbXRrSEFoVE53N282MzJFV1RDRGVuR1FZT0g4dGgwT1hxVUdfMUVNVTQ4Qmc?oc=5)
+
+2026-12-31 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [L'Unione Sarda](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQWEF0OWhsalhoZmNCMFJBajhDazA5X203RWdTVU92aTdvZm4tNTl6OWdkVEFobEdtSmF3TW9OM3NOR3k0ZTJzX1pYaUNpWktEcTd0dGxCRzVGcUlYZl9zVVFwNFZtNVV5RE04dFdURTJnbE1Mc0NqbVBKcVpLd0lMM0xaeDItekFUVnMwdkdoME0wX3cwY0M1RV9fNWRCazEzLXhUUUlqSXVRc3lGSnFhSTBSdV9GbjBJWmswUUpFQnA5Y0d5ZkFrWlVmNktlNzBJSjVaS2UxUnY3Mk40a0FPTWpBcDlUa2ZUWXfSAfIBQVVfeXFMT1JpR01DcUZjWExVNHlGdWhGWU1JTEowLTlYS0NpMmo2RThXLTB2a1NYXzA3Z3h3Sy1Qc0ZscnpUWThienZNR1Z0QkRUbWtXT1JfZW1xN0VTcmYxWGN5OV9xdGhfWVZVWGlBUUpBQnZqVjFjeXFrZGk1SzhhLVV6amFMWTBFckZOLVRabGt5SjdjYkdxdGJNR0k3X0hnZUVJUEwwVHV5RXI4OUxDUTlMZ3ZGSlNBWTJLRnlmOUNTcEp4ZVZ1VzllbXRrSEFoVE53N282MzJFV1RDRGVuR1FZT0g4dGgwT1hxVUdfMUVNVTQ4Qmc?oc=5)
+
+---
 
 ### [College Student Depression and Anxiety Fell Again in 2026, but One in Three Still Reports Depressive Symptoms - Medical Daily](https://news.google.com/rss/articles/CBMimwFBVV95cUxPdHkwQm5yLXo1LXlTblpVVkQ5Y3c0YlRMcGVzMEFoT1lOVm9NRGNRS1lxWGlIdEd4TjBoNEs4TWZ4REoyM1JsTWxVYkUxZXQ2WUppcmpCaE1idVRNQmRYR2U3andrLWRhNmNQbl9ndFNPYkVUUGU1c2haRFRkSi1pSGtraWFuSVhMdjIyakVHaXpQdnJBMHVwcW52SQ?oc=5)
 
@@ -524,26 +544,6 @@ Source: [WDET 101.9 FM](https://news.google.com/rss/articles/CBMinAFBVV95cUxPZWE
 <span class="news-basis">Link: “anxiety” → original (approved) indication</span>
 
 Source: [NBC News](https://news.google.com/rss/articles/CBMinAFBVV95cUxOcnM4ZVNHZXNQc2kxNVJJQk42eHAxQ2trQjhuM19rTEV1M2hpYmhUb3pJaktsbUFZVGtlNzVMeDF2cUY1WmNuZFFVcXFwTmNhdVkzbHc1SzlXU3MwUHROR3BYR2UwNG01VzZETmc4c1U2aE1VZ0xxb3NfY1B0US1RT0FIWm03N1NSaHNlenJIN1BISHVQelQyUWdDZTM?oc=5)
-
----
-
-### [Further sell-off in tech stocks as anxiety grows over the future of AI - Yahoo Finance Australia](https://news.google.com/rss/articles/CBMigwFBVV95cUxOV0d1ZC1VdkNjU3NCSkJRMzVFdmdVLUJHb09DY3JtN0RzZ3UtVlpramNQQXZ5Q3AxbnRlejVOeTE3ajVkV0N4dDVBRF83aGp2Qkc2YXA4Zl9LLWt6VE5seUs4NXgxcUpCSDRtRzZQSHFadnplX2daTVZlYkEyVGM1bUEzcw?oc=5)
-
-2026-12-11 <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
-
-Source: [Yahoo Finance Australia](https://news.google.com/rss/articles/CBMigwFBVV95cUxOV0d1ZC1VdkNjU3NCSkJRMzVFdmdVLUJHb09DY3JtN0RzZ3UtVlpramNQQXZ5Q3AxbnRlejVOeTE3ajVkV0N4dDVBRF83aGp2Qkc2YXA4Zl9LLWt6VE5seUs4NXgxcUpCSDRtRzZQSHFadnplX2daTVZlYkEyVGM1bUEzcw?oc=5)
-
----
-
-### [Court confirms €150,000 for heirs of employee dismissed after anxiety breakdown - Times of Malta](https://news.google.com/rss/articles/CBMipgFBVV95cUxQRlR0Mzk0em5RMFJnOEh2dW5tb29KWnlEanc2ZHhQeUVfdGYzY3U3NjQyb2M3MVpkLVllOHJmVTRlUE1GYWlLbjgxaS1fYkdxN3k1ZDNWWHhXdUFFXzNJNEhUZzlKME8tX01LWUJnV0hCVzNKczM5aFFpWlRmVFhpWURReFJZSi02RnRHZEJDbGZselVNcWZGNVdjU0xYVFJmWFVET2dR?oc=5)
-
-2026-12-11 <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
-
-Source: [Times of Malta](https://news.google.com/rss/articles/CBMipgFBVV95cUxQRlR0Mzk0em5RMFJnOEh2dW5tb29KWnlEanc2ZHhQeUVfdGYzY3U3NjQyb2M3MVpkLVllOHJmVTRlUE1GYWlLbjgxaS1fYkdxN3k1ZDNWWHhXdUFFXzNJNEhUZzlKME8tX01LWUJnV0hCVzNKczM5aFFpWlRmVFhpWURReFJZSi02RnRHZEJDbGZselVNcWZGNVdjU0xYVFJmWFVET2dR?oc=5)
 
 ---
 

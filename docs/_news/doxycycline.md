@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Doxycycline. 10 predicted indications."
 permalink: /news/doxycycline/
-last_modified_at: 2026-12-28
+last_modified_at: 2027-01-01
 ---
 
 # Doxycycline News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about Doxycycline?">
-<strong>Doxycycline</strong> currently has <strong>30 news articles</strong>, with 10 predicted indications.
+<strong>Doxycycline</strong> currently has <strong>29 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Doxycycline with the latest 
 <p><a href="{{ '/drugs/doxycycline/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (30)
+## Related News (29)
 
 ### [Amaia Montero returns after pneumonia and hospitalization](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNGsxbkJpbEs1Sk1hS1ZaaFU1SDFfZUpoSUVsUDI4eVVsQmg5Vy1LUE9mY2NpYXdYZ1BheDNzT29tMDgxZU9uMjd3R1RCaFpVbVY2ZUNkdzBYWTVuZUhtQ3NWZjJHUnNiemFvZEp0Q0NnSmpmSUZCaUprakxlVms0WHF4ZGRGWUVoX2I2Z3FxQ25Uel80bnBoVTJ5bjc5Znh4ZFc4Y09FcXFyWG9qMmpwekowY1ljQjZ1blhCOG9sNzFKZw?oc=5)
 
@@ -331,16 +331,6 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMipAJBVV95cUxNUWhJb0xEcG
 <span class="news-basis">Link: “pneumonia” → original (approved) indication</span>
 
 Source: [Hindustan Times](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQREhrenByOXFqOEd0OGw0V3NYb2phNEMtUmlPM1RzWGxheGhvUGpoWFNIU2NheWo3VExfUUNpcDdXamd4YnByZ3NHX1F6QUpDTkZldE5KMVdiNnZmTXk1T0N0MGlBamVxMmRXWDZnV0JaeW81b2lRUnVESk45bTNfa043ZUVnZGZhOU04blVYcWdfMUlNQjM0R3lCcHlQOS1JbEZiS3dEN2hYSFRlQ2dtLWZBaEVuRk1FM2RlMGFMbndlbjZCQ2hNUTVSRS1BQXJVWGFLeEVtWEpscWJHUWVDaVZVcjdpYVVBTEloN2FMTWlXaGcwZXpN0gH8AUFVX3lxTE9EQ3BEQW1xaWlxMWc4YUV1Wm11WERwdVR0MjdkMU5Da3FVclk5Y1Z4aGktY2pVSnVIcGlnaVBadmtWVTFEcy10OVFyZm5fbHdlZk9pM0Nvbm0xQnNSQUdoQ0tfb1p4VlpjZXFJaF9RSzN0NGxLamxnbDlpVzZXYUtSbkdEUl9yeFN1cWdvV0ZvSmRJLWZZdXpJbG55VXR3OWFmRTlrZ20wS2Y4RVB1RVJXTEVXUFlvaVlVU0VOanBHeWloZ0ZKX0tfMFFBTDBkU2Jpdm9tWFVzNEl6WjM2SzBDNFdEU3NHb1RQYUJXN3FYMm1CXzczY21NdnZZRQ?oc=5)
-
----
-
-### [Pneumocystis Pneumonia and Infected Air Leak Complicate ECMO in Dermatomyositis Case](https://news.google.com/rss/articles/CBMirgFBVV95cUxNNUhGTHZiWUl2V1I5dmhESDRSM09oRmlLVmdHMEQ4Z1FnX1kwZVZneUFYOFVKdjZmcVl4cy1iN3pxNl93bzBBdTNLeHI1TU9XNnVFU29JNFFfckVLSExMdkZYZzRzRlY1Z2ltTDNVMG14TGpDX0Q3ZmR5WTVtek02TjQ5dHpsNHZFemFMUl9OdFE2U01QdTM2UlY4cTRlSkZ3R2w0VXMyZDE3STczckE?oc=5)
-
-2026-12-02 <span class="news-indication-tag">pneumonia</span> <span class="news-indication-tag">pneumocystis pneumonia</span>
-
-<span class="news-basis">Link: “pneumonia” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirgFBVV95cUxNNUhGTHZiWUl2V1I5dmhESDRSM09oRmlLVmdHMEQ4Z1FnX1kwZVZneUFYOFVKdjZmcVl4cy1iN3pxNl93bzBBdTNLeHI1TU9XNnVFU29JNFFfckVLSExMdkZYZzRzRlY1Z2ltTDNVMG14TGpDX0Q3ZmR5WTVtek02TjQ5dHpsNHZFemFMUl9OdFE2U01QdTM2UlY4cTRlSkZ3R2w0VXMyZDE3STczckE?oc=5)
 
 ---
 

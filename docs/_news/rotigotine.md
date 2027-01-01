@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Rotigotine. 10 predicted indications."
 permalink: /news/rotigotine/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Rotigotine News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Rotigotine with the latest h
 </div>
 
 ## Related News (50)
+
+### [Welfare check for woman with bipolar disorder and schizophrenia off medication Ypsilanti MI - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOWnZteWx2VkdOOVBVZ1VtQUJtNUVPZFlkdGc5ZUsxM2Z6NE50Qzc5MGdicDNtcUhYcHhXRkZKZUd1eUM4YjA4bVdJUnNIUVdfZG1QM05OV1hFTG9pU0hhLWM4TlhCM0JFMGN0dFAtNEoyMkZ5WTZHNWtMOFlWaU1faG03bzNraVlYNDFpdEhOVFVIaVJrX3ktV0RyblZFa25pbnczWTZpaC1fQkFoME03bW1qb1p6RF9pelRSV2tqbnNfY1VxWUdpNHQwRkpfdVVIZm1aZ0c0QjlRSHlHeHRLT29SRQ?oc=5)
+
+2026-12-31 <span class="news-indication-tag">schizophrenia</span> <span class="news-indication-tag">bipolar disorder</span>
+
+<span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOWnZteWx2VkdOOVBVZ1VtQUJtNUVPZFlkdGc5ZUsxM2Z6NE50Qzc5MGdicDNtcUhYcHhXRkZKZUd1eUM4YjA4bVdJUnNIUVdfZG1QM05OV1hFTG9pU0hhLWM4TlhCM0JFMGN0dFAtNEoyMkZ5WTZHNWtMOFlWaU1faG03bzNraVlYNDFpdEhOVFVIaVJrX3ktV0RyblZFa25pbnczWTZpaC1fQkFoME03bW1qb1p6RF9pelRSV2tqbnNfY1VxWUdpNHQwRkpfdVVIZm1aZ0c0QjlRSHlHeHRLT29SRQ?oc=5)
+
+---
 
 ### [Jewel Mary confirms she has been diagnosed with ADHD](https://news.google.com/rss/articles/CBMirwFBVV95cUxPR3FzenFZOUYwV1pRbXo5bHczVUZ1MmV2N0tlV0hwOHZFYXhmTm5RcklFSEtFSndidVpPc3hUTGdyclNIZ2Z4TVZsSUNtUXpkdkJKRlhEZDlpWnZjdnc0aTZsbFdwYlFHNUpMUFE2dkRXdGkwbS1fNHJLUHVSTHpjZDFyNjlzMDdORkl4Tzd0b29rSXh3N19uSjJUeWVKNWdCX3d1UzJzQTdqQzQ0ZkRn?oc=5)
 
@@ -543,16 +553,6 @@ Source: [KUTV](https://news.google.com/rss/articles/CBMitwFBVV95cUxObC1IcVNEbjk1
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
 
 Source: [Contemporary Pediatrics](https://news.google.com/rss/articles/CBMitAFBVV95cUxNd1dfbk1mZm85VTJTeFhVcnBlb0VYMHNyaW9UeHZKR1FTUkRzczFUdElYNW83TVdLdXU1VGhBQ3FxOVFnVWpBWWFXZjF5aUZoTFJMaG1vbVpwdno2V0lNeGp0Y0xnV1ktZFZzY3YzalRkSFVEWTI0aF9QY0NsRHM2VGFLaWV2M0tkNWJnd1dyYzNCOTgyQklaSUcwSFJUY0NNLUZGYXF1ei1CS09pWEtnTTV0dXk?oc=5)
-
----
-
-### [Navigating schizophrenia with Johnny Crowder](https://news.google.com/rss/articles/CBMiigFBVV95cUxQV2Y3ZG55Um9tWndnUGxHdW5FcW9paEV2dUdaR3cwS2xVSXFsdTlaS21PUjU0dkljcDd4bWpXZl9rbGpMd0puX0tiTFdIdDQwb29RdkVLOHhrWVZrZUZnazJUT3RRNVlHSmFra1YtT09vUFEwS2hjZXgzM3Z3RzBHZUtZLTV1d0kybGfSAY8BQVVfeXFMTUEwNlZhUGFTaDkyVGNkb1JNWWw1VWRvVW1lZkRScmtlTXVUaURtaDM2SkdfYzFhRVRIeG15aGhtWU5ET3pvZDB3dUlqVVVGcWprRVRUQnZrM3k1Yy12Ukt1U2FLNEFqSlZsZ3JIQ0FiSWV3eEt3akY4YUNEeXBLYjVpdHZWUkFUNWRKS0g3TTQ?oc=5)
-
-2026-12-17 <span class="news-indication-tag">schizophrenia</span>
-
-<span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
-
-Source: [WFLA](https://news.google.com/rss/articles/CBMiigFBVV95cUxQV2Y3ZG55Um9tWndnUGxHdW5FcW9paEV2dUdaR3cwS2xVSXFsdTlaS21PUjU0dkljcDd4bWpXZl9rbGpMd0puX0tiTFdIdDQwb29RdkVLOHhrWVZrZUZnazJUT3RRNVlHSmFra1YtT09vUFEwS2hjZXgzM3Z3RzBHZUtZLTV1d0kybGfSAY8BQVVfeXFMTUEwNlZhUGFTaDkyVGNkb1JNWWw1VWRvVW1lZkRScmtlTXVUaURtaDM2SkdfYzFhRVRIeG15aGhtWU5ET3pvZDB3dUlqVVVGcWprRVRUQnZrM3k1Yy12Ukt1U2FLNEFqSlZsZ3JIQ0FiSWV3eEt3akY4YUNEeXBLYjVpdHZWUkFUNWRKS0g3TTQ?oc=5)
 
 ---
 

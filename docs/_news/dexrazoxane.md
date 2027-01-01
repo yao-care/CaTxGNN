@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dexrazoxane. 10 predicted indications."
 permalink: /news/dexrazoxane/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Dexrazoxane News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about Dexrazoxane?">
-<strong>Dexrazoxane</strong> currently has <strong>23 news articles</strong>, with 10 predicted indications.
+<strong>Dexrazoxane</strong> currently has <strong>24 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Dexrazoxane with the latest 
 <p><a href="{{ '/drugs/dexrazoxane/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (23)
+## Related News (24)
+
+### [68-year-old woman with fall and bladder infection, The Dalles OR - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivgFBVV95cUxOTjZvcS1QOHJZMVROVmQ1ek1jRFM4NnNkaXdJc25UMkNRUnVpbVJzTmgzc2hiNG9xSm1BRms1T3k4d3pDSnpzenc1ZUFGS2p2aU9pVDZQcmVVUVBxcTctcU1ydjAtTHU0a3VLUnBEQXZaaG9hTU1SdkZITHlGc29qOERiQjJVeHYwNXl0VWdHYi16QVZ6cjZZUHVpRU5hT3huYWh2bkQ4WGhkWWJKZllpblVHbXo2NDZlMDRyUE93?oc=5)
+
+2026-12-31 <span class="news-indication-tag">bladder infection</span>
+
+<span class="news-basis">Link: “bladder infection” → predicted indication “cystitis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivgFBVV95cUxOTjZvcS1QOHJZMVROVmQ1ek1jRFM4NnNkaXdJc25UMkNRUnVpbVJzTmgzc2hiNG9xSm1BRms1T3k4d3pDSnpzenc1ZUFGS2p2aU9pVDZQcmVVUVBxcTctcU1ydjAtTHU0a3VLUnBEQXZaaG9hTU1SdkZITHlGc29qOERiQjJVeHYwNXl0VWdHYi16QVZ6cjZZUHVpRU5hT3huYWh2bkQ4WGhkWWJKZllpblVHbXo2NDZlMDRyUE93?oc=5)
+
+---
 
 ### [Recurrent Pneumoperitoneum Without a Demonstrable Perforation: A Diagnostic Dilemma in Suspected Primary Peritonitis](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNV0dhUkJjSXpOY1NUTGctS0d3RnFkVTZhMm91Y3RpcGZnbEw4empaSllDUTRRM2VUZEdiNUxGVVktQ0prdmdURWNRV1ctVVdrcGFhNWFGSGotUkRRVk55NTBnclFWLTFqXzEwWndyT21mbFN4aWpySVpiWUpHa2M2ekVuZXhXdjFhWWZLTGlwUXBzVFl6em5iSWhjZnVPbHVvSUdTTGZJR0VDUGpiNEsycjNId0dSMlFsVVRkMF9Fb3ZpLW5veEJKcmZCR2I1bGhJekUxaXhxeDBOSmJkUl9rVERhWUx6NXZSYmc?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Clomipramine. 8 predicted indications."
 permalink: /news/clomipramine/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Clomipramine News
@@ -41,6 +41,26 @@ This page combines the AI-predicted indications for Clomipramine with the latest
 </div>
 
 ## Related News (50)
+
+### [Nervous New Year? Understanding Anxiety After Drinking - Cleveland Clinic Newsroom](https://news.google.com/rss/articles/CBMiowFBVV95cUxQU2VjZHpuSlZVZDVnSUE1aTVHMTV0ZEFFLXJqWWhqWkxSeDIyM2IyTVlWODc0OG5TcGViSnNhbnJrTnIxTTFfOFBwYkc3dHc1SF9ZMFFCRmtwUFpfZWVPS20tLWNLMmpJZGJTUUtnZWI3Q0lQZDlUdXhKOE1MSG5NS283eWRSVXhXS3dJZkxhQ3VHdHJQeWVadi1kNkRBdVhwdEdB?oc=5)
+
+2027-01-01 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L1)</span>
+
+Source: [Cleveland Clinic Newsroom](https://news.google.com/rss/articles/CBMiowFBVV95cUxQU2VjZHpuSlZVZDVnSUE1aTVHMTV0ZEFFLXJqWWhqWkxSeDIyM2IyTVlWODc0OG5TcGViSnNhbnJrTnIxTTFfOFBwYkc3dHc1SF9ZMFFCRmtwUFpfZWVPS20tLWNLMmpJZGJTUUtnZWI3Q0lQZDlUdXhKOE1MSG5NS283eWRSVXhXS3dJZkxhQ3VHdHJQeWVadi1kNkRBdVhwdEdB?oc=5)
+
+---
+
+### [Hours of anxiety for Maria Giovanna Piroddi, who vanished from Ilbono: her last phone signal was in Cagliari. - L'Unione Sarda](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQWEF0OWhsalhoZmNCMFJBajhDazA5X203RWdTVU92aTdvZm4tNTl6OWdkVEFobEdtSmF3TW9OM3NOR3k0ZTJzX1pYaUNpWktEcTd0dGxCRzVGcUlYZl9zVVFwNFZtNVV5RE04dFdURTJnbE1Mc0NqbVBKcVpLd0lMM0xaeDItekFUVnMwdkdoME0wX3cwY0M1RV9fNWRCazEzLXhUUUlqSXVRc3lGSnFhSTBSdV9GbjBJWmswUUpFQnA5Y0d5ZkFrWlVmNktlNzBJSjVaS2UxUnY3Mk40a0FPTWpBcDlUa2ZUWXfSAfIBQVVfeXFMT1JpR01DcUZjWExVNHlGdWhGWU1JTEowLTlYS0NpMmo2RThXLTB2a1NYXzA3Z3h3Sy1Qc0ZscnpUWThienZNR1Z0QkRUbWtXT1JfZW1xN0VTcmYxWGN5OV9xdGhfWVZVWGlBUUpBQnZqVjFjeXFrZGk1SzhhLVV6amFMWTBFckZOLVRabGt5SjdjYkdxdGJNR0k3X0hnZUVJUEwwVHV5RXI4OUxDUTlMZ3ZGSlNBWTJLRnlmOUNTcEp4ZVZ1VzllbXRrSEFoVE53N282MzJFV1RDRGVuR1FZT0g4dGgwT1hxVUdfMUVNVTQ4Qmc?oc=5)
+
+2026-12-31 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L1)</span>
+
+Source: [L'Unione Sarda](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQWEF0OWhsalhoZmNCMFJBajhDazA5X203RWdTVU92aTdvZm4tNTl6OWdkVEFobEdtSmF3TW9OM3NOR3k0ZTJzX1pYaUNpWktEcTd0dGxCRzVGcUlYZl9zVVFwNFZtNVV5RE04dFdURTJnbE1Mc0NqbVBKcVpLd0lMM0xaeDItekFUVnMwdkdoME0wX3cwY0M1RV9fNWRCazEzLXhUUUlqSXVRc3lGSnFhSTBSdV9GbjBJWmswUUpFQnA5Y0d5ZkFrWlVmNktlNzBJSjVaS2UxUnY3Mk40a0FPTWpBcDlUa2ZUWXfSAfIBQVVfeXFMT1JpR01DcUZjWExVNHlGdWhGWU1JTEowLTlYS0NpMmo2RThXLTB2a1NYXzA3Z3h3Sy1Qc0ZscnpUWThienZNR1Z0QkRUbWtXT1JfZW1xN0VTcmYxWGN5OV9xdGhfWVZVWGlBUUpBQnZqVjFjeXFrZGk1SzhhLVV6amFMWTBFckZOLVRabGt5SjdjYkdxdGJNR0k3X0hnZUVJUEwwVHV5RXI4OUxDUTlMZ3ZGSlNBWTJLRnlmOUNTcEp4ZVZ1VzllbXRrSEFoVE53N282MzJFV1RDRGVuR1FZT0g4dGgwT1hxVUdfMUVNVTQ4Qmc?oc=5)
+
+---
 
 ### [College Student Depression and Anxiety Fell Again in 2026, but One in Three Still Reports Depressive Symptoms - Medical Daily](https://news.google.com/rss/articles/CBMimwFBVV95cUxPdHkwQm5yLXo1LXlTblpVVkQ5Y3c0YlRMcGVzMEFoT1lOVm9NRGNRS1lxWGlIdEd4TjBoNEs4TWZ4REoyM1JsTWxVYkUxZXQ2WUppcmpCaE1idVRNQmRYR2U3andrLWRhNmNQbl9ndFNPYkVUUGU1c2haRFRkSi1pSGtraWFuSVhMdjIyakVHaXpQdnJBMHVwcW52SQ?oc=5)
 
@@ -531,26 +551,6 @@ Source: [Study International](https://news.google.com/rss/articles/CBMieEFVX3lxT
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxNaWxlbGV4M1ZraHBVX2s1S2N5N3drWGRnbzJ0RXdQbGxCNVVZRkxFd3laVEttQTZUSzhTX3J6cllHNFAxY1dmTE14T1M0cEp0MXpUeWdhRjQwRHRLOFVXdGZwbXFPUEtzUnBITVZuenNfTVgwbTNUalZEN2pEeGk2YUtBNzVRWlZMaHVhbFlQUmlrdUlPeVBR?oc=5)
-
----
-
-### [My sons and I have ADHD and autism — here’s how we do Christmas - The Times](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPclhUcDR2UWNJM05fTm1PeFVZd0VNeW10NHV2SWpqNmw2aHllMjNSYjZ0TFN2by1IQkJfS1lUUThCb0xjN0JENDRPWktLXy04SjQ4cXB3d294VDllQmVPRWppcWpkUFBLWkg5aG9ERU5LbktvbVd1SGRxRU1JWEI5dzdQalpiamY2R0Qzb1VZcERVdHlSZjdaM1JPTDFTTmlhNU0wa3Rreno?oc=5)
-
-2026-12-24 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
-
-Source: [The Times](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPclhUcDR2UWNJM05fTm1PeFVZd0VNeW10NHV2SWpqNmw2aHllMjNSYjZ0TFN2by1IQkJfS1lUUThCb0xjN0JENDRPWktLXy04SjQ4cXB3d294VDllQmVPRWppcWpkUFBLWkg5aG9ERU5LbktvbVd1SGRxRU1JWEI5dzdQalpiamY2R0Qzb1VZcERVdHlSZjdaM1JPTDFTTmlhNU0wa3Rreno?oc=5)
-
----
-
-### [Medication for ADHD and Risk of Psychosis and Mania: A Systematic Review and Meta-Analysis](https://news.google.com/rss/articles/CBMikgFBVV95cUxQMVZla2VJYzdPX2VrSTZGaEtvZFZCVGZ6N3VjUTdoN1RaOTFReW9fWkJMMUZFNVgxd3NsOS10NU5iNlZ6Vm9GeUNYSi1HOUV1UW5KcG1RZEUtUjFKTnJhSjY3S1VVYUdHWVJlQlRjc0pXbC14c1VzSDBKMVdPbVRUd3hzY3pkZzJRMnJsZ0hiQS1vZw?oc=5)
-
-2026-12-24 <span class="news-indication-tag">psychosis</span> <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
-
-Source: [Psychiatrist.com](https://news.google.com/rss/articles/CBMikgFBVV95cUxQMVZla2VJYzdPX2VrSTZGaEtvZFZCVGZ6N3VjUTdoN1RaOTFReW9fWkJMMUZFNVgxd3NsOS10NU5iNlZ6Vm9GeUNYSi1HOUV1UW5KcG1RZEUtUjFKTnJhSjY3S1VVYUdHWVJlQlRjc0pXbC14c1VzSDBKMVdPbVRUd3hzY3pkZzJRMnJsZ0hiQS1vZw?oc=5)
 
 ---
 
