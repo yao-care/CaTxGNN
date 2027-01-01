@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ribociclib. 4 predicted indications."
 permalink: /news/ribociclib/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # Ribociclib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about Ribociclib?">
-<strong>Ribociclib</strong> currently has <strong>20 news articles</strong>, with 4 predicted indications.
+<strong>Ribociclib</strong> currently has <strong>19 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -28,7 +28,7 @@ This page combines the AI-predicted indications for Ribociclib with the latest h
 <li><strong>Evidence level</strong>: L4</li>
 <li><strong>Predicted indications (4)</strong>:<ul>
 <li class="indication-matched">myeloid leukemia<span class="indication-tag">📰 myeloid leukemia</span></li>
-<li class="indication-matched">thrombocytopenia<span class="indication-tag">📰 low platelet count</span></li>
+<li class="indication-matched">thrombocytopenia<span class="indication-tag">📰 thrombocytopenia</span></li>
 <li>marcothrombocytopenia with mitral valve insufficiency</li>
 <li>hereditary thrombocytopenia with normal platelets</li>
 </ul></li>
@@ -36,7 +36,7 @@ This page combines the AI-predicted indications for Ribociclib with the latest h
 <p><a href="{{ '/drugs/ribociclib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (20)
+## Related News (19)
 
 ### [Refractory Postherpetic Neuralgia in an Immunocompromised Patient With Immune Thrombocytopenia: Treatment Response to Sequential Intravenous Neuromodulation and Dorsal Root Ganglion Intervention](https://news.google.com/rss/articles/CBMi0gJBVV95cUxQSXpvVXBRc2RmbndlZ3JoR1pJU1hGbVBBbXRDTUNCUjVOYVpra0k1allVaUxDdGl4bF9Vb185MnkwX2wyTFRlb0RsYUNKMzVUSE5vTDk0amI2Y0N2UXZ2QlhIbWpVaDRPWklUSUZRUWlOenI5SmNYUzdIWUJKbnJVWEtRMU9YSGJGaVdPUFVhVUFUdTUwdFhiNkcwMkpRcWo2ZkpTSGJrSlRSNzlFMlBxMzVrUS1YZ1A2a0dzRjMxRHVqUGRqUEF6alB2TnIxbVNDOW1sSHR1U2FFdDNCX1h4U2ZVdEdQVHUtZjEtWkotR29OOV9BR0Z0NHVSLU81ZUZuc3ZnLV9GbERJRXFKOXVzVkFEQUFuaU5UdEVSUTNELWNMM2h4U0NJZFY3cWtGWFlaeHBnc1dUTFFFOUUxRkV2Y3kybmQ1c3UxaFhZYUlEVlNuUQ?oc=5)
 
@@ -225,16 +225,6 @@ Source: [BioSpace](https://news.google.com/rss/articles/CBMipwFBVV95cUxNRGtFOXps
 <span class="news-basis">Link: “myeloid leukemia” → predicted indication “myeloid leukemia” (L4)</span>
 
 Source: [Demócrata](https://news.google.com/rss/articles/CBMitwFBVV95cUxOR1N2VWNCaEkybGNqOTllZUNoc2FSbV9FYXpkbXF2OWpUeFFtUkNHOE52THFEclVXbnp5djhhczdoSFVnYnU1ZGREN1llSl9HelVNek52enoxOWtZdUFiRjFLd1RNYWJLbWFiZ0piZGxmQjFISWdzLUlzaDZhRTdXUFp1NTg3T2trMWdvRHhHSmVVMlFxdVpRZVRzcUtSQThQMjZaRmtFVG9qeDVOd0NQZFBSYnVNLVXSAbwBQVVfeXFMUFRvYmllSVN2elR1ZEhGX3hGQWtVZ0JJWTk4VkhWN3VFVklOZVBSckl2V0lTOE5jREY1VGtKUmFKc1RyMHBqM3YzU1pHQ0Uxb2ZhM05kREJXbHRGV0pKTE5sd2lWU2pXSThfVWF3NUJ2aDY2UC1lZlY0TDdSdVhRTFQzN09UQW1aLXNxb3U5dmV6UVBsOGtnRUlpUXRHS2ZrN0FzSFlGdlJEU2c5dDRMY2JTbGxRdGtYSXk2Q2o?oc=5)
-
----
-
-### [ITP Diagnosis Requires More Than a Low Platelet Count](https://news.google.com/rss/articles/CBMiowFBVV95cUxNYUdEcEVLWVF6amtWX0JKQ0FSZllySzhlWmdZM3J1d2xFRm9aMktjdEtzYl9lVXl0Q0VZS19fRGVSVXhKTmpnZlhsblhtQXRHWXoyajNoRlNhZHp3RThnU1o5bWxGSjVTMTlJdU9acjd0b0tyOXZfQlBnRDV6Yi1yRmVXUV9qeWg1R2pxaFY0SWpGLWo5Zjk3UVRjN1BuZl9qZ3Bv?oc=5)
-
-2026-12-02 <span class="news-indication-tag">low platelet count</span>
-
-<span class="news-basis">Link: “low platelet count” → predicted indication “thrombocytopenia” (L5)</span>
-
-Source: [Medscape](https://news.google.com/rss/articles/CBMiowFBVV95cUxNYUdEcEVLWVF6amtWX0JKQ0FSZllySzhlWmdZM3J1d2xFRm9aMktjdEtzYl9lVXl0Q0VZS19fRGVSVXhKTmpnZlhsblhtQXRHWXoyajNoRlNhZHp3RThnU1o5bWxGSjVTMTlJdU9acjd0b0tyOXZfQlBnRDV6Yi1yRmVXUV9qeWg1R2pxaFY0SWpGLWo5Zjk3UVRjN1BuZl9qZ3Bv?oc=5)
 
 ---
 

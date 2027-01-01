@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about Voxilaprevir?">
-<strong>Voxilaprevir</strong> currently has <strong>42 news articles</strong>, with 10 predicted indications.
+<strong>Voxilaprevir</strong> currently has <strong>41 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Voxilaprevir with the latest
 <p><a href="{{ '/drugs/voxilaprevir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (42)
+## Related News (41)
 
 ### [Monkey Fever in Karnataka: 26 Cases Reported, Woman Dies](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNaHh3akxaRFNldVE5eklfUVBCNVowdTNlSXh6NjUzOE5UbUJ2SmFxRnd1blFzUlRhaVgtSTJYblR6WlBuZ3FGRWtYTXZpbEZmNmNncUxCanBkdnBiVzJlbUU5TGx4WDdSeG1lQl9WdHBYUVdEM01lemZIb09fOWRVV0JfM3BtelQ0X0dJ?oc=5)
 
@@ -451,16 +451,6 @@ Source: [Hindustan Times](https://news.google.com/rss/articles/CBMi_wFBVV95cUxOZ
 <span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
 
 Source: [CATIE.ca](https://news.google.com/rss/articles/CBMivAFBVV95cUxNdDU1Nk5qVWpKcTkyWjdsdlBKM1d6MGl4dVlRS3M5cUhCVTF4eklad0dRdEtVOTlHS1ZQUUJObDFpeVJ3Vzhoc2JCb183TmR3cTVSQ1RYY3ROajZmLWVmTm1Wb3lXQmZvUmc1aFhQblRhbFpORENRNXQyakFZNzRDYnk2MU8wTW1OQlZka0ZaRFo4aThmME1LcXN1VzJ1N09xWHY0OE1Ud1dlNG5LTUw3UWJhNUpfWmdWcHhBVA?oc=5)
-
----
-
-### [Lower Nitric Oxide Linked to Liver Cancer After Antiviral Hepatitis C Cure](https://news.google.com/rss/articles/CBMioAFBVV95cUxNUC10MmlNSjZrX1V1ZGZEWUlBeVpjTEdOMENHLTFtcFpZN1pabzhpY2gyZURReFpTSi1mRi1ZWmt1WXJUT3RjeHg3QThyWlFEdXZLNEU0SUxLa2lrV3I4b1YyTG5PZHp2LTlKZWloN2FKNU5YM01Nbk42VHlpOWdXQXkzNzZBY0RUTG00LU11cHFTN0pFblJqd0RuVXVsYV9E?oc=5)
-
-2026-12-02 <span class="news-drug-tag">Nitric Oxide</span> <span class="news-indication-tag">hepatitis</span>
-
-<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxNUC10MmlNSjZrX1V1ZGZEWUlBeVpjTEdOMENHLTFtcFpZN1pabzhpY2gyZURReFpTSi1mRi1ZWmt1WXJUT3RjeHg3QThyWlFEdXZLNEU0SUxLa2lrV3I4b1YyTG5PZHp2LTlKZWloN2FKNU5YM01Nbk42VHlpOWdXQXkzNzZBY0RUTG00LU11cHFTN0pFblJqd0RuVXVsYV9E?oc=5)
 
 ---
 

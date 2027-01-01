@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Allopurinol. 10 predicted indications."
 permalink: /news/allopurinol/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Allopurinol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about Allopurinol?">
-<strong>Allopurinol</strong> currently has <strong>17 news articles</strong>, with 10 predicted indications.
+<strong>Allopurinol</strong> currently has <strong>16 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Allopurinol with the latest 
 <li>early-onset familial noncirrhotic portal hypertension</li>
 <li>hepatoportal sclerosis</li>
 <li>hepatopulmonary syndrome</li>
-<li>disorder of phenylalanine metabolism</li>
+<li class="indication-matched">disorder of phenylalanine metabolism<span class="indication-tag">📰 phenylketonuria</span></li>
 <li class="indication-matched">immune-mediated necrotizing myopathy<span class="indication-tag">📰 IMNM</span></li>
 <li class="indication-matched">antisynthetase syndrome<span class="indication-tag">📰 antisynthetase syndrome</span></li>
 <li>inflammatory myopathy with abundant macrophages</li>
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Allopurinol with the latest 
 <p><a href="{{ '/drugs/allopurinol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (17)
+## Related News (16)
+
+### [Overlapping Phenylketonuria and Caroli Syndrome: A Diagnostic Challenge in Liver-Related Neurological Disease](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQNHkzeHI1X3doYWdyX3VvYmxUQ1E3TWlXS1FXaTVyR1ZJcnBLWGlicEhhN3dEVkZVLWIwdXpmS2hjLVhyYkZSWW1HbEptNWtReldxeEY1REhyV00tRzZseW1xaVFMVFBfUDg0Y0FYdXk5U2hiQ1RCWk9lUGpCZmcwcVAyR2lRQ1VVUVBWRFpreEJJNVFpeWdGWkEwOUt1UUVOSXNNWWt0d2lNVVZ6TWd2S3JxVEhVQzBYeTQwZS1rclFQeVlXcWFFOVFHNXVPNll2RVVBYlh6STlyRWZyQzBUUw?oc=5)
+
+2026-12-29 <span class="news-indication-tag">phenylketonuria</span>
+
+<span class="news-basis">Link: “phenylketonuria” → predicted indication “disorder of phenylalanine metabolism” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQNHkzeHI1X3doYWdyX3VvYmxUQ1E3TWlXS1FXaTVyR1ZJcnBLWGlicEhhN3dEVkZVLWIwdXpmS2hjLVhyYkZSWW1HbEptNWtReldxeEY1REhyV00tRzZseW1xaVFMVFBfUDg0Y0FYdXk5U2hiQ1RCWk9lUGpCZmcwcVAyR2lRQ1VVUVBWRFpreEJJNVFpeWdGWkEwOUt1UUVOSXNNWWt0d2lNVVZ6TWd2S3JxVEhVQzBYeTQwZS1rclFQeVlXcWFFOVFHNXVPNll2RVVBYlh6STlyRWZyQzBUUw?oc=5)
+
+---
 
 ### [Anti-Jo-1-Positive Antisynthetase Syndrome Coexisting With Palmoplantar Psoriasis: A Diagnostic Challenge](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQVGF1QVhTejljWWUxMmkySngxN3FKUG04ZktGaWJlSWs5WUJSUEJacUNlVzMtTjlLQjM1YWJnLWtLdXVvZWtITE5kRHFrVzVzNFhwOHBBM0lfZUZ3OFh0Zm5QX1Q4aC0wWDlyVFRhZlJ3RVpSamc4OGdmekhKTTdGcXpZZVNyb1lRTG91V09lZ1lwMUhiUHB1SW1CbmxRZVhkc2JTWGFHQ2tvVmdacGIzZDZYR2VfSEV2Zkhwb0g4LXFPZnZvNUdpTjRSanJBVnFOa0Uxa2lnM0k1Y0U?oc=5)
 
@@ -191,26 +201,6 @@ Source: [Yahoo Finance Australia](https://news.google.com/rss/articles/CBMibkFVX
 <span class="news-basis">Link: “IMNM” → predicted indication “immune-mediated necrotizing myopathy” (L5)</span>
 
 Source: [Kalkine](https://news.google.com/rss/articles/CBMixwFBVV95cUxPeVJoWjdYamoteE1Vb3lTNWRzVllkTXA5VXZYMG1LQXhtUGhQVW8xc1d1N0lmVGo5MHBRM1J2OGUyS3VURENEOXFSd0tHZnZZUkhuWnZxNXZCaFU2dWtmUnlhajFpUUxPbTUxRks5ODdqNXRZUm4zWTQ5d2ZEWGlQN04xTGFNNGlGazNUdVpoQzJpMFBNQmlpanNsdW9tUGhNT0QtLUxFcDNrbzJtMzE2dGxtcHh6YWlQVTQ4QXlSblVuTThjWUlB?oc=5)
-
----
-
-### [IMNM,CABA,PFX,FFIN,ELUT,ZBIO,HYPD,AVBC,BLCO,ALT,VSNT,FRST,LAKE,TSLX,ENTX,BLIN,GRNT,SSP,GAIA,GEF-B,APCX,RAL | Stock Prices | Quote Comparison - Yahoo Finance - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQN1RwRENEMUdWMWRQLUNHSXBVREdLTGJ3eGxlODdJc2RySzhVS1BJa0w2NFhfMDljSG5BcnVCTnRFY1hCV092S1RKOXgtUzR1NktjY1F3Y3hIUExXSFBJS3RybVRSMHA4eS12ZlBGc2xuOUowXzEzVFBrUDVjZjF6QTAzb1pIcTdOUHRNcHVqTGFiMEhsbkN3MmFJaFktdVBQdHZJTTFkMHk2eDZvTHJLZ1NvRkw3cnpVNHhRNE14bTAyNVNrX3hxQk9zcGg4RFdNRGdkUWNBWjhQWFk?oc=5)
-
-2026-12-02 <span class="news-indication-tag">IMNM</span>
-
-<span class="news-basis">Link: “IMNM” → predicted indication “immune-mediated necrotizing myopathy” (L5)</span>
-
-Source: [Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQN1RwRENEMUdWMWRQLUNHSXBVREdLTGJ3eGxlODdJc2RySzhVS1BJa0w2NFhfMDljSG5BcnVCTnRFY1hCV092S1RKOXgtUzR1NktjY1F3Y3hIUExXSFBJS3RybVRSMHA4eS12ZlBGc2xuOUowXzEzVFBrUDVjZjF6QTAzb1pIcTdOUHRNcHVqTGFiMEhsbkN3MmFJaFktdVBQdHZJTTFkMHk2eDZvTHJLZ1NvRkw3cnpVNHhRNE14bTAyNVNrX3hxQk9zcGg4RFdNRGdkUWNBWjhQWFk?oc=5)
-
----
-
-### [IMNM261218P00029000 Interactive Stock Chart | IMNM Dec 2026 29.000 put Stock - Yahoo Finance](https://news.google.com/rss/articles/CBMiYEFVX3lxTE90RElmaGZoSjFVZ0Z2ZzR2WmJydkd2S1lyVGZSeUNfUkFQOWxqbEhKWWRhVVpNN2pqRWZsTEJ3THVsOXF5ME5ERWV0dlFBU09NYmo4enYybWFKNTBRR3hGNg?oc=5)
-
-2026-12-02 <span class="news-indication-tag">IMNM</span>
-
-<span class="news-basis">Link: “IMNM” → predicted indication “immune-mediated necrotizing myopathy” (L5)</span>
-
-Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMiYEFVX3lxTE90RElmaGZoSjFVZ0Z2ZzR2WmJydkd2S1lyVGZSeUNfUkFQOWxqbEhKWWRhVVpNN2pqRWZsTEJ3THVsOXF5ME5ERWV0dlFBU09NYmo4enYybWFKNTBRR3hGNg?oc=5) · [Yahoo Finance](https://news.google.com/rss/articles/CBMiYEFVX3lxTE85eHFPOUVPTER0TjFJbzlJVVlLMkRsZURsSzI4bE83YURQQS14b1ZiY3ZDdEdsaENjVDNIcWp4elNoMHljZGhaUW1zTVR4alNraFFSemhjN2lheW0tNmJIZA?oc=5)
 
 ---
 

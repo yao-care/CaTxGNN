@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Plecanatide. 10 predicted indications."
 permalink: /news/plecanatide/
-last_modified_at: 2026-12-27
+last_modified_at: 2027-01-01
 ---
 
 # Plecanatide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about Plecanatide?">
-<strong>Plecanatide</strong> currently has <strong>9 news articles</strong>, with 10 predicted indications.
+<strong>Plecanatide</strong> currently has <strong>10 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Plecanatide with the latest 
 <p><a href="{{ '/drugs/plecanatide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (9)
+## Related News (10)
+
+### [Pheochromocytoma in Pregnancy: Anesthetic Challenges in an Elective Cesarean Section](https://news.google.com/rss/articles/CBMivwFBVV95cUxPcHhKVUlWTDh2azFuRFl6N2VVTlREN0ttTG51QkNpUUhiNmhIVkZQeURlYk5PbVpqVXB6NXlOTkxLNmlTaWlEVk9nZGNZSVJqdXl6N09MUDdac19kSG5fa0o0V21pZjFpVEc1NGh5R3lDZnRTQzU0QU9yOXAxOWdqUWZjRmZwMnFYOUxnTXVYRkhyZGR1aFlWTUtMZzlZWWhya18xekRIYmNKR2gtLXpOZnFXZ1BkMDNsbzN3Qzlsdw?oc=5)
+
+2026-12-30 <span class="news-indication-tag">pheochromocytoma</span>
+
+<span class="news-basis">Link: “pheochromocytoma” → predicted indication “phaeochromocytoma” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMivwFBVV95cUxPcHhKVUlWTDh2azFuRFl6N2VVTlREN0ttTG51QkNpUUhiNmhIVkZQeURlYk5PbVpqVXB6NXlOTkxLNmlTaWlEVk9nZGNZSVJqdXl6N09MUDdac19kSG5fa0o0V21pZjFpVEc1NGh5R3lDZnRTQzU0QU9yOXAxOWdqUWZjRmZwMnFYOUxnTXVYRkhyZGR1aFlWTUtMZzlZWWhya18xekRIYmNKR2gtLXpOZnFXZ1BkMDNsbzN3Qzlsdw?oc=5)
+
+---
 
 ### [MRI Study Finds Atypical Features in 52% of Pheochromocytoma Lesions](https://news.google.com/rss/articles/CBMilwFBVV95cUxNV1JpYlJjdlY0c21RenRmaVRmZUxhTWVSa0tUNmhxUVdyNnZkM0ZadGpZREtRc3hNcGRyaHJPUUQ4cms2UEg1MFVFcG51bk96MzdvTXZIU0hnNGJHVFdxLTR1TWxoNXVHYzhJZ2tBQmxKZTRGcmdxN0pLYVR5dGd4dEI2LTlfYXUwNkpTRDZ6aU9Xdlc2djlr?oc=5)
 

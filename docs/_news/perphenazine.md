@@ -163,6 +163,16 @@ Source: [Yahoo](https://news.google.com/rss/articles/CBMinAFBVV95cUxOX29GZElMNER
 
 ---
 
+### [The 'Extended Reality' tech platform created on Tyneside that helps tackle mental health issues like anxiety - Chronicle Live](https://news.google.com/rss/articles/CBMiogFBVV95cUxNRWFiM2RGQ2MxdUxDTmZIWEZKNXdkcWplMm9UcGdJa1ZYWExPdGZwakVyTFQzSExGQ1BuRXpEWXd5VFRXOTRweVdVWjAzekNVcjl2NW4zTWxPd0twY2x3a0RHNVBoMVVmWXBQQ0FmbndicnFNaWlEaW9zUEZ4Z2l0Vll1TkIwTGJ6elBlc1JxUXNMUDRtLVdFRDhJaEk5OV9LUkHSAacBQVVfeXFMTXhLbTlHLTNlTEFodm1FLXBESVVMVjc2VEdkZVU1dVRkSDJkb3BiM0tpQmZsZ2ZqbXFjajVZVnprTDkwSHZyV05FTVRROGloUEduMm1NcnVRdi1Wd0JPVFp2ekhCZHRNYTRlaVZZcDVLV193MXUyRGtaSkg0QTI0WVhEd3JONmk4YTlJVEdDUGQ1R2pPbmdUZGQ4MnRna19hZDhWbnJsbDQ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [Chronicle Live](https://news.google.com/rss/articles/CBMiogFBVV95cUxNRWFiM2RGQ2MxdUxDTmZIWEZKNXdkcWplMm9UcGdJa1ZYWExPdGZwakVyTFQzSExGQ1BuRXpEWXd5VFRXOTRweVdVWjAzekNVcjl2NW4zTWxPd0twY2x3a0RHNVBoMVVmWXBQQ0FmbndicnFNaWlEaW9zUEZ4Z2l0Vll1TkIwTGJ6elBlc1JxUXNMUDRtLVdFRDhJaEk5OV9LUkHSAacBQVVfeXFMTXhLbTlHLTNlTEFodm1FLXBESVVMVjc2VEdkZVU1dVRkSDJkb3BiM0tpQmZsZ2ZqbXFjajVZVnprTDkwSHZyV05FTVRROGloUEduMm1NcnVRdi1Wd0JPVFp2ekhCZHRNYTRlaVZZcDVLV193MXUyRGtaSkg0QTI0WVhEd3JONmk4YTlJVEdDUGQ1R2pPbmdUZGQ4MnRna19hZDhWbnJsbDQ?oc=5)
+
+---
+
 ### [Kayla Arus Joins Feeling Good, Offering Online Anxiety Therapy in New York and Connecticut - Detroit Free Press](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNb0RFMy1RT1hZdDlfa096R3FsVmVTMUhNME9VQ3JjY05vVTdseHlQNW1Ec0dVby03THdxLXNrQXVacGJyNTVjdkhJWTk0dUh0WjhFZHJUaV9YRnBzOHdQdko5MWJwcU51SnpYSDBKZWxuQ0dRY1Y1MDVCaEsxQ05ZdmlVTkk3dVlDb0d6NXhqeE1SaEplSjVWSmN3UXRpbm9pM1hyd3Nxb0dSVWx5V2N6SWNQREYtV29iRmNfWmxleTF1djUwOXFWR0tVVzlYV1V2Z1YtSHRR?oc=5)
 
 2026-12-30 <span class="news-indication-tag">anxiety</span>
@@ -542,16 +552,6 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5rZDhkUVJfTV
 <span class="news-basis">Link: “schizophrenia” → original (approved) indication</span>
 
 Source: [HMP Global Learning Network](https://news.google.com/rss/articles/CBMiygFBVV95cUxNN3ZDVFk4N0tXNXlfa2tqWTRtbWtBUFN0VXA0NnJ3elFubVJoQzNTSkxkOFEtNXhRX184XzZoTVJUVWR2dEJaanEyMEdGN1lCSHMtX09VUVJ1UmxXQ3RCWHpwcGNjMngwdVMwYi1IdWZvWmJveVpmaURjSlJMYkZ3UzVXb1U0azgyRkNHUE03SFoyUVlOeFpEU3pzb1NyNXQ3Q0RfZFpjY2dNNC0yUjd4SHAwcUFCbFBFcnhtTkpMYXpsaEtLVS1xc3Zn?oc=5)
-
----
-
-### ['I grabbed the knife and stabbed him' - Schizophrenic when he stabbed stepfather 18 times, court hears - Irish Mirror](https://news.google.com/rss/articles/CBMihgFBVV95cUxNWDVfUnNMcDBxSWFXQmV6QXE3R3NEcjgtekJFVDdKRGdJZlc5cFRtVjNlaDUwN2UwM1I1ZU9BYy1fZGlSQzFxMmZzNU9PXy11OVhCMlBXdUxPSWxvMl9ScC0wRHRnYTB1VmJ0RGJYZ2t3dmtKVEJkQktrdWJMM0czMEJ6Z2lYd9IBiwFBVV95cUxPRFcwa2dPOHpfV2hxdTdYcGs5dl9PSlYzaVZuTW1RQmxVWFlXTXRVVnN0OEhOeTdUdm5ZaV9FSXBmQU8weU9fQm15bzdhQ1l2R1p3dDU5a2VEWHZIakxxbnB0Ymp4NGM2X1laQXBnVWhybW9MZ0lybkEtWER4N1V2aXBvR0twUUgxamZ3?oc=5)
-
-2026-12-16 <span class="news-indication-tag">schizophrenic</span>
-
-<span class="news-basis">Link: “schizophrenic” → original (approved) indication</span>
-
-Source: [Irish Mirror](https://news.google.com/rss/articles/CBMihgFBVV95cUxNWDVfUnNMcDBxSWFXQmV6QXE3R3NEcjgtekJFVDdKRGdJZlc5cFRtVjNlaDUwN2UwM1I1ZU9BYy1fZGlSQzFxMmZzNU9PXy11OVhCMlBXdUxPSWxvMl9ScC0wRHRnYTB1VmJ0RGJYZ2t3dmtKVEJkQktrdWJMM0czMEJ6Z2lYd9IBiwFBVV95cUxPRFcwa2dPOHpfV2hxdTdYcGs5dl9PSlYzaVZuTW1RQmxVWFlXTXRVVnN0OEhOeTdUdm5ZaV9FSXBmQU8weU9fQm15bzdhQ1l2R1p3dDU5a2VEWHZIakxxbnB0Ymp4NGM2X1laQXBnVWhybW9MZ0lybkEtWER4N1V2aXBvR0twUUgxamZ3?oc=5)
 
 ---
 

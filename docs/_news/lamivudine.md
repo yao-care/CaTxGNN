@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about Lamivudine?">
-<strong>Lamivudine</strong> currently has <strong>44 news articles</strong>, with 5 predicted indications.
+<strong>Lamivudine</strong> currently has <strong>42 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ This page combines the AI-predicted indications for Lamivudine with the latest h
 <p><a href="{{ '/drugs/lamivudine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (44)
+## Related News (42)
 
 ### [Mukono Religious Leaders Urge Christians to Protect Themselves from HIV/AIDS during Chrismas festival - Uganda Broadcasting Corporation](https://news.google.com/rss/articles/CBMiywFBVV95cUxNZHctSHdqS1ZMdlhZeWNHaFg4ZzYzYnpWRXNmbmx2dGVCcXktNXlieG45MjRMTG1JWUgyaTkyQm9jVWhQdVBhZXBxZmNNa19rREt3cmZXd0gtU2hPYkl4UzRIaXA1a2JycmY2QjZDai0tSUg3azJyUWVwNHBnWTRsa1ZfTkpVVFg1OVA1SDVmR0dTRDBrYnlUSUh6MEctWFBoVDlNYjI4clh0TkR2ZkVyT0Y0WXNWQ0xXNzFfSnBLQTVMZjJDR2RJai1Ccw?oc=5)
 
@@ -456,26 +456,6 @@ Source: [CATIE.ca](https://news.google.com/rss/articles/CBMivAFBVV95cUxNdDU1Nk5q
 <span class="news-basis">Link: “AIDS” → original (approved) indication</span>
 
 Source: [POZ](https://news.google.com/rss/articles/CBMilgFBVV95cUxNWjVIaHExVWpieWg0cHVId1UydE1hLUFsYW44Qk84LXBsWXhNWWVRUjhEU0VRUTgwY1JCUlZNdEVfVzNzXzZ6R3o5dnNCRkZoeERJUzNPc0pOclBqSXB3bVJTSHR1RmpId0MxcV85N3VBMkhJYXAyWlU1WEpTaUcxUlRoUkJ6U0hoZkFGUlg5WkdiQmlXS3c?oc=5)
-
----
-
-### [World AIDS Day: Why are we seeing rising numbers in Eastern Europe?](https://news.google.com/rss/articles/CBMixAFBVV95cUxQazlLMmxjYWZzalp2WXhKRE9ndjlDd3hrZzlqb0pFaGM5MHpkWElZMmhpRnBtMXBQRFRvcUhCcm93dnBoMEZ3VlltTjVrSjFTMC1GV0FkSXNWZFR4b3RmYTdyNWtQSWNaM20zVEJRNGFwTDlVZlV5T2lJWUNLaFM1dzJQY0Q0N0ZrbzNiZzh0T0s3VjFMSkQyaVF6MEgtbWc4MU9fdzlEbmt4ZkVkMWdKUzlQNHNxNFV0dWZNaE9iSzE0QV9Z?oc=5)
-
-2026-12-02 <span class="news-indication-tag">AIDS</span>
-
-<span class="news-basis">Link: “AIDS” → original (approved) indication</span>
-
-Source: [Euronews.com](https://news.google.com/rss/articles/CBMixAFBVV95cUxQazlLMmxjYWZzalp2WXhKRE9ndjlDd3hrZzlqb0pFaGM5MHpkWElZMmhpRnBtMXBQRFRvcUhCcm93dnBoMEZ3VlltTjVrSjFTMC1GV0FkSXNWZFR4b3RmYTdyNWtQSWNaM20zVEJRNGFwTDlVZlV5T2lJWUNLaFM1dzJQY0Q0N0ZrbzNiZzh0T0s3VjFMSkQyaVF6MEgtbWc4MU9fdzlEbmt4ZkVkMWdKUzlQNHNxNFV0dWZNaE9iSzE0QV9Z?oc=5)
-
----
-
-### [Lower Nitric Oxide Linked to Liver Cancer After Antiviral Hepatitis C Cure](https://news.google.com/rss/articles/CBMioAFBVV95cUxNUC10MmlNSjZrX1V1ZGZEWUlBeVpjTEdOMENHLTFtcFpZN1pabzhpY2gyZURReFpTSi1mRi1ZWmt1WXJUT3RjeHg3QThyWlFEdXZLNEU0SUxLa2lrV3I4b1YyTG5PZHp2LTlKZWloN2FKNU5YM01Nbk42VHlpOWdXQXkzNzZBY0RUTG00LU11cHFTN0pFblJqd0RuVXVsYV9E?oc=5)
-
-2026-12-02 <span class="news-drug-tag">Nitric Oxide</span> <span class="news-indication-tag">hepatitis</span>
-
-<span class="news-basis">Link: “hepatitis” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxNUC10MmlNSjZrX1V1ZGZEWUlBeVpjTEdOMENHLTFtcFpZN1pabzhpY2gyZURReFpTSi1mRi1ZWmt1WXJUT3RjeHg3QThyWlFEdXZLNEU0SUxLa2lrV3I4b1YyTG5PZHp2LTlKZWloN2FKNU5YM01Nbk42VHlpOWdXQXkzNzZBY0RUTG00LU11cHFTN0pFblJqd0RuVXVsYV9E?oc=5)
 
 ---
 

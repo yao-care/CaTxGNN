@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about Vortioxetine?">
-<strong>Vortioxetine</strong> currently has <strong>29 news articles</strong>, with 2 predicted indications.
+<strong>Vortioxetine</strong> currently has <strong>30 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ This page combines the AI-predicted indications for Vortioxetine with the latest
 <p><a href="{{ '/drugs/vortioxetine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (29)
+## Related News (30)
 
 ### [GMA News. . Food as Medicine — Van Gogh is Bipolar founder Jetro Vin Rafael on choosing life 
 
@@ -93,6 +93,16 @@ Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBWSDViU
 <span class="news-basis">Link: “neurosis” → predicted indication “neurotic disorder” (L5)</span>
 
 Source: [Ghost Cult Magazine](https://news.google.com/rss/articles/CBMimwFBVV95cUxPMDh6bHp5TkYwanVHNjdPaFB3b1hwdGVKSTRqZ1NnQ1pmNGpxZ1hVdkI3MGJRX1duemZVdnllaWRQUEl0emZYaU5kYk9hOWNPaG5ROXRqXzJ1cEdQZ0VsZU9VdlRRV3IwT0JIWXZnR1hieWNWaERKX2ZwSWFtbFVyUVMxUlNPN0dpZjQ0Q0Q3d2RkNTNHNHE1eVdoZw?oc=5)
+
+---
+
+### [Medications didn't help her depression. Magnetic stimulation of her brain finally did - CTV News](https://news.google.com/rss/articles/CBMivwFBVV95cUxPOHR0QW9EbDVrOHJKcHAyWVkxSjdkcGNtaThManVqWDF3dE1JNUZndk1ZcHNyTkR3ckxTdzNmclAwQWQ2N3g5NHFNOVhvLUF4eFlDNzFrZ3EyN2VycnpCdjVmMl9hNDNKNjJ0OHh1Mjhtdm83LUpRNEUxVmd0MmtkMTE5YmIzSThLLUhVM19XUmQ4dGNDMnF6alFXa3RJSk5XaTFfZ2sxeHFGYVdaTUozcmxDMzhRbVlTNV9jUG0wRQ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">depression</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication</span>
+
+Source: [CTV News](https://news.google.com/rss/articles/CBMivwFBVV95cUxPOHR0QW9EbDVrOHJKcHAyWVkxSjdkcGNtaThManVqWDF3dE1JNUZndk1ZcHNyTkR3ckxTdzNmclAwQWQ2N3g5NHFNOVhvLUF4eFlDNzFrZ3EyN2VycnpCdjVmMl9hNDNKNjJ0OHh1Mjhtdm83LUpRNEUxVmd0MmtkMTE5YmIzSThLLUhVM19XUmQ4dGNDMnF6alFXa3RJSk5XaTFfZ2sxeHFGYVdaTUozcmxDMzhRbVlTNV9jUG0wRQ?oc=5)
 
 ---
 

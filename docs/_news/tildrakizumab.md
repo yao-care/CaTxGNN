@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Tildrakizumab. 4 predicted indications."
 permalink: /news/tildrakizumab/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # Tildrakizumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about Tildrakizumab?">
-<strong>Tildrakizumab</strong> currently has <strong>9 news articles</strong>, with 4 predicted indications.
+<strong>Tildrakizumab</strong> currently has <strong>10 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ This page combines the AI-predicted indications for Tildrakizumab with the lates
 <p><a href="{{ '/drugs/tildrakizumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (9)
+## Related News (10)
+
+### [Lower Baseline Psoriasis Severity Linked to Early Tildrakizumab Responses](https://news.google.com/rss/articles/CBMinwFBVV95cUxQUnNXNGEtS2p4YjhFZUw0TEZ2cDlLR0djQTZXLXZBSkQwRW11RjRyNVJXWmFtT2x5eVdyVXZxOS1LbXBYbmppVWFlMGpSNjVqb05YLW9TVV8yRlM2RVZYT01XLUhaM3haRkxPR2h6M2c4bWxOY0xHRXRRbWtPY09xOHl1NHdCZFFPOUdfTTZBaGZCcm5RNy16emROOUYySHc?oc=5)
+
+2026-12-30 <span class="news-drug-tag">Tildrakizumab</span> <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Link: “tildrakizumab” → the news mentions this drug</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxQUnNXNGEtS2p4YjhFZUw0TEZ2cDlLR0djQTZXLXZBSkQwRW11RjRyNVJXWmFtT2x5eVdyVXZxOS1LbXBYbmppVWFlMGpSNjVqb05YLW9TVV8yRlM2RVZYT01XLUhaM3haRkxPR2h6M2c4bWxOY0xHRXRRbWtPY09xOHl1NHdCZFFPOUdfTTZBaGZCcm5RNy16emROOUYySHc?oc=5)
+
+---
 
 ### [Recent Advances in the Management of Diabetic Retinopathy: A Comprehensive Review](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOSXptM3hETTlsMFg0N0VxOWZZWFJwa1BDV3I5V0JtRV9NTGpDWHU0akFlYkZoZFhrU3hNZzRPWXpJbmo1NDEzNC1BVzJmNW9UTHdDTGl1TjlTZlJyb1JhaFdwSnBvSngzdjVLX2x4WnFCRm51emVWMVNhbHVyeHpsSzNQVHItbmJlQm5LUEdVMFZjZkVyckdXSG00WjdEdm01bGxSY1lqbUhSLXBXVUNiRHNaU2xLUzhEOW9mZUJyeHJHZkNpU1JzRU9Bb2I1RXkwSmdxbQ?oc=5)
 

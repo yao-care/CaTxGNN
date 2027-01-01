@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ustekinumab. 10 predicted indications."
 permalink: /news/ustekinumab/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Ustekinumab News
@@ -44,6 +44,26 @@ This page combines the AI-predicted indications for Ustekinumab with the latest 
 
 ## Related News (50)
 
+### [New Psoriasis Pill Outperforms Apremilast in Two Major Trials - Medical Dialogues](https://news.google.com/rss/articles/CBMiswFBVV95cUxQeU1iU0hKVGJBd0IxalRlZmlmdHNLQnhwbHcwOEdFZzlXUXU5RWo3X0xscm5DN0pVZ2dhSVotWThoY0F4Y2VZLTRUcGJxcFBfOVV3RlZqOHpHWFhhelQ1eWpfZkE3WVJvV3pKay1KZFpMYVdWMXRRV1YtR2Vjd2xWVkk4WjJLQ0Yyc3NTTndxYUFBalIyUHd1eDJfZFJUdWRYYWFNYy1zc05kU3F6dFhENC16Y9IBuAFBVV95cUxQYjRTR3VmWGFyRVp2RjJCcnIxUHVReHhEODFUMHR1b0F6c09CSHFJVzlxbnM5MjFJQkZ5MmluX0xQR2NrdFh2bE1XTkliSElLazdKbFY4dmkxTTVKTU1uZ3BjR29YN2plWDgtZVdfLTdhT015ak5fWENoZEEwV0hhT1ZrTlRMVGNCeTRXUVNubzRGdDJJVmpkcWQ2d24yQW95c2NrZ2R1bHlnZ3VPd0xvdnRSQ0RBV0ll?oc=5)
+
+2027-01-01 <span class="news-drug-tag">Apremilast</span> <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Link: “psoriasis” → original (approved) indication</span>
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMiswFBVV95cUxQeU1iU0hKVGJBd0IxalRlZmlmdHNLQnhwbHcwOEdFZzlXUXU5RWo3X0xscm5DN0pVZ2dhSVotWThoY0F4Y2VZLTRUcGJxcFBfOVV3RlZqOHpHWFhhelQ1eWpfZkE3WVJvV3pKay1KZFpMYVdWMXRRV1YtR2Vjd2xWVkk4WjJLQ0Yyc3NTTndxYUFBalIyUHd1eDJfZFJUdWRYYWFNYy1zc05kU3F6dFhENC16Y9IBuAFBVV95cUxQYjRTR3VmWGFyRVp2RjJCcnIxUHVReHhEODFUMHR1b0F6c09CSHFJVzlxbnM5MjFJQkZ5MmluX0xQR2NrdFh2bE1XTkliSElLazdKbFY4dmkxTTVKTU1uZ3BjR29YN2plWDgtZVdfLTdhT015ak5fWENoZEEwV0hhT1ZrTlRMVGNCeTRXUVNubzRGdDJJVmpkcWQ2d24yQW95c2NrZ2R1bHlnZ3VPd0xvdnRSQ0RBV0ll?oc=5)
+
+---
+
+### [Early Dermoscopic Changes and Treatment Response in Plaque Psoriasis: | CCID - Dove Medical Press](https://news.google.com/rss/articles/CBMizAFBVV95cUxNemNQOXgtMEQxdktvcVpnMURXWXExQ2pZaGtUd1RsbVpXN0pfYmxlR3JWR1FDVHhhdGNnZjhvRnpoMlcwOGFXakdyQnI2MkxzREhmdkE4XzdLUnJTOGduaWZSN0FEYzRpNFU2aXpScTVoeWUtSHg4M2RtZFJ1VXlnSjJCeTU1cmhET2ZaZnlkN1lsVXFxOUZkYnFiS19yWEdjYnE3aXhtUnllTmdEUnJGTkRUd1Z0S3NEUGhoaFctSnJ2c2gtY3Y0WEdIRnQ?oc=5)
+
+2027-01-01 <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Link: “psoriasis” → original (approved) indication</span>
+
+Source: [Dove Medical Press](https://news.google.com/rss/articles/CBMizAFBVV95cUxNemNQOXgtMEQxdktvcVpnMURXWXExQ2pZaGtUd1RsbVpXN0pfYmxlR3JWR1FDVHhhdGNnZjhvRnpoMlcwOGFXakdyQnI2MkxzREhmdkE4XzdLUnJTOGduaWZSN0FEYzRpNFU2aXpScTVoeWUtSHg4M2RtZFJ1VXlnSjJCeTU1cmhET2ZaZnlkN1lsVXFxOUZkYnFiS19yWEdjYnE3aXhtUnllTmdEUnJGTkRUd1Z0S3NEUGhoaFctSnJ2c2gtY3Y0WEdIRnQ?oc=5)
+
+---
+
 ### [More than a symptom: multisite chronic pain reveals neuro–immune–metabolic links between rheumatoid arthritis and depression](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBWSDViUF84NjF1ZmJyWVNMM1pMZnJWaW9xTG8zRjIzOWYtU3ZoSVBKNGZ3aHNkaktpaUdjaEN4V3dFT2R4UGRZNllGbF9ydlF0Q2tCNEdWRG1qUGZY?oc=5)
 
 2026-12-30 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">rheumatoid arthritis</span>
@@ -61,6 +81,16 @@ Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBWSDViU
 <span class="news-basis">Link: “arthritis” → original (approved) indication</span>
 
 Source: [The News International](https://news.google.com/rss/articles/CBMirgFBVV95cUxNTkdaM1Jud1QtWW1MY1lyZzdUc2RBTjV1Nmw5SzJtaURkVGp1N1lJMnB3dUFlNFhadlJZaDZwZXFsR255clZBYlFKOGpScHc4X2NPMVgwWTNEeUJkblVUSmNRNFZFUkZJaWp2cm4zZXg2Z0xRNXVsNzQ4a1hiS1kyUlcybEFoM3BuQS1yRkFfNXE1WGctc2JXVUZuamRrcXpkWnVzcUxZLW1iV1htVGfSAaoBQVVfeXFMUGFxMUhWam9kVlh0OGl2ZFZNbUhGN3E4Y1EwaEZsaDlGWWFQSGJSUGpNZWxHTWhUYXNjeVNJNVphM1VudktBRUlPMjdieUhJSmVEcDJyMl9fRXNPbUNCZS03eUw2QTBVNTl3UWxfLVJqd1pLVk5qYV9DZ2JoVlNsMzVTUEQ0N3VkalhZT1UxNmR5NmxxT0o0R2JUblVtOEJvNEVjVGNZTkZ4NXc?oc=5)
+
+---
+
+### [Lower Baseline Psoriasis Severity Linked to Early Tildrakizumab Responses](https://news.google.com/rss/articles/CBMinwFBVV95cUxQUnNXNGEtS2p4YjhFZUw0TEZ2cDlLR0djQTZXLXZBSkQwRW11RjRyNVJXWmFtT2x5eVdyVXZxOS1LbXBYbmppVWFlMGpSNjVqb05YLW9TVV8yRlM2RVZYT01XLUhaM3haRkxPR2h6M2c4bWxOY0xHRXRRbWtPY09xOHl1NHdCZFFPOUdfTTZBaGZCcm5RNy16emROOUYySHc?oc=5)
+
+2026-12-30 <span class="news-drug-tag">Tildrakizumab</span> <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Link: “psoriasis” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxQUnNXNGEtS2p4YjhFZUw0TEZ2cDlLR0djQTZXLXZBSkQwRW11RjRyNVJXWmFtT2x5eVdyVXZxOS1LbXBYbmppVWFlMGpSNjVqb05YLW9TVV8yRlM2RVZYT01XLUhaM3haRkxPR2h6M2c4bWxOY0xHRXRRbWtPY09xOHl1NHdCZFFPOUdfTTZBaGZCcm5RNy16emROOUYySHc?oc=5)
 
 ---
 
@@ -174,6 +204,26 @@ Source: [Dermatology Times](https://news.google.com/rss/articles/CBMingFBVV95cUx
 
 ---
 
+### [Brodalumab effective for psoriasis patients with skin of color - Dermatology Times](https://news.google.com/rss/articles/CBMikgFBVV95cUxPSHZzcjQzd3ZlMC1jTWM3MjFyeUtUZGtEWm84V0dZVWNLbklOelpwaFplM3YySUpjdVNvRG9Pb2lrSUdHMzU5TWlwMF9FSjFfdy1KUmJrWmlsZkZGRnVCMFRDcDRiWHVBaVBzTzRObFhpNUhxazh2cDFEdElZNVpBYmxtZWQyQjI0VHlmTWt1MmRsZw?oc=5)
+
+2026-12-27 <span class="news-drug-tag">Brodalumab</span> <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Link: “psoriasis” → original (approved) indication</span>
+
+Source: [Dermatology Times](https://news.google.com/rss/articles/CBMikgFBVV95cUxPSHZzcjQzd3ZlMC1jTWM3MjFyeUtUZGtEWm84V0dZVWNLbklOelpwaFplM3YySUpjdVNvRG9Pb2lrSUdHMzU5TWlwMF9FSjFfdy1KUmJrWmlsZkZGRnVCMFRDcDRiWHVBaVBzTzRObFhpNUhxazh2cDFEdElZNVpBYmxtZWQyQjI0VHlmTWt1MmRsZw?oc=5)
+
+---
+
+### [Leg psoriasis improves with topical lotion - Dermatology Times](https://news.google.com/rss/articles/CBMigAFBVV95cUxNVlFnenZFTHpnODltTk1hX2xsOEZmTHBoaG9KQW9lendKdDljSlRadXI4TGpaOGxqaTlOUE5TUjVJOGVNd2N6clVTZzFIVmJiMXZ0N1Z5R1ZWVkJzWklaYy1IeS1xQXpRZG5lcU1ULWhWYlZGVUN5OFBqR3pOT1RYUQ?oc=5)
+
+2026-12-27 <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Link: “psoriasis” → original (approved) indication</span>
+
+Source: [Dermatology Times](https://news.google.com/rss/articles/CBMigAFBVV95cUxNVlFnenZFTHpnODltTk1hX2xsOEZmTHBoaG9KQW9lendKdDljSlRadXI4TGpaOGxqaTlOUE5TUjVJOGVNd2N6clVTZzFIVmJiMXZ0N1Z5R1ZWVkJzWklaYy1IeS1xQXpRZG5lcU1ULWhWYlZGVUN5OFBqR3pOT1RYUQ?oc=5)
+
+---
+
 ### [New treatments can bring relief to psoriasis sufferers — The Exponent Telegram - WV News](https://news.google.com/rss/articles/CBMikgFBVV95cUxNVlRkSnFfR3prUXZxM2V3d2s4OUtoMnhlbnZqbGk3ZTRXQkF5RHE4d3ZuLW1zT252NmJ6Rm9ORmQyaXEtLUxnQVhNRURxakF2TmlwdFc1MUVESUR2U1duTi1lYlVyNE5xdm03dWc4alJCRXpIWTFtbks1MGFMWHg0ZFVxZE9hVFdKejNDSVk2anVCQQ?oc=5)
 
 2026-12-27 <span class="news-indication-tag">psoriasis</span>
@@ -281,16 +331,6 @@ Source: [Dermatology Times](https://news.google.com/rss/articles/CBMieEFVX3lxTFB
 <span class="news-basis">Link: “psoriasis” → original (approved) indication</span>
 
 Source: [Dermatology Times](https://news.google.com/rss/articles/CBMihwFBVV95cUxOSWMtTnhvMXFqMkxEM3FYdURBUnZrVEhRLUJXQ09HeUxGbVg5VGd0N2JJN0xGQ2dFeGhaSnRhTGs3c2w2SE5mMnRvS1VmQkEtOUM3VWFFUFdiRVVBQ3lBWnhqWFZuNThZUTJZWW9qN2lvVnRBTGFuZmxkTmxRU0xyM1UyUXlMemc?oc=5)
-
----
-
-### [Leg psoriasis improves with topical lotion - Dermatology Times](https://news.google.com/rss/articles/CBMigAFBVV95cUxNVlFnenZFTHpnODltTk1hX2xsOEZmTHBoaG9KQW9lendKdDljSlRadXI4TGpaOGxqaTlOUE5TUjVJOGVNd2N6clVTZzFIVmJiMXZ0N1Z5R1ZWVkJzWklaYy1IeS1xQXpRZG5lcU1ULWhWYlZGVUN5OFBqR3pOT1RYUQ?oc=5)
-
-2026-12-23 <span class="news-indication-tag">psoriasis</span>
-
-<span class="news-basis">Link: “psoriasis” → original (approved) indication</span>
-
-Source: [Dermatology Times](https://news.google.com/rss/articles/CBMigAFBVV95cUxNVlFnenZFTHpnODltTk1hX2xsOEZmTHBoaG9KQW9lendKdDljSlRadXI4TGpaOGxqaTlOUE5TUjVJOGVNd2N6clVTZzFIVmJiMXZ0N1Z5R1ZWVkJzWklaYy1IeS1xQXpRZG5lcU1ULWhWYlZGVUN5OFBqR3pOT1RYUQ?oc=5)
 
 ---
 
@@ -501,46 +541,6 @@ Source: [NDTV Profit](https://news.google.com/rss/articles/CBMivAFBVV95cUxPZU1UW
 <span class="news-basis">Link: “psoriasis” → original (approved) indication</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMirwFBVV95cUxPM3V5RWxMdmJ0SDFKdDVnd3FtbWxnM01mNkg1eDRxcjBxVnh1a1RZUDU0UFg5a0V0ZlRYMWJzTWh2c3dhQUtMUEpZMGNqNWtmMUhsQXBoaVZmb3VfNmNBOTQtZTRkbk9iOGVfVjlVRFE4RkVQZll1bXB5dVd4MkI0Zko5S2dHaXdCZ1N1UmpCZjluTWZCdV9GMDYxQ0pUUWZ2a3UweEFqRlV6bkpXdzVj?oc=5)
-
----
-
-### [Neonatal-Onset Erythrodermic Psoriasis: A Case Report](https://news.google.com/rss/articles/CBMilgFBVV95cUxOYTZPaWdHQzBEczIzM0dEU1FqVl9QQlRwNExRMTJwSnFoTkFwT0xVMmhCU0d1QUdUQ0Y1YlRkelBoWjB0M2F6c3I5a3JNZ1dXNW1FcDBNQTNrTUwwSTBCSFh1M0ZXSEl4cXAzd0FnUEtjZFJVRVphX05Md2g1NV9DNWZ5UzZyRTRFeHpGTXE5UlJ1TFhQTXc?oc=5)
-
-2026-12-20 <span class="news-indication-tag">psoriasis</span>
-
-<span class="news-basis">Link: “psoriasis” → original (approved) indication</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMilgFBVV95cUxOYTZPaWdHQzBEczIzM0dEU1FqVl9QQlRwNExRMTJwSnFoTkFwT0xVMmhCU0d1QUdUQ0Y1YlRkelBoWjB0M2F6c3I5a3JNZ1dXNW1FcDBNQTNrTUwwSTBCSFh1M0ZXSEl4cXAzd0FnUEtjZFJVRVphX05Md2g1NV9DNWZ5UzZyRTRFeHpGTXE5UlJ1TFhQTXc?oc=5)
-
----
-
-### [Can yoga help arthritis? How to find relief without overdoing it - USA Today](https://news.google.com/rss/articles/CBMitAFBVV95cUxQb1RBOC1MXzZzZC03b3U5YkpaYk5UMTJjWUpaTkZsam4ycUh2X2lMWXRQS29fQnZtLXpjcXNBV2JFYkdBNmtta2FZbl9tckVzaHU4enFQcG5xbVZTSGozMkJtSVNnZ1JtTUIzb0tPeFNBSEEyMmdGWVRkLVNQUlNrTmJoTDcxOVNZcFNUVHVZVldKaE1XQjFCd1l1eDM1ZjY4dEZFc2YwVVNKUDEwaC1ER2RieWY?oc=5)
-
-2026-12-19 <span class="news-indication-tag">arthritis</span>
-
-<span class="news-basis">Link: “arthritis” → original (approved) indication</span>
-
-Source: [USA Today](https://news.google.com/rss/articles/CBMitAFBVV95cUxQb1RBOC1MXzZzZC03b3U5YkpaYk5UMTJjWUpaTkZsam4ycUh2X2lMWXRQS29fQnZtLXpjcXNBV2JFYkdBNmtta2FZbl9tckVzaHU4enFQcG5xbVZTSGozMkJtSVNnZ1JtTUIzb0tPeFNBSEEyMmdGWVRkLVNQUlNrTmJoTDcxOVNZcFNUVHVZVldKaE1XQjFCd1l1eDM1ZjY4dEZFc2YwVVNKUDEwaC1ER2RieWY?oc=5)
-
----
-
-### [Lee Jung-jae says he was 'devastated' by severe skin condition, reveals past photos](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9aRmZnTlpyaExfbDdwdFBobXFrSnlkc0lmdldQYy1vV2pzNWxyZjBQSDQ0SzBrYVVNWk93eUtYOFR5Y0VIT3V2RXVfMXRJS0ZHbk5zeTZiMA?oc=5)
-
-2026-12-19 <span class="news-indication-tag">skin condition</span>
-
-<span class="news-basis">Link: “skin condition” → original (approved) indication</span>
-
-Source: [헤럴드경제](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9aRmZnTlpyaExfbDdwdFBobXFrSnlkc0lmdldQYy1vV2pzNWxyZjBQSDQ0SzBrYVVNWk93eUtYOFR5Y0VIT3V2RXVfMXRJS0ZHbk5zeTZiMA?oc=5)
-
----
-
-### [Digital Acrocyanosis, Reactive Arthritis, and Organizing Pneumonia With Fibrotic Progression Associated With Mycoplasma pneumoniae: A Case Report](https://news.google.com/rss/articles/CBMipwJBVV95cUxOTk90UGYwMzdKcDZLY3VqMlI5MERsZGhxUW5LVnB5ZVhIVmtJZ1JtTHJlTlF0WFFFdHlEQktfSXFPbVRfNGhfMFpvRV9nVHRWUTRQMEN0MlN4OHduRjJpUkVHNnpyaFhONW5jc2RNQUdYRTdFdlpGaUY2cjZNQmJsNmNwc2hyTFEwVm4tN21XVnNhQThQdThLa1VrWnBPUFFJajdyOHU2Z3NOYXlJZ0s1cVduSV91LUloUjhlZUVnX2VlRTlaSVFkQTB6bTlpNXVHSzNuR3pWZ2pLeTQ0bjBGT19mVUZsQ0VUa2p4NGFheGhnSXdNSGotOE1VUll5akpibXR6NGwyYm9SMVk0MVRoS0ZvRTI5ZjlwLWZFeWRFTlR3YkRoejNz?oc=5)
-
-2026-12-19 <span class="news-indication-tag">pneumonia</span> <span class="news-indication-tag">arthritis</span>
-
-<span class="news-basis">Link: “arthritis” → original (approved) indication</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMipwJBVV95cUxOTk90UGYwMzdKcDZLY3VqMlI5MERsZGhxUW5LVnB5ZVhIVmtJZ1JtTHJlTlF0WFFFdHlEQktfSXFPbVRfNGhfMFpvRV9nVHRWUTRQMEN0MlN4OHduRjJpUkVHNnpyaFhONW5jc2RNQUdYRTdFdlpGaUY2cjZNQmJsNmNwc2hyTFEwVm4tN21XVnNhQThQdThLa1VrWnBPUFFJajdyOHU2Z3NOYXlJZ0s1cVduSV91LUloUjhlZUVnX2VlRTlaSVFkQTB6bTlpNXVHSzNuR3pWZ2pLeTQ0bjBGT19mVUZsQ0VUa2p4NGFheGhnSXdNSGotOE1VUll5akpibXR6NGwyYm9SMVk0MVRoS0ZvRTI5ZjlwLWZFeWRFTlR3YkRoejNz?oc=5)
 
 ---
 

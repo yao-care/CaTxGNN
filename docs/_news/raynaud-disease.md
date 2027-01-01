@@ -3,9 +3,9 @@ layout: default
 title: "Raynaud's (raynaud disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about Raynaud's (raynaud disease). 4 articles, 8 related drugs."
+description: "Health news about Raynaud's (raynaud disease). 2 articles, 8 related drugs."
 permalink: /news/raynaud-disease/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # Raynaud's (raynaud disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about Raynaud's (raynaud disease)?">
-<strong>Raynaud's (raynaud disease)</strong> currently has <strong>4 news articles</strong> and 8 related drugs.
+<strong>Raynaud's (raynaud disease)</strong> currently has <strong>2 news articles</strong> and 8 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ This page brings together the latest health news about “Raynaud's” and lists
 </ul>
 </div>
 
-## Related News (4)
+## Related News (2)
 
 ### [Hands that turn purple in cold weather should raise suspicion of Raynaud's syndrome, which can cause necrosis.](https://news.google.com/rss/articles/CBMioAFBVV95cUxPNC1FbnZVaVVzcHFRVEdRQjY2SS1ZR1ZCSDYyeThZWkVkZXllXzk3REU0WkIteUhTWFRsS0tvdUdzZGFBRVhRNnZoU21vdUtMZS1iNmdzMHBOa0txdjBsTWNZdDRjaFRkOUNfME5QTDd3WVMtamJ5VmtlYzJqeDREN21JTElYVHljN1lEUUFPcWVmSDVyR3JUZGFMSEY2V3pN?oc=5)
 
@@ -50,22 +50,6 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxPNC1Fbn
 2026-12-25
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxPWlpNdjBRcHJENzJNSlpZOHEtNXlVTTFwYkx1WE5wSDVPN1JLR09xcEJJSkk3TDdUdkpUcXZtMjh0YTZ6MzlCaVZoMmVGb29KLXVFNFRGVzJNXzJRamI1cmJ3X3Z0amxmYlpQSGdTNHJjUHhBeXR2cUxIV25kSVNHYkRvWGR0VEpsaGUwRUtDTWY2NHBMQVFaamxLSQ?oc=5)
-
----
-
-### [How Will Maxime Raynaud's Return Change the Kings’ Rotation? - Sactown Sports 1140 AM](https://news.google.com/rss/articles/CBMixAFBVV95cUxPWlhiWGdBVWRUT1gxVjZtdERFY1lUZVAwb2pZZ3NhMkZzN2plMHg0Z3pVRXNNeF85U2JIR1ZTcENlNGlsSDZJeWMwVVBoRTZMa1IzOVlobHVBYUJvd0tBT2xJNEVMdHdoaVFmd2ttR2JtcjgtTUt5bW1fbGhHX3hNTTBHQXhneERsWmd1MXZZNTlYRDY5d0ZDNlJucUlvQlVURlljSWJSYjI3cHdGeWQ3LVFpTnhjb2lQak93WjJLWmRkMVBk?oc=5)
-
-2026-12-02
-
-Source: [Sactown Sports 1140 AM](https://news.google.com/rss/articles/CBMixAFBVV95cUxPWlhiWGdBVWRUT1gxVjZtdERFY1lUZVAwb2pZZ3NhMkZzN2plMHg0Z3pVRXNNeF85U2JIR1ZTcENlNGlsSDZJeWMwVVBoRTZMa1IzOVlobHVBYUJvd0tBT2xJNEVMdHdoaVFmd2ttR2JtcjgtTUt5bW1fbGhHX3hNTTBHQXhneERsWmd1MXZZNTlYRDY5d0ZDNlJucUlvQlVURlljSWJSYjI3cHdGeWQ3LVFpTnhjb2lQak93WjJLWmRkMVBk?oc=5)
-
----
-
-### [What Maxime Raynaud's Return Means For Struggling Kings - Sports Illustrated](https://news.google.com/rss/articles/CBMikwFBVV95cUxPMVVQU0k2aTM3Y05VdzFoNU16SzZWcGY5RXJLeW1OZThwa1hGYlNJMi1uY1JJTmlXWHR4MWp1Vno2cDFER29oZ3llc3VFMU81aGRHelgza3VDb2hFSWNXSGw5R2lUM0k4U1ZtWkVKWXpBbmtXYURxdEc3WEQwdFdNV2tnbUljV1ZWVk5mZURnbW4zM3c?oc=5)
-
-2026-12-02
-
-Source: [Sports Illustrated](https://news.google.com/rss/articles/CBMikwFBVV95cUxPMVVQU0k2aTM3Y05VdzFoNU16SzZWcGY5RXJLeW1OZThwa1hGYlNJMi1uY1JJTmlXWHR4MWp1Vno2cDFER29oZ3llc3VFMU81aGRHelgza3VDb2hFSWNXSGw5R2lUM0k4U1ZtWkVKWXpBbmtXYURxdEc3WEQwdFdNV2tnbUljV1ZWVk5mZURnbW4zM3c?oc=5)
 
 ---
 

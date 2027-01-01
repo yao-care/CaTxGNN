@@ -1,7 +1,1027 @@
 {
-  "generated": "2027-01-01T07:33:31.900521+00:00",
-  "count": 1993,
+  "generated": "2027-01-01T20:18:25.714815+00:00",
+  "count": 1969,
   "news": [
+    {
+      "id": "0d9a60ce7f91",
+      "title": "New Psoriasis Pill Outperforms Apremilast in Two Major Trials - Medical Dialogues",
+      "published": "2027-01-01T14:30:26+00:00",
+      "sources": [
+        {
+          "name": "Medical Dialogues",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQeU1iU0hKVGJBd0IxalRlZmlmdHNLQnhwbHcwOEdFZzlXUXU5RWo3X0xscm5DN0pVZ2dhSVotWThoY0F4Y2VZLTRUcGJxcFBfOVV3RlZqOHpHWFhhelQ1eWpfZkE3WVJvV3pKay1KZFpMYVdWMXRRV1YtR2Vjd2xWVkk4WjJLQ0Yyc3NTTndxYUFBalIyUHd1eDJfZFJUdWRYYWFNYy1zc05kU3F6dFhENC16Y9IBuAFBVV95cUxQYjRTR3VmWGFyRVp2RjJCcnIxUHVReHhEODFUMHR1b0F6c09CSHFJVzlxbnM5MjFJQkZ5MmluX0xQR2NrdFh2bE1XTkliSElLazdKbFY4dmkxTTVKTU1uZ3BjR29YN2plWDgtZVdfLTdhT015ak5fWENoZEEwV0hhT1ZrTlRMVGNCeTRXUVNubzRGdDJJVmpkcWQ2d24yQW95c2NrZ2R1bHlnZ3VPd0xvdnRSQ0RBV0ll?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "apremilast",
+          "name": "Apremilast",
+          "slug": "apremilast",
+          "url": "/drugs/apremilast/"
+        },
+        {
+          "type": "indication",
+          "name": "psoriasis",
+          "keyword": "psoriasis",
+          "related_drugs": [
+            {
+              "slug": "natalizumab",
+              "name": "Natalizumab",
+              "url": "/drugs/natalizumab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5e4d0c41b5f1",
+      "title": "Early Dermoscopic Changes and Treatment Response in Plaque Psoriasis: | CCID - Dove Medical Press",
+      "published": "2027-01-01T06:26:10+00:00",
+      "sources": [
+        {
+          "name": "Dove Medical Press",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNemNQOXgtMEQxdktvcVpnMURXWXExQ2pZaGtUd1RsbVpXN0pfYmxlR3JWR1FDVHhhdGNnZjhvRnpoMlcwOGFXakdyQnI2MkxzREhmdkE4XzdLUnJTOGduaWZSN0FEYzRpNFU2aXpScTVoeWUtSHg4M2RtZFJ1VXlnSjJCeTU1cmhET2ZaZnlkN1lsVXFxOUZkYnFiS19yWEdjYnE3aXhtUnllTmdEUnJGTkRUd1Z0S3NEUGhoaFctSnJ2c2gtY3Y0WEdIRnQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "psoriasis",
+          "keyword": "psoriasis",
+          "related_drugs": [
+            {
+              "slug": "natalizumab",
+              "name": "Natalizumab",
+              "url": "/drugs/natalizumab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d02f81ba58e0",
+      "title": "Natco Pharma (Canada) Inc. Announces the Launch of [Pr]NAT-REGORAFENIB (regorafenib tablets) in Canada",
+      "published": "2026-12-31T18:11:00+00:00",
+      "sources": [
+        {
+          "name": "BioSpace",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNMFZqZXRNNEsxWWVnVXU0aXg5QzJwbEtnWTBaLVlVN0FEaWJOdXdVdFJIZF90bUdLZWt2M29xTC1ELVhQbjRCS21xdmhMcHdlSDJPRWx3WVY0SmZ0eUhNbFVfOFBHZ1dJOVUwbERFR1VOQmlHdzk1Wm10YkFHWDFWR1dlbnZEZlU4YVZjOS1HWk5hbmdtZlpadnBveUIxTzVrblVRZkozc1l0cUF4c1hjOUVWejd5ckRSUVFCcVNJTzNoTlFxTHY3WkNYTHk4dnpO?oc=5"
+        },
+        {
+          "name": "Yahoo! Finance Canada",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNM2I3LUlMVklabi01YlN3ZWd2WkMzdGRWY2tRQlJ0X3JzV1oxSlVSQklmQzNRR2xSZjVBNFhibnU4MTUxaVF3ODlzQ3ZDMGxaSHpIVjNwbHBCM2VzY1dyVUQyWXZUc1NjaGFuLVJmX2hvNmpoZGFEZDhWUjRtdVF2THYxUWFYaUxxdWc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "regorafenib",
+          "name": "Regorafenib",
+          "slug": "regorafenib",
+          "url": "/drugs/regorafenib/"
+        }
+      ]
+    },
+    {
+      "id": "dd37c2e382a7",
+      "title": "Czech Pancreatitis Patient Publishes a 450-Page Guide to Life After Hospital - Cincinnati Enquirer",
+      "published": "2027-01-01T00:43:03+00:00",
+      "sources": [
+        {
+          "name": "Cincinnati Enquirer",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQTmVUNV90eUNSYkpaLVZ1blFGRW9kUk9ERmNWcU55RUl6M29XS3ByMXJKZjZwTlZoU3dfWlgxeWFxRWlYVVcwUThKWUtaQlktNXRkZG9jWTVtQUhLcXIzNVh2bkd2cW5feG9meUphQm15eU8yMk1SWTVWRHFpZlZET1FSYXB4RkF4ODVXZzBlVlY2eVdnNE1tRUhlLUZEaTRMMmJpUVp6REw0Q05jaEx5bndaSnFXU1N0dWhWR05uRFFkdzJ0SEFwck5Icw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pancreatitis",
+          "keyword": "pancreatitis",
+          "related_drugs": [
+            {
+              "slug": "lanadelumab",
+              "name": "Lanadelumab",
+              "url": "/drugs/lanadelumab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "052c2a1a4941",
+      "title": "Multimodal Management of a Complex Open Abdomen After Necrotizing Pancreatitis With Botulinum Toxin A, Mesh-Mediated Fascial Traction, and Reinforced Tension Line Closure: A Case Report",
+      "published": "2026-12-31T13:04:47+00:00",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxNM1NRTWJFMkFOWml2ZkctdVZiVG1OM2tSSnNadkRQR2thOWNicThnaElWLVNaMUdqczhLMkw1alhSeGd1QlcxVldkWTJ3ak9hQzJIOU5VTEQyOUluVHRxdEVweV9EbmdHUkNwVFhFeTVkbENLclhmMElVRTNSU3hURURJQm0tSlhabzY4WXdkNE43bmlkU3RTNVVJVDl2UnRObHFOc2RBYzJNbWFpZmdxX05pMWUzMTJLZC1vb3gxbXNIdGo1SXBPajJxaDZtaE9wMXlZcWdNMS1KeHQwZ1hQZU5vQ1VvV2c3dmItVmc5Vmx2M3hMTFpWXzlab1VVQm9pTTFXZWpqcldfUnU0elEtaEhZOFFhTmRMZnVHcEkzZjJkV1pZTXRPRXF5WjMyQ1VxMHE3U1NqMUhjS20tdWFmMGV3SQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pancreatitis",
+          "keyword": "pancreatitis",
+          "related_drugs": [
+            {
+              "slug": "lanadelumab",
+              "name": "Lanadelumab",
+              "url": "/drugs/lanadelumab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f276ed911ed1",
+      "title": "Lipolysis-Induced Lipotoxicity Identified as a Primary Driver of Lung Injury in Hypertriglyceridemia-Associated Acute Pancreatitis",
+      "published": "2026-12-31T12:26:28+00:00",
+      "sources": [
+        {
+          "name": "GeneOnline",
+          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPWXZWUkxSc0trQlBpQjhHSXlvOWZQTlhOOWhnOVY5YWxQRGF5Z0VfRlZnaXFBaGtmR2tvYnRNSDk1c2oyTk1MZlZySVBwTWp2WnNuMlVGZVFOcVdxX2RabnNqU1lZM1VyekY5dzk1S1huWUZ5cXJOUERMV3lidTZla09USDFsWTc1M2FaYk8xQzNZdjlGQmI0X0d2WGtfWFpKTGRSdXY4OHFlMy0yNzhnR3lEQ0dfZmxxa0JmYjRwU2dReW5oZElpa3VKLUpCRGtwVVRjeGt3cV9rajlaaFc3dWc0SmpLY3Q5VXZRTWx6UQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pancreatitis",
+          "keyword": "pancreatitis",
+          "related_drugs": [
+            {
+              "slug": "lanadelumab",
+              "name": "Lanadelumab",
+              "url": "/drugs/lanadelumab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e77c67ed0c03",
+      "title": "Major genetic study uncovers shocking link between migraines and PTSD - The News International",
+      "published": "2026-12-31T11:28:00+00:00",
+      "sources": [
+        {
+          "name": "The News International",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObDhFVi1sSnhVWEE2cy1mamY0N0s2LUotV29KeTVaWkhmY19yc04wYmVtMVZLM203ZmF0Z0YtT0c0RUdVeDNlYkNfUzJWMlFTdl9TbXVWRy1mZGdIek0wVDBralZ1ck1oUTFoSDVHSkNCcW5fVjlRbm5wSUc2b3paUm0ySVB2MUw1MDd0YkpMRV9HRzgweWZCM21EMWJKYWJlZ3lmTE5zS24yRTFzNVBCYtIBrAFBVV95cUxQZTZ0bmpaR0x4NzJzeDNfbzcxQzhqVERQUnktWmU5UWh1TUNjMmo1dkhwejZZRW92bTBnT3I1NGpxdENKbWNUNGZsWExvUWlXLXJTdjd0MHhWTGZpS2dhMVlZak9SV2ZneFowWDVwc0tTNVBWMms2cTktV0h5WUU0OHVRcko4dWxhekNjeE9OcmE0Vk9XN05wRHRQclVnYUhSbUF4U0JMZWhVQnR6?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "migraine",
+          "keyword": "migraines",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "37fb53215114",
+      "title": "Early Versus Delayed Nasogastric Tube Removal After Perforated Peptic Ulcer Repair: A Comprehensive Review",
+      "published": "2026-12-31T11:04:47+00:00",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQMVpjWEdhWjYwTFVsdTc0NVBqMi1iYWdjSUZiLWlYOE9vMXZLMUVRUGZxWjhzdDdyQUhyZ19SZnJnR01EbXZCaU93MDhUVXZ6ZkZRckJVTFBaS0hpYUpaMEVzSkdiT1pCMXdpaUFqSTF2amZOQ2xyYUVLMTZRaERrWkFNUDcyVkZablQ3c3lNYjQyU1dXbzBXS1pKZl81T3B3aWhEY3FnVnZoWmk2NGJhN3dSZE16LXlXcG5OTDc4cGptalh1SUpPSV9TRnVFa3BVVG5hc2E5XzFZUHNB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "peptic ulcer disease",
+          "keyword": "peptic ulcer",
+          "related_drugs": [
+            {
+              "slug": "mepivacaine",
+              "name": "Mepivacaine",
+              "url": "/drugs/mepivacaine/"
+            },
+            {
+              "slug": "oxybutynin",
+              "name": "Oxybutynin",
+              "url": "/drugs/oxybutynin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "be464a8dfc46",
+      "title": "Shamita battles her phobia! (2019)",
+      "published": "2026-12-31T10:18:01+00:00",
+      "sources": [
+        {
+          "name": "IMDb",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQdFo2SUZUXzljNWU2TjJsaGQ3OC1fcGIwbk9FX29zYlUzdkxFTTR2TFRpVDE3SmxIVGp1XzRSX2ZsU3pmUy1SN1hwWEFPdjJ0VTF5T3R2WUo5ZUttOE5xWFdtQzdXU1F3eEFfaV95Sm9pNjczT0RzcFc1cWc4V21EV25mRHAzQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "phobic disorder",
+          "keyword": "phobia",
+          "related_drugs": [
+            {
+              "slug": "fluoxetine",
+              "name": "Fluoxetine",
+              "url": "/drugs/fluoxetine/"
+            },
+            {
+              "slug": "trazodone",
+              "name": "Trazodone",
+              "url": "/drugs/trazodone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b273b6413154",
+      "title": "Sweet Snacks Raise Chronic Pancreatitis Risk 87%, Study Finds - Seoul Economic Daily",
+      "published": "2026-12-31T07:12:11+00:00",
+      "sources": [
+        {
+          "name": "Seoul Economic Daily",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOOTRfNHZwekhmRm15X3cyWmVJS2haX0pRbXRMQWdoRnJmRThJWFhqU0RHTlpEUGU5M2lKZnFLajl4WTJqMHRhdnFqTjBpZVl4Mzg2M0dZdW1pcWZGbzk2OFpFYnBjQmNWcm1Sb1NSNGE3YmxhUDdaYVNZaGt3ZmlPUFZ4TWJBMHpVYU5xejdydGJTaWJSS2NmeU5hRlM1UDQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pancreatitis",
+          "keyword": "pancreatitis",
+          "related_drugs": [
+            {
+              "slug": "lanadelumab",
+              "name": "Lanadelumab",
+              "url": "/drugs/lanadelumab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2b635ba4f88a",
+      "title": "Migraine shares genetic risks with six mental disorders — News-Medical",
+      "published": "2026-12-31T00:47:43+00:00",
+      "sources": [
+        {
+          "name": "UA.NEWS",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNaVNuN3RNbTJwaUFWcG1IUjdhVEVKUFFlbTBUSzRLSHA2UlItNUUxVHZGdHowTXNrLVBTTnJzYXY5TVZacklBRF9tWnFoY0FGX2ZlUWkzZjR3UTFhZlI1bjlSek5SVERwNnI2SW91ZHMwZVRDTjM2QlR5OVlXcmFTYy00ek1iUmNkWUlpTmllOGc4R0YtckU4aDV4aU1tUUludFJxZi13U0x0dTJsbE55X1p6blFsbGs?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "migraine",
+          "keyword": "migraine",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "98de93da7c28",
+      "title": "Migraine shares genetic risk with six mental health conditions, including depression and PTSD",
+      "published": "2026-12-31T00:30:00+00:00",
+      "sources": [
+        {
+          "name": "News-Medical",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNNXY5bmdpWERTbmlQSHlGZmV2a2loR3AxY1A5RjNBLWdPYkRFZW1rMnFDLVpuRzFndUY1djU4MHg2LThuLTR6T1VKLWxGWkVUTndWYzFQNUhkczViSXVRNWZscnpMYlI5VUhYbk15YXVqSXFfRkpScUZVT1RvY1JFVVRFdlFQdlhZdFdUcTI0S0xIV0pub1Z3RG9XM2M0RFg5QVc1MlZ6UkRPdUNmUlBuZmpCUkxhakJWZDY1STJxS1p6VHFmX2Y1d0pNOUk4Vm5Sc0ZiLXRDaw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "depression",
+          "keyword": "depression",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "migraine",
+          "keyword": "migraine",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "46df2417e424",
+      "title": "Scientists have confirmed that humans are not born with an innate fear of snakes. Instead, this phobia develops through experience and learning. #ThePawfectMoment #TrueCrimeStories - NewsBreak: Local News & Alerts",
+      "published": "2026-12-30T19:24:11+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxPMkFvUGZrNjVpeTJaQ1c2VmJzelNORzViVHN5MXJUbi1JX185MExBUzUySUppUWwzcjhvSE5Td2hJZU53WUNGR3E4elRkUnZhaGgwV0VTMU1OQ2QwOTlvd2Y1QlVzdVhKbTFRLUVtenFQcVBMRlJMakpEeGN2ajNsNmptVHoxRWFFSnNuUlFEZnBKVE1kc29wWERZd2RQc3lWeDd1NnFESjRQX0RRTnVBZVFBRUx2cmNVUlJNWXR2UUhKRlo2cHRxbENoTDdQb0VoNTdOT1JOemg5MjFINUJ4NURwU3lTamN5STFvMmxNaDRFNUp0RVJrNGhVZVNqTFdnNnBfWGxPdHpyeTN2bHVmdUthak5BWFVaaG1OUThha2FZc1FYT1k1QmpzczhqSWxqRHVoVzI3Mk5ORlpwYURzNGdTZWJOYU5XR1hiQjZBS1dRTkw4?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "phobic disorder",
+          "keyword": "phobia",
+          "related_drugs": [
+            {
+              "slug": "fluoxetine",
+              "name": "Fluoxetine",
+              "url": "/drugs/fluoxetine/"
+            },
+            {
+              "slug": "trazodone",
+              "name": "Trazodone",
+              "url": "/drugs/trazodone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8c4ed9f3cda7",
+      "title": "The 'Extended Reality' tech platform created on Tyneside that helps tackle mental health issues like anxiety - Chronicle Live",
+      "published": "2026-12-30T18:56:00+00:00",
+      "sources": [
+        {
+          "name": "Chronicle Live",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRWFiM2RGQ2MxdUxDTmZIWEZKNXdkcWplMm9UcGdJa1ZYWExPdGZwakVyTFQzSExGQ1BuRXpEWXd5VFRXOTRweVdVWjAzekNVcjl2NW4zTWxPd0twY2x3a0RHNVBoMVVmWXBQQ0FmbndicnFNaWlEaW9zUEZ4Z2l0Vll1TkIwTGJ6elBlc1JxUXNMUDRtLVdFRDhJaEk5OV9LUkHSAacBQVVfeXFMTXhLbTlHLTNlTEFodm1FLXBESVVMVjc2VEdkZVU1dVRkSDJkb3BiM0tpQmZsZ2ZqbXFjajVZVnprTDkwSHZyV05FTVRROGloUEduMm1NcnVRdi1Wd0JPVFp2ekhCZHRNYTRlaVZZcDVLV193MXUyRGtaSkg0QTI0WVhEd3JONmk4YTlJVEdDUGQ1R2pPbmdUZGQ4MnRna19hZDhWbnJsbDQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "anxiety",
+          "related_drugs": [
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "fluvoxamine",
+              "name": "Fluvoxamine",
+              "url": "/drugs/fluvoxamine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e81378ddc7d1",
+      "title": "Lower Baseline Psoriasis Severity Linked to Early Tildrakizumab Responses",
+      "published": "2026-12-30T15:02:40+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUnNXNGEtS2p4YjhFZUw0TEZ2cDlLR0djQTZXLXZBSkQwRW11RjRyNVJXWmFtT2x5eVdyVXZxOS1LbXBYbmppVWFlMGpSNjVqb05YLW9TVV8yRlM2RVZYT01XLUhaM3haRkxPR2h6M2c4bWxOY0xHRXRRbWtPY09xOHl1NHdCZFFPOUdfTTZBaGZCcm5RNy16emROOUYySHc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "tildrakizumab",
+          "name": "Tildrakizumab",
+          "slug": "tildrakizumab",
+          "url": "/drugs/tildrakizumab/"
+        },
+        {
+          "type": "indication",
+          "name": "psoriasis",
+          "keyword": "psoriasis",
+          "related_drugs": [
+            {
+              "slug": "natalizumab",
+              "name": "Natalizumab",
+              "url": "/drugs/natalizumab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "44448c0a533c",
+      "title": "Severe Pancreatitis Leads Doctors to Unexpected Celiac Disease Diagnosis",
+      "published": "2026-12-30T14:40:08+00:00",
+      "sources": [
+        {
+          "name": "Celiac.com",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTGg2bnN0eTVJVlFkQzhNWTdFaTljalUyZk0yNDBqNmZ5VkJjU1Y4TWt1dUJBblR6djVLM0JIa09MQjZZZV80RGRSRVhaS3hxODZ0M29aT0l3TjN3QlRFOHRsT0tLWTNFZGg2UzdpU0xISTlQMFdiLU02NGk4SHZ3TV9FSkV5OWY3T0lJRWI1TkdYdjg4eDVKVVdkY1ZrOE1uZVlBc0NsUm1GZkpNYWROMVdKcW1aRFpF?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pancreatitis",
+          "keyword": "pancreatitis",
+          "related_drugs": [
+            {
+              "slug": "lanadelumab",
+              "name": "Lanadelumab",
+              "url": "/drugs/lanadelumab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e59a3a13e453",
+      "title": "Pheochromocytoma in Pregnancy: Anesthetic Challenges in an Elective Cesarean Section",
+      "published": "2026-12-30T10:24:06+00:00",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPcHhKVUlWTDh2azFuRFl6N2VVTlREN0ttTG51QkNpUUhiNmhIVkZQeURlYk5PbVpqVXB6NXlOTkxLNmlTaWlEVk9nZGNZSVJqdXl6N09MUDdac19kSG5fa0o0V21pZjFpVEc1NGh5R3lDZnRTQzU0QU9yOXAxOWdqUWZjRmZwMnFYOUxnTXVYRkhyZGR1aFlWTUtMZzlZWWhya18xekRIYmNKR2gtLXpOZnFXZ1BkMDNsbzN3Qzlsdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "phaeochromocytoma",
+          "keyword": "pheochromocytoma",
+          "related_drugs": [
+            {
+              "slug": "plecanatide",
+              "name": "Plecanatide",
+              "url": "/drugs/plecanatide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ff3320f5edad",
+      "title": "Medications didn't help her depression. Magnetic stimulation of her brain finally did - CTV News",
+      "published": "2026-12-30T10:23:27+00:00",
+      "sources": [
+        {
+          "name": "CTV News",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPOHR0QW9EbDVrOHJKcHAyWVkxSjdkcGNtaThManVqWDF3dE1JNUZndk1ZcHNyTkR3ckxTdzNmclAwQWQ2N3g5NHFNOVhvLUF4eFlDNzFrZ3EyN2VycnpCdjVmMl9hNDNKNjJ0OHh1Mjhtdm83LUpRNEUxVmd0MmtkMTE5YmIzSThLLUhVM19XUmQ4dGNDMnF6alFXa3RJSk5XaTFfZ2sxeHFGYVdaTUozcmxDMzhRbVlTNV9jUG0wRQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "depression",
+          "keyword": "depression",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "543b5177b972",
+      "title": "'Mr. Trot 4' Ep. 3: Comedian Song Pil-geun Sings After Pancreatitis",
+      "published": "2026-12-30T10:11:00+00:00",
+      "sources": [
+        {
+          "name": "www.diarypoint.com",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRkIzbzhuYWNSR2RFVXBEVG1zXy1JSFdpcXBXc0xaSmJkbHpGdGFJSmhaNGhvRGttSU9KbV9RWnlkeFVfdXJWS1RucVBnT0V2ZEEteWhJbWZWVG50bTZKSGEwQktXeHFaS2QzaDlrVGRkZHVILVF4eEI3ZlBBci1udks4N0tSdWZOME9YeWpPWmNCVmJkZGxyY3h1WUk2Sk9RQy1XNg?oc=5"
+        },
+        {
+          "name": "www.diarypoint.com",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMHF5bHA1bkJfcHZnVHpocmlSSGFGbzBwcHZwb05GMmNFUVFLbGhOY0pEQ2tRenNwbkM1UHRYWDMxanhMMmxUNi1iOU9OS1RZc2ctSnZHVDZacFlMUWs3VGU4eG1Gd2xiM0NDZW0tVk0zN040YkpEWkszX2tEd3N2NHczWnFMSlNsal91NEk1QjFLdGwyWi1SWkJWalhWbHd6QzJiMW9DY1QyUzQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pancreatitis",
+          "keyword": "pancreatitis",
+          "related_drugs": [
+            {
+              "slug": "lanadelumab",
+              "name": "Lanadelumab",
+              "url": "/drugs/lanadelumab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bfc3ce629208",
+      "title": "Recurrent Pneumoperitoneum Without a Demonstrable Perforation: A Diagnostic Dilemma in Suspected Primary Peritonitis",
+      "published": "2026-12-30T09:59:06+00:00",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNV0dhUkJjSXpOY1NUTGctS0d3RnFkVTZhMm91Y3RpcGZnbEw4empaSllDUTRRM2VUZEdiNUxGVVktQ0prdmdURWNRV1ctVVdrcGFhNWFGSGotUkRRVk55NTBnclFWLTFqXzEwWndyT21mbFN4aWpySVpiWUpHa2M2ekVuZXhXdjFhWWZLTGlwUXBzVFl6em5iSWhjZnVPbHVvSUdTTGZJR0VDUGpiNEsycjNId0dSMlFsVVRkMF9Fb3ZpLW5veEJKcmZCR2I1bGhJekUxaXhxeDBOSmJkUl9rVERhWUx6NXZSYmc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "peritonitis",
+          "keyword": "peritonitis",
+          "related_drugs": [
+            {
+              "slug": "dexrazoxane",
+              "name": "Dexrazoxane",
+              "url": "/drugs/dexrazoxane/"
+            },
+            {
+              "slug": "ethambutol",
+              "name": "Ethambutol",
+              "url": "/drugs/ethambutol/"
+            },
+            {
+              "slug": "paromomycin",
+              "name": "Paromomycin",
+              "url": "/drugs/paromomycin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4f73bf8a412d",
+      "title": "Severe Hypertriglyceridemia Turned a 25-Year-Old Man’s Blood Plasma Milky and Triggered Acute Pancreatitis",
+      "published": "2026-12-30T09:00:00+00:00",
+      "sources": [
+        {
+          "name": "헬스조선",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNFdwODlld0lqdUxhbDJiTC1FeEtlWDVjalE3MEw4MFNxZHY5OU5LNzUwZmRCeEdSUTBZbUl3ZUNIRHhKTjJyYk43M3ZmVFAwRWlBQ3E0MUcwa3RkT1NpMFc5cGdzNHBPZUNKSEFiT0gxVjBhQzdjS3RDTUFDc1BqR3pSMGI0YnJsNGc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pancreatitis",
+          "keyword": "pancreatitis",
+          "related_drugs": [
+            {
+              "slug": "lanadelumab",
+              "name": "Lanadelumab",
+              "url": "/drugs/lanadelumab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4f6049a07d7a",
+      "title": "Overlapping Phenylketonuria and Caroli Syndrome: A Diagnostic Challenge in Liver-Related Neurological Disease",
+      "published": "2026-12-29T23:48:06+00:00",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQNHkzeHI1X3doYWdyX3VvYmxUQ1E3TWlXS1FXaTVyR1ZJcnBLWGlicEhhN3dEVkZVLWIwdXpmS2hjLVhyYkZSWW1HbEptNWtReldxeEY1REhyV00tRzZseW1xaVFMVFBfUDg0Y0FYdXk5U2hiQ1RCWk9lUGpCZmcwcVAyR2lRQ1VVUVBWRFpreEJJNVFpeWdGWkEwOUt1UUVOSXNNWWt0d2lNVVZ6TWd2S3JxVEhVQzBYeTQwZS1rclFQeVlXcWFFOVFHNXVPNll2RVVBYlh6STlyRWZyQzBUUw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "disorder of phenylalanine metabolism",
+          "keyword": "phenylketonuria",
+          "related_drugs": [
+            {
+              "slug": "allopurinol",
+              "name": "Allopurinol",
+              "url": "/drugs/allopurinol/"
+            },
+            {
+              "slug": "givosiran",
+              "name": "Givosiran",
+              "url": "/drugs/givosiran/"
+            },
+            {
+              "slug": "rasburicase",
+              "name": "Rasburicase",
+              "url": "/drugs/rasburicase/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c7bfc256660d",
+      "title": "Three-year outcomes of lightweight transvaginal mesh repair for pelvic organ prolapse in selected women in China",
+      "published": "2026-12-29T20:37:36+00:00",
+      "sources": [
+        {
+          "name": "EurekAlert!",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBHcndVcmh4Y2NjM2pWcTVDYTZULXV2MW91WGdnUUNaZXAwWUdiUW9MX0xvaldtN0MwRzdNT1B4aG9NUUxaYUZqMjFKRVhnZmhfNFpSU2M0MVY?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pelvic organ prolapse",
+          "keyword": "pelvic organ prolapse",
+          "related_drugs": [
+            {
+              "slug": "nafarelin",
+              "name": "Nafarelin",
+              "url": "/drugs/nafarelin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4022946d69d8",
+      "title": "Large Genetic Study Maps Duodenal Ulcer Risk, With Caveats",
+      "published": "2026-12-29T19:51:51+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdHo2ZEd5b1FzUkpDSHVUdzAxWTBiOENZSjZYR2E1QjVWb1h3SmQ4UHpHRkY0MVF2bXBJLXAxTm1JUG5RSnRuZ25hbC1TZ0Iwdkg1a3ItcFRtVlJUbDVtd1ZUY0t4dW9PVVpCY3BNVjZGUUcwdE1GN29EQjVJN1RjUm5kQzNtSHUwWXc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "peptic ulcer disease",
+          "keyword": "duodenal ulcer",
+          "related_drugs": [
+            {
+              "slug": "mepivacaine",
+              "name": "Mepivacaine",
+              "url": "/drugs/mepivacaine/"
+            },
+            {
+              "slug": "oxybutynin",
+              "name": "Oxybutynin",
+              "url": "/drugs/oxybutynin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02bbcf03f4c3",
+      "title": "China’s PRIMES registry study: Three-year prospective follow-up suggests that carefully selected patients may benefit from transvaginal mesh repair for pelvic organ prolapse",
+      "published": "2026-12-29T16:50:40+00:00",
+      "sources": [
+        {
+          "name": "EurekAlert!",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA1amVwU2VobUxfcFhRbHIwZlRpdXhPSXRSV2g4dG5jb3dHQ0pUaFFsRjRPVE5iQjVoX1ZmRzNVUDhENUlfRXdVc3F5UG9pVkFqYVRpS1lZaDNkSXdq?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pelvic organ prolapse",
+          "keyword": "pelvic organ prolapse",
+          "related_drugs": [
+            {
+              "slug": "nafarelin",
+              "name": "Nafarelin",
+              "url": "/drugs/nafarelin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "37b1eb16519c",
+      "title": "Equine Juvenile Spinocerebellar Ataxia - The Horse – Your Guide to Equine Health Care",
+      "published": "2026-12-29T13:41:25+00:00",
+      "sources": [
+        {
+          "name": "The Horse – Your Guide to Equine Health Care",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5wWC1hZjhRNjRleGxJVll6TGRYRWFUODlkblF2QjRhQ2l1cDZFZHVNMGZxUXJfNW5HZ2dIZjhZb1ZBeEU0QjVQc3p3dzZBN2pjWW5rVjJuWEhvMWlCOXdrMENGQmJwT3dqUkhGVDU1cGpORzVHMmlj?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "autosomal dominant cerebellar ataxia",
+          "keyword": "spinocerebellar ataxia",
+          "related_drugs": [
+            {
+              "slug": "atomoxetine",
+              "name": "Atomoxetine",
+              "url": "/drugs/atomoxetine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b7e3348659d4",
+      "title": "Don't view pelvic organ prolapse as an inevitable part of aging.",
+      "published": "2026-12-29T06:13:45+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQemdTRVZiMDA0TnJsTEZSOEthSFA2ZjEtNV8zLXg3UlNHSmNYT1p0TE1EZnlSeGpZZGllSFFBcThqYlhSdjg5LXpKbnNBcjZUZUZGeWJnRzVuYzJySnRYbHR0QUI2YmFmZlJwdEtmSHgxdWgzWkRoaVJXcVFQUURBLUZ3ZFphNEE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pelvic organ prolapse",
+          "keyword": "pelvic organ prolapse",
+          "related_drugs": [
+            {
+              "slug": "nafarelin",
+              "name": "Nafarelin",
+              "url": "/drugs/nafarelin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "82e2bb34314d",
+      "title": "Composer Joo Young-hoon Says Online Abuse Led to Panic Disorder",
+      "published": "2026-12-28T11:58:17+00:00",
+      "sources": [
+        {
+          "name": "스타뉴스",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1rUWhneTRoSUU3MHlYRnZ2R21YS29RNm1ZaXM1WEFtVDNTUm1MamRPbm01NXk1LWVVZlRRMmQ3R0J6TlZzVldlXzNoTkR0bHFscUFlUlNVV2hrOU9PU216NWkzLWpsV3dKTThvZWtyX3hXYXhKM3Rv?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "panic disorder",
+          "related_drugs": [
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "fluvoxamine",
+              "name": "Fluvoxamine",
+              "url": "/drugs/fluvoxamine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "75506b848b4f",
+      "title": "Ju Yeong-hun Recalls Panic Disorder and Depression Amid Malicious Comments",
+      "published": "2026-12-28T11:19:18+00:00",
+      "sources": [
+        {
+          "name": "조선일보",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONXBzZ2E3TzJSUzJxY01PZUpyeDY2c0phQWVJTl9EVnZsamV1enFwOWRGTnItTDJtOUx0UF93T0xDTlV6RDJuWnQtMFNJM0hmalNhakFSeEg4TDg3eEppdGN3a2hkdUFWU3lYbkh3X2dpU3BPVUZJQzVudEtpUGJGYlFnbzdhWkFETExodTJn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "depression",
+          "keyword": "depression",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "panic disorder",
+          "related_drugs": [
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "fluvoxamine",
+              "name": "Fluvoxamine",
+              "url": "/drugs/fluvoxamine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "58d3ff5e4b35",
+      "title": "Top 5 Psoriasis Content of 2026 - The American Journal of Managed Care",
+      "published": "2026-12-28T10:37:07+00:00",
+      "sources": [
+        {
+          "name": "The American Journal of Managed Care",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1iV2JkMmNGejlOcXJsbS1Mb0p4RXZINmcteXVtdl9ndGhVZGViN2N1YzBKZ0ZwWFJYczh2UHlnWkJXRGV1LUw2Q1ZmUUNEY0JuS21pUG41azZTdmRxdEl6enVOVnpnOVlj?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "psoriasis",
+          "keyword": "psoriasis",
+          "related_drugs": [
+            {
+              "slug": "natalizumab",
+              "name": "Natalizumab",
+              "url": "/drugs/natalizumab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "17a7878cf672",
+      "title": "Women speak out to break stigma around pelvic organ prolapse and pelvic floor disorders",
+      "published": "2026-12-28T04:50:15+00:00",
+      "sources": [
+        {
+          "name": "SSBCrack",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOWUxnektNMzdJSmR2VUZkN00xaVZvTkxWdnNON1VPR1pzb3JlY2dIWWhYVXRhanBMR3o1YkNxX0RUbkduNzNZeDE4RUkxNjRuNEE0SFVCYWEtb0pMMDlIbDFBYUZIbUVYYklXTjdnclE2RzRIMXV4aEZHMnBNY3JMN3lqcmR4d2RwNkdaSzdWeUsyZ2MwTHUycklTNHhjZFhWaW9SNUdVSHUzWDNzQ2lCbzFRbnE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pelvic organ prolapse",
+          "keyword": "pelvic organ prolapse",
+          "related_drugs": [
+            {
+              "slug": "nafarelin",
+              "name": "Nafarelin",
+              "url": "/drugs/nafarelin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "23954a12a8fe",
+      "title": "Indian Gastroenterologists' Management of Exocrine Pancreatic Insufficiency Largely Aligns with Global... - Medical Dialogues",
+      "published": "2026-12-28T00:30:42+00:00",
+      "sources": [
+        {
+          "name": "Medical Dialogues",
+          "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPSl9Wa2JTd2tPcGlpWDFrX0oyZTdNcnVJcXlYeWF5YzNIX2oyN3FUSDR5UUMwaXhEOHlYUnRnT3RHWVRyd2lWUjlHS1hPOEg4aXZDQzJwM3NSNVNlZEpJRno1aEVtcXpCYmluN3NqWFNvbnY0WXBSLV9iUld0QkZ5MXMyU2lkYkIyYTFYOUd4SFhQbTF6Q3YyU19rVkxaYlNudHpwblBnekY4SnBRWVpzZGR4RVdBMUFpWnNFd0wzWmY2YURaSmFRZWtJdXJWR1FOdTQyRW43ODVjVFRnb0VJSWVhX1hRa0xzSnZhdXU0YUwzdzdrZDZCQTk4blZiNzAxNGV3Nlo4VEs1M2IxQlFJ0gGUAkFVX3lxTE5sV0hBTWZBR2ZKWTVwRVZ2NjREVFI5eU10VDZ1X0VJZFhOREc0STd6OHM2T29COFQ3X1VsNVkxVUEyNjFlYmRVWjVXS3Jvb291UDBHMUJNX1dzTFhyVThlWDN4aGNBOUtLWHluWW1PdDVHaDZvbkV6ZTJ3OVYtaVY0X2pmWFZjMHJrd1piRElwR0xoaUZkZEw3SmM0SnRHU0VSZEtITjVPbGFxNU9UblNCaVlkMUk3VEVwY3NxRk1Ca2ZKZWJzSWVUUlhCcUcyOHN2MjJEQl9mUGR2ZllicGx0bjNqcUdncm8xclM2aUc5NE1hckpyVW1nZXZNVHFPd3ZpTlBMcmZOcVJCSEhzN0dLSUw0NQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "exocrine pancreatic insufficiency",
+          "keyword": "exocrine pancreatic insufficiency",
+          "related_drugs": [
+            {
+              "slug": "brolucizumab",
+              "name": "Brolucizumab",
+              "url": "/drugs/brolucizumab/"
+            },
+            {
+              "slug": "cysteamine",
+              "name": "Cysteamine",
+              "url": "/drugs/cysteamine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5dec00e73e63",
+      "title": "Psoriasis Dosing and Drug Access: What to Watch in 2027 Dermatology - Dermatology Times",
+      "published": "2026-12-27T19:05:48+00:00",
+      "sources": [
+        {
+          "name": "Dermatology Times",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOS29UdXhqRWxfY0RfbDZoVkRlWkNKTVZ0OExEZVVZZEJlZk13MzltdU5GMGxVTzVha3FoVE55QUFEOG5iRWgzTVZxdmE1Ylo5dWdEYVZwN3pubWNNak02cDlyNFVJUll2eU5HVVNXZTNmTmpvaFVNQ3M1UjBUUEx2RWpXdjdrNlBzRnFMcUpUc3NFOC1ZWEhQaFo0cUQ4Zw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "psoriasis",
+          "keyword": "psoriasis",
+          "related_drugs": [
+            {
+              "slug": "natalizumab",
+              "name": "Natalizumab",
+              "url": "/drugs/natalizumab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3abb1b93df0c",
+      "title": "Brodalumab effective for psoriasis patients with skin of color - Dermatology Times",
+      "published": "2026-12-27T19:00:00+00:00",
+      "sources": [
+        {
+          "name": "Dermatology Times",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSHZzcjQzd3ZlMC1jTWM3MjFyeUtUZGtEWm84V0dZVWNLbklOelpwaFplM3YySUpjdVNvRG9Pb2lrSUdHMzU5TWlwMF9FSjFfdy1KUmJrWmlsZkZGRnVCMFRDcDRiWHVBaVBzTzRObFhpNUhxazh2cDFEdElZNVpBYmxtZWQyQjI0VHlmTWt1MmRsZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "brodalumab",
+          "name": "Brodalumab",
+          "slug": "brodalumab",
+          "url": "/drugs/brodalumab/"
+        },
+        {
+          "type": "indication",
+          "name": "psoriasis",
+          "keyword": "psoriasis",
+          "related_drugs": [
+            {
+              "slug": "natalizumab",
+              "name": "Natalizumab",
+              "url": "/drugs/natalizumab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "53824d9dfe86",
+      "title": "Leg psoriasis improves with topical lotion - Dermatology Times",
+      "published": "2026-12-27T19:00:00+00:00",
+      "sources": [
+        {
+          "name": "Dermatology Times",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVlFnenZFTHpnODltTk1hX2xsOEZmTHBoaG9KQW9lendKdDljSlRadXI4TGpaOGxqaTlOUE5TUjVJOGVNd2N6clVTZzFIVmJiMXZ0N1Z5R1ZWVkJzWklaYy1IeS1xQXpRZG5lcU1ULWhWYlZGVUN5OFBqR3pOT1RYUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "psoriasis",
+          "keyword": "psoriasis",
+          "related_drugs": [
+            {
+              "slug": "natalizumab",
+              "name": "Natalizumab",
+              "url": "/drugs/natalizumab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8b38af9a401b",
+      "title": "Pseudomyxoma Peritonei Presenting With Ascites and Bacterial Peritonitis: A Diagnostic Challenge",
+      "published": "2026-12-27T10:03:56+00:00",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPbjVyMTJ3YUZSdjBHclpVODhsVGlsMUVDVm5BcENQd3BleEQ0LS1uRzdxVDRSeHJfRnVVOVJCdE1tX25pYkxocXJKVTlySU84MmFJSU5kSWxfY25ianJ5cjl6RXU2XzQxalJGOTlUV0p6bk5BekpqQXZBU3otQ0F5TTBpdm5jOGVHdjV2NnV4WV9BcGlhbG9SMVFtTkt3WUlOaEZsb1FES2hoOE1uaHRiclhyODFzbVhRdnZoeDdpRERIVlZUQVM3eHNVU2FnWXM?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "peritonitis",
+          "keyword": "peritonitis",
+          "related_drugs": [
+            {
+              "slug": "dexrazoxane",
+              "name": "Dexrazoxane",
+              "url": "/drugs/dexrazoxane/"
+            },
+            {
+              "slug": "ethambutol",
+              "name": "Ethambutol",
+              "url": "/drugs/ethambutol/"
+            },
+            {
+              "slug": "paromomycin",
+              "name": "Paromomycin",
+              "url": "/drugs/paromomycin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8f928dba7014",
+      "title": "Health Canada Approves Weight-Loss Drug For Sleep Apnea In Patients With Obesity",
+      "published": "2026-12-17T23:07:00+00:00",
+      "sources": [
+        {
+          "name": "Forbes",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxObnZlajdUVFFPdjFlUEF1ZjNQVmdDbjZYaHJpal9DVThTYUM1U3JhMm9WSXhDdEp3bW9Bc01aUVRYd0ZCMGtWWmtSdXVTNEVSNGNVTDVOOFZtUUY4ZWtFbmJDQzJpeUgweHBVeThPOWxmZUtIc2Q3UnI2MFhuZzJ4NkJQN1FOQlRESlFDS19PMl84UTRpSXJ6dGRrV250SUZyUGh3QUNRQU51TDU4eE9xcFc2Vll6akM3eFlwdjNjOA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obesity",
+          "keyword": "obesity",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "b2bc447be743",
+      "title": "New hepatitis B treatment bepirovirsen (Hibsago), recently approved in Canada, can result in a functional cure",
+      "published": "2026-12-03T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "CATIE.ca",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdDU1Nk5qVWpKcTkyWjdsdlBKM1d6MGl4dVlRS3M5cUhCVTF4eklad0dRdEtVOTlHS1ZQUUJObDFpeVJ3Vzhoc2JCb183TmR3cTVSQ1RYY3ROajZmLWVmTm1Wb3lXQmZvUmc1aFhQblRhbFpORENRNXQyakFZNzRDYnk2MU8wTW1OQlZka0ZaRFo4aThmME1LcXN1VzJ1N09xWHY0OE1Ud1dlNG5LTUw3UWJhNUpfWmdWcHhBVA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hepatitis",
+          "keyword": "hepatitis",
+          "related_drugs": []
+        }
+      ]
+    },
     {
       "id": "1287b127ea60",
       "title": "Nervous New Year? Understanding Anxiety After Drinking - Cleveland Clinic Newsroom",
@@ -54,26 +1074,6 @@
               "url": "/drugs/clozapine/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "5391b01a6b36",
-      "title": "Natco Pharma (Canada) Inc. Announces the Launch of [Pr]NAT-REGORAFENIB (regorafenib tablets) in Canada - Yahoo! Finance Canada",
-      "published": "2026-12-31T18:11:00+00:00",
-      "sources": [
-        {
-          "name": "Yahoo! Finance Canada",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNM2I3LUlMVklabi01YlN3ZWd2WkMzdGRWY2tRQlJ0X3JzV1oxSlVSQklmQzNRR2xSZjVBNFhibnU4MTUxaVF3ODlzQ3ZDMGxaSHpIVjNwbHBCM2VzY1dyVUQyWXZUc1NjaGFuLVJmX2hvNmpoZGFEZDhWUjRtdVF2THYxUWFYaUxxdWc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "regorafenib",
-          "name": "Regorafenib",
-          "slug": "regorafenib",
-          "url": "/drugs/regorafenib/"
         }
       ]
     },
@@ -1555,44 +2555,6 @@
       ]
     },
     {
-      "id": "8f928dba7014",
-      "title": "Health Canada Approves Weight-Loss Drug For Sleep Apnea In Patients With Obesity",
-      "published": "2026-12-17T23:07:00+00:00",
-      "sources": [
-        {
-          "name": "Forbes",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxObnZlajdUVFFPdjFlUEF1ZjNQVmdDbjZYaHJpal9DVThTYUM1U3JhMm9WSXhDdEp3bW9Bc01aUVRYd0ZCMGtWWmtSdXVTNEVSNGNVTDVOOFZtUUY4ZWtFbmJDQzJpeUgweHBVeThPOWxmZUtIc2Q3UnI2MFhuZzJ4NkJQN1FOQlRESlFDS19PMl84UTRpSXJ6dGRrV250SUZyUGh3QUNRQU51TDU4eE9xcFc2Vll6akM3eFlwdjNjOA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "obesity",
-          "keyword": "obesity",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "b2bc447be743",
-      "title": "New hepatitis B treatment bepirovirsen (Hibsago), recently approved in Canada, can result in a functional cure",
-      "published": "2026-12-03T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "CATIE.ca",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdDU1Nk5qVWpKcTkyWjdsdlBKM1d6MGl4dVlRS3M5cUhCVTF4eklad0dRdEtVOTlHS1ZQUUJObDFpeVJ3Vzhoc2JCb183TmR3cTVSQ1RYY3ROajZmLWVmTm1Wb3lXQmZvUmc1aFhQblRhbFpORENRNXQyakFZNzRDYnk2MU8wTW1OQlZka0ZaRFo4aThmME1LcXN1VzJ1N09xWHY0OE1Ud1dlNG5LTUw3UWJhNUpfWmdWcHhBVA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "hepatitis",
-          "keyword": "hepatitis",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
       "id": "424a0e87f472",
       "title": "Dermatomyositis Relapse Led to Detection of Ovarian Cancer in One Case",
       "published": "2026-12-31T18:01:23+00:00",
@@ -1608,130 +2570,6 @@
           "name": "ovarian cancer",
           "keyword": "ovarian cancer",
           "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "052c2a1a4941",
-      "title": "Multimodal Management of a Complex Open Abdomen After Necrotizing Pancreatitis With Botulinum Toxin A, Mesh-Mediated Fascial Traction, and Reinforced Tension Line Closure: A Case Report",
-      "published": "2026-12-31T13:04:47+00:00",
-      "sources": [
-        {
-          "name": "Cureus",
-          "link": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxNM1NRTWJFMkFOWml2ZkctdVZiVG1OM2tSSnNadkRQR2thOWNicThnaElWLVNaMUdqczhLMkw1alhSeGd1QlcxVldkWTJ3ak9hQzJIOU5VTEQyOUluVHRxdEVweV9EbmdHUkNwVFhFeTVkbENLclhmMElVRTNSU3hURURJQm0tSlhabzY4WXdkNE43bmlkU3RTNVVJVDl2UnRObHFOc2RBYzJNbWFpZmdxX05pMWUzMTJLZC1vb3gxbXNIdGo1SXBPajJxaDZtaE9wMXlZcWdNMS1KeHQwZ1hQZU5vQ1VvV2c3dmItVmc5Vmx2M3hMTFpWXzlab1VVQm9pTTFXZWpqcldfUnU0elEtaEhZOFFhTmRMZnVHcEkzZjJkV1pZTXRPRXF5WjMyQ1VxMHE3U1NqMUhjS20tdWFmMGV3SQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "pancreatitis",
-          "keyword": "pancreatitis",
-          "related_drugs": [
-            {
-              "slug": "lanadelumab",
-              "name": "Lanadelumab",
-              "url": "/drugs/lanadelumab/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "f276ed911ed1",
-      "title": "Lipolysis-Induced Lipotoxicity Identified as a Primary Driver of Lung Injury in Hypertriglyceridemia-Associated Acute Pancreatitis",
-      "published": "2026-12-31T12:26:28+00:00",
-      "sources": [
-        {
-          "name": "GeneOnline",
-          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPWXZWUkxSc0trQlBpQjhHSXlvOWZQTlhOOWhnOVY5YWxQRGF5Z0VfRlZnaXFBaGtmR2tvYnRNSDk1c2oyTk1MZlZySVBwTWp2WnNuMlVGZVFOcVdxX2RabnNqU1lZM1VyekY5dzk1S1huWUZ5cXJOUERMV3lidTZla09USDFsWTc1M2FaYk8xQzNZdjlGQmI0X0d2WGtfWFpKTGRSdXY4OHFlMy0yNzhnR3lEQ0dfZmxxa0JmYjRwU2dReW5oZElpa3VKLUpCRGtwVVRjeGt3cV9rajlaaFc3dWc0SmpLY3Q5VXZRTWx6UQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "pancreatitis",
-          "keyword": "pancreatitis",
-          "related_drugs": [
-            {
-              "slug": "lanadelumab",
-              "name": "Lanadelumab",
-              "url": "/drugs/lanadelumab/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "e77c67ed0c03",
-      "title": "Major genetic study uncovers shocking link between migraines and PTSD - The News International",
-      "published": "2026-12-31T11:28:00+00:00",
-      "sources": [
-        {
-          "name": "The News International",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObDhFVi1sSnhVWEE2cy1mamY0N0s2LUotV29KeTVaWkhmY19yc04wYmVtMVZLM203ZmF0Z0YtT0c0RUdVeDNlYkNfUzJWMlFTdl9TbXVWRy1mZGdIek0wVDBralZ1ck1oUTFoSDVHSkNCcW5fVjlRbm5wSUc2b3paUm0ySVB2MUw1MDd0YkpMRV9HRzgweWZCM21EMWJKYWJlZ3lmTE5zS24yRTFzNVBCYtIBrAFBVV95cUxQZTZ0bmpaR0x4NzJzeDNfbzcxQzhqVERQUnktWmU5UWh1TUNjMmo1dkhwejZZRW92bTBnT3I1NGpxdENKbWNUNGZsWExvUWlXLXJTdjd0MHhWTGZpS2dhMVlZak9SV2ZneFowWDVwc0tTNVBWMms2cTktV0h5WUU0OHVRcko4dWxhekNjeE9OcmE0Vk9XN05wRHRQclVnYUhSbUF4U0JMZWhVQnR6?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "migraine",
-          "keyword": "migraines",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "37fb53215114",
-      "title": "Early Versus Delayed Nasogastric Tube Removal After Perforated Peptic Ulcer Repair: A Comprehensive Review",
-      "published": "2026-12-31T11:04:47+00:00",
-      "sources": [
-        {
-          "name": "Cureus",
-          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQMVpjWEdhWjYwTFVsdTc0NVBqMi1iYWdjSUZiLWlYOE9vMXZLMUVRUGZxWjhzdDdyQUhyZ19SZnJnR01EbXZCaU93MDhUVXZ6ZkZRckJVTFBaS0hpYUpaMEVzSkdiT1pCMXdpaUFqSTF2amZOQ2xyYUVLMTZRaERrWkFNUDcyVkZablQ3c3lNYjQyU1dXbzBXS1pKZl81T3B3aWhEY3FnVnZoWmk2NGJhN3dSZE16LXlXcG5OTDc4cGptalh1SUpPSV9TRnVFa3BVVG5hc2E5XzFZUHNB?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "peptic ulcer disease",
-          "keyword": "peptic ulcer",
-          "related_drugs": [
-            {
-              "slug": "mepivacaine",
-              "name": "Mepivacaine",
-              "url": "/drugs/mepivacaine/"
-            },
-            {
-              "slug": "oxybutynin",
-              "name": "Oxybutynin",
-              "url": "/drugs/oxybutynin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "b273b6413154",
-      "title": "Sweet Snacks Raise Chronic Pancreatitis Risk 87%, Study Finds - Seoul Economic Daily",
-      "published": "2026-12-31T07:12:11+00:00",
-      "sources": [
-        {
-          "name": "Seoul Economic Daily",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOOTRfNHZwekhmRm15X3cyWmVJS2haX0pRbXRMQWdoRnJmRThJWFhqU0RHTlpEUGU5M2lKZnFLajl4WTJqMHRhdnFqTjBpZVl4Mzg2M0dZdW1pcWZGbzk2OFpFYnBjQmNWcm1Sb1NSNGE3YmxhUDdaYVNZaGt3ZmlPUFZ4TWJBMHpVYU5xejdydGJTaWJSS2NmeU5hRlM1UDQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "pancreatitis",
-          "keyword": "pancreatitis",
-          "related_drugs": [
-            {
-              "slug": "lanadelumab",
-              "name": "Lanadelumab",
-              "url": "/drugs/lanadelumab/"
-            }
-          ]
         }
       ]
     },
@@ -1914,50 +2752,6 @@
       ]
     },
     {
-      "id": "2b635ba4f88a",
-      "title": "Migraine shares genetic risks with six mental disorders — News-Medical",
-      "published": "2026-12-31T00:47:43+00:00",
-      "sources": [
-        {
-          "name": "UA.NEWS",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNaVNuN3RNbTJwaUFWcG1IUjdhVEVKUFFlbTBUSzRLSHA2UlItNUUxVHZGdHowTXNrLVBTTnJzYXY5TVZacklBRF9tWnFoY0FGX2ZlUWkzZjR3UTFhZlI1bjlSek5SVERwNnI2SW91ZHMwZVRDTjM2QlR5OVlXcmFTYy00ek1iUmNkWUlpTmllOGc4R0YtckU4aDV4aU1tUUludFJxZi13U0x0dTJsbE55X1p6blFsbGs?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "migraine",
-          "keyword": "migraine",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "98de93da7c28",
-      "title": "Migraine shares genetic risk with six mental health conditions, including depression and PTSD",
-      "published": "2026-12-31T00:30:00+00:00",
-      "sources": [
-        {
-          "name": "News-Medical",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNNXY5bmdpWERTbmlQSHlGZmV2a2loR3AxY1A5RjNBLWdPYkRFZW1rMnFDLVpuRzFndUY1djU4MHg2LThuLTR6T1VKLWxGWkVUTndWYzFQNUhkczViSXVRNWZscnpMYlI5VUhYbk15YXVqSXFfRkpScUZVT1RvY1JFVVRFdlFQdlhZdFdUcTI0S0xIV0pub1Z3RG9XM2M0RFg5QVc1MlZ6UkRPdUNmUlBuZmpCUkxhakJWZDY1STJxS1p6VHFmX2Y1d0pNOUk4Vm5Sc0ZiLXRDaw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "depression",
-          "keyword": "depression",
-          "related_drugs": []
-        },
-        {
-          "type": "indication",
-          "name": "migraine",
-          "keyword": "migraine",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
       "id": "a933984d4f5b",
       "title": "Glycemic Variability and Diabetic Nerve Pain: A New Link? - Diabetes In Control",
       "published": "2026-12-30T21:07:43+00:00",
@@ -2069,31 +2863,6 @@
       ]
     },
     {
-      "id": "44448c0a533c",
-      "title": "Severe Pancreatitis Leads Doctors to Unexpected Celiac Disease Diagnosis",
-      "published": "2026-12-30T14:40:08+00:00",
-      "sources": [
-        {
-          "name": "Celiac.com",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTGg2bnN0eTVJVlFkQzhNWTdFaTljalUyZk0yNDBqNmZ5VkJjU1Y4TWt1dUJBblR6djVLM0JIa09MQjZZZV80RGRSRVhaS3hxODZ0M29aT0l3TjN3QlRFOHRsT0tLWTNFZGg2UzdpU0xISTlQMFdiLU02NGk4SHZ3TV9FSkV5OWY3T0lJRWI1TkdYdjg4eDVKVVdkY1ZrOE1uZVlBc0NsUm1GZkpNYWROMVdKcW1aRFpF?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "pancreatitis",
-          "keyword": "pancreatitis",
-          "related_drugs": [
-            {
-              "slug": "lanadelumab",
-              "name": "Lanadelumab",
-              "url": "/drugs/lanadelumab/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "9aba4cb15c2b",
       "title": "Review Links Triglyceride-Associated Pancreatitis to Lung Injury Pathways",
       "published": "2026-12-30T13:20:57+00:00",
@@ -2138,95 +2907,6 @@
               "slug": "fludrocortisone",
               "name": "Fludrocortisone",
               "url": "/drugs/fludrocortisone/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "543b5177b972",
-      "title": "'Mr. Trot 4' Ep. 3: Comedian Song Pil-geun Sings After Pancreatitis",
-      "published": "2026-12-30T10:11:00+00:00",
-      "sources": [
-        {
-          "name": "www.diarypoint.com",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRkIzbzhuYWNSR2RFVXBEVG1zXy1JSFdpcXBXc0xaSmJkbHpGdGFJSmhaNGhvRGttSU9KbV9RWnlkeFVfdXJWS1RucVBnT0V2ZEEteWhJbWZWVG50bTZKSGEwQktXeHFaS2QzaDlrVGRkZHVILVF4eEI3ZlBBci1udks4N0tSdWZOME9YeWpPWmNCVmJkZGxyY3h1WUk2Sk9RQy1XNg?oc=5"
-        },
-        {
-          "name": "www.diarypoint.com",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMHF5bHA1bkJfcHZnVHpocmlSSGFGbzBwcHZwb05GMmNFUVFLbGhOY0pEQ2tRenNwbkM1UHRYWDMxanhMMmxUNi1iOU9OS1RZc2ctSnZHVDZacFlMUWs3VGU4eG1Gd2xiM0NDZW0tVk0zN040YkpEWkszX2tEd3N2NHczWnFMSlNsal91NEk1QjFLdGwyWi1SWkJWalhWbHd6QzJiMW9DY1QyUzQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "pancreatitis",
-          "keyword": "pancreatitis",
-          "related_drugs": [
-            {
-              "slug": "lanadelumab",
-              "name": "Lanadelumab",
-              "url": "/drugs/lanadelumab/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "bfc3ce629208",
-      "title": "Recurrent Pneumoperitoneum Without a Demonstrable Perforation: A Diagnostic Dilemma in Suspected Primary Peritonitis",
-      "published": "2026-12-30T09:59:06+00:00",
-      "sources": [
-        {
-          "name": "Cureus",
-          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNV0dhUkJjSXpOY1NUTGctS0d3RnFkVTZhMm91Y3RpcGZnbEw4empaSllDUTRRM2VUZEdiNUxGVVktQ0prdmdURWNRV1ctVVdrcGFhNWFGSGotUkRRVk55NTBnclFWLTFqXzEwWndyT21mbFN4aWpySVpiWUpHa2M2ekVuZXhXdjFhWWZLTGlwUXBzVFl6em5iSWhjZnVPbHVvSUdTTGZJR0VDUGpiNEsycjNId0dSMlFsVVRkMF9Fb3ZpLW5veEJKcmZCR2I1bGhJekUxaXhxeDBOSmJkUl9rVERhWUx6NXZSYmc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "peritonitis",
-          "keyword": "peritonitis",
-          "related_drugs": [
-            {
-              "slug": "dexrazoxane",
-              "name": "Dexrazoxane",
-              "url": "/drugs/dexrazoxane/"
-            },
-            {
-              "slug": "ethambutol",
-              "name": "Ethambutol",
-              "url": "/drugs/ethambutol/"
-            },
-            {
-              "slug": "paromomycin",
-              "name": "Paromomycin",
-              "url": "/drugs/paromomycin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "4f73bf8a412d",
-      "title": "Severe Hypertriglyceridemia Turned a 25-Year-Old Man’s Blood Plasma Milky and Triggered Acute Pancreatitis",
-      "published": "2026-12-30T09:00:00+00:00",
-      "sources": [
-        {
-          "name": "헬스조선",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNFdwODlld0lqdUxhbDJiTC1FeEtlWDVjalE3MEw4MFNxZHY5OU5LNzUwZmRCeEdSUTBZbUl3ZUNIRHhKTjJyYk43M3ZmVFAwRWlBQ3E0MUcwa3RkT1NpMFc5cGdzNHBPZUNKSEFiT0gxVjBhQzdjS3RDTUFDc1BqR3pSMGI0YnJsNGc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "pancreatitis",
-          "keyword": "pancreatitis",
-          "related_drugs": [
-            {
-              "slug": "lanadelumab",
-              "name": "Lanadelumab",
-              "url": "/drugs/lanadelumab/"
             }
           ]
         }
@@ -2422,257 +3102,6 @@
       ]
     },
     {
-      "id": "c7bfc256660d",
-      "title": "Three-year outcomes of lightweight transvaginal mesh repair for pelvic organ prolapse in selected women in China",
-      "published": "2026-12-29T20:37:36+00:00",
-      "sources": [
-        {
-          "name": "EurekAlert!",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBHcndVcmh4Y2NjM2pWcTVDYTZULXV2MW91WGdnUUNaZXAwWUdiUW9MX0xvaldtN0MwRzdNT1B4aG9NUUxaYUZqMjFKRVhnZmhfNFpSU2M0MVY?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "pelvic organ prolapse",
-          "keyword": "pelvic organ prolapse",
-          "related_drugs": [
-            {
-              "slug": "nafarelin",
-              "name": "Nafarelin",
-              "url": "/drugs/nafarelin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "4022946d69d8",
-      "title": "Large Genetic Study Maps Duodenal Ulcer Risk, With Caveats",
-      "published": "2026-12-29T19:51:51+00:00",
-      "sources": [
-        {
-          "name": "Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdHo2ZEd5b1FzUkpDSHVUdzAxWTBiOENZSjZYR2E1QjVWb1h3SmQ4UHpHRkY0MVF2bXBJLXAxTm1JUG5RSnRuZ25hbC1TZ0Iwdkg1a3ItcFRtVlJUbDVtd1ZUY0t4dW9PVVpCY3BNVjZGUUcwdE1GN29EQjVJN1RjUm5kQzNtSHUwWXc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "peptic ulcer disease",
-          "keyword": "duodenal ulcer",
-          "related_drugs": [
-            {
-              "slug": "mepivacaine",
-              "name": "Mepivacaine",
-              "url": "/drugs/mepivacaine/"
-            },
-            {
-              "slug": "oxybutynin",
-              "name": "Oxybutynin",
-              "url": "/drugs/oxybutynin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "02bbcf03f4c3",
-      "title": "China’s PRIMES registry study: Three-year prospective follow-up suggests that carefully selected patients may benefit from transvaginal mesh repair for pelvic organ prolapse",
-      "published": "2026-12-29T16:50:40+00:00",
-      "sources": [
-        {
-          "name": "EurekAlert!",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA1amVwU2VobUxfcFhRbHIwZlRpdXhPSXRSV2g4dG5jb3dHQ0pUaFFsRjRPVE5iQjVoX1ZmRzNVUDhENUlfRXdVc3F5UG9pVkFqYVRpS1lZaDNkSXdq?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "pelvic organ prolapse",
-          "keyword": "pelvic organ prolapse",
-          "related_drugs": [
-            {
-              "slug": "nafarelin",
-              "name": "Nafarelin",
-              "url": "/drugs/nafarelin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "37b1eb16519c",
-      "title": "Equine Juvenile Spinocerebellar Ataxia - The Horse – Your Guide to Equine Health Care",
-      "published": "2026-12-29T13:41:25+00:00",
-      "sources": [
-        {
-          "name": "The Horse – Your Guide to Equine Health Care",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5wWC1hZjhRNjRleGxJVll6TGRYRWFUODlkblF2QjRhQ2l1cDZFZHVNMGZxUXJfNW5HZ2dIZjhZb1ZBeEU0QjVQc3p3dzZBN2pjWW5rVjJuWEhvMWlCOXdrMENGQmJwT3dqUkhGVDU1cGpORzVHMmlj?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "autosomal dominant cerebellar ataxia",
-          "keyword": "spinocerebellar ataxia",
-          "related_drugs": [
-            {
-              "slug": "atomoxetine",
-              "name": "Atomoxetine",
-              "url": "/drugs/atomoxetine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "b7e3348659d4",
-      "title": "Don't view pelvic organ prolapse as an inevitable part of aging.",
-      "published": "2026-12-29T06:13:45+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQemdTRVZiMDA0TnJsTEZSOEthSFA2ZjEtNV8zLXg3UlNHSmNYT1p0TE1EZnlSeGpZZGllSFFBcThqYlhSdjg5LXpKbnNBcjZUZUZGeWJnRzVuYzJySnRYbHR0QUI2YmFmZlJwdEtmSHgxdWgzWkRoaVJXcVFQUURBLUZ3ZFphNEE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "pelvic organ prolapse",
-          "keyword": "pelvic organ prolapse",
-          "related_drugs": [
-            {
-              "slug": "nafarelin",
-              "name": "Nafarelin",
-              "url": "/drugs/nafarelin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "82e2bb34314d",
-      "title": "Composer Joo Young-hoon Says Online Abuse Led to Panic Disorder",
-      "published": "2026-12-28T11:58:17+00:00",
-      "sources": [
-        {
-          "name": "스타뉴스",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1rUWhneTRoSUU3MHlYRnZ2R21YS29RNm1ZaXM1WEFtVDNTUm1MamRPbm01NXk1LWVVZlRRMmQ3R0J6TlZzVldlXzNoTkR0bHFscUFlUlNVV2hrOU9PU216NWkzLWpsV3dKTThvZWtyX3hXYXhKM3Rv?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "anxiety disorder",
-          "keyword": "panic disorder",
-          "related_drugs": [
-            {
-              "slug": "clomipramine",
-              "name": "Clomipramine",
-              "url": "/drugs/clomipramine/"
-            },
-            {
-              "slug": "fluvoxamine",
-              "name": "Fluvoxamine",
-              "url": "/drugs/fluvoxamine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "75506b848b4f",
-      "title": "Ju Yeong-hun Recalls Panic Disorder and Depression Amid Malicious Comments",
-      "published": "2026-12-28T11:19:18+00:00",
-      "sources": [
-        {
-          "name": "조선일보",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONXBzZ2E3TzJSUzJxY01PZUpyeDY2c0phQWVJTl9EVnZsamV1enFwOWRGTnItTDJtOUx0UF93T0xDTlV6RDJuWnQtMFNJM0hmalNhakFSeEg4TDg3eEppdGN3a2hkdUFWU3lYbkh3X2dpU3BPVUZJQzVudEtpUGJGYlFnbzdhWkFETExodTJn?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "depression",
-          "keyword": "depression",
-          "related_drugs": []
-        },
-        {
-          "type": "indication",
-          "name": "anxiety disorder",
-          "keyword": "panic disorder",
-          "related_drugs": [
-            {
-              "slug": "clomipramine",
-              "name": "Clomipramine",
-              "url": "/drugs/clomipramine/"
-            },
-            {
-              "slug": "fluvoxamine",
-              "name": "Fluvoxamine",
-              "url": "/drugs/fluvoxamine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "17a7878cf672",
-      "title": "Women speak out to break stigma around pelvic organ prolapse and pelvic floor disorders",
-      "published": "2026-12-28T04:50:15+00:00",
-      "sources": [
-        {
-          "name": "SSBCrack",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOWUxnektNMzdJSmR2VUZkN00xaVZvTkxWdnNON1VPR1pzb3JlY2dIWWhYVXRhanBMR3o1YkNxX0RUbkduNzNZeDE4RUkxNjRuNEE0SFVCYWEtb0pMMDlIbDFBYUZIbUVYYklXTjdnclE2RzRIMXV4aEZHMnBNY3JMN3lqcmR4d2RwNkdaSzdWeUsyZ2MwTHUycklTNHhjZFhWaW9SNUdVSHUzWDNzQ2lCbzFRbnE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "pelvic organ prolapse",
-          "keyword": "pelvic organ prolapse",
-          "related_drugs": [
-            {
-              "slug": "nafarelin",
-              "name": "Nafarelin",
-              "url": "/drugs/nafarelin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "23954a12a8fe",
-      "title": "Indian Gastroenterologists' Management of Exocrine Pancreatic Insufficiency Largely Aligns with Global... - Medical Dialogues",
-      "published": "2026-12-28T00:30:42+00:00",
-      "sources": [
-        {
-          "name": "Medical Dialogues",
-          "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPSl9Wa2JTd2tPcGlpWDFrX0oyZTdNcnVJcXlYeWF5YzNIX2oyN3FUSDR5UUMwaXhEOHlYUnRnT3RHWVRyd2lWUjlHS1hPOEg4aXZDQzJwM3NSNVNlZEpJRno1aEVtcXpCYmluN3NqWFNvbnY0WXBSLV9iUld0QkZ5MXMyU2lkYkIyYTFYOUd4SFhQbTF6Q3YyU19rVkxaYlNudHpwblBnekY4SnBRWVpzZGR4RVdBMUFpWnNFd0wzWmY2YURaSmFRZWtJdXJWR1FOdTQyRW43ODVjVFRnb0VJSWVhX1hRa0xzSnZhdXU0YUwzdzdrZDZCQTk4blZiNzAxNGV3Nlo4VEs1M2IxQlFJ0gGUAkFVX3lxTE5sV0hBTWZBR2ZKWTVwRVZ2NjREVFI5eU10VDZ1X0VJZFhOREc0STd6OHM2T29COFQ3X1VsNVkxVUEyNjFlYmRVWjVXS3Jvb291UDBHMUJNX1dzTFhyVThlWDN4aGNBOUtLWHluWW1PdDVHaDZvbkV6ZTJ3OVYtaVY0X2pmWFZjMHJrd1piRElwR0xoaUZkZEw3SmM0SnRHU0VSZEtITjVPbGFxNU9UblNCaVlkMUk3VEVwY3NxRk1Ca2ZKZWJzSWVUUlhCcUcyOHN2MjJEQl9mUGR2ZllicGx0bjNqcUdncm8xclM2aUc5NE1hckpyVW1nZXZNVHFPd3ZpTlBMcmZOcVJCSEhzN0dLSUw0NQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "exocrine pancreatic insufficiency",
-          "keyword": "exocrine pancreatic insufficiency",
-          "related_drugs": [
-            {
-              "slug": "brolucizumab",
-              "name": "Brolucizumab",
-              "url": "/drugs/brolucizumab/"
-            },
-            {
-              "slug": "cysteamine",
-              "name": "Cysteamine",
-              "url": "/drugs/cysteamine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "31e34bf233df",
       "title": "A 63-Year-Old Man Took Large Doses of Iodine Supplements and Developed an Overactive Thyroid and an Irregular Heartbeat - NewsBreak: Local News & Alerts",
       "published": "2026-12-27T15:30:37+00:00",
@@ -2777,41 +3206,6 @@
           "name": "Thyroid",
           "slug": "thyroid",
           "url": "/drugs/thyroid/"
-        }
-      ]
-    },
-    {
-      "id": "8b38af9a401b",
-      "title": "Pseudomyxoma Peritonei Presenting With Ascites and Bacterial Peritonitis: A Diagnostic Challenge",
-      "published": "2026-12-27T10:03:56+00:00",
-      "sources": [
-        {
-          "name": "Cureus",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPbjVyMTJ3YUZSdjBHclpVODhsVGlsMUVDVm5BcENQd3BleEQ0LS1uRzdxVDRSeHJfRnVVOVJCdE1tX25pYkxocXJKVTlySU84MmFJSU5kSWxfY25ianJ5cjl6RXU2XzQxalJGOTlUV0p6bk5BekpqQXZBU3otQ0F5TTBpdm5jOGVHdjV2NnV4WV9BcGlhbG9SMVFtTkt3WUlOaEZsb1FES2hoOE1uaHRiclhyODFzbVhRdnZoeDdpRERIVlZUQVM3eHNVU2FnWXM?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "peritonitis",
-          "keyword": "peritonitis",
-          "related_drugs": [
-            {
-              "slug": "dexrazoxane",
-              "name": "Dexrazoxane",
-              "url": "/drugs/dexrazoxane/"
-            },
-            {
-              "slug": "ethambutol",
-              "name": "Ethambutol",
-              "url": "/drugs/ethambutol/"
-            },
-            {
-              "slug": "paromomycin",
-              "name": "Paromomycin",
-              "url": "/drugs/paromomycin/"
-            }
-          ]
         }
       ]
     },
@@ -12217,31 +12611,6 @@
       ]
     },
     {
-      "id": "58d3ff5e4b35",
-      "title": "Top 5 Psoriasis Content of 2026 - The American Journal of Managed Care",
-      "published": "2026-12-28T10:37:07+00:00",
-      "sources": [
-        {
-          "name": "The American Journal of Managed Care",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1iV2JkMmNGejlOcXJsbS1Mb0p4RXZINmcteXVtdl9ndGhVZGViN2N1YzBKZ0ZwWFJYczh2UHlnWkJXRGV1LUw2Q1ZmUUNEY0JuS21pUG41azZTdmRxdEl6enVOVnpnOVlj?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "psoriasis",
-          "keyword": "psoriasis",
-          "related_drugs": [
-            {
-              "slug": "natalizumab",
-              "name": "Natalizumab",
-              "url": "/drugs/natalizumab/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "b93ba9985900",
       "title": "HKU1 Pneumonia Progressed Rapidly in a Stem Cell Transplant Recipient",
       "published": "2026-12-28T09:07:37+00:00",
@@ -12282,31 +12651,6 @@
           "name": "chronic obstructive pulmonary disease",
           "keyword": "COPD",
           "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "5dec00e73e63",
-      "title": "Psoriasis Dosing and Drug Access: What to Watch in 2027 Dermatology - Dermatology Times",
-      "published": "2026-12-27T19:05:48+00:00",
-      "sources": [
-        {
-          "name": "Dermatology Times",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOS29UdXhqRWxfY0RfbDZoVkRlWkNKTVZ0OExEZVVZZEJlZk13MzltdU5GMGxVTzVha3FoVE55QUFEOG5iRWgzTVZxdmE1Ylo5dWdEYVZwN3pubWNNak02cDlyNFVJUll2eU5HVVNXZTNmTmpvaFVNQ3M1UjBUUEx2RWpXdjdrNlBzRnFMcUpUc3NFOC1ZWEhQaFo0cUQ4Zw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "psoriasis",
-          "keyword": "psoriasis",
-          "related_drugs": [
-            {
-              "slug": "natalizumab",
-              "name": "Natalizumab",
-              "url": "/drugs/natalizumab/"
-            }
-          ]
         }
       ]
     },
@@ -16229,31 +16573,6 @@
               "slug": "trazodone",
               "name": "Trazodone",
               "url": "/drugs/trazodone/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "53824d9dfe86",
-      "title": "Leg psoriasis improves with topical lotion - Dermatology Times",
-      "published": "2026-12-23T14:00:00+00:00",
-      "sources": [
-        {
-          "name": "Dermatology Times",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVlFnenZFTHpnODltTk1hX2xsOEZmTHBoaG9KQW9lendKdDljSlRadXI4TGpaOGxqaTlOUE5TUjVJOGVNd2N6clVTZzFIVmJiMXZ0N1Z5R1ZWVkJzWklaYy1IeS1xQXpRZG5lcU1ULWhWYlZGVUN5OFBqR3pOT1RYUQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "psoriasis",
-          "keyword": "psoriasis",
-          "related_drugs": [
-            {
-              "slug": "natalizumab",
-              "name": "Natalizumab",
-              "url": "/drugs/natalizumab/"
             }
           ]
         }
@@ -69412,132 +69731,6 @@
       ]
     },
     {
-      "id": "3517dc90812e",
-      "title": "Am I obese? New study shows BMI alone is unreliable in assessing obesity - London Daily News",
-      "published": "2026-12-02T16:08:07+00:00",
-      "sources": [
-        {
-          "name": "London Daily News",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQaW4teDd4ejlMc2xURUhFS3FCUERPQkYxOVJWTy1QZTNrNkxsdExycmxVTW8xNThjc1RHUEVMZFlvRDZzVDlzODB6NDU4bm1zLWdRSEo0RG85RHBDUGRldTlnS3ZfWXhjRUQ2THV0YmU0SVB4TmdwczJrdzFUQVE5cllBMVpUbHl0T0hERUJHNTVBUU80MTgtb055YW9Eb1B0VkhV?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "obesity",
-          "keyword": "obesity",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "93e49ab40e0f",
-      "title": "Dry Eye Disease Market Forecast to Grow at a 7% CAGR Through 2036, Fueled by Innovative Treatments and Emerging Pipeline Drugs | DelveInsight - PR Newswire",
-      "published": "2026-12-02T15:31:00+00:00",
-      "sources": [
-        {
-          "name": "PR Newswire",
-          "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPVzFSNk5Zc0xvWWJrYlFUYmFpUWxGVGNnMlFHOWg4bVU4TVg0WXdyS0o3VkxxV1o0dWRIRjI0NDNKMGFWYWNuYXhKZDBwcDdCaUl1TlFOaGZPcWk4bVgyZ3BtSnZFZlI0Ukk1dGhSRXUydHpZY0lBM1VIb2Nab2Q0elRLeW13dEtRZnJZZV9jYmhIWnBOVm8zang3REJkQXB5bGwzRU1PeWFaSWtVaDNGTTF2UjJNYWdnYWRKU3F1YzkxaTV4S3ZxaVFDSnBBMFJNTUY4Y0JSSGd6R21xWWdWWFB0NGQ0SjhqT1A2d054QllNV3FpTGp2eHhxTFdGN2V2Qi0wVnhUUkxueWFzMms4MF9ldWMyUVpoQm0yZFRRUQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "dry eye syndrome",
-          "keyword": "dry eye",
-          "related_drugs": [
-            {
-              "slug": "acetylcysteine",
-              "name": "Acetylcysteine",
-              "url": "/drugs/acetylcysteine/"
-            },
-            {
-              "slug": "cysteine",
-              "name": "Cysteine",
-              "url": "/drugs/cysteine/"
-            },
-            {
-              "slug": "l-cysteine",
-              "name": "L-Cysteine",
-              "url": "/drugs/l-cysteine/"
-            },
-            {
-              "slug": "phenol",
-              "name": "Phenol",
-              "url": "/drugs/phenol/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "eye disease",
-          "keyword": "eye disease",
-          "related_drugs": [
-            {
-              "slug": "brodalumab",
-              "name": "Brodalumab",
-              "url": "/drugs/brodalumab/"
-            },
-            {
-              "slug": "bromfenac",
-              "name": "Bromfenac",
-              "url": "/drugs/bromfenac/"
-            },
-            {
-              "slug": "fludrocortisone",
-              "name": "Fludrocortisone",
-              "url": "/drugs/fludrocortisone/"
-            },
-            {
-              "slug": "nepafenac",
-              "name": "Nepafenac",
-              "url": "/drugs/nepafenac/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "5c5d8a9e1c33",
-      "title": "DWP lists 46 eye conditions that could qualify for up to £748 a month in PIP - Chronicle Live",
-      "published": "2026-12-02T12:34:00+00:00",
-      "sources": [
-        {
-          "name": "Chronicle Live",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWV9uME03cnJ2OFI5b0lyTXl0NE1wZ1FIcWtFYXZRSTBfeEVjN1FfLW80MlQ5VlJFMVpwSmdkeTN3OTZXOEJFTURiLVJ1c19vUGVBZVlySEZud0NKbWd0Sm5Vc3hGMEwwSmRLQVpvN0tJOUtCWlJtbEFEQ3E5ZmhWa01VUlpkWEhuaEdqRGhaa0szZ9IBlwFBVV95cUxOcE1EV3N3V3lVclp0Z215eTJObkVVTk1EbzhNbHUtd3d2MDhzbFBPUFBKay1OMTAxcDZqMGU1SFU0dzRuaUgwcHZncWJ6YUxWa1FHU3V5S1pQVWV4OUxTRDBLX05JbWY4Snk4RFA2YnF4Ykx1V2t1NUZqSlAtbEFfOEtzdUpSRVdfcVJkZDhmZmRKbmpsMmxB?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "eye disease",
-          "keyword": "eye conditions",
-          "related_drugs": [
-            {
-              "slug": "brodalumab",
-              "name": "Brodalumab",
-              "url": "/drugs/brodalumab/"
-            },
-            {
-              "slug": "bromfenac",
-              "name": "Bromfenac",
-              "url": "/drugs/bromfenac/"
-            },
-            {
-              "slug": "fludrocortisone",
-              "name": "Fludrocortisone",
-              "url": "/drugs/fludrocortisone/"
-            },
-            {
-              "slug": "nepafenac",
-              "name": "Nepafenac",
-              "url": "/drugs/nepafenac/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "315f7eccad05",
       "title": "NYC Hepatitis B Cases Fall 16% in 2025",
       "published": "2026-12-08T16:54:00+00:00",
@@ -70934,132 +71127,6 @@
       ]
     },
     {
-      "id": "1c165c235ccc",
-      "title": "A Large Polymicrobial Retroperitoneal Abscess With Psoas Involvement Masquerading as Nephrolithiasis in a 44-Year-Old Woman: A Case Report",
-      "published": "2026-12-02T15:55:34+00:00",
-      "sources": [
-        {
-          "name": "Cureus",
-          "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQVUJoQmEtNnh2SGcwRlF2bkVaNGQweEowc3kzOVFXOU5sRW5Wb042bTM2dkoyVjBERG1SSTNydEY1bzljNXFrb2d2MXlGbHN0VS14ZXBvWFZxUGZBbGlLNWY5aVZaaUZEdXpzOXhUaWlyeFAzb0E1QnlaS1htTXNoYTNudDZRcEpydksyYUMxTXpnS0ZQeWFIQ0twbHJJRFJvT2RIVVNvWDAzWUo3V0xFdXlVQzNhLTZCWFJILU5NZmt1U01RdnpuTjBJTW01SzlYWGU5QnZ4SVlDd1NjYjJiSUdvYTJLa21pMi13a0w4djB4Y0NYcTZOdjZKQ2o5X2llZ0pBUDZaaw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "nephrolithiasis",
-          "keyword": "nephrolithiasis",
-          "related_drugs": [
-            {
-              "slug": "lactulose",
-              "name": "Lactulose",
-              "url": "/drugs/lactulose/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "fb17fc4adc20",
-      "title": "'My little girl, 3, has dementia and time is running out to save her' - The Mirror",
-      "published": "2026-12-02T13:59:00+00:00",
-      "sources": [
-        {
-          "name": "The Mirror",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQ0tkZmozWjRLOWVwNkxhY1pmY01mTUtpRjktVlBKZVdVWmJhYXVQbjZXNlNkUzg0OWt6bV9WQ2pKWlI3OXNmNWgzR0RsNEV1VGxBaUUxMWVrSE9zSHJCSGkzUUFkcGRuZ2pWNFhxb19DQi1fem5vMi1udjFpWG9ENF9aT2RUWGw5TjFPMjVQenhqRmJqLXQ40gGcAUFVX3lxTFB5QmF0RFdnVkhlNlcwVUtobHFFVFVmS2loTTF3d3llVDZfbEJzNXd2RFZzRFVjRXF1NzBhekFvUkd5WW9ULVZoS2hvc3ZCdWFYdVl1NGlHSkQ5NE9OUEhQNkhRdzB4YzNGNG80SDBrd2dzZV9GcElfM2FQS1duMnlQZ19iR2l3LWRjUVRPckxCOUFKS0xaU2QzWFFoWQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "Alzheimer disease",
-          "keyword": "dementia",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "4c061a26642f",
-      "title": "Lower Nitric Oxide Linked to Liver Cancer After Antiviral Hepatitis C Cure",
-      "published": "2026-12-02T13:30:00+00:00",
-      "sources": [
-        {
-          "name": "Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUC10MmlNSjZrX1V1ZGZEWUlBeVpjTEdOMENHLTFtcFpZN1pabzhpY2gyZURReFpTSi1mRi1ZWmt1WXJUT3RjeHg3QThyWlFEdXZLNEU0SUxLa2lrV3I4b1YyTG5PZHp2LTlKZWloN2FKNU5YM01Nbk42VHlpOWdXQXkzNzZBY0RUTG00LU11cHFTN0pFblJqd0RuVXVsYV9E?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "nitric oxide",
-          "name": "Nitric Oxide",
-          "slug": "nitric-oxide",
-          "url": "/drugs/nitric-oxide/"
-        },
-        {
-          "type": "indication",
-          "name": "hepatitis",
-          "keyword": "hepatitis",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "103c1eb7f8ef",
-      "title": "The early warning signs of my daughter's 'childhood dementia' at age 8 - Daily Mail",
-      "published": "2026-12-02T12:14:16+00:00",
-      "sources": [
-        {
-          "name": "Daily Mail",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQaHo0NGV4R19KSGpjeUNhSUN1czlWYTFXZ1J4dnZnaFFBOFpzMzVEazVuOTdaNFdtbEV3bEpGaVFBRHI1ZVdqS1hRRi1KdVRtejdyTWVqYkNaTU93aWRiWFU0dnJSdnBUNVI0bGZ1VHFuZm56RnhHMnphcXJ3MUNPZnlXMzZPUkFzVExEbWxxeDdkQURGOUNRelczQ3ZVNlpK?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "Alzheimer disease",
-          "keyword": "dementia",
-          "related_drugs": []
-        },
-        {
-          "type": "indication",
-          "name": "sanfilippo syndrome",
-          "keyword": "childhood dementia",
-          "related_drugs": [
-            {
-              "slug": "laronidase",
-              "name": "Laronidase",
-              "url": "/drugs/laronidase/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "e0e6815ec577",
-      "title": "Case report details infectious cerebral aneurysm found two days after normal MRI",
-      "published": "2026-12-02T08:02:00+00:00",
-      "sources": [
-        {
-          "name": "Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNby1fbkI5a0hFbVcyTGdpd1FiYzVTakpLSXlINjZiZlNIcGhiRm02VEJLcEY2Q3BBTkQ2QjRNTjVqMVlYU0JMa0hkMWNDM19wLVAyOWJDRlJ5Nk9YRzVLZ0JTRGRsaGNVaU9fUzU3ZVlnSVF2SmVPUEd4X19RcmFETGpQdE9fS0Nlb2l0aHBiRy1UYjVUazV4aW1FbGRhNW13bHdPN0djVEU?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "brain aneurysm",
-          "keyword": "cerebral aneurysm",
-          "related_drugs": [
-            {
-              "slug": "cyclosporine",
-              "name": "Cyclosporine",
-              "url": "/drugs/cyclosporine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "2bdc576d0c26",
       "title": "Relief from neuropathy and long COVID from Allendale Acupuncture & Wellness rerun (sponsored) - FOX 17 West Michigan News",
       "published": "2026-12-07T16:55:32+00:00",
@@ -72307,56 +72374,6 @@
       ]
     },
     {
-      "id": "e54d25d96bc2",
-      "title": "ITP Diagnosis Requires More Than a Low Platelet Count",
-      "published": "2026-12-02T12:40:49+00:00",
-      "sources": [
-        {
-          "name": "Medscape",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNYUdEcEVLWVF6amtWX0JKQ0FSZllySzhlWmdZM3J1d2xFRm9aMktjdEtzYl9lVXl0Q0VZS19fRGVSVXhKTmpnZlhsblhtQXRHWXoyajNoRlNhZHp3RThnU1o5bWxGSjVTMTlJdU9acjd0b0tyOXZfQlBnRDV6Yi1yRmVXUV9qeWg1R2pxaFY0SWpGLWo5Zjk3UVRjN1BuZl9qZ3Bv?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "thrombocytopenia",
-          "keyword": "low platelet count",
-          "related_drugs": [
-            {
-              "slug": "lomitapide",
-              "name": "Lomitapide",
-              "url": "/drugs/lomitapide/"
-            },
-            {
-              "slug": "ribociclib",
-              "name": "Ribociclib",
-              "url": "/drugs/ribociclib/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "09ae4a81bcbf",
-      "title": "Novel CUX1::PDGFRA Fusion Responds to Imatinib in Eosinophilic Neoplasm Case",
-      "published": "2026-12-02T11:32:41+00:00",
-      "sources": [
-        {
-          "name": "Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNLVpVUXEtWXd4amwwemxBSXh2dEJ3WVdYY2ZtRmJsZ09FRkVXZ2VVTWpXQ0RQTC1jalpNRVJIN1ljNDJjWDAyMVJiY0hweS1vYkJYOUN1WEhPUENNQ0NLaVNWc1Z1amRVY1BMUlJJN3VvNERUSTdIWEp0dUdQNEN4Q284dm5kYzJlVks1NXdaSXVYSzBRWS1zdE5BM1l4NzU2?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "imatinib",
-          "name": "Imatinib",
-          "slug": "imatinib",
-          "url": "/drugs/imatinib/"
-        }
-      ]
-    },
-    {
       "id": "e7675e6b3b83",
       "title": "Coultreon Biopharma Announces Dosing of First Participants in Phase 2 Clinical Trial of COL-5671 in Psoriasis - The Manila Times",
       "published": "2026-12-07T08:18:19+00:00",
@@ -73592,65 +73609,6 @@
       ]
     },
     {
-      "id": "8e974108da9d",
-      "title": "Health Canada clears first GLP-1 pill for weight and diabetes - Benefits and Pensions Monitor",
-      "published": "2026-12-02T13:15:05+00:00",
-      "sources": [
-        {
-          "name": "Benefits and Pensions Monitor",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNdTBZQkcyWDNZM2J3Q2ZIdklYRkFEZ3N3a1c4YUQ4Z1ZDdWxwNHJqMEQ2dFlVZG5VcUJYa29VTTFQT2NwdE5iVUZocGpGSUJRMTA5N3FTQzZMRW9SbGFqcWlvcW5uTkdLX0ZfdjBibjByYzY3SVpjTjVfUVhpR0NycHhaNmJscjctMmhtTjBnYmJVZTd0RUJJaGhJTThCaGZSVEhhZ1pwdklST1JtbDBybkRBR2Z3dEFwVk5uWnNVU2RzQV9BbGc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "diabetes",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "72ab62af83ce",
-      "title": "Early p53 Pathways Drive Cyclophosphamide Ovarian Damage - Scientific Frontline",
-      "published": "2026-12-02T11:24:00+00:00",
-      "sources": [
-        {
-          "name": "Scientific Frontline",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9GenhyX3doZGNsdHljT2hYSGJDOC03NFFjTF9ZN1RpTWlaWDdmMDhXZkN5czBRZ3NsalBDSXZMeUxxcjNDV3hheUN2VGVDVjc4X1hJNEp5M1Bid1k?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "cyclophosphamide",
-          "name": "Cyclophosphamide",
-          "slug": "cyclophosphamide",
-          "url": "/drugs/cyclophosphamide/"
-        }
-      ]
-    },
-    {
-      "id": "936a2ecc22cb",
-      "title": "Cyclophosphamide chemotherapy induces early p53-directed cytotoxic gene expression changes in ovarian gonadotoxicity",
-      "published": "2026-12-02T07:38:08+00:00",
-      "sources": [
-        {
-          "name": "Nature",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE50SEJRWDNZbWNDLUJibldsRFRzeUUxSU56TU5DU182M25tM3BJNzExeU1yc293eTZKOUhJbW81OURpbkZXMTJBVWMxdUtWRGFvc1lwU3ZGdFg3MnpnTlFJ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "cyclophosphamide",
-          "name": "Cyclophosphamide",
-          "slug": "cyclophosphamide",
-          "url": "/drugs/cyclophosphamide/"
-        }
-      ]
-    },
-    {
       "id": "33d1715f7019",
       "title": "The ‘Mystery Illness’ Making People Sick Is Often the Common Cold—Plus 8 Simple Ways to Feel Better This Week",
       "published": "2026-12-06T20:18:16+00:00",
@@ -74246,72 +74204,6 @@
               "url": "/drugs/ustekinumab/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "eae585e482b9",
-      "title": "Pharmacist urges anyone taking tamsulosin to ask their GP one question - Surrey Live",
-      "published": "2026-12-02T11:50:00+00:00",
-      "sources": [
-        {
-          "name": "Surrey Live",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPT0JaaVlEZlFlbVNrRXJOOEF4dHFKLUhTbWl6a1c5Wk5ISW9uMEZBcGxZUGVwSDIxVDBxb01tNlNud25VMmN6UVp5dDVILWJ0YUtKbXBJenBtazd4ckRfSktzcTdCaFBURjhDdUdBalljMG04OEtPb0FmME9IUnoyclVyQzh0QTRoOGxQODBzNTNtU3B10gGaAUFVX3lxTE81WEdRUTI0cUkzWFFvSkdlb2taeExNcklpMGd5OFJrMlZZb1ZKbUFtYjhxVmRTUEVpQ09hdnQ4ZVQxUXhCMy0zVGhtdWhmYUN0MmZUOXNYZGZzdEd6Ny1wLVpGS0N2VkphZ1hnLW1LT2c5elFQbnJjZDJ4ejZqY1VxN0d0dl9Vb3Q3YU5lN3BpZHpybjNULURQZHc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "tamsulosin",
-          "name": "Tamsulosin",
-          "slug": "tamsulosin",
-          "url": "/drugs/tamsulosin/"
-        }
-      ]
-    },
-    {
-      "id": "547654978864",
-      "title": "Anyone on tamsulosin told ‘call NHS 111’ if they have 1 symptom",
-      "published": "2026-12-02T11:46:00+00:00",
-      "sources": [
-        {
-          "name": "Mirror",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNYllJbWN4X0FtZzdpOTRiaXh0OHFjQjhZVEFKcWtTaS0wT3E2UG42VFNXUzNqSVZoSjE0bGktTUMxQ1VpdkVCUTNLQzBTMWl3aVdpRVJFS0I5c3QzYjBjUnQ5XzlDcVFvZXRCX05ZaDdSZEgtVm5MVE9VOEE1NVRmWl9wTdIBiAFBVV95cUxPclZaUmRPV01mV2ttZkZ2VXRTSlF5VXdtWnRWa3BwLWI0MzB3THVZTDJWcURIbWxJNkFmd0UtM2lmVldna3JndnB0QWpPNVVXWlVrZ1dUSWdpTHVCNHRYQU90SklsUkNMTTI4RDFJcVd2RXFoNjJfVGVLbk9EYUVXaXdTb2JCWTNw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "tamsulosin",
-          "name": "Tamsulosin",
-          "slug": "tamsulosin",
-          "url": "/drugs/tamsulosin/"
-        }
-      ]
-    },
-    {
-      "id": "f1cf6a5c9dea",
-      "title": "Cord-blood-derived natural killer cells plus cetuximab for ctDNA-positive molecular residual disease in colorectal cancer: a phase 1 trial",
-      "published": "2026-12-02T10:25:09+00:00",
-      "sources": [
-        {
-          "name": "Nature",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5sZjhxa05QOWpMekZlYnRvVVdzUUl5NlpwaUxwc24wVTctem9pNkNUdVJaeFA3dGZmVnl0ZFl0WTR6ZXFLWkJoSzdBWGVLQ2Q0MmdnemxDczlmVWM4bjhj?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "cetuximab",
-          "name": "Cetuximab",
-          "slug": "cetuximab",
-          "url": "/drugs/cetuximab/"
-        },
-        {
-          "type": "indication",
-          "name": "colorectal cancer",
-          "keyword": "colorectal cancer",
-          "related_drugs": []
         }
       ]
     },
@@ -75014,26 +74906,6 @@
               "url": "/drugs/tetrabenazine/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "3aa21b2c582c",
-      "title": "Cyclophosphamide triggers early p53 apoptosis signals in ex vivo mouse ovaries",
-      "published": "2026-12-02T10:13:28+00:00",
-      "sources": [
-        {
-          "name": "Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVUNPTmpvbXVoaDh6UXlsQ2tuTTNFaE1wTnNpVnlrUmdxRDZOX3Fick14cC1VRU1Dc1RYM0hPRW1sSVhHTnc1eERBcEY4bkplVGpSOFVJczJ3cjIxaXpsU3h6dW1kNzZxZUtwQWdyRzY0elB2UlBZdHRtSllyVVFudlphbmNZSjU4TTdTV1d4YS1VWkdEOE1POUw0bkEyRHZBQmlHMHRR?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "cyclophosphamide",
-          "name": "Cyclophosphamide",
-          "slug": "cyclophosphamide",
-          "url": "/drugs/cyclophosphamide/"
         }
       ]
     },
@@ -76378,148 +76250,6 @@
       ]
     },
     {
-      "id": "20b12ef21ee9",
-      "title": "Multidisciplinary panel issues consensus protocol for sirolimus in kaposiform hemangioendothelioma",
-      "published": "2026-12-02T16:03:01+00:00",
-      "sources": [
-        {
-          "name": "Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSGZWOG9LVjlhQ1RUa0xxVzdJaGJTWXRKcjREa3JuODZJQmZFSXpFTHdjMDBnN2p4UTFYTkdpSlBOQWRBRzNyNzExMktobTdjbWlMY01ua0RVN01nRkVrMGlCR05TcDhGWjVzN1JlQUdhbVZDZVQ3b1Y1YTZnUHA0cml6V2VkSEtGaHA3WnlrZ0t4R1ZuTzRWZnhVcWZ5V3drQ1JOX2R3Q3ZHWWtZUndhMmJmLXViZVRPd3dsbnhLbXE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "sirolimus",
-          "name": "Sirolimus",
-          "slug": "sirolimus",
-          "url": "/drugs/sirolimus/"
-        },
-        {
-          "type": "indication",
-          "name": "hemangioendothelioma",
-          "keyword": "hemangioendothelioma",
-          "related_drugs": [
-            {
-              "slug": "phentolamine",
-              "name": "Phentolamine",
-              "url": "/drugs/phentolamine/"
-            },
-            {
-              "slug": "travoprost",
-              "name": "Travoprost",
-              "url": "/drugs/travoprost/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "d4035e4430ed",
-      "title": "This convenient laser cap can help change your hair loss - TAG24 NEWS USA INC",
-      "published": "2026-12-02T09:30:00+00:00",
-      "sources": [
-        {
-          "name": "TAG24 NEWS USA INC",
-          "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOeUtpNDdiMXkyMTZEVTI2X01JOEtCc1ZFNTU5Q0hhN1R2MEIxNmVMN1R2RFhnaUZUSGZDZ1hZRTJ1TlYyU3JFQkNuTndlS0Zvazc5Mkh3YlNLZDZtRFgyMmc5NjlnNWdGX3JwYTRWckJCRkJ4dlQxWUdic2x2dFdNNVhheE5CNHQzNnFuSFRwSko0bS1zVFdQeFZzWko1bFdXUEF4cnVFTWZyVF9WQjFwVmRyQnp5OWZvcUVZTnlWOWQ4Nl9lRmhIZGpsTUFPSmROYUhTN0w4QzVKbGRVbHJhd3hRaWVMaDVpUExRME1WNGpRN25GMXVN0gH3AUFVX3lxTE55S2k0N2IxeTIxNkRVMjZfTUk4S0JzVkU1NTlDSGE3VHYwQjE2ZUw3VHZEWGdpRlRIZkNnWFlFMnVOVjJTckVCQ25Od2VLRm9rNzkySHdiU0tkNm1EWDIyZzk2OWc1Z0ZfcnBhNFZyQkJGQnh2VDFZR2JzbHZ0V001WGF4TkI0dDM2cW5IVHBKSjRtLXNUV1B4VnNaSjVsV1dQQXhydUVNZnJUX1ZCMXBWZHJCenk5Zm9xRVlOeVY5ZDg2X2VGaEhkamxNQU9KZE5hSFM3TDhDNUpsZFVscmF3eFFpZUxoNWlQTFEwTVY0alE3bkYxdU0?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "alopecia",
-          "keyword": "hair loss",
-          "related_drugs": [
-            {
-              "slug": "bimatoprost",
-              "name": "Bimatoprost",
-              "url": "/drugs/bimatoprost/"
-            },
-            {
-              "slug": "diazoxide",
-              "name": "Diazoxide",
-              "url": "/drugs/diazoxide/"
-            },
-            {
-              "slug": "dobutamine",
-              "name": "Dobutamine",
-              "url": "/drugs/dobutamine/"
-            },
-            {
-              "slug": "dorzolamide",
-              "name": "Dorzolamide",
-              "url": "/drugs/dorzolamide/"
-            },
-            {
-              "slug": "glycerin",
-              "name": "Glycerin",
-              "url": "/drugs/glycerin/"
-            },
-            {
-              "slug": "iopromide",
-              "name": "Iopromide",
-              "url": "/drugs/iopromide/"
-            },
-            {
-              "slug": "ioversol",
-              "name": "Ioversol",
-              "url": "/drugs/ioversol/"
-            },
-            {
-              "slug": "isosorbide-5-mononitrate",
-              "name": "Isosorbide-5-Mononitrate",
-              "url": "/drugs/isosorbide-5-mononitrate/"
-            },
-            {
-              "slug": "milrinone",
-              "name": "Milrinone",
-              "url": "/drugs/milrinone/"
-            },
-            {
-              "slug": "naphazoline",
-              "name": "Naphazoline",
-              "url": "/drugs/naphazoline/"
-            },
-            {
-              "slug": "nitroprusside",
-              "name": "Nitroprusside",
-              "url": "/drugs/nitroprusside/"
-            },
-            {
-              "slug": "olmesartan",
-              "name": "Olmesartan",
-              "url": "/drugs/olmesartan/"
-            },
-            {
-              "slug": "olsalazine",
-              "name": "Olsalazine",
-              "url": "/drugs/olsalazine/"
-            },
-            {
-              "slug": "sennosides",
-              "name": "Sennosides",
-              "url": "/drugs/sennosides/"
-            },
-            {
-              "slug": "tamsulosin",
-              "name": "Tamsulosin",
-              "url": "/drugs/tamsulosin/"
-            },
-            {
-              "slug": "terazosin",
-              "name": "Terazosin",
-              "url": "/drugs/terazosin/"
-            },
-            {
-              "slug": "varenicline",
-              "name": "Varenicline",
-              "url": "/drugs/varenicline/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "c398856b4549",
       "title": "4 High-Yield Telecom Stocks Retirees Should Buy Next Week, and None Are Yield Traps - 24/7 Wall St.",
       "published": "2026-12-05T15:00:00+00:00",
@@ -77602,153 +77332,6 @@
       ]
     },
     {
-      "id": "08fdf7be8d13",
-      "title": "Updates in Relapsing Multiple Sclerosis From MS Toronto 2026",
-      "published": "2026-12-02T19:22:33+00:00",
-      "sources": [
-        {
-          "name": "Medscape",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTlpvVnVpc1M4dldnR2FLLW5xb1ZiSFdTQXkyZGhpaVJCS3hXLUFCY09ZS0VKZDRtd2d2alR0V0lNenN5dzNmVk93Q3ZBS2VpdHpUUVd3cFVRYTRHdlYxV01Tb0gteFF3elBPVFRLMXpncTU5by1HZ2pYRlVuX2xyV05GTk9yR3BsU2VWTXEwNDhkZVNXQ1duczJvLVdVSGhQLVZ6RmU3RQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "multiple sclerosis",
-          "keyword": "multiple sclerosis",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "877ea31dc31d",
-      "title": "How Will Maxime Raynaud's Return Change the Kings’ Rotation? - Sactown Sports 1140 AM",
-      "published": "2026-12-02T17:32:47+00:00",
-      "sources": [
-        {
-          "name": "Sactown Sports 1140 AM",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWlhiWGdBVWRUT1gxVjZtdERFY1lUZVAwb2pZZ3NhMkZzN2plMHg0Z3pVRXNNeF85U2JIR1ZTcENlNGlsSDZJeWMwVVBoRTZMa1IzOVlobHVBYUJvd0tBT2xJNEVMdHdoaVFmd2ttR2JtcjgtTUt5bW1fbGhHX3hNTTBHQXhneERsWmd1MXZZNTlYRDY5d0ZDNlJucUlvQlVURlljSWJSYjI3cHdGeWQ3LVFpTnhjb2lQak93WjJLWmRkMVBk?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "raynaud disease",
-          "keyword": "Raynaud's",
-          "related_drugs": [
-            {
-              "slug": "terazosin",
-              "name": "Terazosin",
-              "url": "/drugs/terazosin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "11809929fdbf",
-      "title": "Canada approves under-the-skin injection for some MS types - Multiple Sclerosis News Today",
-      "published": "2026-12-02T17:27:51+00:00",
-      "sources": [
-        {
-          "name": "Multiple Sclerosis News Today",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSlN4Tk1hNG56OGtJZnRHSzMzNkRsVVdyeWFJSTlpWnZjWHZKN2xiT3BRcGlVc0xzdE1pRUpmUTF3dm9MZHVJQ1ZBajlUOUJRaWhiZW50YzNJb3R1dXFucnBkbUs4dEpTUjJDcTBLQkROTVRieUY0RTY0TmlOM1JDWURMZ05nUkpMNUtlMTlhVEJKWksyb25FR19LYm5OaFFiN3RIemJRR3laNkU?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "multiple sclerosis",
-          "keyword": "multiple sclerosis",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "c895079edd71",
-      "title": "What Maxime Raynaud's Return Means For Struggling Kings - Sports Illustrated",
-      "published": "2026-12-02T15:00:00+00:00",
-      "sources": [
-        {
-          "name": "Sports Illustrated",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMVVQU0k2aTM3Y05VdzFoNU16SzZWcGY5RXJLeW1OZThwa1hGYlNJMi1uY1JJTmlXWHR4MWp1Vno2cDFER29oZ3llc3VFMU81aGRHelgza3VDb2hFSWNXSGw5R2lUM0k4U1ZtWkVKWXpBbmtXYURxdEc3WEQwdFdNV2tnbUljV1ZWVk5mZURnbW4zM3c?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "raynaud disease",
-          "keyword": "Raynaud's",
-          "related_drugs": [
-            {
-              "slug": "terazosin",
-              "name": "Terazosin",
-              "url": "/drugs/terazosin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "c78f3c32f185",
-      "title": "Kansas State Signature Spotlight: LB Giacamo SanFilippo",
-      "published": "2026-12-02T12:09:53+00:00",
-      "sources": [
-        {
-          "name": "On3",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbU9hUGtrVzdYZUlCVnk5Y1hxMVpFSXJfYmJlN0gwQ0Ywcm1fY2tPSGlIQjZxVVZIZG1FV3lsaF9OQUh6dlVaRmlwYklzY2w0b0t0TE9XQmRHR2Vxa3hacmhvaHNvelhtbXVndUpKQzJyZnJMN3k5SHpYZG9XNFB6V0FOdVczMFNtdGxmRFNfUEs5ZDFsV3JmWGUyUGFXT0RxWXNhTlVreTBnN3Jn?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "sanfilippo syndrome",
-          "keyword": "Sanfilippo",
-          "related_drugs": [
-            {
-              "slug": "laronidase",
-              "name": "Laronidase",
-              "url": "/drugs/laronidase/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "b503025e274a",
-      "title": "Narrative Review Maps How Imipenem/Cilastatin May Counter Vancomycin Kidney Injury",
-      "published": "2026-12-02T10:44:03+00:00",
-      "sources": [
-        {
-          "name": "Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMGtJdjYzWGxiVFFGcFZXRGY0emV3bmJid25LeWFOWE1IQWZyS1h0TXJ2eFZPSWdnemZ1ODhhVExtVk05Z2t1Y054Y0lhZC1BSWk0Q204czZEMWJoN2lUcVZCN1U3dDFaVTV2cE9HOFVmQlljc3pHZ0RQNkFZSWo3RC1JVkpJLWN6THc3Uy00TmJ1OFFlWWtOaEdiOU1jbU5LckVBcnhXSFBhQnM?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "cilastatin",
-          "name": "Cilastatin",
-          "slug": "cilastatin",
-          "url": "/drugs/cilastatin/"
-        },
-        {
-          "type": "drug",
-          "keyword": "imipenem",
-          "name": "Imipenem",
-          "slug": "imipenem",
-          "url": "/drugs/imipenem/"
-        },
-        {
-          "type": "drug",
-          "keyword": "vancomycin",
-          "name": "Vancomycin",
-          "slug": "vancomycin",
-          "url": "/drugs/vancomycin/"
-        }
-      ]
-    },
-    {
       "id": "a3ff8f2b14b9",
       "title": "Fighting breast cancer — personally and in the lab - Harvard Gazette",
       "published": "2026-12-04T21:16:12+00:00",
@@ -77896,43 +77479,6 @@
           "name": "HIV infection",
           "keyword": "AIDS",
           "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "e82d7f9d0c68",
-      "title": "Variant Reclassification Lowers Genetic Yield in Pediatric Hypertrophic Cardiomyopathy Cohort",
-      "published": "2026-12-02T14:51:46+00:00",
-      "sources": [
-        {
-          "name": "Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUkV6clZDQkwzaDdCQ1k2azBSVHpzNmJ1RTZpR19UbHJETXZyamQyOGFUY2ZITzM4RFFfTnA4Z0xQLVREYlRGbTVWN0Roc0hJcXlxUTBaS0JXcGNFS3NoOC05cDVDeFE3d3BDM1VTcjBxWFpiTGFmRDUwbmgtUVYtMWpsYldBMXpJS1NRUi0xZ09yLXJza0tlaFlWd1VyMlhqbmxzcTN2dGZCOWZtTjJHUThfdlVKR3VOWmc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "hypertrophic cardiomyopathy",
-          "keyword": "hypertrophic cardiomyopathy",
-          "related_drugs": [
-            {
-              "slug": "acetazolamide",
-              "name": "Acetazolamide",
-              "url": "/drugs/acetazolamide/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "cardiomyopathy",
-          "keyword": "cardiomyopathy",
-          "related_drugs": [
-            {
-              "slug": "acetazolamide",
-              "name": "Acetazolamide",
-              "url": "/drugs/acetazolamide/"
-            }
-          ]
         }
       ]
     },
@@ -78973,202 +78519,6 @@
       ]
     },
     {
-      "id": "eca02d49d65d",
-      "title": "World AIDS Day: Why are we seeing rising numbers in Eastern Europe?",
-      "published": "2026-12-02T19:54:11+00:00",
-      "sources": [
-        {
-          "name": "Euronews.com",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQazlLMmxjYWZzalp2WXhKRE9ndjlDd3hrZzlqb0pFaGM5MHpkWElZMmhpRnBtMXBQRFRvcUhCcm93dnBoMEZ3VlltTjVrSjFTMC1GV0FkSXNWZFR4b3RmYTdyNWtQSWNaM20zVEJRNGFwTDlVZlV5T2lJWUNLaFM1dzJQY0Q0N0ZrbzNiZzh0T0s3VjFMSkQyaVF6MEgtbWc4MU9fdzlEbmt4ZkVkMWdKUzlQNHNxNFV0dWZNaE9iSzE0QV9Z?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "HIV infection",
-          "keyword": "AIDS",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "2ca842170a3d",
-      "title": "First AI Tool Predicting Breast Cancer Risk from 3D Mammogram Gets FDA Nod - Inside Precision Medicine",
-      "published": "2026-12-02T18:43:45+00:00",
-      "sources": [
-        {
-          "name": "Inside Precision Medicine",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOOU9tdWdVRlJ1MWJzV1dFR0VFQmNSYUtUVnBvWE02SlZoaE11bEFwTnN6SGd0aFhZS29iSlMxeWNyY3E1dHFJdGZlNWpiakw5UzF0dGJZRUZPOHloaTRtdElXYUdIcy0xbVc4clVpdEN1a1BXdVVFdV9WLUhzTm95eDA5UERxMFhVY29zVTd6ajBNNTVuZjdQX3NPSkIzNFdJY014QkxwZlprS29mZ2lMbkdGQ1dwYW4xeXpUME9aanJ3ZmE3TW5jcXdjMA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "breast cancer",
-          "keyword": "breast cancer",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "5d243bcc718b",
-      "title": "INSPIRE-LM Phase II: Intrathecal Trastuzumab–Pertuzumab After Radiotherapy Achieves 79% One-Year Survival in HER2+ Leptomeningeal Metastases",
-      "published": "2026-12-02T18:03:13+00:00",
-      "sources": [
-        {
-          "name": "Oncodaily",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB2OEdJU1VNYmRlOEdUcXNGWFFfTENJMVJUblhZYUVJOUMzTVJZb1NCU3V0a3dxQ095Wms1ZF9Fbkx6MVZTTmRod1RlVDVVa2ZPLVd4cXNYVmZkeGFM?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "pertuzumab",
-          "name": "Pertuzumab",
-          "slug": "pertuzumab",
-          "url": "/drugs/pertuzumab/"
-        },
-        {
-          "type": "drug",
-          "keyword": "trastuzumab",
-          "name": "Trastuzumab",
-          "slug": "trastuzumab",
-          "url": "/drugs/trastuzumab/"
-        }
-      ]
-    },
-    {
-      "id": "88fde86945cb",
-      "title": "Why breast cancer is a national and regional priority - The Manila Times",
-      "published": "2026-12-02T17:50:36+00:00",
-      "sources": [
-        {
-          "name": "The Manila Times",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNY0U1SXFCcDlSdjJXajlicWdaZk02OGFBRXV5UFdQTnFiQ3ROTmthcExTRFFpcjRfcmszWnFwV3BPa0VkNm85SVdFVE9PNlJlbGhLcHNiYjdUMVMzMTFoNjRXcV9ydzdVMzdnNTR4clgwUTZKLXpSZjZkNEgwYjhxWERKT0xuWWpZd0pYV25Wa0NDcHFOWU9Ia1NkU0hBNHJvMkpvZ3MxTVIxNXkyZDRWMEpKNFgzT0VpYlNfTEIwNjJQSWpj0gHEAUFVX3lxTE1jRTVJcUJwOVJ2MldqOWJxZ1pmTTY4YUFFdXlQV1BOcWJDdE5Oa2FwTFNEUWlyNF9yazNacXBXcE9rRWQ2bzlJV0VUT082UmVsaEtwc2JiN1QxUzMxMWg2NFdxX3J3N1UzN2c1NHhyWDBRNkotelJmNmQ0SDBiOHFYREpPTG5Zall3SlhXblZrQ0NwcU5ZT0hrU2RTSEE0cm8ySm9nczFNUjE1eTJkNFYwSko0WDNPRWliU19MQjA2MlBJamM?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "breast cancer",
-          "keyword": "breast cancer",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "5fe5fd66a811",
-      "title": "IMNM,CABA,PFX,FFIN,ELUT,ZBIO,HYPD,AVBC,BLCO,ALT,VSNT,FRST,LAKE,TSLX,ENTX,BLIN,GRNT,SSP,GAIA,GEF-B,APCX,RAL | Stock Prices | Quote Comparison - Yahoo Finance - Yahoo! Finance Canada",
-      "published": "2026-12-02T16:06:21+00:00",
-      "sources": [
-        {
-          "name": "Yahoo! Finance Canada",
-          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQN1RwRENEMUdWMWRQLUNHSXBVREdLTGJ3eGxlODdJc2RySzhVS1BJa0w2NFhfMDljSG5BcnVCTnRFY1hCV092S1RKOXgtUzR1NktjY1F3Y3hIUExXSFBJS3RybVRSMHA4eS12ZlBGc2xuOUowXzEzVFBrUDVjZjF6QTAzb1pIcTdOUHRNcHVqTGFiMEhsbkN3MmFJaFktdVBQdHZJTTFkMHk2eDZvTHJLZ1NvRkw3cnpVNHhRNE14bTAyNVNrX3hxQk9zcGg4RFdNRGdkUWNBWjhQWFk?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "immune-mediated necrotizing myopathy",
-          "keyword": "IMNM",
-          "related_drugs": [
-            {
-              "slug": "allopurinol",
-              "name": "Allopurinol",
-              "url": "/drugs/allopurinol/"
-            },
-            {
-              "slug": "icatibant",
-              "name": "Icatibant",
-              "url": "/drugs/icatibant/"
-            },
-            {
-              "slug": "lanadelumab",
-              "name": "Lanadelumab",
-              "url": "/drugs/lanadelumab/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "7339b2b06e59",
-      "title": "IMNM261218P00029000 Interactive Stock Chart | IMNM Dec 2026 29.000 put Stock - Yahoo Finance",
-      "published": "2026-12-02T11:35:17+00:00",
-      "sources": [
-        {
-          "name": "Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE90RElmaGZoSjFVZ0Z2ZzR2WmJydkd2S1lyVGZSeUNfUkFQOWxqbEhKWWRhVVpNN2pqRWZsTEJ3THVsOXF5ME5ERWV0dlFBU09NYmo4enYybWFKNTBRR3hGNg?oc=5"
-        },
-        {
-          "name": "Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE85eHFPOUVPTER0TjFJbzlJVVlLMkRsZURsSzI4bE83YURQQS14b1ZiY3ZDdEdsaENjVDNIcWp4elNoMHljZGhaUW1zTVR4alNraFFSemhjN2lheW0tNmJIZA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "immune-mediated necrotizing myopathy",
-          "keyword": "IMNM",
-          "related_drugs": [
-            {
-              "slug": "allopurinol",
-              "name": "Allopurinol",
-              "url": "/drugs/allopurinol/"
-            },
-            {
-              "slug": "icatibant",
-              "name": "Icatibant",
-              "url": "/drugs/icatibant/"
-            },
-            {
-              "slug": "lanadelumab",
-              "name": "Lanadelumab",
-              "url": "/drugs/lanadelumab/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "1d5c3737a633",
-      "title": "The Crohn's Disease Treatment Market is projected to grow at a compound annual growth rate of 7.8% by 2030. - EIN Presswire",
-      "published": "2026-12-02T14:45:00+00:00",
-      "sources": [
-        {
-          "name": "EIN Presswire",
-          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQcUM4LXdJSGxkVDhJRkVjRmhBaFVtRGY0MTFzaTdnaEZwcE9UMVFaQmNqRjdlazFrQjRaaW1tZlZuOFJtNzRsTWhkWVZ3dHFncF9GamVudGFfazJKVUNLd0ltU3pDRU9VeWFfQ256dXAtamVneS14cHNEYU5BTzBialBpb1p2QTlldWplT2o3UkUyWGotNTVQVHZWZ2Z4NFRnNldkSFdLOGdkaFlyS1ZTbkdzRTZiOGNhQUNnZzNvNWRFb0dValUtVVFjSDdTekZBOGFWOTFsMERETUZLeEI5RlFUbXNydlU?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "inflammatory bowel disease",
-          "keyword": "Crohn's",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "99e425ed9e82",
-      "title": "Growth of the Burkitt Lymphoma Therapeutics Market Fueled by Increasing Industry Demand Through 2030",
-      "published": "2026-12-02T13:18:38+00:00",
-      "sources": [
-        {
-          "name": "openPR.com",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNOVR6dEpidnZ5aWVHQUxnTmx2cy1rc0t3MVJ4YnMzTXNvdTdnY1JJUGJjU003V2ZRdXd3eGRHTlZtLXRabUxGQTlSU3NaeHdnQW9VMmpJTHVPNEtxbXU0SUdYeDBpSTdnTG9kTmN5bUxMSFlNcy05ZVYxd1V5NUY3VWh6bm1nT3FMUW9sMldzZ2ZUV00wbFJFYw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "lymphoma",
-          "keyword": "lymphoma",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
       "id": "d8d5b6fac536",
       "title": "Civil servant with 'undiagnosed ADHD' who was consistently late to meetings and missed deadlines sues Home Office for disability discrimination - Daily Mail",
       "published": "2026-12-03T13:17:30+00:00",
@@ -80181,26 +79531,6 @@
               "url": "/drugs/trihexyphenidyl/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "18690f830bb2",
-      "title": "Vitamin D vs. Vitamin E: Which Is Better for Immune Health?",
-      "published": "2026-12-02T19:16:19+00:00",
-      "sources": [
-        {
-          "name": "Health.com",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9UcWxSRnFfdUdZSUtBNUpiNS1KWFdITml6M1M3SnRFcnpDeE9kSGI5Zm52SUVzcW1XejdsNURKeWt2LW5tVVAwM19FQTRJWWpHZVVwMTRkWlRidDVEcHU0UF84RVZFQQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "vitamin e",
-          "name": "Vitamin E",
-          "slug": "vitamin-e",
-          "url": "/drugs/vitamin-e/"
         }
       ]
     }

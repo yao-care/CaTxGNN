@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Tipiracil. 9 predicted indications."
 permalink: /news/tipiracil/
-last_modified_at: 2026-12-16
+last_modified_at: 2027-01-01
 ---
 
 # Tipiracil News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Tipiracil?">
-<strong>Tipiracil</strong> currently has <strong>6 news articles</strong>, with 9 predicted indications.
+<strong>Tipiracil</strong> currently has <strong>5 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Tipiracil with the latest he
 <p><a href="{{ '/drugs/tipiracil/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (5)
 
 ### ['My daughter died two months after bowel cancer diagnosis - we missed the signs' - The Mirror](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVVV6b3hMcnhTTjdEdklJR0w4WnMzVHVuVWV5UWhWdktnMjJGOTg1cGZ5NHk2a3NXbnZkN3pjY2lMTkF0MHBoSHNSQmZVVHVLMmpVb0ExUHlKVTFwNFM1SC1aenhCNFcwa2g3TEtLMG5UcG90ck9DUFlYcHdHMWpibWZSM2kzOHpFNmo0?oc=5)
 
@@ -90,16 +90,6 @@ Source: [Daily Mail](https://news.google.com/rss/articles/CBMipwFBVV95cUxQUEg5VT
 <span class="news-basis">Link: “colorectal cancer” → original (approved) indication</span>
 
 Source: [Everyday Health](https://news.google.com/rss/articles/CBMijAFBVV95cUxPTkZOc3VtMmU0eS01WlFxSy11Mzk2WkFnWXRER2dZNDVYbWdNTkl6b1pRRzIxbUxKY0NHTExpR1ZjbVlmT1BuWjI5bEQ0dEdfTHNWY0RadW1BZGJocEQ4R1FVaW84YWkyTUd0ZFMwVUl0bzRHN2RScE9NM1FFUFZ3NXl6U0xGMFNDdUxvUA?oc=5)
-
----
-
-### [Cord-blood-derived natural killer cells plus cetuximab for ctDNA-positive molecular residual disease in colorectal cancer: a phase 1 trial](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5sZjhxa05QOWpMekZlYnRvVVdzUUl5NlpwaUxwc24wVTctem9pNkNUdVJaeFA3dGZmVnl0ZFl0WTR6ZXFLWkJoSzdBWGVLQ2Q0MmdnemxDczlmVWM4bjhj?oc=5)
-
-2026-12-02 <span class="news-drug-tag">Cetuximab</span> <span class="news-indication-tag">colorectal cancer</span>
-
-<span class="news-basis">Link: “colorectal cancer” → original (approved) indication</span>
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5sZjhxa05QOWpMekZlYnRvVVdzUUl5NlpwaUxwc24wVTctem9pNkNUdVJaeFA3dGZmVnl0ZFl0WTR6ZXFLWkJoSzdBWGVLQ2Q0MmdnemxDczlmVWM4bjhj?oc=5)
 
 ---
 

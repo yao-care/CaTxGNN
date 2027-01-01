@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lanadelumab. 9 predicted indications."
 permalink: /news/lanadelumab/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Lanadelumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about Lanadelumab?">
-<strong>Lanadelumab</strong> currently has <strong>46 news articles</strong>, with 9 predicted indications.
+<strong>Lanadelumab</strong> currently has <strong>45 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Lanadelumab with the latest 
 <p><a href="{{ '/drugs/lanadelumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (46)
+## Related News (45)
+
+### [Czech Pancreatitis Patient Publishes a 450-Page Guide to Life After Hospital - Cincinnati Enquirer](https://news.google.com/rss/articles/CBMiywFBVV95cUxQTmVUNV90eUNSYkpaLVZ1blFGRW9kUk9ERmNWcU55RUl6M29XS3ByMXJKZjZwTlZoU3dfWlgxeWFxRWlYVVcwUThKWUtaQlktNXRkZG9jWTVtQUhLcXIzNVh2bkd2cW5feG9meUphQm15eU8yMk1SWTVWRHFpZlZET1FSYXB4RkF4ODVXZzBlVlY2eVdnNE1tRUhlLUZEaTRMMmJpUVp6REw0Q05jaEx5bndaSnFXU1N0dWhWR05uRFFkdzJ0SEFwck5Icw?oc=5)
+
+2027-01-01 <span class="news-indication-tag">pancreatitis</span>
+
+<span class="news-basis">Link: “pancreatitis” → predicted indication “pancreatitis” (L5)</span>
+
+Source: [Cincinnati Enquirer](https://news.google.com/rss/articles/CBMiywFBVV95cUxQTmVUNV90eUNSYkpaLVZ1blFGRW9kUk9ERmNWcU55RUl6M29XS3ByMXJKZjZwTlZoU3dfWlgxeWFxRWlYVVcwUThKWUtaQlktNXRkZG9jWTVtQUhLcXIzNVh2bkd2cW5feG9meUphQm15eU8yMk1SWTVWRHFpZlZET1FSYXB4RkF4ODVXZzBlVlY2eVdnNE1tRUhlLUZEaTRMMmJpUVp6REw0Q05jaEx5bndaSnFXU1N0dWhWR05uRFFkdzJ0SEFwck5Icw?oc=5)
+
+---
 
 ### [Multimodal Management of a Complex Open Abdomen After Necrotizing Pancreatitis With Botulinum Toxin A, Mesh-Mediated Fascial Traction, and Reinforced Tension Line Closure: A Case Report](https://news.google.com/rss/articles/CBMiwwJBVV95cUxNM1NRTWJFMkFOWml2ZkctdVZiVG1OM2tSSnNadkRQR2thOWNicThnaElWLVNaMUdqczhLMkw1alhSeGd1QlcxVldkWTJ3ak9hQzJIOU5VTEQyOUluVHRxdEVweV9EbmdHUkNwVFhFeTVkbENLclhmMElVRTNSU3hURURJQm0tSlhabzY4WXdkNE43bmlkU3RTNVVJVDl2UnRObHFOc2RBYzJNbWFpZmdxX05pMWUzMTJLZC1vb3gxbXNIdGo1SXBPajJxaDZtaE9wMXlZcWdNMS1KeHQwZ1hQZU5vQ1VvV2c3dmItVmc5Vmx2M3hMTFpWXzlab1VVQm9pTTFXZWpqcldfUnU0elEtaEhZOFFhTmRMZnVHcEkzZjJkV1pZTXRPRXF5WjMyQ1VxMHE3U1NqMUhjS20tdWFmMGV3SQ?oc=5)
 
@@ -480,26 +490,6 @@ Source: [Yahoo Finance Australia](https://news.google.com/rss/articles/CBMibkFVX
 <span class="news-basis">Link: “IMNM” → predicted indication “immune-mediated necrotizing myopathy” (L5)</span>
 
 Source: [Kalkine](https://news.google.com/rss/articles/CBMixwFBVV95cUxPeVJoWjdYamoteE1Vb3lTNWRzVllkTXA5VXZYMG1LQXhtUGhQVW8xc1d1N0lmVGo5MHBRM1J2OGUyS3VURENEOXFSd0tHZnZZUkhuWnZxNXZCaFU2dWtmUnlhajFpUUxPbTUxRks5ODdqNXRZUm4zWTQ5d2ZEWGlQN04xTGFNNGlGazNUdVpoQzJpMFBNQmlpanNsdW9tUGhNT0QtLUxFcDNrbzJtMzE2dGxtcHh6YWlQVTQ4QXlSblVuTThjWUlB?oc=5)
-
----
-
-### [IMNM,CABA,PFX,FFIN,ELUT,ZBIO,HYPD,AVBC,BLCO,ALT,VSNT,FRST,LAKE,TSLX,ENTX,BLIN,GRNT,SSP,GAIA,GEF-B,APCX,RAL | Stock Prices | Quote Comparison - Yahoo Finance - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQN1RwRENEMUdWMWRQLUNHSXBVREdLTGJ3eGxlODdJc2RySzhVS1BJa0w2NFhfMDljSG5BcnVCTnRFY1hCV092S1RKOXgtUzR1NktjY1F3Y3hIUExXSFBJS3RybVRSMHA4eS12ZlBGc2xuOUowXzEzVFBrUDVjZjF6QTAzb1pIcTdOUHRNcHVqTGFiMEhsbkN3MmFJaFktdVBQdHZJTTFkMHk2eDZvTHJLZ1NvRkw3cnpVNHhRNE14bTAyNVNrX3hxQk9zcGg4RFdNRGdkUWNBWjhQWFk?oc=5)
-
-2026-12-02 <span class="news-indication-tag">IMNM</span>
-
-<span class="news-basis">Link: “IMNM” → predicted indication “immune-mediated necrotizing myopathy” (L5)</span>
-
-Source: [Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQN1RwRENEMUdWMWRQLUNHSXBVREdLTGJ3eGxlODdJc2RySzhVS1BJa0w2NFhfMDljSG5BcnVCTnRFY1hCV092S1RKOXgtUzR1NktjY1F3Y3hIUExXSFBJS3RybVRSMHA4eS12ZlBGc2xuOUowXzEzVFBrUDVjZjF6QTAzb1pIcTdOUHRNcHVqTGFiMEhsbkN3MmFJaFktdVBQdHZJTTFkMHk2eDZvTHJLZ1NvRkw3cnpVNHhRNE14bTAyNVNrX3hxQk9zcGg4RFdNRGdkUWNBWjhQWFk?oc=5)
-
----
-
-### [IMNM261218P00029000 Interactive Stock Chart | IMNM Dec 2026 29.000 put Stock - Yahoo Finance](https://news.google.com/rss/articles/CBMiYEFVX3lxTE90RElmaGZoSjFVZ0Z2ZzR2WmJydkd2S1lyVGZSeUNfUkFQOWxqbEhKWWRhVVpNN2pqRWZsTEJ3THVsOXF5ME5ERWV0dlFBU09NYmo4enYybWFKNTBRR3hGNg?oc=5)
-
-2026-12-02 <span class="news-indication-tag">IMNM</span>
-
-<span class="news-basis">Link: “IMNM” → predicted indication “immune-mediated necrotizing myopathy” (L5)</span>
-
-Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMiYEFVX3lxTE90RElmaGZoSjFVZ0Z2ZzR2WmJydkd2S1lyVGZSeUNfUkFQOWxqbEhKWWRhVVpNN2pqRWZsTEJ3THVsOXF5ME5ERWV0dlFBU09NYmo4enYybWFKNTBRR3hGNg?oc=5) · [Yahoo Finance](https://news.google.com/rss/articles/CBMiYEFVX3lxTE85eHFPOUVPTER0TjFJbzlJVVlLMkRsZURsSzI4bE83YURQQS14b1ZiY3ZDdEdsaENjVDNIcWp4elNoMHljZGhaUW1zTVR4alNraFFSemhjN2lheW0tNmJIZA?oc=5)
 
 ---
 

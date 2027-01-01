@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Givosiran. 9 predicted indications."
 permalink: /news/givosiran/
-last_modified_at: 2026-12-08
+last_modified_at: 2027-01-01
 ---
 
 # Givosiran News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Givosiran?">
-<strong>Givosiran</strong> currently has <strong>3 news articles</strong>, with 9 predicted indications.
+<strong>Givosiran</strong> currently has <strong>4 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,13 +35,23 @@ This page combines the AI-predicted indications for Givosiran with the latest he
 <li>chronic hepatitis C virus infection</li>
 <li>glycogen storage disease due to hepatic glycogen synthase deficiency</li>
 <li>chronic hepatitis B virus infection</li>
-<li>disorder of phenylalanine metabolism</li>
+<li class="indication-matched">disorder of phenylalanine metabolism<span class="indication-tag">📰 phenylketonuria</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/givosiran/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Overlapping Phenylketonuria and Caroli Syndrome: A Diagnostic Challenge in Liver-Related Neurological Disease](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQNHkzeHI1X3doYWdyX3VvYmxUQ1E3TWlXS1FXaTVyR1ZJcnBLWGlicEhhN3dEVkZVLWIwdXpmS2hjLVhyYkZSWW1HbEptNWtReldxeEY1REhyV00tRzZseW1xaVFMVFBfUDg0Y0FYdXk5U2hiQ1RCWk9lUGpCZmcwcVAyR2lRQ1VVUVBWRFpreEJJNVFpeWdGWkEwOUt1UUVOSXNNWWt0d2lNVVZ6TWd2S3JxVEhVQzBYeTQwZS1rclFQeVlXcWFFOVFHNXVPNll2RVVBYlh6STlyRWZyQzBUUw?oc=5)
+
+2026-12-29 <span class="news-indication-tag">phenylketonuria</span>
+
+<span class="news-basis">Link: “phenylketonuria” → predicted indication “disorder of phenylalanine metabolism” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQNHkzeHI1X3doYWdyX3VvYmxUQ1E3TWlXS1FXaTVyR1ZJcnBLWGlicEhhN3dEVkZVLWIwdXpmS2hjLVhyYkZSWW1HbEptNWtReldxeEY1REhyV00tRzZseW1xaVFMVFBfUDg0Y0FYdXk5U2hiQ1RCWk9lUGpCZmcwcVAyR2lRQ1VVUVBWRFpreEJJNVFpeWdGWkEwOUt1UUVOSXNNWWt0d2lNVVZ6TWd2S3JxVEhVQzBYeTQwZS1rclFQeVlXcWFFOVFHNXVPNll2RVVBYlh6STlyRWZyQzBUUw?oc=5)
+
+---
 
 ### [NYC sees first decline in chronic hepatitis B cases in five years: report](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdVdIcEwtdWU5aWtHOVFFR1c2cFBOWEtiMWxLUkY2cTI2bVN4dnVTOVBGc1p5X2p3OGpHenB2eWRMR2JVRE5kZjBjbC14cnlPd2paYXp4aUE2NHdla1BfbW9fOEF2QVdDdmVtLWJYNDJyRlhEZWxkTUlQQXdQRzlxNTNHc0RjOXBqUENZU0Zmc1dFSjB6ZGR1ZkNHQldaM2lPUi10UjZEVXlIMkHSAbABQVVfeXFMTXNwNGw0Y2dOcTQ1aXJFd0RZdWNja3R2SnNSNXk2ajhfQXBOTlJCYWFqUzI0Q1Jlb2x6SGJ6QnlKY05xUDloTmR0Nk05cjFJSGRRQUJ3RzRjaGpNQ2tlcVBBYkRfeWYxc1g2SFh4WjVCbE1WdUJyckp6RHJiZUdlVFNMLWh5REVVbFZIQWNvUEdjblBFUWd4LVhGZzVjWGVIaEREc2I1cXFObENWbmhLTFQ?oc=5)
 

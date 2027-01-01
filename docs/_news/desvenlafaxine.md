@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about Desvenlafaxine?">
-<strong>Desvenlafaxine</strong> currently has <strong>32 news articles</strong>, with 8 predicted indications.
+<strong>Desvenlafaxine</strong> currently has <strong>33 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ This page combines the AI-predicted indications for Desvenlafaxine with the late
 <p><a href="{{ '/drugs/desvenlafaxine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (32)
+## Related News (33)
 
 ### [GMA News. . Food as Medicine — Van Gogh is Bipolar founder Jetro Vin Rafael on choosing life 
 
@@ -89,6 +89,16 @@ Source: [News-Medical](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNNXY5
 <span class="news-basis">Link: “depression” → original (approved) indication</span>
 
 Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBWSDViUF84NjF1ZmJyWVNMM1pMZnJWaW9xTG8zRjIzOWYtU3ZoSVBKNGZ3aHNkaktpaUdjaEN4V3dFT2R4UGRZNllGbF9ydlF0Q2tCNEdWRG1qUGZY?oc=5)
+
+---
+
+### [Medications didn't help her depression. Magnetic stimulation of her brain finally did - CTV News](https://news.google.com/rss/articles/CBMivwFBVV95cUxPOHR0QW9EbDVrOHJKcHAyWVkxSjdkcGNtaThManVqWDF3dE1JNUZndk1ZcHNyTkR3ckxTdzNmclAwQWQ2N3g5NHFNOVhvLUF4eFlDNzFrZ3EyN2VycnpCdjVmMl9hNDNKNjJ0OHh1Mjhtdm83LUpRNEUxVmd0MmtkMTE5YmIzSThLLUhVM19XUmQ4dGNDMnF6alFXa3RJSk5XaTFfZ2sxeHFGYVdaTUozcmxDMzhRbVlTNV9jUG0wRQ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">depression</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication</span>
+
+Source: [CTV News](https://news.google.com/rss/articles/CBMivwFBVV95cUxPOHR0QW9EbDVrOHJKcHAyWVkxSjdkcGNtaThManVqWDF3dE1JNUZndk1ZcHNyTkR3ckxTdzNmclAwQWQ2N3g5NHFNOVhvLUF4eFlDNzFrZ3EyN2VycnpCdjVmMl9hNDNKNjJ0OHh1Mjhtdm83LUpRNEUxVmd0MmtkMTE5YmIzSThLLUhVM19XUmQ4dGNDMnF6alFXa3RJSk5XaTFfZ2sxeHFGYVdaTUozcmxDMzhRbVlTNV9jUG0wRQ?oc=5)
 
 ---
 

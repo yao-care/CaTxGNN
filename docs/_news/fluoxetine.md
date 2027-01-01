@@ -62,6 +62,16 @@ Source: [L'Unione Sarda](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQWE
 
 ---
 
+### [Shamita battles her phobia! (2019)](https://news.google.com/rss/articles/CBMihgFBVV95cUxQdFo2SUZUXzljNWU2TjJsaGQ3OC1fcGIwbk9FX29zYlUzdkxFTTR2TFRpVDE3SmxIVGp1XzRSX2ZsU3pmUy1SN1hwWEFPdjJ0VTF5T3R2WUo5ZUttOE5xWFdtQzdXU1F3eEFfaV95Sm9pNjczT0RzcFc1cWc4V21EV25mRHAzQQ?oc=5)
+
+2026-12-31 <span class="news-indication-tag">phobia</span>
+
+<span class="news-basis">Link: “phobia” → predicted indication “phobic disorder” (L5)</span>
+
+Source: [IMDb](https://news.google.com/rss/articles/CBMihgFBVV95cUxQdFo2SUZUXzljNWU2TjJsaGQ3OC1fcGIwbk9FX29zYlUzdkxFTTR2TFRpVDE3SmxIVGp1XzRSX2ZsU3pmUy1SN1hwWEFPdjJ0VTF5T3R2WUo5ZUttOE5xWFdtQzdXU1F3eEFfaV95Sm9pNjczT0RzcFc1cWc4V21EV25mRHAzQQ?oc=5)
+
+---
+
 ### [College Student Depression and Anxiety Fell Again in 2026, but One in Three Still Reports Depressive Symptoms - Medical Daily](https://news.google.com/rss/articles/CBMimwFBVV95cUxPdHkwQm5yLXo1LXlTblpVVkQ5Y3c0YlRMcGVzMEFoT1lOVm9NRGNRS1lxWGlIdEd4TjBoNEs4TWZ4REoyM1JsTWxVYkUxZXQ2WUppcmpCaE1idVRNQmRYR2U3andrLWRhNmNQbl9ndFNPYkVUUGU1c2haRFRkSi1pSGtraWFuSVhMdjIyakVHaXpQdnJBMHVwcW52SQ?oc=5)
 
 2026-12-31 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span>
@@ -159,6 +169,26 @@ Source: [Yahoo News Singapore](https://news.google.com/rss/articles/CBMid0FVX3lx
 <span class="news-basis">Link: “anxiety” → original (approved) indication</span>
 
 Source: [Yahoo](https://news.google.com/rss/articles/CBMinAFBVV95cUxOX29GZElMNERXZkRXbnJuQUlkaGFLT1BROVJTSzJERlpvUnlnVXhwTVY2SmtudUdjeFJwXzdfUjNoc0Z3UTJaUzVhZkNfYkJqaFg3cEF1ckppTUNlXzBLSVMxOGxnQktud3pVY2IyQzRwY0RrTkpDNG9mak15aHdEVUZOb3poMlFoVmljR3MtajZqVHF6QjNjUHZtREI?oc=5)
+
+---
+
+### [Scientists have confirmed that humans are not born with an innate fear of snakes. Instead, this phobia develops through experience and learning. #ThePawfectMoment #TrueCrimeStories - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1AJBVV95cUxPMkFvUGZrNjVpeTJaQ1c2VmJzelNORzViVHN5MXJUbi1JX185MExBUzUySUppUWwzcjhvSE5Td2hJZU53WUNGR3E4elRkUnZhaGgwV0VTMU1OQ2QwOTlvd2Y1QlVzdVhKbTFRLUVtenFQcVBMRlJMakpEeGN2ajNsNmptVHoxRWFFSnNuUlFEZnBKVE1kc29wWERZd2RQc3lWeDd1NnFESjRQX0RRTnVBZVFBRUx2cmNVUlJNWXR2UUhKRlo2cHRxbENoTDdQb0VoNTdOT1JOemg5MjFINUJ4NURwU3lTamN5STFvMmxNaDRFNUp0RVJrNGhVZVNqTFdnNnBfWGxPdHpyeTN2bHVmdUthak5BWFVaaG1OUThha2FZc1FYT1k1QmpzczhqSWxqRHVoVzI3Mk5ORlpwYURzNGdTZWJOYU5XR1hiQjZBS1dRTkw4?oc=5)
+
+2026-12-30 <span class="news-indication-tag">phobia</span>
+
+<span class="news-basis">Link: “phobia” → predicted indication “phobic disorder” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1AJBVV95cUxPMkFvUGZrNjVpeTJaQ1c2VmJzelNORzViVHN5MXJUbi1JX185MExBUzUySUppUWwzcjhvSE5Td2hJZU53WUNGR3E4elRkUnZhaGgwV0VTMU1OQ2QwOTlvd2Y1QlVzdVhKbTFRLUVtenFQcVBMRlJMakpEeGN2ajNsNmptVHoxRWFFSnNuUlFEZnBKVE1kc29wWERZd2RQc3lWeDd1NnFESjRQX0RRTnVBZVFBRUx2cmNVUlJNWXR2UUhKRlo2cHRxbENoTDdQb0VoNTdOT1JOemg5MjFINUJ4NURwU3lTamN5STFvMmxNaDRFNUp0RVJrNGhVZVNqTFdnNnBfWGxPdHpyeTN2bHVmdUthak5BWFVaaG1OUThha2FZc1FYT1k1QmpzczhqSWxqRHVoVzI3Mk5ORlpwYURzNGdTZWJOYU5XR1hiQjZBS1dRTkw4?oc=5)
+
+---
+
+### [The 'Extended Reality' tech platform created on Tyneside that helps tackle mental health issues like anxiety - Chronicle Live](https://news.google.com/rss/articles/CBMiogFBVV95cUxNRWFiM2RGQ2MxdUxDTmZIWEZKNXdkcWplMm9UcGdJa1ZYWExPdGZwakVyTFQzSExGQ1BuRXpEWXd5VFRXOTRweVdVWjAzekNVcjl2NW4zTWxPd0twY2x3a0RHNVBoMVVmWXBQQ0FmbndicnFNaWlEaW9zUEZ4Z2l0Vll1TkIwTGJ6elBlc1JxUXNMUDRtLVdFRDhJaEk5OV9LUkHSAacBQVVfeXFMTXhLbTlHLTNlTEFodm1FLXBESVVMVjc2VEdkZVU1dVRkSDJkb3BiM0tpQmZsZ2ZqbXFjajVZVnprTDkwSHZyV05FTVRROGloUEduMm1NcnVRdi1Wd0JPVFp2ekhCZHRNYTRlaVZZcDVLV193MXUyRGtaSkg0QTI0WVhEd3JONmk4YTlJVEdDUGQ1R2pPbmdUZGQ4MnRna19hZDhWbnJsbDQ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [Chronicle Live](https://news.google.com/rss/articles/CBMiogFBVV95cUxNRWFiM2RGQ2MxdUxDTmZIWEZKNXdkcWplMm9UcGdJa1ZYWExPdGZwakVyTFQzSExGQ1BuRXpEWXd5VFRXOTRweVdVWjAzekNVcjl2NW4zTWxPd0twY2x3a0RHNVBoMVVmWXBQQ0FmbndicnFNaWlEaW9zUEZ4Z2l0Vll1TkIwTGJ6elBlc1JxUXNMUDRtLVdFRDhJaEk5OV9LUkHSAacBQVVfeXFMTXhLbTlHLTNlTEFodm1FLXBESVVMVjc2VEdkZVU1dVRkSDJkb3BiM0tpQmZsZ2ZqbXFjajVZVnprTDkwSHZyV05FTVRROGloUEduMm1NcnVRdi1Wd0JPVFp2ekhCZHRNYTRlaVZZcDVLV193MXUyRGtaSkg0QTI0WVhEd3JONmk4YTlJVEdDUGQ1R2pPbmdUZGQ4MnRna19hZDhWbnJsbDQ?oc=5)
 
 ---
 
@@ -521,36 +551,6 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “anxiety” → original (approved) indication</span>
 
 Source: [GreenevilleSun.com](https://news.google.com/rss/articles/CBMilAJBVV95cUxNVWEtY2JmUmlNemR2b2hsdTN4Mmh5MGMwOWFfNjRtaHBtMzIxekJaaWxOQ0Q1eUd2OUxTMFBib1JfRUktNU5lbFBGX2xJSml1cy1GWmtWd3lOV19DSDBsUGdIYzl6cFlFLTcySE5RTHFOdGRVczdFV1hKZHdCVk1nVTlXaDFhS1BXT1g2aU9YQ09iZDBBVFJ6clZmV2l5am80Vjh3MzM4Sk9tQ1FQTW1vRDhkMXk2SndfVVVoMnFxR0dCMHNZa1AzdTl1Q0diVS1aQ3RyRmh0TTV5TU9NaEZCUy14VWhQbXlva1B3UXVPY3lUeDhZZDg2YnBWdEk4VXNaV0wtM09wd05NdTJVbEh3NXRJWVg?oc=5)
-
----
-
-### ['My partner struggled to swallow but was told it was anxiety - now she's dying' - The Mirror](https://news.google.com/rss/articles/CBMikwFBVV95cUxQcmFiRTlxNENPbWlGU2t6aHJZc2VRM2FKNEJ0RzRBS05Kd04tQlBfQ19PQS1FWDdNWW9qbUY0UWZlTGtZV1MtTjQ3Nms4TGV3NUZ4cTVDcXpvNWVoaFFNQmtDOFBzQWZhd1hHSjVhMHRNTERZZ3h5a0NxYm9OS1NwR25WSUhOdDU5T09aRi04N0dvM00?oc=5)
-
-2026-12-15 <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
-
-Source: [The Mirror](https://news.google.com/rss/articles/CBMikwFBVV95cUxQcmFiRTlxNENPbWlGU2t6aHJZc2VRM2FKNEJ0RzRBS05Kd04tQlBfQ19PQS1FWDdNWW9qbUY0UWZlTGtZV1MtTjQ3Nms4TGV3NUZ4cTVDcXpvNWVoaFFNQmtDOFBzQWZhd1hHSjVhMHRNTERZZ3h5a0NxYm9OS1NwR25WSUhOdDU5T09aRi04N0dvM00?oc=5)
-
----
-
-### [Depression, anxiety during holidays sometimes leads to suicide - Yahoo Health](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNRy02Q3UzanREWHJmelpPMTBRWXlydmNjRnFlbmUydThxZW13b01QYW9aZmU1N0FMWTQxbjZySHZLUjhkUDhtYkxKaktvZlhVOFdSbk9hVWVuc2VydHJiOWh3VXM2YWtyVGN3Qml4eWZTekJXUC1IaUFldEdQOHRRcG80VjdoWS1JOUg0bVdaSTRiTnFmZUtFdVpKdEpFelptUS12cG9VenVfY3gtU1VuQ1NOcjRMVEUwb0EzS2ZJUGh0MEJHX3M0dw?oc=5)
-
-2026-12-15 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
-
-Source: [Yahoo Health](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNRy02Q3UzanREWHJmelpPMTBRWXlydmNjRnFlbmUydThxZW13b01QYW9aZmU1N0FMWTQxbjZySHZLUjhkUDhtYkxKaktvZlhVOFdSbk9hVWVuc2VydHJiOWh3VXM2YWtyVGN3Qml4eWZTekJXUC1IaUFldEdQOHRRcG80VjdoWS1JOUg0bVdaSTRiTnFmZUtFdVpKdEpFelptUS12cG9VenVfY3gtU1VuQ1NOcjRMVEUwb0EzS2ZJUGh0MEJHX3M0dw?oc=5)
-
----
-
-### [Queensland tribunal permanently bars teacher over violent manic episode - The Educator](https://news.google.com/rss/articles/CBMivgFBVV95cUxOd2szaXVmWGFnQVYySDI4aDlGSHNZTWExTVVkcHVkWW9ITDNvaV91WkJhUmpFX2FqY2NyU094T04zbUpvY2RtQVlpM2Y1VDliM2dxdnlwbHBwWTItU1NFeTNuNGdsVU4xTFRkUVdoU21vVDR6VVppRWpCMTN6MXMyMG9BV0dPNm9KQkZ0YW9NU2FBd1dYWG14VE4za0d4eUJqWmpqMHRkRkxaTGVmaVk0dFM1U2JpVUFhYlNRUEN3?oc=5)
-
-2026-12-14 <span class="news-indication-tag">manic episode</span>
-
-<span class="news-basis">Link: “manic episode” → predicted indication “manic bipolar affective disorder” (L5)</span>
-
-Source: [The Educator](https://news.google.com/rss/articles/CBMivgFBVV95cUxOd2szaXVmWGFnQVYySDI4aDlGSHNZTWExTVVkcHVkWW9ITDNvaV91WkJhUmpFX2FqY2NyU094T04zbUpvY2RtQVlpM2Y1VDliM2dxdnlwbHBwWTItU1NFeTNuNGdsVU4xTFRkUVdoU21vVDR6VVppRWpCMTN6MXMyMG9BV0dPNm9KQkZ0YW9NU2FBd1dYWG14VE4za0d4eUJqWmpqMHRkRkxaTGVmaVk0dFM1U2JpVUFhYlNRUEN3?oc=5)
 
 ---
 

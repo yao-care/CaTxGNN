@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Temsirolimus. 3 predicted indications."
 permalink: /news/temsirolimus/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # Temsirolimus News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about Temsirolimus?">
-<strong>Temsirolimus</strong> currently has <strong>38 news articles</strong>, with 3 predicted indications.
+<strong>Temsirolimus</strong> currently has <strong>37 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ This page combines the AI-predicted indications for Temsirolimus with the latest
 <p><a href="{{ '/drugs/temsirolimus/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (38)
+## Related News (37)
 
 ### [Top 5 Lymphoma Articles of 2026 - Cure Today](https://news.google.com/rss/articles/CBMib0FVX3lxTE9lejlfQ0dTMWpfYmFXUEUzSnRFQ2tsTDJhdlBVbkltWVVhZ3h4d2hLX2dkaGFaUnhNNkt5ckFLc2JyTzh6bEUzbWRUZVRMRDhUN0kxWmswSGswSUhpMGtTQk9PMmRRcWJZZ2hkVjdGTQ?oc=5)
 
@@ -404,16 +404,6 @@ Source: [MLQ.ai](https://news.google.com/rss/articles/CBMijAFBVV95cUxOb3lfb0V1RE
 <span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
 
 Source: [pharmaphorum](https://news.google.com/rss/articles/CBMihgFBVV95cUxQTHVBbGpVeFNFbDhNVTMzaklWNHJIUEJheVgxODJhZzl2ek9xLTdxcEZxTHAzLURTaU9aWFRCd3dwX3ZLNC1nVjI2RUtvaERhR3JBamdDT0E5MERhVDhVaERTNmVMS0c4a3M2VUJ2MFlZcUNRckh3aEF4Z2JEdDR3c0tQLUw5UQ?oc=5)
-
----
-
-### [Growth of the Burkitt Lymphoma Therapeutics Market Fueled by Increasing Industry Demand Through 2030](https://news.google.com/rss/articles/CBMimAFBVV95cUxNOVR6dEpidnZ5aWVHQUxnTmx2cy1rc0t3MVJ4YnMzTXNvdTdnY1JJUGJjU003V2ZRdXd3eGRHTlZtLXRabUxGQTlSU3NaeHdnQW9VMmpJTHVPNEtxbXU0SUdYeDBpSTdnTG9kTmN5bUxMSFlNcy05ZVYxd1V5NUY3VWh6bm1nT3FMUW9sMldzZ2ZUV00wbFJFYw?oc=5)
-
-2026-12-02 <span class="news-indication-tag">lymphoma</span>
-
-<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
-
-Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxNOVR6dEpidnZ5aWVHQUxnTmx2cy1rc0t3MVJ4YnMzTXNvdTdnY1JJUGJjU003V2ZRdXd3eGRHTlZtLXRabUxGQTlSU3NaeHdnQW9VMmpJTHVPNEtxbXU0SUdYeDBpSTdnTG9kTmN5bUxMSFlNcy05ZVYxd1V5NUY3VWh6bm1nT3FMUW9sMldzZ2ZUV00wbFJFYw?oc=5)
 
 ---
 

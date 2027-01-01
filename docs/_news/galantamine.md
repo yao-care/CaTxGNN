@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about Galantamine?">
-<strong>Galantamine</strong> currently has <strong>49 news articles</strong>, with 9 predicted indications.
+<strong>Galantamine</strong> currently has <strong>47 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Galantamine with the latest 
 <p><a href="{{ '/drugs/galantamine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (49)
+## Related News (47)
 
 ### [The protein cartographer who wants to anticipate Alzheimer's - Diari ARA](https://news.google.com/rss/articles/CBMiswFBVV95cUxOQmV3LWhjMXdTWWZNeGJfS2ZaYTlfbzdHZXBuTDZ2RGpyMFMxdFY4Tl9DeUVrbXVoZEVOY3QydHdmdkVoamlyUkNLUnlCOVJQd0Y3MXV2RVp4WXFtRjBtVWR3dmVwaE9Cb2YzNUd3SU95X0JWTnZSdUhvVmNqVjE2MW5BZkxQZnFnQTVDbjBBcG00OHplOHJQOGYwRjhxU2VjOXkxYVRhN1I3ZDNUaUQxcmF4VQ?oc=5)
 
@@ -510,26 +510,6 @@ Source: [LADbible](https://news.google.com/rss/articles/CBMiswFBVV95cUxNNmlUYjZ5
 <span class="news-basis">Link: “porphyria” → predicted indication “acute intermittent porphyria” (L5)</span>
 
 Source: [Porphyria News](https://news.google.com/rss/articles/CBMikgFBVV95cUxOUjAzQ0tvUkc4M19CeXduMFJQY3lCSWw2X082WHd1UkNLTEV1NldacThEX0xYRF9qN2J0MHpCeTVUb1Fpb0E0ZElkbFpaZnBCNVJyRm94QmoySFV6UTJ1UmtHR3hTS0RuaTJkaTVZSDFzVDRwRXNTRGtkTUIzbE1ZRXJxUmYxRV9NSnM1amVjTG80Zw?oc=5)
-
----
-
-### ['My little girl, 3, has dementia and time is running out to save her' - The Mirror](https://news.google.com/rss/articles/CBMilwFBVV95cUxQQ0tkZmozWjRLOWVwNkxhY1pmY01mTUtpRjktVlBKZVdVWmJhYXVQbjZXNlNkUzg0OWt6bV9WQ2pKWlI3OXNmNWgzR0RsNEV1VGxBaUUxMWVrSE9zSHJCSGkzUUFkcGRuZ2pWNFhxb19DQi1fem5vMi1udjFpWG9ENF9aT2RUWGw5TjFPMjVQenhqRmJqLXQ40gGcAUFVX3lxTFB5QmF0RFdnVkhlNlcwVUtobHFFVFVmS2loTTF3d3llVDZfbEJzNXd2RFZzRFVjRXF1NzBhekFvUkd5WW9ULVZoS2hvc3ZCdWFYdVl1NGlHSkQ5NE9OUEhQNkhRdzB4YzNGNG80SDBrd2dzZV9GcElfM2FQS1duMnlQZ19iR2l3LWRjUVRPckxCOUFKS0xaU2QzWFFoWQ?oc=5)
-
-2026-12-02 <span class="news-indication-tag">dementia</span>
-
-<span class="news-basis">Link: “dementia” → original (approved) indication</span>
-
-Source: [The Mirror](https://news.google.com/rss/articles/CBMilwFBVV95cUxQQ0tkZmozWjRLOWVwNkxhY1pmY01mTUtpRjktVlBKZVdVWmJhYXVQbjZXNlNkUzg0OWt6bV9WQ2pKWlI3OXNmNWgzR0RsNEV1VGxBaUUxMWVrSE9zSHJCSGkzUUFkcGRuZ2pWNFhxb19DQi1fem5vMi1udjFpWG9ENF9aT2RUWGw5TjFPMjVQenhqRmJqLXQ40gGcAUFVX3lxTFB5QmF0RFdnVkhlNlcwVUtobHFFVFVmS2loTTF3d3llVDZfbEJzNXd2RFZzRFVjRXF1NzBhekFvUkd5WW9ULVZoS2hvc3ZCdWFYdVl1NGlHSkQ5NE9OUEhQNkhRdzB4YzNGNG80SDBrd2dzZV9GcElfM2FQS1duMnlQZ19iR2l3LWRjUVRPckxCOUFKS0xaU2QzWFFoWQ?oc=5)
-
----
-
-### [The early warning signs of my daughter's 'childhood dementia' at age 8 - Daily Mail](https://news.google.com/rss/articles/CBMioAFBVV95cUxQaHo0NGV4R19KSGpjeUNhSUN1czlWYTFXZ1J4dnZnaFFBOFpzMzVEazVuOTdaNFdtbEV3bEpGaVFBRHI1ZVdqS1hRRi1KdVRtejdyTWVqYkNaTU93aWRiWFU0dnJSdnBUNVI0bGZ1VHFuZm56RnhHMnphcXJ3MUNPZnlXMzZPUkFzVExEbWxxeDdkQURGOUNRelczQ3ZVNlpK?oc=5)
-
-2026-12-02 <span class="news-indication-tag">dementia</span> <span class="news-indication-tag">childhood dementia</span>
-
-<span class="news-basis">Link: “dementia” → original (approved) indication</span>
-
-Source: [Daily Mail](https://news.google.com/rss/articles/CBMioAFBVV95cUxQaHo0NGV4R19KSGpjeUNhSUN1czlWYTFXZ1J4dnZnaFFBOFpzMzVEazVuOTdaNFdtbEV3bEpGaVFBRHI1ZVdqS1hRRi1KdVRtejdyTWVqYkNaTU93aWRiWFU0dnJSdnBUNVI0bGZ1VHFuZm56RnhHMnphcXJ3MUNPZnlXMzZPUkFzVExEbWxxeDdkQURGOUNRelczQ3ZVNlpK?oc=5)
 
 ---
 

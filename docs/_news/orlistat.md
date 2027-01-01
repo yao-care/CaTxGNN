@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Orlistat. 1 predicted indications."
 permalink: /news/orlistat/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Orlistat News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about Orlistat?">
-<strong>Orlistat</strong> currently has <strong>30 news articles</strong>, with 1 predicted indications.
+<strong>Orlistat</strong> currently has <strong>29 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Orlistat with the latest hea
 <p><a href="{{ '/drugs/orlistat/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (30)
+## Related News (29)
 
 ### [The 30% Weight-Loss Era: Obesity Drugs Shift the Battlefield from "How Much You Lose" to "What You Keep" - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTFBadjZWNWlmVEVBdHc3SnVCdTliMU1UM1AyRlY3ZXloNVRoUXBicjhBZnh2ZFFHaGJ4a1hpMlIzM29DVzFuVkRTMkROd0tPSVE2VHNEWm1XRzVYZHhjR0c5NjVIa3VjdE5rZXVhOGwzQmpadzlLcnc?oc=5)
 
@@ -322,16 +322,6 @@ Source: [www.tokenpost.com](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9
 <span class="news-basis">Link: “obesity” → original (approved) indication</span>
 
 Source: [TradingView](https://news.google.com/rss/articles/CBMiiAJBVV95cUxOQTRBZVhqS2JmUTQwcmktOUgxQXNLeGh5Mk5QYldDVUpfUUYzSkd6YmFtRGYweUNiX0RsYUxQSlJsQnlvWG5rM3gtSnF4bVNXWXFjbVdDaVA2dG43ZXpBUHJsQW1ERDRsUFktTHJNVTJlMzJyMDF3dEs4V3dTUmN3OUprN3ItdWtYWkZkTmc0ZWNtVVdtd2pYdXlXMHNsVGhFaDJ0b3BfRkZQQ0t4Zm9VaWl1N2twMUJ2VEdKb2ZwMlpNWGlTYnJHVjdtT01FZVNaWFVHRE4tM05BSi1VM1d4dXI2REJLMG13OW14SHNnQXotQjRBNDRNNzd6bWo5eC1KRGtmTnRVb3o?oc=5)
-
----
-
-### [Am I obese? New study shows BMI alone is unreliable in assessing obesity - London Daily News](https://news.google.com/rss/articles/CBMiowFBVV95cUxQaW4teDd4ejlMc2xURUhFS3FCUERPQkYxOVJWTy1QZTNrNkxsdExycmxVTW8xNThjc1RHUEVMZFlvRDZzVDlzODB6NDU4bm1zLWdRSEo0RG85RHBDUGRldTlnS3ZfWXhjRUQ2THV0YmU0SVB4TmdwczJrdzFUQVE5cllBMVpUbHl0T0hERUJHNTVBUU80MTgtb055YW9Eb1B0VkhV?oc=5)
-
-2026-12-02 <span class="news-indication-tag">obesity</span>
-
-<span class="news-basis">Link: “obesity” → original (approved) indication</span>
-
-Source: [London Daily News](https://news.google.com/rss/articles/CBMiowFBVV95cUxQaW4teDd4ejlMc2xURUhFS3FCUERPQkYxOVJWTy1QZTNrNkxsdExycmxVTW8xNThjc1RHUEVMZFlvRDZzVDlzODB6NDU4bm1zLWdRSEo0RG85RHBDUGRldTlnS3ZfWXhjRUQ2THV0YmU0SVB4TmdwczJrdzFUQVE5cllBMVpUbHl0T0hERUJHNTVBUU80MTgtb055YW9Eb1B0VkhV?oc=5)
 
 ---
 

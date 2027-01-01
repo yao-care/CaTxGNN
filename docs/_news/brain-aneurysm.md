@@ -3,7 +3,7 @@ layout: default
 title: "cerebral aneurysm (brain aneurysm) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about cerebral aneurysm (brain aneurysm). 29 articles, 1 related drugs."
+description: "Health news about cerebral aneurysm (brain aneurysm). 28 articles, 1 related drugs."
 permalink: /news/brain-aneurysm/
 last_modified_at: 2027-01-01
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about cerebral aneurysm (brain aneurysm)?">
-<strong>cerebral aneurysm (brain aneurysm)</strong> currently has <strong>29 news articles</strong> and 1 related drugs.
+<strong>cerebral aneurysm (brain aneurysm)</strong> currently has <strong>28 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “cerebral aneurysm” a
 </ul>
 </div>
 
-## Related News (29)
+## Related News (28)
 
 ### [Unconscious elderly woman with brain aneurysm and dialysis, Hartford CT - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiywFBVV95cUxNSXlJYzVIMkZaNmYyaFRoLTFHSE0ydUxoRHZodGZubUxkS21DbWpGSVdEV0F1WWVoS1Z4NllqUVZDY1dMTDZNSHY1Z2RNczZGYTNKRDJXNE5kNGk4NDZhLTJvbU91MjNaOU1xVUQyUUVpT1RHd3l4TDlQSnotc2F1bmRqeDY1Vjk2U1VNQ3RYRFM1dHBRYWdfMTRBLVNfVDYwbndrY0dPU3daNGFjZm5fR3Ywd3BGMFljUW5CdjZQTzVUME9iZnVJckVIcw?oc=5)
 
@@ -253,14 +253,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMingFBVV95cUxQS
 2026-12-07
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMingFBVV95cUxPRm9VYnVCS0lIYW82cGQtRlBhWHllcEl6S2JRb0RNWEFKRktMckdrU0IzTWczMUpyalQtYlhpUDR1M3k0SHJaSXA1NHBQbHlOc0NQcFVVZHZVZUVBVVhBenVMYTl0UVdwdEkzNm95clpfZWt4RFlucENrSi1WTWU3NnhocDJJa3Q0ZnpVMWFxSXRhSTVFSVpZLXkxYzlXUQ?oc=5)
-
----
-
-### [Case report details infectious cerebral aneurysm found two days after normal MRI](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNby1fbkI5a0hFbVcyTGdpd1FiYzVTakpLSXlINjZiZlNIcGhiRm02VEJLcEY2Q3BBTkQ2QjRNTjVqMVlYU0JMa0hkMWNDM19wLVAyOWJDRlJ5Nk9YRzVLZ0JTRGRsaGNVaU9fUzU3ZVlnSVF2SmVPUEd4X19RcmFETGpQdE9fS0Nlb2l0aHBiRy1UYjVUazV4aW1FbGRhNW13bHdPN0djVEU?oc=5)
-
-2026-12-02
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNby1fbkI5a0hFbVcyTGdpd1FiYzVTakpLSXlINjZiZlNIcGhiRm02VEJLcEY2Q3BBTkQ2QjRNTjVqMVlYU0JMa0hkMWNDM19wLVAyOWJDRlJ5Nk9YRzVLZ0JTRGRsaGNVaU9fUzU3ZVlnSVF2SmVPUEd4X19RcmFETGpQdE9fS0Nlb2l0aHBiRy1UYjVUazV4aW1FbGRhNW13bHdPN0djVEU?oc=5)
 
 ---
 

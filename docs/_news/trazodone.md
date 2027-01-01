@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Trazodone. 9 predicted indications."
 permalink: /news/trazodone/
-last_modified_at: 2026-12-29
+last_modified_at: 2027-01-01
 ---
 
 # Trazodone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="What news is there about Trazodone?">
-<strong>Trazodone</strong> currently has <strong>13 news articles</strong>, with 9 predicted indications.
+<strong>Trazodone</strong> currently has <strong>15 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ This page combines the AI-predicted indications for Trazodone with the latest he
 <p><a href="{{ '/drugs/trazodone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (13)
+## Related News (15)
+
+### [Shamita battles her phobia! (2019)](https://news.google.com/rss/articles/CBMihgFBVV95cUxQdFo2SUZUXzljNWU2TjJsaGQ3OC1fcGIwbk9FX29zYlUzdkxFTTR2TFRpVDE3SmxIVGp1XzRSX2ZsU3pmUy1SN1hwWEFPdjJ0VTF5T3R2WUo5ZUttOE5xWFdtQzdXU1F3eEFfaV95Sm9pNjczT0RzcFc1cWc4V21EV25mRHAzQQ?oc=5)
+
+2026-12-31 <span class="news-indication-tag">phobia</span>
+
+<span class="news-basis">Link: “phobia” → predicted indication “phobic disorder” (L5)</span>
+
+Source: [IMDb](https://news.google.com/rss/articles/CBMihgFBVV95cUxQdFo2SUZUXzljNWU2TjJsaGQ3OC1fcGIwbk9FX29zYlUzdkxFTTR2TFRpVDE3SmxIVGp1XzRSX2ZsU3pmUy1SN1hwWEFPdjJ0VTF5T3R2WUo5ZUttOE5xWFdtQzdXU1F3eEFfaV95Sm9pNjczT0RzcFc1cWc4V21EV25mRHAzQQ?oc=5)
+
+---
+
+### [Scientists have confirmed that humans are not born with an innate fear of snakes. Instead, this phobia develops through experience and learning. #ThePawfectMoment #TrueCrimeStories - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1AJBVV95cUxPMkFvUGZrNjVpeTJaQ1c2VmJzelNORzViVHN5MXJUbi1JX185MExBUzUySUppUWwzcjhvSE5Td2hJZU53WUNGR3E4elRkUnZhaGgwV0VTMU1OQ2QwOTlvd2Y1QlVzdVhKbTFRLUVtenFQcVBMRlJMakpEeGN2ajNsNmptVHoxRWFFSnNuUlFEZnBKVE1kc29wWERZd2RQc3lWeDd1NnFESjRQX0RRTnVBZVFBRUx2cmNVUlJNWXR2UUhKRlo2cHRxbENoTDdQb0VoNTdOT1JOemg5MjFINUJ4NURwU3lTamN5STFvMmxNaDRFNUp0RVJrNGhVZVNqTFdnNnBfWGxPdHpyeTN2bHVmdUthak5BWFVaaG1OUThha2FZc1FYT1k1QmpzczhqSWxqRHVoVzI3Mk5ORlpwYURzNGdTZWJOYU5XR1hiQjZBS1dRTkw4?oc=5)
+
+2026-12-30 <span class="news-indication-tag">phobia</span>
+
+<span class="news-basis">Link: “phobia” → predicted indication “phobic disorder” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1AJBVV95cUxPMkFvUGZrNjVpeTJaQ1c2VmJzelNORzViVHN5MXJUbi1JX185MExBUzUySUppUWwzcjhvSE5Td2hJZU53WUNGR3E4elRkUnZhaGgwV0VTMU1OQ2QwOTlvd2Y1QlVzdVhKbTFRLUVtenFQcVBMRlJMakpEeGN2ajNsNmptVHoxRWFFSnNuUlFEZnBKVE1kc29wWERZd2RQc3lWeDd1NnFESjRQX0RRTnVBZVFBRUx2cmNVUlJNWXR2UUhKRlo2cHRxbENoTDdQb0VoNTdOT1JOemg5MjFINUJ4NURwU3lTamN5STFvMmxNaDRFNUp0RVJrNGhVZVNqTFdnNnBfWGxPdHpyeTN2bHVmdUthak5BWFVaaG1OUThha2FZc1FYT1k1QmpzczhqSWxqRHVoVzI3Mk5ORlpwYURzNGdTZWJOYU5XR1hiQjZBS1dRTkw4?oc=5)
+
+---
 
 ### [Agoraphobia: Learning to leave the house by drumming to my own beat](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9WRzBYUmZ1U2pzYUc3UFI5Y25CVENfcDZUUWVYTFhrWnBmb0p0eDJ5OG1TVTA2bXRjN0tmcmpZa3dkVUFPa3FUeVZ5ZTAtN0EtXzZVRmg3TlRNX00?oc=5)
 

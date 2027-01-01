@@ -3,9 +3,9 @@ layout: default
 title: "pancreatitis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about pancreatitis. 29 articles, 1 related drugs."
+description: "Health news about pancreatitis. 30 articles, 1 related drugs."
 permalink: /news/pancreatitis/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # pancreatitis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about pancreatitis?">
-<strong>pancreatitis</strong> currently has <strong>29 news articles</strong> and 1 related drugs.
+<strong>pancreatitis</strong> currently has <strong>30 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “pancreatitis” and li
 </ul>
 </div>
 
-## Related News (29)
+## Related News (30)
+
+### [Czech Pancreatitis Patient Publishes a 450-Page Guide to Life After Hospital - Cincinnati Enquirer](https://news.google.com/rss/articles/CBMiywFBVV95cUxQTmVUNV90eUNSYkpaLVZ1blFGRW9kUk9ERmNWcU55RUl6M29XS3ByMXJKZjZwTlZoU3dfWlgxeWFxRWlYVVcwUThKWUtaQlktNXRkZG9jWTVtQUhLcXIzNVh2bkd2cW5feG9meUphQm15eU8yMk1SWTVWRHFpZlZET1FSYXB4RkF4ODVXZzBlVlY2eVdnNE1tRUhlLUZEaTRMMmJpUVp6REw0Q05jaEx5bndaSnFXU1N0dWhWR05uRFFkdzJ0SEFwck5Icw?oc=5)
+
+2027-01-01
+
+Source: [Cincinnati Enquirer](https://news.google.com/rss/articles/CBMiywFBVV95cUxQTmVUNV90eUNSYkpaLVZ1blFGRW9kUk9ERmNWcU55RUl6M29XS3ByMXJKZjZwTlZoU3dfWlgxeWFxRWlYVVcwUThKWUtaQlktNXRkZG9jWTVtQUhLcXIzNVh2bkd2cW5feG9meUphQm15eU8yMk1SWTVWRHFpZlZET1FSYXB4RkF4ODVXZzBlVlY2eVdnNE1tRUhlLUZEaTRMMmJpUVp6REw0Q05jaEx5bndaSnFXU1N0dWhWR05uRFFkdzJ0SEFwck5Icw?oc=5)
+
+---
 
 ### [Multimodal Management of a Complex Open Abdomen After Necrotizing Pancreatitis With Botulinum Toxin A, Mesh-Mediated Fascial Traction, and Reinforced Tension Line Closure: A Case Report](https://news.google.com/rss/articles/CBMiwwJBVV95cUxNM1NRTWJFMkFOWml2ZkctdVZiVG1OM2tSSnNadkRQR2thOWNicThnaElWLVNaMUdqczhLMkw1alhSeGd1QlcxVldkWTJ3ak9hQzJIOU5VTEQyOUluVHRxdEVweV9EbmdHUkNwVFhFeTVkbENLclhmMElVRTNSU3hURURJQm0tSlhabzY4WXdkNE43bmlkU3RTNVVJVDl2UnRObHFOc2RBYzJNbWFpZmdxX05pMWUzMTJLZC1vb3gxbXNIdGo1SXBPajJxaDZtaE9wMXlZcWdNMS1KeHQwZ1hQZU5vQ1VvV2c3dmItVmc5Vmx2M3hMTFpWXzlab1VVQm9pTTFXZWpqcldfUnU0elEtaEhZOFFhTmRMZnVHcEkzZjJkV1pZTXRPRXF5WjMyQ1VxMHE3U1NqMUhjS20tdWFmMGV3SQ?oc=5)
 

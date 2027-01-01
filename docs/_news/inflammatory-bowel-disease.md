@@ -3,9 +3,9 @@ layout: default
 title: "Crohn's (inflammatory bowel disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about Crohn's (inflammatory bowel disease). 6 articles, 3 related drugs."
+description: "Health news about Crohn's (inflammatory bowel disease). 5 articles, 3 related drugs."
 permalink: /news/inflammatory-bowel-disease/
-last_modified_at: 2026-12-22
+last_modified_at: 2027-01-01
 ---
 
 # Crohn's (inflammatory bowel disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Crohn's (inflammatory bowel disease)?">
-<strong>Crohn's (inflammatory bowel disease)</strong> currently has <strong>6 news articles</strong> and 3 related drugs.
+<strong>Crohn's (inflammatory bowel disease)</strong> currently has <strong>5 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ This page brings together the latest health news about “Crohn's” and lists t
 </ul>
 </div>
 
-## Related News (6)
+## Related News (5)
 
 ### [Bowel wall thickness measured by intestinal ultrasound as a marker of endoscopic disease activity in patients with Crohn's disease](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQcTgyRkY4aEdEeWpoLVdzTHpnbHl2QzJkQkVwNUFiajF4OTJ4MnBHVVcteVpSMVpudWJuaGVXXzVBM3MwdVA0YnI4dXlqOXRMRVA4YnBzOVR0U1o1a1pqUFh0aFVoTjE1X09sZkczUkZrNzcyTUV3X25BUE5zaHFYa0RBS1BXanBubFFfWHI0LUZkaUxud0VoblU4LUYxQWlSM3U3dEFjSG8tMkx3dGRjemVZYWFndmhWbkljM3cwVktvWUpaamlPSmR5TmxOOFl4amprVnpVN2NraGlRRkE?oc=5)
 
@@ -71,14 +71,6 @@ Source: [Business Insider](https://news.google.com/rss/articles/CBMilgJBVV95cUxN
 2026-12-04
 
 Source: [Crohn's & Colitis UK](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOSzNJaHdlWXBmdWpiZm1BbmtkT0FPZ3FheDlUWTgxcUdSWG0ybzdBelhPRlNCalBzUWFvNnRvS19jSVVHeGk1VnVWRlJyTGdkZWtreEZ4RkV0ZUpBUmpET18yMXVpVDlUdXktSE1VQlROR3V0dkhUZElaeWlTZVhveW1OOU55b3FkN29hRDlmdEhWMWhONjg4dmZDUEtHNEZ6dGpDQ2VsV3RCQlZBd0N4UHBlY1NsYVlCX3RrVi1lUVZ5Szh3cC1nTnpzenV5aTZG?oc=5)
-
----
-
-### [The Crohn's Disease Treatment Market is projected to grow at a compound annual growth rate of 7.8% by 2030. - EIN Presswire](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQcUM4LXdJSGxkVDhJRkVjRmhBaFVtRGY0MTFzaTdnaEZwcE9UMVFaQmNqRjdlazFrQjRaaW1tZlZuOFJtNzRsTWhkWVZ3dHFncF9GamVudGFfazJKVUNLd0ltU3pDRU9VeWFfQ256dXAtamVneS14cHNEYU5BTzBialBpb1p2QTlldWplT2o3UkUyWGotNTVQVHZWZ2Z4NFRnNldkSFdLOGdkaFlyS1ZTbkdzRTZiOGNhQUNnZzNvNWRFb0dValUtVVFjSDdTekZBOGFWOTFsMERETUZLeEI5RlFUbXNydlU?oc=5)
-
-2026-12-02
-
-Source: [EIN Presswire](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQcUM4LXdJSGxkVDhJRkVjRmhBaFVtRGY0MTFzaTdnaEZwcE9UMVFaQmNqRjdlazFrQjRaaW1tZlZuOFJtNzRsTWhkWVZ3dHFncF9GamVudGFfazJKVUNLd0ltU3pDRU9VeWFfQ256dXAtamVneS14cHNEYU5BTzBialBpb1p2QTlldWplT2o3UkUyWGotNTVQVHZWZ2Z4NFRnNldkSFdLOGdkaFlyS1ZTbkdzRTZiOGNhQUNnZzNvNWRFb0dValUtVVFjSDdTekZBOGFWOTFsMERETUZLeEI5RlFUbXNydlU?oc=5)
 
 ---
 

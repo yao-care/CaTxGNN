@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Tamsulosin. 10 predicted indications."
 permalink: /news/tamsulosin/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Tamsulosin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about Tamsulosin?">
-<strong>Tamsulosin</strong> currently has <strong>50 news articles</strong>, with 10 predicted indications.
+<strong>Tamsulosin</strong> currently has <strong>49 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Tamsulosin with the latest h
 <p><a href="{{ '/drugs/tamsulosin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (50)
+## Related News (49)
 
 ### [S'pore Man Claims Hair Salon Tried Selling RM431 Treatment By Making Fun Of His Baldness](https://news.google.com/rss/articles/CBMirwFBVV95cUxQczkyMi1JcXhKVS11cndvY0Jyai1aNGFnblNLcVZ5S19wNDAtWWRmUFpiNlU3NjZSZEpjSG1NMWp4Y0YtNTRmSmRfLU5nNEdOQ080eHJtOWpBNnN5QUR6Q2I1WkhWaU9ISGdtc2J6Ymhqd0hDU0pNQThEdzFWaklBZXFjbTRyU1ZlV0Nsb3BvSnk1SUVxOU9Ga3lsbzZzUDJtY1E5RDBCZ2l2c0ZOcl9N?oc=5)
 
@@ -531,16 +531,6 @@ Source: [ThePrint](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPci0tS0Q2
 <span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
 
 Source: [AusDoc](https://news.google.com/rss/articles/CBMingFBVV95cUxQSzFVVUFCOVpLNWxRN0tOSVV5TEV2Q203dG1vWHdWdmpDSGdxMkgzY0VYdjdZQTVkckpodEZfSWt5ZnJzME9BZmpUbHhxTUZULUhYeHQ0aDRTUmM3cWloSnpVS1ZMWGVCMVNLczYxc3hwWV9JMzByNjlvU0NrTDJHN3BXWXFRamp2WU4yN2FTekJmUXU0eklJNnNpbkZNZw?oc=5)
-
----
-
-### [Pharmacist urges anyone taking tamsulosin to ask their GP one question - Surrey Live](https://news.google.com/rss/articles/CBMilAFBVV95cUxPT0JaaVlEZlFlbVNrRXJOOEF4dHFKLUhTbWl6a1c5Wk5ISW9uMEZBcGxZUGVwSDIxVDBxb01tNlNud25VMmN6UVp5dDVILWJ0YUtKbXBJenBtazd4ckRfSktzcTdCaFBURjhDdUdBalljMG04OEtPb0FmME9IUnoyclVyQzh0QTRoOGxQODBzNTNtU3B10gGaAUFVX3lxTE81WEdRUTI0cUkzWFFvSkdlb2taeExNcklpMGd5OFJrMlZZb1ZKbUFtYjhxVmRTUEVpQ09hdnQ4ZVQxUXhCMy0zVGhtdWhmYUN0MmZUOXNYZGZzdEd6Ny1wLVpGS0N2VkphZ1hnLW1LT2c5elFQbnJjZDJ4ejZqY1VxN0d0dl9Vb3Q3YU5lN3BpZHpybjNULURQZHc?oc=5)
-
-2026-12-02 <span class="news-drug-tag">Tamsulosin</span>
-
-<span class="news-basis">Link: “tamsulosin” → the news mentions this drug</span>
-
-Source: [Surrey Live](https://news.google.com/rss/articles/CBMilAFBVV95cUxPT0JaaVlEZlFlbVNrRXJOOEF4dHFKLUhTbWl6a1c5Wk5ISW9uMEZBcGxZUGVwSDIxVDBxb01tNlNud25VMmN6UVp5dDVILWJ0YUtKbXBJenBtazd4ckRfSktzcTdCaFBURjhDdUdBalljMG04OEtPb0FmME9IUnoyclVyQzh0QTRoOGxQODBzNTNtU3B10gGaAUFVX3lxTE81WEdRUTI0cUkzWFFvSkdlb2taeExNcklpMGd5OFJrMlZZb1ZKbUFtYjhxVmRTUEVpQ09hdnQ4ZVQxUXhCMy0zVGhtdWhmYUN0MmZUOXNYZGZzdEd6Ny1wLVpGS0N2VkphZ1hnLW1LT2c5elFQbnJjZDJ4ejZqY1VxN0d0dl9Vb3Q3YU5lN3BpZHpybjNULURQZHc?oc=5)
 
 ---
 

@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about Acetazolamide?">
-<strong>Acetazolamide</strong> currently has <strong>38 news articles</strong>, with 10 predicted indications.
+<strong>Acetazolamide</strong> currently has <strong>37 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Acetazolamide with the lates
 <p><a href="{{ '/drugs/acetazolamide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (38)
+## Related News (37)
 
 ### [Management of Small Bowel Obstruction Following Laparoscopic Totally Extraperitoneal Inguinal Hernia Repair and the Importance of Closing Peritoneal Defects: A Case Study and Discussion](https://news.google.com/rss/articles/CBMixgJBVV95cUxPQU45azJRbzExV285WlNweXhaa0lRN21jYWpta3dKZTBLQlVOaUxQNV9ia2pZaXdQc2RxYWNFOTRkSTNoeHBrT05NdHBMY052ZDhGLTFEeGU2SDd6X0VEMmdJd0ZBVjB6c0syc3dFTmlMdkZMTFdMY1k4SFpncS1JVFFNcW5sbUk1S1dfMFI2REpTSExiWXpkLTY0YWJRWjByN3NLMTZ2Q3BhQWVBVVRYR0lRNXVpWTFRWmZtVUFIbDl6WTVhX05JY1puZXpxNHlVbGlFLUJsdUtGc3BCTENQZFRfbXJhNWIwMzQ4NHFqS3l3ejJORDF6OTF0YkhyYm92c19YRklZTk9tU285TW9BRnNhM3MybnRZNnpQcUhKbzJJVUxCSldJS3pvN09udkVUcGRsRDk2bzN6dEs2cktoUVgwZXVOQQ?oc=5)
 
@@ -411,16 +411,6 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMikAJBVV95cUxPbVBSTktuVT
 <span class="news-basis">Link: “Pompe disease” → predicted indication “glycogen storage disease due to acid maltase deficiency, late-onset” (L5)</span>
 
 Source: [Pompe Disease News](https://news.google.com/rss/articles/CBMikAFBVV95cUxOdEc4M0pLYmlWMHRXMWdKeTdKenlfRTVPbEttZjdReGs1OVVDekNFbHVJUEwwZlRFaWhLTTI1al9WZ0pSMEtzYlRVT3NVMU9uNzFYOVBNdUJHbzl1VlFZeUY2cUJzeUNyWHVuaXBfa3RHYlNLYTBLSlRJdGY1S2s5SW1SeFc4eE1iMERvR0tXY2c?oc=5)
-
----
-
-### [Variant Reclassification Lowers Genetic Yield in Pediatric Hypertrophic Cardiomyopathy Cohort](https://news.google.com/rss/articles/CBMiugFBVV95cUxNUkV6clZDQkwzaDdCQ1k2azBSVHpzNmJ1RTZpR19UbHJETXZyamQyOGFUY2ZITzM4RFFfTnA4Z0xQLVREYlRGbTVWN0Roc0hJcXlxUTBaS0JXcGNFS3NoOC05cDVDeFE3d3BDM1VTcjBxWFpiTGFmRDUwbmgtUVYtMWpsYldBMXpJS1NRUi0xZ09yLXJza0tlaFlWd1VyMlhqbmxzcTN2dGZCOWZtTjJHUThfdlVKR3VOWmc?oc=5)
-
-2026-12-02 <span class="news-indication-tag">hypertrophic cardiomyopathy</span> <span class="news-indication-tag">cardiomyopathy</span>
-
-<span class="news-basis">Link: “hypertrophic cardiomyopathy” → predicted indication “hypertrophic cardiomyopathy” (L5); “cardiomyopathy” → predicted indication “cardiomyopathy” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiugFBVV95cUxNUkV6clZDQkwzaDdCQ1k2azBSVHpzNmJ1RTZpR19UbHJETXZyamQyOGFUY2ZITzM4RFFfTnA4Z0xQLVREYlRGbTVWN0Roc0hJcXlxUTBaS0JXcGNFS3NoOC05cDVDeFE3d3BDM1VTcjBxWFpiTGFmRDUwbmgtUVYtMWpsYldBMXpJS1NRUi0xZ09yLXJza0tlaFlWd1VyMlhqbmxzcTN2dGZCOWZtTjJHUThfdlVKR3VOWmc?oc=5)
 
 ---
 

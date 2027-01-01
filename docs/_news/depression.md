@@ -3,7 +3,7 @@ layout: default
 title: "depression News"
 parent: Health News
 nav_exclude: true
-description: "Health news about depression. 27 articles, 2 related drugs."
+description: "Health news about depression. 28 articles, 2 related drugs."
 permalink: /news/depression/
 last_modified_at: 2027-01-01
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about depression?">
-<strong>depression</strong> currently has <strong>27 news articles</strong> and 2 related drugs.
+<strong>depression</strong> currently has <strong>28 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ This page brings together the latest health news about “depression” and list
 </ul>
 </div>
 
-## Related News (27)
+## Related News (28)
 
 ### [GMA News. . Food as Medicine — Van Gogh is Bipolar founder Jetro Vin Rafael on choosing life 
 
@@ -72,6 +72,14 @@ Source: [News-Medical](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNNXY5
 2026-12-30
 
 Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBWSDViUF84NjF1ZmJyWVNMM1pMZnJWaW9xTG8zRjIzOWYtU3ZoSVBKNGZ3aHNkaktpaUdjaEN4V3dFT2R4UGRZNllGbF9ydlF0Q2tCNEdWRG1qUGZY?oc=5)
+
+---
+
+### [Medications didn't help her depression. Magnetic stimulation of her brain finally did - CTV News](https://news.google.com/rss/articles/CBMivwFBVV95cUxPOHR0QW9EbDVrOHJKcHAyWVkxSjdkcGNtaThManVqWDF3dE1JNUZndk1ZcHNyTkR3ckxTdzNmclAwQWQ2N3g5NHFNOVhvLUF4eFlDNzFrZ3EyN2VycnpCdjVmMl9hNDNKNjJ0OHh1Mjhtdm83LUpRNEUxVmd0MmtkMTE5YmIzSThLLUhVM19XUmQ4dGNDMnF6alFXa3RJSk5XaTFfZ2sxeHFGYVdaTUozcmxDMzhRbVlTNV9jUG0wRQ?oc=5)
+
+2026-12-30
+
+Source: [CTV News](https://news.google.com/rss/articles/CBMivwFBVV95cUxPOHR0QW9EbDVrOHJKcHAyWVkxSjdkcGNtaThManVqWDF3dE1JNUZndk1ZcHNyTkR3ckxTdzNmclAwQWQ2N3g5NHFNOVhvLUF4eFlDNzFrZ3EyN2VycnpCdjVmMl9hNDNKNjJ0OHh1Mjhtdm83LUpRNEUxVmd0MmtkMTE5YmIzSThLLUhVM19XUmQ4dGNDMnF6alFXa3RJSk5XaTFfZ2sxeHFGYVdaTUozcmxDMzhRbVlTNV9jUG0wRQ?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Regorafenib. 8 predicted indications."
 permalink: /news/regorafenib/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Regorafenib News
@@ -42,13 +42,13 @@ This page combines the AI-predicted indications for Regorafenib with the latest 
 
 ## Related News (8)
 
-### [Natco Pharma (Canada) Inc. Announces the Launch of [Pr]NAT-REGORAFENIB (regorafenib tablets) in Canada - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMiigFBVV95cUxNM2I3LUlMVklabi01YlN3ZWd2WkMzdGRWY2tRQlJ0X3JzV1oxSlVSQklmQzNRR2xSZjVBNFhibnU4MTUxaVF3ODlzQ3ZDMGxaSHpIVjNwbHBCM2VzY1dyVUQyWXZUc1NjaGFuLVJmX2hvNmpoZGFEZDhWUjRtdVF2THYxUWFYaUxxdWc?oc=5)
+### [Natco Pharma (Canada) Inc. Announces the Launch of [Pr]NAT-REGORAFENIB (regorafenib tablets) in Canada](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNMFZqZXRNNEsxWWVnVXU0aXg5QzJwbEtnWTBaLVlVN0FEaWJOdXdVdFJIZF90bUdLZWt2M29xTC1ELVhQbjRCS21xdmhMcHdlSDJPRWx3WVY0SmZ0eUhNbFVfOFBHZ1dJOVUwbERFR1VOQmlHdzk1Wm10YkFHWDFWR1dlbnZEZlU4YVZjOS1HWk5hbmdtZlpadnBveUIxTzVrblVRZkozc1l0cUF4c1hjOUVWejd5ckRSUVFCcVNJTzNoTlFxTHY3WkNYTHk4dnpO?oc=5)
 
 2026-12-31 <span class="news-drug-tag">Regorafenib</span>
 
 <span class="news-basis">Link: “regorafenib” → the news mentions this drug</span>
 
-Source: [Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMiigFBVV95cUxNM2I3LUlMVklabi01YlN3ZWd2WkMzdGRWY2tRQlJ0X3JzV1oxSlVSQklmQzNRR2xSZjVBNFhibnU4MTUxaVF3ODlzQ3ZDMGxaSHpIVjNwbHBCM2VzY1dyVUQyWXZUc1NjaGFuLVJmX2hvNmpoZGFEZDhWUjRtdVF2THYxUWFYaUxxdWc?oc=5)
+Source: [BioSpace](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNMFZqZXRNNEsxWWVnVXU0aXg5QzJwbEtnWTBaLVlVN0FEaWJOdXdVdFJIZF90bUdLZWt2M29xTC1ELVhQbjRCS21xdmhMcHdlSDJPRWx3WVY0SmZ0eUhNbFVfOFBHZ1dJOVUwbERFR1VOQmlHdzk1Wm10YkFHWDFWR1dlbnZEZlU4YVZjOS1HWk5hbmdtZlpadnBveUIxTzVrblVRZkozc1l0cUF4c1hjOUVWejd5ckRSUVFCcVNJTzNoTlFxTHY3WkNYTHk4dnpO?oc=5) · [Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMiigFBVV95cUxNM2I3LUlMVklabi01YlN3ZWd2WkMzdGRWY2tRQlJ0X3JzV1oxSlVSQklmQzNRR2xSZjVBNFhibnU4MTUxaVF3ODlzQ3ZDMGxaSHpIVjNwbHBCM2VzY1dyVUQyWXZUc1NjaGFuLVJmX2hvNmpoZGFEZDhWUjRtdVF2THYxUWFYaUxxdWc?oc=5)
 
 ---
 
