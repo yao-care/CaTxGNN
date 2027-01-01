@@ -9,7 +9,7 @@ indication_count: 1
 last_modified_at: 2026-11-24
 monitor_inn: "Miconazole"
 predicted_indications: ["acne (disease)"]
-description: "Miconazole: predicted new indication 痤瘡 (acne (disease)) (evidence level L4). In Canada: 10 DINs (9 marketed)"
+description: "Miconazole: predicted new indication acne (disease) (evidence level L4). In Canada: 10 DINs (9 marketed)"
 ---
 
 # Miconazole
@@ -34,8 +34,14 @@ Evidence Level: **L4** | Predicted Indications: **1**
 
 </div>
 
-## Miconazole: 痤瘡 (acne (disease))
+## Miconazole: acne (disease)
 {: .text-alpha }
+
+<!-- review:begin ca-lang-20270101-miconazole-2 -->
+
+> **Review correction (2027-01-01)**: Originally stated: "## Miconazole: 痤瘡 (acne (disease))" Corrected: the text contained wording in another language, introduced when the report was generated. Only the wording was changed; the facts, the model prediction, the evidence level and the decision are unchanged. Source: [本站語言設定 CaTxGNN/docs/_config.yml 的 lang（頁面正文一律用這個語言）](https://github.com/yao-care/CaTxGNN/blob/main/docs/_config.yml); [正文語言判定程式（母 repo yao-care/txgnn 的 .claude/report_lang.py，2027-01-01 起由各站 gate 執行）](https://github.com/yao-care/txgnn).
+
+<!-- review:end ca-lang-20270101-miconazole-2 -->
 
 ## One-Sentence Summary
 
@@ -50,12 +56,18 @@ Currently there are **no registered clinical trials** and **4 publications** (on
 | Item | Content |
 |------|------|
 | Original Indication | Not recorded in the local data |
-| Predicted New Indication | 痤瘡 (acne (disease)) |
+| Predicted New Indication | acne (disease) |
 | TxGNN Prediction Score | 0.9954 |
 | Evidence Level | L4 |
 | Canada Market Status | Marketed (marketed DINs: 9 of 10; cancelled: 1) |
 | Number of DINs | 10 (marketed: 9) |
 | Recommended Decision | Hold |
+
+<!-- review:begin ca-lang-20270101-miconazole-3 -->
+
+> **Review correction (2027-01-01)**: Originally stated: "Predicted New Indication / 痤瘡 (acne (disease))" Corrected: the text contained wording in another language, introduced when the report was generated. Only the wording was changed; the facts, the model prediction, the evidence level and the decision are unchanged. Source: [本站語言設定 CaTxGNN/docs/_config.yml 的 lang（頁面正文一律用這個語言）](https://github.com/yao-care/CaTxGNN/blob/main/docs/_config.yml); [正文語言判定程式（母 repo yao-care/txgnn 的 .claude/report_lang.py，2027-01-01 起由各站 gate 執行）](https://github.com/yao-care/txgnn).
+
+<!-- review:end ca-lang-20270101-miconazole-3 -->
 
 ---
 
@@ -174,6 +186,9 @@ Below is the review log for this page: statements checked against official Healt
 | 2026-12-01 | „Nine of the ten licences are valid and one (MONICURE COMBO) is cancelled.“ → „The table above lists each DIN with its current status in the DPD.“ | Corrected | [Health Canada Drug Product Database (DPD)](https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-product-database.html) |
 | 2026-12-25 | Section 1 INDICATIONS of the English Canadian product monograph for MONISTAT 7 VAGINAL CREAM added as a quotation | Added a sourced section | [MONISTAT 7 VAGINAL CREAM — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00014907.PDF) |
 | 2026-12-25 | Section 1 INDICATIONS of the French Canadian product monograph for MICATIN MICONAZOLE NITRATE CREAM 2% USP added as a quotation | Added a sourced section | [MICATIN MICONAZOLE NITRATE CREAM 2% USP — product monograph (Health Canada)](https://pdf.hres.ca/dpd_pm/00057572.PDF) |
+| 2027-01-01 | 痤瘡 (acne (disease)) (evidence level L4). In Canada: 10 DINs (9 marketed)" | Corrected | [本站語言設定 CaTxGNN/docs/_config.yml 的 lang（頁面正文一律用這個語言）](https://github.com/yao-care/CaTxGNN/blob/main/docs/_config.yml); [正文語言判定程式（母 repo yao-care/txgnn 的 .claude/report_lang.py，2027-01-01 起由各站 gate 執行）](https://github.com/yao-care/txgnn) |
+| 2027-01-01 | ## Miconazole: 痤瘡 (acne (disease)) | Corrected | [本站語言設定 CaTxGNN/docs/_config.yml 的 lang（頁面正文一律用這個語言）](https://github.com/yao-care/CaTxGNN/blob/main/docs/_config.yml); [正文語言判定程式（母 repo yao-care/txgnn 的 .claude/report_lang.py，2027-01-01 起由各站 gate 執行）](https://github.com/yao-care/txgnn) |
+| 2027-01-01 | Predicted New Indication / 痤瘡 (acne (disease)) | Corrected | [本站語言設定 CaTxGNN/docs/_config.yml 的 lang（頁面正文一律用這個語言）](https://github.com/yao-care/CaTxGNN/blob/main/docs/_config.yml); [正文語言判定程式（母 repo yao-care/txgnn 的 .claude/report_lang.py，2027-01-01 起由各站 gate 執行）](https://github.com/yao-care/txgnn) |
 
 <!-- review:end log -->
 
