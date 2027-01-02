@@ -15,7 +15,7 @@ last_modified_at: 2027-01-02
 ---
 
 <p class="key-answer" data-question="What news is there about Hemin?">
-<strong>Hemin</strong> currently has <strong>7 news articles</strong>, with 10 predicted indications.
+<strong>Hemin</strong> currently has <strong>5 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Hemin with the latest health
 <p><a href="{{ '/drugs/hemin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (7)
+## Related News (5)
 
 ### [Metagenomi to Host Virtual R&D Day Event Highlighting MGX-001: an Investigational, One-Time Genome Editing Treatment for Hemophilia A Advancing into the Clinic - The Manila Times](https://news.google.com/rss/articles/CBMizwJBVV95cUxNa1NDOEd5YldJdUJJVTlkM0haTHhhZWFIYmZkc25GazlsMmVxSzRiY1Y3c1VmT2NiX3pEdEFmdVhSUk9sd2NFSFFxS3k5OU83QVhIWjQ5bjV2RXZNdzBvQms1RE1kQ3pNbDJROEtmMFVrYnU4a01oRjVQTnNqLUZqaWZENG10YTdrOG9tV0ZpdFBXZ3RscHREaTdGbzI4NGxialltTHJScnhZd1l4ZzNUTU9MSXNveGtaamM0aHR3cUZJdTVuUkpqaUt0VDE2bTlPMWhnZ1huRlR4d21RTjJQUU4zUlFaNVdpMnEtYm1ka2wzSkhRTXY1UE5MTFpVQ1BHZ3ZPamdRTFlWaEM2TVA2WGlXTGJHZ1VvbEJnSWMwN2lVNjNsOVhfY3BRdFJ2eGlkeXh5NGxNU0dLbTk5cXk3b3RWdVF5a05hNk1GZ2U4VdIB1AJBVV95cUxPUlRHU182TTJFTTJtcVlVVjY3UXJDUUdzd1FmTnk4VTJtMVM3bm54Znh2ZFFhTkl6MVRPSVU4Z0ZfbVlHOW5nVW5tUFNaNmwzN2RQUTdYTmI5UWlJNWpNYzZmTTFSRnZGZUFGSnJyUlNTMjNiVTRDeURUX2FTd20wdWRQY25TVDJaOVFnN2d2ZnowVGRzY3N0SDJTTEExRGtKSTh4Z2Y2ZS1fcmNPT0hRcXVlM0dmZ2MtUGVfRTFaZ0VyaXFXajNYVkR3MmFjbmVQWVVqWVZQVm93bUFheXdqS2w4MEFjOFpLWVk2cFRncERRXzZkc2lISF9xZVFKYjFLdzRUTk1ua0JDMzc5SE1NZDgzV3Uzd1E4dVlwcWtrb0h3bEFQRTJBV0RKS3pZLUw5MHoxU1Z0U2gtSEJkal95RGxDUjNUVXdGQWhlN2VNN1Exb1lZ?oc=5)
 
@@ -91,26 +91,6 @@ Source: [Hemophilia News Today](https://news.google.com/rss/articles/CBMiowFBVV9
 <span class="news-basis">Link: “hemophilia” → predicted indication “hemophilia” (L5)</span>
 
 Source: [Hemophilia News Today](https://news.google.com/rss/articles/CBMiogFBVV95cUxPYjFpY3ZNNlNMNk5YNVZwT2JwTnp0eVFaZi05U2JiSTYtV3VIdjhfMzZwT1JmT29zVGZJQkJkQ1IwVzk3WVVCTVp5MXRfbnJTMnVGQkxfbjFhclVsX1B3d2VRSFdLOE1Cb2RrS202cTFNdHc4R2RZMUdxRU9IMlNsZ0toUndPZTdtV1dWZkxvXzc2YWZvcXdGdGwyWWw1NVV1eXc?oc=5)
-
----
-
-### [Iraqi Kurdistan: Hemophilia Patients at Risk Due to Medicine Shortage - Direct Relief](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQzBVLUxMem8wdHl6NmN0MUpaLUVqeUxFXzdrRXZWR2xyQWZGa3ZwUmxKNU5fdXhQdkVydWtjb0U2WmVOQXJhNHlvQVhwYTN6UTVvbHpSUEhKTmU0RU1FMmRfa0dYQlFSa0lDNm0yZENxenNvcm9PbkY2Qktaa1FoTnM3LThPakM2b0tZ?oc=5)
-
-2026-12-03 <span class="news-indication-tag">hemophilia</span>
-
-<span class="news-basis">Link: “hemophilia” → predicted indication “hemophilia” (L5)</span>
-
-Source: [Direct Relief](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQzBVLUxMem8wdHl6NmN0MUpaLUVqeUxFXzdrRXZWR2xyQWZGa3ZwUmxKNU5fdXhQdkVydWtjb0U2WmVOQXJhNHlvQVhwYTN6UTVvbHpSUEhKTmU0RU1FMmRfa0dYQlFSa0lDNm0yZENxenNvcm9PbkY2Qktaa1FoTnM3LThPakM2b0tZ?oc=5)
-
----
-
-### [When my walls finally came down, thanks to a support group - Hemophilia News Today](https://news.google.com/rss/articles/CBMiigFBVV95cUxPMlQybHBibjBNWkJoTEZ3Z3Y2U3pYeGtfN0Y5czk3UHRaeUVSYVZtdTZYNk52c2FIUmpLYmVKcVZfa2U4TGJPTmZ3NkNtQmtPdjJtNlNPS2ZBN0NQams1NEFZeWhMUmxnbXpSQ0p3cE1KZ1FDOEduM3JEVGlUSkc2MnRYVHJtUjZUVlE?oc=5)
-
-2026-12-03 <span class="news-indication-tag">hemophilia</span>
-
-<span class="news-basis">Link: “hemophilia” → predicted indication “hemophilia” (L5)</span>
-
-Source: [Hemophilia News Today](https://news.google.com/rss/articles/CBMiigFBVV95cUxPMlQybHBibjBNWkJoTEZ3Z3Y2U3pYeGtfN0Y5czk3UHRaeUVSYVZtdTZYNk52c2FIUmpLYmVKcVZfa2U4TGJPTmZ3NkNtQmtPdjJtNlNPS2ZBN0NQams1NEFZeWhMUmxnbXpSQ0p3cE1KZ1FDOEduM3JEVGlUSkc2MnRYVHJtUjZUVlE?oc=5)
 
 ---
 

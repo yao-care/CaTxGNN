@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Clofarabine. 8 predicted indications."
 permalink: /news/clofarabine/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-02
 ---
 
 # Clofarabine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about Clofarabine?">
-<strong>Clofarabine</strong> currently has <strong>16 news articles</strong>, with 8 predicted indications.
+<strong>Clofarabine</strong> currently has <strong>19 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,37 @@ This page combines the AI-predicted indications for Clofarabine with the latest 
 <p><a href="{{ '/drugs/clofarabine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (16)
+## Related News (19)
+
+### [Residual Disease Testing May Refine Neuroblastoma Prognosis](https://news.google.com/rss/articles/CBMiowFBVV95cUxOUUFIdHN6d2xtNERnNm1zSkpQOTJ2aU8wQUM0ZFAxYjBKZkRqMXNaMllyZi1aczNGZlQyaHFMS1pUV2N6YTVtenpHUHlrb21TX1hTNDFuWTVGaGg5M1pmQkJrR0tOU3psbkoxUmZ1ZkJYZ3NXUXBTU1pkQ2h6YnNYbXQxbWRLa1YxUGJGdTdWVGxldkpfYm9XZENJQVhMQk5Zdnhz?oc=5)
+
+2026-12-31 <span class="news-indication-tag">neuroblastoma</span>
+
+<span class="news-basis">Link: “neuroblastoma” → predicted indication “neuroblastoma” (L5)</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMiowFBVV95cUxOUUFIdHN6d2xtNERnNm1zSkpQOTJ2aU8wQUM0ZFAxYjBKZkRqMXNaMllyZi1aczNGZlQyaHFMS1pUV2N6YTVtenpHUHlrb21TX1hTNDFuWTVGaGg5M1pmQkJrR0tOU3psbkoxUmZ1ZkJYZ3NXUXBTU1pkQ2h6YnNYbXQxbWRLa1YxUGJGdTdWVGxldkpfYm9XZENJQVhMQk5Zdnhz?oc=5)
+
+---
+
+### [Most Selected Infants Avoided Treatment During Neuroblastoma Surveillance](https://news.google.com/rss/articles/CBMinwFBVV95cUxOeWdvQ2R5V2R4TFV0ZjNzbFI1OWhOa1hna1BDLVBQbGVNdndISUUwdURTZG52eW0zb3hHU0hmMGVFTVhkdU5HX19zcHppWXJyUGFzNHV1LU5oeE5ZSkU4VVVWWVJ6MWNTS0lrOTMzOFQ0aUtPODVSY3VtWTRCWHNKQndjNFBwRlVDaGlkbmdwVHFPa3VQTEZ6dmp4QW14ZE0?oc=5)
+
+2026-12-31 <span class="news-indication-tag">neuroblastoma</span>
+
+<span class="news-basis">Link: “neuroblastoma” → predicted indication “neuroblastoma” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxOeWdvQ2R5V2R4TFV0ZjNzbFI1OWhOa1hna1BDLVBQbGVNdndISUUwdURTZG52eW0zb3hHU0hmMGVFTVhkdU5HX19zcHppWXJyUGFzNHV1LU5oeE5ZSkU4VVVWWVJ6MWNTS0lrOTMzOFQ0aUtPODVSY3VtWTRCWHNKQndjNFBwRlVDaGlkbmdwVHFPa3VQTEZ6dmp4QW14ZE0?oc=5)
+
+---
+
+### [Cyprus mother asks health minister to let son with neuroblastoma go to Barcelona - Cyprus Inform](https://news.google.com/rss/articles/CBMitwFBVV95cUxPeWtiUFF0anNDR3d0dVdlMjgxRThHSW81WlNKSDAzY3VoM3ExSHh1akMxSy1BcmV6Zm5NN09KSlZlLUNZaThkV3FCajNqNmhZX1RPRnFjNmJIVTd6RzBXc29zb05jRmdxdkF4X3djLXNNMVU3aUJ0NTNnMFVNNTRGcjNQbExnQk9ncmMyNHNMeFJWYVhzWlBWYTdhLVdVYnh0SUIwdHlQdEl3ODFESUhtWlpsUFZmWW8?oc=5)
+
+2026-12-30 <span class="news-indication-tag">neuroblastoma</span>
+
+<span class="news-basis">Link: “neuroblastoma” → predicted indication “neuroblastoma” (L5)</span>
+
+Source: [Cyprus Inform](https://news.google.com/rss/articles/CBMitwFBVV95cUxPeWtiUFF0anNDR3d0dVdlMjgxRThHSW81WlNKSDAzY3VoM3ExSHh1akMxSy1BcmV6Zm5NN09KSlZlLUNZaThkV3FCajNqNmhZX1RPRnFjNmJIVTd6RzBXc29zb05jRmdxdkF4X3djLXNNMVU3aUJ0NTNnMFVNNTRGcjNQbExnQk9ncmMyNHNMeFJWYVhzWlBWYTdhLVdVYnh0SUIwdHlQdEl3ODFESUhtWlpsUFZmWW8?oc=5)
+
+---
 
 ### [Decitabine and cedazuridine combination therapy in the treatment of acute myeloid leukemia: an evaluation of current evidence - Oncology Central](https://news.google.com/rss/articles/CBMi7wFBVV95cUxQNGZJT2tnTThWTU5jeGRvRXVjcHR2Wk40VDQ2RHE3M0VNNDUybVBuRkoyQnJGSDg0bEEydnRPeUR5anZ6ZlZDN0hqdTZKdUVQOEtDMW1Cb1pHTl83Qkc5QlNFUnFKdlFZM0l5eGl6clB6VlM4NEp2SUtPTGFOeWdqcmFPYU1zb00tMjl1Qi1jNkxHbldfYXZudTZlR3Z4UjFmTVk4UmpJMTVaZ3lDbDhKZ3U5a3k3UElGM1dmeHpqLXhOVmlpZXl2TkxSek54bU92UkwzNWVrVVAyUElfdjBWMjdoYkNvckI5V2VFVDExOA?oc=5)
 

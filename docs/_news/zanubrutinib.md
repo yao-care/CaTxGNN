@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Zanubrutinib. 6 predicted indications."
 permalink: /news/zanubrutinib/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-02
 ---
 
 # Zanubrutinib News
@@ -39,6 +39,36 @@ This page combines the AI-predicted indications for Zanubrutinib with the latest
 </div>
 
 ## Related News (50)
+
+### [Residual Disease Testing May Refine Neuroblastoma Prognosis](https://news.google.com/rss/articles/CBMiowFBVV95cUxOUUFIdHN6d2xtNERnNm1zSkpQOTJ2aU8wQUM0ZFAxYjBKZkRqMXNaMllyZi1aczNGZlQyaHFMS1pUV2N6YTVtenpHUHlrb21TX1hTNDFuWTVGaGg5M1pmQkJrR0tOU3psbkoxUmZ1ZkJYZ3NXUXBTU1pkQ2h6YnNYbXQxbWRLa1YxUGJGdTdWVGxldkpfYm9XZENJQVhMQk5Zdnhz?oc=5)
+
+2026-12-31 <span class="news-indication-tag">neuroblastoma</span>
+
+<span class="news-basis">Link: “neuroblastoma” → predicted indication “neuroblastoma” (L5)</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMiowFBVV95cUxOUUFIdHN6d2xtNERnNm1zSkpQOTJ2aU8wQUM0ZFAxYjBKZkRqMXNaMllyZi1aczNGZlQyaHFMS1pUV2N6YTVtenpHUHlrb21TX1hTNDFuWTVGaGg5M1pmQkJrR0tOU3psbkoxUmZ1ZkJYZ3NXUXBTU1pkQ2h6YnNYbXQxbWRLa1YxUGJGdTdWVGxldkpfYm9XZENJQVhMQk5Zdnhz?oc=5)
+
+---
+
+### [Most Selected Infants Avoided Treatment During Neuroblastoma Surveillance](https://news.google.com/rss/articles/CBMinwFBVV95cUxOeWdvQ2R5V2R4TFV0ZjNzbFI1OWhOa1hna1BDLVBQbGVNdndISUUwdURTZG52eW0zb3hHU0hmMGVFTVhkdU5HX19zcHppWXJyUGFzNHV1LU5oeE5ZSkU4VVVWWVJ6MWNTS0lrOTMzOFQ0aUtPODVSY3VtWTRCWHNKQndjNFBwRlVDaGlkbmdwVHFPa3VQTEZ6dmp4QW14ZE0?oc=5)
+
+2026-12-31 <span class="news-indication-tag">neuroblastoma</span>
+
+<span class="news-basis">Link: “neuroblastoma” → predicted indication “neuroblastoma” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxOeWdvQ2R5V2R4TFV0ZjNzbFI1OWhOa1hna1BDLVBQbGVNdndISUUwdURTZG52eW0zb3hHU0hmMGVFTVhkdU5HX19zcHppWXJyUGFzNHV1LU5oeE5ZSkU4VVVWWVJ6MWNTS0lrOTMzOFQ0aUtPODVSY3VtWTRCWHNKQndjNFBwRlVDaGlkbmdwVHFPa3VQTEZ6dmp4QW14ZE0?oc=5)
+
+---
+
+### [Cyprus mother asks health minister to let son with neuroblastoma go to Barcelona - Cyprus Inform](https://news.google.com/rss/articles/CBMitwFBVV95cUxPeWtiUFF0anNDR3d0dVdlMjgxRThHSW81WlNKSDAzY3VoM3ExSHh1akMxSy1BcmV6Zm5NN09KSlZlLUNZaThkV3FCajNqNmhZX1RPRnFjNmJIVTd6RzBXc29zb05jRmdxdkF4X3djLXNNMVU3aUJ0NTNnMFVNNTRGcjNQbExnQk9ncmMyNHNMeFJWYVhzWlBWYTdhLVdVYnh0SUIwdHlQdEl3ODFESUhtWlpsUFZmWW8?oc=5)
+
+2026-12-30 <span class="news-indication-tag">neuroblastoma</span>
+
+<span class="news-basis">Link: “neuroblastoma” → predicted indication “neuroblastoma” (L5)</span>
+
+Source: [Cyprus Inform](https://news.google.com/rss/articles/CBMitwFBVV95cUxPeWtiUFF0anNDR3d0dVdlMjgxRThHSW81WlNKSDAzY3VoM3ExSHh1akMxSy1BcmV6Zm5NN09KSlZlLUNZaThkV3FCajNqNmhZX1RPRnFjNmJIVTd6RzBXc29zb05jRmdxdkF4X3djLXNNMVU3aUJ0NTNnMFVNNTRGcjNQbExnQk9ncmMyNHNMeFJWYVhzWlBWYTdhLVdVYnh0SUIwdHlQdEl3ODFESUhtWlpsUFZmWW8?oc=5)
+
+---
 
 ### [Decitabine and cedazuridine combination therapy in the treatment of acute myeloid leukemia: an evaluation of current evidence - Oncology Central](https://news.google.com/rss/articles/CBMi7wFBVV95cUxQNGZJT2tnTThWTU5jeGRvRXVjcHR2Wk40VDQ2RHE3M0VNNDUybVBuRkoyQnJGSDg0bEEydnRPeUR5anZ6ZlZDN0hqdTZKdUVQOEtDMW1Cb1pHTl83Qkc5QlNFUnFKdlFZM0l5eGl6clB6VlM4NEp2SUtPTGFOeWdqcmFPYU1zb00tMjl1Qi1jNkxHbldfYXZudTZlR3Z4UjFmTVk4UmpJMTVaZ3lDbDhKZ3U5a3k3UElGM1dmeHpqLXhOVmlpZXl2TkxSek54bU92UkwzNWVrVVAyUElfdjBWMjdoYkNvckI5V2VFVDExOA?oc=5)
 
@@ -507,36 +537,6 @@ Source: [OncLive](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOZGdfbE1yZ
 <span class="news-basis">Link: “myeloid leukemia” → predicted indication “myeloid leukemia” (L5)</span>
 
 Source: [Demócrata](https://news.google.com/rss/articles/CBMitwFBVV95cUxOR1N2VWNCaEkybGNqOTllZUNoc2FSbV9FYXpkbXF2OWpUeFFtUkNHOE52THFEclVXbnp5djhhczdoSFVnYnU1ZGREN1llSl9HelVNek52enoxOWtZdUFiRjFLd1RNYWJLbWFiZ0piZGxmQjFISWdzLUlzaDZhRTdXUFp1NTg3T2trMWdvRHhHSmVVMlFxdVpRZVRzcUtSQThQMjZaRmtFVG9qeDVOd0NQZFBSYnVNLVXSAbwBQVVfeXFMUFRvYmllSVN2elR1ZEhGX3hGQWtVZ0JJWTk4VkhWN3VFVklOZVBSckl2V0lTOE5jREY1VGtKUmFKc1RyMHBqM3YzU1pHQ0Uxb2ZhM05kREJXbHRGV0pKTE5sd2lWU2pXSThfVWF3NUJ2aDY2UC1lZlY0TDdSdVhRTFQzN09UQW1aLXNxb3U5dmV6UVBsOGtnRUlpUXRHS2ZrN0FzSFlGdlJEU2c5dDRMY2JTbGxRdGtYSXk2Q2o?oc=5)
-
----
-
-### [Two-Hour Total-Body PET Scans Improve Lymphoma Lesion Visibility in Prospective Study](https://news.google.com/rss/articles/CBMirwFBVV95cUxPUEJtVmVJT3JxNi1FZlAxSmFuczl4bE9MYkJMenBUNnN3NEJuUXNtcW1ORGo2bC1YakVsbUZra1k0OHpXblFvTTc0TmNzVWRrZF96clJrdjBuNXdrWndjZFdWMTVmX2JtVVJLMVNGYm5JblNvUWluQVlMLXFBcXQwNUNzWklueE96UkdxNFNEY1dUSkVJQkoxaTMydy1RWFVSYXk4NXBmWks4T2dxZVFN?oc=5)
-
-2026-12-04 <span class="news-indication-tag">lymphoma</span>
-
-<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirwFBVV95cUxPUEJtVmVJT3JxNi1FZlAxSmFuczl4bE9MYkJMenBUNnN3NEJuUXNtcW1ORGo2bC1YakVsbUZra1k0OHpXblFvTTc0TmNzVWRrZF96clJrdjBuNXdrWndjZFdWMTVmX2JtVVJLMVNGYm5JblNvUWluQVlMLXFBcXQwNUNzWklueE96UkdxNFNEY1dUSkVJQkoxaTMydy1RWFVSYXk4NXBmWks4T2dxZVFN?oc=5)
-
----
-
-### [FDA hands Ono first US approval of lymphoma drug - FirstWord Pharma](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1sN2RrMVh5Q3oxb2w0b2hzeTZjQ1BnYjE2SHZTcm5Oak1RdnFwMUJ2Y1lGTHJvbk1fUVhQUlktRnBPcUo2cW5NZFJDWFhoSnhlclhz?oc=5)
-
-2026-12-03 <span class="news-indication-tag">lymphoma</span>
-
-<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
-
-Source: [FirstWord Pharma](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1sN2RrMVh5Q3oxb2w0b2hzeTZjQ1BnYjE2SHZTcm5Oak1RdnFwMUJ2Y1lGTHJvbk1fUVhQUlktRnBPcUo2cW5NZFJDWFhoSnhlclhz?oc=5)
-
----
-
-### [Off-the-Shelf CAR T-Cell Therapy Advances in Early Lymphoma Testing](https://news.google.com/rss/articles/CBMimAFBVV95cUxQbFFrS1NZRTJ3MEZVRnliU0o1cG92dEtRbjBSMV96T2s4TllVQVFYMzludjdVd1MyQXM2Nk1INTdDaGpzQjlSU2JhT3BCMlVfbHc1SUpGN3dHbmE2ZXFKeXNqTC1LMzJYYTJLVWVOd2ZmVVg0YzV2YzlVZzZ5dVk3OHpaZ0JKUjBDRkdkWEI5Qm5FSFBOei04Zg?oc=5)
-
-2026-12-03 <span class="news-indication-tag">lymphoma</span>
-
-<span class="news-basis">Link: “lymphoma” → original (approved) indication</span>
-
-Source: [AJMC](https://news.google.com/rss/articles/CBMimAFBVV95cUxQbFFrS1NZRTJ3MEZVRnliU0o1cG92dEtRbjBSMV96T2s4TllVQVFYMzludjdVd1MyQXM2Nk1INTdDaGpzQjlSU2JhT3BCMlVfbHc1SUpGN3dHbmE2ZXFKeXNqTC1LMzJYYTJLVWVOd2ZmVVg0YzV2YzlVZzZ5dVk3OHpaZ0JKUjBDRkdkWEI5Qm5FSFBOei04Zg?oc=5)
 
 ---
 

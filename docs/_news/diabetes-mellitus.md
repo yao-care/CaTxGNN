@@ -3,9 +3,9 @@ layout: default
 title: "diabetes (diabetes mellitus) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about diabetes (diabetes mellitus). 26 articles, 4 related drugs."
+description: "Health news about diabetes (diabetes mellitus). 25 articles, 4 related drugs."
 permalink: /news/diabetes-mellitus/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # diabetes (diabetes mellitus) News
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about diabetes (diabetes mellitus)?">
-<strong>diabetes (diabetes mellitus)</strong> currently has <strong>26 news articles</strong> and 4 related drugs.
+<strong>diabetes (diabetes mellitus)</strong> currently has <strong>25 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ This page brings together the latest health news about “diabetes” and lists 
 </ul>
 </div>
 
-## Related News (26)
+## Related News (25)
 
 ### [Glycemic Variability and Diabetic Nerve Pain: A New Link? - Diabetes In Control](https://news.google.com/rss/articles/CBMihgFBVV95cUxPWDAweXV1bnlpTnFSdGRrNlBmTk9nY0ZWM1A2SDVzS0Q4VmtaNThfNjNmSWZBWlE5REJhQW9lSE9ESGpwV1l0aTY4UkNKUzJZUXQyOVNWVjZ4ZmhKZVljMmZ0amRBOGt0SUVrTnJyN0NwX2ItUEhPeVVTVTU3WGl2cGhnbUg4UQ?oc=5)
 
@@ -230,14 +230,6 @@ Source: [India News Network](https://news.google.com/rss/articles/CBMiqwFBVV95cU
 2026-12-03
 
 Source: [MedPage Today](https://news.google.com/rss/articles/CBMigwFBVV95cUxQMUJTMmtzRzdsWUM5eG1fc21fd0xSeUlMb0NiejJPYnh6R3dFa1duYnI1TzRiSEQxdGlLdnBYOU1GMmxfdGJVMHRsTE5FWWgteDAxWFp1VTdIUV9iei1oUnFWbEdJSUVKQkRReWRGajNzOUdmSUxWLXJiUFFRMnUtcnI5QQ?oc=5)
-
----
-
-### [Better pre-pregnancy care needed for Black and Latina women with diabetes, hypertension - UC Berkeley School of Public Health](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRFlhNnk1ZnBJbmdCT2gzYTZ6QjJIcVlTTmhvMVgzQTk5aXhjWkJwUkhIc3RyaTVldllIMnJwQ2ppdEZlc3hBV0NXVjByTFFCZTN5cnNFNHRxVWlCZ0lGRE9PcG9fRWxkRENGNmdMaExNWW5veUlSRzN4Y0lyOTkwVFhSVlp1T1J1Y2gySW0yVmM1Mkc2aUF2YmlDZ1QwOHFneTR4VVJ1Mk8yamc?oc=5)
-
-2026-12-03
-
-Source: [UC Berkeley School of Public Health](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRFlhNnk1ZnBJbmdCT2gzYTZ6QjJIcVlTTmhvMVgzQTk5aXhjWkJwUkhIc3RyaTVldllIMnJwQ2ppdEZlc3hBV0NXVjByTFFCZTN5cnNFNHRxVWlCZ0lGRE9PcG9fRWxkRENGNmdMaExNWW5veUlSRzN4Y0lyOTkwVFhSVlp1T1J1Y2gySW0yVmM1Mkc2aUF2YmlDZ1QwOHFneTR4VVJ1Mk8yamc?oc=5)
 
 ---
 

@@ -15,7 +15,7 @@ last_modified_at: 2027-01-02
 ---
 
 <p class="key-answer" data-question="What news is there about Famciclovir?">
-<strong>Famciclovir</strong> currently has <strong>19 news articles</strong>, with 9 predicted indications.
+<strong>Famciclovir</strong> currently has <strong>18 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Famciclovir with the latest 
 <p><a href="{{ '/drugs/famciclovir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (19)
+## Related News (18)
 
 ### [NIH launches first large US trial to test long COVID treatment in kids](https://news.google.com/rss/articles/CBMigwFBVV95cUxNU2k0WUYzbzdmLW9sbDdadU9uTFVNbFVFZ3VUcWVBeTBkNzVfbFpBdzFOdG9WanRBek52Wi1RRXNRRk5PejRNdnlGZFpkUG4tdlA3Mk1kQjhncjlNYzEtOXpocTFCSmstczA4YzBuM0NfRnhTeTVqUnhCVHJ0bTJYcmZ6MNIBiAFBVV95cUxPd0VEOENoNzhRVVIyUExnaGs1cS05dU5pclVKLVBkSFg0RXA2bTR4X0Y1Ul9KMzM1WWZVTFI4c2k1YnBrSkZOOG9CVDI5dGFqU0E1blh6c3h3SzJuaUs3MVl2NmUtOU54N0wtNzJUYVlCYlp4ZExQS3RlYW1sRWRiU2VzUU9IZ2pt?oc=5)
 
@@ -220,16 +220,6 @@ Source: [WNEM](https://news.google.com/rss/articles/CBMiygFBVV95cUxOZXJiaFBjUTdS
 <span class="news-basis">Link: “chickenpox” → predicted indication “chickenpox” (L5)</span>
 
 Source: [The Sun](https://news.google.com/rss/articles/CBMimgFBVV95cUxOcnZJWnVYcW1TLVN6c0dwbjBuVExOUl9tY01lR0RSeFJDb2FSRzRCUnJRQVdDblZlLWxpVUpBYVNxdVRLb3p2bFVYSXJqcEtNekN6dU12cnJpU1E5azhuUFlDRmhQdmszUFl2VFN0YTV3Z1BqQW5teTU0NWdnd0loVFR6R19UR29wWWJGRjYxWGI2U2RseDFTQ0d3?oc=5)
-
----
-
-### [Two Months of Hiccups Signaled Fatal Brainstem Inflammation Tied to the Chickenpox Virus - Medical Daily](https://news.google.com/rss/articles/CBMimwFBVV95cUxPZktSNGRKTzZydE9hMU9jQ0ZsSTJVY3k3TVVfZ3JmWHZjd2FkYWRlOXVaZ2VreVBhalpia2xhaV9DcHlxR0YxNzFPZ1Y3S3RUOTQ3TXNZNTNGM0NockFtNEtJcUs3OEFRSkhoWmFUODdpSnNQck92cmFxU3RreW14eWlKckpubW1KWHFESktVVWZ1YzZPZWlxSDhYOA?oc=5)
-
-2026-12-03 <span class="news-indication-tag">chickenpox</span>
-
-<span class="news-basis">Link: “chickenpox” → predicted indication “chickenpox” (L5)</span>
-
-Source: [Medical Daily](https://news.google.com/rss/articles/CBMimwFBVV95cUxPZktSNGRKTzZydE9hMU9jQ0ZsSTJVY3k3TVVfZ3JmWHZjd2FkYWRlOXVaZ2VreVBhalpia2xhaV9DcHlxR0YxNzFPZ1Y3S3RUOTQ3TXNZNTNGM0NockFtNEtJcUs3OEFRSkhoWmFUODdpSnNQck92cmFxU3RreW14eWlKckpubW1KWHFESktVVWZ1YzZPZWlxSDhYOA?oc=5)
 
 ---
 

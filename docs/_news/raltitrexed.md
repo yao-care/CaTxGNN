@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Raltitrexed. 10 predicted indications."
 permalink: /news/raltitrexed/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Raltitrexed News
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about Raltitrexed?">
-<strong>Raltitrexed</strong> currently has <strong>24 news articles</strong>, with 10 predicted indications.
+<strong>Raltitrexed</strong> currently has <strong>23 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Raltitrexed with the latest 
 <p><a href="{{ '/drugs/raltitrexed/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (24)
+## Related News (23)
 
 ### [Scientists Discover Protein Switch That Helps Mesothelioma Cancer Grow](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRHVkMTVwWmduR1h1eEFwTUZXMGpFeUxfa0tGeXB2Q3JVTW9MUmZaTm9SYkg5bnZZME9CeU4wTUpRWlBieTNjZVVxQWoxcG1wN2hWWmlpcnBpampzTWZWWm4zSmxYcTdTYjVFSTZXY1pzMklGdGxNSU1EQ3JJdzR1TGx0dllqNFdDQ0ow?oc=5)
 
@@ -271,16 +271,6 @@ Source: [EMJ](https://news.google.com/rss/articles/CBMitAJBVV95cUxPRzlScmNUNXFnU
 <span class="news-basis">Link: “myelodysplastic syndrome” → predicted indication “myelodysplastic syndrome” (L5)</span>
 
 Source: [BMT InfoNet](https://news.google.com/rss/articles/CBMieEFVX3lxTE1TNVA5dTNSSlVYTmNESUZhVnJiYjloUFMtbWFWMnMtS0NqLTBXbnp5WmFnS2dINlVseHZ2dHpXb3UwV05fckxWTGJOUFdZTElOOE5aQ1RXbVZSY3o4WmpDem1uUTdHNHpvUWVleUxvN1VsVV85eFZZUA?oc=5)
-
----
-
-### [Chemotherapy Statistics](https://news.google.com/rss/articles/CBMicEFVX3lxTFBRdzJ0ckV2LVdnWVFGY19NODN3MFRtYm0wTEJ4cUFhenRQZ2l3c1Q2QXRzdFNtSUNPVUxnVXFuLTFIa3ZTdV9tYWpwa2RwSG5Gb1NIRERjWmN3MFlvSmVTMXprV2Y0MEFtSTQteURqSE8?oc=5)
-
-2026-12-03 <span class="news-indication-tag">mesothelioma</span>
-
-<span class="news-basis">Link: “mesothelioma” → original (approved) indication</span>
-
-Source: [Mesothelioma.com](https://news.google.com/rss/articles/CBMicEFVX3lxTFBRdzJ0ckV2LVdnWVFGY19NODN3MFRtYm0wTEJ4cUFhenRQZ2l3c1Q2QXRzdFNtSUNPVUxnVXFuLTFIa3ZTdV9tYWpwa2RwSG5Gb1NIRERjWmN3MFlvSmVTMXprV2Y0MEFtSTQteURqSE8?oc=5)
 
 ---
 

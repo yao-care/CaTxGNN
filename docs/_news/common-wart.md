@@ -3,9 +3,9 @@ layout: default
 title: "wart (common wart) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about wart (common wart). 10 articles, 2 related drugs."
+description: "Health news about wart (common wart). 7 articles, 2 related drugs."
 permalink: /news/common-wart/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-02
 ---
 
 # wart (common wart) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about wart (common wart)?">
-<strong>wart (common wart)</strong> currently has <strong>10 news articles</strong> and 2 related drugs.
+<strong>wart (common wart)</strong> currently has <strong>7 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “wart” and lists the 
 </ul>
 </div>
 
-## Related News (10)
+## Related News (7)
 
 ### [How To Try to Treat a Wart on Your Own - Cleveland Clinic Health Essentials](https://news.google.com/rss/articles/CBMiakFVX3lxTE9fWmRrZEx6QTZZS0d6dWlPaGFYcnpadXl3eUZVNDVvUHdUd0FFZjIyZXliV2dRTjhBZFFOVjNiTzB1cFplcVFINEpYSGtfN285Vmg2MDFGYzQtZUFPVm54NkRIMzU3ZENISnc?oc=5)
 
@@ -85,30 +85,6 @@ Source: [Potato News Today](https://news.google.com/rss/articles/CBMixAFBVV95cUx
 2026-12-16
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi8wFBVV95cUxQenVldm1TSHp3ZlV4VDBGTjJpcGdOQ2czUWRrLWVraHRNM2pPa2MzczBnYS1qVGoxeGItdjl2R0NzX3BWdDZSNTVLU21qXzY1ZlJUbmtEZWtsVHFTOUlobDhVVkp1MllnUjlqb2ZiZmVTd19kZG9YR1ByTEFSSU9JMzNWWVFBNDU4SThmcnl4LWlTb3hqNGNlamdRdURQcEtTbmNmdmY2cmVsOURuRkRkc0Q0RTl2a0J0MGlmN0VMVGNIY1U5R1FrM3RLdEN5MHBfM1dMdEJ3SmNSNVYzNTVud2xOLWRHTHE2cXBvdmtrMkk3UXM?oc=5)
-
----
-
-### [About 22 million Americans have common warts; no FDA-approved prescription drug treats them. Both trials are fully enrolled. - Stock Titan](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQb0xJUlUyQ3VZMTdvUGRCR25za0tiUjJJSEdYUVRTelBHSEgtM091SDYxTkJNR0hVTWVJVHdqVm85eE5yay1Ud2VSd2xwY1lpakNYVHlUZzAwanVEaDdJVWFSRWp5R3ktUG5xTVdNNGxhNXFpQWlGZjNmYlFzbTV6bkZKSmxfVjhoR3JQSjJiMTRNVXZPTTVFMm5EcHNuQ3Y1cVRna3FXQThZVGQxTnVWRXE0dDJNU2VHbDhTUVo3eTU?oc=5)
-
-2026-12-03
-
-Source: [Stock Titan](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQb0xJUlUyQ3VZMTdvUGRCR25za0tiUjJJSEdYUVRTelBHSEgtM091SDYxTkJNR0hVTWVJVHdqVm85eE5yay1Ud2VSd2xwY1lpakNYVHlUZzAwanVEaDdJVWFSRWp5R3ktUG5xTVdNNGxhNXFpQWlGZjNmYlFzbTV6bkZKSmxfVjhoR3JQSjJiMTRNVXZPTTVFMm5EcHNuQ3Y1cVRna3FXQThZVGQxTnVWRXE0dDJNU2VHbDhTUVo3eTU?oc=5)
-
----
-
-### [People’s Pharmacy: Reader says coconut oil helped deal with wart, skin tags - The Spokesman](https://news.google.com/rss/articles/CBMingFBVV95cUxQckNSZkVudG1VcUVOWFFwN1JBQnJOc0RMSmFTWEdSa05ya2pBazNsTEtkS2pYOG54WC14Tkc5cktkZ2N5VkxxOHc4cGRZNHlndHZxbmgzbVF3dlFFR0l6N1JGYWRxb2s3bFJzR2hSajA3c3NXOWlwSDJQTWM1d1JzR18wZlJUNWJpSy1IV2ptQ1hOUFRiUjdMOUZJLUw1Zw?oc=5)
-
-2026-12-03
-
-Source: [The Spokesman-Review](https://news.google.com/rss/articles/CBMingFBVV95cUxQckNSZkVudG1VcUVOWFFwN1JBQnJOc0RMSmFTWEdSa05ya2pBazNsTEtkS2pYOG54WC14Tkc5cktkZ2N5VkxxOHc4cGRZNHlndHZxbmgzbVF3dlFFR0l6N1JGYWRxb2s3bFJzR2hSajA3c3NXOWlwSDJQTWM1d1JzR18wZlJUNWJpSy1IV2ptQ1hOUFRiUjdMOUZJLUw1Zw?oc=5)
-
----
-
-### [Common Warts Market Analysis Identifies Major Growth Factors Up to 2030](https://news.google.com/rss/articles/CBMioAFBVV95cUxQNmQxVlhuQ3pTNGFOQUNuVlNXQ2VlSEQ5ekNlY1lJTlBSWlg4bFdNWm1rQzRfQzh5VGxFbWJ2aG5ZOENxTnNGUHhxd013aThLRzBsR2l5S19DWl9yXzV4aFpUX1VwX1VaU2c3eHI3Y3FVb1QtYmxQbXhTUHIxOHNhWU9EQkxwUkRhRW1aYTB1eEtpZEZpZnBtQ1pqRk5ubUYx?oc=5)
-
-2026-12-03
-
-Source: [openPR.com](https://news.google.com/rss/articles/CBMioAFBVV95cUxQNmQxVlhuQ3pTNGFOQUNuVlNXQ2VlSEQ5ekNlY1lJTlBSWlg4bFdNWm1rQzRfQzh5VGxFbWJ2aG5ZOENxTnNGUHhxd013aThLRzBsR2l5S19DWl9yXzV4aFpUX1VwX1VaU2c3eHI3Y3FVb1QtYmxQbXhTUHIxOHNhWU9EQkxwUkRhRW1aYTB1eEtpZEZpZnBtQ1pqRk5ubUYx?oc=5)
 
 ---
 

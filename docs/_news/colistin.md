@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Colistin. 10 predicted indications."
 permalink: /news/colistin/
-last_modified_at: 2026-12-21
+last_modified_at: 2027-01-02
 ---
 
 # Colistin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="What news is there about Colistin?">
-<strong>Colistin</strong> currently has <strong>14 news articles</strong>, with 10 predicted indications.
+<strong>Colistin</strong> currently has <strong>13 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Colistin with the latest hea
 <p><a href="{{ '/drugs/colistin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (14)
+## Related News (13)
 
 ### [Doctors warn of the risk of antibiotic abuse when treating sinusitis](https://news.google.com/rss/articles/CBMitwFBVV95cUxPUmhfVUN1MnZfWjBJVkh1OEdiSDE1UktoN2VkT3YwUllvN2NXZkg2UndOUllsOUpPRjBpc3Zfbjl5Vm9kWUstWGwtM2Y2YzdjdDZHWkFoUXMwUkFULWFlV1BHdzBqcjdIRDdVeTFYVHNtQW82UVo4bVR2Z3pUbHI1aEp1UUoxOHF6TlNaVGRvVndYUmRJR0dtUmlRYlZLR21nSEc3cUJrWHVySmxLWUdwdmZGNTdXMkU?oc=5)
 
@@ -171,16 +171,6 @@ Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxPWWFnQk
 <span class="news-basis">Link: “sinusitis” → predicted indication “sinusitis” (L5)</span>
 
 Source: [IndexBox](https://news.google.com/rss/articles/CBMipgFBVV95cUxNVV9sMkZUME8xcnkwS2VxUllHRV8wY1RmN1FzTEV5eWxsTFhpV1ZVdTN1QWtkN0ZoVk1OSmZ4dnhIanFYNF9acE5oc1UtdkpYZWhyUlJMOTVQQzd6aWt6LU1XaU85RjQybWxlSFRMMGRGa1N2VXBUMzZ3LTUxMFpJelctdkVJeGV3MU02Z2QxRGtXYXg4VktRR1dfeWhrSXMwRU55c093?oc=5)
-
----
-
-### [New-Onset Vitiligo Associated With Dupilumab Therapy in a Patient With Chronic Rhinosinusitis With Nasal Polyps: A Case Report](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQUEJXWHVWYnZUal9wVnU0UzRPd3h4R05EcTZQaVVQckowcmtLT1dJOERuaWk2cG9xaXVWRlFjczN4VEJVVV9NNFBUQXlSWHZkSHZVVkg1dVkxWXVmVURaZml4WHRnNVl5a3Y1OXRRcEZ3anhPU3Bxb2lfWUY4NDg2ZU12cmZ1c1hRbm5iM0NWaFBMQ0lTUHFxcktqS280Q2dmY09MNnJWWkRYMk1WY0FMYTdiNHg5ZWZGME5BdUJDb3pNWnk1Y0M2M3VONXFuTGN4V3JDeXgtT2lnVE9HeGpBa1oxcW0wcTJ6cnJaalRadDZDbnlsTFlR?oc=5)
-
-2026-12-03 <span class="news-drug-tag">Dupilumab</span> <span class="news-indication-tag">chronic rhinosinusitis</span>
-
-<span class="news-basis">Link: “chronic rhinosinusitis” → predicted indication “chronic rhinosinusitis” (L5)</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQUEJXWHVWYnZUal9wVnU0UzRPd3h4R05EcTZQaVVQckowcmtLT1dJOERuaWk2cG9xaXVWRlFjczN4VEJVVV9NNFBUQXlSWHZkSHZVVkg1dVkxWXVmVURaZml4WHRnNVl5a3Y1OXRRcEZ3anhPU3Bxb2lfWUY4NDg2ZU12cmZ1c1hRbm5iM0NWaFBMQ0lTUHFxcktqS280Q2dmY09MNnJWWkRYMk1WY0FMYTdiNHg5ZWZGME5BdUJDb3pNWnk1Y0M2M3VONXFuTGN4V3JDeXgtT2lnVE9HeGpBa1oxcW0wcTJ6cnJaalRadDZDbnlsTFlR?oc=5)
 
 ---
 

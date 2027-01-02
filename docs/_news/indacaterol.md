@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Indacaterol. 10 predicted indications."
 permalink: /news/indacaterol/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-02
 ---
 
 # Indacaterol News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Indacaterol with the latest 
 </div>
 
 ## Related News (50)
+
+### [GOLD 2027 Pocket Guide Released: Key Clinical Updates in COPD Diagnosis, Biologics, Multimorbidity, and... - Medical Dialogues](https://news.google.com/rss/articles/CBMi6gFBVV95cUxOVUtNdGFidkcyeC1ScU1QeklSWlZ3Vm1uZXpLOGN1bEQ5US1pRGU1NmlRSVV2VUk1cWhUc0JPNUJGVkExU1VaRENZOC1fQ3FGVG5hTzlPTnFZd0g1aUU3aDJqQlg0U2F5S1dQcmVfZy1CcFg4cDRjUE4xdmpIakZJN3plSGQ0QUFwN1FGbU1JRENOQzNyaW95VEkyNGl2aTB2MzRvcGZvZUhPNm5ZYlFob01HOGdMdkJqTmY5eTRKcnQzTGhQa0t2RHpWNktZQ2JvUDZlMzI2b2JqRnJETUo5THVmNDkwTHVSMnfSAe8BQVVfeXFMTkktZm9QV0VUS04zQ0s1Szd6ZEVDZmNGWEJoeTMzZ3pISmtObmJPM2NiQkNmSDdVWk9pRTVqRXVRZm5zcUVfRUhFcjZ2OTlMM2pQYlRuY0ozelFXcU1yUFJlcGk3TmxrT1lodV9kYTV4VUlScndoYVU4emZmWnlsVzF3NzRVRFRCcjI1UFFRRnQyMFBwR1VmZjVoZDJpRXRRd294Q3M0d0x6QUtxZlI1SUdCVFdGT1ZUTjZ1NW5zQ09odnZhcnYwTTNHYnd3YjYyTjBheV9IUXJQR3BleTJHeFExbzV1R2hWYzdidTVHcWc?oc=5)
+
+2026-12-30 <span class="news-indication-tag">COPD</span>
+
+<span class="news-basis">Link: “COPD” → original (approved) indication</span>
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi6gFBVV95cUxOVUtNdGFidkcyeC1ScU1QeklSWlZ3Vm1uZXpLOGN1bEQ5US1pRGU1NmlRSVV2VUk1cWhUc0JPNUJGVkExU1VaRENZOC1fQ3FGVG5hTzlPTnFZd0g1aUU3aDJqQlg0U2F5S1dQcmVfZy1CcFg4cDRjUE4xdmpIakZJN3plSGQ0QUFwN1FGbU1JRENOQzNyaW95VEkyNGl2aTB2MzRvcGZvZUhPNm5ZYlFob01HOGdMdkJqTmY5eTRKcnQzTGhQa0t2RHpWNktZQ2JvUDZlMzI2b2JqRnJETUo5THVmNDkwTHVSMnfSAe8BQVVfeXFMTkktZm9QV0VUS04zQ0s1Szd6ZEVDZmNGWEJoeTMzZ3pISmtObmJPM2NiQkNmSDdVWk9pRTVqRXVRZm5zcUVfRUhFcjZ2OTlMM2pQYlRuY0ozelFXcU1yUFJlcGk3TmxrT1lodV9kYTV4VUlScndoYVU4emZmWnlsVzF3NzRVRFRCcjI1UFFRRnQyMFBwR1VmZjVoZDJpRXRRd294Q3M0d0x6QUtxZlI1SUdCVFdGT1ZUTjZ1NW5zQ09odnZhcnYwTTNHYnd3YjYyTjBheV9IUXJQR3BleTJHeFExbzV1R2hWYzdidTVHcWc?oc=5)
+
+---
 
 ### [Expert Insights on New Myositis Treatment Options | Rare Diseases Today](https://news.google.com/rss/articles/CBMiqgFBVV95cUxObHIzcFZIUWdiVTJPQ0s2d2pzaHl3VEpRRWZQSVFhbjhneGlmd3hSRlhFUl9NUDhONFdnM2ZQZ09tZVVBX3pQdHJ1bHRQeHdJYzdFQjdJVlZzMkhFZC0zbFgyZTQtdUVyVkt5T2pNTl8xSFotUFVVSUFfUVozdkVQcXA2dUYyNjkwWTBCNElYYWk1ZlV2WFNkcWgxRGpyNTlpc1FoX1lZT0pvZw?oc=5)
 
@@ -531,16 +541,6 @@ Source: [Nessma TV](https://news.google.com/rss/articles/CBMiqgFBVV95cUxObGRSbzF
 <span class="news-basis">Link: “COPD” → original (approved) indication</span>
 
 Source: [Medscape](https://news.google.com/rss/articles/CBMiowFBVV95cUxNbXkzbEpkV3FiWlI3SVBja2F6RHpGQ2x6RzVwVFVlemVGTEozbTF6a1NhMVkwZ1ZHWXVjNVIyUkZaZG95YmNWZHJEMW1rVU8zMk5aLWptOGZsMXpCZkUyTkhvcUhfalBPX2RxbjEtR052azVWdXNGZTVoWkNsWC1OZ2RpY1lkOWpXbGFrVzRJZ1Rmd283RHplNXNPYUt2NWZVWUhn?oc=5)
-
----
-
-### [[Interview] Korea expands COPD screening, but access to biologics remains limited - Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX3lxTE4zMjEzX0VvVkV0bXVXQzFKNTFReTJCNUdWS0Z2UElPSUxWSzJWTXpJNS1rbDhUc3MwdE1lcnh6b0pPeUFDWDBCaXVpV0czTmlRaFlMeUoxUVUtZW5hLUkxbEVLcnh6UHFSZGhoR2NR0gFyQVVfeXFMT3hHN1BXOG9HVnI2blB1MEllUjdwdmtnbnl1NzVhT2RSdGNNN3h0LVpYLXhINjRMN2RtSDNsVlZQRlZ5SEhwcVJ0aElOQ3NtNzYza2JCMU1RMlRVb205NVVhTWlqMW4yZlZLbUFscDFLVTF3?oc=5)
-
-2026-12-08 <span class="news-indication-tag">COPD</span>
-
-<span class="news-basis">Link: “COPD” → original (approved) indication</span>
-
-Source: [Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX3lxTE4zMjEzX0VvVkV0bXVXQzFKNTFReTJCNUdWS0Z2UElPSUxWSzJWTXpJNS1rbDhUc3MwdE1lcnh6b0pPeUFDWDBCaXVpV0czTmlRaFlMeUoxUVUtZW5hLUkxbEVLcnh6UHFSZGhoR2NR0gFyQVVfeXFMT3hHN1BXOG9HVnI2blB1MEllUjdwdmtnbnl1NzVhT2RSdGNNN3h0LVpYLXhINjRMN2RtSDNsVlZQRlZ5SEhwcVJ0aElOQ3NtNzYza2JCMU1RMlRVb205NVVhTWlqMW4yZlZLbUFscDFLVTF3?oc=5)
 
 ---
 

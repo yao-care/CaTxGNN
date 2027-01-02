@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about COPD (chronic obstructive pulmonary disease). 17 articles, 1 related drugs."
 permalink: /news/chronic-obstructive-pulmonary-disease/
-last_modified_at: 2026-12-29
+last_modified_at: 2027-01-02
 ---
 
 # COPD (chronic obstructive pulmonary disease) News
@@ -31,6 +31,14 @@ This page brings together the latest health news about “COPD” and lists the 
 </div>
 
 ## Related News (17)
+
+### [GOLD 2027 Pocket Guide Released: Key Clinical Updates in COPD Diagnosis, Biologics, Multimorbidity, and... - Medical Dialogues](https://news.google.com/rss/articles/CBMi6gFBVV95cUxOVUtNdGFidkcyeC1ScU1QeklSWlZ3Vm1uZXpLOGN1bEQ5US1pRGU1NmlRSVV2VUk1cWhUc0JPNUJGVkExU1VaRENZOC1fQ3FGVG5hTzlPTnFZd0g1aUU3aDJqQlg0U2F5S1dQcmVfZy1CcFg4cDRjUE4xdmpIakZJN3plSGQ0QUFwN1FGbU1JRENOQzNyaW95VEkyNGl2aTB2MzRvcGZvZUhPNm5ZYlFob01HOGdMdkJqTmY5eTRKcnQzTGhQa0t2RHpWNktZQ2JvUDZlMzI2b2JqRnJETUo5THVmNDkwTHVSMnfSAe8BQVVfeXFMTkktZm9QV0VUS04zQ0s1Szd6ZEVDZmNGWEJoeTMzZ3pISmtObmJPM2NiQkNmSDdVWk9pRTVqRXVRZm5zcUVfRUhFcjZ2OTlMM2pQYlRuY0ozelFXcU1yUFJlcGk3TmxrT1lodV9kYTV4VUlScndoYVU4emZmWnlsVzF3NzRVRFRCcjI1UFFRRnQyMFBwR1VmZjVoZDJpRXRRd294Q3M0d0x6QUtxZlI1SUdCVFdGT1ZUTjZ1NW5zQ09odnZhcnYwTTNHYnd3YjYyTjBheV9IUXJQR3BleTJHeFExbzV1R2hWYzdidTVHcWc?oc=5)
+
+2026-12-30
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi6gFBVV95cUxOVUtNdGFidkcyeC1ScU1QeklSWlZ3Vm1uZXpLOGN1bEQ5US1pRGU1NmlRSVV2VUk1cWhUc0JPNUJGVkExU1VaRENZOC1fQ3FGVG5hTzlPTnFZd0g1aUU3aDJqQlg0U2F5S1dQcmVfZy1CcFg4cDRjUE4xdmpIakZJN3plSGQ0QUFwN1FGbU1JRENOQzNyaW95VEkyNGl2aTB2MzRvcGZvZUhPNm5ZYlFob01HOGdMdkJqTmY5eTRKcnQzTGhQa0t2RHpWNktZQ2JvUDZlMzI2b2JqRnJETUo5THVmNDkwTHVSMnfSAe8BQVVfeXFMTkktZm9QV0VUS04zQ0s1Szd6ZEVDZmNGWEJoeTMzZ3pISmtObmJPM2NiQkNmSDdVWk9pRTVqRXVRZm5zcUVfRUhFcjZ2OTlMM2pQYlRuY0ozelFXcU1yUFJlcGk3TmxrT1lodV9kYTV4VUlScndoYVU4emZmWnlsVzF3NzRVRFRCcjI1UFFRRnQyMFBwR1VmZjVoZDJpRXRRd294Q3M0d0x6QUtxZlI1SUdCVFdGT1ZUTjZ1NW5zQ09odnZhcnYwTTNHYnd3YjYyTjBheV9IUXJQR3BleTJHeFExbzV1R2hWYzdidTVHcWc?oc=5)
+
+---
 
 ### [Outpatient NIV follow-up in stable COPD offers comparable outcomes and substantial cost savings - Hospital Healthcare Europe](https://news.google.com/rss/articles/CBMimAJBVV95cUxPdExPSWJ3T1lxYUwxcVp2b3VEZlphV3paaUZLWndjVUtrVEwwcW5TcWJBeTNWSnFZMTdDTk9ReDRPYl93dnVfLUVPYXcybXcxSkJDNzdvY2lsaXh6eEZIQU0wX1hldHlJNER2dGlLZnRqalNESDhZckw3WFZmSDd6NGxUQjVhUmptSzZybFR0cVBVTUs5QnB5S1hVbTM1cUx1cWVvZndDbmQ1NXc1VEx0NGtuVENLcmU2aV9vMEFNMldvZGc5b2lzVHNJVEV3SkRIU1ZJRjBuTHNJV2w5b0JfRmFpYVlyQ0ZocUZ1Z29fMmtYWTItZDZVT1gxcWVYSlVMR1FYdVFFR1pjN2dXbTdaQ2JManVmUWVh?oc=5)
 
@@ -157,14 +165,6 @@ Source: [Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX
 2026-12-07
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimgFBVV95cUxNWVlDelhKby1VU0kzeXE1RVlpRk52d3NDRGdBN09PNFFsaG1LRFZXQ3ZLTVV3RUtQWUtzRi04c2tPUmZ4bEgtZ1ZlTVFIdkM4UFppckRmb0VtR2g5ZmRIdnRSRUxSWmhjMnFEZFlUOW1RMjdETkZiWUUwRGpBS3g0Sm4wUzNRYkpwM3lLU2x1NTJ0V0IxeWRRZ3R3?oc=5)
-
----
-
-### [THINK PH – From COPD to Pulmonary Hypertension - European Lung Foundation | ELF](https://news.google.com/rss/articles/CBMikAFBVV95cUxOeFhkR0EzQU9fVXNLaE45MWFFTHZXbEhiRzZtVmFSX2FEWTJqekxONU5NYVJla1EzRjBUVmFyWHptNXA3d0pVN2h4Ujk1dWtPYjR6cnVGdDBNdG5sTVg2dW81WGtJWmhhWDF4Z1NvaWZ3eXVvRXJTSHdzSm51bkt3ZmhaazIwT1J6Y1I2NXc2MjY?oc=5)
-
-2026-12-03
-
-Source: [European Lung Foundation | ELF](https://news.google.com/rss/articles/CBMikAFBVV95cUxOeFhkR0EzQU9fVXNLaE45MWFFTHZXbEhiRzZtVmFSX2FEWTJqekxONU5NYVJla1EzRjBUVmFyWHptNXA3d0pVN2h4Ujk1dWtPYjR6cnVGdDBNdG5sTVg2dW81WGtJWmhhWDF4Z1NvaWZ3eXVvRXJTSHdzSm51bkt3ZmhaazIwT1J6Y1I2NXc2MjY?oc=5)
 
 ---
 

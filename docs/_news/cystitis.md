@@ -3,9 +3,9 @@ layout: default
 title: "bladder infection (cystitis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about bladder infection (cystitis). 11 articles, 1 related drugs."
+description: "Health news about bladder infection (cystitis). 10 articles, 1 related drugs."
 permalink: /news/cystitis/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # bladder infection (cystitis) News
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about bladder infection (cystitis)?">
-<strong>bladder infection (cystitis)</strong> currently has <strong>11 news articles</strong> and 1 related drugs.
+<strong>bladder infection (cystitis)</strong> currently has <strong>10 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “bladder infection” a
 </ul>
 </div>
 
-## Related News (11)
+## Related News (10)
 
 ### [68-year-old woman with fall and bladder infection, The Dalles OR - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivgFBVV95cUxOTjZvcS1QOHJZMVROVmQ1ek1jRFM4NnNkaXdJc25UMkNRUnVpbVJzTmgzc2hiNG9xSm1BRms1T3k4d3pDSnpzenc1ZUFGS2p2aU9pVDZQcmVVUVBxcTctcU1ydjAtTHU0a3VLUnBEQXZaaG9hTU1SdkZITHlGc29qOERiQjJVeHYwNXl0VWdHYi16QVZ6cjZZUHVpRU5hT3huYWh2bkQ4WGhkWWJKZllpblVHbXo2NDZlMDRyUE93?oc=5)
 
@@ -109,14 +109,6 @@ Source: [EIN News](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOSWFtektp
 2026-12-10
 
 Source: [The National Law Review](https://news.google.com/rss/articles/CBMitwFBVV95cUxPLXBGMkRqc1pQb0NTVm9pNmdQNGhhTDNSem1BMWo4c3hGaE1RWk9JQ2tiM2VIdEVjbEJjZmVSQWdnRWVMVlVPcHBVR3NaZEQxMHJRRWpUamozNFJ3Ulp6TTR6SDVWR0tOb0czYUNVX0FHSElnejZXbE1aQ2ZQRVRjaHVCU3hXSU1BQWREeEk5TEFfSWN5NmltNmd0eGZEMFd1TVdyTENaRDVOZGlsLWxSUjNfQ1RwME0?oc=5)
-
----
-
-### [NHS Inpatient Cost-Savings After RADA 16 Application for Radiation Cystitis](https://news.google.com/rss/articles/CBMitAFBVV95cUxQUnl4LWxjZG9sUEdPR0pBUFdPV3o5OTgzTm80aUJvQTlLRTlkRC1jOGlLTUJOUmdUVHJNWEtBaFpyMWQ3eVBiVWVsZmRvRjYwSmNGZTdNTlZVX25YR0lqcWw4WUlSWDNQb2xJRGdqd2FqR0JRajNWeEFER3pmVVVNLWtyMDVVdmRDZ2M4Q0NRVXREdGJuLTlUa2ZDOHBwOUJVTXBxM201bU03dm9rakZHeEZfZWM?oc=5)
-
-2026-12-03
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMitAFBVV95cUxQUnl4LWxjZG9sUEdPR0pBUFdPV3o5OTgzTm80aUJvQTlLRTlkRC1jOGlLTUJOUmdUVHJNWEtBaFpyMWQ3eVBiVWVsZmRvRjYwSmNGZTdNTlZVX25YR0lqcWw4WUlSWDNQb2xJRGdqd2FqR0JRajNWeEFER3pmVVVNLWtyMDVVdmRDZ2M4Q0NRVXREdGJuLTlUa2ZDOHBwOUJVTXBxM201bU03dm9rakZHeEZfZWM?oc=5)
 
 ---
 

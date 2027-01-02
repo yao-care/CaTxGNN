@@ -15,7 +15,7 @@ last_modified_at: 2027-01-02
 ---
 
 <p class="key-answer" data-question="What news is there about Desvenlafaxine?">
-<strong>Desvenlafaxine</strong> currently has <strong>34 news articles</strong>, with 8 predicted indications.
+<strong>Desvenlafaxine</strong> currently has <strong>33 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ This page combines the AI-predicted indications for Desvenlafaxine with the late
 <p><a href="{{ '/drugs/desvenlafaxine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (34)
+## Related News (33)
 
 ### [UK Biobank Study Links Widespread Pain Signatures to Arthritis, Depression](https://news.google.com/rss/articles/CBMinwFBVV95cUxObVNueVktMzBqWVptSFo3bFZndnBvVHRJZFBnSU1uTVhpUnBzZU9uYTlqejU4SGhTWTE2NzlVb1cwZG5qb0ZhSTlHQ2JCYnRHZlZzeTltaUc3Q3ZsVFJMeWptZDJiRHZHTWZVZm5tdmNvMXZpMEVWZWdSWXlkeWNzYVBIbTVXcWpnMXlYTTQ0ekVRRHo0Q01JZ3VEVnZfeUk?oc=5)
 
@@ -379,16 +379,6 @@ Source: [스타뉴스](https://news.google.com/rss/articles/CBMid0FVX3lxTE5lRjNS
 <span class="news-basis">Link: “depression” → original (approved) indication</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMipwJBVV95cUxNTm42elZ0ZHo5MEhNSlNNQlV1cXp3Z1B6b0lYNUFFbzVBMlBxQklDNzVKU091dnE1djMtZHpYMFJqV2VGZFNVZU5QSW93S0lPOVpjbElWY2hQNXlieWEzVjhHNDh4RlBKREpJZUhmek9VWl9qYm1BamdjcURxXzZ5TTdSeTBxRVVLODU3bHdxLTJTdWktcFhNRjBPelBaanpia1djMFd2b1RIdVVfRWh0UkJ0cEF0NDJPT0FuUXY2VGtfd19NTjczd2lHcGR0amEzY28yZ2FNNGhFbVpfVld6dk9hVVBwX21RWVhaY0MxQjMzbG1HbkRiWU9GX2pXRWJMM2cyZkNfT1hJNlV3MTE4SGdMZUNFbmZBSlFYRVVCRzc5SURJUndJ?oc=5)
-
----
-
-### [Perinatal depression linked to infant mortality, finds JAMA study - Medical Dialogues](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNl9mZVFnNWRrNGlHa196QjJQODdYdlVkVnpKRldNYUZSM1gyMWYzVmh6ZnJ4TTNNQ0VEUm5YaWhXcHl4SHBWeTFka2hvLUJUSTE5QTV4YkdtWHhBMmhEV2dpWEdjU1NmLW5iOUJLbW92VjE0Y01DYllNYjA4a0M2M1h5OVR5NlNTenhOWVdJbWpWNFEwVXBzWXg2Q1I5ZVMzdm42eU8tWnpiLUpnU25yaTVrc0tFbG1zODc00gG7AUFVX3lxTE82X2ZlUWc1ZGs0aUdrX3pCMlA4N1h2VWRWekpGV01hRlIzWDIxZjNWaHpmcnhNM01DRURSblhpaFdweXhIcFZ5MWRraG8tQlRJMTlBNXhiR21YeEEyaERXZ2lYR2NTU2YtbmI5Qkttb3ZWMTRjTUNiWU1iMDhrQzYzWHk5VHk2U1N6eE5ZV0ltalY0UTBVcHNZeDZDUjllUzN2bjZ5Ty1aemItSmdTbnJpNWtzS0VsbXM4NzQ?oc=5)
-
-2026-12-03 <span class="news-indication-tag">depression</span>
-
-<span class="news-basis">Link: “depression” → original (approved) indication</span>
-
-Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNl9mZVFnNWRrNGlHa196QjJQODdYdlVkVnpKRldNYUZSM1gyMWYzVmh6ZnJ4TTNNQ0VEUm5YaWhXcHl4SHBWeTFka2hvLUJUSTE5QTV4YkdtWHhBMmhEV2dpWEdjU1NmLW5iOUJLbW92VjE0Y01DYllNYjA4a0M2M1h5OVR5NlNTenhOWVdJbWpWNFEwVXBzWXg2Q1I5ZVMzdm42eU8tWnpiLUpnU25yaTVrc0tFbG1zODc00gG7AUFVX3lxTE82X2ZlUWc1ZGs0aUdrX3pCMlA4N1h2VWRWekpGV01hRlIzWDIxZjNWaHpmcnhNM01DRURSblhpaFdweXhIcFZ5MWRraG8tQlRJMTlBNXhiR21YeEEyaERXZ2lYR2NTU2YtbmI5Qkttb3ZWMTRjTUNiWU1iMDhrQzYzWHk5VHk2U1N6eE5ZV0ltalY0UTBVcHNZeDZDUjllUzN2bjZ5Ty1aemItSmdTbnJpNWtzS0VsbXM4NzQ?oc=5)
 
 ---
 

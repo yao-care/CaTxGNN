@@ -3,7 +3,7 @@ layout: default
 title: "IMNM (immune-mediated necrotizing myopathy) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about IMNM (immune-mediated necrotizing myopathy). 13 articles, 3 related drugs."
+description: "Health news about IMNM (immune-mediated necrotizing myopathy). 12 articles, 3 related drugs."
 permalink: /news/immune-mediated-necrotizing-myopathy/
 last_modified_at: 2027-01-02
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-02
 ---
 
 <p class="key-answer" data-question="What news is there about IMNM (immune-mediated necrotizing myopathy)?">
-<strong>IMNM (immune-mediated necrotizing myopathy)</strong> currently has <strong>13 news articles</strong> and 3 related drugs.
+<strong>IMNM (immune-mediated necrotizing myopathy)</strong> currently has <strong>12 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ This page brings together the latest health news about “IMNM” and lists the 
 </ul>
 </div>
 
-## Related News (13)
+## Related News (12)
 
 ### [IMNM Jan 2027 24.000 call (IMNM270115C00024000) Interactive Stock Chart - Yahoo Finance - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMibkFVX3lxTE1FZmtwcldmME9zZHEyRThOR3RkSHY1WEtoMy1oQlRENDZlYVpybmNudmVQc2h1V3J1eHdOZ2VxSTlCeWNpaEplcVVMRnV6VmI3QUMzOFNzVmFpVE5Xb2xwbUFkWkdjVm1uM2NEcGxR?oc=5)
 
@@ -127,14 +127,6 @@ Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1SckZ
 2026-12-03
 
 Source: [Yahoo Finance UK](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1jLTVoX2pwR3FUQXEtMjZ0Rzc5S1RrZVVVd1BZYlViVFVLb1FZSGx3bFRhRkhxRVBWSS1pNWJabEtMeWVNc1NIdnViU3RBRkNyR0E?oc=5)
-
----
-
-### [IMNM Apr 2027 10.000 call (IMNM270416C00010000) interactive stock chart - Yahoo Finance Australia](https://news.google.com/rss/articles/CBMibkFVX3lxTE51Mi1sVHNVay15MHQxNi1WcXFIWkhNZjYyRVp6VVBLbUZlelVndC1YSXIwb2NXUVgzdXhnOG5GVE9SU3Qxa1VIekhYUmxYc2c5ZFNCbUlaVThjTm9MdXlxVFNsRHhMUVpHRkdHN2hB?oc=5)
-
-2026-12-03
-
-Source: [Yahoo Finance Australia](https://news.google.com/rss/articles/CBMibkFVX3lxTE51Mi1sVHNVay15MHQxNi1WcXFIWkhNZjYyRVp6VVBLbUZlelVndC1YSXIwb2NXUVgzdXhnOG5GVE9SU3Qxa1VIekhYUmxYc2c5ZFNCbUlaVThjTm9MdXlxVFNsRHhMUVpHRkdHN2hB?oc=5) · [Yahoo Finance Australia](https://news.google.com/rss/articles/CBMibkFVX3lxTE1kN0NYVDRsRjB0WnVuWS1LVDBNdFdMWHVOYTFJU1NPMHFaWGRXRm1hLWdMSVFlZ05JOXRaRVdHXzhyRzlqaWlqSi1FMF9QVXBqaFlnaGI4UENZcU9jMjZ5TmxPUzh5c3FONFRwUjRn?oc=5)
 
 ---
 

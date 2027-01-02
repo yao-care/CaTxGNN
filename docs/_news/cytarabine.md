@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cytarabine. 9 predicted indications."
 permalink: /news/cytarabine/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-02
 ---
 
 # Cytarabine News
@@ -42,6 +42,36 @@ This page combines the AI-predicted indications for Cytarabine with the latest h
 </div>
 
 ## Related News (50)
+
+### [Residual Disease Testing May Refine Neuroblastoma Prognosis](https://news.google.com/rss/articles/CBMiowFBVV95cUxOUUFIdHN6d2xtNERnNm1zSkpQOTJ2aU8wQUM0ZFAxYjBKZkRqMXNaMllyZi1aczNGZlQyaHFMS1pUV2N6YTVtenpHUHlrb21TX1hTNDFuWTVGaGg5M1pmQkJrR0tOU3psbkoxUmZ1ZkJYZ3NXUXBTU1pkQ2h6YnNYbXQxbWRLa1YxUGJGdTdWVGxldkpfYm9XZENJQVhMQk5Zdnhz?oc=5)
+
+2026-12-31 <span class="news-indication-tag">neuroblastoma</span>
+
+<span class="news-basis">Link: “neuroblastoma” → predicted indication “neuroblastoma” (L5)</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMiowFBVV95cUxOUUFIdHN6d2xtNERnNm1zSkpQOTJ2aU8wQUM0ZFAxYjBKZkRqMXNaMllyZi1aczNGZlQyaHFMS1pUV2N6YTVtenpHUHlrb21TX1hTNDFuWTVGaGg5M1pmQkJrR0tOU3psbkoxUmZ1ZkJYZ3NXUXBTU1pkQ2h6YnNYbXQxbWRLa1YxUGJGdTdWVGxldkpfYm9XZENJQVhMQk5Zdnhz?oc=5)
+
+---
+
+### [Most Selected Infants Avoided Treatment During Neuroblastoma Surveillance](https://news.google.com/rss/articles/CBMinwFBVV95cUxOeWdvQ2R5V2R4TFV0ZjNzbFI1OWhOa1hna1BDLVBQbGVNdndISUUwdURTZG52eW0zb3hHU0hmMGVFTVhkdU5HX19zcHppWXJyUGFzNHV1LU5oeE5ZSkU4VVVWWVJ6MWNTS0lrOTMzOFQ0aUtPODVSY3VtWTRCWHNKQndjNFBwRlVDaGlkbmdwVHFPa3VQTEZ6dmp4QW14ZE0?oc=5)
+
+2026-12-31 <span class="news-indication-tag">neuroblastoma</span>
+
+<span class="news-basis">Link: “neuroblastoma” → predicted indication “neuroblastoma” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxOeWdvQ2R5V2R4TFV0ZjNzbFI1OWhOa1hna1BDLVBQbGVNdndISUUwdURTZG52eW0zb3hHU0hmMGVFTVhkdU5HX19zcHppWXJyUGFzNHV1LU5oeE5ZSkU4VVVWWVJ6MWNTS0lrOTMzOFQ0aUtPODVSY3VtWTRCWHNKQndjNFBwRlVDaGlkbmdwVHFPa3VQTEZ6dmp4QW14ZE0?oc=5)
+
+---
+
+### [Cyprus mother asks health minister to let son with neuroblastoma go to Barcelona - Cyprus Inform](https://news.google.com/rss/articles/CBMitwFBVV95cUxPeWtiUFF0anNDR3d0dVdlMjgxRThHSW81WlNKSDAzY3VoM3ExSHh1akMxSy1BcmV6Zm5NN09KSlZlLUNZaThkV3FCajNqNmhZX1RPRnFjNmJIVTd6RzBXc29zb05jRmdxdkF4X3djLXNNMVU3aUJ0NTNnMFVNNTRGcjNQbExnQk9ncmMyNHNMeFJWYVhzWlBWYTdhLVdVYnh0SUIwdHlQdEl3ODFESUhtWlpsUFZmWW8?oc=5)
+
+2026-12-30 <span class="news-indication-tag">neuroblastoma</span>
+
+<span class="news-basis">Link: “neuroblastoma” → predicted indication “neuroblastoma” (L5)</span>
+
+Source: [Cyprus Inform](https://news.google.com/rss/articles/CBMitwFBVV95cUxPeWtiUFF0anNDR3d0dVdlMjgxRThHSW81WlNKSDAzY3VoM3ExSHh1akMxSy1BcmV6Zm5NN09KSlZlLUNZaThkV3FCajNqNmhZX1RPRnFjNmJIVTd6RzBXc29zb05jRmdxdkF4X3djLXNNMVU3aUJ0NTNnMFVNNTRGcjNQbExnQk9ncmMyNHNMeFJWYVhzWlBWYTdhLVdVYnh0SUIwdHlQdEl3ODFESUhtWlpsUFZmWW8?oc=5)
+
+---
 
 ### [Decitabine and cedazuridine combination therapy in the treatment of acute myeloid leukemia: an evaluation of current evidence - Oncology Central](https://news.google.com/rss/articles/CBMi7wFBVV95cUxQNGZJT2tnTThWTU5jeGRvRXVjcHR2Wk40VDQ2RHE3M0VNNDUybVBuRkoyQnJGSDg0bEEydnRPeUR5anZ6ZlZDN0hqdTZKdUVQOEtDMW1Cb1pHTl83Qkc5QlNFUnFKdlFZM0l5eGl6clB6VlM4NEp2SUtPTGFOeWdqcmFPYU1zb00tMjl1Qi1jNkxHbldfYXZudTZlR3Z4UjFmTVk4UmpJMTVaZ3lDbDhKZ3U5a3k3UElGM1dmeHpqLXhOVmlpZXl2TkxSek54bU92UkwzNWVrVVAyUElfdjBWMjdoYkNvckI5V2VFVDExOA?oc=5)
 
@@ -510,36 +540,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirAFBVV95cUxNR
 <span class="news-basis">Link: “blood cancer” → original (approved) indication</span>
 
 Source: [Mirage News](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNaHBFTFFXTjVlLXUxNDYtVGgwamZ5RWpmOEFIRnFva3YtWE1YQmZ2dUZCbDQ1NmZqYlp5M09TWXFCb1BZTVRESDZ1a2JtSk5jN0lZbktHSWNLdW9DUFhJZUJNbGQzQ1pRV1lUWnhUYlJmQmtZam5HZHRsRjFnTkd4dGlXTDNFbUhoeG1Z?oc=5)
-
----
-
-### [Identification of poor prognosis and immune evasion phenotypes in acute myeloid leukemia using scores related to antigen processing and presentation pathways](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbFpEVElNVjJrdjI5UDJOcjlMZ3N6dGNRc0dodXVoTjNuN181dHFxa2xYd0REM1FQSTZ3MTI3Vm1ETDFoU0h2Z1ZvYUN6aDN2Rm9RU3FLa1dvZXRlX0M1elVHazZMRU9fY3BBRFVIMlBNeEJRMlgzZS1ndkgxTkIzV2NiMW5scXBOOTQ4eUlXMVlGNml4SVFuRHg5WXBIY3BmMktNT25fMWVHZw?oc=5)
-
-2026-12-08 <span class="news-indication-tag">leukemia</span> <span class="news-indication-tag">myeloid leukemia</span>
-
-<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
-
-Source: [springermedicine.com](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbFpEVElNVjJrdjI5UDJOcjlMZ3N6dGNRc0dodXVoTjNuN181dHFxa2xYd0REM1FQSTZ3MTI3Vm1ETDFoU0h2Z1ZvYUN6aDN2Rm9RU3FLa1dvZXRlX0M1elVHazZMRU9fY3BBRFVIMlBNeEJRMlgzZS1ndkgxTkIzV2NiMW5scXBOOTQ4eUlXMVlGNml4SVFuRHg5WXBIY3BmMktNT25fMWVHZw?oc=5)
-
----
-
-### [Drug combination may overcome immune evasion in aggressive leukemia - Medical Xpress](https://news.google.com/rss/articles/CBMijwFBVV95cUxQOUpxNXJNM3dVdU51azZQSXFBR082RXpkY2V1clg2ejl5M2w1U1hBb000djZHQzdVYUZ2SU4xVldOck1KbGxXNmVZN2FvN0N5M2p1WHR3MUpsa0d2R1BFOXZnRFo1VTNVbmF1RUE5V0JGZmlVejBYZmU2VmRscDRKa0JLMzRkempIOWFNZG9lYw?oc=5)
-
-2026-12-08 <span class="news-indication-tag">leukemia</span>
-
-<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
-
-Source: [Medical Xpress](https://news.google.com/rss/articles/CBMijwFBVV95cUxQOUpxNXJNM3dVdU51azZQSXFBR082RXpkY2V1clg2ejl5M2w1U1hBb000djZHQzdVYUZ2SU4xVldOck1KbGxXNmVZN2FvN0N5M2p1WHR3MUpsa0d2R1BFOXZnRFo1VTNVbmF1RUE5V0JGZmlVejBYZmU2VmRscDRKa0JLMzRkempIOWFNZG9lYw?oc=5)
-
----
-
-### [Van Andel Team Finds How Rare Leukemia Evades Immune System](https://news.google.com/rss/articles/CBMihwFBVV95cUxOY000a1BiSlZwTGdYUFI0dkFKY3JJVnpLUVREUHktMERQSkh0QVVDVXZNZXJlLVpLaThxZnQ0ZzQ3bkd1VWVzblB5N3FBcHNWeWdPUFhKZ2NGRmN5c1NOcTVUN0xUcVpYYnRkODg5SWxGMWFCS3BQUE91dXdXeGxvLUdfZFczWlk?oc=5)
-
-2026-12-08 <span class="news-indication-tag">leukemia</span>
-
-<span class="news-basis">Link: “leukemia” → original (approved) indication</span>
-
-Source: [Wisevoter](https://news.google.com/rss/articles/CBMihwFBVV95cUxOY000a1BiSlZwTGdYUFI0dkFKY3JJVnpLUVREUHktMERQSkh0QVVDVXZNZXJlLVpLaThxZnQ0ZzQ3bkd1VWVzblB5N3FBcHNWeWdPUFhKZ2NGRmN5c1NOcTVUN0xUcVpYYnRkODg5SWxGMWFCS3BQUE91dXdXeGxvLUdfZFczWlk?oc=5)
 
 ---
 

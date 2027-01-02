@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Budesonide. 10 predicted indications."
 permalink: /news/budesonide/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Budesonide News
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about Budesonide?">
-<strong>Budesonide</strong> currently has <strong>7 news articles</strong>, with 10 predicted indications.
+<strong>Budesonide</strong> currently has <strong>6 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Budesonide with the latest h
 <li class="indication-matched">polyp of vocal cord<span class="indication-tag">📰 vocal cord polyp</span></li>
 <li>polyp of middle ear</li>
 <li>epulis</li>
-<li class="indication-matched">fibroepithelial polyp<span class="indication-tag">📰 skin tags</span></li>
+<li>fibroepithelial polyp</li>
 <li>uterine polyp</li>
 <li>polyp of frontal sinus</li>
 <li>polyp of external auditory canal</li>
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Budesonide with the latest h
 <p><a href="{{ '/drugs/budesonide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (7)
+## Related News (6)
 
 ### [Mika Nakashima Pauses Singing Activities After Vocal Cord Polyp Diagnosis, Hopes to Return for Upcoming Festival - 玩具人 TOY PEOPLE](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBaRjAyaW1rd1poOS03c1hzT1BxNWVJNTVFeFdreWZKWXFac0lUbXpwNDE0RXhVLUNOQVBXZExRS0xjeHNoTmpHczFPTGszMWps?oc=5)
 
@@ -101,16 +101,6 @@ Source: [Business Insider](https://news.google.com/rss/articles/CBMilgJBVV95cUxN
 <span class="news-basis">Link: “inflammatory bowel disease” → original (approved) indication</span>
 
 Source: [Crohn's & Colitis UK](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOSzNJaHdlWXBmdWpiZm1BbmtkT0FPZ3FheDlUWTgxcUdSWG0ybzdBelhPRlNCalBzUWFvNnRvS19jSVVHeGk1VnVWRlJyTGdkZWtreEZ4RkV0ZUpBUmpET18yMXVpVDlUdXktSE1VQlROR3V0dkhUZElaeWlTZVhveW1OOU55b3FkN29hRDlmdEhWMWhONjg4dmZDUEtHNEZ6dGpDQ2VsV3RCQlZBd0N4UHBlY1NsYVlCX3RrVi1lUVZ5Szh3cC1nTnpzenV5aTZG?oc=5)
-
----
-
-### [People’s Pharmacy: Reader says coconut oil helped deal with wart, skin tags - The Spokesman](https://news.google.com/rss/articles/CBMingFBVV95cUxQckNSZkVudG1VcUVOWFFwN1JBQnJOc0RMSmFTWEdSa05ya2pBazNsTEtkS2pYOG54WC14Tkc5cktkZ2N5VkxxOHc4cGRZNHlndHZxbmgzbVF3dlFFR0l6N1JGYWRxb2s3bFJzR2hSajA3c3NXOWlwSDJQTWM1d1JzR18wZlJUNWJpSy1IV2ptQ1hOUFRiUjdMOUZJLUw1Zw?oc=5)
-
-2026-12-03 <span class="news-indication-tag">wart</span> <span class="news-indication-tag">skin tags</span>
-
-<span class="news-basis">Link: “skin tags” → predicted indication “fibroepithelial polyp” (L5)</span>
-
-Source: [The Spokesman-Review](https://news.google.com/rss/articles/CBMingFBVV95cUxQckNSZkVudG1VcUVOWFFwN1JBQnJOc0RMSmFTWEdSa05ya2pBazNsTEtkS2pYOG54WC14Tkc5cktkZ2N5VkxxOHc4cGRZNHlndHZxbmgzbVF3dlFFR0l6N1JGYWRxb2s3bFJzR2hSajA3c3NXOWlwSDJQTWM1d1JzR18wZlJUNWJpSy1IV2ptQ1hOUFRiUjdMOUZJLUw1Zw?oc=5)
 
 ---
 

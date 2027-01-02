@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Fludrocortisone. 8 predicted indications."
 permalink: /news/fludrocortisone/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Fludrocortisone News
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about Fludrocortisone?">
-<strong>Fludrocortisone</strong> currently has <strong>19 news articles</strong>, with 8 predicted indications.
+<strong>Fludrocortisone</strong> currently has <strong>18 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ This page combines the AI-predicted indications for Fludrocortisone with the lat
 <p><a href="{{ '/drugs/fludrocortisone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (19)
+## Related News (18)
 
 ### [Surgical removal of a 2.5kg ovarian teratoma from a 14-week pregnant woman.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWGU5SjNrSXVJZVRfUkp0Y1BkMDBha3o2UjRaRWtqSFU0UElSUk81dFdiampFcHpaSG9nbXAySmZKWXFXVzFpR2lKamVhTzVIWVZIX2Y1N3hoMURxOUJON1BUTHJlbHEzdk1oaTNwMjBDc3Q3UmtUYmxoVHMyTkVLT3N2M3ZkdEZGS0hv?oc=5)
 
@@ -219,16 +219,6 @@ Source: [Leeds Live](https://news.google.com/rss/articles/CBMiigFBVV95cUxQU0UyVE
 <span class="news-basis">Link: “eye conditions” → predicted indication “eye disease” (L5)</span>
 
 Source: [Bangalore Mirror](https://news.google.com/rss/articles/CBMizwFBVV95cUxOM25OcUl6Z1VjRndMSlZlNzBzdm0tSy1JQjRIYWhaODl5aXZ3YzRDMUwtZGhLb08yc01HcGVXWkxUTDhlOWdBWF9uaS1tMG1oMGhPTDN1MGpDM2x6cDB4cUF6YWpVRVhtUWhfZTRDRWdvMUQ0RU55QTVuNDRUem9VOC1GbDBHTDZ2ZFBtX1BpWUJfTUR3STVwTHlLZFFVTzBRR1hidnB0cUE2ak9HcmRKYnM3RW1Ob3o2bldEU2JTQ08xSkFOMWMxVVFYS2VMcjTSAdQBQVVfeXFMTm43bzhFSFdUWVpzNHEtVDFVOXhSd3hNRkM0eTU1Q2lwX012TWFtcnZ0TTA3WVd4Y3A3eVlnMHNSenRVenVjV09rZzZzMmx6V2Y5WnFlcGRUM2xzSEMxbWUxSkExajd3Ylk3UEtzR0NtNEhzMzNHdGFDc09uVG5MN3ktc2FOUGRtVVNjTHdaSERXOVNremgyV2hOdlQyd0xsaldQNER2Q0pFTE1SZUxOUWJ5d19vSXN4allFNHVSUzRIdnN4R3RGd0l6cXZzSEY2QVlxUkU?oc=5)
-
----
-
-### [DWP lists 46 eye conditions that could make you eligible for £700 plus PIP payment - North Wales Live](https://news.google.com/rss/articles/CBMijwFBVV95cUxOQzRFUUF4bjV3SzY5Q1BaaU9KWmtuMTlDZkRKQllBejlCbVE3cXlmclo4WTE4N1BoWVQ1UjJYb0dHQkFwRmhZUDhzRzE4SFpyLUllNUV4VDE5UVFuNEtwZ1ZFNjFxU29vNVRhcWZwVVcxTUhZM3h4UjQ1d0tiQ1RPRHBTc25UMVd1MWt6dXFQUQ?oc=5)
-
-2026-12-03 <span class="news-indication-tag">eye conditions</span>
-
-<span class="news-basis">Link: “eye conditions” → predicted indication “eye disease” (L5)</span>
-
-Source: [North Wales Live](https://news.google.com/rss/articles/CBMijwFBVV95cUxOQzRFUUF4bjV3SzY5Q1BaaU9KWmtuMTlDZkRKQllBejlCbVE3cXlmclo4WTE4N1BoWVQ1UjJYb0dHQkFwRmhZUDhzRzE4SFpyLUllNUV4VDE5UVFuNEtwZ1ZFNjFxU29vNVRhcWZwVVcxTUhZM3h4UjQ1d0tiQ1RPRHBTc25UMVd1MWt6dXFQUQ?oc=5)
 
 ---
 

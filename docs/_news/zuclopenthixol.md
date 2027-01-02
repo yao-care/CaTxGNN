@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Zuclopenthixol. 9 predicted indications."
 permalink: /news/zuclopenthixol/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Zuclopenthixol News
@@ -42,6 +42,16 @@ This page combines the AI-predicted indications for Zuclopenthixol with the late
 </div>
 
 ## Related News (35)
+
+### [Three Genes Link Schizophrenia Methylation Sets to OCD and Anxiety Signals](https://news.google.com/rss/articles/CBMioAFBVV95cUxOWmljRGhjODFjeUJVUW4xcTBqWVFDbGNsOG9ERm9aTnhqT0ZxZlJla01GTTcwZnN0d2tYT01sYlpxaVBQYXBKVmdaSWQ3TTJjY2pfOTJwU2VzRlRuSWtSMlplRkZQX3ZNLVg3Y0llM0NtYk1TYVNDaVJDNkdjLW5KZ0V0MHFrSlY4dHJONUxORFo5NlFweUltdjdqeG9TcS1E?oc=5)
+
+2027-01-02 <span class="news-indication-tag">anxiety</span> <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxOWmljRGhjODFjeUJVUW4xcTBqWVFDbGNsOG9ERm9aTnhqT0ZxZlJla01GTTcwZnN0d2tYT01sYlpxaVBQYXBKVmdaSWQ3TTJjY2pfOTJwU2VzRlRuSWtSMlplRkZQX3ZNLVg3Y0llM0NtYk1TYVNDaVJDNkdjLW5KZ0V0MHFrSlY4dHJONUxORFo5NlFweUltdjdqeG9TcS1E?oc=5)
+
+---
 
 ### [Welfare check for woman with bipolar disorder and schizophrenia off medication Ypsilanti MI - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOWnZteWx2VkdOOVBVZ1VtQUJtNUVPZFlkdGc5ZUsxM2Z6NE50Qzc5MGdicDNtcUhYcHhXRkZKZUd1eUM4YjA4bVdJUnNIUVdfZG1QM05OV1hFTG9pU0hhLWM4TlhCM0JFMGN0dFAtNEoyMkZ5WTZHNWtMOFlWaU1faG03bzNraVlYNDFpdEhOVFVIaVJrX3ktV0RyblZFa25pbnczWTZpaC1fQkFoME03bW1qb1p6RF9pelRSV2tqbnNfY1VxWUdpNHQwRkpfdVVIZm1aZ0c0QjlRSHlHeHRLT29SRQ?oc=5)
 
@@ -380,16 +390,6 @@ Source: [Koreaboo](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOS2pXYkJx
 <span class="news-basis">Link: “psychosis” → original (approved) indication</span>
 
 Source: [South China Morning Post](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMlhnNzg1Ql9OWmV1WGEtanFnTlhXOVBxeEg2cEl4Uk9xU181VjRNa3pESkxwSmNaX0ZvUEtfM2tfaEZWNk1DdnVrY1F3TmRDWmk0UWZ2UFNEZFZLRTJvM2RsZTA1bUgwa2VVMjNxM0hKNHNBMHlJU2pMNnE2c1o1VVdMeU43N2FXVE5WeHduc2RiTXVCamIteW9vZGRSbjlUZUJGeGhzNmlpNC0xX3llZVFGajU2ZGF2X0NzYno5VFpNQThGMUdNWjJ6SXBXOWlxelHSAdIBQVVfeXFMTV92bWpwRkN0US1fVHU4Y0ZwSFd0NzhacVpBbW1uaF9Hc2N0WnQ2S0ZqdUVsNWVDZDVDVVpzbGhqdUZzRTl2aU9BbWhMZngweXF1endvdTNoa0FwRDhUcHpwUjNNRjl6ZjhUMDM0ekIzeWRFWXFIZ29WNUluRU5NUFlLQXJxZzVsbnRIM2VIODA0X19PODVDVC1fRVVFUWktWU1XQlZ2dFNUZ2QwUUE0cDNNOXNRbEtETzR3TTBYTU8tdGtFRGpqUkQzSzExdThzVW93?oc=5)
-
----
-
-### [Narcolepsy Mimicked Psychosis in Lisbon Patient Until Sleep Tests Exposed It, Case Report Says - Tech Times](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPbERodTZnNE9EMWhleDJqWWNneU16bUFVR1NUaWo3VV9VRDdSNnNaRE12NDVEV1pQZG1ILW9MYXVZb2g5NjdfUUZPQUh2TTI4Y2tJTkJ3WGRJdFRjM210N2tCUENMc0dBM1F1aGtYaHFqbDNOOWZaUWw2QTQ2bzhTNEdqZG5scUZ5b1RTcTQ2NG4wT3NlbU5nNUdXUUZjX0lLamotVjRlRlF0OFFqNlRBY3hCQnF6NUZ0blY2MmZZdDVpWFc3amZnQmJYaHFvNXVmdnlXbzRlSjVybzRZS3c?oc=5)
-
-2026-12-03 <span class="news-indication-tag">psychosis</span>
-
-<span class="news-basis">Link: “psychosis” → original (approved) indication</span>
-
-Source: [Tech Times](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPbERodTZnNE9EMWhleDJqWWNneU16bUFVR1NUaWo3VV9VRDdSNnNaRE12NDVEV1pQZG1ILW9MYXVZb2g5NjdfUUZPQUh2TTI4Y2tJTkJ3WGRJdFRjM210N2tCUENMc0dBM1F1aGtYaHFqbDNOOWZaUWw2QTQ2bzhTNEdqZG5scUZ5b1RTcTQ2NG4wT3NlbU5nNUdXUUZjX0lLamotVjRlRlF0OFFqNlRBY3hCQnF6NUZ0blY2MmZZdDVpWFc3amZnQmJYaHFvNXVmdnlXbzRlSjVybzRZS3c?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Orlistat. 1 predicted indications."
 permalink: /news/orlistat/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Orlistat News
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about Orlistat?">
-<strong>Orlistat</strong> currently has <strong>29 news articles</strong>, with 1 predicted indications.
+<strong>Orlistat</strong> currently has <strong>36 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,77 @@ This page combines the AI-predicted indications for Orlistat with the latest hea
 <p><a href="{{ '/drugs/orlistat/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (29)
+## Related News (36)
+
+### [FDA approves Novo’s Glemway for obesity - The Pharma Letter](https://news.google.com/rss/articles/CBMiigFBVV95cUxONkdlY2FISlU2WUdMaldiZkIzS01odUZkWjRrbmdidHRSTWhfRFVDX0phdFFpcUdwZVNpUVdEelFacy1RTlhQNjh2RTZtczBuQXl3LVJoUi1ENmFvRUc2NXc5b1pVZ0g2Mzl1bE9WRHlncjRoRjdpTmN1TUVDemY5TzdsUU5wY3oxcFE?oc=5)
+
+2027-01-02 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [The Pharma Letter](https://news.google.com/rss/articles/CBMiigFBVV95cUxONkdlY2FISlU2WUdMaldiZkIzS01odUZkWjRrbmdidHRSTWhfRFVDX0phdFFpcUdwZVNpUVdEelFacy1RTlhQNjh2RTZtczBuQXl3LVJoUi1ENmFvRUc2NXc5b1pVZ0g2Mzl1bE9WRHlncjRoRjdpTmN1TUVDemY5TzdsUU5wY3oxcFE?oc=5)
+
+---
+
+### [Cancer Survivors Had Lower Rate of New Anti-Obesity Prescriptions](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQN2JsX21Ld0MycTF6VFBGbXRub0NjS0JQcm1DcU5MYi1ueC1wQjdLRmtiUmJpQTM1MUtYanI2b2xSdXI0RXNBQVdKdmM0QnptRG5VUG1lNFRpYng5amF1VUkzV1JrOXZ6WnhFQmVEWkZldXBHTnJESmJYTHhjQ2ZQSlRhb1ZYNEptOTltZHFjZEhzUGx4OFhNcFp5NGxPYXRTOWVsRFhEU283TEE?oc=5)
+
+2027-01-02 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQN2JsX21Ld0MycTF6VFBGbXRub0NjS0JQcm1DcU5MYi1ueC1wQjdLRmtiUmJpQTM1MUtYanI2b2xSdXI0RXNBQVdKdmM0QnptRG5VUG1lNFRpYng5amF1VUkzV1JrOXZ6WnhFQmVEWkZldXBHTnJESmJYTHhjQ2ZQSlRhb1ZYNEptOTltZHFjZEhzUGx4OFhNcFp5NGxPYXRTOWVsRFhEU283TEE?oc=5)
+
+---
+
+### [Understanding Obesity — New treatments, new risks](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcjViX0ZrN1E3LVpRZ3RQZGsxT3Q1ZDdLY0NvSUJjVV9aSUJ0dEp0UWxEeHBRbFk3WjFieXE5Ykp1d21OVk9hRkdoUTZXZkR4ZjN5dUZfNmRDczlHVjhxX1dOang1UE50YWctRVJoa2U3enhJRjNmdkcwWTRzZ0FnR3U3TUp6dTZFYmxn?oc=5)
+
+2027-01-02 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [DW.com](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcjViX0ZrN1E3LVpRZ3RQZGsxT3Q1ZDdLY0NvSUJjVV9aSUJ0dEp0UWxEeHBRbFk3WjFieXE5Ykp1d21OVk9hRkdoUTZXZkR4ZjN5dUZfNmRDczlHVjhxX1dOang1UE50YWctRVJoa2U3enhJRjNmdkcwWTRzZ0FnR3U3TUp6dTZFYmxn?oc=5)
+
+---
+
+### [CagriSema (Glemway) Wins FDA Approval for Obesity - HCP Live](https://news.google.com/rss/articles/CBMiggFBVV95cUxNMmZfVDRLZFBabjdKN2ZKRl9xMjRYUXM2YUFTelFWU3NsWjRvMVlYa3ZFZ0xGYkdXc21QVktvcUZRN3RlWUszMFRpc1JzbDJPTzIwM3U5OUJaMDhaY3Q5Nm51cV9KdEFGSlF5ekdVYXp4VzE3LWQ1bm04bFdGcUFrMll3?oc=5)
+
+2027-01-01 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [HCP Live](https://news.google.com/rss/articles/CBMiggFBVV95cUxNMmZfVDRLZFBabjdKN2ZKRl9xMjRYUXM2YUFTelFWU3NsWjRvMVlYa3ZFZ0xGYkdXc21QVktvcUZRN3RlWUszMFRpc1JzbDJPTzIwM3U5OUJaMDhaY3Q5Nm51cV9KdEFGSlF5ekdVYXp4VzE3LWQ1bm04bFdGcUFrMll3?oc=5)
+
+---
+
+### [VKTX, GPCR, MBX Stocks Drop This Christmas Week As AbbVie-Raynovent Obesity Drug Deal Cools Takeover Talk](https://news.google.com/rss/articles/CBMi_AFBVV95cUxQX3duemgxVmltYXo2M0RNRU80R0ZtUUpyU0VMTzgydmFwb3QwejBsbFNuTElDT05MU2pVcDV5YlUyS3A5Tk9ualBzeGlPdmdDSnNOaTRWbEFwdUl1UnlBc3VpNDdyQXlNeU5hLUpXMjVtclJ4akFrV19KUEhfYzZhYy1taDBlS004T1Etalo1M0w0bmRmbXJmcXd2cU45aXBQUG9VVXd4TDZOdldLOE5tVE8xUUQxRnpGSTU0d3NnTTcwRVJzaER2VE5CRU94THV0ajgwb1hBRE05ZGtDZ3dIWjE0TUN6ZUxPYW1YbXNwOTF4bHNlMDduaHVMVHI?oc=5)
+
+2027-01-01 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [Stocktwits](https://news.google.com/rss/articles/CBMi_AFBVV95cUxQX3duemgxVmltYXo2M0RNRU80R0ZtUUpyU0VMTzgydmFwb3QwejBsbFNuTElDT05MU2pVcDV5YlUyS3A5Tk9ualBzeGlPdmdDSnNOaTRWbEFwdUl1UnlBc3VpNDdyQXlNeU5hLUpXMjVtclJ4akFrV19KUEhfYzZhYy1taDBlS004T1Etalo1M0w0bmRmbXJmcXd2cU45aXBQUG9VVXd4TDZOdldLOE5tVE8xUUQxRnpGSTU0d3NnTTcwRVJzaER2VE5CRU94THV0ajgwb1hBRE05ZGtDZ3dIWjE0TUN6ZUxPYW1YbXNwOTF4bHNlMDduaHVMVHI?oc=5)
+
+---
+
+### [VKTX Stock Clocks Best Day In Nearly 3 Months On Obesity Pipeline Optimism, Buyout Speculation](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQd2FDYnlTUFpJZUhwSXM4Z2ZrcFRkOVZORi1nMmY0V24wbkcwbFlOZExaZk1SZU82N0FrZTBROW8zUlozZG84R0VDVF82dzk1LXBYdUJxLVJlWGtKcDJwWF9sTE13TEJONEt1WURfVnB5ZjFYRWNZbWhvMWs2MGxYNWNtQmdOWmpOS2t3Y3FHNHp0Q3NNY1BzRzF3MmpSejVGWkVULUlJNlJyZmhLM3dMdV9rbVhjODJWZVJHWnh0RDBaZ1prY0FJeUlJQ3pGQXRVSnp0d1VVSFRNbUE4eVZObjlpTzNvcTVCUm5CUWxn?oc=5)
+
+2027-01-01 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [Stocktwits](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQd2FDYnlTUFpJZUhwSXM4Z2ZrcFRkOVZORi1nMmY0V24wbkcwbFlOZExaZk1SZU82N0FrZTBROW8zUlozZG84R0VDVF82dzk1LXBYdUJxLVJlWGtKcDJwWF9sTE13TEJONEt1WURfVnB5ZjFYRWNZbWhvMWs2MGxYNWNtQmdOWmpOS2t3Y3FHNHp0Q3NNY1BzRzF3MmpSejVGWkVULUlJNlJyZmhLM3dMdV9rbVhjODJWZVJHWnh0RDBaZ1prY0FJeUlJQ3pGQXRVSnp0d1VVSFRNbUE4eVZObjlpTzNvcTVCUm5CUWxn?oc=5)
+
+---
+
+### [English hospitals treated more than 1,000 toddlers for obesity in 2026 - The Independent](https://news.google.com/rss/articles/CBMirgFBVV95cUxPZmtTRXBkdV9aS29GY1I3QWlTSG5fejlRY2pRYXpVT0JsamllaW5PNUJLX2prbjg5S3JJT1psa0VUNUNKSXFuLVVDZHdlQWs5dEVHZ1VEZGQxRjVqMzRiVWNPTy1zbUdfR3ZpTmFrVlREVGxwRmVCZzFJSlBxaXR1R2ZjYzcyV0oxSEFpeVVtenBrRWZaUFBqVEVHYWNvN05BcWxuMFlCNklUYW1ISFE?oc=5)
+
+2027-01-01 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [The Independent](https://news.google.com/rss/articles/CBMirgFBVV95cUxPZmtTRXBkdV9aS29GY1I3QWlTSG5fejlRY2pRYXpVT0JsamllaW5PNUJLX2prbjg5S3JJT1psa0VUNUNKSXFuLVVDZHdlQWs5dEVHZ1VEZGQxRjVqMzRiVWNPTy1zbUdfR3ZpTmFrVlREVGxwRmVCZzFJSlBxaXR1R2ZjYzcyV0oxSEFpeVVtenBrRWZaUFBqVEVHYWNvN05BcWxuMFlCNklUYW1ISFE?oc=5)
+
+---
 
 ### [The 30% Weight-Loss Era: Obesity Drugs Shift the Battlefield from "How Much You Lose" to "What You Keep" - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTFBadjZWNWlmVEVBdHc3SnVCdTliMU1UM1AyRlY3ZXloNVRoUXBicjhBZnh2ZFFHaGJ4a1hpMlIzM29DVzFuVkRTMkROd0tPSVE2VHNEWm1XRzVYZHhjR0c5NjVIa3VjdE5rZXVhOGwzQmpadzlLcnc?oc=5)
 

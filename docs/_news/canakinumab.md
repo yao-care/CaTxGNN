@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Canakinumab. 9 predicted indications."
 permalink: /news/canakinumab/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-02
 ---
 
 # Canakinumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about Canakinumab?">
-<strong>Canakinumab</strong> currently has <strong>8 news articles</strong>, with 9 predicted indications.
+<strong>Canakinumab</strong> currently has <strong>7 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Canakinumab with the latest 
 <p><a href="{{ '/drugs/canakinumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (8)
+## Related News (7)
 
 ### [Thinking his gout had relapsed, the man was shocked to discover he had leukemia.](https://news.google.com/rss/articles/CBMinwFBVV95cUxQRXE2bWlWVGFrMWdwWmRNUEFRYkJyeWh0anlXZlFlOUdNMkJwamx4ZUtlNVFHMGRzamE4ZHB5N0Jtbi1nSGVlWlhfb21OVGQ2TzRfczBqbTV1X1QxeVV0MjZPOFhONTVnZEJMRWJKY0lXa1dzWHVOQ0lkYm5XcS1xZUREZjVZVWI2M3g3VlZMMnFWOHdhWVJrQTlGOVdZWDg?oc=5)
 
@@ -110,16 +110,6 @@ Source: [Yahoo News Australia](https://news.google.com/rss/articles/CBMi2wFBVV95
 <span class="news-basis">Link: “gout” → original (approved) indication</span>
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMinAFBVV95cUxNT2t4R2x4VDFPdFpka3l4YW5VVmlrNHg3N3ZmMWYxbkZJRmxYemZzSUNHeFYzVE1VWmhkSmp4TGFPNmdiWDAzRjI2NHhXMGlDdnFOdFU2emZMbU9xaDFpd2tUT0Q3aE81b2RfZTdteVA2LTBZSWdBYnBBT251Z0ZsY1I0NVd6My1WVDAxZWpiS0RkdjZGY0ZzNkVyaUw?oc=5)
-
----
-
-### [More Than a Statistic: I was diagnosed with Turner syndrome, but my parents refused abortion - Live Action](https://news.google.com/rss/articles/CBMilwFBVV95cUxOWERBMmYwODZ2QUJFTjVrbGNhVVZfaEFuSmFBWmhPVjltUFJOa0wwLWVrbWdPQm9ueTlDTWxQX3lia0FDdlRXNVJidXNLS0VfMFZkMU9lMjIyT0F2cTU5enhXcU53OXRheUhhcVF5TnY1SWlEeEE4bWUtd2F2V3ZfUTduR3J1YXFsSXhOalFXQTJXdnFUc0FN?oc=5)
-
-2026-12-03 <span class="news-indication-tag">Turner syndrome</span>
-
-<span class="news-basis">Link: “Turner syndrome” → predicted indication “monosomy X” (L5)</span>
-
-Source: [Live Action](https://news.google.com/rss/articles/CBMilwFBVV95cUxOWERBMmYwODZ2QUJFTjVrbGNhVVZfaEFuSmFBWmhPVjltUFJOa0wwLWVrbWdPQm9ueTlDTWxQX3lia0FDdlRXNVJidXNLS0VfMFZkMU9lMjIyT0F2cTU5enhXcU53OXRheUhhcVF5TnY1SWlEeEE4bWUtd2F2V3ZfUTduR3J1YXFsSXhOalFXQTJXdnFUc0FN?oc=5)
 
 ---
 

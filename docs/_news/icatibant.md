@@ -15,7 +15,7 @@ last_modified_at: 2027-01-02
 ---
 
 <p class="key-answer" data-question="What news is there about Icatibant?">
-<strong>Icatibant</strong> currently has <strong>14 news articles</strong>, with 6 predicted indications.
+<strong>Icatibant</strong> currently has <strong>13 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ This page combines the AI-predicted indications for Icatibant with the latest he
 <p><a href="{{ '/drugs/icatibant/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (14)
+## Related News (13)
 
 ### [Anti-Jo-1-Positive Antisynthetase Syndrome Coexisting With Palmoplantar Psoriasis: A Diagnostic Challenge](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQVGF1QVhTejljWWUxMmkySngxN3FKUG04ZktGaWJlSWs5WUJSUEJacUNlVzMtTjlLQjM1YWJnLWtLdXVvZWtITE5kRHFrVzVzNFhwOHBBM0lfZUZ3OFh0Zm5QX1Q4aC0wWDlyVFRhZlJ3RVpSamc4OGdmekhKTTdGcXpZZVNyb1lRTG91V09lZ1lwMUhiUHB1SW1CbmxRZVhkc2JTWGFHQ2tvVmdacGIzZDZYR2VfSEV2Zkhwb0g4LXFPZnZvNUdpTjRSanJBVnFOa0Uxa2lnM0k1Y0U?oc=5)
 
@@ -167,16 +167,6 @@ Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1SckZ
 <span class="news-basis">Link: “IMNM” → predicted indication “immune-mediated necrotizing myopathy” (L5)</span>
 
 Source: [Yahoo Finance UK](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1jLTVoX2pwR3FUQXEtMjZ0Rzc5S1RrZVVVd1BZYlViVFVLb1FZSGx3bFRhRkhxRVBWSS1pNWJabEtMeWVNc1NIdnViU3RBRkNyR0E?oc=5)
-
----
-
-### [IMNM Apr 2027 10.000 call (IMNM270416C00010000) interactive stock chart - Yahoo Finance Australia](https://news.google.com/rss/articles/CBMibkFVX3lxTE51Mi1sVHNVay15MHQxNi1WcXFIWkhNZjYyRVp6VVBLbUZlelVndC1YSXIwb2NXUVgzdXhnOG5GVE9SU3Qxa1VIekhYUmxYc2c5ZFNCbUlaVThjTm9MdXlxVFNsRHhMUVpHRkdHN2hB?oc=5)
-
-2026-12-03 <span class="news-indication-tag">IMNM</span>
-
-<span class="news-basis">Link: “IMNM” → predicted indication “immune-mediated necrotizing myopathy” (L5)</span>
-
-Source: [Yahoo Finance Australia](https://news.google.com/rss/articles/CBMibkFVX3lxTE51Mi1sVHNVay15MHQxNi1WcXFIWkhNZjYyRVp6VVBLbUZlelVndC1YSXIwb2NXUVgzdXhnOG5GVE9SU3Qxa1VIekhYUmxYc2c5ZFNCbUlaVThjTm9MdXlxVFNsRHhMUVpHRkdHN2hB?oc=5) · [Yahoo Finance Australia](https://news.google.com/rss/articles/CBMibkFVX3lxTE1kN0NYVDRsRjB0WnVuWS1LVDBNdFdMWHVOYTFJU1NPMHFaWGRXRm1hLWdMSVFlZ05JOXRaRVdHXzhyRzlqaWlqSi1FMF9QVXBqaFlnaGI4UENZcU9jMjZ5TmxPUzh5c3FONFRwUjRn?oc=5)
 
 ---
 

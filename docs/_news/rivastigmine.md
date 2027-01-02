@@ -15,7 +15,7 @@ last_modified_at: 2027-01-02
 ---
 
 <p class="key-answer" data-question="What news is there about Rivastigmine?">
-<strong>Rivastigmine</strong> currently has <strong>49 news articles</strong>, with 1 predicted indications.
+<strong>Rivastigmine</strong> currently has <strong>48 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Rivastigmine with the latest
 <p><a href="{{ '/drugs/rivastigmine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (49)
+## Related News (48)
 
 ### [Genetic Study Maps Glaucoma Risk Loci and Candidate Cell Types](https://news.google.com/rss/articles/CBMikAFBVV95cUxQaFhDSU9LTFVVY0U3LTB5UDFCZWVMX2FibWE2aXlsZVN1aXZfLTVOcEs0TlQwRXlzTTR4ZlhmRWpSTWZESThzOXdmdzZzMVdyNmJmbTBFdmxiaVJVYmlUTFZDWjM1MlJlbUNDODJSWnFRbFFob0NnZHQ4TVR5dDQ2WVoxSXZlaFVMU2xwV3VhT08?oc=5)
 
@@ -512,16 +512,6 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “dementia” → original (approved) indication</span>
 
 Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi8gFBVV95cUxNWm53azlUakZqanM5aWVMM0RzYmwzLW5FY2JiRWVzQU9aY3RlRXp6X2RGMkdpNGNWbXJoRE1GUWR3TDNGODR6Z3ZKbm9mQ3AwSC1WbGs4eV9wUkRiOTJGbzlVdVBkR0hma3NtMEJRNnk2c0I4QXFESWhLR0N5TnJzNk1PTXdTdEdHcXVvWUpDOXlGS0hIQ0h2UVVtbGJ5ME8xWTQwOTFuV3U3YlE0bWo0MzVpRkJfVHBMRmJDeUJ5MVRodHI3YTREdUNzUDNHMWd4eVA4dWd2R0l6UXFHaDYtekV3ZFVmWERmU2k2TmFOU216UdIB8gFBVV95cUxNWm53azlUakZqanM5aWVMM0RzYmwzLW5FY2JiRWVzQU9aY3RlRXp6X2RGMkdpNGNWbXJoRE1GUWR3TDNGODR6Z3ZKbm9mQ3AwSC1WbGs4eV9wUkRiOTJGbzlVdVBkR0hma3NtMEJRNnk2c0I4QXFESWhLR0N5TnJzNk1PTXdTdEdHcXVvWUpDOXlGS0hIQ0h2UVVtbGJ5ME8xWTQwOTFuV3U3YlE0bWo0MzVpRkJfVHBMRmJDeUJ5MVRodHI3YTREdUNzUDNHMWd4eVA4dWd2R0l6UXFHaDYtekV3ZFVmWERmU2k2TmFOU216UQ?oc=5)
-
----
-
-### [Sleep disorder linked to tenfold Parkinson’s, dementia risk, but coffee may help - South China Morning Post](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNMzFDUjRVdUx5LS16SUsxbVJoMmJBckE2SDB3X1dLaldoanlUdEhDbHJvbi1hckdUeF9ON0ZhVFVFVXRGTktiRWFtSDRjVmxJV3oyZ2tyRkJPcUljczYtRHJrUEhZZlplN1hzcDc1OWJTX0JfYXQ2bGNxOUY0TjRpeVp1YzVKbVNDeEFpUm1yRnJmSVA5ZVVsYl9PemZPMmlvRjhISWFXM2ExRTVRdHJCSnNXaC13cFJwenRTUU93X3lWaXNkSzk4R09BU1FkdXBEaUo2OVFGMUJVRHZRTEHSAd4BQVVfeXFMTUNSeWtMYUM0djd0Ni14NC11Vm9SQkxubWxFWlNLZGdVVmhRR2YzYUNGekxiWHZaOHkwOC1WVVhvQ1UxUUpicFVOdHlyZzFad2pXNUtGRVF6MUhlNHZIcHVmVy1BUDMzdlRDY0dmU05QaXVTTUFLUmlYTFdJWTJvTWdWY01Cd3NDdmZWUGJxYWVrYVdacEEzczA3YzNBeFplb2ZBRmdzcDZKdWlpb1hOMmlWaEFSakNDWUxYRUNrVGVSNlFpS0w3bFJkNnVoQjZUenN2RHFVVTlBSGM0dEFn?oc=5)
-
-2026-12-03 <span class="news-indication-tag">dementia</span>
-
-<span class="news-basis">Link: “dementia” → original (approved) indication</span>
-
-Source: [South China Morning Post](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNMzFDUjRVdUx5LS16SUsxbVJoMmJBckE2SDB3X1dLaldoanlUdEhDbHJvbi1hckdUeF9ON0ZhVFVFVXRGTktiRWFtSDRjVmxJV3oyZ2tyRkJPcUljczYtRHJrUEhZZlplN1hzcDc1OWJTX0JfYXQ2bGNxOUY0TjRpeVp1YzVKbVNDeEFpUm1yRnJmSVA5ZVVsYl9PemZPMmlvRjhISWFXM2ExRTVRdHJCSnNXaC13cFJwenRTUU93X3lWaXNkSzk4R09BU1FkdXBEaUo2OVFGMUJVRHZRTEHSAd4BQVVfeXFMTUNSeWtMYUM0djd0Ni14NC11Vm9SQkxubWxFWlNLZGdVVmhRR2YzYUNGekxiWHZaOHkwOC1WVVhvQ1UxUUpicFVOdHlyZzFad2pXNUtGRVF6MUhlNHZIcHVmVy1BUDMzdlRDY0dmU05QaXVTTUFLUmlYTFdJWTJvTWdWY01Cd3NDdmZWUGJxYWVrYVdacEEzczA3YzNBeFplb2ZBRmdzcDZKdWlpb1hOMmlWaEFSakNDWUxYRUNrVGVSNlFpS0w3bFJkNnVoQjZUenN2RHFVVTlBSGM0dEFn?oc=5)
 
 ---
 

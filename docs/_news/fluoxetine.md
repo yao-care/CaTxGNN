@@ -42,6 +42,16 @@ This page combines the AI-predicted indications for Fluoxetine with the latest h
 
 ## Related News (50)
 
+### [Three Genes Link Schizophrenia Methylation Sets to OCD and Anxiety Signals](https://news.google.com/rss/articles/CBMioAFBVV95cUxOWmljRGhjODFjeUJVUW4xcTBqWVFDbGNsOG9ERm9aTnhqT0ZxZlJla01GTTcwZnN0d2tYT01sYlpxaVBQYXBKVmdaSWQ3TTJjY2pfOTJwU2VzRlRuSWtSMlplRkZQX3ZNLVg3Y0llM0NtYk1TYVNDaVJDNkdjLW5KZ0V0MHFrSlY4dHJONUxORFo5NlFweUltdjdqeG9TcS1E?oc=5)
+
+2027-01-02 <span class="news-indication-tag">anxiety</span> <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxOWmljRGhjODFjeUJVUW4xcTBqWVFDbGNsOG9ERm9aTnhqT0ZxZlJla01GTTcwZnN0d2tYT01sYlpxaVBQYXBKVmdaSWQ3TTJjY2pfOTJwU2VzRlRuSWtSMlplRkZQX3ZNLVg3Y0llM0NtYk1TYVNDaVJDNkdjLW5KZ0V0MHFrSlY4dHJONUxORFo5NlFweUltdjdqeG9TcS1E?oc=5)
+
+---
+
 ### [Frequent Sleep Starts Linked to Poorer Sleep Quality, Higher Anxiety - Sleep Review](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPc29CRnQ4Znk5Vjl5U1dGVG90RHQtT0QxRENVTG9UYWxVclJnazhqU3FlNncxM2xyRDRsNkdEZnpyemhKVnJzT0duRGtBOWE3b19idk9JRktwTHBpUlh3aUg5SWNYaVR5NG9GbjB1c3pubmhWWVdBN0ZWSTNYZHNYeURWbklfZzlvNWhiOUdMOWNTTFRMa1ZsQnV6bFhfZWRqRzlYR0t2UDhldUdHdWd3dHMxbUNJVUgy?oc=5)
 
 2027-01-01 <span class="news-indication-tag">anxiety</span>
@@ -292,6 +302,16 @@ Source: [Chronicle Live](https://news.google.com/rss/articles/CBMiogFBVV95cUxNRW
 
 ---
 
+### [Kayla Arus Joins Feeling Good, Offering Online Anxiety Therapy in New York and Connecticut - The Detroit News](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNTVJaV3pkQkVPeV9KYTVJc3ZtalVvdFc2d0E0cV9ET2liYno4N3BCLVBDQzVxRE9GWW1yQ2NYTUV6UFVvUnV0R0RKQUlHT0ZOaUI3QVE2OUNnLXFXdGwzS2lXZzFPNkNLb0JyV0gzVUVCV09rY2tXQ3ZjZTVEaEk3MmVJamFTWmpfNnNEeExmbkRIam5sQ2xqYThLYVVmSmpZYlZsaXdhSmRjQUtmWVFqU2NWa280X3RjRjFzV3dXTVlCdklUajVCOWthVjBSY0dSYzVNY05YaS1DX0hGU0E?oc=5)
+
+2026-12-30 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [The Detroit News](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNTVJaV3pkQkVPeV9KYTVJc3ZtalVvdFc2d0E0cV9ET2liYno4N3BCLVBDQzVxRE9GWW1yQ2NYTUV6UFVvUnV0R0RKQUlHT0ZOaUI3QVE2OUNnLXFXdGwzS2lXZzFPNkNLb0JyV0gzVUVCV09rY2tXQ3ZjZTVEaEk3MmVJamFTWmpfNnNEeExmbkRIam5sQ2xqYThLYVVmSmpZYlZsaXdhSmRjQUtmWVFqU2NWa280X3RjRjFzV3dXTVlCdklUajVCOWthVjBSY0dSYzVNY05YaS1DX0hGU0E?oc=5)
+
+---
+
 ### [Kayla Arus Joins Feeling Good, Offering Online Anxiety Therapy in New York and Connecticut - Detroit Free Press](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNb0RFMy1RT1hZdDlfa096R3FsVmVTMUhNME9VQ3JjY05vVTdseHlQNW1Ec0dVby03THdxLXNrQXVacGJyNTVjdkhJWTk0dUh0WjhFZHJUaV9YRnBzOHdQdko5MWJwcU51SnpYSDBKZWxuQ0dRY1Y1MDVCaEsxQ05ZdmlVTkk3dVlDb0d6NXhqeE1SaEplSjVWSmN3UXRpbm9pM1hyd3Nxb0dSVWx5V2N6SWNQREYtV29iRmNfWmxleTF1djUwOXFWR0tVVzlYV1V2Z1YtSHRR?oc=5)
 
 2026-12-30 <span class="news-indication-tag">anxiety</span>
@@ -531,26 +551,6 @@ Source: [aboutboulder.com](https://news.google.com/rss/articles/CBMilAFBVV95cUxO
 <span class="news-basis">Link: “phobia” → predicted indication “phobic disorder” (L5)</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMif0FVX3lxTE56ejlFR2s3aHZpODVlbUdxRGJKb2Y5a3dxZFViWDcwbFZTam5sYURsVHVCUlhJQktnU2xBQmtQbE52U3ZWak9uMENRS0xfUkhhRDAwOUxxNFBsWG5NRjJXd3pFN3lwMmJzeXFvUTZuUWV1T3ZCWVlRMUxaRHVwazA?oc=5)
-
----
-
-### [A Mathematics Clinic turns phobia into fascination - Modern Ghana](https://news.google.com/rss/articles/CBMinAFBVV95cUxOb3p0dS1wS2hBSTZ6N2hDZVc1Y01JY1FfMWdKSUZqTWtKNVE4SHdVa0xya3pfRS00Z01ZS0tYM054OFFvcm5kQ3hRSlhlLWM3MjhvQjBGaDZrVjRCYmFOSHlMMmZ3d0VHcml0TmJEaXNLNXU4bTVEUTNrNjV3WW9ab3lwS0pTbjEyWFliRjNSZjNFMVgycmYxbW9CdGnSAZsBQVVfeXFMTmZxQXFmMWIxM2RxNWpLZlNwems2cjd3Q1gtYWRSekcwQm45d3pYTUdZUUhvZHNQVEROeE44RFVYVjdHTTkwcEJBbGhmVTRxMDJ6U0JxWElyRXprMEdCYnJORnpURFMyalNaRDlrcjZBT0swM2VBQU8wUXZWYVdWdTJVSXhGMUVNOTRwVDRYN1duYVZGeXpVU0MxWTQ?oc=5)
-
-2026-12-23 <span class="news-indication-tag">phobia</span>
-
-<span class="news-basis">Link: “phobia” → predicted indication “phobic disorder” (L5)</span>
-
-Source: [Modern Ghana](https://news.google.com/rss/articles/CBMinAFBVV95cUxOb3p0dS1wS2hBSTZ6N2hDZVc1Y01JY1FfMWdKSUZqTWtKNVE4SHdVa0xya3pfRS00Z01ZS0tYM054OFFvcm5kQ3hRSlhlLWM3MjhvQjBGaDZrVjRCYmFOSHlMMmZ3d0VHcml0TmJEaXNLNXU4bTVEUTNrNjV3WW9ab3lwS0pTbjEyWFliRjNSZjNFMVgycmYxbW9CdGnSAZsBQVVfeXFMTmZxQXFmMWIxM2RxNWpLZlNwems2cjd3Q1gtYWRSekcwQm45d3pYTUdZUUhvZHNQVEROeE44RFVYVjdHTTkwcEJBbGhmVTRxMDJ6U0JxWElyRXprMEdCYnJORnpURFMyalNaRDlrcjZBT0swM2VBQU8wUXZWYVdWdTJVSXhGMUVNOTRwVDRYN1duYVZGeXpVU0MxWTQ?oc=5)
-
----
-
-### [Cbd Anxiety Gummies For Dogs — For Peak Performance & Confidence - View V2Mu8iS10](https://news.google.com/rss/articles/CBMilwFBVV95cUxOS05hZEs3bDVXQi1ZZy12cU1SbHF0ZlhCNXRiaXRCYzhfZExZYVhfVThUOVhkZEV0N1FyT2t4Vll5czZaMjhrQl83VktpcHZoYTZ5bk1ibjd3Qk0zRHA5T0htQWpxejJ2V0UtSFh1NUd5OWRaWndTMGxBbUlPSGd4LUE0UkYzeURsWmtJNWhRLTZLVnJvekxj?oc=5)
-
-2026-12-23 <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
-
-Source: [NTNU](https://news.google.com/rss/articles/CBMilwFBVV95cUxOS05hZEs3bDVXQi1ZZy12cU1SbHF0ZlhCNXRiaXRCYzhfZExZYVhfVThUOVhkZEV0N1FyT2t4Vll5czZaMjhrQl83VktpcHZoYTZ5bk1ibjd3Qk0zRHA5T0htQWpxejJ2V0UtSFh1NUd5OWRaWndTMGxBbUlPSGd4LUE0UkYzeURsWmtJNWhRLTZLVnJvekxj?oc=5)
 
 ---
 

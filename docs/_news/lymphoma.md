@@ -3,9 +3,9 @@ layout: default
 title: "lymphoma News"
 parent: Health News
 nav_exclude: true
-description: "Health news about lymphoma. 32 articles, 5 related drugs."
+description: "Health news about lymphoma. 30 articles, 5 related drugs."
 permalink: /news/lymphoma/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # lymphoma News
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about lymphoma?">
-<strong>lymphoma</strong> currently has <strong>32 news articles</strong> and 5 related drugs.
+<strong>lymphoma</strong> currently has <strong>30 news articles</strong> and 5 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page brings together the latest health news about “lymphoma” and lists 
 </ul>
 </div>
 
-## Related News (32)
+## Related News (30)
 
 ### [Top 5 Lymphoma Articles of 2026 - Cure Today](https://news.google.com/rss/articles/CBMib0FVX3lxTE9lejlfQ0dTMWpfYmFXUEUzSnRFQ2tsTDJhdlBVbkltWVVhZ3h4d2hLX2dkaGFaUnhNNkt5ckFLc2JyTzh6bEUzbWRUZVRMRDhUN0kxWmswSGswSUhpMGtTQk9PMmRRcWJZZ2hkVjdGTQ?oc=5)
 
@@ -272,22 +272,6 @@ Source: [MLQ.ai](https://news.google.com/rss/articles/CBMikAFBVV95cUxNNW1RWjJwOH
 2026-12-03
 
 Source: [Oncology News Central](https://news.google.com/rss/articles/CBMinwFBVV95cUxQRVlkSHhOaHRQMWFkMnJ4MUFUeUJqRUhzR2tJNGdDT05aNlk3aE1CY0VLUXh6VEpPWEhGTVFLN0tISUlCR0xCVktVd3k2Mlg0Y1FBVmFkeTRraFJiSmZfTEZUYmV0Snp2R0xna1NLeEhHSmxINHF5R1lrR2luTUVfLUFlck5PYm5CNjJwUDUya1J5MHBFaEFhLVNJS3drNU0?oc=5)
-
----
-
-### [US regulators clear Velexbru (tirabrutinib) for rare CNS lymphoma](https://news.google.com/rss/articles/CBMijAFBVV95cUxOb3lfb0V1REwyTFZlbzFUWW0zQmtCWXJOSDdUOHRqVUlYV1pMblJ5Rjl6RVhaVnNvOE9RZDlvVGl5SWd5Y19NZFZYRXVLUk1pcjU5V2RiTHNYZnZVQ3JEQW5rVTdfTW1nRTZoQW1WTmNPOFZXOEdLbnZfRlRVbHp5Ql9JOWphcy1aLWhYeA?oc=5)
-
-2026-12-03
-
-Source: [MLQ.ai](https://news.google.com/rss/articles/CBMijAFBVV95cUxOb3lfb0V1REwyTFZlbzFUWW0zQmtCWXJOSDdUOHRqVUlYV1pMblJ5Rjl6RVhaVnNvOE9RZDlvVGl5SWd5Y19NZFZYRXVLUk1pcjU5V2RiTHNYZnZVQ3JEQW5rVTdfTW1nRTZoQW1WTmNPOFZXOEdLbnZfRlRVbHp5Ql9JOWphcy1aLWhYeA?oc=5)
-
----
-
-### [Deciphera takeover delivers lymphoma approval for Ono](https://news.google.com/rss/articles/CBMihgFBVV95cUxQTHVBbGpVeFNFbDhNVTMzaklWNHJIUEJheVgxODJhZzl2ek9xLTdxcEZxTHAzLURTaU9aWFRCd3dwX3ZLNC1nVjI2RUtvaERhR3JBamdDT0E5MERhVDhVaERTNmVMS0c4a3M2VUJ2MFlZcUNRckh3aEF4Z2JEdDR3c0tQLUw5UQ?oc=5)
-
-2026-12-03
-
-Source: [pharmaphorum](https://news.google.com/rss/articles/CBMihgFBVV95cUxQTHVBbGpVeFNFbDhNVTMzaklWNHJIUEJheVgxODJhZzl2ek9xLTdxcEZxTHAzLURTaU9aWFRCd3dwX3ZLNC1nVjI2RUtvaERhR3JBamdDT0E5MERhVDhVaERTNmVMS0c4a3M2VUJ2MFlZcUNRckh3aEF4Z2JEdDR3c0tQLUw5UQ?oc=5)
 
 ---
 

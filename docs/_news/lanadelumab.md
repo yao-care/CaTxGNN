@@ -15,7 +15,7 @@ last_modified_at: 2027-01-02
 ---
 
 <p class="key-answer" data-question="What news is there about Lanadelumab?">
-<strong>Lanadelumab</strong> currently has <strong>44 news articles</strong>, with 9 predicted indications.
+<strong>Lanadelumab</strong> currently has <strong>43 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Lanadelumab with the latest 
 <p><a href="{{ '/drugs/lanadelumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (44)
+## Related News (43)
 
 ### [Czech Pancreatitis Patient Publishes a 450-Page Guide to Life After Hospital - Cincinnati Enquirer](https://news.google.com/rss/articles/CBMiywFBVV95cUxQTmVUNV90eUNSYkpaLVZ1blFGRW9kUk9ERmNWcU55RUl6M29XS3ByMXJKZjZwTlZoU3dfWlgxeWFxRWlYVVcwUThKWUtaQlktNXRkZG9jWTVtQUhLcXIzNVh2bkd2cW5feG9meUphQm15eU8yMk1SWTVWRHFpZlZET1FSYXB4RkF4ODVXZzBlVlY2eVdnNE1tRUhlLUZEaTRMMmJpUVp6REw0Q05jaEx5bndaSnFXU1N0dWhWR05uRFFkdzJ0SEFwck5Icw?oc=5)
 
@@ -470,16 +470,6 @@ Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1SckZ
 <span class="news-basis">Link: “IMNM” → predicted indication “immune-mediated necrotizing myopathy” (L5)</span>
 
 Source: [Yahoo Finance UK](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1jLTVoX2pwR3FUQXEtMjZ0Rzc5S1RrZVVVd1BZYlViVFVLb1FZSGx3bFRhRkhxRVBWSS1pNWJabEtMeWVNc1NIdnViU3RBRkNyR0E?oc=5)
-
----
-
-### [IMNM Apr 2027 10.000 call (IMNM270416C00010000) interactive stock chart - Yahoo Finance Australia](https://news.google.com/rss/articles/CBMibkFVX3lxTE51Mi1sVHNVay15MHQxNi1WcXFIWkhNZjYyRVp6VVBLbUZlelVndC1YSXIwb2NXUVgzdXhnOG5GVE9SU3Qxa1VIekhYUmxYc2c5ZFNCbUlaVThjTm9MdXlxVFNsRHhMUVpHRkdHN2hB?oc=5)
-
-2026-12-03 <span class="news-indication-tag">IMNM</span>
-
-<span class="news-basis">Link: “IMNM” → predicted indication “immune-mediated necrotizing myopathy” (L5)</span>
-
-Source: [Yahoo Finance Australia](https://news.google.com/rss/articles/CBMibkFVX3lxTE51Mi1sVHNVay15MHQxNi1WcXFIWkhNZjYyRVp6VVBLbUZlelVndC1YSXIwb2NXUVgzdXhnOG5GVE9SU3Qxa1VIekhYUmxYc2c5ZFNCbUlaVThjTm9MdXlxVFNsRHhMUVpHRkdHN2hB?oc=5) · [Yahoo Finance Australia](https://news.google.com/rss/articles/CBMibkFVX3lxTE1kN0NYVDRsRjB0WnVuWS1LVDBNdFdMWHVOYTFJU1NPMHFaWGRXRm1hLWdMSVFlZ05JOXRaRVdHXzhyRzlqaWlqSi1FMF9QVXBqaFlnaGI4UENZcU9jMjZ5TmxPUzh5c3FONFRwUjRn?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cilastatin. 9 predicted indications."
 permalink: /news/cilastatin/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Cilastatin News
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about Cilastatin?">
-<strong>Cilastatin</strong> currently has <strong>18 news articles</strong>, with 9 predicted indications.
+<strong>Cilastatin</strong> currently has <strong>17 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Cilastatin with the latest h
 <p><a href="{{ '/drugs/cilastatin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (18)
+## Related News (17)
 
 ### [A Boy's Painful Back Lump Was Pus Escaping His Chest, and Tests Found TB and MRSA - Medical Daily](https://news.google.com/rss/articles/CBMifkFVX3lxTFBsa1FVT1ZvZ3pvYk0zclJaNHotb21lUmlJdnJ5VXhCcnhpM05mUlM1QkhPcW9xNEtxWE5xSllKS0pZTkI4b1E0bnVMSmZ0OF8zY21ZejJrb1hhWnhUMEhUbFJRbmpjVTJTV1o2OW1OUENOOGVlSGRSck1LYmwtZw?oc=5)
 
@@ -210,16 +210,6 @@ Source: [IndexBox](https://news.google.com/rss/articles/CBMipgFBVV95cUxNVV9sMkZU
 <span class="news-basis">Link: “MRSA” → predicted indication “staphylococcus aureus infection” (L3)</span>
 
 Source: [Foro3D](https://news.google.com/rss/articles/CBMisgFBVV95cUxNYk5xanl6a1MxaW0zM2p1aHJsTEZqTnZQckdzb1owbndxMVNkejFlcHZMMDFGTHRLLVpjU0RwUkVlRG1QTERsRWRZNHoyd1Faa1ByTjhDbWpfYkwwcGx5OEdmZTBWNmlqR1FBTlVHNTZ4SWhVRE1keTVpaGFNY2dka3BOTXN0ZkVNWW0zYjFTLWxTdHRiS1FUQkRHbTE4WEx0bWRDUDlWVVV1dmlPMkMzbUln?oc=5)
-
----
-
-### [New-Onset Vitiligo Associated With Dupilumab Therapy in a Patient With Chronic Rhinosinusitis With Nasal Polyps: A Case Report](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQUEJXWHVWYnZUal9wVnU0UzRPd3h4R05EcTZQaVVQckowcmtLT1dJOERuaWk2cG9xaXVWRlFjczN4VEJVVV9NNFBUQXlSWHZkSHZVVkg1dVkxWXVmVURaZml4WHRnNVl5a3Y1OXRRcEZ3anhPU3Bxb2lfWUY4NDg2ZU12cmZ1c1hRbm5iM0NWaFBMQ0lTUHFxcktqS280Q2dmY09MNnJWWkRYMk1WY0FMYTdiNHg5ZWZGME5BdUJDb3pNWnk1Y0M2M3VONXFuTGN4V3JDeXgtT2lnVE9HeGpBa1oxcW0wcTJ6cnJaalRadDZDbnlsTFlR?oc=5)
-
-2026-12-03 <span class="news-drug-tag">Dupilumab</span> <span class="news-indication-tag">chronic rhinosinusitis</span>
-
-<span class="news-basis">Link: “chronic rhinosinusitis” → predicted indication “chronic rhinosinusitis” (L5)</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQUEJXWHVWYnZUal9wVnU0UzRPd3h4R05EcTZQaVVQckowcmtLT1dJOERuaWk2cG9xaXVWRlFjczN4VEJVVV9NNFBUQXlSWHZkSHZVVkg1dVkxWXVmVURaZml4WHRnNVl5a3Y1OXRRcEZ3anhPU3Bxb2lfWUY4NDg2ZU12cmZ1c1hRbm5iM0NWaFBMQ0lTUHFxcktqS280Q2dmY09MNnJWWkRYMk1WY0FMYTdiNHg5ZWZGME5BdUJDb3pNWnk1Y0M2M3VONXFuTGN4V3JDeXgtT2lnVE9HeGpBa1oxcW0wcTJ6cnJaalRadDZDbnlsTFlR?oc=5)
 
 ---
 

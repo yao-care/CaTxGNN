@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Plecanatide. 10 predicted indications."
 permalink: /news/plecanatide/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Plecanatide News
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about Plecanatide?">
-<strong>Plecanatide</strong> currently has <strong>10 news articles</strong>, with 10 predicted indications.
+<strong>Plecanatide</strong> currently has <strong>9 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Plecanatide with the latest 
 <p><a href="{{ '/drugs/plecanatide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (10)
+## Related News (9)
 
 ### [Pheochromocytoma in Pregnancy: Anesthetic Challenges in an Elective Cesarean Section](https://news.google.com/rss/articles/CBMivwFBVV95cUxPcHhKVUlWTDh2azFuRFl6N2VVTlREN0ttTG51QkNpUUhiNmhIVkZQeURlYk5PbVpqVXB6NXlOTkxLNmlTaWlEVk9nZGNZSVJqdXl6N09MUDdac19kSG5fa0o0V21pZjFpVEc1NGh5R3lDZnRTQzU0QU9yOXAxOWdqUWZjRmZwMnFYOUxnTXVYRkhyZGR1aFlWTUtMZzlZWWhya18xekRIYmNKR2gtLXpOZnFXZ1BkMDNsbzN3Qzlsdw?oc=5)
 
@@ -131,16 +131,6 @@ Source: [The Manila Times](https://news.google.com/rss/articles/CBMi6gJBVV95cUxO
 <span class="news-basis">Link: “pheochromocytoma” → predicted indication “phaeochromocytoma” (L5)</span>
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMingFBVV95cUxQYnc3R2ZXNnpTT1c2eUl6T05weG1Yd0duX2hSbGZDOGZhM3A2OUJRbmxmekN4VEsyakxjaUQ3eXFmY3dydGswdGVJVXhqVm9FdEY0RVFnNVhoX2J2R0JvVFN0WnpSU21iSkx0VHZua1hGX3E4UVFVVW5QQzgybzNBbF8tR3dJb1BQUGVOR202ZlVRX09IVjg0OVhtVG1lQQ?oc=5)
-
----
-
-### [SCAD Returns to Design Miami 2026](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBubmxQclR4UG1wejFQRmcxUjhHRzVKeEh3ZFdOTFB6YnE1a3k1RUhHSU4zYndxaUpYN3Zod3FPemM4WHdEaE83TDNpR2ZvQWR2d0swa19UTm9xdVdJWnhRYXFn?oc=5)
-
-2026-12-03 <span class="news-indication-tag">SCAD</span>
-
-<span class="news-basis">Link: “SCAD” → predicted indication “idiopathic spontaneous coronary artery dissection” (L5)</span>
-
-Source: [whitewall.art](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBubmxQclR4UG1wejFQRmcxUjhHRzVKeEh3ZFdOTFB6YnE1a3k1RUhHSU4zYndxaUpYN3Zod3FPemM4WHdEaE83TDNpR2ZvQWR2d0swa19UTm9xdVdJWnhRYXFn?oc=5)
 
 ---
 

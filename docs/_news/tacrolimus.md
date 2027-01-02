@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Tacrolimus. 2 predicted indications."
 permalink: /news/tacrolimus/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-02
 ---
 
 # Tacrolimus News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about Tacrolimus?">
-<strong>Tacrolimus</strong> currently has <strong>31 news articles</strong>, with 2 predicted indications.
+<strong>Tacrolimus</strong> currently has <strong>30 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ This page combines the AI-predicted indications for Tacrolimus with the latest h
 <p><a href="{{ '/drugs/tacrolimus/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (31)
+## Related News (30)
 
 ### [Psychotic Mania Associated With Tacrolimus Use Following Orthotopic Liver Transplantation Despite a Subtherapeutic Whole-Blood Trough Concentration: A Case Report and Narrative Literature Review](https://news.google.com/rss/articles/CBMi0gJBVV95cUxPUy1ZMFJQNnEwTkxXZHNnRjJ4WEFxVUpKU0huUlJQOGdCd01HNUFkbjFLNHZFaVBzMFRxOG4yR3dhNXlyOUVKX0hBNkZxWkFKaW1uWEl1ZWQ1WWZESzJ2aDBLb3RfWExxLWplVjJJS2xvZWk5SzRIUGVYSVpNR2k5Ym5OZHFWUUFOa3RxVXFXelVzSmdmSkwtZ01WWjRRelpoMTB4SWVDdDE4UHN0cnhmYW1nMVljekkyMFNpajdyaHFBNlMzaDktSWN3d05xc1gwaGR1QWFyYWhkVzZnLS1PbnJUb2VRLTE2TklHSG56Z2hyRWJaOHk5WG5HVV95dmU4eEtfaVQ4SU5uU2lNT2RGOHd1RTF3Ti1aZjRmdWhndnhLR09UbnlfNS1PMUVzMXI1U0tMdjFzR2hLX24ydmM3ajc3bDNuQm50U2t3UVE0WEt5UQ?oc=5)
 
@@ -333,16 +333,6 @@ Source: [Medical News Today](https://news.google.com/rss/articles/CBMiXEFVX3lxTE
 <span class="news-basis">Link: “dermatitis” → original (approved) indication</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxNd2ZnQWxfNUxXcjMybTFlRUhrdHMwMzF1TlR1dENkQzlQSktuMFFPenpicW9NSlREcEptX3RMME5hWU9yTXB0SER1b09uZ0JBMUxCdkdlaTRCWEVFYm9mSXZVSE1YMzlVX3ctUFAzRUItZ1dnQlhUdWl6eVgzTGVmaEZvRHVYYkpQcXNWbWlZX0lFZGRMXzcwVl9n?oc=5)
-
----
-
-### [Leprosy has not completely "disappeared" and is easily mistaken for dermatitis.](https://news.google.com/rss/articles/CBMihwFBVV95cUxPWHZyQkF4SzNUcnp1bHlHbTNmYW4wODdkeGxkU2FtN1p3cVJDREpqbFZmSDJxMDRFRWZKU2M4TUMwcUl6cGFIRXRac1V6cDQ2cTBzTEppd0E3djE5X2hidmxFVHpLTzNPUjQ3Skt5U3FmNEJGMUY1OGpEdkR2YmVZMzF6NGZIZ0k?oc=5)
-
-2026-12-03 <span class="news-indication-tag">leprosy</span> <span class="news-indication-tag">dermatitis</span>
-
-<span class="news-basis">Link: “dermatitis” → original (approved) indication</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxPWHZyQkF4SzNUcnp1bHlHbTNmYW4wODdkeGxkU2FtN1p3cVJDREpqbFZmSDJxMDRFRWZKU2M4TUMwcUl6cGFIRXRac1V6cDQ2cTBzTEppd0E3djE5X2hidmxFVHpLTzNPUjQ3Skt5U3FmNEJGMUY1OGpEdkR2YmVZMzF6NGZIZ0k?oc=5)
 
 ---
 
