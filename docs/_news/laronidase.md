@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Laronidase. 1 predicted indications."
 permalink: /news/laronidase/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Laronidase News
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about Laronidase?">
-<strong>Laronidase</strong> currently has <strong>12 news articles</strong>, with 1 predicted indications.
+<strong>Laronidase</strong> currently has <strong>11 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Laronidase with the latest h
 <p><a href="{{ '/drugs/laronidase/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (12)
+## Related News (11)
 
 ### [A nasal peptide may restore some neurological functions in Sanfilippo syndrome - Medical Xpress](https://news.google.com/rss/articles/CBMilgFBVV95cUxOM21XY3ZZYW9ITlBjenpxcE9nSkVmbUdjaVphcUNvN2lTZmt0RlNZamdqSW12c0dyeXhpQk5ULVdRM094VXg1ekNjZjYyNzRzcDA5SGpXX0hvOUhjZU9MQUZERXFjeHI2QVNqYnRyT3VzR0xtSF9rWjFzOXhXalhuSm9BOUg3T1FkeW1lQ3ZSWThkbjV3Wmc?oc=5)
 
@@ -142,16 +142,6 @@ Source: [GuruFocus](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeTh6c1l
 <span class="news-basis">Link: “Sanfilippo” → predicted indication “Sanfilippo syndrome” (L5)</span>
 
 Source: [Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMikwFBVV95cUxOY1VCV1J2dW5KOTdSVW1KUEMyMVVBU05hUmViUnpidzRCcUJvYThVZEVNYmE5TGRUMllUelB5U05QT2trbHBZcHRIb1JZOXl4WGRHWFQ4ZzQ2QWF0YW5YeTZrcGROTWRHVHoyTUZ1V3ZkN3lCN2N4c194Q256cGF0Y1VnRE92cUlWVzlkQlZTaXFDV1E?oc=5)
-
----
-
-### [Mum's desperate plea after raising £500k to save daughter, 3, from devastating childhood dementia](https://news.google.com/rss/articles/CBMiswFBVV95cUxNNmlUYjZ5MkFKSjd6SEVZZ3BET0tJRXhlSEdKYlo0M2pUVDhPXzhuQnNzY3NYZnd0cXczSEJlakZwVTZpdEEzSVdycW9YWDV5LTljR0dTY3Z6cEp4dS0yeEZxUjNoRFdpdWRqZnRtZWl3RC15dU81LWxHZ1djekNNOEFEQUhudkZIR3Q4X0FkcU0wQl8yQWNPVjVMU3dQV0RxcHpBY1lHSFA5YTB3YXl4MjFQdw?oc=5)
-
-2026-12-03 <span class="news-indication-tag">dementia</span> <span class="news-indication-tag">childhood dementia</span>
-
-<span class="news-basis">Link: “childhood dementia” → predicted indication “Sanfilippo syndrome” (L5)</span>
-
-Source: [LADbible](https://news.google.com/rss/articles/CBMiswFBVV95cUxNNmlUYjZ5MkFKSjd6SEVZZ3BET0tJRXhlSEdKYlo0M2pUVDhPXzhuQnNzY3NYZnd0cXczSEJlakZwVTZpdEEzSVdycW9YWDV5LTljR0dTY3Z6cEp4dS0yeEZxUjNoRFdpdWRqZnRtZWl3RC15dU81LWxHZ1djekNNOEFEQUhudkZIR3Q4X0FkcU0wQl8yQWNPVjVMU3dQV0RxcHpBY1lHSFA5YTB3YXl4MjFQdw?oc=5)
 
 ---
 

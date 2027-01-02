@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Perphenazine. 9 predicted indications."
 permalink: /news/perphenazine/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Perphenazine News
@@ -43,6 +43,96 @@ This page combines the AI-predicted indications for Perphenazine with the latest
 
 ## Related News (50)
 
+### [Frequent Sleep Starts Linked to Poorer Sleep Quality, Higher Anxiety - Sleep Review](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPc29CRnQ4Znk5Vjl5U1dGVG90RHQtT0QxRENVTG9UYWxVclJnazhqU3FlNncxM2xyRDRsNkdEZnpyemhKVnJzT0duRGtBOWE3b19idk9JRktwTHBpUlh3aUg5SWNYaVR5NG9GbjB1c3pubmhWWVdBN0ZWSTNYZHNYeURWbklfZzlvNWhiOUdMOWNTTFRMa1ZsQnV6bFhfZWRqRzlYR0t2UDhldUdHdWd3dHMxbUNJVUgy?oc=5)
+
+2027-01-01 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [Sleep Review](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPc29CRnQ4Znk5Vjl5U1dGVG90RHQtT0QxRENVTG9UYWxVclJnazhqU3FlNncxM2xyRDRsNkdEZnpyemhKVnJzT0duRGtBOWE3b19idk9JRktwTHBpUlh3aUg5SWNYaVR5NG9GbjB1c3pubmhWWVdBN0ZWSTNYZHNYeURWbklfZzlvNWhiOUdMOWNTTFRMa1ZsQnV6bFhfZWRqRzlYR0t2UDhldUdHdWd3dHMxbUNJVUgy?oc=5)
+
+---
+
+### [The BMW iX3 Solved Range Anxiety. That's Why It's An InsideEVs' Editors' Choice](https://news.google.com/rss/articles/CBMibkFVX3lxTE5mV0JGZ2VuSWUzM1ktVHRMekFPazdkMzB2d1FhQ1NLRi0tZk83Rmt4MzhDWkI2Sk9GbG1fUTlWNVJmeXRKUkcxZ3FRLVdJUFdWZVNqdXMwQUJVNU9FUmN4eGNRWkV1dUhaelNWcXRn?oc=5)
+
+2027-01-01 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [InsideEVs](https://news.google.com/rss/articles/CBMibkFVX3lxTE5mV0JGZ2VuSWUzM1ktVHRMekFPazdkMzB2d1FhQ1NLRi0tZk83Rmt4MzhDWkI2Sk9GbG1fUTlWNVJmeXRKUkcxZ3FRLVdJUFdWZVNqdXMwQUJVNU9FUmN4eGNRWkV1dUhaelNWcXRn?oc=5)
+
+---
+
+### [Medicinal Plant Review Maps Anxiety Evidence, Finds Clinical Gaps](https://news.google.com/rss/articles/CBMikwFBVV95cUxOTlVfM2IwYUpsMHhlNFYyT0VvZ1VZYnd6WlFNazAyRWROd192SjBHeFlQN3Q0dkdmSGJUVHFZLWsyZUhuUWs1b0hibFhhd2ttOElsYXZMcm1LbmtlN2gtQlVmRU5Mazkwb2hoVjFqa1JzdUlBMzJOTFFsT0NlTnRydU9RVF85SWJNUUV3WFYtN09tdjQ?oc=5)
+
+2027-01-01 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikwFBVV95cUxOTlVfM2IwYUpsMHhlNFYyT0VvZ1VZYnd6WlFNazAyRWROd192SjBHeFlQN3Q0dkdmSGJUVHFZLWsyZUhuUWs1b0hibFhhd2ttOElsYXZMcm1LbmtlN2gtQlVmRU5Mazkwb2hoVjFqa1JzdUlBMzJOTFFsT0NlTnRydU9RVF85SWJNUUV3WFYtN09tdjQ?oc=5)
+
+---
+
+### [Iran War Anxiety Sends Global Container Shipping Rates Soaring](https://news.google.com/rss/articles/CBMimAFBVV95cUxPdmtCcm5uQXIxNTktbnI1QW55LWtqTjJvODRGWVJUUS04aW1TNWVhS1FpNVNicW5vWHhxWm1pU0FVYmZQRnNNNXRULUlRTHdQQ2gtaThhS19TVUZwdmZ0WG52SUlDUmRBellYVG96ckZ3WjVNSHp4WGNKV1ZidVA0U0JiS1ZON3VZaFA3UWJpMVJxNFllMElwSQ?oc=5)
+
+2027-01-01 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [EnergyNow.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxPdmtCcm5uQXIxNTktbnI1QW55LWtqTjJvODRGWVJUUS04aW1TNWVhS1FpNVNicW5vWHhxWm1pU0FVYmZQRnNNNXRULUlRTHdQQ2gtaThhS19TVUZwdmZ0WG52SUlDUmRBellYVG96ckZ3WjVNSHp4WGNKV1ZidVA0U0JiS1ZON3VZaFA3UWJpMVJxNFllMElwSQ?oc=5)
+
+---
+
+### [“We do not know what we will get” – Anxiety grows in France](https://news.google.com/rss/articles/CBMijwFBVV95cUxOTG9fUXl2ZmRINWx1anFGTUJXSzQ4SDIxQjBGcjdaVGRMSmlrU0p2SkRyTDVYM0JHY3p5WHp4ZzVMV0o5bTNfTkJYOG5lbGZvRV9iWi0wR1NoNW5WNFJneW9vcWY5X2wtWUN0d2ticWhyN1ZJUWxOTGt0U050d3Jad2tWbTdFa3h6YjYyZzVwUQ?oc=5)
+
+2027-01-01 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [TodayPress.tv](https://news.google.com/rss/articles/CBMijwFBVV95cUxOTG9fUXl2ZmRINWx1anFGTUJXSzQ4SDIxQjBGcjdaVGRMSmlrU0p2SkRyTDVYM0JHY3p5WHp4ZzVMV0o5bTNfTkJYOG5lbGZvRV9iWi0wR1NoNW5WNFJneW9vcWY5X2wtWUN0d2ticWhyN1ZJUWxOTGt0U050d3Jad2tWbTdFa3h6YjYyZzVwUQ?oc=5)
+
+---
+
+### [Anxiety Linked to Increased Irritable Bowel Syndrome Symptoms](https://news.google.com/rss/articles/CBMisAFBVV95cUxQb2hBV1lKNk5xLVFKZDdLRi1peGNHRlNvbG9FbXN0M3V5X2huRk1jeGJsLUxXdW5ZeWdYczVUaWVLakVBYjN0VXl4WU1IOVZkNTFNZDhLNUVjUWktR2EtQXZ0VUd3Vm1maWl0dVo5UFlOdVo5WG5ocm9jdm5ucmE1VGJkSmpIeVR6SHNVa2E4ajhwQlpnbTdkdGpRRTloRE1PQ29qUU95bnBPSTZraUU0SQ?oc=5)
+
+2027-01-01 <span class="news-indication-tag">anxiety</span> <span class="news-indication-tag">irritable bowel syndrome</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMisAFBVV95cUxQb2hBV1lKNk5xLVFKZDdLRi1peGNHRlNvbG9FbXN0M3V5X2huRk1jeGJsLUxXdW5ZeWdYczVUaWVLakVBYjN0VXl4WU1IOVZkNTFNZDhLNUVjUWktR2EtQXZ0VUd3Vm1maWl0dVo5UFlOdVo5WG5ocm9jdm5ucmE1VGJkSmpIeVR6SHNVa2E4ajhwQlpnbTdkdGpRRTloRE1PQ29qUU95bnBPSTZraUU0SQ?oc=5)
+
+---
+
+### [Drones, inflation and anxiety: Inside Russia as Ukraine war nears 5th anniversary - NBC News](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNc1pxOG5FaDdwc1dJS1IyMDNkY3BTLWR5WVdFME00bDQyZjBzdl8yMzNyc3JtdVpFc3hxV3o3SkpRT2hPajhGRWxYYjY2RGp3cHRqZmtDYmpWUUN1c25ZWXdhSmFUZVZqQUI0OXFnY1owT0ZISVR4eGU4QVRZY3FybkxJclZDTEQ5RU5kdkhEeGNWUjhDMDBVM2VHQWNJczRvWGZiYXlUenRYdw?oc=5)
+
+2027-01-01 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [NBC News](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNc1pxOG5FaDdwc1dJS1IyMDNkY3BTLWR5WVdFME00bDQyZjBzdl8yMzNyc3JtdVpFc3hxV3o3SkpRT2hPajhGRWxYYjY2RGp3cHRqZmtDYmpWUUN1c25ZWXdhSmFUZVZqQUI0OXFnY1owT0ZISVR4eGU4QVRZY3FybkxJclZDTEQ5RU5kdkhEeGNWUjhDMDBVM2VHQWNJczRvWGZiYXlUenRYdw?oc=5)
+
+---
+
+### [Virtual reality may ease anxiety during lung cancer chemotherapy | Newswise](https://news.google.com/rss/articles/CBMinwFBVV95cUxNZ2hhTjZISXhSblA3Q0xqaU96V0NSckx1dWVvOHhJam0ycDQ2VDkxZUFoOG5OeG41RmxmSDFiQkJqakRfcVdFYndVWVpFbVZKek9Fb1N5V29jQU1GWUJvUVZpUGRZallDeTB2LVhrdkVXVHp1R2pYcmhzWExkRXM4M3o0dnZJNUpwbS1BZXhmXzNWOFZXcE5CUzBWSXhTNTTSAZ8BQVVfeXFMTWdoYU42SEl4Um5QN0NMamlPeldDUnJMdXVlbzh4SWptMnA0NlQ5MWVBaDhuTnhuNUZsZkgxYkJCampEX3FXRWJ3VVlaRW1WSnpPRW9TeVdvY0FNRllCb1FWaVBkWWpZQ3kwdi1Ya3ZFV1R6dUdqWHJoc1hMZEVzODN6NHZ2STVKcG0tQWV4Zl8zVjhWV3BOQlMwVkl4UzU0?oc=5)
+
+2027-01-01 <span class="news-indication-tag">anxiety</span> <span class="news-indication-tag">lung cancer</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [Newswise](https://news.google.com/rss/articles/CBMinwFBVV95cUxNZ2hhTjZISXhSblA3Q0xqaU96V0NSckx1dWVvOHhJam0ycDQ2VDkxZUFoOG5OeG41RmxmSDFiQkJqakRfcVdFYndVWVpFbVZKek9Fb1N5V29jQU1GWUJvUVZpUGRZallDeTB2LVhrdkVXVHp1R2pYcmhzWExkRXM4M3o0dnZJNUpwbS1BZXhmXzNWOFZXcE5CUzBWSXhTNTTSAZ8BQVVfeXFMTWdoYU42SEl4Um5QN0NMamlPeldDUnJMdXVlbzh4SWptMnA0NlQ5MWVBaDhuTnhuNUZsZkgxYkJCampEX3FXRWJ3VVlaRW1WSnpPRW9TeVdvY0FNRllCb1FWaVBkWWpZQ3kwdi1Ya3ZFV1R6dUdqWHJoc1hMZEVzODN6NHZ2STVKcG0tQWV4Zl8zVjhWV3BOQlMwVkl4UzU0?oc=5)
+
+---
+
+### [Zack Polanski’s performance anxiety - New Statesman](https://news.google.com/rss/articles/CBMijwFBVV95cUxPc1RkQldaTk1HYUg0UXh0SVNlN1BBb2swUFRsaEI5Y1lOTWxoQmdtQkNNTFV2YzU5RUI0TnVGR3QyU0VfTThBU2VaV2xKZlljYUdSLXU4MXBXWHJIN2lEN2d6S0NXOVNnQll3d2VSR3l0QjFLN05MU2NyaUtacnV4YWRCRWJ1Z1RsbWJvX09nWQ?oc=5)
+
+2027-01-01 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [New Statesman](https://news.google.com/rss/articles/CBMijwFBVV95cUxPc1RkQldaTk1HYUg0UXh0SVNlN1BBb2swUFRsaEI5Y1lOTWxoQmdtQkNNTFV2YzU5RUI0TnVGR3QyU0VfTThBU2VaV2xKZlljYUdSLXU4MXBXWHJIN2lEN2d6S0NXOVNnQll3d2VSR3l0QjFLN05MU2NyaUtacnV4YWRCRWJ1Z1RsbWJvX09nWQ?oc=5)
+
+---
+
 ### [Nervous New Year? Understanding Anxiety After Drinking - Cleveland Clinic Newsroom](https://news.google.com/rss/articles/CBMiowFBVV95cUxQU2VjZHpuSlZVZDVnSUE1aTVHMTV0ZEFFLXJqWWhqWkxSeDIyM2IyTVlWODc0OG5TcGViSnNhbnJrTnIxTTFfOFBwYkc3dHc1SF9ZMFFCRmtwUFpfZWVPS20tLWNLMmpJZGJTUUtnZWI3Q0lQZDlUdXhKOE1MSG5NS283eWRSVXhXS3dJZkxhQ3VHdHJQeWVadi1kNkRBdVhwdEdB?oc=5)
 
 2027-01-01 <span class="news-indication-tag">anxiety</span>
@@ -50,6 +140,16 @@ This page combines the AI-predicted indications for Perphenazine with the latest
 <span class="news-basis">Link: “anxiety” → original (approved) indication</span>
 
 Source: [Cleveland Clinic Newsroom](https://news.google.com/rss/articles/CBMiowFBVV95cUxQU2VjZHpuSlZVZDVnSUE1aTVHMTV0ZEFFLXJqWWhqWkxSeDIyM2IyTVlWODc0OG5TcGViSnNhbnJrTnIxTTFfOFBwYkc3dHc1SF9ZMFFCRmtwUFpfZWVPS20tLWNLMmpJZGJTUUtnZWI3Q0lQZDlUdXhKOE1MSG5NS283eWRSVXhXS3dJZkxhQ3VHdHJQeWVadi1kNkRBdVhwdEdB?oc=5)
+
+---
+
+### [Separation anxiety and parental accommodation are more tightly linked when attachment security is lower](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZGM3eGVxRzA1bWREU1p6WjBzOXY1UjI0QmUtZUp6RlNKS2RQenhDVWN0b3NwRGpoOUlYVHpnODV3UEUwanQ2YmRtV29td0tFN3hHc1ZlMUprN3loZmp1Vm9iU1BWRVM0LXRiTmZVYV9JalJxMnVMWUVpdEhkWHlUdTFfQUlvMEhDSlZVQkNTQWdVT01CTG1JeGNWd2xVbTAtQzV5OXFKYlc?oc=5)
+
+2026-12-31 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [PsyPost](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZGM3eGVxRzA1bWREU1p6WjBzOXY1UjI0QmUtZUp6RlNKS2RQenhDVWN0b3NwRGpoOUlYVHpnODV3UEUwanQ2YmRtV29td0tFN3hHc1ZlMUprN3loZmp1Vm9iU1BWRVM0LXRiTmZVYV9JalJxMnVMWUVpdEhkWHlUdTFfQUlvMEhDSlZVQkNTQWdVT01CTG1JeGNWd2xVbTAtQzV5OXFKYlc?oc=5)
 
 ---
 
@@ -452,106 +552,6 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNeXh3anUzck
 <span class="news-basis">Link: “anxiety” → original (approved) indication</span>
 
 Source: [Mare Online](https://news.google.com/rss/articles/CBMilAFBVV95cUxNSk8xeXBrZWZIZVluc2NrS1hYWjBmWmFYSFdKZ3JpQ0ZJcHAyNTlQb3lTM0tBdWZ1NVBLOHRJWllMS2hocm9PM3JKZkdULWUtbjJBSlJNd1FHc21qeTNudEVTNTdQOGZfRi1mOTNfREc5MWRMdmZWb2tFTmw4clRHV1l1LXhLaXBjVGU1UTdfUEtseW9Q?oc=5)
-
----
-
-### [Dementia Psychosis Profiles Show Different Links to Later Outcomes](https://news.google.com/rss/articles/CBMilgFBVV95cUxQbkdONDNfeUhCcEVrWmJrX0NFb0pjTFQ5bGZuM3FoNUpfVDd3OENXMFNOTWxUelBFTlpZSFJIaUFGRm9qUW5feWVqMlBvckpXd09YLTcwMmg3Mlhid0lSYlhwcjd4Zkdxc1V5a1B6eUJRLXJWYUd1WHZYSzhtWm5BODFwaXpfUWdQYm04ZFFaaVFaR2pRSWc?oc=5)
-
-2026-12-21 <span class="news-indication-tag">dementia</span> <span class="news-indication-tag">psychosis</span>
-
-<span class="news-basis">Link: “psychosis” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilgFBVV95cUxQbkdONDNfeUhCcEVrWmJrX0NFb0pjTFQ5bGZuM3FoNUpfVDd3OENXMFNOTWxUelBFTlpZSFJIaUFGRm9qUW5feWVqMlBvckpXd09YLTcwMmg3Mlhid0lSYlhwcjd4Zkdxc1V5a1B6eUJRLXJWYUd1WHZYSzhtWm5BODFwaXpfUWdQYm04ZFFaaVFaR2pRSWc?oc=5)
-
----
-
-### [Bilateral Self-Enucleation in a Patient With Suspected Substance-Induced Psychosis: A Case Report](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQVkNWZzUwQjJHdGtfXzNkZHNIcTBib21Ec3NUYWRYU3dlMWJNcVExM1dSbDZjX29VNzlyQmtqTmFtTGNjQ1NOT1ROejVRcUVtMEZrVVNRenJqb3lDSFVaR3RlTHh0cmtaSzNZS1kzR1d0bjZsNHNSbTctMGE1aUxRa3FGckpkSUR4dHdBN0lMREM4U29HdERpWjBlWFYta0YwODBzRFlONWZFdlR3LXlfZjg2SVNuQzE4NTFGb1pQb3lLLUZER3FiY2RaSlJQdTlf?oc=5)
-
-2026-12-20 <span class="news-indication-tag">psychosis</span>
-
-<span class="news-basis">Link: “psychosis” → original (approved) indication</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQVkNWZzUwQjJHdGtfXzNkZHNIcTBib21Ec3NUYWRYU3dlMWJNcVExM1dSbDZjX29VNzlyQmtqTmFtTGNjQ1NOT1ROejVRcUVtMEZrVVNRenJqb3lDSFVaR3RlTHh0cmtaSzNZS1kzR1d0bjZsNHNSbTctMGE1aUxRa3FGckpkSUR4dHdBN0lMREM4U29HdERpWjBlWFYta0YwODBzRFlONWZFdlR3LXlfZjg2SVNuQzE4NTFGb1pQb3lLLUZER3FiY2RaSlJQdTlf?oc=5)
-
----
-
-### [Man with bipolar schizophrenia brought to APS, Minneapolis MN - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivwFBVV95cUxOMXgxUGJPa2lpYWVseWhqZ1ZNRU90dnBQeC1nZU5UbHQ0ZzJSNnBSZ2IzTXAzdDFDRFlEZkZGaEpZZ2NROTJDc2lqY0NwY1BiRklTcHFHeHJNQWpVbzhWSFpoNkJMcWZxQm5RQnlZQVB5SWJ1Q1E4MW1xelpxblhDVnhiNmZFMHZfVEdseDBlNDVFLXMzNjFXeDNyLWE2dFZzMTVIcGVtVm4xa1VxNENGMWxydDZXUm5mRXNvWXBfNA?oc=5)
-
-2026-12-19 <span class="news-indication-tag">schizophrenia</span> <span class="news-indication-tag">bipolar</span>
-
-<span class="news-basis">Link: “schizophrenia” → original (approved) indication</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivwFBVV95cUxOMXgxUGJPa2lpYWVseWhqZ1ZNRU90dnBQeC1nZU5UbHQ0ZzJSNnBSZ2IzTXAzdDFDRFlEZkZGaEpZZ2NROTJDc2lqY0NwY1BiRklTcHFHeHJNQWpVbzhWSFpoNkJMcWZxQm5RQnlZQVB5SWJ1Q1E4MW1xelpxblhDVnhiNmZFMHZfVEdseDBlNDVFLXMzNjFXeDNyLWE2dFZzMTVIcGVtVm4xa1VxNENGMWxydDZXUm5mRXNvWXBfNA?oc=5)
-
----
-
-### [Comedian Kim Young-hee credits market encounter for overcoming seven years of panic disorder](https://news.google.com/rss/articles/CBMickFVX3lxTE16TkZQOW1wWWpVWkpSRi1DamFCSVBmMnVYMzI0M3FNaEQwXzJNZ3JQUVJxeTNZbGNfM0lGODk2MUtBRnkyaURzckZlanF1b2hkaXBhalhwTjRSZnQzOVNjUzBKRi1GcWoxQ2R3bGpwcktMZw?oc=5)
-
-2026-12-18 <span class="news-indication-tag">panic disorder</span>
-
-<span class="news-basis">Link: “panic disorder” → original (approved) indication</span>
-
-Source: [www.famtimes.co.kr](https://news.google.com/rss/articles/CBMickFVX3lxTE16TkZQOW1wWWpVWkpSRi1DamFCSVBmMnVYMzI0M3FNaEQwXzJNZ3JQUVJxeTNZbGNfM0lGODk2MUtBRnkyaURzckZlanF1b2hkaXBhalhwTjRSZnQzOVNjUzBKRi1GcWoxQ2R3bGpwcktMZw?oc=5)
-
----
-
-### [S2026 | Why schizophrenia is often misunderstood](https://news.google.com/rss/articles/CBMiakFVX3lxTE51QnlnTlR5dDdLZlhSbWt4cWxSenZuT3l0d3p6TkZYVm5NRGhTX1Q1M1JhU3BSWDBkNFIxc2tlck1KdWhKS0pNNmc2ck91YWdxMVlMMGxGV0hwNTBQTEd0QlFuWV9GMW94OXc?oc=5)
-
-2026-12-17 <span class="news-indication-tag">schizophrenia</span>
-
-<span class="news-basis">Link: “schizophrenia” → original (approved) indication</span>
-
-Source: [CBS](https://news.google.com/rss/articles/CBMiakFVX3lxTE51QnlnTlR5dDdLZlhSbWt4cWxSenZuT3l0d3p6TkZYVm5NRGhTX1Q1M1JhU3BSWDBkNFIxc2tlck1KdWhKS0pNNmc2ck91YWdxMVlMMGxGV0hwNTBQTEd0QlFuWV9GMW94OXc?oc=5) · [CBS News](https://news.google.com/rss/articles/CBMie0FVX3lxTFBjc0ZNQl8zckZ6bk50VWtPNnBMc2pnbWVHWnFXYnVzb205eF9qU1FGWjEyYnJoZm5DWk45M0tyYXAzaEJINEFsYUhFZktZOFd2TFBrZVpOUURkMGJJQ19xRXlWaFZobXNOMzJzblE3THIzZzdacm9ZeDZOWQ?oc=5)
-
----
-
-### [Attorneys question Wayne County triple murder suspect's competency, point to schizophrenia](https://news.google.com/rss/articles/CBMitwFBVV95cUxObC1IcVNEbjk1RXVTMHlTQXZFamhIREpfT21XV0VpaTRKU29qb1U0c2VsWERaVDU5cHV2bUJyTW5GUTViNjNJT0FzVm1RQTJZRXlGSjE2ZWdIaW5GLXpUWXBpdEI4MHdkMEtXTUlKYTFveEdTOW1SZ1hnTjF3WERXVWc1YklMenFDMURTU3BmcmhYNGlMWXBOVWNSUkVXQzNDQS1jcVZzZ0lIQjdMczdJMkpicG1QbjA?oc=5)
-
-2026-12-17 <span class="news-indication-tag">schizophrenia</span>
-
-<span class="news-basis">Link: “schizophrenia” → original (approved) indication</span>
-
-Source: [KUTV](https://news.google.com/rss/articles/CBMitwFBVV95cUxObC1IcVNEbjk1RXVTMHlTQXZFamhIREpfT21XV0VpaTRKU29qb1U0c2VsWERaVDU5cHV2bUJyTW5GUTViNjNJT0FzVm1RQTJZRXlGSjE2ZWdIaW5GLXpUWXBpdEI4MHdkMEtXTUlKYTFveEdTOW1SZ1hnTjF3WERXVWc1YklMenFDMURTU3BmcmhYNGlMWXBOVWNSUkVXQzNDQS1jcVZzZ0lIQjdMczdJMkpicG1QbjA?oc=5) · [KUTV](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNS25fbDZlWFBLaF9nS2UzZ3hKRmM4TXR2Q0p0Z2drQ2M3ZXJQN3d1Qkd2ZlNNRkFBZG0xQlBmWjRHNng4bkVlVE9xZ0M5WlhPMU04TlRSSmdaZFJIVnNWcUMzY1hnTm1PTmZlSXRqR3o1eldWb0xnWWE4RExEUzh0QTBhOFlxenk4Y1o2QnE5UVcyX3NiS2g0RzVsQ2J2TDh6YlNIVkxXbWdvUXRvSjdBeFNkMFJuTUItd1pXNC1BX1NjZw?oc=5)
-
----
-
-### [Navigating schizophrenia with Johnny Crowder](https://news.google.com/rss/articles/CBMiigFBVV95cUxQV2Y3ZG55Um9tWndnUGxHdW5FcW9paEV2dUdaR3cwS2xVSXFsdTlaS21PUjU0dkljcDd4bWpXZl9rbGpMd0puX0tiTFdIdDQwb29RdkVLOHhrWVZrZUZnazJUT3RRNVlHSmFra1YtT09vUFEwS2hjZXgzM3Z3RzBHZUtZLTV1d0kybGfSAY8BQVVfeXFMTUEwNlZhUGFTaDkyVGNkb1JNWWw1VWRvVW1lZkRScmtlTXVUaURtaDM2SkdfYzFhRVRIeG15aGhtWU5ET3pvZDB3dUlqVVVGcWprRVRUQnZrM3k1Yy12Ukt1U2FLNEFqSlZsZ3JIQ0FiSWV3eEt3akY4YUNEeXBLYjVpdHZWUkFUNWRKS0g3TTQ?oc=5)
-
-2026-12-17 <span class="news-indication-tag">schizophrenia</span>
-
-<span class="news-basis">Link: “schizophrenia” → original (approved) indication</span>
-
-Source: [WFLA](https://news.google.com/rss/articles/CBMiigFBVV95cUxQV2Y3ZG55Um9tWndnUGxHdW5FcW9paEV2dUdaR3cwS2xVSXFsdTlaS21PUjU0dkljcDd4bWpXZl9rbGpMd0puX0tiTFdIdDQwb29RdkVLOHhrWVZrZUZnazJUT3RRNVlHSmFra1YtT09vUFEwS2hjZXgzM3Z3RzBHZUtZLTV1d0kybGfSAY8BQVVfeXFMTUEwNlZhUGFTaDkyVGNkb1JNWWw1VWRvVW1lZkRScmtlTXVUaURtaDM2SkdfYzFhRVRIeG15aGhtWU5ET3pvZDB3dUlqVVVGcWprRVRUQnZrM3k1Yy12Ukt1U2FLNEFqSlZsZ3JIQ0FiSWV3eEt3akY4YUNEeXBLYjVpdHZWUkFUNWRKS0g3TTQ?oc=5)
-
----
-
-### [Data Trends: Schizophrenia Trends in the US: Burden, Care Gaps, and Treatment Advances](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMGZMT0xHM3k2bzFZay11T0ljM2Z0SjBMWl9NTVowY1JSYjlyLUkybDdqWmp5cjdjMjVKcE1WT2w1SGRGbVFxWGlhN3pIaUJDVl9UWjRVZnVBZm5IU0lueUJ4SmZ0WXBLcHVkd2pIOVA0aTl0c29nVlVLRGRETWRrTXh0cGRwQXFtXzZ3WGZQaHpnT19DN1hGdnJmQ1pxZTdLLUd0S0NQaEI?oc=5)
-
-2026-12-17 <span class="news-indication-tag">schizophrenia</span>
-
-<span class="news-basis">Link: “schizophrenia” → original (approved) indication</span>
-
-Source: [Medscape](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMGZMT0xHM3k2bzFZay11T0ljM2Z0SjBMWl9NTVowY1JSYjlyLUkybDdqWmp5cjdjMjVKcE1WT2w1SGRGbVFxWGlhN3pIaUJDVl9UWjRVZnVBZm5IU0lueUJ4SmZ0WXBLcHVkd2pIOVA0aTl0c29nVlVLRGRETWRrTXh0cGRwQXFtXzZ3WGZQaHpnT19DN1hGdnJmQ1pxZTdLLUd0S0NQaEI?oc=5)
-
----
-
-### [Effects of functional training on motor function in individuals with chronic schizophrenia: a randomized controlled trial](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5rZDhkUVJfTVJ0Q0oyZlNRNGRnY3FicEpVRnVIckliQmJiOFZnLUsydWVpYUpyZXo3NHktNldvUFgtUVp6aFBOWHNBMFlhVzJiSm1WdTFPaUJPUnItLVZB?oc=5)
-
-2026-12-17 <span class="news-indication-tag">schizophrenia</span>
-
-<span class="news-basis">Link: “schizophrenia” → original (approved) indication</span>
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5rZDhkUVJfTVJ0Q0oyZlNRNGRnY3FicEpVRnVIckliQmJiOFZnLUsydWVpYUpyZXo3NHktNldvUFgtUVp6aFBOWHNBMFlhVzJiSm1WdTFPaUJPUnItLVZB?oc=5)
-
----
-
-### [FDA Approves Six-Week Paliperidone Palmitate Dosing for Schizophrenia and Schizoaffective Disorder - HMP Global Learning Network](https://news.google.com/rss/articles/CBMiygFBVV95cUxNN3ZDVFk4N0tXNXlfa2tqWTRtbWtBUFN0VXA0NnJ3elFubVJoQzNTSkxkOFEtNXhRX184XzZoTVJUVWR2dEJaanEyMEdGN1lCSHMtX09VUVJ1UmxXQ3RCWHpwcGNjMngwdVMwYi1IdWZvWmJveVpmaURjSlJMYkZ3UzVXb1U0azgyRkNHUE03SFoyUVlOeFpEU3pzb1NyNXQ3Q0RfZFpjY2dNNC0yUjd4SHAwcUFCbFBFcnhtTkpMYXpsaEtLVS1xc3Zn?oc=5)
-
-2026-12-16 <span class="news-drug-tag">Paliperidone</span> <span class="news-indication-tag">schizophrenia</span>
-
-<span class="news-basis">Link: “schizophrenia” → original (approved) indication</span>
-
-Source: [HMP Global Learning Network](https://news.google.com/rss/articles/CBMiygFBVV95cUxNN3ZDVFk4N0tXNXlfa2tqWTRtbWtBUFN0VXA0NnJ3elFubVJoQzNTSkxkOFEtNXhRX184XzZoTVJUVWR2dEJaanEyMEdGN1lCSHMtX09VUVJ1UmxXQ3RCWHpwcGNjMngwdVMwYi1IdWZvWmJveVpmaURjSlJMYkZ3UzVXb1U0azgyRkNHUE03SFoyUVlOeFpEU3pzb1NyNXQ3Q0RfZFpjY2dNNC0yUjd4SHAwcUFCbFBFcnhtTkpMYXpsaEtLVS1xc3Zn?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Bimatoprost. 10 predicted indications."
 permalink: /news/bimatoprost/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-02
 ---
 
 # Bimatoprost News
@@ -43,6 +43,26 @@ This page combines the AI-predicted indications for Bimatoprost with the latest 
 </div>
 
 ## Related News (50)
+
+### [Let's be honest about men's hair loss, barber urges](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9LXzVuaUpaUGZMb1dCM1pxU3JHMmlqeHZNNlF6bDJUbzJGeTJWUEc1MTJhTDI4UVQ2WlczS0pyTHZTVU4wVERoa0M0ZmRFY2ZEVy02bGxRelpwUFU?oc=5)
+
+2027-01-01 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9LXzVuaUpaUGZMb1dCM1pxU3JHMmlqeHZNNlF6bDJUbzJGeTJWUEc1MTJhTDI4UVQ2WlczS0pyTHZTVU4wVERoa0M0ZmRFY2ZEVy02bGxRelpwUFU?oc=5)
+
+---
+
+### [Rotherham barber calls for honest conversation about hair loss](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9XTnNGN1dZQXpBQjVjQkY0Qk9GdHRZU3NYendRV2hKZmJMYTY0RW9VLVMyX2pOSGsyQ1MzNmV5b0FoLTZFR1JPY1VVRXdjQjdrX1k0RmtvbzdORjNXcVE?oc=5)
+
+2027-01-01 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [BBC](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9XTnNGN1dZQXpBQjVjQkY0Qk9GdHRZU3NYendRV2hKZmJMYTY0RW9VLVMyX2pOSGsyQ1MzNmV5b0FoLTZFR1JPY1VVRXdjQjdrX1k0RmtvbzdORjNXcVE?oc=5)
+
+---
 
 ### [S'pore Man Claims Hair Salon Tried Selling RM431 Treatment By Making Fun Of His Baldness](https://news.google.com/rss/articles/CBMirwFBVV95cUxQczkyMi1JcXhKVS11cndvY0Jyai1aNGFnblNLcVZ5S19wNDAtWWRmUFpiNlU3NjZSZEpjSG1NMWp4Y0YtNTRmSmRfLU5nNEdOQ080eHJtOWpBNnN5QUR6Q2I1WkhWaU9ISGdtc2J6Ymhqd0hDU0pNQThEdzFWaklBZXFjbTRyU1ZlV0Nsb3BvSnk1SUVxOU9Ga3lsbzZzUDJtY1E5RDBCZ2l2c0ZOcl9N?oc=5)
 
@@ -91,6 +111,16 @@ Source: [HCP Live](https://news.google.com/rss/articles/CBMioAFBVV95cUxQQmd5QzJm
 <span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMihgFBVV95cUxNRk1Wd01ZZEh0YklYWDl1VDhQU3I0VlFWcU1WbUVvZzh4Z25PNVNlQzZRaWRodVNiNms5ekYyNnJKbXEwTEJickdIN2xwenUtcGJyMVhmbkVaVWN4cnFLcVM3cFU3UFFDZW1ydFNMa1R1SHhxSUdjZ2R1andhUk92WVM0akxhUQ?oc=5)
+
+---
+
+### [Is Hair Loss Inherited From Your Mother or Your Father? - The Hans India](https://news.google.com/rss/articles/CBMirgFBVV95cUxQcFIwdU5Mc2xoM3F3bGZXYnNobGxpNnoyNVZVczRkaWhXSHhBZmJDWDR0cmhhM1k3S3NqWmlfNzdHTVNOcHpBU3gtRjY0aS12ZFVaZFJBQ1lMTER3NkVwNEJKY0dRcEVVTS1nU3hGLTBROU1CMmQ2OGFSWHpWbER6cV80YkhuZFNtalFJbDN0T0NMYVlVRVFDLVZMUzRKcEdsZHZKcUltQjg0S0N2RWfSAbMBQVVfeXFMUDJqNGsxZEw4NEk0cGp5MGFUT2FHSmRqTTA1ekdVV0xkS211a256UURUT1FCdDlQRzg3QUR2ZnY2MmVxdnlwTUpFS0IwWjF3cDlKX1JaUWh3N0JXeUFiNk1uNndTcHM1M09PUmpiNUlaSlA3aTVMaHl3QUNjejVnWm9YUlo1dGlfcTRTUVZEWWFNeTZKbEFnNXRwX09KZWpHajFsMDJRa25WUUFrTmpuVEpXalU?oc=5)
+
+2026-12-29 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [The Hans India](https://news.google.com/rss/articles/CBMirgFBVV95cUxQcFIwdU5Mc2xoM3F3bGZXYnNobGxpNnoyNVZVczRkaWhXSHhBZmJDWDR0cmhhM1k3S3NqWmlfNzdHTVNOcHpBU3gtRjY0aS12ZFVaZFJBQ1lMTER3NkVwNEJKY0dRcEVVTS1nU3hGLTBROU1CMmQ2OGFSWHpWbER6cV80YkhuZFNtalFJbDN0T0NMYVlVRVFDLVZMUzRKcEdsZHZKcUltQjg0S0N2RWfSAbMBQVVfeXFMUDJqNGsxZEw4NEk0cGp5MGFUT2FHSmRqTTA1ekdVV0xkS211a256UURUT1FCdDlQRzg3QUR2ZnY2MmVxdnlwTUpFS0IwWjF3cDlKX1JaUWh3N0JXeUFiNk1uNndTcHM1M09PUmpiNUlaSlA3aTVMaHl3QUNjejVnWm9YUlo1dGlfcTRTUVZEWWFNeTZKbEFnNXRwX09KZWpHajFsMDJRa25WUUFrTmpuVEpXalU?oc=5)
 
 ---
 
@@ -511,36 +541,6 @@ Source: [Cleveland Clinic Health Essentials](https://news.google.com/rss/article
 <span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
 
 Source: [Eyewire+](https://news.google.com/rss/articles/CBMitwFBVV95cUxOckUwTUNSelBTZGdNOXA0VFZLRnY0WmQya0lrUVhFTFY5dWhaRkFXU2kyREhiOFotUGJPZWFNWFdOdWE2WjRwZXlnS2U1N2ZRYU1ySzNHVGlScGZETGxJZXp5TkhsMU9KNnJQUFY2M3F0bHBZRHB0V1ZIcGRxTHJIcFJFTjBYdUR3WFZ4M3BQU0JHRkRuOU9EU3IteHBBYjBoVjJERmVBc2NucDF1ZHJtRjI1ams2eWc?oc=5)
-
----
-
-### [Improvement in Gas Exchange in Mild Pulmonary Hypertension Associated With Chronic Obstructive Pulmonary Disease Following Transition From Macitentan to Tadalafil: A Case Report](https://news.google.com/rss/articles/CBMiuwJBVV95cUxOWEsxbjgxbS1VN1VhTm9RalBCdHRXaTBwVnV5ZDdpQlF1NElFVGdJal9jdVJ5NERUNHNKT3RBejNQZFY1RUtMcjZ4QzdNU21Ed2ljMi16NjlNZnNXcDc4R3VhRmtfVXpBSGR5Q3pwcWhoZHJOLU4tNXNMeUt5UW5UUzZ0SzRWVy1ZZE9tZzlFdmQ5cWc4R1lDWlVHc0hsMTF6YXotSGZEMjVyNEo3TnVfTVRpZmJQNEpBWWtyV2VFTmcxbkNXek9aSGl5LTF2WmF3NUFGeVU2TDQ1VnJ2WnFCcmtJcEZ6RlpXNDhPZTdXcWJ3dm90ZkFNcVRUVWwwNkZ5OXUxSHl5SC1MbXZNRmNvS3poZzlkOVpEVG9LMGFpR1NFRGVnbThubV9Gd0wxQWdwbnF0ZVoyVW5YRUE?oc=5)
-
-2026-12-22 <span class="news-drug-tag">Tadalafil</span> <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">chronic obstructive pulmonary disease</span> <span class="news-indication-tag">pulmonary hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMiuwJBVV95cUxOWEsxbjgxbS1VN1VhTm9RalBCdHRXaTBwVnV5ZDdpQlF1NElFVGdJal9jdVJ5NERUNHNKT3RBejNQZFY1RUtMcjZ4QzdNU21Ed2ljMi16NjlNZnNXcDc4R3VhRmtfVXpBSGR5Q3pwcWhoZHJOLU4tNXNMeUt5UW5UUzZ0SzRWVy1ZZE9tZzlFdmQ5cWc4R1lDWlVHc0hsMTF6YXotSGZEMjVyNEo3TnVfTVRpZmJQNEpBWWtyV2VFTmcxbkNXek9aSGl5LTF2WmF3NUFGeVU2TDQ1VnJ2WnFCcmtJcEZ6RlpXNDhPZTdXcWJ3dm90ZkFNcVRUVWwwNkZ5OXUxSHl5SC1MbXZNRmNvS3poZzlkOVpEVG9LMGFpR1NFRGVnbThubV9Gd0wxQWdwbnF0ZVoyVW5YRUE?oc=5)
-
----
-
-### [FDA clears Bausch + Lomb’s ELIOS laser for glaucoma surgery - Ophthalmology Times](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQlJtck42aldyNy1sTEllOTljT1gzcnBudkZZWGxvbWQ3MTJhTDNEVXJzbS16LU1zbmpIN0p4dmF0TDBKZUZCbVk1Z1FnX25oWWJHb2N3TXdXOFNZUHhIcER3VWVhT2c3bFZQWEZaWDFiRGw3QVdvQm1aRng5SWxFM3JORXlHRVhRMExqNnZieW5VbUwyNVFUSTFpOTFlaENvVFZ2M1prSDQ?oc=5)
-
-2026-12-21 <span class="news-indication-tag">glaucoma</span>
-
-<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
-
-Source: [Ophthalmology Times](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQlJtck42aldyNy1sTEllOTljT1gzcnBudkZZWGxvbWQ3MTJhTDNEVXJzbS16LU1zbmpIN0p4dmF0TDBKZUZCbVk1Z1FnX25oWWJHb2N3TXdXOFNZUHhIcER3VWVhT2c3bFZQWEZaWDFiRGw3QVdvQm1aRng5SWxFM3JORXlHRVhRMExqNnZieW5VbUwyNVFUSTFpOTFlaENvVFZ2M1prSDQ?oc=5)
-
----
-
-### [Bausch + Lomb Receives U.S. FDA 510(k) Clearance for the ELIOS™ System for Treatment of Glaucoma - Business Wire](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOaktFN3c2Q3ViR2NxZWJGenoyN18tUU50N3ViWW9MYUVkTmExR0ZLMXF5a1VFWXRIQ1FYVUZ1ZnJDMXRuZEdqLTZFdk84WkYtTjhVQXhpMXZvZHp1SUIzVGI4SlVqTXFoRXZSczRmbUE3VmVSOFNlX1FieDAyMjA0UTJ1eGZDQzZaREp6TnlOa3VzMGZJcjdOUFNJa2dPZWcxSTdjV2tVTGVaekpJWHQ5ZFVvei0zX1UwQ3JLX3ZqR3FjcnpualgxbUdyNjBPYXpaOEpzVVpYNzcxXzVtb29hZ0Jn?oc=5)
-
-2026-12-21 <span class="news-indication-tag">glaucoma</span>
-
-<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
-
-Source: [Business Wire](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOaktFN3c2Q3ViR2NxZWJGenoyN18tUU50N3ViWW9MYUVkTmExR0ZLMXF5a1VFWXRIQ1FYVUZ1ZnJDMXRuZEdqLTZFdk84WkYtTjhVQXhpMXZvZHp1SUIzVGI4SlVqTXFoRXZSczRmbUE3VmVSOFNlX1FieDAyMjA0UTJ1eGZDQzZaREp6TnlOa3VzMGZJcjdOUFNJa2dPZWcxSTdjV2tVTGVaekpJWHQ5ZFVvei0zX1UwQ3JLX3ZqR3FjcnpualgxbUdyNjBPYXpaOEpzVVpYNzcxXzVtb29hZ0Jn?oc=5)
 
 ---
 

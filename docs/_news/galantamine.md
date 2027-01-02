@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Galantamine. 9 predicted indications."
 permalink: /news/galantamine/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Galantamine News
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about Galantamine?">
-<strong>Galantamine</strong> currently has <strong>47 news articles</strong>, with 9 predicted indications.
+<strong>Galantamine</strong> currently has <strong>45 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,13 +35,13 @@ This page combines the AI-predicted indications for Galantamine with the latest 
 <li>tremor-nystagmus-duodenal ulcer syndrome</li>
 <li class="indication-matched">lingual-facial-buccal dyskinesia<span class="indication-tag">📰 tardive dyskinesia</span></li>
 <li>benign paroxysmal tonic upgaze of childhood with ataxia</li>
-<li class="indication-matched">acute intermittent porphyria<span class="indication-tag">📰 porphyria</span></li>
+<li>acute intermittent porphyria</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/galantamine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (47)
+## Related News (45)
 
 ### [The protein cartographer who wants to anticipate Alzheimer's - Diari ARA](https://news.google.com/rss/articles/CBMiswFBVV95cUxOQmV3LWhjMXdTWWZNeGJfS2ZaYTlfbzdHZXBuTDZ2RGpyMFMxdFY4Tl9DeUVrbXVoZEVOY3QydHdmdkVoamlyUkNLUnlCOVJQd0Y3MXV2RVp4WXFtRjBtVWR3dmVwaE9Cb2YzNUd3SU95X0JWTnZSdUhvVmNqVjE2MW5BZkxQZnFnQTVDbjBBcG00OHplOHJQOGYwRjhxU2VjOXkxYVRhN1I3ZDNUaUQxcmF4VQ?oc=5)
 
@@ -490,26 +490,6 @@ Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi8gFBVV95cUx
 <span class="news-basis">Link: “dementia” → original (approved) indication</span>
 
 Source: [South China Morning Post](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNMzFDUjRVdUx5LS16SUsxbVJoMmJBckE2SDB3X1dLaldoanlUdEhDbHJvbi1hckdUeF9ON0ZhVFVFVXRGTktiRWFtSDRjVmxJV3oyZ2tyRkJPcUljczYtRHJrUEhZZlplN1hzcDc1OWJTX0JfYXQ2bGNxOUY0TjRpeVp1YzVKbVNDeEFpUm1yRnJmSVA5ZVVsYl9PemZPMmlvRjhISWFXM2ExRTVRdHJCSnNXaC13cFJwenRTUU93X3lWaXNkSzk4R09BU1FkdXBEaUo2OVFGMUJVRHZRTEHSAd4BQVVfeXFMTUNSeWtMYUM0djd0Ni14NC11Vm9SQkxubWxFWlNLZGdVVmhRR2YzYUNGekxiWHZaOHkwOC1WVVhvQ1UxUUpicFVOdHlyZzFad2pXNUtGRVF6MUhlNHZIcHVmVy1BUDMzdlRDY0dmU05QaXVTTUFLUmlYTFdJWTJvTWdWY01Cd3NDdmZWUGJxYWVrYVdacEEzczA3YzNBeFplb2ZBRmdzcDZKdWlpb1hOMmlWaEFSakNDWUxYRUNrVGVSNlFpS0w3bFJkNnVoQjZUenN2RHFVVTlBSGM0dEFn?oc=5)
-
----
-
-### [Mum's desperate plea after raising £500k to save daughter, 3, from devastating childhood dementia](https://news.google.com/rss/articles/CBMiswFBVV95cUxNNmlUYjZ5MkFKSjd6SEVZZ3BET0tJRXhlSEdKYlo0M2pUVDhPXzhuQnNzY3NYZnd0cXczSEJlakZwVTZpdEEzSVdycW9YWDV5LTljR0dTY3Z6cEp4dS0yeEZxUjNoRFdpdWRqZnRtZWl3RC15dU81LWxHZ1djekNNOEFEQUhudkZIR3Q4X0FkcU0wQl8yQWNPVjVMU3dQV0RxcHpBY1lHSFA5YTB3YXl4MjFQdw?oc=5)
-
-2026-12-03 <span class="news-indication-tag">dementia</span> <span class="news-indication-tag">childhood dementia</span>
-
-<span class="news-basis">Link: “dementia” → original (approved) indication</span>
-
-Source: [LADbible](https://news.google.com/rss/articles/CBMiswFBVV95cUxNNmlUYjZ5MkFKSjd6SEVZZ3BET0tJRXhlSEdKYlo0M2pUVDhPXzhuQnNzY3NYZnd0cXczSEJlakZwVTZpdEEzSVdycW9YWDV5LTljR0dTY3Z6cEp4dS0yeEZxUjNoRFdpdWRqZnRtZWl3RC15dU81LWxHZ1djekNNOEFEQUhudkZIR3Q4X0FkcU0wQl8yQWNPVjVMU3dQV0RxcHpBY1lHSFA5YTB3YXl4MjFQdw?oc=5)
-
----
-
-### [Living donor liver transplant cures teen’s hard-to-treat AIP - Porphyria News](https://news.google.com/rss/articles/CBMikgFBVV95cUxOUjAzQ0tvUkc4M19CeXduMFJQY3lCSWw2X082WHd1UkNLTEV1NldacThEX0xYRF9qN2J0MHpCeTVUb1Fpb0E0ZElkbFpaZnBCNVJyRm94QmoySFV6UTJ1UmtHR3hTS0RuaTJkaTVZSDFzVDRwRXNTRGtkTUIzbE1ZRXJxUmYxRV9NSnM1amVjTG80Zw?oc=5)
-
-2026-12-03 <span class="news-indication-tag">porphyria</span>
-
-<span class="news-basis">Link: “porphyria” → predicted indication “acute intermittent porphyria” (L5)</span>
-
-Source: [Porphyria News](https://news.google.com/rss/articles/CBMikgFBVV95cUxOUjAzQ0tvUkc4M19CeXduMFJQY3lCSWw2X082WHd1UkNLTEV1NldacThEX0xYRF9qN2J0MHpCeTVUb1Fpb0E0ZElkbFpaZnBCNVJyRm94QmoySFV6UTJ1UmtHR3hTS0RuaTJkaTVZSDFzVDRwRXNTRGtkTUIzbE1ZRXJxUmYxRV9NSnM1amVjTG80Zw?oc=5)
 
 ---
 

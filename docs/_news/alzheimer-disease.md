@@ -3,9 +3,9 @@ layout: default
 title: "Alzheimer's (Alzheimer disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about Alzheimer's (Alzheimer disease). 35 articles, 2 related drugs."
+description: "Health news about Alzheimer's (Alzheimer disease). 34 articles, 2 related drugs."
 permalink: /news/alzheimer-disease/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Alzheimer's (Alzheimer disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about Alzheimer's (Alzheimer disease)?">
-<strong>Alzheimer's (Alzheimer disease)</strong> currently has <strong>35 news articles</strong> and 2 related drugs.
+<strong>Alzheimer's (Alzheimer disease)</strong> currently has <strong>34 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ This page brings together the latest health news about “Alzheimer's” and lis
 </ul>
 </div>
 
-## Related News (35)
+## Related News (34)
 
 ### [The protein cartographer who wants to anticipate Alzheimer's - Diari ARA](https://news.google.com/rss/articles/CBMiswFBVV95cUxOQmV3LWhjMXdTWWZNeGJfS2ZaYTlfbzdHZXBuTDZ2RGpyMFMxdFY4Tl9DeUVrbXVoZEVOY3QydHdmdkVoamlyUkNLUnlCOVJQd0Y3MXV2RVp4WXFtRjBtVWR3dmVwaE9Cb2YzNUd3SU95X0JWTnZSdUhvVmNqVjE2MW5BZkxQZnFnQTVDbjBBcG00OHplOHJQOGYwRjhxU2VjOXkxYVRhN1I3ZDNUaUQxcmF4VQ?oc=5)
 
@@ -302,14 +302,6 @@ Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi8gFBVV95cUx
 2026-12-03
 
 Source: [South China Morning Post](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNMzFDUjRVdUx5LS16SUsxbVJoMmJBckE2SDB3X1dLaldoanlUdEhDbHJvbi1hckdUeF9ON0ZhVFVFVXRGTktiRWFtSDRjVmxJV3oyZ2tyRkJPcUljczYtRHJrUEhZZlplN1hzcDc1OWJTX0JfYXQ2bGNxOUY0TjRpeVp1YzVKbVNDeEFpUm1yRnJmSVA5ZVVsYl9PemZPMmlvRjhISWFXM2ExRTVRdHJCSnNXaC13cFJwenRTUU93X3lWaXNkSzk4R09BU1FkdXBEaUo2OVFGMUJVRHZRTEHSAd4BQVVfeXFMTUNSeWtMYUM0djd0Ni14NC11Vm9SQkxubWxFWlNLZGdVVmhRR2YzYUNGekxiWHZaOHkwOC1WVVhvQ1UxUUpicFVOdHlyZzFad2pXNUtGRVF6MUhlNHZIcHVmVy1BUDMzdlRDY0dmU05QaXVTTUFLUmlYTFdJWTJvTWdWY01Cd3NDdmZWUGJxYWVrYVdacEEzczA3YzNBeFplb2ZBRmdzcDZKdWlpb1hOMmlWaEFSakNDWUxYRUNrVGVSNlFpS0w3bFJkNnVoQjZUenN2RHFVVTlBSGM0dEFn?oc=5)
-
----
-
-### [Mum's desperate plea after raising £500k to save daughter, 3, from devastating childhood dementia](https://news.google.com/rss/articles/CBMiswFBVV95cUxNNmlUYjZ5MkFKSjd6SEVZZ3BET0tJRXhlSEdKYlo0M2pUVDhPXzhuQnNzY3NYZnd0cXczSEJlakZwVTZpdEEzSVdycW9YWDV5LTljR0dTY3Z6cEp4dS0yeEZxUjNoRFdpdWRqZnRtZWl3RC15dU81LWxHZ1djekNNOEFEQUhudkZIR3Q4X0FkcU0wQl8yQWNPVjVMU3dQV0RxcHpBY1lHSFA5YTB3YXl4MjFQdw?oc=5)
-
-2026-12-03
-
-Source: [LADbible](https://news.google.com/rss/articles/CBMiswFBVV95cUxNNmlUYjZ5MkFKSjd6SEVZZ3BET0tJRXhlSEdKYlo0M2pUVDhPXzhuQnNzY3NYZnd0cXczSEJlakZwVTZpdEEzSVdycW9YWDV5LTljR0dTY3Z6cEp4dS0yeEZxUjNoRFdpdWRqZnRtZWl3RC15dU81LWxHZ1djekNNOEFEQUhudkZIR3Q4X0FkcU0wQl8yQWNPVjVMU3dQV0RxcHpBY1lHSFA5YTB3YXl4MjFQdw?oc=5)
 
 ---
 

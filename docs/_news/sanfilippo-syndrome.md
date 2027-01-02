@@ -3,9 +3,9 @@ layout: default
 title: "Sanfilippo (sanfilippo syndrome) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about Sanfilippo (sanfilippo syndrome). 12 articles, 2 related drugs."
+description: "Health news about Sanfilippo (sanfilippo syndrome). 11 articles, 2 related drugs."
 permalink: /news/sanfilippo-syndrome/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Sanfilippo (sanfilippo syndrome) News
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about Sanfilippo (sanfilippo syndrome)?">
-<strong>Sanfilippo (sanfilippo syndrome)</strong> currently has <strong>12 news articles</strong> and 2 related drugs.
+<strong>Sanfilippo (sanfilippo syndrome)</strong> currently has <strong>11 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “Sanfilippo” and list
 </ul>
 </div>
 
-## Related News (12)
+## Related News (11)
 
 ### [A nasal peptide may restore some neurological functions in Sanfilippo syndrome - Medical Xpress](https://news.google.com/rss/articles/CBMilgFBVV95cUxOM21XY3ZZYW9ITlBjenpxcE9nSkVmbUdjaVphcUNvN2lTZmt0RlNZamdqSW12c0dyeXhpQk5ULVdRM094VXg1ekNjZjYyNzRzcDA5SGpXX0hvOUhjZU9MQUZERXFjeHI2QVNqYnRyT3VzR0xtSF9rWjFzOXhXalhuSm9BOUg3T1FkeW1lQ3ZSWThkbjV3Wmc?oc=5)
 
@@ -117,14 +117,6 @@ Source: [GuruFocus](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeTh6c1l
 2026-12-04
 
 Source: [Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMikwFBVV95cUxOY1VCV1J2dW5KOTdSVW1KUEMyMVVBU05hUmViUnpidzRCcUJvYThVZEVNYmE5TGRUMllUelB5U05QT2trbHBZcHRIb1JZOXl4WGRHWFQ4ZzQ2QWF0YW5YeTZrcGROTWRHVHoyTUZ1V3ZkN3lCN2N4c194Q256cGF0Y1VnRE92cUlWVzlkQlZTaXFDV1E?oc=5)
-
----
-
-### [Mum's desperate plea after raising £500k to save daughter, 3, from devastating childhood dementia](https://news.google.com/rss/articles/CBMiswFBVV95cUxNNmlUYjZ5MkFKSjd6SEVZZ3BET0tJRXhlSEdKYlo0M2pUVDhPXzhuQnNzY3NYZnd0cXczSEJlakZwVTZpdEEzSVdycW9YWDV5LTljR0dTY3Z6cEp4dS0yeEZxUjNoRFdpdWRqZnRtZWl3RC15dU81LWxHZ1djekNNOEFEQUhudkZIR3Q4X0FkcU0wQl8yQWNPVjVMU3dQV0RxcHpBY1lHSFA5YTB3YXl4MjFQdw?oc=5)
-
-2026-12-03
-
-Source: [LADbible](https://news.google.com/rss/articles/CBMiswFBVV95cUxNNmlUYjZ5MkFKSjd6SEVZZ3BET0tJRXhlSEdKYlo0M2pUVDhPXzhuQnNzY3NYZnd0cXczSEJlakZwVTZpdEEzSVdycW9YWDV5LTljR0dTY3Z6cEp4dS0yeEZxUjNoRFdpdWRqZnRtZWl3RC15dU81LWxHZ1djekNNOEFEQUhudkZIR3Q4X0FkcU0wQl8yQWNPVjVMU3dQV0RxcHpBY1lHSFA5YTB3YXl4MjFQdw?oc=5)
 
 ---
 

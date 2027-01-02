@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Tretinoin. 9 predicted indications."
 permalink: /news/tretinoin/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-02
 ---
 
 # Tretinoin News
@@ -42,6 +42,16 @@ This page combines the AI-predicted indications for Tretinoin with the latest he
 </div>
 
 ## Related News (50)
+
+### [This Popular Osteoarthritis Drug Was Supposed to Ease Knee Pain. Instead, a Placebo Worked Just as Well](https://news.google.com/rss/articles/CBMiswFBVV95cUxQVHJXdVpSUEZqTG1qaEZwS1dkd3hES2ZPLVpsUC02b3Y4WGJuQ0pMSGw0NWhUbGc1anByNWZVbDNSTFNYWl9pcjlEZFVQQi1NVWpVakVkZkpmQmdFeHc2bE44a1NhREV1anlUZkVxd2l2TGc0ZGdzU1E5dFhGSU4tME95czAwZUhURENkS0tPbThON2RTSmtqT211WDdmcEw5LWZ0OFM3ZDJVTWtnNENwd3o3OA?oc=5)
+
+2027-01-01 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [Inc.com](https://news.google.com/rss/articles/CBMiswFBVV95cUxQVHJXdVpSUEZqTG1qaEZwS1dkd3hES2ZPLVpsUC02b3Y4WGJuQ0pMSGw0NWhUbGc1anByNWZVbDNSTFNYWl9pcjlEZFVQQi1NVWpVakVkZkpmQmdFeHc2bE44a1NhREV1anlUZkVxd2l2TGc0ZGdzU1E5dFhGSU4tME95czAwZUhURENkS0tPbThON2RTSmtqT211WDdmcEw5LWZ0OFM3ZDJVTWtnNENwd3o3OA?oc=5)
+
+---
 
 ### [WNT1’s Effects on Osteoarthritis Shift Across Disease Stages in Mice](https://news.google.com/rss/articles/CBMilwFBVV95cUxQN0F6dVlSYzQyX2hHN2dKV1ZaZDBaeDMtYU54TEZoSXlIa3YzZDNtQVJPd09STThfWG1BTldlSUdWN2ZURURMM2pRUkp2NGNBclNOSWUwZ1FMeDRlYmZpYmZRd0FNZnFrYWpTaDUydGViNl9VYUxBM3RtNXJPSFk0dEtDZXJoQzlvZkEwa3NZSjhsU3ZudWN3?oc=5)
 
@@ -530,16 +540,6 @@ Source: [The Detroit News](https://news.google.com/rss/articles/CBMi7wFBVV95cUxO
 <span class="news-basis">Link: “leukemia” → original (approved) indication</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxOY1NhaVJYUmFLN1VsNk1YXzFIY0tVWE11aGdiY0NDcHk2cGJyWFRJSUloMlpBYjRSNWU2emEwLVV5aktoSktfS0JROHQwUm9jeHFpV0NxMTdnQUpLLXpvWGlGaU4zbHcyblVweDRDY0stRW9tVG9mbEFPM1cwLVE5WTF3NkJ6TUUzbHNVS0pQZ2lSb3hpYjc5b19B?oc=5)
-
----
-
-### [Adia Med Receives IRB Approval for Osteoarthritis Study, Targeting a Condition That Affects Nearly 600 Million People Worldwide - The Globe and Mail](https://news.google.com/rss/articles/CBMisAJBVV95cUxOQ19tWF9kOFVDdHhLd1lVRkxZWjA2Y2RPRXRIMXdoSkhybTdpY0JOYVAwcGNWRzVVd0pIbGROQzkzYks3SlVRZE5KcHlfeGFBVmhraVJoTWswQ1k3WEdzbVdMYTZwRTd0cHJOblNGUE9kT3ppOUhJOFBoY1VBNUZHNGt5Y18wdGR1dDhSdl8yRUUtaVRmUmNuMS0tdTA3THdKQ2YyZXJHZ19yNXpKdE13WWtKaUdYcTVHOVAxWjdkSnFNS0Npa3Q4NHQwOXRxdkNUQjlnS1Jydk5RLWxRQUNwcXZYZHItcTE1UzNxM0xPZ2gwRWJiNmRiVWhFTXBpdDYzOEx4NS1VX1VNY1pUR043N1BveFFKNm14Y3dNWnVTWWVXZDAydnpwNjdQMDFrRGVF?oc=5)
-
-2026-12-14 <span class="news-indication-tag">osteoarthritis</span>
-
-<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
-
-Source: [The Globe and Mail](https://news.google.com/rss/articles/CBMisAJBVV95cUxOQ19tWF9kOFVDdHhLd1lVRkxZWjA2Y2RPRXRIMXdoSkhybTdpY0JOYVAwcGNWRzVVd0pIbGROQzkzYks3SlVRZE5KcHlfeGFBVmhraVJoTWswQ1k3WEdzbVdMYTZwRTd0cHJOblNGUE9kT3ppOUhJOFBoY1VBNUZHNGt5Y18wdGR1dDhSdl8yRUUtaVRmUmNuMS0tdTA3THdKQ2YyZXJHZ19yNXpKdE13WWtKaUdYcTVHOVAxWjdkSnFNS0Npa3Q4NHQwOXRxdkNUQjlnS1Jydk5RLWxRQUNwcXZYZHItcTE1UzNxM0xPZ2gwRWJiNmRiVWhFTXBpdDYzOEx4NS1VX1VNY1pUR043N1BveFFKNm14Y3dNWnVTWWVXZDAydnpwNjdQMDFrRGVF?oc=5) · [TradingView](https://news.google.com/rss/articles/CBMimAJBVV95cUxNSnc5Mmo5WlZVWE1iLXpzXzU5dlNXLU5ueG83bndrZFZDVGxIU1BZZGFoUUgyQkxfNW52Ti0tR1k3Q0dmZXBVZ3ZyaFQ0RG90MWtjaTQ4WnRmaDVDSkVRRG92NkZjODlBZmdMNTlfeS1KU042cDcyZnRlWEs1TWpySWtPNnVwZzVoczVCM1ZCMktzWWJaMVk3MVlIZ0ZESHkwQ2J5QjZOZlpaOTZJYUNJTTVmSWZzVWlVOElmUjYzWFZWbXY4aFlfNUM5b1ZOcHJQWjdHUzh1Y1phdGM4OE9Cd2RXWjFiWFVzOWZmeDNYN3FkN0NuSmtPSWpxVEtEU3NMSnVaemljaHd5MlJOZGtuS3N1MVRBaC03?oc=5)
 
 ---
 

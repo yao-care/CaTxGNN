@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Prasugrel. 9 predicted indications."
 permalink: /news/prasugrel/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-02
 ---
 
 # Prasugrel News
@@ -31,7 +31,7 @@ This page combines the AI-predicted indications for Prasugrel with the latest he
 <li>migraine disorder</li>
 <li>migraine with brainstem aura</li>
 <li>kyphoscoliotic heart disease</li>
-<li class="indication-matched">rheumatoid arthritis<span class="indication-tag">📰 rheumatoid arthritis</span></li>
+<li class="indication-matched">rheumatoid arthritis<span class="indication-tag">📰 arthritis</span></li>
 <li>homozygous familial hypercholesterolemia</li>
 <li>hypoalphalipoproteinemia</li>
 <li>brachydactyly-syndactyly syndrome</li>
@@ -42,6 +42,46 @@ This page combines the AI-predicted indications for Prasugrel with the latest he
 </div>
 
 ## Related News (50)
+
+### [Changing Your Foot Angle as You Walk May Ease Knee Arthritis, Small Trial Finds - Around Prague](https://news.google.com/rss/articles/CBMiugFBVV95cUxOaDgxRjhxQkc1dUF5akJWYjJjX2J1YUZnd0dkaDZYZTBrS2h5V24wLWN1U1o3azNQWXZ3N3ZGMFZ4SXN1ampwLXFUUFVEYVE0SDlfSTFnZ01qQXVFUm1iQlBsdFVBTE5WNXNYZWZyX0hsODR5TEtQdzVzNjBBNEtzTVlLUHBnSDhPcHhOY0VraFg0Z1kyYXE3ZlpUaWxJMFFSYTFuRHB0ZDZWRVRER2xkOWstLVBWaGhTd1E?oc=5)
+
+2027-01-02 <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [Around Prague](https://news.google.com/rss/articles/CBMiugFBVV95cUxOaDgxRjhxQkc1dUF5akJWYjJjX2J1YUZnd0dkaDZYZTBrS2h5V24wLWN1U1o3azNQWXZ3N3ZGMFZ4SXN1ampwLXFUUFVEYVE0SDlfSTFnZ01qQXVFUm1iQlBsdFVBTE5WNXNYZWZyX0hsODR5TEtQdzVzNjBBNEtzTVlLUHBnSDhPcHhOY0VraFg0Z1kyYXE3ZlpUaWxJMFFSYTFuRHB0ZDZWRVRER2xkOWstLVBWaGhTd1E?oc=5)
+
+---
+
+### [Female in 70s with altered mental status and arthritis pain, Racine WI - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxOT2lUVmNpQmxROUxCUGMzRjBjWndvX29sUnUxOGxmMVIzeVlyNW1hbzViWk41UmZKcmJZbjBOaklSY3V4N0p3UndjbVA3cVJCOVV0ZVFySVZLTE9FU0tjWnJ0MkZpMDc4X0NreHM3Zk96OU9aQUVLRG56a1pvU1RnWWVtQk9wRVRrbDF0SWRsYkloTVlrdlNNQ2h1ck1HdW9nTTEyTTctUkxHajltX0dxTng3dUdKV3NibEZia3pJR0ZHV3MxdFE?oc=5)
+
+2027-01-02 <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxOT2lUVmNpQmxROUxCUGMzRjBjWndvX29sUnUxOGxmMVIzeVlyNW1hbzViWk41UmZKcmJZbjBOaklSY3V4N0p3UndjbVA3cVJCOVV0ZVFySVZLTE9FU0tjWnJ0MkZpMDc4X0NreHM3Zk96OU9aQUVLRG56a1pvU1RnWWVtQk9wRVRrbDF0SWRsYkloTVlrdlNNQ2h1ck1HdW9nTTEyTTctUkxHajltX0dxTng3dUdKV3NibEZia3pJR0ZHV3MxdFE?oc=5)
+
+---
+
+### [UK Biobank Study Links Widespread Pain Signatures to Arthritis, Depression](https://news.google.com/rss/articles/CBMinwFBVV95cUxObVNueVktMzBqWVptSFo3bFZndnBvVHRJZFBnSU1uTVhpUnBzZU9uYTlqejU4SGhTWTE2NzlVb1cwZG5qb0ZhSTlHQ2JCYnRHZlZzeTltaUc3Q3ZsVFJMeWptZDJiRHZHTWZVZm5tdmNvMXZpMEVWZWdSWXlkeWNzYVBIbTVXcWpnMXlYTTQ0ekVRRHo0Q01JZ3VEVnZfeUk?oc=5)
+
+2027-01-01 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxObVNueVktMzBqWVptSFo3bFZndnBvVHRJZFBnSU1uTVhpUnBzZU9uYTlqejU4SGhTWTE2NzlVb1cwZG5qb0ZhSTlHQ2JCYnRHZlZzeTltaUc3Q3ZsVFJMeWptZDJiRHZHTWZVZm5tdmNvMXZpMEVWZWdSWXlkeWNzYVBIbTVXcWpnMXlYTTQ0ekVRRHo0Q01JZ3VEVnZfeUk?oc=5)
+
+---
+
+### [Luteolin Improved Inflammation and Mitochondrial Measures in Gouty Arthritis Rats](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaUw1RTBySDZ1OEtkLXZoZi1NTWVyNUhVczNNOTNJZzUtcFp1QV9zYTdlUjhUUFJkcnZ6WjBqdU1GY3pzOUhWOWZ0MElWNmdoSnBIR0FtMUlfRUZDRERtZENxUXhZT2JXamlxSFJTY0RHbGRIR3hFQnIybnA1R3gzaWhUOEc1VkVYdUt2OXUwTE10am9ONUsyUUhFZlFzd0pyaXdPVS1MYlhtdw?oc=5)
+
+2026-12-31 <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaUw1RTBySDZ1OEtkLXZoZi1NTWVyNUhVczNNOTNJZzUtcFp1QV9zYTdlUjhUUFJkcnZ6WjBqdU1GY3pzOUhWOWZ0MElWNmdoSnBIR0FtMUlfRUZDRERtZENxUXhZT2JXamlxSFJTY0RHbGRIR3hFQnIybnA1R3gzaWhUOEc1VkVYdUt2OXUwTE10am9ONUsyUUhFZlFzd0pyaXdPVS1MYlhtdw?oc=5)
+
+---
 
 ### [More than a symptom: multisite chronic pain reveals neuro–immune–metabolic links between rheumatoid arthritis and depression](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBWSDViUF84NjF1ZmJyWVNMM1pMZnJWaW9xTG8zRjIzOWYtU3ZoSVBKNGZ3aHNkaktpaUdjaEN4V3dFT2R4UGRZNllGbF9ydlF0Q2tCNEdWRG1qUGZY?oc=5)
 
@@ -500,46 +540,6 @@ Source: [openPR.com](https://news.google.com/rss/articles/CBMikwFBVV95cUxPbWg4UV
 <span class="news-basis">Link: “arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMilgFBVV95cUxOSExKYTZOS1BtRFp6cXlwUnZObnpfLUstXzhCbnpsdzFGTEgzMUdtZXFJcjlVSWZ6V2JkaW1wR0xxT3B3SVhpd1lZTFhvYk54WkZRM3M0aGFzZ3lNSVAwOWMwMlZzRjhJTnJiT1pIVEZDX1ZvejRQazI1ZXRqQ2VsMXE1TTFSMVBxdnFyZTdteFlSek9CUWc?oc=5)
-
----
-
-### [A Tularemia Case in Türkiye Included Knee Arthritis and Palm Rash](https://news.google.com/rss/articles/CBMilAFBVV95cUxQZW9PQ2JsZGI1WlQzMVVOYUlIX2FIM1VHejExLUdhZ1RRWVRBRnJLVkF0eno1dVlSdHhqM09CVG5FSjVDbmJ5azRueVFlUm1QbmZKZjJqMVF0bnZwUWs1bVNMSjNObmNhZmtiRlR4X1ZNWEo1SGl0RDkzeFh0RklKOWlYNjlhT1NneXNjQjJrRDFENWlr?oc=5)
-
-2026-12-14 <span class="news-indication-tag">arthritis</span>
-
-<span class="news-basis">Link: “arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilAFBVV95cUxQZW9PQ2JsZGI1WlQzMVVOYUlIX2FIM1VHejExLUdhZ1RRWVRBRnJLVkF0eno1dVlSdHhqM09CVG5FSjVDbmJ5azRueVFlUm1QbmZKZjJqMVF0bnZwUWs1bVNMSjNObmNhZmtiRlR4X1ZNWEo1SGl0RDkzeFh0RklKOWlYNjlhT1NneXNjQjJrRDFENWlr?oc=5)
-
----
-
-### [Exercise Therapy for Juvenile Arthritis Shows Promising Evidence](https://news.google.com/rss/articles/CBMirwFBVV95cUxQQTI0RkFoZDJRekVZa182c1VLMzNlUXF4dUxrWFd1QnJlY0hQZG9PXzBHelExbkpfV3ZGWlZjdGZ0bl9fbEExTUQ5QU11UEh5eGdFbm53cW1uV0RhOGUwX2lVanpTVFhWR0VOTVpSZV9KLVN5ekM2MFZJdkk0Q19ESm1XMjR2OHVGa0V2UHpTQmJQd2VUSnZxWVpBOEtCWjBaRnNGSF9SRWEzblBOT3Bn?oc=5)
-
-2026-12-14 <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">juvenile arthritis</span>
-
-<span class="news-basis">Link: “arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
-
-Source: [EMJ](https://news.google.com/rss/articles/CBMirwFBVV95cUxQQTI0RkFoZDJRekVZa182c1VLMzNlUXF4dUxrWFd1QnJlY0hQZG9PXzBHelExbkpfV3ZGWlZjdGZ0bl9fbEExTUQ5QU11UEh5eGdFbm53cW1uV0RhOGUwX2lVanpTVFhWR0VOTVpSZV9KLVN5ekM2MFZJdkk0Q19ESm1XMjR2OHVGa0V2UHpTQmJQd2VUSnZxWVpBOEtCWjBaRnNGSF9SRWEzblBOT3Bn?oc=5)
-
----
-
-### [Anti-Inflammatory Biologics Market: Growing Arthritis Cases](https://news.google.com/rss/articles/CBMimgFBVV95cUxOQUMyeXlBYkxPcFVCcWNMaXYxOVAxcVpJVTdUdzAySGhpNVRvR0Q1M1QtTmRWcHdRU3FES2lFZjFGWWIxb2NBZ2lCN0dzX3RPVC16aVlRbDRpUUd2NFpnTVlKUms0bm9lZ2pNNzIxVV96MkZFbzhKYXl0b3Rqc1FiS0lTaUpNeFo0N1QyNmRBQ2FnTEY1Rk9pa2hB?oc=5)
-
-2026-12-14 <span class="news-indication-tag">arthritis</span>
-
-<span class="news-basis">Link: “arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
-
-Source: [openPR.com](https://news.google.com/rss/articles/CBMimgFBVV95cUxOQUMyeXlBYkxPcFVCcWNMaXYxOVAxcVpJVTdUdzAySGhpNVRvR0Q1M1QtTmRWcHdRU3FES2lFZjFGWWIxb2NBZ2lCN0dzX3RPVC16aVlRbDRpUUd2NFpnTVlKUms0bm9lZ2pNNzIxVV96MkZFbzhKYXl0b3Rqc1FiS0lTaUpNeFo0N1QyNmRBQ2FnTEY1Rk9pa2hB?oc=5)
-
----
-
-### [BayCare surgeons implant new rheumatoid arthritis device - St Pete Catalyst](https://news.google.com/rss/articles/CBMikwFBVV95cUxPcGxncG12ZW1IS1QxZi1WTUdlclRiNG5FTVJoamVvdzdkNENWYUY0WVluY0xJVFZrVHVsTHd4XzVVd2RTblRyekNCUkM0b3doNzc2SnlhX3ZBcUx3dkRkZnhocmkwMmVrYUR4MjRwT0xKWmREci1YNXhEZWZ3OGdLcE9GRVpYZExPWk5OTWZMcmdjZ28?oc=5)
-
-2026-12-11 <span class="news-indication-tag">rheumatoid arthritis</span>
-
-<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
-
-Source: [St Pete Catalyst](https://news.google.com/rss/articles/CBMikwFBVV95cUxPcGxncG12ZW1IS1QxZi1WTUdlclRiNG5FTVJoamVvdzdkNENWYUY0WVluY0xJVFZrVHVsTHd4XzVVd2RTblRyekNCUkM0b3doNzc2SnlhX3ZBcUx3dkRkZnhocmkwMmVrYUR4MjRwT0xKWmREci1YNXhEZWZ3OGdLcE9GRVpYZExPWk5OTWZMcmdjZ28?oc=5)
 
 ---
 

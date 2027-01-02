@@ -3,9 +3,9 @@ layout: default
 title: "IMNM (immune-mediated necrotizing myopathy) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about IMNM (immune-mediated necrotizing myopathy). 14 articles, 3 related drugs."
+description: "Health news about IMNM (immune-mediated necrotizing myopathy). 13 articles, 3 related drugs."
 permalink: /news/immune-mediated-necrotizing-myopathy/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # IMNM (immune-mediated necrotizing myopathy) News
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about IMNM (immune-mediated necrotizing myopathy)?">
-<strong>IMNM (immune-mediated necrotizing myopathy)</strong> currently has <strong>14 news articles</strong> and 3 related drugs.
+<strong>IMNM (immune-mediated necrotizing myopathy)</strong> currently has <strong>13 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ This page brings together the latest health news about “IMNM” and lists the 
 </ul>
 </div>
 
-## Related News (14)
+## Related News (13)
 
 ### [IMNM Jan 2027 24.000 call (IMNM270115C00024000) Interactive Stock Chart - Yahoo Finance - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMibkFVX3lxTE1FZmtwcldmME9zZHEyRThOR3RkSHY1WEtoMy1oQlRENDZlYVpybmNudmVQc2h1V3J1eHdOZ2VxSTlCeWNpaEplcVVMRnV6VmI3QUMzOFNzVmFpVE5Xb2xwbUFkWkdjVm1uM2NEcGxR?oc=5)
 
@@ -135,14 +135,6 @@ Source: [Yahoo Finance UK](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1j
 2026-12-03
 
 Source: [Yahoo Finance Australia](https://news.google.com/rss/articles/CBMibkFVX3lxTE51Mi1sVHNVay15MHQxNi1WcXFIWkhNZjYyRVp6VVBLbUZlelVndC1YSXIwb2NXUVgzdXhnOG5GVE9SU3Qxa1VIekhYUmxYc2c5ZFNCbUlaVThjTm9MdXlxVFNsRHhMUVpHRkdHN2hB?oc=5) · [Yahoo Finance Australia](https://news.google.com/rss/articles/CBMibkFVX3lxTE1kN0NYVDRsRjB0WnVuWS1LVDBNdFdMWHVOYTFJU1NPMHFaWGRXRm1hLWdMSVFlZ05JOXRaRVdHXzhyRzlqaWlqSi1FMF9QVXBqaFlnaGI4UENZcU9jMjZ5TmxPUzh5c3FONFRwUjRn?oc=5)
-
----
-
-### [What Is Immunome's (NASDAQ:IMNM) IM-1340 and How Is Its First-in-Human Phase 1 Trial Designed?](https://news.google.com/rss/articles/CBMixwFBVV95cUxPeVJoWjdYamoteE1Vb3lTNWRzVllkTXA5VXZYMG1LQXhtUGhQVW8xc1d1N0lmVGo5MHBRM1J2OGUyS3VURENEOXFSd0tHZnZZUkhuWnZxNXZCaFU2dWtmUnlhajFpUUxPbTUxRks5ODdqNXRZUm4zWTQ5d2ZEWGlQN04xTGFNNGlGazNUdVpoQzJpMFBNQmlpanNsdW9tUGhNT0QtLUxFcDNrbzJtMzE2dGxtcHh6YWlQVTQ4QXlSblVuTThjWUlB?oc=5)
-
-2026-12-03
-
-Source: [Kalkine](https://news.google.com/rss/articles/CBMixwFBVV95cUxPeVJoWjdYamoteE1Vb3lTNWRzVllkTXA5VXZYMG1LQXhtUGhQVW8xc1d1N0lmVGo5MHBRM1J2OGUyS3VURENEOXFSd0tHZnZZUkhuWnZxNXZCaFU2dWtmUnlhajFpUUxPbTUxRks5ODdqNXRZUm4zWTQ5d2ZEWGlQN04xTGFNNGlGazNUdVpoQzJpMFBNQmlpanNsdW9tUGhNT0QtLUxFcDNrbzJtMzE2dGxtcHh6YWlQVTQ4QXlSblVuTThjWUlB?oc=5)
 
 ---
 

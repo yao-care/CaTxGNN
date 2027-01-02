@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lanadelumab. 9 predicted indications."
 permalink: /news/lanadelumab/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Lanadelumab News
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about Lanadelumab?">
-<strong>Lanadelumab</strong> currently has <strong>45 news articles</strong>, with 9 predicted indications.
+<strong>Lanadelumab</strong> currently has <strong>44 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Lanadelumab with the latest 
 <p><a href="{{ '/drugs/lanadelumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (45)
+## Related News (44)
 
 ### [Czech Pancreatitis Patient Publishes a 450-Page Guide to Life After Hospital - Cincinnati Enquirer](https://news.google.com/rss/articles/CBMiywFBVV95cUxQTmVUNV90eUNSYkpaLVZ1blFGRW9kUk9ERmNWcU55RUl6M29XS3ByMXJKZjZwTlZoU3dfWlgxeWFxRWlYVVcwUThKWUtaQlktNXRkZG9jWTVtQUhLcXIzNVh2bkd2cW5feG9meUphQm15eU8yMk1SWTVWRHFpZlZET1FSYXB4RkF4ODVXZzBlVlY2eVdnNE1tRUhlLUZEaTRMMmJpUVp6REw0Q05jaEx5bndaSnFXU1N0dWhWR05uRFFkdzJ0SEFwck5Icw?oc=5)
 
@@ -480,16 +480,6 @@ Source: [Yahoo Finance UK](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1j
 <span class="news-basis">Link: “IMNM” → predicted indication “immune-mediated necrotizing myopathy” (L5)</span>
 
 Source: [Yahoo Finance Australia](https://news.google.com/rss/articles/CBMibkFVX3lxTE51Mi1sVHNVay15MHQxNi1WcXFIWkhNZjYyRVp6VVBLbUZlelVndC1YSXIwb2NXUVgzdXhnOG5GVE9SU3Qxa1VIekhYUmxYc2c5ZFNCbUlaVThjTm9MdXlxVFNsRHhMUVpHRkdHN2hB?oc=5) · [Yahoo Finance Australia](https://news.google.com/rss/articles/CBMibkFVX3lxTE1kN0NYVDRsRjB0WnVuWS1LVDBNdFdMWHVOYTFJU1NPMHFaWGRXRm1hLWdMSVFlZ05JOXRaRVdHXzhyRzlqaWlqSi1FMF9QVXBqaFlnaGI4UENZcU9jMjZ5TmxPUzh5c3FONFRwUjRn?oc=5)
-
----
-
-### [What Is Immunome's (NASDAQ:IMNM) IM-1340 and How Is Its First-in-Human Phase 1 Trial Designed?](https://news.google.com/rss/articles/CBMixwFBVV95cUxPeVJoWjdYamoteE1Vb3lTNWRzVllkTXA5VXZYMG1LQXhtUGhQVW8xc1d1N0lmVGo5MHBRM1J2OGUyS3VURENEOXFSd0tHZnZZUkhuWnZxNXZCaFU2dWtmUnlhajFpUUxPbTUxRks5ODdqNXRZUm4zWTQ5d2ZEWGlQN04xTGFNNGlGazNUdVpoQzJpMFBNQmlpanNsdW9tUGhNT0QtLUxFcDNrbzJtMzE2dGxtcHh6YWlQVTQ4QXlSblVuTThjWUlB?oc=5)
-
-2026-12-03 <span class="news-indication-tag">IMNM</span>
-
-<span class="news-basis">Link: “IMNM” → predicted indication “immune-mediated necrotizing myopathy” (L5)</span>
-
-Source: [Kalkine](https://news.google.com/rss/articles/CBMixwFBVV95cUxPeVJoWjdYamoteE1Vb3lTNWRzVllkTXA5VXZYMG1LQXhtUGhQVW8xc1d1N0lmVGo5MHBRM1J2OGUyS3VURENEOXFSd0tHZnZZUkhuWnZxNXZCaFU2dWtmUnlhajFpUUxPbTUxRks5ODdqNXRZUm4zWTQ5d2ZEWGlQN04xTGFNNGlGazNUdVpoQzJpMFBNQmlpanNsdW9tUGhNT0QtLUxFcDNrbzJtMzE2dGxtcHh6YWlQVTQ4QXlSblVuTThjWUlB?oc=5)
 
 ---
 

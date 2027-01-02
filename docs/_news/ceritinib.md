@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ceritinib. 9 predicted indications."
 permalink: /news/ceritinib/
-last_modified_at: 2026-12-29
+last_modified_at: 2027-01-02
 ---
 
 # Ceritinib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="What news is there about Ceritinib?">
-<strong>Ceritinib</strong> currently has <strong>36 news articles</strong>, with 9 predicted indications.
+<strong>Ceritinib</strong> currently has <strong>37 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Ceritinib with the latest he
 <p><a href="{{ '/drugs/ceritinib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (36)
+## Related News (37)
+
+### [Virtual reality may ease anxiety during lung cancer chemotherapy | Newswise](https://news.google.com/rss/articles/CBMinwFBVV95cUxNZ2hhTjZISXhSblA3Q0xqaU96V0NSckx1dWVvOHhJam0ycDQ2VDkxZUFoOG5OeG41RmxmSDFiQkJqakRfcVdFYndVWVpFbVZKek9Fb1N5V29jQU1GWUJvUVZpUGRZallDeTB2LVhrdkVXVHp1R2pYcmhzWExkRXM4M3o0dnZJNUpwbS1BZXhmXzNWOFZXcE5CUzBWSXhTNTTSAZ8BQVVfeXFMTWdoYU42SEl4Um5QN0NMamlPeldDUnJMdXVlbzh4SWptMnA0NlQ5MWVBaDhuTnhuNUZsZkgxYkJCampEX3FXRWJ3VVlaRW1WSnpPRW9TeVdvY0FNRllCb1FWaVBkWWpZQ3kwdi1Ya3ZFV1R6dUdqWHJoc1hMZEVzODN6NHZ2STVKcG0tQWV4Zl8zVjhWV3BOQlMwVkl4UzU0?oc=5)
+
+2027-01-01 <span class="news-indication-tag">anxiety</span> <span class="news-indication-tag">lung cancer</span>
+
+<span class="news-basis">Link: “lung cancer” → original (approved) indication</span>
+
+Source: [Newswise](https://news.google.com/rss/articles/CBMinwFBVV95cUxNZ2hhTjZISXhSblA3Q0xqaU96V0NSckx1dWVvOHhJam0ycDQ2VDkxZUFoOG5OeG41RmxmSDFiQkJqakRfcVdFYndVWVpFbVZKek9Fb1N5V29jQU1GWUJvUVZpUGRZallDeTB2LVhrdkVXVHp1R2pYcmhzWExkRXM4M3o0dnZJNUpwbS1BZXhmXzNWOFZXcE5CUzBWSXhTNTTSAZ8BQVVfeXFMTWdoYU42SEl4Um5QN0NMamlPeldDUnJMdXVlbzh4SWptMnA0NlQ5MWVBaDhuTnhuNUZsZkgxYkJCampEX3FXRWJ3VVlaRW1WSnpPRW9TeVdvY0FNRllCb1FWaVBkWWpZQ3kwdi1Ya3ZFV1R6dUdqWHJoc1hMZEVzODN6NHZ2STVKcG0tQWV4Zl8zVjhWV3BOQlMwVkl4UzU0?oc=5)
+
+---
 
 ### [Beyond Gastric Cancer: Signet's SIGX1094, First Clinical Candidate from Its Organoid+AI Collaboration with XtalPi, Shows Early Ovarian Cancer Activity as Lung Cancer Combination Trial Gains Phase 2/3 Clearance - PR Newswire](https://news.google.com/rss/articles/CBMi9gJBVV95cUxQT3ZCOW5zV3BQclBEYlQxZTZyY2w1YUpadmhpM2lYYmo5U1lfRXRmcjNSTWhPNjl0M2NRZDE3MG5ZSGl6UjEyMXdUVmQ3ZDRSLUw1U2w5VWFFUHladXdmTFEzbFdXa2tNbmRoZU9zanBJQ2JSU1I4dVdOTXZmcW9HSldBZFZuOHpwVUU2cnd1bFN5cHNoZVFQcmg1MlZoVUhKUEpvbC1qYWlJOXRiVEdielN1cFVrZjlQMENsc0pjYTYwVkdNNWE5RUEyaGd4aUJETlVyNVBTZWpRQVNNMEFBUDZDMExybXJQZUJqMVppb1I5dEpBUmhEYWFKcjNLaTVjUWJwWUNUeDN4a19tSF9Hc0NfVC1tUV9jdUZUdU5heUgtbXRjUUZmUDhMX1JzWmh0OWEtYWd1M0o4UjktNXlBRUl4dGtYbktTZmxtMlZvX1JaUGE0ZjZkNTl4QVNocTJPbzV3SklTbVh4QXUwN01fNjd6OFAtdw?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Esketamine. 2 predicted indications."
 permalink: /news/esketamine/
-last_modified_at: 2026-12-29
+last_modified_at: 2027-01-02
 ---
 
 # Esketamine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="What news is there about Esketamine?">
-<strong>Esketamine</strong> currently has <strong>4 news articles</strong>, with 2 predicted indications.
+<strong>Esketamine</strong> currently has <strong>5 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ This page combines the AI-predicted indications for Esketamine with the latest h
 <p><a href="{{ '/drugs/esketamine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (5)
+
+### [Psychedelic Therapies to Watch in 2027: Psilocybin, LSD and Esketamine Drive a Market Heading to USD 12.40 Billion by 2035 - Business Insider](https://news.google.com/rss/articles/CBMipwJBVV95cUxNSENwYWNwQmdqODltX3NFaEhiVTM0Y0hyc0F2dUR4dklpaWJZTVA0REFkamZSbjdjVzBYLU9UbWp5TmNIeWVlSGtHQ2JmVUowRjg0THBjNGMxOEwyVnBEcW45RlMxS3NYLUI2SEVNS0RMWHd6SC10UjlVLWxnN19PajhFTnQzbmZPbUFGQU5hdWlxMlpyTkc5Z05MbjdFZENPOHlVUVN1X0VrbXU1UFdnTFZjem9tVm1xanVHZU0xSjR5ZDdKRzgzSFlYajhYemFQeS15YWN6STZMSjdQREhSUWNtTklaM0V3MmNSMHdwVkxOTXA0bWhnNmtSLXIzYS1qTFVkbVl4bkNqaEQwMTJsN3JmMWpRczh0anVfUkZUMlVHRWJpRWtV?oc=5)
+
+2026-12-31 <span class="news-drug-tag">Esketamine</span>
+
+<span class="news-basis">Link: “esketamine” → the news mentions this drug</span>
+
+Source: [Business Insider](https://news.google.com/rss/articles/CBMipwJBVV95cUxNSENwYWNwQmdqODltX3NFaEhiVTM0Y0hyc0F2dUR4dklpaWJZTVA0REFkamZSbjdjVzBYLU9UbWp5TmNIeWVlSGtHQ2JmVUowRjg0THBjNGMxOEwyVnBEcW45RlMxS3NYLUI2SEVNS0RMWHd6SC10UjlVLWxnN19PajhFTnQzbmZPbUFGQU5hdWlxMlpyTkc5Z05MbjdFZENPOHlVUVN1X0VrbXU1UFdnTFZjem9tVm1xanVHZU0xSjR5ZDdKRzgzSFlYajhYemFQeS15YWN6STZMSjdQREhSUWNtTklaM0V3MmNSMHdwVkxOTXA0bWhnNmtSLXIzYS1qTFVkbVl4bkNqaEQwMTJsN3JmMWpRczh0anVfUkZUMlVHRWJpRWtV?oc=5)
+
+---
 
 ### [Agoraphobia: Learning to leave the house by drumming to my own beat](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9WRzBYUmZ1U2pzYUc3UFI5Y25CVENfcDZUUWVYTFhrWnBmb0p0eDJ5OG1TVTA2bXRjN0tmcmpZa3dkVUFPa3FUeVZ5ZTAtN0EtXzZVRmg3TlRNX00?oc=5)
 
